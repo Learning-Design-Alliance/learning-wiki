@@ -53,3 +53,4 @@ PCA on matched pre- and post-instruction responses using R; the Guttman-Kaiser c
 - [Joint clustering of receptive and expressive items yields six distinct clusters, supporting independent receptive and expressive dimensions](six-clusters-joint-receptive-expressive.md) — related
 - [PLIC is not a single-construct assessment: PCA requires six components and Cronbach's α is low](plic-multidimensional-structure.md) — related
 - [NALS clusters closely resemble PCA components (F-measure 0.75) but reveal differences, such as component I dividing into two clusters](nals-pca-comparison-f-measure-075.md) — related
+- [Change leaders and executive sponsors in a quality improvement collaborative exhibit six learning profiles, with Collaborative/Competitive the most common](niatx200-six-learning-profiles-qic.md) — related

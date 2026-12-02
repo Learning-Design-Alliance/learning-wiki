@@ -75,3 +75,4 @@ Effect-size estimation reported in the Results and Discussion section of the sam
 - [Blended Blackboard CMC instruction using discussion boards, blogs and wikis significantly improves integrated reading/writing performance in EFL college students](blackboard-cmc-improves-integrated-reading-writing.md) — related
 - [The study reports an eta-squared value of 75% indicating the variance in integral practice accounted for by the main themes](eta-squared-75-percent-integral-practice-variance.md) — related
 - [Both traditional and blended ALS training produced high normalized learning gain (Hake Index g > 0.7) of similar magnitude](als-hake-index-high-gain-both-groups.md) — related
+- [Interactive-whiteboard-supported mathematics teaching produces significantly higher adjusted post-test achievement than blackboard teaching in 7th-grade equation topics](iwb-math-achievement-ancova-7th-grade.md) — related

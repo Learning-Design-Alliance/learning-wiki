@@ -50,3 +50,4 @@ Between-group Student's t-tests in the group-randomized trial (SP group N = 57, 
 - [Both standardized-patient simulation and peer role-play education significantly increased knowledge of standard precautions within groups, with no statistically significant difference between the two methods.](both-methods-increase-standard-precaution-knowledge.md) — related
 - [Student self-confidence is higher after the SP module than after the peer role-play module (d = 0.37)](sp-module-higher-self-confidence-than-role-play.md) — related
 - [OSCE scores and fail rates did not differ pairwise between standardised patient scenario groups and the peer role play group, with Intervention B scoring lowest](sp-vs-peer-role-play-osce-no-difference.md) — possibly the same claim (merge candidate)
+- [Projected cost–benefit analysis found the intervention module's cost outweighed its benefit (ratio 2.90)](infant-feeding-module-cost-benefit-ratio-2-90.md) — related

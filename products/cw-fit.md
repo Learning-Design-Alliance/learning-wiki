@@ -18,7 +18,7 @@ sources:
 # CW-FIT
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 10 claims (9 for, 1 mixed) · 9 studies (7 causal, 2 quant-synthesis), `q3`–`q4` · 6 of 9 report an effect size · 9 claims rest on one study
+> **Evidence** · 12 claims (11 for, 1 mixed) · 10 studies (8 causal, 2 quant-synthesis), `q3`–`q4` · 6 of 10 report an effect size · 11 claims rest on one study
 
 ## Description
 CW-FIT is a class-wide classroom-management programme developed by its intervention research team for prekindergarten through grade 12 settings, combining behavioral skill lessons, team-based contingencies, praise, rewards, and targeted supports.
@@ -27,6 +27,7 @@ CW-FIT is a class-wide classroom-management programme developed by its intervent
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **CW-FIT multi-tiered classroom management program**: CW-FIT (Class-wide Function-Related Intervention Teams) is a "multi-tiered classroom management program" incorporating PBIS strategies at tier 1 (social skills instruction, interdependent group contingencies, and praise) and tier 2 (self-management and help cards) to improve classroom management and student behavior during typical academic instruction. Teachers directly teach social skills in 10-min lessons, set daily point goals, use a timer at approximately 3-min intervals, divide classes into teams of two to six students, and reward teams meeting point goals. The article evaluates its effects on teacher ratings in an RCT. (Caldarella et al. (2017))
 - **CW-FIT group contingency classroom management program**: CW-FIT (Class-Wide Function-Related Intervention Teams) is "a classroom management system based on teaching classroom rules/skills and use of a group contingency plan with differential reinforcement of appropriate behaviors, and minimized social attention to inappropriate behavior". It was evaluated in a 4-year randomized trial in 17 elementary schools with 159 teachers and shown to improve on-task behavior, praise, and reprimand rates. (Debra Kamps et al. (2015))
+- **CW-FIT class-wide group contingency intervention with tier 2 self-management and help cards**: CW-FIT is a class-wide classroom-management intervention whose "four primary components" are teaching classroom rules and skills, a group contingency with differential reinforcement through class teams and points, minimizing attention to inappropriate behavior, and self-management or help cards for students unresponsive to tier 1. Classes are divided into teams, teachers award points at 2- to 5-minute timer intervals, and all teams meeting the goal earn rewards. (Wills et al. (2016))
 
 ### Claims
 - [In a multisite randomized replication trial, CW-FIT increased the percentage of time on-task in classes in kindergarten through grade 6](../claims/cw-fit-increases-on-task-behavior-wills-2018.md) [+M]
@@ -39,6 +40,8 @@ CW-FIT is a class-wide classroom-management programme developed by its intervent
 - [CW-FIT shows no significant effect on teacher ratings of problem behaviors at post-test](../claims/cw-fit-no-effect-teacher-rated-problem-behaviors.md) [~M]
 - [CW-FIT group contingency intervention significantly increases class-wide on-task behavior in elementary classrooms](../claims/cw-fit-increases-class-wide-on-task-behavior.md) [+M]
 - [Teachers implement CW-FIT with high procedural fidelity when supported by coaching](../claims/cw-fit-high-fidelity-implementation.md) [+M]
+- [CW-FIT significantly increased on-task behavior of students at risk for EBD compared with comparison classes](../claims/cw-fit-increased-on-task-at-risk-students.md) [+M]
+- [CW-FIT significantly reduced disruptive behavior of students at risk for EBD compared with comparison classes](../claims/cw-fit-reduced-disruptive-behavior-at-risk-students.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -48,6 +51,7 @@ CW-FIT is a class-wide classroom-management programme developed by its intervent
 <!-- merged 2026-10-10 from elements/cw-fit-program-element ("CW-FIT: a class-wide group-contingency classroom management program with team points, skill lessons, praise, and rewards"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 - Caldarella, P., Larsen, R. A., Williams, L., Wills, H. P., Kamps, D., & Wehby, J. (2017). Effects of CW-FIT on teachers’ ratings of elementary school students at risk for emotional and behavioral disorders. Journal of Positive Behavior Interventions. Advance online publication. https://doi.org/10.1177/1098300717723353
 - Debra Kamps, Howard Wills, Harriett Dawson-Bannister, Linda Heitzman-Powell, Esther Kottwitz, Blake Hansen, and Kandace Fleming (2015). Class-Wide Function-Related Intervention Teams "CW-FIT" Efficacy Trial Outcomes. Journal of Positive Behavior Interventions. https://doi.org/10.1177/1098300714565244
+- Wills, H., Kamps, D., Fleming, K., & Hansen, B. (2016). Student and Teacher Outcomes of the Class-Wide Function-Related Intervention Team Efficacy Trial. Exceptional Children, 83(1), 58-76. https://doi.org/10.1177/0014402916658658
 
 # CW-FIT: a class-wide group-contingency classroom management program with team points, skill lessons, praise, and rewards
 

@@ -51,3 +51,4 @@ Preregistered student-level regression from the results robustness table on stud
 - [Higher levels of and stronger increases in perceived negative relationships with teachers are associated with lower levels of and stronger decreases in autonomous academic motivation across the secondary school transition](teacher-negativity-autonomous-motivation-linked-change.md) — related
 - [Focal students of treatment teachers attained higher course competency scores (Cohen's d = 0.45)](spt-induction-raises-student-competencies.md) — related
 - [Teacher–student relationships are positively associated with students' perceived teaching quality in Chinese high school students](tsr-positive-association-perceived-teaching-quality-chinese-high-school.md) — related
+- [Teacher Treatment improves teachers' perceived teacher-student relationships but shows minimal effect on students' perceived relationships](teacher-treatment-improves-teacher-perceived-tsr-not-student.md) — related

@@ -53,3 +53,4 @@ Content analysis (conducted by CJ and validated by AM) of free-text comments fro
 - [Reviewer free-text comments identified synthetic voice, slide–narration reveal timing, and slide layout as the main remaining quality issues](bespoke-free-text-voice-reveal-layout-issues.md) — related
 - [Subjective and objective assessment skills were the most coded learning gain from the simulation placement, with outcome-measure practice carried into clinical placements](sbl-assessment-skills-most-coded.md) — related
 - [A simulation-based placement introduced professionalism, time management and reflective practice that students carried into external practice placements](sbl-professionalism-reflective-practice.md) — related
+- [Reflection can be assessed and levels discerned, but validity of measuring reflective activity from text remains questionable](reflection-assessment-validity-issues.md) — related

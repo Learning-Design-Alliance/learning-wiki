@@ -60,8 +60,10 @@ Irregular-word instruction works best when it leverages, rather than bypasses, a
 7. Provide immediate corrective feedback on attempts ([Assess Performance](../elements/assess-performance.md)), then distribute review across days and weeks [Spaced repetition improves retention.](../claims/spaced-practice-improves-retention.md) [+S].
 
 ## Related Strategies
+
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — connecting new irregular words to known regular patterns strengthens mapping
 - [Multisensory Encoding](multisensory-encoding.md) — the tracing/saying/writing routines used in step 5
+- [Emphasize the multisensory approach across English language teaching using activities directed to the senses](multisensory-approach-across-elt-strategy.md)
 
 ## Examples
 - **UFLI Foundations "Heart Words"** (University of Florida Literacy Institute, https://ufli.education.ufl.edu) — lessons that map regular parts phonetically and mark the "heart part" to learn by heart.

@@ -136,3 +136,4 @@ Randomised study of 169 second-year medical students comparing 3D VR and 2D lect
 - [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — related
 - [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — related
 - [Students' academic performance in online anatomy teaching shows no statistically significant difference from face-to-face teaching](online-anatomy-teaching-no-performance-difference.md) — related
+- [Students who learned with phasors and students who learned from a series of static images outperformed students learning according to the conventional approach to visualizing light waves, as measured by a conceptual survey one week after treatment](phasors-static-images-outperform-conventional-wave-visualization.md) — related

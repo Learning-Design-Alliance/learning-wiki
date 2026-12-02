@@ -83,3 +83,4 @@ Multicentre RCT in which 65 residents performed 139 ETIs, comparing simulation-b
 - [First-pass endotracheal intubation success did not differ between cadaver-trained and manikin-trained students](cadaver-vs-manikin-first-pass-success-null.md) — related
 - [Within the expert-led+AI group, interns who completed 3 AI practice sessions showed higher technical performance and pass rates than those with 1 or 2 sessions](three-ai-practice-sessions-higher-tp-pass-rate.md) — related
 - [Additional mannequin simulation training beyond a brief session does not improve medical students' LMA placement success ratings in real patients](additional-mannequin-training-no-lma-placement-benefit.md) — related
+- [First attempt success improves at follow-up but not immediately after simulation training, suggesting continued practice is needed](delayed-first-attempt-success-improvement.md) — related

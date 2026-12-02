@@ -77,3 +77,6 @@ Bootstrap post-hoc pairwise comparisons after the significant omnibus ANCOVA. AV
 - Switch-on Reading produces a small positive impact on reading (+0.24) for Year 7 weak readers in a waiting-list RCT — related
 - [GPs given a week of access to the Hygie serious game showed a significantly larger pretest-to-posttest knowledge gain at 3 to 5 weeks than GPs given access to the source articles](hygie-dq5-gain-superior-to-article-reading.md) — related
 - [Interventions explicitly described as multisensory do not differ in effectiveness from interventions not characterized as multisensory for students with or at risk for dyslexia](multisensory-instruction-no-differential-effect.md) — related
+- [Action video game training improved reading in dyslexic children while non-action training did not, with generalization limited](action-video-game-training-improved-reading-dyslexia.md) — related
+- [Letter-speech sound integration training produced large gains in total word reading fluency in dyslexic children relative to waiting-list controls](lss-training-large-fluency-gains-dyslexia.md) — related
+- [A multisensory phonics program significantly improved overall EFL phonemic awareness of kindergarten pre-service teachers from pre-test to post-test](multisensory-phonics-overall-phonemic-awareness-gain.md) — related

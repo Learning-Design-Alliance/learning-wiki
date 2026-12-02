@@ -48,3 +48,4 @@ Descriptive statistics table for the post-test of the quasi-experiment: control 
 - [Post-test reading comprehension means were 87.72 for the trained group versus 72.32 for the control group](speed-reading-posttest-means-87-72-vs-72-32.md) — related
 - [The cooperative learning component's added benefit over direct instruction alone with CIRC materials was not statistically significant on main idea identification](circ-cooperative-component-benefit-unconfirmed.md) — related
 - [Reading interventions improve comprehension with a mean effect of 0.45 on all comprehension measures and 0.24 on standardized comprehension measures](comprehension-outcomes-mean-effects.md) — a broader claim this one bears on
+- [The experimental group's total score increased 510 points (32.58%) under CIRC versus 225 points (16.69%) for the control group](circ-larger-score-gain-than-classical-method.md) — related

@@ -52,3 +52,4 @@ Independent-samples t-tests on posttests in 62 adults: "the DD group scored sign
 - [Artificial script reading posttest scores relate to Spoonerisms phonological-awareness performance only through group-level differences](spoonerisms-predicts-artificial-script-reading-between-groups.md) — related
 - [Dyslexic readers show the frontotemporal phonological-similarity ERP reduction earlier in learning (block 2) than typical readers (blocks 3–4)](earlier-frontotemporal-similarity-effect-dyslexia.md) — related
 - [Adult typical and dyslexic readers show successful and comparable behavioral learning of novel symbol-speech sound associations](s-ss-behavioral-learning-comparable-adults-dyslexia.md) — related
+- [Letter-speech sound integration training produced large gains in total word reading fluency in dyslexic children relative to waiting-list controls](lss-training-large-fluency-gains-dyslexia.md) — related

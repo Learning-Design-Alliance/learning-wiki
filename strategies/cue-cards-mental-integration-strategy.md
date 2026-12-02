@@ -17,7 +17,7 @@ sources:
 # Use homework assignments, tutorials, or cue cards to foster mental integration while courses remain formally separated
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (1 for, 2 mixed, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (1 for, 2 mixed, 1 against) · 2 studies (2 causal), `q3` · 2 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 Because restructuring university curricula is difficult, the authors propose alternatives that foster integrated encoding without merging courses: "We see a promising means of integration in special homework assignments or tutorials." They also plan to examine cue cards that trigger mental integration processes which often fail to occur spontaneously when material is presented separately, so that formally separated courses could get mentally integrated.

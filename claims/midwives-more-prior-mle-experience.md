@@ -50,3 +50,4 @@ Baseline survey of the 82 participants in the multi-center observational study; 
 - [Accuracy of incision length rose significantly from before to after training, but accuracy of angle did not, in one single-group pre-post study](length-accuracy-improved-angle-not.md) — related
 - [Clinicians' knowledge of episiotomy outcomes is similarly limited across professions, with mean knowledge scores of about 3 out of 6](limited-episiotomy-outcome-knowledge-scores.md) — related
 - [Lack of training in minimising tears and keeping the perineum intact is the most commonly reported obstacle to reducing episiotomy rates](training-gap-obstacle-episiotomy-reduction.md) — related
+- [Training midwives to perform cervical length measurement significantly reduced waiting times for women with symptoms of preterm labour compared with obstetrician management](midwife-clm-training-reduced-waiting-time.md) — related

@@ -68,3 +68,4 @@ Same cross-sectional doctor comparison: the quote states the two-point differenc
 - [The 10-item self-efficacy instrument yields a two-factor solution (leadership/management and communication/teamwork) explaining 74% of variance](self-efficacy-scale-two-factor-solution.md) — related
 - [NTS training for emergency department professionals is associated with consistent pre- to post-training improvements in knowledge, teamwork attitudes, and self-confidence (low to moderate certainty).](nts-training-improves-ed-learning-outcomes.md) — related
 - [Communication and interprofessional skills showed the smallest self-efficacy improvements after SBE, possibly due to a ceiling effect](sbe-smallest-gains-communication-interprofessional-skills.md) — related
+- [Knowledge and self-efficacy were positively correlated at training completion overall, but not within doctors and professional nurses except for shoulder dystocia](pronto-knowledge-self-efficacy-correlation.md) — related

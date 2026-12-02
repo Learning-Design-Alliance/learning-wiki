@@ -52,3 +52,4 @@ Descriptive analysis of pretest scores (Table 1) in the quasi-experimental study
 - Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes — related
 - [The control and experimental groups showed no significant difference in writing performance on the first draft](ocf-ccf-no-draft1-difference.md) — related
 - Initial physics ability differed between the two experimental groups before treatment — related
+- [The experimental and control groups differed significantly on pre-test scores before instruction](iwb-study-pretest-group-difference.md) — reports the opposite

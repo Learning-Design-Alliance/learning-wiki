@@ -49,3 +49,4 @@ SEM estimation of indirect effects through post-test in the randomised trial; al
 - [Phoneme awareness at post-test predicted spelling and reading comprehension one year later, and reading comprehension at post-test predicted later spelling](crosslagged-phoneme-awareness-predicts-literacy.md) — related
 - [Five years after the intervention, no significant group differences remained on vocabulary, working memory, spelling, reading comprehension or reading speed](no-sustained-differences-other-measures.md) — related
 - [The grade-3 intervention produced significant immediate post-test effects on spelling, reading comprehension, reading speed and word decoding](immediate-posttest-effects-grade3.md) — related
+- [Indirect effects of preschool invented writing on phoneme awareness, spelling and word reading at follow-up in grade 1](invented-writing-grade1-indirect-effects.md) — related

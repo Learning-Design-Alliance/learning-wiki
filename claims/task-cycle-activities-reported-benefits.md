@@ -57,3 +57,4 @@ Student self-reports from an eleven-week task-based speaking programme, given in
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — related
 - [No students reported anxiety or avoidance when watching expert video techniques or receiving peer feedback, but 28% of open-ended comments expressed anxiety about being recorded themselves](anxiety-limited-to-self-recording.md) — related
 - [Video-based self-reflection helped some medical students identify mistakes in communication and technical skills of which they were previously unaware](video-self-reflection-reveals-unnoticed-mistakes.md) — related
+- [Students reported that the HOTS reading-response tasks helped them overcome shyness and feelings of inferiority about their English](hots-tasks-reduced-shyness-inferiority.md) — related

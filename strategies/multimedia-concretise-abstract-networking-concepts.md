@@ -47,6 +47,7 @@ The article recommends multimedia-based learning for abstract subjects: "Multime
 
 - [Apply multimedia-supported 7E learning model materials to other science units and to courses with abstract content](multimedia-7e-materials-other-units-strategy.md)
 - [Use multimedia and real models alongside 5E activities, and assign homework for the enter and evaluation phases to save time](multimedia-and-homework-for-5e-phases.md)
+- [Use multimedia assisted teaching activities when teaching science subjects learners find difficult](multimedia-assisted-teaching-activities-strategy.md)
 
 ## Examples
 -

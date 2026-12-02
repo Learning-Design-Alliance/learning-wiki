@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 68 claims (37 for, 29 mixed, 2 against) · 53 studies (26 causal, 16 quant-synthesis, 6 review, 2 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 16 of 53 report an effect size · 61 claims rest on one study
+> **Evidence** · 71 claims (40 for, 29 mixed, 2 against) · 56 studies (29 causal, 16 quant-synthesis, 6 review, 2 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 16 of 56 report an effect size · 64 claims rest on one study
 
 ## Conditional relationship
 
@@ -89,6 +89,9 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Students taught through the STAD model of cooperative learning achieved significantly higher problem solving ability than students taught through problem-based learning.](../claims/stad-cooperative-learning-higher-problem-solving-than-pbl.md) [+W] — attached 2026-11-02 from Tawachai Rattanatumma et al. (2016), which proposed "Higher education administrators should motivate lecturers to adopt the STAD model of cooperative-based learning for teaching mathematics.".
 - [Students who complete active-learning exercises in cooperative groups significantly outperform students who complete the same exercises individually on higher-level essay questions.](../claims/cooperative-groups-outperform-individual-on-essay-questions.md) [+W] — attached 2026-11-10 from Linton Debra L. et al. (2014), which proposed "Use cooperative peer interaction followed by instructor-facilitated explanation for in-class active-learning exercises, especially higher-level ones"; tests this page's relationship.
 - [In item-level essay analyses, the cooperative section showed a significantly higher percentage of students including the concept than the individual section in all 17 significant cases.](../claims/seventeen-of-fifty-nine-rubric-items-favor-cooperative.md) [+W] — attached 2026-11-10 from Linton Debra L. et al. (2014), which proposed "Use cooperative peer interaction followed by instructor-facilitated explanation for in-class active-learning exercises, especially higher-level ones"; tests this page's relationship.
+- [Fourth-grade students taught with cooperative learning strategies scored significantly higher on a vocabulary post-test than control-group students](../claims/cooperative-learning-higher-vocabulary-posttest-fourth-grade.md) [+W] — attached 2026-12-02 from Didem Bilen (2015), which proposed "Use cooperative learning strategies to develop vocabulary skills in fourth-grade classrooms"; tests this page's relationship.
+- [Cooperative learning outperformed competitive learning on English vocabulary development among Iranian intermediate EFL learners](../claims/cooperative-outperforms-competitive-vocabulary-efl.md) [+W] — attached 2026-12-02 from Neda Fekri (2016), which proposed "Use cooperative learning structures in EFL vocabulary instruction because they motivate, reduce stress, and support interaction"; tests this page's relationship.
+- [The CIRC technique significantly affected students' reading descriptive text achievement compared with the classical method (t-observed 4.539 > t-table 1.671, df = 58)](../claims/circ-significant-reading-descriptive-text-achievement.md) [+W] — attached 2026-12-02 from Zainuddin (2015), which proposed "Pair genre-based reading materials with an innovative cooperative technique to encourage reading motivation"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

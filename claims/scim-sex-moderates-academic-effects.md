@@ -71,3 +71,4 @@ Sex-stratified mixed models in the same trial: PAL numeracy gains of "1.0 points
 - [Associations between sports participation and grades are stronger for boys than girls, and girls showed no significant dose relationship in Chinese and math](sports-participation-grades-sex-differences.md) — related
 - [The reading sex difference favoring girls grew over the decade and was driven by very poor performance of boys at the low end](reading-gap-growing-driven-by-low-performing-boys.md) — related
 - [ACE-outcome associations did not differ between girls and boys](no-gender-differences-ace-associations.md) — reports the opposite
+- [Gender effects were limited: girls scored higher on comprehension and intelligence pre-tests, but boys made greater comprehension gains](gender-effects-limited-comprehension-gains.md) — related

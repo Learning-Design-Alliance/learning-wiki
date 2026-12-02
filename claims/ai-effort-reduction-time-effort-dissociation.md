@@ -112,3 +112,4 @@ Completion-sample participants answered the 5-question NASA-TLX after each task.
 - [Switching from long-form videos to LLM-generated reels did not increase cognitive load](reelsed-no-cognitive-load-increase.md) — related
 - [The problem-solving task acted as a stress test that amplified differences between conditions, with much higher workload than the concept-explanation task](task2-stress-test-workload.md) — related
 - LLM support increases pupil size variability, and this effect is attenuated for experts, suggesting reduced expert sensitivity to the added cognitive demands of guidance integration — related
+- [Self-reported time to complete modules and perceived mental effort are similar between the standard and enhanced formats](time-and-mental-effort-similar.md) — related

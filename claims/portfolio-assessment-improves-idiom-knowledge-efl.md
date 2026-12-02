@@ -54,3 +54,4 @@ Quasi-experimental study of 30 upper-intermediate EFL learners (15 per group) ta
 - [Portfolio-based instruction improves EFL learners' reading comprehension scores relative to non-portfolio instruction](portfolio-assessment-improves-efl-reading-comprehension.md) — related
 - [Portfolio-based instruction raises EFL learners' motivation in reading comprehension courses](portfolio-assessment-raises-efl-motivation.md) — related
 - A one-sided t-test found the difference in mean student responses between team-teaching and traditional teaching to be statistically significant — related
+- [Computer assisted project-based instruction produced significantly higher portfolio assessment scores than traditional project-based instruction](ca-pbi-higher-portfolio-scores.md) — related

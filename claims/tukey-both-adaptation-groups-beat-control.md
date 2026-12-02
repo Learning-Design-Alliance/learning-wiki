@@ -49,3 +49,4 @@ Tukey multiple comparisons of posttest means following the One-Way ANOVA on gain
 - Tukey post-hoc comparisons show each Advance Organizer group significantly outperformed each control group on the poetry post-test — related
 - Both project-based groups (magazine and wall newspaper) significantly outperformed the control group on reading comprehension, with the largest mean difference between the wall newspaper group and the control group — related
 - [Post hoc comparisons showed the experimental group outperformed the traditional group, and the control group outperformed the traditional group](tukey-experimental-beats-traditional-control-beats-traditional.md) — related
+- [Post-hoc tests located the ANOVA difference between the experimental groups and the control group, not between the two experimental strategies](posthoc-experimental-vs-control-vocabulary.md) — possibly the same claim (merge candidate)

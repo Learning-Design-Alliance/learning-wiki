@@ -55,3 +55,4 @@ Before	After
 - [All residents rated the training very important and approved it despite having little prior box trainer and no animal training experience](residents-rated-training-very-important.md) — related
 - [Novice trainees' confidence in laparoscopic skill rose from pre-test to post-test within Group A after training with AEDS real-time feedback](aeds-feedback-increases-novice-confidence.md) — related
 - [Most residents reported improved skills and confidence after the ex vivo training experiment](resident-survey-perceived-skill-improvement.md) — related
+- [Self-assessment of knowledge improved in all branches, led by the e-learning group](self-assessment-improved-el-led.md) — related

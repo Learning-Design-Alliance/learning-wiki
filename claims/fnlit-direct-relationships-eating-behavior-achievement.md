@@ -48,3 +48,4 @@ Structural equation modeling (Model 1) on cross-sectional data from 803 students
 - [Interactive Food and Nutrition Literacy protected against unhealthy eating behaviors and Food Choice Literacy predicted healthy eating behaviors, fully mediating demographic factors](ifnl-fcl-skill-subscale-effects-eating-behavior.md) — related
 - [Healthy eating behaviors fully mediate the relationship between FNLIT and overweight/obesity](fnlit-overweight-full-mediation-healthy-eating.md) — related
 - [SES predicted academic achievement partially through Food Label Literacy and negatively through food insecurity](ses-academic-achievement-fll-food-insecurity-mediation.md) — related
+- [Active users of Balance It showed significant gains in action planning and action control for unhealthy eating compared with controls](balance-it-active-users-action-planning-control-gains.md) — related

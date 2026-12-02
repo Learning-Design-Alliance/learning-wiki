@@ -69,3 +69,4 @@ SEM Model 2 results section reports full mediation by Food Choice Literacy betwe
 - [SES predicted academic achievement partially through Food Label Literacy and negatively through food insecurity](ses-academic-achievement-fll-food-insecurity-mediation.md) — related
 - [Experiential learning activities improve children's knowledge, attitudes, and behaviors towards healthy eating](experiential-learning-improves-children-healthy-eating-outcomes.md) — related
 - [Cooking, taste-testing, games, role-playing, and gardening had the greatest effects on nutrition outcomes in primary school children](cooking-taste-testing-games-role-playing-gardening-effective-primary-school.md) — related
+- [Active users of Balance It showed significant gains in action planning and action control for unhealthy eating compared with controls](balance-it-active-users-action-planning-control-gains.md) — related

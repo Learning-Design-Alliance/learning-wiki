@@ -55,3 +55,4 @@ Stratified randomized controlled trial of 97 clerks (EBM-BOPPPS n = 47, BOPPPS n
 - [A non-study-related internal medicine assessment showed no between-group differences, arguing against a Hawthorne effect explanation](internal-medicine-control-hawthorne-effect.md) — related
 - [Prior academic performance directly affects both OSCE performance and clerkship performance](academic-performance-predicts-osce-and-clerkship.md) — related
 - [New-curriculum students scored significantly higher on the OSCE than old-curriculum students](pbl-higher-osce-scores-psychiatry.md) — related
+- [Students taught with the integrated module achieved higher OSCE total scores than control-module students (68.6 vs 59.3, p = 0.001)](integrated-module-higher-osce-scores.md) — related

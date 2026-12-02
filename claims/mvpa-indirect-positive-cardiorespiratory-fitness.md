@@ -56,3 +56,4 @@ The article reports, in its discussion, separate analyses in the same cohort: "A
 - [Minutes of moderate-to-vigorous physical activity show a negative but trivial prospective association with adolescent English and Math grades](mvpa-trivial-negative-association-grades.md) — reports the opposite
 - [No relationship between cardiorespiratory fitness and text comprehension and expression grades was observed](no-crf-text-comprehension-relation.md) — related
 - [Physical activity is positively associated with academic performance in adolescents, with eleven studies positive, four null, and one negative](pa-academic-performance-adolescents-majority-positive.md) — related
+- [Family-based tailored counseling significantly decreased objectively measured MVPA in children compared to control over 12 months](family-counseling-decreased-mvpa-children.md) — related

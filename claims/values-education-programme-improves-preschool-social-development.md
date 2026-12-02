@@ -55,3 +55,4 @@ Quasi-experimental pre-test/post-test control group study of 66 children aged 5.
 - [Parents of programme participants reported that children’s appropriate behaviours increased and undesired behaviours decreased after the Values Education Programme](parents-report-behaviour-changes-after-values-education.md) — related
 - [Both experimental and control groups improved significantly on social problem-solving over the school period](both-groups-improved-social-problem-solving.md) — related
 - [Teachers reported positive opinions about the TMPT Program's age-appropriateness and application](teacher-positive-opinions-tmpt.md) — related
+- [Folk dance training is associated with a significant difference in physical and social development among 5–6 year old preschool children](folk-dance-training-physical-social-development.md) — related

@@ -14,7 +14,7 @@ grain_size: course
 # Spaced Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 101 claims (46 for, 50 mixed, 5 against) · 76 studies (42 causal, 14 review, 7 quant-synthesis, 5 associational, 4 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 17 of 76 report an effect size · 96 claims rest on one study
+> **Evidence** · 102 claims (46 for, 51 mixed, 5 against) · 77 studies (43 causal, 14 review, 7 quant-synthesis, 5 associational, 4 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 17 of 77 report an effect size · 97 claims rest on one study
 
 ## Description
 
@@ -122,6 +122,7 @@ Twenty-one more were linked to this page by the orphan-claim linker after that a
 - [Medical students using spaced study followed by quizzing achieved significantly higher recall accuracy than quiz-only students in sessions s1 and s2](../claims/study-quiz-group-higher-recall-accuracy.md) [+W] — attached 2026-11-09 from Taveira-Gomes T et al. (2015), which proposed "Spaced study-quiz cycle with feedback loop between self-assessment and restudy"; tests this page's relationship.
 - [MCM's parameter-free predictions match the peaks of seven spacing functions, with the optimal ISI increasing with the retention interval](../claims/mcm-parameter-free-spacing-function-predictions.md) [+W] — attached 2026-11-28 from Mozer et al. (2008), which proposed "Use empirically measured forgetting functions with MCM to prescribe optimal study schedules for educators"; tests this page's relationship.
 - [The number of relearning sessions had a marked effect on retention (ηp2 = .57 in Experiment 1; ηp2 = .71 in Experiment 2)](../claims/relearning-sessions-marked-retention-gains.md) [+M] — attached 2026-12-01 from Vaughn et al. (2016), which proposed "When relearning will follow, devote study time to spaced relearning sessions rather than to a high initial learning criterion"; tests this page's relationship.
+- [Over the whole course, the cumulative assessment group spent 69 hours more on self-study than the end-of-course group, though the control group spent 7 hours more in the final week](../claims/cumulative-assessment-69-hours-more-self-study.md) [~W] — attached 2026-12-02 from Kerdijk et al. (2015), which proposed "Use cumulative (spaced) assessment across a course to distribute student learning activities and prevent procrastination"; tests this page's relationship.
 
 ## Elements
 

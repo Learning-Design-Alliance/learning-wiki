@@ -45,6 +45,7 @@ The article recommends testing new instructional approaches against another acti
 ## Related Strategies
 
 - [Compare discovery-based activities to a lecture on identical content to isolate the benefit of direct manipulation](compare-daa-to-lecture-same-content.md)
+- [Convert the same activities into teacher-and-student solved questions for the traditional comparison condition](convert-activities-to-solved-questions-strategy.md)
 
 ## Examples
 -

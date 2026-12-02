@@ -59,3 +59,4 @@ Paired sample t-test analysis within the experimental group (n=30, df=29) in the
 - Diary keeping significantly increases academic achievement of pre-service science teachers — related
 - [Motivational strategy use differed little between blended and didactic learning, and test anxiety, time management and effort regulation showed no group differences](motivational-strategies-little-difference-bl-dt.md) — related
 - [Students under the higher-stakes policy report higher metacognition, effort regulation, time management, task value, self-efficacy and organisation, but not higher intrinsic goal orientation or elaboration](higher-stakes-policy-higher-srl-scores.md) — related
+- [An education-themed movie significantly improves teacher candidates' intrinsic academic motivation, as reported in a quasi-experimental pre-test/post-test control group study](edu-themed-movie-intrinsic-motivation-significant.md) — related

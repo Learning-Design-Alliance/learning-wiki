@@ -13,7 +13,7 @@ generated:
 # Dialogic Reading
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 13 studies (6 quant-synthesis, 2 causal, 2 review, 2 associational, 1 qualitative), `q2`–`q4` · 4 of 13 report an effect size · 1 claim rests on one study
+> **Evidence** · 7 claims (5 for, 2 mixed) · 14 studies (6 quant-synthesis, 3 causal, 2 review, 2 associational, 1 qualitative), `q2`–`q4` · 4 of 14 report an effect size · 3 claims rest on one study
 
 ## Description
 Dialogic reading is a shared-reading technique in which the adult shifts from reading *to* the child to reading *with* the child, using structured prompts (completion, recall, open-ended, wh-, and distancing questions), expansions of the child's utterances, and corrective feedback. The child progressively takes on more of the storytelling role, making the reading session a scaffolded conversation about the text rather than a passive read-aloud.
@@ -57,6 +57,8 @@ Dialogic reading reliably improves expressive vocabulary and oral language in yo
 - [Training in a single setting (home only or center/school only) yields larger comprehension-related effects than training in both contexts or no training](../claims/flp-single-setting-training-larger-comprehension-effects.md) [~W]
 - Dialogic reading training increases ELL parents' access-giving and question-posing behaviors during shared reading more than traditional read-aloud [+W] — attached 2026-11-02 from Diana Brannon (2014), which proposed "Ten-week parent dialogic reading training program combining the CAR strategy with 1, 2, 3 Tell Me What You See"; tests this page's relationship.
 - Children whose parents received dialogic reading training acquire significantly more expressive vocabulary words from pre-test to post-test [+W] — attached 2026-11-02 from Diana Brannon (2014), which proposed "Ten-week parent dialogic reading training program combining the CAR strategy with 1, 2, 3 Tell Me What You See".
+- [The Adapted Dialogic Reading Program promoted language and early literacy skills of Turkish kindergarteners from low socio-economic backgrounds in treatment conditions including home-based intervention](../claims/adr-effective-language-early-literacy-low-ses-kindergarteners.md) [+W] — attached 2026-12-02 from Cevriye Ergül et al. (2016), which proposed "Adapted Dialogic Reading Program (ADR) for Turkish kindergarteners from low socio-economic backgrounds"; tests this page's relationship.
+- [Treatment intensity moderated child performance: ADR in only one setting promoted higher achievement in language while ADR in both settings promoted higher achievement in early literacy](../claims/adr-treatment-intensity-moderates-language-literacy-outcomes.md) [~W] — attached 2026-12-02 from Cevriye Ergül et al. (2016), which proposed "Adapted Dialogic Reading Program (ADR) for Turkish kindergarteners from low socio-economic backgrounds".
 
 ## The evidence by question
 

@@ -48,3 +48,4 @@ A 2x2 mixed effects ANOVA on self-reported comfort (5-point Likert scale) found 
 - [Training in pneumatic otoscopy increased student comfort and likelihood of performing the skill, but barriers exist to using it in clinical practice](otoscopy-training-increases-comfort-not-clinical-use.md) — a broader claim this one bears on
 - [Students given minimal guidance engaged in discovery learning minimally, with low overall simulator usage](minimal-guidance-low-simulator-usage.md) — related
 - [Both discovery-then-instruction and instruction-then-discovery sequences improve otoscopy knowledge with no significant difference between groups](otoscopy-simulator-sequence-no-knowledge-difference.md) — related
+- [Self-assessment of knowledge improved in all branches, led by the e-learning group](self-assessment-improved-el-led.md) — related

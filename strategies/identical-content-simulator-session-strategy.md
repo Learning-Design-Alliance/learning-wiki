@@ -56,6 +56,7 @@ The article's design pairs a 30-min traditional course with a 30-min simulator-b
 - [Integrate e-learning as a supplement to rather than replacement of traditional teaching (blended learning)](blend-elearning-as-supplement-to-traditional-teaching.md)
 - [Alternate short instructions with guided gameplay sessions replacing lectures in a university physics course](alternating-instruction-gameplay-sessions.md)
 - [Pair traditional quantum computation lecture topics with hands-on activities on real quantum systems](pair-lectures-with-hands-on-quantum-activities.md)
+- [Pair a brief high-fidelity simulation exercise directly with basic science lectures to bridge basic science content and clinical application](pair-brief-simulation-with-basic-science-lectures.md)
 
 ## Examples
 -

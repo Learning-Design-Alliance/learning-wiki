@@ -66,3 +66,4 @@ Graph 1 plots progress of both groups across all eight sub-sections of the Aptit
 ## Related Claims
 - Pre-K children receiving explicit nursery rhyme instruction significantly improved their nursery rhyme completion scores over ten weeks — related
 - Control-group pre-K children showed no statistically significant change on either measure over the ten-week period — related
+- [Fifteen weeks of iPad use improved school readiness total and all domain scores (motor, language, cognitive, affective/social) from pre- to post-measurement in the experimental group of children with hearing impairments](ipad-use-improved-all-readiness-domains-experimental-group.md) — related

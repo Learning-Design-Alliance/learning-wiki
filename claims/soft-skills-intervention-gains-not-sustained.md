@@ -102,3 +102,4 @@ The review attributes longitudinal findings to named recent investigations: Baug
 - [Communication areas that were not taught, or taught inconsistently between lecturers, remained insufficient after the course](untaught-communication-items-remained-insufficient.md) — a narrower finding that bears on this claim
 - [The implicit-measure-change literature consists mostly of brief, single-session manipulations producing short-term changes](brief-single-session-manipulations-dominant.md) — related
 - [Long-term effects of peer-teaching during medical school remain poorly understood due to short follow-up durations](peer-teaching-long-term-effects-unknown.md) — related
+- [Reflective writing interventions significantly changed student empathy in all analysed studies](reflective-writing-empathy-change.md) — related

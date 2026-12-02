@@ -57,3 +57,4 @@ Synthesis of the four matching-hypothesis meta-analyses in the Visible Learning 
 - [Study preferences exist and show some stability, but this alone does not justify learning-styles assessment in education](study-preferences-exist-but-insufficient.md) — related
 - [Matching styles of learning shows a small effect size of ES = 0.41, limited by difficulty discerning meta-analyses](matching-learning-styles-small-effect-limited.md) — reports the opposite
 - [Belief in the meshing hypothesis does not necessarily translate into classroom practice](belief-versus-practice-meshing.md) — related
+- [Auditory learning style preference correlates negatively with listening comprehension aptitude](auditory-style-negative-listening-aptitude.md) — a narrower finding that bears on this claim

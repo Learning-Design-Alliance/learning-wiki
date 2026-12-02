@@ -13,7 +13,7 @@ generated:
 # Flipped Classroom
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 85 claims (52 for, 29 mixed, 4 against) · 52 studies (32 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 16 of 52 report an effect size · 83 claims rest on one study
+> **Evidence** · 87 claims (52 for, 30 mixed, 5 against) · 53 studies (33 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 16 of 53 report an effect size · 85 claims rest on one study
 
 ## Description
 Flipped classroom is the element in which initial content exposure happens before class so in-class time can focus on application and feedback.
@@ -111,6 +111,8 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [Students in an inverted-classroom differential diagnosis seminar showed a significant overall absolute gain in skills and knowledge of 33% (p < 0.01)](../claims/inverted-classroom-33-percent-gain-differential-diagnosis.md) [+M] — attached 2026-11-09 from Bösner S et al. (2015), which proposed "K-Med-hosted inverted classroom seminar structure for differential diagnosis in primary care".
 - [Normalized gains on conceptual surveys are largest in EBAE courses compared with lecture-based courses of the same type](../claims/normalized-gain-largest-ebae-courses.md) [+W] — attached 2026-11-19 from Nafis I. Karim et al. (2017), which proposed "Flipped introductory physics course structure with pre-class videos, concept questions, and in-class active engagement"; tests this page's relationship.
 - [Flipped learning shows a statistically significant medium overall effect (Hedges' g = 0.68) on nursing education outcomes compared with lecture-style instruction](../claims/flipped-learning-nursing-overall-effect-0-68.md) [+M] — attached 2026-12-02 from Park Inhee (2021), which proposed "Corpus of 18 controlled flipped-learning studies in nursing education (2 RCTs, 16 NRCTs)"; tests this page's relationship.
+- [Pre-shift web modules with chief-complaint-themed shifts did not improve multiple-choice exam scores compared with standard learning in the EM clerkship](../claims/flipped-em-clerkship-no-exam-improvement.md) [-W] — attached 2026-12-02 from Heitz C et al. (2015), which proposed "Chief-complaint-themed clinical shifts with pre-shift asynchronous web modules (the flipped clerkship)"; tests this page's relationship.
+- [Nearly one third of students (31.1%) reported being unable to adhere to the flipped-clerkship protocol](../claims/third-of-students-unable-to-adhere-flipped-protocol.md) [~M] — attached 2026-12-02 from Heitz C et al. (2015), which proposed "Chief-complaint-themed clinical shifts with pre-shift asynchronous web modules (the flipped clerkship)".
 
 ## Related Elements
 - [Pre-Class Preparation](pre-class-preparation.md)

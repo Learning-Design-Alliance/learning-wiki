@@ -74,3 +74,4 @@ Independent-samples t-test on post-test scores of the male and female Telegram e
 - [Female students scored significantly higher than males on several post-test competency domains despite no pre-test gender differences](sbl-gender-differences-post-test-females-higher.md) — related
 - [Within the MIND model group, learning outcomes did not differ significantly by gender, locality, or employment status](mind-outcomes-consistent-gender-locality-employment.md) — related
 - [Blended learning outcomes did not differ by gender among Thai EFL students](blended-learning-outcomes-no-gender-difference.md) — related
+- [Female EFL learners outperform male peers in vocabulary learning, with a significant gender effect (F(1,168)=28.40, partial η²=.145)](female-learners-outperform-males-vocabulary-gain.md) — reports the opposite

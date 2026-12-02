@@ -57,3 +57,4 @@ The review reports, citing studies using psychophysics, eye tracking, and EEG/ER
 - [Older adults show larger multisensory gains for simple stimuli but multisensory deficits for complex speech stimuli](aging-multisensory-gains-simple-deficits-complex.md) — related
 - [Children with language or attention disorders and second-language learners are more impaired by noise in speech perception than age-matched controls](vulnerable-children-more-noise-impaired-speech-perception.md) — related
 - [Audiovisual attention decomposition via forward encoding and variance partitioning yields VAC, AAC, and SAC as surrogate indicators, not direct measures of attention](audiovisual-attention-decomposition-surrogate-indicators.md) — related
+- [Perceptual fading training improved phonemic discrimination and identification and replaced allophonic discrimination peaks with phonemic peaks in SLI children](perceptual-fading-improves-phonemic-discrimination-sli.md) — related

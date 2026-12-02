@@ -69,3 +69,4 @@ The same interaction analysis series found no significant interaction between qu
 - [Intervention-prompted behaviors explain a substantial share of endline score variance, led by quiz performance (43%), then daily readings (10%) and CME courses (3%)](variance-decomposition-intervention-prompted-behaviors.md) — related
 - [Performance on daily SMS quizzes is the strongest predictor of endline medical knowledge scores among HIV clinicians in an mCME intervention](sms-quiz-performance-predicts-endline-knowledge.md) — related
 - [Continuing medical education is available at all sites but often inaccessible to clinicians due to time constraints, distance, and understaffing](cme-access-barriers-kenyan-clinics.md) — related
+- [Interactive-model participants answered 43% of daily SMS questions correctly, with no improvement over the six-month intervention](mcme-group3-43-percent-daily-accuracy-flat.md) — related

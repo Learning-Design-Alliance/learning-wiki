@@ -88,3 +88,5 @@ One-way repeated-measures ANOVA on experiment-1's pre-test, post-test and retent
 - [Mid-term retention of quantum concepts is stable across representation groups, with early post-test performance the strongest predictor of retention](early-performance-predicts-midterm-retention-qubit.md) — related
 - [Scores rose significantly from pretest to posttest across all four conditions in the decimals game, in a study with no comparison group](pretest-posttest-improvement-all-conditions.md) — a narrower finding that bears on this claim
 - [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — related
+- [The ANOVA model showed branch and pre-test scores accounted for much post-test variance (adj. R² = 0.42)](anova-model-branch-and-pretest-variance.md) — related
+- [The pre-test was a significant predictor of post-test achievement, alone explaining 19% of post-test variance](pretest-predicts-posttest-19-percent.md) — related

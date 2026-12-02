@@ -51,3 +51,4 @@ ANOVA on posttest-only load measures in the prompt-condition comparison; extrane
 - [Lower-prior-knowledge apprentices gained more self-efficacy with retrospective prompts, while anticipatory prompts were detrimental for them](prior-knowledge-moderates-prompt-direction-self-efficacy.md) — related
 - [Long video-based modelling examples did not improve diagnostic strategy knowledge, skills, self-efficacy, or cognitive load relative to independently practising in a computer simulation](modelling-examples-no-effect-complex-diagnostic-strategy.md) — related
 - [Self-explanation prompts increase intrinsic and extraneous cognitive load but not germane load in instructional video learning](self-explanation-prompts-increase-intrinsic-extraneous-load.md) — related
+- [Provided (interleaved) integration induces higher mental load while studying the learning environment than separated or prompted conditions](provided-integration-higher-mental-load.md) — related

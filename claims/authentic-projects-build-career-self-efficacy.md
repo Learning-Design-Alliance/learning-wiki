@@ -77,3 +77,4 @@ The authors describe Mr. Duarte's planned final project, in which students "will
 - [Interest and self-efficacy are distinct yet reciprocally related in supporting learning](interest-self-efficacy-reciprocal-relation.md) — a broader claim this one bears on
 - [Both early-research-exposure contexts increased student motivation to orient their careers toward research](both-contexts-increased-motivation-toward-research.md) — related
 - [Early research involvement integrated a former student into the physics community and supported her path to a research career](fp-vignette-community-and-career-integration.md) — related
+- [Hearing coaches' experiences validated students' doubts and enhanced their self-efficacy toward academic careers](coach-stories-validate-enhance-self-efficacy.md) — related

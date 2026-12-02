@@ -55,3 +55,4 @@ Sensitivity analysis by children's weight status, possible only for mathematics-
 - [Fitness associations with academic achievement are attenuated or disappear after adjustment for BMI and cardiorespiratory fitness, indicating inter-dependence](fitness-academic-associations-interdependent-bmi-crf.md) — related
 - [Higher odds of better academic achievement were not significant for fit normal-weight girls compared with unfit girls with obesity](fit-normal-girls-vs-unfit-obese-girls-null.md) — related
 - [Motor skill plus cognitively engaging PA shows only small, non-significant pooled effects against traditional PE (0.21) and academic instruction (0.18), with weight-status moderating the S13 comparison](motor-skill-cognitive-pa-small-effects-vs-pe.md) — related
+- [The enriched-PE advantage in ball skills is amplified by overweight status and by medium-to-high weekend outdoor play](ball-skills-effect-moderated-by-weight-and-outdoor-play.md) — related

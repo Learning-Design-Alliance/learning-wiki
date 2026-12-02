@@ -123,3 +123,4 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [The knowledge advantage of adaptive training persists at 6-week follow-up with no detectable decay](adaptive-training-knowledge-advantage-persists-six-weeks.md) — related
 - [Despite decline from post-simulation levels, delayed procedural skill scores remain significantly above pre-simulation baseline](delayed-scores-above-baseline.md) — related
 - [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — a narrower finding that bears on this claim
+- [Knowledge gains from the blended program partially decay at two-month follow-up, though scores remain above baseline](pivc-knowledge-decay-follow-up.md) — related

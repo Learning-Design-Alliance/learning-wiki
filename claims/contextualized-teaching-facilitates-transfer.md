@@ -188,3 +188,4 @@ Facilitator subtheme from interviews; participants reported that case-based teac
 - [Improvements in prediction accuracy do not automatically translate into improved student outcomes, a gap surfaced in 12 of 15 interviews](prediction-accuracy-outcome-gap-ml4ed.md) — related
 - [Case studies linking physics concepts to real-world pharmaceutical problems improve student engagement and comprehension](physics-case-studies-improve-engagement-comprehension.md) — a narrower finding that bears on this claim
 - [Simulated case studies of NMC2025 use report qualitative learning outcomes in domain content, process skills, and exposure to research knowledge](nmc2025-case-studies-qualitative-outcomes.md) — related
+- [Group work on a shared clinical scenario led students to integrate social-history elements into personalized weight-loss program recommendations](group-scenario-personalized-recommendations.md) — a narrower finding that bears on this claim

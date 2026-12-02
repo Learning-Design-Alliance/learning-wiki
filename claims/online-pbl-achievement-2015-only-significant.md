@@ -48,3 +48,4 @@ Pearson chi-square tests on Overall PBL Achievement categories (n = 472). In 201
 ## Related Claims
 - [Fully online students' Overall PBL Mark was significantly lower than face-to-face students' in 2015, with non-significant differences in later years](online-pbl-mark-lower-2015-mixed-afterwards.md) — possibly the same claim (merge candidate)
 - [Fully online students had significantly higher Final Unit Achievement category placement than face-to-face students in 2018 and 2019](online-pbl-higher-final-achievement-2018-2019.md) — related
+- [Online students obtained significantly lower final marks than face-to-face students in the equivalent-design unit (d = 0.47)](online-final-marks-lower-small-medium-effect.md) — related

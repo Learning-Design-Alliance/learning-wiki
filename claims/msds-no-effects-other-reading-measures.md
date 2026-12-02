@@ -81,3 +81,4 @@ Impact analysis across the 11 reading measures in the same program-level randomi
 - [ESL adult readers outperformed native English speakers on word attack at posttest](esl-adults-higher-word-attack-than-native-speakers.md) — related
 - [A decade after remediation, differences on other reading and spelling measures did not reach statistical significance, with small to negligible effect sizes](nonsignificant-long-term-reading-spelling-measures.md) — related
 - [Word recognition interventions yield small to moderate effects on norm-referenced reading outcomes for fourth and fifth graders](word-recognition-small-moderate-effects-norm-referenced.md) — related
+- [The Reading Partners program had a positive and statistically significant impact on all three measures of reading proficiency assessed, with effect sizes equal to around 0.10.](reading-partners-positive-impact-all-three-reading-measures.md) — related

@@ -49,3 +49,4 @@ Descriptive statistics of pre-test and post-test scores for all groups (Table 5)
 - [Raw post-test descriptive means rose for the PowerPoint group (59.9 to 68.4) but stayed flat for the control group (58.45 to 58.1)](ppt-listening-pre-post-descriptives.md) — related
 - The experimental group's language development total scores rise significantly from pre-test to post-test after the audio-visual intervention — related
 - Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — related
+- [The experimental group's total score increased 510 points (32.58%) under CIRC versus 225 points (16.69%) for the control group](circ-larger-score-gain-than-classical-method.md) — related

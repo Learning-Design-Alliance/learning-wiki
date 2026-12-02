@@ -13,7 +13,7 @@ generated:
 # Role-Playing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 30 claims (19 for, 8 mixed, 3 against) · 23 studies (11 causal, 5 qualitative, 3 review, 2 associational, 1 design, 1 theoretical), `q1`–`q3` · 4 of 23 report an effect size · 30 claims rest on one study
+> **Evidence** · 31 claims (20 for, 8 mixed, 3 against) · 24 studies (12 causal, 5 qualitative, 3 review, 2 associational, 1 design, 1 theoretical), `q1`–`q3` · 5 of 24 report an effect size · 31 claims rest on one study
 
 ## Description
 Role-playing is the element in which learners adopt roles and act through a scenario, interaction, or decision process from that perspective. It is useful when learning depends on situational judgment, empathy, communication, or applied decision-making.
@@ -66,6 +66,7 @@ Role-playing is the element in which learners adopt roles and act through a scen
 - [Role-playing geriatric patients navigating a fragmented care system increased preclinical medical students' understanding of integrated care](../claims/gps-care-role-play-increased-ic-understanding.md) [+M] — attached 2026-11-08 from Yang S et al. (2019), which proposed "GPS-Care (Getting to Know Patients' System of Care) interprofessional simulation"; tests this page's relationship.
 - [The authors report that the RPG A Vingança de Newton may be effective for both student engagement and comprehension of Modern Physics concepts such as the photoelectric effect](../claims/rpg-newton-engagement-comprehension-preliminary.md) [+W] — attached 2026-11-20 from Maria Rita Vasconcelos Brandão Souza et al. (2024), which proposed "A Vingança de Newton: an RPG for Modern Physics with a G&G-derived attribute system".
 - [The RPG condition showed 21–27% higher one-week vocabulary retention than the control, whose retention declined](../claims/rpg-higher-one-week-retention-slang.md) [~W] — attached 2026-11-21 from Amir Tahmasbi et al. (2026), which proposed "LLM-powered Game Master RPG system for L2 slang practice".
+- [Participation in the counseling talk simulations improved overall counseling competence, problem-solving and coping skills, knowledge, and professional self-concept, but not communication skills, diagnostic skills, or experience](../claims/simulations-as-intervention-effects.md) [+M] — attached 2026-12-02 from Gerich et al. (2016), which proposed "Counseling talk simulations with standardized parents as assessment and intervention instrument".
 
 ## Related Elements
 - [Decision-Making](decision-making.md)

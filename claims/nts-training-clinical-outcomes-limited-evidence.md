@@ -58,3 +58,4 @@ The review reports that "evidence for clinical or process outcomes was limited b
 - [Adding a communication module to RTTDC training further shortened transfer-related times in rural trauma care](rttdc-communication-module-transfer-times.md) — a narrower finding that bears on this claim
 - [Trauma team training consistently shows no statistically significant improvement in patient mortality](ttt-no-patient-mortality-improvement.md) — related
 - [Simulation-trained ED trauma teams achieve faster initiation of hemostasis than traditional practice in grade I trauma patients](simulation-team-training-faster-hemostasis-trauma.md) — a narrower finding that bears on this claim
+- [Strong leadership and teamwork improve processes of care in trauma resuscitation, including completion of primary and secondary surveys](leadership-improves-trauma-resuscitation-processes.md) — related

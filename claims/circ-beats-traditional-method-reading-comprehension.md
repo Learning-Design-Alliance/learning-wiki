@@ -47,3 +47,4 @@ Quasi-experimental study of two third-semester units at IAIN Lhokseumawe (experi
 ## Related Claims
 - [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - The “SQP2RS via WTL” strategy produced significantly higher 10th-grade English reading comprehension scores than traditional teaching — related
+- [The CIRC technique significantly affected students' reading descriptive text achievement compared with the classical method (t-observed 4.539 > t-table 1.671, df = 58)](circ-significant-reading-descriptive-text-achievement.md) — related

@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 482 claims (312 show a difference, 121 mixed, 49 no difference) · 345 studies (139 associational, 98 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 93 of 345 report an effect size · 470 claims rest on one study
+> **Evidence** · 484 claims (313 show a difference, 121 mixed, 50 no difference) · 347 studies (140 associational, 99 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 93 of 347 report an effect size · 472 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -558,6 +558,8 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](../claims/high-stakes-exams-reduce-intrinsic-motivation.md) [+M] — measured as an outcome of the instruction studied
 - [The review reports that constructivist approaches foster intrinsic motivation through autonomy over learning](../claims/constructivist-approaches-foster-intrinsic-motivation.md) [+M] — measured as an outcome of the instruction studied
 - [Comments-only feedback raises intrinsic motivation, while grades alone yield less favorable motivational outcomes than comments](../claims/grades-versus-comments-motivation.md) [+M] — measured as an outcome of the instruction studied
+- [An education-themed movie significantly improves teacher candidates' extrinsic motivation external regulation dimension of academic motivation](../claims/edu-themed-movie-extrinsic-external-regulation-significant.md) [+M] — measured as an outcome of the instruction studied
+- [Baseline general motivation measured by the MSLQ is not significantly associated with posttest motivation or knowledge scores](../claims/baseline-mslq-no-association.md) [-M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

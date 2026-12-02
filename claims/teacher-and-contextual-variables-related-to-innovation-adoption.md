@@ -55,3 +55,4 @@ Interview-derived listing of teacher and contextual variables related to adoptio
 - [A constructivist, process-oriented syllabus was suggested to be more effective than a knowledge-based approach for cross-cultural learning (Wright, 2000, as reported)](constructivist-syllabus-beats-knowledge-based-culture-teaching.md) — related
 - Both teaching strategies are viable in the distance learning mathematics classroom — related
 - [The four-stage interdisciplinary online PBL task successfully transitioned from classroom to online learning with educators as facilitators](four-stage-online-pbl-successful-transition-case-study.md) — related
+- [NIATx200 coaches relied on four primary coaching profiles, most often Facilitator or Facilitator/Delegator, supplemented by secondary profiles](niatx200-coach-primary-coaching-profiles.md) — related

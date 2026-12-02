@@ -59,3 +59,4 @@ Linear regression row from the 1677-student cross-sectional study: "Snack- veget
 - [Higher reported intake of sweet snacks and of fruits is each associated with lower English language arts scores in fourth graders](sweet-snacks-and-fruit-lower-english-scores.md) — related
 - [Dietary patterns low in fish, fruits, and vegetables and high in fast food, sausages, and soft drinks are linked to poorer cognition and academic achievement in children and adolescents](unhealthy-dietary-patterns-poorer-cognition-children.md) — related
 - [Consumption of sweets and crisps and of fruit and vegetables during the rest of the day are each significantly and positively associated with educational performance](rest-of-day-diet-associated-sats.md) — related
+- [Active users of Balance It showed a stronger decrease in snack consumption than the control group in exploratory analysis](balance-it-active-users-snack-decrease.md) — related

@@ -49,3 +49,4 @@ Psychometric meta-analysis of MAT correlations with other ability tests (Table 1
 - [The MAT correlates strongly with general cognitive ability and reasoning tests (corrected ρ = .75), supporting that it measures g](mat-correlates-general-cognitive-ability.md) — related
 - [The MAT's largest academic validity is for comprehensive examination scores (ρ = .58), consistent with the test's verbal content](mat-largest-validity-comprehensive-exams.md) — related
 - [The MAT generalizably predicts graduate academic performance, with corrected validities of .39 for graduate GPA, .41 for first-year GPA, and .37 for faculty ratings](mat-predicts-graduate-academic-criteria.md) — related
+- [The Unbroken comprehension test showed construct validity and strong test–retest reliability](unbroken-test-validity-reliability.md) — related

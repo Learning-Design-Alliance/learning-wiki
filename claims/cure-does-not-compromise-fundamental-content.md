@@ -47,3 +47,4 @@ Randomized pre–post comparison at the 4-year institution using the validated 2
 ## Related Claims
 - [The SUR CURE produced significantly larger gains in targeted knowledge than traditional labs at both a 4-year and a 2-year institution](sur-cure-targeted-knowledge-gains.md) — related
 - [Students in both a graphic-organizer/worksheet section and a clicker-case-study section of introductory biology showed significant conceptual learning gains, with no significant between-section difference](similar-learning-gains-graphic-organizers-versus-clicker-cases.md) — related
+- [CURE participation improved students' course-specific experimental design skills, with posttest scores significantly higher than pretest for five of six questions but not for BIOCHEM question 2](cure-prepost-experimental-design-gains.md) — related

@@ -49,3 +49,4 @@ Independent samples T test on post-test achievement scores of the 35-student tes
 - Post-test mathematics self-efficacy scores differed significantly between the experimental and control groups, in favour of the concept-cartoon group — related
 - Elementary ESL students taught vocabulary with the MPS on an interactive whiteboard achieved significantly higher post-test scores than students taught with a blackboard — related
 - Post-test achievement was significantly higher for students taught with problem-solving instruction than with conventional lecture — related
+- [Interactive-whiteboard-supported mathematics teaching produces significantly higher adjusted post-test achievement than blackboard teaching in 7th-grade equation topics](iwb-math-achievement-ancova-7th-grade.md) — related

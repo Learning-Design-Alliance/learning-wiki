@@ -47,3 +47,4 @@ Kruskal-Wallis tests on the 15-point written chest tube knowledge test across th
 ## Related Claims
 - [Skill retention one week after training did not differ significantly between remote, face-to-face, and control groups](no-retention-difference-three-groups.md) — related
 - [Remote MTU training produced procedural performance gains comparable to face-to-face training, with no significant difference between the two delivery modes](mtu-remote-training-comparable-shows-how.md) — related
+- [No significant differences between online and face-to-face students on the written assignment, electronic test, or examination](no-mode-differences-identical-assessments.md) — related

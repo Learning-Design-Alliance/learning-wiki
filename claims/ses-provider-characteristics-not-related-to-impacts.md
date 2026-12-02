@@ -73,3 +73,4 @@ Exploratory analyses of provider characteristics (organization type, staff, grou
 - [Enhanced math instruction adapted to after-school settings produced modest but statistically significant math gains after one year, while enhanced reading instruction showed no differences](enhanced-academic-instruction-math-gains-reading-null.md) — related
 - [Catapult Learning Wraparound SES significantly improves middle school math achievement (ES +0.21)](wraparound-ses-improves-math-achievement.md) — related
 - [EI service intensity was low in the safety-net cohort, with a median of 2.7 hours per month across all services](low-ei-service-intensity-median-hours-per-month.md) — related
+- [Program group students received 48 minutes of additional reading instruction per week relative to the control group, so impacts should be interpreted as relative to other supplemental service receipt.](service-contrast-48-minutes-additional-instruction.md) — related

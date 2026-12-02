@@ -50,3 +50,4 @@ Focus group interview findings (interview 1, two weeks after SBTT). Participants
 - [SBTT increases awareness of teamwork through role clarification and precise communication, including a defined team leader](sbtt-awareness-teamwork-roles-communication.md) — related
 - [Students experience anxiety and nervousness during simulation but recognize emotional regulation as central to safe patient interaction](simulation-emotional-regulation-anxiety.md) — related
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — related
+- [Coping-skills scores did not change significantly from pre-test to post-test on the simulation measure but rose significantly with a large pre-post difference on the scenario test, in one group with no comparison group](coping-skills-instrument-divergence.md) — related

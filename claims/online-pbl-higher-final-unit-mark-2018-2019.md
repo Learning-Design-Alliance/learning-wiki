@@ -47,3 +47,6 @@ Retrospective analysis of administrative student results (n = 472; fully online 
 ## Related Claims
 - [Fully online students had significantly higher Final Unit Achievement category placement than face-to-face students in 2018 and 2019](online-pbl-higher-final-achievement-2018-2019.md) — related
 - [Fully online students' Overall PBL Mark was significantly lower than face-to-face students' in 2015, with non-significant differences in later years](online-pbl-mark-lower-2015-mixed-afterwards.md) — related
+- [Online students obtained significantly lower final marks than face-to-face students in the equivalent-design unit (d = 0.47)](online-final-marks-lower-small-medium-effect.md) — reports the opposite
+- [Online students scored significantly lower than face-to-face students on the group presentation assessment](online-group-presentation-marks-lower.md) — related
+- [Retention was significantly lower in the online unit than the face-to-face unit](online-retention-lower.md) — related

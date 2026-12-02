@@ -13,7 +13,7 @@ generated:
 # Syntax
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 83 claims (54 show a difference, 13 mixed, 16 no difference) · 61 studies (35 causal, 9 associational, 7 review, 5 quant-synthesis, 3 design, 2 theoretical), `q1`–`q3` · 5 of 61 report an effect size · 80 claims rest on one study
+> **Evidence** · 85 claims (54 show a difference, 13 mixed, 18 no difference) · 63 studies (37 causal, 9 associational, 7 review, 5 quant-synthesis, 3 design, 2 theoretical), `q1`–`q3` · 5 of 63 report an effect size · 82 claims rest on one study
 
 ## Description
 Syntax is knowledge of how sentences work: how the order of words, the arrangement of clauses and the use of punctuation change what a sentence means. Readers draw on it to work out who did what to whom in a long sentence, and writers draw on it to turn an idea into a sentence that says what they intend. It is assessed through samples of a learner's speech or writing, coded for features such as words per clause and clauses per sentence, and through standardised language batteries with syntax subtests.
@@ -146,6 +146,8 @@ Syntactic knowledge starts to develop in early childhood and keeps growing throu
 - [A lexical priming experiment reveals clear native-nonnative differences in processing German strong-verb stem variants even among highly proficient late bilinguals](../claims/lexical-priming-native-nonnative-differences-strong-stems.md) [+M] — learners who differ on it differ in outcomes
 - [Intervention effects on sentence combining were larger for lower-performing students, though the interaction was not significant when correct spelling was required](../claims/morphological-instruction-lower-performers-larger-gains.md) [~M] — an instructional effect differs with it
 - [The authors argue that lexical representation and processing relies less on morphosyntactic information in a nonnative than in a native language](../claims/less-morphosyntactic-reliance-in-nonnative-lexicon.md) [+W] — learners who differ on it differ in outcomes
+- [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](../claims/flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) [-M] — measured as an outcome of the instruction studied
+- [STARI showed positive but statistically non-significant effects on sentence processing, vocabulary, and reading comprehension](../claims/stari-nonsignificant-vocabulary-comprehension-sentence.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measures of syntactic complexity** (Beers & Nagy, 2007): Student writing samples are coded to identify how many words per clause and clauses per T-units (sentences) students use.

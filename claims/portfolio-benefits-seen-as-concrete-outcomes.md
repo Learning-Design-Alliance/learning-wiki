@@ -47,3 +47,4 @@ From the benefits section of the focus group study: "benefits were perceived in 
 ## Related Claims
 - [Focus group participants revealed no deep understanding of reflection and its potential benefits](naive-students-lack-understanding-reflective-learning.md) — related
 - [Learning goals in GP trainee e-portfolios lack specificity but are mostly challenging and mutually congruent](goal-specificity-low-challenge-high-in-eportfolios.md) — related
+- [Students in both portfolio groups hold highly positive attitudes toward portfolio use for learning and assessment](positive-attitudes-both-portfolio-types.md) — reports the opposite

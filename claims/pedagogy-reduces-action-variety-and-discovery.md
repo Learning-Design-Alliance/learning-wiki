@@ -68,3 +68,4 @@ Experiment 1 scored discovery of the three non-demonstrated functions (light, mu
 - [Preschoolers constrain exploration after direct instruction and after overhearing instruction to another child, but not after overhearing instruction to an adult or a non-pedagogical intentional action](pedagogical-inference-extends-to-overheard-child-instruction.md) — related
 - [Children structure their play to reduce uncertainty and deconfound causal variables](children-play-deconfound-causal-variables.md) — related
 - [Confronting learners with ill-structured, non-routine tasks and self-directed discovery is a key task/training characteristic for adaptive expertise](ill-structured-tasks-discovery-adaptive-expertise.md) — related
+- [Ostensive-communicative demonstration shifts 18-month-olds' action preference from a statistically more reliable to a less reliable method of operating a novel artifact](ostensive-signals-override-statistical-reliability-toddlers.md) — related

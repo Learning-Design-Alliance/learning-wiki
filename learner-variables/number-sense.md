@@ -13,7 +13,7 @@ generated:
 # Number Sense
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 146 claims (104 show a difference, 26 mixed, 16 no difference) · 65 studies (30 associational, 25 causal, 4 review, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 28 of 65 report an effect size · 144 claims rest on one study
+> **Evidence** · 151 claims (106 show a difference, 27 mixed, 18 no difference) · 68 studies (30 associational, 28 causal, 4 review, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 29 of 68 report an effect size · 145 claims rest on one study
 
 ## Description
 Number sense is a learner's grasp of how large numbers are and how they relate to one another. It is measured with magnitude comparison (which of two numbers or dot arrays is larger), number line estimation (placing a number on a line with labelled ends) and similar tasks. These measures correlate with mathematics achievement and predict later mathematics learning, and they can be improved by instruction such as number board games and number line activities. It is a domain-specific part of [prior knowledge](prior-knowledge.md) in mathematics.
@@ -196,6 +196,11 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [Children with developmental dyscalculia show very consistent deficits in symbolic number comparison, most robustly in global response times](../claims/dd-symbolic-comparison-deficit-consistent.md) [+W] — learners who differ on it differ in outcomes
 - [Non-symbolic comparison deficits in dyscalculia are inconclusive, with significant differences only in studies of older children](../claims/dd-nonsymbolic-deficit-older-children-only.md) [~W] — learners who differ on it differ in outcomes
 - [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement](../claims/symbolic-comparison-robustly-correlated-math-achievement.md) [+W] — learners who differ on it differ in outcomes
+- [Age negatively predicted improvement in reading and comprehension but not in numeracy](../claims/age-predicts-literacy-gains-not-numeracy.md) [-M] — measured as an outcome of the instruction studied
+- [Catch Up Numeracy produced significantly greater numeracy gains than business-as-usual teaching but not than matched-time individualized teaching](../claims/catch-up-numeracy-beats-business-as-usual-not-matched-time.md) [~S] — measured as an outcome of the instruction studied
+- [Initial scores negatively predict gains in the same domain across numeracy, reading, and comprehension](../claims/initial-score-negative-predictor-of-same-domain-gain.md) [+M] — learners who differ on it differ in outcomes
+- [Neither initial reading nor initial comprehension score predicted improvement in numeracy, while initial reading positively predicted comprehension gain](../claims/literacy-does-not-predict-numeracy-gain.md) [-M] — measured as an outcome of the instruction studied
+- [Numeracy, reading, and comprehension scores are significantly intercorrelated, with the highest correlation between reading and comprehension](../claims/numeracy-literacy-concurrent-correlations.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

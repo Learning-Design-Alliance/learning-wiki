@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 150 claims (105 show a difference, 28 mixed, 17 no difference) · 90 studies (29 associational, 26 causal, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 28 of 90 report an effect size · 148 claims rest on one study
+> **Evidence** · 151 claims (106 show a difference, 28 mixed, 17 no difference) · 91 studies (29 associational, 27 causal, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 28 of 91 report an effect size · 149 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -194,6 +194,7 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [Emotional intelligence is significantly, low-to-moderately associated with academic performance in secondary education (Z = 0.26)](../claims/ei-academic-performance-meta-association-z026.md) [+M] — learners who differ on it differ in outcomes
 - [The EI–AP association varies by academic performance measure, with GPA the most used (Z = 0.28, K = 30) and WAEC the largest (Z = 0.74, K = 1)](../claims/ap-measure-variation-ei-association.md) [~M] — learners who differ on it differ in outcomes
 - [SEL interventions for teachers show a statistically significant pooled effect on teachers' social and emotional competence (g = 0.59)](../claims/sel-teachers-social-emotional-competence-g059.md) [+M] — measured as an outcome of the instruction studied
+- [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](../claims/ei-program-increases-adolescent-ei.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

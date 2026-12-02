@@ -48,3 +48,5 @@ Bivariate Pearson chi-square tests on administrative results (n = 472) comparing
 - [Fully online students achieved significantly higher Final Unit Marks than face-to-face students in 2018 and 2019](online-pbl-higher-final-unit-mark-2018-2019.md) — related
 - [Fully online students' Overall PBL Mark was significantly lower than face-to-face students' in 2015, with non-significant differences in later years](online-pbl-mark-lower-2015-mixed-afterwards.md) — related
 - [Overall PBL Achievement differed significantly by enrolment mode only in 2015](online-pbl-achievement-2015-only-significant.md) — related
+- [Online students obtained significantly lower final marks than face-to-face students in the equivalent-design unit (d = 0.47)](online-final-marks-lower-small-medium-effect.md) — related
+- [Retention was significantly lower in the online unit than the face-to-face unit](online-retention-lower.md) — related

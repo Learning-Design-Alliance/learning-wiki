@@ -49,3 +49,4 @@ Fisher exact tests on per-cannula success in the same RCT (IVR n=10, control n=9
 - [IVR training significantly reduces the proportion of surface punctures relative to successful cannulations compared to e-learning alone](ivr-training-reduces-surface-punctures.md) — related
 - [Mental imagery reduces procedural complications and the number of skin punctures in simulated PVC insertion](mental-imagery-complications-punctures-pvc.md) — related
 - [IVR training does not significantly reduce procedure time (prescan or tip tracking) compared to e-learning alone](ivr-training-no-procedure-time-difference.md) — related
+- [Adding simulation-based mastery training to standard training does not significantly improve first-attempt or overall cannulation success, needle passes, or global assessment scores during CVC placement](cvc-simulation-no-cannulation-success-difference.md) — related

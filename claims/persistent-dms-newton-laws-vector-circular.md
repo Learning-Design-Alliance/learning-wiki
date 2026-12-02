@@ -52,3 +52,5 @@ Graphical pre/post analysis of the 2022 UJ FCI cohorts (Figures 1 and 2, Table 5
 - [Action-reaction language for Newton's third law implies causality and can mislead learners](action-reaction-language-implies-causality.md) — related
 - [Correct responses to Newton's Third Law questions rose while forces were taught, peaked at the end of that instruction and fell back toward chance by the end of the quarter](instruction-positive-effect-peaks-then-diminishes.md) — related
 - [Pre-test success on FCI Q15 and Q16 at University A was higher than in the early published FCI data](university-a-fci-q15-q16-higher-than-early-fci-data.md) — related
+- [Descriptively, experimental-group students showed fewer Newton's-law misconceptions than control-group students despite the null test result](group-work-descriptive-fewer-misconceptions.md) — related
+- [Group work with concept-based activities produced no statistically significant reduction in 9th graders' Newton's-law misconceptions compared with traditional instruction](group-work-no-significant-misconception-difference-newton-laws.md) — related

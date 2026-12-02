@@ -59,3 +59,4 @@ Cross-program analysis of student reports across the eight tutoring evaluations.
 - [Students completing the end-of-year survey reported favorable views of their relationships with math tutors and their sense of belonging in tutoring sessions](breakthrough-tutoring-favorable-relationships-belonging.md) — related
 - [Discussion section attendance significantly increases agreement with 10 of 19 sense of belonging items](attendance-predicts-belonging.md) — related
 - [Teaching practices are associated with sense of belonging: higher group work characterizes agreement on most items that differ](group-work-belonging-simplex.md) — related
+- [Ensuring tutor attendance and retention was the biggest implementation challenge, with average tutoring relationships lasting around 19 weeks and students averaging 2.5 tutors over the study year.](tutor-retention-biggest-implementation-challenge.md) — related

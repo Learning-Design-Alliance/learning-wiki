@@ -48,3 +48,4 @@ Cluster randomised trial monitoring recruitment electronically via hosting softw
 - [Rural GPs made no use of an offered online specialist advice service during the 24-month intervention](no-gp-contacts-specialist-advice-service.md) — related
 - [The authors conclude online training options are unlikely to achieve high uptake among rural GPs even with evidence-based recruitment](online-training-low-uptake-conclusion.md) — a broader claim this one bears on
 - [Intensive evidence-based recruitment including incentives and repeated contact yielded under one quarter GP enrolment, suggesting intensive contact may be needed but is costly](evidence-based-recruitment-insufficient-online-cme.md) — possibly the same claim (merge candidate)
+- [Recruitment of cardiovascular nurses for Web-based brief MI training exceeded expectations, with 70% of eligible nurses enrolled within 11 days](motiv-coeur-recruitment-exceeded-targets.md) — related

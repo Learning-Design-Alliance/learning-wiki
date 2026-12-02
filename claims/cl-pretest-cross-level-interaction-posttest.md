@@ -53,3 +53,5 @@ Cross-level interaction in Model 2 of the multilevel regression for posttest sco
 - Pretest computation score was a large predictor of posttest computation competence, indicating high continuity in performance — related
 - [Exploratory analyses suggest moderation by prior understanding: the prior understanding × treatment condition interaction only tended toward significance, and for students with low pretest scores the control group proved less inclusive](prior-understanding-moderates-condition-effects-exploratory.md) — related
 - [Aptitude-by-treatment interaction favored the haptic MR condition for titration-specific knowledge among students with average or higher prior knowledge](ati-haptic-titration-prior-knowledge.md) — related
+- [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related
+- [Students' posttest knowledge differed between groups despite equivalent pretests](students-posttest-difference-equivalent-pretest.md) — related

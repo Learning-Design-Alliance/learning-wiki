@@ -62,3 +62,4 @@ COSMIN and GRADE-based quality assessment (Table 2) of the 16 scales; the review
 - [The scale demonstrates strong reliability and validity evidence including internal consistency, composite reliability, and average variance extracted](reliability-validity-evidence-generative-ai-teacher-scale.md) — related
 - [Psychometric profile of evaluation instruments: satisfactory Cronbach's alpha for most questionnaires, but criterion and construct validity data often lacking](psychometrics-evaluation-instruments.md) — a broader claim this one bears on
 - [Validity evidence for patient-outcome measures is rarely reported](validity-evidence-rarely-reported-patient-outcomes.md) — related
+- [There is no consensus on the most effective tool to measure leadership or teamwork, and most measurement tools have not been rigorously psychometrically validated](no-validated-consensus-leadership-measurement-tool.md) — related

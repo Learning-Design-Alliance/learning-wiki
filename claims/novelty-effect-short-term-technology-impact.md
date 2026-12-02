@@ -49,3 +49,4 @@ Authors' interpretation, supported by follow-up interviews in which technology-g
 - [Brain-based learning delivered with technology outperformed conventional teaching on the immediate post-test in application level and overall achievement](technology-brain-based-group-post-test-advantage.md) — related
 - [Brain-based learning without technology produced longer-lasting retention: the mental group outperformed the control group on the postponed test](mental-group-postponed-retention-advantage.md) — related
 - [The omnibus multivariate tests detected significant differences among the three groups at both post-test and postponed test](omnibus-manconva-group-differences.md) — related
+- [The positive achievement effect of interactive-whiteboard teaching may attenuate over time as novelty fades (authors' stated caution)](iwb-novelty-effect-may-decline-longitudinally.md) — related

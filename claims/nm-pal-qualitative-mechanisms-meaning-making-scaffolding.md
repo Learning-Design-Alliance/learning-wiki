@@ -71,3 +71,4 @@ From the same 14-interview qualitative phase, students described a safety-partic
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related
 - [LLMs act as catalysts for collaboration by aiding idea generation, organization and peer feedback, and by democratizing access to knowledge in large-class settings](llms-catalyze-collaboration-idea-generation-peer-feedback.md) — related
 - [Students recommend integrating computer-based simulation cases into each course to make learning more concrete](students-recommend-simulation-in-each-course.md) — related
+- [Group work on a shared clinical scenario led students to integrate social-history elements into personalized weight-loss program recommendations](group-scenario-personalized-recommendations.md) — a narrower finding that bears on this claim

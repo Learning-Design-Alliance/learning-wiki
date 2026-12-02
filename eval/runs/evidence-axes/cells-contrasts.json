@@ -137558,5 +137558,313 @@
  "media-design\tvideo pre-learning method\tvideo plus lecture book pre-learning method": {
   "label": "video plus lecture book vs video",
   "treatment_is_a": false
+ },
+ "active-learning\tCIRC technique\tclassical method": {
+  "label": "CIRC vs conventional reading instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tCooperative Integrated Reading and Composition (CIRC) technique\tclassical method (CM)": {
+  "label": "CIRC vs conventional reading instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tHOTS reading-response tasks requiring debate, suggestions and recommendations\tConventional answer-finding from books": {
+  "label": "HOTS reading-response tasks vs conventional comprehension tasks",
+  "treatment_is_a": true
+ },
+ "active-learning\tHOTS reading-response tasks with group discussion, analysis, synthesis and evaluation\tConventional prior reading assignments consisting of passages and comprehension questions": {
+  "label": "HOTS reading-response tasks vs conventional comprehension tasks",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive collaborative obesity-management session\tno comparison reported": {
+  "label": "Active collaborative learning vs no comparison reported",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative EBM-based obesity lifestyle-management session\tno comparison condition reported": {
+  "label": "Active collaborative learning vs no comparison reported",
+  "treatment_is_a": true
+ },
+ "active-learning\tcomprehensive integrated interactive lectures and workshop\texisting interactive lectures and paper-based workshop": {
+  "label": "Integrated interactive teaching with workshop vs interactive teaching with paper-based workshop",
+  "treatment_is_a": true
+ },
+ "active-learning\tcomprehensive integrated interactive lectures with multidisciplinary teaching and hands-on video-case workshop with role-play\texisting interactive lectures and paper-based case workshop": {
+  "label": "Integrated interactive teaching with hands-on role-play workshop vs interactive teaching with paper-based workshop",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning strategies\tcontrol group": {
+  "label": "Cooperative learning vs control or conventional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with video preparation and collaborative in-class practice\ttraditional in-class grammar teaching": {
+  "label": "Flipped instruction vs traditional in-class instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped grammar instruction with home videos and in-class collaborative practice\ttraditional in-class grammar teaching": {
+  "label": "Flipped instruction vs traditional in-class instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tgroup work with concept maps, worksheets, concept cartoons, experiments, project homework, and case studies\ttraditional method with teacher- and student-solved questions": {
+  "label": "Group-based active learning vs traditional teacher-led instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tgroup work with varied learning activities\ttraditional method": {
+  "label": "Group-based active learning vs traditional teacher-led instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated interactive lectures and hands-on workshop\tinteractive lectures and paper-based workshop": {
+  "label": "Integrated interactive teaching with hands-on workshop vs interactive teaching with paper-based workshop",
+  "treatment_is_a": true
+ },
+ "active-learning\tlecture segments interspersed with activities\tnot stated": {
+  "label": "Activity-interspersed lectures vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "active-learning\tmonthly medical education Journal Club\tself-reported behavior before participating in the Journal Club": {
+  "label": "Journal club participation vs pre-participation baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tmonthly medical education Journal Club\tself-reported status before participating in the Journal Club": {
+  "label": "Journal club participation vs pre-participation baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tmonthly medical education Journal Club with paper discussion and guide\tretrospective self-rated frequency before participating": {
+  "label": "Journal club participation vs pre-participation baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tmonthly medical education Journal Club with paper discussion and guide\tretrospective self-rated level before participating": {
+  "label": "Journal club participation vs pre-participation baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline and offline HOTS reading-response tasks with group discussion\tstudents’ situation before the treatments": {
+  "label": "HOTS group reading-response tasks vs pre-treatment baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tparticipation in the medical education journal club\tretrospectively rated behavior before participating in the journal club": {
+  "label": "Journal club participation vs pre-participation baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tparticipation in the medical education journal club\tretrospectively rated status before participating in the journal club": {
+  "label": "Journal club participation vs pre-participation baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tsmall-group EBM clinical-scenario activity with class presentation\tno comparison reported": {
+  "label": "Active collaborative learning vs no comparison reported",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t10-minute leadership training\ttechnical-skills training alone": {
+  "label": "leadership training vs technical-skills training alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tComputer II course on practical content-development tools\tpre-test before the course": {
+  "label": "Computer II course on practical content-development tools vs preinstruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tREADS reading lessons and summer books\tmath lessons and no summer books": {
+  "label": "READS reading instruction and summer books vs math instruction and no summer books",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcurriculum and research experience\tpreinstruction": {
+  "label": "curriculum and research experience vs preinstruction baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\te-learning\tlecture": {
+  "label": "e-learning vs lecture",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\te-learning\tself-instructed learning": {
+  "label": "e-learning vs self-instructed learning",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\te-learning\tseminar": {
+  "label": "e-learning vs seminar",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\teight sessions of explicit discourse-marker instruction\tusual prescribed reading lessons without explicit discourse-marker instruction": {
+  "label": "explicit discourse-marker instruction vs prescribed reading lessons without explicit instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\teight-session explicit discourse-marker instruction\tpre-intervention baseline": {
+  "label": "explicit discourse-marker instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\teight-session explicit discourse-marker instruction\tprescribed reading lessons without explicit discourse-marker instruction": {
+  "label": "explicit discourse-marker instruction vs prescribed reading lessons without explicit instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texperimental group assigned explicit discourse-marker instruction\tcontrol group taught prescribed reading lessons": {
+  "label": "explicit discourse-marker instruction vs prescribed reading lessons without explicit instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfour 15-minute e-learning modules on skin tumors\tno online training": {
+  "label": "online skin-tumor training vs no online training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfour 15-minute online skin-tumor modules\tno online training": {
+  "label": "online skin-tumor training vs no online training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfour online skin-tumor e-learning modules\tno online training": {
+  "label": "online skin-tumor training vs no online training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfour-module online skin-tumor training\tno online training": {
+  "label": "online skin-tumor training vs no online training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tleadership training\ttechnical-skills training alone": {
+  "label": "leadership training vs technical-skills training alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tletter-speech sound integration training\ttypical readers": {
+  "label": "letter-speech sound integration training vs typical readers",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tletter-speech sound integration training\twaiting-list control": {
+  "label": "letter-speech sound integration training vs waiting-list control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmorphological awareness training\tordinary preschool curriculum": {
+  "label": "morphological awareness training vs ordinary preschool curriculum",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmorphological awareness training\tordinary preschool curriculum control": {
+  "label": "morphological awareness training vs ordinary preschool curriculum",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmusical phonological training\tnon-musical phonological training": {
+  "label": "musical phonological training vs non-musical phonological training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmusical phonological training\ttraditional English teaching": {
+  "label": "musical phonological training vs traditional English teaching",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmusical phonological training\ttraditional teaching": {
+  "label": "musical phonological training vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tnon-musical phonological training\ttraditional English teaching": {
+  "label": "non-musical phonological training vs traditional English teaching",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tnon-musical phonological training\ttraditional teaching": {
+  "label": "non-musical phonological training vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tphonological awareness training\tordinary preschool curriculum control": {
+  "label": "phonological awareness training vs ordinary preschool curriculum",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tphonological training with musical support\ttraditional teaching": {
+  "label": "musical phonological training vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tphonological training with or without musical support\ttraditional English teaching": {
+  "label": "phonological training with or without musical support vs traditional English teaching",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpostinstruction flowchart\tpreinstruction flowchart": {
+  "label": "postinstruction flowchart vs preinstruction flowchart",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpreschool morphological awareness training\tordinary preschool curriculum control": {
+  "label": "morphological awareness training vs ordinary preschool curriculum",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tself-instructed learning\tlecture": {
+  "label": "e-learning vs self-instructed learning",
+  "treatment_is_a": false
+ },
+ "explicit-instruction\tsuggested multisensory phonics program\tpre-test baseline": {
+  "label": "multisensory phonics program vs preinstruction baseline",
+  "treatment_is_a": true
+ },
+ "feedback-presence\trepeated post-training tests with instructor-led peer feedback\tinitial post-training test after video-guided self-learning without feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tteachers received feedback on five similarities with specific students\tteachers received no similarity feedback for comparison students": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tteachers received similarity feedback about students\tteachers received no similarity feedback about students": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tStudents received feedback on five similarities shared with their teacher\tStudents received feedback listing commonalities with students at another school": {
+  "label": "similarities with teacher vs similarities with other students",
+  "treatment_is_a": true
+ },
+ "feedback-type\tTeachers received feedback on five similarities shared with each selected student\tTeachers received no similarity feedback about the comparison students": {
+  "label": "similarity feedback vs no similarity feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfeedback listing five similarities with the teacher\tfeedback listing five similarities with students at another school": {
+  "label": "similarities with teacher vs similarities with other students",
+  "treatment_is_a": true
+ },
+ "feedback-type\tteacher received feedback about commonalities with underserved students\tteacher control condition without commonality feedback": {
+  "label": "similarity feedback vs no similarity feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tteachers received feedback about five shared similarities with students\tteachers received no similarity feedback for students": {
+  "label": "similarity feedback vs no similarity feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tSFES-led academic assessment development and review\tnot stated": {
+  "label": "assessment development and review support vs none",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tthird post-training test with group feedback\tsecond post-training test with group feedback": {
+  "label": "more post-training tests vs fewer post-training tests",
+  "treatment_is_a": true
+ },
+ "gamification\tBalance It active users\tcontrol group": {
+  "label": "Gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tBalance It serious self-regulation game\twaiting-list control": {
+  "label": "Gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tBalance It serious self-regulation game used as planned\twaiting-list control with no intervention": {
+  "label": "Gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tBalance It serious self-regulation game, active users\tcontrol group": {
+  "label": "Gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tactive Balance It users\tcontrol group": {
+  "label": "Gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tactive use of the Balance It serious self-regulation game\tcontrol group": {
+  "label": "Gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "media-design\tVETM game in Greek\tVETM game in English": {
+  "label": "Greek-language VETM game vs English-language VETM game",
+  "treatment_is_a": true
+ },
+ "media-design\tenhanced letter spacing\tstandard letter spacing": {
+  "label": "Enhanced letter spacing vs standard letter spacing",
+  "treatment_is_a": true
+ },
+ "media-design\tphasor visualization of light waves\tconventional sinusoidal-curve visualization": {
+  "label": "Phasor visualization vs sinusoidal-curve visualization",
+  "treatment_is_a": true
+ },
+ "media-design\tpictured reading texts\treading texts without pictures": {
+  "label": "Pictured reading texts vs unpictured reading texts",
+  "treatment_is_a": true
+ },
+ "media-design\tstatic images showing oscillating electric field vectors\tconventional sinusoidal-curve visualization": {
+  "label": "Electric-field-vector visualization vs sinusoidal-curve visualization",
+  "treatment_is_a": true
+ },
+ "media-design\tstatic images showing oscillating electric field vectors at successive instants\tconventional sinusoidal-curve visualization": {
+  "label": "Electric-field-vector visualization vs sinusoidal-curve visualization",
+  "treatment_is_a": true
  }
 }

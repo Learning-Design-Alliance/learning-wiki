@@ -90,3 +90,4 @@ Bayesian multilevel ordinal regression for invested mental effort (best-fitting 
 - [Students perceive no difference in effort among prediction, worked example, and tell-then-practice activities](equal-perceived-effort-across-problem-solving-pedagogies.md) — related
 - [Collaborative VPs sessions show no significant change in situational interest across time points, and interest was higher than in lecture and independent VPs sessions at 10, 30 and 40 minutes but not at 20](collaborative-vps-si-stable-higher.md) — related
 - [The intervention raised students' self-reported perceived knowledge of ChatGPT usage and working mechanism but not of limitations](intervention-perceived-knowledge-manipulation-check.md) — related
+- [Provided (interleaved) integration induces higher mental load while studying the learning environment than separated or prompted conditions](provided-integration-higher-mental-load.md) — related

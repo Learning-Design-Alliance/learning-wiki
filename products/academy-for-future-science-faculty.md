@@ -13,7 +13,7 @@ generated:
 # Academy for Future Science Faculty
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 A cohort-based coaching and professional-development programme for early-stage biomedical PhD students, especially those from underrepresented groups, run by faculty coaches to support academic-career persistence.
@@ -26,9 +26,12 @@ A cohort-based coaching and professional-development programme for early-stage b
 - [Career coaching provided emotional support to URM biomedical PhD students, with coaches offering a caring, listening presence and peers offering mutual encouragement](../claims/coaching-emotional-support-urm-phd-students.md) [+M]
 - [Diverse, noncompetitive coaching groups provided a constant community of support for URM students who lacked supportive peer networks in early graduate school](../claims/coaching-group-community-of-support.md) [+M]
 - [Coaching support was not always perceived as needed or accessible: some students relied on supportive mentors, and others could not engage due to time constraints and infrequent group meetings](../claims/coaching-support-not-always-accessible.md) [~M]
+- [Most URM PhD students (71%) perceived their academic career coach relationship as effective at 12-month follow-up, including 90% of those previously dissatisfied with research mentoring](../claims/coaches-perceived-effective-urm-students.md) [+M]
+- [Non-URM coaches with training were perceived as just as useful sources of vicarious learning as URM coaches](../claims/non-urm-coaches-equally-useful.md) [+M]
 
 ## Related Products and Programmes
 -
 
 ## Key Sources
 - Williams, S. N., Thakore, B. K., & McGee, R. (2017). Providing Social Support for Underrepresented Racial and Ethnic Minority PhD Students in the Biomedical Sciences: A Career Coaching Model. CBE—Life Sciences Education, 16(4). https://doi.org/10.1187/cbe.17-01-0021
+- Williams SN, Thakore BK, McGee R (2016). Career Coaches as a Source of Vicarious Learning for Racial and Ethnic Minority PhD Students in the Biomedical Sciences: A Qualitative Study. PLoS ONE 11(7): e0160038. https://doi.org/10.1371/journal.pone.0160038

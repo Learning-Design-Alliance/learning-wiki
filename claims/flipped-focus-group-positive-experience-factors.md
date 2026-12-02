@@ -55,3 +55,4 @@ Qualitative thematic analysis of one 40-minute focus group with all 11 students,
 - [Peer Instruction is more common in larger interactive engagement classes, scaling from 6% of small classes to 41% of classes over 100 students](peer-instruction-scales-with-class-size.md) — related
 - [Flipped classroom freed class time for guiding students through more advanced and engaging materials](flipped-classroom-time-for-advanced-materials.md) — related
 - [K-12 flipped classrooms combine instructional videos with varied pre-class activities (reading, note-taking, online exercises) and in-class activities (brief review, individual practice, small-group work, presentations)](k12-flipped-learning-activities-inventory.md) — related
+- [Second-year medical students perceived an active collaborative EBM-based obesity lifestyle session as a positive, engaging learning experience](ebm-obesity-session-positive-perception.md) — a narrower finding that bears on this claim

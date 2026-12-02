@@ -60,3 +60,4 @@ Post-program satisfaction questionnaire (N = 71, five-point scale) covering desi
 - [Participant feedback on ASP2022 was generally positive, with most participants satisfied and willing to recommend ASP to colleagues](asp2022-feedback-generally-positive.md) — related
 - [More than 91% of surveyed participants appreciated the online physics courses and would recommend them to a peer](kahoot-courses-91-percent-satisfaction-recommendation.md) — related
 - [BFP students reported high satisfaction and retention: 94% perceived learning useful skills, 98% would recommend the program, and 98% of 196 students completed both quarters](bfp-satisfaction-retention.md) — related
+- [Participants reported high satisfaction with the e-learning course](high-satisfaction-elearning-course.md) — related

@@ -126,3 +126,4 @@ A meta-analysis of controlled experiments testing reflective interventions inten
 - [Students who could already self-regulate their learning had less need for the reflection app](self-regulating-students-less-need-reflection-app.md) — a narrower finding that bears on this claim
 - [Reflective entries are documented in only about half of GP trainee e-portfolios, and when present are mostly not reflective, never reaching dialogic or critical reflection](limited-shallow-reflection-in-gp-eportfolios.md) — a narrower finding that bears on this claim
 - [The review concludes that interventions with higher integration levels, short duration, and teacher professional development produce higher effect sizes](ilst-moderators-integration-duration-tpd.md) — related
+- [Reflection can be assessed and levels discerned, but validity of measuring reflective activity from text remains questionable](reflection-assessment-validity-issues.md) — related

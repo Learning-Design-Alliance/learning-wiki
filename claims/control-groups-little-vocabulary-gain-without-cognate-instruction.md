@@ -48,3 +48,4 @@ Control bilingual group (N = 32) received the same slides but no cognate instruc
 - [Bilingual learners may fail to notice even obvious cross-language cognates unless explicitly trained in language similarity awareness](bilinguals-miss-cognates-without-awareness-training.md) — a broader claim this one bears on
 - [Kurdish-Turkish bilingual students given explicit cognate-awareness instruction showed a statistically significant pre-to-post-test vocabulary gain five weeks later](cognate-awareness-instruction-improves-vocabulary-recall.md) — related
 - [No statistical gender difference appeared in pre-test or comparison scores in either control group](no-gender-difference-vocabulary-test-controls.md) — related
+- [The vocabulary advantage of increased input holds for both cognates and non-cognates](input-advantage-cognates-and-non-cognates.md) — related

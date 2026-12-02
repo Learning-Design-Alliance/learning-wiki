@@ -89,3 +89,4 @@ Appendix C.2 prints WRMT-R Word Attack means of 113.70 (12.10) for LiPS vs 99.50
 - [LiPS shows potentially positive effects on reading fluency: authors found significant effects on GORT–III Reading Accuracy and Reading Rate, but WWC analyses did not confirm significance](lips-reading-fluency-potentially-positive.md) — related
 - [Phonological decoding is at the core of learning to read words in alphabetic languages, and children do not learn to read words by contextual guessing](phonological-decoding-core-of-reading.md) — related
 - [Phonemic awareness and reading fluency trainings alone are not sufficient to achieve substantial improvements in school-aged children with reading difficulties](phonemic-awareness-fluency-alone-insufficient.md) — reports the opposite
+- [Phonemic awareness training alone has a limited impact on reading, especially fluent reading](phonemic-awareness-alone-limited-reading-impact.md) — related

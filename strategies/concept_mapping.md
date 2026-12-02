@@ -68,6 +68,7 @@ Concept mapping works because it requires learners to actively construct relatio
 - [Introduce concept mapping through direct training, attend to computer ability, and start with familiar topics](concept-mapping-implementation-recommendations-efl.md)
 - [Use concept maps to help students articulate how facts connect and to reveal and track their developing understanding](concept-maps-reveal-connections.md)
 - [Design advanced-physics tutorial activities that focus on concepts, scaffold problem difficulty, and allow generous completion time](advanced-tutorial-design-guidelines.md)
+- [Provide extended multi-week concept mapping training with feedback rather than a single brief session](extended-concept-mapping-training-with-feedback.md)
 
 ## Examples
 - **IHMC CmapTools** (https://cmap.ihmc.us) — free software developed by Novak's group at the Institute for Human and Machine Cognition; supports collaborative map building and proposition-level linking.

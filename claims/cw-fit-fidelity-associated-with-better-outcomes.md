@@ -51,3 +51,4 @@ Exploratory multivariate linear regression of fidelity on outcomes, run separate
 - [Teachers and students report high social validity for CW-FIT](cw-fit-high-social-validity-ratings.md) — related
 - [Teachers implement CW-FIT with high procedural fidelity when supported by coaching](cw-fit-high-fidelity-implementation.md) — related
 - [CW-FIT improves general classroom management practices from about 50% to 84%](cw-fit-improves-classroom-management-practices.md) — related
+- [Teachers implemented CW-FIT with high fidelity averaging 92.4%, while comparison teachers used almost no CW-FIT procedures](cw-fit-implemented-high-fidelity.md) — related

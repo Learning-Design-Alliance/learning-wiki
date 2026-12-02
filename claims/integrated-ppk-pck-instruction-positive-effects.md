@@ -49,3 +49,6 @@ Experimental study (Harr et al., 2014) with a computer-assisted working memory t
 - [Gymnasium-qualified mathematics teachers show higher cognitive connectedness between PCK and CK](gymnasium-teachers-higher-pck-ck-connectedness.md) — related
 - [Integrated presentation increases simultaneous application of PPK and PCK to classroom teaching problems](integrated-presentation-increases-simultaneous-application.md) — a narrower finding that bears on this claim
 - [Integrated presentation does not improve application of PCK aspects relative to separated presentation](integration-no-pck-application-effect.md) — a narrower finding that bears on this claim
+- [Efficiency of learning depends on knowledge type: integrated conditions are less efficient for PCK application, but as efficient as separated for PPK and combined application](integration-efficiency-varies-by-knowledge-type.md) — related
+- [Learning PPK and PCK with provided or prompted integration enhances mathematics student teachers' application of general PPK compared with separated presentation](integration-fosters-ppk-application-student-teachers.md) — related
+- [Integration conditions do not significantly change application of PCK itself](integration-no-effect-pck-application.md) — a narrower finding that bears on this claim

@@ -95,3 +95,4 @@ Results-section synthesis describing narrative medicine as an approach that "has
 - [Students reported that the SBE intervention changed their attitudes, including increased empathy and professionalism, beyond skills alone](sbe-attitude-change-empathy-professionalism.md) — related
 - [Students self-assessed all five targeted skills as significantly improved after the combined simulation and bedside course](self-assessed-competence-gains-pain-course.md) — a narrower finding that bears on this claim
 - [Core concepts such as active listening and respect emerge after the lecture curriculum but decrease in prominence after the clinical skills curriculum](active-listening-respect-not-instilled.md) — related
+- [Reflective writing interventions significantly changed student empathy in all analysed studies](reflective-writing-empathy-change.md) — a narrower finding that bears on this claim

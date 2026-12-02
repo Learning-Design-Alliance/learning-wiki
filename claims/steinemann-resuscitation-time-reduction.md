@@ -66,3 +66,4 @@ The review attributes this Level 4 finding to Steinemann (2011), a before-and-af
 - [Higher TEAM global ratings are associated with shorter cumulative no-flow time during mechanical CPR deployment in real-world resuscitations](team-global-rating-shorter-mcpr-no-flow-time.md) — related
 - [Leadership is the only TEAM subdimension significantly associated with cumulative no-flow time during MCPR deployment](leadership-only-team-subdimension-associated-no-flow.md) — related
 - [Higher TEAM global ratings are associated with shorter mechanical CPR deployment duration](team-rating-shorter-mcpr-deployment-duration.md) — a narrower finding that bears on this claim
+- [Strong leadership and teamwork improve processes of care in trauma resuscitation, including completion of primary and secondary surveys](leadership-improves-trauma-resuscitation-processes.md) — related

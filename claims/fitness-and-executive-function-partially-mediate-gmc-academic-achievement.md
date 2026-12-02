@@ -60,3 +60,4 @@ Cross-sectional study of 562 Spanish schoolchildren aged 9-11 using serial multi
 - [Executive functions partially mediate the relationship between cardiorespiratory fitness and mathematics grades](ef-mediate-crf-math-grades.md) — related
 - [Complex movement test times (soda pop foot, soda pop hand, Illinois Agility) correlate with multiple academic outcomes in fourth-grade girls](complex-movement-tests-correlate-academics-girls.md) — related
 - [Executive functions act as moderators or mediators between variables such as physical fitness, motor skills, and academic performance](ef-moderate-physical-fitness-performance.md) — a broader claim this one bears on
+- [The authors interpret their data as showing transfer is high among gross-motor competences when domains related to physical fitness and strength of specific muscle groups are involved](transfer-high-when-fitness-strength-involved.md) — related

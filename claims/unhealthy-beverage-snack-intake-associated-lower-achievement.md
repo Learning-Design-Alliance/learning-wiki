@@ -70,3 +70,4 @@ Cross-sectional logistic regression of unhealthy food and beverage intake (more 
 - [Consuming more than one cup of soft drink per week and takeaway foods at least weekly are each associated with lower GPA](soft-drink-takeaway-lower-gpa-university-students.md) — related
 - [Dietary patterns low in fish, fruits, and vegetables and high in fast food, sausages, and soft drinks are linked to poorer cognition and academic achievement in children and adolescents](unhealthy-dietary-patterns-poorer-cognition-children.md) — related
 - [Among Chilean 16-year-olds, students with unhealthy diets have significantly lower odds of good performance on mathematics tests than students with healthy diets, after full adjustment](unhealthy-diet-lower-math-test-odds-chile.md) — related
+- [Active users of Balance It showed a stronger decrease in snack consumption than the control group in exploratory analysis](balance-it-active-users-snack-decrease.md) — related

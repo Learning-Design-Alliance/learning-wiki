@@ -50,3 +50,4 @@ Randomized controlled trial of 112 residents (FC n = 56, TC n = 56) after 4 week
 - [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — a broader claim this one bears on
 - [Flipped classroom students achieved significantly higher mean pharmacology exam grades than traditional classroom students](fc-higher-mean-exam-grade-dental-pharmacology.md) — related
 - [FCCL students significantly outperform traditional classroom students on higher-order (application and analysis) anatomy exam items](fccl-higher-order-bloom-advantage.md) — related
+- [Pre-shift web modules with chief-complaint-themed shifts did not improve multiple-choice exam scores compared with standard learning in the EM clerkship](flipped-em-clerkship-no-exam-improvement.md) — related

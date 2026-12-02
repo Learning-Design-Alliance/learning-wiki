@@ -51,3 +51,4 @@ Main effect from the multilevel model of 4810 students' exam scores, controlling
 - [After controlling for Bloom’s level, question familiarity had no effect on MLab exam performance, while Bloom’s level was a significant predictor](bloom-level-predicts-familiarity-does-not.md) — related
 - [In regression models, undergraduate GPA significantly predicted MLab exam performance while prior MLec completion, gender, and ethnicity did not](gpa-predicts-mlab-mlec-does-not-regression.md) — related
 - [Exam question format (percentage of constructed-response questions) does not differentially affect male and female students of equal prior academic ability in introductory biology](exam-format-no-gender-differential-intro-biology.md) — related
+- [Bloom's level is a strong factor in exam performance, with scores progressively lower at higher cognitive levels](blooms-level-strong-performance-factor.md) — possibly the same claim (merge candidate)

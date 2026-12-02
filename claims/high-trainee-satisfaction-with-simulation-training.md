@@ -52,3 +52,4 @@ Self-reported satisfaction ratings collected after training in the simulation ar
 - [Postgraduate aesthetic medicine trainees overwhelmingly rate a 3D simulation app as visually similar to 2D models and superior for understanding the 3D structure of facial aging](3d-simulation-app-facial-aging-visualization-perceptions.md) — related
 - [Participants overwhelmingly perceived the interprofessional in situ simulation program as a medical education tool that could improve patient safety culture](simulation-perceived-improving-safety-culture.md) — related
 - [Summer Institute participants overwhelmingly value having a trained facilitator for group work](si-participants-value-trained-facilitators.md) — related
+- [Most students rated the cardiovascular simulation session positively, with 54% strongly agreeing and 40% agreeing it was a valuable and rewarding learning experience](students-rate-simulation-valuable-rewarding.md) — related

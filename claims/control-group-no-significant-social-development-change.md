@@ -52,3 +52,4 @@ Paired pre-test/post-test comparison within the 33-child control group, who cont
 - [A systematic Values Education Programme raises pre-school children’s social skills, psycho-social development and social problem solving skills significantly more than regular pre-school education](values-education-programme-improves-preschool-social-development.md) — related
 - [Both experimental and control groups improved significantly on social problem-solving over the school period](both-groups-improved-social-problem-solving.md) — reports the opposite
 - [Cartoon-supported problem-based learning improves fourth-grade students' perceptions of their problem-solving skills](cartoon-pbl-improves-problem-solving-perceptions.md) — related
+- [Folk dance training is associated with a significant difference in physical and social development among 5–6 year old preschool children](folk-dance-training-physical-social-development.md) — related

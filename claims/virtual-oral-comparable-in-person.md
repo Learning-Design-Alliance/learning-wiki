@@ -46,3 +46,5 @@ Review synthesis of comparative outcomes between virtual and in-person oral exam
 
 ## Related Claims
 - [Student and examiner satisfaction is high for structured and virtual oral formats (72–96% agreement), with preference for SOEs over traditional viva](high-satisfaction-structured-oral.md) — related
+- [EM residents found the virtual oral examination less intimidating and most preferred it over the traditional format](virtual-oral-exam-less-intimidating-preferred.md) — related
+- [Virtual and traditional oral examination formats produce no statistically significant differences in critical actions executed or ABEM competency pass rates among EM residents](virtual-traditional-oral-exam-no-significant-performance-difference.md) — possibly the same claim (merge candidate)

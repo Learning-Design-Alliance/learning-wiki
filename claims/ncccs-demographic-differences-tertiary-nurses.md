@@ -52,3 +52,4 @@ Student's t-test and ANOVA univariate analysis (Table 3) in the 1977-nurse surve
 - [NM competence shows no statistically significant differences by gender, age, department, years of work, education or title](no-nm-competence-differences-demographics.md) — reports the opposite
 - [Mean clinical competence score is significantly associated with age, nursing education level, and years of clinical work experience (P<0.001)](competence-associated-age-education-experience.md) — related
 - [Age, work experience, and affiliated ward jointly predict 77% of the variance in hospital nurses' clinical competence](age-experience-ward-predict-nurse-clinical-competence.md) — related
+- [Competency and necessity perceptions did not differ significantly by department or daily internet use](no-department-internet-use-differences.md) — reports the opposite

@@ -53,3 +53,4 @@ Subgroup analysis of the clustered RCT restricted to FSM-eligible pupils (1,610 
 - EEF interventions showed a small overall narrowing of the literacy attainment gap in favour of FSM pupils, dependent on Key Stage — related
 - [No evidence of a positive impact on Key Stage 2 scores for FSM pupils, and a similar null result for boys and girls](chess-primary-schools-null-fsm-gender.md) — related
 - [In a re-analysis of 48 EEF-funded RCTs covering 84 outcomes, only 6 outcomes are statistically significant for FSM students](only-6-of-84-eef-outcomes-significant-fsm.md) — a broader claim this one bears on
+- [Free school meal status strongly affects performance but not improvement or response to intervention](ses-affects-performance-not-improvement.md) — related

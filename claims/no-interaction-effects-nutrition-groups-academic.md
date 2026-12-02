@@ -53,3 +53,4 @@ Repeated measures ANOVA in the NW-CHILD study testing group-by-time interaction 
 - [Thinness showed no significant academic differences from normal weight over time, with significance reached only in grade 1 GPA](thinness-no-significant-academic-differences-over-time.md) — related
 - [Underweight girls showed no statistically significant academic differences from normal-weight girls at any time point or over time](underweight-no-significant-academic-differences.md) — related
 - [Undernutrition categories each affected at least 20% of the girls at baseline, and stunting affected 17.4% over the follow-up period](undernutrition-prevalence-primary-school-girls.md) — related
+- [A significant mastery-by-time interaction emerged for substance use knowledge in repeated measures ANOVA](mastery-by-time-interaction-substance-use-knowledge.md) — related

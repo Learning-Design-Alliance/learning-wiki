@@ -51,6 +51,7 @@ The article identifies four practices instructors can use to motivate students t
 - [Security and motivation measures for online unproctored RBA administration](online-unproctored-rba-security-measures.md)
 - [Change assessment approaches under emergency online conditions: low-stakes assessments, group projects, honor-code exams, and equitable grading accommodations](flexible-online-assessment-low-stakes-group-projects-equity.md)
 - [Allocate in-class time for survey completion to raise participation rates](in-class-time-for-survey-completion.md)
+- [Use email reminders, with up to two reminders, to support completion in asynchronous Web-based e-learning studies](email-reminders-asynchronous-elearning-completion.md)
 
 ## Examples
 -

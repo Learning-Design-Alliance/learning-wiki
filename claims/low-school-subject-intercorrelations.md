@@ -52,3 +52,4 @@ Mean intercorrelations of school subjects across grades IV to VIII (Table VIII).
 ## Related Claims
 - [Reading comprehension correlates 0.40 with spelling, 0.24 with arithmetic, and 0.10 with writing](reading-school-subject-correlations-low.md) — related
 - [The Thorndike-McCall correlates about 0.50 with other single comprehension tests and 0.69 with a composite of group intelligence tests](thorndike-mccall-correlations-comprehension-intelligence.md) — related
+- [Numeracy, reading, and comprehension scores are significantly intercorrelated, with the highest correlation between reading and comprehension](numeracy-literacy-concurrent-correlations.md) — related

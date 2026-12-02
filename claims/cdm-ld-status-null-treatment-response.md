@@ -49,3 +49,4 @@ ANCOVAs parallel to the XBA analyses using C/DM LD status as predictor for the s
 - [XBA LD status does not predict posttest reading outcomes beyond pretest performance in decoding, fluency, or comprehension](xba-ld-status-null-treatment-response.md) — related
 - [A few XBA inclusionary criteria modestly predict word reading only, with very small eta squared values (η2 range .008 to .018)](psw-inclusionary-criteria-word-reading-small-effects.md) — related
 - [The XBA and C/DM PSW methods show chance-level agreement (kappa = -.10) in identifying LD among fourth graders with reading comprehension deficits](psw-xba-cdm-poor-agreement-ld-identification.md) — related
+- [Neither implementation fidelity nor amount of researcher-provided intervention time predicted differential reading outcomes in the treatment group](fidelity-and-intervention-time-not-related-to-outcomes.md) — related

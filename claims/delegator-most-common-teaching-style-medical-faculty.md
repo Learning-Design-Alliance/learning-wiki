@@ -48,3 +48,4 @@ Cross-sectional online survey of 248 faculty from seven medical schools using th
 - [Teaching style preferences differ by institution, with STMU faculty differing significantly from other medical schools](institution-differences-teaching-styles-stmu.md) — related
 - [Senior academic rank is associated with higher expert and delegator style scores (coefficients 0.217 and 0.175)](senior-rank-expert-delegator-styles.md) — related
 - [Majority of classroom teachers have a facilitator teaching style](classroom-teachers-mostly-facilitator-style.md) — reports the opposite
+- [NIATx200 coaches relied on four primary coaching profiles, most often Facilitator or Facilitator/Delegator, supplemented by secondary profiles](niatx200-coach-primary-coaching-profiles.md) — related

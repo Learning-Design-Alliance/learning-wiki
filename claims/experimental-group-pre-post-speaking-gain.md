@@ -56,3 +56,4 @@ Paired-samples t-test comparing the experimental group's pre- and post-test spea
 - [The experimental group improved significantly from pre-test to post-test in overall speaking proficiency, with a large within-group effect](experimental-group-prepost-speaking-gain.md) — possibly the same claim (merge candidate)
 - [Second Life speaking activities increase EFL learners' speaking achievement](sl-speaking-activities-increase-achievement.md) — possibly the same claim (merge candidate)
 - Traditional speaking activities increase EFL learners' speaking achievement — related
+- [Story/narrative writing yielded only a slight significant pre-to-post difference and did not meet the researchers' expectations, performing least effectively](story-writing-least-effective-vocabulary-activity.md) — related

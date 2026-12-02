@@ -61,3 +61,4 @@ Same postsimulation survey (110 respondents). Figure 6 reports mean perceived-im
 - [Most student respondents perceived that SDL sessions improved their performance of the specific skills practised](students-perceive-sdl-improves-practised-skills.md) — related
 - [Medical students highly view blueprinted feedback reports, rating feedback as valuable](high-viewing-rates-blueprinted-feedback.md) — related
 - [Students report the activities as highly motivating and time management as essential to project success](survey-motivation-and-time-management.md) — related
+- [Providers rated PRONTO training very positively: 100 % rated it very important for their clinic and 97 % would use the concepts in future work](pronto-provider-acceptance-ratings.md) — related

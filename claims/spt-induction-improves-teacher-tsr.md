@@ -69,3 +69,4 @@ Preregistered regression from the results robustness table for the teacher TSR-n
 - [The induction did not increase teachers' perceived similarity with focal students](spt-induction-no-similarity-effect.md) — related
 - [Focal students of treatment teachers attained higher course competency scores (Cohen's d = 0.45)](spt-induction-raises-student-competencies.md) — related
 - [The social perspective taking induction increased treatment teachers' effort to understand their focal students (Cohen's d = 0.51)](spt-induction-raises-teacher-effort.md) — related
+- [Teacher Treatment improves teachers' perceived teacher-student relationships but shows minimal effect on students' perceived relationships](teacher-treatment-improves-teacher-perceived-tsr-not-student.md) — related

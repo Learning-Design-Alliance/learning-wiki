@@ -57,3 +57,4 @@ Independent t-test of pretest achievement in the random-assignment pretest-postt
 - [On the initial test's application section the experimental and control groups did not differ significantly](project-method-application-initial-null.md) — related
 - [The three groups did not differ in drawing skills before treatment, supporting the pretest-posttest comparison](pretest-equivalence-drawing-groups.md) — related
 - [Before treatment, the experimental and control groups were equivalent on both achievement and attitude](pretest-equivalence-achievement-attitude.md) — a broader claim this one bears on
+- [The experiment and control groups were equivalent in mathematics achievement and attitudes towards mathematics before the application](pretest-equivalence-achievement-attitude-manipulatives-study.md) — related

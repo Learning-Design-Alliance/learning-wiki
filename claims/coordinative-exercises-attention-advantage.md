@@ -59,3 +59,4 @@ Review's discussion of Budde et al. (2008), a school experiment with 115 adolesc
 - [A 1-year school-based karate intervention improved academic achievement in children aged 7–8 years compared with traditional PE lessons](karate-intervention-improves-academic-achievement.md) — related
 - [Acute bouts of moderate-to-vigorous PA have transient cognitive benefits during the post-recovery period, with strong evidence](acute-pa-transient-cognitive-benefits.md) — related
 - [In preadolescent children (6-13 years), PA shows small-to-moderate effects on cognitive and academic outcomes (effect sizes 0.13-0.30)](pa-preadolescent-cognition-small-effects.md) — related
+- [Enriched PE showed no differential effect on working memory updating or attention outcomes relative to traditional PE](no-differential-effect-working-memory-attention.md) — related

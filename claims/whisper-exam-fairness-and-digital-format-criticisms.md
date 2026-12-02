@@ -57,3 +57,4 @@ Thematic categorization of optional free-text comments from 80 of 190 students (
 - Subjective assessment and lack of continuous evaluation undermine PBL — related
 - [Free-text comments from online-course students indicate high acceptance, citing contact maintenance and telemedicine practice as benefits and technical disruptions and difficulty evaluating nonverbal communication as drawbacks](online-format-student-comments-acceptance-critique.md) — related
 - [Students perceived peer assessment as a fair way of assessing intervention reports and presentations](peer-assessment-perceived-fair.md) — related
+- [Group-work assessment was the main area online students identified for improvement, with social loafing a salient concern](group-work-key-online-dissatisfaction.md) — related

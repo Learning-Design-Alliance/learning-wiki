@@ -71,3 +71,4 @@ The same accuracy ANOVA in adult readers found "The effect of Group and the thre
 - [Consonant-confusion error patterns in artificial script reading differ between dyslexic and typical readers](consonant-confusion-error-patterns-differ-groups.md) — related
 - [In Block 4, matching vs non-matching pairs differ only in the temporoparietal cluster in S3, with no group differences](temporoparietal-matching-effect-learning-outcome.md) — related
 - [HPL students learned as much as Scratch students, with equivalent improvement in both conditions](hpl-equivalent-learning-outcomes-scratch.md) — related
+- [Letter-speech sound integration training produced large gains in total word reading fluency in dyslexic children relative to waiting-list controls](lss-training-large-fluency-gains-dyslexia.md) — related

@@ -52,3 +52,4 @@ Laboratory task relating adults' Visualizer–Verbalizer Questionnaire scores to
 - [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — related
 - [Test items based on diagrams did not produce significantly higher scores than purely verbal items](diagram-items-not-significantly-higher-than-verbal-items.md) — related
 - [The included studies did not test the learning-style-by-instructional-method interaction, so the achievement gains cannot be attributed to matching instruction to styles](learning-styles-studies-lack-style-method-interaction-test.md) — related
+- [Learning style preference does not show the crossover interaction with listening versus reading aptitude predicted by the meshing hypothesis](no-crossover-style-aptitude-interaction.md) — related

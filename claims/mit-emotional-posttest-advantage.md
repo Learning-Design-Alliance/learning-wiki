@@ -54,3 +54,4 @@ One-way ANOVA comparing post-test emotional scores of the experimental group (87
 - [Emotional gains under MIT-based instruction varied by intelligence style, with Logical-mathematical and Spatial styles most favoured and Bodily-kinesthetic nearly unaffected](emotional-gains-vary-by-intelligence-style.md) — related
 - [Post-test content acquisition favoured the MIT-based group descriptively, but the reported ANOVA p-value of 0.34 does not reach significance](mit-knowledge-posttest-not-significant.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
+- [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](ei-program-increases-adolescent-ei.md) — related

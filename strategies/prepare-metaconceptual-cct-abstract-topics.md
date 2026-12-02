@@ -50,6 +50,7 @@ Based on the results, the author recommends that "conceptual change texts which 
 ## Related Strategies
 
 - [Equip classrooms with visualization software such as CAS and DGS so students construct their own knowledge of hard concepts](cas-visualization-classrooms-for-hard-concepts.md)
+- [Use conceptual change texts to target known misconceptions in physics topics](conceptual-change-texts-pressure-strategy.md)
 
 ## Examples
 -

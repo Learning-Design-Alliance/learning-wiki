@@ -51,3 +51,4 @@ Discussion-level synthesis of the scoping review's tool mapping. The review repo
 - [No existing ethics-of-teaching instrument was developed specifically for health professions education](no-instruments-specific-to-health-professions-education.md) — related
 - [Of 100 assessment tools for mental health nursing competences, 66 are validated and 34 are researcher-developed](mhn-100-tools-66-validated-34-researcher-developed.md) — related
 - The reviewed articles did not report studies that assessed nurses' knowledge using a specific and/or standardised tool designed to evaluate that. — related
+- [There is no consensus on the most effective tool to measure leadership or teamwork, and most measurement tools have not been rigorously psychometrically validated](no-validated-consensus-leadership-measurement-tool.md) — related

@@ -57,3 +57,4 @@ Paired pre/post questionnaires from 74 GP trainers; knowledge items analysed wit
 - [After the ILS implementation, all five questionnaire items moved to higher Bao concentration-score zones, with students shifting from random answering to the correct model](bao-vectors-postest-higher-comprehension-zones.md) — related
 - [Question-level shifts: eight of 14 BEDCI questions improved significantly at posttest, while Random Sampling question 8 shifted significantly away from expert-like responses](bedci-question-level-shifts.md) — related
 - [Moulage shows minimal improvement in knowledge, with varied results across pre-post-test studies](moulage-minimal-knowledge-improvement.md) — related
+- [Students improved on every content-test question, with the largest gains in experimental-logic questions 7, 8, and 10](phage-discovery-question-level-gains.md) — related

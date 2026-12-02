@@ -20,6 +20,7 @@ A diagnostic rubric developed by Dasgupta and colleagues for rating undergraduat
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **Rubric for Experimental Design five areas of student difficulty**: The Rubric for Experimental Design (RED), developed by Dasgupta et al. (2014) and extended in this study, is organized around five broad areas of students' experimental design difficulties: 1) variable property of an experimental subject, 2) manipulation of variables, 3) measurement of experimental outcome, 4) accounting for variability, and 5) scope of inference of findings. In this study the RED was modified to include Propositional Statements and corresponding visual representations for each component, and the glossary was revised to include how experimental concepts are visualized. (Dasgupta Annwesa P. et al. (2016))
 
 ### Claims
 - [Coding of undergraduate biology responses to three published assessments plus the literature review yielded a rubric with five major categories of experimental design difficulty](../claims/red-five-difficulty-categories.md) [+M]
@@ -30,3 +31,4 @@ A diagnostic rubric developed by Dasgupta and colleagues for rating undergraduat
 
 ## Key Sources
 - Dasgupta Annwesa P., Anderson Trevor R., Pelaez Nancy. (2014). Development and Validation of a Rubric for Diagnosing Students' Experimental Design Knowledge and Difficulties. CBE—Life Sciences Education 13(2): 265–284. https://doi.org/10.1187/cbe.13-09-0192
+- Dasgupta Annwesa P., Anderson Trevor R., Pelaez Nancy J. (2016). Development of the Neuron Assessment for Measuring Biology Students' Use of Experimental Design Concepts and Representations. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.15-03-0077

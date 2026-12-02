@@ -54,3 +54,5 @@ The authors re-ran the original Harackiewicz et al. (2016) moderated mediation m
 - [A utility-value intervention interacted with students' confidence to predict enrollment in the second biology course and biomedical major two years post-intervention](uvi-confidence-interaction-biomedical-persistence.md) — related
 - [UVIs are more effective when students generate their own examples of utility, invest more engagement, and are given choices](uvi-generated-examples-choice-moderators.md) — related
 - [Biology course grade partially mediates the UV intervention's effects on course continuation and STEM major persistence](grades-mediate-uv-retention-effects.md) — related
+- [FG-URM students became particularly engaged with utility-value writing, and essay length partially mediated the intervention's effect on their course grades](uv-essay-engagement-mediates-fg-urm-grade-benefit.md) — related
+- [The utility-value intervention was most effective for students who endorsed more helping motives as reasons for attending college, though helping motives otherwise predicted lower grades](uv-intervention-most-effective-helping-motives.md) — related

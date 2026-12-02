@@ -55,6 +55,7 @@ The article suggests that incorporating simulation into basic science curricula 
 - [Integrate high-quality, high-fidelity simulation-based learning into endocrinology curricula alongside traditional methods](integrate-high-quality-sbl-endocrinology-curricula.md)
 - [Integrate virtual reality training as an adjunct into surgical training curricula for junior trainees](integrate-vrt-adjunct-surgical-curricula.md)
 - [Incorporate hands-on active learning techniques (task trainer or peer-to-peer practice) into otoscopy skills training](hands-on-otoscopy-training-strategy.md)
+- [Pair a brief high-fidelity simulation exercise directly with basic science lectures to bridge basic science content and clinical application](pair-brief-simulation-with-basic-science-lectures.md)
 
 ## Examples
 -

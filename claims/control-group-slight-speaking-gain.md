@@ -56,3 +56,4 @@ Paired-samples t-test on the control group's pre- and post-test speaking scores 
 - Traditional speaking activities increase EFL learners' speaking achievement — reports the opposite
 - SL and traditional groups did not differ significantly in speaking achievement at post-test — related
 - [The traditional instruction group showed only slight, statistically non-significant gains across all questionnaire domains](traditional-group-non-significant-gains.md) — related
+- [Story/narrative writing yielded only a slight significant pre-to-post difference and did not meet the researchers' expectations, performing least effectively](story-writing-least-effective-vocabulary-activity.md) — related

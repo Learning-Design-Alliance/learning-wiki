@@ -69,3 +69,4 @@ In the same mixed model, teacher content expertise (a physics Ph.D. teacher who 
 - [Both treatment groups significantly improved climate explanatory knowledge, with no reliable condition or teacher-expertise differences](pf-climate-explanatory-knowledge-gains-spurious-interaction.md) — related
 - [Ninth-grade students in a Productive Failure design scored significantly higher than Direct Instruction students on complex systems explanatory knowledge about climate](pf-beats-di-complex-systems-explanatory-knowledge.md) — related
 - [Both one-model and two-model productive failure groups significantly improved weather and climate declarative knowledge, with no difference between conditions](pf-climate-declarative-knowledge-gains-no-condition-effect.md) — related
+- [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related

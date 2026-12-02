@@ -92,3 +92,4 @@ Section-level post-course ratings in the intervention cohort: flipped-learning c
 - [GenAI usage by working students leads to a notable increase in productivity, study efficiency and time savings](genai-usage-increases-student-productivity.md) — reports the opposite
 - [Course activities challenged students to engage critically with responsible AI from multiple perspectives, yielding one of the highest survey ratings (mean = 4.65)](re-ai-course-judgment-oriented-engagement.md) — related
 - [Students report stronger perceived improvement in efficient GenAI task execution than in evaluating GenAI outputs](efficiency-growth-exceeds-evaluation-growth.md) — related
+- [Residents show no significant preference between formats and rate the formats similarly on motivation, efficiency, and effectiveness](no-format-preference-evaluation.md) — related

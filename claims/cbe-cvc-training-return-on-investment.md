@@ -48,3 +48,4 @@ Narrative review synthesis of the three level-5 studies (Burden, Cohen, Sherertz
 - [CBE-trained CVC insertion shows significantly reduced complication rates in six studies, though four studies show no difference and one a negative effect](cbe-cvc-reduced-complications.md) — related
 - [Mastery learning studies show the most consistent positive results across all Kirkpatrick/Phillips levels, attributed to high mastery standards with continuous formative feedback](mastery-learning-most-consistent-positive-results.md) — related
 - [A successful CVC mastery-learning intervention transferred to a different hospital setting retained patient-safety benefits, with a trickle-down effect on untrained trainees](ml-cvc-intervention-dissemination-trickle-down.md) — related
+- [Adding simulation-based mastery training to standard training does not significantly reduce central venous catheter complication rates](cvc-simulation-no-complication-rate-difference.md) — related

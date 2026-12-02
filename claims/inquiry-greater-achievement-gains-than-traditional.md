@@ -51,3 +51,4 @@ Quasi-experimental nonequivalent control group study of 95 7th-grade students; a
 - [WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching](webquest-improves-science-achievement-grade-7.md) — related
 - Adding web-assisted alternative assessment activities to a flipped classroom produces significantly higher unit achievement than video lessons alone in 7th-grade science — related
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
+- [Computer assisted project-based instruction produced significantly higher science achievement than traditional project-based instruction in seventh-grade science](ca-pbi-higher-science-achievement.md) — related

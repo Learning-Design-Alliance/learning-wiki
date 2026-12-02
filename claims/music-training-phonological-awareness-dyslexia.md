@@ -54,3 +54,4 @@ RCT post-training comparison of phonological awareness: music exceeded painting 
 - [Semantic abilities indirectly predict pseudoword decoding efficiency in children with dyslexia via phonological awareness and rapid naming](semantics-indirect-pseudoword-decoding-dyslexia.md) — related
 - [Music training improves temporal processing (rhythm reproduction and temporal anisochrony detection) more than painting training](music-training-temporal-processing-dyslexia.md) — related
 - [Music training halves the proportion of children still very poor at text reading compared with painting training](music-training-text-reading-accuracy-dyslexia.md) — related
+- [The phonological training improved narrow phonological awareness with small effect sizes, and adding the musical training added no significant benefit](phonological-training-improves-narrow-awareness.md) — reports the opposite

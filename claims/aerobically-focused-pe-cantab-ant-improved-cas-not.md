@@ -49,3 +49,4 @@ The review's evidence table reports, for a randomized controlled trial of aerobi
 - [Chronic cardio exercise programs improve executive functions, attention, and behavior in children with ADHD](chronic-cardio-exercise-benefits-adhd-children.md) — related
 - [A 9-month classroom-based physical activity intervention did not affect executive functions, aerobic fitness, or body mass index in 7-year-olds](active-math-no-effect-secondary-outcomes.md) — related
 - [Aerobic physical activity has a generally positive effect on children's cognition, academic achievement, and psychosocial function](apa-positive-association-children-cognition-psychosocial.md) — a broader claim this one bears on
+- [Among executive function and attention outcomes, only inhibition showed a differential effect of enriched vs traditional PE, favoring the enriched intervention](enriched-pe-differential-inhibition-effect.md) — related

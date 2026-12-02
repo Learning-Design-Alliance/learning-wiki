@@ -56,3 +56,5 @@ The review reports, citing Scammacca et al. (2015) and Wanzek et al. (2016), tha
 - Butterfly Phonics showed positive but non-statistically-significant effects on secondary outcome measures of single word reading (g = 0.38) and non-word reading (g = 0.23) — a narrower finding that bears on this claim
 - [Individual remediation programs benefited reading while small groups of roughly 2-5 students benefited mathematics](group-size-individual-reading-small-group-math.md) — related
 - [A 12-week multicomponent grade-3 reading intervention shows a sustained significant effect on word decoding 5 years later](sustained-word-decoding-effect-5-years.md) — a narrower finding that bears on this claim
+- [Control-group struggling readers made small to no gains in reading skills over a school year despite most receiving alternative literacy interventions](control-group-minimal-reading-gains.md) — reports the opposite
+- [Computer-assisted GraphoGame remediation outperformed regular remedial phonics on word reading fluency in at-risk Finnish first graders](graphogame-outperformed-regular-remedial-phonics-fluency.md) — a narrower finding that bears on this claim

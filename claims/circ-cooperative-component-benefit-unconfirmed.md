@@ -54,3 +54,4 @@ Alternate contrast from the same cluster randomized trial (Appendix D.3): CIRC v
 - [The authors observed that CIRC students gained vocabulary, became more able to identify main ideas and references, and worked in an enjoyable, enthusiastic group climate](circ-observed-vocabulary-and-climate-gains.md) — related
 - [Post-test reading comprehension means were 81.45 for the CIRC group versus 76.09 for the control group](circ-posttest-means-81-45-vs-76-09.md) — related
 - [The study's results contrast with claims that students in Islamic countries cannot be taught through cooperative learning](ctbl-contradicts-ab-raza-islamic-countries-claim.md) — related
+- [Under CIRC the share of students failing fell from 53.33% to 0%, while the classical-method control group's failing share fell only from 66.66% to 50%](circ-post-test-failing-category-shift.md) — related

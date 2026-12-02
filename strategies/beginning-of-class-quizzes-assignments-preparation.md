@@ -46,6 +46,7 @@ The authors found students were initially slow to adapt to flipped course norms,
 - [Use start-of-class quizzes on pre-class video content as a regular part of flipped in-class sessions](start-of-class-quiz-strategy-flipped-classroom.md)
 - [Limit flipped classroom video duration to around 20 minutes and use opening quizzes](limit-flipped-classroom-video-duration-and-use-quizzes.md)
 - [Just In Time Teaching](just-in-time-teaching.md)
+- [Use accountability strategies such as mandatory video commenting or quizzes to ensure students do the out-of-class flipped work](accountability-strategies-for-flipped-video-watching.md)
 
 ## Examples
 -

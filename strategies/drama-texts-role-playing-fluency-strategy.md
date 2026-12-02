@@ -46,6 +46,7 @@ The article recommends teaching speaking through modern English drama texts comb
 ## Related Strategies
 
 - [Use role-play and drama techniques after reading to deepen understanding through lifelike language use](role-play-drama-reading-comprehension.md)
+- [Use role-play as the primary post-teaching activity for vocabulary retention, with games and speaking tasks as next options for elementary EFL learners](role-play-games-speaking-post-teaching-strategy.md)
 
 ## Examples
 -

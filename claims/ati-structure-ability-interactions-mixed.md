@@ -58,3 +58,4 @@ Narrative review of the aptitude-by-treatment interaction literature, citing Cra
 - [No aptitude-treatment interaction: prior proficiency did not interact with hint type](no-ati-hint-type-proficiency.md) — related
 - [An early aptitude-by-treatment interaction favoring lower-scoring treatment students was no longer statistically significant after updated analyses](aptitude-treatment-interaction-nonsignificant-after-cleaning.md) — related
 - [Reviewed experimental studies provide no empirical support for the meshing hypothesis](learning-styles-matching-does-not-improve-learning.md) — related
+- [Learning style preference does not show the crossover interaction with listening versus reading aptitude predicted by the meshing hypothesis](no-crossover-style-aptitude-interaction.md) — related

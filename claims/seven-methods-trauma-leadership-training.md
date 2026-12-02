@@ -49,3 +49,4 @@ Qualitative modified grounded theory analysis of 25 semi-structured interviews w
 - [Participants perceive informal training methods as the most important part of leadership training in trauma resuscitation](informal-curriculum-perceived-most-important.md) — related
 - [Perceived ideal training methods differ by learner level: novices benefit from supervision, role modeling, simulation, and didactics, while senior learners benefit from hands-on practice, feedback, and autonomy](learner-level-adaptation-trauma-leadership.md) — related
 - [Participants valued the feedback and reflection components as contributing to enhanced teaching capacity and confidence](sat-feedback-reflection-valued.md) — related
+- [Leadership training programs combining didactic teaching with simulations improve team performance, with benefit shown in as little as 10 minutes of training](brief-didactic-simulation-leadership-training-improves-team-performance.md) — related

@@ -95,3 +95,4 @@ Synthesis across randomized trials in the review's instructional modality and fe
 - [Three minutes of slow-paced breathing before simulated pediatric CPR does not improve recall, compression rate, depth, or cognitive appraisal versus a control video](short-spb-no-cpr-performance-benefit.md) — related
 - [CPR feedback devices improve skill retention at 3 months for compliance and overall metrics, but not for mean depth or mean rate](feedback-devices-skill-retention-three-months.md) — a narrower finding that bears on this claim
 - [No included RCT evaluated patient survival, real-resuscitation performance, or cost-effectiveness of feedback-device training](no-evidence-patient-outcomes-cost-effectiveness-feedback-training.md) — related
+- [Scores on the 12-item BLS checklist improved significantly on ten of twelve items over the three post-training tests](bls-checklist-items-improved-ten-of-twelve.md) — related

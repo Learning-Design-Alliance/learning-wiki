@@ -50,3 +50,4 @@ Cross-sectional survey of 234 final-year students at KSU and QU reporting never-
 - [A large proportion of graduating medical students in Jordan have never performed common intimate clinical examinations at all](students-never-performed-intimate-examinations.md) — related
 - [Gender divide in intimate examination exposure is pronounced, with males far more likely to have performed male genitalia and prostate examinations and females breast examinations](intimate-examination-gender-divide-jordan.md) — related
 - [42.3% of students had never taken any sexual history, with Qassim students far less experienced than KSU students](sht-never-taken-ksu-qu-gap.md) — related
+- [OBGYN residents' experiences of supervising medical students during intimate physical examination are examined in a qualitative study](obgyn-residents-supervising-intimate-examination-qualitative.md) — related

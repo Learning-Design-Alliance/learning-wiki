@@ -51,3 +51,4 @@ Descriptive results from the 303-respondent survey: "n = 34 (11%) of participant
 - [Transducer reference-level knowledge showed the widest gaps, with only 2% correct on mounting height but 77% correct on height effects](inpress-transducer-level-gaps.md) — related
 - [Only 59.4% of students correctly answered all options under the purpose-of-CPR question](purpose-of-cpr-partial-knowledge.md) — related
 - [Knowledge of compression parameters was low: only 69.6% partially answered the universal compression-to-ventilation ratio correctly and only 33.2% answered all chest-compression depth options correctly](compression-ratio-depth-knowledge-low.md) — related
+- [Students showed uneven critical-appraisal skills on ARS questions, with only 2% correctly identifying the EBM article's main purpose](ars-appraisal-question-performance-gaps.md) — a narrower finding that bears on this claim

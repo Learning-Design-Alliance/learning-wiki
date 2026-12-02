@@ -49,3 +49,4 @@ Meta-regression across intervention methods in the 28 RCTs. The article reports 
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — related
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related
 - [Reading interventions significantly improve literacy skills of Chinese children overall (g = 0.68)](reading-interventions-overall-effect-chinese-children.md) — a broader claim this one bears on
+- [Preschool morphological training improved both reading comprehension and word reading at the end of Grade 1 relative to control](morpheme-training-grade1-word-and-text-reading.md) — a narrower finding that bears on this claim

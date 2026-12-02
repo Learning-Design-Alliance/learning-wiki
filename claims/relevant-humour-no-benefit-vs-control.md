@@ -50,3 +50,4 @@ Reported across both studies. Bayesian ANCOVAs comparing relevant humour to cont
 - [Relevant examples are perceived as more relevant than relevant humour, which may explain relevant humour's inconsistent effectiveness](relevant-examples-perceived-more-relevant-than-humour.md) — related
 - [Evidence for a seductive-details effect of irrelevant humour versus control is inconsistent across studies](seductive-humour-effect-inconsistent.md) — related
 - [Mediation hypotheses via extraneous cognitive load and mental effort are unsupported](humour-mediation-cognitive-load-unsupported.md) — related
+- [Relevant context was not convincingly better than irrelevant context for posttest performance](relevant-context-not-convincingly-better.md) — related

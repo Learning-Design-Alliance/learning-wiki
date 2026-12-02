@@ -62,3 +62,4 @@ Baseline comparison in the same pre-test post-test control group experiment (n=3
 - No significant pre-test differences existed between the simulation and control groups before the intervention. — related
 - [Dividing long listening texts into phases does not significantly improve comprehension scores compared with listening all at once (1st activity)](phased-listening-no-difference-activity1.md) — related
 - [The experimental and comparison classes were equivalent in reading level before the experiment](pretest-equivalence-reading-classes.md) — related
+- [The two groups were equivalent on reading comprehension and DM knowledge before the intervention](dm-study-pretest-equivalence.md) — related

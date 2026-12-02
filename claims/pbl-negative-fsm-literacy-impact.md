@@ -76,3 +76,4 @@ Subgroup analysis of the cluster RCT's Progress in English 12 outcomes for FSM-e
 - [In a forest plot of intervention effectiveness, all listed interventions show negative effect sizes, with Real-Time Monitoring in High Schools and Digital Literacy in Colleges showing larger and more consistent negative effects](forest-plot-all-interventions-negative-effect-sizes.md) — related
 - [No evidence of a positive impact on Key Stage 2 scores for FSM pupils, and a similar null result for boys and girls](chess-primary-schools-null-fsm-gender.md) — related
 - [In a re-analysis of 48 EEF-funded RCTs covering 84 outcomes, only 6 outcomes are statistically significant for FSM students](only-6-of-84-eef-outcomes-significant-fsm.md) — a broader claim this one bears on
+- [Free school meal status strongly affects performance but not improvement or response to intervention](ses-affects-performance-not-improvement.md) — related

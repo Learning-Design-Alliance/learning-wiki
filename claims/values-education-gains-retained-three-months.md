@@ -54,3 +54,4 @@ Retention test administered three months after the 11-week programme to the expe
 - [Social skills scores did not change from post-test to follow-up in the experimental group, with no statistically significant post-to-follow-up differences](social-skills-gains-maintained-follow-up.md) — related
 - [Patience gains from the training program were maintained at the three-month follow-up test](patience-gains-maintained-follow-up.md) — related
 - [Parents of programme participants reported that children’s appropriate behaviours increased and undesired behaviours decreased after the Values Education Programme](parents-report-behaviour-changes-after-values-education.md) — related
+- [Experimental-group post-test and six-week follow-up scores on both tests showed no significant difference six weeks after the program ended](montessori-social-skills-gains-maintained-six-weeks.md) — related

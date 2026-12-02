@@ -54,3 +54,4 @@ A secondary analysis of the National Study of Learning Mindsets (over 10,000 stu
 - [A short online growth mindset intervention improved ninth-grade core-course GPAs among lower-achieving students in a nationally representative US sample](growth-mindset-raises-lower-achiever-gpas-national-experiment.md) — related
 - [Prior fixed mindset was not an important predictor of intervention effectiveness despite the intervention reducing fixed mindset.](prior-mindset-not-a-key-moderator.md) — related
 - [Blocked navigation events predict a substantially lower intervention effect for affected students.](blocked-navigation-predicts-lower-intervention-effect.md)
+- [An expanded 50-minute intervention raised fourth-quarter GPA for sixth graders, driven by lower-achievers](expanded-intervention-raises-fourth-quarter-gpa-study4.md) — a narrower finding that bears on this claim

@@ -48,3 +48,4 @@ Post-interview reflection from a student in the think-aloud lab study. Luce expl
 - [Setting up and manipulating optics and taking and analyzing data are the most common student actions in single-photon experiment courses](single-photon-experiment-student-actions.md) — a broader claim this one bears on
 - [Nearly all students were excited by the single-photon experiments, but optical alignment time detracted for some](student-excitement-alignment-detractor.md) — related
 - [Different student pairs activated different, yet overlapping, resource sets to make sense of simultaneous particle-like and wave-like photon behavior](varied-resource-sets-single-photon-interference.md) — related
+- [Students have tremendous difficulties developing a qualitative understanding of wave optics at all educational levels](wave-optics-qualitative-understanding-difficulties.md) — related

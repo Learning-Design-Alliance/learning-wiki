@@ -45,6 +45,7 @@ The article recommends that "stakeholders in Nigerian education system – stude
 ## Related Strategies
 
 - [Foster citizenship and prevent silencing of environmental conflicts and risks in school EE](foster-citizenship-prevent-silencing-ee.md)
+- [Concerted efforts among parents, schools and government to provide instructional materials to Social Studies teachers](multi-stakeholder-instructional-materials-provision.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ Hypothesis 3 predicted that low prior knowledge learners would be overwhelmed by
 - [No significant interaction between pre-academic performance and material modality on cognitive load or learning outcomes](no-aptitude-modality-interaction-nursing.md) — related
 - [Hypothesized ATI effects of individualized explanations based on typical mistakes were not supported; exploratory benefits emerged for high-resource vocational-school students](individualized-explanations-ati-hypotheses-not-supported.md) — related
 - [Working memory capacity does not moderate the effect of integrated presentation on knowledge application](working-memory-no-moderation-integration.md) — related
+- [Benefits of integration are not moderated by prior knowledge or working memory capacity](integration-benefits-not-moderated-prior-knowledge-wmc.md) — possibly the same claim (merge candidate)

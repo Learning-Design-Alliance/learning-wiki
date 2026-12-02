@@ -52,3 +52,4 @@ Quasi-experiment in an all-female high school physics class of approximately 17 
 - [Both groups improved significantly from pre-test to post-test with no pre-existing difference between them](significant-pre-post-gains-both-esp-groups.md) — related
 - Initial physics ability differed between the two experimental groups before treatment — related
 - [Eight ADHD elementary students who built battery circuits and a quiz board for a science fair demonstrated solid knowledge of energy storage and transformation when explaining to the public](adhd-students-science-fair-solid-energy-knowledge.md) — related
+- [Control group students began the study with significantly higher pre-test scores than intervention group students (28.4 vs 23.6, p = 0.004)](control-group-higher-pretest-scores.md) — related

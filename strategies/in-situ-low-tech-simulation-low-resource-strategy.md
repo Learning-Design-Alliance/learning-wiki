@@ -40,6 +40,7 @@ The PRONTO team prioritized running simulations at the participating facilities 
 
 - [Integrate frequent in situ self-regulated simulation training with in-facility champions into routine health systems as continuous quality improvement](in-situ-self-regulated-simulation-cqi-strategy.md)
 - [Embed simulation-based training in integrated packages and consider on-site delivery in low-resource settings](integrated-package-onsite-training-low-resource-settings.md)
+- [Use low-tech hybrid simulators made from locally available materials for in-situ obstetric emergency simulation](low-tech-hybrid-simulator-strategy.md)
 
 ## Examples
 -

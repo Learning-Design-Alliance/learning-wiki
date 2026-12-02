@@ -53,3 +53,4 @@ Working memory span was measured individually with a reading span task per Unswo
 - [Working memory capacity moderated disfluency effects in one study but not another](wmc-moderates-disfluency-mixed.md) — related
 - [Evidence on working memory capacity as a moderator of the interleaving effect is mixed, but WM does not appear to be a major barrier to classroom use](working-memory-mixed-moderator-interleaving.md) — related
 - [Prior knowledge and working memory capacity did not moderate the worked example effect](no-prior-knowledge-wmc-moderation-worked-examples.md) — related
+- [Benefits of integration are not moderated by prior knowledge or working memory capacity](integration-benefits-not-moderated-prior-knowledge-wmc.md) — possibly the same claim (merge candidate)

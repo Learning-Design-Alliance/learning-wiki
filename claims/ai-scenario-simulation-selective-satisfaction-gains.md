@@ -47,3 +47,4 @@ Satisfaction questionnaire completed by all 66 students (100% recovery; Cronbach
 ## Related Claims
 - [Experimental-group students reported satisfaction with corpus-based lexical teaching while finding some materials too challenging](corpus-lexical-teaching-student-satisfaction.md) — related
 - [Students in the blended model reported uniformly high satisfaction across course content, teaching effectiveness, and course application dimensions](high-satisfaction-blended-surgical-model.md) — related
+- [Participants reported high satisfaction with the e-learning course](high-satisfaction-elearning-course.md) — related

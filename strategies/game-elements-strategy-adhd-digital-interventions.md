@@ -56,6 +56,7 @@ The review identifies several game elements used across studies: "points, badges
 - [Progressively unlock games to give children a sense of advancing to new challenges](progressive-game-unlocking-sense-of-advancement.md)
 - [Provide more direct instructions and adapt game difficulty and content to the setting and audience](setting-specific-game-instructions-and-difficulty.md)
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
+- [Use immersive novellas and embedding in existing student tracking systems to raise engagement with serious game interventions](novellas-and-tracking-system-embedding-for-game-engagement.md)
 
 ## Examples
 -

@@ -57,3 +57,4 @@ ANCOVA results in the randomized Year 3 trial across five additional standardize
 - [A decade after remediation, differences on other reading and spelling measures did not reach statistical significance, with small to negligible effect sizes](nonsignificant-long-term-reading-spelling-measures.md) — related
 - [The intervention produced no significant effects on word reading, fluency, or broader reading comprehension measures](tier2-intervention-no-effects-word-reading-fluency-comprehension.md) — possibly the same claim (merge candidate)
 - [Reading interventions improve comprehension with a mean effect of 0.45 on all comprehension measures and 0.24 on standardized comprehension measures](comprehension-outcomes-mean-effects.md) — reports the opposite
+- [School-provided additional reading intervention (ARI) was negatively related to decoding and fluency outcomes in exploratory covariate models](ari-negatively-related-to-reading-outcomes.md) — related

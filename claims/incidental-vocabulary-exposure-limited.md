@@ -212,3 +212,4 @@ The guide reports, citing the Swanborn and de Glopper meta-analysis, that "the p
 - [Learners who entered more words per interaction with the LLM system achieved higher vocabulary learning outcomes, though an exception learned effectively with few words](cl-word-entry-engagement-learning-outcomes.md) — related
 - [A no-training control group identified 62% of the Spanish words on the recognition test, showing a substantial incidental-learning contribution to recognition](incidental-learning-recognition-control-baseline.md) — related
 - [Evidence for vocabulary instruction effects in the upper elementary grades is limited to a single study](vocabulary-instruction-limited-evidence-one-study.md) — related
+- [Reading either humourous or non-humourous texts increased vocabulary scores from pre-test to immediate post-test in all sessions](text-reading-increased-vocabulary-scores.md) — a narrower finding that bears on this claim

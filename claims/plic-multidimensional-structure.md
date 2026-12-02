@@ -53,3 +53,4 @@ Principal Component Analysis on matched pre- and post-survey question scores; th
 - [Student scores increase from pre- to post-survey on all outcome constructs, with ceiling effects on self-efficacy and perceived agency](pre-post-gains-all-constructs-ceiling.md) — related
 - [Within both lab conditions, scores rose from pre-test to post-test on all five constructs, with the largest Cohen's d for self-efficacy (d > 0.8)](prepost-gains-all-constructs-both-labs.md) — related
 - [Quality of self-explanations is a multidimensional construct rather than a unidimensional one](self-explanation-quality-multidimensional.md) — related
+- [Simulation-benchmarked PCA supported equal question weighting within style domains, with the Expert teaching style reflecting a single shared effect representing 30% of variation](pca-simulation-equal-weights-style-domains.md) — related

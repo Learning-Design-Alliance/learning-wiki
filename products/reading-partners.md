@@ -36,8 +36,8 @@ Reading Partners is a community-volunteer one-to-one tutoring programme run by R
 
 ## Key Sources
 - Reading Partners: Program Description and Evidence Rating. (2013). https://www.evidenceforessa.org
-
 <!-- merged 2026-10-10 from elements/reading-partners-program-element ("Reading Partners one-to-one volunteer tutoring program"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
+- Robin Jacob, Catherine Armstrong, A. Brooks Bowden & Yilin Pan. (2016). Leveraging Volunteers: An Experimental Evaluation of a Tutoring Program for Struggling Readers. Journal of Research on Educational Effectiveness, 9:sup1, 67-92. https://doi.org/10.1080/19345747.2016.1138560
 
 # Reading Partners one-to-one volunteer tutoring program
 

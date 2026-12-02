@@ -48,6 +48,7 @@ The article recommends using on-line MLMs as a replacement for the lecture in an
 - [Use flipped classroom with pre-reading multimedia materials and in-class team-based article appraisal practice for EBN training](flipped-classroom-multimedia-prereading-team-appraisal.md)
 - [Two-lecture preparation module teaching linear algebra, linear systems, and radiometry before the color science tutorials](two-lecture-math-physics-preparation.md)
 - [Use solo computerized tutorials to supplement or replace prelecture quizzes rather than to replace in-person group tutorials](acephysics-supplement-preflight-quizzes-strategy.md)
+- [Use multimedia assisted teaching activities when teaching science subjects learners find difficult](multimedia-assisted-teaching-activities-strategy.md)
 
 ## Examples
 -

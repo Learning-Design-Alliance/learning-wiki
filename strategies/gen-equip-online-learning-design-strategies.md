@@ -49,6 +49,7 @@ The authors attribute the modules' effectiveness and perceived helpfulness to sp
 
 - [Incorporate case-based learning and interactive components into asynchronous virtual care CPD modules](strategy-case-based-learning-virtual-care-cpd.md)
 - [Use live training to complement online genetics modules for performance-oriented consultation skills](live-training-for-genetics-consultation-skills.md)
+- [Build genetics CPD as a multifaceted, needs-prioritised set of complementary formats: online module, live interactive module, and an on-demand supportive website](multifaceted-oncogenetics-cpd-module-set-strategy.md)
 
 ## Examples
 -

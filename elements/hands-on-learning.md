@@ -13,7 +13,7 @@ generated:
 # Hands-on Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 37 claims (33 for, 4 mixed) · 32 studies (12 causal, 12 design, 3 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 2 of 32 report an effect size · 36 claims rest on one study
+> **Evidence** · 38 claims (34 for, 4 mixed) · 33 studies (13 causal, 12 design, 3 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 2 of 33 report an effect size · 37 claims rest on one study
 
 ## Description
 Hands-on learning is the element in which learners manipulate materials, tools, or environments directly while applying ideas in practice. It is useful when understanding depends on doing, making, testing, or experiencing rather than only discussing.
@@ -77,6 +77,7 @@ Hands-on learning is the element in which learners manipulate materials, tools, 
 - [A giant 9:1 Arduino Uno replica with magnetic components lets students with visual impairments or motor skill difficulties participate actively in lectures](../claims/giant-arduino-replica-inclusive-handling.md) [+W] — attached 2026-11-20 from Fior et al. (2025), which proposed "Large microcontroller Arduino Uno replica with magnetic connections".
 - [Student groups building and using the low-cost spectrometer achieve accurate wavelength measurements within a 15-minute task](../claims/student-built-spectrometer-accurate-measurements.md) [+W] — attached 2026-11-23 from Robert Fischer (2012), which proposed "Diffraction-grating spectrometer built from a printout, translucent tape and a 1000 lines/mm grating".
 - [Using the student-built spectrometer in formal classrooms initiates productive discussion of random and systematic measurement errors](../claims/spectrometer-error-discussion-classroom.md) [+W] — attached 2026-11-23 from Robert Fischer (2012), which proposed "Diffraction-grating spectrometer built from a printout, translucent tape and a 1000 lines/mm grating".
+- [Manipulatives-based instruction produced significantly higher posttest mathematics achievement than traditional instruction in seventh-grade circle and sphere topics](../claims/manipulatives-posttest-achievement-advantage-grade7-circles.md) [+W] — attached 2026-12-02 from Kontaş (2016), which proposed "Circle and sphere manipulatives set for seventh-grade geometry"; tests this page's relationship.
 
 ## The evidence by question
 - *Does a concrete stage help at all over abstract symbols alone?* [Manipulatives Improve Math Learning](../claims/manipulatives-improve-math-learning.md) [+M]

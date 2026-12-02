@@ -71,3 +71,4 @@ Regression results for teacher-reported measures (Table 5) across the nine acade
 - [Behavioral grit measured from pre-pandemic platform effort responses to setbacks predicts platform scores in math and science, especially after Covid commenced](behavioral-grit-predicts-platform-scores.md) — related
 - [Interpersonal self-control was positively associated with academic achievement among Chilean university students](interpersonal-self-control-positive-achievement-association.md) — related
 - [Behavioral grit, but not survey grit, predicts academic resilience: grittier students register smaller score declines during the pandemic](behavioral-grit-predicts-academic-resilience.md) — related
+- [Time spent focused on a novel Deliberate Practice Task predicts GPA and shows convergent validity with conscientiousness, grit, and self-control in middle schoolers](dpt-time-focused-predicts-gpa-and-self-regulation.md) — related

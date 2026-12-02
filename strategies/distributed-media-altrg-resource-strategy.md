@@ -43,6 +43,7 @@ Given the complications and expense of designing immersive game worlds that incl
 
 - [Position immersive technologies and virtual patients as supplementary components within blended learning rather than stand-alone replacements for established clinical communication training](immersive-tech-adjunctive-blended-not-replacement.md)
 - [Integrate virtual and augmented reality as supplementary tools rather than full replacements for traditional learning methods](integrate-vr-ar-as-supplementary-tools.md)
+- [Use immersive novellas and embedding in existing student tracking systems to raise engagement with serious game interventions](novellas-and-tracking-system-embedding-for-game-engagement.md)
 
 ## Examples
 -

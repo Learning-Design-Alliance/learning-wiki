@@ -55,6 +55,7 @@ Based on the observed subgroup preferences, the authors recommend adapting CME/C
 - [Use field-of-practice opinion data to fine-tune post-basic training programmes tailored to predominantly clinical, managerial, or academic occupational physician roles](tailored-op-training-by-field-of-practice.md)
 - [Targeted achalasia education using case-based discussions, guidelines, and CME, with structured curricula across specialties](targeted-achalasia-education-strategy.md)
 - [Tailor feedback resources: full feedback devices for healthcare professionals, simpler tools and instructional design for lay persons](tailor-cpr-feedback-to-trainee-population.md)
+- [Build genetics CPD as a multifaceted, needs-prioritised set of complementary formats: online module, live interactive module, and an on-demand supportive website](multifaceted-oncogenetics-cpd-module-set-strategy.md)
 
 ## Examples
 -

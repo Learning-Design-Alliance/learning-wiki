@@ -50,3 +50,4 @@ Descriptive baseline of the VARK questionnaire (Version 8.01) administered to al
 - [Learning styles tend to change with cognitive and mental development, shifting from kinesthetic dominance in elementary school toward visual and multimodal styles at higher levels](learning-styles-change-across-education-levels.md) — related
 - [Exploratory subgroup analyses suggest modality-matched Visual and Kinesthetic learners showed marginal, uncorrected performance improvements](modality-matched-subgroup-marginal-improvements.md) — related
 - [Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains](preference-alignment-no-significant-learning-gains.md) — related
+- [Self-reported learning style distribution: kinesthetic most common (48%), visual second (43%), auditory least (5%)](learning-style-distribution-medical-students.md) — related

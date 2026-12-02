@@ -53,3 +53,5 @@ Randomized controlled trial in which 56 kindergarten children with poor phoneme 
 - [Invented-spelling and phoneme-segmentation children perform similarly on phoneme awareness, so the reading advantage is not due to phoneme awareness alone](reading-advantage-not-due-to-phoneme-awareness-per-se.md) — related
 - [At-risk kindergartners using Living Letters outperformed controls on phonological skills, invented spelling and word recognition, with a marginal effect on decoding and no effect on letter knowledge](living-letters-short-term-code-related-gains.md) — related
 - [Phoneme awareness is a stronger predictor of reading development than rhyme awareness](phoneme-awareness-stronger-predictor-than-rhyme.md) — related
+- [Invented writing group spelled more orthographically challenging words correctly at the follow-up test](invented-writing-orthographic-spelling-followup.md) — related
+- [Phonemic awareness training alone has a limited impact on reading, especially fluent reading](phonemic-awareness-alone-limited-reading-impact.md) — related

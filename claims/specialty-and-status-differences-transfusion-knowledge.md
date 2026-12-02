@@ -68,3 +68,4 @@ Multivariate linear regression models controlled for field of specialty, profess
 - [Physicians in the non-operating room setting show low overall knowledge of transfusion medicine, with a mean score below 50 on a 0-100 scale](low-physician-transfusion-medicine-knowledge-mean-47-8.md) — related
 - [No difference was found among physician groups in knowledge regarding indications for transfusion](no-group-difference-transfusion-indications-knowledge.md) — reports the opposite
 - [Relative knowledge gain varies by specialty: 'other specialties' gained most (44%) and sports medicine least (14%)](relative-gain-varies-by-md-specialty.md) — related
+- [Attending physicians and supervising residents rate overall communication with consulting teams more favorably than interns](interns-rate-consult-communication-lower-than-seniors.md) — related

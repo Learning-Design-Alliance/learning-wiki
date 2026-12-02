@@ -67,3 +67,4 @@ Same logistic regression model: "two prior performance measures, pre-aiPlato hom
 - [Engagement Grade Category Fisher Association](engagement-grade-category-fisher-association.md)
 - [Engagement remained a significant predictor of final exam scores after adjusting for prior performance, with an adjusted difference corresponding to Cohen's d of approximately 0.81](ancova-engagement-final-exam-adjusted.md) — related
 - [Higher aiPlato engagement is associated with higher final exam scores in one-way ANOVA and Tukey post hoc comparisons](engagement-level-final-exam-score-difference.md) — related
+- [Undergraduate grade point ratio, MCAT biological and physical science scores, matriculation age, MERP attendance, and gender were significant predictors of summative exam passage](academic-demographic-predictors-summative-passage.md) — related

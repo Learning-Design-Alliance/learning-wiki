@@ -47,3 +47,4 @@ Group-comparison analysis of a stratified randomized trial in a single Chinese t
 ## Related Claims
 - [Knowledge gains from the WeChat push program declined slightly by 4 weeks while practice scores remained more stable, and neither within-group change differed significantly from the control group's change](knowledge-decay-practice-stability-after-wechat-push.md) — related
 - [The WeChat push-message program significantly increased nurses' observed PIVC placement practice scores relative to control, immediately and at 4 weeks](wechat-push-messages-increase-nurse-pivc-practice-scores.md) — related
+- [A simulation-based blended learning program yields significantly higher PIVC insertion knowledge, confidence, and skills than wait-list control in a simulated environment](blended-simulation-pivc-training-improves-knowledge-confidence-skills.md) — related

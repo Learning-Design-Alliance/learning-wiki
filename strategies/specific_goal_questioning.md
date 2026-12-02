@@ -60,8 +60,10 @@ Directed questions function as an attention-focusing mechanism: they tell learne
 6. Move learners toward generating their own goal questions for the next text ([Conceptual Questioning](../elements/conceptual-questioning.md))
 
 ## Related Strategies
+
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — a goal question posed before reading serves the same preparatory function, priming relevant schemas
 - [Annotating Text](annotating-texts.md) — the natural recording mechanism for goal-directed reading
+- [Implement conceptual change texts with individual work, teacher-as-guide questioning, and accompanying classroom discussion](cct-implementation-individual-work-discussion.md)
 
 ## Examples
 - A middle-school teacher studying mentor personal narratives asks only: "Find the first sentence that makes you want to keep reading. Why does it work?" Students mark the grabber, write a one-sentence explanation, then compare choices in pairs before drafting grabbers for their own narratives.

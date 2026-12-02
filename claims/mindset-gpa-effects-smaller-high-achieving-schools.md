@@ -57,3 +57,4 @@ Pre-registered moderation test in the national experiment, standardized β = −
 - [Heterogeneity in the mindset intervention effect in NSLM is in the range of (0.1, 0.4) and is moderated by school-level achievement level, poverty concentration, urbanicity, and student prior expectations.](nslm-cate-heterogeneity-moderators.md) — related
 - [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
 - [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — related
+- [An expanded 50-minute intervention raised fourth-quarter GPA for sixth graders, driven by lower-achievers](expanded-intervention-raises-fourth-quarter-gpa-study4.md) — related

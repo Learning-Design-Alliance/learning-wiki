@@ -31,7 +31,7 @@ sources:
 # Phonics
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 34 claims (19 for, 9 mixed, 6 against) · 48 studies (13 quant-synthesis, 12 causal, 11 review, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 12 of 48 report an effect size · 22 claims rest on one study
+> **Evidence** · 35 claims (20 for, 9 mixed, 6 against) · 49 studies (13 causal, 13 quant-synthesis, 11 review, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 13 of 49 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 
@@ -141,6 +141,7 @@ Now in the model: [Automatization of the phonological component through pronunci
 
 <!-- deprecated (2026-10-05, the two claims were merged): - [Phonological Awareness Training Improves Reading](../claims/phonemic-awareness-training-improves-reading.md) [+M] — carries the same single entry (Ehri et al. 2001, phonemic awareness) and the same subclaim as the phonemic-awareness claim above; a merge candidate. -->
 - [Phonics instruction has a large overall effect on the decoding skills of students with intellectual disability (g = 1.42)](../claims/phonics-large-effect-decoding-intellectual-disability.md) [+W] — attached 2026-10-21 from Sermier Dessemontet et al. (2019), which proposed "Phonics instruction for students with intellectual disability was typically delivered as systematic, direct instruction in a one-to-one format"; tests this page's relationship.
+- [Letter-speech sound integration training produced large gains in total word reading fluency in dyslexic children relative to waiting-list controls](../claims/lss-training-large-fluency-gains-dyslexia.md) [+W] — attached 2026-12-02 from Fraga González G et al. (2015), which proposed "Teach letter-speech sound correspondences explicitly before providing massive practice to automatize the mappings".
 
 ## Objective and learner-valued goal
 

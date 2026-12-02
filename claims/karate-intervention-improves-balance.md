@@ -50,3 +50,4 @@ In the cluster randomized trial, dynamic postural control measured with the Y-Ba
 - [The karate intervention produced no significant benefits on total psychosocial difficulties or most SDQ subscales](karate-intervention-no-psychosocial-benefits.md) — related
 - [A 1-year school-based karate intervention reduced conduct problems in children aged 7–8 years compared with traditional PE lessons](karate-intervention-reduces-conduct-problems.md) — related
 - [Traditional Tae-Kwon-Do training produces greater gains than standard physical education on all studied dimensions of EFs, with gains greatest for older children and boys](taekwondo-greater-ef-gains-than-pe.md) — related
+- [Enriched PE centered on deliberate play produces larger improvements than traditional PE in manual dexterity, ball skills, and static/dynamic balance in children aged 5–10](enriched-pe-improves-all-motor-coordination.md) — related

@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 206 claims (150 show a difference, 28 mixed, 28 no difference) · 143 studies (80 causal, 31 associational, 15 quant-synthesis, 12 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 31 of 143 report an effect size · 201 claims rest on one study
+> **Evidence** · 209 claims (152 show a difference, 29 mixed, 28 no difference) · 145 studies (82 causal, 31 associational, 15 quant-synthesis, 12 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 33 of 145 report an effect size · 204 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -277,6 +277,9 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [Tools of the Mind improves kindergarten mathematics in the full sample, with vocabulary and fluid-reasoning gains specific to high-poverty schools](../claims/tools-mind-kindergarten-academic-gains.md) [~M] — measured as an outcome of the instruction studied
 - [Digital flashcards on mobile devices improve receptive vocabulary knowledge more than paper-based word lists (review citing Rahmani et al., 2022)](../claims/digital-flashcards-receptive-vocabulary-rahmani.md) [+W] — measured as an outcome of the instruction studied
 - [MAVL with spaced repetition supports long-term retention over 3- and 6-month periods (review citing Xodabande and Atai, 2022; Boroughani et al., 2023)](../claims/mavl-long-term-retention-three-six-months.md) [+M] — measured as an outcome of the instruction studied
+- [Increased naturalistic L2 input in a normal first-grade curriculum significantly increases receptive English vocabulary over 8 months](../claims/increased-naturalistic-input-significant-vocabulary-gain-first-grade.md) [+M] — measured as an outcome of the instruction studied
+- [On correct words read in an English dialog, the group effect was significant after the intervention but no pre-post differences remained when prior knowledge was controlled, with a trend toward the largest increase in the non-musical group](../claims/dialog-reading-no-controlled-training-effect.md) [~W] — measured as an outcome of the instruction studied
+- [The increased-input group significantly outperformed the standard-instruction group on receptive vocabulary at post-test](../claims/between-group-posttest-vocabulary-difference.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

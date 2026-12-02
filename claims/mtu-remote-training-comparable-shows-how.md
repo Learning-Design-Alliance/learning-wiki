@@ -53,3 +53,4 @@ Pilot randomized controlled trial of 69 medical students assigned to interventio
 - [Remote HoloLens 2 cannulation tutorials produced competency improvements similar to in-person tutorials, with both groups improving significantly](hololens-remote-cannulation-tutorials-similar-gains-in-person.md) — related
 - [Remote one-to-one procedural training via HoloLens 2 was feasible, with no tutorials cancelled for technology issues](hololens-remote-procedural-training-feasible.md) — related
 - [Remote asynchronous feedback through Lapp produces no significant differences in competency levels compared with in-person synchronous feedback](lapp-remote-asynchronous-feedback-no-competency-difference.md) — related
+- [No significant differences between online and face-to-face students on the written assignment, electronic test, or examination](no-mode-differences-identical-assessments.md) — related

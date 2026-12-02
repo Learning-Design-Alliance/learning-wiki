@@ -53,3 +53,4 @@ Longitudinal cohort analysis of 202 children using the SAS Proc Traj group-based
 - [Baseline age was inversely related to reading scores in adjusted models](baseline-age-inversely-related-reading-scores.md) — related
 - [Students' favourable attitudes towards sports were positively associated with higher academic achievement](student-sports-attitudes-academic-achievement.md) — related
 - [Over the three years, academic performance significantly declined while cognitive control measures generally improved, with no gender difference in cognitive control change](grades-decline-cognitive-control-improves.md) — related
+- [Family-based tailored counseling significantly decreased objectively measured MVPA in children compared to control over 12 months](family-counseling-decreased-mvpa-children.md) — related

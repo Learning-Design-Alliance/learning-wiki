@@ -46,3 +46,4 @@ The review reports on a literature review of peer physical examination covering 
 
 ## Related Claims
 - [Almost all middle and high school academic indicators demonstrated similar predictive strength across student groups, with exceptions for science and English language arts proficiency in middle school and science proficiency and community service learning enrollment in high school](academic-indicator-predictive-strength-similar.md) — related
+- [OBGYN residents' experiences of supervising medical students during intimate physical examination are examined in a qualitative study](obgyn-residents-supervising-intimate-examination-qualitative.md) — related

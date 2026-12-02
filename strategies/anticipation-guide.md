@@ -80,6 +80,7 @@ Anticipation guides work by surfacing existing schemas and then challenging them
 - [KWL Chart](kwl-chart.md) — a related pre/during/post scaffold with open-ended prompts instead of agree/disagree statements
 - [Erroneous Examples](../elements/erroneous-examples.md) — the worked-example analogue: presenting flawed material for learners to diagnose
 - [Paired-question technique: matching questions so students get one right and one wrong, then guiding refinement of raw intuition](paired-question-technique-elby.md)
+- [Implement conceptual change texts with individual work, teacher-as-guide questioning, and accompanying classroom discussion](cct-implementation-individual-work-discussion.md)
 
 ## Examples
 - A middle-school science teacher uses statements like "Heavier objects fall faster" before a gravity unit; students overwhelmingly agree, then confront Galileo's reasoning in the text and must reconcile their revision.

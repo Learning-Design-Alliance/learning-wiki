@@ -69,3 +69,4 @@ Adjusted regression Models 3–4 (n=47 intervention, n=44 control) of six self-r
 - [Quiz participation and accessing daily readings are each positively associated with endline test scores when considered alone](quiz-participation-and-readings-associated-endline.md) — related
 - [Performance on daily SMS quizzes is the strongest predictor of endline medical knowledge scores among HIV clinicians in an mCME intervention](sms-quiz-performance-predicts-endline-knowledge.md) — related
 - [Continuing medical education is available at all sites but often inaccessible to clinicians due to time constraints, distance, and understaffing](cme-access-barriers-kenyan-clinics.md) — related
+- [A six-month SMS-based mCME intervention, in both passive and interactive models, did not improve medical knowledge examination scores compared with control among Vietnamese CBPAs](mcme-sms-cme-no-endline-knowledge-gain.md) — related

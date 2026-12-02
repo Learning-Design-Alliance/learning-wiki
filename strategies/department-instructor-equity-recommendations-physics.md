@@ -56,6 +56,7 @@ The review concludes with recommendations for physics departments and instructor
 - [Partner with minority-serving institutions as equal partners to learn expertise in creating equitable outcomes](partner-with-minority-serving-institutions.md)
 - [Frame physics as a science that benefits society to boost female students' engagement](frame-physics-as-benefiting-society-strategy.md)
 - [Move beyond individualized belonging approaches toward structural transformation](structural-transformation-belonging-recommendations.md)
+- [Student leadership experiences to transform clinical education while addressing system gaps](student-leadership-experiences-clinical-education.md)
 
 ## Examples
 -

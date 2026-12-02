@@ -46,3 +46,4 @@ Authors' report in the Research Results section on research outcomes over eight 
 
 ## Related Claims
 - [Students report similar lab-skill confidence gains from CURE/ALLURE and traditional laboratory courses](similar-lab-skill-confidence-gains-cure-traditional-lab.md) — related
+- [Over three years, CHEMBIO CURE students expanded the published library of fluorogenic substrates from approximately 20 to more than 50 substrates](chembio-fluorogenic-library-expansion.md) — related

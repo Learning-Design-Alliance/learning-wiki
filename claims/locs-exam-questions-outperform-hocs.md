@@ -67,3 +67,4 @@ Main effect from the 2 (clicker type) × 2 (exam question type) × 2 (semester) 
 - [Students perceive LOCS and HOCS clicker questions as equally helpful, despite exam performance differences](students-perceive-clicker-levels-equally-helpful.md) — related
 - [After retrieval practice, undergraduates score significantly higher on lower-order thinking questions than on higher-order thinking questions about a studied passage](retrieval-practice-lower-order-questions-outscore-higher-order-questions.md) — possibly the same claim (merge candidate)
 - [CBL improved performance at the knowledge level of Bloom's taxonomy, with no differences at comprehension or application levels](cbl-improves-knowledge-level-bloom-performance.md) — related
+- [Bloom's level is a strong factor in exam performance, with scores progressively lower at higher cognitive levels](blooms-level-strong-performance-factor.md) — possibly the same claim (merge candidate)

@@ -54,3 +54,4 @@ This is a narrative-review claim: the article attributes, citing Hanus et al. (2
 - [Cooperation and interpersonal competition, separately implemented, lead to differential instrumental gamification outcomes in the fitness context](sim-separate-differential-instrumental-outcomes.md) — related
 - [Gamification may backfire when competition or rewards shift attention and motivation away from the learning task](gamification-attention-shift-overjustification-caution.md) — a broader claim this one bears on
 - [The review reports contradictory evidence on whether gamification-driven motivation translates into academic achievement compared with traditional strategies](gamification-motivation-achievement-contradictory.md) — related
+- [The positive achievement effect of interactive-whiteboard teaching may attenuate over time as novelty fades (authors' stated caution)](iwb-novelty-effect-may-decline-longitudinally.md) — related

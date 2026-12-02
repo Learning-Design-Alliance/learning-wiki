@@ -75,3 +75,4 @@ Quasi-experimental study of two ninth-grade sections (30 students each) in two I
 - Concept mapping and paraphrasing instruction produced no significant difference in EFL learners' reading comprehension post-test scores — related
 - [PBL instruction significantly improved EFL learners' English reading comprehension compared with traditional reading instruction](pbl-significantly-improves-efl-reading-comprehension-taiwan-university.md) — related
 - [One-way ANOVA shows post-test scores differ across estimated ability levels in the experimental group (vocabulary F= 5.75, grammar F= 4.71, reading comprehension F= 5.98) but not for vocabulary and grammar in the control group](anova-distinguishes-estimated-ability-groups.md) — related
+- [The CIRC technique significantly affected students' reading descriptive text achievement compared with the classical method (t-observed 4.539 > t-table 1.671, df = 58)](circ-significant-reading-descriptive-text-achievement.md) — related

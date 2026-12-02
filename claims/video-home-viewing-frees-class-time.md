@@ -48,3 +48,4 @@ Theoretical argument in the Why section, attributed to Salman Khan's advocacy, t
 - [Immediate-feedback tutors allow learning from errors but deny learning from their downstream consequences](immediate-feedback-limits-downstream-error-learning.md) — related
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
 - [Students most frequently reported active participation, student-teacher interaction, flexibility, repetitive watching, and peer interaction as advantages of the flipped classroom](flipped-classroom-perceived-advantages.md) — related
+- [Students most valued in-class group discussion and at-home video watching as elements improving their learning in the flipped classroom](in-class-discussion-and-videos-most-valued-flipped-elements.md) — related

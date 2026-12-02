@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 717 claims (497 for, 193 mixed, 27 against) · 461 studies (206 causal, 92 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 62 of 461 report an effect size · 704 claims rest on one study
+> **Evidence** · 718 claims (498 for, 193 mixed, 27 against) · 462 studies (207 causal, 92 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 63 of 462 report an effect size · 705 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -784,6 +784,7 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Just over half of experimental evaluations report that virtual patient tools significantly improve undergraduate medical students’ clinical reasoning skills](../claims/vp-tools-positive-effect-reasoning-majority.md) [+W] — attached 2026-12-01 from Plackett R et al. (2022), which proposed "Virtual patient educational tools for clinical reasoning"; tests this page's relationship.
 - [Neurosurgical simulation improves procedural knowledge, with a pooled 50.2% improvement in objective structured assessments](../claims/simulation-improves-procedural-knowledge-neurosurgery.md) [+W] — attached 2026-12-02 from Davids J et al. (2021), which proposed "Landscape of 50 neurosurgical simulator types from cadaveric to virtual reality".
 - [Simulation improves technical-skill accuracy by a pooled 32.5%, with very high heterogeneity](../claims/simulation-improves-accuracy-neurosurgery.md) [~W] — attached 2026-12-02 from Davids J et al. (2021), which proposed "Landscape of 50 neurosurgical simulator types from cadaveric to virtual reality".
+- [Medical students receiving lecture plus a 1-hour cardiovascular simulation are significantly more likely to pass related summative exam questions than students receiving lecture only, after adjusting for academic and demographic predictors](../claims/simulation-plus-lecture-higher-summative-pass-odds.md) [+W] — attached 2026-12-02 from Sheakley Maria L. et al. (2016), which proposed "One-hour small-group high-fidelity cardiovascular simulation exercise using the Harvey Cardiopulmonary Patient Simulator"; tests this page's relationship.
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

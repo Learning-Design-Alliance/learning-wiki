@@ -50,3 +50,4 @@ Cross-sectional comparison across three ward types among the 270 nurses; Table 1
 - [Intensive care nurses have significantly higher MDRPI knowledge scores than nurses working in surgical and internal clinics](icu-nurses-higher-mdrpi-knowledge-than-ward-nurses.md) — related
 - [Acute-care nurses (ED/UCC, ICU/HDU) demonstrate significantly higher sepsis knowledge than general ward nurses](acute-care-nurses-higher-sepsis-knowledge.md) — related
 - [Nurses' pressure injury knowledge scores differ significantly across clinical units, with operating-room nurses scoring higher than outpatient-clinic nurses](pi-knowledge-differs-by-clinical-unit.md) — related
+- [Competency and necessity perceptions did not differ significantly by department or daily internet use](no-department-internet-use-differences.md) — reports the opposite

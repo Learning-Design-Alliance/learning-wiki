@@ -87,3 +87,5 @@ From the cluster randomized trial (Wills et al., 2016), reprimands to a group of
 - [CW-FIT improves general classroom management practices from about 50% to 84%](cw-fit-improves-classroom-management-practices.md) — related
 - [CW-FIT group contingency intervention significantly increases class-wide on-task behavior in elementary classrooms](cw-fit-increases-class-wide-on-task-behavior.md) — related
 - [CW-FIT significantly increases teacher praise and attention to appropriate behaviors](cw-fit-increases-teacher-praise.md) — related
+- [Teachers in CW-FIT classes significantly increased praise to individuals and groups while comparison teachers did not change](cw-fit-increased-teacher-praise.md) — related
+- [CW-FIT teachers reduced individual reprimands more than comparison teachers, with no group effect for group reprimands](cw-fit-reduced-individual-reprimands.md) — related

@@ -47,3 +47,4 @@ Longitudinal analysis of clinical reasoning dimensions from Week 4 to Week 8 in 
 ## Related Claims
 - [At Week 4, only implementation ability differed significantly among clinical reasoning dimensions; knowledge acquisition showed no significant difference](scaffolded-cbd-week4-null-dimensions.md) — related
 - [SOM-PBL improves clinical reasoning performance overall and specifically diagnostic cognitive rigor, but not integrative history analysis or time-critical decision-making](som-pbl-clinical-reasoning-gains.md) — related
+- [Students demonstrated difficulty depicting treatment and control group data and variability in experimental outcomes](student-difficulty-treatment-control-variability.md) — related

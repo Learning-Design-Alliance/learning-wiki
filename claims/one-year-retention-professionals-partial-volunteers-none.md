@@ -51,3 +51,4 @@ Twelve-month follow-up in which 57 of the original 187 rescuers repeated the cou
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Post-test repetition rates did not differ significantly between professionals (19.6%) and volunteers (12.5%; p = 0.218).](posttest-repetition-rates-do-not-differ-by-group.md) — related
 - [Knowledge gains from the CMV eLearning course decline by three months but remain significantly above pre-course levels](cmv-elearning-knowledge-retained-three-months.md) — related
+- [Students' posttest knowledge differed between groups despite equivalent pretests](students-posttest-difference-equivalent-pretest.md) — related

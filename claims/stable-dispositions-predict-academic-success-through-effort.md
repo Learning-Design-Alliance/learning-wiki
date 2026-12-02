@@ -67,3 +67,4 @@ The review reports this synthesis of educational research on Stable Dispositions
 - [Conscientiousness robustly predicts academic performance beyond cognitive ability](conscientiousness-predicts-academic-performance-beyond-cognitive-ability.md) — related
 - [Only perseverance of effort significantly predicted math self-efficacy among Chinese primary school students in Macau](perseverance-predicts-math-self-efficacy-macau.md) — a narrower finding that bears on this claim
 - [Task aversiveness, task delay, self-efficacy, impulsiveness, and conscientiousness facets are strong and consistent predictors of procrastination](strong-predictors-of-procrastination-meta-analysis.md) — related
+- [Time spent focused on a novel Deliberate Practice Task predicts GPA and shows convergent validity with conscientiousness, grit, and self-control in middle schoolers](dpt-time-focused-predicts-gpa-and-self-regulation.md) — a narrower finding that bears on this claim

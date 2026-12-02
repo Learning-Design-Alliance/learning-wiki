@@ -52,3 +52,5 @@ Randomized experiment in which 47 pre-schoolers were allocated to a ToM training
 - [Group condition predicts post-test SIP after controlling for pre-test, but not post-test ToM](group-condition-predicts-post-test-sip.md) — related
 - [The classroom training improves Theory of Mind performance](classroom-training-improves-theory-of-mind.md) — related
 - [The training group outperforms controls on social problem resolution, with a significant group effect and a marginal interaction](social-problem-resolution-group-effect-marginal-interaction.md) — related
+- [Short-term ToM and SIP training sessions improve ToM and SIP performance in preschoolers with externalizing behavior](short-term-tom-sip-training-improves-preschoolers-eb.md) — possibly the same claim (merge candidate)
+- [ToM and SIP trainings show transfer of learning between the two training types in children with externalizing behavior](transfer-between-tom-and-sip-training-eb.md) — related

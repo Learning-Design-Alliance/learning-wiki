@@ -53,3 +53,4 @@ Cross-lagged testing within the SEM of the randomised trial; only these cross-la
 - [Phonological awareness predicts irregular word spelling from Yr 2 onward but does not predict regular word or pseudoword spelling at any year group](pa-predicts-irregular-spelling-only.md) — related
 - [Intervention effects persisted one year later as significant indirect effects on all reading outcomes, with no direct effects at follow-up](intervention-indirect-effects-one-year-followup.md) — related
 - [Pseudoword decoding, orthographic knowledge, and phonological awareness show moderate relationships with adult reading comprehension (rs .34–.42)](moderate-metalinguistic-pseudoword-adult-comprehension.md) — related
+- [Indirect effects of preschool invented writing on phoneme awareness, spelling and word reading at follow-up in grade 1](invented-writing-grade1-indirect-effects.md) — related

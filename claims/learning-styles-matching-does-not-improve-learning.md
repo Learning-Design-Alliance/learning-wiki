@@ -201,3 +201,6 @@ The review's synthesis of experimental tests of the meshing hypothesis, includin
 - [Educators overwhelmingly endorse the learning styles neuromyth across countries](educators-endorse-learning-styles-neuromyth.md) — related
 - [Abundant non-peer-reviewed literature appears to endorse the meshing hypothesis without testing it](eric-literature-appears-to-endorse-meshing.md) — related
 - [Aptitude-by-treatment interactions for instructional structure show mixed support: crossovers in some studies, nulls in others](ati-structure-ability-interactions-mixed.md) — related
+- [Matched students rated their assigned teaching style higher than unmatched students, suggesting matching may affect satisfaction rather than performance](matching-raises-satisfaction-not-performance.md) — a narrower finding that bears on this claim
+- [Learning style preference does not show the crossover interaction with listening versus reading aptitude predicted by the meshing hypothesis](no-crossover-style-aptitude-interaction.md) — a narrower finding that bears on this claim
+- [Matching instruction (audiobook vs. e-text) to learners' auditory or visual word style preference does not improve immediate comprehension](style-instruction-match-no-comprehension-benefit.md) — a narrower finding that bears on this claim

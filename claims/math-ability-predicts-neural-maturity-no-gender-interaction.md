@@ -52,3 +52,4 @@ Whole-brain regression entering math ability, gender, and their interaction as p
 - [Boys and girls show statistically equivalent neural maturity throughout the brain during mathematics video viewing](gender-equivalent-neural-maturity-math-videos.md) — related
 - [Within the number processing network, girls and boys show statistical equivalence in neural maturity and no variance differences](number-network-roi-gender-equivalence.md) — related
 - [Children engaged number-selective neural responses in the intraparietal sulci during educational videos, and boys and girls did so equally](ips-number-selectivity-equivalent-genders.md) — related
+- [Girls and boys responded similarly to the maths tablet intervention, with no significant gender effects](maths-tablet-gender-null-effect.md) — related

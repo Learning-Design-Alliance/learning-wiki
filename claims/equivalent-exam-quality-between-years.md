@@ -48,3 +48,4 @@ Item analysis of 126 pre-COVID and 131 COVID-year summative items covering perce
 - [AI-generated examination questions showed significantly lower item discrimination than human-designed ones in two studies (0.35 vs 0.49; 0.28 vs 0.42)](ai-exam-lower-discrimination.md) — related
 - [Faculty-generated SBMCQs met all three ideal item-analysis criteria more often than ChatGPT-generated SBMCQs (19 vs. 9 of 40)](faculty-sbmcqs-outperform-chatgpt-ideal-criteria.md) — related
 - [Online non-lecture physiology teaching during COVID-19 yielded summative scores 4.80±0.92% lower than on-site teaching (Cohen's d = 0.42)](online-non-lecture-physiology-lower-summative-scores.md) — related
+- [Unadjusted summative question performance and pass rates were significantly higher for the lecture-plus-simulation cohort than the lecture-only cohort](simulation-cohort-higher-unadjusted-exam-performance.md) — related

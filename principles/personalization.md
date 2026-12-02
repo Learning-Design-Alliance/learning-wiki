@@ -27,7 +27,7 @@ sources:
 # Personalization
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 124 claims (72 for, 42 mixed, 10 against) · 123 studies (34 review, 33 causal, 13 theoretical, 12 qualitative, 11 associational, 11 design, 9 quant-synthesis), `q1`–`q4` · 10 of 123 report an effect size · 119 claims rest on one study
+> **Evidence** · 125 claims (72 for, 43 mixed, 10 against) · 126 studies (36 causal, 34 review, 13 theoretical, 12 qualitative, 11 associational, 11 design, 9 quant-synthesis), `q1`–`q4` · 10 of 126 report an effect size · 119 claims rest on one study
 
 ## Conditional relationship
 
@@ -190,6 +190,7 @@ Claims this page cited that were re-read against the model (on 2026-10-15, and a
 - [Learning-style-based grouping raises academic satisfaction in an e-learning course (67% vs 37%)](../claims/learning-style-grouping-raises-satisfaction.md) [+W] — attached 2026-11-20 from Mohammadreza Amiri et al. (2022), which proposed "Homogeneous learning-style grouping with per-group tailored content"; tests this page's relationship.
 - [Personalized AI-generated podcasts produced significantly higher test scores than both generalized podcasts and textbook reading in the Philosophy subject](../claims/personalized-podcast-higher-philosophy-test-scores.md) [+W] — attached 2026-11-20 from Tiffany D. Do et al. (2024), which proposed "Personalize AI-generated educational content to learners' interests and majors because it can enhance learning outcomes when the context connects to the learner"; tests this page's relationship.
 - [EFL workers' study materials disconnected from work context undermined sustained learning: most current learners could not sustain practice](../claims/efl-materials-disconnected-work-unsustainable.md) [+W] — attached 2026-11-21 from LingoQ: Bridging the Gap between EFL Learning and Work through AI-Generated Work-Related Q, which proposed "Leverage workers' AI-assisted language queries as authentic source material for generating personalized EFL practice".
+- [Catch Up Numeracy produced significantly greater numeracy gains than business-as-usual teaching but not than matched-time individualized teaching](../claims/catch-up-numeracy-beats-business-as-usual-not-matched-time.md) [~M] — attached 2026-12-02 from Dowker A (2016), which proposed "Structured individualized one-to-one numeracy teaching can produce significant improvement without high intensity"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

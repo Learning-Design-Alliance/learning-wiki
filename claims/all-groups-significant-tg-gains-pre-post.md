@@ -53,3 +53,4 @@ Paired-sample t-test analysis of pre- and post-test TGAT scores within each of t
 - [All three instruction groups (creative drama, computer-based, standard curriculum) showed statistically significant pre-test to post-test achievement gains](all-three-it-methods-improved-pre-post-scores.md) — related
 - [Experimental class showed a larger gain on the state standardized geometry assessment than the control class](state-assessment-gain-experimental-larger.md) — related
 - [Both teaching methods significantly improved quiz scores from pre- to post-quiz within each group](both-methods-improve-quiz-scores-pre-to-post.md) — possibly the same claim (merge candidate)
+- [Both the manipulatives group and the traditional-instruction group improved significantly in mathematics achievement from pretest to posttest](within-group-achievement-gains-both-groups-manipulatives-study.md) — related

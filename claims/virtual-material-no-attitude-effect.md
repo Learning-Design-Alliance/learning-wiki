@@ -53,3 +53,4 @@ Attitude Scale for Science and Technology lesson (27 items, Cronbach-α 0.919) a
 - The web-assisted six thinking hats intervention significantly increased students' attitudes towards science compared to the control group. — reports the opposite
 - Virtual museum application significantly improved open education students' attitudes toward history lessons. — related
 - [Professional attitudes toward physiotherapy did not change under any instructional model](no-attitude-change-any-instructional-model.md) — related
+- [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — related
