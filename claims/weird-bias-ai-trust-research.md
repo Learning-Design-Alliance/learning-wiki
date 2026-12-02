@@ -65,3 +65,4 @@ Across the 33-study corpus, population sizes ranged from n = 10 to n = 1,511 (me
 - Of the nine included studies with human participants, the mean sample size was 160.4 participants, with a median of 72 ranging from 1 to 782. — related
 - PP–SL/FL research is dominated by university students (76%) and quantitative methods (~49%) — related
 - [Nine of 30 studies reported a propensity towards lower mean empathy scores in non-Western compared to Western countries, all applying the JSPE-S](non-western-lower-mean-empathy-scores.md)
+- [Only 6% of classroom retrieval practice experiments were conducted in non-WEIRD countries, with no K-12 experiments outside WEIRD countries](weird-country-gap-classroom-retrieval-practice.md) — related

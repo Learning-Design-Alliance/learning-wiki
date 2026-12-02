@@ -53,4 +53,5 @@ Sensitivity analysis in which each of the 13 studies was deleted in turn; the si
 - [Among female-only medical college (3-year program) students, TBL significantly increased examination scores with minimal heterogeneity (SMD = 0.47)](tbl-female-medical-college-subgroup-effect.md) — related
 - [The pooled VR score effect is robust to study removal and shows no significant publication bias](vr-anatomy-effect-robust-no-publication-bias.md) — related
 - [The pooled PBL effect is robust to exclusion of any single study, and no publication bias is detected](pbl-pooled-effect-robust-no-publication-bias.md) — related
+- [The narrative advantage is robust to leave-one-out sensitivity analyses at the effect-size and study levels](narrative-advantage-robust-sensitivity-analyses.md) — related
 

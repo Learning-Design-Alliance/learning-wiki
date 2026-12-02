@@ -56,3 +56,5 @@ Meta-analysis of 8 RCTs (n = 1,097) assessing skills. The six-month pooled effec
 - [EBP attitude change depends on measurement timing: immediate post-test measures show no difference while longer-term measures show improvement](ebp-attitude-change-timing-longer-term.md) — related
 - [Game-based learning improved observed patient safety performance at two weeks (p = 0.04) but the difference was no longer significant at two months (p = 0.63), with a moderate effect (partial η² = 0.034)](gbl-performance-short-term-only.md) — related
 - [Human–animal interaction effects on SKILL for at-risk students emerge only at six-week follow-up in the HAI-only condition, with no significant effects immediately posttest](hai-only-improves-skill-at-followup-at-risk.md) — related
+- [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — related
+- [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — related

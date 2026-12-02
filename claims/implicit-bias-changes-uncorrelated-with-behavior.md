@@ -46,3 +46,5 @@ The review cites Forscher and colleagues' meta-analysis of experimental bias-red
 
 ## Related Claims
 - [Experimental DEI interventions produce modest but statistically significant decreases in implicit and explicit bias and positive changes in behavior](dei-interventions-modest-significant-bias-reductions.md) — related
+- [Procedures changed explicit measures less consistently and to a smaller degree than implicit measures, and generally produced trivial changes in behavior](explicit-and-behavior-change-weaker-than-implicit.md) — related
+- [Changes in implicit measures did not mediate changes in explicit measures or behavior](implicit-change-no-mediation.md) — possibly the same claim (merge candidate)

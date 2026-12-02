@@ -54,3 +54,5 @@ Logistic regression analysis of the observed clinical reasoning measure in the f
 - [SNAPPS training outperforms traditional case presentation on clinical reasoning outcomes in medical residency randomized controlled trials](snapps-outperforms-traditional-presentation-rcts.md) — related
 - [eCREST did not significantly change relevance of history taking or flexibility in diagnoses](ecrest-no-effect-relevance-flexibility.md) — reports the opposite
 - [eCREST showed no significant effect on self-reported clinical reasoning skills (FIT scale) over time](ecrest-no-effect-self-reported-reasoning.md) — related
+- [Virtual patient tools improve case-specific clinical reasoning domains (data gathering, ideas about diagnoses, patient management) more consistently than general reasoning domains](vp-case-specific-domains-improve-more-consistently.md) — related
+- [Virtual patient tools show stronger evidence of effectiveness against teaching as usual than against tutorials covering the same case](vp-effectiveness-vs-teaching-as-usual-vs-tutorials.md) — a broader claim this one bears on

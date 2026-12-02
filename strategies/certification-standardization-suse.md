@@ -48,6 +48,7 @@ The review proposes certification as an external quality-assurance mechanism for
 ## Related Strategies
 
 - [Adopt a measurable competency framework with OSATS-based assessment, supervised cases, re-certification and audit before implementation](neurosave-competency-framework-strategy.md)
+- [Strengthen video skills research and practice: reassess at three months, use a widely accepted tool such as the OSCE, and assure video quality](video-skills-research-recommendations-strategy.md)
 
 ## Examples
 -

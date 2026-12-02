@@ -53,3 +53,4 @@ Gaussian mixture clustering of pooled momentary emotion ratings from the 21-day 
 - [Internally divergent momentary engagement profiles occur within a single task, with students attentive yet emotionally and cognitively disengaged](divergent-internal-engagement-dynamics-single-task.md) — related
 - [Cluster analysis of medical students' emotions after diagnostic tasks reveals three distinct emotion clusters](three-emotion-clusters-diagnostic-tasks.md) — related
 - [Medical students' positive emotions correlate with better diagnostic performance in a computer-based learning environment](positive-emotions-correlate-diagnostic-performance-medical-students.md) — related
+- [Low arousal was the most dominant state during learning (on average 60%), with medium arousal in 24% and high arousal in 17%.](low-arousal-dominant-learning-state.md) — related

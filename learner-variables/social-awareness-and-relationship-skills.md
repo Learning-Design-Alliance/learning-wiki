@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 299 claims (198 show a difference, 63 mixed, 38 no difference) · 206 studies (66 causal, 49 associational, 44 review, 18 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 54 of 206 report an effect size · 292 claims rest on one study
+> **Evidence** · 300 claims (199 show a difference, 63 mixed, 38 no difference) · 207 studies (66 causal, 49 associational, 44 review, 19 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 55 of 207 report an effect size · 293 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -354,6 +354,7 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [At 1- to 2-year follow-up, persistence rates are lower and, if anything, cognitive skills show greater conditional persistence than social-emotional skills](../claims/cognitive-greater-persistence-1-2-years.md) [~M] — measured as an outcome of the instruction studied
 - [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](../claims/fadeout-both-skill-types-larger-effects-fade-more.md) [~M] — measured as an outcome of the instruction studied
 - [Social-emotional skill impacts are smaller, on average, than cognitive skill impacts](../claims/se-impacts-smaller-than-cognitive.md) [+M] — measured as an outcome of the instruction studied
+- [SEL interventions for teachers show a statistically significant pooled effect on teachers' social and emotional competence (g = 0.59)](../claims/sel-teachers-social-emotional-competence-g059.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

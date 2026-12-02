@@ -108,3 +108,4 @@ Publication-bias assessment of the 15 included studies using a funnel plot and E
 - [The positive CT instruction effect is robust to publication bias: 1,833 null-effect studies would be needed to reduce the average effect to a trivial 0.10.](ct-effect-publication-bias-robust.md) — related
 - [No evidence for publication bias in the expertise reversal literature (Egger's tests non-significant)](no-publication-bias-expertise-reversal.md) — related
 - [Publication bias in the peer learning effect-size distribution is low](low-publication-bias-peer-learning-meta-analysis-turkiye.md) — related
+- [No publication bias was detected and leave-one-out sensitivity analysis confirmed robustness of the pooled accuracy estimate](chatgpt-meta-no-publication-bias-robust.md) — related

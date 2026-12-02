@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 580 claims (372 for, 183 mixed, 25 against) · 375 studies (169 causal, 81 review, 45 design, 39 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 64 of 375 report an effect size · 574 claims rest on one study
+> **Evidence** · 583 claims (374 for, 184 mixed, 25 against) · 376 studies (169 causal, 81 review, 45 design, 40 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 65 of 376 report an effect size · 577 claims rest on one study
 
 ## Conditional relationship
 
@@ -578,6 +578,9 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Third-year physics majors and their teachers gave largely positive survey feedback on the EJS U-tube simulation](../claims/ejs-u-tube-simulation-positive-survey-feedback.md) [+W] — attached 2026-11-23 from Fredy A. Orjuela et al. (2024), which proposed "Use interactive virtual-lab simulations as a supplement to physics laboratories when cost, facilities, or distance create practical barriers".
 - [UC performance scores showed no significant difference between the simulation posttest and clinical transfer test on real patients, measured within one group](../claims/uc-simulation-skills-transfer-to-real-patients.md) [~W] — attached 2026-12-01 from Todsen T et al. (2013), which proposed "Incorporate initial UC simulation training into all medical school curricula to reduce avoidable complications, but do not allow unsupervised performance afterward"; tests this page's relationship.
 - [Experimental group achieved significantly higher clinical performance posttest scores than the control group after controlling for pretest scores](../claims/web-simulation-outperforms-control-ancova.md) [+W] — attached 2026-12-01 from Liaw SY et al. (2015), which proposed "Use Web-based simulation as a scalable complement to mannequin-based simulation for training large groups of nurses".
+- [Virtual simulation is more effective for patient management content than for clinical procedural skills content](../claims/virtual-simulation-patient-management-content-more-effective.md) [+W] — attached 2026-12-01 from Sim Jia Jia Marcia et al. (2022), which proposed "Design virtual simulation with patient management content, multiple scenarios, over 30 minutes, nonimmersive, and postscenario feedback".
+- [Virtual simulation sessions longer than 30 minutes show greater skills demonstration effects than shorter sessions](../claims/virtual-simulation-duration-over-30-minutes-skills.md) [+W] — attached 2026-12-01 from Sim Jia Jia Marcia et al. (2022), which proposed "Design virtual simulation with patient management content, multiple scenarios, over 30 minutes, nonimmersive, and postscenario feedback".
+- [Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments](../claims/nonimmersive-virtual-simulation-more-effective-than-immersive.md) [~W] — attached 2026-12-01 from Sim Jia Jia Marcia et al. (2022), which proposed "Design virtual simulation with patient management content, multiple scenarios, over 30 minutes, nonimmersive, and postscenario feedback".
 
 ## Objective and learner-valued goal
 

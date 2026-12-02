@@ -54,3 +54,4 @@ Multinomial logistic regression on the national cohort, girls' comparisons. The 
 - [Overweight and obesity are associated with lower odds of high achievement, but not significantly once socio-cognitive factors are added](overweight-obesity-achievement-mixed.md) — related
 - [Obesity is associated with lower maths attainment in adolescent girls but not younger girls or boys](obesity-associated-lower-maths-adolescent-girls.md) — related
 - [Weight status is strongly associated with academic performance: obesity negatively, normal weight positively](weight-status-associated-academic-performance.md) — related
+- [Benefits of PA programs for children with overweight or obesity are at least as great as for normal-weight children](pa-benefits-overweight-children-at-least-equal.md) — related

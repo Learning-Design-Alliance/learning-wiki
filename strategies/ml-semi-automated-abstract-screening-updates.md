@@ -50,6 +50,7 @@ The article recommends training supervised ML classifiers on manually labeled ab
 ## Related Strategies
 
 - [Direct generalization efforts toward collaborative annotation and semi-supervised learning to reduce annotation time across new problems](collaborative-annotation-semisupervised-generalization.md)
+- [Rapidly update a systematic review by training the model on the initial review's included papers](rapid-systematic-review-update-prior-inclusions.md)
 
 ## Examples
 -

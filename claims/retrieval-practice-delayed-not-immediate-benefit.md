@@ -69,3 +69,4 @@ The commentary summarizes a study in which retrieval conditions had students "at
 - [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — possibly the same claim (merge candidate)
 - [A systematic review of 50 classroom experiments found retrieval practice yields medium-to-large benefits in most cases, but only 6% were conducted in non-WEIRD countries](retrieval-practice-review-50-classroom-experiments.md) — related
+- [Retrieval practice in classroom settings consistently improves student learning, with the majority of effect sizes medium or large](retrieval-practice-classroom-benefits-majority-medium-large.md) — related

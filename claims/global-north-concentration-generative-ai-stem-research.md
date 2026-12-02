@@ -86,3 +86,5 @@ Country categorization of all 183 publications by author affiliations shows "73%
 - Most homeschooling research settings are concentrated in the United States — a narrower finding that bears on this claim
 - [A majority (61%) of LEAPS participants who pursued a PhD did so in a different country than their pre-LEAPS affiliation](leaps-participants-moved-country-for-phd.md) — related
 - [Access to quantum education remains uneven, concentrated in North America and Europe with limited access elsewhere](quantum-education-inequitable-global-access.md) — a narrower finding that bears on this claim
+- [Evidence on HMDs in medical education comes overwhelmingly from high-income countries](hmd-evidence-scarce-in-lmics.md) — related
+- [Only 6% of classroom retrieval practice experiments were conducted in non-WEIRD countries, with no K-12 experiments outside WEIRD countries](weird-country-gap-classroom-retrieval-practice.md) — related

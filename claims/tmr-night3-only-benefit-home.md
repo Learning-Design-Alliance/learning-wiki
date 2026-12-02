@@ -70,3 +70,4 @@ Gain/loss analysis of the same night-wise design: cued words showed "4.18 ± 0.3
 - [Unsupervised TMR of Dutch vocabulary during three nights of sleep at home does not generally improve memory for cued over uncued words](unsupervised-home-tmr-no-general-benefit.md) — related
 - [Sleep-disturbance group moderates the effect of unsupervised home TMR: significant cueing × disturbance-group interaction on vocabulary memory](tmr-sleep-disturbance-group-interaction.md) — related
 - [TMR benefits on name recall are negatively correlated with post-cue sleep disruption and post-cue beta-band EEG power, suggesting reactivation depends on undisturbed sleep](tmr-benefit-negatively-correlated-with-sleep-disruption.md) — related
+- [Sleep TMR produces a small-to-moderate overall improvement in memory (Hedges' g=0.29)](tmr-overall-sleep-effect-g-029.md) — related

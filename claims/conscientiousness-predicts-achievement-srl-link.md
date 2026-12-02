@@ -73,3 +73,4 @@ The review attributes this to prior meta-analytic work (Mammadov, 2022; Poropat,
 - [The ability confound hypothesis for normative goal-achievement links is unsupported](ability-confound-hypothesis-unsupported.md) — related
 - [When secondary GPA is controlled, Conscientiousness adds as much to predicting tertiary GPA as intelligence does](conscientiousness-incremental-tertiary-gpa.md) — related
 - [EI explains additional variance in academic performance after controlling for intelligence and Big Five personality](ei-incremental-validity-over-intelligence-personality.md) — related
+- [Task aversiveness, task delay, self-efficacy, impulsiveness, and conscientiousness facets are strong and consistent predictors of procrastination](strong-predictors-of-procrastination-meta-analysis.md) — a narrower finding that bears on this claim

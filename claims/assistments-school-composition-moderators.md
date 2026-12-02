@@ -129,3 +129,4 @@ Companion school-level moderator analysis using average percentage of White stud
 - [Treatment effects on student achievement were larger in majority low-SES classrooms, reducing socioeconomic inequality in outcomes](intervention-effects-larger-in-majority-low-ses-classrooms.md) — related
 - [Linguistically disadvantaged students improved significantly more than their peers after LLM availability, narrowing or reversing pre-existing writing gaps](linguistically-disadvantaged-students-larger-writing-gains.md) — related
 - [Socioeconomic disadvantage may moderate the association between growth mindset and SRL, with smaller correlations in more disadvantaged subgroups](socioeconomic-disadvantage-may-moderate-mindset-srl.md) — related
+- [Some students transform early socio-economic disadvantage into better academic performance, described as educational resilience](educational-resilience-ses-disadvantage.md) — related

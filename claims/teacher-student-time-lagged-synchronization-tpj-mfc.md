@@ -54,3 +54,4 @@ Time-lagged teacher–student neural synchronization analysis (lags 6–14 s, st
 - [Passive learning elicits greater instructor-learner frontopolar INS in older learners, and frontopolar INS correlates with their learning outcomes](frontopolar-ins-passive-learning-older-adults.md) — related
 - [Passive and scaffolding storytelling show distinct child-instructor synchrony patterns, with instructor-led lag in most scaffolding regions and child prefrontal coupling predicted by mutual gaze](distinct-synchrony-patterns-by-storytelling-strategy.md) — related
 - [Lecturers found engaging synchronous online students difficult during hybrid teaching, citing delay in student responses and loss of teaching time](lecturer-difficulty-engaging-online-students.md) — related
+- [Interpersonal neural synchronization during teaching-learning interaction is positively correlated with learning outcomes (r = 0.444)](ins-positive-correlation-learning-outcomes-meta-analysis.md) — related

@@ -111,3 +111,4 @@ Observation from the WBA transcripts (e.g. a developmental psychology question i
 - [LLMs made implicit, overly simplifying assumptions without justification and often doubled down after being corrected, including fabricating measurement uncertainties](llm-implicit-assumptions-doubling-down.md) — related
 - [GenAI writing support shows mixed evidence: drafting time falls but accuracy and independent skill development are threatened](genai-writing-support-mixed-evidence.md) — a broader claim this one bears on
 - [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — related
+- [ChatGPT-3.5's explanations were rated effective, detailed, and comprehensible across four studies](chatgpt-explanations-rated-effective.md) — related

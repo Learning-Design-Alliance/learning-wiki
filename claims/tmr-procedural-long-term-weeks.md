@@ -52,3 +52,5 @@ The review attributes to Rakowska and colleagues a bimanual serial reaction time
 - [Auditory TMR cues replayed 1.3x faster than the preceding practice speed yield greater early-phase motor learning gains than same-speed cues](tmr-fast-cues-enhance-early-motor-learning.md) — related
 - [Random-pitch auditory cues show no early learning modulation, underscoring that TMR effects require cue-task congruency](random-cues-no-tmr-motor-learning-effect.md) — related
 - [TMR can be used to selectively weaken or promote forgetting of specific memories during sleep](tmr-promotes-selective-forgetting.md) — related
+- [Within- and between-subject TMR designs yield comparable effects, as do auditory verbal, auditory nonverbal, and olfactory cueing modalities](tmr-design-and-modality-comparable.md) — related
+- [Focal analyses: NREM TMR significantly benefits spatial memory, associative learning, language acquisition, skill learning, and cognitive bias modification, but not false memories or fear extinction](tmr-focal-analyses-nrem-domains.md) — related

@@ -134,3 +134,4 @@ Randomised study of 169 second-year medical students comparing 3D VR and 2D lect
 - [Prior studies report computer groups outperforming textbook or lecture groups on test scores, contrasting with this study's null between-group findings](prior-studies-computer-learning-outperformed-traditional.md) — reports the opposite
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — related
 - [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — related
+- [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — related

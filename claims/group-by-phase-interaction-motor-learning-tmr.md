@@ -48,3 +48,4 @@ Repeated-measures ANOVA with learning phase (early, intermediate, late) as withi
 - [Auditory TMR cues replayed 1.3x faster than the preceding practice speed yield greater early-phase motor learning gains than same-speed cues](tmr-fast-cues-enhance-early-motor-learning.md) — related
 - [Random-pitch auditory cues show no early learning modulation, underscoring that TMR effects require cue-task congruency](random-cues-no-tmr-motor-learning-effect.md) — related
 - [Fast auditory TMR cues during rest strengthen alpha-band functional connectivity centered on the lateral orbitofrontal cortex relative to same-speed cues](lofc-connectivity-tmr-fast-cues.md) — related
+- [Within- and between-subject TMR designs yield comparable effects, as do auditory verbal, auditory nonverbal, and olfactory cueing modalities](tmr-design-and-modality-comparable.md) — related

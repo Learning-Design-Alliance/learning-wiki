@@ -56,6 +56,7 @@ The review's forward-looking recommendations for VR training research in mental 
 - [Validate LLM-based PFA training through larger-scale studies, trainee feedback, multimodal interfaces, and validated assessment frameworks](validate-llm-pfa-training-research-agenda.md)
 - [Integrate VR with traditional training methods and validate with large-scale multicenter trials before wide promotion](cautious-multimethod-vr-integration-strategy.md)
 - [Future VR education research should evaluate immersive and interactive forms and underreported outcomes](vr-research-agenda-immersion-outcomes.md)
+- [Design critical procedure simulation studies with larger samples, evidence-based benchmarks, and translational outcomes](design-recommendations-procedure-retention-research.md)
 
 ## Examples
 -

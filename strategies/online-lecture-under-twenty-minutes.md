@@ -61,6 +61,7 @@ The article synthesizes FL literature recommendations that online lectures shoul
 - [Structure online medical classes under one governing authority, with a pre-announced timetable, short topic-focused sessions, and sufficient doubt-clearing time](structured-short-scheduled-online-medical-classes.md)
 - [Keep guideline e-learning concise and integrate text with images and videos](concise-multimedia-guideline-e-learning-strategy.md)
 - [Use short screencasts plus flipped-classroom homework to deliver computational tool instruction without lecture time](screencasts-flipped-homework-computation-strategy.md)
+- [Keep instructional videos within 6 minutes and total pre-class activities within about 20 minutes per lesson](six-minute-videos-20-minute-preclass-workload.md)
 
 ## Examples
 -

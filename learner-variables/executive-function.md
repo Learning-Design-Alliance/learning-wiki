@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 192 claims (114 show a difference, 37 mixed, 41 no difference) · 120 studies (44 associational, 35 causal, 20 review, 15 quant-synthesis, 5 theoretical, 1 design), `q1`–`q4` · 32 of 120 report an effect size · 189 claims rest on one study
+> **Evidence** · 193 claims (114 show a difference, 38 mixed, 41 no difference) · 121 studies (44 associational, 35 causal, 20 review, 16 quant-synthesis, 5 theoretical, 1 design), `q1`–`q4` · 32 of 121 report an effect size · 190 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -230,6 +230,7 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [Mindfulness meditation training shows a small-to-medium pooled effect on inhibitory control (g = 0.42)](../claims/mindfulness-inhibitory-control-effect.md) [+M] — measured as an outcome of the instruction studied
 - [Mindfulness meditation training shows no significant pooled effect on cognitive flexibility (g = 0.09)](../claims/mindfulness-cognitive-flexibility-null-effect.md) [-M] — measured as an outcome of the instruction studied
 - [Physically active lessons show no effect on cognitive outcomes (fluid intelligence and executive functions)](../claims/active-lessons-no-effect-cognition.md) [-M] — measured as an outcome of the instruction studied
+- [Executive function is the most consistent cognitive domain affected by PA, though this may reflect assessment prioritization](../claims/executive-function-most-consistent-pa-domain.md) [~W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

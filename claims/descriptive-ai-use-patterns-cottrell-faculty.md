@@ -49,3 +49,4 @@ Descriptive analysis of survey use questions from 90 retained responses. The art
 - [Technology implementation in higher education depends on individual initiative rather than institutional systems, with governance structures rarely including those responsible for implementation](implementation-depends-on-individual-initiative-not-systems.md) — related
 - [Students and faculty use AI for different tasks: students for applied learning activities, faculty for academic and instructional tasks](role-based-ai-use-students-faculty.md) — related
 - [Non-native information workers heavily rely on LLM-based chatbots for work-related English tasks, most commonly for look-up, translation, and proofreading](efl-workers-rely-llm-chatbots-language-queries.md) — related
+- [Most educational chatbots act as teaching agents, with peer agents the second most common role](educational-chatbots-mostly-teaching-agents.md) — related

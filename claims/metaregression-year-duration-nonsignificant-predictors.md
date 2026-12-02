@@ -52,3 +52,5 @@ Random-effects metaregression of the two coded continuous moderators (Table 4). 
 - [Multi-session game interventions show significantly larger learning benefits than single-session interventions, while total play duration shows no association with effect size](multiple-sessions-moderator-games.md) — related
 - [Publication year did not predict effect size from 1990 to 2007, indicating no discernible trend toward smaller gender differences](no-publication-year-trend-gender-difference.md) — related
 - [Research quality, publication year, sample size, and experiment duration do not predict peer learning effect sizes](continuous-variables-do-not-predict-peer-learning-effect.md) — related
+- [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — related
+- [Tested covariates do not significantly predict the effects of SEL interventions for teachers](sel-teacher-intervention-covariates-non-significant.md) — related

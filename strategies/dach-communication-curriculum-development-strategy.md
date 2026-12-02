@@ -44,7 +44,8 @@ The survey's concluding recommendation for further curricular development of com
 - [Communicative competencies were assessed in 88% of programmes, most frequently by OSCE, predominantly summatively](../claims/dach-osce-dominant-assessment.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Strengthen video skills research and practice: reassess at three months, use a widely accepted tool such as the OSCE, and assure video quality](video-skills-research-recommendations-strategy.md)
 
 ## Examples
 -

@@ -63,6 +63,8 @@ The review recommends a research agenda for strengthening the evidence base on A
 - [Future RCDP research should assess long-term effects, dose-response across sessions, and standardized protocols with larger randomized samples](rcdp-future-research-recommendations.md)
 - [Integrate VR with traditional training methods and validate with large-scale multicenter trials before wide promotion](cautious-multimethod-vr-integration-strategy.md)
 - [Prioritise rigorous intervention research with standardised behavioural outcome measures to build causal evidence for communication skills training](prioritise-rigorous-intervention-research-standardised-behavioural-measures-strategy.md)
+- [Design critical procedure simulation studies with larger samples, evidence-based benchmarks, and translational outcomes](design-recommendations-procedure-retention-research.md)
+- [Future mLearning research agenda: validated measures, powered trials, theoretical grounding, LMIC and allied-health coverage, cost and retention data](mlearning-future-research-agenda.md)
 
 ## Examples
 -

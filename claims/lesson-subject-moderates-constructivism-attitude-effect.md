@@ -52,3 +52,4 @@ Moderator analysis by subject across the 43 studies (Table 4): science and techn
 - [Year of publication does not significantly moderate the effect of constructivism on attitudes towards lessons](publication-year-not-significant-moderator-constructivism-attitudes.md) — related
 - [Discipline significantly moderates the effects of educational robotics on STEM learning, with larger effects in technology and cross-disciplinary contexts than in science and mathematics](discipline-moderates-robotics-stem-effects.md) — related
 - [Digital technology-assisted STEM education shows a significantly larger effect on science achievement (d=2.838) than on mathematics achievement (d=1.255)](stem-digital-effect-science-larger-than-math.md) — related
+- [Digital tool use shows predominantly positive effects on student attitudes toward the subject](digital-tools-positive-attitude-effects.md) — related

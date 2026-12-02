@@ -63,3 +63,4 @@ Subgroup analysis of four RCTs (n=135) of standalone serious games within the kn
 - [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — related
 - [Effects of serious gaming on skills compared with traditional learning are inconsistent across studies](serious-gaming-skills-inconsistent-traditional.md) — related
 - [Greater question spacing in a gamified spaced-education game (four questions every 4 days) yields higher posttest scores than two questions every 2 days](spaced-education-question-spacing-improves-knowledge.md) — related
+- [Research quality on gamification in health professions education is low, with few well-controlled studies](gamification-research-quality-low-mersqi.md) — related

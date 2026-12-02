@@ -49,3 +49,4 @@ Random-effects meta-analysis of 4 randomized trials (235 participants) comparing
 - [VR slightly improves postintervention knowledge of health professionals compared with traditional learning (SMD=0.44)](vr-improves-knowledge-versus-traditional-learning.md) — related
 - [More interactive VR interventions improve knowledge and skills more than less interactive VR](vr-interactivity-improves-knowledge-and-skills.md) — related
 - [VR's score advantage over traditional methods (SMD = 0.81) does not hold against other 2D digital methods (SMD = 0.35, non-significant)](vr-anatomy-advantage-depends-on-comparator.md) — related
+- [DPBL may slightly improve postintervention skills compared with traditional PBL](dpbl-skills-versus-traditional-pbl.md) — related

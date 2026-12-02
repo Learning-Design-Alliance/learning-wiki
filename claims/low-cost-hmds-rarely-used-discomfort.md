@@ -51,3 +51,5 @@ Findings on HMD use among the France-based learners provided low-cost VR spectac
 - [Computer-based simulation and immersive VR platforms differ in their primary limitations: feedback timeliness versus physiological discomfort](vs-platform-specific-limitations.md) — related
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — a broader claim this one bears on
 - [VR tour-based English lessons enhanced adult online learners' motivation, with spatial presence a key driver of situational interest](vr-tours-boost-adult-online-language-motivation.md) — related
+- [Most studies of XR head-mounted devices in medical education find HMD-based interventions effective](hmd-interventions-found-effective-majority.md) — related
+- [Training with AR- and VR-based HMDs is perceived as salient, motivating, and engaging](hmd-training-perceived-motivating-engaging.md) — reports the opposite

@@ -48,7 +48,7 @@ The article recommends that because Turkish students find open-ended questions h
 
 - [Shift exams from almost 100% multiple-choice to a 50% MC / 50% open-ended mix to diversify reasoning structure](fifty-fifty-mc-oe-exam-mix-strategy.md)
 - [Rebalance assessment toward mixed formats and reduce workload density to diversify students' reasoning structure](shift-to-half-mc-half-oe-exams.md)
-- [Include Level 3/4 depth-of-knowledge items (strategic thinking and extended thinking) in mathematics assessments to develop and measure complex problem solving](assessments-need-level-3-4-depth-of-knowledge-items.md)
+- [Include Level 3/4 depth-of-knowledge items (strategic thinking and extended thinking) in mathematics assessments to develop and measure complex problem solving](assessments-include-level-3-4-depth-of-knowledge-items.md)
 
 ## Examples
 -

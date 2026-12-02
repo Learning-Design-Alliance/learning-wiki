@@ -86,3 +86,4 @@ Narrative synthesis of 11 attitudinal-outcome studies; the review notes diminish
 - [Most students held positive attitudes toward the virtual simulation system but found its operation training more difficult than jaw-model training](student-attitudes-virtual-simulation-system.md) — a narrower finding that bears on this claim
 - [Workshop satisfaction was higher on all items for the simulation group but none of the differences were significant](simulation-satisfaction-higher-not-significant.md) — a narrower finding that bears on this claim
 - [Self-reported motivation to use virtual patients showed no significant changes from pre- to post-test, with some items scoring lower after training](vp-training-motivation-no-significant-change.md) — related
+- [Virtual patient tools show stronger evidence of effectiveness against teaching as usual than against tutorials covering the same case](vp-effectiveness-vs-teaching-as-usual-vs-tutorials.md) — related

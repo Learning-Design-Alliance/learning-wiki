@@ -47,3 +47,4 @@ Random-effects synthesis of the attitude comparisons included in the meta-analys
 ## Related Claims
 - [Cooperative learning produces a medium, positive, significant effect on mathematics achievement compared with traditional methods (d++ = 0.59)](cooperative-learning-medium-positive-effect-math-achievement.md) — related
 - [No significant relative pre–post changes for attitudes toward collaborative learning, overall teamwork, or remaining teamwork subscales](genarch-null-did-collaborative-attitudes-teamwork.md) — related
+- [Digital tool use shows predominantly positive effects on student attitudes toward the subject](digital-tools-positive-attitude-effects.md) — related

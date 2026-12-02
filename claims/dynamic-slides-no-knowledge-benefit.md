@@ -53,3 +53,4 @@ In the between-subjects experiment with 238 preservice teachers, hierarchical mu
 - [Animation outperforms static pictures for learning about a biological process with spoken narration](animation-outperforms-static-pictures-photosynthesis.md) — reports the opposite
 - [Static and dynamic graphics produce equivalent learning gains for children learning from a multimedia science lesson](static-dynamic-graphics-equivalent-gains.md) — related
 - [Students strongly prefer short, single-topic voiceovers with embedded formative quizzes and a provided script](voiceover-design-preferences.md) — related
+- [The dynamic-over-static advantage appears when both formats are presented on the same medium (computers), and reverses when media differ between formats](media-comparison-moderates-dynamic-static-effect.md) — related

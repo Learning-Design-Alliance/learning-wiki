@@ -53,3 +53,4 @@ Authors' report of self-reported prior-year procedure counts in the Discussion, 
 - [Although 65.0% of early-career bariatric surgeons currently perform endoscopies, annual procedural volumes remain low](low-endoscopic-practice-volume-young-surgeons.md) — related
 - [Improved one-year ratings cannot be attributed to SBPT retention because superimposed clinical training likely masked skill decay](delayed-gains-confounded-by-clerkship-training.md) — related
 - [Most final-year medical students fail to retain minimum passing standards on multiple simulation-taught clinical skills 12–24 months after initial training](skills-decay-unannounced-retest-12-24-months.md) — related
+- [Retention at performance benchmarks is mixed: about 85% of participants maintained benchmarks at 12 months in two studies, while only 54.5% did in another](benchmark-retention-mixed-at-12-months.md) — related

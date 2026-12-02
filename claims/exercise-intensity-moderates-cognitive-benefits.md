@@ -91,3 +91,6 @@ Narrative review describing a treadmill-walking study in individuals with Down s
 - [PA–cognition and PA–academic performance pathways differed by ethnicity: significant for New Zealand European students, non-significant for non-New Zealand European students](pa-pathways-ethnicity-subgroup.md) — related
 - [Acute physical exercise improves cognitive control of attention in preadolescent children](acute-exercise-improves-attention-children.md) — related
 - [Cognitively engaging physical activity shows tentative benefits for executive function, but acute-study evidence is equivocal](cognitively-engaging-exercise-ef-mixed-evidence.md) — related
+- [Acute bouts of moderate-to-vigorous PA have transient cognitive benefits during the post-recovery period, with strong evidence](acute-pa-transient-cognitive-benefits.md) — related
+- [Executive function is the most consistent cognitive domain affected by PA, though this may reflect assessment prioritization](executive-function-most-consistent-pa-domain.md) — related
+- [Evidence is insufficient to determine optimal PA dose parameters (volume, duration, frequency, intensity) for cognitive improvements](insufficient-evidence-optimal-pa-dose.md) — related

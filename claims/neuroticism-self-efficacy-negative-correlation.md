@@ -51,3 +51,4 @@ Exploratory correlational analysis in the same cohort. The study reports "a subs
 - [Comfort in group learning settings is negatively associated with neuroticism after Bonferroni correction](comfort-group-learning-negative-neuroticism-correlation.md) — related
 - [A composite neuroticism plus self-efficacy variable shows the highest negative correlation with comfort in group learning settings](composite-neuroticism-self-efficacy-highest-comfort-correlation.md) — related
 - [Student-reported teacher neuroticism negatively predicts student performance self-efficacy, with effects that differ across mathematics and English](teacher-neuroticism-predicts-performance-self-efficacy.md) — related
+- [Neuroticism is negatively related to academic satisfaction (corrected mean correlation –.369)](neuroticism-academic-satisfaction-negative.md) — related

@@ -54,3 +54,4 @@ Chi-square comparison of the study's Arabic dataset against a question-weighted 
 - [GPT-4 achieves a pooled MCQ accuracy of 81% on medical licensing examinations, significantly surpassing GPT-3.5's 58%](gpt4-81-percent-pooled-accuracy-surpasses-gpt35.md) — related
 - [LLMs perform worse on dental licensing examinations than on medical licensing examinations](llms-perform-worse-dental-than-medical-licensing-exams.md) — related
 - [The authors report that ChatGPT-3.5 cannot be considered a reliable primary tool for Arabic-language medical exam preparation at the time of writing](chatgpt-not-reliable-arabic-exam-preparation.md) — related
+- [ChatGPT achieves an overall integrated accuracy of 56% in answering medical questions across 17 pooled studies](chatgpt-pooled-medical-accuracy-56-percent.md) — related

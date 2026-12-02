@@ -50,3 +50,4 @@ Descriptive preference ratings from the online survey (n = 233) on presentation 
 - [HCPs prefer e-learning content presented as written information combined with graphic presentations over spoken formats](written-graphic-presentation-preferred-pro-course.md) — related
 - [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
 - [Healthcare professionals rated the e-learning resource as useful, easy to use and relevant to practice, and about one-third reported applying it in clinical practice at 4 weeks](elearning-usefulness-usability-ratings.md) — related
+- [Educational benefits of ChatGPT in health care disciplines were mentioned in seven records (11.7%), including clinical vignette generation and personalized learning](chatgpt-education-benefits-seven-records.md) — related

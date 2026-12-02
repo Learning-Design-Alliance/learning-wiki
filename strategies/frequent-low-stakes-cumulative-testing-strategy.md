@@ -66,6 +66,7 @@ The commentary recommends that instructors "use frequent, low-stakes, cumulative
 - [Shift exams from almost 100% multiple-choice to a 50% MC / 50% open-ended mix to diversify reasoning structure](fifty-fifty-mc-oe-exam-mix-strategy.md)
 - [Give students practice with the long-menu format during the term before a graded examination](lm-format-practice-before-exam.md)
 - [Adopt programmatic assessment to diversify assessment and reduce reliance on high-stakes final examinations](programmatic-assessment-reduces-high-stakes-reliance.md)
+- [Provide retrieval practice with both multiple-choice and short answer formats, matching final test format, regardless of precise timing](retrieval-practice-classroom-implementation-recommendations.md)
 
 ## Examples
 -

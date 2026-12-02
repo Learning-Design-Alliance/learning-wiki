@@ -65,3 +65,4 @@ Descriptive analysis of an anonymous Qualtrics survey of 66 students (19 pre-cli
 - [In one woman's interview account, recognition from a peer teaching assistant and from the students she later taught as a peer teacher improved her sense of belonging and self-efficacy in physics-adjacent courses](recognition-boosts-belonging-self-efficacy-women-physics.md) — related
 - [Nearly all students reported a better sense of which outreach product types suit them personally, though three did not feel confident designing and implementing products](better-sense-of-suitable-outreach-formats.md) — related
 - [Peer mentorship helps women in physics engage with their physics community and fosters a sense of belonging](peer-mentorship-belonging-physics-community.md) — related
+- [Peer-teaching has beneficial effects on student-teacher learning outcomes](peer-teaching-benefits-student-teachers.md) — related

@@ -54,3 +54,4 @@ Single-group pre/post natural experiment with seven rTEE-naive emergency physici
 - [One year after training, participants reported greater comfort with the three guideline-recommended rTEE views than with all eight views, and comfort correlated with simulator performance](rtee-comfort-correlates-performance.md) — related
 - [Simulator training was most frequently used by medical students (41.1%) and physicians in further education (32.5%)](simulator-use-mostly-students-trainees.md) — related
 - [After 365 days of nonuse, average performance on a skill decays by nearly a full standard deviation (d = -0.92)](skill-decay-365-days-nonuse-d-092.md) — related
+- [Trainees rarely reach proficiency in adherence or skill after EBP training, even with gold-standard training](proficiency-adherence-skill-rarely-reached.md) — related

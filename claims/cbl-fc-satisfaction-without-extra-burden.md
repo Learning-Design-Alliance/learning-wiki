@@ -73,3 +73,4 @@ The Grade 5 questionnaire results showed the same pattern: higher satisfaction i
 - [Students reported higher pre-class burden with FC+CBL but no increase in in-class pressure relative to LBC](fc-cbl-pre-class-burden-not-in-class-pressure.md) — reports the opposite
 - [Time spent preparing for the exam did not differ significantly between flipped classroom and lecture-based students](flipped-classroom-no-study-hours-difference.md) — related
 - [Students spent more time preparing all learning objectives under PBL 2.0, but less or equal time on their own assigned objective](pbl2-0-more-preparation-time-all-objectives.md) — related
+- [K-12 student attitudes toward flipped classrooms are mixed: generally satisfied, but some studies report significantly lower satisfaction than traditional classrooms](k12-flipped-classroom-attitude-mixed.md) — related

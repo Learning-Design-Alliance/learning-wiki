@@ -52,3 +52,4 @@ Pearson correlation (FDR-corrected) between behavioral improvement and EEG featu
 - [Exploratory analysis finds moderate-magnitude correlation between fast spindle-slow oscillation coupling strength and retention of no-feedback retrieval-practice items](fast-spindle-so-coupling-correlates-nrp-retention.md) — related
 - [Cortical delta oscillations during slow-wave sleep support declarative memory consolidation](delta-sws-declarative-consolidation.md) — related
 - [Hippocampal sharp-wave ripples during SWS and waking support memory consolidation and spatial task performance](swr-replay-supports-consolidation-and-spatial-memory.md) — related
+- [TMR influences declarative memory, skill learning, and other learning types, but not conditioning](tmr-learning-type-moderator.md) — related

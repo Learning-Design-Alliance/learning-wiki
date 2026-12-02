@@ -71,3 +71,5 @@ Spindle power comparisons: the personalized TMR group exceeded CNT in both the A
 - [Cortical delta oscillations during slow-wave sleep support declarative memory consolidation](delta-sws-declarative-consolidation.md) — related
 - [Hippocampal sharp-wave ripples during SWS and waking support memory consolidation and spatial task performance](swr-replay-supports-consolidation-and-spatial-memory.md) — related
 - Auditory training uses electronically modified music and language to stimulate auditory pathways and enhance auditory processing ability. — related
+- [Focal analyses: NREM TMR significantly benefits spatial memory, associative learning, language acquisition, skill learning, and cognitive bias modification, but not false memories or fear extinction](tmr-focal-analyses-nrem-domains.md) — related
+- [TMR effectiveness depends on cueing stage: significant for N2 and SWS, not for REM, unsupervised cueing, or wakefulness](tmr-cueing-stage-nrem-effective-rem-wake-not.md) — related

@@ -53,3 +53,5 @@ Meta-analysis of WM training in typically developing children found a robust nea
 - [Computer-based training reliably improves children's working memory and reasoning, but computerized training has not succeeded in improving 4- to 6-year-olds' inhibitory control](computerized-training-wm-reasoning-not-young-inhibition.md) — related
 - [Transfer from computer-based working-memory and reasoning training in children is narrow: gains stay within the trained domain](narrow-transfer-computerized-ef-training.md) — related
 - [Working memory training improves children's working memory performance relative to an adaptive control group, immediately and at 3 months](wm-training-near-transfer-adaptive-control-children.md) — related
+- [Control-group type (active vs. passive) slightly but significantly moderates n-back training transfer, with passive-control estimates higher](control-group-type-moderates-nback-transfer.md) — reports the opposite
+- [N-back training produces only a small transfer effect to structurally different working memory tasks](nback-training-small-transfer-other-wm-tasks.md) — a narrower finding that bears on this claim

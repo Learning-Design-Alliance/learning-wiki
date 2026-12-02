@@ -55,3 +55,4 @@ Meta-analytic synthesis across 159 studies and 194 independent samples (N = 81,6
 - [Low-achieving students show a stronger tendency to use self-handicapping strategies](self-handicapping-achievement-mean-correlation.md) — related
 - [Reliability of the self-handicapping scale is a significant moderator: higher scale reliability accompanies stronger negative correlations](scale-reliability-moderates-self-handicapping-correlation.md) — related
 - [Self-handicapping decreases effort to protect self-worth, in contrast to defensive pessimism](self-handicapping-versus-defensive-pessimism.md) — related
+- [Neuroticism is negatively related to academic satisfaction (corrected mean correlation –.369)](neuroticism-academic-satisfaction-negative.md) — related

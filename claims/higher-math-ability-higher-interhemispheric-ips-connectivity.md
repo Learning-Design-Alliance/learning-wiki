@@ -48,3 +48,4 @@ Whole-brain HLM analysis using each child's average WIAT-II NumOps score as a be
 - [Arithmetic task accuracy increases and reaction time decreases with age while age-normed math ability remains stable](arithmetic-task-performance-improves-with-age.md) — related
 - [Left IPS connectivity with right IPS, superior parietal lobule, and fusiform gyrus increases over childhood](ips-posterior-connectivity-increases-longitudinally.md) — related
 - [Age-related increases in IPS connectivity are specifically related to math, not reading, skills](ips-connectivity-specific-to-math-not-reading.md) — related
+- [Per TCO, hemisphere dominance in children's math follows a right-left-right pattern: right hemisphere for automatized (easy) or over-capacity (too difficult) processing, left for novel demand within mental-attentional capacity](md-mc-tradeoff-right-left-right-dominance.md) — related

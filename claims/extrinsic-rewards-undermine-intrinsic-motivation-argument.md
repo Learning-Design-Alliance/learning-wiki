@@ -68,3 +68,4 @@ The essay's 'Learning Motivation' section reports, citing Deci, Koestner & Ryan 
 - [Restrictive digital-use policies may reduce short-term exposure while doing less to build long-term self-regulatory capacity](restrictive-policies-reduce-exposure-not-capacity.md) — related
 - [Parental or teacher supervision (mean 4.22) and peer support (mean 4.30) are among the stronger self-reported motivators of Kazo District students, while external rewards (mean 3.85) are weaker](kazo-supervision-and-peer-support-motivate.md) — related
 - [Overreliance on extrinsic rewards may diminish intrinsic interest, known as the overjustification effect](overreliance-extrinsic-rewards-undermines-intrinsic-motivation.md) — possibly the same claim (merge candidate)
+- [Gamification may backfire when competition or rewards shift attention and motivation away from the learning task](gamification-attention-shift-overjustification-caution.md) — a narrower finding that bears on this claim

@@ -66,3 +66,4 @@ Moderator analyses tested gender, age, grade level, publication status, publicat
 - [Cultural value moderates engagement–achievement correlations: Eastern students higher for overall, emotional, and cognitive engagement; the behavioral comparison is printed inconsistently](cultural-value-moderates-engagement-achievement.md) — related
 - [Student location significantly moderates the BFLPE, which is strongest in Asia (β = −0.35) and weakest in North America (β = −0.20)](bflpe-moderated-by-student-location.md) — related
 - [The negative math anxiety-performance link is strongest in studies with Asian samples and weakest in studies with European samples](geographic-region-moderates-math-anxiety-performance.md) — related
+- [Country of origin moderates the validity of Extraversion for college grades, with substantial positive validity only for East Asian studies](country-moderates-extraversion-grades-validity.md) — related

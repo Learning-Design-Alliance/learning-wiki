@@ -77,3 +77,6 @@ Secondary frequency-band analysis dividing the 0.38–20.35 Hz spectrum into six
 - [Full word-pair cues can promote rather than disrupt reactivation when delivered with sufficient spacing and during stable NREM sleep](full-pair-cues-effective-under-boundary-conditions.md) — related
 - [Lower pre-sleep performance predicts larger TMR memory benefit in night 3](negative-presleep-performance-tmr-benefit-correlation.md) — related
 - [In the whole sample, home TMR benefits vocabulary memory only across the third night, for both remembered and newly gained words](tmr-night3-only-benefit-home.md) — related
+- [TMR effectiveness depends on cueing stage: significant for N2 and SWS, not for REM, unsupervised cueing, or wakefulness](tmr-cueing-stage-nrem-effective-rem-wake-not.md) — related
+- [Sleep TMR produces a small-to-moderate overall improvement in memory (Hedges' g=0.29)](tmr-overall-sleep-effect-g-029.md) — related
+- [TMR effects depend on outcome measure: significant for recall and behavioral performance, not for recognition, SCR, or subjective ratings](tmr-outcome-measure-moderator.md) — related

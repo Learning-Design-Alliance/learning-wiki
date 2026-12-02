@@ -100,3 +100,5 @@ The review attributes longitudinal findings to named recent investigations: Baug
 - [A single-day workshop increases STEM career interest only with small effect sizes, suggesting one-off interventions are insufficient to shift long-term career trajectories](one-day-workshop-small-career-interest-effects.md) — a narrower finding that bears on this claim
 - [Communication practice improvements were statistically significant but small](hds-communication-improvements-significant-but-small.md) — related
 - [Communication areas that were not taught, or taught inconsistently between lecturers, remained insufficient after the course](untaught-communication-items-remained-insufficient.md) — a narrower finding that bears on this claim
+- [The implicit-measure-change literature consists mostly of brief, single-session manipulations producing short-term changes](brief-single-session-manipulations-dominant.md) — related
+- [Long-term effects of peer-teaching during medical school remain poorly understood due to short follow-up durations](peer-teaching-long-term-effects-unknown.md) — related

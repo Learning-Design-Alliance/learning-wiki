@@ -81,3 +81,4 @@ Moderator analysis (Table 5) of intervention duration across subgroups: 0–8 we
 - [A personality- and emotion-adaptive GenAI content system produced higher task completion and study duration in a 200-student quasi-experiment](page-system-personality-emotion-adaptive-quasi-experiment.md) — related
 - [Shorter flipped interventions (1–10 weeks) yield larger effects than longer interventions (over 10 weeks)](shorter-flipped-intervention-larger-effect.md) — related
 - [Shorter interventions (15 hours or less) show significantly larger mean effects than interventions of 26 hours or more](shorter-interventions-larger-effects.md) — reports the opposite
+- [Long AWE interventions show a large significant effect while short interventions show a small non-significant effect, but the difference is not statistically significant](awe-treatment-duration-moderator.md) — related

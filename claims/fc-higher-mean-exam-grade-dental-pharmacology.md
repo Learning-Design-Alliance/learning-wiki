@@ -60,3 +60,4 @@ Retrospective cohort comparison of exam results: 97 FC students (2021–2022) ve
 - [Flipped classroom students scored significantly higher on the post-test than traditional lecture-based students in a pharmacology module](flipped-classroom-higher-posttest-scores-gondar.md) — related
 - [Pharmacology, theoretical semiology, and pathology scores rose from pre-test to post-test after e-learning in one uncontrolled pre-post study (P < 0.001)](e-learning-significant-theoretical-course-gains.md) — related
 - [Short-time chapter-based mid-semester assessments are associated with significantly higher mid-exam pass rates than long-time unit-based assessments](chapter-based-short-time-mid-exams-higher-pass-rate.md) — related
+- [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — related

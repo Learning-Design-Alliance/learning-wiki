@@ -60,6 +60,7 @@ The article recommends that nursing managers adopt targeted interventions to red
 - [Provide targeted, structured learning strategies — mentorship and peer learning — for ICU nurses with low autonomous learning capacity](targeted-strategies-low-autonomous-learning-nurses.md)
 - [Improve nurses' narrative medicine competence through systematic training in listening, reading, questioning, writing and reflection, plus workload and scheduling changes](systematic-narrative-nursing-training-strategy.md)
 - [Nursing managers should reduce workload, improve employment status, and provide quality in-service education to improve nurses' clinical competence](manager-strategies-improve-nurse-clinical-competence.md)
+- [Strengthen organisational support for teachers through professional workshops, intervention and training programmes, workload review, and socioemotional competence enhancement](organisational-support-teacher-wellbeing-strategy.md)
 
 ## Examples
 -

@@ -83,6 +83,7 @@ Based on the review's findings that distress and burnout hinder performance whil
 - [Provide structured, multi-layered university support programmes combining curricular structuring, mentoring, psychosocial support and financial support for quota-admitted students](structured-multilayered-support-rdq-students.md)
 - [Joint psychological, behavioral and academic support interventions targeting social anxiety and social media addiction to improve academic engagement](joint-intervention-social-anxiety-sma-engagement.md)
 - [Deploy multifaceted preventive measures — extracurricular activities, stressor reduction, social support, and community service — to reduce medical student burnout](multifaceted-burnout-prevention-medical-students.md)
+- [Strengthen organisational support for teachers through professional workshops, intervention and training programmes, workload review, and socioemotional competence enhancement](organisational-support-teacher-wellbeing-strategy.md)
 
 ## Examples
 -

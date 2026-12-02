@@ -53,3 +53,4 @@ Authors' interpretation in the Discussion, comparing their observed 60% proficie
 - [In CRT training, proficiency-based progression demonstrated superiority over traditional simulation in which proficiency benchmarks were optional](pbp-superiority-crt-training.md) — related
 - [Robotic simulation training improves surgical skill acquisition, with progressive competency-based training raising competence rates in junior residents](robotic-simulation-competency-training.md) — related
 - [Time to reach proficiency rises progressively as training deviates from full PBP methodology](training-time-rises-as-pbp-adherence-declines.md) — related
+- [A systematic review and meta-analysis synthesizes prospective, randomized, and blinded clinical studies of proficiency-based progression simulation training using objective performance metrics](systematic-review-meta-analysis-pbp-objective-metrics.md) — related

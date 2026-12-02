@@ -73,3 +73,4 @@ Spearman rank correlation between comprehension accuracy and overall tART print 
 - [Shared topic distributions of reading experience predict shared neural activity in DMN regions during narrative reading, but only among high-exposure readers](shared-reading-experience-dmn-alignment-high-exposure.md) — related
 - [Participants reported greater print exposure in fiction topics than non-fiction topics across the whole sample and both exposure groups](fiction-exposure-exceeds-nonfiction-exposure.md) — related
 - [Print exposure measured with the tART correlates strongly with self-reported topic-specific reading frequency](tart-correlates-self-reported-reading-exposure.md) — related
+- [Narrative texts are better recalled and comprehended than expository texts, with an average advantage of just over half a standard deviation](narrative-advantage-over-expository-meta-analysis.md) — reports the opposite

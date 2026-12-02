@@ -249,3 +249,4 @@ Responding directly to Cameron and Pierce's (1994) conclusion that the undermini
 - [Overreliance on extrinsic rewards may diminish intrinsic interest, known as the overjustification effect](overreliance-extrinsic-rewards-undermines-intrinsic-motivation.md) — a broader claim this one bears on
 - [Physical effort can be inherently rewarding: people sometimes exert more effort than required and training reduces effort-cost sensitivity](physical-effort-can-be-inherently-rewarding.md) — related
 - [Rewarding effort produced weaker, mixed far-transfer: increased hard-task choice on an unrewarded updating task versus performance rewards, with only anecdotal evidence versus neutral](far-transfer-updating-task-mixed.md) — related
+- [Gamification may backfire when competition or rewards shift attention and motivation away from the learning task](gamification-attention-shift-overjustification-caution.md) — a broader claim this one bears on

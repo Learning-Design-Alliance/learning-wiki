@@ -67,3 +67,4 @@ The article's operational definition of interactive engagement, stated as a theo
 - [Students in both sections reported that reviewing with a partner would be more helpful for their learning than studying alone](students-prefer-partner-review.md) — related
 - [Communicative competence is a threshold concept, not mastery of communication](communicative-competence-threshold-concept-aac.md) — related
 - [Student control scores show preliminary support for correlation with agreement scores in student-robot dialogue](control-score-agreement-score-correlation-preliminary.md) — related
+- [Interaction mode moderates the INS-learning-outcome relationship: high turn-taking frequency yields a significant pooled correlation](high-turn-taking-mode-moderates-ins-outcome-relation.md) — a narrower finding that bears on this claim

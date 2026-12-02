@@ -26,7 +26,8 @@ A predefined skill taxonomy classifying courses by emphasis on core quantum topi
 - [U.S. quantum master's programs share a common foundation in quantum theory but diverge substantially in how applied, computational, experimental, and specialized skills are integrated.](../claims/heterogeneous-us-quantum-masters-landscape.md) [+M]
 
 ## Related Research Methods
--
+
+- [Seven-category topic taxonomy for classifying STEM education research](seven-category-topic-taxonomy-for-classifying-stem-education-research.md)
 
 ## Key Sources
 - Tunde Kushimo, Bradley Holt, Muhammad Talal. (2026). Program-Level Curriculum Analysis of U.S. Quantum Master’s Degrees; Implications for Workforce Preparation. https://arxiv.org/abs/2606.00841

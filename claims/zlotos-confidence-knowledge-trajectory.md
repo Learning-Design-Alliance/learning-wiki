@@ -121,3 +121,5 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [A 3-week IMID core course significantly increased mid-level practitioners' clinical competence, and improvement persisted through 24 weeks of boost courses and distance learning](imid-core-course-increased-clinical-competence.md) — related
 - [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — related
 - [The knowledge advantage of adaptive training persists at 6-week follow-up with no detectable decay](adaptive-training-knowledge-advantage-persists-six-weeks.md) — related
+- [Despite decline from post-simulation levels, delayed procedural skill scores remain significantly above pre-simulation baseline](delayed-scores-above-baseline.md) — related
+- [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — a narrower finding that bears on this claim

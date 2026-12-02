@@ -54,3 +54,4 @@ Descriptive bivariate correlation analyses in the French panel of 8934 students 
 - [Self-regulation level (low/medium/high) differentially predicts self-efficacy, procrastination and achievement, with family socio-educational level also affecting achievement](sr-level-by-family-level-anova-achievement.md) — related
 - [Self-efficacy is positively correlated with academic achievement](self-efficacy-positively-correlated-academic-achievement.md) — related
 - [The association between birth length and school performance is stronger in low and intermediate family socio-economic position families than in high SEP families](birth-length-stronger-low-sep.md) — related
+- [Some students transform early socio-economic disadvantage into better academic performance, described as educational resilience](educational-resilience-ses-disadvantage.md) — related

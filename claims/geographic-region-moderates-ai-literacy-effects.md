@@ -72,3 +72,5 @@ Moderator analysis in the three-level meta-analysis testing five regions. Europe
 - [Total DREEM scores differ by nationality, with Asian students scoring significantly higher than Middle Eastern and North American students](nationality-differences-dreem-scores.md) — related
 - [Regional AI development is independently associated with higher student AI literacy but does not moderate the readiness–literacy association](regional-ai-development-contextual-advantage-no-moderation.md) — related
 - [Study location has significant moderating effects on the effectiveness of MR interventions at grade level](location-moderates-mr-effectiveness-asia-europe-usa.md) — related
+- [Country of origin moderates the validity of Extraversion for college grades, with substantial positive validity only for East Asian studies](country-moderates-extraversion-grades-validity.md) — related
+- [The effect of embodied learning does not vary significantly across regions](embodied-learning-region-null-moderator.md) — related

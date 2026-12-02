@@ -72,3 +72,4 @@ Subgroup analysis for large classes (>50 students) found no statistically signif
 - [SEM shows a small positive effect on cognitive outcomes and a moderate positive effect on non-cognitive outcomes](sem-cognitive-noncognitive-dimension-effects.md) — related
 - [SEM intervention frequency of two lessons per week is optimal; no significant effect above two lessons per week](sem-frequency-moderator.md) — related
 - [SEM is effective for students without prior SEM experience](sem-novice-experience-moderator.md) — related
+- [Embodied intervention groups with more than 50 participants show the best effect on learning performance](embodied-learning-sample-size-moderator.md) — reports the opposite

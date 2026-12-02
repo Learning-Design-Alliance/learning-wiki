@@ -83,3 +83,4 @@ Same questionnaire's lower-agreement items: adequate time to view videos (Q2, 78
 - [Students strongly accept instructional videos as supplementary learning material and desire more of them](high-acceptance-instructional-videos-medical-students.md) — related
 - [Students hold positive attitudes towards e-learning that do not change over the course, yet continue to regard face-to-face lectures as the basis of their education](positive-e-learning-attitudes-lectures-still-basis.md) — related
 - [Pre-service English language teachers report generally positive perceptions of a flipped statistics classroom](flipped-classroom-positive-perceptions-pre-service-english-teachers.md) — related
+- [K-12 student attitudes toward flipped classrooms are mixed: generally satisfied, but some studies report significantly lower satisfaction than traditional classrooms](k12-flipped-classroom-attitude-mixed.md) — a broader claim this one bears on

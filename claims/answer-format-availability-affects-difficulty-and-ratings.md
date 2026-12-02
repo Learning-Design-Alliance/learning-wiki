@@ -108,3 +108,4 @@ Regressions predicting perceived task difficulty by relative item difficulty sep
 - [Constructed response formats sharply reduce White–Black subgroup differences on cognitive ability tests relative to multiple choice](constructed-response-reduces-white-black-differences.md) — related
 - [Turkish TIMSS 2015 students found open-ended mathematics items more difficult than multiple-choice items at both grade levels](open-ended-items-more-difficult-than-multiple-choice-timss-2015-turkey.md) — reports the opposite
 - [Test format moderates the gender difference: multiple-choice items predict relatively better male performance, short-answer and open-ended items relatively better female performance](problem-type-moderates-gender-difference.md) — related
+- [ChatGPT-3.5's performance was largely unaffected by question format, but it did poorly on critical-thinking questions](chatgpt-performance-unaffected-question-format.md) — related

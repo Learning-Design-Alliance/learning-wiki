@@ -48,3 +48,4 @@ Cross-sectional cohort comparison using the Dundee Ready Education Environment M
 - [Medical students graded under criterion-referenced honors/pass/fail grading scored higher on the Basic Medical Science Examination than students graded under norm-referenced A–F grading](honors-pass-fail-higher-basic-medical-science-exam-scores.md) — related
 - [Students under honors/pass/fail grading reported higher intrinsic motivation than students under A–F grading](honors-pass-fail-higher-intrinsic-motivation.md) — related
 - [Learning environment perceptions and intrinsic motivation serially mediated the relationship between grading system and academic performance, while neither mediated it alone](serial-mediation-perceptions-then-motivation-grading-performance.md) — related
+- [A change from graded to pass/fail grading was associated with improved student well-being, while seeking honours increased stress](pass-fail-grading-improves-wellbeing.md) — related

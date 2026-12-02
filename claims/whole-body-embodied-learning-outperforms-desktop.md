@@ -47,3 +47,5 @@ The review attributes this whole-body movement study to Lindgren and Johnson-Gle
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [Amount of sensorimotor engagement, target language, proficiency, and type of embodied interaction do not significantly moderate embodied vocabulary learning effects](non-significant-moderators-embodied-vocabulary.md) — related
 - [Learning in immersive VR produces higher self-reported presence, agency, location, body ownership, and embodied learning than learning via a PC screen](vr-higher-presence-agency-embodied-learning-than-pc.md) — related
+- [High-level embodied learning has a greater effect than low-level embodied learning](embodied-learning-level-moderator.md) — related
+- [Embodied learning has a moderately positive effect on students’ learning performance (g = 0.406)](embodied-learning-moderate-positive-effect.md) — a broader claim this one bears on

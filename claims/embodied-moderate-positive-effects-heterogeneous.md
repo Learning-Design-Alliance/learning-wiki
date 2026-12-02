@@ -44,3 +44,4 @@ The review's synthesis of recent meta-analyses indicates "embodied approaches yi
 
 ## Related Claims
 - [Meta-analyses of physical activity effects on youth cognition and academic performance show small effect sizes (0.1–0.3) with substantial heterogeneity](pa-metaanalyses-small-effects-high-heterogeneity.md) — related
+- [Embodied learning has a moderately positive effect on students’ learning performance (g = 0.406)](embodied-learning-moderate-positive-effect.md) — a narrower finding that bears on this claim

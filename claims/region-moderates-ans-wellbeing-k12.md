@@ -55,3 +55,4 @@ Mixed-effects meta-regression within the K-12 meta-analysis testing study region
 - [Total DREEM scores differ by nationality, with Asian students scoring significantly higher than Middle Eastern and North American students](nationality-differences-dreem-scores.md) — related
 - [Nationality and publication status moderate mastery-based goal–performance correlations; age and sex do not](nationality-publication-moderate-mastery-goals.md) — related
 - [Cultural value moderates engagement–achievement correlations: Eastern students higher for overall, emotional, and cognitive engagement; the behavioral comparison is printed inconsistently](cultural-value-moderates-engagement-achievement.md) — related
+- [Country of origin moderates the validity of Extraversion for college grades, with substantial positive validity only for East Asian studies](country-moderates-extraversion-grades-validity.md) — related

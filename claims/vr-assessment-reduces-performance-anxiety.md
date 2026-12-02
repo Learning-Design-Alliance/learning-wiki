@@ -48,3 +48,4 @@ Participant account in the Theme 4 results section: a nursing FGD participant at
 - [High-tech VAD equipment made some participants feel under observation and stressed, and viewing recorded mistakes before teammates was seen as critical in both VAD forms, a potential threat to psychological safety](vad-stress-psychological-safety-threat.md) — related
 - [Student anxiety under remote proctoring is mixed: some students report reduced anxiety from home comfort and no travel, while others face anxiety from connectivity issues and fear of wrongful accusations](mixed-anxiety-remote-proctored-exams.md) — related
 - [Student teachers viewed delayed video-based feedback favorably, citing reduced anxiety and comfort, but noted technical and observational limitations](social-validity-delayed-video-feedback.md) — related
+- [Open-book assessment was reported by most participants as less stressful than closed-book assessment](open-book-assessment-less-stressful.md) — related

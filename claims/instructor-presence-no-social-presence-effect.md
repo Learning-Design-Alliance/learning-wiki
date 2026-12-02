@@ -50,3 +50,5 @@ Experiment 2 (219 participants, three-item social presence scale adapted from So
 - [Prior-knowledge ratings differed between instructor-presence conditions in both experiments, complicating interpretation of the Experiment 1 transfer effect](prior-knowledge-differences-instructor-presence.md) — related
 - [Temporary instructor presence on lecture slides did not enhance retention or transfer learning outcomes across two preregistered experiments](temporary-instructor-presence-no-learning-benefit.md) — related
 - [Recent studies of adaptive systems report improvements in perceived learning, motivation, and satisfaction](adaptive-systems-improve-perceived-learning-motivation.md) — reports the opposite
+- [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](instructor-presence-cognitive-outcomes-inconclusive.md) — related
+- [Findings on social presence and parasocial interaction from instructor presence are inconclusive](instructor-presence-social-outcomes-inconclusive.md) — possibly the same claim (merge candidate)

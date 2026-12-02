@@ -51,3 +51,4 @@ Weighted least-squares multiple regression on corrected correlations, with acade
 - [Academic performance correlates significantly with the FFM dimensions Agreeableness, Conscientiousness and Openness, with Conscientiousness showing a medium-sized effect](ffm-personality-correlates-academic-performance.md) — related
 - [Most variation between samples in personality-academic performance correlations is systematic heterogeneity rather than random sampling error](personality-performance-correlations-heterogeneous.md) — related
 - [Agreement between academic-performance and work-performance personality correlations increases as academic level rises](personality-work-academic-similarity-rises-with-level.md) — related
+- [Conscientiousness shows substantial, generalizable validity for university grades (corrected mean correlation .269)](conscientiousness-grades-meta-analytic-validity.md) — related

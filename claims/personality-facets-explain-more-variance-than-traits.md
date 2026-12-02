@@ -53,3 +53,4 @@ Same elastic net with 10-fold cross-validation, but using personality facets as 
 - [Combining gaze-based predictions with personality explains 37.50% of intelligence test variance, with significant unique contributions from both; with facets, 38.02%](gaze-plus-personality-combined-prediction.md) — related
 - [Behavioral (gaze) data outperformed Big Five questionnaire data in predicting intelligence test performance, but the article cautions against dismissing self-report measures](behavioral-data-outperformed-questionnaire-data.md) — related
 - [Gaze patterns recorded during a timed intelligence test explain 35.91% of variance in intelligence test scores](gaze-patterns-explain-35-percent-of-intelligence-test-variance.md) — related
+- [Facet-level analyses show only openness to ideas among Openness facets, and four of six Neuroticism facets, have significant validity for grades](facet-level-validity-openness-neuroticism.md) — related

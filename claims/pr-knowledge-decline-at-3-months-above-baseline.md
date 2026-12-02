@@ -91,3 +91,7 @@ Of 17 completers, 13 (76%) completed the 3-month follow-up. Wilcoxon signed-rank
 - [On-line Biostatistics knowledge scores rose from baseline to 3 months (48% to 63%) within the on-line course group](online-biostatistics-knowledge-gain-sustained.md) — related
 - [Understanding declined from immediately after the collaborative exam to the end-of-semester post-understanding self-reflection but remained significantly higher than after the individual exam, in one group with no comparison group](post-review-understanding-retention.md) — related
 - [Concept grouping accuracy declined over the first two retention intervals then leveled off above chance, and research-methods knowledge remained around 75% correct verification with no systematic decline.](grouping-research-methods-retention-patterns.md) — related
+- [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — related
+- [Despite decline from post-simulation levels, delayed procedural skill scores remain significantly above pre-simulation baseline](delayed-scores-above-baseline.md) — related
+- [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — a narrower finding that bears on this claim
+- [Procedural skill performance declines significantly from immediately after simulation to 12 or more months after training](skill-decay-12-months-after-simulation.md) — related

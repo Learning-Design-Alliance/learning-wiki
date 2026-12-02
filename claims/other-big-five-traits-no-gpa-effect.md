@@ -52,3 +52,5 @@ In the OLS results (Table 4), emotional stability is significant only in the spe
 - [Of the Big Five personality traits, only conscientiousness (r = .22) and openness (r = .13) correlate appreciably with mathematics achievement](big-five-traits-correlate-weakly-with-math-achievement.md) — related
 - [Polish PE students have higher GPA, emotional stability, and extroversion than Ukrainian PE students, but the two samples do not differ in academic motivation](polish-ukrainian-pe-gpa-personality-no-motivation-difference.md) — related
 - [Perceived positive personality factors correlate positively with learning outcomes, strongest for conscientiousness and the dialogue-only model](trait-learning-correlations-dialogue-only-strongest.md) — related
+- [Extraversion, Openness to Experience, and Agreeableness show no generalizable validity for college grades](extraversion-openness-agreeableness-no-grades-validity.md) — possibly the same claim (merge candidate)
+- [Conscientiousness shows substantial, generalizable validity for university grades (corrected mean correlation .269)](conscientiousness-grades-meta-analytic-validity.md) — related

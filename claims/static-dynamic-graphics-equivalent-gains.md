@@ -53,3 +53,4 @@ The ANCOVA on molecular properties gain scores found "no effect of Graphics Cond
 - [For transfer, only learners studying collaboratively benefited from animated over static graphics](collaboration-enables-transfer-benefit-of-animation.md) — related
 - [Dynamic slides did not improve knowledge acquisition compared to static slides](dynamic-slides-no-knowledge-benefit.md) — related
 - [The animation advantage is larger when animation is coupled with auditory commentary](animation-advantage-larger-auditory-commentary.md) — reports the opposite
+- [Intelligent tutoring systems and simulations such as dynamic mathematical tools are significantly more beneficial than hypermedia systems](its-simulations-beat-hypermedia.md) — related

@@ -62,3 +62,4 @@ Systematic review per PRISMA of English studies from PubMed, Sportdiscus and Psy
 - [Eight of thirteen reviews concluded physical activity benefits cognitive performance, five reported mixed or inconclusive evidence, and none suggested worse cognition](pa-cognition-eight-beneficial-five-mixed.md) — related
 - [Acute physical exercise improves cognitive control of attention in preadolescent children](acute-exercise-improves-attention-children.md) — reports the opposite
 - [Evidence for beneficial effects of PA interventions on cognitive and overall academic performance in children is currently inconclusive](pa-cognitive-academic-evidence-inconclusive.md) — a broader claim this one bears on
+- [In preadolescent children (6-13 years), PA shows small-to-moderate effects on cognitive and academic outcomes (effect sizes 0.13-0.30)](pa-preadolescent-cognition-small-effects.md) — related

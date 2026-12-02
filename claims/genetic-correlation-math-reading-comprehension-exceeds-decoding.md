@@ -50,3 +50,4 @@ Multivariate genetic model-fitting on the same 5162-pair TEDS twin sample at age
 - [A common genetic factor influences mathematics, word decoding, and reading comprehension, with substantial genetic overlap across all three domains](common-genetic-factor-across-math-and-reading-domains.md) — related
 - [Reading comprehension retains genetic and nonshared environmental influences independent of both mathematics and word decoding](reading-comprehension-genetic-influences-independent-of-decoding-and-math.md) — related
 - [Word decoding is significantly more heritable (.84) than mathematics (.60) and reading comprehension (.64) at age 12](word-decoding-more-heritable-than-math-and-comprehension.md) — related
+- [Within-domain correlations exceed between-domain correlations, supporting overlapping components especially for reading](within-domain-correlations-exceed-between-domain.md) — related

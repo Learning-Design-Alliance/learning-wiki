@@ -67,3 +67,4 @@ In Student C's chat log debugging the probe-setting problem (P6) with an unknown
 - [AI systems giving definitive diagnoses without expressing appropriate uncertainty can reinforce rather than correct misconceptions](ai-definitive-diagnoses-reinforce-misconceptions.md) — a broader claim this one bears on
 - [Students reported positive surprises including near-instant literature synthesis, astronomy knowledge exceeding their own starting background, and ChatGPT diagnosing a code error from a scientific plot alone](llm-positive-surprises-literature-synthesis-plot-debugging.md) — related
 - [Conservers' certainty over conservation is relative: they seldom express feelings of logical necessity, and mere exposure to an opposing answer often suffices for yielding](relative-certainty-necessity-statements-rare.md) — related
+- [ChatGPT-3.5 failed image-based questions and lacked insight and critical thinking](chatgpt-fails-image-questions-lacks-insight.md) — related

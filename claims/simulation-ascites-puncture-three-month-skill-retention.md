@@ -53,3 +53,4 @@ Wilcoxon comparison of ten-step checklist scores for the same learners at the in
 - [In one uncontrolled pre-post study, only 40% of hospitalists achieved passing scores at a mean of 7 months after SBML (40% for LP and 40% for AP)](sbml-skill-decay-hospitalists-7-months.md) — reports the opposite
 - [Self-reported procedural confidence rises immediately after SBML then declines without returning fully to baseline](procedural-confidence-rise-then-decline.md) — related
 - [LP simulation training significantly improves fifth-year medical students' self-assessed theoretical knowledge and confidence in performing LP](lp-simulation-improves-knowledge-confidence.md) — related
+- [Procedural skill performance declines significantly from immediately after simulation to 3 months after training](skill-decay-3-months-after-simulation.md) — reports the opposite

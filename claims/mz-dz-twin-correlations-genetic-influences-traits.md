@@ -69,3 +69,4 @@ ADE twin model (Model 2) variance decomposition (Table 2). For school performanc
 ## Related Claims
 - [In a causal twin model, the putatively causal effects of self-control and grit account for only 4.4% of school performance variance, most of the association being genetic confounding](causal-effects-only-4-percent-school-performance.md) — related
 - [Teacher-rated self-control and grit jointly explain 28.4% of the variance in school performance in standard phenotypic regression](self-control-grit-explain-28-percent-school-performance.md) — related
+- [Procrastination shows sufficient cross-temporal and situational stability to be considered a personality trait](procrastination-trait-stability-test-retest.md) — related

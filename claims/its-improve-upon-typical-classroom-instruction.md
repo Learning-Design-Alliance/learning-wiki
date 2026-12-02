@@ -55,3 +55,4 @@ The review's own summary assertion, stated in its abstract without a printed eff
 - [The introduction reports that the PETAL recursive programming tutor was shown to be highly effective in a 6-week control group study](petal-effective-six-week-control-study.md) — a narrower finding that bears on this claim
 - [Prior studies reported promise for cognitively-based dynamic learning environments in post-secondary mathematics](cognitively-based-environments-promise-postsecondary-math.md) — a narrower finding that bears on this claim
 - [Schools using Carnegie Learning's Cognitive Tutor report improved mathematics performance and increased enjoyment of a previously disliked subject](cognitive-tutor-improved-math-performance.md) — a narrower finding that bears on this claim
+- [Intelligent tutoring systems and simulations such as dynamic mathematical tools are significantly more beneficial than hypermedia systems](its-simulations-beat-hypermedia.md) — related

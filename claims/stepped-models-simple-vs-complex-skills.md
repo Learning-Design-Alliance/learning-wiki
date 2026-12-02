@@ -68,3 +68,4 @@ Narrative review reports that for complex skills including defibrillation, laryn
 - [First-year OB-GYN residents taught with the refined Peyton four-step method score higher on basic skill operation assessments than residents taught with traditional simulation-based instruction](refined-peyton-higher-skill-operation-scores.md) — related
 - [Peyton's four-step approach was superior to standard instruction in a controlled trial of technical skills training](peyton-four-step-superior-controlled-trial.md) — related
 - [Skills lab training effects on procedural skills last longer than traditional 'see one – do one' training](skills-lab-long-term-retention-rct.md) — a narrower finding that bears on this claim
+- [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](peyton-four-step-post-acquisition-skill-acquisition.md) — a narrower finding that bears on this claim

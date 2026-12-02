@@ -56,3 +56,4 @@ School-reported perceptions of individual student losses (Figure 9), a descripti
 - [Most New York charter schools reported decreases in learning time across subjects during closure, with low prior reading proficiency associated with larger ELA/Reading time losses](learning-time-decreases-proficiency-moderation.md) — related
 - [Covid-19 school closures depressed student achievement on average by about 0.19 standard deviations](covid-closures-average-learning-deficit-0-19-sd.md) — related
 - [For Stanford incoming students, two years of COVID-era remote instruction produced no measurable detrimental impact on physics and math preparation](no-covid-detrimental-impact-physics-preparation-stanford.md) — reports the opposite
+- [Seven of eight early Covid-19 studies recorded student learning loss among at least some participants](seven-of-eight-studies-learning-loss.md) — related

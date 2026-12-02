@@ -56,3 +56,7 @@ Random-effects meta-analysis of 23 studies (144 effect sizes) of ChatGPT-3.5 and
 - [GPT-4 achieves a pooled MCQ accuracy of 81% on medical licensing examinations, significantly surpassing GPT-3.5's 58%](gpt4-81-percent-pooled-accuracy-surpasses-gpt35.md) — related
 - [ChatGPT-4's performance on the Japanese National Nursing Examination differs by attached file format, with JPG (26% median) far below text-based formats (87%-94% medians)](file-format-affects-chatgpt-nursing-exam-performance.md) — a narrower finding that bears on this claim
 - [GPT-4o and GPT-4 significantly outperform GPT-3.5 and Google Bard on overall accuracy across four medical licensing examinations](gpt4o-gpt4-outperform-gpt35-bard-medical-licensing-exams.md) — a narrower finding that bears on this claim
+- [ChatGPT achieves a pooled overall accuracy of 0.64 on medical examinations](chatgpt-medical-exam-pooled-accuracy-0-64.md) — related
+- [ChatGPT achieves an overall integrated accuracy of 56% in answering medical questions across 17 pooled studies](chatgpt-pooled-medical-accuracy-56-percent.md) — related
+- [Large language models achieve a pooled overall accuracy of 0.61 on health care examination questions](llm-medical-exam-pooled-accuracy-0-61.md) — a broader claim this one bears on
+- [Pooled LLM examination precision is 0.61 and pooled sensitivity is 1.00, each from only two studies](llm-exam-pooled-precision-sensitivity.md) — related

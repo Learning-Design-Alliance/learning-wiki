@@ -53,3 +53,5 @@ Funnel plot analysis of the 127-study knowledge meta-analysis showed high asymme
 - Baseline knowledge differences between flipped classroom and control groups are small and may inflate final knowledge effect estimates. — related
 - [A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after publication-bias correction](hew-second-order-fc-es-45.md) — related
 - [Publication bias inflates the blended learning effect estimate: trim-and-fill adjusted SMD is 0.41](publication-bias-trim-fill-adjustment.md) — related
+- [Excluding pre-test information inflates the estimated effect of AWE feedback (g = 0.77 vs. g = 0.55)](pretest-adjustment-reduces-awe-effect-estimate.md) — related
+- [Publication-bias-adjusted estimates remain significant but smaller (g=0.13–0.21), with under half of effect sizes individually significant](tmr-publication-bias-adjusted-still-significant.md) — related

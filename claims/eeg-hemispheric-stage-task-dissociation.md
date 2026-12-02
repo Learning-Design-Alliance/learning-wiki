@@ -50,3 +50,4 @@ Topographic hemisphere-wise comparisons of EEG relative PSD across the semester-
 - [In catch trials, large numbers elicit greater right-hemisphere P300 positivity than small numbers](catch-trial-number-hemisphere-p300.md) — related
 - [Printing training increases letter response in right anterior fusiform but produces no change in right posterior fusiform](printing-training-right-fusiform-asymmetric-change.md) — related
 - [Relative PSD shows stage- and task-specific band patterns, including higher high-beta in Stage 3 of labs and quizzes](relative-psd-band-stage-patterns.md) — related
+- [Per TCO, hemisphere dominance in children's math follows a right-left-right pattern: right hemisphere for automatized (easy) or over-capacity (too difficult) processing, left for novel demand within mental-attentional capacity](md-mc-tradeoff-right-left-right-dominance.md) — related

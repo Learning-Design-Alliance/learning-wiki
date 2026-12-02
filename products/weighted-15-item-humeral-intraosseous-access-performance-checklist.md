@@ -28,7 +28,8 @@ A 15-item, clinically weighted observational checklist developed by Ott Thomas e
 - [The weighted IO-access checklist showed substantial overall inter-rater reliability (Randolph's free-marginal multi-rater kappa 0.71)](../claims/io-checklist-reliable-kappa-071.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [20-item, four-section checklist for appraising large language model performance in medicine](20-item-four-section-checklist-for-appraising-large-language-model-performance-in-medicine.md)
 
 ## Key Sources
 - Ott Thomas, Demare Tim, Möhrke Julia, Silber Saskia, Schwab Johannes, Reuter Lukas, Westhphal Ruben, Schmidtmann Irene, Dietz Sven-Oliver, Pirlich Nina, Ziebart Alexander, Engelhard Kristin. (2024). Does an instructional video as a stand-alone tool promote the acquisition of practical clinical skills? A randomised simulation research trial of skills acquisition and short-term retention. BMC Medical Education. https://doi.org/10.1186/s12909-024-05714-6

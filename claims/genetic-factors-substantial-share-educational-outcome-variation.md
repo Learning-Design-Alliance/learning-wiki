@@ -82,3 +82,4 @@ Same Swedish sibling-correlation analyses: "holding constant genetic relatedness
 - [Within monozygotic twin pairs, the twin with more ADHD symptoms scored lower on educational achievement than the co-twin](mz-intrapair-adhd-achievement-differences.md) — a narrower finding that bears on this claim
 - [Shared environmental influence on achievement tapers off at university while remaining substantial for educational choices, consistent with the generalist genes hypothesis](shared-environment-tapers-university-generalist-genes.md) — a narrower finding that bears on this claim
 - [Being in a household with siblings is not systematically related to absences or achievement in the district data, supporting the sibling-sample design](sibling-status-uncorrelated-with-absences-and-achievement.md) — related
+- [Procrastination shows sufficient cross-temporal and situational stability to be considered a personality trait](procrastination-trait-stability-test-retest.md) — related

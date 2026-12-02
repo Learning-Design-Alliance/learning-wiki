@@ -49,3 +49,4 @@ Validation review of 36 videos from three measuring points (t0, t1, t2) of a two
 - [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Primary assessment performance declines significantly between the end of the course and 3–4 months later, but remains above the pre-course level](abcde-performance-declines-but-remains-above-baseline.md) — related
 - [Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method](skill-decline-nearly-all-students.md) — related
+- [Procedural skill performance declines significantly from immediately after simulation to 3 months after training](skill-decay-3-months-after-simulation.md) — related

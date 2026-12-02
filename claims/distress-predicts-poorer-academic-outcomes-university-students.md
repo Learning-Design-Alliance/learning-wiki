@@ -83,3 +83,5 @@ The scoping review's thematic synthesis of empirical studies (RQ3) reports this 
 - [Each one-point increase in K6 psychological distress score is associated with a small but significant increase in incident risk of poor academic performance](k6-per-point-increase-academic-risk.md) — a narrower finding that bears on this claim
 - [Structured-interview admits had lower risk of psychological distress two months after enrollment, but cohorts showed similar stress, anxiety and depression by final year](structured-interview-psychological-distress-transient.md) — related
 - [Higher mindfulness predicts lower odds of stress and depression in multiple logistic regression](mindfulness-predicts-lower-odds-stress-depression.md) — related
+- [Female medical students tend to experience higher assessment stress or anxiety, but the gender effect is inconsistent across studies](gender-effect-assessment-anxiety-inconsistent.md) — related
+- [Academic assessment invokes stress or anxiety among medical students](assessment-invokes-stress-anxiety-medical-students.md) — related

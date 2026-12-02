@@ -57,3 +57,5 @@ Pooled analysis by Kirkpatrick outcome level across the 12 competency-versus-non
 - [Simulation-based training does not significantly improve success rate of procedure completion on patients compared with non-simulation based training](sbt-no-patient-success-benefit-airway.md) — related
 - [Evaluating patient learning is the weakest patient-education competency and the one most responsive to simulation training](evaluating-patient-learning-weakest-simulation-responsive.md) — related
 - [The HUSP simulator enabled students to reach Kirkpatrick level 2 (acquisition of knowledge and skills)](husp-kirkpatrick-level-2.md) — related
+- [Greater clinical variation among simulated cases is associated with improved patient outcomes (pooled effect size 0.46)](clinical-variation-improves-patient-outcomes.md) — related
+- [Simulation versus non-simulation instruction shows a small, non-significant pooled patient benefit (g = 0.36)](simulation-vs-nonsimulation-patient-outcomes-g036.md) — related

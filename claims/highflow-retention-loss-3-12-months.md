@@ -53,3 +53,4 @@ Retention analysis excluding paediatric residents compared post-baseline (n=67) 
 - [Most final-year medical students fail to retain minimum passing standards on multiple simulation-taught clinical skills 12–24 months after initial training](skills-decay-unannounced-retest-12-24-months.md) — related
 - [Students' PVC insertion performance declines significantly in the week after mastery learning, with only 74.5% passing an unannounced retest](pvc-skill-decline-eight-days-after-mastery-learning.md) — a narrower finding that bears on this claim
 - [Half of the attachment's diagnostic-accuracy effect disappears within 12 months, with accuracy dropping to 24%](diagnostic-gain-halved-after-twelve-months.md) — related
+- [Retention at performance benchmarks is mixed: about 85% of participants maintained benchmarks at 12 months in two studies, while only 54.5% did in another](benchmark-retention-mixed-at-12-months.md) — related

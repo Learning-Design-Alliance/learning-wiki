@@ -101,3 +101,4 @@ Descriptive three-way cross-tabulation of guidance, feedback timing, and learner
 - [No individual unigram in think-aloud utterances significantly distinguished correct from incorrect subsequent attempts after multiple-testing correction](unigrams-null-next-attempt-correctness.md) — related
 - [The overall pattern of associations between interaction patterns and AI knowledge outcomes was unlikely to have occurred by chance](correlation-pattern-nonrandom-monte-carlo.md) — related
 - [Exploratory subgroup analyses suggest modality-matched Visual and Kinesthetic learners showed marginal, uncorrected performance improvements](modality-matched-subgroup-marginal-improvements.md) — related
+- [Excluding pre-test information inflates the estimated effect of AWE feedback (g = 0.77 vs. g = 0.55)](pretest-adjustment-reduces-awe-effect-estimate.md) — related

@@ -52,6 +52,7 @@ The article recommends prioritising early detection and treatment of SAD, noting
 ## Related Strategies
 
 - [Strengthen school-based mental health services, special educators and early-detection awareness programmes for depression and learning disorders](strengthen-school-mental-health-and-educator-services.md)
+- [Deliver mental health promotion, prevention and early intervention for adolescent and young-adult onset disorders in secondary schools and colleges](schools-colleges-mental-health-promotion-setting.md)
 
 ## Examples
 -

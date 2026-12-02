@@ -61,3 +61,4 @@ Comparative study of two cohorts of first-year postgraduates at a Chinese medica
 - [Postgraduate trainees' knowledge scores rose from pre- to post-course across all five modules after a multilingual e-learning EBM course, in one uncontrolled pre-post study](e-ebm-course-knowledge-gain-all-modules.md) — related
 - [A clinically integrated e-learning EBM course produces knowledge gains not statistically different from an equivalent lecture-based course among postgraduate trainees](elearning-ebm-knowledge-gain-not-significant-vs-lectures.md) — related
 - [Online eLearning produces significantly higher knowledge gains than traditional learning in a minority of trials, with most trials showing no significant difference](online-elearning-knowledge-gains-mixed.md) — related
+- [The presence of exercises in blended courses is associated with larger knowledge gains than courses without exercises](exercises-yield-larger-effects.md) — related

@@ -52,3 +52,4 @@ Self-reported social media use among the 17 intervention participants across bas
 - [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Fear of childbirth decreased immediately after wearable birth simulation across all groups, then rose again during follow-up](simulation-temporarily-reduced-childbirth-fear.md) — related
 - [Maximum scores declined after primary intervention except in fluidity and speed, which rose significantly](max-scores-decline-except-fluidity-speed.md) — related
+- [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — a narrower finding that bears on this claim

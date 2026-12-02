@@ -50,3 +50,4 @@ Domain-level scoring of the 24 tools by two independent reviewers in the scoping
 - [Validity evidence for procedure-specific orthopaedic surgery assessment tools is low, with total scores ranging from 1 to 9 of a maximum of 15](orthopaedic-procedure-specific-tools-low-validity-evidence.md) — a broader claim this one bears on
 - [Overall validity of eye-tracking measures of learning in IVR is limited, averaging 1.93 of 4, with data quality the weakest component](ivr-eye-tracking-overall-validity-limited.md) — related
 - [Validity evidence for the CBL module was gathered across six domains, with internal structure supported by significant quiz gains](cbl-meningitis-six-domain-validity.md) — related
+- [Validity evidence for patient-outcome measures is rarely reported](validity-evidence-rarely-reported-patient-outcomes.md) — related

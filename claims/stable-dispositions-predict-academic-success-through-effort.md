@@ -66,3 +66,4 @@ The review reports this synthesis of educational research on Stable Dispositions
 - [No pre-existing personality, motivation, self-efficacy, or attitude-toward-AI differences distinguished dropouts from completers](no-preexisting-traits-dropout-completer-maic.md) — related
 - [Conscientiousness robustly predicts academic performance beyond cognitive ability](conscientiousness-predicts-academic-performance-beyond-cognitive-ability.md) — related
 - [Only perseverance of effort significantly predicted math self-efficacy among Chinese primary school students in Macau](perseverance-predicts-math-self-efficacy-macau.md) — a narrower finding that bears on this claim
+- [Task aversiveness, task delay, self-efficacy, impulsiveness, and conscientiousness facets are strong and consistent predictors of procrastination](strong-predictors-of-procrastination-meta-analysis.md) — related

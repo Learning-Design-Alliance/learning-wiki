@@ -50,6 +50,7 @@ The article recommends intervening before students arrive at university, because
 - [Support female students' self-efficacy at their entry point into physics education in high school or college](support-female-self-efficacy-physics-entry-point.md)
 - [Offer a STEM-specific pre-college preparation course emphasizing mathematics and effective learning habits, and expose female high-school students to extra-curricular advanced mathematics](stem-specific-preparation-course-strategy.md)
 - [Addressing Stereotype Threat](addressing_stereotype_threat.md)
+- [Disseminate evidence of gender parity in mathematics widely to counteract stereotypes held by parents, teachers, and students](disseminate-gender-parity-findings-counter-stereotypes.md)
 
 ## Examples
 -

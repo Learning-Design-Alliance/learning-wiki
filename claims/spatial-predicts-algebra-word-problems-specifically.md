@@ -51,3 +51,4 @@ SEM Model 5, estimating a direct Spatial-to-AWP path after a large LM value (30.
 - [Sixth-grade understanding of mathematical equality predicts ninth-grade expression evaluation above and beyond general mathematics ability](equality-problems-predict-expression-evaluation.md) — related
 - [Visual-spatial working memory predicts higher-order QNC (Level II/III) but not basic numerical skills, and is linked to Grade 3 math only indirectly](visuospatial-sketchpad-predicts-higher-qnc.md) — related
 - [In-class attention and complex spatial ability (MRT) predict seventh-grade mathematics achievement above and beyond prior mathematical knowledge](attention-and-mrt-predict-seventh-grade-math-above-prior-achievement.md) — a broader claim this one bears on
+- [Adding specific fluency–fluency and word-problem–comprehension paths does not improve the domain-general model](specific-domain-paths-no-improvement-masem.md) — related

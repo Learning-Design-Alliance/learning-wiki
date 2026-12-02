@@ -48,3 +48,4 @@ Meta-analysis of 7 RCTs (n = 1,646) assessing knowledge. Neither comparison was 
 - [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
 - [Simulation training improves self-perceived skills at six-month follow-up compared with active comparators, but shows no significant skill advantage at immediate post-test](simulation-skills-six-month-followup-suicide.md) — related
+- [Virtual simulation improves applied knowledge (clinical reasoning know-how) compared with control groups](virtual-simulation-improves-applied-knowledge-clinical-reasoning.md) — reports the opposite

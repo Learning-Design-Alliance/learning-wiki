@@ -48,3 +48,4 @@ Univariate random-effects meta-analyses of facet-specific job satisfaction and t
 ## Related Claims
 - [Teachers' job satisfaction is negatively associated with turnover intentions (pooled r = −0.46)](job-satisfaction-negative-turnover-intentions.md) — related
 - Publication year, publication type, and grade level moderate the strength of job satisfaction–performance associations — related
+- [Depersonalization shows a medium positive relationship with teachers' intentions to quit](depersonalization-positive-intentions-quit.md) — related

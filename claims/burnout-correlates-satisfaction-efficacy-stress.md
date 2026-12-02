@@ -54,3 +54,4 @@ Systematic review of correlates across 99 studies. The most assessed constructs 
 - [A prolonged period of forced online teaching does not necessarily lead to increased adoption; regression of adoption may occur due to stress and burnout](forced-online-teaching-not-increase-adoption.md) — related
 - School-level factors, including accountability and the quality of supervision by school directors, are associated with teachers' motivation and job satisfaction in Katanga, DRC — related
 - [Magnitude of competency change correlated positively with age and job satisfaction and negatively with burnout and complaints](change-magnitude-correlates-sociodemographic-organizational.md) — related
+- [High workload and classroom demands are associated with stress, burnout, and mental health problems, while reduced workload and job resources relate to better health and job satisfaction](teacher-workload-burnout-wellbeing.md) — related

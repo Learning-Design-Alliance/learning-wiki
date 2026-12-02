@@ -76,3 +76,7 @@ GEE model predicting negative valence monitoring duration from physiological mea
 - [EDA changepoint and autocorrelation values are high for PE and low for Assembly, with Assembly showing fewer SCR peaks](eda-changepoint-autocorrelation-course-differences.md) — related
 - [Programming with a human teammate produced significantly more positive and more arousing emotional change than programming with the AI teammate](human-teammate-more-positive-arousing-emotion.md) — related
 - [Incremental theories significantly predict goal monitoring: negatively with negative emotions (r = -.233) and positively with expectations (r = .157)](incremental-theories-predict-goal-monitoring.md) — related
+- [The frequency of arousal episodes during an exam significantly correlated with exam grade (r = 0.66, p = 0.02).](eda-arousal-episodes-exam-grade-correlation.md) — related
+- [Low arousal was the most dominant state during learning (on average 60%), with medium arousal in 24% and high arousal in 17%.](low-arousal-dominant-learning-state.md) — related
+- [A U-shaped EDA curve was found during physics tasks: arousal increased at the start, dropped during the first part, and increased again at the end.](u-shaped-eda-curve-physics-tasks.md) — related
+- [Nine of fourteen studies found a significant relationship between physiological arousal as measured by EDA and learning outcomes, while three reported no significant relations.](nine-of-fourteen-eda-learning-outcome-significant.md) — related

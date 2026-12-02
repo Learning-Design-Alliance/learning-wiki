@@ -126,3 +126,6 @@ Random-effects pooled analysis of virtual patient blended learning versus tradit
 - [Computer-assisted instruction blended learning improves knowledge outcomes over traditional learning (pooled SMD 1.13), with high heterogeneity](cai-blended-learning-knowledge-effect.md) — related
 - [Digital blended learning shows no significant pooled knowledge effect overall, but a positive effect in the medicine subgroup](digital-blended-learning-mixed-effect.md) — related
 - [Offline blended learning shows no significant pooled knowledge benefit over traditional learning](offline-blended-learning-null-effect.md) — related
+- [Blended learning shows a large positive pooled effect on knowledge acquisition compared with no intervention in health professions education](blended-learning-large-effect-versus-no-intervention.md) — related
+- [Blended learning is more effective than or at least as effective as nonblended learning for knowledge acquisition, with the adjusted effect small after publication-bias correction](blended-versus-nonblended-pooled-effect.md) — related
+- [Objective outcome assessment is associated with larger blended learning effect sizes than subjective assessment](objective-assessment-larger-effects.md) — related

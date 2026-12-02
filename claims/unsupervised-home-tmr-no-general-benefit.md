@@ -50,3 +50,4 @@ Home experiment with 66 participants learning 120 Dutch-German word pairs over f
 - [In the whole sample, home TMR benefits vocabulary memory only across the third night, for both remembered and newly gained words](tmr-night3-only-benefit-home.md) — related
 - [Sleep-disturbance group moderates the effect of unsupervised home TMR: significant cueing × disturbance-group interaction on vocabulary memory](tmr-sleep-disturbance-group-interaction.md) — related
 - [Lower pre-sleep performance predicts larger TMR memory benefit in night 3](negative-presleep-performance-tmr-benefit-correlation.md) — related
+- [Sleep TMR produces a small-to-moderate overall improvement in memory (Hedges' g=0.29)](tmr-overall-sleep-effect-g-029.md) — related

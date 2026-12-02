@@ -51,3 +51,4 @@ The article reports this accuracy figure, attributing it to McNamara et al. (201
 - [A review of 50 studies reports that AWE tools can improve the organization and overall quality of writing and encourage self-directed learning](awe-enhance-organization-quality-self-directed-learning.md) — related
 - [ITSs as core or supplementary components of instruction show positive learning gains in individual studies, including ALEKS, Writing Pal, and eDia platform deployments](its-individual-study-positive-gains.md) — related
 - [Writing Pal training has been linked to increases in holistic essay scores on persuasive SAT-style writing tasks over time](writing-pal-training-increases-sat-essay-scores.md) — related
+- [AWE feedback has a medium positive overall effect on students' writing performance (g = 0.55)](awe-feedback-medium-overall-effect-writing.md) — related

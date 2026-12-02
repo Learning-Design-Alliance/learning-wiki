@@ -57,3 +57,4 @@ Controlled randomized treatment study in calculus-based freshman physics at OSU:
 - [Students rated the VR electrostatics intervention positively and equally across treatment groups](students-rate-vr-intervention-positively-equally.md) — related
 - [Preliminary VR training on unrelated content leads to a small but statistically significant improvement in electrostatics assessment gains](vr-preliminary-training-improves-electrostatics-gains.md) — related
 - [Oral placement therapists viewing unmodified 2D lecture video scored higher on a knowledge test than those viewing modified stereoscopic 3D VR video (92.00% vs 77.80% average)](vr-video-lower-knowledge-test-than-2d-lecture.md) — reports the opposite
+- [An interactive video on a smartphone was more effective than a non-interactive video on a smartphone, a statistically significant difference (P = 0.001)](interactive-video-more-effective-than-non-interactive.md) — related

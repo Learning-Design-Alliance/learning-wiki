@@ -52,3 +52,4 @@ Across all four arms of the RCT, checklist performance at the 3- or 6-month foll
 - [BPSL-trained students show significantly better skill retention than TRAD students at 3-month follow-up](bpsl-better-retention-3-months.md) — reports the opposite
 - [Skill retention after FONA training was generally preserved after three months regardless of training model used](fona-skill-retention-preserved-three-months.md) — reports the opposite
 - [PHTLS training significantly improved simulated trauma team performance scores, with a slight decline one year later that remained above baseline](phtls-training-improved-team-performance-scores.md) — related
+- [Procedural skill performance declines significantly from immediately after simulation to 3 months after training](skill-decay-3-months-after-simulation.md) — related

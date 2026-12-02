@@ -70,3 +70,4 @@ Subgroup analysis of the 1320 nonbreathing newborns receiving bag-mask ventilati
 - [Early neonatal death rates at 24 hours and 7 days were significantly lower in 2019 than in 2017 during implementation](early-neonatal-death-reduction-2019-vs-2017.md) — reports the opposite
 - [Fresh stillbirth rates declined from about 9 to 5 per 1000 total births over two years of implementation, without a statistically significant year effect](fresh-stillbirth-rate-decline-implementation.md) — related
 - [The intervention detected no significant differences in newborn morbidity and mortality indicators, with asphyxia proportions rising and stillbirth rates slightly declining across study periods.](hbb-no-detectable-mortality-morbidity-change.md) — related
+- [mLearning did not significantly reduce perinatal mortality or stillbirth rates in the one patient-outcome study](mlearning-patient-outcomes-not-significant.md) — related

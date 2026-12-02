@@ -54,3 +54,5 @@ Authors' interpretation from ERP and TFR analyses showing enhanced responses fol
 - [Closed-loop TMR timed to the slow-oscillation up-state improves memory consolidation relative to down-state cueing, though direct up-vs-down comparisons yield mixed results](closed-loop-tmr-so-up-state-timing.md) — related
 - [Personalized TMR improves recall accuracy for the most challenging (L3) word pairs, outperforming both uniform TMR and no-stimulation control in the post-sleep session](personalized-tmr-l3-accuracy-improvement.md) — related
 - [Hippocampal sharp-wave ripples during SWS and waking support memory consolidation and spatial task performance](swr-replay-supports-consolidation-and-spatial-memory.md) — related
+- [Focal analyses: NREM TMR significantly benefits spatial memory, associative learning, language acquisition, skill learning, and cognitive bias modification, but not false memories or fear extinction](tmr-focal-analyses-nrem-domains.md) — related
+- [TMR influences declarative memory, skill learning, and other learning types, but not conditioning](tmr-learning-type-moderator.md) — related

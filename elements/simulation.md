@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 714 claims (495 for, 192 mixed, 27 against) · 458 studies (206 causal, 92 design, 80 review, 38 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 62 of 458 report an effect size · 702 claims rest on one study
+> **Evidence** · 715 claims (496 for, 192 mixed, 27 against) · 459 studies (206 causal, 92 design, 81 review, 38 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 62 of 459 report an effect size · 703 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -781,6 +781,7 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Simulation-based spreadsheet instruction was highly scalable but less effective than regular and flipped classroom approaches for student learning](../claims/simulation-spreadsheet-instruction-scalable-less-effective.md) [~M] — attached 2026-12-01 from Davies et al. (2013), which proposed "Simulation-based instruction for introductory spreadsheet skills"; tests this page's relationship.
 - [The process-focused simulation instruction and assessments frustrated students and decreased their motivation to learn](../claims/simulation-process-focus-frustrated-students.md) [~M] — attached 2026-12-01 from Davies et al. (2013), which proposed "Simulation-based instruction for introductory spreadsheet skills".
 - [A brief tutorial plus low-cost partial-task simulator enabled EM residents to complete both simple and difficult simulated UGNB tasks and increased self-reported confidence](../claims/brief-tutorial-tofu-simulator-builds-ugnb-confidence.md) [+W] — attached 2026-12-01 from Johnson B et al. (2014), which proposed "Low-cost tofu-and-dowel partial-task simulator for ultrasound-guided nerve block training".
+- [Just over half of experimental evaluations report that virtual patient tools significantly improve undergraduate medical students’ clinical reasoning skills](../claims/vp-tools-positive-effect-reasoning-majority.md) [+W] — attached 2026-12-01 from Plackett R et al. (2022), which proposed "Virtual patient educational tools for clinical reasoning"; tests this page's relationship.
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

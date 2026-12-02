@@ -47,6 +47,7 @@ The strategy is to chunk pre-class lecture content into short recordings, since,
 - [Keep flipped-classroom videos concise, ideally no longer than about 10 minutes, splitting longer videos into shorter segments](keep-flipped-videos-concise-strategy.md)
 - [Use short introductory vodcasts (10-15 minutes) as a preview tool to reduce the time burden on students in compressed curricula.](short-introductory-vodcasts-preview-strategy.md)
 - [Limit pre-class video length to 20 minutes to reduce student burden](limit-pre-class-video-length-20-minutes.md)
+- [Keep instructional videos within 6 minutes and total pre-class activities within about 20 minutes per lesson](six-minute-videos-20-minute-preclass-workload.md)
 
 ## Examples
 -

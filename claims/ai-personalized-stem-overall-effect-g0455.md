@@ -61,3 +61,4 @@ Random-effects meta-analysis of 99 independent effect sizes extracted from 32 ra
 - [Mathematical modelling produces a moderate positive effect on high school and college students' mathematics achievement compared with traditional instruction](mathematical-modelling-moderate-positive-achievement-effect.md) — related
 - [AI tutoring yields a small, statistically significant improvement in expert-rated OSATS scores versus expert instruction, with low certainty](ai-tutoring-small-osats-advantage-low-certainty.md) — related
 - [AR-based instruction increases computer hardware course achievement compared to print materials in vocational education](ar-increases-vet-hardware-achievement.md) — a narrower finding that bears on this claim
+- [Digital tool use in secondary mathematics and science classes has a medium positive effect on student learning outcomes (g = 0.65)](digital-tools-secondary-math-science-positive-effect.md) — related

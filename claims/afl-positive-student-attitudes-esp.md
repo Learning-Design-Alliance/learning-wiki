@@ -75,3 +75,4 @@ Same questionnaire data: 81% credited self-assessment with increased self-confid
 - [In the experimental group, 88.9% of residents strongly agreed the case database mode improved image interpretation skills and learning interest, and 81.5% were very willing to adopt it in other departments](resident-questionnaire-favorable-toward-case-database-mode.md) — related
 - [Student attitudes toward exams, grading, and feedback were more favorable under the formative format](formative-format-favorable-attitudes.md) — related
 - [Physics students report that Public Exams reduce anxiety and help direct study to core concepts](public-exams-reduce-anxiety-direct-core-concepts-physics.md) — related
+- [Digital tool use shows predominantly positive effects on student attitudes toward the subject](digital-tools-positive-attitude-effects.md) — related

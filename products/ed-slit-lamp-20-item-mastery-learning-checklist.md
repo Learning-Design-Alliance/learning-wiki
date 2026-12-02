@@ -26,7 +26,8 @@ A 20-item checklist developed to assess emergency physicians' performance of a c
 - [Emergency physicians' slit-lamp exam checklist scores increased significantly from pre- to post-SBML curriculum (median 12.0 to 19.0)](../claims/sbml-slitalmp-checklist-score-increase.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [20-item, four-section checklist for appraising large language model performance in medicine](20-item-four-section-checklist-for-appraising-large-language-model-performance-in-medicine.md)
 
 ## Key Sources
 - Hamou Samara BA, Ghiaee Shayan MD MS, Chung Christine MD, Lloyd Maureen MD, Khem Kelly MD, Chi Zhang Xiao MD MS. (2024). Emergency Department Slit Lamp Interdisciplinary Training Via Longitudinal Assessment in Medical Practice. Western Journal of Emergency Medicine. https://doi.org/10.5811/westjem.18514

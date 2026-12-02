@@ -53,3 +53,4 @@ The review reports, citing Williams et al., that control participants showed sig
 - [Older adults show reduced accuracy in severe noise (SNR -5) but perform comparably to younger adults in quiet and moderate noise (SNR 20)](older-adults-reduced-accuracy-severe-noise-only.md) — related
 - [Typical readers show significantly greater rate-related activation gains than dyslexic readers in left prefrontal and left superior temporal regions](typical-readers-greater-rate-activation-gains-left-frontotemporal.md) — related
 - [Typical readers respond faster than dyslexic readers overall, and responses slow as presentation rates increase, without a group-by-rate interaction for reaction time](reaction-time-group-and-rate-effects-no-interaction.md) — related
+- [PA improves cognitive function in clinical populations with cognitive impairment (ADHD, schizophrenia, MS, Parkinson's, stroke), with moderate evidence](pa-improves-cognition-clinical-populations.md) — related

@@ -73,3 +73,4 @@ Meta-regression of effect sizes on the natural logarithm of study duration; the 
 - [Measuring outcomes at the individual versus group level did not significantly moderate CSCL script effects](measurement-level-moderator-not-significant.md) — related
 - [Teaching type, intervention duration, subject area, group size, and learning scaffold significantly moderate the effect of collaborative problem-solving on critical thinking](five-significant-moderators-cps-critical-thinking.md) — related
 - Learner level and discipline moderated effect sizes, with graduate/professional learners and the education discipline showing larger estimates — related
+- [The effect of embodied learning is greater in the humanities than in other disciplines, with no significant effect in computing](embodied-learning-discipline-moderator.md) — related

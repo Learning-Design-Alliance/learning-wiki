@@ -69,3 +69,7 @@ Sub-group analysis of nine studies comparing PA interventions to traditional PE 
 - [Motor skill interventions show medium-to-large effects versus no treatment or academic instruction and small effects versus aerobic PA, with one comparison favoring traditional PE](motor-skill-interventions-effects-by-comparator.md) — related
 - [Physical activity interventions in childhood show no overall benefit for executive functions or academic achievement](pa-interventions-no-overall-benefit-ef-achievement.md) — reports the opposite
 - [Cognitively engaging PA in the form of yoga combined with meditation showed a moderate effect (g=0.54) versus no treatment in two studies](cognitively-engaging-yoga-pa-large-effects.md) — related
+- [Curricular physical education programs benefit mathematics, reading, and composite scores; integrated or extracurricular PA benefits mathematics](curricular-pe-benefits-academic-areas.md) — related
+- [Physical activity interventions significantly improve composite academic scores (pooled ES 0.26)](pa-interventions-improve-composite-scores.md) — related
+- [Physical activity interventions significantly improve mathematics-related skills in children (pooled ES 0.21)](pa-interventions-improve-mathematics-skills.md) — related
+- [Physical activity interventions increase time in on-task classroom behavior (pooled ES 0.77)](pa-interventions-increase-on-task-behavior.md) — related

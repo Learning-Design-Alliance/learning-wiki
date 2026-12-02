@@ -71,3 +71,4 @@ Classroom experiment with 100 first-year Cognitive Psychology undergraduates in 
 - [Initial retrieval practice format (short-answer, multiple-choice, hybrid-massed, hybrid-spaced) produced little or no difference in delayed meaningful learning in Experiments 1 and 2 and in a combined analysis](no-format-effect-experiments-1-2.md) — related
 - [Naturalistic retention shows no statistically significant difference in decline between recall and recognition test formats](recall-recognition-equal-decline-naturalistic.md) — related
 - [Question type and feedback availability may moderate the spacing effect in classroom settings, forming a three-way boundary condition](question-type-feedback-moderate-classroom-spacing-effect.md) — related
+- [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — related

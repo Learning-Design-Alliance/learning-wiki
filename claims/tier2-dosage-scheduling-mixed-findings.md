@@ -83,3 +83,4 @@ The review reports this randomized first-grade scheduling study comparing three 
 - Pre-K teachers preferred Waterford Early Learning over Imagine Learning and recommended abandoning daily CAI use in favor of 2-3 sessions per week — related
 - [Subgroup analysis finds no significant differences in outcomes by training duration or prior EBD education](ebd-subgroup-no-differences-duration-prior-education.md) — related
 - [Tier 2 intervention effects on foundational skills are similar to those of more extensive Tier 3 interventions in K-3](tier2-effects-comparable-to-tier3.md) — related
+- [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — related

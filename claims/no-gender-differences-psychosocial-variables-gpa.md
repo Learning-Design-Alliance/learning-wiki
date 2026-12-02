@@ -55,3 +55,4 @@ Student t-tests and Wilcoxon–Mann–Whitney tests comparing 25 men and 93 wome
 - [Perceived PBL group effectiveness does not differ by prior PBL experience or gender](no-difference-pbl-experience-gender-tgei.md) — related
 - [Male students reported higher self-efficacy than female students in both Studies 2 and 3, and self-efficacy mediated the gender effect on learning in Study 3](gender-self-efficacy-difference-mediation.md) — reports the opposite
 - [Students with the lowest high school graduation grades report significantly higher initial perceived stress than the best-graded quartile, while male and female students do not differ](prior-grades-gender-initial-stress.md) — related
+- [Female medical students tend to experience higher assessment stress or anxiety, but the gender effect is inconsistent across studies](gender-effect-assessment-anxiety-inconsistent.md) — related

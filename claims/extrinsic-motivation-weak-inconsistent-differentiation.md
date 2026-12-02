@@ -50,3 +50,4 @@ Bayesian ANCOVA on extrinsic motivation across nine learner profiles in the Fren
 - [Family SES was moderately associated with academic achievement (r = 0.42) but only weakly associated with socio‐emotional skills](ses-moderately-associated-achievement-weakly-socio-emotional.md) — related
 - [Socio‐emotional differentiation aligns more closely with academic achievement than with socioeconomic position across the full distribution of profiles](socio-emotional-differentiation-aligns-with-achievement-not-ses.md) — related
 - [Extrinsic motivation correlates weakly with self-regulation, critical thinking, and achievement compared with intrinsic motivation](extrinsic-motivation-weak-correlations-higher-order-outcomes.md) — related
+- [Some students transform early socio-economic disadvantage into better academic performance, described as educational resilience](educational-resilience-ses-disadvantage.md) — related

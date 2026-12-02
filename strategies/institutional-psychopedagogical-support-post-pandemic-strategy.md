@@ -48,6 +48,7 @@ The article recommends that, with the resumption of in-person activities, "as in
 
 - [Universities in conflict zones should implement mental health screenings, accessible counseling, support networks, and curricular adaptations to reduce academic pressure](wartime-student-mental-health-wellness-programs.md)
 - [Schools should run time-management and study-skills workshops, provide academic counseling, and teach coping strategies to manage academic stress](workshops-counseling-coping-kazo-recommendation.md)
+- [Faculty should consider assessment impact on student stress and provide coping support such as counselling and stress management programmes](faculty-support-student-assessment-coping.md)
 
 ## Examples
 -

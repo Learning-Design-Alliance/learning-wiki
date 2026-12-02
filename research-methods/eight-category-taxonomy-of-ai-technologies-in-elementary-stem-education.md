@@ -31,6 +31,7 @@ The review organizes the field into eight AI technology categories identified th
 - [Four-category functional taxonomy of AI tools shaping collaborative learning in higher education](four-category-functional-taxonomy-of-ai-tools-shaping-collaborative-learning-in-higher-edu.md)
 - [Eight-category functional taxonomy of AI technologies in school EFL teaching](eight-category-functional-taxonomy-of-ai-technologies-in-school-efl-teaching.md)
 - [Three-category taxonomy of AI-SSP intended use](three-category-taxonomy-of-ai-ssp-intended-use.md)
+- [Six-category taxonomy of interactive digital tools based on instructional design features](six-category-taxonomy-of-interactive-digital-tools-based-on-instructional-design-features.md)
 
 ## Key Sources
 - Majid Memari, Krista Ruggles. (2025). Artificial Intelligence in Elementary STEM Education: A Systematic Review of Current Applications and Future Challenges. https://arxiv.org/abs/2511.00105

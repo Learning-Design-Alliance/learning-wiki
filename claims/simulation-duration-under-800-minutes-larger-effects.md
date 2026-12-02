@@ -50,3 +50,4 @@ Moderator analysis by duration in the meta-analysis (Table 2): less than 800 min
 - Behavioral outcomes show the largest effects of disability simulation, while the perception effect is not statistically significant — related
 - Effects of disability simulation are largest for grades 3-4, and the youngest group's effect is not statistically significant — related
 - Duration of an average PLL session (50–180 minutes) did not significantly moderate the effect on cognitive achievement; the descriptive 60-versus-120-minute advantage did not generalise across durations — related
+- [Virtual simulation sessions longer than 30 minutes show greater skills demonstration effects than shorter sessions](virtual-simulation-duration-over-30-minutes-skills.md) — related

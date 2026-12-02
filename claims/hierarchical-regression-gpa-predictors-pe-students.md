@@ -60,3 +60,4 @@ Hierarchical multiple regression in the 424-student survey: Step 1 (gender, coun
 - [Adding perceived conscientiousness in a hierarchical regression significantly increases explained variance in actual academic performance](hierarchical-regression-conscientiousness-variance-increase.md) — related
 - [Intrinsic motivation is positively correlated with both GPA and standardized test scores](intrinsic-motivation-positively-correlated-achievement.md) — reports the opposite
 - [Conscientiousness and intrinsic motivation jointly predicted achievement, with school belonging as partial mediator](individual-factors-predict-achievement-belonging-partial-mediation.md) — related
+- [Adding Conscientiousness to high school GPA yields only marginal incremental validity for predicting university grades, so its admission benefit is fairly small](conscientiousness-small-incremental-validity-over-school-gpa.md) — related

@@ -54,3 +54,4 @@ Subject moderator analysis of the included studies (Table 3), covering seven sub
 - [Intervention effects did not differ between physics and English subjects](genai-srl-effects-no-subject-differences.md) — related
 - [In this cohort, females scored significantly higher in Chinese, English, and Politics, whereas males outperformed females in Mathematics, Physics, Chemistry, Geography, and overall achievement](gender-gap-subject-grades-chinese-cohort.md) — related
 - [Students judge infographics most useful in natural science courses and least useful in social science courses](infographics-usefulness-varies-by-discipline.md) — related
+- [Effect of PBL on attitude does not vary significantly by scientific field (science, mathematics, social sciences)](pbl-attitude-scientific-field-moderator-null.md) — related

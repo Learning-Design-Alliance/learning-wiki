@@ -46,6 +46,7 @@ The review recommends that when developing training modules with simulators, ins
 
 - [Implement simulation-based education with targeted interventions, high-intensity low-dose high-frequency training, and strong integration and support](three-features-effective-sbe-programs.md)
 - [Train instructors in learner-centered practices through modules emphasizing collaboration, interaction, and caring about students](instructor-training-modules-learner-centered-practices.md)
+- [Prefer intelligent tutoring systems and simulations with feedback, pacing, and guided activity over hypermedia when selecting digital tools](select-its-simulations-over-hypermedia.md)
 
 ## Examples
 -

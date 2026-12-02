@@ -52,6 +52,7 @@ The article recommends that researchers and educators stop treating shortness as
 - [Keep flipped-classroom videos concise, ideally no longer than about 10 minutes, splitting longer videos into shorter segments](keep-flipped-videos-concise-strategy.md)
 - [Limit flipped classroom video duration to around 20 minutes and use opening quizzes](limit-flipped-classroom-video-duration-and-use-quizzes.md)
 - [Chunking Instruction](chunking_instruction.md)
+- [Keep instructional videos within 6 minutes and total pre-class activities within about 20 minutes per lesson](six-minute-videos-20-minute-preclass-workload.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Content analysis of tape-recorded lessons in the experimental group, transcribed
 - [Experimental (ABSI) group's achievement scores increased significantly from pre-test to post-test, while the control group's did not](absi-within-group-gain-significant.md) — related
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — a broader claim this one bears on
 - [Group-level scaffolding training increases teacher process support and student participation](group-level-scaffolding-training-increases-teacher-process-support-and-student-participation.md) — related
+- [Interaction mode moderates the INS-learning-outcome relationship: high turn-taking frequency yields a significant pooled correlation](high-turn-taking-mode-moderates-ins-outcome-relation.md) — related

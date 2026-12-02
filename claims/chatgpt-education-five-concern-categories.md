@@ -56,3 +56,4 @@ Discourse analysis of 16,011 original negative-sentiment tweets, clustered by BE
 - [Twitter sentiment toward ChatGPT in education was generally positive during December 2022 to March 2023](chatgpt-education-positive-sentiment.md) — related
 - [NLP topic modeling (BERTopic) cross-validates human coding of syllabi but misses rare topics, creating an equity-relevant bias](bertopic-cross-validation-human-coding-syllabi-bias-rare-topics.md) — related
 - [Novice programmers' expressed support needs fall into five categories, with topic explanation/resource recommendation (653) and technical support (615) most frequent](five-support-need-categories-novice-programmers.md) — related
+- [Ethical concerns were the most commonly stated risk of ChatGPT, mentioned by 33 records (55.0%), especially risk of bias (18 records) and plagiarism (14 records)](chatgpt-ethical-concerns-33-records.md) — related

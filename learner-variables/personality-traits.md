@@ -13,7 +13,7 @@ generated:
 # Personality Traits
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 191 claims (127 show a difference, 40 mixed, 24 no difference) · 91 studies (53 associational, 16 review, 10 causal, 7 quant-synthesis, 5 theoretical), `q1`–`q4` · 32 of 91 report an effect size · 191 claims rest on one study
+> **Evidence** · 199 claims (130 show a difference, 43 mixed, 26 no difference) · 93 studies (53 associational, 16 review, 10 causal, 9 quant-synthesis, 5 theoretical), `q1`–`q4` · 33 of 93 report an effect size · 199 claims rest on one study
 
 ## Description
 Personality traits are relatively stable individual differences, most often measured on the Big Five dimensions. For learning, conscientiousness (being organised, persistent and self-controlled) is the trait most consistently associated with achievement, and openness (curiosity, breadth of interests) the second; agreeableness, extraversion and neuroticism show little association. Traits correlate with other variables here, such as [self-regulation](self-regulation.md) and [need for cognition](need-for-cognition.md).
@@ -229,6 +229,14 @@ Personality traits are relatively stable individual differences, most often meas
 - [Conscientiousness shows the strongest negative association with habitual academic self-handicapping (r = .40)](../claims/conscientiousness-strongest-negative-antecedent-self-handicapping.md) [+M] — learners who differ on it differ in outcomes
 - [Neuroticism is positively associated with habitual academic self-handicapping (r = .38)](../claims/neuroticism-positive-antecedent-self-handicapping.md) [+M] — learners who differ on it differ in outcomes
 - [Positive parental involvement predicted children's conscientiousness and intrinsic motivation](../claims/parental-involvement-predicts-conscientiousness-motivation.md) [+M] — measured as an outcome of the instruction studied
+- [Big Five traits do not predict academic retention; Conscientiousness–retention could not be meta-analyzed for lack of coefficients](../claims/big-five-no-retention-prediction.md) [-M] — learners who differ on it differ in outcomes
+- [Conscientiousness shows substantial, generalizable validity for university grades (corrected mean correlation .269)](../claims/conscientiousness-grades-meta-analytic-validity.md) [+M] — learners who differ on it differ in outcomes
+- [Country of origin moderates the validity of Extraversion for college grades, with substantial positive validity only for East Asian studies](../claims/country-moderates-extraversion-grades-validity.md) [~M] — an instructional effect differs with it
+- [Extraversion, Openness to Experience, and Agreeableness show no generalizable validity for college grades](../claims/extraversion-openness-agreeableness-no-grades-validity.md) [-M] — learners who differ on it differ in outcomes
+- [Facet-level analyses show only openness to ideas among Openness facets, and four of six Neuroticism facets, have significant validity for grades](../claims/facet-level-validity-openness-neuroticism.md) [~W] — learners who differ on it differ in outcomes
+- [Neuroticism is negatively related to academic satisfaction (corrected mean correlation –.369)](../claims/neuroticism-academic-satisfaction-negative.md) [+M] — learners who differ on it differ in outcomes
+- [Neuroticism, rebelliousness, and sensation seeking show only a weak connection with procrastination](../claims/weak-predictors-neuroticism-rebelliousness-sensation-seeking.md) [+M] — learners who differ on it differ in outcomes
+- [Study period moderates the Agreeableness–grades relationship, with higher correlations for basic/Bachelor than main/Master studies](../claims/study-period-moderates-agreeableness-grades.md) [~M] — an instructional effect differs with it
 
 ## Related Learner Variables
 

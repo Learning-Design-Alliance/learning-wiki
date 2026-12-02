@@ -66,3 +66,4 @@ Medicine subgroup analysis (n=417) of digital blended learning versus traditiona
 ## Related Claims
 - [Blended learning effects on knowledge outcomes differ by health discipline: medicine SMD 0.91, nursing 0.75, dentistry 0.35](discipline-subgroup-effect-differences.md) — related
 - [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD=0.73)](vp-blended-knowledge-advantage.md) — related
+- [DPBL versus traditional learning shows a large knowledge improvement in the subgroup using digital presentation of problems](dpbl-problem-presentation-versus-lecture-large-gain.md) — related

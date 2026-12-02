@@ -52,3 +52,4 @@ Review synthesis of differential effects across the eleven included studies, rep
 - [COVID-19-related school closures in spring 2020 had a negative overall effect on student achievement (median −0.08 SD across eleven studies)](covid-school-closures-negative-achievement-effect.md) — a broader claim this one bears on
 - [Median achievement losses from spring 2020 school closures were similar for mathematics (−0.10 SD) and reading (−0.09 SD), though individual studies found subject-specific differences](covid-closures-subject-specific-effects.md) — related
 - Adverse impacts of school closures are most pronounced for younger school-age children, driven by self-productivity and dynamic complementarity in human capital production — related
+- [Learning loss was not universal: some subjects, grade levels, and subgroups showed insignificant impacts or gains](learning-loss-not-universal.md) — a broader claim this one bears on

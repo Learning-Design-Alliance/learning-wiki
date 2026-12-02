@@ -62,3 +62,4 @@ The review's synthesis reports that 17 studies examined affective outcomes. Stud
 - [Intervention-group students with knowledge about simulation, desire for simulation education, or belief in its usefulness reported higher satisfaction and self-confidence](simulation-attitudes-linked-satisfaction.md) — related
 - [Meta-analytic effects of PBL on expectancy-value constructs: self-efficacy/control d = 0.403, task value d = 0.587, attitude toward learning d = 0.240](pbl-meta-analysis-expectancy-value-effects.md) — related
 - [Optimism about AI feedback is largely perception-driven: 70% of included studies are Tier C/D designs while Tier A/B designs yield more cautious, mixed evidence](perception-driven-optimism-evidence-imbalance.md) — a broader claim this one bears on
+- [Digital tool use shows predominantly positive effects on student attitudes toward the subject](digital-tools-positive-attitude-effects.md) — a broader claim this one bears on

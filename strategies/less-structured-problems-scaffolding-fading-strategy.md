@@ -55,7 +55,7 @@ The article recommends that physics instructors give students problems of differ
 - [Direct Instruction: Problem-Solving Strategies](direct_instruction-problem-solving_strategies.md)
 - [Give students explicit incentives to reflect after solving physics problems](explicit-incentives-post-solution-reflection.md)
 - [Design problems via a model-based paradigm that induces qualitative, comparative reasoning instead of equation manipulation](model-based-problem-design-paradigm.md)
-- [Include Level 3/4 depth-of-knowledge items (strategic thinking and extended thinking) in mathematics assessments to develop and measure complex problem solving](assessments-need-level-3-4-depth-of-knowledge-items.md)
+- [Include Level 3/4 depth-of-knowledge items (strategic thinking and extended thinking) in mathematics assessments to develop and measure complex problem solving](assessments-include-level-3-4-depth-of-knowledge-items.md)
 
 ## Examples
 -

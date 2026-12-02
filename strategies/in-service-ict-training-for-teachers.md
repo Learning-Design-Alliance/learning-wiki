@@ -56,6 +56,7 @@ The article recommends ongoing professional development so teachers can handle I
 - [Provide continuing education in ICT so teachers can integrate simulations appropriately into science teaching](ict-continuing-education-for-science-teachers.md)
 - [Use in-service training to increase teacher knowledge, skills, and confidence, funded through BOS budget slots](in-service-training-bos-funding-teacher-competence.md)
 - [Provide pre-service training and professional development in CAI for teachers](pre-service-and-pd-training-in-cai.md)
+- [Strengthen organisational support for teachers through professional workshops, intervention and training programmes, workload review, and socioemotional competence enhancement](organisational-support-teacher-wellbeing-strategy.md)
 
 ## Examples
 -

@@ -49,7 +49,8 @@ The review's forward-looking recommendation is to improve research methods for e
 - [Teaching musculoskeletal examination skills by trained patient educators produced no significant OSCE score difference compared with physician teaching](../claims/patient-educators-no-osce-difference.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Strengthen video skills research and practice: reassess at three months, use a widely accepted tool such as the OSCE, and assure video quality](video-skills-research-recommendations-strategy.md)
 
 ## Examples
 -

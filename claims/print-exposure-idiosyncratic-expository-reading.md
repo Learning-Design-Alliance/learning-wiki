@@ -51,3 +51,4 @@ AnnaK model analysis over 153 ROIs on fMRI data from 39 participants during expo
 - [Participants comprehended expository texts better than narrative texts, and comprehension performance did not correlate with print exposure](expository-comprehension-better-than-narrative.md) — related
 - [Greater print exposure is associated with enhanced neural alignment between readers in semantic regions during narrative reading](print-exposure-enhances-neural-alignment-narrative-reading.md) — related
 - [Shared topic distributions of reading experience predict shared neural activity in DMN regions during narrative reading, but only among high-exposure readers](shared-reading-experience-dmn-alignment-high-exposure.md) — related
+- [Narrative texts are better recalled and comprehended than expository texts, with an average advantage of just over half a standard deviation](narrative-advantage-over-expository-meta-analysis.md) — related

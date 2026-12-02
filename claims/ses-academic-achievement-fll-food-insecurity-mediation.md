@@ -72,3 +72,4 @@ Same SEM Model 2 results section: the indirect SES-to-achievement pathway throug
 - [Food insecurity is significantly associated with academic performance (pooled effect size 2.810)](food-insecurity-academic-performance-ethiopia.md) — related
 - [Students’ perception of the math teacher-student relationship partially mediates the link between school SES and math achievement](math-tsr-partially-mediates-school-ses-math.md) — related
 - [Healthy eating behaviors fully mediate the relationship between FNLIT and overweight/obesity](fnlit-overweight-full-mediation-healthy-eating.md) — related
+- [The SES–academic performance relationship is positive in 25 studies, negative in 6, and not significant in 12](ses-relationship-three-types-content-analysis.md) — related

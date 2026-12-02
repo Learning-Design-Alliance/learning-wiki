@@ -52,3 +52,4 @@ Across multiple modules the authors found GPT-4 struggled with graphical questio
 - [GPT-4 performs exceptionally well on coding tasks and simple single-step problems, but poorly on multi-step problems, longer prose, and interdisciplinary problems.](gpt4-strong-coding-weak-multistep-prose.md) — related
 - [API-based evaluation is efficient for large-scale processing but struggles with graphical content, while customized ChatGPT gives more contextualized feedback with lower reproducibility](api-versus-custom-gpt-complementary-tradeoff.md) — related
 - [API-based evaluation fails on graphical and mathematical content because the model cannot parse images, tables, graphs and embedded equations](chatgpt-api-cannot-parse-figures-equations.md) — a broader claim this one bears on
+- [ChatGPT-3.5 failed image-based questions and lacked insight and critical thinking](chatgpt-fails-image-questions-lacks-insight.md) — related

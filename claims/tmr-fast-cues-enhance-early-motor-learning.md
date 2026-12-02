@@ -50,3 +50,4 @@ Post-hoc Bonferroni-corrected comparisons following a repeated-measures ANOVA in
 - [Random-pitch auditory cues show no early learning modulation, underscoring that TMR effects require cue-task congruency](random-cues-no-tmr-motor-learning-effect.md) — related
 - [TMR effects on procedural motor memory emerge over weeks rather than at 24 hours](tmr-procedural-long-term-weeks.md) — related
 - [Improvement in early motor sequence performance occurs primarily during short rest intervals (micro-offline learning), not during practice intervals](micro-offline-gains-replicated-crowdsourced.md) — related
+- [Within- and between-subject TMR designs yield comparable effects, as do auditory verbal, auditory nonverbal, and olfactory cueing modalities](tmr-design-and-modality-comparable.md) — related

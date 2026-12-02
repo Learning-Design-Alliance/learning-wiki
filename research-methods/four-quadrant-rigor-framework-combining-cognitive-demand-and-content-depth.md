@@ -24,7 +24,8 @@ The article proposes a framework for comparing rigor across historical eras rath
 ### Claims
 
 ## Related Research Methods
--
+
+- [Webb's four-level Depth of Knowledge framework](webbs-four-level-depth-of-knowledge-framework.md)
 
 ## Key Sources
 - Jason Garver. (2020). History Of Rigor: A Review Of 20th Century Science Education. https://arxiv.org/abs/2012.06903

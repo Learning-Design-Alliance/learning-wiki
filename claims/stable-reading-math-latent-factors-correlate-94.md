@@ -50,3 +50,4 @@ RI-CLPM variance decomposition of ECLS-K:2011 K-3 reading and math scores (N=9,6
 - [A common genetic factor influences mathematics, word decoding, and reading comprehension, with substantial genetic overlap across all three domains](common-genetic-factor-across-math-and-reading-domains.md) — related
 - [Shared environmental influences on mathematics, word decoding, and reading comprehension are nearly identical across the three domains](shared-environmental-correlations-unity-math-reading.md) — related
 - [At age 12, mathematics is more strongly correlated with reading comprehension than with word decoding at the phenotypic latent-factor level](mathematics-more-correlated-with-reading-comprehension-than-decoding.md) — related
+- [Within-domain correlations exceed between-domain correlations, supporting overlapping components especially for reading](within-domain-correlations-exceed-between-domain.md) — reports the opposite

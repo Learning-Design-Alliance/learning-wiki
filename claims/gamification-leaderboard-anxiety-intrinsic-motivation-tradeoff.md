@@ -66,3 +66,4 @@ Second-hand finding from the same section, attributed to Simsek and Yilmaz (2025
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](rewards-undermine-intrinsic-motivation.md) — a broader claim this one bears on
 - [On an absolute leaderboard, top-ranked online students report significantly higher post-intervention intrinsic motivation than bottom-ranked students](absolute-leaderboard-top-ranked-higher-intrinsic-motivation.md) — related
 - [Static points-badges-leaderboards mechanics can demotivate lower-achieving learners even while engaging high performers](pbl-mixed-inclusivity-effects.md) — related
+- [Gamification may backfire when competition or rewards shift attention and motivation away from the learning task](gamification-attention-shift-overjustification-caution.md) — a broader claim this one bears on

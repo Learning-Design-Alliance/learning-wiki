@@ -54,3 +54,6 @@ Moderator analyses across 172 effect sizes. Against passive controls the effect 
 - [Explicit morphology instruction raises EFL secondary students' morphological awareness more than regular EFL instruction alone](emi-raises-efl-morphological-awareness.md) — related
 - [Linguistic comprehension instruction shows no clear immediate effect on generalized reading comprehension outcomes](linguistic-comprehension-instruction-no-immediate-reading-comprehension-effect.md) — related
 - [Key moderators of embodied learning effects include age, domain, embodiment type, engagement degree, and functional alignment](moderators-embodied-learning-effects.md) — related
+- [Control-group type (active vs. passive) slightly but significantly moderates n-back training transfer, with passive-control estimates higher](control-group-type-moderates-nback-transfer.md) — related
+- [Active embodied learning has a greater effect than passive embodied learning](embodied-learning-active-vs-passive.md) — related
+- [Moderator analyses show no effects of age, training dose, training type (single vs. dual), or transfer task content on n-back training transfer](no-moderator-effects-nback-training.md) — related

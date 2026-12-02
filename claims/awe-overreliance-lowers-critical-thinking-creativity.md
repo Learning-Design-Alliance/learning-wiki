@@ -69,3 +69,5 @@ Risk finding from the systematic review's thematic analysis of 50 empirical stud
 - [A perspective article warns that students risk overreliance on LMFM outputs and that overuse may impede critical thinking, research skills, and independent problem-solving](lmfm-overreliance-impedes-critical-thinking.md) — related
 - [Assessments requiring creative or critical thinking fall below a 50% solvability threshold for LLMs, per Akbar](creative-critical-thinking-below-50-percent-llm-solvability.md) — related
 - [Pre-service teachers anticipated ChatGPT would support questioning (16/29), individualized learning support (9/29), formative evaluation (8/29), critical thinking (5/29), and digital literacy (4/29)](anticipated-benefits-chatgpt-science-learning.md) — related
+- [AWE feedback has a medium positive overall effect on students' writing performance (g = 0.55)](awe-feedback-medium-overall-effect-writing.md) — related
+- [AWE feedback shows a large significant effect on transfer tasks (learning) but a small non-significant effect on revision tasks (performance)](awe-transfer-vs-revision-outcome-moderator.md) — related

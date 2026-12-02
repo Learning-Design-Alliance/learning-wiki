@@ -50,3 +50,4 @@ Within-subject nap experiment with 18 participants' data in primary analyses; cu
 - [The TMR-SD effect did not differ for objects with low versus high pre-nap spatial error, ruling out memory strength as the explanation](tmr-sd-effect-independent-of-prenap-accuracy.md) — related
 - [The TMR-SD memory effect differed by post-learning delay: memory weakening occurred with a 1-hour delay but not with a 1-week delay](tmr-sd-effect-varies-with-post-learning-delay.md) — related
 - [TMR can be used to selectively weaken or promote forgetting of specific memories during sleep](tmr-promotes-selective-forgetting.md) — related
+- [Within- and between-subject TMR designs yield comparable effects, as do auditory verbal, auditory nonverbal, and olfactory cueing modalities](tmr-design-and-modality-comparable.md) — related

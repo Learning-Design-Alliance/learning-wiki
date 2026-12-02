@@ -57,3 +57,4 @@ The review's synthesis of its sub-group meta-analyses across mathematics, langua
 - The PA intervention's benefit appeared in mathematics but not significantly in reading outcomes — a narrower finding that bears on this claim
 - [Physical activity is positively associated with academic achievement in all tested models except English, where no relationship appears](physical-activity-positive-achievement-except-english.md) — related
 - [Evidence for beneficial effects of PA interventions on cognitive and overall academic performance in children is currently inconclusive](pa-cognitive-academic-evidence-inconclusive.md) — related
+- [Curricular physical education programs benefit mathematics, reading, and composite scores; integrated or extracurricular PA benefits mathematics](curricular-pe-benefits-academic-areas.md) — possibly the same claim (merge candidate)

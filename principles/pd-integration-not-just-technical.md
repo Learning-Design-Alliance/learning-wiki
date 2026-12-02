@@ -18,7 +18,7 @@ sources:
 # Professional development should guide teachers on integrating digital content and tools, not just offer technical know-how
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 21 claims (17 for, 4 mixed) · 19 studies (5 associational, 5 qualitative, 4 review, 2 theoretical, 1 causal, 1 quant-synthesis, 1 design), `q1`–`q3` · 1 of 19 report an effect size · 20 claims rest on one study
+> **Evidence** · 22 claims (18 for, 4 mixed) · 20 studies (5 associational, 5 qualitative, 4 review, 2 quant-synthesis, 2 theoretical, 1 causal, 1 design), `q1`–`q3` · 1 of 20 report an effect size · 21 claims rest on one study
 
 ## Conditional relationship
 
@@ -122,6 +122,7 @@ Claims found while rewriting this page that bear on it but are not part of the m
 - [Schools spend far less per student on teacher technology training than on hardware, software, and connectivity, below the recommended 30 percent share](../claims/technology-training-spending-inadequate.md) [+W]: 1998–1999 spending projections; context for budgeting PD, not evidence on its content.
 - [Experts report that critical media literacy remains insufficiently integrated into curricula and that technology integration is often superficial, limited to devices and software without a critical approach](../claims/experts-superficial-technology-integration.md) [+W]: seven expert interviews; the claim's evidence entry speaks of superficial, device-focused integration but does not itself mention teacher training.
 - [Teachers in the Math Supplement condition reported significantly greater increases in teaching shapes, numeracy, and patterns with technology than Technology & Media teachers](../claims/supplement-teachers-increased-technology-math-teaching.md) [+M] — attached 2026-11-02 from Llorente et al. (2015), which proposed "Pair well-designed digital math resources with a cohesive curriculum and adequate teacher supports rather than leaving teachers to select technology resources piecemeal".
+- [Provision of teacher training on digital tool use significantly moderates the effect of digital tools on learning](../claims/teacher-training-moderates-digital-tool-effect.md) [+W] — attached 2026-12-01 from Hillmayr et al. (2020), which proposed "Provide teacher training when introducing digital tools in secondary mathematics and science classrooms".
 
 ## Objective and learner-valued goal
 

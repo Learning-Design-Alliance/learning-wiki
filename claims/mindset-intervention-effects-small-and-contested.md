@@ -69,3 +69,4 @@ Narrative review attribution: the review reports Macnamara and Burgoyne's (2023)
 - [Effect sizes linking growth mind-set to achievement are highly heterogeneous and often nonsignificant](mindset-achievement-heterogeneity-high.md) — related
 - [Type of achievement measure moderates the correlation only when laboratory measures are excluded; course-exam correlation drops to r = .04](achievement-measure-moderator-lab-exclusion.md) — related
 - [Across all growth mindset intervention studies, the meta-analytic effect on academic achievement is small (d = 0.05) and non-significant after correcting for potential publication bias](growth-mindset-interventions-small-effect-d005.md) — related
+- [The meta-analytic relationship between SES and academic performance in higher education is positive but weak (ES = .06)](ses-weak-positive-relationship-higher-education.md) — related

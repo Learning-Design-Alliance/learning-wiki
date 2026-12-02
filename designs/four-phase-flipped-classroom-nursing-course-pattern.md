@@ -41,7 +41,8 @@ This pattern structures each course topic as a recurring four-phase cycle. The f
 - [Flipped Classroom High Satisfaction Nursing Students](../claims/flipped-classroom-high-satisfaction-nursing-students.md) [+M]
 
 ## Related Designs
-- 
+
+- [Three-phase blended learning design: pre-class self-directed materials, in-class TBL, post-class team review](fc-tbl-three-phase-blended-design.md)
 
 ## Examples
 -

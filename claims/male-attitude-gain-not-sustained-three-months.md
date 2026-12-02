@@ -50,3 +50,4 @@ Repeated measures ANOVA of Group 1 attitude scores (10-item scale, Cronbach α =
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Gamification-based training significantly increases male adolescents' positive attitude toward the internet, sustained one month](gamification-training-positive-internet-attitude.md) — related
 - [Male volunteers who learned MCH topics can teach another group of males with similar knowledge gains, but the attitude improvement does not transfer](peer-males-teach-others-knowledge-but-not-attitude.md) — related
+- [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — reports the opposite

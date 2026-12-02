@@ -81,3 +81,5 @@ The review-style brief reports, citing Frank, Reibel, Broderick, Cantrell, and M
 - [Mental training methods for surgical stress management show positive effects on stress experience and technical performance](mental-training-positive-effects-surgical-stress.md) — related
 - [In one small non-randomised waitlist-controlled study, MBSR reduced teachers' self-reported strain with large effects, with smaller and mixed effects on wellbeing and self-regulation competences](mbsr-improves-teacher-self-regulation-wellbeing.md) — related
 - [Teachers comply with MBSR home practice and report high satisfaction, but see the course as suited to interested volunteers rather than a requirement](mbsr-teacher-compliance-satisfaction.md) — related
+- [Primary school teachers report higher stress than secondary school teachers, who report moderate levels](primary-teachers-more-stressed-than-secondary.md) — related
+- [High workload and classroom demands are associated with stress, burnout, and mental health problems, while reduced workload and job resources relate to better health and job satisfaction](teacher-workload-burnout-wellbeing.md) — related

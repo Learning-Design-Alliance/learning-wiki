@@ -68,3 +68,4 @@ Step 2 of the first-year hierarchical regression: previous AP was the only signi
 - [Leaving Certificate Examination scores significantly predict Year 1 clinical MCQ performance, but with small explained variance](lce-predicts-year1-mcq.md) — related
 - [Students' performance in the previous year's final examination is the strongest predictor of MCQ performance in the trial](prior-exam-performance-predicts-lecture-mcq.md) — a narrower finding that bears on this claim
 - [GPA was the only significant predictor of clinical skill level, and game time correlated with clinical competencies](gpa-predicts-skill-game-time-correlates.md) — related
+- [Adding Conscientiousness to high school GPA yields only marginal incremental validity for predicting university grades, so its admission benefit is fairly small](conscientiousness-small-incremental-validity-over-school-gpa.md) — related

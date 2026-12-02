@@ -51,3 +51,4 @@ Same whole-brain voxelwise HLM analysis of gPPI connectivity in the longitudinal
 - [Neural ratio sensitivity in parietal cortex, including bilateral IPS, increases with development from childhood into adulthood](parietal-nre-increases-with-development.md) — related
 - [Children with DD show hyper-connectivity, not reduced connectivity, between the IPS and fronto-parietal and default mode networks during arithmetic](dd-ips-hyperconnectivity-fronto-parietal-dmn.md) — related
 - [DD children fail to disengage the default mode network during demanding arithmetic, showing aberrant coupling with task-positive IPS regions](dd-failure-disengage-dmn-arithmetic.md) — related
+- [Per TCO, hemisphere dominance in children's math follows a right-left-right pattern: right hemisphere for automatized (easy) or over-capacity (too difficult) processing, left for novel demand within mental-attentional capacity](md-mc-tradeoff-right-left-right-dominance.md) — related

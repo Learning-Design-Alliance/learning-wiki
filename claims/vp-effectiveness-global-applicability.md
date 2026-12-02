@@ -52,3 +52,4 @@ Across the 51 included trials, 44 were conducted in high-income countries and 7 
 - [Contextual resource constraints in low- and middle-income settings may limit implementation of structured, feedback-intensive clinical teaching models](resource-constraints-limit-model-transferability.md) — related
 - [Virtual patient effectiveness was demonstrated in both high-income and low- and middle-income countries, supporting global applicability](vp-global-applicability-hic-lmic.md) — possibly the same claim (merge candidate)
 - [Constantly changing, regionally varying COVID-19 guidelines were handled in VPs by open questions with feedback linking to up-to-date global guidelines](open-questions-guideline-links-for-changing-context.md) — related
+- [Evidence on HMDs in medical education comes overwhelmingly from high-income countries](hmd-evidence-scarce-in-lmics.md) — related

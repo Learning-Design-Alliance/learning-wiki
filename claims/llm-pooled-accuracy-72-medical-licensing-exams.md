@@ -68,3 +68,6 @@ Random-effects meta-analysis of 36 studies (2,404 records screened) evaluating L
 - [ChatGPT's reported accuracy on medical licensing examinations varies widely across countries, from 22% (France) to 73% (Italy)](chatgpt-medical-exam-accuracy-varies-by-country.md) — related
 - [Prior studies report widely varying ChatGPT diagnostic accuracy in dentistry (11% to 99%), likely due to differences in question types and content](prior-chatgpt-dental-accuracy-studies-vary-11-to-99-percent.md) — related
 - [ChatGPT can complete multiple-choice exams to a very high standard, across disciplines and including image- and data-based questions](chatgpt-high-performance-mcq-exams.md) — a narrower finding that bears on this claim
+- [Across 12 studies, ChatGPT-3.5 performed well in 4 medical exams, average in 4, and badly in 4](chatgpt-35-mixed-performance-twelve-medical-exams.md) — related
+- [Large language models achieve a pooled overall accuracy of 0.61 on health care examination questions](llm-medical-exam-pooled-accuracy-0-61.md) — a broader claim this one bears on
+- [ChatGPT achieves a pooled overall accuracy of 0.64 on medical examinations](chatgpt-medical-exam-pooled-accuracy-0-64.md) — related

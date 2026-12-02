@@ -57,3 +57,4 @@ Narrative review of comparative studies on peer-to-peer ultrasound instruction; 
 - [Peer-assisted learning by trained student tutors is equivalent to faculty-led skills lab training and is used in about 90% of surveyed German skills labs](peer-assisted-learning-equivalent-faculty.md) — a broader claim this one bears on
 - [Students rate patient educators significantly higher than physician tutors on ten of fourteen instructor evaluation questions](patient-educators-rated-higher-on-instructor-evaluations.md) — related
 - [Prior comparative studies find peer tutors achieve outcomes comparable to expert or faculty tutors, though evidence is limited](prior-studies-peer-tutors-comparable-to-experts.md) — related
+- [Peer-teaching achieves short-term learner outcomes comparable with faculty-based teaching in highly selective contexts](peer-teaching-comparable-short-term-learner-outcomes.md) — a broader claim this one bears on

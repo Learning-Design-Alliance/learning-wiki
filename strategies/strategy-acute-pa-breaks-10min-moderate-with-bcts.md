@@ -60,6 +60,7 @@ The article's recommendation for educational practice is to embed single bouts o
 - [Incorporate 20+ minutes of daily curricular physical activity breaks tied to academic content in elementary classrooms](daily-curricular-pa-breaks-tied-to-content.md)
 - [Integrate 20-minute physical activity breaks into twice-weekly 60-minute science lessons alongside nutritional education](active-breaks-in-science-lessons-strategy.md)
 - [Research should evaluate cognitive and academic effects of very short (≤5 min) classroom PA breaks, the form staff consider feasible](research-short-pa-breaks-feasible-forms.md)
+- [Use moderate-intensity PA bouts of 11-20 minutes to achieve transient cognitive benefits](moderate-intensity-pa-11-20-minutes-cognition.md)
 
 ## Examples
 -

@@ -67,3 +67,4 @@ Semi-structured interviews with 28 purposively sampled teachers selected via hie
 - [Google Colab notebooks proved a challenging coding interface for teenage learners in the bootcamp](google-colab-challenging-coding-interface-teens.md) — related
 - [GEM augments UDL by adding sensory processing, social connection, and environmental factors](gem-augments-udl.md) — related
 - [Interviews with physics and astrophysics instructors identified time as the biggest challenge to implementing CUREs, with barriers overlapping those reported in biology](physics-instructor-cure-barriers.md) — related
+- [Implementation challenges of K-12 flipped classrooms fall into three themes: student-related, faculty, and operational challenges](k12-flipped-challenges-three-themes.md) — related

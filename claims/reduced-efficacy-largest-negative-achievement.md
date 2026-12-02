@@ -60,3 +60,4 @@ Robust variance random-effects meta-analysis pooling reduced-efficacy–achievem
 - [In the high-grade group, e-learning performance correlates negatively with self-efficacy and positively with monitoring studying and emotional exhaustion](high-grade-group-correlations.md) — related
 - [Academic self-handicapping is moderately negatively correlated with academic achievement in field settings (mean r = -.23)](self-handicapping-achievement-mean-correlation.md) — related
 - [Academic self-efficacy was the strongest single psychosocial predictor of college students' academic achievement among nine constructs](self-efficacy-strongest-predictor-college-achievement.md) — related
+- [All three burnout dimensions show medium negative relationships with job satisfaction in teachers](burnout-dimensions-negative-job-satisfaction.md) — related

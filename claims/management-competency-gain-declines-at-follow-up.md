@@ -58,3 +58,4 @@ Management competency results from the same three-timepoint study of 91 interns;
 - [Online father engagement training improves practitioner competencies, but confidence, competence and perceived effectiveness deteriorate from post-training to 2-month follow-up](ot-competencies-deteriorate-at-follow-up.md) — related
 - [TBL scores continue improving 48 hours later while passive learning scores peak then drop](tbl-continued-improvement-48-hours-passive-learning-declines.md) — related
 - [Confidence scores continued to increase from immediately after the course to long-term follow-up](hds-e-curriculum-confidence-gains-long-term.md) — related
+- [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — a narrower finding that bears on this claim

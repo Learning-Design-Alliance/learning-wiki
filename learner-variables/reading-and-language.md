@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 330 claims (210 show a difference, 58 mixed, 62 no difference) · 231 studies (86 causal, 59 associational, 35 quant-synthesis, 32 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 50 of 231 report an effect size · 321 claims rest on one study
+> **Evidence** · 331 claims (211 show a difference, 58 mixed, 62 no difference) · 232 studies (86 causal, 59 associational, 36 quant-synthesis, 32 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 51 of 232 report an effect size · 322 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -408,6 +408,7 @@ What a learner can read without effort, and whether the language of instruction 
 - [Persistence and reading ability correlate near zero or slightly negatively within schools but positively between schools in most countries](../claims/persistence-ability-correlation-within-between-schools.md) [~W] — learners who differ on it differ in outcomes
 - [Some measures of oral language explain less than 10% of variance in later reading whereas other measures explain about 50%](../claims/oral-language-measures-vary-in-reading-variance-explained.md) [~M] — learners who differ on it differ in outcomes
 - [Digital flashcards on mobile devices improve receptive vocabulary knowledge more than paper-based word lists (review citing Rahmani et al., 2022)](../claims/digital-flashcards-receptive-vocabulary-rahmani.md) [+M] — measured as an outcome of the instruction studied
+- [Word problems correlate more strongly with reading comprehension (r=0.50) than with reading fluency (r=0.41)](../claims/word-problems-reading-comprehension-stronger-than-fluency.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

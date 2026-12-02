@@ -65,3 +65,6 @@ Path analysis mediation model (final pruned model) fitted to longitudinal data f
 - [The association between inhibition and first-grade achievement in math, reading, and writing is fully mediated by LRBs](lrb-full-mediation-inhibition-achievement.md) — related
 - [Arithmetic and algebra fundamentals must be over-learned to automaticity for well-structured science problem solving, and calculator-free computational fluency predicts general chemistry success](computation-automaticity-overlearning-required-science-problem-solving.md) — related
 - [Cross-domain correlations fail a falsification test: early math predicts later reading almost as strongly as later math beyond first grade](cross-domain-falsification-math-reading.md) — related
+- [Adding specific fluency–fluency and word-problem–comprehension paths does not improve the domain-general model](specific-domain-paths-no-improvement-masem.md) — related
+- [Word problems correlate more strongly with reading comprehension (r=0.50) than with reading fluency (r=0.41)](word-problems-reading-comprehension-stronger-than-fluency.md) — related
+- [A domain-general factor explains most of the covariance between reading and mathematics, leaving only 8% residual variance](domain-general-factor-explains-reading-math-covariance.md) — related

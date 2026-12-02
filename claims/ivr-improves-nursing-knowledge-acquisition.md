@@ -51,3 +51,4 @@ Systematic review and meta-analysis following PRISMA, pooling 11 RCTs comparing 
 - [IVR knowledge benefits appear immediately post-intervention but attenuate at later follow-up](ivr-knowledge-gains-attenuate-at-follow-up.md) — a narrower finding that bears on this claim
 - [High-fidelity simulation training improves knowledge acquisition among practising registered nurses (moderate pooled effect)](hfs-knowledge-acquisition-practising-nurses.md) — related
 - [Simulation-based learning consistently improves nursing students' knowledge and skills acquisition across diverse designs and simulation topics](sbl-improves-nursing-knowledge-skills-acquisition.md) — a broader claim this one bears on
+- [Simulation-based education shows a small-moderate pooled patient benefit versus no intervention (Hedges' g = 0.47)](simulation-patient-outcomes-vs-no-intervention-g047.md) — related

@@ -54,3 +54,4 @@ Control-variable results in Table 4: bachelor grade 0.331***–0.388***, word co
 - [Writing more about desired societal impact predicts lower master grades](societal-impact-move-predicts-lower-grades.md) — related
 - [Access to quantum education remains uneven, concentrated in North America and Europe with limited access elsewhere](quantum-education-inequitable-global-access.md) — related
 - [Composite knowledge-and-confidence scores were lowest in South America and Africa, though regional differences were not statistically significant](regional-knowledge-gap-south-america-africa-dentists.md) — related
+- [Study period moderates the Agreeableness–grades relationship, with higher correlations for basic/Bachelor than main/Master studies](study-period-moderates-agreeableness-grades.md) — related

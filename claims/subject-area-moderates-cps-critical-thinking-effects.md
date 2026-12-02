@@ -70,3 +70,5 @@ Subgroup analysis by subject area (Table 4): mathematics (4 effect quantities, E
 - [Intervention effectiveness did not differ by subject area, course change, or teacher and classroom sociodemographic characteristics](mtp-s-no-moderation-subject-demographics.md) — related
 - [MTP-S effects on achievement do not differ significantly across content areas (math/science vs. English/social studies)](mtp-s-effects-content-area-null-moderation.md) — related
 - [MR effectiveness is notably moderated only in STEM subjects, while STEAM subjects did not show a moderating effect](stem-moderates-mr-effectiveness-steam-does-not.md) — related
+- [The effect of embodied learning is greater in the humanities than in other disciplines, with no significant effect in computing](embodied-learning-discipline-moderator.md) — related
+- [Effect of PBL on attitude does not vary significantly by scientific field (science, mathematics, social sciences)](pbl-attitude-scientific-field-moderator-null.md) — related

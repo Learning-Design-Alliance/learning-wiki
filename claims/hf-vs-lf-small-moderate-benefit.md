@@ -70,3 +70,4 @@ Meta-analysis of three RCTs comparing high-fidelity with low-fidelity simulation
 - [HF simulation improves ALS knowledge at course conclusion more than LF simulation or traditional training (pooled SMD = 0.38)](hf-simulation-improves-als-knowledge-course-conclusion.md) — related
 - [High-fidelity simulation outperforms traditional training in skill performance (SMD 1.63) and knowledge (SMD 0.69) immediately after training](hf-vs-traditional-skill-knowledge-benefit.md) — related
 - [For cognitive outcomes, high-fidelity simulation shows the largest effect size (0.50)](hfs-largest-cognitive-outcome-effect.md) — related
+- [Simulation-based education shows a small-moderate pooled patient benefit versus no intervention (Hedges' g = 0.47)](simulation-patient-outcomes-vs-no-intervention-g047.md) — related

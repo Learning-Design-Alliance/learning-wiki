@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 271 claims (171 show a difference, 66 mixed, 34 no difference) · 228 studies (98 causal, 60 associational, 24 review, 16 quant-synthesis, 14 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 41 of 228 report an effect size · 267 claims rest on one study
+> **Evidence** · 277 claims (175 show a difference, 68 mixed, 34 no difference) · 231 studies (98 causal, 60 associational, 26 review, 17 quant-synthesis, 14 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 42 of 231 report an effect size · 273 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -361,6 +361,12 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Instructional multimedia and live demonstration show no significant differences in study time alone or total study time](../claims/no-study-time-difference-alone-total.md) [-M] — measured as an outcome of the instruction studied
 - [Positive Action schools showed significantly lower absenteeism than control schools at posttest and one-year post trial](../claims/pa-school-absenteeism-reduction.md) [+M] — measured as an outcome of the instruction studied
 - [The marginal effect of absences on achievement is approximately linear, with no discontinuity at the chronic absenteeism threshold](../claims/absence-effect-approximately-linear-no-chronic-threshold-discontinuity.md) [+M] — learners who differ on it differ in outcomes
+- [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](../claims/dosage-moderator-reading-intervention.md) [+M] — an instructional effect differs with it
+- [Higher-dosage training (manual plus didactic training plus supervision) produced the highest adherence and skill in CBT for substance abuse](../claims/training-dosage-adherence-skill-sholomskas.md) [+W] — an instructional effect differs with it
+- [Four of eight studies observed increased inequality, with disadvantaged demographics experiencing larger Covid-19 learning losses](../claims/covid-learning-loss-inequality-increase.md) [~M] — learners who differ on it differ in outcomes
+- [Learning loss was not universal: some subjects, grade levels, and subgroups showed insignificant impacts or gains](../claims/learning-loss-not-universal.md) [~M] — learners who differ on it differ in outcomes
+- [Recorded Covid-19 learning losses include 0.19 SD in math and 0.29 SD in Dutch for Belgian Grade 6 students and an average 0.08 SD loss for Dutch Grade 4–7 students](../claims/recorded-loss-magnitudes-belgium-netherlands.md) [+M] — learners who differ on it differ in outcomes
+- [Seven of eight early Covid-19 studies recorded student learning loss among at least some participants](../claims/seven-of-eight-studies-learning-loss.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

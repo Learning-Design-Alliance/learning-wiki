@@ -46,6 +46,7 @@ The article proposes that developmental cognitive neuroscience will grow by usin
 ## Related Strategies
 
 - [Design recommendations for longitudinal neuroimaging studies of reading development and dyslexia](longitudinal-neuroimaging-dyslexia-design-recommendations.md)
+- [Methodological recommendations for future fMRI studies of children's mathematical cognition: report within-group coordinates, avoid wide age ranges, and design brief, low-motion tasks](fmri-children-math-study-design-recommendations.md)
 
 ## Examples
 -

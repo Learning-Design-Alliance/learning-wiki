@@ -51,3 +51,5 @@ Bootstrap mediation analysis within the same SEM of 717 students. The engagement
 - [Learning motivation partially mediates the association between peer relationships and academic achievement](learning-motivation-partial-mediation-peer-achievement.md) — related
 - [Learning engagement partially mediates the relationship between social support and academic performance](learning-engagement-partial-mediation-social-support-academic.md) — related
 - [Learning motivation and learning engagement chain-mediate the peer relationship–achievement link, with the motivation pathway strongest](chain-mediation-motivation-engagement-strongest-pathway.md) — related
+- [Student engagement partially mediates the association between negative affective teacher–student relationships and achievement](engagement-partially-mediates-negative-tsr-achievement.md) — related
+- [Partial mediation by engagement is also found in a longitudinal subsample of studies](partial-mediation-longitudinal-subsample.md) — related

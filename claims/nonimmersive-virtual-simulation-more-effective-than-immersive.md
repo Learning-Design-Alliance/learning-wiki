@@ -1,0 +1,53 @@
+---
+type: claim
+title: Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments
+description: Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments
+id: nonimmersive-virtual-simulation-more-effective-than-immersive
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-01
+evidence_strength: moderate
+newest_evidence: 2022
+sources:
+  - id: sim-jia-jia-marcia-2022
+    resource: "https://doi.org/10.1016/j.ecns.2022.05.006"
+    title: "Sim Jia Jia Marcia, Rusli Khairul Dzakirin Bin, Seah Betsy, Levett-Jones Tracy, Lau Ying, Liaw Sok Ying. (2022). Virtual Simulation to Enhance Clinical Reasoning in Nursing: A Systematic Review and Meta-analysis. Clinical Simulation in Nursing. https://doi.org/10.1016/j.ecns.2022.05.006"
+    author: Sim Jia Jia Marcia, Rusli Khairul Dzakirin Bin, Seah Betsy, Levett-Jones Tracy, Lau Ying, Liaw Sok Ying
+    q: 3
+    i: 3
+    kind: quant-synthesis
+    rigour: 2
+---
+
+# Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i3` Subgroup analysis found greater skills performance effects for nonimmersive virtual simulation (d = 2.82) than immersive environments (d = 0.28), with a significant subgroup difference (p = .005). [→ Sim Jia Jia Marcia 2022](#sim-jia-jia-marcia-2022)
+
+## Evidence
+
+### Sim Jia Jia Marcia 2022
+
+Sim Jia Jia Marcia, Rusli Khairul Dzakirin Bin, Seah Betsy, Levett-Jones Tracy, Lau Ying, Liaw Sok Ying. (2022). Virtual Simulation to Enhance Clinical Reasoning in Nursing: A Systematic Review and Meta-analysis. Clinical Simulation in Nursing. https://doi.org/10.1016/j.ecns.2022.05.006
+
+`q3 · i3` · `quant-synthesis · r2`
+
+Subgroup analysis of skills demonstration outcomes by immersive experience: nonimmersive environments (four studies, n = 255, d = 2.82) versus immersive environments (two studies, n = 189, d = 0.28), with significant subgroup difference (p = .005, I² = 87.0%). For knowledge scores, the immersion subgroup difference was not significant (p = .59).
+
+> "Interestingly, our findings revealed that nonimmersive 2D (e.g., screen-based simulation) is more effective than immersive 3D virtual environments (e.g., virtual reality simulation)."
+
+## Discussion
+
+
+## Related Claims
+- [Virtual simulation sessions longer than 30 minutes show greater skills demonstration effects than shorter sessions](virtual-simulation-duration-over-30-minutes-skills.md) — related
+- [A mixed-methods study of orthodontic residents found no significant difference in overall performance across 2D, 3D, and VR surgical simulations, with residents ready to adopt VR](residents-performance-2d-3d-vr-no-difference.md) — related
+- [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
+- [Immersive and non-immersive VR video formats showed no significant difference in learning success for clinical procedures, though immersive VR was rated more positively](immersive-vs-non-immersive-vr-no-learning-difference.md) — related
+- [Virtual simulation is more effective for patient management content than for clinical procedural skills content](virtual-simulation-patient-management-content-more-effective.md) — related
+- [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related

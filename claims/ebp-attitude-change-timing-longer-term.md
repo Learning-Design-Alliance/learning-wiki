@@ -57,3 +57,5 @@ Review synthesis across the five theory-based studies comparing immediate versus
 - [Only intervention facilitators proactively discussed long-term benefits of the course with their students.](intervention-discussed-long-term-benefits.md) — related
 - [Poverty simulations improve average poverty attitudes among dental students immediately after participation](poverty-simulations-improve-average-poverty-attitudes.md) — related
 - [BCLS knowledge and skills scores rise over time in both groups after lecture and simulation training](bcls-scores-ascending-trend-both-groups.md) — a narrower finding that bears on this claim
+- [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — related
+- [Therapist knowledge improves after training in an evidence-based practice](knowledge-improves-after-ebp-training.md) — related

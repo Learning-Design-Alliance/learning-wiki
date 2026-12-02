@@ -73,3 +73,5 @@ Wilcoxon rank sum tests compared mean checklist scores at baseline and delayed r
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [Most final-year medical students fail to retain minimum passing standards on multiple simulation-taught clinical skills 12–24 months after initial training](skills-decay-unannounced-retest-12-24-months.md) — related
 - [The authors report that in nuclear physics, around 40% of 60 students passed the exam, rising to approximately 73% counting only students who regularly attended lessons.](nuclear-physics-40-percent-pass-60-students.md) — related
+- [Retention at performance benchmarks is mixed: about 85% of participants maintained benchmarks at 12 months in two studies, while only 54.5% did in another](benchmark-retention-mixed-at-12-months.md) — related
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — related

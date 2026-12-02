@@ -48,3 +48,4 @@ Quasi-experimental pre/post comparison of gains on the six-item interest subcons
 - [Inquiry-based interventions show no detectable difference from control teaching on students' school science and technology self-concept](inquiry-interventions-no-self-concept-difference.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — reports the opposite
 - Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures — related
+- [Digital tool use in secondary mathematics and science classes has a medium positive effect on student learning outcomes (g = 0.65)](digital-tools-secondary-math-science-positive-effect.md) — related

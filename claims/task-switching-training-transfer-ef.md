@@ -97,3 +97,4 @@ The review reports, citing Zinke et al. (2012), task-switching training in 10- t
 - [No far-transfer effects of task-switching training on interference control, response inhibition, working memory, or intelligence](no-far-transfer-executive-functions.md) — reports the opposite
 - [Short-term cognitive training rarely transfers to academics, but direct academic instruction improves cognitive abilities](academic-instruction-improves-cognitive-abilities.md) — reports the opposite
 - [Cognitive training produces large near-transfer gains on untrained verbal and visual working memory tests, but no significant effects on laboratory tests of inhibition or attention](cognitive-training-wm-near-transfer-no-inhibition-attention.md) — reports the opposite
+- [N-back training produces very small transfer effects to fluid intelligence and cognitive control tasks](nback-training-very-small-far-transfer-gf-control.md) — related

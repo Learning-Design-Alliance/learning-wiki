@@ -65,3 +65,4 @@ Review's discussion of Caterino & Polak (1999), a school experiment with 177 chi
 - [Acute physical activity improves mathematics performance in school-aged youth (Hedge's g = 0.29 multivariate)](acute-physical-activity-improves-mathematics-performance.md) — related
 - [Acute aerobic exercise shows inconsistent short-term cognitive effects in crossover trials of children and adolescents](acute-apa-crossover-inconsistent-cognitive-effects.md) — related
 - [Acute physical exercise improves cognitive control of attention in preadolescent children](acute-exercise-improves-attention-children.md) — related
+- [Acute bouts of moderate-to-vigorous PA have transient cognitive benefits during the post-recovery period, with strong evidence](acute-pa-transient-cognitive-benefits.md) — related

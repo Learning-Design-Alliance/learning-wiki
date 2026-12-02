@@ -52,3 +52,4 @@ Laboratory study by Wright et al (1988a) varying difficulty of a memory task use
 - [Anticipatory cardiovascular arousal varies nonmonotonically with task difficulty, rising for difficult tasks and falling when avoidance is impossible](anticipatory-cardiovascular-arousal-nonmonotonic-with-difficulty.md) — possibly the same claim (merge candidate)
 - [Subjective aversiveness of an outcome depends on the interaction of task difficulty and expectancy of motive satisfaction (potential motivation)](difficulty-expectancy-interaction-subjective-aversiveness.md) — related
 - [Task difficulty raises goal attractiveness only in immediate anticipation of instrumental behavior, not after performance](goal-attractiveness-rises-only-in-anticipation-of-task.md) — related
+- [Anticipatory anxiety peaks shortly before an assessment and subsides as the assessment proceeds](anticipatory-anxiety-peaks-before-assessment.md) — related

@@ -61,3 +61,4 @@ Omnibus moderator analysis across 30 effect sizes in the multilevel model. Disci
 - [Disciplinary background moderates ChatGPT effects on engagement: non-STEM students were more engaged without ChatGPT, STEM students showed no difference](chatgpt-discipline-interaction-engagement.md) — a narrower finding that bears on this claim
 - [MR effectiveness is notably moderated only in STEM subjects, while STEAM subjects did not show a moderating effect](stem-moderates-mr-effectiveness-steam-does-not.md) — related
 - [Interventions conducted in the USA within STEM subjects are more effective than those in other continents](usa-stem-mr-interventions-more-effective.md) — related
+- [The effect of embodied learning is greater in the humanities than in other disciplines, with no significant effect in computing](embodied-learning-discipline-moderator.md) — related

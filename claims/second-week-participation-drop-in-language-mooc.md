@@ -50,3 +50,4 @@ Observed in the user flow data through the weeks of the 'Basic Spanish 1' MOOC. 
 - [Online attrition during Orientation Week is twice that of onground classes' first week](orientation-week-attrition-double-online.md) — related
 - [Risk of first probation and attrition is highest early in didactic training, concentrated in the first and second academic units.](early-didactic-risk-window-probation-attrition-pa.md) — related
 - [The review literature indicates didactic methods and supervision alone are insufficient to change trainee behavior or improve client outcomes, motivating experiential supplements](didactic-training-insufficient-for-procedural-skill.md) — related
+- [Student interest in a language-learning chatbot significantly declined over an 8-week longitudinal study](chatbot-interest-declined-eight-weeks.md) — related

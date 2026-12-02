@@ -69,3 +69,4 @@ Exploratory meta-analytic regressions across the 60 studies; the authors call th
 - [Intervention creativity ratings relate to practice frequency, session duration and teacher qualification, but not intervention duration or intensity](intervention-characteristics-associated-with-creativity-rating.md) — related
 - The on-treatment analysis revealed a significant positive relationship between total coaching contact time (dosage) and pupils' reading and writing outcomes — related
 - The graduation coach spent 79% of total available time (1029 hours) on intervention, with the Activity Reporting System accounting for over 83% of available time — related
+- [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — reports the opposite

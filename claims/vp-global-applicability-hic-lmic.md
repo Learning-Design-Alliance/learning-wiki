@@ -50,3 +50,4 @@ Across the 51 included trials, 44 were conducted in high-income countries and 7 
 - [Research on generative AI in secondary STEM education is concentrated in the Global North, with 73% of affiliations and the United States accounting for 30% of publications](global-north-concentration-generative-ai-stem-research.md) — related
 - [School belonging research is geographically concentrated in WEIRD contexts, with entire world regions virtually absent from the evidence base](weird-concentration-school-belonging-research.md) — related
 - [Constantly changing, regionally varying COVID-19 guidelines were handled in VPs by open questions with feedback linking to up-to-date global guidelines](open-questions-guideline-links-for-changing-context.md) — related
+- [Evidence on HMDs in medical education comes overwhelmingly from high-income countries](hmd-evidence-scarce-in-lmics.md) — related

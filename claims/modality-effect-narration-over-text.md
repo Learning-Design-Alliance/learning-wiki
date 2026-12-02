@@ -239,3 +239,4 @@ Open questions include how the effect interacts with learner control over pacing
 - [Cognitive Load Theory effects constrain the design of multiple external representations in QIST teaching](clt-effects-constrain-mer-design-qist.md) — possibly the same claim (merge candidate)
 - [Multimedia task design features and computer-based testing selectively disadvantage learners with lower working memory capacity](cbt-disadvantages-lower-wmc.md) — related
 - [When content is identical, modal redundancy enhances and codal redundancy impairs construction-task learning](modal-codal-redundancy-opposing-effects-construction-learning.md) — related
+- [No moderator of the narrative advantage was statistically significant: age, modality, content and difficulty controls, and test timing showed no significant differences](no-significant-moderators-narrative-advantage.md) — related

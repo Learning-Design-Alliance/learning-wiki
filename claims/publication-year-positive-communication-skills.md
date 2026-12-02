@@ -49,3 +49,4 @@ Univariate random-effects meta-regression across the 5 communication-skills RCTs
 
 ## Related Claims
 - [Virtual simulations and real persons show no significant difference in enhancing communication skills](vs-rp-no-difference-communication-skills.md) — related
+- [Meta-regression identifies no significant covariates of virtual simulation effects on applied knowledge](meta-regression-no-significant-covariates-virtual-simulation.md) — related

@@ -83,3 +83,4 @@ Qualitative case studies of 28 STEM courses at nine institutions; interviews and
 - [Students become passive note-takers when multimedia courseware dominates college English classes](multimedia-courseware-passive-students.md) — related
 - [Learners show higher motivation and engagement when the course is more interactive](interactive-courses-motivation-engagement.md) — a broader claim this one bears on
 - [Comparisons of different online eLearning modes against each other show inconsistent effects of interactivity on knowledge and satisfaction](elearning-mode-comparisons-inconsistent.md) — related
+- [K-12 flipped classrooms combine instructional videos with varied pre-class activities (reading, note-taking, online exercises) and in-class activities (brief review, individual practice, small-group work, presentations)](k12-flipped-learning-activities-inventory.md) — related

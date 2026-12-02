@@ -160,3 +160,5 @@ A registered systematic review of single (acute) bouts of classroom movement bre
 - [Greater variety of exercise equipment and variety-supported exercise programs increase enjoyment, exercise behavior, adherence and well-being](variety-support-increases-enjoyment-and-adherence.md) — related
 - [Classroom-based physical activity breaks show favorable associations with cognitive functioning, academic behaviors, and/or academic achievement in eight of nine studies, with 40% of associations positive and none negative](classroom-activity-breaks-favorable-associations.md) — related
 - [Recess is associated with improvements in attention, concentration, and on-task classroom behavior, with 59% of measured outcomes positive and no negative relationships](recess-improves-attention-on-task-behavior.md) — related
+- [Moderate-to-vigorous physical activity improves cognitive function across the lifespan, with moderate-to-strong support](pa-improves-cognition-lifespan.md) — related
+- [Acute bouts of moderate-to-vigorous PA have transient cognitive benefits during the post-recovery period, with strong evidence](acute-pa-transient-cognitive-benefits.md) — related

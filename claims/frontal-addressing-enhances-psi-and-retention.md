@@ -53,3 +53,5 @@ Experiment with 88 university students watching a statistics lecture filmed from
 - [Deictic gestures of a human lecturer in an educational video enhance retention performance compared with no gestures and with beat gestures](deictic-gestures-enhance-retention-educational-videos.md) — related
 - [Lecturers performing deictic gestures are perceived as more learning-facilitating, credible, and engaging (agent-persona perception, Experiment 2)](deictic-gestures-agent-persona-perception.md) — related
 - [In Experiment 2, deictic gestures also improved parasocial interaction facets beyond attention, including accuracy of persona-relevant information and descriptively higher evaluation](deictic-gestures-psi-accuracy-evaluation.md) — related
+- [Findings on social presence and parasocial interaction from instructor presence are inconclusive](instructor-presence-social-outcomes-inconclusive.md) — related
+- [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](instructor-presence-cognitive-outcomes-inconclusive.md) — reports the opposite

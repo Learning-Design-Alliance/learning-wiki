@@ -48,7 +48,8 @@ The course is a core compulsory module (two credits, 40 contact hours) organized
 - [Fc Tbl Seminar Improves Research Self Efficacy Nursing Graduates](../claims/fc-tbl-seminar-improves-research-self-efficacy-nursing-graduates.md) [+M]
 
 ## Related Designs
-- 
+
+- [Three-phase blended learning design: pre-class self-directed materials, in-class TBL, post-class team review](fc-tbl-three-phase-blended-design.md)
 
 ## Examples
 -

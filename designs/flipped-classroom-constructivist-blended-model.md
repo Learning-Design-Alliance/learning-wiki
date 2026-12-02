@@ -49,6 +49,7 @@ The article describes the flipped classroom as "a specific type of blended learn
 - [Three-module conceptual framework linking Bloom's Revised Taxonomy, flipped classroom and collaborative learning](bloom-flipped-collaborative-framework.md)
 - [HI-AI collaborative flipped classroom framework explained by constructivist learning theory, cognitive load theory, and the technology acceptance model](hi-ai-collaborative-flipped-framework.md)
 - [Flipped learning as a social-constructivist, student-centred model grounded in Vygotsky's zone of proximal development](flipped-learning-social-constructivist-zpd-framework.md)
+- [FC with TBL model grounded in Piaget's active learning theory and Bloom's taxonomy](fc-tbl-pedagogical-theory-basis.md)
 
 ## Examples
 -

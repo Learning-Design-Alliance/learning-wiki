@@ -81,3 +81,4 @@ The chapter reports Hinze and Rapp (2014), who "found that inducing test anxiety
 - [Anxiety is a multifaceted construct with several differentiated types](anxiety-multifaceted-types-taxonomy.md) — related
 - [Survey data cited by the author indicate frequent retrieval practice reduced test anxiety for nearly 75% of students](students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness.md) — related
 - [Retrieval-based learning research emphasizes both direct and indirect effects of retrieval on learning](retrieval-based-learning-direct-indirect-effects.md) — related
+- [Classroom retrieval practice benefits occur regardless of whether final test performance counted toward grades](grades-moderator-benefits-regardless.md) — related

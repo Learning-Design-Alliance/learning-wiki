@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 125 claims (81 for, 41 mixed, 3 against) · 88 studies (45 causal, 14 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 21 of 88 report an effect size · 123 claims rest on one study
+> **Evidence** · 128 claims (84 for, 41 mixed, 3 against) · 90 studies (46 causal, 15 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 22 of 90 report an effect size · 126 claims rest on one study
 
 ## Description and scope
 
@@ -152,6 +152,9 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Focus groups identified interaction, small class size, active in-class activities, and pre-class online engagement as factors in positive learning experiences, with students unsure the model would work in larger classes](../claims/flipped-focus-group-positive-experience-factors.md) [~W] — attached 2026-11-10 from Galway Lindsay P et al. (2014), which proposed "Structure online and face-to-face portions of blended learning so they coherently support one another, and treat flipping as a pedagogical shift rather than moving lectures outside class".
 - [In a graduate public health course, shifting to a blended learning format significantly raised the overall course point total (d = 0.57) relative to a traditional format, controlling for prior GPA](../claims/blended-learning-raises-course-point-total-d-0-57.md) [+M] — attached 2026-12-01 from Kiviniemi Marc T (2014), which proposed "Blend a course by moving didactic lecture online and reinvesting the freed class time in in-depth active learning, keeping content and goals constant"; tests this page's relationship.
 - [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](../claims/blended-semester-higher-exam-performance.md) [+M] — attached 2026-12-01 from Kiviniemi Marc T (2014), which proposed "Blend a course by moving didactic lecture online and reinvesting the freed class time in in-depth active learning, keeping content and goals constant"; tests this page's relationship.
+- [The FC with TBL blended learning group reported higher learning satisfaction than the traditional lecture group](../claims/fc-tbl-improved-learning-satisfaction.md) [+W] — attached 2026-12-01 from Hee Young Kang et al. (2021), which proposed "Design consistent learning flows from pre-class online content through in-class TBL to post-class reflection".
+- [The presence of exercises in blended courses is associated with larger knowledge gains than courses without exercises](../claims/exercises-yield-larger-effects.md) [+W] — attached 2026-12-01 from Liu Q et al. (2016), which proposed "Use blended learning with pretests, exercises, and objective assessment when designing health professions instruction".
+- [Blended learning shows a large positive pooled effect on knowledge acquisition compared with no intervention in health professions education](../claims/blended-learning-large-effect-versus-no-intervention.md) [+W] — attached 2026-12-01 from Liu Q et al. (2016), which proposed "Use blended learning with pretests, exercises, and objective assessment when designing health professions instruction"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

@@ -58,3 +58,4 @@ Meta-analysis (DerSimonian and Laird random-effects) of studies comparing active
 - [Commuting time has a negative but statistically negligible impact on students' after-school study time.](commuting-time-negligible-study-time.md) — related
 - [Active commuting to school and sitting playing board/card games show no association with executive function or academic achievement](active-commuting-board-games-null-associations.md) — possibly the same claim (merge candidate)
 - [Chronic physical activity interventions have a significant small-to-medium pooled positive effect on cognitive function in children and adolescents (ES=0.46), with high heterogeneity](chronic-pa-interventions-positive-cognition-youth-pooled-es.md) — related
+- [Physical activity interventions do not significantly improve language-related skills (pooled ES 0.16, CI crossing zero)](pa-interventions-language-skills-null.md) — related

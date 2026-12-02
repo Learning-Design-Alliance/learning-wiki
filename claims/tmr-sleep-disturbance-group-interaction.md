@@ -52,3 +52,4 @@ Göldi, M. & Rasch, B. (2019). Effects of targeted memory reactivation during sl
 - [In the whole sample, home TMR benefits vocabulary memory only across the third night, for both remembered and newly gained words](tmr-night3-only-benefit-home.md) — related
 - [Participants awakened specifically by the played words show selectively impaired memory for cued versus uncued words after home TMR](tmr-impairs-cued-words-awakened.md) — related
 - [Unsupervised TMR of Dutch vocabulary during three nights of sleep at home does not generally improve memory for cued over uncued words](unsupervised-home-tmr-no-general-benefit.md) — related
+- [Sleep TMR produces a small-to-moderate overall improvement in memory (Hedges' g=0.29)](tmr-overall-sleep-effect-g-029.md) — related

@@ -45,4 +45,4 @@ This program is a 24-week, teacher-delivered mindfulness-based socioemotional le
 -
 
 ## Key Sources
-- Courbet, O., Daviot, Q., Kalamarides, V., Habib, M., & Villemonteix, T. (2025). Promoting psychological well-being in preschoolers through mindfulness-based socioemotional learning: A randomized-controlled trial.
+- Courbet, O., Daviot, Q., Kalamarides, V., Habib, M., & Villemonteix, T. (2025). Promoting psychological well-being in preschoolers through mindfulness-based socioemotional learning: A randomized-controlled trial. [doi:10.1007/s10802-024-01220-x](https://doi.org/10.1007/s10802-024-01220-x)

@@ -51,3 +51,4 @@ Hierarchical models found that "the cognitive skills also shared large amounts o
 - [Skill-specific genetic variance in working memory and processing speed predicts reading components](skill-specific-genetic-variance-predicts-reading-components.md) — a narrower finding that bears on this claim
 - [Reading comprehension variance is fully shared with listening comprehension and word reading](reading-comprehension-variance-fully-shared.md) — related
 - [A common genetic factor influences mathematics, word decoding, and reading comprehension, with substantial genetic overlap across all three domains](common-genetic-factor-across-math-and-reading-domains.md) — a narrower finding that bears on this claim
+- [Within-domain correlations exceed between-domain correlations, supporting overlapping components especially for reading](within-domain-correlations-exceed-between-domain.md) — related

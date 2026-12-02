@@ -74,6 +74,7 @@ The article recommends that the demand for modern teaching methods observed amon
 - [Integrate EBM teaching with clinical activities and bedside application rather than standalone didactic teaching](integrate-ebm-teaching-with-clinical-activities.md)
 - [Use a virtual-clinic-plus-eBook model for independent learning about rare diseases lacking patient contact](virtual-clinic-ebook-rare-disease-strategy.md)
 - [Implement E-learning in pharmacology as a blended complement to didactic teaching, attending to self-directed learning dimensions, IT access and user support](blended-elearning-complement-didactic-pharmacology.md)
+- [Use virtual patient tools to complement face-to-face teaching, especially when face-to-face opportunities are limited](vp-complement-face-to-face-teaching-strategy.md)
 
 ## Examples
 -

@@ -72,3 +72,4 @@ Cross-sectional component analysis in AREDS2 examining fish intake quartiles and
 - [Higher Mediterranean diet adherence is associated with higher cognitive test scores, with dose-response associations](mediterranean-diet-adherence-higher-cognitive-scores.md) — related
 - [Individual aMED components: vegetable, nut, and moderate alcohol intakes show protective associations with cognitive function](amed-components-vegetables-nuts-alcohol-protective.md) — related
 - [The aMED–cognition associations persist after adjustment for education level](amed-cognition-robust-to-education-adjustment.md) — related
+- [Greater amounts of PA are associated with reduced risk of cognitive impairment and dementia, with strong evidence](pa-reduces-dementia-risk.md) — related

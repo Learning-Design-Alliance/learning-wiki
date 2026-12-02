@@ -49,3 +49,4 @@ Within-group Wilcoxon signed rank analysis of the pilot randomized trial's CELP 
 - [Across repeated measures over time, significant time effects appeared only for the Dementia Rating Scale and Modified Barthel Index in the CELP group and the Dementia Rating Scale in the TELP group](time-effects-drs-mbi-errorless-groups.md) — related
 - [Between-group treatment effects favored the therapist-led errorless learning group only on the Geriatric Depression Scale, with no significant between-group difference on cognitive outcomes](telp-between-group-mood-improvement.md) — related
 - [Training gains were not maintained at three-month follow-up, with no significant carry-forward differences between groups and deterioration in many outcome scores](no-carry-forward-effect-three-months.md) — related
+- [Greater amounts of PA are associated with reduced risk of cognitive impairment and dementia, with strong evidence](pa-reduces-dementia-risk.md) — related

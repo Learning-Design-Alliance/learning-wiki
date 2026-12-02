@@ -49,6 +49,7 @@ Based on its findings, the review recommends that "families, clinicians, and edu
 - [Identify at-risk students at the start of a semester and deliver just-in-time mental health interventions to protect both psychological health and academic achievement](early-semester-identification-just-in-time-interventions.md)
 - [Routinely screen health professions students for academic stress, anxiety, depression, and sleep disturbance during virtual learning, and incorporate sleep hygiene and resourcefulness training in curricula](routine-screening-sleep-hygiene-resourcefulness-training-strategy.md)
 - [Strengthen school-based mental health services, special educators and early-detection awareness programmes for depression and learning disorders](strengthen-school-mental-health-and-educator-services.md)
+- [Deliver mental health promotion, prevention and early intervention for adolescent and young-adult onset disorders in secondary schools and colleges](schools-colleges-mental-health-promotion-setting.md)
 
 ## Examples
 -
