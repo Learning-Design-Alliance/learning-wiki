@@ -74,6 +74,7 @@ Gamification reliably increases short-term engagement and activity completion, b
 - [Award digital badges through an LMS for graded challenges in a gamified unit](lms-digital-badge-challenge-strategy.md)
 - [Use postdriving feedback mechanisms (drive scoring, leaderboards, achievement badges) instead of feedback during driving to avoid distraction](postdriving-feedback-scoring-leaderboards-badges.md)
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
+- [Design virtual gamified learning apps with points coupled to grouped leaderboards and publicly shareable badges](virtual-app-points-grouped-leaderboards-badges-strategy.md)
 
 ## Related Elements
 - [Provide feedback](../elements/provide-feedback.md) — points and badges are feedback delivery mechanisms; their instructional value depends on informational content

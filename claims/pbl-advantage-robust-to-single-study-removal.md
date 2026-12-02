@@ -54,3 +54,4 @@ Sensitivity analysis removing each study sequentially to assess its influence on
 - [Sensitivity analysis excluding five studies with inadequate randomization leaves the PBL effect on theoretical scores unchanged (SMD = 1.06)](pbl-sensitivity-analysis-robust-effect.md) — related
 - [The pooled VR score effect is robust to study removal and shows no significant publication bias](vr-anatomy-effect-robust-no-publication-bias.md) — related
 - [The pooled PBL effect is robust to exclusion of any single study, and no publication bias is detected](pbl-pooled-effect-robust-no-publication-bias.md) — related
+- [Pooled FC effects on theoretical scores are robust in sensitivity analysis with only minor publication bias](fc-pooled-effects-robust-sensitivity-minor-publication-bias.md) — related

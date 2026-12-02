@@ -52,3 +52,4 @@ Model 1 of the HLM meta-analysis applied to maintenance observations, which occu
 - [DTT implementation fidelity declines slightly after training ends, though the decline may reflect outliers](fidelity-declines-in-maintenance.md) — possibly the same claim (merge candidate)
 - [DTT implementation accuracy increases by 1.33 with each additional observation during the intervention phase](dtt-fidelity-increases-with-observations.md) — related
 - [Educator training improves implementation fidelity of interventions for students with disabilities, with a large mean effect size of g = 1.08](educator-training-large-effect-implementation-fidelity-g108.md) — related
+- [The review did not summarize evidence on the retention phase, so maintenance of motor skills after observational learning interventions is unclear](retention-phase-evidence-gap-ol-review.md) — related

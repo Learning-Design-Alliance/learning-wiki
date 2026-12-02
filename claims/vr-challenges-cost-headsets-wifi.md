@@ -86,3 +86,4 @@ Focus-group findings (Further development theme, 11 codes). Teachers cited Wi-Fi
 - [The article identifies lack of understanding, terminology confusion, cybersickness risk, and no standard distribution route as factors limiting VR implementation in UK healthcare](barriers-limited-vr-implementation-uk-healthcare.md) — related
 - [Participating teams face challenges including low astronomy interest, internet and electricity costs, lack of computers, and missing Windows operating systems](pacselab-participation-challenges.md) — related
 - [Implementation challenges of K-12 flipped classrooms fall into three themes: student-related, faculty, and operational challenges](k12-flipped-challenges-three-themes.md) — related
+- [Technical issues and reduced teacher-student interaction are the factors the review identifies behind lower satisfaction with online anatomy teaching](technical-issues-interaction-drive-online-satisfaction.md) — related

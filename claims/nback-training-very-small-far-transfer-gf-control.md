@@ -55,3 +55,4 @@ Pooled estimates from the multi-level meta-analysis of 33 randomized controlled 
 - [Physical activity interventions in childhood improve fluid intelligence with a small summary effect, based on moderate-certainty evidence](pa-interventions-improve-fluid-intelligence-childhood.md) — related
 - [Active classrooms show no clear effect on executive function or fluid intelligence](active-classrooms-no-executive-function-effect.md) — related
 - [Task-switching training improves untrained switching and other executive functions in school-aged children, though transfer findings are heterogeneous](task-switching-training-transfer-ef.md) — related
+- [Process-based training generalizes to fluid intelligence with a non-negligible gain of about 0.35 SD](fluid-intelligence-gain-process-based-training.md) — reports the opposite

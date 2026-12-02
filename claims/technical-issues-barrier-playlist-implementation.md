@@ -135,3 +135,4 @@ Observational and interview study of four after-school sites; educators reported
 - [Students' main barriers in online PBL were self-reported poor time management and procrastination, alongside online technical and coordination challenges](pbl-barriers-time-management-online-technical.md) — related
 - [Fifty-two of 169 entrants exited during camera setup, mostly citing camera connection or stable-view difficulties](camera-setup-exits-52-of-169.md) — related
 - [Difficulties faced by named-method implementers include long-standing active learning adoption issues and new issues related to emergent technologies such as Artificial Intelligence](implementation-difficulties-longstanding-and-emergent-ai.md) — a broader claim this one bears on
+- [Technical issues and reduced teacher-student interaction are the factors the review identifies behind lower satisfaction with online anatomy teaching](technical-issues-interaction-drive-online-satisfaction.md) — related

@@ -52,3 +52,5 @@ Publication-bias testing in Stata/MP 14.0 using a funnel plot and the Begg and E
 - [The pooled effect of writing instruction for US ELL students is robust to sensitivity analyses but funnel plot asymmetry suggests possible missing positive effect sizes](sensitivity-and-bias-checks-ell-writing-meta.md) — related
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — reports the opposite
 - [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — reports the opposite
+- [Blended learning designs show no significant pooled effect on students' perceptions of learning, though most individual studies favour interventions](blended-learning-student-perceptions-mixed.md) — related
+- [The enactment literature shows funnel-plot asymmetry consistent with publication bias, but bias-corrected estimates remain robust and positive](enactment-publication-bias-corrected-estimates-remain.md) — related

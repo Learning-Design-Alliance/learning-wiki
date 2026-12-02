@@ -55,3 +55,4 @@ Umbrella review reports the Manuaba et al. meta-analysis of 7 studies (622 first
 - [PBL and TBL significantly improve nursing students' self-directed learning](pbl-tbl-self-directed-learning-subgroups.md) — reports the opposite
 - [PBL shows no statistically significant advantage for self-directed learning in first-year students (p = 0.34), with the pooled fixed-effect estimate inclined toward the conventional method](pbl-no-advantage-self-directed-learning.md) — a narrower finding that bears on this claim
 - [PBL shows no statistically significant advantage over conventional learning for critical thinking/knowledge in first-year medical students (p = 0.29)](pbl-no-significant-critical-thinking-first-year.md) — possibly the same claim (merge candidate)
+- [PBL significantly improves nursing students' critical thinking compared with traditional lectures, with a small pooled effect size (ES=0.29).](pbl-improves-nursing-critical-thinking-small-effect.md) — related

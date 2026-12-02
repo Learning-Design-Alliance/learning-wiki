@@ -67,3 +67,4 @@ Chi-square test of independence relating trigger type (task vs. social) to obser
 - [Neutral-valence segments show a significant negative relationship with physiological activation](neutral-valence-negative-relationship-activation.md) — related
 - [Physiologically activating group states are rare but co-occur with visible emotional expressions more often than deactivating states](simultaneous-physiological-activation-with-emotional-expressions.md) — related
 - [Most group affective states were neutral or negative in valence and deactivating in physiological level](valence-distribution-collaborative-segments.md) — related
+- [Organizational factors — task design, emotional labor, autonomy, supervision and social support — act as burnout triggers and moderators](organizational-risk-factors-trigger-burnout.md) — related

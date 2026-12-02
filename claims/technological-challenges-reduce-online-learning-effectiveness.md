@@ -53,3 +53,4 @@ Thematic analysis of qualitative data identified technological challenges as a t
 - [Infrastructure barriers — limited internet speed, connectivity problems and lack of technical support — hinder effective AI use in nursing education institutions](infrastructure-barriers-ai-use-nursing-education.md) — related
 - [Satisfaction with online learning was low among district health managers, attributed to weak online infrastructure and low technology skills](low-satisfaction-online-learning-district-health-managers.md) — related
 - [Existing Minecraft-in-education research assumes infrastructure and teacher support unavailable in low-resource, multilingual, exam-oriented settings](minecraft-research-assumes-well-resourced-settings.md) — related
+- [Technical issues and reduced teacher-student interaction are the factors the review identifies behind lower satisfaction with online anatomy teaching](technical-issues-interaction-drive-online-satisfaction.md) — related

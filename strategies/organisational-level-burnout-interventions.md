@@ -47,6 +47,7 @@ The review notes that all interventions it summarized were implemented at the in
 
 - [Make burnout interventions readily accessible to students and promote burnout awareness among educators and students](accessible-burnout-support-and-awareness-programs.md)
 - [Combine individual and organisational interventions, plus burnout awareness-raising, to protect achievement](combined-individual-organisational-burnout-interventions.md)
+- [Select burnout interventions by prevention level (primary, secondary, tertiary) and by promoter (organization or individual)](burnout-prevention-three-levels.md)
 
 ## Examples
 -

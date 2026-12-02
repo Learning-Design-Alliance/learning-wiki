@@ -69,3 +69,4 @@ Descriptive analysis of the 212 session-level emotion ratings; the ICC for curio
 - [Most variance in students' situational motivation lies at the individual ESM-survey level, with only 3.2%–4.3% at the shared learning-situation level](motivation-variance-decomposition-esm-level.md) — related
 - [Epistemic cognitions are often situation-specific, varying across contexts and even within a single conversation](context-specificity-of-epistemic-cognition.md) — related
 - [Most variance in student teachers' topic-specific absolute beliefs lies within persons across topics, not between persons](topic-specific-absolutism-variance-within-person.md) — related
+- [State belonging fluctuates frequently while trait belonging is relatively stable, and the two require different measurement](state-versus-trait-belonging-distinction.md) — a narrower finding that bears on this claim

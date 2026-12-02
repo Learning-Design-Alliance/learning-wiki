@@ -55,6 +55,7 @@ The article's Table 5 sets out phase-by-phase recommendations (preparing, briefi
 ## Related Strategies
 
 - [Reserve cadaveric simulation for later-stage masterclasses rather than novice training](cadaveric-masterclasses-later-stage-training.md)
+- [Incorporate a debriefing process after neurosurgical simulation, with attention to exo-virtual debrief design](debriefing-after-neurosurgical-simulation.md)
 
 ## Examples
 -

@@ -47,3 +47,4 @@ Thematic analysis of the open-ended surveys in the absolute leaderboard study; a
 - [On an absolute leaderboard, top-ranked online students report significantly higher post-intervention intrinsic motivation than bottom-ranked students](absolute-leaderboard-top-ranked-higher-intrinsic-motivation.md) — related
 - [On a relative leaderboard, intrinsic motivation is equal across top, middle, and bottom ranked students](relative-leaderboard-equal-intrinsic-motivation.md) — related
 - [Collaborative learning did not appear to sustain trainees' motivation in the online programme](collaborative-learning-did-not-sustain-motivation.md) — related
+- [Leaderboards increased student motivation but demotivated some students who could not reach high ranks](leaderboards-mixed-motivation-effects.md) — related

@@ -66,3 +66,4 @@ Device-level pooled effect sizes from the same meta-analysis: mobile devices 0.6
 ## Related Claims
 - [GenAI used on mobile devices shows a larger motivational effect than GenAI used on computers (exploratory)](genai-motivation-effect-larger-mobile-devices.md) — related
 - [Non-immersive devices, especially smartphone/tablet-based AR, dominated VR/AR-supported K-12 STEM studies; immersive AR was rarely used](smartphone-tablet-ar-dominates-k12-stem-devices.md) — related
+- [Computer-based and mobile digital games both significantly enhanced STEM learning, with no significant difference between the two platforms](gaming-platform-computer-mobile-no-difference.md) — related

@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 202 claims (139 show a difference, 45 mixed, 18 no difference) · 143 studies (34 associational, 30 review, 25 qualitative, 23 causal, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 12 of 143 report an effect size · 197 claims rest on one study
+> **Evidence** · 203 claims (140 show a difference, 45 mixed, 18 no difference) · 144 studies (34 associational, 31 review, 25 qualitative, 23 causal, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 12 of 144 report an effect size · 198 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].
@@ -243,6 +243,7 @@ Whether a learner expects to be treated as a full participant here — and how m
 - [Adolescent autonomy and relatedness during disagreements with friends predict GPA increases and later academic attainment, per the review's report](../claims/peer-disagreement-autonomy-relatedness-predict-achievement.md) [+M] — learners who differ on it differ in outcomes
 - [Competence- and relatedness-supportive behaviors explain incremental variance in basic need satisfaction beyond autonomy support](../claims/competence-relatedness-support-incremental-over-autonomy.md) [+M] — measured as an outcome of the instruction studied
 - [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](../claims/need-supports-relate-to-need-satisfaction-and-frustration.md) [+M] — measured as an outcome of the instruction studied
+- [Greater belonging is consistently associated with more positive psychosocial outcomes](../claims/belonging-associated-positive-psychosocial-outcomes.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]

@@ -75,3 +75,4 @@ Comparison of model performance across stages on the imbalanced dataset showed S
 - [Achievement gap estimates are widely used to measure the effectiveness and fairness of the education system, so their accuracy and unbiasedness are necessary for appropriate conclusions](gap-estimates-accuracy-necessary-for-conclusions.md) — related
 - Stakeholder groups converged on recommendations for timelier results, removal of racial and cultural bias, and more useful, accessible results — related
 - [Educational AI systems risk perpetuating demographic bias, which a group-level disparity measure can quantify to promote fairness](demographic-disparity-measure-for-educational-ai-fairness.md) — related
+- [Evidence was insufficient to evaluate whether demographic similarity matters more for students already identified with STEM](insufficient-evidence-stem-identification-moderator.md) — related

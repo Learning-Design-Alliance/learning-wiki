@@ -51,3 +51,4 @@ Moderator analysis by subject discipline of the achievement test, reported in Ta
 - [Discipline significantly moderates the effects of educational robotics on STEM learning, with larger effects in technology and cross-disciplinary contexts than in science and mathematics](discipline-moderates-robotics-stem-effects.md) — related
 - [Differences in AI-supported instruction effects across STEM disciplines are not statistically significant](ai-effect-discipline-differences-nonsignificant.md) — reports the opposite
 - [Relational-understanding technologies show the most divergent effects (.09 to 1.02), moderated by grade level, duration, and mathematics subject matter](relational-technology-divergent-effects-subject-matter.md) — related
+- [Digital games showed positive effects across science, mathematics, and technology/engineering, with science highest (ES = 0.750) but no significant between-discipline difference](science-highest-es-subject-discipline.md) — related

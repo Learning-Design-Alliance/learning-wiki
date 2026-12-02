@@ -51,3 +51,4 @@ Authors' stated limitation of the nationwide cohort analysis; they explain that 
 - [Admission test scores (TMS and HAM-Nat) predict preclinical academic performance in German medical students, with correlations between 0.23 and 0.48 after range-restriction correction](tms-hamnat-predict-preclinical-performance.md) — related
 - [HAM-Nat predictive validity after correction for indirect range restriction is r = .31, with incremental validity over PEA](ham-nat-corrected-predictive-validity-r31.md) — related
 - [Konkoor predictive validity declines across medical school: sub-score coefficients are small for the later-stage CPIE and msGPA outcomes](konkoor-validity-declines-over-medical-school.md) — related
+- [Correcting for range restriction strengthens observed UKCAT validity correlations](ukcat-range-restriction-correction-strengthens.md) — a narrower finding that bears on this claim

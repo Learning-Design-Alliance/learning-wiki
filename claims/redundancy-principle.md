@@ -184,3 +184,4 @@ The page records one review (Trypke et al. 2023); the classic primary experiment
 - [Functional alignment and cognitive-load displacement are key boundary conditions for embodied learning](functional-alignment-boundary-condition-embodied.md) — related
 - [When content is identical, modal redundancy enhances and codal redundancy impairs construction-task learning](modal-codal-redundancy-opposing-effects-construction-learning.md) — related
 - [Presenting material in multiple sensory modalities remains useful even though learning styles lack support](multimodal-presentation-still-useful.md) — related
+- [Redundancy principle showed conflicting effects: it did not enhance learning in more than half of reviewed studies](redundancy-principle-conflicting-effects.md) — related

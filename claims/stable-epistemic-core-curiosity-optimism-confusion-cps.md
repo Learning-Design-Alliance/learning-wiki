@@ -76,3 +76,4 @@ ONA of retrospective cued-recall affect reports from 9 groups completing a situa
 - [Affective responses favour standard recitation tasks: curiosity and interest were higher for Rec than for Exp and Pro tasks, and reference to reality was higher for Rec and Exp than Pro](affective-responses-rec-favoured.md) — related
 - [Within problems, students' strongest transitions reflect persistence in ongoing states and immediate replay after successful solutions](within-problem-persistence-and-immediate-replay-transitions.md) — related
 - [Epistemic cognitions are often situation-specific, varying across contexts and even within a single conversation](context-specificity-of-epistemic-cognition.md) — related
+- [State belonging fluctuates frequently while trait belonging is relatively stable, and the two require different measurement](state-versus-trait-belonging-distinction.md) — reports the opposite

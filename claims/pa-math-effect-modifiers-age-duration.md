@@ -61,3 +61,5 @@ Meta-regression of study-level variables across the 11 studies in the meta-analy
 - [Duration of the TPR intervention in weeks significantly predicts effect size, explaining 35% of the variance](tpr-intervention-duration-predicts-effect.md) — related
 - [High-duration structured PA is associated with higher mathematical self-concept than low-duration structured PA, with no difference between low-duration participants and non-participants](high-duration-structured-pa-higher-math-self-concept.md) — reports the opposite
 - [Intervention effects on academic achievement are not associated with children's age or intervention length](pa-effect-not-associated-age-length.md) — reports the opposite
+- [Flipped learning effects are moderated by education level, country development, and intervention length](flipped-learning-effect-moderators-level-country-length.md) — related
+- [PBL effect sizes do not differ significantly by grade, intervention duration, session length, or weekly frequency.](pbl-moderators-no-significant-differences.md) — reports the opposite

@@ -48,3 +48,4 @@ Randomized comparison within the second-year General Pathology cohort: 37 studen
 - [Students who wrote good-quality MCQ on Respiratory pathophysiology scored significantly better on that section than students who wrote good MCQ on Blood](good-mcq-quality-respiratory-exam-gain.md) — related
 - [Assigning third-year students to write MCQ on Blood versus Respiratory pathophysiology did not significantly change exam performance on the four topics](mcq-topic-assignment-pathophysiology-null.md) — related
 - [Students who wrote MCQ obtained better exam results than students who did not, but participants also outperformed non-participants on other topics, suggesting self-selection](mcq-writers-outperform-non-writers.md) — related
+- [Randomized and comparison studies show null or module-specific effects of MCQ writing on exam performance](mcq-writing-null-rct-results.md) — a broader claim this one bears on

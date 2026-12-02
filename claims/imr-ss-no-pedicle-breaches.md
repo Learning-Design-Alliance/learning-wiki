@@ -52,3 +52,4 @@ Safety-error analysis in the RCT's exercise session: breaches auto-flagged via 6
 - [VR simulator training improves overall pedicle screw placement success relative to traditional training](vr-training-higher-overall-screw-placement-success.md) — related
 - [IMR-SS shows no advantage over a digital textbook for theoretical knowledge of pedicle screw placement](imr-ss-no-theoretical-knowledge-advantage.md) — related
 - [IMR-SS trainees show significantly smaller transverse screw placement angles in the unassisted assessment session](imr-ss-smaller-transverse-angle-assessment.md) — related
+- [Immersive VR surgical simulator training improved pedicle screw placement success and accuracy rates in early-career attending spinal surgeons (review reports, citing Xin et al.)](ivrss-pedicle-screw-success-accuracy-xin-rct.md) — related

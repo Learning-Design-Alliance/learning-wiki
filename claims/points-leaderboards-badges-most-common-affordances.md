@@ -47,3 +47,4 @@ The review's affordance analysis (Table 2) states the authors "collected and com
 ## Related Claims
 - [Badges were the strongest predictor of learning outcomes among gamification elements (β = 0.54)](badges-strongest-predictor-hijaiyah-outcomes.md) — related
 - [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](gamification-all-elements-learning-performance-gain.md) — related
+- [Points, badges, and leaderboards are the most prevalent and most effective gamification elements for intrinsic motivation](points-badges-leaderboards-most-effective.md) — a broader claim this one bears on

@@ -55,3 +55,4 @@ Objective evaluation of 30 physicians performing three simulated implant operati
 - [No statistically significant difference in vertical bracket placement deviation between virtual simulation and traditional training](no-vertical-deviation-difference-virtual-traditional.md) — related
 - [Combined training groups show smaller CBCT implant deviations (linear and angular) than single-method groups](combined-groups-better-implant-accuracy-cbct.md) — related
 - [Buccolingual drilling approach differs by group: novices and simulator-trained students drill buccal-to-lingual while experienced practitioners reverse the axis](buccolingual-approach-differs-experienced-vs-novice.md) — related
+- [Virtual technologies improved dental education outcomes in a majority of reviewed studies and were positively perceived by participants](vr-improves-dental-education-outcomes-review.md) — a broader claim this one bears on

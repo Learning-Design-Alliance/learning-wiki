@@ -88,3 +88,5 @@ Authors' interpretation citing the Yerkes-Dodson inverted-U hypothesis and evide
 - [Acute bouts of moderate-to-vigorous PA have transient cognitive benefits during the post-recovery period, with strong evidence](acute-pa-transient-cognitive-benefits.md) — related
 - [Evidence is insufficient to determine optimal PA dose parameters (volume, duration, frequency, intensity) for cognitive improvements](insufficient-evidence-optimal-pa-dose.md) — related
 - [In preadolescent children (6-13 years), PA shows small-to-moderate effects on cognitive and academic outcomes (effect sizes 0.13-0.30)](pa-preadolescent-cognition-small-effects.md) — related
+- [Moderators of active-break effects on attention: exercise intensity and the person delivering the break are key, unresolved factors](active-break-moderators-intensity-deliverer.md) — related
+- [Only one study found acute inhibition benefits from a cognitively engaged 20-min active break, with effects lasting less than 40 minutes](acute-inhibition-benefit-transient-cognitively-engaged.md) — related

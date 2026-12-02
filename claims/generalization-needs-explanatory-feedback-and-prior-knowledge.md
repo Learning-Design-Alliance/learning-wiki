@@ -68,3 +68,4 @@ Study 2, with a four-item statistical reasoning pretest, found the "Lecture × P
 - [Learners judge explanatory feedback as more effective preparation than correct-response feedback, in both studies](explanatory-feedback-judged-more-effective-than-correct-response.md) — related
 - [Practice with feedback—either correct-answer or explanatory—produces better memory than lecture, in both multiple-choice and open-ended formats](practice-feedback-memory-beats-lecture.md) — related
 - [Explanatory feedback has a greater benefit for students than corrective feedback in digital environments](explanatory-feedback-beats-corrective-digital.md) — related
+- [Feedback type moderates effectiveness: providing an explanation is more powerful than indicating correctness alone](feedback-explanation-more-powerful-than-correctness.md) — related

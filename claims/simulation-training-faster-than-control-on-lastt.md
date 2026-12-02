@@ -48,3 +48,4 @@ Secondary outcome on the LASTT model in the randomized trial: the camera group w
 - [Camera navigation training reduced total angular path length relative to no training, while procedure training did not](camera-training-reduced-angular-path-length.md) — related
 - [No significant difference in operating-room camera navigation performance between simulation-trained camera, procedure, and control groups](no-transfer-or-camera-navigation-difference.md) — related
 - [In all three groups, time decreased and smoothness values rose significantly from pre-test to later tests, with no significant group differences in handedness or distance between instrument tips](within-group-improvement-all-groups.md) — related
+- [Simulation speeds task completion, with time-to-task-completion 3.95 times faster under simulation](simulation-speeds-task-completion-neurosurgery.md) — related

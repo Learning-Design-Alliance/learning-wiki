@@ -52,3 +52,4 @@ Informal cross-experiment comparison of Experiment 1 predictions against Experim
 - [When the number of remember, forget, and unselected words was equated, words predicted to be forgotten were recalled similarly to unselected words](equated-predictions-forget-similar-to-unselected.md) — related
 - [Words participants said they would remember were recalled earlier in output than words predicted to be forgotten or words not given a prediction](remember-predictions-recall-and-output-order.md) — related
 - [Merely selecting words by clicking on them, without any memorability instructions, enhanced their recall (a choice effect)](word-selection-choice-effect-enhances-recall.md) — related
+- [Making concurrent judgments of forgetting significantly enhances recognition of single words in young college students](jofs-reactively-enhance-single-word-recognition.md) — related

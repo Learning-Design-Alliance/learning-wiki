@@ -59,3 +59,4 @@ The commentary summarizes Törmänen et al.'s (2025) systematic review of 80 emp
 - [Optimal task design determined in laboratory studies may depend on learners' level of effort-by-allocation](task-design-depends-on-effort-allocation.md) — related
 - Most theorized individual difference constructs have been examined in sourcing research, but several motivation and personality constructs remain unstudied — related
 - Expectancy-value theory research previously neglected value-facet differentiation, long time spans with multiple waves, and domain-specific patterns — related
+- [State belonging fluctuates frequently while trait belonging is relatively stable, and the two require different measurement](state-versus-trait-belonging-distinction.md) — related

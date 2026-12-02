@@ -54,3 +54,5 @@ Synthesis of 4 flipped/blended studies in the review; direction-of-effect coding
 - [Online learning and preview test activities were the strongest contributors to student satisfaction in flipped physical classroom blended learning](online-learning-main-driver-satisfaction.md) — related
 - [Undergraduate benefit from the hybrid versus conceptual QuILT differed across classes and depended on prior preparation, consistent with a cognitive-load interpretation](undergraduate-hybrid-quilt-benefit-depends-on-prior-preparation.md) — a narrower finding that bears on this claim
 - [Blended learning effects on knowledge outcomes differ by health discipline: medicine SMD 0.91, nursing 0.75, dentistry 0.35](discipline-subgroup-effect-differences.md) — related
+- [Other blended learning technologies show mixed effects on theoretical knowledge acquisition across individual studies](blended-other-technologies-knowledge-mixed.md) — related
+- [Flipped classroom shows mixed effects on undergraduate nursing students' assessment performance, with several studies reporting improvement and others no influence](flipped-classroom-mixed-assessment-performance-nursing.md) — related

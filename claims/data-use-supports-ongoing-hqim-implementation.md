@@ -69,3 +69,4 @@ Spotlight interview: Willow's data-based learning cycle paired teacher action pl
 - [Interviewees most frequently cited the absence of coaching and professional learning support after initial installation as the source of implementation variation](coaching-absence-undermines-hqim-implementation.md) — related
 - Coaches reported that usage dashboards grounded coaching conversations in evidence rather than perception and prompted reality checks on implementation — a broader claim this one bears on
 - [Officials report the new framework's transparency and annual dashboards reduced surprise and stress and enabled focus on continuous improvement](ri-charter-dashboards-reduced-surprise-stress.md) — related
+- [Network maps in MMSNA serve both to illustrate findings and as feedback material fostering network awareness](mmsna-network-maps-feedback-interventions.md) — related

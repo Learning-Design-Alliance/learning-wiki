@@ -54,3 +54,4 @@ Randomized controlled trial of 80 undergraduates in four groups (n = 20 each); o
 - [After operation training, second theoretical scores improved significantly over the first in the combined groups (V-J and J-V, P < 0.0001)](operation-training-improved-theoretical-scores-combined-groups.md) — related
 - [Students in combined virtual-jaw training groups report higher satisfaction across questionnaire items than single-method groups](combined-training-higher-student-satisfaction.md) — related
 - [The V-J order may outperform the J-V order on theoretical scores, but not on operation scores or implant accuracy](vj-order-better-than-jv-for-theory-only.md) — related
+- [Virtual reality improved both clinical skills and theoretical knowledge in all reviewed implantology studies](vr-implantology-improvement.md) — related

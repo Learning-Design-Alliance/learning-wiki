@@ -77,3 +77,4 @@ Subgroup analyses for self-directed learning ability (Fig. 4B–D) found no betw
 - [The heterogeneity of suturing assessment tools precludes meta-analysis, though their content could be merged into a panel of competence markers](heterogeneous-suturing-tools-preclude-meta-analysis.md) — related
 - [The flipped-learning experimental group improved TOEIC scores significantly more than the paper-based control group](flipped-course-toeic-gain-exceeds-control.md) — a narrower finding that bears on this claim
 - [ADDIE-based flipped classroom training improved neurology residents' self-directed learning ability scores significantly more than traditional teaching](addie-flipped-classroom-self-directed-learning-neurology-residents.md) — a narrower finding that bears on this claim
+- [Flipped classrooms improve knowledge acquisition in physiotherapy education compared to traditional classroom teaching](flipped-classroom-knowledge-acquisition-physiotherapy.md) — related

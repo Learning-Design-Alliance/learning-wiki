@@ -56,3 +56,6 @@ Three-level meta-analysis of the motivation-to-achievement pathway over 162 effe
 - [Huang's meta-analysis of 39 independent samples reported average cross-lagged correlations between self-concept and achievement of roughly .19 to .27](huang-2011-meta-analysis-self-concept-achievement-correlations.md) — related
 - [Meta-analyses show prior academic self-concept predicts subsequent achievement, controlling prior achievement](meta-analyses-asc-predicts-achievement.md) — related
 - [A majority of longitudinal samples report reciprocal motivation–achievement relations, with a stronger pathway from achievement to motivation](systematic-review-reciprocity-majority.md) — a broader claim this one bears on
+- [Prior motivation weakly but significantly predicts subsequent academic achievement in primary and secondary students (pooled standardised beta b = 0.096)](motivation-predicts-subsequent-achievement-pooled.md) — possibly the same claim (merge candidate)
+- [Qualitative synthesis of all 47 studies corroborates the meta-analytic reciprocity, with achievement-to-motivation the stronger pathway](qualitative-review-corroborates-reciprocity.md) — related
+- [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — related

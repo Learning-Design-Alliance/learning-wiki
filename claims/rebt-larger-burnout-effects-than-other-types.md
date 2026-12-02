@@ -49,3 +49,4 @@ Moderation analysis by intervention type on total burnout (QB = 45.63*), reporte
 - [Gratitude, therapy-based, and the single physical activity intervention positively contributed to teacher well-being, though the physical activity intervention did not mitigate burnout](gratitude-therapy-physical-activity-intervention-outcomes.md) — related
 - [Professional development interventions showed mixed outcomes, with 14 of 20 studies supportive and 6 non-supportive](professional-development-interventions-mixed-outcomes.md) — related
 - [In RCTs, effects on stress (g=1.79) and professional burnout (g=0.82) increased at short-term follow-up, while effects on anxiety, sleep, and wellbeing were non-significant](teacher-programs-rct-short-term-followup.md) — related
+- [Mindfulness practice reduces burnout syndrome in total values and across its dimensions](mindfulness-training-reduces-burnout.md) — related

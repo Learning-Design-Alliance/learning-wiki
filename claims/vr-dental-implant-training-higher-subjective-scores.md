@@ -48,3 +48,4 @@ Quasi-experimental comparison of 30 young physicians divided into two groups of 
 - [VR-trained physicians show significantly smaller implant placement deviations than conventionally trained peers across mesiodistal, buccolingual, depth, and angle dimensions](vr-dental-implant-training-lower-placement-deviations.md) — related
 - [Haptic VR training produces no significant difference in implant depth error compared to traditional mentor teaching in novice medical students](haptic-vr-hip-arthroplasty-iderror-null.md) — related
 - [All learner groups rate simulator-based training highly for improving practical skills and transferring theory into practice, with practical-year students rating practical-skill gains highest](sbt-rated-improving-practical-skills.md) — related
+- [Virtual reality improved both clinical skills and theoretical knowledge in all reviewed implantology studies](vr-implantology-improvement.md) — related

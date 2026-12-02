@@ -164,3 +164,4 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [A small positive follow-up effect is observed, on average, beyond what is predicted by the post-test impact](positive-intercept-beyond-post-test-prediction.md) — related
 - [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](mindfulness-sel-reduces-preschool-mental-health-difficulties.md) — related
 - [No statistically significant effects of SEL interventions for teachers were found at follow-up assessments](sel-teacher-interventions-no-significant-follow-up-effects.md) — related
+- [Greater belonging is consistently associated with more positive psychosocial outcomes](belonging-associated-positive-psychosocial-outcomes.md) — related

@@ -56,3 +56,5 @@ The review reports Huang's meta-analysis of "data from 39 independent samples", 
 - [The reciprocal self-efficacy–performance relationship holds for adults but is unidirectional for children, whose self-efficacy does not predict subsequent performance](age-moderates-self-efficacy-performance-reciprocity.md) — related
 - [Prior academic achievement has a stronger longitudinal effect on subsequent motivation (b = 0.176) than prior motivation has on subsequent achievement (b = 0.096)](achievement-motivation-reciprocity-asymmetric.md) — related
 - [A majority of longitudinal samples report reciprocal motivation–achievement relations, with a stronger pathway from achievement to motivation](systematic-review-reciprocity-majority.md) — related
+- [Prior motivation weakly but significantly predicts subsequent academic achievement in primary and secondary students (pooled standardised beta b = 0.096)](motivation-predicts-subsequent-achievement-pooled.md) — related
+- [Qualitative synthesis of all 47 studies corroborates the meta-analytic reciprocity, with achievement-to-motivation the stronger pathway](qualitative-review-corroborates-reciprocity.md) — related

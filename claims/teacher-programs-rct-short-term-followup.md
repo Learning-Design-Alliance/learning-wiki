@@ -54,3 +54,4 @@ Short-term (1-6 month) follow-up meta-analysis of RCTs of teacher programs. Stre
 - [Mindfulness-based wellbeing initiatives have a positive effect on the wellbeing of primary and secondary educators](mindfulness-initiatives-improve-educator-wellbeing.md) — a broader claim this one bears on
 - [Studies of emotional training of aspiring and practicing teachers report positive outcomes for dealing with emotions and reducing stress and burnout](teacher-emotional-training-studies-positive-outcomes.md) — a broader claim this one bears on
 - [Rational emotive behavior therapy shows larger total-burnout effects than mindfulness, psychoeducation, and exercise](rebt-larger-burnout-effects-than-other-types.md) — related
+- [Mindfulness practice reduces burnout syndrome in total values and across its dimensions](mindfulness-training-reduces-burnout.md) — related

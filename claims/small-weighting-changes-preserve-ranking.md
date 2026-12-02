@@ -50,3 +50,4 @@ Authors' interpretation offered in the discussion to explain the null results; n
 - [In case study C, increasing the UKCAT factor weighting and threshold in 2013 yielded no statistically significant trends or interruption effects on any target group](case-c-ukcat-increase-null.md) — related
 - [Traditional unstructured/semi-structured admission interviews have low-to-moderate reliability (weighted average ra = .42), which limits their maximum attainable validity to rx'y' = .65](interview-reliability-042-limits-validity.md) — related
 - [Personality differences between admission groups are statistically significant but small, likely because the applicant pool is homogeneous](small-personality-differences-homogeneous-applicant-pool.md) — related
+- [UKCAT shows small but significant incremental validity over prior academic attainment](ucat-small-incremental-validity-prior-attainment.md) — related

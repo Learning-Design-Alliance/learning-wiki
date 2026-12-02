@@ -49,3 +49,4 @@ The review attributes this to Mayer et al., reporting neurocognitive differences
 - [Gesture-enriched learning improves 8-year-olds' L2 vocabulary translation and free recall compared with non-enriched learning, persisting up to 6 months](gesture-enrichment-l2-vocabulary-children.md) — related
 - [Semantically congruent iconic gestures improve L2 vocabulary retention relative to meaningless or incongruent gestures](iconic-congruent-gestures-improve-retention.md) — related
 - [Both gesture and picture enrichment enhanced children's test performance compared with non-enriched learning, with benefits persisting up to 6 months for concrete and abstract words](enrichment-benefits-persist-six-months.md) — related
+- [Physically enacting action phrases produces a large memory benefit over comparison encoding tasks, with the largest benefit over simple reading](enactment-large-pooled-memory-benefit.md) — related

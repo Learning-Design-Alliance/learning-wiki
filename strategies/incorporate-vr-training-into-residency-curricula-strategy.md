@@ -76,6 +76,7 @@ Based on the pooled findings, the review recommends that training programs adopt
 - [Incorporate self-directed, encounter-driven topics and online sources into traditional didactic schedules under educator direction](educator-directed-self-learning-topics.md)
 - [Adopt competency-based residency curricula to improve training without lengthening its duration](competency-based-curriculum-duty-hour-era.md)
 - [Implement E-learning in pharmacology as a blended complement to didactic teaching, attending to self-directed learning dimensions, IT access and user support](blended-elearning-complement-didactic-pharmacology.md)
+- [Adopt HMD VR simulation to expand surgical training access for institutions without bioskills labs](hmd-vr-institutional-simulation-access-strategy.md)
 
 ## Examples
 -

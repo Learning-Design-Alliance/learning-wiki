@@ -70,3 +70,4 @@ Table 4 oculomotor subscale differences: arm A 2.64 (P=.58), arm B 8.03 (P=.15),
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related
 - [Simulator sickness decreased over virtual training relative to baseline for the conventional-cues group, with no increase for either VR group](ssq-discomfort-decreased-over-vr-training.md) — related
 - [MetaRoundWorm users reported moderate simulator sickness, with disorientation most prominent](vr-condition-moderate-simulator-sickness.md) — related
+- [Pooled total SSQ scores across all HMD content types were relatively high (M = 28.00) relative to recommended cut-off scores, and the mean dropout rate due to VR sickness was 15.6%](pooled-ssq-high-dropout-15-6-percent.md) — related

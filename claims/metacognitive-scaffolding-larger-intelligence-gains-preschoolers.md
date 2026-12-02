@@ -54,3 +54,5 @@ The abstract reports the study's between-group comparison of intelligence gains 
 - [Isolated EF interventions show robust near-term EF gains but poor transfer, including to early mathematics](isolated-ef-interventions-poor-transfer.md) — related
 - [Not all spatial interventions are equivalent: concrete-material training yields larger math gains than computer-based training, and effects increase with age](spatial-training-moderators-concrete-materials-and-age.md) — related
 - [Computerized cognitive training effect sizes are comparable to or better than non-computerized cognitive training interventions](computerized-training-comparable-traditional.md) — related
+- [Cognitive training in preschoolers shows significant far-transfer effects to untrained executive processes, with no significant difference between near and far transfer](far-transfer-among-executive-processes-preschoolers.md) — related
+- [Individual (vs. group) sessions and longer training duration significantly moderate EF training effects in preschoolers, while number of sessions and computerization do not](moderators-individual-length-significant.md) — related

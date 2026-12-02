@@ -55,3 +55,4 @@ A multiple linear regression analysis was performed to isolate the impact of spe
 - [Pearson correlation between total gamification points earned and post-test score was r = 0.812](points-posttest-correlation-r-0812.md) — related
 - [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](gamification-all-elements-learning-performance-gain.md) — related
 - [Points, leaderboards, and badges were the most commonly implemented motivational affordances among ten affordance categories identified in the reviewed studies](points-leaderboards-badges-most-common-affordances.md) — related
+- [Points, badges, and leaderboards are the most prevalent and most effective gamification elements for intrinsic motivation](points-badges-leaderboards-most-effective.md) — related

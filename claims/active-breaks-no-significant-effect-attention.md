@@ -55,3 +55,4 @@ RVE meta-analysis across 13 attention studies (n = 2079): pooled g = 0.33 with c
 - [Classroom-based physical activity interventions improve attention and/or on-task behavior in most reviewed studies of schoolchildren aged 4–18](cbpa-improves-attention-on-task-schoolchildren.md) — reports the opposite
 - [Pooled active-break effect estimates are robust to sensitivity analyses varying within-study correlation and excluding individual studies](active-breaks-pooled-estimates-robust-sensitivity.md) — related
 - [Moderate-to-vigorous intensity active breaks are associated with slightly greater working-memory improvements than moderate intensity, in exploratory meta-regression](mvpa-intensity-moderates-working-memory-effect.md) — related
+- [Active breaks produce a statistically significant moderate improvement in selective attention versus control conditions (pooled ES = 0.61)](active-breaks-selective-attention-significant.md) — related

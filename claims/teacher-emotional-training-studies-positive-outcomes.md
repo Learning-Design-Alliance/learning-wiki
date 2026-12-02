@@ -74,3 +74,4 @@ The review narrates prior training studies targeting skills such as emotion iden
 - [High workload and classroom demands are associated with stress, burnout, and mental health problems, while reduced workload and job resources relate to better health and job satisfaction](teacher-workload-burnout-wellbeing.md) — related
 - [Mindfulness-based stress reduction interventions reduce at least one burnout symptom in half of reviewed studies, with effect sizes of g = 0.30–0.70](mindfulness-mbsr-reduces-student-burnout-symptoms.md) — related
 - [Rational emotive behavior therapy shows larger total-burnout effects than mindfulness, psychoeducation, and exercise](rebt-larger-burnout-effects-than-other-types.md) — related
+- [Mindfulness practice reduces burnout syndrome in total values and across its dimensions](mindfulness-training-reduces-burnout.md) — a narrower finding that bears on this claim

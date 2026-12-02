@@ -47,3 +47,4 @@ Subgroup analysis within the three-level model for the achievement-to-motivation
 ## Related Claims
 - [Prior academic achievement has a stronger longitudinal effect on subsequent motivation (b = 0.176) than prior motivation has on subsequent achievement (b = 0.096)](achievement-motivation-reciprocity-asymmetric.md) — related
 - [The longitudinal effect of prior motivation on subsequent achievement is found only for self-belief constructs (b = 0.157) and not for non-self-belief constructs (b = −0.002)](motivation-achievement-self-belief-only.md) — related
+- [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — related

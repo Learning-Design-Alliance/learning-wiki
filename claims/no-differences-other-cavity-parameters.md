@@ -55,3 +55,4 @@ In the randomized controlled trial of 48 dental students, blinded evaluations fo
 - [Repeated practice with the Aizhixing digital real-time evaluation system significantly reduced Class II cavity preparation operation time across four examinations](aizhixing-practice-reduces-operation-time.md) — related
 - [Higher CGPA students show greater competence on most OSPE parameters, with significant CGPA effects for tray organization, cavity outline and resistance/retention forms](cgpa-predicts-ospe-parameter-competence.md) — related
 - [OSPE parameters explain 45–65% of variance in procedural competence, with cavity outline and retention/resistance forms highest (61–65%)](ospe-parameters-variance-competence.md) — related
+- [Virtual reality improved prosthodontics training outcomes, particularly tooth preparation skills, in most reviewed studies](vr-prosthodontics-preparation-skills.md) — related

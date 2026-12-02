@@ -48,6 +48,7 @@ This strategy stages student involvement in exam-problem creation across a semes
 ## Related Strategies
 
 - [Move problem modification and creation into recitation sections supported by trained GTAs and LAs to raise participation and motivation](problem-generation-in-recitations-gta-la.md)
+- [Include instructor-modified student-generated MCQs in examinations and award extra points for involvement](instructor-modified-mcqs-exam-extra-points.md)
 
 ## Examples
 -

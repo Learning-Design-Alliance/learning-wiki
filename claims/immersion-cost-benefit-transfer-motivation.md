@@ -113,3 +113,4 @@ The review reports, citing Frederiksen et al. (2020) in surgical training, that 
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — related
 - [Learners report more positive emotions, satisfaction, and enjoyment toward instructor-present videos than instructor-absent videos](instructor-presence-positive-affective-outcomes.md) — related
 - [Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
+- [Modality principle made a minor contribution to retention outcomes in this review, conflicting with prior reviews](modality-minor-retention-contribution.md) — related

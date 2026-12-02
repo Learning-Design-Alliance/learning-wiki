@@ -53,3 +53,4 @@ A meta-analysis of randomized controlled trials and crossover trials comparing f
 - [Flipped classroom instruction is associated with higher final knowledge scores than traditional instruction in medical education (SMD 0.90).](flipped-classroom-higher-knowledge-scores-medical-education.md) — a broader claim this one bears on
 - [Team-based learning shows no significant difference in multiple-choice question scores compared to traditional teaching](team-based-learning-no-significant-difference-mcq-scores.md) — related
 - [Flipped classroom and traditional classroom groups show comparable multiple-choice question performance (p = 0.651)](fc-comparable-multiple-choice-performance.md) — reports the opposite
+- [Flipped classrooms improve knowledge acquisition in physiotherapy education compared to traditional classroom teaching](flipped-classroom-knowledge-acquisition-physiotherapy.md) — related

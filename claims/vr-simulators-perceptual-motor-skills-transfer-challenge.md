@@ -52,3 +52,4 @@ The review reports, citing Dunston et al., that VR training platforms with equip
 - [Only one included study assessed predictive validity, showing a curriculum including body donor lab sessions improved real-patient laparoscopic performance over conventional training](single-predictive-validity-study-palter.md) — a narrower finding that bears on this claim
 - [VR-trained radiography students made significantly fewer incorrect X-ray equipment movements than physical-simulation-trained students](vr-simulation-fewer-incorrect-movements.md) — related
 - [Training and evaluation results on a Japanese otoscopy teaching model are comparable with results attained using real patients](otoscopy-model-comparable-real-patients.md) — related
+- [VR-integrated training outperformed full VR training for difficult welding positions in a reviewed comparison](vr-integrated-beats-full-vr-difficult-positions.md) — related

@@ -53,3 +53,4 @@ Randomized controlled trial of 30 fourth-year preclinical dental students (15 VR
 - [No significant group differences emerge in cavity outline, floor, internal line angles, marginal ridge, retention form, or cavity width after short-term simulation training](no-differences-other-cavity-parameters.md) — related
 - [VR simulation is rated highly effective for distinguishing tooth textures and more engaging than manikin training](vr-engagement-tactile-tooth-texture.md) — related
 - [Photodocumentation completeness improved in both feedback and control groups, but gastroscopic inspection time did not improve in either](endo-adm-photodoc-improved-inspection-time-not.md) — related
+- [Virtual reality improved prosthodontics training outcomes, particularly tooth preparation skills, in most reviewed studies](vr-prosthodontics-preparation-skills.md) — related

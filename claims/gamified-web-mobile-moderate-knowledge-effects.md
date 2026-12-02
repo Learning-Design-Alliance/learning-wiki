@@ -56,3 +56,4 @@ Subgroup analysis of six RCTs (n=295) of gamified web/mobile platforms in the kn
 - [E‐learning produces a pooled normalized knowledge gain of 26.8% in undergraduate ENT education, classified as low gain](elearning-ent-pooled-normalized-gain-26-8.md) — related
 - [Game-based school nutrition education consistently improves nutrition knowledge, attitudes, and psychosocial determinants, but evidence for sustained dietary behavior change is heterogeneous](game-based-nutrition-education-knowledge-gains-heterogeneous-behavior.md) — related
 - [Greater question spacing in a gamified spaced-education game (four questions every 4 days) yields higher posttest scores than two questions every 2 days](spaced-education-question-spacing-improves-knowledge.md) — related
+- [Gamification has a statistically significant, moderate positive effect on learner behavioral change in educational settings](gamification-moderate-positive-behavioral-change-effect.md) — related

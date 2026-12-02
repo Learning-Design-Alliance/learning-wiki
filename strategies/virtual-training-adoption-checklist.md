@@ -53,6 +53,7 @@ The review proposes a ten-item checklist guiding institutions through adopting v
 - [Place mannequins and self-study resources in each community midwife's practice setting with virtually proctored practice sessions by peer mentors to reduce dropout at scale-up.](mannequins-self-study-peer-mentored-practice-strategy.md)
 - [Deploy low-cost consumer VR simulation to scale surgical training in low-resource settings](low-cost-vr-scaling-surgical-training-low-resource.md)
 - [Expand low-cost case-based tele-education to other emerging ICUs using a train-the-trainer model](train-the-trainer-tele-education-expansion.md)
+- [Adopt HMD VR simulation to expand surgical training access for institutions without bioskills labs](hmd-vr-institutional-simulation-access-strategy.md)
 
 ## Examples
 -

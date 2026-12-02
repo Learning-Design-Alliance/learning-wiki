@@ -84,3 +84,5 @@ Meta-analysis of 29 randomized controlled trials including 3502 dental students,
 - [Flipped classroom in dental materials science yields student satisfaction but no significant knowledge advantage over traditional lectures](flipped-classroom-dental-materials-satisfaction-no-knowledge-difference.md) — reports the opposite
 - [PBL effect sizes on examination scores increase with the methodological quality score of the included studies](pbl-effect-larger-higher-quality-studies.md) — related
 - [CBL showed higher scores than lecture-based learning only on higher-order SOLO taxonomy questions in a dental course](cbl-solo-taxonomy-deeper-learning.md) — related
+- [Flipped classroom improves experimental test scores over lecture-based learning in Chinese pharmacy education (MD = 6.62)](fc-improves-experimental-test-scores-chinese-pharmacy.md) — a narrower finding that bears on this claim
+- [Flipped classroom improves theoretical test scores over lecture-based learning in Chinese pharmacy education (SMD = 1.08)](fc-improves-theoretical-test-scores-chinese-pharmacy.md) — a narrower finding that bears on this claim

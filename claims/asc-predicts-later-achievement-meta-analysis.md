@@ -56,3 +56,5 @@ Separate OSMASEM analysis of the path from ASC to achievement (N = 62 studies, 6
 - [A meta-analysis of 68 longitudinal studies found prior achievement predicted subsequent self-concept and prior self-concept predicted subsequent achievement](wu-2021-meta-analysis-reciprocal-self-concept-achievement.md) — a broader claim this one bears on
 - [With young primary-school readers, REM support appeared in CLPMs but not RI-CLPMs, motivating tests with older students](ehm-reading-rem-clpm-not-ri-clpm.md) — related
 - [A majority of longitudinal samples report reciprocal motivation–achievement relations, with a stronger pathway from achievement to motivation](systematic-review-reciprocity-majority.md) — related
+- [Prior motivation weakly but significantly predicts subsequent academic achievement in primary and secondary students (pooled standardised beta b = 0.096)](motivation-predicts-subsequent-achievement-pooled.md) — related
+- [Qualitative synthesis of all 47 studies corroborates the meta-analytic reciprocity, with achievement-to-motivation the stronger pathway](qualitative-review-corroborates-reciprocity.md) — related

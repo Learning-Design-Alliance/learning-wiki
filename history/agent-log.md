@@ -5,6 +5,56 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-02 · OpenAlex in the pipeline, the citation chase, and the simulator's sources
+
+**OpenAlex became part of the source tools** (`scripts/openalex.py`, #642), in the four uses the maintainer approved:
+- `chase_citations.py` unions Crossref and OpenAlex reference lists, and `--forward` finds newer syntheses and trials
+  that cite the wiki's most-cited studies.
+- Open copies are tried from OpenAlex first, then Unpaywall.
+- `check_source_validity.py` lists an OpenAlex retraction flag for a person; only a Crossref notice records one.
+- `screen_sources.py` has a new universe, `openalex-education-syntheses-trials`: 3,214 open syntheses and trials from
+  the 100 venues the wiki cites most. 2,472 passed the screen.
+
+Cursor paging now needs an API key, so the universe is built one query a year with page numbers.
+`OPENALEX_API_KEY` is sent when the environment sets one.
+
+**The citation chase ran before the sweep**, at the maintainer's request, because it was likely to be more useful.
+- The queued 600 papers (200 forward, 400 backward) were run in batches `j-cite-1` to `j-cite-6` (#645–#650).
+- About 40% of fetches fail: publisher 403s, robots.txt refusals and landing pages with no text.
+- The backward chase found 5,906 candidates with open copies. Only the 400 most co-cited were queued.
+
+**Two OpenAlex sweep batches ran first** (`j-scroa-1`, `j-scroa-2`; #643, #644). The sweep driver's counter stands at
+2, and about 2,150 of the universe remain.
+
+**LearnerSim's source registry** (Learning-engineering-research `data/articles.json`; the simulator is now LearnerSim, the
+`learnersim` repository):
+- 68 entries with an open location not yet in the wiki were queued. 41 came in (`reg-` and `regd-` ids), four of them
+  from Drive-library copies.
+- 13 methods papers from outside learning that no simulator file uses were left out under the 2026-11-24 rule.
+- The maintainer-supplied and simulator-registry ids (`drive*`, `sim*`, `gap*`, `reg-`, `regd-`) are sources a
+  person or the simulator asked for. Exempt them from any pruning tier, as Tier A exempted `drive*` and `sim*`.
+
+**The simulator's 1 Dec estimate-updates handoff was answered** (Learning-engineering-research#48,
+`wiki-estimate-updates-response-2026-12-01.md`). Every row was checked against its source.
+- `observations/sabella-1999.yaml` was added. It covers the same students as `steinberg-1997`, so it is not an
+  independent study.
+- `baker-2008-study3` gained the H10 item.
+- Two claim pages were corrected:
+  - one had the high- and low-knowledge groups swapped in its title;
+  - one repeated reviews calling Bastani et al.'s same-session exam a delayed test.
+- The standing arrangement: the simulator session appends to that handoff file, and the source decides between the two
+  sides.
+
+**Fixes found on the way:**
+- `fetch_article.py` now gives an OpenAlex PMC id its `PMC` prefix.
+- A study-table spec still named two claims removed in Tier A.
+- Trapmann et al. (2007) was ingested without its DOI. The DOI was checked against Crossref and added.
+
+**Long jobs and the container.** The container is reclaimed a few minutes after the session goes idle, and background
+jobs die with it. A batch must be watched from an active turn. A batch stopped after ingest is finished with
+`--post-only` (plus `--verified` once the flagged edits are read). A batch stopped during ingest needs the half-written
+article undone before ingest is rerun.
+
 ## 2026-11-28 · OpenAlex pilot, and two retractions it found
 
 The maintainer approved the OpenAlex pilot proposed with the pruning tiers. It measured four uses on samples

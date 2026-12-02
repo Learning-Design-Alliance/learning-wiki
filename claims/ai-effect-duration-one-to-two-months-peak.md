@@ -92,3 +92,5 @@ In the same duration moderator analysis, the 1–7 day group showed a small, non
 - [Interventions lasting longer than half a year show a non-significantly higher effect than shorter interventions](cbl-duration-subgroup-non-significant.md) — reports the opposite
 - [Reviewed studies report that application times of gamified strategies were too short to notice significant changes, and researchers recommend larger groups and longer durations](short-application-times-limit-gamification-effects.md) — related
 - [Course durations within one week yield significantly greater informal PjBL effects than longer durations](within-a-week-duration-greater-pjbl-effect.md) — related
+- [Brief gamified interventions produce larger behavioral-change effects than weeks-long or multi-year interventions](brief-gamification-interventions-more-effective-than-years.md) — related
+- [Interventions shorter than one week showed the largest effect size (ES = 0.953), with no significant difference among intervention durations overall](short-intervention-duration-largest-effect.md) — related

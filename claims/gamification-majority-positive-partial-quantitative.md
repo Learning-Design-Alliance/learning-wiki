@@ -68,3 +68,4 @@ The review's analysis of reported quantitative results (Table 4) found that "Onl
 - [Most of the 45 reviewed studies report positive gamification effects on motivation and engagement in mathematics; only four report negative effects](gamification-mathematics-mostly-positive-four-negative.md) — related
 - [Two major challenges undermine gamification's effect on intrinsic motivation: students' lack of perceived competence and lack of perceived autonomy](gamification-challenges-competence-autonomy.md) — related
 - [Gamification research in SLA higher education predominantly reports positive results for motivation and engagement](gamification-sla-motivation-predominantly-positive.md) — related
+- [Gamification improves student intrinsic motivation in the majority of reviewed studies](gamification-improves-intrinsic-motivation-review.md) — a narrower finding that bears on this claim

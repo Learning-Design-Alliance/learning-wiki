@@ -48,3 +48,4 @@ Subsequent analysis of exam results by semester (Table 3; 2014 summer term total
 - [Access to voluntary multiple-choice questions accompanying lectures improves medical students' final examination grades and points](voluntary-mcq-access-improves-final-exam-performance.md) — a broader claim this one bears on
 - [Most students (68.9%) found the practice tests beneficial for learning, with no perceived difference between VSAQ- and MCQ-practiced content](students-rate-practice-tests-beneficial.md) — related
 - [Offering voluntary multiple-choice questions was associated with overwhelmingly positive student evaluation comments each semester](voluntary-mcqs-positive-student-evaluation-comments.md) — related
+- [Combining MCQ writing with peer review is more beneficial than writing alone in four studies, but not all studies support this](mcq-writing-peer-review-combination.md) — related

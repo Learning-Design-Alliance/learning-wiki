@@ -59,3 +59,5 @@ Randomized comparison of 20 students per group (40 analyzed) in preclinical endo
 - [Only 3.7% of respondents reported exposure to VR or AR in school learning, while cavity preparation training and video demonstration predominated](minimal-vr-ar-exposure-dental-education.md) — related
 - [Skills requiring haptic awareness and manual dexterity struggle to build student confidence without in-person practice](haptic-skills-require-in-person-practice.md) — related
 - [Augmenting conventional pre-clinical simulation with HVRS training produced no significant differences in pulpotomy performance scores, instructor prompts, or procedural time compared with conventional simulation alone](hvrs-augmentation-no-performance-difference-pulpotomy.md) — related
+- [Virtual reality showed significant benefits in most endodontics studies, especially with haptic simulators and augmented kinematic feedback](vr-endodontics-significant-benefits.md) — a broader claim this one bears on
+- [Virtual reality improved prosthodontics training outcomes, particularly tooth preparation skills, in most reviewed studies](vr-prosthodontics-preparation-skills.md) — related

@@ -55,3 +55,4 @@ Content analysis of open-ended survey responses from DHH students identified a '
 - [Design guidelines from motivational and complex-skill theories (4C/ID, ARCS, CLT) contradict multimedia learning guidelines (CTML), producing seven specific design dilemmas](seven-design-dilemmas-multimedia-vs-complex-skill-guidelines.md) — related
 - [HCPs prefer e-learning content presented as written information combined with graphic presentations over spoken formats](written-graphic-presentation-preferred-pro-course.md) — related
 - [Adherence to the Redundancy and Spatial Contiguity principles shows small negative effects on quiz performance in this physics seminar context](redundancy-spatial-contiguity-negative-effects.md) — related
+- [Redundancy principle showed conflicting effects: it did not enhance learning in more than half of reviewed studies](redundancy-principle-conflicting-effects.md) — reports the opposite

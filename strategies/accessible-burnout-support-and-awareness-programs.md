@@ -54,6 +54,7 @@ The review's implications for practice recommend that institutions make interven
 - [Combine sleep hygiene education and physical activity promotion in campus student support programs](campus-sleep-hygiene-pa-combined-strategy.md)
 - [Integrate psychosocial support strategies—mentoring, mindfulness-based stress reduction, peer-support groups, and academic skills training—into medical education programs](psychosocial-support-strategies-medical-education.md)
 - [Develop and test organisational-level burnout interventions that change structural stressors such as exam structures, contact hours, and social expectations](organisational-level-burnout-interventions.md)
+- [Select burnout interventions by prevention level (primary, secondary, tertiary) and by promoter (organization or individual)](burnout-prevention-three-levels.md)
 
 ## Examples
 -

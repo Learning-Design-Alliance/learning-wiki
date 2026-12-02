@@ -67,3 +67,4 @@ Synthesis of tutor-side outcomes from the main-findings section of the review; t
 - [The authors report that PAL with online lectures increases student autonomy and empowerment, with student tutors highly motivated to continue teaching](pal-online-lectures-increase-student-autonomy.md) — a narrower finding that bears on this claim
 - [Open-project students more often cited teamwork and work organization, but less often cited autonomy, as personal impact](open-project-teamwork-cited-autonomy-underacknowledged.md) — related
 - [Anonymous peer review supports students' perceived autonomy, including empowerment, own decision-making and reflection on their work](anonymous-peer-review-perceived-autonomy.md) — a narrower finding that bears on this claim
+- [PAL is reported to yield benefits beyond academic performance, including student confidence, motivation, and reduced faculty teaching load](pal-benefits-beyond-performance.md) — a broader claim this one bears on

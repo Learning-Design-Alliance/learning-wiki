@@ -61,3 +61,4 @@ Narrative synthesis of included studies. The review reports that "PBL [13, 14, 1
 - [Flipped classroom use can lead to significant learning improvements among physics pupils and higher classroom activity than traditional lectures (as reported by the review)](flipped-classroom-physics-improvements.md) — related
 - [Personalized gamification can enhance student cognition in programming courses by improving motivation, engagement, and learning outcomes](personalized-gamification-enhances-cognition-programming-courses.md) — reports the opposite
 - [Gamification reliably improves behavioral engagement, while effects on deeper cognitive involvement are more variable](gamification-reliably-improves-behavioral-engagement.md) — related
+- [Gamification has a statistically significant, moderate positive effect on learner behavioral change in educational settings](gamification-moderate-positive-behavioral-change-effect.md) — related

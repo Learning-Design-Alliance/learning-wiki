@@ -55,3 +55,4 @@ Single quasi-experimental two-group pre-post study among 80 nurses (40 per forma
 - [Undergraduate nursing students taught with Skinner's programmed instruction achieved higher post-intervention diabetes knowledge scores than students taught with traditional lectures](programmed-instruction-higher-diabetes-knowledge.md) — related
 - [Training intensity (low digital vs. high with face-to-face) did not affect teacher acceptability ratings of the program or the online module](training-intensity-no-effect-teacher-acceptability.md) — related
 - [A 3-h mixed interactive and didactic diabetic foot workshop significantly increased rural and remote health professionals' knowledge scores](diabetic-foot-workshop-knowledge-score-increase.md) — a narrower finding that bears on this claim
+- [Empathy training produces a moderate overall improvement in empathy among health care professionals and trainees (Hedges' g = 0.58)](empathy-training-moderate-overall-effect.md) — related

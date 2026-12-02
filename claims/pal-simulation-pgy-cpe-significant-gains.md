@@ -63,3 +63,4 @@ Follow-up PGY-CPE questionnaire completed by 18 of 29 trainees three months afte
 - [A three-day high-fidelity simulation-based ECMO course significantly improved physicians' cognitive self-assessments of ECMO management (p<0.001)](simulation-ecmo-course-improves-cognitive-self-assessment.md) — related
 - [Confidence in using a defibrillator rose significantly from 38.8% to 67.9% from pre-test to post-test in one group with no comparison group](defibrillator-confidence-increase.md) — related
 - [Participants' self-reported self-efficacy in managing clinical scenarios rose from pre-test to post-test after one-day simulation training, in one single-group pre-post study](simulation-training-improves-self-efficacy.md) — related
+- [Meta-analysis of 11 pre-post studies shows PAL significantly improves learning outcomes versus control, with a pooled standardised mean difference of 1.26](pal-meta-analysis-smd-1-26.md) — related

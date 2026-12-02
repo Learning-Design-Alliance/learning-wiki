@@ -146,3 +146,4 @@ Thematic analysis of qualitative data from 11 studies (focus groups, think-aloud
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — related
 - [Clinical simulation training increases student nurses' self-confidence to work in teams](simulation-confidence-teamwork.md) — related
+- [Virtual patients positively impacted manual skills and theoretical knowledge while reducing anxiety and building confidence with real patients](virtual-patients-dental-education-benefits.md) — related

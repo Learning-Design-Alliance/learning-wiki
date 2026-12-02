@@ -72,3 +72,4 @@ Roscoe et al.'s no-control study of Writing Pal (113 students, average 16 h over
 - [Earlier research on writing-support technology centred on Automated Writing Evaluation, Automated Essay Scoring and rarer Intelligent Tutoring Systems, mainly for US secondary school essay writing](strobl-2019-prior-research-awe-aes-its.md) — related
 - [The Writing Pal automated writing evaluation achieves expert-equivalent accuracy, with 44-55% exact and 94-96% adjacent accuracy](writing-pal-awe-expert-equivalent-accuracy.md) — related
 - [Writing Pal training has been linked to increases in holistic essay scores on persuasive SAT-style writing tasks over time](writing-pal-training-increases-sat-essay-scores.md) — a narrower finding that bears on this claim
+- [AWE systems embedded in comprehensive instructional programs with teacher support show stronger writing outcomes](awe-embedded-instructional-programs.md) — related

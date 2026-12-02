@@ -50,3 +50,4 @@ Random-effects meta-analysis in Review Manager 5.4 of the ten eligible RCTs (Tab
 - [AI-powered PBL/CBL shows favourable but heterogeneous effects on clinical reasoning capability that could not be statistically pooled](ai-pbl-cbl-clinical-reasoning.md) — related
 - [PBL is associated with significantly higher total medical psychology examination scores than traditional lecture-based teaching in China (Hedges' g = 1.510)](pbl-higher-medical-psychology-scores-china.md) — related
 - [No statistically significant difference in academic performance between case-based learning and simulated instruction (MD 2.36, 95% CI -0.98 to 5.70)](cbl-vs-simulated-no-significant-difference.md) — related
+- [PBL shows no statistically significant effect on nursing students' problem solving compared with traditional lectures (ES=0.39, p=.11).](pbl-no-significant-effect-problem-solving.md) — related

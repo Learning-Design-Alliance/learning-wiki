@@ -61,3 +61,4 @@ Conceptual Test administered as pre-, post- and delayed post-test (delayed post-
 - Some alternative conceptions persisted or newly emerged after instruction, including conceptions not seen in pre-tests — related
 - [Students may not spontaneously integrate energy concepts across physics and biology under ordinary instruction, even with reasonably sophisticated conceptual understanding](energy-integration-not-spontaneous-under-ordinary-instruction.md) — related
 - [In the generalization assignment, 48% of students produced all three correct force-motion relationships and 11% produced none](generalization-assignment-48-percent-complete-relationships.md) — related
+- [Cognitive conflict learning has its highest effect on improving conceptual understanding and overcoming misconceptions (effect size 1.41)](cognitive-conflict-highest-effect-conceptual-understanding.md) — related

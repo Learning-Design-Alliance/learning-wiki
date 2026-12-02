@@ -50,3 +50,4 @@ Expert rating of student-generated MCQs in a fourth-year anatomic pathology cour
 - [Student-authored physics questions mostly require application or analysis, with under 5% at the lowest recall level](student-questions-majority-above-recall-bloom.md) — related
 - [The MCQ-writing task engaged students in synthesising information from multiple sources](mcq-writing-multiple-source-synthesis.md) — related
 - [Student-generated MCQs written for a competency-based progress test show high quality in post-review, with only 5 corrected and 4 excluded of 144 questions](student-generated-mcq-high-quality-post-review.md) — a narrower finding that bears on this claim
+- [Student-generated MCQs are mostly of good or high quality, especially when students receive question-writing instruction, but higher-order skill testing is rarely reported](student-mcq-quality-guidance.md) — related

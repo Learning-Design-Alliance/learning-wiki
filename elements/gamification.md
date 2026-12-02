@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 78 claims (56 for, 19 mixed, 3 against) · 49 studies (28 causal, 8 review, 6 quant-synthesis, 4 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 13 of 49 report an effect size · 77 claims rest on one study
+> **Evidence** · 79 claims (57 for, 19 mixed, 3 against) · 50 studies (28 causal, 8 review, 7 quant-synthesis, 4 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 14 of 50 report an effect size · 78 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -107,6 +107,7 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Students learning software modeling through an educational escape room outperform students taught by traditional lecture in knowledge acquisition (ANCOVA-adjusted post-test, r = 0.25)](../claims/escape-room-outperforms-lecture-software-modeling.md) [+M] — attached 2026-11-20 from Aldo Gordillo et al. (2024), which proposed "Virtual educational escape room for teaching UML software modeling via the Escapp platform".
 - [Software engineering students hold overwhelmingly positive perceptions of the educational escape room and prefer it over traditional lectures](../claims/positive-student-perceptions-escape-room.md) [+M] — attached 2026-11-20 from Aldo Gordillo et al. (2024), which proposed "Virtual educational escape room for teaching UML software modeling via the Escapp platform".
 - [Gamification-based learning increased Hijaiyah letter mastery scores by 107% in a 4-week study with 50 elementary school students](../claims/gamification-hijaiyah-107-percent-score-gain.md) [+W] — attached 2026-11-21 from Wisnu Uriawan et al. (2025), which proposed "Gamification-based Hijaiyah letter learning application built with Unity 2D and Firebase".
+- [Gamification has a statistically significant, moderate positive effect on learner behavioral change in educational settings](../claims/gamification-moderate-positive-behavioral-change-effect.md) [+M] — attached 2026-12-02 from Kim Jihoon et al. (2021), which proposed "Gamification affordance set: badges, leaderboards, points, and related game elements in education"; tests this page's relationship.
 
 ## Examples
 

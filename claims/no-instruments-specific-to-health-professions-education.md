@@ -52,3 +52,4 @@ Synthesis of measurement properties across the 6 included instruments. The revie
 - [Included ethics-of-teaching instruments show acceptable-to-excellent internal consistency (Cronbach's α=0.74–0.97) and supported structural validity](ethics-teaching-instruments-internal-consistency-structural-validity.md) — related
 - [The TCPERSS is identified as one of the most promising instruments for the health professions education context because of its teacher–student relations focus and multisource Student Form](tcperss-most-promising-for-health-professions-education.md) — related
 - [Existing instruments cover justice and beneficence but show gaps regarding nonmaleficence and student autonomy](ethics-instruments-gaps-nonmaleficence-student-autonomy.md) — related
+- [Existing belonging instruments lack a gold standard and focus on social belonging and state-like snapshots](belonging-measurement-no-gold-standard.md) — related

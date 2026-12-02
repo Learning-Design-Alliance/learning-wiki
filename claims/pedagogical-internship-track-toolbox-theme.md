@@ -54,3 +54,4 @@ Interview quote from Respondent 1 in Theme 1, illustrating that participants val
 - [Senior medical students rated the pilot robotic training as valuable and increasing preparedness for surgical sub-internships and surgical training](students-rate-robotic-training-valuable-preparedness.md) — related
 - [A majority of E-learning participants reported they could apply the training to practice, with application more likely among provincial-level, higher-educated, and pilot-area staff](elearning-apply-knowledge-to-practice-moderators.md) — related
 - [Training in several skills has become more formal over time, with earlier-career scientists more likely to have gained skills through coursework](formal-training-increasing-over-career-stages.md) — related
+- [Network maps in MMSNA serve both to illustrate findings and as feedback material fostering network awareness](mmsna-network-maps-feedback-interventions.md) — related

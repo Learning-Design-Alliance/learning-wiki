@@ -52,3 +52,4 @@ Case-report observations from the pilot course's abrupt transition to distance l
 - [Students in the Maker Lab completed two successive open-inquiry projects under pandemic restrictions, with the second round observed to run more smoothly than the first](maker-lab-two-round-projects-second-round-smoother.md) — related
 - [Most classes moved from group work to individual work after the switch to remote lab instruction](remote-lab-shift-to-individual-work.md) — related
 - [During the COVID-19 emergency Lab2Go created Lab2Go@home, promoting experiments with poor materials or low-cost tools such as smartphone apps and Arduino, and continued these activities after the emergency because of school interest](lab2go-home-covid-low-cost-experiments.md) — related
+- [The e-learning shift during COVID-19 was feasible, but the main drawback in medical education is the impossibility to practice in person](e-learning-shift-feasible-practice-drawback.md) — related

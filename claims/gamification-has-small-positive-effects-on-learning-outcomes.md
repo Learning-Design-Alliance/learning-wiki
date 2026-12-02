@@ -162,3 +162,6 @@ gamified vocabulary practice.
 - [Both connected (digital) and disconnected (analog) gamification have been shown effective in enhancing school engagement factors like motivation, participation and academic performance](connected-and-disconnected-gamification-both-effective.md) — a narrower finding that bears on this claim
 - [The review reports contradictory evidence on whether gamification-driven motivation translates into academic achievement compared with traditional strategies](gamification-motivation-achievement-contradictory.md) — related
 - [Game-based learning shows significant positive pooled effects on cognitive, social, emotional, motivation, and engagement outcomes in early childhood education](gbl-moderate-effects-early-childhood-five-outcomes.md) — related
+- [Gamification effects do not differ significantly between participation-level and test-score outcomes](gamification-effect-similar-across-outcome-measures.md) — related
+- [Gamification has a statistically significant, moderate positive effect on learner behavioral change in educational settings](gamification-moderate-positive-behavioral-change-effect.md) — related
+- [Task completion rate was higher on gamified platforms than in the non-gamified condition](gamified-higher-task-completion-rate.md) — a narrower finding that bears on this claim

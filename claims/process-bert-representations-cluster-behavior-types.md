@@ -76,3 +76,4 @@ Qualitative t-SNE visualization of student-level vectors from a modified model w
 - [Unsupervised clustering of grading data shows Classical Mechanics problems are graded differently from other physics topics](clustering-classical-mechanics-graded-differently.md) — related
 - [In an online introductory statistics course, the model automatically identified four distinct learner profiles without a prespecified cluster count](four-learner-profiles-coursekata-statistics.md) — related
 - [In simulation, the MFM prior recovered the true number of latent learner clusters without pre-specification in 90% of replications](mfm-prior-cluster-enumeration-recovery.md) — related
+- [Multimodal data and learning indicators relate one-to-one, many-to-one, and one-to-many](mmla-data-indicator-relationship-types.md) — related

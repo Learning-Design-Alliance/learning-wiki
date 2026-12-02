@@ -52,3 +52,5 @@ Narrative synthesis of the univariate results matrix across 24 cohort studies, r
 - [Total UKCAT score correlates significantly but weakly with first-year medical school performance](ukcat-total-weakly-correlates-with-outcome.md) — related
 - [Findings on UCAT predictive validity for dental students are inconsistent across the five studies reporting dental outcomes](ucat-dental-findings-inconsistent.md) — related
 - [The UCAT situational judgment subtest weakly predicts professional behaviour in medical school, whilst the cognitive subtests did not](ucat-sjt-weakly-predicts-professional-behaviour.md) — related
+- [Dental programme evidence is too limited to draw conclusions about UKCAT predictive validity](ukcat-dental-evidence-limited.md) — a narrower finding that bears on this claim
+- [UKCAT total score and the verbal reasoning subtest show the strongest relationships with medical school performance](ukcat-total-and-verbal-reasoning-strongest.md) — possibly the same claim (merge candidate)

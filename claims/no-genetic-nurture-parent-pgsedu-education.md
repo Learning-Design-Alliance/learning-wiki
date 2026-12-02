@@ -55,3 +55,7 @@ Trio SEM (Figure 1A) in MoBa trios; authors conclude the incidental null direct 
 - [Controlling for children's education polygenic scores slightly reduces parenting-attainment associations, indicating modest genetic confounding](slight-genetic-confounding-parenting-attainment.md) — reports the opposite
 - [Both transmitted (β = 0.28) and non-transmitted (β = 0.13) EA polygenic scores are significantly associated with adult offspring educational attainment, evidencing genetic nurturing in adulthood](genetic-nurturing-adult-educational-attainment.md) — reports the opposite
 - [Both genetic transmission and phenotypic effects of parental education explain roughly half each of the association between parental education and child academic problems](parental-education-academic-problems-dual-mechanism.md) — related
+- [The virtual parent design yields smaller genetic nurture estimates than statistical control, while direct genetic effects are similar across designs](analytic-design-moderates-genetic-nurture.md) — related
+- [Direct genetic effects on educational outcomes are larger than genetic nurture effects, which are about half their size](direct-genetic-effects-larger-than-nurture.md) — reports the opposite
+- [Parental genetic nurture has a small but precisely estimated pooled effect on offspring educational outcomes (β = 0.08)](genetic-nurture-pooled-effect-education.md) — related
+- [Maternal and paternal genetic nurture effects on educational outcomes are similar in magnitude](parental-origin-no-moderation-genetic-nurture.md) — related

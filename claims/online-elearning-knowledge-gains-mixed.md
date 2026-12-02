@@ -70,3 +70,4 @@ Narrative synthesis of the same 50-study comparison; the review reports three st
 - [Student satisfaction slightly favours online eLearning: 4 of 29 studies showed higher satisfaction online, 20 showed no difference](online-elearning-satisfaction-mixed.md) — related
 - [A clinically integrated e-learning EBM course produces knowledge gains not statistically different from an equivalent lecture-based course among postgraduate trainees](elearning-ebm-knowledge-gain-not-significant-vs-lectures.md) — related
 - [Blended learning produced higher knowledge gain than traditional lecture in an evidence-based medicine course for medical postgraduates](blended-learning-higher-knowledge-gain-ebm-course.md) — related
+- [Other blended learning technologies show mixed effects on theoretical knowledge acquisition across individual studies](blended-other-technologies-knowledge-mixed.md) — a narrower finding that bears on this claim

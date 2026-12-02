@@ -55,3 +55,4 @@ Funnel plot analysis of the 127-study knowledge meta-analysis showed high asymme
 - [Publication bias inflates the blended learning effect estimate: trim-and-fill adjusted SMD is 0.41](publication-bias-trim-fill-adjustment.md) — related
 - [Excluding pre-test information inflates the estimated effect of AWE feedback (g = 0.77 vs. g = 0.55)](pretest-adjustment-reduces-awe-effect-estimate.md) — related
 - [Publication-bias-adjusted estimates remain significant but smaller (g=0.13–0.21), with under half of effect sizes individually significant](tmr-publication-bias-adjusted-still-significant.md) — related
+- [Publication bias inflates flipped learning effects: smaller studies report larger effects](flipped-learning-publication-bias-overestimation.md) — possibly the same claim (merge candidate)

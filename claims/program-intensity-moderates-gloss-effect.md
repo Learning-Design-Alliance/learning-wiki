@@ -54,3 +54,4 @@ Moderator analysis comparing high- and low-intensity treatment duration subgroup
 - [Longer VR interventions (at least 1 day) show larger score effects than interventions under 1 day](vr-anatomy-duration-moderates-effects.md) — related
 - For socialisation outcomes, effects hinge on sustained duration and structured pedagogy: >8-week interventions yield g = 1.204 while contextual learning yields g = 0.168 — related
 - [Moderator effects are mixed, with intervention quality appearing more crucial than length](intervention-quality-more-crucial-than-length.md) — reports the opposite
+- [Brief gamified interventions produce larger behavioral-change effects than weeks-long or multi-year interventions](brief-gamification-interventions-more-effective-than-years.md) — reports the opposite

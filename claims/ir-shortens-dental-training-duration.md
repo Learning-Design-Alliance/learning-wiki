@@ -60,3 +60,4 @@ Within the review's training-duration synthesis, Vincent et al.'s restorative de
 - [Learning curve-based training required shorter training duration and significantly fewer simulator procedures than fixed 1-hour training](individualized-training-shorter-duration-fewer-procedures.md) — related
 - [Procedure completion time showed no significant change across the five repeated PJ drills](pj-drill-procedure-time-no-improvement.md) — related
 - [Drilling time and total exercise time decreased from before to after simulator training, in one uncontrolled pre-post study](simulator-training-reduces-drilling-times.md) — related
+- [Virtual technologies improved dental education outcomes in a majority of reviewed studies and were positively perceived by participants](vr-improves-dental-education-outcomes-review.md) — a broader claim this one bears on

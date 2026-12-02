@@ -79,3 +79,4 @@ Narrative attribution in the discussion: the article reports, citing reference 2
 - [Executive function is the most consistent cognitive domain affected by PA, though this may reflect assessment prioritization](executive-function-most-consistent-pa-domain.md) — related
 - [Intervention effects on academic achievement are not associated with children's age or intervention length](pa-effect-not-associated-age-length.md) — related
 - [Preliminary experimental evidence supports motor competence moderating the influence of cognitively enriched physical activity on cognitive outcomes, especially working memory and social-emotional skills](motor-competence-moderates-enriched-pa-effects.md) — related
+- [Individual (vs. group) sessions and longer training duration significantly moderate EF training effects in preschoolers, while number of sessions and computerization do not](moderators-individual-length-significant.md) — related

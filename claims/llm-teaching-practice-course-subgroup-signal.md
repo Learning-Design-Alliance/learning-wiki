@@ -55,3 +55,4 @@ Exploratory subgroup analysis within the pooled score-based synthesis, stratifie
 - [Flipped classroom advantages appear across outcome measures, with the largest for exam scores and smaller for course grades](flipped-pharmacy-outcome-measure-subgroups.md) — related
 - [TBL improves theoretical test scores in both experiments-oriented and theory-oriented pharmacy courses](tbl-effective-experiments-and-theory-oriented-courses.md) — related
 - [Graph theory can reveal hidden subgroups divided by gender within a larger discussion group](gender-divided-hidden-subgroups.md) — related
+- [Flipped classroom benefits both theory-oriented and experiment-oriented pharmacy curricula](fc-benefits-theory-and-experiment-oriented-curricula.md) — related

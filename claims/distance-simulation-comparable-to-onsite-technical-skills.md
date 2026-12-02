@@ -51,3 +51,4 @@ Systematic review following PRISMA of 104 studies; 38 comparative studies (29 RC
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — a narrower finding that bears on this claim
 - [Remote teaching achieves competency outcomes equivalent to traditional learning for basic surgical skills in most studies](rt-equivalent-to-tl-basic-surgical-skills.md) — a narrower finding that bears on this claim
 - [PainScan training produces superior pain assessment skill development compared to on-site training](painscan-superior-skill-development-vs-onsite.md) — a narrower finding that bears on this claim
+- [Distance learning shows no significant difference in knowledge acquisition compared to traditional classroom teaching](distance-learning-knowledge-null-physiotherapy.md) — related

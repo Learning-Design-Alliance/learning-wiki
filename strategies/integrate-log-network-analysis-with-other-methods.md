@@ -43,6 +43,7 @@ The authors recommend combining their log-based network approach with complement
 - [Use multimodal data and time-sensitive analyses to capture situational motivational processes](multimodal-data-time-sensitive-analyses-motivation.md)
 - [Broaden co-regulation methodology using trace data, server logs, episodic coding and multilevel modelling](trace-data-multilevel-methods-for-co-regulation.md)
 - [Combine LMS log data with self-reports or other measures, since LMS data alone reflects only a uni-dimensional aspect of engagement](combine-lms-data-with-self-reports.md)
+- [Use log data to capture PjBL learning processes and student profiles](log-data-for-pjbl-learning-processes.md)
 
 ## Examples
 -

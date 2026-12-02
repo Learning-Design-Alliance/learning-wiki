@@ -53,3 +53,4 @@ Khanke Shraddha; Buch Pankti; Buch Archana; Gore Charusheela. (2026). Impact of 
 - [Student satisfaction with virtual patients is generally positive, with item-level comparisons dominating and some confidence exceptions](vp-satisfaction-generally-positive.md) — related
 - [Post-test MCQ scores rose from pre-test to post-test across all three pathology residency years in one single-group pre-post study of SNAPPS-based case presentation](snapps-improves-mcq-scores-pathology-residents.md) — related
 - [Teachers rated SNAPPS students' presentations better than control presentations, while students in the two groups reported similar perceptions except on self-study initiation](snapps-inpatient-teacher-student-perceptions.md) — related
+- [Student satisfaction with MCQ writing is generally favorable but time consumption is the most prominent reservation](mcq-writing-satisfaction-time-consumption.md) — related

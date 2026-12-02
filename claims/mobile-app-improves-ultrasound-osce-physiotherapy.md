@@ -52,3 +52,4 @@ Single-blinded randomized controlled study of 49 physiotherapy students; the m-l
 - [Supplementing traditional instruction with a mobile virtual patient application produces a significant group-by-measurement interaction in physiotherapy students' achievement](mobile-vp-interaction-achievement-gains.md) — a broader claim this one bears on
 - [High global satisfaction with the mobile application among m-learning students](high-satisfaction-mobile-application.md) — related
 - [Mobile application simulator revision produced score improvements not significantly different from traditional gold-standard revision resources or no-revision control in undergraduate catheterisation training](mas-comparable-to-traditional-revision-resources.md) — related
+- [Interactive websites/apps in blended learning improve practical skills in physiotherapy education compared to traditional teaching](interactive-websites-apps-practical-skills-physiotherapy.md) — related

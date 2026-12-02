@@ -61,3 +61,4 @@ In the SEM (N=214), social competence and externalizing problems were combined i
 - [The mediating role of executive functions remains significant when children's temperament and vocabulary are modeled as alternative mediators](ef-mediation-robust-to-temperament-vocabulary.md) — related
 - [Self-Awareness and Self-Management remain significantly and positively associated with Year 7 reading and numeracy after controlling for Year 5 achievement and sociodemographic covariates](sel-competencies-predict-attainment-covariate-adjusted.md) — a narrower finding that bears on this claim
 - [Parents' positive perceptions of children's academic competence foreshadow children's achievement even after adjusting for earlier achievement](parent-positive-beliefs-foreshadow-achievement.md) — related
+- [Role model effectiveness did not differ as a function of student age](no-age-difference-role-model-effectiveness.md) — related

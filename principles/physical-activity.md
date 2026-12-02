@@ -26,7 +26,7 @@ sources:
 # Physical Activity
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 50 claims (25 for, 22 mixed, 3 against) · 38 studies (15 causal, 9 quant-synthesis, 8 review, 3 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q4` · 7 of 38 report an effect size · 44 claims rest on one study
+> **Evidence** · 51 claims (25 for, 23 mixed, 3 against) · 39 studies (15 causal, 10 quant-synthesis, 8 review, 3 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q4` · 7 of 39 report an effect size · 45 claims rest on one study
 
 ## Conditional relationship
 
@@ -155,6 +155,7 @@ Claims this page cited before it was rewritten as a conditional model, and other
 - [Teachers prefer PA breaks during or between lessons over PA integrated with academic content, viewing PA as a way to restore attention rather than a way to learn](../claims/pa-breaks-preferred-over-integration.md) [+W] — attached 2026-11-09 from van den Berg V. et al. (2017), which proposed "Classroom-based short PA breaks with ready-to-use materials".
 - [Teachers implemented on average 98% of juggling-math lessons and 99% of control math lessons over the 5-week program](../claims/juggling-math-high-implementation-rates.md) [+W] — attached 2026-11-10 from van den Berg V. et al. (2019), which proposed "School-based physical activity programs should fit teachers' preferences by not costing academic lesson time and requiring little or no preparation".
 - [Physical activity interventions increase time in on-task classroom behavior (pooled ES 0.77)](../claims/pa-interventions-increase-on-task-behavior.md) [+M] — attached 2026-12-01 from Álvarez-Bueno C et al. (2017), which proposed "Implement physical activity during school hours, favoring curricular PE delivered by qualified professionals, to improve achievement and behavior"; tests this page's relationship.
+- [Moderators of active-break effects on attention: exercise intensity and the person delivering the break are key, unresolved factors](../claims/active-break-moderators-intensity-deliverer.md) [~W] — attached 2026-12-02 from Infantes-Paniagua et al. (2021), which proposed "Train teachers to implement active breaks and to monitor exercise intensity with feasible in-class measures".
 
 ## Claims
 

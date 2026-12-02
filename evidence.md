@@ -6,11 +6,11 @@ What the wiki's evidence adds up to. Every number counts **distinct studies**, k
 
 ## In short
 
-The wiki holds **20,195 distinct studies** behind 88,560 claims. What they add up to (the sections below have the detail):
+The wiki holds **20,252 distinct studies** behind 88,789 claims. What they add up to (the sections below have the detail):
 
 - **Few studies can show a cause.** 31% are experiments or systematic reviews (`q3` or `q4`); only 1% are pre-registered trials or well-powered meta-analyses (`q4`). 59% are quasi-experiments, observational studies or narrative reviews, and 10% are case studies, opinion or theory.
-- **Few print an effect size.** 4,834 of 20,195 studies (24%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
-- **Strong work is not only trials.** 2,279 studies are rated `r3`, done well for their kind; 1,539 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
+- **Few print an effect size.** 4,860 of 20,252 studies (24%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
+- **Strong work is not only trials.** 2,297 studies are rated `r3`, done well for their kind; 1,545 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
 - **Most findings stand alone.** 99% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
 - **Not all research reaches design.** 77% of studies, and 51% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
 - **Principles and patterns.** Of 224 pages written in the conditional format, 106 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 3% strong, 29% moderate and 68% weak, and 54% supporting, 41% conditional and 5% against.
@@ -21,20 +21,20 @@ These figures describe two things at once: what education research has produced,
 
 | | |
 |---|---|
-| Claims | 88,560 |
-| Evidence entries | 105,011 |
-| Distinct studies | 20,195 |
-| Claims resting on one study | 87,686 (99%) |
+| Claims | 88,789 |
+| Evidence entries | 105,304 |
+| Distinct studies | 20,252 |
+| Claims resting on one study | 87,906 (99%) |
 | Claims with no coded evidence | 3 |
-| Studies reporting an effect size | 4,834 of 20,195 (24%) |
+| Studies reporting an effect size | 4,860 of 20,252 (24%) |
 
 **Studies by kind and rigour** (rigour is judged against the standard of the study's own kind, so an `r3` interview study and an `r3` trial are each strong for what they are; `r?` means the text available could not show it):
 
 | kind | r3 | r2 | r1 | r? | all |
 |---|---|---|---|---|---|
-| causal | 183 | 3,391 | 2,413 | 463 | 6,450 |
-| quant-synthesis | 257 | 484 | 95 | 149 | 985 |
-| review | 398 | 1,167 | 184 | 160 | 1,909 |
+| causal | 183 | 3,392 | 2,413 | 463 | 6,451 |
+| quant-synthesis | 269 | 505 | 97 | 151 | 1,022 |
+| review | 404 | 1,180 | 184 | 160 | 1,928 |
 | associational | 300 | 2,739 | 1,494 | 319 | 4,852 |
 | qualitative | 583 | 714 | 121 | 123 | 1,541 |
 | design | 253 | 2,355 | 583 | 82 | 3,273 |
@@ -45,9 +45,9 @@ These figures describe two things at once: what education research has produced,
 
 | q1 case / opinion / theory | q2 quasi-experiment, observational, narrative review | q3 experiment or systematic review | q4 pre-registered RCT or well-powered meta-analysis |
 |---|---|---|---|
-| 2,067 (10%) | 11,912 (59%) | 5,986 (30%) | 230 (1%) |
+| 2,068 (10%) | 11,933 (59%) | 6,018 (30%) | 233 (1%) |
 
-**Studies per claim:** 0: 3, 1: 87,686, 2: 765, 3: 81, 4 or more: 25.
+**Studies per claim:** 0: 3, 1: 87,906, 2: 774, 3: 81, 4 or more: 25.
 
 Most claims rest on one study because of how the wiki grows: an extraction turns one article into claims, so every new claim starts with exactly one source, and gains a second only when a later article is merged into it. The single-study share measures how much merging remains, as much as it measures the literature.
 
@@ -116,7 +116,7 @@ Of the 41 claims cited from 50 or more pages, **6 rest on one study or none**: [
 
 Claims cited as support on some pages and as counter-evidence on others (`[+]` and `[-]` markers on the same claim). The disagreement is in how pages use the claim, which is often the point: a boundary condition cited against a strategy it limits. It is still where a reader should look twice.
 
-944 claims are cited both ways.
+946 claims are cited both ways.
 
 | Claim | For | Mixed | Against | Studies |
 |---|---|---|---|---|
@@ -150,14 +150,14 @@ Each page that cites claims carries its own profile under its title. Summarised 
 | [principles](principles/index.md) | 170 | 170 | 36 | 0 |
 | [elements](elements/index.md) | 1,057 | 797 | 2 | 0 |
 | [patterns](patterns/index.md) | 54 | 54 | 39.5 | 0 |
-| [strategies](strategies/index.md) | 18,012 | 12,848 | 1 | 0 |
+| [strategies](strategies/index.md) | 18,044 | 12,874 | 1 | 0 |
 | [processes](processes/index.md) | 18 | 17 | 14 | 0 |
 | [methods](methods/index.md) | 37 | 22 | 1.5 | 0 |
 | [theories](theories/index.md) | 1,368 | 932 | 1 | 0 |
 | [learner-variables](learner-variables/index.md) | 75 | 75 | 109 | 0 |
-| [designs](designs/index.md) | 6,008 | 3,629 | 1 | 1 |
-| [products](products/index.md) | 5,956 | 3,860 | 1 | 1 |
-| [research-methods](research-methods/index.md) | 1,612 | 1,183 | 1 | 0 |
+| [designs](designs/index.md) | 6,010 | 3,629 | 1 | 1 |
+| [products](products/index.md) | 5,961 | 3,861 | 1 | 1 |
+| [research-methods](research-methods/index.md) | 1,621 | 1,187 | 1 | 0 |
 
 ## Toward pooled estimates
 

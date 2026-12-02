@@ -59,3 +59,4 @@ Null bivariate correlation results (Table 2) from the cross-sectional accelerome
 - [Anthropometric variables, body composition and hand grip strength show no correlation with creativity components in this sample](anthropometrics-no-correlation-creativity.md) — related
 - [Physical activity interventions in childhood improve creativity with a moderate summary effect, based on low-certainty evidence](pa-interventions-improve-creativity-childhood.md) — related
 - [The overall prospective relationship between physical activity and academic achievement is effectively null in this population sample](pa-academic-relationship-effectively-null.md) — related
+- [Physical activity effects on creative ideation do not differ by creativity indicator, domain, population, design, or timing](pa-creative-ideation-moderators-non-significant.md) — related

@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 202 claims (124 for, 73 mixed, 5 against) · 132 studies (78 causal, 19 quant-synthesis, 13 review, 12 design, 5 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 37 of 132 report an effect size · 194 claims rest on one study
+> **Evidence** · 207 claims (128 for, 74 mixed, 5 against) · 135 studies (78 causal, 22 quant-synthesis, 13 review, 12 design, 5 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 39 of 135 report an effect size · 199 claims rest on one study
 
 ## Conditional relationship
 
@@ -243,6 +243,11 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Pre-assigning online tutorials before an in-person school freed meeting time for collaborative research projects](../claims/flipped-in-person-school-with-prior-online-tutorials.md) [+W] — attached 2026-11-20 from Tribello et al. (2024), which proposed "Use pre-meeting online tutorials to free scarce in-person time for collaborative projects and discussion".
 - [Learn-before-lecture assignments combined with in-class active learning significantly increase performance on matched exam questions in large introductory biology](../claims/lbl-increases-matched-exam-performance.md) [+W] — attached 2026-12-01 from Moravec M. et al. (2010), which proposed "Learn-before-lecture pattern: preclass knowledge-level assignment plus in-class application exercise"; tests this page's relationship.
 - [A technology-enhanced flipped classroom better facilitated spreadsheet learning than simulation-based training in an introductory college information systems course](../claims/flipped-classroom-beat-simulation-spreadsheet-learning.md) [+W] — attached 2026-12-01 from Davies et al. (2013), which proposed "Use a technology-enhanced flipped classroom when both effectiveness and scalability are required for technology-skills instruction".
+- [Flipped classrooms improve knowledge acquisition in physiotherapy education compared to traditional classroom teaching](../claims/flipped-classroom-knowledge-acquisition-physiotherapy.md) [+W] — attached 2026-12-02 from Nina Bjerketveit Ødegaard et al. (2021), which proposed "Combine digital pre-class preparation with active collaborative in-class activities in blended learning designs"; tests this page's relationship.
+- [Active learning in flipped in-class sessions was of low prevalence and did not add to flipped learning effects](../claims/active-learning-in-class-no-added-flipped-effect.md) [~W] — attached 2026-12-02 from Manu Kapur et al. (2022), which proposed "Judge flipped learning by the nature of its implementation, not by the label, because effects depend on what pre-class and in-class activities actually are"; tests this page's relationship.
+- [Flipped learning shows a small overall advantage over traditional instruction (g = 0.37) with very large heterogeneity across studies](../claims/flipped-learning-overall-effect-heterogeneity.md) [+W] — attached 2026-12-02 from Manu Kapur et al. (2022), which proposed "Judge flipped learning by the nature of its implementation, not by the label, because effects depend on what pre-class and in-class activities actually are"; tests this page's relationship.
+- [Flipped learning shows a statistically significant medium overall effect (Hedges' g = 0.68) on nursing education outcomes compared with lecture-style instruction](../claims/flipped-learning-nursing-overall-effect-0-68.md) [+W] — attached 2026-12-02 from Park Inhee (2021), which proposed "Use flipped learning as an effective teaching method in nursing education, prioritizing practical subjects"; tests this page's relationship.
+- [Flipped learning effects are significantly larger in practical subjects than in theoretical subjects (Q = 13.59, p < 0.001)](../claims/subject-type-moderates-flipped-learning-effect.md) [+W] — attached 2026-12-02 from Park Inhee (2021), which proposed "Use flipped learning as an effective teaching method in nursing education, prioritizing practical subjects".
 
 ## Objective and learner-valued goal
 

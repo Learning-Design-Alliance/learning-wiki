@@ -52,3 +52,4 @@ The review reports, citing Tene et al., an umbrella review analyzing 28 studies 
 - [The difference between groups in finding the training method enjoyable and effective was not statistically significant](pechakucha-enjoyable-effective-null.md) — related
 - [Spatial presence trended upward across VR lessons for most learners, but the variation across lessons was not statistically significant](spatial-presence-uptrend-nonsignificant-across-lessons.md) — related
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — reports the opposite
+- [Virtual technologies improved dental education outcomes in a majority of reviewed studies and were positively perceived by participants](vr-improves-dental-education-outcomes-review.md) — reports the opposite

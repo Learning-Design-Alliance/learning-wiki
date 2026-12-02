@@ -73,3 +73,5 @@ The same correlational analysis tested teacher and child characteristics as mode
 - [Neither sex nor age was significantly associated with executive function scores in the 6–9-year-old sample](sex-age-not-associated-executive-functions.md) — related
 - [Baseline social competence and executive functioning moderated treatment effects, with lower-baseline KC children showing larger social competence gains](kc-baseline-functioning-moderates-gains.md) — related
 - [At pretest, social cognition measures correlated positively with individual characteristics and with social adjustment in pre-schoolers](pretest-positive-correlations-social-cognition-adjustment.md) — related
+- [Cognitive training produces a significant low-to-medium overall improvement in executive functions in preschoolers aged 3–6 years](cognitive-training-overall-ef-effect-preschoolers.md) — related
+- [Individual (vs. group) sessions and longer training duration significantly moderate EF training effects in preschoolers, while number of sessions and computerization do not](moderators-individual-length-significant.md) — related

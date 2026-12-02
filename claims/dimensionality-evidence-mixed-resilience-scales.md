@@ -81,3 +81,4 @@ Exploratory Welch tests comparing reported global fit indices by dimensionality 
 - [A three-subject Rasch scale model (biology, physics, chemistry) retained its properties in a validation sample better than a unidimensional scale, despite high factor correlations](three-subject-rasch-scales-better-validation.md) — a narrower finding that bears on this claim
 - [MIRT fit statistics alone do not clearly identify the optimal number of FCI factors, with different criteria suggesting between 3 and 9 factors](fci-factor-number-criteria-conflict.md) — related
 - [Quality of self-explanations is a multidimensional construct rather than a unidimensional one](self-explanation-quality-multidimensional.md) — related
+- [Existing belonging instruments lack a gold standard and focus on social belonging and state-like snapshots](belonging-measurement-no-gold-standard.md) — related

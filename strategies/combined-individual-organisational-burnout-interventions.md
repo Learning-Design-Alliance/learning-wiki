@@ -46,6 +46,7 @@ The article recommends that educators make the implications of burnout clear to 
 - [Structural, school-level approaches to address teachers' explicit immigration attitudes](structural-school-level-attitude-interventions.md)
 - [Make burnout interventions readily accessible to students and promote burnout awareness among educators and students](accessible-burnout-support-and-awareness-programs.md)
 - [Develop and test organisational-level burnout interventions that change structural stressors such as exam structures, contact hours, and social expectations](organisational-level-burnout-interventions.md)
+- [Select burnout interventions by prevention level (primary, secondary, tertiary) and by promoter (organization or individual)](burnout-prevention-three-levels.md)
 
 ## Examples
 -

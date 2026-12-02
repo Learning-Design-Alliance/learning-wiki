@@ -62,3 +62,4 @@ Self-reported study times recorded through the course's online studying platform
 - [Time spent online differed significantly across Year 2 groups (p < 0.0001), highest in Group B and lowest in Group D](time-online-varied-across-groups.md) — related
 - [Students spent more time preparing all learning objectives under PBL 2.0, but less or equal time on their own assigned objective](pbl2-0-more-preparation-time-all-objectives.md) — related
 - [Students perceived little to no busy work, with time spent directly tied to learning objectives](student-feedback-little-busy-work.md) — related
+- [Extra instructional time raised flipped learning effects, while formative assessment and feedback and instructor consistency showed no effects](flipped-confounds-time-feedback-instructor.md) — related

@@ -50,3 +50,4 @@ In the randomized controlled study, the m-learning group scored higher on positi
 - [Mobile application supplement improves global ultrasound OSCE scores in physiotherapy students](mobile-app-improves-ultrasound-osce-physiotherapy.md) — related
 - [Mobile application supplement improves global palpation OSCE scores](mobile-app-improves-palpation-osce-physiotherapy.md) — related
 - [Simulation-based online ultrasound training produces theoretical and practical outcomes comparable to traditional on-site instruction in physiotherapy students](simulation-online-ultrasound-training-comparable-outcomes.md) — reports the opposite
+- [Interactive websites/apps in blended learning improve practical skills in physiotherapy education compared to traditional teaching](interactive-websites-apps-practical-skills-physiotherapy.md) — related

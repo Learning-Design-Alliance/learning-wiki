@@ -80,3 +80,6 @@ Pearson/Spearman correlation analysis in the Results section of the same cohort.
 - [The UCAT situational judgment subtest weakly predicts professional behaviour in medical school, whilst the cognitive subtests did not](ucat-sjt-weakly-predicts-professional-behaviour.md) — related
 - [SJT score shows no significant relationship with UKCAT cognitive ability scores](integrity-sjt-no-ukcat-relationship.md) — reports the opposite
 - [SJT validity coefficients show no significant association with test medium (video vs text), cross-sectional design, or one-off vs longer-term assessment](sjt-validity-null-moderators-medium-design-period.md) — related
+- [UKCAT continues to predict performance throughout medical school, with some upwards trends over programme years](ukcat-prediction-persists-across-years.md) — related
+- [UKCAT total score and the verbal reasoning subtest show the strongest relationships with medical school performance](ukcat-total-and-verbal-reasoning-strongest.md) — related
+- [UKCAT scores show generally weak relationships with medical school assessment performance (r=0.00–0.29 in 14 of 15 studies)](ukcat-weak-prediction-medical-school-assessments.md) — related

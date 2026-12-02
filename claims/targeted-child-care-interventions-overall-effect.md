@@ -49,3 +49,4 @@ Random-effects meta-analysis (Comprehensive Meta-Analysis software) of 19 RCT st
 - [Trim-and-fill adjustment for publication bias reduces the overall effect of targeted child care interventions to g = 0.25](trim-fill-publication-bias-overall-effect.md) — related
 - [Caregiver training programs that include an individual training component yield higher effect sizes than programs without one](individual-training-component-moderator.md) — related
 - [No moderator effects of child care setting characteristics or most program characteristics on intervention effectiveness](null-moderators-child-care-program-characteristics.md) — related
+- [Empathy training produces a moderate overall improvement in empathy among health care professionals and trainees (Hedges' g = 0.58)](empathy-training-moderate-overall-effect.md) — related

@@ -66,3 +66,5 @@ Systematic literature review synthesizing 50 empirical studies published 2019–
 - [High-affordance feedback tools supported accurate self-assessment while low-affordance tools hindered self-reflection](feedback-affordance-self-assessment.md) — related
 - EFL students' writing skill rose from pre-test to post-test after scaffolding through the writing process approach in one uncontrolled pre-post study, while most students still had difficulty with basic elements such as grammar. — related
 - [AWE feedback has a medium positive overall effect on students' writing performance (g = 0.55)](awe-feedback-medium-overall-effect-writing.md) — related
+- [AWE systems embedded in comprehensive instructional programs with teacher support show stronger writing outcomes](awe-embedded-instructional-programs.md) — a narrower finding that bears on this claim
+- [AWE effects on writing quality proper are mixed: several systems improved text quality, but PEG Writing showed no significant quality gains](awe-writing-quality-mixed.md) — related

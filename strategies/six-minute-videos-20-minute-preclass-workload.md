@@ -53,6 +53,7 @@ To prevent disengagement and overload, the review recommends producing videos no
 - [Keep video materials used for learning under 30 minutes to sustain learner attention](keep-learning-videos-under-30-minutes.md)
 - [Ten guidelines for implementing K-12 flipped classrooms addressing student, faculty, and operational challenges](ten-guidelines-k12-flipped-classroom.md)
 - [Report video purpose, learner activity, context, outcomes and duration together, and design each video around a coherent learning unit rather than a minute limit](report-purpose-activity-context-duration-together.md)
+- [Future flipped-classroom research should address pre-class workload, video style, and longitudinal effects](fc-future-research-workload-video-style-longitudinal.md)
 
 ## Examples
 -

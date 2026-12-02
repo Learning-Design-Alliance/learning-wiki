@@ -108,3 +108,4 @@ Design-tier stratification of the review's included studies: 3 RCTs assessed wit
 - [Students engaging with an AI-supported virtual patient tool showed better diagnostic accuracy, reasoning, and engagement than conventional instruction](ai-virtual-patients-better-diagnostic-accuracy.md) — related
 - [Communication skill outcomes for semi-structured interviewed versus non-interviewed students are mixed, with one study showing higher OSCE failure among non-interviewed candidates](semi-structured-interview-communication-osce-mixed.md) — related
 - [Virtual simulation is more effective for patient management content than for clinical procedural skills content](virtual-simulation-patient-management-content-more-effective.md) — related
+- [Virtual patients positively impacted manual skills and theoretical knowledge while reducing anxiety and building confidence with real patients](virtual-patients-dental-education-benefits.md) — related

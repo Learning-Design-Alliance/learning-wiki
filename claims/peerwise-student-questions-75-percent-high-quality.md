@@ -75,3 +75,4 @@ Post-hoc coding of a representative sample of 602 questions from four introducto
 - [An earlier analysis found 94% of student game questions were Knowledge-level and none exceeded Application](barbour-kromrei-94-percent-knowledge-questions.md) — related
 - [Medical students can write cognitively challenging MCQs: 74% of student-generated pathology MCQs required application or analysis](student-mcqs-majority-application-analysis.md) — related
 - [Instructor review of student-authored MCQs retained most of them in a repository whose questions spanned diverse taxonomic levels of knowledge](student-mcq-repository-quality.md) — related
+- [Student-generated MCQs are mostly of good or high quality, especially when students receive question-writing instruction, but higher-order skill testing is rarely reported](student-mcq-quality-guidance.md) — a broader claim this one bears on

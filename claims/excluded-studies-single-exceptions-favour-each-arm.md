@@ -65,3 +65,4 @@ Narrative report of individual lecture-contrast studies whose data could not be 
 
 ## Related Claims
 - [Online training shows no difference from interactive workshops for knowledge, practical skills, clinical behaviour, self-efficacy, or satisfaction in licensed health professionals, at low or very low evidence quality](online-vs-workshop-no-difference-hcp.md) — related
+- [Blended learning designs show no significant pooled effect on students' perceptions of learning, though most individual studies favour interventions](blended-learning-student-perceptions-mixed.md) — related

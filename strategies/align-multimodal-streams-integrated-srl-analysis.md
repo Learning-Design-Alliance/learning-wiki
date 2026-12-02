@@ -50,6 +50,7 @@ The review recommends that future SRL research move beyond sequential analysis o
 - [Adopt an integrative methodological toolkit using machine learning and computational models to capture SR's multi-level, temporal, and social dynamics](integrative-methodological-toolkit-machine-learning-sr.md)
 - [Use multimodal data channels combining subjective and objective measures to overcome single-channel constraints in SSRL research](multimodal-multichannel-ssrl-measurement.md)
 - [Triangulate physiological data with other CSCL data streams ( such as video or logfile traces ) to uncover otherwise unidentifiable psychophysiological reactions](triangulate-physiological-data-with-video-or-logs.md)
+- [Pursue seamless, effective multimodal data integration as the future direction of MMLA](mmla-seamless-integration-future-direction.md)
 
 ## Examples
 -

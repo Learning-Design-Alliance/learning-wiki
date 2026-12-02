@@ -60,3 +60,5 @@ Narrative synthesis in the Discussion of session lengths across the included stu
 - [I-VR interventions were typically short and isolated: 72% single exposure, durations of 6–30 minutes averaging 13 minutes](ivr-short-single-exposure-interventions.md) — related
 - [Virtual simulation sessions longer than 30 minutes show greater skills demonstration effects than shorter sessions](virtual-simulation-duration-over-30-minutes-skills.md) — related
 - [Game duration moderates the effect of game-based learning on motivation, with longer game sessions showing a larger effect than shorter sessions](longer-game-sessions-larger-motivation-effect.md) — related
+- [Evidence on optimal online lecture duration was lacking; the authors observed mini-lectures of about 20 minutes with intervening questions or exercises](mini-lectures-20-minutes-duration-evidence-lacking.md) — reports the opposite
+- [PBL effect sizes do not differ significantly by grade, intervention duration, session length, or weekly frequency.](pbl-moderators-no-significant-differences.md) — related

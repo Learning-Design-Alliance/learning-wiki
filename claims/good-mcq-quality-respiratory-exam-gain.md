@@ -48,3 +48,4 @@ Quality-stratified comparison in the Results (Table 5): 6 students with good Blo
 - [Assigning third-year students to write MCQ on Blood versus Respiratory pathophysiology did not significantly change exam performance on the four topics](mcq-topic-assignment-pathophysiology-null.md) — related
 - [Second-year medical students who wrote MCQ on Immunopathology scored significantly better on that exam section than students who wrote MCQ on the other section](mcq-writing-immunopathology-exam-gain.md) — related
 - [Students who wrote MCQ obtained better exam results than students who did not, but participants also outperformed non-participants on other topics, suggesting self-selection](mcq-writers-outperform-non-writers.md) — related
+- [Randomized and comparison studies show null or module-specific effects of MCQ writing on exam performance](mcq-writing-null-rct-results.md) — a broader claim this one bears on

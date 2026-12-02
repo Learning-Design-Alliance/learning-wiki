@@ -57,3 +57,4 @@ Moderation tests in the longitudinal SEM sample: Box's M for SES was significant
 - [Children's executive functions at 54 months partly account for the association between mothers' early autonomy support and achievement in elementary and high school](executive-functions-mediate-autonomy-support-achievement.md) — related
 - No differences in attention span based on sex were found or expected in this age group — related
 - [Age negatively moderates the path from executive function to mathematics achievement, while gender and age moderation is non-significant on all other paths in both models](age-negatively-moderates-ef-mathematics-path.md) — related
+- [Role model effectiveness did not differ as a function of student age](no-age-difference-role-model-effectiveness.md) — related

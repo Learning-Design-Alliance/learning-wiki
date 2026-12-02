@@ -48,6 +48,7 @@ The article recommends that future intervention studies broaden their outcome me
 - [Evaluate satisfaction with the learning experience separately from satisfaction with the learning outcome](evaluate-experience-and-outcome-satisfaction-separately.md)
 - [Attach a minimal terminology statement (term, operational definition, hypothesized pathway) to each study](minimal-terminology-statement-per-study.md)
 - [Plan ICM evaluations with multiple proximal outcome criteria, multiple data sources and time points, capture of unintended effects, moderators and process data](icm-evaluation-planning-strategy.md)
+- [Target distal and proximal environmental pathways of genetic nurture in compensatory educational interventions](compensatory-interventions-genetic-nurture-pathways.md)
 
 ## Examples
 -

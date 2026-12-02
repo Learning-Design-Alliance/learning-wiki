@@ -63,3 +63,4 @@ Focus-group theme from the 10-participant qualitative pilot. Typed-response subt
 - [The absence of a clear assessment mechanism and academic recognition for simulation participation risks reduced student motivation and attendance](sim-ipe-assessment-mechanism-barrier.md) — related
 - [Student and teacher feedback suggests computational simulation projects can improve the learning experience in a materials science course](micromagnetics-projects-improve-learning-experience.md) — reports the opposite
 - [Teachers often believe their feedback is clear and constructive, but students frequently perceive it as insufficiently tailored, actionable, or too grade-focused](teacher-student-feedback-perception-mismatch.md) — related
+- [Feedback type moderates effectiveness: providing an explanation is more powerful than indicating correctness alone](feedback-explanation-more-powerful-than-correctness.md) — related

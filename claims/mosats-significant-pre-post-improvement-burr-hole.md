@@ -49,3 +49,4 @@ Quantitative mOSATS assessment of a 10-delegate cohort (four foundation year doc
 - [Delegates' pre-workshop self-evaluated knowledge was inversely proportional to their actual pre-workshop mOSATS score](self-evaluation-inversely-proportional-mosats.md) — related
 - [A one-day cadaveric neurosurgical workshop significantly increases general and pediatric surgeons' immediate self-rated confidence across most life-saving cranial trauma procedural steps](neurosave-immediate-confidence-gains.md) — related
 - [Feedback-driven refinement across three workshops raised overall delegate ratings, which plateaued at a high level](workshop-ratings-improved-across-iterations-plateau.md) — related
+- [Neurosurgical simulation improves procedural knowledge, with a pooled 50.2% improvement in objective structured assessments](simulation-improves-procedural-knowledge-neurosurgery.md) — a broader claim this one bears on

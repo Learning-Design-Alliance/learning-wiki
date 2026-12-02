@@ -51,3 +51,4 @@ A methodological statement from the Discussion explaining the study's multi-mark
 - [High-fidelity simulation raises systolic blood pressure, mean blood pressure, and heart rate immediately after the scenario, with a small effect](hfs-raises-sbp-mbp-hr-immediately-after-scenario.md) — related
 - [The authors conclude that different roles during emergency simulations evoke similar engagement, as indicated by acute stress levels](similar-engagement-across-roles-stress-indicator.md) — a narrower finding that bears on this claim
 - [Sympathetic stress parameters parallel self-reported test anxiety, with salivary cortisol rising before both exams](sympathetic-parameters-parallel-self-reported-test-anxiety.md) — related
+- [Existing belonging instruments lack a gold standard and focus on social belonging and state-like snapshots](belonging-measurement-no-gold-standard.md) — related

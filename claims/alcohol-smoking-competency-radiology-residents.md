@@ -55,3 +55,4 @@ Adjusted linear regression in the nationwide survey found moderate and low alcoh
 - [Tobacco use, including cigarettes, waterpipe, and e-cigarettes, increases during exam periods among Palestinian medical students](tobacco-use-increases-during-exams.md) — related
 - [Radiology residents with high-level healthy lifestyles report higher perceived-competency than those with low-level lifestyles](high-lifestyle-higher-perceived-competency-radiology-residents.md) — related
 - [Regular physical activity is associated with higher perceived-competency among radiology residents](regular-physical-activity-higher-competency-radiology-residents.md) — related
+- [Burnout generates adverse psychological, health, behavioral and organizational consequences](burnout-adverse-consequences-review.md) — related

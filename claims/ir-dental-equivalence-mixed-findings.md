@@ -112,3 +112,6 @@ The review reports Dwisaptarini et al.'s RCT of minimal invasive caries removal 
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — related
 - [HMD-based training is effective or noninferior for practical skills, especially in surgery](hmd-skills-training-noninferior.md) — related
 - [In surgical education studies, ExR-HMD training was superior or at least advantageous in one skill aspect compared to traditional methods in 21 of 24 skills-assessment studies](exr-hmd-skills-superior-21-of-24.md) — related
+- [Haptic technology with force feedback efficiently trained hand-eye coordination and spatial reasoning in junior dental students](haptic-technology-force-feedback-dental-training.md) — reports the opposite
+- [Virtual reality improved prosthodontics training outcomes, particularly tooth preparation skills, in most reviewed studies](vr-prosthodontics-preparation-skills.md) — reports the opposite
+- [Virtual reality improved manual clinical skills in restorative dentistry training more consistently than theoretical knowledge](vr-restorative-dentistry-manual-skills.md) — reports the opposite

@@ -52,3 +52,4 @@ Correlational analysis of self-report data from 698 Italian adolescents (Table 1
 - [SOBAS is indirectly linked to better grades and lower maladjustment through reduced social media addiction, not overall social media use](sobas-indirect-via-reduced-sma.md) — related
 - [SOBOSM is positively associated with social media addiction and social media use, mediating indirect negative effects on maladjustment](sobosm-positive-sma-use-indirect-maladjustment.md) — related
 - [School maladjustment correlates negatively with academic performance, ESI correlates positively with school maladjustment, and most correlation magnitudes are higher among males](school-maladjustment-negative-correlation-academic-performance.md) — related
+- [Greater belonging is consistently associated with more positive psychosocial outcomes](belonging-associated-positive-psychosocial-outcomes.md) — a broader claim this one bears on

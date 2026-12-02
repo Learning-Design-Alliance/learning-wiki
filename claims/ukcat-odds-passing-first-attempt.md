@@ -49,3 +49,5 @@ GEE logistic regression with logit link (clustering at university and student le
 - [UKCAT scores generally predict skills-based exam performance across medical school, but quantitative reasoning is borderline or non-significant in years 1 and 2 and coefficients are smaller than for theory exams](ukcat-skills-exam-prediction-weaker.md) — related
 - [Total UKCAT score correlates significantly but weakly with first-year medical school performance](ukcat-total-weakly-correlates-with-outcome.md) — related
 - [Preinstruction scientific reasoning level is correlated with probability of passing introductory physics](reasoning-level-correlates-with-passing-intro-physics.md) — related
+- [UKCAT SJT score predicts odds of passing assessments at first attempt (OR=1.28)](ukcat-sjt-predicts-first-attempt-passing.md) — a narrower finding that bears on this claim
+- [UKCAT shows small but significant incremental validity over prior academic attainment](ucat-small-incremental-validity-prior-attainment.md) — related

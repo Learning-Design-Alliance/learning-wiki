@@ -77,3 +77,6 @@ Meta-analysis of three samples (n = 585) from two studies for attention performa
 - [Twenty weeks of classroom PA breaks did not significantly improve children's updating or inhibition regardless of cognitive engagement or exertion level](pa-breaks-no-updating-inhibition-gains.md) — reports the opposite
 - [Physically active lessons show no effect on cognitive outcomes (fluid intelligence and executive functions)](active-lessons-no-effect-cognition.md) — related
 - [Chronic physical activity interventions have a significant small-to-medium pooled positive effect on cognitive function in children and adolescents (ES=0.46), with high heterogeneity](chronic-pa-interventions-positive-cognition-youth-pooled-es.md) — related
+- [Active breaks show no significant effect on concentration versus controls (pooled ES = 0.19, trivial), though removing one study reveals a small significant effect](active-breaks-concentration-null-effect.md) — related
+- [Active breaks show no significant effect on inhibition versus controls (pooled ES = 0.08, trivial)](active-breaks-inhibition-null-effect.md) — possibly the same claim (merge candidate)
+- [Active breaks produce a statistically significant moderate improvement in selective attention versus control conditions (pooled ES = 0.61)](active-breaks-selective-attention-significant.md) — related

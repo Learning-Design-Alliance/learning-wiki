@@ -51,3 +51,4 @@ Comparative study of 87 face-to-face and 84 online fourth-year medical students 
 - [Integrated simulation-and-clinical-practice teaching produced no statistically significant difference in clinical basic skills or theory exam scores compared with traditional teaching](integrated-simulation-clinical-practice-no-score-difference.md) — related
 - [Face-to-face students rate learning motivation, clinical thinking, communication and teamwork higher, while self-learning skills and basic knowledge mastery do not differ](self-evaluation-f2f-vs-online-neurosurgery.md) — related
 - [Virtual and face-to-face teaching produce similar performance on MISTELS and SUTT measures other than peg transfer time](virtual-f2f-similar-mis-performance.md) — related
+- [Students' academic performance in online anatomy teaching shows no statistically significant difference from face-to-face teaching](online-anatomy-teaching-no-performance-difference.md) — related

@@ -68,3 +68,4 @@ Analysis of peer-conflict instances across the 7 dyads (Table 4), where the numb
 - [Students report that peer collaboration and group work support their learning, and many want teachers to offer more group work](students-report-peer-collaboration-supports-learning.md) — related
 - [Co-construction of shared understanding needed to be accompanied by students' personal construction and sense making for conceptual change to be stable over time](personal-construction-required-stable-conceptual-change.md) — related
 - [The qualitative-prediction-and-consistency-check scaffold worked as intended for some students but not all](prediction-consistency-check-partial-success.md) — a narrower finding that bears on this claim
+- [Cognitive conflict learning has its highest effect on improving conceptual understanding and overcoming misconceptions (effect size 1.41)](cognitive-conflict-highest-effect-conceptual-understanding.md) — related

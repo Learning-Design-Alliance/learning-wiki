@@ -55,3 +55,4 @@ The authors' interpretation of their pilot study findings, noting that "cognitiv
 - [Physical neglect exposure is associated with prolonged latency for correct responses in the Pattern Recognition Memory test in healthy adults](physical-neglect-pattern-recognition-latency.md) — a narrower finding that bears on this claim
 - [Sexual abuse and physical neglect exposure are negatively associated with academic achievement (WRAT-3) scores in healthy adults](sexual-abuse-physical-neglect-wrat3-achievement.md) — related
 - [The authors hypothesize that the observed reading and numeracy deficits may be cognitively mediated, directly or through PTSD development](cognitively-mediated-academic-deficits-hypothesis.md) — related
+- [Burnout generates adverse psychological, health, behavioral and organizational consequences](burnout-adverse-consequences-review.md) — related

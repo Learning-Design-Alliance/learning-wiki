@@ -55,3 +55,4 @@ Meta‐regression and subgroup analyses across the included studies found no sig
 - [Intervention effect sizes on mathematics are negatively associated with participants' age and intervention duration, while intervention type does not explain heterogeneity](pa-math-effect-modifiers-age-duration.md) — related
 - [Intervention duration, target language, outcome type, allocation, and school location significantly moderate flipped language classroom effects](flipped-language-classroom-significant-moderators.md) — related
 - [None of the moderator subgroup comparisons (sample, intervention, outcome characteristics) reached statistical significance](awe-moderator-comparisons-non-significant.md) — related
+- [Learner level and discipline moderate synchronous learning effects, with graduate/professional learners and the education discipline showing larger affective effect sizes](learner-level-discipline-moderate-sol.md) — related

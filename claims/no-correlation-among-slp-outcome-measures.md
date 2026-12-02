@@ -50,3 +50,4 @@ Pearson correlation analysis across the full cohort (N = 35) and both teaching-m
 - [Students taught with Peyton's 4-step method complete a simulated lumbar puncture significantly faster than students taught with \"see one, do one\"](peyton-method-faster-slp-completion-time.md) — related
 - [Checklist scores correlated positively with GRS but not with total procedure time](checklist-grs-correlation-afio.md) — related
 - [Performance competencies show positive intercorrelations during asthma simulation, with patterns differing between groups](sbt-competency-correlations-asthma-simulation.md) — reports the opposite
+- [Simulation speeds task completion, with time-to-task-completion 3.95 times faster under simulation](simulation-speeds-task-completion-neurosurgery.md) — related

@@ -55,3 +55,4 @@ Post-hoc Tukey comparison from the RCT Results section, comparing the combined-e
 - [Pearson correlation between total gamification points earned and post-test score was r = 0.812](points-posttest-correlation-r-0812.md) — related
 - [Points, leaderboards, and badges were the most commonly implemented motivational affordances among ten affordance categories identified in the reviewed studies](points-leaderboards-badges-most-common-affordances.md) — related
 - [Assessment attributes were the most common game attributes used, most often combined with conflict/challenge](assessment-conflict-challenge-most-common-attributes.md) — related
+- [Points, badges, and leaderboards are the most prevalent and most effective gamification elements for intrinsic motivation](points-badges-leaderboards-most-effective.md) — related

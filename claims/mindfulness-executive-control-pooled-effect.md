@@ -52,3 +52,4 @@ Random-effects meta-analysis of 13 randomized controlled trials (of 16 retained)
 - [Across the 16 reviewed RCTs, 15 of 32 assessed executive control outcomes showed significant effects favoring mindfulness training](mindfulness-rcts-outcome-count-15-of-32.md) — related
 - [Eighteen days of brief mindfulness meditation selectively improves executive control network efficiency in healthy adults](bmm-selectively-improves-executive-control-ant.md) — a narrower finding that bears on this claim
 - [School meditation studies show significant improvements on several cognitive functioning measures, though effects vary by measure and study](meditation-improves-cognitive-functioning-measures.md) — related
+- [Cognitive training produces a significant low-to-medium overall improvement in executive functions in preschoolers aged 3–6 years](cognitive-training-overall-ef-effect-preschoolers.md) — related

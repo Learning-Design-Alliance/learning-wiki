@@ -49,3 +49,4 @@ Meta-regressions reported no significant effects for these four moderators; the 
 - [In the few experiments with predetermined delegation of subtasks, synergy was positive but not statistically significant](subtask-delegation-synergy-not-significant.md) — related
 - [Effect sizes show substantial unexplained heterogeneity in both synergy and augmentation](human-ai-synergy-effect-heterogeneity-high.md) — related
 - [Human-AI combinations on average perform significantly better than humans alone (human augmentation, medium-to-large pooled effect)](human-augmentation-positive-pooled-effect.md) — related
+- [Feedback type moderates effectiveness: providing an explanation is more powerful than indicating correctness alone](feedback-explanation-more-powerful-than-correctness.md) — related

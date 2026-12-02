@@ -60,3 +60,4 @@ Subgroup meta-analyses of flipped-classroom design features (Table 3 and text). 
 - [Effect sizes for quiz and final exam scores were largest for the flipped physical classroom blended learning group](effect-size-largest-fpcr-bl.md) — related
 - [Viewers prefer educational videos longer than 15 minutes and want learning objectives at the start with quiz questions at the end](viewers-prefer-longer-videos-with-objectives-and-quiz.md) — related
 - [Students taught with flipped classroom combined with case-based learning scored higher on post-class quizzes than lecture-based classroom students in undergraduate pathology](fc-cbl-higher-post-quiz-scores-pathology.md) — a narrower finding that bears on this claim
+- [Flipped learning benefits were greatest when the flipped class included a lecture, while labs, case studies, and regular quizzes favored traditional control classes](flipped-lecture-in-class-advantage-over-control.md) — reports the opposite

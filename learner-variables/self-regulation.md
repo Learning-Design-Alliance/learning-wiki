@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 280 claims (198 show a difference, 49 mixed, 33 no difference) · 203 studies (70 causal, 49 associational, 41 review, 17 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 38 of 203 report an effect size · 271 claims rest on one study
+> **Evidence** · 281 claims (199 show a difference, 49 mixed, 33 no difference) · 204 studies (70 causal, 49 associational, 41 review, 18 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 39 of 204 report an effect size · 272 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -339,6 +339,7 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [Tailored supportive information decreased self-monitoring and tailored procedural information decreased help-seeking, while the mere presence of the extended checklist increased self-monitoring](../claims/tailored-scaffolding-self-regulation-effects.md) [~M] — measured as an outcome of the instruction studied
 - [Executive function is the most consistent cognitive domain affected by PA, though this may reflect assessment prioritization](../claims/executive-function-most-consistent-pa-domain.md) [~M] — measured as an outcome of the instruction studied
 - [Studying with chatbots was associated with more effective learning strategies, greater goal-setting awareness, engagement, self-efficacy and some SRL skill transfer](../claims/chatbots-positive-srl-process-outcomes.md) [~M] — measured as an outcome of the instruction studied
+- [Cognitive training produces a significant low-to-medium overall improvement in executive functions in preschoolers aged 3–6 years](../claims/cognitive-training-overall-ef-effect-preschoolers.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

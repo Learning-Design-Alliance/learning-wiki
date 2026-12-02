@@ -48,6 +48,7 @@ The review recommends that where duty hour restrictions reduce operative exposur
 - [Use periodic high-intensity training sessions to compensate for uneven clinical case exposure in paediatric surgery](periodic-high-intensity-training-uneven-case-volumes.md)
 - [Extend clinical simulation laboratory operating hours, including after-hours and weekend opening, to improve student access for SSL](extend-simulation-lab-operating-hours.md)
 - [Use VR surgical simulators to expand training opportunities when operative exposure is reduced, as during the COVID-19 pandemic](vr-simulation-training-during-reduced-operative-exposure.md)
+- [Adopt HMD VR simulation to expand surgical training access for institutions without bioskills labs](hmd-vr-institutional-simulation-access-strategy.md)
 
 ## Examples
 -

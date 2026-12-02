@@ -54,6 +54,7 @@ The review's Recommendations section prescribes a sequencing strategy: "To intro
 - [Integrate immersive non-technical skills and crisis resource management training into neurosurgical simulation programmes](nts-crm-integration-neurosurgical-simulation.md)
 - [Stepwise progression pathway integrating theoretical instruction, simulation, and supervised clinical practice](stepwise-progression-theory-simulation-supervised-practice.md)
 - [Use NOTSS for individual surgeon non-technical skills training and Oxford NOTECHS II for team-based training](notss-notechs-nontechnical-skills-training.md)
+- [Incorporate a debriefing process after neurosurgical simulation, with attention to exo-virtual debrief design](debriefing-after-neurosurgical-simulation.md)
 
 ## Examples
 -
