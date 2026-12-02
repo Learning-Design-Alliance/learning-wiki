@@ -44,6 +44,7 @@ The article's suggestions section recommends that learning materials address iss
 ## Related Strategies
 
 - [Recommendations for future PBL and concept cartoon research and materials](pbl-concept-cartoon-future-recommendations.md)
+- [Steer future moulage research away from knowledge and performance outcomes toward experience, empathy, and emotional preparedness](moulage-future-research-directions-strategy.md)
 
 ## Examples
 -

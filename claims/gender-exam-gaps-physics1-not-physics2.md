@@ -68,3 +68,4 @@ T-tests of homework and Physics 2 exam grades; Physics 2 exams showed "no statis
 - [Women score lower than men in high-stakes final exams across advanced undergraduate STEM courses, with mean differences of 2.5 to ~7 points on a 100-point scale](gender-gap-high-stakes-exams-advanced-stem.md) — related
 - [The GPA-controlled in-term exam gender gap is about 0.23 standard deviations in medium-stakes non-retake classes but approximately zero in low-stakes retake classes](stakes-interaction-zeroes-gender-gap.md) — related
 - [Undergraduate women earned slightly but significantly higher course grades than men in both life and physical science STEM courses](women-higher-course-grades-stem-courses.md) — related
+- [Gender gaps in high-stakes exam scores are not statistically significant after controlling for test anxiety and self-efficacy](test-anxiety-mediates-exam-gender-gaps.md) — related

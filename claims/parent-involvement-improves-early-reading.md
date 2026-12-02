@@ -127,3 +127,4 @@ This meta-analysis isolates the "added value" of dialogic (interactive) shared r
 - [Parental academic support and involvement predict child academic achievement](parental-academic-support-predicts-child-achievement.md) — related
 - [Intervention programs designed to promote parents' involvement show weaker and sometimes negative effects in internally valid studies](involvement-interventions-weak-effects.md) — reports the opposite
 - [Parent ratings of home reading behavior moderate response to intervention on decodable word fluency](parent-home-reading-rating-moderates-word-fluency-response.md) — a narrower finding that bears on this claim
+- [Read-aloud interventions produce a positive effect on reading comprehension, with computer-assisted interventions showing stronger differentiation than dialogic reading](read-alouds-comprehension-computer-assisted-stronger.md) — related

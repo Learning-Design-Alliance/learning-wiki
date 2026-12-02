@@ -68,3 +68,4 @@ For the sole unbiased Forward path, the mediation model "proved sensitive to the
 - [Reanalyses of simulated and PALMA data provide converging support for the extended reciprocal effects model, including an effect of academic self-concept on achievement](reanalyses-converging-support-extended-rem-asc-effect.md) — related
 - [Sensitivity analysis indicated medium-to-large unobserved confounding would be needed to eliminate the reported pandemic effects](unobserved-confounder-sensitivity-pandemic-effects.md) — related
 - [The hypothesized sequential mediation model fits better than parallel, single-mediator, and reverse-causality alternatives](sequential-model-better-fit-alternatives.md) — related
+- [Large initial correlations between teacher wellbeing and students' perceptions of teacher support were no longer significant once students' educational level was included in the prediction (Pap et al., 2023)](pap-teacher-support-association-inconclusive.md) — related

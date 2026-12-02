@@ -48,3 +48,4 @@ Qualitative analysis of user comments from the post-survey: "CTS appears to alre
 - [The fine-tuned chatbot LlamaLo extensively expanded the user's dialogic space through deepening and widening acts across ten contentious-topic discussions](llamalo-expanded-user-dialogic-space.md) — related
 - [Users experienced a trade-off between conversational depth and interaction efficiency between the fine-tuned and baseline chatbots](depth-efficiency-tradeoff-instructional-chatbots.md) — related
 - [Dialogic competence is a prerequisite for meaningful engagement with LLM-based chatbots](dialogic-competence-prerequisite-meaningful-ai-engagement.md) — related
+- [Sentence-opener structured interfaces let a system understand the basic flow of collaborative dialog without natural language parsers](sentence-openers-dialog-understanding.md) — related

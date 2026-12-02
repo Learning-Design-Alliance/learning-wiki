@@ -70,3 +70,4 @@ Face-validity Likert ratings collected only from the IVR group after the operati
 - [A VR hip arthroscopy simulator achieves acceptable realism ratings in all assessed domains except soft-tissue tactile feedback](vr-hip-arthroscopy-simulator-face-validity-realism.md) — possibly the same claim (merge candidate)
 - [NOViSE shows good face validity, with realism endorsed for graphics, tissue behavior, and overall realism](novise-good-face-validity.md) — related
 - [Experts rate a web-based otoscopy simulator as an acceptably realistic representation of ear anatomy (face validity)](ototrain-face-validity-expert-survey.md) — related
+- [Moulage is rated an important contributor to immersion and engagement in simulation, with VR delivery showing human-interaction trade-offs](moulage-immersion-engagement-contribution.md) — related

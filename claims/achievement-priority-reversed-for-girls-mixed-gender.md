@@ -51,3 +51,4 @@ Study 3 compares attention to the lower- versus higher-achieving student within 
 - [Female students receive significantly less individual attention than male students, with the largest gap in mixed-gender pairs](gender-gap-tutor-attention-mixed-gender-pairs.md) — a broader claim this one bears on
 - [Girls directed more visual attention to instructional content (virtual teacher and screen) while boys distributed attention more broadly including to virtual peer learners.](gender-differences-visual-attention-vr-classroom.md) — related
 - [Educators provide more individual attention to lower-achieving students than their higher-achieving peers in paired tutoring](tutors-attend-more-to-lower-achieving-students.md) — reports the opposite
+- [Students of different genders, SES, and achievement levels perceive or receive different amounts and types of teacher feedback](feedback-perception-gender-ses-differences.md) — related

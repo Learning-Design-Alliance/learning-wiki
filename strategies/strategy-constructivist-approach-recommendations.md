@@ -46,6 +46,7 @@ The article's recommendations for practitioners and program developers, based on
 - [Organize in-service training programs and atelier studies at the education-region level to develop teachers' skills in applying constructivist learning models](in-service-atelier-studies-constructivist-models.md)
 - [Replace conventional lecture learning with constructivist models in teacher education to raise and equalize critical thinking](replace-conventional-learning-constructivist-models-teacher-education.md)
 - [Adopt constructivist/inquiry strategies (7E and CBL) in chemistry teaching with adequate teacher preparation](adopt-7e-cbl-chemistry-strategy.md)
+- [Promote constructivist learning applications and expand international meta-analytic evidence](promote-constructivist-applications-and-international-research.md)
 
 ## Examples
 -

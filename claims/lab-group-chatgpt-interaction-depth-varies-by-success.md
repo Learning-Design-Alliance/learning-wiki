@@ -53,3 +53,4 @@ Video and chat-log analysis of seven lab groups found struggling groups "did lit
 - [ChatGPT provided vague, partially incorrect, or irrelevant guidance on lab-specific procedures, leading some groups to abandon it](chatgpt-unreliable-lab-procedure-guidance.md) — related
 - [DI students relied on notes rather than exploring the agent-based models, while PF classes showed lively collaborative exploration and questioning](di-passive-note-reliance-vs-pf-exploration.md) — related
 - [Students without prior ChatGPT experience in physics stated they would use such tools after the lab for short, simple explanations](novice-students-adopt-chatgpt-for-simple-explanations.md) — related
+- [Structured CRISPE-framework prompts elicited more complete and in-depth ChatGPT answers than free-style unstructured prompts](crispe-prompts-beat-freestyle.md) — related

@@ -72,3 +72,5 @@ Classroom experiment with 100 first-year Cognitive Psychology undergraduates in 
 - [Naturalistic retention shows no statistically significant difference in decline between recall and recognition test formats](recall-recognition-equal-decline-naturalistic.md) — related
 - [Question type and feedback availability may moderate the spacing effect in classroom settings, forming a three-way boundary condition](question-type-feedback-moderate-classroom-spacing-effect.md) — related
 - [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — related
+- [Multiple-choice tests are at least as effective as short-answer tests in classroom comparisons, with one study showing an advantage for multiple-choice](multiple-choice-at-least-as-effective-short-answer.md) — related
+- [Multiple-choice retrieval practice benefited learning in all seven reviewed classroom studies, across young adults and children](multiple-choice-tests-beneficial-classroom.md) — related

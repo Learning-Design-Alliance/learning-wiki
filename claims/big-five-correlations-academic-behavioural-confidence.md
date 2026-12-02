@@ -76,3 +76,4 @@ The same correlational analysis (Table 6) printed its largest coefficients: cons
 - [Perceived positive personality factors correlate positively with learning outcomes, strongest for conscientiousness and the dialogue-only model](trait-learning-correlations-dialogue-only-strongest.md) — related
 - [CAPS-14 scores show the expected construct validity pattern: SOP-Striving correlates with conscientiousness, while SOP-Critical and SPP correlate with neuroticism](caps14-construct-validity-personality.md) — related
 - [Big Five traits do not predict academic retention; Conscientiousness–retention could not be meta-analyzed for lack of coefficients](big-five-no-retention-prediction.md) — related
+- [Personality traits correlate with GPA: openness, agreeableness and conscientiousness positively, neuroticism negatively, per the review's report](personality-traits-correlate-with-gpa.md) — related

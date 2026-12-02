@@ -49,3 +49,4 @@ The article's interpretation, citing Greving and Richter (2022), that the curren
 - [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — related
 - [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) — related
 - [Short-answer (production) and multiple-choice (recognition) retrieval practice produce no statistically significant difference in undergraduates' reading comprehension on a final MCQ test](production-vs-recognition-retrieval-practice-no-significant-difference-reading-comprehension.md) — related
+- [Multiple-choice retrieval practice benefited learning in all seven reviewed classroom studies, across young adults and children](multiple-choice-tests-beneficial-classroom.md) — reports the opposite

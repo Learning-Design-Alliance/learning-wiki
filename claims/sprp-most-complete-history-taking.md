@@ -69,3 +69,4 @@ Within present-illness subitems of the same assessment, only causes/triggers (F 
 - [Students trained with role-play activity score higher than control students on a practical history-taking test with a teacher standardized patient](role-play-higher-sp-history-taking-test-score.md) — related
 - [Medical record writing scores do not differ between TSP, spRP, and non-spRP groups](no-difference-medical-record-writing.md) — related
 - [Role-play scores did not correlate with next-day patient-encounter scores when the complaint was the same](same-complaint-no-correlation-roleplay-encounter.md) — related
+- [A focused-scripts intervention produced statistically higher scores on 5 of 11 variables, including history taking, clarity of diagnosis and overall score (Peltier 2007)](focus-scripts-five-of-eleven-variables-higher.md) — related

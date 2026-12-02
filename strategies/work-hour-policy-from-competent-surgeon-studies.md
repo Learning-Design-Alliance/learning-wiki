@@ -45,6 +45,7 @@ The article recommends that "decisions regarding surgeons' work hours should be 
 ## Related Strategies
 
 - [Fund a multi-institutional study to identify optimal duty hours balancing curriculum objectives, continuity of care, and team training](multi-institutional-optimal-duty-hours-study.md)
+- [Replace reliance on externally imposed duty hour limits with fatigue mitigation, wellness resources, workflow streamlining, and discipline-specific flexibility](fatigue-mitigation-over-hour-limits-surgery.md)
 
 ## Examples
 -

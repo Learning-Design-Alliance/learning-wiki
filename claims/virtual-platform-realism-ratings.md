@@ -51,3 +51,4 @@ Descriptive survey results on perceived realism of the Body Interact scenarios; 
 - [Use of the AI virtual patient tool was associated with improved self-perceived structured diagnostic approach, initial-diagnosis confidence, and patient-explanation confidence](ai-virtual-patient-structured-approach-gains.md) — related
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — a broader claim this one bears on
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
+- [During the COVID-19 pandemic, 84% of surveyed pre-graduated medical students considered future VS training useful in addition to bedside apprenticeship](covid-survey-84-percent-vs-useful.md) — related

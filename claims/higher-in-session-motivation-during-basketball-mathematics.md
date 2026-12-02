@@ -53,3 +53,4 @@ Within the BM group (N = 176), the Intrinsic Motivation Inventory was administer
 - [Slalom dribbling improves equally with basketball mathematics and basketball-only PE, and not in regular PE](slalom-dribbling-improves-bm-and-bcon-equally.md) — related
 - [Intrinsic motivation was associated with full participation (χ21=4.03; P=.045)](intrinsic-motivation-full-participation.md) — related
 - [The Odychess group reported significantly higher intrinsic motivation and engagement than the control group (d = 0.85).](odychess-higher-motivation-engagement.md) — related
+- [Basketball-math integration increased perceived autonomy, competence, and intrinsic motivation for mathematics (review reports Wienecke et al., 2021)](basketball-math-motivation-gains.md) — possibly the same claim (merge candidate)

@@ -60,3 +60,4 @@ Same assessor-blinded RCT of 50 clinical medical students. Clinical skills were 
 - [Debridement operation time was significantly shorter for students taught with the virtual simulation platform than with a MOOC](virtual-simulation-shorter-debridement-operation-time.md) — related
 - [A larger share of the combined-method group reported improved independent learning ability (88.46% vs 65.68%) and improved learning enthusiasm (89.42% vs 76.47%)](cbl-clinical-pathway-independent-learning-enthusiasm.md) — related
 - The simulation-system group outperformed the traditional-teaching group on theoretical, skill, and comprehensive ability assessments — related
+- [CBL interventions significantly improve operational skills scores (pooled MD = 5.97)](cbl-improves-operational-skills.md) — related

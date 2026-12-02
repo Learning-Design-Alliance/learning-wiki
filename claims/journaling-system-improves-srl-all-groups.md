@@ -64,3 +64,5 @@ Longitudinal comparison of LIST-K SRL sub-scale scores across the pre-, post-, a
 - [Chatbot-guided feedback SRL improved university students' reflection more than conventional SRL](srl-cgf-improves-reflection.md) — related
 - Diary keeping significantly increases metacognition strategy use of pre-service science teachers — related
 - [Post-game engagement in follow-up activities did not affect retention of quiz gains among follow-up respondents.](venomventure-postgame-engagement-null.md) — related
+- [Chatbot use showed mixed effects on SRL processing and learning performance, with several non-significant results](chatbot-srl-effects-mixed.md) — related
+- [Studying with chatbots was associated with more effective learning strategies, greater goal-setting awareness, engagement, self-efficacy and some SRL skill transfer](chatbots-positive-srl-process-outcomes.md) — related

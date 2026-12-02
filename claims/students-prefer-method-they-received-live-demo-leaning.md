@@ -48,3 +48,4 @@ Descriptive percentages reported in the Discussion for the 42 questionnaire resp
 - [Live-demonstration and video groups did not differ on perceived stress, ease, satisfaction, helpfulness, adequacy, preference, or need for improvement](no-group-differences-other-questionnaire-statements.md) — related
 - [Student perceptions of the two demonstration methods do not differ significantly, though the video group tended to prefer its assigned method](no-perception-differences-ld-vd-survey.md) — reports the opposite
 - [Students taught by procedural video rated the clarity of the teaching method's steps higher than live-demonstration students](video-group-rated-steps-clearer-than-live-demonstration.md) — related
+- [Dental students' feedback reveals distinct preferences: video demonstrations commended for repeatability and clarity, live demonstrations valued for real-time interaction and guidance](student-feedback-split-preferences-video-live-demonstrations.md) — related

@@ -50,3 +50,4 @@ Baseline survey of the 23 enrolled SOCM trainees before training; comfort averag
 - [A single short education session enabled novices to measure optic nerve sheath diameter accurately regardless of whether training was online or hands-on](onsd-measurement-accurate-both-groups.md) — related
 - [Twenty minutes of online learning produced ocular POCUS first-scan quality scores not inferior to a 30-minute hands-on session in novice emergency physicians](online-ocular-pocus-not-inferior-hands-on.md) — related
 - [Participants without prior ultrasound course experience showed greater knowledge gains (26.7 vs 20 points, p = 0.003) despite lower pre- and post-course scores](rush-mooc-novice-greater-gains.md) — related
+- [Novice learners benefit most from e-learning for POCUS](novices-benefit-most-pocus-e-learning.md) — related

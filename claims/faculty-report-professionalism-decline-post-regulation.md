@@ -51,3 +51,4 @@ The review reports this faculty-perception study of duty-hour regulation's impac
 - [Surgical residents continue to work beyond hour limits, adhering to traditional professionalism rather than shift-based sign-over](residents-work-beyond-hours-traditional-professionalism.md) — related
 - [Faculty and students report declining senior-faculty engagement in clinical teaching, with educational duties delegated to residents without ensuring learner competence.](reduced-faculty-mentoring-engagement-iran.md) — related
 - [More than five years after duty-hour restrictions, surgical residents still felt that working longer hours was more professional](residents-equate-longer-hours-professionalism.md) — related
+- [The 80-hour workweek improved resident wellness, but 16-hour duty maximums showed little improvement or negative effects on wellness](rdh-wellness-80-hour-gain-16-hour-flat.md) — related

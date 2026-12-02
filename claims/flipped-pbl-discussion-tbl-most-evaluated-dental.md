@@ -91,3 +91,4 @@ Review synthesis of direct learning measures: group discussion was reported more
 - [TBL in medical ethics education improves knowledge retention compared to lectures](tbl-improves-ethics-knowledge-retention.md) — a narrower finding that bears on this claim
 - [TBL outperforms lecture-based learning on short-term cognitive outcomes such as theoretical exam performance](tbl-superior-lecture-short-term-cognitive.md) — a narrower finding that bears on this claim
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — a narrower finding that bears on this claim
+- [Behavioral engagement measured by direct observation (STROBE, IEM) shows greater engagement in active learning formats than lectures, per the reviewed studies](observation-shows-greater-engagement-active-learning.md) — a narrower finding that bears on this claim

@@ -51,3 +51,4 @@ The review reports, citing Smith and Karpicke (2014), laboratory experiments in 
 - [The benefits of retrieval practice do not depend on an exact match between initial retrieval practice conditions and the final test format](retrieval-practice-benefits-do-not-require-matching-initial-and-final-test-formats.md) — related
 - [Initial retrieval practice format (short-answer, multiple-choice, hybrid-massed, hybrid-spaced) produced little or no difference in delayed meaningful learning in Experiments 1 and 2 and in a combined analysis](no-format-effect-experiments-1-2.md) — related
 - [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — related
+- [Short-answer retrieval practice benefited young adults and older students, but evidence is mixed for children below 8th grade](short-answer-tests-mixed-younger-children.md) — related

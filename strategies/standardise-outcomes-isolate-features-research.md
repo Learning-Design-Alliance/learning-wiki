@@ -48,6 +48,7 @@ The review's forward‐looking recommendation is that "future research should in
 - [Develop standardised delivery-quality assessment using a maximum of two scores (one communication, one content-delivery)](standardised-two-score-delivery-quality-assessment.md)
 - [Use a three-group design (two experimental, one control) to isolate the added explanation principle's effect](three-group-design-react-explanation-comparison.md)
 - [Design future AR simulation studies with objective performance measures, controlled comparative designs and validated usability instruments](ar-simulation-future-study-design-recommendations.md)
+- [Future research program: active versus passive controls and digital feature effects](dhec-future-research-features-and-controls.md)
 
 ## Examples
 -

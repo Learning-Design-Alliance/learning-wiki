@@ -53,3 +53,5 @@ Meta-analysis of EI/academic-performance correlations using robust variance esti
 - [Strategic EI and its branches correlate positively with adolescents' GPA, with EU at r = 0.20 and EM at r = 0.17](strategic-ei-gpa-correlations-adolescents.md) — related
 - [Trait emotional intelligence showed no significant association with university GPA, despite correlating with engagement, SRL strategies and self-efficacy](trait-ei-no-direct-association-university-gpa.md) — reports the opposite
 - [Emotional intelligence is directly and positively related to academic achievement and psychological well-being in university students](ei-direct-achievement-wellbeing.md) — possibly the same claim (merge candidate)
+- [Intelligence shows a significant, positive, moderate correlation with academic performance (r = 0.367)](intelligence-moderate-correlation-academic-performance.md) — related
+- [Meta-regression Model 8 found no differences concerning Language- and Maths-measured performance](performance-type-no-moderator-ei-correlation.md) — related

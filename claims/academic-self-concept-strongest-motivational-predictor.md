@@ -60,3 +60,4 @@ Among the motivational constructs examined in the Flemish seventh-grade sample, 
 - [Students' Academic Self-Perceptions strongly affect cognitive engagement, explaining 39% of its variance](academic-self-perceptions-cognitive-engagement.md) — related
 - [Student engagement and motivation factors, especially test-taking effort, rank among the strongest predictors of math scores](student-effort-engagement-top-predictors.md) — related
 - [No motivational measure significantly predicted math test scores, though teacher-rated effort showed a near-significant positive trend](motivation-no-effect-math-test-scores.md) — reports the opposite
+- [Motivational constructs predict school achievement with importance at least comparable to intelligence, per the review's report of Steinmayr and Spinath](motivation-predicts-achievement-comparable-to-intelligence.md) — related

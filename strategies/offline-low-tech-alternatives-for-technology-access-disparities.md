@@ -47,6 +47,7 @@ To address technological access disparities, the review recommends that "Educato
 - [Platform Agnostic Design](platform_agnostic_design.md)
 - [Provide reliable Internet/Wi-Fi and sufficient devices when implementing mobile learning](provide-internet-wifi-and-devices-mobile-learning-implementation.md)
 - [Enrich blended courses with varied authentic online resources and mobile-device access, per learner recommendations](enrich-blended-courses-resources-mobile-access.md)
+- [Deliver spaced digital education via newer, more interactive and gamified platforms rather than email alone](newer-interactive-platforms-for-spaced-digital-education.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Thematic categorisation of the review's 92-study literature sample, reported in 
 - [In university physics education, AI has been applied for tutoring and explanations, formative feedback and scaffolding, collaborative problem solving, simulation and modeling, instructional design, and AI literacy development](ai-university-physics-six-pedagogical-functions.md) — related
 - [Many contemporary generative AI tools serve multiple educational purposes, with several tools appearing in multiple typology categories](genai-tools-multipurpose-multiple-categories.md) — related
 - [The most common purpose of AI in instructional design is enhancing or assisting the design process itself (22 of 28 studies, 78.5%)](ai-mostly-enhances-assists-id-process.md) — related
+- [AI tools in science education serve varied pedagogical purposes: engagement, test generation, scoring with personalized feedback, and performance prediction](ai-purposes-science-education-taxonomy.md) — related

@@ -94,3 +94,4 @@ The chapter describes Hanawalt's (1937) experiment with geometric line drawings 
 - [A math teacher whose students had typically prepared for tests by rereading notes implemented three retrieval-practice strategies after learning that rereading is not effective for long-term retention](retrieval-practice-implementation-case-newell.md) — a narrower finding that bears on this claim
 - [Spaced and interleaved homework practice improves learning and retention](spaced-interleaved-homework-practice.md) — related
 - [The pretesting effect on text memory grows with retention interval, being largest at one week](pretesting-effect-grows-with-retention-interval.md) — related
+- [Free-recall retrieval practice outperformed rereading and note-taking after one week in the single reviewed classroom study](free-recall-benefits-classroom-single-study.md) — a narrower finding that bears on this claim

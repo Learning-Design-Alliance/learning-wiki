@@ -79,3 +79,4 @@ The review's GRADE appraisal (Supplementary Appendix S2) of certainty per outcom
 - [Trainees and observers reported generally positive experiences with seven tools in 10 studies (Kirkpatrick level 1)](positive-trainee-experience-seven-tools.md) — related
 - [After new, modified or improved training programs, patient outcomes remained unchanged or improved in 16 of 17 studies](training-interventions-unchanged-or-improved-outcomes.md) — related
 - [A 2016 systematic search identified 84 articles on audio podcasts in medical education, stratified by Kirkpatrick's hierarchy as 24 reaction, 11 learning, 1 behavior, and 0 patient-outcome studies](84-articles-podcasts-kirkpatrick-stratification.md) — related
+- [Evidence for VS effectiveness in undergraduate medical education concentrates at Kirkpatrick Level 2b (knowledge/skills), with no studies reaching practice-change or patient-outcome levels](vs-review-kirkpatrick-level-2b-dominance.md) — related

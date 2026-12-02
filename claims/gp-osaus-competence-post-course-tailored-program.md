@@ -57,3 +57,4 @@ External POCUS experts blinded to prior experience rated the 18 Danish office-ba
 - [UCAT-measured POCUS competency improved significantly from module two to module six](pocus-competency-ucat-improved.md) — related
 - [Hybrid POCUS certification program participants' self-reported confidence improved significantly from pre-program to post-program](pocus-confidence-improved-hybrid-certification.md) — related
 - [Post-training success on individual practical applications ranged from 87.5% to 100% across the twelve tasks](post-training-practical-task-success-rates.md) — related
+- [Image interpretation learning difficulty varies by POCUS application and learner](pocus-application-learning-curves-vary.md) — a broader claim this one bears on

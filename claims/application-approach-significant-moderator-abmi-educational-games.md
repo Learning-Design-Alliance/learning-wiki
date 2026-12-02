@@ -71,3 +71,4 @@ Table 12 reports effect sizes by approach: ABMI d = 1.334 (k = 4), EG d = 1.280 
 - [The effect of cooperative learning on mathematics achievement differs significantly by implemented technique, with multiple intelligence-assisted and STAD techniques largest](cooperative-technique-moderator-significant-stad-mi.md) — related
 - [The effect of games on mathematics achievement does not differ significantly by learning domain](game-math-effect-no-difference-learning-domain.md) — related
 - [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](student-centred-methods-outperform-teacher-centred.md) — related
+- [Game type moderates the effect of game-based learning on cognitive development, with puzzle games showing a larger effect than other game types](puzzle-games-larger-cognitive-effect-moderator.md) — related

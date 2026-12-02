@@ -48,3 +48,4 @@ Same 42-student questionnaire sample; Table 4 reports non-significant t-tests fo
 - [Student perceptions of the two demonstration methods do not differ significantly, though the video group tended to prefer its assigned method](no-perception-differences-ld-vd-survey.md) — related
 - [Students tended to prefer the teaching method they received, with live-demonstration students more likely to prefer their method](students-prefer-method-they-received-live-demo-leaning.md) — related
 - [Students taught by procedural video rated the clarity of the teaching method's steps higher than live-demonstration students](video-group-rated-steps-clearer-than-live-demonstration.md) — reports the opposite
+- [Dental students' feedback reveals distinct preferences: video demonstrations commended for repeatability and clarity, live demonstrations valued for real-time interaction and guidance](student-feedback-split-preferences-video-live-demonstrations.md) — related

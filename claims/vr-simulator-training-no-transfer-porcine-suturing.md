@@ -55,3 +55,4 @@ The article attributes this to a prior single-blind randomized controlled trial 
 - [An immersive VR PCNL simulator outperformed conventional VR in ratings but did not differ from a porcine physical model](immersive-vr-pcnl-vs-porcine-ratings.md) — related
 - [Any VR training (procedural or basic) yields significantly higher GEARS scores than no training in novices transferring robotic skills to a cadaveric RARP task](any-vr-training-higher-gears-than-no-training.md) — related
 - [Procedural VR training is more effective than both basic VR training and no training for robotic surgical skill transfer](procedural-vr-more-effective-than-basic-vr.md) — related
+- [Basic-skills pre-training in a VR vitreoretinal simulator showed no positive skill transfer to procedure-specific modules](vr-basic-skills-pretraining-no-transfer-vitreoretinal.md) — related

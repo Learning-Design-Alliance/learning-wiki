@@ -13,7 +13,7 @@ generated:
 # Distributed Cognition
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 54 claims (30 for, 23 mixed, 1 against) · 48 studies (13 theoretical, 11 review, 10 causal, 7 qualitative, 4 design, 2 associational, 1 quant-synthesis), `q1`–`q4` · 6 of 48 report an effect size · 49 claims rest on one study
+> **Evidence** · 55 claims (30 for, 24 mixed, 1 against) · 49 studies (13 theoretical, 11 causal, 11 review, 7 qualitative, 4 design, 2 associational, 1 quant-synthesis), `q1`–`q4` · 6 of 49 report an effect size · 50 claims rest on one study
 
 ## Conditional relationship
 
@@ -141,6 +141,7 @@ Linked since the conversion and read against the model on 2026-10-19, relevant b
 - [Joint attention is a group phenomenon not reducible to either individual's mental representations](../claims/joint-attention-group-phenomenon.md) [+W] — read 2026-10-19: a theoretical argument in an editorial; bears on the theory page more than on any design step here.
 - [ASSISTments exercise sharing supported over 10 external collaborations, 16 students designing experiments in teams, and remote multi-disciplinary studies without face-to-face meetings](../claims/assistments-collaborative-work-external-collaborations.md) [+W] — attached 2026-11-17 from Joseph Jay Williams et al. (2015), which proposed "Design platforms to support Collaborative Work: remote, asynchronous collaboration by diverse people on the same educational resource".
 - [Students build new meaning onto durable representations using evanescent representations during problem solving](../claims/students-build-meaning-on-durable-representations-with-evanescent.md) [+W] — attached 2026-11-18 from Nandana Weliweriya et al. (2017), which proposed "Support students in building durable representations they can stand fast on before translating to further representations".
+- [For consensually wrong items the MCS algorithm reverses: the high-confidence slate is worse than the better individual, and the low-confidence slate is the most accurate](../claims/consensually-wrong-items-reverse-mcs-benefit.md) [~W] — attached 2026-12-02 from Asher Koriat (2012), which proposed "Rely on the more confident member only when the majority is likely to be correct; when the crowd errs, follow the less confident member"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -2,7 +2,7 @@
 
 Designs for a particular setting, course, population or product: what a design uses the general patterns for. A pattern is general across contexts; a design is not.
 
-**6007 entries** · 0 stable · 6007 in review · 0 drafts
+**6008 entries** · 0 stable · 6008 in review · 0 drafts
 
 ---
 
@@ -179,6 +179,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Activity-based resiliency module combining self-directed reflection with group sharing](activity-based-resiliency-module-reflection-and-sharing.md) - The researchers designed an instructional module of classroom activities targeting selected protective factors: creativity, self-esteem, self-efficacy, internal locus of control, autonomy, problem-solving skill, optim...
 * [Acute simulation and life support course: a multi-station high-fidelity simulation for pre-foundation assistantship students](acute-simulation-life-support-course.md) - A half-day, four-station high-fidelity simulation course (Status Epilepticus, NSTEMI, IECOPD, Sepsis with AKI and hyperkalaemia) delivered during the pre-foundation assistantship at Chelsea and Westminster Hospital.
 * [Ad hoc U-learning environment for formative research in teaching practice](ad-hoc-u-learning-environment-el-bosque.md) - An ad hoc ubiquitous learning environment designed and validated at El Bosque University to accompany fourth-year students' context-situated formative research during professional practice.
+* [ADAPT multi-institutional distance-learning POCUS curriculum](adapt-distance-learning-pocus-curriculum.md) - The ADAPT curriculum is a multi-institutional online POCUS program described in one included telesonography-category study, implemented during COVID-19 restrictions.
 * [Adaptation of Bennett's intercultural competency framework sequencing knowledge before bias awareness before skill application](bennett-adapted-bias-mitigation-sequence.md) - The intervention's delivery was designed to reflect an adaptation of Bennett's intercultural competency framework.
 * [Adaptation of Howard Gardner's Theory of Multiple Intelligences as an eight-competence framework driving LSSDS selection and teaching philosophy](tmi-adapted-competence-framework-lssds.md) - The organizing committee adopted an adaptation, shown in Fig.
 * [Adapted cardiac rehabilitation training curriculum for home care clinicians built on AACVPR core competencies](adapted-cr-home-care-curriculum.md) - A training curriculum for RNs, PTs, and OTs delivered in two 4-hour sessions led by an exercise physiologist, registered dietician, two nurse practitioners, and a program director.

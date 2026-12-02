@@ -102,3 +102,4 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [Qualitative feedback attributed the game's perceived effectiveness to narrative autonomy and active language production over passive reception](rpg-narrative-autonomy-active-production-themes.md) — related
 - [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
+- [Attendance in clinical simulations is associated with improved self-confidence in communicating with patients and team members](simulation-confidence-communication.md) — related

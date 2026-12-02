@@ -54,3 +54,4 @@ Author-stated disadvantage in the 'Poor continuity' section. The authors add tha
 - [The main barrier to applying the gamified exergaming intervention was the logistics of materials and spaces](gamified-exergaming-logistics-barrier.md) — related
 - [VM users cited internet access and its cost as the main obstacles to using virtual microscopy](vm-users-internet-cost-obstacles.md) — related
 - [The article claims the WeChat–PBL model resolves PBL's time-consuming problem by allowing small fragments of time to be used in learning](wechat-pbl-resolves-time-consuming-pbl.md) — related
+- [Digital education carries stated potential advantages and disadvantages for health professions education](dhec-potential-advantages-disadvantages-digital-education.md) — related

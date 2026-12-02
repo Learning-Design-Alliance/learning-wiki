@@ -115,3 +115,4 @@ Review synthesis reporting the grade-by-SES interaction from the Australian stud
 - [Some students transform early socio-economic disadvantage into better academic performance, described as educational resilience](educational-resilience-ses-disadvantage.md) — related
 - [Recorded Covid-19 learning losses include 0.19 SD in math and 0.29 SD in Dutch for Belgian Grade 6 students and an average 0.08 SD loss for Dutch Grade 4–7 students](recorded-loss-magnitudes-belgium-netherlands.md) — related
 - [Seven of eight early Covid-19 studies recorded student learning loss among at least some participants](seven-of-eight-studies-learning-loss.md) — related
+- [Socioeconomically advantaged German students consistently outperformed disadvantaged students across all domains and grade levels, with gaps smaller in upper secondary (.13–.18) than elementary (.29–.40) education](german-ses-gaps-smaller-upper-secondary.md) — related

@@ -52,3 +52,4 @@ Subgroup analysis of the 15 RCTs split into basic theory courses (n = 2) and app
 - [Case-based learning and combined emerging methods show non-significant pooled advantages over lecture-based learning](cbl-combined-methods-nonsignificant-dental.md) — related
 - [Both PBL-CBL and traditional teaching groups improve theoretical and skills scores after the course](both-groups-improve-scores-after-course.md) — related
 - [Block teaching students reported higher self-assessed application of basic statistical methods, but not for analysis of variance or nonparametric tests](block-teaching-self-assessed-statistical-ability.md) — related
+- [CBL benefits are larger for nursing interns than for on-campus nursing students](cbl-larger-effect-nursing-interns.md) — related

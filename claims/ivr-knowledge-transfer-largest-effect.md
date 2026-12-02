@@ -53,3 +53,5 @@ Subgroup analysis of the same meta-analysis by learning-measure type (KG, KR, KT
 - [Virtual reality was particularly effective for procedural skill development and knowledge retention in paediatric undergraduate training](vr-effective-procedural-skills-retention.md) — reports the opposite
 - [Virtual-reality delirium training increased nurses' empathy and knowledge, with larger empathy gains when VR preceded didactic instruction](vr-delirium-empathy-order-effect.md) — related
 - [iVR training has been reported as 34 times more cost-effective than a traditional course format](ivr-34x-more-cost-effective-than-traditional-course.md) — related
+- [IVR shows tentative advantages over practical hands-on exercises for conveying procedural knowledge, with medium to high effects](ivr-advantage-practical-exercise-procedural.md) — related
+- [Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)](less-immersive-vr-better-for-knowledge.md) — related

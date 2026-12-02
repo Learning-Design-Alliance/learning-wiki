@@ -89,3 +89,5 @@ A conceptual framework paper (a five-stage AI-literacy continuum, with a design-
 - [Motivation and self-efficacy showed no impact on source-based essay scores in preliminary analyses](motivation-self-efficacy-no-impact-source-based-essays.md) — related
 - [NeuroChat produced no significant difference in short-term learning outcomes (quiz and essay scores) compared to the control chatbot](neurochat-no-learning-outcome-difference.md) — related
 - [VISAR use was associated with short-term metacognitive engagement in noticing and evaluating alignment with writing goals](visar-short-term-metacognitive-engagement.md) — related
+- [Studying with chatbots was associated with more effective learning strategies, greater goal-setting awareness, engagement, self-efficacy and some SRL skill transfer](chatbots-positive-srl-process-outcomes.md) — reports the opposite
+- [ChatGPT-based writing instruction improved learners' writing skills and motivation, and in one program teacher self-efficacy, relative to controls](chatgpt-instruction-improves-writing-skills-motivation.md) — reports the opposite

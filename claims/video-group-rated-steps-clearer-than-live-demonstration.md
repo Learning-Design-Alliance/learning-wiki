@@ -49,3 +49,4 @@ Questionnaire completed by 42 of 49 students (response rate 85.7%); Table 4 show
 - [Students tended to prefer the teaching method they received, with live-demonstration students more likely to prefer their method](students-prefer-method-they-received-live-demo-leaning.md) — related
 - [Student perceptions of the two demonstration methods do not differ significantly, though the video group tended to prefer its assigned method](no-perception-differences-ld-vd-survey.md) — reports the opposite
 - [Physical therapist students taught ankle skills with multimedia reported significantly less group study time than live-demonstration students](ankle-multimedia-less-group-study-time.md) — related
+- [Dental students' feedback reveals distinct preferences: video demonstrations commended for repeatability and clarity, live demonstrations valued for real-time interaction and guidance](student-feedback-split-preferences-video-live-demonstrations.md) — related

@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 717 claims (391 show a difference, 186 mixed, 140 no difference) · 508 studies (294 associational, 132 causal, 26 review, 19 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 70 of 508 report an effect size · 708 claims rest on one study
+> **Evidence** · 728 claims (394 show a difference, 193 mixed, 141 no difference) · 512 studies (294 associational, 132 causal, 28 review, 21 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 71 of 512 report an effect size · 719 claims rest on one study
 
 ## How to read this page
 
@@ -849,6 +849,17 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [High-stakes examinations can disadvantage marginalised groups, including gendered performance differences in STEM](../claims/high-stakes-exams-disadvantage-marginalised-groups.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Gender differences in STEM-related expectations of success are small and moderated by socioeconomic status, ethnic diversity, and national gender equality](../claims/gender-differences-stem-expectations-small-moderated.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [No reliable differences in programme effect by sex, and comparisons involving the eight students with SpLD were imprecise](../claims/no-sex-differences-spld-imprecise.md) [-M] — an instructional effect differs by group
+- [Environment significantly moderates sex differences: water-maze and combined indoor–outdoor environments show larger male advantages than exclusively indoor or outdoor environments](../claims/environment-moderates-navigation-sex-differences.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Gender gaps in high-stakes exam scores are not statistically significant after controlling for test anxiety and self-efficacy](../claims/test-anxiety-mediates-exam-gender-gaps.md) [-W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Interactive engagement alone may not reduce gender gaps in physics performance and can increase them without intentional equity efforts](../claims/interactive-engagement-alone-not-reduce-gender-gaps.md) [~W] — an instructional effect differs by group
+- [Males show a small but significant overall advantage over females in visual-spatial working memory (mean d = 0.155)](../claims/small-male-advantage-visual-spatial-working-memory.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Outcome measure significantly moderates sex differences: deviation scores show larger male advantages than accuracy and distance measures](../claims/outcome-measure-moderates-navigation-sex-differences.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Participant age significantly moderates sex differences in navigation: children below 13 years show much smaller effects than all older age groups](../claims/age-moderates-navigation-sex-differences.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Participant age significantly moderates sex differences in visual-spatial working memory, which first appear in the 13-17 years age group](../claims/age-moderator-differences-appear-13-17.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Statistically significant gender gaps favoring men appear on physics concept inventories at pretest and posttest](../claims/gender-gaps-physics-concept-inventories.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Students of different genders, SES, and achievement levels perceive or receive different amounts and types of teacher feedback](../claims/feedback-perception-gender-ses-differences.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Task goal significantly moderates sex differences in navigation: recall and pointing tasks show larger male advantages than distance, learning, and verbal-instruction tasks](../claims/task-goal-moderates-navigation-sex-differences.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Timing condition significantly moderates sex differences: timed tasks show larger male advantages than untimed tasks, but in verbal-instruction tasks timed conditions produced a female advantage](../claims/timing-moderates-navigation-sex-differences.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

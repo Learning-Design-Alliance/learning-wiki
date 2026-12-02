@@ -72,3 +72,4 @@ Grounded-coding finding from the Delphi panel: "Panelists voiced concern that wi
 - [Successful writing preparation in P&A often depends on K-12 foundations, mentor/institution choice, or self-direction, creating inequality](reliance-on-background-creates-writing-education-inequality.md) — related
 - [Researchers are divided between those who can and cannot access frontier AI models, raising equity concerns](frontier-ai-access-divide.md) — a narrower finding that bears on this claim
 - [An AI equity gap extends beyond device access, with over half of institutions not granting students institutional GenAI access](ai-equity-gap-institutional-access.md) — related
+- [Digital education carries stated potential advantages and disadvantages for health professions education](dhec-potential-advantages-disadvantages-digital-education.md) — related

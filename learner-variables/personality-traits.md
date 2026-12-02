@@ -13,7 +13,7 @@ generated:
 # Personality Traits
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 199 claims (130 show a difference, 43 mixed, 26 no difference) · 93 studies (53 associational, 16 review, 10 causal, 9 quant-synthesis, 5 theoretical), `q1`–`q4` · 33 of 93 report an effect size · 199 claims rest on one study
+> **Evidence** · 200 claims (131 show a difference, 43 mixed, 26 no difference) · 94 studies (53 associational, 17 review, 10 causal, 9 quant-synthesis, 5 theoretical), `q1`–`q4` · 33 of 94 report an effect size · 200 claims rest on one study
 
 ## Description
 Personality traits are relatively stable individual differences, most often measured on the Big Five dimensions. For learning, conscientiousness (being organised, persistent and self-controlled) is the trait most consistently associated with achievement, and openness (curiosity, breadth of interests) the second; agreeableness, extraversion and neuroticism show little association. Traits correlate with other variables here, such as [self-regulation](self-regulation.md) and [need for cognition](need-for-cognition.md).
@@ -237,6 +237,7 @@ Personality traits are relatively stable individual differences, most often meas
 - [Neuroticism is negatively related to academic satisfaction (corrected mean correlation –.369)](../claims/neuroticism-academic-satisfaction-negative.md) [+M] — learners who differ on it differ in outcomes
 - [Neuroticism, rebelliousness, and sensation seeking show only a weak connection with procrastination](../claims/weak-predictors-neuroticism-rebelliousness-sensation-seeking.md) [+M] — learners who differ on it differ in outcomes
 - [Study period moderates the Agreeableness–grades relationship, with higher correlations for basic/Bachelor than main/Master studies](../claims/study-period-moderates-agreeableness-grades.md) [~M] — an instructional effect differs with it
+- [Personality traits correlate with GPA: openness, agreeableness and conscientiousness positively, neuroticism negatively, per the review's report](../claims/personality-traits-correlate-with-gpa.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

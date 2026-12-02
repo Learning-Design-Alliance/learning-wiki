@@ -56,3 +56,4 @@ The discussion characterizes the correlation patterns printed in Table 5 (N = 14
 - [Extraversion, Openness to Experience, and Agreeableness show no generalizable validity for college grades](extraversion-openness-agreeableness-no-grades-validity.md) — reports the opposite
 - [Big Five traits do not predict academic retention; Conscientiousness–retention could not be meta-analyzed for lack of coefficients](big-five-no-retention-prediction.md) — related
 - [Facet-level analyses show only openness to ideas among Openness facets, and four of six Neuroticism facets, have significant validity for grades](facet-level-validity-openness-neuroticism.md) — related
+- [Personality traits correlate with GPA: openness, agreeableness and conscientiousness positively, neuroticism negatively, per the review's report](personality-traits-correlate-with-gpa.md) — related

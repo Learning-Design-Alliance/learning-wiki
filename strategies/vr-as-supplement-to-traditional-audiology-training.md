@@ -61,6 +61,7 @@ The article recommends deploying immersive VR training alongside traditional cli
 - [Combine immersive VR simulation with existing traditional teaching resources for venipuncture training](combine-vr-with-traditional-venipuncture-teaching.md)
 - [Deploy the diagnostic module as a supplement to any instruction strategy, from traditional to highly interactive](diagnostic-module-as-instruction-supplement.md)
 - [Use VR to support interdisciplinary communication in research and education](vr-for-interdisciplinary-communication-strategy.md)
+- [Use VS as a supplement to, not a replacement for, hands-on clinical practice, and keep VS learning voluntary](vs-supplement-not-replacement-voluntary.md)
 
 ## Examples
 -

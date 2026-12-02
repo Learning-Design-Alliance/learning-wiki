@@ -13,7 +13,7 @@ generated:
 # Adverse Experiences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 77 claims (60 show a difference, 11 mixed, 6 no difference) · 46 studies (22 associational, 14 review, 3 causal, 3 theoretical, 2 quant-synthesis, 2 design), `q1`–`q3` · 5 of 46 report an effect size · 77 claims rest on one study
+> **Evidence** · 78 claims (60 show a difference, 12 mixed, 6 no difference) · 47 studies (22 associational, 15 review, 3 causal, 3 theoretical, 2 quant-synthesis, 2 design), `q1`–`q3` · 5 of 47 report an effect size · 78 claims rest on one study
 
 ## Description
 Adverse experiences are events that can be traumatic: physical, sexual or emotional abuse and neglect, witnessing violence at home or in the community, family instability, and discrimination experienced as racial trauma. The concern for learning is the stress response they set off. Repeated or prolonged stress releases stress hormones that can change how the body and brain develop, and childhood is a sensitive period for this, so effects on cognition, health, emotional well-being and achievement can carry into adulthood. Exposure is usually measured with self-report or parent-report trauma checklists. The LVN treats it as relevant at every age it covers, from pre-kindergarten to adult education: for children it bears on learning to read, write and do mathematics, and for adults it includes earlier negative experiences of school that make returning to learning harder. The summaries are equally clear that harm is not fixed: children's brains are plastic enough to recover, evidence-based interventions exist, and protective factors such as [social supports](social-supports.md), a [sense of belonging](belonging.md) and a positive [identity](identity.md) can buffer the effects. It overlaps with [affect regulation](affect-regulation.md), which covers the emotional side, and with [safety](safety.md).
@@ -113,6 +113,7 @@ Adverse experiences are events that can be traumatic: physical, sexual or emotio
 - [Polygenic variation, total grey matter volume and early life adversity each independently predict cognitive ability in middle and older age adults](../claims/pgs-gmv-ela-independently-predict-cognitive-ability.md) [+M] — learners who differ on it differ in outcomes
 - [Limited skill transfer is not explained by stress, stereotype threat, incentives, or hints](../claims/transfer-gap-not-explained-by-confounds.md) [-M] — learners who differ on it differ in outcomes
 - [Occurrence of homicide in close proximity to children's homes had clear negative consequences for their attention and impulsivity](../claims/local-homicide-proximity-harms-attention-impulsivity.md) [+M] — learners who differ on it differ in outcomes
+- [Childhood stress is inversely related to academic achievement, with learning strategies and motivation buffering its effects, per the review's report](../claims/childhood-stress-negatively-related-to-achievement.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Brief Trauma Questionnaire** (Schnurr et al., 2002): self-report of lifetime exposure to traumatic events such as accidents, combat, illness, abuse and disasters.

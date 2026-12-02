@@ -49,3 +49,4 @@ Subscale analysis of assessor ratings in the randomized controlled trial: total 
 - [Student self-assessment gains showed an almost opposite pattern to assessor ratings, rising significantly in the control group but not the video-feedback group](self-assessment-opposite-pattern.md) — related
 - [Clustered communication and therapy checklist scores increased in both groups between examinations but without a significant group difference](communication-therapy-scores-no-group-difference.md) — related
 - [No significant between-group differences in assessor-rated scores were found at either interview](no-between-group-assessor-differences.md) — related
+- [Feedback based on videotaped interviews was more successful than verbal feedback alone in teaching clinical skills (Ozcakar 2009)](videotape-feedback-superior-verbal-alone.md) — related

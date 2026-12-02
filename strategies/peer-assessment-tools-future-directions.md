@@ -47,6 +47,7 @@ The review's conclusion sets an agenda for tool development and research. It arg
 ## Related Strategies
 
 - [Future peer-grading systems should evaluate formative feedback at scale using LLMs and extend the taxonomy to grade-synthesis algorithms](future-peer-grading-llm-formative-evaluation.md)
+- [Call for full-scale evaluations and computational modeling of peer dialog to train systems to mediate learning groups](future-work-evaluations-and-dialog-modeling.md)
 
 ## Examples
 -

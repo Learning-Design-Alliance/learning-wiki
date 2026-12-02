@@ -77,3 +77,4 @@ The article attributes to Christopoulos et al. (2022) a retention advantage for 
 - [Passive immersive VR viewing produces no advantage over video instructions in judgments of learning or memory (Experiment 2)](immersive-vr-no-advantage-exp2.md) — related
 - [Two science studies found I-VR produced significantly poorer test scores than non-immersive alternatives, attributed to increased cognitive load](ivr-detrimental-cognitive-load-studies.md) — possibly the same claim (merge candidate)
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — related
+- [No relative advantage or disadvantage of IVR can be determined compared to other electronic media](ivr-no-advantage-electronic-media.md) — related

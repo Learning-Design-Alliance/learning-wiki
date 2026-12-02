@@ -48,3 +48,4 @@ The article's integration of scattered prior studies (US Head Start supplements,
 ## Related Claims
 - [Design parameters for preschool outcomes show substantial heterogeneity across populations, as reflected in wide 95% prediction intervals](preschool-design-parameter-heterogeneity.md) — related
 - [Typical R2Child values with sociodemographic and baseline covariates were around 0.18–0.26 for preschool cognitive and SEL outcomes in US data](preschool-typical-r2child-covariate-sets.md) — related
+- [Annual academic growth varies considerably across domains, grade levels, and school types in Germany, implying the same intervention effect would be judged differently by target outcome and population](german-growth-benchmark-heterogeneity.md) — related

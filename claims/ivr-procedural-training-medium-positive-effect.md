@@ -52,3 +52,5 @@ Meta-analysis of media-comparison studies (16 experimental results from 11 studi
 - [VR improved movement-based transfer test performance versus reading in security training, while learning in VR without the possibility to act was detrimental](vr-transfer-benefit-but-actionless-vr-detrimental.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — related
 - [Immersive and non-immersive VR video formats showed no significant difference in learning success for clinical procedures, though immersive VR was rated more positively](immersive-vs-non-immersive-vr-no-learning-difference.md) — reports the opposite
+- [IVR shows tentative advantages over practical hands-on exercises for conveying procedural knowledge, with medium to high effects](ivr-advantage-practical-exercise-procedural.md) — related
+- [Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)](less-immersive-vr-better-for-knowledge.md) — reports the opposite

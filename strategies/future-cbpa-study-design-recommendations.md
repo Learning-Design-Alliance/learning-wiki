@@ -52,6 +52,7 @@ The review's forward-looking design recommendation is that "Future studies shoul
 - [Future PA–stress–AP studies should use validated measurement tools and sample during truly stressful periods](strategy-validated-measures-stress-period-sampling.md)
 - [Design PA-cognition trials with longer treatment periods, reliable measurement, and detailed reporting of intervention content and fidelity](pa-cognition-trial-design-recommendations.md)
 - [Design future PA-performance research with adequate control groups and sample size, valid and reliable measurement instruments, compliance measurement, and appropriate data analysis](pa-research-recommendations-design.md)
+- [Future studies of physical activity and adolescent cognition should measure activity objectively and routinely analyze sex as a moderator](future-pa-cognition-studies-objective-measurement-sex-moderation.md)
 
 ## Examples
 -

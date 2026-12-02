@@ -121,3 +121,4 @@ This is a conceptual policy paper drawing on the literature and international po
 - [Scalability and accessibility gaps persist: software systems struggle to reach under-resourced regions while robot systems face high hardware costs](tutoring-systems-scalability-gaps.md) — related
 - [Existing Minecraft-in-education research assumes infrastructure and teacher support unavailable in low-resource, multilingual, exam-oriented settings](minecraft-research-assumes-well-resourced-settings.md) — related
 - [Successful writing preparation in P&A often depends on K-12 foundations, mentor/institution choice, or self-direction, creating inequality](reliance-on-background-creates-writing-education-inequality.md) — related
+- [Digital education carries stated potential advantages and disadvantages for health professions education](dhec-potential-advantages-disadvantages-digital-education.md) — related

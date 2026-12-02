@@ -58,3 +58,4 @@ The review reports a randomized controlled trial comparing VR-trained and non-VR
 - [IVR-trained residents made fewer critical procedural errors in guide pin insertion, glenoid reaming, and baseplate sizing than video-trained controls](ivr-training-fewer-critical-errors-rsa.md) — related
 - [Multimedia-based training significantly improves surgical performance of laparoscopic cholecystectomy in a Pelvi-Trainer, with the highest pre-to-post OSATS checklist gain of the four groups](multimedia-training-improves-laparoscopic-osats-gain.md) — related
 - [In the full virtual cholecystectomy task, Wii training reduced perforations and unsafe cautery compared with controls](wii-training-reduces-cholecystectomy-errors.md) — related
+- [Self-assessment during simulation training reduces needed repetitions and completion time, indicating behavioral change](sa-behavior-level-training-efficiency.md) — related

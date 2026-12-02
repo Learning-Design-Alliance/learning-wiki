@@ -66,3 +66,4 @@ Correlational analysis in the full sample (N = 288) found SR–OB correlations "
 - [Perceived educational value and anticipation of anaphylaxis correlate weakly but significantly with objective VR performance](perceived-value-anticipation-correlate-performance.md) — a narrower finding that bears on this claim
 - [Self‐assessed nutritional competencies did not correlate with actual nutritional knowledge, suggesting a mismatch between perceived and actual proficiency](self-assessment-knowledge-no-correlation.md) — a narrower finding that bears on this claim
 - [Subjective learning outcomes correlate moderately with objective clinical reasoning performance at post-test and delayed post-test](subjective-outcomes-correlate-with-knowledge-application.md) — related
+- [The relationship between teacher noticing and instructional quality is rarely studied, and existing findings show alignment and misalignment](noticing-instructional-quality-rarely-studied.md) — related

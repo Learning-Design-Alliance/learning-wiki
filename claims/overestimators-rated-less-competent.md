@@ -60,3 +60,4 @@ Comparison of expert evaluation scores between overestimation and underestimatio
 - [Supervisors tend to underrate high-performing students and overrate lower-performing students at end-of-term assessment](supervisors-underrate-high-performers-overrate-low-performers.md) — related
 - [Managers' self‐assessments may overestimate competence relative to staff experiences](self-assessment-may-overestimate-competence.md) — related
 - [Summative self-assessment tends to be inconsistent with external judgments, while consistency improves with experience, guidelines, feedback, and standards](self-assessment-consistency-summative-and-supports.md) — related
+- [Coupling self-assessment with external feedback and explicit benchmarks improves learners' self-assessment accuracy and dialogue quality](sa-feedback-benchmarks-improve-accuracy.md) — related

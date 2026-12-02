@@ -51,3 +51,4 @@ Narrative synthesis of the 61-study corpus. The review reports that AI-enhanced 
 - [Standalone serious games show large, relatively consistent effects on knowledge acquisition compared with other gamification categories](serious-games-consistent-knowledge-effects.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
 - [Effects of gamification depend greatly on the context in which it is implemented and on the qualities of the users](gamification-effects-context-and-user-dependent.md) — related
+- [The review reports contradictory evidence on whether gamification-driven motivation translates into academic achievement compared with traditional strategies](gamification-motivation-achievement-contradictory.md) — related

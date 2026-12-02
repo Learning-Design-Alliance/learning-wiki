@@ -74,3 +74,4 @@ The review reports, citing Burgoyne, Hambrick, & Macnamara (2020), a direct test
 - [Peer (school-aggregate) growth mindset is positively associated with students' odds of academic resilience, over and above individual mindset](cl-peer-growth-mindset-resilience.md) — related
 - [Growth mindset correlates positively with grit and grit correlates positively with mathematics achievement](growth-mindset-grit-correlations.md) — related
 - [Students' individual growth mindset is positively associated with their odds of being academically resilient in PISA 2018 data across 79 countries](cl-individual-growth-mindset-resilience.md) — related
+- [The association between students' mindsets and academic achievement is weak, accounting for about 1% of variance](mindset-achievement-association-weak.md) — related

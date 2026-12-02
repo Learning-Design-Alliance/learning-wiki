@@ -71,3 +71,4 @@ Pre/post questionnaire study pooling five intern groups at RBWH; the article rep
 - [Correct-answer percentages rise steadily across academic years on the competency-based progress test, from 22.02% in year one to 66.67% in year six](progress-test-scores-rise-academic-years.md) — related
 - [Post-test percentage correct ranged from 63% to 89% on every item, up from widely varying pre-test scores of 8% to 60%](interferometry-test-item-difficulty-63-89-post.md) — related
 - [The module improved high-prior-knowledge learners' efficiency (SCORE/TIME) in answering questions correctly from pre-test to post-test](score-time-efficiency-improved-pre-to-post.md) — related
+- [Moulage shows minimal improvement in knowledge, with varied results across pre-post-test studies](moulage-minimal-knowledge-improvement.md) — related

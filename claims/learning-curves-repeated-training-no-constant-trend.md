@@ -52,3 +52,4 @@ Learning curves of task 1 were examined in 15 participants who underwent the tra
 - [Across repeated simulation sessions, residents showed a slight increase in skills assessment score and a decline in operative time](repeated-simulation-sessions-slight-score-increase-time-decline.md) — related
 - [Performance curves across 10 consecutive test applications were generally flat, with scores improving slightly then decaying and oscillating between sessions](flat-performance-curves-ten-applications.md) — related
 - [Presentation quality stays roughly constant with a slight decline across each semester, and correlates weakly negatively with number of peer evaluations completed](presentation-quality-declines-across-semester.md) — related
+- [Participatively set goals lead to higher performance than assigned goals when goal level is held constant (d = 0.202), though the evidence is inconclusive](participative-versus-assigned-goals-d-0-202.md) — related

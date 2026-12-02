@@ -58,6 +58,7 @@ The article recommends that universities integrate sleep education and PA promot
 - [Time sleep-related support services for the freshman transition and high-stress academic periods](timed-sleep-support-freshman-and-exam-periods.md)
 - [Use on-campus health and counseling services to identify and improve students' unhealthy lifestyle behaviors early in university study](early-on-campus-counseling-lifestyle-advice-strategy.md)
 - [Develop preventive and educational initiatives aimed at optimizing university students' sleep habits, including sleep-hygiene education sessions](sleep-hygiene-education-initiatives-university-students.md)
+- [Make burnout interventions readily accessible to students and promote burnout awareness among educators and students](accessible-burnout-support-and-awareness-programs.md)
 
 ## Examples
 -

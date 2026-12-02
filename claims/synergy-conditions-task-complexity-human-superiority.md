@@ -51,3 +51,6 @@ The chapter attributes this contextual factor to Vaccaro et al.'s meta-analysis,
 - [Sysadmins find GenAI most effective for accelerating routine tasks such as scripting, troubleshooting, and documentation](genai-accelerates-routine-sysadmin-tasks.md) — related
 - [Meta-analysis beyond education found human-AI integration performed worse than the better performer alone in 58% of studies](human-ai-integration-underperforms-better-alone-58-percent.md)
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
+- [Human-AI combinations on average perform significantly worse than the better of humans or AI alone (small negative pooled effect)](human-ai-combinations-worse-than-better-alone.md) — related
+- [Relative performance of humans versus AI alone significantly moderates synergy: gains when humans outperform AI, losses when AI outperforms humans](relative-human-ai-performance-moderates-synergy.md) — possibly the same claim (merge candidate)
+- [Task type significantly moderates human-AI synergy: decision tasks show losses while creation tasks show gains](task-type-moderates-human-ai-synergy.md) — possibly the same claim (merge candidate)

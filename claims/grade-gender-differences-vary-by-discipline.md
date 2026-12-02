@@ -82,3 +82,4 @@ Authors' acknowledgment in the results and discussion of the course-performance 
 - [In post-remote Organic Chemistry 1 and 2, men had smaller grade penalties than women with a medium effect size (d ∼ 0.5), and students could expect a grade over one full letter grade lower than their GPA excluding these classes](organic-chemistry-post-remote-aga-gender-medium-effect.md) — related
 - [Attrition rates by gender appear comparable in most STEM disciplines including physics, but interviews hint women may decide against physics after first-year courses](comparable-gender-attrition-with-interview-hint.md) — related
 - [On average there was no gender difference in course performance, though the two largest absolute gains were both women](tlp-gender-performance-pattern.md) — reports the opposite
+- [Women often receive larger physics grade penalties than men, especially in introductory courses](women-larger-physics-grade-penalty.md) — related

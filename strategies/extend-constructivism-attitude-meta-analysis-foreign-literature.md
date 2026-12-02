@@ -42,6 +42,7 @@ The authors recommend that future synthesis work on constructivism and student a
 
 - [Extend meta-analytic synthesis of flipped learning to additional outcomes, samples, and regions](flipped-learning-future-meta-analysis-agenda.md)
 - [Future meta-analytic research should examine concept mapping effects on attitude, retention, anxiety, and computer-based concept mapping](concept-mapping-future-research-directions.md)
+- [Promote constructivist learning applications and expand international meta-analytic evidence](promote-constructivist-applications-and-international-research.md)
 
 ## Examples
 -

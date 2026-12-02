@@ -52,3 +52,4 @@ Systematic review synthesis of studies measuring ACS and cognition among adolesc
 - [Active commuting to school is associated with better cognitive performance among girls but not boys in two reviewed studies](acs-cognition-sex-difference-girls.md) — related
 - [Active commuting to and from school is not significantly associated with cognitive performance in children and adolescents (pooled ES = −0.02)](acs-not-associated-cognitive-performance-pooled.md) — reports the opposite
 - [Within included studies, ACS was positively associated with cognitive performance and academic achievement in adolescent girls but not adolescent boys](acs-sex-specific-association-adolescent-girls.md) — related
+- [Physical activity is positively associated with cognition in adolescents, with 70% of reviewed associations positive and 10% negative](pa-cognition-adolescent-association-majority-positive.md) — related

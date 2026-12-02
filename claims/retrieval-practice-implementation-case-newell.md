@@ -57,3 +57,4 @@ Case study of research use in practice: a former NMSA math teacher (the source d
 - [Learners Misjudge Retrieval Benefit](learners-misjudge-effective-learning-strategies.md) — related
 - [In a Terracotta study across classes, retrieval practice review outperformed restudy review on subsequent exams](terracotta-retrieval-practice-outperforms-restudy.md) — related
 - [Rereading is less effective than retrieval practice](rereading-less-effective-than-retrieval-practice.md) — related
+- [Free-recall retrieval practice outperformed rereading and note-taking after one week in the single reviewed classroom study](free-recall-benefits-classroom-single-study.md) — related

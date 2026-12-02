@@ -50,3 +50,4 @@ Descriptive result from the randomized controlled trial: intervention total 3.73
 - [High-fidelity simulation yields higher student satisfaction and self-confidence in learning than low-fidelity models](hfs-3d-printer-moulage-higher-satisfaction-selfconfidence.md) — reports the opposite
 - [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [Control group reports higher satisfaction with current learning than the 3D game-simulation group (p = 0.047, r = 0.23)](traditional-methods-higher-satisfaction-current-learning.md) — related
+- [Moulage produces statistically significant higher learner satisfaction than comparator scenarios in simulation-based education](moulage-higher-learner-satisfaction-vs-comparator.md) — related

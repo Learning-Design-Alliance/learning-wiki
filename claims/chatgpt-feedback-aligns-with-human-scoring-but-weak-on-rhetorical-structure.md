@@ -64,3 +64,4 @@ Mixed-methods comparison in which 30 first-year EAP students each submitted two 
 - [The prompt-based method correctly identified subtle mixed-emotion and nuanced-feedback cues that the base model and CoT method missed](prompt-method-captures-subtle-emotion-cues.md) — related
 - [AI models show contextual intuitiveness by correctly inferring missing task context from ambiguous student prompts, but their feedback is not always fully appropriate or correct](ai-contextual-intuitiveness-ambiguous-prompts.md) — related
 - [Interview participants reported that low-stakes AI speaking practice improved communicative confidence, though automated feedback was sometimes too general for academic content](eap-talk-low-stakes-confidence-theme.md) — related
+- [ChatGPT detects surface-level writing errors but not deep-structure and pragmatic errors, where human teachers retain an advantage](chatgpt-surface-errors-not-deep-structure.md) — possibly the same claim (merge candidate)

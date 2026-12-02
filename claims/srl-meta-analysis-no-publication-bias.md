@@ -109,3 +109,5 @@ Publication-bias assessment of the 15 included studies using a funnel plot and E
 - [No evidence for publication bias in the expertise reversal literature (Egger's tests non-significant)](no-publication-bias-expertise-reversal.md) — related
 - [Publication bias in the peer learning effect-size distribution is low](low-publication-bias-peer-learning-meta-analysis-turkiye.md) — related
 - [No publication bias was detected and leave-one-out sensitivity analysis confirmed robustness of the pooled accuracy estimate](chatgpt-meta-no-publication-bias-robust.md) — related
+- [Publication bias is present in the blended-learning effect-size literature this meta-analysis pools](publication-bias-present-blended-learning-meta-analysis.md) — reports the opposite
+- [Effect sizes in the grade-retention literature are heterogeneous across studies, and the funnel plot and Q statistic indicate a lack of publication bias](retention-effect-sizes-heterogeneous-no-publication-bias.md) — related

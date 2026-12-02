@@ -73,3 +73,5 @@ Mann–Whitney U comparison on the Self-Confidence in Learning subscale (Cronbac
 - [HFS participants reported higher overall satisfaction, tutor guidance, and authenticity than VR participants, though both groups were highly satisfied](hfs-higher-satisfaction-authenticity.md) — related
 - [Both instructional methods yield high descriptive satisfaction and self-confidence scores](both-methods-high-satisfaction-confidence-descriptive.md) — reports the opposite
 - [Control group reports higher satisfaction with current learning than the 3D game-simulation group (p = 0.047, r = 0.23)](traditional-methods-higher-satisfaction-current-learning.md) — reports the opposite
+- [Confidence improvements with moulage are widely reported but reach statistical significance in only a minority of studies](moulage-confidence-gains-inconsistent.md) — related
+- [Moulage produces statistically significant higher learner satisfaction than comparator scenarios in simulation-based education](moulage-higher-learner-satisfaction-vs-comparator.md) — related

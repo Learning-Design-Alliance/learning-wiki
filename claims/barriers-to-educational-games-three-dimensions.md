@@ -53,3 +53,4 @@ The article reviews barriers to educational games along three named dimensions, 
 - [ITS adoption is limited by instructors' lack of programming skills and high outsourcing costs](its-barriers-programming-skills-and-cost.md) — related
 - [Technology-based assessment innovations, including digital question banks, machine learning-assisted systems, LMS-based assessments and game-based quizzes, are increasingly adopted in general chemistry assessment](digital-assessment-innovation-trend-general-chemistry.md) — related
 - [Public access to medical games is limited and no access standard exists](limited-public-access-medical-games.md)
+- [Parental and teacher attitudes and technology infrastructure costs are barriers to adopting games in schools](barriers-to-dgbl-adoption-attitudes-and-infrastructure.md) — related

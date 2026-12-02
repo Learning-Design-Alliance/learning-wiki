@@ -49,3 +49,4 @@ Sensitivity analyses re-estimated the primary mixed models after removing outlie
 - [Sensitivity analyses restricting to students assessed in all 15 terms reproduced the full-sample between-group comparisons](sensitivity-15-term-subsample-same-comparisons.md) — related
 - [The positive ERWC impact on EPT scores is robust to sensitivity analyses varying matching methods and analytic sample composition](erwc-impact-robust-sensitivity-analyses.md) — related
 - [Slalom dribbling improves equally with basketball mathematics and basketball-only PE, and not in regular PE](slalom-dribbling-improves-bm-and-bcon-equally.md) — related
+- [Basketball-math integration increased perceived autonomy, competence, and intrinsic motivation for mathematics (review reports Wienecke et al., 2021)](basketball-math-motivation-gains.md) — related

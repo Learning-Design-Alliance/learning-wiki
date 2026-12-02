@@ -51,3 +51,4 @@ Quasi-experimental non-equivalent control group pre/post study with 65 South Kor
 - [Flipped-learning pre-simulation briefing did not change satisfaction with simulation practice relative to a general briefing](flipped-briefing-no-satisfaction-difference.md) — related
 - [Flipped-learning pre-simulation briefing did not lower anxiety relative to a general briefing](flipped-briefing-no-anxiety-reduction.md) — related
 - [ADDIE-based flipped classroom training improved neurology residents' self-directed learning ability scores significantly more than traditional teaching](addie-flipped-classroom-self-directed-learning-neurology-residents.md) — related
+- [Clinical simulation improves student nurses' self-confidence in carrying out clinical tasks, per most studies in the review](simulation-improves-confidence-clinical-tasks.md) — related

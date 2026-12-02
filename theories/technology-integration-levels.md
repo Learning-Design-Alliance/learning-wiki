@@ -13,7 +13,7 @@ generated:
 # Technology Integration Levels (SAMR / RAT / PIC-RAT)
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 13 claims (7 for, 6 mixed) · 13 studies (3 causal, 3 theoretical, 2 review, 2 qualitative, 1 quant-synthesis, 1 associational, 1 design), `q1`–`q3` · 2 of 13 report an effect size · 12 claims rest on one study
+> **Evidence** · 15 claims (8 for, 7 mixed) · 14 studies (3 causal, 3 theoretical, 2 quant-synthesis, 2 review, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 3 of 14 report an effect size · 14 claims rest on one study
 
 ## Description
 Several closely related models help teachers and designers judge the *effect* a specific use of technology is having on instruction, rather than whether technology is used at all ([Kimmons, 2018](https://edtechbooks.org/lidtfoundations/k12_tech_frameworks)):
@@ -55,6 +55,8 @@ The shared claim across all three models is that low-value technology integratio
 - [Most studies of mobile pedagogies in K-12 schools report low to medium innovation, with only a small minority showing radically innovative, disruptive practices](../claims/slr-mobile-pedagogies-low-medium-innovation-most-studies.md) [+W] — attached 2026-10-29 from Burden et al. (2019), which proposed "Innovation spectrum of mobile learning pedagogies".
 - [Computer-assisted mathematics instruction through a computer algebra system at the transformation level produces higher parabola achievement than traditional teaching with ICT at the replacement level](../claims/cami-cas-transformation-beats-replacement-parabola-achievement.md) [+W] — attached 2026-11-02 from Mehmet Alper Ardıç; Tevfik İşleyen (2018), which proposed "Hughes' three levels of technology integration: replacement, amplification, and transformation"; tests this page's relationship.
 - [Students viewed WeChat mobile learning as a supplement to, not a substitute for, traditional classroom teaching](../claims/wechat-mobile-learning-supplement-not-substitute.md) [~W]
+- [Digital technology used as a substitution without additional cognitive support shows no significant effect on cognitive learning outcomes in higher education](../claims/tel-substitutions-nonsignificant-effects.md) [~W] — attached 2026-12-02 from Sailer et al. (2024), which proposed "ICAP-inspired SAMR model for classifying technology integration by changes in learning activities"; tests this page's relationship.
+- [Augmentations that add cognitive support through digital technology show significant positive effects on cognitive learning outcomes in higher education](../claims/tel-augmentations-cognitive-support-significant.md) [+W] — attached 2026-12-02 from Sailer et al. (2024), which proposed "ICAP-inspired SAMR model for classifying technology integration by changes in learning activities"; tests this page's relationship.
 
 ## The evidence by question
 - *Where on the substitution-to-redefinition range does educational technology use actually sit?* [Most AI implementations in undergraduate higher education sit at the SAMR Substitution or Augmentation levels, with fewer Modification cases and one Redefinition](../claims/ai-integration-mostly-substitution-augmentation.md) [+M]

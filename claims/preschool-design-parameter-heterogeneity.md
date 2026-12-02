@@ -51,3 +51,4 @@ Meta-analytic integration (Stage 2) of design parameters estimated from the Germ
 - The study estimated 237 single-level, 589 two-level, and 226 three-level design parameters from German preschool probability samples — related
 - Effect sizes vary widely between studies and especially between comparisons within studies — related
 - School-based intensive longitudinal studies show wide heterogeneity in sample size, study duration, and assessment frequency, with a median sample of 157 participants and average duration of about 13 days — related
+- [Annual academic growth varies considerably across domains, grade levels, and school types in Germany, implying the same intervention effect would be judged differently by target outcome and population](german-growth-benchmark-heterogeneity.md) — related

@@ -58,3 +58,4 @@ Meta-analysis of two RCTs comparing VR training with simulation training on time
 - [The two training modalities show complementary step-level strengths: CT outperforms VRT in preparation, anesthesia administration and procedure completion, while VRT outperforms CT in measuring CSF pressure](step-level-complementary-strengths-vr-vs-ct.md) — related
 - [Virtual-reality training in laparoscopic surgery produced significantly better performance than no training, per a cited meta-analysis](vr-training-better-performance-than-no-training.md) — related
 - [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — related
+- [VR medical education significantly improves skills of current and prospective health personnel (g = 0.72)](vr-education-improves-health-personnel-skills.md) — related

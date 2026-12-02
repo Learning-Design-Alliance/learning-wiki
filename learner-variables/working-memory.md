@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 180 claims (105 show a difference, 49 mixed, 26 no difference) · 146 studies (53 causal, 36 associational, 26 review, 16 quant-synthesis, 9 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 31 of 146 report an effect size · 172 claims rest on one study
+> **Evidence** · 181 claims (105 show a difference, 50 mixed, 26 no difference) · 147 studies (53 causal, 36 associational, 27 review, 16 quant-synthesis, 9 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 31 of 147 report an effect size · 173 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -226,6 +226,7 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [Mindfulness meditation training shows a small-to-medium pooled effect on working memory (g = 0.42)](../claims/mindfulness-working-memory-effect.md) [+M] — measured as an outcome of the instruction studied
 - [The dissociation between working memory gains and absent ADHD symptom reduction suggests strengthening working memory is neither necessary nor sufficient for symptom reduction](../claims/wm-symptom-dissociation-mechanism-accounts.md) [-W] — measured as an outcome of the instruction studied
 - [Working-memory capacity is a better predictor of performance on specific tests of integration (.52) than on global tests of comprehension and vocabulary knowledge (.41)](../claims/specific-integration-better-than-global.md) [+W] — learners who differ on it differ in outcomes
+- [Linguistic and numerical complexity may draw on shared working memory resources, producing overadditive difficulty](../claims/shared-working-memory-overadditive-wp-difficulty.md) [~M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

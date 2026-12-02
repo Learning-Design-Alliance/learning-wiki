@@ -66,3 +66,4 @@ Pooled analysis of 2 trials (part of 3 studies, 190 participants, comparing type
 ## Related Claims
 - [VR modestly improves postintervention knowledge compared with other digital education (SMD=0.43), with high heterogeneity](vr-knowledge-versus-other-digital-education.md) — related
 - [VR produces a large improvement in postintervention cognitive skills compared with traditional learning (SMD=1.12)](vr-large-skill-gains-versus-traditional-learning.md) — related
+- [More interactive and less interactive forms of digital education showed similar effectiveness or no difference in postintervention communication skills (pooled SMD=0.12)](more-vs-less-interactive-de-skills-null-smd-012.md) — related

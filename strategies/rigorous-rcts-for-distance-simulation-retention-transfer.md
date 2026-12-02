@@ -62,6 +62,8 @@ Based on the evidence gaps it identifies, the review recommends that future work
 - [Prioritise rigorous intervention research with standardised behavioural outcome measures to build causal evidence for communication skills training](prioritise-rigorous-intervention-research-standardised-behavioural-measures-strategy.md)
 - [Evaluate teaching skills programs with valid, reliable, objective outcome measures and report results using the Kirkpatrick model](validated-outcome-measures-kirkpatrick-reporting.md)
 - [Future mLearning research agenda: validated measures, powered trials, theoretical grounding, LMIC and allied-health coverage, cost and retention data](mlearning-future-research-agenda.md)
+- [Future DGBL research agenda: RCTs, learning-dynamics comparisons, broader outcome areas, and traditional-teaching comparisons](dgbl-future-research-agenda-strategy.md)
+- [Prioritize methodologically sound research on long-term effectiveness, other outcomes, cost-effectiveness, and untested forms of digital education for communication skills training](future-research-needs-communication-digital-education.md)
 
 ## Examples
 -

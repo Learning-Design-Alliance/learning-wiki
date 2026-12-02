@@ -51,3 +51,4 @@ Comparison of Physics 1 regression models: Sex coefficient was -0.20*** in Avera
 - [Self-efficacy correlated positively and test anxiety negatively with FCI post-test and exam scores](self-efficacy-test-anxiety-correlate-with-scores.md) — related
 - [The best-fitting FCI post-test model included only FCI pretest and self-efficacy, with no gender predictor](fci-posttest-model-pretest-self-efficacy.md) — related
 - [Background and preparation variables account for a substantial portion of the FMCE and BEMA posttest gender gap (70% and 62%) but do not fully explain it](background-preparation-accounts-substantial-portion-gap.md) — related
+- [Gender gaps in high-stakes exam scores are not statistically significant after controlling for test anxiety and self-efficacy](test-anxiety-mediates-exam-gender-gaps.md) — possibly the same claim (merge candidate)

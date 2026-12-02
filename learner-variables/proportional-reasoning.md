@@ -13,7 +13,7 @@ generated:
 # Proportional Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 73 claims (47 show a difference, 20 mixed, 6 no difference) · 36 studies (16 causal, 9 associational, 4 design, 3 qualitative, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q4` · 12 of 36 report an effect size · 73 claims rest on one study
+> **Evidence** · 74 claims (48 show a difference, 20 mixed, 6 no difference) · 37 studies (16 causal, 9 associational, 4 design, 3 qualitative, 2 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 12 of 37 report an effect size · 74 claims rest on one study
 
 ## Description
 Proportional reasoning is understanding ratio and how ratios relate to one another. The Learner Variability Navigator describes a ratio as a relationship between parts and wholes that can be written as a fraction, a percentage or a rate. It is assessed with tasks that ask learners to rank fractions shown in different forms (shaded shapes, numerals, decimals) by size, and with missing-value problems in which one quantity in a pair of equivalent ratios must be found.
@@ -114,6 +114,7 @@ LVN treats it as an essential part of arithmetic proficiency in primary school a
 - [Providing empirical feedback in the digital fraction environment shows no effect on strategies or fraction understanding](../claims/no-empirical-feedback-effect-fraction-inquiry.md) [-M] — measured as an outcome of the instruction studied
 - [The basketball context yields higher-level verbal reasoning than the color mixing context, mediating better fraction outcomes](../claims/basketball-context-better-verbal-reasoning-fractions.md) [+M] — measured as an outcome of the instruction studied
 - [Verbal reasoning quality predicts fraction conceptual knowledge, whereas visual representation quality alone does not](../claims/verbal-reasoning-predicts-fraction-knowledge.md) [~M] — learners who differ on it differ in outcomes
+- [Fraction Ball improved fraction and decimal conversion but showed limited transfer to advanced arithmetic (review reports Bustamante et al., 2022)](../claims/fraction-ball-limited-far-transfer.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Ranking Proportions Task** (e.g., Mazzocco & Devlin, 2008): Magnitude comparison for fractions and rational numbers where students rank order different representations of fractions including shaded circles, numerical fractions, and decimals.

@@ -53,3 +53,4 @@ Qualitative coding of 211 topic entries from 18 courses with public topic inform
 - [Topic modelling yielded 16 topics dominated by four: AI in Education & Pedagogy (39.43%), Applied ML & Data Science (21.33%), AI Ethics Risk & Governance (20.83%), and ChatGPT for Teaching, Writing & Coding (7.13%)](four-dominant-bertopic-topics-aied-twitter.md) — related
 - [Programming support is the most common instructional objective for AI agents in programming education, reported in 94.83% of reviewed studies](programming-support-dominant-ai-objective.md) — related
 - [MÜDEK-accredited computer engineering programs' curricula include mobile technologies, parallel programming and expert systems, and commonly start instruction with Java](mudek-programs-curricula-java-mobile-parallel.md) — related
+- [Prompt engineering is widely framed in the higher education literature as a learnable, and therefore teachable, skill](prompt-engineering-learnable-skill-review.md) — related

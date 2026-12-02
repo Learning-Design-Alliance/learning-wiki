@@ -53,6 +53,7 @@ The article's discussion recommends instructional supports targeting students' b
 - [Support female students' self-efficacy at their entry point into physics education in high school or college](support-female-self-efficacy-physics-entry-point.md)
 - [Use brief social-psychological classroom interventions (e.g., belonging and mindset interventions) to raise women's belonging, self-efficacy, confidence and interest in physics](brief-belonging-mindset-interventions-physics.md)
 - [Tailor calibration interventions to whether a student is over- or under-confident](tailor-calibration-interventions-to-confidence-direction.md)
+- [Implement interventions improving students' beliefs about their subject-specific mastery skills](interventions-improving-ability-beliefs.md)
 
 ## Examples
 -

@@ -242,3 +242,6 @@ The key constraint is specificity: telling learners they are "smart" or "good at
 - [Students high in academic self-efficacy engage more, exert more and better-quality effort, and persist longer at challenging tasks](high-efficacy-effort-persistence-engagement.md) — possibly the same claim (merge candidate)
 - [Generalization of effort's value across physical and cognitive domains is inconsistent](effort-value-generalization-across-domains-inconsistent.md) — related
 - [Personality and psychological features shape engagement and outcomes in online peer feedback](psychological-features-shape-peer-feedback-engagement.md) — related
+- [Math self-concept and math self-efficacy are distinct constructs with different measurement and predictive profiles](self-concept-versus-self-efficacy-distinct-constructs.md) — related
+- [Self-regulation and instructional teaching interventions improve math outcomes more reliably than self-competence beliefs](self-regulation-instructional-improve-outcomes-over-beliefs.md) — related
+- [Self-referenced feedback increases self-efficacy and control beliefs, while norm-referenced feedback reduces them](self-vs-norm-referenced-feedback-self-efficacy.md) — related

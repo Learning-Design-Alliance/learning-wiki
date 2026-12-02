@@ -53,3 +53,6 @@ Random-effects meta-analysis (DerSimonian-Laird, Fisher r-to-Z) of 44 studies, 4
 - [Emotional intelligence positively predicts academic performance among secondary students (β = 0.42, p < 0.001)](ei-positively-predicts-academic-performance-adolescents.md) — related
 - [Emotional intelligence is significantly but weakly positively correlated with academic success in undergraduate MD programs (r = .13)](ei-weakly-predicts-md-academic-success.md) — related
 - [Pooled EI–AP associations differ substantially across specific EI instruments, from Z = 0.02 (EM) to Z = 0.94 (EQBI)](ei-instrument-variation-ap-association.md) — a narrower finding that bears on this claim
+- [Emotional intelligence shows a moderate-high positive correlation with academic performance in a random-effects meta-analysis](emotional-intelligence-correlated-student-achievement.md) — related
+- [Heterogeneity across studies in the EI-academic performance meta-analysis was significantly high](high-heterogeneity-ei-performance-meta-analysis.md) — related
+- [Intelligence shows a significant, positive, moderate correlation with academic performance (r = 0.367)](intelligence-moderate-correlation-academic-performance.md) — related

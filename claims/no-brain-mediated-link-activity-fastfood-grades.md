@@ -59,3 +59,4 @@ Null findings from the multiple mediation models (Sections 3.2.1-3.2.2) in the a
 - [The A + PAAC trial will test cognitive function, cardiovascular fitness, daily physical activity, BMI and attention-to-task as potential mediators of any achievement effect](a-paac-mediator-measures.md) — related
 - [Weekly fast food consumption during the exam period is negatively associated with medical students' grades](fast-food-negative-association-grades.md) — reports the opposite
 - [Moderate-to-vigorous physical activity shows no significant association with academic performance in this sample](physical-activity-no-association-academic-performance.md) — related
+- [Physical activity shows predominantly positive associations with cognitive performance in adolescents, with vigorous activity specifically linked to cognitive gains](vigorous-pa-cognitive-performance-adolescents.md) — reports the opposite

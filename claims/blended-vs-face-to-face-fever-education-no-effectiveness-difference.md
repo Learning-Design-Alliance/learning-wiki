@@ -50,3 +50,4 @@ One of the quasi-experimental educational-program studies included in the review
 - [Educational programs for nurses did not produce a statistically significant change in perceptions about fever management](educational-programs-no-significant-perception-change-fever.md) — related
 - [Satisfaction motivation did not differ significantly between OER blended learning and face-to-face classroom learning](oer-blended-quipper-satisfaction-null.md) — related
 - [Post-test blended-learning students scored significantly higher than face-to-face students on intrinsic motivation, attitudes towards English, and satisfaction with the learning climate](blended-learning-higher-motivation-attitudes-satisfaction.md) — related
+- [Blended learning produces significantly more positive student attitudes than non-blended learning overall (d = 0.59) and in all six countries meta-analyzed](blended-learning-more-positive-attitudes.md) — related

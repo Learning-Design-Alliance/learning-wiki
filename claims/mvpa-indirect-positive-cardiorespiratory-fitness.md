@@ -55,3 +55,4 @@ The article reports, in its discussion, separate analyses in the same cohort: "A
 - [Executive functions partially mediate the relationship between cardiorespiratory fitness and grammar, spelling, and vocabulary grades](ef-mediate-crf-gsv-grades.md) — related
 - [Minutes of moderate-to-vigorous physical activity show a negative but trivial prospective association with adolescent English and Math grades](mvpa-trivial-negative-association-grades.md) — reports the opposite
 - [No relationship between cardiorespiratory fitness and text comprehension and expression grades was observed](no-crf-text-comprehension-relation.md) — related
+- [Physical activity is positively associated with academic performance in adolescents, with eleven studies positive, four null, and one negative](pa-academic-performance-adolescents-majority-positive.md) — related

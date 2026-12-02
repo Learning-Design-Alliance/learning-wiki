@@ -55,3 +55,4 @@ Thematic analysis of semi-structured interviews (30–45 min) with 25 Malaysian 
 - [The ChatGPT version of the chatbot handles irrelevant and multi-intent questions, supports multiple languages, and simulates personalities and education levels, unlike the Dialogflow version](chatgpt-version-more-flexible-than-dialogflow.md) — related
 - [Non-native information workers heavily rely on LLM-based chatbots for work-related English tasks, most commonly for look-up, translation, and proofreading](efl-workers-rely-llm-chatbots-language-queries.md) — related
 - [An AI chatbot-based language learning companion (Ellie) was associated with significant improvements in English proficiency among Korean high school students](ellie-chatbot-english-proficiency-gains.md) — related
+- [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — related

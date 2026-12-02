@@ -51,3 +51,4 @@ Meta-analysis pooling continuous knowledge-score data from 22 of the 30 included
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](cbl-highest-ranked-theoretical-test-scores-nma.md) — related
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — related
 - [Case-based learning and combined emerging methods show non-significant pooled advantages over lecture-based learning](cbl-combined-methods-nonsignificant-dental.md) — reports the opposite
+- [CBL interventions significantly improve theoretical knowledge scores (pooled MD = 4.14)](cbl-improves-theoretical-scores.md) — related

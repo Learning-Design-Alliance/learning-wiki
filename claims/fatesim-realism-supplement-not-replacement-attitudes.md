@@ -69,3 +69,4 @@ In the same seven-level Likert evaluations, both groups endorsed simulators as a
 - [Participants rated the human actor video as more realistic than the humanoid robot simulation of psychiatric symptoms](actor-video-rated-more-realistic-than-robot.md) — related
 - [Novices and experienced participants rated the simulator similarly with no significant differences in perceptions](similar-simulator-perceptions-novice-experienced.md) — reports the opposite
 - [The simulator-trained group performs significantly worse than the human-trained group on the practical FATE examination with human subjects](fatesim-simulator-group-worse-on-humans.md) — related
+- [Compulsory participation lowered medical undergraduates' learning performance and acceptance of VS technology](compulsory-participation-lowers-vs-acceptance.md) — related

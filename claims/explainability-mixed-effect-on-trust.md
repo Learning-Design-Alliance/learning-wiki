@@ -79,3 +79,4 @@ The review attributes countervailing findings to the same cited studies: explana
 - [User acceptance of AI-driven decisions depends on explanation type, with sensitivity-analysis and certification explanations increasing acceptance](explanation-type-ai-decision-acceptance.md) — related
 - [Supporting user interaction and control in the indicator implementation process positively affects transparency, trust, satisfaction, and acceptance in LA](ssla-user-control-improves-transparency-trust-acceptance.md) — related
 - [Explainability fosters trust and engagement with AI systems among students and educators in educational settings](explainability-fosters-trust-in-educational-ai.md) — a narrower finding that bears on this claim
+- [Viewing indicator visualizations may help students learn to understand and improve their own interaction, but risks misinterpretation and added cognitive load](indicator-displays-self-diagnosis-benefits-risks.md) — related

@@ -54,3 +54,4 @@ Survey question 4 on ease of online access, the only item with an average score 
 - [Legal and technical issues are described as the main challenges of developing and using virtual patients](vp-challenges-legal-technical.md) — related
 - [Six of thirty-three practices experienced initial technical difficulties with the STAR online training, with video streaming delays causing frustration](star-online-technical-difficulties-six-of-33-practices.md) — related
 - [During the COVID-19 pandemic, pediatric SBME shifted from shared simulation environments to e-learning platforms, 360-degree virtual reality videos, and individual just-in-time training](covid-shift-remote-sbme-pediatrics.md) — related
+- [During the COVID-19 pandemic, 84% of surveyed pre-graduated medical students considered future VS training useful in addition to bedside apprenticeship](covid-survey-84-percent-vs-useful.md) — related

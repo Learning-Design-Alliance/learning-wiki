@@ -49,3 +49,4 @@ Serial mediation SEM with retrospective reports of parental regard at school age
 - [Parental negative conditional regard at school age is associated with cynicism at university via academic self-esteem contingency, but not via excessive study behaviour](parental-negative-conditional-regard-cynicism-mediation.md) — related
 - [Excessive study behaviour partially mediates the effect of academic self-esteem contingency on reduced self-efficacy, but the effect on cynicism is exclusively direct](self-esteem-contingency-reduced-self-efficacy-cynicism-paths.md) — related
 - [No significant total effect of parental negative conditional regard at school age on reduced self-efficacy at university](parental-negative-conditional-regard-no-effect-reduced-self-efficacy.md) — related
+- [Interventions show no significant effects on exhaustion, cynicism, or reduced efficacy in students](interventions-nonsignificant-burnout-symptoms.md) — related

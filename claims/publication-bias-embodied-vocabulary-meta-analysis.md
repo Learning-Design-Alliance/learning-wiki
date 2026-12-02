@@ -69,3 +69,5 @@ Multilevel Egger's regression tests on the meta-analytic corpus showed a signifi
 - [The CBL exam-score advantage is robust to subgroup and leave-one-out sensitivity analyses but shows potential publication bias](cbl-exam-effect-robustness-publication-bias.md) — related
 - Sensitivity analysis and funnel plots indicated the meta-analysis results were stable and free of significant publication bias — reports the opposite
 - [Embodiment effects on learning are prevalent but heterogeneous: a review reports effects in 36 of 49 studies with median effect size of d = 0.51, alongside prevalent null or mixed results](embodiment-effects-learning-mixed-review.md) — related
+- [Publication bias is present in the blended-learning effect-size literature this meta-analysis pools](publication-bias-present-blended-learning-meta-analysis.md) — related
+- [Effect sizes in the grade-retention literature are heterogeneous across studies, and the funnel plot and Q statistic indicate a lack of publication bias](retention-effect-sizes-heterogeneous-no-publication-bias.md) — related

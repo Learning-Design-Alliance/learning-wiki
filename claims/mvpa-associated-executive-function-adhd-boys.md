@@ -59,3 +59,4 @@ Cross-sectional correlational study by Gapin and Etnier of 18 school-age boys wi
 - Physical activity did not increase and was unrelated to self-efficacy changes — related
 - [Higher BMI z-score is associated with lower Stroop score and greater moderate-to-vigorous physical activity with higher Stroop score](bmi-and-mvpa-stroop-associations.md) — related
 - [Moderate-to-vigorous physical activity improves cognitive function across the lifespan, with moderate-to-strong support](pa-improves-cognition-lifespan.md) — a broader claim this one bears on
+- [Physical activity shows predominantly positive associations with cognitive performance in adolescents, with vigorous activity specifically linked to cognitive gains](vigorous-pa-cognitive-performance-adolescents.md) — related

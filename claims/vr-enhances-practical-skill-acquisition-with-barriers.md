@@ -139,3 +139,4 @@ The review's synthesis of reported limitations across VR studies, naming cybersi
 - [Blending e-learning before and simulation-based hands-on training afterwards enhances engagement, performance, and skill acquisition](blended-elearning-simulation-enhances-engagement-performance.md) — related
 - [The article identifies lack of understanding, terminology confusion, cybersickness risk, and no standard distribution route as factors limiting VR implementation in UK healthcare](barriers-limited-vr-implementation-uk-healthcare.md) — related
 - [Three of four procedural-skill studies showed I-VR superior to less immersive methods for task performance](ivr-procedural-skill-advantage.md) — a narrower finding that bears on this claim
+- [Regular self-assessment enhances knowledge, clinical and surgical performance, and non-technical skills in medical learners](sa-enhances-learning-level-outcomes.md) — related

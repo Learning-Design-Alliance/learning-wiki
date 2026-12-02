@@ -49,3 +49,4 @@ Three-level meta-analysis (ratio: k = 19, N = 3146, r = −.125, p = .032; group
 - [Region, study quality, and interaction domain moderate associations between factors and interactive skills](moderators-region-quality-domain.md) — related
 - [The ratio–interactive-skills association may be partly or entirely attributable to small-study publication bias](publication-bias-ratio-association.md) — related
 - [Higher caregiver salary is associated with higher interactive skills, though causality cannot be determined](salary-interactive-skills-positive-association.md) — related
+- [Process quality is negatively associated with child–caregiver ratio: quality is higher when fewer children are cared for by one caregiver](ers-ratio-negatively-associated-process-quality.md) — possibly the same claim (merge candidate)

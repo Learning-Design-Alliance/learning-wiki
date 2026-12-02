@@ -55,3 +55,4 @@ A conceptual paper on feedback as care in the age of GenAI, not an empirical stu
 - [Human feedback was rated most clear and most trusted, while AI feedback received the lowest trust rating (50.00%)](slideitright-human-feedback-highest-clarity-trust.md) — related
 - [Undergraduate engineering students rated AI-generated help as comparable but not superior to human assistance in instructional quality, while finding it more convenient and more comfortable to use](ai-hub-quality-convenience-comfort-ratings.md) — reports the opposite
 - [In a small blinded human pilot, ToST receives the strongest learner self-ratings on helpfulness, clarity, willingness to continue, and manageability](tost-human-pilot-learner-ratings.md) — related
+- [Human raters provided better-quality feedback than ChatGPT in all categories other than criteria-based](chatgpt-feedback-quality-versus-human-raters.md) — related

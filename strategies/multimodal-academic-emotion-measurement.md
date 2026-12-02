@@ -51,6 +51,7 @@ The review recommends measuring learners' academic emotions by combining subject
 - [Adopt integrative, longitudinal, multimodal deep-phenotyping designs combining self-report, behavioural tasks, ecological momentary assessment, and physiological measures](deep-phenotyping-multimodal-regulation-research.md)
 - [Integrate physiological, dialog, video, and self-report data to analyze collaboration at individual and group levels](multimodal-data-integration-collaborative-learning.md)
 - [Employ multimodal methods to capture the multifaceted feedback process](multimodal-methods-feedback-process.md)
+- [Future SRL chatbots should elicit evolving internal conditions and incorporate digital trace-data alongside self-reports](chatbot-trace-data-internal-conditions-strategy.md)
 
 ## Examples
 -

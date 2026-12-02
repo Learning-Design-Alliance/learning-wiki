@@ -68,3 +68,4 @@ In the same SEM, the cynicism pathway showed no mediation through excessive stud
 - [Parental negative conditional regard at school age is associated with cynicism at university via academic self-esteem contingency, but not via excessive study behaviour](parental-negative-conditional-regard-cynicism-mediation.md) — related
 - [Parental academic negative conditional regard at school age is indirectly associated with exhaustion at university via self-esteem contingency and excessive study behaviour](parental-negative-conditional-regard-exhaustion-serial-mediation.md) — related
 - [No significant total effect of parental negative conditional regard at school age on reduced self-efficacy at university](parental-negative-conditional-regard-no-effect-reduced-self-efficacy.md) — related
+- [Interventions show no significant effects on exhaustion, cynicism, or reduced efficacy in students](interventions-nonsignificant-burnout-symptoms.md) — related

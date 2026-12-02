@@ -83,3 +83,4 @@ The same regression analyses showed both measures were independent predictors: "
 - [Self-regulation is the most potent personal predictor of academic achievement in Colombian adolescents](self-regulation-strongest-personal-predictor-adolescent-achievement.md) — related
 - [EI explains additional variance in academic performance after controlling for intelligence and Big Five personality](ei-incremental-validity-over-intelligence-personality.md) — related
 - [Self-rated EI predicts grades more strongly than standardized test scores](self-rated-ei-stronger-for-grades-than-test-scores.md) — related
+- [Positive school climate predicts GPA and subjective well-being beyond other variables, per the review's report](positive-school-climate-predicts-gpa-and-wellbeing.md) — related

@@ -52,3 +52,4 @@ The review's fourth section draws on recent literatures on video-game play and m
 - [Brain games produce statistically significant cognitive performance gains in older adults, but gains are modest and do not detect improvements over control tasks or produce far transfer](brain-gains-modest-no-far-transfer.md) — related
 - [Attention and self-regulation skills are trainable in children, with reported behavioral and neural changes across curricula and intervention programs](attention-training-interventions-evidence-note.md) — a broader claim this one bears on
 - [Action-video-game training improves only the cognitive abilities targeted by the specific game played, supporting common-elements theory](video-game-training-domain-specific-gains.md) — related
+- [Action video game play robustly enhances top-down attention and spatial cognition, with encouraging signs for perception](avgp-robust-domains-attention-spatial.md) — related

@@ -111,3 +111,5 @@ Discussion-level interpretation (attributed by the review to Hamilton et al., 20
 - [Immersive VR assembly training produced significantly higher delayed post-test scores than desktop virtual and physical assembly training among novices](vr-assembly-training-higher-posttest.md) — related
 - [The simple use of IT-DL is not an additional value per se; it should have an enhancement effect or overcome limits of face-to-face activities](itdl-no-value-per-se-needs-enhancement.md) — a narrower finding that bears on this claim
 - [Whole-body embodied learning in an interactive digital environment yields higher performance, engagement and attitudes than desktop learning](whole-body-embodied-learning-outperforms-desktop.md) — related
+- [Augmentations that add cognitive support through digital technology show significant positive effects on cognitive learning outcomes in higher education](tel-augmentations-cognitive-support-significant.md) — related
+- [Digital technology used as a substitution without additional cognitive support shows no significant effect on cognitive learning outcomes in higher education](tel-substitutions-nonsignificant-effects.md) — related

@@ -69,3 +69,5 @@ The review reports, citing Hope and colleagues, a survey of residents and progra
 - [More than five years after duty-hour restrictions, surgical residents still felt that working longer hours was more professional](residents-equate-longer-hours-professionalism.md) — related
 - [Surgical residents continue to work beyond hour limits, adhering to traditional professionalism rather than shift-based sign-over](residents-work-beyond-hours-traditional-professionalism.md) — related
 - [Work hour restrictions show no significant difference in surgical patient morbidity and mortality](no-significant-morbidity-mortality-change.md) — related
+- [16-hour duty maximums are associated with worsened education, decreased operative time and exposure, and no improved educational outcomes](16-hour-maximums-worsened-education-or-exposure.md) — related
+- [The 80-hour workweek improved resident wellness, but 16-hour duty maximums showed little improvement or negative effects on wellness](rdh-wellness-80-hour-gain-16-hour-flat.md) — related

@@ -50,3 +50,4 @@ Moderator analyses in the three-level meta-analysis testing task nature, country
 - [Emotional intelligence is significantly but weakly positively correlated with academic success in undergraduate MD programs (r = .13)](ei-weakly-predicts-md-academic-success.md) — related
 - [The authors argue academic grades are an unsuitable performance measure of EI in medical school because EI relates more to interpersonal and professional performance](grades-unsuitable-ei-measure-medical-school.md) — related
 - [No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis](no-moderators-emotion-political-learning.md) — related
+- [Sex, age, evolutive stage, geographical region and country showed no significant moderating role in the EI-performance meta-analytic models](age-sex-region-no-moderating-role-ei-performance.md) — related

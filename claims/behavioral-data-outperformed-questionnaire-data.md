@@ -51,3 +51,4 @@ Authors' overall interpretation comparing the gaze-based model (35.91% variance)
 - [Big Five personality traits explain 3.18% of variance in fluid intelligence test scores, with Openness and Agreeableness the only meaningful contributors](big-five-explain-3-percent-fluid-intelligence.md) — related
 - [Combining gaze-based predictions with personality explains 37.50% of intelligence test variance, with significant unique contributions from both; with facets, 38.02%](gaze-plus-personality-combined-prediction.md) — related
 - [Facet-level personality measures explain more than twice the variance of trait-level measures in intelligence test scores (7.67% vs 3.18%)](personality-facets-explain-more-variance-than-traits.md) — related
+- [Type of intelligence moderates the intelligence–performance relationship, explaining 35% of variance, with general and implicit intelligence significant](intelligence-type-moderator-35-percent.md) — related

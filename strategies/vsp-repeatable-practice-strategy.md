@@ -54,6 +54,7 @@ The article recommends integrating virtual standardized patient systems into cli
 - [Use interactive streamed bedside teaching as a supplement to, not a replacement for, conventional face-to-face teaching](e-visite-supplement-not-replacement-strategy.md)
 - [Use simulated patient and examiner empathy ratings as formative feedback in communication skills teaching](sp-empathy-ratings-formative-feedback.md)
 - [Offer simulator-based auscultation practice as a reasonable alternative where bedside teaching access is limited](simulator-practice-alternative-bedside-auscultation.md)
+- [Use VS as a supplement to, not a replacement for, hands-on clinical practice, and keep VS learning voluntary](vs-supplement-not-replacement-voluntary.md)
 
 ## Examples
 -

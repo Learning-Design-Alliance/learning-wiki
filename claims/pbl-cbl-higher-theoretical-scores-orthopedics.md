@@ -63,3 +63,4 @@ Meta-analysis of 14 studies (920 students) comparing PBL-CBL with LBL in orthope
 - [Case review-based learning improves orthodontic examination scores compared with lecture-based learning](cbl-improves-orthodontic-exam-scores.md) — related
 - [PBL-FC students achieve higher ophthalmology theoretical examination scores than traditionally taught students](pbl-fc-higher-exam-scores.md) — a narrower finding that bears on this claim
 - [WeChat-based PBL students scored lower on memorization but higher on understanding and knowledge application than traditional-teaching peers in ophthalmology](wechat-pbl-exam-cognitive-levels-ophthalmology.md) — related
+- [CBL interventions significantly improve theoretical knowledge scores (pooled MD = 4.14)](cbl-improves-theoretical-scores.md) — related

@@ -74,3 +74,4 @@ Simple effects analysis within the same trial's repeated-measures ANOVA: at post
 - [In an RCT reviewed by this study, an LLM-based digital patient improved ophthalmology medical history-taking skills relative to control](llm-digital-patient-improves-history-taking-rct.md) — related
 - [VSP training produced significantly greater improvement in medical history-taking ability than traditional teaching](cl-vsp-greater-history-taking-gains.md) — related
 - [VSP training produced significantly greater improvement in total virtual clinical reasoning training system test scores than traditional teaching](cl-vsp-greater-vsp-system-total-score-gains.md) — related
+- [Students trained with virtual patients outperformed a control group that had seen patients in the surgery clinic, with significant differences only in the history-taking area (Vash 2007)](virtual-patients-better-history-taking-area.md) — related

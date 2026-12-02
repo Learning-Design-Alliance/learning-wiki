@@ -53,3 +53,5 @@ Cross-sectional Qatari study (n = 273) using the SNS-adapted CIAS. Among addicte
 - [Overall frequency of social network use shows no statistically significant association with GPA in Spanish adolescents](overall-sns-use-not-associated-gpa-adolescents.md) — related
 - [Higher addictive behaviors related to social network use are significantly associated with lower GPA in adolescents](sns-addictive-behaviors-lower-gpa-adolescents.md) — related
 - [The relapse and mood-modification addiction symptoms show significant negative associations with adolescent GPA](relapse-mood-modification-symptoms-lower-gpa.md) — related
+- [The review attributes harm to academic achievement via academic procrastination, academic stress, and lower classroom concentration among heavy social network users](academic-procrastination-stress-mechanism-addiction-achievement.md) — related
+- [Social media addiction shows a small negative pooled correlation with university students' academic achievement across 16 studies](social-media-addiction-negative-pooled-correlation-academic-performance.md) — related

@@ -73,3 +73,4 @@ Wilcoxon signed-rank tests within each group (Tables 5-7); self-efficacy and per
 - [No significant differences between CGBI and NCGBI in the motivational dimensions of overall appeal and educational value](no-difference-appeal-educational-value.md) — related
 - [Between-group differences in pre-post change scores across the three course lengths were not statistically significant](no-significant-between-dose-differences.md) — related
 - [The language intervention group did not differ from controls on any math-related measures, indicating small-group instruction alone did not drive gains](language-intervention-no-math-gains.md) — related
+- [Self-regulation and instructional teaching interventions improve math outcomes more reliably than self-competence beliefs](self-regulation-instructional-improve-outcomes-over-beliefs.md) — related

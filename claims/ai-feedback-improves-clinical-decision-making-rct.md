@@ -94,3 +94,4 @@ Double-blind randomized controlled trial in which 21 medical students completed 
 - [Adding elaborate spoken feedback to ARS questions in lectures does not significantly improve final exam performance compared with ARS questions without feedback](elaborate-feedback-ars-no-exam-gain.md) — reports the opposite
 - [AI diagnostic tool outperformed physicians without improving their clinical reasoning](ai-diagnostic-tool-outperformed-physicians-no-reasoning-gain.md) — related
 - [Virtual patient tools improve case-specific clinical reasoning domains (data gathering, ideas about diagnoses, patient management) more consistently than general reasoning domains](vp-case-specific-domains-improve-more-consistently.md) — related
+- [ChatGPT produced a significantly larger amount of feedback than teachers, distributed relatively equally across content, organisation, and language](chatgpt-larger-more-balanced-feedback-than-teachers.md) — related

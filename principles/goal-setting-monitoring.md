@@ -26,7 +26,7 @@ sources:
 # Goal Setting & Monitoring
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 18 claims (11 for, 5 mixed, 2 against) · 21 studies (6 causal, 5 quant-synthesis, 5 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 5 of 21 report an effect size · 12 claims rest on one study
+> **Evidence** · 21 claims (14 for, 5 mixed, 2 against) · 23 studies (7 quant-synthesis, 6 causal, 5 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 6 of 23 report an effect size · 15 claims rest on one study
 
 ## Conditional relationship
 
@@ -110,6 +110,9 @@ Claims this page cited before it was rewritten as a conditional model. Both clai
 - [Pre-post performance improvement with the robot was credibly lower in the control and outcome conditions than the process condition](../claims/pre-post-with-robot-negative-control-outcome.md) [+W] — attached 2026-10-26 from Tsuda et al. (2026), which proposed "Decompose rehabilitation goals into achievable components and continually adjust them to sustain self-efficacy"; tests this page's relationship.
 - [Monitoring support delivered via a scripted conversational agent significantly improves goal attainment compared with reflection-only and control conditions](../claims/monitoring-improves-goal-attainment.md) [+M] — attached 2026-10-30 from Martins van Jaarsveld et al. (2025), which proposed "Prioritize goal-monitoring activities in SRL interventions to support the transition from goal setting to goal striving"; tests this page's relationship.
 - [Weekly word-targets increased reading amount during treatment more than SSR or verbal encouragement in Japanese EFL learners](../claims/word-targets-increase-treatment-reading-amount.md) [+M] — attached 2026-11-03 from McLean et al. (2018), which proposed "Set weekly word-count targets rather than book-number targets to motivate extensive reading"; tests this page's relationship.
+- [Combining specific hard goals with feedback yields much higher performance than specific hard goals without feedback (d = 0.873)](../claims/specific-hard-goals-with-feedback-d-0-873.md) [+M] — attached 2026-12-02 from Mento et al. (1987), which proposed "Couple specific hard goals with feedback to maximize the performance benefit of goal setting"; tests this page's relationship.
+- [Mastery-approach goals lead to better task performance than performance-approach goals, particularly without anticipated feedback and without time pressure](../claims/mastery-approach-beats-performance-approach-no-feedback-no-pressure.md) [+W] — attached 2026-12-02 from Van Yperen et al. (2015), which proposed "Favor mastery-approach goal inductions over avoidance or performance-approach inductions when no feedback is anticipated and time pressure is low".
+- [Experimentally induced approach goals enhance task performance relative to avoidance goals](../claims/approach-goals-enhance-task-performance-over-avoidance.md) [+W] — attached 2026-12-02 from Van Yperen et al. (2015), which proposed "Favor mastery-approach goal inductions over avoidance or performance-approach inductions when no feedback is anticipated and time pressure is low".
 
 ## Objective and learner-valued goal
 

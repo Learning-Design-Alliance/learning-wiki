@@ -66,3 +66,4 @@ Narrative review statement, citing Bandura, that vicarious sources are postulate
 ## Related Claims
 - [The 23-item SETSES shows acceptable reliability and convergent validity, with partial discriminant validity (mastery experiences not distinct from vicarious information)](setses-validity-reliability-23-item.md) — related
 - [Real multidisciplinary teams support motivation and preparedness for learning better than improvised teams in simulated training](real-teams-support-self-efficacy-sim-training.md) — related
+- [Self-competence source interventions focused on vicarious experience largely failed to improve math self-competence beliefs](vicarious-source-interventions-largely-null.md) — a narrower finding that bears on this claim

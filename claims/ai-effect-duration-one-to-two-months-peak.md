@@ -89,3 +89,6 @@ In the same duration moderator analysis, the 1–7 day group showed a small, non
 - [One-off STEM engagement experiences are unlikely to have a lasting measurable effect on young people's aspirations](one-off-stem-engagement-limited-aspiration-impact.md) — reports the opposite
 - [A single-day workshop increases STEM career interest only with small effect sizes, suggesting one-off interventions are insufficient to shift long-term career trajectories](one-day-workshop-small-career-interest-effects.md) — related
 - [Long AWE interventions show a large significant effect while short interventions show a small non-significant effect, but the difference is not statistically significant](awe-treatment-duration-moderator.md) — related
+- [Interventions lasting longer than half a year show a non-significantly higher effect than shorter interventions](cbl-duration-subgroup-non-significant.md) — reports the opposite
+- [Reviewed studies report that application times of gamified strategies were too short to notice significant changes, and researchers recommend larger groups and longer durations](short-application-times-limit-gamification-effects.md) — related
+- [Course durations within one week yield significantly greater informal PjBL effects than longer durations](within-a-week-duration-greater-pjbl-effect.md) — related

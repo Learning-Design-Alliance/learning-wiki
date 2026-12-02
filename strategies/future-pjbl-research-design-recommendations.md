@@ -46,6 +46,7 @@ The review recommends that future research overcome the shortcomings it encounte
 
 - [Future active-learning research should use randomised controlled designs with larger samples and standardised outcome measures](rigorous-rct-design-future-active-learning-research.md)
 - [Report detailed intervention dosage, implementation, and student-identification information to enable stronger moderator analyses of Tier 2 interventions](report-dosage-implementation-detail-tier2-research.md)
+- [Recommendations for advancing research on the outcomes of teacher wellbeing: more studies and funding, systematic investigation of blind spots, and qualitative, multi-source, and causally informative designs](teacher-wellbeing-outcomes-research-recommendations.md)
 
 ## Examples
 -

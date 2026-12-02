@@ -53,3 +53,5 @@ Quasi-experimental pretest-posttest study with 122 Chinese EFL students; three o
 - [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
 - [AI-enabled EFL teaching maps onto all three domains of Bloom's Taxonomy — cognitive, affective, and behavioral — per the review's analysis](ai-efl-blooms-taxonomy-mapping.md) — related
 - [Overall teaching skills scores rose from pre-test to post-test after performance feedback, in one uncontrolled pre-post study among student teachers working with students with MDVI](performance-feedback-improves-teaching-skills-mdvi-student-teachers.md) — related
+- [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — a broader claim this one bears on
+- [ChatGPT can engage EFL students in the writing classroom but its use can impose heavy cognitive demands](chatgpt-engagement-cognitive-load-tradeoff.md) — related

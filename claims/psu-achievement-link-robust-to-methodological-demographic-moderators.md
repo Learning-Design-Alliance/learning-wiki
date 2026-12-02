@@ -67,3 +67,4 @@ Univariate meta-regressions (Table 2) tested sex, region, PSU assessment, achiev
 - [Participant sex proportion and elapsed time since publication do not moderate the self-efficacy–performance relationship](sex-and-cohort-null-moderators.md) — related
 - [Several hypothesized moderators show no significant effects: gender, sample origin, ethnicity, publication status, measurement time, achievement indicator, specificity, domain, and domain matching](null-moderators-self-handicapping-correlation.md) — related
 - [Learning disability status, gender, reading domain, and age do not significantly moderate the reading anxiety–achievement correlation](reading-anxiety-moderators-null.md) — related
+- [Sex, age, evolutive stage, geographical region and country showed no significant moderating role in the EI-performance meta-analytic models](age-sex-region-no-moderating-role-ei-performance.md) — related

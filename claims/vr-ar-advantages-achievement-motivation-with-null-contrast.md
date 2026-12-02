@@ -114,3 +114,5 @@ Within the same advantages synthesis, the review cites one reviewed study report
 - [No significant difference was found between VR and tablet interfaces in improving food-education knowledge for individuals with NDD](vr-tablet-no-significant-difference-ndd-learning.md) — related
 - [Hypermedia-assisted learning was reported to raise academic achievement over conventional learning, citing Zywno and Waalen](hypermedia-assisted-achievement-gain-zywno-waalen.md) — related
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — a narrower finding that bears on this claim
+- [Technology-based interventions generally improve math self-efficacy but show limited transfer to math outcomes](technology-interventions-raise-self-efficacy-limited-outcome-transfer.md) — related
+- [Digital technology used as a substitution without additional cognitive support shows no significant effect on cognitive learning outcomes in higher education](tel-substitutions-nonsignificant-effects.md) — related

@@ -52,3 +52,4 @@ Pearson and Spearman correlation analysis across nine panels (Fig. 2) for first-
 - [Access to redundant information in forums shows divergent validity: clustering in close groups has a small negative effect on GPA, and Burt's constraint has no significant effect](redundant-information-centrality-divergent-validity.md) — related
 - [In face-to-face scenarios, workspace monitoring data yields a better estimate of academic achievement than LMS forum data](workspace-monitoring-beats-lms-forum-prediction.md) — related
 - [Students' SNA centrality measures (participation, information exchange, connectedness, social capital) correlate moderately to strongly with grades in online PBL](sna-centrality-correlates-with-pbl-performance.md) — a broader claim this one bears on
+- [Included HELA studies report positive correlations between LMS activity and academic performance, ranging from moderate (r = 0.42) to strong (r = 0.71)](hela-lms-activity-grade-correlations.md) — related

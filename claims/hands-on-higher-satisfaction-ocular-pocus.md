@@ -53,3 +53,4 @@ Post-survey result of the randomized trial on a five-point Likert scale (Table 4
 - [Online-trained novices did not differ from hands-on-trained novices in time taken to complete ocular POCUS scans](scan-time-no-group-difference.md) — related
 - [After a 5-min didactic and 20-min hands-on session, military trainees' ONSD measurements do not differ significantly from those of emergency physician experts](onsd-trainee-measurements-nonsignificant-vs-experts.md) — related
 - [Trainees who assessed peer performance during simulation training were more satisfied with the training format than those who did not](peer-assessment-raises-training-satisfaction.md) — related
+- [Novice learners benefit most from e-learning for POCUS](novices-benefit-most-pocus-e-learning.md) — related

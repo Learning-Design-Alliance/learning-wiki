@@ -68,3 +68,4 @@ In the same Study 2 explanation analysis, "unconditional operation explanations 
 - [Students' explanations rarely use repeated addition for whole-number-by-decimal multiplication; many instead invoke a part-whole logic](no-repeated-addition-explanations-part-whole-logic.md) — related
 - [Direction of effect judgments for multiplication of decimals below one are more accurate when one operand is a whole number than when both operands are decimals](wd-multiplication-more-accurate-than-dd-decimals-below-one.md) — related
 - [Students are less confident in direction of effect judgments for multiplication and division than for addition and subtraction, but equally confident regardless of operand size](confidence-lower-multiplication-division-than-addition-subtraction.md) — related
+- [Number properties, including multiplier type and parity, affect word problem difficulty but are rarely systematically manipulated](number-properties-affect-wp-difficulty.md) — related

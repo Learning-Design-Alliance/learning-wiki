@@ -158,3 +158,4 @@ Participants also reported "the lack of emotional connection and dependence on t
 - [Students' principal concerns about P-A.I.R. were mismatch between AI solutions and in-class methods, and AI accuracy and trust](pair-ai-alignment-accuracy-concerns.md) — related
 - [GenAI writing support shows mixed evidence: drafting time falls but accuracy and independent skill development are threatened](genai-writing-support-mixed-evidence.md) — related
 - [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — related
+- [Pedagogical challenges of AI in science education include limited subject-matter comprehension, contextual adaptability, model variability, and ethical risks such as data fabrication](ai-science-education-pedagogical-challenges.md) — related

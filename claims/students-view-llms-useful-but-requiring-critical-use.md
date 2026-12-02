@@ -85,3 +85,4 @@ Questionnaire with five-point Likert scales and open-text feedback in both user-
 - [Students and faculty both cite personalized learning support as the top benefit and misinformation as the top risk of genAI in STEM education](genai-stem-benefits-risks-perceptions.md) — related
 - [Navigation to source text and images increases perceived trustworthiness of AI responses by enabling verification](mudoc-trustworthiness-navigation.md) — related
 - [Pre-service physics teachers found chatbot explanations useful entry points but frequently identified conceptual inaccuracies and flawed analogies](chatbot-explanations-entry-points-with-inaccuracies.md) — a narrower finding that bears on this claim
+- [Pedagogical challenges of AI in science education include limited subject-matter comprehension, contextual adaptability, model variability, and ethical risks such as data fabrication](ai-science-education-pedagogical-challenges.md) — related

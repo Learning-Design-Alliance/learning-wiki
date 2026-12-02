@@ -55,3 +55,4 @@ T-test comparison of 37 teachers (19 novices, 18 experts) reflecting on their ow
 - [Expert active-learning instructors notice creating opportunities for generative work significantly more often than novices](experts-notice-generative-work.md) — related
 - [Expert active-learning instructors notice how instructors hold students accountable significantly more often than novices do](experts-notice-student-accountability-more.md) — related
 - [Expert active-learning instructors notice planning for topic-specific student difficulties significantly more often than novices](experts-notice-topic-specific-difficulties.md) — related
+- [Expert teachers do not necessarily outperform novices in noticing; effects depend on domain and cultural context](expert-novice-noticing-mixed-findings.md) — related

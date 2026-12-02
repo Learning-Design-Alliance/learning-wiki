@@ -57,3 +57,4 @@ Cross-sectional survey regression analyses; mindfulness measured with the Chines
 - [In bilingual Tai Chi instruction, teacher support has significant positive direct effects on basic psychological needs, learning motivation, and psychological well-being](teacher-support-direct-effects-embodied-bilingual.md) — related
 - [A key divergence: SDT theorizes need thwarting as an active, independent dimension predicting unique negative outcomes, while HET focuses on positive teaching dimensions](need-thwarting-divergence-het-sdt.md) — related
 - [Mindfulness moderates the positive association between autonomy-supportive teaching and need satisfaction, strengthening it at higher mindfulness](mindfulness-moderates-teaching-need-satisfaction.md) — related
+- [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — related

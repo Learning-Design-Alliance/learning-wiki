@@ -87,3 +87,4 @@ Video-rated ANTS assessment across 40 teams. "Across all four ANTS categories—
 - [Pit-crew training does not improve team non-technical skills as measured by the TEAM tool compared with standard training](pit-crew-team-tool-nontechnical-null.md) — related
 - [HFS added to frontal lessons improves knowledge of ALS algorithms and of team working/early warning scores/communication, but not technical skills](hfs-improves-algorithms-and-teamwork-not-technical-skills.md) — related
 - [Named caps are associated with higher overall performance ratings and teamwork domain scores, but not leadership or task management](named-caps-teamwork-domain-not-leadership.md) — related
+- [Simulation-based team training did not add benefits over classroom-based team training in one randomized controlled trial](simulation-team-training-no-added-benefit.md) — related

@@ -114,3 +114,4 @@ A scoping review of simulation-based education (SBE) for delirium recognition. I
 - [No between-group difference in thyroid examination performance after video access, with both groups performing at a uniformly high standard](no-video-effect-thyroid-examination.md) — related
 - [Peer-assessment engagement during simulation training shows no significant benefit on retention-test performance measured two weeks after the course](peer-assessment-no-retention-benefit-two-weeks.md) — related
 - [Prior ICU experience did not significantly moderate the effect of remote simulation training on knowledge scores](ventsim-subgroup-icu-experience-null.md) — related
+- [Confidence improvements with moulage are widely reported but reach statistical significance in only a minority of studies](moulage-confidence-gains-inconsistent.md) — related

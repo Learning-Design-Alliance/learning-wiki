@@ -45,6 +45,7 @@ The article recommends building scenarios with relevant, problem-centred problem
 ## Related Strategies
 
 - [Increase conflict level and use new triggering topics in scenarios for experienced teachers](raise-conflict-level-scenarios-experienced-teachers.md)
+- [Design case-based learning cases to be relevant, realistic, engaging, and grounded in real-world professional contexts, delivered participatory](ideal-cbl-case-design-characteristics.md)
 
 ## Examples
 -

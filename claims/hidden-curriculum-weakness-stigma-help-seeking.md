@@ -55,3 +55,4 @@ Hidden-curriculum subtheme: reputations were thought to follow trainees between 
 - [IMG trainees face cultural differences, colloquial-language barriers and lack of trust from seniors, and often look to IMG peers for support instead](img-cultural-differences-lack-trust-peer-support.md) — related
 - [Fixed mindset peer cultures are theorized to erode belonging via identity threat, especially for minoritized students](fixed-mindset-peer-culture-identity-threat.md) — related
 - Surgeons who have lost an only eye describe lasting personal responsibility and blame, and perceive a lack of formal support pathways, with lack of time a barrier to seeking help — related
+- [The hidden curriculum — stressful organisational culture, prioritisation of biomedical knowledge, and poor role models — is reported as a cause of medical student empathy decline](hidden-curriculum-empathy-decline.md) — related

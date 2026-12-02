@@ -50,3 +50,5 @@ Random-effects meta-analysis of 2 studies (n=167) comparing mLearning with tradi
 - [mLearning outperforms traditional learning for postintervention skill acquisition (pooled SMD=1.12, moderate-quality evidence)](mlearning-beats-traditional-skills-smd-1-12.md) — related
 - [mLearning modestly improves postintervention attitudes (self-confidence) versus traditional learning (pooled SMD=0.51, low-quality evidence)](mlearning-improves-attitudes-smd-0-51.md) — related
 - [VR shows no difference from traditional learning on postintervention attitude scores, and satisfaction findings are inconclusive](vr-attitude-satisfaction-inconclusive.md) — related
+- [In the blended digital education comparison, attitudes toward skills acquisition were mixed and student satisfaction showed no difference](blended-attitude-mixed-satisfaction-null.md) — related
+- [Patients' satisfaction was slightly higher after traditional small-group discussions than after blended online digital education in one included trial (SMD=–0.43)](patient-satisfaction-favored-traditional-fleetwood.md) — related

@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 152 claims (94 for, 56 mixed, 2 against) · 136 studies (39 causal, 31 review, 27 associational, 13 theoretical, 10 qualitative, 9 quant-synthesis, 7 design), `q1`–`q4` · 19 of 136 report an effect size · 138 claims rest on one study
+> **Evidence** · 153 claims (95 for, 56 mixed, 2 against) · 137 studies (39 causal, 31 review, 27 associational, 13 theoretical, 10 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 19 of 137 report an effect size · 139 claims rest on one study
 
 ## Conditional relationship
 
@@ -233,6 +233,7 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [Perceived fixed-ability and stereotyping messages interacted to lower women's sense of belonging, an effect not found for men](../claims/entity-stereotyping-erode-women-belonging.md) [+W] — attached 2026-11-29 from Good et al. (2012), which proposed "Convey that math ability is malleable to protect stereotyped students' sense of belonging"; tests this page's relationship.
 - [Enactive mastery experiences are the most influential of the four sources of self-efficacy information](../claims/mastery-experiences-most-influential-efficacy-source.md) [+W] — attached 2026-12-01 from Anthony R. Artino Jr (2012), which proposed "Build self-efficacy primarily through authentic mastery experiences rather than verbal persuasion".
 - [Rewarding effort increased post-training hard-task choice relative to performance rewards (near-transfer) but not relative to neutral rewards](../claims/post-training-near-transfer-effort-vs-performance-only.md) [~W] — attached 2026-12-01 from Hause Lin et al. (2024), which proposed "Reward choosing effortful challenges directly rather than rewarding performance, if the goal is to reduce effort-avoidance"; tests this page's relationship.
+- [Competence- and relatedness-supportive behaviors explain incremental variance in basic need satisfaction beyond autonomy support](../claims/competence-relatedness-support-incremental-over-autonomy.md) [+W] — attached 2026-12-02 from Slemp et al. (2024), which proposed "Support all three basic psychological needs from multiple interpersonal sources to foster motivation, well-being, and performance".
 
 ## Objective and learner-valued goal
 

@@ -63,3 +63,4 @@ SEM results section states "the father's educational level and work type appeare
 - [English language learner status, IEP enrollment, parental education, sex, and BMI z-score are associated with math and English achievement in this sample](ell-iep-education-achievement-associations.md) — related
 - [The divorce–GPA heterogeneity by parental education is driven by maternal education, with no significant paternal-education interactions](maternal-education-drives-divorce-gpa-heterogeneity.md) — related
 - [Prior achievement was the only measured predictor of achievement nine weeks after the re-start of school](prior-achievement-only-t3-predictor.md) — related
+- [Adolescent autonomy and relatedness during disagreements with friends predict GPA increases and later academic attainment, per the review's report](peer-disagreement-autonomy-relatedness-predict-achievement.md) — related

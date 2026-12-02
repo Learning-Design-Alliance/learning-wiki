@@ -52,3 +52,4 @@ Meta-analysis of three RCTs (n = 405 across five studies measuring knowledge) co
 - [Digital learning resources show no between-group difference compared with clinical practice guidelines in most studies](dlr-versus-guidelines-no-difference.md) — related
 - [Online training was more effective than written manuals for knowledge (SMD 0.99) but showed no difference for clinical behaviour, at very low evidence quality](online-vs-manual-knowledge-superior.md) — related
 - [Review by Kyaw et al. found VR improved post-intervention knowledge and skill outcomes among health professionals compared to traditional or other digital education](vr-improves-post-intervention-knowledge-skill-health-professionals.md) — related
+- [Professional development for adopting new curricula had a small but significant impact for traditional (non-digital) curricula (ES=+0.12) but not for digital curricula](pd-curricula-adoption-traditional-es-012-not-digital.md) — related

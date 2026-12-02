@@ -44,6 +44,7 @@ The article argues that motivation research is plagued by jingle fallacies (one 
 
 - [Use consensus processes, editorial strategies, and institutional policies to make theory integration impactful](consensus-processes-editorial-institutional-support-integration.md)
 - [Supplement self-report questionnaires with process-oriented and online measures of motivation during learning](alternatives-to-self-reports-motivation-measurement.md)
+- [Future research should focus on the noticing–knowledge–beliefs interplay, expertise characteristics, and clear terminology to reduce the jingle-jangle fallacy](future-noticing-research-interplay-terminology-strategy.md)
 
 ## Examples
 -

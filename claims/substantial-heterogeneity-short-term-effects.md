@@ -60,3 +60,4 @@ Heterogeneity assessment across the pooled short-term effect sizes in the review
 - Meta-regression finds no significant moderator of the ECE effect, leaving heterogeneity sources unexplained — related
 - [Class size and disciplinary domain do not significantly moderate POGIL's achievement effect, leaving residual heterogeneity unexplained](pogil-achievement-moderators-nonsignificant.md) — a narrower finding that bears on this claim
 - [Class-level residual variance remains high after adjustment, indicating substantial unobserved class-level factors](residual-class-variance-high-after-adjustment.md) — related
+- [Effect sizes show substantial unexplained heterogeneity in both synergy and augmentation](human-ai-synergy-effect-heterogeneity-high.md) — related

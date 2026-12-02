@@ -55,3 +55,4 @@ Meta-analysis of 26 experimental studies (n = 36 comparisons) from 1988–2010 w
 - [Cooperative learning has a medium positive effect on mathematics achievement in Turkey (average ES = 0.840, random-effects model)](cooperative-learning-medium-positive-math-effect-turkey.md) — possibly the same claim (merge candidate)
 - [Flipped classrooms in higher education show a medium overall positive effect on student outcomes compared with traditional lecture-based classrooms](flipped-classroom-medium-overall-effect-higher-education.md) — related
 - [Technological approaches integrating video and computer resources with teaching and cooperative learning show positive outcomes (ES=+0.42 in 6 studies)](technology-approaches-positive-outcomes.md) — related
+- [Professional development for classroom organization and management (e.g., cooperative learning) shows positive outcomes in elementary mathematics (ES=+0.19)](pd-classroom-organization-elementary-math-es-019.md) — related

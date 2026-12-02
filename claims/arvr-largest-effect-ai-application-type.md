@@ -54,3 +54,4 @@ Subgroup analysis of AI application types (AR/VR k = 8, ITS k = 61, games k = 23
 - [ITS produce significant positive effects at all grade levels and in almost all subject domains evaluated, with exceptions such as chemistry](its-effects-across-grades-subjects-prior-knowledge.md) — related
 - [Personalized learning models combining classroom use with student-centered pedagogies (Model C) exert larger effects than fully automated platforms (Model A)](hybrid-learning-models-outperform-fully-automated.md) — related
 - [Worked-example effects in a 3D role-playing game for chemical formulas: significant on knowledge comprehension, marginal on knowledge application](worked-example-effect-3d-game-chemical-formulas.md) — related
+- [Game type moderates the effect of game-based learning on cognitive development, with puzzle games showing a larger effect than other game types](puzzle-games-larger-cognitive-effect-moderator.md) — related

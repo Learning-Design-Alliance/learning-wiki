@@ -54,3 +54,4 @@ Same combined elastic net approach using personality facets instead of traits; "
 - [Gaze patterns during intelligence test completion are unrelated to Big Five personality traits, though several facets are linked to gaze](gaze-patterns-unrelated-to-big-five-traits.md) — related
 - [Facet-level personality measures explain more than twice the variance of trait-level measures in intelligence test scores (7.67% vs 3.18%)](personality-facets-explain-more-variance-than-traits.md) — related
 - [Behavioral (gaze) data outperformed Big Five questionnaire data in predicting intelligence test performance, but the article cautions against dismissing self-report measures](behavioral-data-outperformed-questionnaire-data.md) — related
+- [Type of intelligence moderates the intelligence–performance relationship, explaining 35% of variance, with general and implicit intelligence significant](intelligence-type-moderator-35-percent.md) — related

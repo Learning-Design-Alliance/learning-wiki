@@ -51,3 +51,4 @@ Moderator analysis of intervention duration across the 32 included studies (dura
 - [Students with lower prior metacognitive awareness were less likely to sustain use of the tool](lower-metacognition-less-sustained-tool-use.md) — related
 - [Shorter flipped interventions (1–10 weeks) yield larger effects than longer interventions (over 10 weeks)](shorter-flipped-intervention-larger-effect.md) — related
 - [Shorter interventions (15 hours or less) show significantly larger mean effects than interventions of 26 hours or more](shorter-interventions-larger-effects.md) — related
+- [Game duration moderates the effect of game-based learning on motivation, with longer game sessions showing a larger effect than shorter sessions](longer-game-sessions-larger-motivation-effect.md) — reports the opposite

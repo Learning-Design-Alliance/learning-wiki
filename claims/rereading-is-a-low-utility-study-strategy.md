@@ -121,3 +121,4 @@ Undergraduates read educational texts (textbook chapters or a Scientific America
 - [Educational booklets may affect knowledge but are limited for changing practice because learners are passive and reading is uncontrolled](booklet-limits-for-practice-change.md) — related
 - [Students completing more review quizzes than the graded goal continue to improve in accuracy while normal-studiers plateau beyond the 50-question mark](geas-super-studiers-continue-improving.md) — related
 - [Class slides (both types), old exams, and homework problems rate above the overall helpfulness rating of 3.44 while rereading the textbook and reading quizzes rate below it](study-method-helpfulness-groups-ohr-344.md) — related
+- [Free-recall retrieval practice outperformed rereading and note-taking after one week in the single reviewed classroom study](free-recall-benefits-classroom-single-study.md) — related

@@ -68,3 +68,4 @@ Within-instrument homogeneity tests in the same subgroup analysis; most instrume
 - [The EI–AP association varies by academic performance measure, with GPA the most used (Z = 0.28, K = 30) and WAEC the largest (Z = 0.74, K = 1)](ap-measure-variation-ei-association.md) — related
 - [Effect sizes for the EI–AP association are highly heterogeneous across studies (I2 = 96%, Q = 1,206.16)](ei-ap-association-high-heterogeneity.md) — related
 - [Emotional intelligence is significantly, low-to-moderately associated with academic performance in secondary education (Z = 0.26)](ei-academic-performance-meta-association-z026.md) — a broader claim this one bears on
+- [Heterogeneity across studies in the EI-academic performance meta-analysis was significantly high](high-heterogeneity-ei-performance-meta-analysis.md) — related

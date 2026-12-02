@@ -69,3 +69,4 @@ The same Spearman analysis found study workload negatively and significantly ass
 - [Academic stress negatively predicts academic achievement among medical master's students](academic-stress-negative-predictor-medical-postgraduates.md) — a broader claim this one bears on
 - [Perceived stress is negatively related to academic performance among Chinese LGBTQ+ college students](perceived-stress-negative-academic-performance-lgbtq.md) — a broader claim this one bears on
 - [Increased perceived stress correlated negatively with results in the most challenging exam, physiology](stress-inversely-related-physiology-exam.md) — a narrower finding that bears on this claim
+- [Childhood stress is inversely related to academic achievement, with learning strategies and motivation buffering its effects, per the review's report](childhood-stress-negatively-related-to-achievement.md) — a narrower finding that bears on this claim

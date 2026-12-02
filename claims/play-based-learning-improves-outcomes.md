@@ -108,3 +108,4 @@ This systematic review searched for studies (1977–2020) comparing guided play 
 - [Mean effect sizes of technology-enhanced mathematics learning vary by didactical functionality from small to medium, with the largest variation for developing conceptual understanding](effect-sizes-vary-by-didactical-functionality-math.md) — related
 - Learning by designing an educational location-based game produced greater knowledge acquisition than learning by playing one, with significant effects on five of nine knowledge questions — related
 - [Preschool children needed guidance to create and understand user profiles in the serious-game app](preschool-children-profile-concept-not-assimilated.md) — a narrower finding that bears on this claim
+- [Game-based learning shows significant positive pooled effects on cognitive, social, emotional, motivation, and engagement outcomes in early childhood education](gbl-moderate-effects-early-childhood-five-outcomes.md) — related

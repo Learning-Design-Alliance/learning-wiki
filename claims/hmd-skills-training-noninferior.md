@@ -54,3 +54,7 @@ In the review's skills synthesis, Huber et al compared laparoscopic skills learn
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related
 - [Immersive reality training produced higher knowledge and skill scores than conventional training in dental studies](ir-improves-dental-knowledge-skill-scores.md) — related
 - [Evidence on HMDs in medical education comes overwhelmingly from high-income countries](hmd-evidence-scarce-in-lmics.md) — related
+- [Effects of ExR-HMD training on trainee self-confidence are mixed: two studies found significant increases while four found no superiority over traditional methods](exr-hmd-confidence-outcomes-mixed.md) — related
+- [Knowledge outcomes of ExR-HMD training are mixed: seven studies reported improved knowledge acquisition while five found no significant superiority and one found traditional teaching more effective](exr-hmd-knowledge-outcomes-mixed.md) — related
+- [In surgical education studies, ExR-HMD training was superior or at least advantageous in one skill aspect compared to traditional methods in 21 of 24 skills-assessment studies](exr-hmd-skills-superior-21-of-24.md) — a narrower finding that bears on this claim
+- [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — related

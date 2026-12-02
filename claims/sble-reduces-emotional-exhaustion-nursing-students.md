@@ -53,3 +53,4 @@ Paired t-test in the intervention group (n = 133) of the experimental study, com
 - [Simulation-based learning experiences are being used to teach palliative and end-of-life communication skills to nursing students and clinicians](sble-teach-palliative-eol-communication-nursing.md) — related
 - [Emotional exhaustion and depersonalization show no significant bivariate correlation with patient safety competency](burnout-dimensions-null-bivariate-psc.md) — related
 - [Pre-post evaluations in reviewed SBLE studies report significant gains in EOL knowledge and attitudes, but not uniformly across studies](pre-post-sble-gains-mixed.md) — related
+- [Interventions to reduce burnout are effective in reducing total burnout in students (g+ = 0.90)](interventions-reduce-total-student-burnout.md) — a broader claim this one bears on

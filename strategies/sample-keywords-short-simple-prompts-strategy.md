@@ -49,6 +49,7 @@ During the pilot, observations revealed that students had difficulty asking ques
 - [Encouraging Students to Ask for Help](encouraging_students_to_ask_for_help.md)
 - [Apply real-time question detection to provide feedback on questioning across lesson phases](real-time-questioning-feedback-adaptive-teaching.md)
 - [Provide an optional AI-usage prompt template that requests step-by-step method guidance instead of finished code](ai-usage-guidance-prompt-template.md)
+- [Seven-step amalgamated prompt engineering procedure for teaching and applying GenAI in coursework](seven-step-prompt-engineering-procedure.md)
 
 ## Examples
 -

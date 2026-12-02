@@ -68,3 +68,5 @@ Authors' discussion of the intervention results: learners of both grades proved 
 - [Elementary school-aged children especially struggle with word problems requiring realistic considerations or multiple operations, containing lexical inconsistency, or with the unknown in the first position](hardest-word-problem-characteristics-elementary.md) — related
 - [Number of operations is the numerical task characteristic associated with elementary schoolers' word problem-solving, with multi-step problems harder than single-step](number-of-operations-associated-word-problem-solving.md) — related
 - [More complex (versus simple) math performance measures are associated with larger metacognition–math effect sizes](complex-math-measures-larger-effects.md) — a broader claim this one bears on
+- [Lexical inconsistency between verbal cues and the required operation increases word problem errors and response times, especially in children](lexical-consistency-effect-word-problems.md) — related
+- [Order-consistent wording and simpler question placement improve word problem performance](order-consistent-wp-better-performance.md) — related

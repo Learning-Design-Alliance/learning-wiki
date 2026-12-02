@@ -79,3 +79,4 @@ Theme 3 (professional identity) of the qualitative analysis. Students reported s
 - [Patients who underwent the Practical Life Room intervention reported feeling more prepared and confident to execute activities of daily living](patient-reports-better-prepared-after-intervention.md) — related
 - [A committed professional subgroup inspired less-motivated colleagues and triggered self-efficacy through shared learning spaces](committed-subgroup-inspires-colleagues.md) — related
 - [SPs feel well prepared for their first student teaching assignment but fear privacy invasion and inauthentic examination situations](sp-dre-assignment-privacy-authenticity-fears.md) — related
+- [Clinical simulation allows student nurses to gain self-confidence to perform community work](simulation-confidence-community-work.md) — related

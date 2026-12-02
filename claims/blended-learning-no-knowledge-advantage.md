@@ -52,3 +52,5 @@ Random-effects meta-analysis of 6 studies (n=345) comparing blended learning (mL
 - [DPBL shows little or no difference from traditional PBL in postintervention knowledge outcomes](dpbl-knowledge-equivalent-traditional-pbl.md) — related
 - [mLearning outperforms traditional learning for postintervention skill acquisition (pooled SMD=1.12, moderate-quality evidence)](mlearning-beats-traditional-skills-smd-1-12.md) — related
 - [DPBL may slightly improve postintervention skills compared with traditional PBL](dpbl-skills-versus-traditional-pbl.md) — related
+- [Blended online digital education showed no statistically significant difference from traditional learning in postintervention knowledge (pooled SMD=0.18)](blended-online-de-knowledge-null-smd-018.md) — possibly the same claim (merge candidate)
+- [Patients' satisfaction was slightly higher after traditional small-group discussions than after blended online digital education in one included trial (SMD=–0.43)](patient-satisfaction-favored-traditional-fleetwood.md) — related

@@ -50,3 +50,4 @@ Random-effects meta-analysis of 2 studies (n=167) comparing mLearning with tradi
 - [mLearning outperforms traditional learning for postintervention skill acquisition (pooled SMD=1.12, moderate-quality evidence)](mlearning-beats-traditional-skills-smd-1-12.md) — related
 - [No significant difference in learner satisfaction between mLearning and traditional learning (pooled SMD=0.39, very low-quality evidence)](mlearning-satisfaction-no-difference.md) — related
 - [Cost-effectiveness evidence for mLearning is conflicting: one study favored traditional learning, another favored mLearning](mlearning-cost-effectiveness-conflicting.md) — related
+- [In the blended digital education comparison, attitudes toward skills acquisition were mixed and student satisfaction showed no difference](blended-attitude-mixed-satisfaction-null.md) — related

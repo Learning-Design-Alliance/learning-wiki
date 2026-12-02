@@ -48,3 +48,4 @@ Mann-Whitney U comparison of the Satisfaction with Current Learning subscale in 
 - [3D game-based simulation produces no significant difference in vital signs academic achievement compared with traditional instruction (d = 0.02)](3d-game-simulation-no-achievement-difference-vital-signs.md) — related
 - [Both instructional methods yield high descriptive satisfaction and self-confidence scores](both-methods-high-satisfaction-confidence-descriptive.md) — related
 - [High-fidelity simulation yields higher student satisfaction and self-confidence in learning than low-fidelity models](hfs-3d-printer-moulage-higher-satisfaction-selfconfidence.md) — reports the opposite
+- [Moulage produces statistically significant higher learner satisfaction than comparator scenarios in simulation-based education](moulage-higher-learner-satisfaction-vs-comparator.md) — reports the opposite

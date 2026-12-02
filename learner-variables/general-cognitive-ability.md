@@ -13,7 +13,7 @@ generated:
 # General Cognitive Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 254 claims (160 show a difference, 54 mixed, 40 no difference) · 171 studies (69 associational, 58 causal, 21 quant-synthesis, 15 review, 4 design, 4 theoretical), `q1`–`q4` · 42 of 171 report an effect size · 251 claims rest on one study
+> **Evidence** · 256 claims (162 show a difference, 54 mixed, 40 no difference) · 172 studies (69 associational, 58 causal, 22 quant-synthesis, 15 review, 4 design, 4 theoretical), `q1`–`q4` · 42 of 172 report an effect size · 253 claims rest on one study
 
 ## Description
 General cognitive ability is what intelligence and reasoning tests measure: fluid reasoning, crystallised knowledge and processing speed. It is a strong predictor of achievement, and research uses it as a covariate and as a moderator: some designs, such as highly structured instruction, help lower-ability learners more, while discovery-based designs can favour higher-ability learners (aptitude-treatment interactions). It overlaps with [prior knowledge](prior-knowledge.md) and [working memory](working-memory.md), and studies often cannot separate them.
@@ -310,6 +310,8 @@ General cognitive ability is what intelligence and reasoning tests measure: flui
 - [The review reports that differentiated instruction improves academic performance and engagement, particularly among high-achieving and gifted students](../claims/differentiated-instruction-improves-outcomes-review.md) [+M] — an instructional effect differs with it
 - [Physically active lessons show no effect on cognitive outcomes (fluid intelligence and executive functions)](../claims/active-lessons-no-effect-cognition.md) [-W] — measured as an outcome of the instruction studied
 - [N-back training produces very small transfer effects to fluid intelligence and cognitive control tasks](../claims/nback-training-very-small-far-transfer-gf-control.md) [-M] — measured as an outcome of the instruction studied
+- [Implicit intelligence predicts academic achievement better than global intelligence, supporting belief-focused interventions](../claims/implicit-intelligence-beats-global.md) [+M] — learners who differ on it differ in outcomes
+- [Type of intelligence moderates the intelligence–performance relationship, explaining 35% of variance, with general and implicit intelligence significant](../claims/intelligence-type-moderator-35-percent.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does a learner's general cognitive ability predict how well they achieve, and how much of achievement does it explain?* [Secondary academic performance is predicted by cognitive ability more strongly than by curiosity](../claims/cognitive-ability-predicts-secondary-gpa-more-than-curiosity.md) [+M]

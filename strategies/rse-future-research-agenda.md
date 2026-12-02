@@ -47,6 +47,7 @@ The review's forward-looking agenda for the field: "Future research should seek 
 - [Research agenda: standardize reporting, run comparative efficacy studies, and track longitudinal transfer to clinical practice](competency-simulation-research-agenda-reporting-transfer.md)
 - [Adopt consistent PAL terminology based on the six proposed groupings and expand MeSH terms](consistent-pal-terminology-mesh-expansion-strategy.md)
 - [Report control-condition context fully and adapt comparative methods to information completeness](report-control-context-recommendations.md)
+- [Future research should focus on the noticing–knowledge–beliefs interplay, expertise characteristics, and clear terminology to reduce the jingle-jangle fallacy](future-noticing-research-interplay-terminology-strategy.md)
 
 ## Examples
 -

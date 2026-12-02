@@ -73,3 +73,4 @@ The review reports that Pulijala et al, studying the impact of VR surgery on the
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Most studies of XR head-mounted devices in medical education find HMD-based interventions effective](hmd-interventions-found-effective-majority.md) — a broader claim this one bears on
 - [Training with AR- and VR-based HMDs is perceived as salient, motivating, and engaging](hmd-training-perceived-motivating-engaging.md) — a broader claim this one bears on
+- [Effects of ExR-HMD training on trainee self-confidence are mixed: two studies found significant increases while four found no superiority over traditional methods](exr-hmd-confidence-outcomes-mixed.md) — related

@@ -70,3 +70,4 @@ Publication-bias analyses using multilevel Egger's regression and power-enhanced
 - Publication bias tests found no statistically significant evidence of publication bias — related
 - [Publication bias is present in the flipped classroom meta-analysis evidence base](publication-bias-flipped-classroom-meta-analysis.md) — related
 - Funnel plots suggest potential publication bias across the meta-analysis outcomes — related
+- [Estimated effects of game-based learning on motivation and engagement are sensitive to study duration and sample size](motivation-engagement-effects-sensitive-study-characteristics.md) — possibly the same claim (merge candidate)

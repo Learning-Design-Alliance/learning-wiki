@@ -43,7 +43,8 @@ The article recommends that in the planning phase, instructors first review lear
 - [MICMAC analysis identifies learner analysis and institutional support as key driving factors with high driving power and low dependence](../claims/micmac-driving-factors-learner-analysis.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use effective curriculum design and MOOC-based blending to increase engagement in blended learning programs](curriculum-design-and-moocs-increase-blended-engagement.md)
 
 ## Examples
 -

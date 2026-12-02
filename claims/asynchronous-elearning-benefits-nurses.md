@@ -60,3 +60,4 @@ Conventional content analysis (Hsieh and Shannon method) of the 60 included arti
 - [Students held mixed attitudes toward asynchronous learning but overwhelmingly valued its flexibility](mixed-attitudes-asynchronous-flexibility.md) — a narrower finding that bears on this claim
 - [Tutors and students identified advantages of the fully online format, including participation from across Africa, cost-effectiveness and learning at one's own time and pace](online-ebm-module-advantages-global-access-flexibility.md) — related
 - [Students most valued the realistic experimental interface, interactive parameter adjustment, and self-paced learning flexibility](openphys-most-valued-features.md) — a narrower finding that bears on this claim
+- [Digital education carries stated potential advantages and disadvantages for health professions education](dhec-potential-advantages-disadvantages-digital-education.md) — a broader claim this one bears on

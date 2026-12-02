@@ -50,3 +50,4 @@ Cluster-randomized controlled trial in 12 Danish schools with 505 children (mean
 - [An 8-week basketball mathematics intervention improves fraction performance more than control conditions in 11–13-year-olds](basketball-mathematics-improves-fraction-performance.md) — related
 - [A nine-month school-based physical activity intervention improved numeracy performance in 14-year-old adolescents compared with controls, with very small to small effect sizes](scim-pa-intervention-improved-numeracy-adolescents.md) — related
 - [Integrating task-relevant physical activity into academic lessons improves achievement and health outcomes](integrated-pa-lessons-improve-achievement.md) — a broader claim this one bears on
+- [Task-relevant physical activity integrated into math teaching increased math achievement (review reports Have et al., 2018)](task-relevant-activity-math-achievement-gain.md) — possibly the same claim (merge candidate)

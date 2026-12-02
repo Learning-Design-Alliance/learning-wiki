@@ -63,6 +63,7 @@ The article recommends integrating AI simulated patients into undergraduate curr
 - [Use repeatable virtual standardized patient practice with real-time feedback as a low-cost supplement to bedside and standardized patient teaching](vsp-repeatable-practice-strategy.md)
 - [Use a virtual-clinic-plus-eBook model for independent learning about rare diseases lacking patient contact](virtual-clinic-ebook-rare-disease-strategy.md)
 - [Use virtual patient tools to complement face-to-face teaching, especially when face-to-face opportunities are limited](vp-complement-face-to-face-teaching-strategy.md)
+- [Use VS as a supplement to, not a replacement for, hands-on clinical practice, and keep VS learning voluntary](vs-supplement-not-replacement-voluntary.md)
 
 ## Examples
 -

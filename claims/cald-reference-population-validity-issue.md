@@ -50,3 +50,4 @@ The article narrates, citing a study it references, an example in which non-CALD
 - [AI systems are non-neutral socio-technical artifacts embedding cultural assumptions and power relations](ai-non-neutral-embeds-power-relations.md) — a broader claim this one bears on
 - [CALD students negotiate cultural differences in Australian simulation norms while drawing on cultural background as a strength](cald-cultural-identity-negotiation-sbl.md) — related
 - [A 2024 systematic review identified 22 studies validating 16 AI literacy scales, most of them self-report rather than performance-based](review-22-studies-16-ai-literacy-scales.md) — related
+- [Measurement of agentic and sociocultural dimensions of engagement in HPE remains limited, and engagement-as-partners is under-measured](agentic-sociocultural-measurement-limited.md) — related

@@ -51,3 +51,4 @@ Observational comparison of demographic and educational profiles in the UKMED 20
 - [Lower starting age, higher GAMSAT score, and BME ethnicity independently predict successful completion of medical school among graduate entrants](gamsat-age-bme-predict-completion.md) — related
 - [Female sex, white ethnicity, and higher UKCAT scores are significant predictors of FPAS SJT score among graduate entrants](sex-ethnicity-ukcat-predict-sjt.md) — related
 - [Students from independent schools enter medical school with significantly higher pre-entry test scores than state-funded school students](independent-school-students-higher-pre-entry-scores.md) — related
+- [US and Canadian graduate-entry students did not report that life experience and personal maturation impacted their ability to empathise, a noted source of heterogeneity](graduate-entry-life-experience-heterogeneity.md) — related

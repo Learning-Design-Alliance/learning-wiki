@@ -47,3 +47,5 @@ The review's own meta-analysis of retrospective before-and-after studies: 10 stu
 ## Related Claims
 - [Restricted work hours show mixed-to-neutral effects on surgical residents' operating room experience, with reduced resident case coverage](duty-hour-restrictions-mixed-or-experience.md) — related
 - [Surgical faculty perceptions of work hour restrictions are consistently negative, including reduced trust and confidence in restricted-hour graduates](faculty-perceptions-negative-duty-hours.md) — related
+- [RDH restrictions show a non-significant trend toward increased surgical patient mortality in the post-restriction epoch](rdh-trend-increased-mortality-not-significant.md) — possibly the same claim (merge candidate)
+- [The 80-hour workweek improved resident wellness, but 16-hour duty maximums showed little improvement or negative effects on wellness](rdh-wellness-80-hour-gain-16-hour-flat.md) — related

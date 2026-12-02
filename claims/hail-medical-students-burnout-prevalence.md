@@ -51,3 +51,4 @@ A cross-sectional survey of 218 medical students (response rate 53.8%) at Hail M
 - [Female medical students face almost double the risk of high emotional exhaustion compared to male students](female-medical-students-emotional-exhaustion-risk.md) — related
 - [High burnout is more prevalent in later (clinical) academic years than in the second preclinical year](burnout-higher-in-clinical-years.md) — related
 - [Digitally mediated learning is associated with academic burnout reported by over 75% of surveyed university students and emotional exhaustion reported by nearly 70% of surveyed teachers](digital-learning-burnout-students-faculty-survey-percentages.md) — related
+- [Interventions show no significant effects on exhaustion, cynicism, or reduced efficacy in students](interventions-nonsignificant-burnout-symptoms.md) — related

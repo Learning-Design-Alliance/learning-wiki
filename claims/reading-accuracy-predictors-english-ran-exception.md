@@ -74,3 +74,4 @@ In the same regression models "phonological awareness accounted for more varianc
 - [Cognitive predictors explained more spelling variance in English (34.7%) than in the other orthographies (8.9 to 16.2%), and English was the only orthography where RAN made a significant and highest contribution to spelling](spelling-predictors-english-outlier-beyond-grade-2.md) — related
 - [Intervention effects on comprehension and regulation accuracy do not differ by home language (English vs other)](no-home-language-differences-metacomprehension.md) — related
 - [Endophenotypes explain roughly 3–17% of variance in decoding and comprehension, with PA best for decoding and RAN best for comprehension](endophenotypes-variance-reading-skills-correlations.md) — related
+- [Intervention type accounts for only a small proportion of the variance in read-aloud outcomes](read-alouds-intervention-type-small-variance.md) — related

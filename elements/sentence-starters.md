@@ -13,7 +13,7 @@ generated:
 # Sentence Starters
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 13 studies (4 causal, 4 review, 3 quant-synthesis, 2 qualitative), `q1`–`q4` · 2 of 13 report an effect size · 2 claims rest on one study
+> **Evidence** · 7 claims (5 for, 1 mixed, 1 against) · 14 studies (5 review, 4 causal, 3 quant-synthesis, 2 qualitative), `q1`–`q4` · 2 of 14 report an effect size · 3 claims rest on one study
 
 ## Description
 Sentence starters are partial openings — "The evidence suggests that…", "One difference between X and Y is…", "I disagree because…" — that learners complete when speaking or writing. They function as a linguistic scaffold: the rhetorical and syntactic structure is supplied, so working memory and attention can go to the ideas being expressed.
@@ -54,6 +54,7 @@ Sentence starters lower the barrier to productive academic language, particularl
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [In the Montebello blended science-language program, sentence frames limited student responses and teachers raised their expectations of English learners](../claims/montebello-program-teacher-insights.md) [-W]
+- [Sentence-opener structured interfaces let a system understand the basic flow of collaborative dialog without natural language parsers](../claims/sentence-openers-dialog-understanding.md) [+W] — attached 2026-12-02 from Patrick Jermann et al. (2001), which proposed "Group Leader: finite state machine coaching over sentence-opener conversation acts".
 
 ## Related Elements
 - [Articulation](articulation.md) — starters are a support for the articulation they are meant to elicit

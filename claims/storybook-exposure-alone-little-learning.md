@@ -53,3 +53,4 @@ Exposure-only comparison condition in the cluster randomized trial; comparison c
 - [Vocabulary learning under embedded instruction declined over the course of the school year](vocabulary-learning-decline-over-units.md) — related
 - [Technology-enhanced stories show no significant additional effect on receptive vocabulary compared with traditional storybook reading](technology-stories-no-receptive-vocabulary-effect.md) — related
 - [Story Friends treatment participants had greater vocabulary gains than comparison participants on unit tests, with large effect sizes](story-friends-large-vocabulary-gains.md) — related
+- [Playful active lessons improved preschoolers' vocabulary and narrative comprehension (review reports Cámara-Martínez et al., 2022)](active-lessons-preschool-vocabulary-comprehension.md) — related

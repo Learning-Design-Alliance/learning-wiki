@@ -50,6 +50,8 @@ The article recommends that research on SR in education move beyond single-tradi
 - [Use log data from digital assessment to reconstruct solution processes and identify validity threats, disengagement, and technical obstacles](log-data-reconstruct-solution-processes-validity-threats.md)
 - [Methodological agenda for CCLT-inspired CSCL research: new cognitive load measures, multilevel analysis, temporality, and broader methodologies](cclt-methodological-agenda.md)
 - [Integrate server-log network analysis with other methodological approaches to capture student learning strategies](integrate-log-network-analysis-with-other-methods.md)
+- [Combine vertical and horizontal approaches into integrated analyses that temporally align multimodal data streams, using AI-based methods and human-AI synergies](align-multimodal-streams-integrated-srl-analysis.md)
+- [Future SRL chatbots should elicit evolving internal conditions and incorporate digital trace-data alongside self-reports](chatbot-trace-data-internal-conditions-strategy.md)
 
 ## Examples
 -

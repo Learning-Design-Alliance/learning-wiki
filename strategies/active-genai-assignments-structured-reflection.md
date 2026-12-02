@@ -64,6 +64,7 @@ The review recommends that educators craft assignments incorporating generative 
 - [Design GenAI-integrated tasks that cast the tool as an object of critique rather than a solution generator](genai-as-critique-object-task-design.md)
 - [Treat AI-generated solutions as worked-example-like objects for analysis that students reconstruct, question, and test](ai-solutions-as-objects-for-analysis.md)
 - [Accompany GAI-supported collaborative problem-solving with explicit scaffolds prompting students to examine, compare, and justify AI-generated evidence](scaffold-critical-evaluation-of-gai-outputs.md)
+- [Structured ChatGPT-integrated writing lessons with collaborative analysis of AI output](chatgpt-collaborative-lesson-strategy.md)
 
 ## Examples
 -

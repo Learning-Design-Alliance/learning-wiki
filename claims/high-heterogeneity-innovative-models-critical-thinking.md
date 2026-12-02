@@ -73,3 +73,4 @@ Heterogeneity test of the 19 coded studies using Q and I² statistics with a 95%
 - [High heterogeneity (I-squared = 100.0%) across reconfigured teaching strategy effect sizes indicates substantial variation](high-heterogeneity-teaching-strategies.md) — related
 - [Individual FCI learning gains were highly heterogeneous across students, for both intervention-related and non-intervention items](heterogeneous-individual-fci-gains-comics-intervention.md) — related
 - [Effects of flipped language classrooms are heterogeneous across studies, with substantial between-study variability](flipped-language-classroom-effect-heterogeneity.md) — a broader claim this one bears on
+- [Effect sizes show substantial unexplained heterogeneity in both synergy and augmentation](human-ai-synergy-effect-heterogeneity-high.md) — related

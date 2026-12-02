@@ -91,3 +91,4 @@ Physics 2 regressions (N = 78 in average models): self-efficacy β = 0.24* in Mo
 - [Including test anxiety or self-efficacy in regression models eliminates the significant gender difference in Physics 1 high-stakes scores](motivational-constructs-account-for-gender-exam-gap.md) — related
 - [Men report higher physics self-efficacy and lower test anxiety than women in bioscience-track physics courses, with large gender differences in Physics 1](gender-gaps-self-efficacy-test-anxiety-bioscience-physics.md) — related
 - [Self-efficacy positively and test anxiety negatively predicted classroom grades, while test anxiety positively predicted cognitive strategy use but negatively predicted regulatory strategy use](self-efficacy-and-test-anxiety-predict-performance.md) — related
+- [Gender gaps in high-stakes exam scores are not statistically significant after controlling for test anxiety and self-efficacy](test-anxiety-mediates-exam-gender-gaps.md) — related

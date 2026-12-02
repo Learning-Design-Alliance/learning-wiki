@@ -72,3 +72,4 @@ Meta-regression of meta-analytic correlations on the proportion of males in each
 - [Competence need satisfaction is the strongest psychological-need predictor of students' self-determined motivation types](competence-strongest-need-predictor-student-motivation.md) — related
 - [Autonomy-supportive supervision benefits are strengthened, not diminished, by clear direction](autonomy-support-and-structure-complementary.md) — related
 - [Participant age negatively moderates the achievement-to-motivation effect (smaller effects in older samples) but does not moderate the motivation-to-achievement effect](age-moderates-achievement-motivation.md) — related
+- [Cultural individualism moderates need-support effects in opposite directions for autonomy and relatedness support](individualism-moderates-autonomy-relatedness-support.md) — related

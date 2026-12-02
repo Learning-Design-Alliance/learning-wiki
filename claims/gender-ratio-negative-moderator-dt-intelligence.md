@@ -52,3 +52,4 @@ Meta-regression of coded gender ratio on transformed intelligence–DT correlati
 - [Intelligence and divergent thinking show a small-to-moderate positive correlation of r = .25 after attenuation correction](intelligence-dt-overall-r-25.md) — related
 - [The intelligence–DT correlation does not differ across intelligence facets g, gf, and gc](intelligence-facet-does-not-moderate-dt-link.md) — related
 - [Average sample age is positively associated with the intelligence–DT correlation](sample-age-positive-moderator-dt-intelligence.md) — related
+- [Age, gender, type of performance and geographical distribution do not significantly moderate the intelligence–performance relationship](null-moderators-age-gender-performance-geography.md) — related

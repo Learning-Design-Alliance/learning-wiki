@@ -54,3 +54,4 @@ Fixed-effects meta-analysis of four randomized controlled trials measuring learn
 - [Integrated model raises satisfaction, clinical thinking, practical skill self-ratings and engagement, with no difference in resource utilization](microskills-cptm-questionnaire-engagement.md) — related
 - [VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](vr-no-advantage-nursing-skills.md) — related
 - [VR education shows no overall difference in participants' satisfaction compared with controls, with high heterogeneity and one study favouring VR](vr-satisfaction-no-difference-heterogeneous.md) — reports the opposite
+- [VR medical education significantly improves learner satisfaction (g = 1.16)](vr-education-improves-satisfaction.md) — a broader claim this one bears on

@@ -1,0 +1,51 @@
+---
+type: claim
+title: Annual academic growth varies considerably across domains, grade levels, and school types in Germany, implying the same intervention effect would be judged differently by target outcome and population
+description: Annual academic growth varies considerably across domains, grade levels, and school types in Germany, implying the same intervention effect would be judged differently by target outcome and population
+id: german-growth-benchmark-heterogeneity
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-02
+evidence_strength: moderate
+newest_evidence: 2023
+recheck_by: 2028
+sources:
+  - id: brunner-2023
+    resource: "https://osf.io/x4erk/"
+    title: "Brunner, M., Stallasch, S. E., & Lüdtke, O. (2023). Empirical Benchmarks to Interpret Intervention Effects on Student Achievement in Elementary and Secondary School: Meta-Analytic Results from Germany. Journal of Research on Educational Effectiveness. https://osf.io/x4erk/"
+    author: "Brunner, M., Stallasch, S. E., & Lüdtke, O."
+    q: 3
+    i: "?"
+    kind: quant-synthesis
+    rigour: 3
+---
+
+# Annual academic growth varies considerably across domains, grade levels, and school types in Germany, implying the same intervention effect would be judged differently by target outcome and population
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2028: baselines and conditions change
+
+## Subclaims
+`q3 i?` Heterogeneity of growth effect sizes is substantial; for Grade 8 to 9 gains the standard deviation of true effect sizes was 0.16 (I2 = 99%) with a 95% prediction interval from 0.11 to 0.55. [→ Brunner 2023](#brunner-2023)
+
+## Evidence
+
+### Brunner 2023
+
+Brunner, M., Stallasch, S. E., & Lüdtke, O. (2023). Empirical Benchmarks to Interpret Intervention Effects on Student Achievement in Elementary and Secondary School: Meta-Analytic Results from Germany. Journal of Research on Educational Effectiveness. https://osf.io/x4erk/
+
+`q3 · i?` · `quant-synthesis · r3`
+
+Random-effects meta-analysis within the two-stage IPD strategy for German longitudinal probability samples. The article reports heterogeneity statistics for Grade 8 to 9 growth: "the standard deviation of the true effect sizes around the meta-analytic average ... was 0.16 (I2 = 99%)". These are heterogeneity statistics, not a standardized effect size for the finding, so impact is coded i? (no magnitude reported; not a null effect).
+
+> "For example, the standard deviation of the true effect sizes around the meta-analytic average for average learning gains from Grade 8 to 9 was 0.16 (I2 = 99%) with a 95% PI ranging from ESGrowth =  0.11 to ESGrowth = 0.55."
+
+## Discussion
+
+
+## Related Claims
+- [Annual mathematics learning gains from Kindergarten to Grade 1 in Germany are considerably larger (ESGrowth = 1.16) than from Grade 1 to 2 (ESGrowth = 0.68)](german-math-gains-kindergarten-grade1-largest.md) — a narrower finding that bears on this claim
+- [Design parameters for preschool outcomes show substantial heterogeneity across populations, as reflected in wide 95% prediction intervals](preschool-design-parameter-heterogeneity.md) — related
+- [Between-center differences in preschool cognitive and SEL outcomes were mostly small in the United States but more pronounced in Germany and the United Kingdom](preschool-between-center-differences-vary-by-country.md) — related

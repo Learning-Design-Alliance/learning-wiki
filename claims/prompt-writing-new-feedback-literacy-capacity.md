@@ -48,3 +48,4 @@ Illustrative contrast of two students in a trial use of ChatGPT 3.5 for IELTS wr
 - [Both ChatGPT feedback and peer feedback prompted doctoral students to actively exercise hard evaluative judgement in statistical analysis, through different challenges](both-feedback-modalities-prompt-hard-evaluative-judgement.md) — related
 - [Assessments more resistant to ChatGPT are open-ended, involve images or student-specific outputs, or do not specify expected output in detail](assessment-features-resistant-to-chatgpt.md) — related
 - [In the software project, junior developers without language experience wrote code with GenAI (Co-Pilot) under a detailed design, but this augmentation depends on high-quality design](code-project-junior-developers-copilot.md) — related
+- [Structured CRISPE-framework prompts elicited more complete and in-depth ChatGPT answers than free-style unstructured prompts](crispe-prompts-beat-freestyle.md) — a narrower finding that bears on this claim

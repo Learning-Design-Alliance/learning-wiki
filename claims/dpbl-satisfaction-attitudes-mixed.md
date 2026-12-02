@@ -71,3 +71,4 @@ Across the nine included RCTs, "no studies reported cost-related outcomes or adv
 - [DPBL moderately improves postintervention knowledge compared with traditional learning](dpbl-knowledge-better-than-traditional-learning.md) — related
 - [DPBL shows little or no difference from traditional PBL in postintervention knowledge outcomes](dpbl-knowledge-equivalent-traditional-pbl.md) — related
 - [DPBL may slightly improve postintervention skills compared with traditional PBL](dpbl-skills-versus-traditional-pbl.md) — related
+- [In the blended digital education comparison, attitudes toward skills acquisition were mixed and student satisfaction showed no difference](blended-attitude-mixed-satisfaction-null.md) — related

@@ -57,3 +57,4 @@ Pearson correlation analysis in the 691-student sample (Table 1) showed growth m
 - [Grit, sense of belonging, and motives for attending college showed no significant direct associations with academic achievement in this sample](grit-belonging-motives-no-achievement-association.md) — reports the opposite
 - [Challenge state correlates positively with academic self-efficacy, resilience, grit, and growth mindset](challenge-state-correlates-noncognitive.md) — related
 - [Growth mindset weakly predicts learning goals and resilience, and mindset accounted for only about 1% of variance in goal proclivities, contradicting the theory's mechanism chain](mindset-mechanism-chain-unsupported.md) — related
+- [The association between students' mindsets and academic achievement is weak, accounting for about 1% of variance](mindset-achievement-association-weak.md) — related

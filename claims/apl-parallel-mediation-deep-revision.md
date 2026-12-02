@@ -70,3 +70,4 @@ Specific indirect effects assessed with a 10,000-resample bootstrapping procedur
 - [Perceived competence, intrinsic motivation, external regulation, engagement, and perceived learning rose from pre-test to post-test in one group with no comparison group (path analysis)](sdt-path-engagement-mediation-tbl.md) — related
 - [Pre-course motivation to learn predicts post-course SEPCQ scores, supporting self-regulated learning theory](motivation-predicts-sepcq-gains.md) — related
 - [Higher student writing assessment literacy is positively associated with writing achievement motivation among Chinese EFL undergraduates](swal-positively-predicts-achievement-motivation.md) — related
+- [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — related

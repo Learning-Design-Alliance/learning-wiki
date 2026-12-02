@@ -57,3 +57,10 @@ Systematic review synthesis of 29 experimental or quasi-experimental studies com
 - [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — reports the opposite
 - [HMD-based training is effective or noninferior for practical skills, especially in surgery](hmd-skills-training-noninferior.md) — a narrower finding that bears on this claim
 - [Training with AR- and VR-based HMDs is perceived as salient, motivating, and engaging](hmd-training-perceived-motivating-engaging.md) — related
+- [Effects of ExR-HMD training on trainee self-confidence are mixed: two studies found significant increases while four found no superiority over traditional methods](exr-hmd-confidence-outcomes-mixed.md) — related
+- [Knowledge outcomes of ExR-HMD training are mixed: seven studies reported improved knowledge acquisition while five found no significant superiority and one found traditional teaching more effective](exr-hmd-knowledge-outcomes-mixed.md) — related
+- [In surgical education studies, ExR-HMD training was superior or at least advantageous in one skill aspect compared to traditional methods in 21 of 24 skills-assessment studies](exr-hmd-skills-superior-21-of-24.md) — related
+- [Active-engagement IVR learning environments are on par with or superior to other media, while passive IVR environments show no clear advantage](ivr-active-engagement-environments-superior.md) — related
+- [No relative advantage or disadvantage of IVR can be determined compared to other electronic media](ivr-no-advantage-electronic-media.md) — reports the opposite
+- [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — possibly the same claim (merge candidate)
+- [Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)](less-immersive-vr-better-for-knowledge.md) — reports the opposite

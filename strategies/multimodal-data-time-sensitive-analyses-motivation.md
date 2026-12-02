@@ -60,6 +60,9 @@ The review recommends that future research and learning-technology design exploi
 - [Use behavioral data alongside self-report measures when assessing trait mindfulness in adolescents](behavioral-data-trait-mindfulness-assessment.md)
 - [Integrate server-log network analysis with other methodological approaches to capture student learning strategies](integrate-log-network-analysis-with-other-methods.md)
 - [Use wearable devices as an objective alternative to self-report for tracking student sleep in academic-performance research](wearable-devices-objective-sleep-tracking-strategy.md)
+- [Combine vertical and horizontal approaches into integrated analyses that temporally align multimodal data streams, using AI-based methods and human-AI synergies](align-multimodal-streams-integrated-srl-analysis.md)
+- [Future SRL chatbots should elicit evolving internal conditions and incorporate digital trace-data alongside self-reports](chatbot-trace-data-internal-conditions-strategy.md)
+- [Combine LMS log data with self-reports or other measures, since LMS data alone reflects only a uni-dimensional aspect of engagement](combine-lms-data-with-self-reports.md)
 
 ## Examples
 -

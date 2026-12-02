@@ -50,3 +50,4 @@ In the NSAL-A path analysis (n = 1,170), bootstrapped indirect effects through s
 - [Psychological distress shows no significant total or mediated association with suspensions among Black adolescents](no-significant-distress-suspension-mediation.md) — related
 - [Parent and peer support are differentially associated with specific developmental assets among Black adolescents](parent-peer-support-asset-associations.md) — related
 - [Stress mediates the negative paths from psychological distress and workload to academic performance, with motivation buffering the workload path](stress-mediation-motivation-moderation-blended.md) — related
+- [Self-esteem and depression may mediate the association between physical activity and academic performance in adolescents](self-esteem-depression-mediate-pa-academic-association.md) — related

@@ -49,3 +49,4 @@ End-of-study Likert questionnaire measuring interest, enjoyment and perceived us
 - [The Odychess group developed significantly greater metacognitive skills than the control group (d = 0.64).](odychess-greater-metacognitive-skills-gains.md) — related
 - [The Odychess group outperformed the control group on written strategic understanding of a complex position after controlling for pre-test scores (η² parcial = 0.22).](odychess-greater-strategic-understanding-ancova.md) — related
 - [In-session autonomy, competence and intrinsic motivation are higher during basketball mathematics than during classroom mathematics](higher-in-session-motivation-during-basketball-mathematics.md) — related
+- [Basketball-math integration increased perceived autonomy, competence, and intrinsic motivation for mathematics (review reports Wienecke et al., 2021)](basketball-math-motivation-gains.md) — related

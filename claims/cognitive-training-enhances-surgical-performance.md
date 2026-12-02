@@ -67,3 +67,4 @@ The article reports, citing a randomized controlled trial of mental imagery prio
 ## Related Claims
 - [Haptic VR training produces no significant difference in implant depth error compared to traditional mentor teaching in novice medical students](haptic-vr-hip-arthroplasty-iderror-null.md) — reports the opposite
 - [VR simulation training improves orthopaedic trainees' technical proficiency and shortens operative times](vr-simulation-improves-ortho-technical-proficiency.md) — a broader claim this one bears on
+- [AR-assisted training reduced average acetabular component orientation error in THA to 1° ± 1° versus 6° ± 4° for traditionally trained trainees](ar-tha-acetabular-orientation-error.md) — possibly the same claim (merge candidate)

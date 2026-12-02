@@ -63,3 +63,4 @@ Hierarchical linear regression predicting Time 2 self-efficacy from feedback, ag
 - [Dispositional learning goals positively predict memory self-efficacy in younger and older adults](learning-goals-predict-higher-memory-self-efficacy.md) — related
 - [Older students show weaker social comparison effects but stronger dimensional comparison effects than younger students](ipd-meta-age-weakens-social-strengthens-dimensional-effects.md) — related
 - [Older adults consider dimensional comparisons more important and often prefer them to social or temporal comparisons](older-adults-prefer-dimensional-comparisons.md) — related
+- [Self-referenced feedback increases self-efficacy and control beliefs, while norm-referenced feedback reduces them](self-vs-norm-referenced-feedback-self-efficacy.md) — related

@@ -53,3 +53,4 @@ Narrative synthesis of patient outcomes across three RCTs. Only the email-delive
 - [Skills outcomes for digital education on guidelines are mixed: simulation modules outperform printed guidelines and no intervention, but video demonstration underperforms peer teaching](digital-education-guidelines-skills-mixed.md)
 - [More interactive digital education interventions mostly show no advantage over less interactive forms, with attrition and low usage challenging low-interactivity interventions](interactivity-digital-education-guidelines-mixed.md)
 - [No reviewed game study measured behavioural change or patient/health-care outcomes; most measured knowledge and skills](no-behaviour-or-patient-outcomes-game-studies.md) — reports the opposite
+- [Spaced online education produces a moderate change in clinicians' clinical behavior compared with no intervention](spaced-online-education-promotes-clinical-behavior-change.md) — a broader claim this one bears on

@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 383 claims (297 show a difference, 51 mixed, 35 no difference) · 301 studies (102 associational, 92 causal, 34 review, 29 qualitative, 23 design, 11 quant-synthesis, 9 theoretical), `q1`–`q4` · 60 of 301 report an effect size · 379 claims rest on one study
+> **Evidence** · 385 claims (298 show a difference, 51 mixed, 36 no difference) · 303 studies (102 associational, 92 causal, 36 review, 29 qualitative, 23 design, 11 quant-synthesis, 9 theoretical), `q1`–`q4` · 60 of 303 report an effect size · 381 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -432,6 +432,8 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [The interaction between extrinsic goals and perceived cognitive competence predicts help-seeking attitudes and behavior, with vulnerability exacerbated at low perceived competence](../claims/extrinsic-goals-cognitive-competence-interaction-help-seeking.md) [~W] — learners who differ on it differ in outcomes
 - [Achievement feedback in one domain inversely affects self-perceived competence in an unrelated domain: positive math feedback lowered perceived verbal competence.](../claims/achievement-feedback-one-domain-lowers-other-domain-competence.md) [+M] — measured as an outcome of the instruction studied
 - [Reviews report self-assessment promotes desirable psychological outcomes such as self-regulation and self-efficacy](../claims/self-assessment-promotes-self-regulation-self-efficacy.md) [+M] — measured as an outcome of the instruction studied
+- [Self-competence source interventions focused on vicarious experience largely failed to improve math self-competence beliefs](../claims/vicarious-source-interventions-largely-null.md) [-M] — measured as an outcome of the instruction studied
+- [Self-referenced feedback increases self-efficacy and control beliefs, while norm-referenced feedback reduces them](../claims/self-vs-norm-referenced-feedback-self-efficacy.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

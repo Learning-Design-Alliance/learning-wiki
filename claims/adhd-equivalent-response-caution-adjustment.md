@@ -51,3 +51,4 @@ Bayesian mixed ANOVA comparing 81 children with ADHD and 63 without. The analysi
 - [Children adopt a more cautious response strategy (higher boundary separation) when intermittent stop trials are introduced](stop-signal-demands-increase-boundary-separation.md) — a broader claim this one bears on
 - [Go-trial response times are slower during the stop-signal task than the no-tone task, with no diagnostic group difference](stop-signal-slows-mean-reaction-time-equally.md) — related
 - [Reward does not alter the speed or variability of response execution in either stop signal task](reward-does-not-alter-response-execution.md) — related
+- [Children with ADHD have slower drift rates (v) than controls, with no group differences in boundary separation or nondecision time](adhd-slower-drift-rate.md) — related

@@ -54,3 +54,4 @@ The review's Results section reports the single eligible quasi‐experimental pr
 - [School-based prevention practices appear effective in reducing alcohol and drug use, dropout and nonattendance, and other conduct problems, with small average effects and considerable heterogeneity across studies](school-based-prevention-small-heterogeneous-effects.md) — related
 - [No school-based intervention model for students already using substances was found: all examined models were preventive or protective in approach](no-corrective-school-substance-model-exists.md) — related
 - [Fewer non-HPS students had consumed hashish or marijuana at least once](non-hps-fewer-hashish-marijuana-once.md) — related
+- [Marijuana and alcohol use are associated with lower attendance, homework completion and grades, per the review's report](substance-use-associated-with-lower-achievement.md) — related

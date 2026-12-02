@@ -53,6 +53,7 @@ The article recommends that instructors, researchers, and curriculum developers 
 - [Transform the culture of physics so it signals to female students that they belong, alongside boosting science capital and utility value](transform-physics-culture-signal-belonging.md)
 - [Improve equity and inclusion in introductory physics, including interventions to boost self-efficacy, growth mindset and sense of belonging](equity-inclusion-interventions-introductory-physics.md)
 - [Interventions that strengthen belonging, academic confidence, and social connection—particularly for women in male-dominated STEM fields](belonging-confidence-connection-interventions.md)
+- [Departments and instructors should transform physics culture through holistic, evidence-based recommendations for equitable and inclusive learning environments](department-instructor-equity-recommendations-physics.md)
 
 ## Examples
 -

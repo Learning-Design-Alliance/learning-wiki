@@ -49,3 +49,4 @@ Systematic literature review coding of 137 LA tools from nine academic databases
 - [Existing components in learning management systems are the most frequently chosen LA tools and software](la-tools-lms-components-most-frequent.md) — related
 - [Activity data from default logging mechanisms is the dominant data type in LA tools, and most tools implement custom data models rather than standards](activity-data-and-custom-data-models-dominant.md) — related
 - [Monitoring and analysis is the dominant LA objective, and surveyed tools support predefined objectives with a lack of flexible mechanisms for new objectives](monitoring-analysis-dominant-la-objective.md) — related
+- [LMS activity logs dominate LAD data sources, and data inputs have remained stable over time](lad-data-sources-lms-dominant-stable.md) — a narrower finding that bears on this claim

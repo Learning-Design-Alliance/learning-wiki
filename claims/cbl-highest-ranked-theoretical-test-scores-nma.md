@@ -75,3 +75,4 @@ Network meta-analysis of 58 RCTs with 5,427 students reporting theoretical test 
 - [Small group case-based learning is preferred over large group case-based learning by both rating and ranking](small-group-cbl-preferred-over-large-group.md) — related
 - [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — related
 - [TBL produces significantly higher academic knowledge or clinical performance scores than LBL in nursing students across all seven trials reporting these outcomes](tbl-higher-academic-knowledge-clinical-performance-nursing.md) — related
+- [No statistically significant difference in academic performance between case-based learning and traditional learning (MD 1.06, 95% CI -0.78 to 2.90)](cbl-vs-traditional-no-significant-difference.md) — reports the opposite

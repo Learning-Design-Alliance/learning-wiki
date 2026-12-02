@@ -153,3 +153,4 @@ A meta-analysis of 54 control-group studies (141 effect sizes; the abstract's fi
 - [Anonymous online peer feedback can enhance writing performance and feedback quality, though evidence is mixed](anonymity-enhances-peer-feedback-quality.md) — a narrower finding that bears on this claim
 - [Formative self-assessment is positively associated with student achievement, including self-grading effects on test performance and writing quality](formative-self-assessment-achievement-association.md) — related
 - [Student perceptions of self-assessment are more positive when it is formative, with higher-education students finding it useful for revision, responsibility, and self-regulation](student-perceptions-formative-self-assessment.md) — related
+- [Self-assessment alone may not significantly impact academic performance; effects depend on integration into a broader formative framework](sa-alone-insufficient-for-performance.md) — related

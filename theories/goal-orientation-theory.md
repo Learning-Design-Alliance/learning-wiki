@@ -13,7 +13,7 @@ generated:
 # Goal Orientation Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 82 claims (61 for, 21 mixed) · 44 studies (25 associational, 10 causal, 4 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 12 of 44 report an effect size · 82 claims rest on one study
+> **Evidence** · 84 claims (63 for, 21 mixed) · 45 studies (25 associational, 10 causal, 5 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 12 of 45 report an effect size · 84 claims rest on one study
 
 ## Description
 Goal setting is itself a key motivational process (Locke & Latham, 1984, 2006) — the goals learners choose, and how committed they are to attaining them, shape motivation to learn (Wentzel, 2000). But beyond goal *content* (what a learner wants to achieve), goal orientation theory argues that the *reason* a learner pursues a goal has its own independent effect on learning and performance, explaining differences in how individuals approach and respond to achievement situations (Ames & Archer, 1988; Meece, Anderman, & Anderman, 2006).
@@ -144,6 +144,8 @@ Because mastery-approach goals reliably support the more sustained, thoughtful l
 - [Anticipated self-referential feedback promotes mastery goal adoption, whereas anticipated normative feedback promotes performance-approach and performance-avoidance goal adoption](../claims/anticipated-feedback-shapes-goal-adoption.md) [+W] — attached 2026-12-01 from Pekrun et al. (2014), which proposed "Model linking anticipated achievement feedback to achievement goals and emotions, with goals as mediators"; tests this page's relationship.
 - [In Study 2, the SES gap on a final exam was reduced among students who strongly endorsed self-set mastery goals](../claims/ses-gap-reduced-self-set-mastery-goals-study2.md) [+W] — attached 2026-12-01 from Smeding A et al. (2013), which proposed "Dual-function framework of university assessment: educational versus selection functions afford mastery versus performance goals"; tests this page's relationship.
 - [In a randomized field experiment (Study 3), presenting the same exam as a learning tool rather than a selection tool eliminated the SES achievement gap](../claims/ses-gap-eliminated-mastery-framing-randomized-study3.md) [+M] — attached 2026-12-01 from Smeding A et al. (2013), which proposed "Dual-function framework of university assessment: educational versus selection functions afford mastery versus performance goals"; tests this page's relationship.
+- [Experimentally induced approach goals enhance task performance relative to avoidance goals](../claims/approach-goals-enhance-task-performance-over-avoidance.md) [+W] — attached 2026-12-02 from Van Yperen et al. (2015), which proposed "Achievement goal theory: approach versus avoidance and mastery versus performance goal states causally affect task performance"; tests this page's relationship.
+- [Mastery-approach goals lead to better task performance than performance-approach goals, particularly without anticipated feedback and without time pressure](../claims/mastery-approach-beats-performance-approach-no-feedback-no-pressure.md) [+W] — attached 2026-12-02 from Van Yperen et al. (2015), which proposed "Achievement goal theory: approach versus avoidance and mastery versus performance goal states causally affect task performance"; tests this page's relationship.
 
 ## The evidence by question
 

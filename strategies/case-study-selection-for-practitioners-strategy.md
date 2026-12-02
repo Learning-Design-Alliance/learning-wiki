@@ -48,6 +48,7 @@ A selection strategy for RAI case studies: begin from the practitioner audience'
 - [Generate multiple concise LLM perspectives for learners to select from, and explore relevance-driven diversity aligned with learner interests](multiple-concise-llm-perspectives-learner-selection.md)
 - [Select theme-set resources that appeal cross-culturally and present content on students' terms](cross-cultural-theme-set-resource-selection.md)
 - [Connect Writing to Real-World Applications](connect_writing_to_real-world_applications.md)
+- [Design case-based learning cases to be relevant, realistic, engaging, and grounded in real-world professional contexts, delivered participatory](ideal-cbl-case-design-characteristics.md)
 
 ## Examples
 -

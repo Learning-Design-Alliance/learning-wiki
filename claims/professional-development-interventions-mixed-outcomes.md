@@ -73,3 +73,6 @@ The review reports "A total of six (n=6) studies on professional development int
 - [Intervention contents align with PERMA-H mainly through engagement (25), relationships (17), positive emotions (14) and health (8), with no content matching meaning or accomplishment](perma-h-alignment-intervention-contents.md) — related
 - [Gratitude, therapy-based, and the single physical activity intervention positively contributed to teacher well-being, though the physical activity intervention did not mitigate burnout](gratitude-therapy-physical-activity-intervention-outcomes.md) — related
 - [Principal burnout is negatively related to job satisfaction and self-efficacy and co-occurs with stress](burnout-correlates-satisfaction-efficacy-stress.md) — related
+- [Interventions to reduce burnout are effective in reducing total burnout in students (g+ = 0.90)](interventions-reduce-total-student-burnout.md) — related
+- [Mindfulness-based stress reduction interventions reduce at least one burnout symptom in half of reviewed studies, with effect sizes of g = 0.30–0.70](mindfulness-mbsr-reduces-student-burnout-symptoms.md) — related
+- [Rational emotive behavior therapy shows larger total-burnout effects than mindfulness, psychoeducation, and exercise](rebt-larger-burnout-effects-than-other-types.md) — related

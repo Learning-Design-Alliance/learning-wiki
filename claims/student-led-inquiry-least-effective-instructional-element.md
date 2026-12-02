@@ -52,3 +52,4 @@ The commentary reports, citing Forbes et al. (2020), an analysis of PISA 2015 in
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — related
 - [Instructional approaches that include inquiry learning are more effective than direct instruction for acquiring conceptual knowledge, per the review's synthesis of meta-analyses](inquiry-more-effective-than-direct-conceptual-knowledge.md) — reports the opposite
 - [Among pedagogical interventions, procedural and conceptual learning programs have the highest pooled effect sizes while inquiry-based learning is least effective](pedagogical-subtypes-procedural-conceptual-highest.md) — related
+- [PISA-based observational analyses consistently find a negative relationship between student-reported teacher feedback and achievement, likely because lower-competence students receive feedback more frequently](pisa-negative-feedback-achievement-association.md) — related

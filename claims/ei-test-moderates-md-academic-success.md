@@ -49,3 +49,4 @@ Moderator analysis within the three-level meta-analysis testing EI test as a cat
 - [The EI–academic success effect size varies significantly by EI subscale, with perceiving emotions highest (r = .20)](ei-subscale-moderates-md-academic-success.md) — related
 - [EI task nature, country, academic performance criterion, and age do not significantly moderate the EI–academic success relationship](non-significant-moderators-ei-md-success.md) — related
 - [Emotional intelligence is significantly but weakly positively correlated with academic success in undergraduate MD programs (r = .13)](ei-weakly-predicts-md-academic-success.md) — related
+- [Intelligence shows a significant, positive, moderate correlation with academic performance (r = 0.367)](intelligence-moderate-correlation-academic-performance.md) — related

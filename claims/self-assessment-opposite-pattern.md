@@ -47,3 +47,4 @@ Self-assessment analysis in the randomized controlled trial: students rated them
 ## Related Claims
 - [History taking ability scores improved significantly in both feedback groups, while communication scores did not differ between groups](history-taking-ability-gains-both-groups.md) — related
 - [No significant between-group differences in assessor-rated scores were found at either interview](no-between-group-assessor-differences.md) — related
+- [Feedback based on videotaped interviews was more successful than verbal feedback alone in teaching clinical skills (Ozcakar 2009)](videotape-feedback-superior-verbal-alone.md) — related

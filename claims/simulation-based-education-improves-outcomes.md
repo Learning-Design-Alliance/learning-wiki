@@ -186,3 +186,4 @@ A systematic review and meta-analysis (search through May 2011 across MEDLINE, E
 - [Evidence for simulation-based ultrasound education improving clinical competence was already limited before this trial, per a cited 2011 systematic review](limited-evidence-simulation-ultrasound-competence.md) — reports the opposite
 - [Greater clinical variation among simulated cases is associated with improved patient outcomes (pooled effect size 0.46)](clinical-variation-improves-patient-outcomes.md) — a narrower finding that bears on this claim
 - [Virtual simulation is more effective for patient management content than for clinical procedural skills content](virtual-simulation-patient-management-content-more-effective.md) — a narrower finding that bears on this claim
+- [Performance and clinical competency findings with moulage are mixed, including mixed time-to-action results](moulage-performance-mixed-results.md) — a narrower finding that bears on this claim

@@ -72,3 +72,4 @@ The review reports mediation evidence consistent with motivational development m
 - [Parents' school-based involvement is fairly consistently associated with benefits for children's achievement](school-based-involvement-benefits-achievement.md) — related
 - [Positive parental involvement predicted children's conscientiousness and intrinsic motivation](parental-involvement-predicts-conscientiousness-motivation.md) — related
 - [School belonging mediated the relations of parental involvement and individual factors with academic achievement](school-belonging-mediation-achievement.md) — related
+- [Controlling, punitive or uninvolved parental styles relate to poorer achievement, while supportive autonomy-encouraging styles relate to better achievement, per the review's report](parental-control-versus-support-achievement.md) — possibly the same claim (merge candidate)

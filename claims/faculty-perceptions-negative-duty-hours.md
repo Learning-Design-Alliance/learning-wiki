@@ -67,3 +67,5 @@ The review reports, citing Antiel and colleagues, a survey of 719 program direct
 - [Restricted work hours show mixed-to-neutral effects on surgical residents' operating room experience, with reduced resident case coverage](duty-hour-restrictions-mixed-or-experience.md) — related
 - [Work hour restrictions show no significant difference in surgical patient morbidity and mortality](no-significant-morbidity-mortality-change.md) — related
 - [Key clinical faculty reported a decline in residents' professionalism after duty-hour regulation, especially in accountability](faculty-report-professionalism-decline-post-regulation.md) — related
+- [Residents and program directors predominantly perceive that 16-hour duty maximums worsen patient safety and education](rdh-perceived-worsened-safety-education.md) — related
+- [The 80-hour workweek improved resident wellness, but 16-hour duty maximums showed little improvement or negative effects on wellness](rdh-wellness-80-hour-gain-16-hour-flat.md) — related

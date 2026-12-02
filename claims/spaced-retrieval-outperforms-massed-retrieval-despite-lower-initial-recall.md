@@ -117,3 +117,4 @@ In the same Karpicke and Bauernschmidt (2011) experiment, as the chapter reports
 - [A knowledge test taken 14 weeks after learning was as efficient as scheduled repetition activities for long-term recall](testing-effect-14-weeks-as-efficient-as-repetition.md) — related
 - [Consistent success at recalling physics solutions did not occur until after at least one unsuccessful spaced recall session, with improvement that was not monotonic](spaced-recall-success-after-unsuccessful-session.md) — related
 - [Spacing practice enhanced retention: accuracy was higher for items initially studied at a long ITI than at a short ITI on the intermediate retention tests of Experiment 1](spacing-enhanced-retention-long-iti-advantage.md) — related
+- [The testing effect replicates in actual classroom settings, with results generally favorable to retrieval practice regardless of feedback](testing-effect-replicates-classroom-settings.md) — related

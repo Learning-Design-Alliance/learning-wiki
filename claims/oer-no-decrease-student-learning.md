@@ -55,3 +55,4 @@ The review's own synthesis of nine OER efficacy studies, reporting that "Three h
 - [OER efficacy studies are frequently confounded by simultaneous changes in pedagogy or delivery method.](oer-adoption-confounded-with-pedagogy-change.md) — related
 - [Concerns about whether OER decrease the effectiveness of student learning remain unsolved](oer-effectiveness-concerns-unsolved.md) — reports the opposite
 - OER outcome studies that lack a hypothesized explanatory mechanism are license comparison studies prone to finding no significant differences — related
+- [Digital technology used as a substitution without additional cognitive support shows no significant effect on cognitive learning outcomes in higher education](tel-substitutions-nonsignificant-effects.md) — related

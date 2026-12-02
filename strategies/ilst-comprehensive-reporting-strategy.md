@@ -46,6 +46,7 @@ The review recommends that scholars designing and evaluating ILS&T interventions
 - [Report detailed intervention dosage, implementation, and student-identification information to enable stronger moderator analyses of Tier 2 interventions](report-dosage-implementation-detail-tier2-research.md)
 - [Report research methods in full detail to enable replication](report-methods-for-replication-strategy.md)
 - [Direct future self-regulation research toward standard methods of reporting SR outcomes to address substantial heterogeneity in outcome measures.](standard-methods-for-reporting-sr-outcomes.md)
+- [Prioritize thorough process evaluations in experimental studies to identify intervention characteristics that prompt causal or moderating influences](process-evaluations-for-motor-competence-interventions.md)
 
 ## Examples
 -

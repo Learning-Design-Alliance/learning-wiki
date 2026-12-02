@@ -52,3 +52,4 @@ Descriptive translation of value-added estimates into percentile units, derived 
 - [Effective teachers compound their advantage over consecutive years, and low-achieving students are disproportionately assigned to ineffective ones](teacher-effectiveness-compounds-over-consecutive-years.md) — related
 - [TTI transfer incentives increased elementary school students' math and reading test scores by an estimated 4 to 10 percentile points](tti-increased-elementary-test-scores.md) — related
 - [Transfer candidates identified by the 20 percent value-added cutoff outperformed average teachers by 16 percent of an SD in reading and 24 percent of an SD in math](tti-value-added-cutoff-identifies-higher-performing-teachers.md) — related
+- [In US school districts, performance gaps between weak and average schools in reading and mathematics varied considerably across districts, from 0.16 to 0.43 in elementary education](us-weak-average-school-gaps-vary-by-district.md) — related

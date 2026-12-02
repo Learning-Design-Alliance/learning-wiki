@@ -51,3 +51,4 @@ Item-level paired t-tests on the vicarious-learning questions of the SOSESC-P fo
 - [She-identifying students show significant self-efficacy gains in three of four Bandura sources but not vicarious learning](tbl-ipls-three-of-four-sources-gain-she-students.md) — a broader claim this one bears on
 - [Students in large Modeling Instruction introductory physics courses showed a statistically significant decrease in overall physics self-efficacy](mi-large-class-self-efficacy-decrease.md) — related
 - [She-identifying students gain in physiological state and test-taking self-efficacy but do not close the gap to he-identifying peers in these dimensions](she-students-gain-but-not-catch-up-physio-test-taking.md) — related
+- [Self-competence source interventions focused on vicarious experience largely failed to improve math self-competence beliefs](vicarious-source-interventions-largely-null.md) — related

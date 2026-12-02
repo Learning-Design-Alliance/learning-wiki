@@ -66,3 +66,4 @@ Narrative synthesis of six included experimental and quasi-experimental studies 
 - [Cardiology rotation training is not associated with greater cardiac auscultation accuracy among junior doctors](cardiology-rotation-no-auscultation-advantage.md) — related
 - [Multimedia instruction improves basic practical skills learning when used in the right setting, with simpler interactivity outperforming complex interaction](multimedia-instruction-basic-practical-skills.md) — related
 - [Simulation effectiveness depends on the teaching method and role: higher fidelity alone does not outperform lower fidelity, but simulator plus standardized patients outperforms standardized patients alone](simulation-fidelity-and-combination-effects.md) — related
+- [Nurses were poorly calibrated, with both student and experienced nurses overconfident in clinical judgements during high-fidelity simulation](nurses-overconfident-poor-calibration.md) — related

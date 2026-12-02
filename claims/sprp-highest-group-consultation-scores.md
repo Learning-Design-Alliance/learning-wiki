@@ -67,3 +67,4 @@ In the same randomized study, the interrogation skills subscore differed signifi
 - [Peer role-play groups report more favorable teamwork attitudes than TSP, while overall course attitude and clinical-skills attitudes show no group differences](rpr-teamwork-attitude-advantage.md) — related
 - [Scripted peer role-play yields the most complete history taking, with TSP lowest, driven by etiology, symptom-characteristics, and accompanying-symptoms items](sprp-most-complete-history-taking.md) — related
 - [Students trained with role-play activity score higher than control students on a practical history-taking test with a teacher standardized patient](role-play-higher-sp-history-taking-test-score.md) — related
+- [A focused-scripts intervention produced statistically higher scores on 5 of 11 variables, including history taking, clarity of diagnosis and overall score (Peltier 2007)](focus-scripts-five-of-eleven-variables-higher.md) — related

@@ -55,3 +55,4 @@ Meta-analysis of all 63 treatment-vs-control studies (N = 97,672) meeting inclus
 - [The meta-analytic correlation between growth mind-set and academic achievement is weak (r = .10)](growth-mindset-achievement-correlation-weak.md) — related
 - [In the highest-quality evidence (six studies meeting at least 60% of best-practices criteria), the effect of growth mindset interventions on achievement is non-significant (d = 0.02)](highest-quality-studies-null-effect.md) — related
 - [In studies demonstrating the intervention changed students' mindsets as intended, the effect on achievement is non-significant (d = 0.04)](manipulation-check-subset-null-effect.md) — related
+- [Across all growth mindset intervention studies, the meta-analytic effect on academic achievement is small and non-significant after correcting for publication bias](growth-mindset-interventions-small-effect-nonsignificant-after-bias-correction.md) — possibly the same claim (merge candidate)

@@ -50,3 +50,4 @@ Survey findings from the pilot's four teachers. P1 noted occasional hallucinatio
 - [Mathematics teachers critique ChatGPT-generated generative learning lessons for poor fit to students, boredom, preparation time, missing student-facing materials, mathematical flaws, and required materials](teachers-critique-chatgpt-lesson-output.md) — related
 - [ChatGPT-generated art lesson plans pose challenges of impracticality, overlooked safety issues, and required teacher revision time](chatgpt-lesson-plan-challenges-practicality-safety.md) — related
 - [Teachers report a need for faster lesson planning and material preparation to gain time for higher-value activities](teachers-need-faster-lesson-planning.md) — related
+- [ChatGPT produced a significantly larger amount of feedback than teachers, distributed relatively equally across content, organisation, and language](chatgpt-larger-more-balanced-feedback-than-teachers.md) — related

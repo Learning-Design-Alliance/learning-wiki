@@ -41,6 +41,7 @@ A teaching activity in which students write text prompts specifying the visual a
 ## Related Strategies
 
 - [Simulations + Structured Activity](simulations-structured-activity.md)
+- [Structured ChatGPT-integrated writing lessons with collaborative analysis of AI output](chatgpt-collaborative-lesson-strategy.md)
 
 ## Examples
 -

@@ -131,3 +131,5 @@ A meta-analysis of 31 experiments and quasi-experiments (2,049 children) in whic
 - Dialogic reading training increases ELL parents' access-giving and question-posing behaviors during shared reading more than traditional read-aloud — a narrower finding that bears on this claim
 - A comprehensive summer parent-involved book reading program improved receptive vocabulary but not expressive vocabulary — related
 - [Head Start teachers' education and book-reading practices are associated with children's vocabulary growth over the school year](head-start-teacher-education-book-reading-vocabulary-growth.md) — related
+- [Xbox Kinect motion-based games enhanced memory and vocabulary skills in primary-school children (review reports Kosmas et al., 2019)](kinect-games-memory-vocabulary-gains.md) — related
+- [Read-aloud interventions produce a positive effect on reading comprehension, with computer-assisted interventions showing stronger differentiation than dialogic reading](read-alouds-comprehension-computer-assisted-stronger.md) — related

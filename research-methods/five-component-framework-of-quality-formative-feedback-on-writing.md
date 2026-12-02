@@ -12,7 +12,7 @@ generated:
 # Five-component framework of quality formative feedback on writing
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size
 
 ## Description
 The study operationalizes quality formative feedback on writing using five deductively coded components: the degree to which feedback "was criteria-based, provided clear directions for improvement, was accurate, prioritized essential features, and used a supportive tone." Each component is scored 1-5 with anchored rubric descriptors (e.g., criteria-based ranges from all feedback generic to consistently explicit genre criteria; supportive tone ranges from directive, unaffirming language to suggestive, affirming language). The framework, derived from a literature review and expert consultation, grounds the Writer(s)-Within-Community model's reconceptualization process, where quality feedback helps students compare their writing to genre ideals and identify specific improvement steps.

@@ -49,3 +49,6 @@ Meta-analysis of K = 69 studies (five databases plus citation searching, PRISMA-
 - [Number of operations is the numerical task characteristic associated with elementary schoolers' word problem-solving, with multi-step problems harder than single-step](number-of-operations-associated-word-problem-solving.md) — related
 - [No general association found between a familiar situational narrative or the required operation and elementary schoolers' word problem-solving performance](no-association-familiarity-required-operation.md) — related
 - [Minor rewording of structurally identical change problems raises children's success from 36% to 55%](rewording-raises-change-problem-success.md) — a narrower finding that bears on this claim
+- [Conceptual rewording that makes semantic relations more explicit improves children's word problem performance](conceptual-rewording-improves-wp-performance.md) — related
+- [Irrelevant numerical or linguistic distractors and extra solution steps increase word problem error rates](distractors-and-extra-steps-increase-wp-errors.md) — a narrower finding that bears on this claim
+- [Lexical inconsistency between verbal cues and the required operation increases word problem errors and response times, especially in children](lexical-consistency-effect-word-problems.md) — a narrower finding that bears on this claim

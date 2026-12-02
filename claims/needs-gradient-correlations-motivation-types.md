@@ -63,3 +63,5 @@ Random-effects meta-analytic correlations (corrected for reliability, robust var
 - [Overplacing oneself above peers correlates with lower intrinsic motivation and identified regulation and higher amotivation](overplacement-negative-correlation-motivation.md) — related
 - [Situational specificity of regulation types increases along the motivational continuum from external to intrinsic regulation](specificity-increases-along-motivational-continuum.md) — related
 - [Autonomy was very highly correlated with the proportion of correct physics descriptions, r = .61](autonomy-correct-physics-descriptions-correlation.md) — related
+- [Cultural individualism moderates need-support effects in opposite directions for autonomy and relatedness support](individualism-moderates-autonomy-relatedness-support.md) — a narrower finding that bears on this claim
+- [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](need-supports-relate-to-need-satisfaction-and-frustration.md) — related

@@ -49,3 +49,4 @@ Skills transfer assessment on fresh frozen cadavers: performance data from 25 tr
 - [VR-training group achieves higher GEARS-assessed basic robotic surgical skill than untrained controls (24.91 ± 3.36 vs. 19.68 ± 3.07)](dvss-vr-training-higher-gears-scores.md) — related
 - [Virtual-reality simulator training alone failed to show significant transfer to in vivo porcine suturing in a cited prior randomized trial, contrasting with the present physical-simulator findings](vr-simulator-training-no-transfer-porcine-suturing.md) — related
 - [Trial evidence for procedural VR is limited by small sample size and use of a cadaveric RARP surrogate for live surgery](procedural-vr-trial-limitations-small-sample-cadaver-surrogate.md) — related
+- [Basic-skills pre-training in a VR vitreoretinal simulator showed no positive skill transfer to procedure-specific modules](vr-basic-skills-pretraining-no-transfer-vitreoretinal.md) — reports the opposite

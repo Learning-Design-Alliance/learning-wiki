@@ -48,3 +48,4 @@ Bivariate analysis of the cross-sectional survey (N = 218) shows GPA gradients f
 ## Related Claims
 - [Over a quarter of Hail University medical students report high overall burnout, with high emotional exhaustion in 79.4%, high cynicism in 61.0%, and low professional efficacy in 37.6%](hail-medical-students-burnout-prevalence.md) — related
 - [Baseline self-efficacy and knowledge differed by university type and GPA, and gain patterns differed: public students started higher while private students and low-GPA students gained more](demographic-moderators-of-training-gains.md) — related
+- [Interventions show no significant effects on exhaustion, cynicism, or reduced efficacy in students](interventions-nonsignificant-burnout-symptoms.md) — related
