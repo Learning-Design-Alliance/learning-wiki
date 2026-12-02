@@ -70,3 +70,4 @@ Outcome-evaluation synthesis: 12 papers evaluated participant reactions or attit
 - [Students experience a perceived sense of support and connectedness through conversational ChatGPT interaction, though this is not genuine human relatedness](chatgpt-perceived-relatedness-support.md) — related
 - [A hub-and-spoke ECHO-supported OUD program reported majority-physician gains in knowledge, reduced isolation, improved MOUD ability, and reduced patient wait times](echo-hub-spoke-kawasaki-outcomes.md) — related
 - [One-time peer classroom observations have virtually no impact on faculty teaching](one-time-peer-observations-no-impact.md) — related
+- [PAL is reported to yield benefits beyond academic performance, including student confidence, motivation, and reduced faculty teaching load](pal-benefits-beyond-performance.md) — related

@@ -53,3 +53,4 @@ Meta-analysis of 29 effect sizes from 11 studies using a three-level CHE model w
 - [Gamification research in SLA higher education predominantly reports positive results for motivation and engagement](gamification-sla-motivation-predominantly-positive.md) — a narrower finding that bears on this claim
 - [Personal anecdotes and gamified tasks were viewed as engaging and motivating by testers](anecdotes-gamified-tasks-engaging.md) — related
 - [Gamification of education/learning was the most common study context, with mostly positive learning outcomes but noted negative outcomes such as increased competition](gamification-education-most-common-context-mixed-outcomes.md) — a broader claim this one bears on
+- [Gamification has a statistically significant, moderate positive effect on learner behavioral change in educational settings](gamification-moderate-positive-behavioral-change-effect.md) — related

@@ -54,3 +54,4 @@ A randomized controlled trial in which 20 second- and third-grade teachers were 
 - [Tier 1 SRSD writing instruction produced no results for academic engaged time or overall level of behavioral problems](srsd-tier1-no-effects-engagement-problem-behavior.md) — related
 - [French fourth- and fifth-graders who received SRSD instruction produced higher-quality stories than matched peers who received regular writing instruction](srsd-improves-french-pupils-story-quality.md) — related
 - [General education teachers can implement Tier 1 SRSD with fidelity, and teachers and students view it as socially valid](teacher-implemented-srsd-fidelity-social-validity.md) — related
+- [AWE systems embedded in comprehensive instructional programs with teacher support show stronger writing outcomes](awe-embedded-instructional-programs.md) — related

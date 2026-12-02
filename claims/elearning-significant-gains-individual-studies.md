@@ -77,3 +77,4 @@ The review reports this mobile-learning study (Davies et al., MoMed mixed-method
 - [Game-based learning produced descriptively higher knowledge gain than video-based learning, with no statistically significant difference (t=2.02, p=0.07)](gbl-knowledge-gain-higher-not-significant.md) — related
 - [Online eLearning produces significantly higher knowledge gains than traditional learning in a minority of trials, with most trials showing no significant difference](online-elearning-knowledge-gains-mixed.md) — related
 - [Online eLearning yields significantly greater skill acquisition than traditional learning in 6 of 15 studies, with mixed direction across trials](online-elearning-skill-acquisition-mixed.md) — related
+- [Distance learning shows no significant difference in knowledge acquisition compared to traditional classroom teaching](distance-learning-knowledge-null-physiotherapy.md) — reports the opposite

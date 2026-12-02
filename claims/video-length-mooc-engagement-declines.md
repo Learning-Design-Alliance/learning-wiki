@@ -66,3 +66,4 @@ The essay reports, citing Guo et al. (2014), an observational analysis of video-
 - [Guo et al. identified six basic video production styles and found engagement differences among them (as reported by the review)](guo-six-video-styles-engagement-findings.md) — related
 - [Completion rates of viewing videos per learner negatively correlate with average video length across eight MOOCs](video-length-negative-correlation-completion-rate.md) — related
 - [Learner engagement with educational videos falls steeply with duration: about 100% for videos shorter than 6 minutes, about 50% at 9–12 minutes, about 20% at 12–40 minutes](video-engagement-declines-with-duration.md) — possibly the same claim (merge candidate)
+- [Evidence on optimal online lecture duration was lacking; the authors observed mini-lectures of about 20 minutes with intervening questions or exercises](mini-lectures-20-minutes-duration-evidence-lacking.md) — reports the opposite

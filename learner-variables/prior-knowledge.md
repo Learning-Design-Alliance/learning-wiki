@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 324 claims (192 show a difference, 87 mixed, 45 no difference) · 256 studies (82 causal, 54 associational, 40 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 42 of 256 report an effect size · 306 claims rest on one study
+> **Evidence** · 325 claims (193 show a difference, 87 mixed, 45 no difference) · 257 studies (82 causal, 54 associational, 41 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 42 of 257 report an effect size · 307 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -394,6 +394,7 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [Prior achievement was the only measured predictor of achievement nine weeks after the re-start of school](../claims/prior-achievement-only-t3-predictor.md) [+M] — learners who differ on it differ in outcomes
 - [Prior achievement differences explain much of the novice-teacher gap but little of the racial sorting of classmates](../claims/prior-achievement-partially-explains-sorting.md) [~M] — learners who differ on it differ in outcomes
 - [Novice learners benefit most from e-learning for POCUS](../claims/novices-benefit-most-pocus-e-learning.md) [+M] — an instructional effect differs with it
+- [Experienced welders scored higher than novices on welding quality when using a VR welding simulator](../claims/experienced-welders-outscore-novices-vr-simulator.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

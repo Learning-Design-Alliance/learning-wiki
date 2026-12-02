@@ -58,3 +58,6 @@ Meta-analysis of laboratory outcomes across the 16 RCTs (8 trials verbal WM, 5 v
 - [Working memory training on its own has no effect on ADHD symptoms, even by most proximal raters](wm-training-alone-no-adhd-symptom-effect.md) — related
 - [N-back training produces only a small transfer effect to structurally different working memory tasks](nback-training-small-transfer-other-wm-tasks.md) — a narrower finding that bears on this claim
 - [N-back working memory training produces a medium-sized transfer effect to untrained n-back tasks in healthy adults](nback-training-medium-task-specific-transfer.md) — related
+- [Cognitive training in preschoolers shows significant far-transfer effects to untrained executive processes, with no significant difference between near and far transfer](far-transfer-among-executive-processes-preschoolers.md) — related
+- [Process-based EF and WM training yields significant near-transfer effects and smaller, mostly significant far-transfer effects in older adults](near-far-transfer-process-based-training-older-adults.md) — related
+- [Working-memory and executive-function training do not differ reliably in their effects, and gains do not vary with training time, adaptivity, or control type](no-moderator-effects-training-type-time-adaptivity.md) — related

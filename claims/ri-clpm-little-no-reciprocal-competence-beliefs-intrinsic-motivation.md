@@ -51,3 +51,4 @@ Reanalysis of two longitudinal datasets (N=670 and N=542 German elementary stude
 - [One significant cross-lagged path from competence beliefs to intrinsic motivation emerged in Dataset 1 RI-CLPM (t1–t2)](single-significant-cross-lagged-path-competence-beliefs-intrinsic-motivation.md) — reports the opposite
 - [One significant cross-lagged path from intrinsic motivation to competence beliefs emerged in Dataset 2 RI-CLPM (t3–t4)](single-significant-cross-lagged-path-intrinsic-motivation-competence-beliefs.md) — reports the opposite
 - [Random intercepts for competence beliefs and intrinsic motivation correlate strongly and positively](random-intercepts-competence-beliefs-intrinsic-motivation-strongly-correlated.md) — related
+- [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — related

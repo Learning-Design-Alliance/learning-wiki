@@ -92,3 +92,4 @@ The review attributes to Arlington et al. the finding of skill decay 4–6 month
 - [Skills decay over time: twelve level-3 studies fail to find lasting effects and reviewed studies show a predominant decrease in skills](procedural-skills-decay-after-cbe.md) — related
 - [Resuscitation skills deteriorate after one-day HBB workshops, and ongoing low-dose high-frequency practice maintains skills and is associated with reduced mortality](skills-decay-after-workshop-low-dose-high-frequency-practice.md) — a broader claim this one bears on
 - [mLearning did not significantly reduce perinatal mortality or stillbirth rates in the one patient-outcome study](mlearning-patient-outcomes-not-significant.md) — related
+- [The review did not summarize evidence on the retention phase, so maintenance of motor skills after observational learning interventions is unclear](retention-phase-evidence-gap-ol-review.md) — related

@@ -54,3 +54,4 @@ Meta-analytic moderator analysis comparing outcome-specific effect sizes. The ar
 - [Students reported recognizing writing improvements after revising in response to AI feedback, with observed rubric-score gains on resubmission](students-recognize-writing-improvement-ai-feedback.md) — reports the opposite
 - [Teachers report AI tools enhance students' higher-order scientific skills including experimental design, inquiry, hypothesis testing, and argumentation](ai-enhances-higher-order-scientific-skills.md) — reports the opposite
 - [High-affordance feedback tools supported accurate self-assessment while low-affordance tools hindered self-reflection](feedback-affordance-self-assessment.md) — related
+- [AWE effects on writing quality proper are mixed: several systems improved text quality, but PEG Writing showed no significant quality gains](awe-writing-quality-mixed.md) — related

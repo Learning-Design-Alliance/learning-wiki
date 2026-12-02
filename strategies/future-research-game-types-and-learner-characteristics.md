@@ -39,6 +39,7 @@ The authors close by recommending that research move beyond the single mixed gam
 ## Related Strategies
 
 - [Use game-based tasks in the final portion of lessons to teach and practice new vocabulary interactively](game-based-vocabulary-task-strategy.md)
+- [Three future directions for digital game-based STEM education research: strengthen gameplay design, personalize to learner characteristics, and integrate emerging technologies](dgbl-stem-future-research-recommendations.md)
 
 ## Examples
 -

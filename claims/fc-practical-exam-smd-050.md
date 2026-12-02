@@ -86,3 +86,5 @@ Meta-analysis of 7 studies of practical skills assessment in preventive medicine
 - [Students taught with flipped classroom combined with case-based learning scored higher on post-class quizzes than lecture-based classroom students in undergraduate pathology](fc-cbl-higher-post-quiz-scores-pathology.md) — related
 - [Adopting a flipped/blended learning approach coincided with substantially higher mean exam marks than traditional passive lecturing in an introductory programming course for geoscience undergraduates](blended-learning-higher-exam-marks-geoscience-programming.md) — related
 - [Blended learning effects on knowledge outcomes differ by health discipline: medicine SMD 0.91, nursing 0.75, dentistry 0.35](discipline-subgroup-effect-differences.md) — related
+- [Flipped classroom benefits both theory-oriented and experiment-oriented pharmacy curricula](fc-benefits-theory-and-experiment-oriented-curricula.md) — related
+- [Flipped classroom improves experimental test scores over lecture-based learning in Chinese pharmacy education (MD = 6.62)](fc-improves-experimental-test-scores-chinese-pharmacy.md) — related

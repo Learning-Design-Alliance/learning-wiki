@@ -130,3 +130,4 @@ Meta-analysis of 51 contrasts (28 purely online, 23 blended per the report's spl
 - [A meta-analysis of ten comparative studies found online course versions had better learning outcomes than traditional versions in four cases, worse in two, and indistinguishable in four](meta-analysis-online-vs-traditional-course-outcomes.md) — related
 - [Blended learning and flipped classroom formats are more effective than face-to-face teaching, but reported effect sizes are predominantly small](blended-flipped-small-advantage-over-presence.md) — a broader claim this one bears on
 - [Flipped classrooms that keep face-to-face time equal to traditional classrooms outperform those with reduced face-to-face time](equal-face-to-face-time-flipped-larger-effect.md) — related
+- [Extra instructional time raised flipped learning effects, while formative assessment and feedback and instructor consistency showed no effects](flipped-confounds-time-feedback-instructor.md) — related

@@ -48,7 +48,8 @@ The article frames AWE as an "AI-enhanced formative assessment tool" intended "f
 - [The fourth year of Utah Compose exposure showed no statistically significant additional effect on ELA scores](../claims/uc-four-year-effect-not-significant.md) [-W]
 
 ## Related Strategies
-- 
+
+- [Embed AWE systems within comprehensive writing instruction programs providing ample writing practice](embed-awe-in-comprehensive-programs.md)
 
 ## Examples
 -

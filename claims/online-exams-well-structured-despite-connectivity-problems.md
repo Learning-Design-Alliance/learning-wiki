@@ -50,3 +50,4 @@ Online-exam section of the survey of 824 pre-clinical students. The discussion s
 - [Undergraduate course satisfaction dropped sharply after courses moved fully online during COVID-19, with very satisfied students falling from 51 percent to 19 percent](satisfaction-drop-sudden-online-covid.md) — related
 - [About 79% of students judged traditional learning more effective than e-learning for developing practical, clinical and laboratory skills](traditional-learning-preferred-for-practical-skills-79-percent.md) — related
 - [Two-thirds of students (65.5%) reported being unable to interact with colleagues and teachers during online sessions](online-sessions-lack-interaction-65-percent.md) — related
+- [Technical issues and reduced teacher-student interaction are the factors the review identifies behind lower satisfaction with online anatomy teaching](technical-issues-interaction-drive-online-satisfaction.md) — related

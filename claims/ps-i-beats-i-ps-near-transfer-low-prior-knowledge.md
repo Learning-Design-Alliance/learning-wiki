@@ -65,3 +65,4 @@ Randomized classroom experiment with 367 introductory biology students assigned 
 - [PS-I outperforms I-PS on the interpersonal-relationship strategy in the near-transfer scenario (Client B)](ps-i-better-interpersonal-strategy-near-transfer.md) — related
 - [Problem-solving before instruction (PS-I) maintains diagnostic performance in a complex far-transfer scenario where instruction-first (I-PS) students decline](ps-i-maintains-far-transfer-diagnostic-performance.md) — related
 - [Only a subset of prior productive failure studies varied instruction order while varying nothing else](prior-pf-studies-confounded-order.md) — related
+- [Problem-solving prior to instruction benefited learning in both traditional and flipped instruction, consistent with the productive failure effect](problem-solving-before-instruction-productive-failure.md) — a broader claim this one bears on

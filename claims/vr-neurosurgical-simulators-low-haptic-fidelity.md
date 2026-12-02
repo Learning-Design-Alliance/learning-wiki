@@ -92,3 +92,4 @@ Sub-group analysis of Alaraj et al.'s ITACS immersive VR aneurysm-clipping simul
 - [Physicians rated the simulator helpful for anatomical understanding (75%) and epiduroscopy training (85%), but realism was acceptable to only 40%](epidurosim-survey-helpful-but-moderate-realism.md) — a narrower finding that bears on this claim
 - [A VR hip arthroscopy simulator achieves acceptable realism ratings in all assessed domains except soft-tissue tactile feedback](vr-hip-arthroscopy-simulator-face-validity-realism.md) — a narrower finding that bears on this claim
 - [Experts identify lack of haptic feedback, limited pneumatic otoscopy, and few rare pathologies as the simulator's primary drawbacks](ototrain-qualitative-drawbacks.md) — related
+- [VR-based neurosurgical simulation has not yet reached progressive scholarly acceptance, though refining studies are surging](vr-simulation-not-yet-progressive-scholarly-acceptance.md) — related

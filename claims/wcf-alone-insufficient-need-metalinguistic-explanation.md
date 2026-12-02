@@ -54,3 +54,4 @@ Thematic analysis of the open-ended questionnaire. Students asked for rule expla
 - [All four written CF types, including metalinguistic code CF, outperformed the control group on the delayed posttest of implicit L2 knowledge.](cf-type-implicit-long-term-benefits.md) — related
 - [Metalinguistic written CF was equivalent, not superior, to non-metalinguistic direct CF, contrasting with previous studies whose metalinguistic CF also contained correct forms.](metalinguistic-cf-equivalent-not-superior-to-direct.md) — related
 - Student drawings alone can mislead teachers about students' knowledge; accompanying text or discussion can turn a carelessly drawn sketch into a correct answer — related
+- [Feedback type moderates effectiveness: providing an explanation is more powerful than indicating correctness alone](feedback-explanation-more-powerful-than-correctness.md) — related

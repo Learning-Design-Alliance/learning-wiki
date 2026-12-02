@@ -53,6 +53,7 @@ The article recommends that microsurgical and basic surgical skills training be 
 - [Provide two consecutive half days of suturing practice plus refresher sessions to build and maintain laparoscopic suturing proficiency](two-half-days-suturing-training-with-refreshers.md)
 - [Distributed low-cost simulation training schedule for basic laparoscopic skills](distributed-tbt-training-schedule-strategy.md)
 - [Extend short-course duration to five or six sessions to spread material and allow more interaction](extend-short-course-to-five-or-six-sessions.md)
+- [Investigate whether empathy training spread over a period of time is more effective and sustainable than one-time training](investigate-distributed-vs-one-time-empathy-training.md)
 
 ## Examples
 -

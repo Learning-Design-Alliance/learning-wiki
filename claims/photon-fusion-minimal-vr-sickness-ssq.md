@@ -70,3 +70,6 @@ SSQ administered after the lab session; Table I reports nausea 3.18 (SD 4.77), o
 - [Simulator sickness shows significant gender differences in VR trauma simulation acceptance, with women more susceptible to nausea and dizziness.](vr-simulator-sickness-gender-differences.md) — related
 - [The 3D VR mode of RiNeo MR caused no simulator sickness: subjects reported discomfort levels of 1 or lower out of 3 on all SSQ symptoms](rineo-3d-no-simulator-sickness.md) — related
 - [MetaRoundWorm users reported moderate simulator sickness, with disorientation most prominent](vr-condition-moderate-simulator-sickness.md) — reports the opposite
+- [High visual stimulation produced significantly higher oculomotor subscale SSQ scores than low visual stimulation, though total SSQ scores did not differ significantly](high-visual-stimulation-oculomotor-sickness.md) — related
+- [Mobile phone VR welding training produced cybersickness levels close to the high-end Oculus Quest](mobile-vr-cybersickness-comparable-oculus-quest.md) — related
+- [Across HMD studies, the highest pooled SSQ subscale score is disorientation, followed by oculomotor and nausea, differing from the motion-sickness symptom profile](vr-sickness-symptom-profile-disorientation-highest.md) — related

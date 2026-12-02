@@ -53,3 +53,4 @@ Survey of the 2015 cohort with 174 responses (38.2%); reflexive thematic analysi
 - [PeerWise activity spikes before examinations and students report using it to reinforce knowledge close to exams](peerwise-activity-spikes-before-exams.md) — related
 - [Summative score rose stepwise with writing and commenting frequency, while answering showed a threshold effect only for prolific answerers](peerwise-frequency-group-threshold-answering.md) — related
 - [Students valued the curriculum specificity of PeerWise questions and faculty review, but expressed concerns about student-authored question quality](student-perceptions-curriculum-specificity-faculty-review.md) — related
+- [In a cohort study, frequency of writing, answering, and commenting on peer MCQs correlated with summative exam performance, and PeerWise users outperformed non-users](peerwise-engagement-correlates-exam-performance.md) — related

@@ -68,3 +68,4 @@ Moderator analysis of treatment duration across six coded bands in the 29 studie
 - [Frequency of explicit mediational strategies decreased dramatically by the last G-DA session](explicit-mediation-decreased-last-session.md) — related
 - [Long AWE interventions show a large significant effect while short interventions show a small non-significant effect, but the difference is not statistically significant](awe-treatment-duration-moderator.md) — related
 - [Course durations within one week yield significantly greater informal PjBL effects than longer durations](within-a-week-duration-greater-pjbl-effect.md) — related
+- [Brief gamified interventions produce larger behavioral-change effects than weeks-long or multi-year interventions](brief-gamification-interventions-more-effective-than-years.md) — related

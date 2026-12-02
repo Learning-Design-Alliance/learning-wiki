@@ -49,3 +49,5 @@ Table 2 correlations in the UKCAT-12 cohort show Verbal Reasoning with OverallMa
 - [UKCAT scores generally predict skills-based exam performance across medical school, but quantitative reasoning is borderline or non-significant in years 1 and 2 and coefficients are smaller than for theory exams](ukcat-skills-exam-prediction-weaker.md) — related
 - [UKCAT scores retain incremental predictive validity over prior educational attainment for most outcomes, with quantitative reasoning the main exception](ukcat-incremental-validity-over-attainment.md) — related
 - [UKCAT cognitive test scores predict examination results but seldom tutor-rated professional behaviours](cognitive-scores-predict-exams-not-behaviours.md) — related
+- [UKCAT relationships with knowledge-based assessments are higher than those with skills assessments](ukcat-knowledge-stronger-than-skills.md) — a broader claim this one bears on
+- [UKCAT shows small but significant incremental validity over prior academic attainment](ucat-small-incremental-validity-prior-attainment.md) — related

@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 373 claims (257 show a difference, 71 mixed, 45 no difference) · 245 studies (99 associational, 62 causal, 30 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 57 of 245 report an effect size · 364 claims rest on one study
+> **Evidence** · 374 claims (258 show a difference, 71 mixed, 45 no difference) · 246 studies (99 associational, 62 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 57 of 246 report an effect size · 365 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -431,6 +431,7 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Frustration shows a near-zero, non-significant meta-analytic correlation with academic performance (ρ = -.02)](../claims/frustration-near-zero-correlation-academic-performance.md) [-M] — learners who differ on it differ in outcomes
 - [Math anxiety correlates negatively with math performance across studies published 2000-2018](../claims/meta-analytic-negative-math-anxiety-performance-link.md) [+M] — learners who differ on it differ in outcomes
 - [The math anxiety-performance link is stronger when performance tests assess problem solving than calculation, and with custom than standardized tests](../claims/math-performance-measurement-moderates-anxiety-link.md) [~M] — learners who differ on it differ in outcomes
+- [Individual factors — Big Five personality traits and coping strategies — differentially moderate burnout](../claims/individual-factors-moderate-burnout.md) [+W] — an instructional effect differs with it
 
 ## The evidence by question
 

@@ -49,3 +49,4 @@ Randomized controlled trial with 38 medical students; the test group (n = 18) pe
 - [Teleoperation trainees become more efficient over training, with reduced translational path length and faster trial durations retained at delayed testing](teleoperation-efficiency-improves-over-training.md) — related
 - [Simulator performance improved significantly from pre-test to post-tests and retention test on all measures except wall collisions](bronchoscopy-simulator-improvement-across-tests.md) — related
 - [After VR training, improvements in number of collisions (p = 0.07) and probe path length were not statistically significant versus untrained controls](vr-training-collision-and-probe-improvements-nonsignificant.md) — related
+- [Participants' welding execution time decreased as the number of trials increased in VR welding training systems](vr-welding-execution-time-decreases-with-trials.md) — related

@@ -163,3 +163,4 @@ Signaling is one of the most consistently supported principles in multimedia lea
 - Mayer published seven pieces in Educational Psychology Review, including the Select–Organize–Integrate model of learning and a research-based analysis of animation as an aid to multimedia learning. — related
 - [All-in-one lesson structure with prior knowledge, optional help and challenge, and chunking supported autonomy and competence](all-in-one-lesson-structure-supported-autonomy-competence.md) — related
 - [DHH students' feedback suggests the signaling principle may be a valuable design consideration](dhh-signaling-principle-valuable.md) — a narrower finding that bears on this claim
+- [Signaling and segmenting principles positively affected learning in roughly two-thirds or more of reviewed studies](signaling-segmenting-positive-effects.md) — related

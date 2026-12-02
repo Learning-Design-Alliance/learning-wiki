@@ -43,6 +43,7 @@ Among its recommendations for future research, the review proposes that chatbots
 - [Use multimodal data and time-sensitive analyses to capture situational motivational processes](multimodal-data-time-sensitive-analyses-motivation.md)
 - [Combine subjective and objective multimodal measurement (self-report, facial expression, physiological data) to capture academic emotions during learning](multimodal-academic-emotion-measurement.md)
 - [Use behavioral data alongside self-report measures when assessing trait mindfulness in adolescents](behavioral-data-trait-mindfulness-assessment.md)
+- [Use log data to capture PjBL learning processes and student profiles](log-data-for-pjbl-learning-processes.md)
 
 ## Examples
 -

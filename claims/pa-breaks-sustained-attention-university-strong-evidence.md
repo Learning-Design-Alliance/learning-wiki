@@ -57,3 +57,4 @@ Synthesis of seven intervention studies in the review's evidence-strength table 
 - [Classroom physical activity breaks show strong evidence of improving positive academic emotions in university students](pa-breaks-positive-emotions-strong-evidence.md) — related
 - [In secondary school students, breaks with green views or walks in larger green spaces improve attention performance](green-exposure-secondary-school-attention.md) — related
 - [Children sustained wide attention on the educational games, engaging with the tasks indirectly](wide-attention-indirect-educational-engagement.md) — related
+- [Active breaks do not negatively affect students' attention: no negative effect was found in any included study](active-breaks-do-not-compromise-attention.md) — related

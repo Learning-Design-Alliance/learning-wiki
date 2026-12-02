@@ -50,3 +50,4 @@ Random-effects meta-analysis of 39 interventions from 33 controlled studies asse
 ## Related Claims
 - [Teamwork training interventions produce significant positive effects on team performance in controlled studies](teamwork-training-improves-team-performance.md) — related
 - [HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](hf-simulation-null-secondary-outcomes.md) — related
+- [Excluding two outlier studies lowers the pooled empathy training effect to g = 0.51](empathy-training-overall-effect-without-outliers.md) — related

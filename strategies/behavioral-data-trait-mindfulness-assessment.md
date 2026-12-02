@@ -46,6 +46,7 @@ The article recommends that future studies assessing trait mindfulness should co
 - [Use observational methods (e.g., CLASS) alongside self-report to assess classroom efficacy and reduce shared method variance](observational-methods-assess-classroom-efficacy.md)
 - [Use motivation and study-strategy instruments specific to clinical practice when investigating clerkship learning](clinical-practice-motivation-questionnaire.md)
 - [Future SRL chatbots should elicit evolving internal conditions and incorporate digital trace-data alongside self-reports](chatbot-trace-data-internal-conditions-strategy.md)
+- [Use log data to capture PjBL learning processes and student profiles](log-data-for-pjbl-learning-processes.md)
 
 ## Examples
 -

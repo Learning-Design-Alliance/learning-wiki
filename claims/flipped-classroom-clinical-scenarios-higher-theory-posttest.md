@@ -54,3 +54,4 @@ Semi-experimental pre-test/post-test study with two groups of 30 medical student
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [Flipped classroom students achieve significantly higher post-test knowledge scores than lecture-based students in practical gastrointestinal anatomy (Cohen's d = 0.87)](flipped-classroom-higher-posttest-gi-anatomy.md) — related
 - [Medical students taught with combined CBL/FC outperform lecture-based peers on clinical case scenarios in nephrology bedside teaching](cbl-fc-superior-clinical-case-scenario-nephrology.md) — related
+- [Flipped learning effects are significantly larger in practical subjects than in theoretical subjects (Q = 13.59, p < 0.001)](subject-type-moderates-flipped-learning-effect.md) — related

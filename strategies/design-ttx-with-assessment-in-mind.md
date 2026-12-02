@@ -42,6 +42,7 @@ The authors recommend that TTX creators consider assessment goals during the des
 
 - [Be cautious with LLM-based TTX assessment and have a human instructor review automated outputs](human-review-of-llm-ttx-assessment.md)
 - [Combine log-derived behavioral engagement measures with process data and self-report to assess learner engagement in AI-supported practice](combine-log-effort-with-process-and-selfreport-data.md)
+- [Use log data to capture PjBL learning processes and student profiles](log-data-for-pjbl-learning-processes.md)
 
 ## Examples
 -

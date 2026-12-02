@@ -88,3 +88,4 @@ Synthesized finding from the meta-synthesis of 17 qualitative studies, drawing o
 - [Skills laboratory students report higher confidence, motivation, and perceived feedback benefit after training than bedside teaching students](skills-lab-higher-acceptance-confidence-motivation.md) — related
 - [Students in all feedback groups reported more positive curriculum enjoyment than the control group, with the enjoyment boost most pronounced among younger students](feedback-groups-greater-enjoyment-and-skill-growth.md) — related
 - [Personality and psychological features shape engagement and outcomes in online peer feedback](psychological-features-shape-peer-feedback-engagement.md) — related
+- [Virtual patients positively impacted manual skills and theoretical knowledge while reducing anxiety and building confidence with real patients](virtual-patients-dental-education-benefits.md) — related

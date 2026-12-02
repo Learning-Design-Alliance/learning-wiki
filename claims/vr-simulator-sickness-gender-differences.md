@@ -50,3 +50,4 @@ Gender-stratified analysis of acceptance questionnaires in the VR group (male n 
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — related
 - [Mild, transient cybersickness occurs in a minority of novices using 3D VR video acclimatisation](3d-vr-mild-transient-cybersickness.md) — related
 - [Adverse effects of IVR simulation in nursing education are generally mild visual and vestibular symptoms](ivr-adverse-effects-mild-visual-vestibular.md) — a broader claim this one bears on
+- [No sex difference in VR sickness was found: the percentage of females in studies was not significantly correlated with total SSQ scores](no-sex-difference-vr-sickness-ssq.md) — reports the opposite

@@ -59,3 +59,4 @@ Narrative review passage in the discussion section, attributed by the article to
 - [The FC with TBL blended learning group showed a much larger improvement in problem-solving ability than the traditional lecture group](fc-tbl-improved-problem-solving.md) — a narrower finding that bears on this claim
 - [The FC with TBL blended learning group reported higher learning satisfaction than the traditional lecture group](fc-tbl-improved-learning-satisfaction.md) — a narrower finding that bears on this claim
 - [TBL promoted classroom engagement but did not seem associated with better learning outcomes](tbl-engagement-not-better-outcomes.md) — reports the opposite
+- [Flipped classroom shows mixed effects on undergraduate nursing students' assessment performance, with several studies reporting improvement and others no influence](flipped-classroom-mixed-assessment-performance-nursing.md) — related

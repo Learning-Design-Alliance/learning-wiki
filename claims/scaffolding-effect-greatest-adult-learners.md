@@ -56,3 +56,4 @@ Moderator analysis of education level (primary, middle, secondary, college, adul
 - [Pre–post scaffolding gains are highest among college- and graduate-level learners (ḡ = 1.16 and ḡ = 1.2), with secondary education an exception](scaffolding-gains-highest-college-graduate.md) — reports the opposite
 - [Scaffolding shows a particularly large pre–post effect among students with learning disabilities (ḡ = 3.13), though this estimate is tentative, and a large effect among ELL students (ḡ = 0.92)](scaffolding-learning-disabilities-large-effect.md) — related
 - [Scaffolding targeting analysis-level skills yields much larger effects (g = 0.537) than scaffolding targeting synthesis or evaluation](analysis-level-scaffolding-outperforms-synthesis-evaluation.md) — related
+- [Gamification effects are larger for adults and K-12 students than for college students](gamification-age-moderator-adults-college-students.md) — related

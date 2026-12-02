@@ -70,3 +70,4 @@ Leave-one-out sensitivity analysis in which the meta-analysis was repeated exclu
 - [Sensitivity and publication-bias analyses indicate the pooled CBL effect is stable despite slight publication bias](cbl-meta-analysis-stability-publication-bias.md) — related
 - [The pooled effect of writing instruction for US ELL students is robust to sensitivity analyses but funnel plot asymmetry suggests possible missing positive effect sizes](sensitivity-and-bias-checks-ell-writing-meta.md) — related
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — related
+- [Pooled FC effects on theoretical scores are robust in sensitivity analysis with only minor publication bias](fc-pooled-effects-robust-sensitivity-minor-publication-bias.md) — related

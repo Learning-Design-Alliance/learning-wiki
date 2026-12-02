@@ -57,3 +57,5 @@ Publication bias assessment (Figure 2 funnel plot plus Egger test) of the 20 inc
 - Funnel plots suggest potential publication bias across the meta-analysis outcomes — reports the opposite
 - [No evidence for publication bias in the expertise reversal literature (Egger's tests non-significant)](no-publication-bias-expertise-reversal.md) — related
 - [A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after publication-bias correction](hew-second-order-fc-es-45.md) — related
+- [Pooled FC effects on theoretical scores are robust in sensitivity analysis with only minor publication bias](fc-pooled-effects-robust-sensitivity-minor-publication-bias.md) — related
+- [Publication bias inflates flipped learning effects: smaller studies report larger effects](flipped-learning-publication-bias-overestimation.md) — reports the opposite

@@ -60,3 +60,4 @@ Pooled random-effects correlations between ER difficulties and the three burnout
 - [High teacher self-efficacy is associated with quality teaching, positive emotions, and low burnout, while low self-efficacy precedes burnout, particularly among younger teachers](teacher-self-efficacy-wellbeing-burnout.md) — related
 - [Medical students develop coping adaptations — cynicism, desensitisation, and professional distancing — that reduce their ability to empathise with patients](acquired-adaptations-reduce-empathy.md) — related
 - [Interventions show no significant effects on exhaustion, cynicism, or reduced efficacy in students](interventions-nonsignificant-burnout-symptoms.md) — related
+- [The pooled prevalence of burnout among university students in low- and middle-income countries is 12.1%](lmic-university-student-burnout-pooled-prevalence-12-1.md) — related

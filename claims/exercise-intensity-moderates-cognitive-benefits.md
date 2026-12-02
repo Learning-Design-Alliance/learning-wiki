@@ -94,3 +94,4 @@ Narrative review describing a treadmill-walking study in individuals with Down s
 - [Acute bouts of moderate-to-vigorous PA have transient cognitive benefits during the post-recovery period, with strong evidence](acute-pa-transient-cognitive-benefits.md) — related
 - [Executive function is the most consistent cognitive domain affected by PA, though this may reflect assessment prioritization](executive-function-most-consistent-pa-domain.md) — related
 - [Evidence is insufficient to determine optimal PA dose parameters (volume, duration, frequency, intensity) for cognitive improvements](insufficient-evidence-optimal-pa-dose.md) — related
+- [Moderators of active-break effects on attention: exercise intensity and the person delivering the break are key, unresolved factors](active-break-moderators-intensity-deliverer.md) — related

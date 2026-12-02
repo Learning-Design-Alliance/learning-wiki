@@ -58,3 +58,4 @@ Randomized controlled study of 20 undergraduate medical students; the SawBone he
 - [Physicians trained with a VR dental implant system rate their grasp of the simulator significantly higher than conventionally trained peers across five assessment dimensions](vr-dental-implant-training-higher-subjective-scores.md) — related
 - [VR-based surgical simulation addresses the non-reusable and expensive nature of physical oral implant training materials](vr-simulation-avoids-physical-material-waste.md) — related
 - [Cognitive training enhances surgeons' knowledge of a procedure, operational flow, preparedness, and technical performance, including when used before performing a procedure](cognitive-training-enhances-surgical-performance.md) — reports the opposite
+- [Virtual reality improved both clinical skills and theoretical knowledge in all reviewed implantology studies](vr-implantology-improvement.md) — reports the opposite

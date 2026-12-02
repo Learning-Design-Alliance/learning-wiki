@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 526 claims (253 for, 243 mixed, 30 against) · 286 studies (138 causal, 63 associational, 34 review, 16 theoretical, 14 quant-synthesis, 13 qualitative, 8 design), `q1`–`q4` · 93 of 286 report an effect size · 519 claims rest on one study
+> **Evidence** · 529 claims (254 for, 245 mixed, 30 against) · 287 studies (139 causal, 63 associational, 34 review, 16 theoretical, 14 quant-synthesis, 13 qualitative, 8 design), `q1`–`q4` · 94 of 287 report an effect size · 522 claims rest on one study
 
 ## Description
 Metacognition is knowledge about, and the ability to regulate, one's own cognitive processes — realistically judging how difficult a task will be, monitoring whether a strategy is working, and adjusting accordingly. It is closely related to, but distinct from, [Executive Function Development](executive-function-development.md): executive function is the underlying capacity to control and coordinate cognition, while metacognition is specifically the learner's own knowledge *about* that cognition and the strategies available to direct it.
@@ -571,6 +571,9 @@ A rough age-8 inflection point has been observed in some longitudinal work: stra
 - [Learners with lower prior knowledge show a greater illusion of understanding, tentatively supporting the Dunning–Kruger effect as a mechanism](../claims/low-knowledge-learners-greater-illusion-of-understanding.md) [+W] — attached 2026-11-21 from Madeleine Hörnlein et al. (2024), which proposed "Illusion of understanding as a metacognitive belief following instructional explanations".
 - [Case study: a junior physics major detected a conflict between his personal analogy and class knowledge but initially followed the analogy](../claims/todd-case-metacognitive-conflict-detection.md) [~W] — attached 2026-11-22 from Keith Oliver et al. (2002), which proposed "Meta-resources: resources students use to evaluate and control their own thought processes".
 - [For consensually wrong items the MCS algorithm reverses: the high-confidence slate is worse than the better individual, and the low-confidence slate is the most accurate](../claims/consensually-wrong-items-reverse-mcs-benefit.md) [~W] — attached 2026-11-29 from Asher Koriat (2012), which proposed "Self-consistency model (SCM): subjective confidence monitors the consensuality rather than the accuracy of a decision"; tests this page's relationship.
+- [Making concurrent judgments of forgetting significantly enhances recognition of single words in young college students](../claims/jofs-reactively-enhance-single-word-recognition.md) [+M] — attached 2026-12-02 from Baike Li et al. (2022), which proposed "Positive reactivity theory of metamemory judgment reactivity effects".
+- [No significant difference between the reactivity effects of JOFs and JOLs on learning of single words](../claims/minimal-jol-jof-reactivity-difference-single-words.md) [~W] — attached 2026-12-02 from Baike Li et al. (2022), which proposed "Positive reactivity theory of metamemory judgment reactivity effects".
+- [Meta-analysis of 33 effects from 12 studies finds no significant difference in test performance between JOL and JOF items](../claims/meta-analysis-no-jol-jof-performance-difference.md) [~W] — attached 2026-12-02 from Baike Li et al. (2022), which proposed "Positive reactivity theory of metamemory judgment reactivity effects".
 
 ## The evidence by question
 

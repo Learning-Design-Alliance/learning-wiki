@@ -113,3 +113,4 @@ Discussion-level interpretation (attributed by the review to Hamilton et al., 20
 - [Whole-body embodied learning in an interactive digital environment yields higher performance, engagement and attitudes than desktop learning](whole-body-embodied-learning-outperforms-desktop.md) — related
 - [Augmentations that add cognitive support through digital technology show significant positive effects on cognitive learning outcomes in higher education](tel-augmentations-cognitive-support-significant.md) — related
 - [Digital technology used as a substitution without additional cognitive support shows no significant effect on cognitive learning outcomes in higher education](tel-substitutions-nonsignificant-effects.md) — related
+- [Virtual technologies improved dental education outcomes in a majority of reviewed studies and were positively perceived by participants](vr-improves-dental-education-outcomes-review.md) — related

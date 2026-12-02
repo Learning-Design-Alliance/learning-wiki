@@ -19,7 +19,7 @@ moved_from: [principle/self-determination-theory]
 # Self-Determination Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 172 claims (131 for, 38 mixed, 3 against) · 114 studies (51 associational, 21 causal, 13 review, 10 quant-synthesis, 9 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 28 of 114 report an effect size · 166 claims rest on one study
+> **Evidence** · 173 claims (132 for, 38 mixed, 3 against) · 115 studies (51 associational, 21 causal, 14 review, 10 quant-synthesis, 9 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 28 of 115 report an effect size · 167 claims rest on one study
 
 ## Description
 Self-Determination Theory (SDT) explains motivation in terms of the degree to which behavior is experienced as autonomous, competent, and socially connected. Developed by Edward Deci and Richard Ryan, the theory argues that learners are more likely to engage deeply and persist when three basic psychological needs are supported: autonomy, competence, and relatedness.
@@ -229,6 +229,7 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](../claims/need-supports-wellbeing-and-performance.md) [+W] — attached 2026-12-02 from Slemp et al. (2024), which proposed "Self-determination theory account of interpersonal supports for basic psychological needs"; tests this page's relationship.
 - [Competence- and relatedness-supportive behaviors explain incremental variance in basic need satisfaction beyond autonomy support](../claims/competence-relatedness-support-incremental-over-autonomy.md) [+W] — attached 2026-12-02 from Slemp et al. (2024), which proposed "Self-determination theory account of interpersonal supports for basic psychological needs"; tests this page's relationship.
 - [Lateral sources of need support explain incremental variance in basic need satisfaction beyond vertical sources](../claims/lateral-support-incremental-over-vertical.md) [+W] — attached 2026-12-02 from Slemp et al. (2024), which proposed "Self-determination theory account of interpersonal supports for basic psychological needs".
+- [Gamification improves student intrinsic motivation in the majority of reviewed studies](../claims/gamification-improves-intrinsic-motivation-review.md) [+W] — attached 2026-12-02 from Joy Xu et al. (2021), which proposed "Gamification theory: implementing video game elements in non-gaming settings to improve engagement, grounded in self-determination theory".
 
 ## The evidence by question
 

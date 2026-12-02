@@ -54,3 +54,4 @@ Pearson correlation analysis (Table 4, n = 203) between the 10-item BDI-II total
 - [Learning concentration impairment during distance education is the strongest predictor of poor academic performance, raising the odds more than 8 times](concentration-impairment-strongest-predictor-poor-performance.md) — related
 - [Among university students, lower depression and loneliness scores and higher social satisfaction scores are associated with higher academic achievement](emotional-functioning-correlates-academic-achievement.md) — related
 - [Poorer study skills correlate with higher depressive symptoms among medical students](poor-study-skills-correlate-depressive-symptoms.md) — related
+- [Burnout generates adverse psychological, health, behavioral and organizational consequences](burnout-adverse-consequences-review.md) — related

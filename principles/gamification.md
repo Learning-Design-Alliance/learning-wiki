@@ -271,6 +271,7 @@ The expectation should weaken if controlled comparisons of the same practice wit
 - [Gamified team point system with public tracking and a final excellence award](../strategies/gamified-team-points-excellence-award.md)
 - [Use a gamified quiz platform (Kahoot!) as a playful learning check after the calculation tasks](../strategies/kahoot-quiz-learning-check-strategy.md)
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](../strategies/gamification-design-for-sustainable-engagement.md)
+- [Design virtual gamified learning apps with points coupled to grouped leaderboards and publicly shareable badges](../strategies/virtual-app-points-grouped-leaderboards-badges-strategy.md)
 
 ### Illustrative
 

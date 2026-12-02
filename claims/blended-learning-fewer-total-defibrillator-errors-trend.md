@@ -51,3 +51,4 @@ Randomized controlled trial of 101 nurses and residents randomized 1:1 to blende
 - [Novices made fewer total errors in VR than in cross-sectional viewing, with a trend approaching significance](novices-fewer-errors-vr-trend.md) — related
 - [Dyads showed only a non-significant trend toward a lower error rate than individuals](dyads-error-rate-trend-not-significant.md) — related
 - [More patient-student touchpoints showed a non-significant trend toward greater A1c improvement](touchpoints-a1c-nonsignificant-trend.md) — related
+- [Blended learning designs show no significant pooled effect on students' perceptions of learning, though most individual studies favour interventions](blended-learning-student-perceptions-mixed.md) — related

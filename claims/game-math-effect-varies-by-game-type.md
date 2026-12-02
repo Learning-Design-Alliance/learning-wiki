@@ -49,3 +49,4 @@ Subgroup analysis over computer-assisted (ES = 0.472), pedagogical (0.859) and m
 - [The effect of games on mathematics achievement differs significantly by educational level, with maximum effect at higher school and minimum at middle school](game-math-effect-varies-by-educational-level.md) — related
 - [The effect of games on mathematics achievement does not differ significantly by implementation period](game-math-effect-no-difference-implementation-period.md) — related
 - [The effect of games on mathematics achievement does not differ significantly by sample size](game-math-effect-no-difference-sample-size.md) — related
+- [Board games showed the largest effect size among game types (ES = 1.455), significantly outperforming the other game types](board-games-highest-effect-size.md) — related

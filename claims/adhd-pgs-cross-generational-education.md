@@ -73,3 +73,4 @@ Regression of mothers' highest qualification on children's ADHD polygenic score 
 - [Genetic liability for ADHD predicts lower GCSE attainment but not greater school absence (ALSPAC cohort)](adhd-genetic-liability-attainment-not-absence.md) — related
 - [Higher ADHD polygenic risk scores are associated with lower odds of sitting Key Stage 5 (A-level) examinations among adolescents who sat GCSEs](adhd-pgs-lower-odds-key-stage-5.md) — related
 - [Maternal ADHD polygenic risk scores are associated with lower maternal educational achievement and lower maternal IQ](maternal-adhd-pgs-lower-education-iq.md) — related
+- [Parental genetic nurture has a small but precisely estimated pooled effect on offspring educational outcomes (β = 0.08)](genetic-nurture-pooled-effect-education.md) — related

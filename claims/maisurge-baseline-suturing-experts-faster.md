@@ -61,3 +61,4 @@ Baseline task of the controlled trial: before the TLH simulation, all participan
 - [Experts rated the didactic value of the harder tasks for training novice surgeons significantly lower than novices did](eosim-experts-rate-novice-didactic-value-lower.md) — related
 - [Resident experience level predicted training assessment scores but not final assessment scores after simulation training](experience-predicts-training-not-final-scores.md) — related
 - [Expert surgeons perform a surgeon's knot with fewer total gestures than novice surgeons](experts-fewer-gestures-surgeons-knot.md) — related
+- [PFC activation differences between novices and experts persist even when task performance is equivalent](pfc-differences-persist-despite-equal-performance.md) — related

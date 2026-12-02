@@ -63,6 +63,7 @@ The review recommends that future research and learning-technology design exploi
 - [Combine vertical and horizontal approaches into integrated analyses that temporally align multimodal data streams, using AI-based methods and human-AI synergies](align-multimodal-streams-integrated-srl-analysis.md)
 - [Future SRL chatbots should elicit evolving internal conditions and incorporate digital trace-data alongside self-reports](chatbot-trace-data-internal-conditions-strategy.md)
 - [Combine LMS log data with self-reports or other measures, since LMS data alone reflects only a uni-dimensional aspect of engagement](combine-lms-data-with-self-reports.md)
+- [Use log data to capture PjBL learning processes and student profiles](log-data-for-pjbl-learning-processes.md)
 
 ## Examples
 -

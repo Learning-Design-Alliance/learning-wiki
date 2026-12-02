@@ -72,3 +72,4 @@ Construct validity was assessed by comparing operative scores and times across t
 - [Resident experience level predicted training assessment scores but not final assessment scores after simulation training](experience-predicts-training-not-final-scores.md) — related
 - [VR simulation competency benchmarks set relative to mean expert performance (e.g. 75% of mean expert score) discriminate novice, intermediate and expert trainees and must be modifiable to the training institute](expert-anchored-vr-benchmarks-modifiable.md) — related
 - [TABLT performance scores discriminate between novice, intermediate and experienced laparoscopic surgeons](tablt-discriminates-experience-groups.md) — possibly the same claim (merge candidate)
+- [Experienced welders scored higher than novices on welding quality when using a VR welding simulator](experienced-welders-outscore-novices-vr-simulator.md) — related

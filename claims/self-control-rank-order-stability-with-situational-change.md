@@ -53,3 +53,4 @@ Descriptive stability statistics from Study 2's summary correlations; Study 1 re
 - [Learning patterns are moderately stable over months but changeable, and more stable in constant than in changing educational contexts](learning-pattern-stability-moderate-but-changeable.md) — related
 - [Internalizing and externalizing behavioral problems show moderate to strong rank-order stability from grade 1 to grade 4](behavior-problems-stability-elementary.md) — related
 - [Narrow facet-level and maladaptive trait measures are less rank-order stable than broader domain and adaptive trait measures](facet-maladaptive-measures-less-stable.md) — related
+- [State belonging fluctuates frequently while trait belonging is relatively stable, and the two require different measurement](state-versus-trait-belonging-distinction.md) — a narrower finding that bears on this claim

@@ -53,3 +53,4 @@ Contrasting-groups analysis of 11 novices and 9 experienced surgeons who complet
 - [The simulator's composite score shows good test–retest reliability (ICC = 0.82) and stable performance across two sessions](ivr-fluoroscopy-test-retest-reliability-icc-082.md) — related
 - [Validated intraoperative CRT performance metrics reliably distinguish novice from experienced implanters and differentiate performance within similar-experience groups](pbp-metrics-distinguish-novice-expert-crt.md) — related
 - [A virtual-reality simulator test significantly discriminates between novice and experienced colonoscopists on an aggregated score](vr-colonoscopy-test-discriminates-experience-groups.md) — a narrower finding that bears on this claim
+- [Simulation shows no significant improvement in procedure-related comfort or fluoroscopy shot use](simulation-null-comfort-fluoroscopy.md) — related

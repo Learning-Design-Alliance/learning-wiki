@@ -70,3 +70,4 @@ NASA-TLX experienced-performance subscale comparison between groups using the Wi
 - [Novices reported higher temporal demand, performance, and frustration on NASA-TLX subscales than experts during peg transfer training](novices-higher-tlx-temporal-demand-performance-frustration.md) — reports the opposite
 - [NASA-TLX mental workload scores are higher in novices and differ significantly by experience level in tasks 1 and 2](nasa-tlx-mental-workload-differs-by-laparoscopic-experience.md) — related
 - [VR-trained students reported mixed workload profiles: less temporal demand but more mental demand, physical demand, and effort than controls, none statistically significant](vr-mixed-nasa-tlx-workload-profile.md) — related
+- [Experienced welders scored higher than novices on welding quality when using a VR welding simulator](experienced-welders-outscore-novices-vr-simulator.md) — related

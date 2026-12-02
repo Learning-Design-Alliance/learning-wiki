@@ -73,3 +73,4 @@ Descriptive comparison of waterpipe use frequency before versus during exams: ou
 - [Traditional coffee and tea consumption during exam periods is associated with slightly lower average grades among Palestinian medical students](coffee-tea-exam-consumption-lower-grades-palestinian-medical.md) — related
 - [Moderate and low alcohol consumption are associated with lower perceived-competency, while smoking shows no significant association with competency](alcohol-smoking-competency-radiology-residents.md) — related
 - [Avoiding e-cigarette/vape use was the only tobacco behavior associated with GPA among undergraduates, with higher prevalence of non-use among A and B GPA students](gpa-vaping-avoidance-only-tobacco-link.md) — related
+- [Burnout generates adverse psychological, health, behavioral and organizational consequences](burnout-adverse-consequences-review.md) — related

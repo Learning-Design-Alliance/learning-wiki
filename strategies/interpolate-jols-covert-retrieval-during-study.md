@@ -54,6 +54,7 @@ The article recommends that learners and instructors insert metacognitive judgme
 - [Active Monitoring](active-monitoring.md)
 - [Self Monitoring Strategies](self-monitoring-strategies.md)
 - [Use systematic formative assessment before, during, and after instruction to uncover covert learning processes](formative-assessment-for-covert-processes.md)
+- [Use concurrent judgments of forgetting during study as a practical strategy to boost retention of word materials](concurrent-jofs-practical-learning-strategy.md)
 
 ## Examples
 -

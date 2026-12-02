@@ -50,6 +50,7 @@ The article recommends that simulation pedagogy attend to how debriefing unfolds
 - [Embed curricular support for co- and socially shared regulation: awareness discussions in debriefing and regulation-focused feedback](curriculum-support-crl-ssrl-strategy.md)
 - [Design SBE with strong debriefing and explicit support for recontextualising knowledge across sites, and enact shared values collaboratively between educators and clinical nurses](sbe-debriefing-recontextualisation-support-strategy.md)
 - [Use the simulated class as low-stakes deliberate practice placed late in teacher preparation, with transcript-based debriefs](simulated-class-deliberate-practice-late-placement.md)
+- [Incorporate a debriefing process after neurosurgical simulation, with attention to exo-virtual debrief design](debriefing-after-neurosurgical-simulation.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ Exploratory between-subject meta-regression of control group characteristics. Ef
 - [Key moderators of embodied learning effects include age, domain, embodiment type, engagement degree, and functional alignment](moderators-embodied-learning-effects.md) — related
 - [Control-group type (active vs. passive) slightly but significantly moderates n-back training transfer, with passive-control estimates higher](control-group-type-moderates-nback-transfer.md) — related
 - [Active embodied learning has a greater effect than passive embodied learning](embodied-learning-active-vs-passive.md) — related
+- [Enactment effects are larger in within-subject designs (g = 1.27) than between-subjects designs (g = 0.79)](enactment-larger-within-subject-designs.md) — related

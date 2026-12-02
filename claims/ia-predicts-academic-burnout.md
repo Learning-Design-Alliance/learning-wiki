@@ -50,3 +50,4 @@ The review reports, citing Sadeghi Bimorgh (2023), a cross-sectional study of 19
 - [Internet addiction shows strong comorbidity with depression, anxiety, and stress among health sciences students](ia-mental-health-comorbidity-strong.md) — related
 - [Reported prevalence of internet addiction among health sciences students varies widely across studies, from 6% to 84%](ia-prevalence-heterogeneity-health-sciences-students.md) — related
 - [Type D personality with self-defeating humor style and problematic mobile phone multitasking during study are risk factors for internet addiction](ia-personality-multitasking-risk-factors.md) — related
+- [Burnout prevalence is higher among postgraduate than undergraduate students, and similar between medical and non-medical students](burnout-higher-postgraduate-similar-medical-nonmedical.md) — related

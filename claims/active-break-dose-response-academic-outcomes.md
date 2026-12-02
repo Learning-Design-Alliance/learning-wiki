@@ -76,3 +76,5 @@ Narrative synthesis of two dose studies: Janssen et al. compared no break, passi
 - [Leisure-time physical activity, but not PA breaks, is associated with fewer self-reported attention difficulties during home studying](ltpa-reduces-daily-attention-difficulties.md) — related
 - [A 20- to 30-minute break improves average test performance by 1.7% of an SD](break-improves-test-scores-1-7-sd.md) — related
 - [Evidence is insufficient to determine optimal PA dose parameters (volume, duration, frequency, intensity) for cognitive improvements](insufficient-evidence-optimal-pa-dose.md) — related
+- [Moderators of active-break effects on attention: exercise intensity and the person delivering the break are key, unresolved factors](active-break-moderators-intensity-deliverer.md) — related
+- [Only one study found acute inhibition benefits from a cognitively engaged 20-min active break, with effects lasting less than 40 minutes](acute-inhibition-benefit-transient-cognitively-engaged.md) — related

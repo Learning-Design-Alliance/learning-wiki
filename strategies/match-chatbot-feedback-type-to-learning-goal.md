@@ -51,6 +51,7 @@ The article recommends that chatbot systems integrate distinct feedback types se
 
 - [Four design insights for GAI chatbots supporting SRL: real-time personalization, warm language, platform integration, and course-content embedding](four-design-insights-gai-chatbots-srl.md)
 - [Design hybrid instructional chatbot systems that balance breadth and depth via multi-agent architectures or adaptive interaction modes](hybrid-instructional-chatbot-design-strategy.md)
+- [Deploy EDM techniques integrated into LMSs to measure and promote SRL in real time with individualized metacognitive feedback](edm-realtime-srl-lms-integration-strategy.md)
 
 ## Examples
 -

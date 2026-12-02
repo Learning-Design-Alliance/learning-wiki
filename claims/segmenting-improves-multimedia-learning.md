@@ -156,3 +156,4 @@ Meta-analysis of the segmenting effect covering "56 investigations including 88 
 - [Medical students experienced a digital Prezi presentation as supporting ownership of their learning through flexibility and increased engagement](prezi-presentation-student-ownership-of-learning.md) — related
 - [Students' focus on solution-finding segments suggests they may not attend to conceptual video elements any more than in a passive lecture](conceptual-attention-like-passive-lecture.md) — a narrower finding that bears on this claim
 - [Segmentation breaks tasks into serial steps that each stay within processing capacity](segmentation-serial-steps-within-capacity.md) — a narrower finding that bears on this claim
+- [Signaling and segmenting principles positively affected learning in roughly two-thirds or more of reviewed studies](signaling-segmenting-positive-effects.md) — a broader claim this one bears on

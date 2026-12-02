@@ -55,3 +55,4 @@ Random-effects meta-analysis of six RCTs on overall screw placement success prin
 - [No control-group trainee experiences pedicle breach while breaches occur in a quarter of control trainees during exercise](imr-ss-no-pedicle-breaches.md) — related
 - [IMR-SS shows no advantage over a digital textbook for theoretical knowledge of pedicle screw placement](imr-ss-no-theoretical-knowledge-advantage.md) — related
 - [Pre-training lumbar pedicle screw placement accuracy (75.94%) significantly exceeds atlantoaxial, subaxial cervical, and thoracic accuracy](pre-training-lumbar-accuracy-highest-region.md) — related
+- [Immersive VR surgical simulator training improved pedicle screw placement success and accuracy rates in early-career attending spinal surgeons (review reports, citing Xin et al.)](ivrss-pedicle-screw-success-accuracy-xin-rct.md) — a narrower finding that bears on this claim

@@ -51,3 +51,4 @@ Between-group procedural assessment in the pilot study: the experimental group p
 - [Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a single-group pre-post study with no comparison group](digital-cbl-significant-pre-post-theoretical-gain.md) — related
 - [Integrated online-PBL-CBL teaching improves six DOPS procedural dimensions but not overall DOPS performance](online-pbl-cbl-dops-six-dimensions-improved.md) — related
 - [A structured microskill stepwise progression model improves end-of-rotation tooth extraction competence compared with traditional apprenticeship-based teaching.](microskill-stepwise-progression-improves-tooth-extraction-competence.md) — related
+- [Distance learning shows no significant difference in knowledge acquisition compared to traditional classroom teaching](distance-learning-knowledge-null-physiotherapy.md) — related

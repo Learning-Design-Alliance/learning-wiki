@@ -53,3 +53,4 @@ Qualitative finding from the second DBR cycle, based on trainee interviews, ment
 - [Telesimulation and remote-facilitated paediatric simulation achieved outcomes comparable to in-person training](telesimulation-comparable-in-person-outcomes.md) — related
 - [Real-time augmented reality speed overlays nearly doubled novice instrument velocity in bimanual carrying, with gains retained at two weeks](ar-speed-overlay-instrument-velocity-retention.md) — related
 - [Skills requiring haptic awareness and manual dexterity struggle to build student confidence without in-person practice](haptic-skills-require-in-person-practice.md) — related
+- [Review-reported OST-HMD telementoring studies describe improved information exchange, fewer focus shifts, reduced placement error and improved trainee surgical confidence](telementoring-ost-hmd-reported-benefits.md) — related

@@ -139,3 +139,5 @@ Publication-bias assessment of the 21-study meta-analysis using a thesis-vs-arti
 - [No publication bias was detected and leave-one-out sensitivity analysis confirmed robustness of the pooled accuracy estimate](chatgpt-meta-no-publication-bias-robust.md) — related
 - [Publication bias is present in the blended-learning effect-size literature this meta-analysis pools](publication-bias-present-blended-learning-meta-analysis.md) — reports the opposite
 - [Effect sizes in the grade-retention literature are heterogeneous across studies, and the funnel plot and Q statistic indicate a lack of publication bias](retention-effect-sizes-heterogeneous-no-publication-bias.md) — related
+- [Pooled FC effects on theoretical scores are robust in sensitivity analysis with only minor publication bias](fc-pooled-effects-robust-sensitivity-minor-publication-bias.md) — related
+- [Publication bias inflates flipped learning effects: smaller studies report larger effects](flipped-learning-publication-bias-overestimation.md) — reports the opposite

@@ -143,3 +143,4 @@ In the randomized controlled trial of booster modalities (N = 44 family medicine
 - [Procedural skill performance declines significantly from immediately after simulation to 12 or more months after training](skill-decay-12-months-after-simulation.md) — a broader claim this one bears on
 - [Procedural skill performance declines significantly from immediately after simulation to 3 months after training](skill-decay-3-months-after-simulation.md) — related
 - [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — related
+- [Among the nine studies using objective measures, six reported significant grade improvement, two no noticeable difference, and one a slight drop](objective-measures-six-of-nine-grade-improvement.md) — related

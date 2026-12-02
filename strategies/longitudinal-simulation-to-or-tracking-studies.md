@@ -61,6 +61,7 @@ The review recommends that future research prioritize longitudinal designs conne
 - [Design simulation-training studies in complex clinical settings with whole-team enrollment, learner and evaluator continuity, and confirmatory validation](ecmo-sim-study-design-recommendations.md)
 - [Establish competency benchmarks and objective assessment tools to translate simulation skills into operating-room practice](competency-benchmark-simulation-transfer-strategy.md)
 - [Use validated procedure metrics to set proficiency benchmarks trainees must demonstrate before progression to real patients](proficiency-benchmarks-before-progression-rarp-strategy.md)
+- [Future neuromonitoring studies of surgical expertise should use holistic high-difficulty tasks, verify true expertise, and adopt longitudinal within-subjects designs](longitudinal-neuromonitoring-expertise-study-recommendations.md)
 
 ## Examples
 -

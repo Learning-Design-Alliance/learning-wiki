@@ -56,6 +56,7 @@ The authors recommend concrete design choices to mitigate study-load resistance 
 - [Keep guideline e-learning concise and integrate text with images and videos](concise-multimedia-guideline-e-learning-strategy.md)
 - [Align online video design and incentives with the concrete content students perceive as needed for assignment completion](align-online-videos-with-assignment-perceived-value.md)
 - [Keep instructional videos within 6 minutes and total pre-class activities within about 20 minutes per lesson](six-minute-videos-20-minute-preclass-workload.md)
+- [Support flipped pre-learning with advance plans, infrastructure checks, monitoring, and in-class feedback linking to offline activities](flipped-prelearning-support-strategies.md)
 
 ## Examples
 -

@@ -81,3 +81,4 @@ Subgroup analysis by intervention duration for overall academic achievement. The
 - [Physically active lessons produce a large, significant effect on lesson-time educational outcomes (time-on-task), with shorter interventions showing larger effects](active-lessons-large-effect-time-on-task.md) — related
 - [Physical activity interventions show a small pooled improvement in reading (pooled ES 0.13)](pa-interventions-improve-reading.md) — related
 - [Interventions lasting longer than half a year show a non-significantly higher effect than shorter interventions](cbl-duration-subgroup-non-significant.md) — related
+- [Courses shorter than one semester show larger synchronous learning effects than semester-long or longer courses](course-duration-moderates-sol-effects.md) — related

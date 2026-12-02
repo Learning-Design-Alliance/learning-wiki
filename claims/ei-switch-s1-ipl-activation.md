@@ -47,3 +47,4 @@ ROI-based fMRI second-level analysis in the externally trained group contrasting
 ## Related Claims
 - [Switching from a trained internal to an unfamiliar external focus of attention elicits greater BOLD response in the left lateral premotor cortex during finger tapping](ie-switch-left-lateral-pmc-activation.md) — related
 - [In the internally trained group, errors were higher in the second-run external-focus condition than in the first-run internal-focus condition in a single-group pre-post comparison](internal-group-more-errors-after-switch.md) — related
+- [Neuroimaging and patient studies converge on enactment's benefit: motor cortex and inferior parietal activation, and memory gains in patients with motor or memory impairments](enactment-neuroimaging-and-patient-convergence.md) — related

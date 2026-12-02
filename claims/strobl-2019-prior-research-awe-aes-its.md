@@ -49,3 +49,4 @@ The review's characterisation of the prior literature: earlier work focused on "
 - [ITS authoring tools have mainly targeted design before students' instruction, but works also address authoring during and/or post-instruction relying on human and artificial intelligence](authoring-mainly-pre-instruction-life-cycle-emerging.md) — related
 - [ITSs as core or supplementary components of instruction show positive learning gains in individual studies, including ALEKS, Writing Pal, and eDia platform deployments](its-individual-study-positive-gains.md) — related
 - [The Writing Pal automated writing evaluation achieves expert-equivalent accuracy, with 44-55% exact and 94-96% adjacent accuracy](writing-pal-awe-expert-equivalent-accuracy.md) — a narrower finding that bears on this claim
+- [AWE systems embedded in comprehensive instructional programs with teacher support show stronger writing outcomes](awe-embedded-instructional-programs.md) — related

@@ -51,3 +51,4 @@ Quasi-experiment with 26 postgraduate students in a fully online course using a 
 - [On a relative leaderboard, course engagement does not differ significantly across position levels](relative-leaderboard-no-engagement-difference.md) — related
 - [On a relative leaderboard, top-ranked students achieve significantly higher learning performance than middle- and bottom-ranked students](relative-leaderboard-top-ranked-higher-performance.md) — related
 - [A large survey of medical and nursing students reported equal or higher motivation for exclusive e-learning than for classroom courses](covid-elearning-motivation-equal-or-higher.md) — related
+- [Leaderboards increased student motivation but demotivated some students who could not reach high ranks](leaderboards-mixed-motivation-effects.md) — reports the opposite

@@ -49,3 +49,4 @@ Heterogeneity tests in the three-level meta-analysis of 84 effect sizes: the Q-t
 - [Effect sizes across studies show substantial heterogeneity, with wide prediction intervals spanning large negative to large positive true effects](heterogeneity-math-interventions-co-occurring.md) — a broader claim this one bears on
 - [The positive GenAI writing effect is robust across dependence-aware, sensitivity, and risk-of-bias specifications, but the wide prediction interval spans near-zero to large effects](genai-writing-effect-robustness-checks.md) — related
 - [AWE feedback has a medium positive overall effect on students' writing performance (g = 0.55)](awe-feedback-medium-overall-effect-writing.md) — related
+- [AWE systems show a positive effect on at least one writing-related measure in all but one of eight reviewed Grade 1–12 studies](awe-positive-effect-most-studies.md) — related

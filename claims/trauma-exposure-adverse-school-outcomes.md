@@ -82,3 +82,4 @@ The review reports, citing Perfect et al. (2016), a systematic review of school-
 - [Educators during the pandemic may experience secondary traumatic stress, compassion fatigue, and community trauma alongside their own individual trauma](educator-secondary-traumatic-stress-pandemic.md) — related
 - [Classroom Level Adversity is associated with lower classroom quality, more student externalizing behavior, and poorer teacher well-being (as reported in prior studies cited by the essay)](classroom-level-adversity-associated-outcomes.md) — related
 - [Psychological distress, particularly depression, consistently predicted poorer academic outcomes among university students across the reviewed literature](distress-predicts-poorer-academic-outcomes-university-students.md) — related
+- [Burnout generates adverse psychological, health, behavioral and organizational consequences](burnout-adverse-consequences-review.md) — related

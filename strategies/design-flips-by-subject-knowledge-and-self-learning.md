@@ -52,6 +52,7 @@ The article's Implications section recommends designing flipped classroom teachi
 - [Re-arrange and extend the web-assisted flipped-classroom activity materials to other science subjects and disciplines](rearrange-web-assisted-materials-other-subjects.md)
 - [Adopt flipped classroom instruction, with particular attention to at-risk students, supported by institutional infrastructure and teacher video-design training](adopt-flipped-classroom-at-risk-infrastructure-strategy.md)
 - [Propose a liberal arts course on mathematical modeling for sustainability for students from diverse academic backgrounds](liberal-arts-course-modeling-sustainability.md)
+- [Support flipped pre-learning with advance plans, infrastructure checks, monitoring, and in-class feedback linking to offline activities](flipped-prelearning-support-strategies.md)
 
 ## Examples
 -

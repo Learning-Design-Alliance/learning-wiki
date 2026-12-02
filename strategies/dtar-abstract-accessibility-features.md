@@ -46,6 +46,7 @@ The article recommends specific abstract-level features because many clinicians 
 ## Related Strategies
 
 - [Repeat the key message three times: spoiler in the Introduction, message claim in the Results, moral in Conclusions](repeat-message-three-times.md)
+- [Avoid proportional meta-analysis in diagnostic test accuracy reviews; use bivariate or hierarchical models instead](avoid-proportional-meta-analysis-diagnostic-test-accuracy.md)
 
 ## Examples
 -

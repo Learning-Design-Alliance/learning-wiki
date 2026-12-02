@@ -64,3 +64,6 @@ Random-effects meta-analysis combining five acute and chronic studies (fewer tha
 - [Physical activity interventions increase time in on-task classroom behavior (pooled ES 0.77)](pa-interventions-increase-on-task-behavior.md) — related
 - [Physical activity interventions do not significantly improve language-related skills (pooled ES 0.16, CI crossing zero)](pa-interventions-language-skills-null.md) — related
 - [Physical activity interventions significantly improve mathematics-related skills in children (pooled ES 0.21)](pa-interventions-improve-mathematics-skills.md) — related
+- [Active breaks do not negatively affect students' attention: no negative effect was found in any included study](active-breaks-do-not-compromise-attention.md) — related
+- [Active breaks produce a statistically significant moderate improvement in selective attention versus control conditions (pooled ES = 0.61)](active-breaks-selective-attention-significant.md) — related
+- [Active breaks show no significant effect on shifting versus controls (pooled ES = −0.18, trivial, trend favoring controls)](active-breaks-shifting-null-effect.md) — related

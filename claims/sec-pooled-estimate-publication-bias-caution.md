@@ -66,3 +66,4 @@ Publication-bias assessment used publication status as a moderator, funnel plot 
 - [Publication bias is evident for the social and emotional competence and well-being effects of teacher SEL interventions](publication-bias-sel-teacher-sec-wellbeing.md) — related
 - [The narrative advantage is robust to leave-one-out sensitivity analyses at the effect-size and study levels](narrative-advantage-robust-sensitivity-analyses.md) — related
 - [Publication bias is present in the blended-learning effect-size literature this meta-analysis pools](publication-bias-present-blended-learning-meta-analysis.md) — related
+- [The enactment literature shows funnel-plot asymmetry consistent with publication bias, but bias-corrected estimates remain robust and positive](enactment-publication-bias-corrected-estimates-remain.md) — related

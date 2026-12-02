@@ -73,3 +73,4 @@ Theme 1 of the interview study reports that haptic technology was the unanimous 
 - [Immersive technologies are rarely adopted in robotics GBL/gamification but studies using them report heightened engagement, improved spatial reasoning, and enhanced perceived realism](immersive-tech-underused-positive-outcomes-robotics.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [Current virtual reality simulators target skill acquisition and lack authenticity for workflow and teamwork learning](cl-vr-simulators-skill-acquisition-lack-workflow-authenticity.md) — related
+- [Haptic technology with force feedback efficiently trained hand-eye coordination and spatial reasoning in junior dental students](haptic-technology-force-feedback-dental-training.md) — reports the opposite

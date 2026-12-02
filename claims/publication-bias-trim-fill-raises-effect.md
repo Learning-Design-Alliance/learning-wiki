@@ -65,3 +65,4 @@ Publication bias analyses (funnel plot, Egger's regression, trim-and-fill) withi
 - [Funnel plot asymmetry indicates potential publication bias in trials of verbal feedback versus no feedback](feedback-funnel-plot-publication-bias.md) — related
 - [Publication bias analysis suggests the overall intelligence–DT correlation is slightly underestimated (r = .27 after trim-and-fill)](publication-bias-dt-intelligence-underestimate.md) — related
 - [Effect sizes in the grade-retention literature are heterogeneous across studies, and the funnel plot and Q statistic indicate a lack of publication bias](retention-effect-sizes-heterogeneous-no-publication-bias.md) — related
+- [Funnel-plot and trim-and-fill checks indicated the pooled empathy training effect was not overestimated by publication bias](empathy-training-publication-bias-check.md) — reports the opposite

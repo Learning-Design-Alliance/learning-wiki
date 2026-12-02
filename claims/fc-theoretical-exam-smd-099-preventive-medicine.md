@@ -92,3 +92,8 @@ Meta-analysis of 24 studies comparing theoretical exam scores between FC and LBL
 - [Blended learning effects on knowledge outcomes differ by health discipline: medicine SMD 0.91, nursing 0.75, dentistry 0.35](discipline-subgroup-effect-differences.md) — related
 - [Blended learning (flipped classroom with team-based learning) improved nursing students' knowledge more than traditional lectures in a public healthcare course](fc-tbl-improved-knowledge-nursing.md) — related
 - [The FC with TBL blended learning group reported higher learning satisfaction than the traditional lecture group](fc-tbl-improved-learning-satisfaction.md) — related
+- [Flipped classroom benefits both undergraduate and 3-year junior-college pharmacy students](fc-benefits-undergraduate-and-junior-college-students.md) — related
+- [Flipped classroom improves experimental test scores over lecture-based learning in Chinese pharmacy education (MD = 6.62)](fc-improves-experimental-test-scores-chinese-pharmacy.md) — related
+- [Flipped classroom improves theoretical test scores over lecture-based learning in Chinese pharmacy education (SMD = 1.08)](fc-improves-theoretical-test-scores-chinese-pharmacy.md) — related
+- [Flipped classrooms improve knowledge acquisition in physiotherapy education compared to traditional classroom teaching](flipped-classroom-knowledge-acquisition-physiotherapy.md) — related
+- [Flipped classroom shows mixed effects on undergraduate nursing students' assessment performance, with several studies reporting improvement and others no influence](flipped-classroom-mixed-assessment-performance-nursing.md) — related

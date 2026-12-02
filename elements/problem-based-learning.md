@@ -18,7 +18,7 @@ sources:
 # Problem-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 27 claims (20 for, 6 mixed, 1 against) · 16 studies (11 causal, 3 quant-synthesis, 2 design), `q1`–`q3` · 6 of 16 report an effect size · 27 claims rest on one study
+> **Evidence** · 30 claims (21 for, 8 mixed, 1 against) · 17 studies (11 causal, 4 quant-synthesis, 2 design), `q1`–`q3` · 7 of 17 report an effect size · 30 claims rest on one study
 
 ## Description
 Problem-based learning, as an element, refers to the use of an authentic or ill-structured problem as the immediate driver of inquiry, information seeking, and solution development inside a larger design. This page serves as the canonical short-form target for element links that point to PBL-style problem framing.
@@ -74,6 +74,9 @@ Problem-based learning, as an element, refers to the use of an authentic or ill-
 - [Anesthesia residents' self-reported self-confidence for managing OR circulation, CVC, and pain-complication emergencies rose from pre-test to post-test after PBL training, in one uncontrolled pre-post study](../claims/pbl-alsop-improved-resident-self-confidence.md) [+W] — attached 2026-11-09 from Komasawa Nobuyasu et al. (2018), which proposed "ALS-Op PBL scenario curriculum: 23 written OR emergency vignettes with facilitated discussion".
 - [Self-rated confidence did not change from pre-test to post-test for impossible intubation, impossible oxygenation, or awake intubation after PBL, in one single-group pre-post study](../claims/pbl-no-gain-airway-high-experience-topics.md) [~W] — attached 2026-11-09 from Komasawa Nobuyasu et al. (2018), which proposed "ALS-Op PBL scenario curriculum: 23 written OR emergency vignettes with facilitated discussion".
 - [In a small-group CME context, problem-based learning produced significant pre- to post-intervention gains in all three dimensions of clinical competence (cognitive, habitual behavioral, affective)](../claims/pbl-significant-gains-all-three-cc-dimensions.md) [+W] — attached 2026-11-10 from Gongora-Ortega Javier et al. (2012), which proposed "Four-day small-group problem-based learning workshop for practicing general practitioners".
+- [PBL significantly improves nursing students' critical thinking compared with traditional lectures, with a small pooled effect size (ES=0.29).](../claims/pbl-improves-nursing-critical-thinking-small-effect.md) [+W] — attached 2026-12-02 from Song et al. (2020), which proposed "Evidence base of 10 PBL intervention studies in nursing students (952 students, 8 Korean, 1 RCT)"; tests this page's relationship.
+- [PBL shows no statistically significant effect on nursing students' problem solving compared with traditional lectures (ES=0.39, p=.11).](../claims/pbl-no-significant-effect-problem-solving.md) [~W] — attached 2026-12-02 from Song et al. (2020), which proposed "Evidence base of 10 PBL intervention studies in nursing students (952 students, 8 Korean, 1 RCT)"; tests this page's relationship.
+- [PBL shows no statistically significant effect on nursing students' self-directed learning compared with traditional lectures (ES=0.35, p=.23).](../claims/pbl-no-significant-effect-self-directed-learning.md) [~W] — attached 2026-12-02 from Song et al. (2020), which proposed "Evidence base of 10 PBL intervention studies in nursing students (952 students, 8 Korean, 1 RCT)"; tests this page's relationship.
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)

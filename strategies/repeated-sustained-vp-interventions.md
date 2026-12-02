@@ -45,6 +45,7 @@ The review recommends moving beyond single-session delivery toward repeated and 
 
 - [Improve security training efficacy through more hands-on, repeated, and systematically exposed training rather than one-off awareness videos](repeated-hands-on-security-training-strategy.md)
 - [Schedule repeated virtual patient training sessions to achieve sustainable knowledge effects](repeated-vp-sessions-sustainability.md)
+- [Investigate whether empathy training spread over a period of time is more effective and sustainable than one-time training](investigate-distributed-vs-one-time-empathy-training.md)
 
 ## Examples
 -

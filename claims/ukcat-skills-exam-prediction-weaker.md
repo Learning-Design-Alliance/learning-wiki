@@ -53,3 +53,6 @@ Univariable multilevel regression of skills-based exam scores on UKCAT scales in
 - [Predictive power of pre-admission measures declines across the course: all predicted year 1 written exam but almost none predicted year 5 outcomes](pre-admission-predictive-power-declines-by-year-5.md) — related
 - [Total UKCAT score correlates significantly but weakly with first-year medical school performance](ukcat-total-weakly-correlates-with-outcome.md) — related
 - [UKCAT Verbal Reasoning correlates positively with Theory examinations but not with Skills assessments](ukcat-verbal-reasoning-differential-theory-skills-prediction.md) — related
+- [UKCAT relationships with knowledge-based assessments are higher than those with skills assessments](ukcat-knowledge-stronger-than-skills.md) — related
+- [UKCAT continues to predict performance throughout medical school, with some upwards trends over programme years](ukcat-prediction-persists-across-years.md) — related
+- [UKCAT shows small but significant incremental validity over prior academic attainment](ucat-small-incremental-validity-prior-attainment.md) — related

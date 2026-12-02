@@ -45,6 +45,7 @@ Drawing on Cognitive Load Theory, the article recommends educational videos as a
 - [Use short, narrowly focused instructional videos tailored for online learning](short-tailored-instructional-videos.md)
 - [Keep pre-class teaching videos short (10–20 minutes), goal-targeted, and followed by checking homework](short-goal-targeted-pre-class-videos.md)
 - [Virtual Flipped Classroom](virtual_flipped_classroom.md)
+- [Future flipped-classroom research should address pre-class workload, video style, and longitudinal effects](fc-future-research-workload-video-style-longitudinal.md)
 
 ## Examples
 -

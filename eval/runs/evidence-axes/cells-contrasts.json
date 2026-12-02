@@ -137342,5 +137342,221 @@
  "gamification\tramified strategies\tnot stated": {
   "label": "gamification vs non-gamified instruction",
   "treatment_is_a": true
+ },
+ "active-learning\t20-minute mini-lectures with one-minute questions or exercises between them\tnot stated": {
+  "label": "active learning vs unspecified instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tMCQ writing plus peer review\tMCQ writing alone": {
+  "label": "MCQ writing plus peer review vs MCQ writing alone",
+  "treatment_is_a": true
+ },
+ "active-learning\tPeerWise use involving writing MCQs\tnon-use of PeerWise": {
+  "label": "student-generated MCQs vs no participation or alternative activity",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classes with active in-class learning\tflipped classes without active in-class learning": {
+  "label": "active in-class learning vs traditional/inactive in-class learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom\ttraditional classroom teaching": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with pre-class learning and interactive in-class activities\ttraditional lecture-based learning": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with pre-class materials and interactive in-class activities\ttraditional lecture-based learning": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning\ttraditional instruction": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning\ttraditional lecture-style class": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning\ttraditional lecture-style classes": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning in integrated theory-and-practice subjects\ttraditional lecture-style classes": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning in practical subjects\ttraditional lecture-style classes": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning in theoretical subjects\ttraditional lecture-style classes": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning with active in-class learning\tflipped learning followed by a more traditional class": {
+  "label": "active in-class learning vs traditional/inactive in-class learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive lesson\tlecture": {
+  "label": "interactive/active learning vs lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive lesson\tunknown instructional method": {
+  "label": "active learning vs unspecified instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tparticipation in crowd-sourced practice quizzes including student-written MCQs\tnon-participation": {
+  "label": "student-generated MCQs vs no participation or alternative activity",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer-assisted learning\tcontrol or faculty-led teaching": {
+  "label": "peer-assisted learning vs faculty-led/control instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer-assisted learning\tfaculty-led or other control instruction": {
+  "label": "peer-assisted learning vs faculty-led/control instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-based learning\ttraditional lecture": {
+  "label": "problem-based learning vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudent-generated MCQ activity\tno MCQ-generation activity or other learning activity": {
+  "label": "student-generated MCQs vs no participation or alternative activity",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudent-generated MCQ writing\tother learning methods or usual learning, varying across studies": {
+  "label": "student-generated MCQs vs no participation or alternative activity",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudent-generated MCQ writing\tvaried comparison or no writing activity": {
+  "label": "student-generated MCQs vs no participation or alternative activity",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudent-generated MCQs\talternative learning activity or no participation": {
+  "label": "student-generated MCQs vs no participation or alternative activity",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudent-generated MCQs\tother learning methods or no comparison activity": {
+  "label": "student-generated MCQs vs no participation or alternative activity",
+  "treatment_is_a": true
+ },
+ "active-learning\twriting three MCQs plus a case report\twriting a case report alone": {
+  "label": "MCQ writing plus case report vs case report alone",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback interventions\tcomparison condition, not specified": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\thaptic force feedback\tno force feedback": {
+  "label": "force feedback vs no force feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfeedback providing an explanation\tfeedback only indicating response correctness": {
+  "label": "explanatory feedback vs correctness-only feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment and feedback included\tformative assessment and feedback absent": {
+  "label": "formative assessment and feedback vs none",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment used to influence in-class experiences\tformative assessment not used to influence in-class experiences": {
+  "label": "instructionally responsive formative assessment vs non-responsive formative assessment",
+  "treatment_is_a": true
+ },
+ "gamification\tadded leaderboard competition\tnot stated": {
+  "label": "added leaderboard competition vs no stated leaderboard competition",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital game-based STEM education\tnon-digital game-based methods": {
+  "label": "digital game-based STEM education vs non-digital game-based methods",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital game-based instruction\tmultimedia instruction": {
+  "label": "digital game-based instruction vs multimedia instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital game-based instruction\tnon-digital game-based instruction": {
+  "label": "digital game-based instruction vs non-digital game-based instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital game-based instruction\ttraditional instruction": {
+  "label": "digital game-based instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification intervention\tcontrol group": {
+  "label": "gamification vs no gamification/control",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification intervention lasting less than 1 hour\tcontrol group": {
+  "label": "gamification vs no gamification/control",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification intervention with adults\tcontrol group": {
+  "label": "gamification vs no gamification/control",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified platforms\tnon-gamified condition": {
+  "label": "gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tleaderboards\tnot stated": {
+  "label": "added leaderboard competition vs no stated leaderboard competition",
+  "treatment_is_a": true
+ },
+ "gamification\tless than 1-h gamified intervention\t1–2 years gamified intervention": {
+  "label": "shorter gamified intervention (<1 hour) vs longer gamified intervention (1–2 years)",
+  "treatment_is_a": true
+ },
+ "gamification\tless than 1-h gamified intervention\t2–16 weeks gamified intervention": {
+  "label": "shorter gamified intervention (<1 hour) vs longer gamified intervention (2–16 weeks)",
+  "treatment_is_a": true
+ },
+ "gamification\tpoint system alone\tnot stated": {
+  "label": "point system vs no stated point system",
+  "treatment_is_a": true
+ },
+ "gamification\tvirtual gamification\t?": {
+  "label": "virtual gamification vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "gamification\tvirtual gamification\tnot stated": {
+  "label": "virtual gamification vs no stated virtual gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tvirtual gamification features\t?": {
+  "label": "virtual gamification features vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "gamification\tvirtual gamification features\tnot stated": {
+  "label": "virtual gamification features vs no stated virtual gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tvirtual gamification using badges, social interactions, points, and leaderboards\tnot stated": {
+  "label": "multifeature virtual gamification (badges, social interaction, points, and leaderboards) vs no stated virtual gamification",
+  "treatment_is_a": true
+ },
+ "media-design\tanimation with narration and on-screen text\tanimation with narration without on-screen text": {
+  "label": "on-screen text vs no on-screen text",
+  "treatment_is_a": true
+ },
+ "media-design\tmultimedia representations broken into self-paced segments\tunsegmented or system-paced multimedia representations": {
+  "label": "segmented and self-paced vs unsegmented or system-paced",
+  "treatment_is_a": true
+ },
+ "media-design\tnarration\ton-screen text": {
+  "label": "narration vs on-screen text",
+  "treatment_is_a": true
+ },
+ "media-design\tsignaling cues added to multimedia instruction\tmultimedia instruction without signaling cues": {
+  "label": "signaling cues vs no signaling cues",
+  "treatment_is_a": true
+ },
+ "media-design\tvideo pre-learning method\tvideo plus lecture book pre-learning method": {
+  "label": "video plus lecture book vs video",
+  "treatment_is_a": false
  }
 }

@@ -50,3 +50,4 @@ Meta-analysis of 69 samples measuring student satisfaction. The article reports 
 - [Flipped learning has a medium positive effect on students' academic achievement in Turkish experimental studies after publication-bias correction (Hedges's g = 0.713)](flipped-learning-medium-effect-turkey-meta-analysis.md) — related
 - [Evidence on flipped-classroom effectiveness is inconsistent across disciplines, with some studies showing no gains in satisfaction, motivation, or exam results](flipped-classroom-evidence-inconsistent.md) — related
 - [A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after publication-bias correction](hew-second-order-fc-es-45.md) — related
+- [Flipped learning has a small but significant effect on self-directedness in nursing education (Hedges' g = 0.37)](flipped-learning-self-directedness-effect-0-37.md) — related

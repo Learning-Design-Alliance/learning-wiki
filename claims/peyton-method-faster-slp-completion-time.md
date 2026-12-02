@@ -49,3 +49,4 @@ In the same randomized controlled trial, video-recorded sLP attempts were timed.
 - [Peyton's 4-step method and \"see one, do one\" produce no statistically significant difference in simulated lumbar puncture checklist scores among first-year medical students](peyton-vs-see-one-do-one-no-checklist-score-difference-slp.md) — related
 - [The authors hypothesize that the cognitive load of complex procedures dilutes the additional visual repetitions of Peyton's 4-step approach](cognitive-load-hypothesis-peyton-complex-procedures.md) — related
 - [Peyton's 4-step method and \"see one, do one\" produce no statistically significant difference in change in student confidence after a simulated lumbar puncture workshop](peyton-vs-see-one-do-one-no-confidence-change-difference-slp.md) — related
+- [Simulation speeds task completion, with time-to-task-completion 3.95 times faster under simulation](simulation-speeds-task-completion-neurosurgery.md) — related

@@ -67,3 +67,4 @@ In the Discussion the authors state they expand Regmi and Jones' communication f
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
 - [Students reported usability and technological limitations including headaches, visual fatigue, gesture misinterpretation and restricted field of view](hololens-usability-limitations-cybersickness-gestures.md) — related
 - [Interviews with MedED participants yield three themes: academic value, career prospects, and sense of community and wellbeing](meded-three-interview-themes.md) — related
+- [Technical issues and reduced teacher-student interaction are the factors the review identifies behind lower satisfaction with online anatomy teaching](technical-issues-interaction-drive-online-satisfaction.md) — related

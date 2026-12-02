@@ -47,6 +47,7 @@ The review recommends methodological expansion for studying co-regulation as a g
 - [Use unobtrusive AI facial expression recognition alongside qualitative interaction coding to study emotion regulation in collaborative learning](fer-alongside-qualitative-coding-for-ssrl-research.md)
 - [Methodological agenda for CCLT-inspired CSCL research: new cognitive load measures, multilevel analysis, temporality, and broader methodologies](cclt-methodological-agenda.md)
 - [Integrate server-log network analysis with other methodological approaches to capture student learning strategies](integrate-log-network-analysis-with-other-methods.md)
+- [Use log data to capture PjBL learning processes and student profiles](log-data-for-pjbl-learning-processes.md)
 
 ## Examples
 -

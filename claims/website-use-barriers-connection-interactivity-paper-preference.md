@@ -50,3 +50,4 @@ Systematic review synthesis reporting that only two of the perception studies ex
 - [Infrastructure barriers — limited internet speed, connectivity problems and lack of technical support — hinder effective AI use in nursing education institutions](infrastructure-barriers-ai-use-nursing-education.md) — related
 - [Websites improve practical skills performance in physiotherapy education](websites-improve-practical-skills-physiotherapy.md) — related
 - [Difficulty accessing technology and internet connection issues are barriers to completing MOOCs, especially in developing countries](mooc-technology-access-barrier.md) — related
+- [Interactive websites/apps in blended learning improve practical skills in physiotherapy education compared to traditional teaching](interactive-websites-apps-practical-skills-physiotherapy.md) — related

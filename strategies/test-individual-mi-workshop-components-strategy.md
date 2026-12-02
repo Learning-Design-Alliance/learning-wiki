@@ -43,7 +43,8 @@ The authors recommend investigating which specific components of MI training wor
 - [Both self-coding and control groups show large pre-to-post HRQ empathy gains after 8-hour MI training](../claims/both-groups-large-prepost-hrq-gains.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Investigate whether empathy training spread over a period of time is more effective and sustainable than one-time training](investigate-distributed-vs-one-time-empathy-training.md)
 
 ## Examples
 -

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-02
 sources:
   - id: mącznik-aleksandra-k-2015
     resource: "https://doi.org/10.1186/s12909-015-0429-8"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Groups using websites showed improvement in practical skills performance across five studies (four RCTs and one CT). [→ Mącznik Aleksandra K. 2015](#macznik-aleksandra-k-2015)
@@ -50,3 +51,5 @@ Systematic review synthesis of five studies (four RCTs, one CT) investigating we
 - [Perceived barriers to website use include internet connection difficulties, insufficiently interactive material, and preference for paper-based materials](website-use-barriers-connection-interactivity-paper-preference.md) — related
 - [Discussion boards improve knowledge acquisition, critical and reflective thinking in physiotherapy education](discussion-boards-improve-knowledge-critical-reflective-thinking.md) — related
 - [A 13-week multifaceted course for therapy and physiotherapy students produced statistically significant mean increases in perceived knowledge (14.15) and actual knowledge (3.56)](allied-health-course-knowledge-gains.md) — related
+- [Distance learning shows no significant difference in knowledge acquisition compared to traditional classroom teaching](distance-learning-knowledge-null-physiotherapy.md) — related
+- [Interactive websites/apps in blended learning improve practical skills in physiotherapy education compared to traditional teaching](interactive-websites-apps-practical-skills-physiotherapy.md) — a narrower finding that bears on this claim

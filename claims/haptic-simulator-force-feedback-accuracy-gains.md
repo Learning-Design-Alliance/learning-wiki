@@ -81,3 +81,5 @@ Descriptive direction-of-effect synthesis across haptic simulator RCTs; the revi
 - [Virtual guidance reduces cortical perforations during simulator practice](virtual-guidance-reduces-perforations.md) — a narrower finding that bears on this claim
 - [A haptic-hardware tutorial before the simulation produced no quiz-score difference between the two force-feedback groups](haptic-tutorial-no-quiz-difference.md) — related
 - [Undergraduate physics students using a visuo-haptic Coriolis simulation scored 15% higher on a quiz than a reading-and-video group](visuo-haptic-coriolis-15-percent-quiz-gain.md) — a narrower finding that bears on this claim
+- [Haptic technology with force feedback efficiently trained hand-eye coordination and spatial reasoning in junior dental students](haptic-technology-force-feedback-dental-training.md) — related
+- [Virtual reality showed significant benefits in most endodontics studies, especially with haptic simulators and augmented kinematic feedback](vr-endodontics-significant-benefits.md) — a narrower finding that bears on this claim

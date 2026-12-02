@@ -48,3 +48,6 @@ Subgroup analysis within the three-level meta-analytic model comparing motivatio
 - [Prior academic achievement has a stronger longitudinal effect on subsequent motivation (b = 0.176) than prior motivation has on subsequent achievement (b = 0.096)](achievement-motivation-reciprocity-asymmetric.md) — related
 - [The effect of prior achievement on subsequent motivation is larger for self-belief constructs (b = 0.227) than for non-self-belief constructs (b = 0.091)](achievement-motivation-self-belief-stronger.md) — related
 - [Meta-analyses show prior academic self-concept predicts subsequent achievement, controlling prior achievement](meta-analyses-asc-predicts-achievement.md) — related
+- [Prior motivation weakly but significantly predicts subsequent academic achievement in primary and secondary students (pooled standardised beta b = 0.096)](motivation-predicts-subsequent-achievement-pooled.md) — related
+- [Qualitative synthesis of all 47 studies corroborates the meta-analytic reciprocity, with achievement-to-motivation the stronger pathway](qualitative-review-corroborates-reciprocity.md) — related
+- [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — possibly the same claim (merge candidate)

@@ -52,3 +52,4 @@ The commentary cites a scoping review of haptic simulation in early restorative 
 - [AR/VR training shows equal or superior outcomes versus conventional training in dental and OMFS education](arvr-noninferior-or-superior-dental-omfs-training.md) — related
 - [Haptic virtual reality simulation reduces procedural time for pulpotomy training compared with conventional simulators](ir-reduces-procedural-time-dental.md) — related
 - [Immersive reality training produced higher knowledge and skill scores than conventional training in dental studies](ir-improves-dental-knowledge-skill-scores.md) — related
+- [Virtual reality improved manual clinical skills in restorative dentistry training more consistently than theoretical knowledge](vr-restorative-dentistry-manual-skills.md) — related

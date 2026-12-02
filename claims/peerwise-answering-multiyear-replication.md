@@ -50,3 +50,4 @@ Multi-year hierarchical regression across four cohorts (2015-2018; n = 1695) wit
 - [Question authoring and rating are not significant predictors of Stage 4 exam performance once answering and prior performance are controlled](peerwise-authoring-rating-not-significant-predictors.md) — related
 - [Stage 4 exam score drop was significantly smaller in cohorts after PeerWise introduction than in cohorts before it](peerwise-smaller-stage4-score-drop-post-introduction.md) — related
 - [Students engaged most highly with answering PeerWise questions and perceived answering as the most beneficial element for learning](peerwise-answering-most-engaged-and-perceived-benefit.md) — related
+- [In a cohort study, frequency of writing, answering, and commenting on peer MCQs correlated with summative exam performance, and PeerWise users outperformed non-users](peerwise-engagement-correlates-exam-performance.md) — related

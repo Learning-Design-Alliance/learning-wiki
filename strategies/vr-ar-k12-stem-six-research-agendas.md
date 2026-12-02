@@ -41,7 +41,8 @@ The review derives future research agendas from its findings: developing VR/AR m
 - [Non-immersive devices, especially smartphone/tablet-based AR, dominated VR/AR-supported K-12 STEM studies; immersive AR was rarely used](../claims/smartphone-tablet-ar-dominates-k12-stem-devices.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Test multimedia learning principles in VR and AR environments and with non-STEM subjects and younger learners to close identified gaps](extend-principles-vr-ar-nonstem.md)
 
 ## Examples
 -

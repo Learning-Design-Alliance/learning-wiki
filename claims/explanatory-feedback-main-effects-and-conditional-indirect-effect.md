@@ -74,3 +74,4 @@ Conditional indirect effects from the PROCESS analysis (5000 bootstrap resamples
 - [LLM-generated feedback was rated as fairer, more useful and more acceptable when perceived as coming from a human source rather than from an LLM](llm-feedback-rated-higher-when-ascribed-human.md) — related
 - [Fair decision-making procedures, including consideration of member input and influence over decisions, are associated with increased trust and commitment to group decisions](procedural-fairness-group-trust-commitment.md) — related
 - [AI explanations, AI confidence displays, participant type and division of labour did not significantly moderate human-AI performance](explanations-confidence-participant-type-not-significant-moderators.md) — related
+- [Feedback type moderates effectiveness: providing an explanation is more powerful than indicating correctness alone](feedback-explanation-more-powerful-than-correctness.md) — related

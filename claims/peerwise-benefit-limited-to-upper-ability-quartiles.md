@@ -52,3 +52,4 @@ Quartile-split regressions on the 2015 cohort with Stage 3 removed from Model 1.
 - [Homework explanations demonstrating understanding predict better isomorphic exam performance across all quartiles](homework-explanation-quality-predicts-exam-performance.md) — related
 - [Stage 4 exam score drop was significantly smaller in cohorts after PeerWise introduction than in cohorts before it](peerwise-smaller-stage4-score-drop-post-introduction.md) — related
 - [First-generation and non-first-generation students benefit from learner-centered practices at different quartiles: non-FGN more at medium-high, FGN more at high levels](fgn-interaction-learner-centered-exam.md) — related
+- [In a cohort study, frequency of writing, answering, and commenting on peer MCQs correlated with summative exam performance, and PeerWise users outperformed non-users](peerwise-engagement-correlates-exam-performance.md) — related

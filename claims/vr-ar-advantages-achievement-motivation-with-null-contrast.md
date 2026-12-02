@@ -116,3 +116,4 @@ Within the same advantages synthesis, the review cites one reviewed study report
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — a narrower finding that bears on this claim
 - [Technology-based interventions generally improve math self-efficacy but show limited transfer to math outcomes](technology-interventions-raise-self-efficacy-limited-outcome-transfer.md) — related
 - [Digital technology used as a substitution without additional cognitive support shows no significant effect on cognitive learning outcomes in higher education](tel-substitutions-nonsignificant-effects.md) — related
+- [Virtual reality showed significant benefits in most endodontics studies, especially with haptic simulators and augmented kinematic feedback](vr-endodontics-significant-benefits.md) — a narrower finding that bears on this claim

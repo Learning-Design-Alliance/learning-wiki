@@ -52,3 +52,5 @@ Pearson correlation table (Table 2) relating UKCAT measures to outcomes in the U
 - [Higher UKCAT scores are associated with higher odds of passing each medical school year at first attempt, with total score showing the largest adjusted effect (OR 1.20)](ukcat-odds-passing-first-attempt.md) — related
 - [UKCAT scores generally predict skills-based exam performance across medical school, but quantitative reasoning is borderline or non-significant in years 1 and 2 and coefficients are smaller than for theory exams](ukcat-skills-exam-prediction-weaker.md) — related
 - [UCAT cognitive total and verbal reasoning subtests show the most evidence of predictive validity across outcome measures, with abstract reasoning showing the least](ucat-cognitive-total-verbal-reasoning-most-predictive.md) — related
+- [UKCAT relationships with knowledge-based assessments are higher than those with skills assessments](ukcat-knowledge-stronger-than-skills.md) — a broader claim this one bears on
+- [UKCAT total score and the verbal reasoning subtest show the strongest relationships with medical school performance](ukcat-total-and-verbal-reasoning-strongest.md) — related

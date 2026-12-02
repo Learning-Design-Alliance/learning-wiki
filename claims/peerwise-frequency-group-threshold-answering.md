@@ -68,3 +68,4 @@ Post-hoc t-tests on answering frequency categories found only the prolific group
 - [Question writing frequency correlates most strongly with summative examination performance among PeerWise activities](question-writing-frequency-correlates-summative-performance.md) — related
 - [Students engaged most highly with answering PeerWise questions and perceived answering as the most beneficial element for learning](peerwise-answering-most-engaged-and-perceived-benefit.md) — related
 - [PeerWise users performed significantly better on summative examinations than non-users](peerwise-users-outperform-non-users-summative.md) — related
+- [In a cohort study, frequency of writing, answering, and commenting on peer MCQs correlated with summative exam performance, and PeerWise users outperformed non-users](peerwise-engagement-correlates-exam-performance.md) — related

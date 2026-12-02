@@ -53,3 +53,4 @@ One-week retention re-assessment of the competence questions taken by a voluntar
 - [Post-graduate students completing guided exercises in the Scratch-based quantum framework scored a median 3.5 of 4 on design-automation competence questions](scratch-quantum-study-competence-median-3-5.md) — related
 - [Upper primary students retained Einsteinian physics concepts, most often space-time and curvature, up to nine years after a six-week intervention](einsteinian-concepts-retained-nine-years.md) — related
 - [Most final-year medical students fail to retain minimum passing standards on multiple simulation-taught clinical skills 12–24 months after initial training](skills-decay-unannounced-retest-12-24-months.md) — related
+- [Among the nine studies using objective measures, six reported significant grade improvement, two no noticeable difference, and one a slight drop](objective-measures-six-of-nine-grade-improvement.md) — related

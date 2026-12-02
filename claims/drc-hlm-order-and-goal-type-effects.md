@@ -70,3 +70,4 @@ Initial HLM model comparing treatment effects for on-task versus disruptive outc
 - [Neither age nor gender significantly moderated DRC treatment effects, though subgroup samples were small](drc-age-gender-no-moderation.md) — related
 - [Home-school communication was not significantly related to DRC outcomes for students with ADHD, contrary to a prior meta-analysis](drc-home-school-communication-null-moderation.md) — related
 - [Non-overlap-based effect sizes averaging 0.59 to 0.94 support the DRC as a moderate- to highly-effective stand-alone intervention for students with ADHD](drc-nonoverlap-effect-sizes-059-to-094.md) — related
+- [A points system alone had no significant effect on outcomes in two of three studies that used only points](points-alone-no-significant-effect.md) — related

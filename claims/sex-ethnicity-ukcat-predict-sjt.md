@@ -59,3 +59,4 @@ Multiple regression on UKMED graduate-entrant data predicting normalised FPAS SJ
 - [Differential attainment on the UKFPO SJT is relatively small, similar to the EPM, and modest compared with other selection tools](sjt-differential-attainment-modest.md) — related
 - [SJT score shows no significant relationship with UKCAT cognitive ability scores](integrity-sjt-no-ukcat-relationship.md) — reports the opposite
 - [Unadjusted, several sociodemographic groups differ in allocation: women, state-school and graduate entrants were more likely, and FSM, income-support and non-White applicants less likely, to reach a higher-choice school](univariate-allocation-associations.md) — related
+- [UKCAT scores show generally weak relationships with medical school assessment performance (r=0.00–0.29 in 14 of 15 studies)](ukcat-weak-prediction-medical-school-assessments.md) — related

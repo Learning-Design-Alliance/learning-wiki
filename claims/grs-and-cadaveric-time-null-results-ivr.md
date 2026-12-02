@@ -67,3 +67,4 @@ Cadaveric task completion time in the randomized trial: IVR 17.1 vs control 25.3
 - [Senior orthopedic residents trained with immersive virtual reality achieved higher OSATS scores on a cadaveric reverse shoulder arthroplasty than video-trained controls](ivr-training-higher-osats-scores-rsa-residents.md) — reports the opposite
 - [IVR training on reverse shoulder arthroplasty was substantially faster than video training, even allowing for module repetitions](ivr-training-faster-than-video-training.md) — related
 - [IVR-trained residents scored higher on verbal questioning about pathology recognition and procedural decision-making than video-trained controls](ivr-training-higher-verbal-questioning-scores.md) — related
+- [HMD VR training yielded higher OSATS scores and lower error rates than instructional video preparation for reverse shoulder arthroplasty in senior residents (review reports, citing Lohre et al.)](vr-rsa-osats-superiority-lohre-rct.md) — related

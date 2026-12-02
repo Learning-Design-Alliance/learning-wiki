@@ -71,3 +71,4 @@ The authors' outlier analysis, using the interquartile range method they describ
 - [DTT implementation accuracy increases by 1.33 with each additional observation during the intervention phase](dtt-fidelity-increases-with-observations.md) — related
 - [In one uncontrolled pre-post study, teamwork and clinical thinking ability scores rose from pretraining to day 1 and were slightly lower by day 30](cpr-training-effect-retention-declines.md) — a narrower finding that bears on this claim
 - [Retention of clinical reasoning skills one month after the exercise does not differ between virtual-patient and standardized-patient training, though scores slightly decline from posttest](vp-sp-retention-one-month-no-difference.md) — related
+- [The review did not summarize evidence on the retention phase, so maintenance of motor skills after observational learning interventions is unclear](retention-phase-evidence-gap-ol-review.md) — related

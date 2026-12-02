@@ -68,3 +68,4 @@ One study in the blended comparison assessed "students’ satisfaction with the 
 - [mLearning modestly improves postintervention attitudes (self-confidence) versus traditional learning (pooled SMD=0.51, low-quality evidence)](mlearning-improves-attitudes-smd-0-51.md) — related
 - [Findings on satisfaction and attitude outcomes of DPBL are mixed, and no studies reported cost or adverse effects](dpbl-satisfaction-attitudes-mixed.md) — related
 - [Student attitudes toward the intervention and satisfaction favored more interactive virtual patient education over less interactive digital forms](attitudes-satisfaction-favor-vp-more-interactive.md) — related
+- [Other blended learning technologies show mixed effects on theoretical knowledge acquisition across individual studies](blended-other-technologies-knowledge-mixed.md) — related

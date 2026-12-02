@@ -65,3 +65,5 @@ MANCOVA on post-test engagement scores (pretest as covariate) among 121 undergra
 - [Synchronously tutored PBL groups (tutor in the room or online) score higher on cognitive aspects, motivational aspects and overall group effectiveness than asynchronously tutored groups](synchronous-tutoring-higher-group-effectiveness-than-asynchronous.md) — related
 - [Adding synchronous communication to asynchronous online courses is associated with greater social presence and, in some contexts, improved learning outcomes](synchronous-communication-social-presence-online.md) — related
 - [Technology affordances such as synchronous discussion, video assessment, and mobile or blog support enhance peer feedback outcomes](technology-affordances-enhance-peer-feedback-outcomes.md) — related
+- [Synchronous online learning produces a statistically significant small advantage over asynchronous online learning for cognitive outcomes (g = 0.37)](sol-beats-asynchronous-cognitive-outcomes.md) — related
+- [Non-random assignment studies show larger synchronous learning effects than random-assignment studies](student-equivalence-moderates-sol-effects.md) — related

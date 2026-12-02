@@ -57,3 +57,4 @@ Focus group theme on occupation-related factors. Conversely, "a more robust prof
 - [Most SDL-in-CPD behavior-change factors fall in four TDF domains: environmental context and resources, social influences, beliefs about consequences, and behavioral regulation](sdl-cpd-four-key-tdf-domains.md) — a broader claim this one bears on
 - [Trainees identify personal factors — learning habits, personality and interests — as influences on SDL](personal-factors-shape-sdl-trainees.md) — related
 - [Poor work–life balance and lack of autonomy over job location can separate BME UKG and IMG trainees from family support, with reported stress, anxiety or burnout hindering learning and performance](work-life-balance-wellbeing-differential-attainment.md) — related
+- [Organizational factors — task design, emotional labor, autonomy, supervision and social support — act as burnout triggers and moderators](organizational-risk-factors-trigger-burnout.md) — related

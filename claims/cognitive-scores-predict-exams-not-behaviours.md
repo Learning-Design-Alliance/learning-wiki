@@ -75,3 +75,4 @@ Correlations between UKCAT cognitive scores and tutor assessments in the same co
 - [UKCAT Verbal Reasoning correlates positively with Theory examinations but not with Skills assessments](ukcat-verbal-reasoning-differential-theory-skills-prediction.md) — related
 - [The UCAT situational judgment subtest weakly predicts professional behaviour in medical school, whilst the cognitive subtests did not](ucat-sjt-weakly-predicts-professional-behaviour.md) — related
 - [A unified model combining affect, disengaged behaviour, and in-system performance achieves high overall correlation to standardized exam scores](unified-affect-behavior-performance-model-predicts-exam-scores.md) — related
+- [UKCAT scores show generally weak relationships with medical school assessment performance (r=0.00–0.29 in 14 of 15 studies)](ukcat-weak-prediction-medical-school-assessments.md) — related

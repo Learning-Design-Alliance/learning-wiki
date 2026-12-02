@@ -54,6 +54,7 @@ Because "the high cost of LTM equipment limits scalability in low-income areas",
 - [Deploy low-cost consumer VR simulation to scale surgical training in low-resource settings](low-cost-vr-scaling-surgical-training-low-resource.md)
 - [Multi-level intervention strategies for institutions, faculty and students to improve online engineering instruction](online-engineering-instruction-intervention-strategies.md)
 - [Curated repository of vetted QISE curricula plus multi-mechanism access to laboratory equipment](qise-curriculum-repository-and-equipment-access-strategy.md)
+- [Provide low-cost VR hardware and software accessible via personal computers and mobiles, and use educational video games more widely](low-cost-accessible-vr-dental-strategy.md)
 
 ## Examples
 -

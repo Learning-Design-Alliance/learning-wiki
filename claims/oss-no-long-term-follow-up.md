@@ -51,3 +51,4 @@ The review's discussion of outcome timing across the 12 included studies: "no st
 - [Included studies acknowledge OSS cannot fully reproduce the lived experience of people with obesity](oss-cannot-replicate-lived-experience.md) — related
 - [No included flipped classroom study assessed long-term learning retention](no-long-term-retention-evidence-flipped-classroom.md) — related
 - [Self-assessed gains are Kirkpatrick level 2 perceptions, not evidence of behavioral change or durable effects](kirkpatrick-level2-limit-self-assessment.md) — a narrower finding that bears on this claim
+- [The review did not summarize evidence on the retention phase, so maintenance of motor skills after observational learning interventions is unclear](retention-phase-evidence-gap-ol-review.md) — related

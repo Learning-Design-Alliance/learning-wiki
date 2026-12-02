@@ -13,7 +13,7 @@ generated:
 # Writing Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 237 claims (168 show a difference, 41 mixed, 28 no difference) · 138 studies (71 causal, 29 associational, 15 review, 13 quant-synthesis, 5 design, 4 theoretical, 1 qualitative), `q1`–`q4` · 42 of 138 report an effect size · 232 claims rest on one study
+> **Evidence** · 238 claims (168 show a difference, 42 mixed, 28 no difference) · 139 studies (71 causal, 29 associational, 16 review, 13 quant-synthesis, 5 design, 4 theoretical, 1 qualitative), `q1`–`q4` · 42 of 139 report an effect size · 233 claims rest on one study
 
 ## Description
 Writing skills run from the foundational to the compositional. At the foundation are the motor skills of handwriting, knowledge of letters and print, spelling, punctuation, capitalisation and writing speed. Composition is the expression of ideas in writing: setting goals for a piece, deciding on content and structure, and shaping it for an audience and purpose. Genre knowledge is knowing the elements, vocabulary and order a narrative, persuasive or informative text calls for, and argumentative reasoning is the ability to make and support a claim with evidence and judge other people's arguments. The Learner Variability Navigator covers these as five factors across early childhood, the primary and secondary grades and adult learning.
@@ -307,6 +307,7 @@ They are assessed with curriculum-based measures (copying, dictation, spelling, 
 - [Writing interventions show a large effect on writing quality in Turkish postgraduate-thesis studies (g = 1.43 after outlier removal)](../claims/writing-interventions-large-effect-writing-quality-turkish-theses.md) [+M] — measured as an outcome of the instruction studied
 - [Flipped instruction is most effective for writing outcomes and least conclusively effective for vocabulary/grammar outcomes](../claims/flipped-instruction-writing-speaking-strongest.md) [+M] — measured as an outcome of the instruction studied
 - [ChatGPT-based writing instruction improved learners' writing skills and motivation, and in one program teacher self-efficacy, relative to controls](../claims/chatgpt-instruction-improves-writing-skills-motivation.md) [+M] — measured as an outcome of the instruction studied
+- [AWE effects on writing quality proper are mixed: several systems improved text quality, but PEG Writing showed no significant quality gains](../claims/awe-writing-quality-mixed.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Individual Achievement Test (Third Edition)** (Breaux & Frey, 2010): This multi-battery test can be used in a variety of settings to measure ability and screen for potential learning disabilities. There are extensive written expression sub-tests to analyze Composition abilities.

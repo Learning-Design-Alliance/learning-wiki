@@ -13,7 +13,7 @@ generated:
 # Physical Well-Being
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 266 claims (164 show a difference, 59 mixed, 43 no difference) · 141 studies (57 associational, 38 causal, 19 review, 17 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 36 of 141 report an effect size · 262 claims rest on one study
+> **Evidence** · 267 claims (165 show a difference, 59 mixed, 43 no difference) · 142 studies (57 associational, 38 causal, 19 review, 18 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 37 of 142 report an effect size · 263 claims rest on one study
 
 ## Description
 Physical well-being covers a learner's overall physical health: nutrition, regular physical activity and fitness, and good sleep. The LVN's case for it is that the benefits reach beyond the body: learners in good health benefit in cognitive skills, focus and mood, which can support academic performance, and in the early years it frames the same idea as physical fitness, with regular exercise strengthening cognitive skills. Exercise is described as particularly helpful for learners with ADHD. Physical activity tends to fall during adolescence, and for adults, education can itself improve health as health literacy grows and learners become better able to advocate for their needs. Body mass index is the one measure the LVN lists. It overlaps with [sleep](sleep.md), which is one of its components, and with [attention](attention.md) and [executive function](executive-function.md), which are among the outcomes exercise is linked to.
@@ -312,6 +312,7 @@ Physical well-being covers a learner's overall physical health: nutrition, regul
 - [Physically active lessons produce large, significant increases in lesson-time physical activity compared to control lessons](../claims/active-lessons-large-increase-lesson-time-pa.md) [+M] — measured as an outcome of the instruction studied
 - [Physically active lessons show no effect on health outcomes (BMI and cardiovascular fitness)](../claims/active-lessons-no-effect-health-outcomes.md) [-M] — measured as an outcome of the instruction studied
 - [Benefits of PA programs for children with overweight or obesity are at least as great as for normal-weight children](../claims/pa-benefits-overweight-children-at-least-equal.md) [~W] — an instructional effect differs with it
+- [Habitual physical activity is positively associated with creative ideation performance in cross-sectional studies](../claims/habitual-physical-activity-associated-creative-ideation.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Body Mass Index (BMI)**: a measure of body fat calculated from height and weight.

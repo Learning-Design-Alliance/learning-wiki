@@ -55,3 +55,4 @@ Randomized controlled trial of a 36-session multi-component intervention (caregi
 - Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — related
 - Word recognition gains from phonological awareness training were maintained at one-month follow-up with no significant decline from post-test — related
 - [Onsite training skill effects are larger at immediate post‐intervention than at follow‐up, while hybrid skill effects do not differ by assessment point](onsite-skill-effects-larger-immediate-post-intervention.md) — related
+- [Caregiver-report outcomes in autism intervention studies are subject to a placebo-by-proxy effect that can positively bias results in favor of the treatment group](caregiver-report-placebo-by-proxy-bias.md) — related

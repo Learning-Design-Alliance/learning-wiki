@@ -57,3 +57,4 @@ Classification of learning stage from 10-s EEG segments (84 relative-PSD feature
 - [A linear support vector machine using 4 performance metrics classified skilled versus novice participants in a virtual reality brain tumor resection task with 92% accuracy, 100% sensitivity and 82% specificity](svm-classifies-skilled-novice-vr-neurosurgery-92-accuracy.md) — related
 - [EEG features classify which virtual classroom design a participant is experiencing significantly above scrambled-data chance levels](eeg-classifies-virtual-classroom-design-conditions.md) — related
 - [The support vector machine classifier achieved the highest recall (84%) on the test set, improving on regularized logistic regression](svm-highest-recall-test-set.md) — related
+- [EEG-derived cognitive engagement and load metrics decrease monotonically with expertise across task difficulties](eeg-cognitive-metrics-decrease-with-expertise.md) — related

@@ -50,3 +50,4 @@ The article's literature review notes that the relationship between observable t
 - [Engagement inferred from log data must be treated with caution because digital traces reflect unevenly distributed social and material conditions](log-data-engagement-inference-caution.md) — related
 - [Course-level sample truncation can produce M-bias that helps explain difficult-to-interpret negative associations between LMS behaviour and student success](m-bias-gasevic-2016-lms-behaviour.md) — related
 - [Associations between programme engagement and self-efficacy/mindset do not permit causal inference, and effects on academic outcomes were not measured](at-evaluation-no-causal-inference.md) — related
+- [Log-data analytics (LA/EDM) offer unobtrusive SRL measurement that can co-occur with interventions, unlike obtrusive self-reports](la-edm-unobtrusive-srl-measurement.md) — related

@@ -59,3 +59,6 @@ Thematic synthesis within the same systematic review of 50 empirical studies (20
 - [AWE is more effective when complemented by teacher feedback rather than used as a standalone tool](awe-more-effective-with-teacher-feedback.md) — related
 - [The Writing Pal automated writing evaluation achieves expert-equivalent accuracy, with 44-55% exact and 94-96% adjacent accuracy](writing-pal-awe-expert-equivalent-accuracy.md) — related
 - [AWE feedback has a medium positive overall effect on students' writing performance (g = 0.55)](awe-feedback-medium-overall-effect-writing.md) — related
+- [AWE systems show a positive effect on at least one writing-related measure in all but one of eight reviewed Grade 1–12 studies](awe-positive-effect-most-studies.md) — a narrower finding that bears on this claim
+- [Students and teachers perceive AWE systems as useful, motivating, and confidence-building, with caveats for struggling writers](awe-user-perceptions.md) — related
+- [AWE effects on writing quality proper are mixed: several systems improved text quality, but PEG Writing showed no significant quality gains](awe-writing-quality-mixed.md) — a narrower finding that bears on this claim

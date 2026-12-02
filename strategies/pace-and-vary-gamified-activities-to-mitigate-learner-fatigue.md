@@ -44,6 +44,7 @@ The review recommends that "educators can carefully pace gamified activities and
 - [Offer learning-strategy workshops to help lower-semester students bridge self-directed learning skill gaps](learning-strategy-workshops-lower-semester-students.md)
 - [Gamify prescribed rehabilitation movements in VR to sustain patient engagement and adherence](vr-gamified-rehabilitation-engagement-strategy.md)
 - [Prioritise progression, interactive visualisations, optional formative quizzes, and concise level design in gamified QC resources](prioritise-progression-visualisations-quizzes-concise-levels.md)
+- [Plan gamified intervention length and reward timing around short-term motivational affordances](short-term-gamified-reward-design-strategy.md)
 
 ## Examples
 -

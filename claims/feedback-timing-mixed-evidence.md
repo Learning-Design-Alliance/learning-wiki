@@ -66,3 +66,4 @@ The review reports van der Kleij et al.'s study of first-year commercial economi
 ## Related Claims
 - [ManyClasses study found no effect of delayed versus immediate feedback or study incentives across 38 classrooms](manyclasses-no-feedback-timing-incentive-effect.md) — a narrower finding that bears on this claim
 - [Corrective word-reading feedback effects depend on timing and reader skill: delayed feedback enhanced word-reading accuracy, and phonics feedback helped poor readers while better readers performed best with no feedback](word-reading-corrective-feedback-timing-and-skill.md) — related
+- [Delayed feedback shows superior effects compared to immediate feedback](delayed-feedback-superior-effects.md) — reports the opposite

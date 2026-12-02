@@ -58,6 +58,7 @@ The article recommends that educators 'make certain that students independently 
 - [Distributed Practice](distributed-practice.md)
 - [Spaced Repetition Scheduling](spaced-repetition-scheduling.md)
 - [Spaced Retrieval Practice](spaced-retrieval-practice.md)
+- [Investigate whether empathy training spread over a period of time is more effective and sustainable than one-time training](investigate-distributed-vs-one-time-empathy-training.md)
 
 ## Examples
 -

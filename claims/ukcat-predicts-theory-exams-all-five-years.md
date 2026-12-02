@@ -52,3 +52,4 @@ Univariable multilevel regression of theory-based exam scores on UKCAT scales in
 - [UKCAT scores retain incremental predictive validity over prior educational attainment for most outcomes, with quantitative reasoning the main exception](ukcat-incremental-validity-over-attainment.md) — related
 - [Degree class predicted year 1 exam performance but not year 2 exams](degree-class-predicts-year1-exams-not-year2.md) — related
 - [The UCAT adds a small amount of incremental validity to prior educational attainment](ucat-small-incremental-validity-prior-attainment.md) — related
+- [UKCAT continues to predict performance throughout medical school, with some upwards trends over programme years](ukcat-prediction-persists-across-years.md) — related

@@ -51,3 +51,4 @@ Within the same experiment, resolution for study–test items was computed as wi
 - [JOLs for study–test items increase faster across cycles than JOLs for study–study items, reducing underconfidence relative to restudy practice](retrieval-practice-reduces-underconfidence-versus-restudy.md) — related
 - [Monitoring resolution improves with study–test practice, with larger gains for backward than for forward pairs](jol-resolution-improves-with-practice.md) — a narrower finding that bears on this claim
 - [Calibration of JOLs shifts toward underconfidence across learning cycles for action phrases under both verbal and enactive encoding, without first-cycle overconfidence](uwp-underconfidence-shift-action-phrases.md) — related
+- [Physically enacting action phrases produces a large memory benefit over comparison encoding tasks, with the largest benefit over simple reading](enactment-large-pooled-memory-benefit.md) — related

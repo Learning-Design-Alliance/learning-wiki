@@ -63,3 +63,4 @@ The study's abstract reports a comparison of stability of academic achievement r
 - [The striking short-term improvements of early educational interventions fade out over time, with pre-existing child differences explaining much of the fade-out in math](early-intervention-fade-out-preexisting-differences.md) — related
 - [The mutualism model predicts low or zero correlation between early-childhood and adult performance, with stability of intelligence increasing during development](mutualism-low-early-predictability-increasing-stability.md) — reports the opposite
 - [Narrow facet-level and maladaptive trait measures are less rank-order stable than broader domain and adaptive trait measures](facet-maladaptive-measures-less-stable.md) — related
+- [State belonging fluctuates frequently while trait belonging is relatively stable, and the two require different measurement](state-versus-trait-belonging-distinction.md) — a narrower finding that bears on this claim

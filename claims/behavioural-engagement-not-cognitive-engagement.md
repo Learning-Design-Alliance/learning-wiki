@@ -54,3 +54,4 @@ The review's interpretive analysis of engagement evidence across included studie
 - [Participant-level factors affecting MOOC completion include learners' motivation and engagement, background knowledge and skills, and time-management skills](mooc-participant-level-effectiveness-factors.md) — related
 - [Negative learner responses arise when shared understanding with the GenAI agent is not established, preceding fixed-mindset-style rejection of skill content](negative-responses-lack-shared-understanding.md) — related
 - [AI agent students interacted more frequently with the system and completed the learning task in less time than the other groups](ai-agent-higher-interaction-shorter-duration.md) — related
+- [Task completion rate was higher on gamified platforms than in the non-gamified condition](gamified-higher-task-completion-rate.md) — related

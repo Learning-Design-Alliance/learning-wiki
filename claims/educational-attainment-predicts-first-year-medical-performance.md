@@ -51,3 +51,4 @@ Prospective cohort analysis of 4,811 students in 12 UK medical schools entering 
 - [Earlier attainment robustly predicts later attainment across secondary school, medical school and postgraduate assessment (the Academic Backbone), with all correlations positive](academic-backbone-longitudinal-continuity-medical-education.md) — a broader claim this one bears on
 - [SQA (Scottish) qualifications predict first-year medical school outcome more strongly than GCE qualifications](sqa-qualifications-predict-better-than-gce.md) — a narrower finding that bears on this claim
 - [Total UKCAT score correlates significantly but weakly with first-year medical school performance](ukcat-total-weakly-correlates-with-outcome.md) — related
+- [UKCAT shows small but significant incremental validity over prior academic attainment](ucat-small-incremental-validity-prior-attainment.md) — related

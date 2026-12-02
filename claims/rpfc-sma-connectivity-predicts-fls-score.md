@@ -68,3 +68,4 @@ Path analysis regression-weight table (Table 1) shows the significant path from 
 - [Skill level interacts with simulator technology on directed connectivity from LPMC to RPFC and SMA to LPFC](skill-by-simulator-interaction-connectivity.md) — related
 - [Simulator technology (physical vs VR) significantly affects directed connectivity from RPFC to LPMC, with higher flow in the VR simulator](simulator-technology-rpfc-lpmc-connectivity.md) — related
 - [Skill level and simulator technology interact on the CoV of LPMC-to-RPMC directed connectivity, in opposite directions for experts and novices](cov-lpmc-rpmc-interaction-experts-novices.md) — related
+- [Neuromonitoring classifies surgical expertise better than current certification metrics such as FLS scores](neuroimaging-classification-beats-fls-scores.md) — related

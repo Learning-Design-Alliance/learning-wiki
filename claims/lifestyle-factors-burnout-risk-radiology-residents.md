@@ -54,3 +54,4 @@ Multivariate logistic regression in the nationwide survey identified smoking, sl
 - [Regular physical activity is associated with higher perceived-competency among radiology residents](regular-physical-activity-higher-competency-radiology-residents.md) — related
 - [Study year 3 is the strongest independent predictor of high burnout risk overall, with risk showing a significantly decreasing trend in later years](study-year-3-burnout-peak-declining-trend.md) — related
 - [High burnout is more prevalent in later (clinical) academic years than in the second preclinical year](burnout-higher-in-clinical-years.md) — related
+- [Burnout prevalence is higher among postgraduate than undergraduate students, and similar between medical and non-medical students](burnout-higher-postgraduate-similar-medical-nonmedical.md) — related
