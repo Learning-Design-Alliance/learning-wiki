@@ -40,6 +40,7 @@ The module ships a flowchart of learning outcomes (Figure 1) mapping the minimum
 
 - [Use the module after AP exams, in an extracurricular club, or as an independent project when teaching time is constrained](post-ap-exam-enrichment-placement.md)
 - [Graphic Organizers for Unit Planning](graphic_organizers_for_unit_planning.md)
+- [Provide teachers with map-aligned materials that show prerequisites, conceptual connections, and multiple pathways to learning goals](map-aligned-materials-prerequisites-pathways.md)
 
 ## Examples
 -

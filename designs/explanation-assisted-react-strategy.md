@@ -43,7 +43,8 @@ The REACT strategy teaches a topic related to daily-life contexts through five p
 ### Claims
 
 ## Related Designs
-- 
+
+- [GeoGebra-aided REACT geometry lesson pattern: relate to daily life, explore dynamically, apply, cooperate, transfer](geogebra-react-geometry-lesson-pattern.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ End-of-semester 5-point Likert questionnaire filled by each experimental-group s
 - [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
 - [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
 - [Experimental-group students' approval rates were significantly higher than the control group's for four teaching-effect items, including creating an active classroom atmosphere](higher-approval-teaching-effect-items-blended-group.md) — related
+- [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — related

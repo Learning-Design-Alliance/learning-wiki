@@ -49,3 +49,4 @@ Qualitative interview analysis, pedagogical category (N=156, 33% of statements).
 - [Cognitive experiences of online teaching were mixed: 53% of statements reported workload and stimulus overload while 47% expressed a sense of self-efficacy.](online-teaching-cognitive-load-with-efficacy-gains.md) — related
 - [Emotional experiences in online distance teaching were dominated by negatives — frustration, sadness, and detachment driven by lack of student feedback and visual contact.](online-teaching-emotional-negatives-dominate.md) — related
 - [System support was only marginally present in teachers' accounts, and most teachers who raised it felt they did not receive proper support.](online-teaching-system-support-lacking.md) — related
+- [Teachers experience difficulties learning new online software and digital tools and maintaining proper power distance with students outside class](ngss-teacher-implementation-challenges.md) — related

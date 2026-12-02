@@ -63,3 +63,6 @@ Experiment 1 correlational analysis treating the RT difference between trial typ
 - [Lower eye movement consistency (higher C3 entropy) is associated with poorer selective attention and inhibitory control](c3-entropy-linked-selective-attention-inhibitory-control.md) — related
 - [Children using cycling desks showed improved inhibitory control and selective attention on some tasks](cycling-desks-improve-inhibitory-control-attention.md) — related
 - [Among girls, higher cardiorespiratory fitness is associated with better information processing and inhibitory control of attention on the Flanker task](crf-girls-inhibitory-control-flanker.md) — related
+- [The correlation between ANS-task performance and mathematical performance appears significant only when incongruent trials requiring inhibition are considered](ans-math-link-incongruent-trials-inhibition.md) — related
+- [Spatial separation of digits congruent with the rules of arithmetic facilitates calculation performance](spatial-digit-grouping-facilitates-arithmetic.md) — related
+- [Children show a larger Stroop-like congruency effect than adults in non-symbolic magnitude comparison, which cognitive-control accounts attribute to poorer inhibition](children-larger-congruency-effect-poorer-inhibition.md) — related

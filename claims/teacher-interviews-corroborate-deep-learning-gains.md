@@ -63,3 +63,5 @@ Qualitative component of the concurrent mixed-methods design: semi-structured in
 - [Students' questionnaire responses attribute listening improvement to the demands of interpreting tasks, corroborating the quantitative gains](student-questionnaires-corroborate-listening-gains.md) — related
 - [Rubric-graded PowerPoint team presentations in all three biology courses showed learning gains in knowledge integration and synthesis](mbcl-presentations-show-deep-learning-gains.md) — related
 - [Emphasizing scientific modeling as a shared practice helps students achieve an integrated understanding across physics and biology](modeling-shared-practice-bridges-physics-biology.md) — related
+- [All six scientific creativity indicators rose from pre-test to post-test in every group, with n-gains above 0.47 (medium category) and unusual use reaching high n-gain (0.72), in one uncontrolled pre-post study](ccl-phet-indicator-level-gains.md) — related
+- [The CCL model integrated with PhET simulation is practical, implemented in all five phases with very practical and reliable categories across all four groups](ccl-phet-practicality-all-phases.md) — related

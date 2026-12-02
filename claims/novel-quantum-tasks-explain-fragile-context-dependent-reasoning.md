@@ -54,3 +54,4 @@ Interpretive analysis of exemplars (Kuhnian concrete exemplary problem solutions
 - [Students' novelty judgments of assessment questions differ sharply by module, with classical dynamics questions judged novel by most students](question-novelty-judgments-vary-by-module.md) — related
 - [OMR difficulty is compounded because its conceptual and mathematical prerequisites are strongly interrelated, making total task solution probability the product of the component probabilities](omr-interrelated-prerequisite-complexity.md) — related
 - [Student responses to equivalent physics questions show strong context dependence](context-dependence-physics-responses.md) — a narrower finding that bears on this claim
+- [The authors conclude there is still equipoise about flipped classroom effectiveness, with outcomes conditional on context](flipped-classroom-equipoise-context-dependent.md) — a narrower finding that bears on this claim

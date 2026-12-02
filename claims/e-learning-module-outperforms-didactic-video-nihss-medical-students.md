@@ -53,3 +53,4 @@ Randomized, data analyst–blinded web-based trial at the University of Geneva (
 - [Paramedics who used the e-learning module were more likely to recommend the course to a colleague than those who used the video](elearning-higher-recommendation-nihss-paramedics.md) — related
 - [Didactic lectures produced greater knowledge gain than asynchronous computer-based modules for novice learners in an acute care course](didactic-beats-asynchronous-knowledge-gain-novices.md) — reports the opposite
 - [Students entered with significantly higher baseline knowledge of asynchronous topics than didactic topics](higher-pretest-asynchronous-topics.md) — related
+- [Preclinical medical students randomized to access a dermatology e-module scored significantly higher than controls on both module-related and nonmodule exam questions](e-module-group-outperformed-conventional-exam-scores.md) — related

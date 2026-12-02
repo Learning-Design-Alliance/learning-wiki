@@ -35,7 +35,8 @@ REL Midwest's Teaching Fractions Toolkit is a grade 6 mathematics professional-d
 - [Teachers in lesson study supported by a fractions resource kit made significant pre-to-post gains on three of four facets of fractions knowledge where control-group teachers made none, though no between-group test is reported](../claims/resource-kit-lesson-study-improves-teacher-fraction-knowledge-facets.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [Early Learning in Mathematics](early-learning-in-mathematics.md)
 
 ## Key Sources
 - REL Midwest. (2023). REL Midwest Teaching Fractions Toolkit Partnership. Regional Educational Laboratory Midwest. https://ies.ed.gov/ncee/edlabs/regions/midwest/

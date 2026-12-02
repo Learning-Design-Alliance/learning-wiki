@@ -58,3 +58,4 @@ Hierarchical regression analyses in the cross-sectional study of 187 Belgian, Ch
 - [Number line estimation and numerical magnitude comparison correlate with mathematics achievement (r = .24 to .44), with number line estimation more strongly related in older children](number-sense-tasks-correlate-with-math-achievement.md) — a broader claim this one bears on
 - [A combination of specific mathematical cognition measures predicts subsequent mathematics achievement better than prior mathematics achievement scores alone](cognition-measures-beat-prior-achievement.md) — related
 - [Fractions knowledge is a critical domain-specific predictor of mathematics achievement in later grades](fractions-knowledge-predicts-later-achievement.md) — related
+- [Pretest fraction knowledge was correlated with pretest recall accuracy, extending the number-magnitude-memory relation from whole numbers to fractions](fraction-knowledge-recall-correlation.md) — related

@@ -51,3 +51,4 @@ Individual interest was a measured outcome in the randomized pretest-posttest ex
 - [Explicit teaching of causal-reasoning strategies and second-order concepts raises 11th-graders' knowledge of both at posttest](explicit-teaching-raises-strategy-second-order-knowledge-history.md) — related
 - [Explicit teaching increases students' endorsement of criterialist epistemological beliefs about history](explicit-teaching-raises-criterialist-epistemological-beliefs.md) — related
 - [Explicit teaching does not improve overall quality of written causal explanations but improves use of second-order language and causal connections](explicit-teaching-second-order-language-explanation-criterion.md) — related
+- [Concept map teaching significantly raised Form Two students' interest in learning History compared with conventional teaching](concept-maps-raise-interest-in-history.md) — related

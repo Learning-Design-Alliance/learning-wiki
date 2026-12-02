@@ -47,3 +47,4 @@ Content analysis of an interview with the experimental group's teacher, conducte
 ## Related Claims
 - [Students' positive attitudes toward cooperative learning strategies increased progressively during the study](positive-attitudes-cooperative-learning-increased-progressively.md) — related
 - [Most students in the CL class held positive attitudes toward cooperative learning, including perceived listening gains](cl-questionnaire-positive-attitudes.md) — related
+- [Observed cooperative lessons enacted the five CL principles, with strongest observer agreement on positive interdependence and individual accountability](lesson-observation-confirmed-five-cl-principles.md) — related

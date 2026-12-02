@@ -68,3 +68,4 @@ The review attributes this secondary outcome to the same Hong Kong quasi-experim
 - [School shooters are rarely the bullied loners of popular stereotype, and bullying prevention alone will not eliminate shootings](shooters-not-bullied-loners.md) — related
 - [Students with disabilities in SS-SSTP schools report greater willingness to intervene in bullying situations than control students after 2 years](sel-ssstp-willingness-intervene-disabilities.md) — related
 - [Self-esteem, measured by the BASE scale, improved significantly more in the intervention group than controls](steps-for-life-self-esteem-improvement.md) — related
+- [Students trained in the responsibility program improved significantly more in self-discipline and commitment than controls](responsibility-program-improves-self-discipline-commitment.md) — related

@@ -54,6 +54,7 @@ The article recommends that mathematics teachers, especially in religious school
 - [Mathematics teachers should incorporate concept mapping and cooperative learning strategies in senior secondary trigonometry instruction](incorporate-concept-mapping-cooperative-learning-trigonometry.md)
 - [Train students in cooperative learning before applying cooperative techniques](train-students-before-cooperative-learning.md)
 - [Use TGT tournaments with team recognition tiers to motivate students](tgt-team-recognition-tiers-strategy.md)
+- [Use cooperative learning as an alternative to lecture method in biology, supported by teacher training and policy guidelines](cl-alternative-to-lecture-biology-strategy.md)
 
 ## Examples
 -

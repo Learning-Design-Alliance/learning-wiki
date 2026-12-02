@@ -74,3 +74,4 @@ Same message-classifier comparison across treatment and control sessions (Figure
 - [Providing the tutor with student mastery and practice-history context improved engagement and next-item correctness](student-context-personalization-improves-tutor-metrics.md) — related
 - [More than 70% of teachers' help giving to students with ASD consisted of providing direct feedback, explaining, or instructing](teacher-help-giving-dominantly-direct.md) — related
 - [Tutor CoPilot access increased tutors' use of high-quality teaching strategies and produced significant student mastery gains, especially for lower-rated tutors' students](tutor-copilot-close-the-loop-learning-gains.md) — a broader claim this one bears on
+- [Treatment students showed significantly higher teacher-rated classroom engagement, with an effect size of 0.47 SD, participating more in discussions and giving up less quickly](mooc-treatment-higher-classroom-engagement.md) — related

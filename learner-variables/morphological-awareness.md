@@ -13,7 +13,7 @@ generated:
 # Morphological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 27 claims (18 show a difference, 5 mixed, 4 no difference) · 16 studies (9 causal, 5 quant-synthesis, 1 associational, 1 qualitative), `q2`–`q4` · 7 of 16 report an effect size · 26 claims rest on one study
+> **Evidence** · 28 claims (19 show a difference, 5 mixed, 4 no difference) · 17 studies (10 causal, 5 quant-synthesis, 1 associational, 1 qualitative), `q2`–`q4` · 7 of 17 report an effect size · 27 claims rest on one study
 
 ## Description
 Morphological awareness is recognising and using morphemes, the smallest meaningful parts of words, such as the root and prefix in *replay*. This page also covers morphological knowledge, the LVN's name for the same capacity in older children. Learners who understand morphemes can treat them as building blocks, recognising, understanding and producing longer, more complex words when reading and writing. It also includes knowing how stress and pronunciation change between related words (*sign* and *signature*) and how some morphemes carry grammatical meaning (adding *-ed* for the past tense). It is measured with tasks in which learners choose or complete the right word form, such as picking the suffix that fits a sentence.
@@ -76,6 +76,7 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Adding PA, morphology, or vocabulary instruction to word reading instruction, and group size, sample size, and study design, did not significantly moderate intervention effects for students with or at risk for dyslexia](../claims/null-moderators-components-group-size-design.md) [-M] — an instructional effect differs with it
 - [Behavioral engagement, measured by STARI workbook completion, mediated treatment effects on word recognition, comprehension efficiency, and morphological awareness](../claims/behavioral-engagement-mediation-stari-reading.md) [+W] — measured as an outcome of the instruction studied
 - [STARI improved word recognition, morphological awareness, and efficiency of basic reading comprehension among struggling adolescent readers](../claims/stari-itt-gains-word-recognition-morphology-efficiency.md) [+W] — measured as an outcome of the instruction studied
+- [After training, experimental groups' accurate meaning definitions shifted markedly toward etymology-based responses (Etymology+)](../claims/etymology-based-definitions-increase-after-training.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **The Suffix Choice Test** (Nagy et al., 2003): recognising, understanding and using morphemes by choosing the right suffixed form.

@@ -55,3 +55,4 @@ Analysis of written student feedback collected at a Finnish university during th
 - [LDA topic modelling of free-text feedback yielded six topics consolidated into themes of ease, assessment, comprehension, interactivity, clarity and summary](lda-six-topics-course-feedback.md) — related
 - [The final LDA model for the combined corpus achieved a coherence score of 0.577, selected from 15 averaged models using the elbow method and qualitative inspection.](lda-model-coherence-0-577-selection.md) — related
 - LDA reproduced human-coded themes in a validation test on roughly 9000 Huffington Post headlines — related
+- [LDA quantified ACGME milestone content and sentiment in attending free-text evaluations of residents (Zhang et al.), but cluster assignments were not validated against attending impression](lda-quantifies-acgme-milestones-sentiment-evaluations.md) — related

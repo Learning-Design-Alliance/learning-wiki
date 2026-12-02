@@ -13,7 +13,7 @@ generated:
 # Geometric Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 53 claims (38 show a difference, 9 mixed, 6 no difference) · 36 studies (19 causal, 6 qualitative, 3 associational, 3 design, 2 quant-synthesis, 2 theoretical, 1 review), `q1`–`q3` · 4 of 36 report an effect size · 53 claims rest on one study
+> **Evidence** · 56 claims (40 show a difference, 9 mixed, 7 no difference) · 37 studies (20 causal, 6 qualitative, 3 associational, 3 design, 2 quant-synthesis, 2 theoretical, 1 review), `q1`–`q3` · 4 of 37 report an effect size · 56 claims rest on one study
 
 ## Description
 Geometric reasoning is the abstract thinking used to define shapes, analyse their properties and relationships, and argue about them; in the secondary grades it extends to formalising those arguments as written proofs. The Learner Variability Navigator notes that geometric knowledge gives concrete representations and models for abstract mathematical ideas, which can serve as an entry point to higher-order mathematical thinking. It is assessed with short geometry tasks that ask learners to explain their reasoning in writing or diagrams, which also reveal misconceptions, and with the geometry subtests of diagnostic batteries.
@@ -100,6 +100,9 @@ LVN follows it from grade 3 to grade 10. It is distinct from, but draws on, [spa
 - [Informal student observations suggest withholding standard formulas shifted attention to graphical structure, but the article reports no controlled learning-outcome evidence](../claims/rc-black-box-informal-student-observations.md) [+W] — measured as an outcome of the instruction studied
 - [Geometric concepts acquisition correlates positively with learning transfer (r = 0.580)](../claims/geometric-concepts-acquisition-correlates-with-learning-transfer.md) [+M] — learners who differ on it differ in outcomes
 - [Van Hiele model instruction improves third-grade students' geometric concepts acquisition more than conventional teaching](../claims/van-hiele-improves-geometric-concepts-acquisition.md) [+M] — measured as an outcome of the instruction studied
+- [No interaction between learning strategy and spatial ability on understanding of geometry concepts: the GeoGebra-aided REACT advantage holds for both high and low spatial ability students](../claims/no-strategy-spatial-ability-interaction-geometry.md) [-M] — an instructional effect differs with it
+- [Students with high spatial ability score higher on understanding of geometry concepts than students with low spatial ability in both teaching conditions](../claims/spatial-ability-main-effect-geometry-understanding.md) [+M] — learners who differ on it differ in outcomes
+- [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](../claims/geogebra-react-higher-geometry-concept-understanding.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Geometry Tasks with Explanation** (e.g., Carroll, 1998): Short geometry tasks that elicit reasoning and argumentation through writing, diagrams, and other representations can be used to assess students' understanding and misconceptions of basic geometric properties while giving insight into students' thinking.

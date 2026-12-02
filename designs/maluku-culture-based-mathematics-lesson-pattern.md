@@ -41,7 +41,8 @@ The article describes a lesson-level design in which mathematics instructional m
 - [Rme Culture Based Better Critical Thinking Posttest](../claims/rme-culture-based-better-critical-thinking-posttest.md) [+M]
 
 ## Related Designs
-- 
+
+- [Three-phase RME lesson structure: realistic problem introduction, collaborative contextual work, and discussion-based assessment](rme-three-phase-lesson-structure.md)
 
 ## Examples
 -

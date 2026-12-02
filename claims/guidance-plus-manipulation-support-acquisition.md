@@ -56,3 +56,4 @@ Authors' overall interpretation of the 72-student Tarski's World experiment, sta
 - [Combining video-based feedback with verbal feedback enhanced both skill acquisition and knowledge retention](video-plus-verbal-feedback-enhances-retention.md) — a narrower finding that bears on this claim
 - [Consistent and knowledgeable use of manipulatives improves students' mathematical achievement and attitudes toward mathematics](manipulatives-improve-math-achievement-and-attitudes.md) — related
 - [The authors assert that coupling interactive 3D visualizations with manipulable parameters and immediate visual feedback translates abstract concepts into visualizations that facilitate understanding](interactive-widgets-immediate-feedback-facilitate-understanding.md) — a narrower finding that bears on this claim
+- [Improvements in logical and visual thinking are observed with 3D-lab use](3dl-logical-visual-thinking-improvements.md) — related

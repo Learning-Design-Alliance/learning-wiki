@@ -51,3 +51,4 @@ Category D of the qualitative analysis (13 quotations across three themes): stru
 - [Clinical teaching by senior tutors was experienced as threatening, and the safety of PAL was understood in contrast to it](threat-of-the-ward-clinical-teaching.md) — related
 - [Creating a safe and supportive learning environment is crucial for clinical reasoning development](safe-learning-environment-clinical-reasoning.md) — a broader claim this one bears on
 - [International first-year medical students report technical and didactic benefits from a peer-led exam preparation course, including content specification, teaching materials, repetition and mock exams](peer-exam-prep-technical-didactic-benefits.md) — related
+- [Thirteen subordinate concepts in three categories describe the interactions among tutees, tutors and faculty in CYPT](cypt-three-categories-concepts.md) — related

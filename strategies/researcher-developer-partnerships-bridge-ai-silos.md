@@ -45,6 +45,7 @@ The brief identifies silos between research and practice and recommends research
 - [Center co-design with teachers and students throughout AI tool R&D, using human-in-the-loop workflows as a primary risk mitigation](co-design-human-in-the-loop-ai-edtech-strategy.md)
 - [Federal policy should expand research on how people learn and fund centers translating it into curriculum, school design, and educator preparation](federal-expand-learning-research-translation-centers.md)
 - [Require dissemination and implementation plans so dementia education research reaches practice](dementia-research-dissemination-implementation-strategy.md)
+- [Publish bridge program descriptions, goals, outcomes, and lessons from unsuccessful iterations using design-based research](publish-bridge-program-details-recommendation.md)
 
 ## Examples
 -

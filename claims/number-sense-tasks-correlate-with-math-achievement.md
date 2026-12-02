@@ -69,3 +69,4 @@ The authors note that these correlations run against the expectation that numeri
 - [Whole-number and fraction number line estimation are weakly correlated, suggesting they represent different estimation skills](whole-number-fraction-number-line-distinct-skills.md) — related
 - [Symbolic training improved symbolic number-line estimation and generalized to spoken number-word comparison](symbolic-training-symbolic-tasks-and-verbal-transfer.md) — related
 - [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement](symbolic-comparison-robustly-correlated-math-achievement.md) — a narrower finding that bears on this claim
+- [Pretest fraction knowledge was correlated with pretest recall accuracy, extending the number-magnitude-memory relation from whole numbers to fractions](fraction-knowledge-recall-correlation.md) — related

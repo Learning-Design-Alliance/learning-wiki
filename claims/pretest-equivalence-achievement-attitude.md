@@ -74,3 +74,4 @@ Independent samples t-test of pre-treatment ASGL scores for Experimental Group I
 - [The music and non-music groups did not differ significantly on the mathematics achievement pretest](music-math-pretest-equivalence-achievement.md) — a narrower finding that bears on this claim
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [The experiment and control groups were equivalent in mathematics achievement and attitudes towards mathematics before the application](pretest-equivalence-achievement-attitude-manipulatives-study.md) — possibly the same claim (merge candidate)
+- [Before treatment, the experimental and control groups showed no significant differences in self-efficacy or achievement](pbl-pretest-no-group-differences-jordan.md) — related

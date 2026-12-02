@@ -52,3 +52,4 @@ Kruskal-Wallis tests of digital event frequencies across four exam-performance q
 - [Low-performing students access solutions more often than higher-performing students, while hint access does not differ across quartiles](solution-access-differs-hints-do-not.md) — related
 - [Process mining shows low performers access solutions more and transition to hints after incorrect submissions more than high performers](process-mining-transitions-differ-by-quartile.md) — related
 - [Mastering students outperform Passing and Non-passing students across all four dimensions of quiz task activity (views, submissions, repetitions, scores)](quiz-activity-differentiates-outcome-groups.md) — related
+- [Lower-performing students give more unclear FR answers, making FR questions less diagnostic for them](fr-unclear-answers-lower-performing-students.md) — related

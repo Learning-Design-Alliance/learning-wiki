@@ -92,3 +92,4 @@ Quasi-experimental comparison of 21 experimental and 13 control students after a
 - [The review reports that project-based learning participation was associated with higher motivation and academic achievement than traditional instruction](pbl-higher-motivation-achievement-review.md) — a broader claim this one bears on
 - [Group work with concept-based activities produced no statistically significant reduction in 9th graders' Newton's-law misconceptions compared with traditional instruction](group-work-no-significant-misconception-difference-newton-laws.md) — related
 - [Problem-based learning raised 9th-grade chemistry achievement on the gases unit relative to conventional instruction](pbl-gases-achievement-gain.md) — related
+- [Project-based learning produces significantly higher academic achievement than traditional teaching, explaining 24% of the variance in achievement](pbl-raises-achievement-24-percent-variance.md) — a broader claim this one bears on

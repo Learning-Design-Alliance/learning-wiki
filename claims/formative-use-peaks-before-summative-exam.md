@@ -48,3 +48,4 @@ Automated monitoring of Medici usage across the academic year showed that "thirt
 - [Health professional students' use of an online learning repository peaks at times of increased academic need such as examinations](repository-usage-peaks-exam-periods.md) — a broader claim this one bears on
 - [PR usage spiked immediately before scheduled exams, with activity peaking at 800 problems served per hour on exam day, and no formal course credit was attached to use.](pr-usage-spikes-before-exams.md) — related
 - [In examination weeks, students revisited prior topics and used exercises, whose deadlines had passed, as formative practice for the exams](exam-weeks-exercises-as-formative-practice.md) — related
+- [Kansas formative assessment tools were used as practice tests rather than throughout instruction](kansas-formative-tools-used-as-practice-tests.md) — related

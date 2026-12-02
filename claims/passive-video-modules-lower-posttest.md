@@ -50,3 +50,4 @@ Same 2025 pilot pre/post assessment (N = 60 pre-test, 44 valid post-test). Table
 - [Text story modules were rated the most helpful content type in WeChat literature articles, ahead of pictures and audio-video](wechat-text-story-most-helpful-module.md) — related
 - [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — related
 - [Students learning with module-plus-animation videos spent significantly less practice time than students using module-only videos](ma-group-shorter-practice-time-than-mv.md) — related
+- [Live eyewitness interview students scored lower than the video/text group on two achievement measures and higher on one at posttest](live-eyewitness-mixed-achievement-effects.md) — related

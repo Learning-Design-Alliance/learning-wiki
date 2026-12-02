@@ -47,6 +47,7 @@ Based on the finding that students struggled and lost confidence at the transiti
 - [Improve equity and inclusion in introductory physics, including interventions to boost self-efficacy, growth mindset and sense of belonging](equity-inclusion-interventions-introductory-physics.md)
 - [Normalizing Struggle](normalizing-struggle.md)
 - [Belonging Interventions](belonging-interventions.md)
+- [Time mindset interventions at educational transition points and use recurring, illustrative analogies such as the brain-muscle one](mindset-intervention-transition-timing-and-brain-analogy.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 79 claims (57 for, 19 mixed, 3 against) · 50 studies (28 causal, 8 review, 7 quant-synthesis, 4 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 14 of 50 report an effect size · 78 claims rest on one study
+> **Evidence** · 81 claims (59 for, 19 mixed, 3 against) · 51 studies (29 causal, 8 review, 7 quant-synthesis, 4 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 15 of 51 report an effect size · 80 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -108,6 +108,8 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Software engineering students hold overwhelmingly positive perceptions of the educational escape room and prefer it over traditional lectures](../claims/positive-student-perceptions-escape-room.md) [+M] — attached 2026-11-20 from Aldo Gordillo et al. (2024), which proposed "Virtual educational escape room for teaching UML software modeling via the Escapp platform".
 - [Gamification-based learning increased Hijaiyah letter mastery scores by 107% in a 4-week study with 50 elementary school students](../claims/gamification-hijaiyah-107-percent-score-gain.md) [+W] — attached 2026-11-21 from Wisnu Uriawan et al. (2025), which proposed "Gamification-based Hijaiyah letter learning application built with Unity 2D and Firebase".
 - [Gamification has a statistically significant, moderate positive effect on learner behavioral change in educational settings](../claims/gamification-moderate-positive-behavioral-change-effect.md) [+M] — attached 2026-12-02 from Kim Jihoon et al. (2021), which proposed "Gamification affordance set: badges, leaderboards, points, and related game elements in education"; tests this page's relationship.
+- [In a single real-life session, a gamified Web-based well-being intervention produced higher cognitive engagement (involvement) than the nongamified version of the same intervention](../claims/gamification-increases-involvement-single-session.md) [+M] — attached 2026-12-02 from Kelders SM et al. (2018), which proposed "Gamified version of the "This is your life" Web-based positive psychology intervention"; tests this page's relationship.
+- [A gamified Web-based well-being intervention produced higher flow, a combination of cognitive and affective engagement, than the nongamified version in a single real-life session](../claims/gamification-increases-flow-single-session.md) [+M] — attached 2026-12-02 from Kelders SM et al. (2018), which proposed "Gamified version of the "This is your life" Web-based positive psychology intervention"; tests this page's relationship.
 
 ## Examples
 

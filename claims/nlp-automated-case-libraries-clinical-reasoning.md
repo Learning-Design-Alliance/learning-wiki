@@ -46,3 +46,4 @@ The review narrates these two included studies of NLP-based case generation: "2 
 
 ## Related Claims
 - [AI-SSP backend architectures shifted from rule-based or NLP systems before 2022 to LLM-based systems in all studies published after 2022](ai-ssp-architecture-shift-rule-based-to-llm.md) — related
+- [NLP mapped third-year medical students' clinical notes to UMLS concepts to detect goals-of-care discussions and differential generation (Denny et al.)](nlp-umls-mapping-student-notes-goals-of-care.md) — related

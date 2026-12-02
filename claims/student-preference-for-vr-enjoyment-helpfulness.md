@@ -57,3 +57,4 @@ Attitudinal questions administered to the same randomized treatment groups in th
 - [Students rated the VR electrostatics intervention positively and equally across treatment groups](students-rate-vr-intervention-positively-equally.md) — reports the opposite
 - [Participant reception of VR-modified video was polarized: 2D viewers reported higher average enjoyment, knowledge gained, and engagement, while exactly half of 3D viewers preferred VR to traditional lecture](polarized-reception-vr-vs-2d-video.md) — related
 - [Immersive VR conditions outperform 2D video on knowledge retention, and Game-VR yields the highest overall preparedness](game-vr-highest-preparedness.md) — related
+- [Nurses rated the dynamic scenario-based module significantly higher than the static module on all five engagement and satisfaction domains](dynamic-education-module-higher-nurse-satisfaction.md) — related

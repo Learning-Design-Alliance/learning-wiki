@@ -53,6 +53,7 @@ The article recommends designing different aspects of professional development r
 - [Tailor GenAI chatbot onboarding, training, and support to identified adoption personas](persona-tailored-chatbot-onboarding-support.md)
 - [Select PD applicants by fit to maximize gain per invested resource, using a brief finalist interview](pd-applicant-selection-four-types-strategy.md)
 - [Design professional development resources mapped to practitioner motivations rather than career stages](motivation-mapped-resource-design.md)
+- [Target on-site support outreach by provider role: clinicians need OSS to apply classroom training, while supporting providers need OSS to contribute to emergency team care](oss-targeting-by-provider-role-strategy.md)
 
 ## Examples
 -

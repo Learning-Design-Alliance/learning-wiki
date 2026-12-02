@@ -57,3 +57,4 @@ ITT HLM analysis of the CSRP cluster-randomized trial on three preacademic outco
 - [CSRP's longer-term academic impact was null overall, but positive and robust for children who subsequently enrolled in higher-quality kindergartens](csrp-long-term-impact-conditional-on-school-quality.md) — related
 - [CSRP significantly reduced low-income preschoolers' internalizing and externalizing behavior problems by spring of the Head Start year](csrp-reduced-child-behavior-problems.md) — related
 - [CSRP intervention services significantly reduced preschool teachers' feelings of stress on the job](csrp-reduced-teacher-job-stress.md) — related
+- [End-of-preschool evaluations of CSRP reported reduced behavioral problems (ds = 0.53–0.89) and boosted EF, reading, language, and math skills (ds = 0.20–0.63)](csrp-end-of-preschool-initial-impacts.md) — related

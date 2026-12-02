@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-02
 sources:
   - id: vaughn-2012
     resource: "https://doi.org/10.1177/0022219411402692"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Differences were not statistically significant on WJ-III Word Attack, TOSREC, TOWRE sight words, WJ-III passage comprehension, and AIMSweb Mazes, and the TOWRE Phonemic Decoding result was not significant after Benjamini-Hochberg correction, though effect sizes except AIMSweb Mazes favored treatment and were described as practically significant. [→ Vaughn 2012](#vaughn-2012)
@@ -58,3 +59,5 @@ ANCOVA results in the randomized Year 3 trial across five additional standardize
 - [The intervention produced no significant effects on word reading, fluency, or broader reading comprehension measures](tier2-intervention-no-effects-word-reading-fluency-comprehension.md) — possibly the same claim (merge candidate)
 - [Reading interventions improve comprehension with a mean effect of 0.45 on all comprehension measures and 0.24 on standardized comprehension measures](comprehension-outcomes-mean-effects.md) — reports the opposite
 - [School-provided additional reading intervention (ARI) was negatively related to decoding and fluency outcomes in exploratory covariate models](ari-negatively-related-to-reading-outcomes.md) — related
+- [Adult struggling readers taught morpho-phonemic analysis make greater gains on standardized word attack and word recognition than those taught whole word study](mpa-greater-word-reading-gains-adults.md) — related
+- [Morpho-phonemic and whole word instruction groups did not differ significantly on standardized vocabulary, spelling, or comprehension measures](no-group-differences-vocab-spelling-comprehension.md) — related

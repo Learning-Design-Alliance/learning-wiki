@@ -52,7 +52,8 @@ The paper integrates its two hypotheses into an overall model of bilingual educa
 - 
 
 ## Examples
--
+
+- [Bilingual Language Experience Calculator (BiLEC)](../products/bilingual-language-experience-calculator-bilec.md)
 
 ## Key Sources
 - Cummins, James. (1979). Linguistic interdependence and the educational development of bilingual children. https://eric.ed.gov/?id=ED257312. [doi:10.3102/00346543049002222](https://doi.org/10.3102/00346543049002222)

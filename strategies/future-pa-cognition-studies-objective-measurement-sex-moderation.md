@@ -47,6 +47,7 @@ The review's forward-looking recommendations for research on physical activity a
 - [Future classroom-based physical activity studies should match outcome measures to intervention period and use objective physical activity measures](future-cbpa-study-design-recommendations.md)
 - [Future research should establish causality of the PA-academic achievement relationship with high-quality RCTs, standardised outcome measures, and attention to moderators](pa-aa-future-research-priorities.md)
 - [Design future adolescent psychosocial programmes to account for gender differences and evaluate long-term impacts and additional psychosocial outcomes](future-leadership-programme-research-gender-and-long-term.md)
+- [Include teacher-structured physical activity sessions within EOtC to target girls' physical activity](eotc-structured-pa-sessions-for-girls.md)
 
 ## Examples
 -

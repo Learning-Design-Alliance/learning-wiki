@@ -80,3 +80,4 @@ Cognitive load experiments comparing group versus individual learning on high- a
 - [Experienced groups show higher instructional efficiency than inexperienced groups in the delayed retention test after collaborative learning](zambrano-2019-experienced-groups-more-efficient-retention.md) — related
 - The experiment method showed positive instructional efficiency (EE = 0.37) while the traditional method showed negative efficiency (EC = -0.37) — related
 - [Students devise three forward-propulsion methods, and propeller propulsion usually fails under load](three-propulsion-methods-propeller-fails-loaded.md) — related
+- [Task complexity moderates relative gains: groups outperform individuals on complex, ill-defined tasks, while individuals outperform groups on simple recall tasks.](task-complexity-moderates-group-versus-individual-gains.md) — possibly the same claim (merge candidate)

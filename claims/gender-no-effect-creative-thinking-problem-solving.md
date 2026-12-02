@@ -59,3 +59,4 @@ Independent samples t-test (Hypothesis 1) on creative thinking scores of 450 sec
 - [Parents' job type does not significantly affect students' creative thinking](parents-job-no-effect-creative-thinking.md) — related
 - [Learning model and academic ability each significantly affect creative thinking, but their interaction does not](sscs-ms-ancova-main-effects-no-interaction.md) — related
 - Gender, study major and age group show no significant differences in team creative skills across stickiness stages — related
+- [Female students show significantly higher critical thinking skills than male students, with a small effect size](gender-difference-critical-thinking-female-higher.md) — related

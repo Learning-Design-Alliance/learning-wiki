@@ -50,3 +50,4 @@ Noncumulative difference-in-differences analysis of hospital-based neonatal mort
 - [A cluster-randomized PRONTO-based quality improvement package in Kenya and Uganda reduced neonatal mortality and stillbirth among intervention facilities](pronto-cluster-randomized-reduced-neonatal-mortality.md) — related
 - [PRONTO training showed no statistically significant impact on the incidence of maternal complications](pronto-no-significant-impact-maternal-complications.md) — related
 - [PRONTO simulation training reduced hospital cesarean delivery incidence by about 21% cumulatively over 12 months in intervention hospitals relative to controls](pronto-reduced-cesarean-delivery-incidence.md) — related
+- [PRONTO training increased delayed cord clamping at 12 months post-intervention](pronto-increased-delayed-cord-clamping-twelve-months.md) — related

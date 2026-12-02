@@ -70,3 +70,4 @@ BMJ-GAP analysis of the DNAT trial data for the three European countries, report
 - [Nurses in sub-Saharan Africa show knowledge gaps in diabetes pathology, insulin therapy, treatment and complications](ssa-nurses-diabetes-knowledge-gaps.md) — related
 - [Most European final‐year medical students lack confidence in prescribing skills and feel inadequately prepared and dissatisfied with their undergraduate CPT education](low-confidence-and-dissatisfaction-with-cpt-teaching.md) — related
 - [Thirteen challenges in GP/FP care of type 2 diabetes are common across at least three of four countries (Austria, Canada, Germany, UK)](thirteen-common-diabetes-care-gaps-four-countries.md) — a broader claim this one bears on
+- [Both interventions improved diabetes- and insulin-related attitudes, in 4 of 9 items after the game and 3 of 9 after the onsite activity](insuonline-attitudes-improved-both-groups.md) — related

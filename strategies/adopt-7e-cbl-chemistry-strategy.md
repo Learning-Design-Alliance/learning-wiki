@@ -50,6 +50,7 @@ Based on the findings, the article recommends that science teachers, especially 
 - [Organise seminars, conferences and workshops on modern instructional strategies such as Round-robin for chemistry teachers](seminars-workshops-on-round-robin-strategy.md)
 - [Create a constructivist learning environment in basic science while giving extra attention and tutorials to low ability students](constructivist-environment-extra-low-ability-attention-strategy.md)
 - [Use real-life examples within constructivist English teaching, while preparing for students who are not ready for independent learning](real-life-examples-constructivist-english-teaching.md)
+- [Habituate students to be active and prepared before using the culture-based 7E learning cycle](habituate-active-learning-before-7e-cycle.md)
 
 ## Examples
 -

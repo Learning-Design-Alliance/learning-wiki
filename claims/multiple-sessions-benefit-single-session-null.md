@@ -74,3 +74,5 @@ Null moderator result from the same meta-regression models: no association betwe
 - [Third-person camera perspective games show significant learning benefits while first-person perspective games show no significant benefit](camera-perspective-moderator-games.md) — related
 - [Single noncollaborative, noncompetitive play shows the largest learning effects, significantly larger than single competitive play](single-noncompetitive-play-largest-media-effects.md) — related
 - [Digital game-based ICT was associated with significantly smaller effects on writing quality, but the finding rests on a single study](digital-games-smaller-writing-effects-single-study.md) — related
+- [In a single real-life session, a gamified Web-based well-being intervention produced higher cognitive engagement (involvement) than the nongamified version of the same intervention](gamification-increases-involvement-single-session.md) — related
+- [A gamified Web-based well-being intervention produced higher flow, a combination of cognitive and affective engagement, than the nongamified version in a single real-life session](gamification-increases-flow-single-session.md) — related

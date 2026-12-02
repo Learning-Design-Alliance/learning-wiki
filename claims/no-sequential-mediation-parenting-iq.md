@@ -52,3 +52,4 @@ Four structural equation models (Models 4–7) combining early and mid-childhood
 - [Family routines in early and mid-childhood partially mediate the association between parental education and child school achievement, independently of child intelligence](family-routines-mediation-school-achievement.md) — related
 - [Harsh parenting and corporal punishment were negatively associated with child intelligence, while family routines were not related to child IQ](harsh-parenting-lower-child-iq.md) — related
 - [Harsh parenting and corporal punishment did not mediate the association between parental education and child school achievement](no-harsh-parenting-mediation-achievement.md) — related
+- [Effects of family-centered practices on parent-child interactions and child development are mediated by parents' self-efficacy beliefs and well-being](family-centered-practices-mediated-by-parent-beliefs.md) — related

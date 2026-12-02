@@ -55,3 +55,4 @@ Administration of the Figure 6 question in transformed engineering courses acros
 - [IQP students answer a quantum tunneling energy question better than physics majors, but draw wavefunction sketches less well](iqp-tunneling-energy-beats-physics-majors.md) — related
 - [The tunneling question elicited significant cognitive dissonance, and interviewed students often used two or all three types of energy interchangeably within a single explanation](tunneling-question-cognitive-dissonance-mixed-views.md) — related
 - [Students answer essentially identical physics questions inconsistently depending on question context](context-triggers-inconsistent-physics-answers.md) — related
+- [The authors conclude there is still equipoise about flipped classroom effectiveness, with outcomes conditional on context](flipped-classroom-equipoise-context-dependent.md) — a broader claim this one bears on

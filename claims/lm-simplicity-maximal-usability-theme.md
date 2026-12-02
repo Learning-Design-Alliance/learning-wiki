@@ -51,3 +51,4 @@ Thematic analysis using grounded theory of semi-structured interviews with 13 me
 - [Perceived ease-of-use based on simplicity and familiarity with common chart types heavily influenced teachers' visualization preferences](simplicity-familiarity-drive-dashboard-preference.md) — related
 - [Participants rated SOPHIE 2.0 as engaging, easy to use, and clinically relevant in a self-service format](sophie2-high-perceived-usability-and-value.md) — related
 - [Department-wide acceptance and integration increased students' willingness to use Learning Moment, with utility rising as peer use rose](lm-department-wide-acceptance-theme.md) — related
+- [Learners are more likely to accept an online course they perceive as advantageous, technically easy, and compatible with their values](online-course-acceptance-advantage-ease-compatibility.md) — related

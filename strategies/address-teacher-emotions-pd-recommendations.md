@@ -43,6 +43,7 @@ The review synthesizes five categories of recommendations from the included stud
 
 - [Facilitators should monitor vulnerability and call out emotional regimes to preempt deficit narratives in teacher PD](attend-to-vulnerability-and-emotional-regimes-in-pd.md)
 - [PD facilitation design that distances collaborative content discussion from assessment contexts](distancing-pd-task-from-assessment-framing.md)
+- [Include self-reflection and self-assessment activities in teacher education classes to raise students' awareness of their learning behaviors](self-reflection-activities-teacher-education-strategy.md)
 
 ## Examples
 -

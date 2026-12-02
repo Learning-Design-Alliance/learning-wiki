@@ -83,3 +83,6 @@ Quasi-experimental non-equivalent groups comparison of grades in the course "Did
 - [ACE-M-taught Calculus 1 students earned a higher average Calculus 2 grade (3.09 vs 2.81) with different instructors; the physics transfer effect was smaller and not statistically significant](ace-m-transfer-to-subsequent-courses.md) — related
 - [Students taught design patterns with the Aronson Jigsaw method significantly outperformed earlier cohorts on final exams](jigsaw-design-patterns-outperform-earlier-cohorts.md) — related
 - [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — related
+- [Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen](differentiated-instruction-improves-calculus-achievement-college.md) — related
+- [No difference between flipped and traditional cohorts on non-hepatology content ratings or gastroenterology exam scores](flipped-classroom-no-difference-non-hepatology.md) — related
+- [Flipped classroom students scored significantly higher on hepatology exam items (d = 0.3) with no difference on non-hepatology items](flipped-classroom-higher-hepatology-exam-scores.md) — related

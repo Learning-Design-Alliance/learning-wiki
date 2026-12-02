@@ -49,3 +49,5 @@ The review's synthesis of 17 studies (34%) measuring apprehension or anxiety rep
 - [L2 anxiety is negatively correlated with L2 achievement, with a mean correlation of r = −.36 across 216 effect sizes](l2-anxiety-negative-correlation-achievement-meta-analysis.md) — related
 - [SRL-O subscales show convergent validity with corresponding MSLQ scales](srl-o-convergent-validity-mslq.md) — related
 - [Motivational SRL factors correlate with but do not directly predict Japanese EFL learners' proficiency](motivational-factors-correlate-not-predict-efl-proficiency.md) — related
+- [Writing self-efficacy is negatively correlated with both state and trait anxiety, but anxiety does not change over a discipline-specific writing course](wse-negatively-correlated-anxiety-stable.md) — a narrower finding that bears on this claim
+- [Students entering nursing with only high school credits earn the lowest writing grades while reporting similar WSE and anxiety, suggesting inexperienced students over-inflate self-assessed writing self-efficacy](high-school-entry-lowest-grades-similar-wse.md) — related

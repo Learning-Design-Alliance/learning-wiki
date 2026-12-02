@@ -67,3 +67,4 @@ Outcome results from the Vaughn et al. (2019) RCT on which this sample was based
 - [A three-year response-based, tiered intervention outperformed business as usual for middle school struggling readers (Hedges's g = 0.26)](response-tiered-reading-es-26-vs-bau.md) — related
 - [A Tier 2 multi-component intervention improves fourth-grade at-risk readers' knowledge and use of expository comprehension strategies on a researcher-developed measure](tier2-intervention-improves-askit-comprehension.md) — reports the opposite
 - [Multi-component reading interventions are associated with moderate to large effects but rest on only two studies](multi-component-interventions-promise-two-studies.md) — related
+- [Neither intervention improved theory of mind or letter-word literacy relative to BAU](tom-literacy-no-condition-effects.md) — related

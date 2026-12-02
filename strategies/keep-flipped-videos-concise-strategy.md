@@ -52,6 +52,7 @@ The authors recommend that teachers new to flipped learning "make an extra effor
 - [Keep guideline e-learning concise and integrate text with images and videos](concise-multimedia-guideline-e-learning-strategy.md)
 - [Report video purpose, learner activity, context, outcomes and duration together, and design each video around a coherent learning unit rather than a minute limit](report-purpose-activity-context-duration-together.md)
 - [Keep instructional videos within 6 minutes and total pre-class activities within about 20 minutes per lesson](six-minute-videos-20-minute-preclass-workload.md)
+- [Flip lectures into vodcasts plus application workshops with immediate-feedback formative cases](vodcasts-workshops-cards-flipped-model.md)
 
 ## Examples
 -

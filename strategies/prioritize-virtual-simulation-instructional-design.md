@@ -42,6 +42,7 @@ Based on its findings, the article recommends that "virtual simulation methods s
 ## Related Strategies
 
 - [Use virtual simulations to enhance cognitive learning while prioritizing in-person laboratory sessions for psychomotor and technical skills](virtual-simulations-cognitive-in-person-psychomotor.md)
+- [Integrate Islamic values into science lessons by inserting relevant Qur'an/Hadith verses, revealing benefits of Islamic worship, and demonstrating Allah's power in natural objects](insert-verses-reveal-worship-benefits-demonstrate-majesty.md)
 
 ## Examples
 -

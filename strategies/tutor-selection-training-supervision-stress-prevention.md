@@ -50,6 +50,7 @@ Based on their findings, the authors recommend that programme staff actively man
 ## Related Strategies
 
 - [Integrate psychosocial support strategies—mentoring, mindfulness-based stress reduction, peer-support groups, and academic skills training—into medical education programs](psychosocial-support-strategies-medical-education.md)
+- [Support student tutors with faculty-led tutor training, close monitoring, and reduced responsibilities to manage their psychological burden](tutor-training-support-strategy.md)
 
 ## Examples
 -

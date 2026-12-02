@@ -54,3 +54,5 @@ Anonymous Likert-scale attitude survey administered to the treatment group and a
 - [Learning gains in flipped classrooms are most likely attributable to active learning rather than the order of instructor facilitation](active-learning-not-flipping-drives-gains.md) — related
 - [Students in the first transformed year reported favorable attitudes, indicating they saw the value of the learning activities](favorable-student-attitudes-transformed-optics.md) — related
 - [Students' attitudes, willingness to refer the course, and likelihood of taking a similar course were considerably lower in the simulation condition than in flipped or regular classrooms](simulation-condition-lower-attitudes-referral.md) — related
+- [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — related
+- [Female English majors in both flipped courses reported positive attitudes and satisfaction toward the flipped learning model](positive-student-attitudes-toward-flipped-learning.md) — a narrower finding that bears on this claim

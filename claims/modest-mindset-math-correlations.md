@@ -60,3 +60,6 @@ Descriptive statistics and bivariate correlations pooled across 10 plausible val
 - [Students' individual growth mindset is positively associated with their odds of being academically resilient in PISA 2018 data across 79 countries](cl-individual-growth-mindset-resilience.md) — related
 - [The meta-analytic correlation between growth mind-set and academic achievement is weak (r = .10)](growth-mindset-achievement-correlation-weak.md) — a broader claim this one bears on
 - [Growth mindsets are positively associated with academic achievement, intrinsic motivation and academic engagement after controlling for covariates](growth-mindset-positive-association-learning-outcomes-pisa-2018.md) — related
+- [Students who took the MOOC reported significantly higher growth mindset, perceptions of mathematics as creative, and lower fear of math than control students](mooc-improved-math-mindset-beliefs.md) — related
+- [Weak observed relationships between ANS measures and math achievement (r's ≈ 0.15) often vanish altogether when domain-general factors are controlled for](ans-math-weak-correlations-vanish-domain-general.md) — related
+- [Students who took the mathematical-mindset MOOC achieved significantly higher scores on SBAC mathematics assessments than control students](mooc-treatment-higher-sbac-math-scores.md) — related

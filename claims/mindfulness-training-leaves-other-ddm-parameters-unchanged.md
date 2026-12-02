@@ -50,3 +50,4 @@ DDM nondecision-time improvements in the randomized experiment: at T2 the traini
 ## Related Claims
 - [Mindfulness training increases drift rates in the delayed match-to-sample task across emotional categories, indicating faster evidence accumulation](mindfulness-training-increases-drift-rate.md) — related
 - [Five-week mindfulness training improves delayed match-to-sample accuracy for happy, sad, angry, and neutral faces, but not fearful faces, with effects persisting one month](mindfulness-training-improves-face-working-memory-accuracy.md) — related
+- [CSRP-treated adolescents showed faster reaction times to angry and sad faces, suggesting heightened sensitivity to negative emotional stimuli](csrp-heightened-emotional-sensitivity.md) — related

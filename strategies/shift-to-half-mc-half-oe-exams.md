@@ -55,6 +55,7 @@ The article recommends rebalancing exam design: "Shift the way exams are held: f
 - [Include more open-ended items in classroom measurement and evaluation to reduce students' difficulty with that format](include-more-open-ended-items-in-assessment.md)
 - [Embed clinically oriented questions and recall questions in block exams with clinically oriented items forming the larger share.](block-exam-clinically-oriented-question-mix.md)
 - [Adopt programmatic assessment to diversify assessment and reduce reliance on high-stakes final examinations](programmatic-assessment-reduces-high-stakes-reliance.md)
+- [Use multiple or hybrid question formats, matching format to assessment purpose](multi-format-assessment-recommendations.md)
 
 ## Examples
 -

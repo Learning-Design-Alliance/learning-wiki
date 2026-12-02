@@ -43,7 +43,9 @@ The article's PBL lesson plans follow a seven-step sequence covering the full pr
 - 
 
 ## Related Designs
+
 - Project Based Learning
+- [Seven-step project-based learning lesson plan structure for a teacher-education course](seven-step-pbl-lesson-plan-structure.md)
 
 ## Examples
 -

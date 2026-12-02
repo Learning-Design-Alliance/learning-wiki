@@ -44,7 +44,8 @@ Digital Individual Learning (DIL) for Body and Mind is an individual, digitally 
 - [Semla Dil Differential Effect Hypotheses](../claims/semla-dil-differential-effect-hypotheses.md) [+M]
 
 ## Related Designs
-- 
+
+- [Game-based preschool math curriculum exercising intuitive number and geometry skills](game-based-preschool-math-curriculum-india.md)
 
 ## Examples
 -

@@ -50,3 +50,5 @@ Grounded-theory analysis of tutee focus groups from the same study. The article 
 - [A synergistic effect between tutor and tutee roles may explain the peer agent's advantage](tutor-tutee-synergistic-effect.md) — related
 - [Tutees' Reading Self-Concept gains may be hindered because tutees either play down their improvement or attribute their achievement to external factors such as their tutor's help](tutee-external-attribution-hinders-rsc.md) — related
 - [A low percentage of students (about 10–15%) do not improve academically or psychologically from peer tutoring, with reluctance and limited pair differences cited as causes](peer-tutoring-low-percentage-non-improvement.md) — related
+- [CYPT enhances reflective learning for both tutors and tutees beyond what faculty-led teaching fosters](cypt-reflective-learning-tutors-tutees.md) — related
+- [Thirteen subordinate concepts in three categories describe the interactions among tutees, tutors and faculty in CYPT](cypt-three-categories-concepts.md) — related

@@ -58,3 +58,4 @@ Authors' observational report (type e) of the 35-session program: students were 
 - Rearranging pairs within the group zone of proximal development according to problem-solving needs enhances individual performance — related
 - [Both performance groups felt peer assessment motivated their learning and mutual professional development](peer-assessment-motivates-mutual-learning.md) — related
 - [Giving every student a different dataset enabled peer helping and feedback between classmates](different-datasets-enable-peer-feedback.md) — related
+- [Observed cooperative lessons enacted the five CL principles, with strongest observer agreement on positive interdependence and individual accountability](lesson-observation-confirmed-five-cl-principles.md) — related

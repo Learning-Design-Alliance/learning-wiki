@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 172 claims (115 show a difference, 30 mixed, 27 no difference) · 115 studies (42 causal, 30 associational, 26 quant-synthesis, 11 review, 4 design, 2 theoretical), `q1`–`q4` · 42 of 115 report an effect size · 166 claims rest on one study
+> **Evidence** · 175 claims (118 show a difference, 30 mixed, 27 no difference) · 116 studies (43 causal, 30 associational, 26 quant-synthesis, 11 review, 4 design, 2 theoretical), `q1`–`q4` · 43 of 116 report an effect size · 169 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -226,6 +226,9 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [School-provided additional reading intervention (ARI) was negatively related to decoding and fluency outcomes in exploratory covariate models](../claims/ari-negatively-related-to-reading-outcomes.md) [+M] — measured as an outcome of the instruction studied
 - [STARI improved word recognition, morphological awareness, and efficiency of basic reading comprehension among struggling adolescent readers](../claims/stari-itt-gains-word-recognition-morphology-efficiency.md) [+W] — measured as an outcome of the instruction studied
 - [After the multisensory phonics program, both reading accuracy subskills—decoding efficiency and sight word efficiency—rose significantly from pre-test to post-test in one uncontrolled pre-post study, with a large calculated effect size](../claims/multisensory-phonics-reading-accuracy-subskills-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Adult struggling readers taught morpho-phonemic analysis make greater gains on standardized word attack and word recognition than those taught whole word study](../claims/mpa-greater-word-reading-gains-adults.md) [+M] — measured as an outcome of the instruction studied
+- [Both instruction groups made comparable large gains on target word reading, spelling, vocabulary and sentence completion, but morpho-phonemic analysis produced much larger gains in extracting base words](../claims/mpa-extract-base-words-advantage.md) [+M] — measured as an outcome of the instruction studied
+- [The morpho-phonemic group achieved its word reading gains with significantly less teaching time than the whole word group](../claims/mpa-less-teaching-time.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

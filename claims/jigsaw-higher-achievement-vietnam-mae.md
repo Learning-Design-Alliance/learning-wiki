@@ -53,3 +53,4 @@ Quasi-experimental ANCOVA on post-test scores of two matched groups of 40 studen
 - [Jigsaw cooperative learning produced higher achievement than traditional teaching in the 7th-grade unit \"Science within Time\"](jigsaw-higher-achievement-science-within-time.md) — related
 - [Jigsaw-plus-SRL instruction raises nursing students' learning cooperation and information literacy relative to lecture teaching](jigsaw-srl-raises-cooperation-information-literacy.md) — related
 - [Cooperative learning reduced test anxiety relative to lecture-based teaching](cooperative-learning-lower-test-anxiety.md) — related
+- [Cooperative learning produced significantly higher biology post-test scores than lecture teaching among tenth-grade Bhutanese students](cl-raised-grade10-biology-achievement-bhutan.md) — related

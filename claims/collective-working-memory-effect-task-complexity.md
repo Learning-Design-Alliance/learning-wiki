@@ -62,3 +62,4 @@ The primer attributes the collective working memory effect to Kirschner et al. (
 - [Collaborative learning is beneficial or detrimental depending on individual and situational factors](collaborative-learning-conditionally-beneficial.md) — related
 - [Embedding illness script worksheets and collaborative learning in flipped learning allowed one facilitator to oversee multiple student groups efficiently](flipped-format-enables-one-facilitator-multiple-groups.md) — a narrower finding that bears on this claim
 - [Intended effort is inversely proportional to perceived probability of success up to the point where success becomes unlikely](intended-effort-inverse-probability-success.md) — related
+- [Task complexity moderates relative gains: groups outperform individuals on complex, ill-defined tasks, while individuals outperform groups on simple recall tasks.](task-complexity-moderates-group-versus-individual-gains.md) — a narrower finding that bears on this claim

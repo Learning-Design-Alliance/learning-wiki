@@ -49,6 +49,7 @@ From the study's findings the authors recommend that "Classroom teachers should 
 ## Related Strategies
 
 - [Recommend more concentrated use of the 5E model in classrooms to support productive and effective education](more-concentrated-5e-model-use-recommendation.md)
+- [Habituate students to be active and prepared before using the culture-based 7E learning cycle](habituate-active-learning-before-7e-cycle.md)
 
 ## Examples
 -

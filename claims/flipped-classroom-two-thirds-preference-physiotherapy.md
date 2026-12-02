@@ -52,3 +52,4 @@ Post-course survey with six open-ended questions analysed by thematic analysis; 
 - [Flipped-group students perceived the approach positively for class preparation and confidence, though some remained unsure about preferring pre-recorded over live lectures](flipped-learning-positive-perceptions-haematology.md) — related
 - [Students rated the flipped classroom positively, emphasizing clinical-case activities and teacher involvement, with video-viewing time the main weakness](fc-neurosurgery-student-satisfaction.md) — related
 - [Nearly one third of students (31.1%) reported being unable to adhere to the flipped-clerkship protocol](third-of-students-unable-to-adhere-flipped-protocol.md) — related
+- [Most survey respondents reported increased preparation demands, but fewer than half endorsed the flipped classroom as a useful overall strategy](flipped-classroom-survey-preparation-and-endorsement.md) — reports the opposite

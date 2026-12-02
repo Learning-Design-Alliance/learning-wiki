@@ -71,3 +71,6 @@ Between-group ANOVA on post-questionnaire scores; the article reports significan
 - [Writing attitude changed negatively in the control group but remained unchanged in the Facebook experimental group](writing-attitude-control-negative-experimental-unchanged.md) — related
 - [The experimental group showed increased motivation and improved communication skills after citation-based lessons, while the control group remained virtually unchanged](citation-lessons-motivation-communication-gains.md) — related
 - [Both peer-assisted mediation and tutor-intervention significantly improved learners' attitudes toward writing, with no significant difference between the two conditions.](both-conditions-improve-writing-attitude.md) — related
+- [Attitude scores rose markedly in the active learning group while the control group's attitudes stayed almost unchanged](attitude-gain-experimental-only-active-learning.md) — related
+- [Process oriented writing activities improve the attitudes of preservice primary school teachers toward writing](process-writing-improves-preservice-teacher-attitude.md) — related
+- [Process oriented writing activities improve the writing achievement of preservice primary school teachers](process-writing-improves-preservice-teacher-achievement.md) — related

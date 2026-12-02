@@ -56,3 +56,4 @@ Pre-specified moderator analyses across 172 effect sizes found "effect sizes for
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — related
 - [Transfer to untrained words occurs for spelling but not for reading outcomes](morphology-transfer-untrained-words-spelling-not-reading.md) — related
 - [Preschool morphological training improved both reading comprehension and word reading at the end of Grade 1 relative to control](morpheme-training-grade1-word-and-text-reading.md) — related
+- [Training effects on spelling varied by morphological transparency: Grade 1 improved on both transparent and opaque compounds while Grade 2 improved significantly only on opaque items](transparency-moderates-spelling-training-gains.md) — reports the opposite

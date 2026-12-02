@@ -49,3 +49,5 @@ Qualitative thematic analysis of two questions from the mother evaluation feedba
 - [Only mother-child communication is positively associated with performance in all three subjects; father-child communication and non-academic activity involvement show no association](mother-child-communication-main-effect.md) — related
 - [Mothers' initial engagement positively predicts children's behavioral self-control](mothers-initial-engagement-predicts-self-control.md) — related
 - [Parents of programme participants reported that children’s appropriate behaviours increased and undesired behaviours decreased after the Values Education Programme](parents-report-behaviour-changes-after-values-education.md) — related
+- [Parents of children in both training groups reported improvements in confidence, social benefits and predilection for sport after the group-based intervention](parents-report-psychosocial-gains-group-training-dcd.md) — related
+- [Open parental communication styles positively correlate with social responsibility factors and reasoned-action descriptors](open-parental-style-correlates-responsibility.md) — related

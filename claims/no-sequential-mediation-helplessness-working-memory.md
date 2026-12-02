@@ -53,3 +53,4 @@ The moderated multiple serial mediation model tested a sequential path through b
 - [Cheating tendency mediates the effects of procrastination, learned helplessness, and self-efficacy on AI-assisted dishonesty, with indirect effects stronger at higher AI use](cheating-tendency-mediated-indirect-effects-stronger-high-ai-use.md) — related
 - [Social identity threat impairs math performance via increased intrusive thoughts and working memory load (being-cognition disfluency)](social-identity-threat-working-memory-performance.md) — related
 - [The authors interpret stereotype threat as a partial explanation for the standardized-test achievement gap between low- and high-SES students](stereotype-threat-partly-explains-ses-achievement-gap.md) — related
+- [Self-efficacy was related to mathematics achievement, but indirect effects of the intervention on achievement via the mediators were not significant](self-efficacy-related-to-achievement-indirect-null.md) — related

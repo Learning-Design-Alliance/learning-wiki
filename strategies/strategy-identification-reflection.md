@@ -70,6 +70,7 @@ Naming strategies converts tacit, in-the-moment decisions into explicit, transfe
 - [Classroom strategies to develop metacognition: reflective questions, decision diagrams, thinking aloud, reflective dialogue, and metacognitive argumentation](metacognition-classroom-strategies-set.md)
 - [Use AI coach prompts for structured reflection and premortems to build metacognition](ai-coach-reflection-premortem-strategy.md)
 - [File your worked solutions in an organized personal archive](file-your-work-solutions-archive.md)
+- [Use a repertoire of eight named active learning strategies in lessons](eight-active-learning-strategies-repertoire.md)
 
 ## Examples
 - **Cognitively Guided Instruction (CGI) math classrooms** — after children solve word problems, teachers publicly name and chart the strategies children used (direct modeling, counting on, derived facts), building a shared repertoire the class references in later problems ([CGI for Math](../principles/responsive-teaching.md)).

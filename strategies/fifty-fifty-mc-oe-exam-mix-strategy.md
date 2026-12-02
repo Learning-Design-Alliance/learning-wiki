@@ -56,6 +56,7 @@ The article recommends changing how exams are held so that reasoning structures 
 - [Build multiple-choice distractors and reasoning elements from a database of authentic student free-response answers](build-mc-distractors-from-student-response-database.md)
 - [Include more open-ended items in classroom measurement and evaluation to reduce students' difficulty with that format](include-more-open-ended-items-in-assessment.md)
 - [Adopt programmatic assessment to diversify assessment and reduce reliance on high-stakes final examinations](programmatic-assessment-reduces-high-stakes-reliance.md)
+- [Use multiple or hybrid question formats, matching format to assessment purpose](multi-format-assessment-recommendations.md)
 
 ## Examples
 -

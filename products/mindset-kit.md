@@ -37,7 +37,8 @@ Mindset Kit is a free, research-informed set of growth-mindset teaching and inte
 - [Yeager et al. (2016) and Fink et al. (2018) found indeterminate effects on enrollment, credit completion, and chemistry final exam scores](../claims/yeager-fink-indeterminate-effects.md) [~W]
 
 ## Related Products and Programmes
--
+
+- [Project Growing Minds](project-growing-minds.md)
 
 ## Key Sources
 - Growth Mindset Interventions. (2022). What Works Clearinghouse Intervention Report, NCEE 2022-006. https://whatworks.ed.gov

@@ -52,3 +52,5 @@ Pre/post-test results on making multiple representations of concept, measured wi
 - [Scaffolding between planning and translating stages produced high-effectiveness improvement in pre-service physics teachers' ability to write teaching materials](scaffolding-high-effect-writing-teaching-materials.md) — related
 - [The misconception that radio telescopes collect sound waves decreased after instruction, with 84% post-course correctly identifying electromagnetic waves](ska-sound-wave-misconception-reduced-post-course.md) — related
 - [Textbook circle representations of waves do not convey that wave speed is unchanging in a medium](circle-representation-hides-unchanging-wave-speed.md) — related
+- [Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics](teaching-material-writing-larger-conceptual-gains.md) — related
+- [The writing domain influenced the level of increased conceptual understanding](writing-domain-influences-conceptual-gains.md) — related

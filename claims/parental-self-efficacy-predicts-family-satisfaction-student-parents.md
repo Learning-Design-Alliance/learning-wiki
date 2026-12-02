@@ -73,3 +73,4 @@ Bootstrapped mediation analysis (1000 draws) of the same survey data. The parent
 - [Parenting self-efficacy shows a small to medium positive correlation with parents' contributions to the home-school partnership among primary school families](pse-hsp-overall-correlation.md) — related
 - [Student satisfaction was moderately and positively correlated with academic performance in both curriculum groups](satisfaction-performance-moderate-correlation-both-groups.md) — related
 - [No significant associations between GPA and relationship status, parental status, academic year, residence, self-esteem, competence, well-being, or life satisfaction](null-associations-gpa-demographic-psychosocial.md) — related
+- [Effects of family-centered practices on parent-child interactions and child development are mediated by parents' self-efficacy beliefs and well-being](family-centered-practices-mediated-by-parent-beliefs.md) — related

@@ -49,3 +49,4 @@ Bootstrapping analysis with 5000 samples and a 95% percentile confidence level o
 - [Parent–child newspaper interaction correlates positively with most academic subjects and with reading motivation, but not with math](newspaper-interaction-correlates-subjects-not-math.md) — related
 - [Parent–child newspaper interaction significantly predicts children's reading motivation, which significantly predicts academic achievement](sem-interaction-motivation-achievement-paths.md) — related
 - [Self-educational expectation partially mediates the negative link between video game playing and academic achievement](self-educational-expectation-mediation-video-games-achievement.md) — related
+- [Effects of family-centered practices on parent-child interactions and child development are mediated by parents' self-efficacy beliefs and well-being](family-centered-practices-mediated-by-parent-beliefs.md) — related

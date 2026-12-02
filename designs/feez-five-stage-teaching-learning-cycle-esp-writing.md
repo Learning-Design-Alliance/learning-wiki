@@ -20,7 +20,7 @@ sources:
 > **Evidence** · no claims cited
 
 ## Description
-The Writing for Service Industry course implements the genre-based approach, under which "writing ability can be achieved through explicit writing instruction" (Hyland, 2007), using the teaching-learning cycle suggested by Feez (1998). The cycle is "composed of five main stages": building the context, modeling and deconstructing the text, joint construction of the text, independent construction of the text, and linking related texts. Portfolio assessment was aligned with this course design to avoid negative washback from traditional exam-centric testing.
+The Writing for Service Industry course implements the genre-based approach, under which "writing ability can be achieved through explicit writing instruction" ([Hyland, 2007](https://doi.org/10.1016/j.jslw.2007.07.005)), using the teaching-learning cycle suggested by Feez (1998). The cycle is "composed of five main stages": building the context, modeling and deconstructing the text, joint construction of the text, independent construction of the text, and linking related texts. Portfolio assessment was aligned with this course design to avoid negative washback from traditional exam-centric testing.
 
 ## Design Implications
 

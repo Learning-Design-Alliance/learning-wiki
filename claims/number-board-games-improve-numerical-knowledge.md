@@ -80,3 +80,7 @@ Boundary conditions and open questions remain. Gains are expected to be largest 
 - Playing a linear board game including negative integers significantly improved first graders' placement of negative integers on empty number lines — a narrower finding that bears on this claim
 - [Use of advanced addition strategies more than doubles from pretest to posttest among children practicing with linear-spatial materials, but does not change with irregular materials](linear-spatial-materials-double-advanced-strategy-use.md) — related
 - [Deferring formal arithmetic to grade 6: experimental students caught up to regularly taught students in algorithmic ability within 4 months](benezet-deferred-arithmetic-4-month-catchup.md) — related
+- [A 2-week iPad mathematical-apps intervention produced small, non-significant differences in kindergarten number-sense scores compared with traditional play-based activities](ipad-apps-small-nonsignificant-numeracy-gains-kindergarten.md) — reports the opposite
+- [Four months of preschool math game play yields marked and enduring improvement on exercised intuitive mathematical abilities relative to no-treatment and active controls](math-games-durable-intuitive-gains.md) — related
+- [Math-trained preschool children show immediate gains on symbolic mathematical skills](math-games-immediate-symbolic-gains.md) — related
+- [Math game training confers no advantage in subsequent learning of the language and concepts of school mathematics](math-games-no-formal-math-advantage.md) — related

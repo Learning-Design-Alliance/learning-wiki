@@ -77,3 +77,4 @@ Per-video daily access analysis (Figure 7) of 161 students. "only about one-fift
 - [Failing students delay engagement with the course project until the end of the term while passing students access it throughout](project-access-timing-passing-failing.md) — related
 - [Early-semester stressors are weekly exercise sheets, the physics lab course, and math courses, shifting to exam preparation and exams later in the semester](physics-stressors-temporal-shift.md) — related
 - [Extra-credit 'treasure trove' quizzes shifted homework study sessions toward earlier dates, with high- and low-performing students equally likely to take advantage](treasure-trove-credit-shifts-study-earlier.md) — related
+- [Kansas formative assessment tools were used as practice tests rather than throughout instruction](kansas-formative-tools-used-as-practice-tests.md) — related

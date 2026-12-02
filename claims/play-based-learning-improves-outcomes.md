@@ -109,3 +109,4 @@ This systematic review searched for studies (1977–2020) comparing guided play 
 - Learning by designing an educational location-based game produced greater knowledge acquisition than learning by playing one, with significant effects on five of nine knowledge questions — related
 - [Preschool children needed guidance to create and understand user profiles in the serious-game app](preschool-children-profile-concept-not-assimilated.md) — a narrower finding that bears on this claim
 - [Game-based learning shows significant positive pooled effects on cognitive, social, emotional, motivation, and engagement outcomes in early childhood education](gbl-moderate-effects-early-childhood-five-outcomes.md) — related
+- [Four months of preschool math game play yields marked and enduring improvement on exercised intuitive mathematical abilities relative to no-treatment and active controls](math-games-durable-intuitive-gains.md) — a narrower finding that bears on this claim

@@ -68,3 +68,4 @@ One-month follow-up (T3-T1) accuracy improvements in the same randomized experim
 - [Mindfulness training increases drift rates in the delayed match-to-sample task across emotional categories, indicating faster evidence accumulation](mindfulness-training-increases-drift-rate.md) — related
 - [Mindfulness training does not change reaction times, decision boundary, or response bias, with only emotion-specific nondecision-time increases](mindfulness-training-leaves-other-ddm-parameters-unchanged.md) — related
 - [Five-week mindfulness training increases dispositional mindfulness (FFMQ) relative to a lecture-only control, persisting one month](mindfulness-training-raises-ffmq-scores.md) — related
+- [CSRP-treated adolescents showed faster reaction times to angry and sad faces, suggesting heightened sensitivity to negative emotional stimuli](csrp-heightened-emotional-sensitivity.md) — related

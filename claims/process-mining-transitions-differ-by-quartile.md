@@ -73,3 +73,4 @@ The high-performing group's process map (Fig. 2a) showed most students began wit
 - [Confusion and frustration followed incorrect solution submissions and preceded hint requests, while coding was the central activity surrounding all affective states](affect-interaction-event-transitions-programming.md) — related
 - [Learners from different performance groups differ in priorities of learning tactic usage across learning sessions](performance-groups-differ-tactic-usage.md) — related
 - [In Experiment 1, compulsory GAI-powered personalized recommendation with heuristic hints significantly improved physics performance for low-achieving students (d = 0.673)](gai-hints-improve-low-achievers-compulsory-recommendation.md) — related
+- [Lower-performing students give more unclear FR answers, making FR questions less diagnostic for them](fr-unclear-answers-lower-performing-students.md) — related

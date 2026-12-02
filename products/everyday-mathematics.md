@@ -35,7 +35,8 @@ Everyday Mathematics® is a comprehensive pre-K–6 mathematics curriculum devel
 - [Everyday Mathematics® showed positive effects on TAAS math subtests (Concepts, Operations, Problem Solving) with effect sizes of 0.25 to 0.31 that were not statistically significant after clustering correction](../claims/everyday-mathematics-taas-subtest-effects-nonsignificant.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [Early Learning in Mathematics](early-learning-in-mathematics.md)
 
 ## Key Sources
 - U.S. Department of Education, Institute of Education Sciences, What Works Clearinghouse. (2015, November). Primary Mathematics intervention report: Everyday Mathematics®. https://ies.ed.gov/ncee/wwc/InterventionReport/166

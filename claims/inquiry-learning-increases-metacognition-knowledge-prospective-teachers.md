@@ -71,3 +71,4 @@ Descriptive n-gain analysis (Hake, 1999) of pretest-posttest scores across the t
 ## Related Claims
 - [Metacognition gains after inquiry learning differed across three classes: knowledge gains differed among all three, while awareness gains differed only between Group A and Groups B and C, not between B and C](inquiry-impact-inconsistent-across-groups.md) — related
 - [Prospective teachers’ overall metacognition awareness (MAI) rose significantly from pre-test to post-test after inquiry learning in three classes with no control group, at moderate overall n-gain in each class](inquiry-learning-increases-metacognition-awareness-mai.md) — related
+- [Metacognitive strategies embedded in a science methods course increased prospective teachers’ metacognitive awareness](metacognitive-strategies-increased-prospective-teacher-metacognitive-awareness.md) — related

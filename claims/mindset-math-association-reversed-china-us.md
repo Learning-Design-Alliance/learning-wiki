@@ -83,3 +83,5 @@ Six pairwise comparisons of PISA mathematics scores by mindset response per coun
 - [Growth mindset coefficients were non-significant in 19 of 74 countries, showing the mindset–achievement association is not uniform](growth-mindsets-null-19-countries.md) — related
 - [Bivariate correlations between math scores and growth mindsets were modest across countries and weaker than those with socioeconomic status](modest-mindset-math-correlations.md) — related
 - [In 26 countries growth mindsets benefited higher-SES students more, while in 7 countries they benefited lower-SES students more](ses-moderation-direction-split-26-7.md) — related
+- [Students who took the MOOC reported significantly higher growth mindset, perceptions of mathematics as creative, and lower fear of math than control students](mooc-improved-math-mindset-beliefs.md) — related
+- [Students who took the mathematical-mindset MOOC achieved significantly higher scores on SBAC mathematics assessments than control students](mooc-treatment-higher-sbac-math-scores.md) — related

@@ -52,3 +52,4 @@ Correlational analysis of a nationally representative sample of more than 14,000
 - [A short online growth mindset intervention improved ninth-grade core-course GPAs among lower-achieving students in a nationally representative US sample](growth-mindset-raises-lower-achiever-gpas-national-experiment.md) — related
 - [Math mindsets and academic grit correlate substantially with primary math achievement](mindset-grit-math-achievement-correlations.md) — related
 - [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — related
+- [Growth mindset shifts indirectly predicted higher final 10th-grade averages, though the total effect on grades was not significant](mindset-indirect-effect-grades.md) — related

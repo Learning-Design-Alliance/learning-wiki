@@ -26,7 +26,8 @@ An online multiple-choice assessment developed by Cooper et al. for measuring cl
 - [ROC analysis identifies preliminary best cut points distinguishing competent from non-competent clinicians, with the 24-item set showing the highest AUC (0.972)](../claims/roc-cut-points-therapist-competence.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Validated online measure of therapist competence in CBT-E](validated-online-measure-of-therapist-competence-in-cbt-e.md)
 
 ## Key Sources
 - Cooper Z., Doll H., Bailey-Straebler S., Kluczniok D., Murphy R., O'Connor M.E., Fairburn C.G. (2015). The development of an online measure of therapist competence. Behaviour Research and Therapy, 64, 43–48. https://doi.org/10.1016/j.brat.2014.11.007

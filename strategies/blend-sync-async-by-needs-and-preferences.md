@@ -58,6 +58,7 @@ The authors recommend that decisions between asynchronous and synchronous delive
 - [Run neutron-star spreadsheet activities flexibly online or in demonstrator-led sessions with supporting multimedia](flexible-online-or-led-neutron-star-activities.md)
 - [Improve future QPic course delivery through in-person or peer-interactive formats and better scheduling](qpic-future-delivery-in-person-peer-interaction.md)
 - [Deliver spaced digital education via newer, more interactive and gamified platforms rather than email alone](newer-interactive-platforms-for-spaced-digital-education.md)
+- [Select the EITP delivery modality according to the resources and possibilities available in each situation](select-ei-training-modality-by-resources.md)
 
 ## Examples
 -

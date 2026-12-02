@@ -55,3 +55,4 @@ Narrative review statement in the Benefits section, attributed by the article to
 - [Undergraduate research participation benefits STEM students in learning retention, graduation rates, and graduate program entry](ugr-benefits-retention-graduation-graduate-entry.md) — related
 - [Female faculty mentors, role models, and supportive peers provided reassurance and comfort that helped a woman physics major persist](female-mentorship-supports-persistence-women-physics.md) — a narrower finding that bears on this claim
 - [Peer socialization, including mentoring groups and astronomy clubs, supported persistence in the astronomy major](peer-socialization-persistence-astronomy.md) — related
+- [Group work that promotes collaboration toward shared learning goals increases student achievement, persistence, and attitudes toward science.](group-work-increases-achievement-persistence-attitudes.md) — related

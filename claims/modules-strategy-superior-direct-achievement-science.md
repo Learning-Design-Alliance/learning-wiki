@@ -50,3 +50,4 @@ Semi-experimental two-group study (experimental n=87, control n=87 as printed in
 - Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
 - Eighth graders taught with the Herrmann Whole Brain Teaching Method significantly outperformed conventionally taught peers on conceptual understanding of simple electric circuits — related
 - The control group showed no significant pre-test to post-test difference under conventional teaching — related
+- [Science learning integrated with Islamic values has a significant effect on seventh-grade MTs students' learning results, with a corrected mean score 15.196% higher than conventional learning](islamic-values-integration-improves-science-learning-results.md) — related

@@ -47,3 +47,4 @@ ANOVA on the post-scale of university study skills (52 items, reliability 0.94) 
 ## Related Claims
 - [Blackboard-based blended teaching produced significantly higher academic achievement than traditional teaching, with η² = 0.75](blackboard-blended-teaching-achievement-eta-075.md) — related
 - [Blackboard-based blended teaching showed no statistically significant effect on self-confidence](blended-teaching-no-effect-self-confidence.md) — related
+- [A retracted study examined the effectiveness of using a flipped classroom strategy on academic achievement and self-efficacy among education students of Princess Nourah bint Abdulrahman University](retracted-flipped-classroom-achievement-self-efficacy-study.md) — related

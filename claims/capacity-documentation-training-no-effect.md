@@ -47,3 +47,5 @@ Quasi-experimental study with control group (Riley et al 2004) rated poor qualit
 ## Related Claims
 - [Some prescribers reported intended or actual practice changes toward involving patients in decisions and safety-netting](prescriber-practice-changes-patient-involvement-safety-netting.md) — related
 - [Paramedics trained in specialised skills for children with special healthcare needs made more appropriate interventions, but this did not change transport or admission rates](specialised-training-children-appropriate-care.md) — related
+- [Education did not significantly change the proportion of prescribed doses documented as refused by patients or family members](nurse-education-did-not-change-patient-refusal-of-vte-prophylaxis.md) — related
+- [Nurse education via web-based modules significantly reduces non-administration of prescribed VTE prophylaxis doses](nurse-education-reduces-vte-prophylaxis-non-administration.md) — related

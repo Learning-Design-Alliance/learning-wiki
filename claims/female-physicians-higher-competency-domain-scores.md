@@ -59,3 +59,4 @@ Robust regression analysis of cross-sectional survey data from 2,625 Serbian phy
 - [Female physicians rank communication and work-planning competencies higher while male physicians rank scientifically grounded working higher](gender-differences-competency-rankings-physicians.md) — a narrower finding that bears on this claim
 - [Female students significantly outperform male students on practical skills at 4 months and on communication ratings regardless of group](gender-differences-osce-scores.md) — related
 - [Female physicians scored higher than male physicians on ASD general knowledge and all three knowledge categories](female-physicians-higher-asd-knowledge.md) — related
+- [Male sex of the depicted physician was positively associated with medical students' ratings of trustworthiness, competence, professionalism and appropriateness of actions](male-sex-positively-correlated-physician-ratings.md) — related

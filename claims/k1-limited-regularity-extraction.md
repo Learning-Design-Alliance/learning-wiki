@@ -48,3 +48,4 @@ signiﬁcantly larger than chance level (ts > 3.35,ps < 0.01, Cohen’s ds > 0.5
 ## Related Claims
 - [Rates of improvement in statistical learning differ by consistency level, with high consistency developing most rapidly, and a marked enhancement between ages 4–5 and 5–6 followed by stabilization after 8–9 years](developmental-watershed-k1-k2-stabilization.md) — related
 - [Recognition accuracy is higher for high-consistency than moderate- and low-consistency pseudocharacters, with no significant difference between moderate and low](positional-consistency-main-effect-accuracy.md) — related
+- [After one year of Chinese study, CFL learners infer radical-based character meanings above chance without explicit teaching](one-year-cfl-learners-above-chance-radical-inference.md) — related

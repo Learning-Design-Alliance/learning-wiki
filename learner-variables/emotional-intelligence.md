@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 151 claims (106 show a difference, 28 mixed, 17 no difference) · 91 studies (29 associational, 27 causal, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 28 of 91 report an effect size · 149 claims rest on one study
+> **Evidence** · 156 claims (110 show a difference, 28 mixed, 18 no difference) · 92 studies (29 associational, 28 causal, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 28 of 92 report an effect size · 154 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -195,6 +195,11 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [The EI–AP association varies by academic performance measure, with GPA the most used (Z = 0.28, K = 30) and WAEC the largest (Z = 0.74, K = 1)](../claims/ap-measure-variation-ei-association.md) [~M] — learners who differ on it differ in outcomes
 - [SEL interventions for teachers show a statistically significant pooled effect on teachers' social and emotional competence (g = 0.59)](../claims/sel-teachers-social-emotional-competence-g059.md) [+M] — measured as an outcome of the instruction studied
 - [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](../claims/ei-program-increases-adolescent-ei.md) [+W] — measured as an outcome of the instruction studied
+- [Control-group students showed no improvement in emotional competence over the seven-week period](../claims/control-group-no-ei-improvement.md) [-M] — measured as an outcome of the instruction studied
+- [EITP significantly improves both trait EI (EQ-i factors) and skill-based EI (STEU and STEM) after the intervention](../claims/eitp-improves-eqi-and-steu-stem.md) [+M] — measured as an outcome of the instruction studied
+- [Emotional competence can be taught and effectively learned by university students](../claims/emotional-competence-can-be-taught-higher-education.md) [+M] — measured as an outcome of the instruction studied
+- [The coaching modality achieved the best results in teaching emotional intelligence among the three EITP modalities](../claims/coaching-modality-best-ei-results.md) [+M] — measured as an outcome of the instruction studied
+- [The EITP significantly improves university students' emotional intelligence in all three delivery modalities compared with a control group](../claims/eitp-improves-ei-three-modalities.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

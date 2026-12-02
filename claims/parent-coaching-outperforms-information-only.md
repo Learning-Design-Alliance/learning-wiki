@@ -116,3 +116,4 @@ Sanders, M. R., Markie-Dadds, C., Tully, L. A., & Bor, W. (2000). The triple P-p
 - [PFS was implemented with high coach and teacher fidelity and child compliance, but parent compliance was low](pfs-implementation-fidelity-high-parent-compliance-low.md) — related
 - Intervention parents were more likely than control parents to ask their child about revising for upcoming tests — related
 - Learning was observed even when teachers engaged in the training alone without mentoring or feedback — related
+- [Training combining five or six evidence-based adult learning characteristics produces the largest effects on assistive technology use and child benefits](adult-learning-characteristics-assistive-technology-training.md) — related

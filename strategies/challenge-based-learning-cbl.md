@@ -91,6 +91,7 @@ CBL situates learning in authentic problems, which raises perceived relevance an
 - [Case-Based Learning](case-based-learning.md) — provides the investigation material CBL teams often need
 - [Service Learning](service-learning.md) — overlaps in the Act phase when solutions serve a community partner
 - [Implement CBL successfully by ensuring pre-class preparation, authentic progressive cases, dual-competence facilitators, adequate time, and process-plus-outcome assessment](cbl-implementation-success-conditions.md)
+- [Design group tasks that are complex and ill-structured, engage interest through relevant issues and authentic audiences, and align explicitly with shared learning goals.](complex-ill-structured-relevant-group-tasks.md)
 
 ## Related Elements
 - [Challenge Identification](../elements/challenge-identification.md) — the Engage-phase move that converts a big idea into a learner-owned challenge

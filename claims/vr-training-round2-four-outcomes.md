@@ -47,3 +47,4 @@ GEE analysis of the pilot RCT after the second training round at week 4, control
 ## Related Claims
 - [Knowledge gains after the first VR training round predict later gains in behavioral intention; attitude and self-efficacy gains do not](knowledge-gain-predicts-intention-gain.md) — related
 - [One round of VR-based geriatric oral health simulation training improves nursing students' knowledge and self-efficacy more than no training](vr-training-round1-knowledge-self-efficacy.md) — related
+- [The program significantly improved the reasoned-action descriptors of attitudes and intentions](responsibility-program-improves-attitudes-intentions.md) — related

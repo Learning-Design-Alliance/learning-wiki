@@ -68,3 +68,5 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [Both intervention groups (interactive and reproductive) outperform a no-intervention control group on the anatomy post-test](intervention-groups-outperform-control-anatomy.md) — related
 - [Class 1 students outperformed Class 2 on post-intervention knowledge tests, a contrast the authors interpret in terms of teacher involvement and motivation](class-1-outperformed-class-2-knowledge-tests.md) — related
 - [Control group students began the study with significantly higher pre-test scores than intervention group students (28.4 vs 23.6, p = 0.004)](control-group-higher-pretest-scores.md) — related
+- [Training significantly enhanced meaning of compounds in both grades, with the largest gains of the study](compound-meaning-training-gains-both-grades.md) — related
+- [Experimental class writing quality exceeded control class writing quality across both assignments](writing-quality-experimental-exceeds-control.md) — related

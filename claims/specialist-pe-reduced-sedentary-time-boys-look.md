@@ -50,3 +50,4 @@ Accelerometer analysis (final two years of the LOOK cluster RCT) of sedentary ti
 - [The specialist PE intervention did not increase the odds of children meeting step-per-day or daily MVPA recommendations](specialist-pe-no-odds-meeting-recommendations-look.md) — related
 - [Specialist PE teachers delivered more lessons per week and were more actively engaged in teaching than generalist classroom teachers](specialist-teachers-more-engaged-lessons-look.md) — related
 - [Children taught PE by specialist PE teachers show significantly greater improvement in overall physical fitness (PFI) than children taught by generalist teachers](specialist-pe-teachers-greater-pfi-improvement.md) — related
+- [Daily physical activity declined with age in both groups, with no significant age by group interaction](eotc-pa-declines-with-age.md) — related

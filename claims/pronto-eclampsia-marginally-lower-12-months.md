@@ -49,3 +49,4 @@ Noncumulative negative binomial regression with a difference-in-differences appr
 - [Self-reported personal practice change at 12–18 months centered on obstetric hemorrhage, eclampsia, a structured ABC assessment approach, and spinal anesthesia, while neonatal resuscitation and airway management were reported only at 4 months](safe-ob-practice-change-themes-over-time.md) — related
 - [PRONTO was associated with a 40% reduction in hospital-based neonatal mortality at 8 months postintervention, but not at 4 or 12 months](pronto-neonatal-mortality-reduction-8-months-only.md) — related
 - [PRONTO simulation training reduced hospital cesarean delivery incidence by about 21% cumulatively over 12 months in intervention hospitals relative to controls](pronto-reduced-cesarean-delivery-incidence.md) — related
+- [PRONTO training showed a marginal increase in skin-to-skin contact at 4 months post-intervention](pronto-marginal-increase-skin-to-skin-contact.md) — related

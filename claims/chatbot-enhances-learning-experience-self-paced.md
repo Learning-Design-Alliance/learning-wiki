@@ -74,3 +74,4 @@ Quasi-experiment in Moroccan public schools with 109 secondary students in three
 - [Secondary-school students in an optional physics class learned to use Edaq530 with ease and were motivated to devise their own experiments](edaq530-student-class-creativity.md) — related
 - [Students reported that the computer models enabled self-directed inquiry learning at a suitable pace](ejs-simulations-enable-self-directed-inquiry.md) — related
 - [Learners appreciated pace control and topic repetition in a technology-enhanced language learning program](pace-flexibility-appreciated-language-learning-study.md) — related
+- [Students reported positive feedback on differentiated calculus instruction across content, methods, motivation, and learning experience](student-feedback-positive-differentiated-calculus.md) — related

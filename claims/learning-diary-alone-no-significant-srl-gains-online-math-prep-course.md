@@ -101,3 +101,4 @@ Planned pre-to-post gain contrasts in the randomized four-group trial: "Groups C
 - [Receiving only the printed educational materials, without peer discussion, produced no significant knowledge difference compared with receiving no education](written-materials-alone-no-knowledge-gain.md) — a narrower finding that bears on this claim
 - [The language intervention group did not differ from controls on any math-related measures, indicating small-group instruction alone did not drive gains](language-intervention-no-math-gains.md) — related
 - [Daily automated feedback had no effect on trait-level self-reported SRL strategies measured pre to post](feedback-no-effect-trait-srl.md) — related
+- [Three bridge programs measuring content knowledge with pre–post math assessments reported significant or substantial score gains](bridge-content-knowledge-pre-post-gains.md) — related

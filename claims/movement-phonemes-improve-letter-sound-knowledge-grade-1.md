@@ -63,3 +63,4 @@ Randomized controlled trial with 53 grade 1 children assigned to MOVE (n=24) or 
 - [MAST significantly improves language in four-to-five-year-old children (d = 0.2)](mast-improves-language-first-year-school.md) — related
 - [Teacher-delivered whole-class ABRA instruction yields significantly greater letter-sound knowledge at post-test than regular teaching in a cluster RCT](abra-cluster-rct-letter-sound-gain.md) — related
 - [Whole-body and hand motor interventions improved letter-sound knowledge with long-term retention for whole-body movement, but no immediate word-reading gains (review reports Damsgaard et al., 2022)](motor-movement-letter-sound-knowledge-gains.md) — related
+- [Teacher-led instruction significantly outperformed self-directed use of a phonics application using integrated picture cues in first-year letter-sound learning](tli-outperformed-integrated-cue-phonics-app.md) — related

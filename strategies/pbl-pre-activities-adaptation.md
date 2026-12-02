@@ -48,6 +48,7 @@ Because implementing PBL proved difficult in this study, the authors recommend p
 - [Recommendation: evaluate PBL effectiveness through multicenter primary studies comparing educational centers, cultures, and psychological adaptation factors](multicenter-pbl-research-recommendation.md)
 - [Implement problem-based learning through four stages, adapted for primary children with songs and storytelling](pbl-four-stages-songs-storytelling.md)
 - [Use problem-based learning as an additional mathematics teaching strategy to overcome the male image of mathematics](pbl-to-overcome-male-image-of-mathematics.md)
+- [Habituate students to be active and prepared before using the culture-based 7E learning cycle](habituate-active-learning-before-7e-cycle.md)
 
 ## Examples
 -

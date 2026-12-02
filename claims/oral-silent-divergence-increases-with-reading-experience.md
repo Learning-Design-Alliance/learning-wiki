@@ -56,3 +56,4 @@ Authors' interpretation in the General Discussion, combining their findings with
 - [Children with dyslexia read texts significantly more slowly than typical readers in both oral and silent reading](children-dyslexia-slower-both-reading-modes.md) — related
 - [Oral and silent text reading fluency correlate strongly in children but only moderately in adolescents, and a standardized oral word reading test relates to silent reading differently by group](oral-silent-correlations-developmental-shift.md) — related
 - [Grade 1-5 reading trajectory predicts adult comprehension more strongly for dyslexic than typical readers](reading-trajectory-predicts-adult-comprehension-dyslexic.md) — related
+- [Both dyslexic and skilled readers show word superiority and word inversion effects in a non-reading similarity judgment task, indicating intact sensitivity to orthographic regularity in dyslexia](both-groups-word-superiority-inversion-effects.md) — related

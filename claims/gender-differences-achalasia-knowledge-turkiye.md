@@ -73,3 +73,4 @@ Multivariable logistic regression on the survey cohort; gender remained an indep
 - [Achalasia knowledge and training exposure show no significant association with age or hospital level for training participation](no-age-or-training-level-association-achalasia.md) — related
 - [Routine inquiry about achalasia symptoms and patient referral are suboptimal among Turkish physicians](suboptimal-symptom-inquiry-referral-achalasia.md) — related
 - [Physicians at tertiary hospitals in Türkiye show higher achalasia knowledge and HREM familiarity than primary-care physicians](tertiary-hospital-physicians-higher-achalasia-knowledge.md) — related
+- [Male sex of the depicted physician was positively associated with medical students' ratings of trustworthiness, competence, professionalism and appropriateness of actions](male-sex-positively-correlated-physician-ratings.md) — related

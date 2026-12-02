@@ -13,7 +13,7 @@ generated:
 # Number Sense
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 151 claims (106 show a difference, 27 mixed, 18 no difference) · 68 studies (30 associational, 28 causal, 4 review, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 29 of 68 report an effect size · 145 claims rest on one study
+> **Evidence** · 157 claims (110 show a difference, 28 mixed, 19 no difference) · 70 studies (30 causal, 30 associational, 4 review, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 30 of 70 report an effect size · 151 claims rest on one study
 
 ## Description
 Number sense is a learner's grasp of how large numbers are and how they relate to one another. It is measured with magnitude comparison (which of two numbers or dot arrays is larger), number line estimation (placing a number on a line with labelled ends) and similar tasks. These measures correlate with mathematics achievement and predict later mathematics learning, and they can be improved by instruction such as number board games and number line activities. It is a domain-specific part of [prior knowledge](prior-knowledge.md) in mathematics.
@@ -201,6 +201,12 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [Initial scores negatively predict gains in the same domain across numeracy, reading, and comprehension](../claims/initial-score-negative-predictor-of-same-domain-gain.md) [+M] — learners who differ on it differ in outcomes
 - [Neither initial reading nor initial comprehension score predicted improvement in numeracy, while initial reading positively predicted comprehension gain](../claims/literacy-does-not-predict-numeracy-gain.md) [-M] — measured as an outcome of the instruction studied
 - [Numeracy, reading, and comprehension scores are significantly intercorrelated, with the highest correlation between reading and comprehension](../claims/numeracy-literacy-concurrent-correlations.md) [+M] — learners who differ on it differ in outcomes
+- [A 2-week iPad mathematical-apps intervention produced small, non-significant differences in kindergarten number-sense scores compared with traditional play-based activities](../claims/ipad-apps-small-nonsignificant-numeracy-gains-kindergarten.md) [-W] — measured as an outcome of the instruction studied
+- [In Study 1, fraction number line estimation accuracy rose greatly from pretest to posttest after a brief fraction number line game intervention, in one group with no comparison group](../claims/fraction-game-large-number-line-gains-study1.md) [+M] — measured as an outcome of the instruction studied
+- [Children with less initial fraction knowledge showed greater pretest-to-posttest gains, reversing the typical Matthew effect](../claims/lower-initial-knowledge-greater-gains.md) [+M] — an instructional effect differs with it
+- [In a randomized comparison, the game intervention improved number line estimation while practice without feedback did not (condition × time interaction)](../claims/feedback-condition-interaction-number-line-study2.md) [+M] — measured as an outcome of the instruction studied
+- [Pretest fraction knowledge was correlated with pretest recall accuracy, extending the number-magnitude-memory relation from whole numbers to fractions](../claims/fraction-knowledge-recall-correlation.md) [+M] — learners who differ on it differ in outcomes
+- [The intervention produced a smaller, condition × time interaction on fraction magnitude comparison, with the experimental group's gain only marginal](../claims/magnitude-comparison-interaction-study2.md) [~M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

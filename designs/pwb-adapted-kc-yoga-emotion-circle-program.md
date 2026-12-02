@@ -39,7 +39,8 @@ This program is a 24-week, teacher-delivered mindfulness-based socioemotional le
 - [Mindfulness Sel Reduces Preschool Mental Health Difficulties](../claims/mindfulness-sel-reduces-preschool-mental-health-difficulties.md) [+M]
 
 ## Related Designs
-- 
+
+- [Mindfulness + Reflection small-group intervention for preschool classrooms](mindfulness-plus-reflection-intervention-curriculum.md)
 
 ## Examples
 -

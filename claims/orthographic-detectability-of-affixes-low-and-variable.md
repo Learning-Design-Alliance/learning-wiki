@@ -88,3 +88,4 @@ Same RegEx analysis of pseudo-affixed words (potential false alarms) in CYP-LEX:
 - [Only a few affixes occur with many distinct stems in children's books, with prefix exposure especially impoverished](few-affixes-occur-with-many-distinct-stems.md) — related
 - [Combining the pattern detector with an LLM fallback does not improve joint detection accuracy over the LLM alone](pattern-plus-llm-fallback-no-gain.md) — related
 - [Morphologically complex words comprise about half of the distinct words in children's books, and their proportion increases with book target age](half-of-distinct-words-in-childrens-books-morphologically-complex.md) — related
+- [After training, experimental groups' accurate meaning definitions shifted markedly toward etymology-based responses (Etymology+)](etymology-based-definitions-increase-after-training.md) — related

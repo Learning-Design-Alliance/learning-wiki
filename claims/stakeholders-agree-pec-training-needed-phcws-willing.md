@@ -49,3 +49,4 @@ Qualitative component: three focus group discussions (five PHCWs each) and semi-
 - [Prior professional eye care training is associated with slightly higher PEC knowledge and skill scores](prior-eye-training-associated-higher-pec-scores.md) — related
 - [Visual acuity testing capability is largely missing: only 14% of PHCWs were trained to measure visual acuity and 5.7% of health posts had a vision chart](visual-acuity-testing-missing-14-percent-trained-5-7-percent-charts.md) — related
 - [Most ED doctors receive no formal ophthalmology training in the ED and many believe more teaching would improve their confidence](no-formal-ophthalmology-training-in-ed.md) — related
+- [Both training modes were well received, with most participants in both groups finding the courses work-relevant and willing to repeat the mode](both-modes-work-relevant-and-repeatable.md) — a narrower finding that bears on this claim

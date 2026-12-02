@@ -65,3 +65,4 @@ Weekly epistemic networks for Weeks 6 and 13 (Figure 5) from the same trace-data
 - ['Exercises illustrated by the teacher' is the most preferred teaching method for all 21 uncertainty topics among technical assessors and laboratories, interpreted as a demand for more exercises in uncertainty courses.](teacher-illustrated-exercises-most-preferred.md) — related
 - [Extra-credit 'treasure trove' quizzes shifted homework study sessions toward earlier dates, with high- and low-performing students equally likely to take advantage](treasure-trove-credit-shifts-study-earlier.md) — related
 - [A large proportion of monitored formative-material use occurred after the surgical attachment, apparently for end-of-year examination preparation](formative-use-peaks-before-summative-exam.md) — related
+- [Kansas formative assessment tools were used as practice tests rather than throughout instruction](kansas-formative-tools-used-as-practice-tests.md) — related

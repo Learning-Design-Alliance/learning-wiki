@@ -50,3 +50,4 @@ Randomized pilot trial at Centro Médico ABC with 34 medical interns and first-y
 - [Both PLAN A and control trainees improve significantly on case-based airway assessment from pre- to post-training](plan-a-within-group-pre-post-gains-both-groups.md) — related
 - [Novice trainees rate PLAN A as engaging and helpful for understanding escalation rationale, though feedback was informal and not formally measured](plan-a-learner-engagement-feedback.md) — related
 - [Serious game training showed no difference in overall performance compared with high-fidelity manikin-based training in an obstetric scenario](serious-game-equivalent-to-manikin-training.md) — related
+- [Experimental and control groups showed no significant difference in total self-concept at post-test after the tablet-game intervention](no-group-difference-total-self-concept-posttest.md) — related

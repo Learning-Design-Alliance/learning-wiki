@@ -83,3 +83,4 @@ Within-group before-to-after score gains in the same assessor-blinded RCT of 50 
 - [Constructivist simulation-based training produces higher immediate ACLS performance scores than traditional lecture-based simulation training](csbt-higher-immediate-acls-performance-than-tsbt.md) — related
 - [Simulator access produced no difference in students' self-assessed ACLS knowledge after the Mega Code](simulator-access-no-knowledge-self-assessment-difference.md) — related
 - [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — related
+- [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](writing-task-variation-critical-thinking-gains.md) — related

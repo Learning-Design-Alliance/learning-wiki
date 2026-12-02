@@ -57,3 +57,4 @@ Survey of the same 30 gamer-group students; the statements compared the game for
 - [Typical engineering assessment practices reward regurgitation and speed and designate conceptual reasoning as peripheral \"extra credit,\" in Michael's experience](engineering-assessment-rewards-regurgitation.md) — related
 - [Students perceive some aspects of game-based learning (overall opinion, learning effectiveness, fun, future use, preference) more favorably in face-to-face than online format](face-to-face-more-favorable-perceptions-gbl.md) — related
 - [Students reported that COPT and its critical thinking questions motivated learning and were preferred over didactic lectures.](copt-student-feedback-preferred-over-lectures.md) — related
+- [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — reports the opposite

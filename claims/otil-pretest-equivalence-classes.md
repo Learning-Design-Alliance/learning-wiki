@@ -55,3 +55,4 @@ Independent-Samples T-test on pre-test means of the two intact classes (46 stude
 - Initial physics ability differed between the two experimental groups before treatment — related
 - [Treatment and contrast groups showed no significant differences in listening ability before instruction](no-pretest-group-differences.md) — related
 - [The two groups were equivalent on reading comprehension and DM knowledge before the intervention](dm-study-pretest-equivalence.md) — related
+- [Before treatment, the experimental and control groups showed no significant differences in self-efficacy or achievement](pbl-pretest-no-group-differences-jordan.md) — related

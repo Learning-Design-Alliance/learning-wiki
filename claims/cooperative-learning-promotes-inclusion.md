@@ -79,3 +79,4 @@ Narrative review citing a middle-school study of cooperative learning. The revie
 - [Perceived acceptance in the group and stress-management strategies are proposed mechanisms for play therapy reducing insecure attachment](group-acceptance-mechanism-insecure-attachment.md) — related
 - [Peer cooperation follows social hierarchy, with friendship eliminating rank-based differences in sent tokens](hierarchy-cooperation-friendship-moderator.md) — related
 - [Low-achieving children receiving improvement-based relative performance feedback report higher perceived stress and higher liking of competition, with suggestive evidence for higher self-efficacy](rpf-low-achievers-stress-competition-self-efficacy.md) — related
+- [Group work that promotes collaboration toward shared learning goals increases student achievement, persistence, and attitudes toward science.](group-work-increases-achievement-persistence-attitudes.md) — related

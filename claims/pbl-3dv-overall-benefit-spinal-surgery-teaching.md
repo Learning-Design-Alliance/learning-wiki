@@ -53,3 +53,4 @@ Authors' summary of the randomized comparison of 106 interns, resting on the sub
 - [Students in the 3D-PBL-annotation group report higher satisfaction with learning motivation, academic atmosphere, teacher-student interaction, and knowledge absorption](3d-pbl-annotation-higher-satisfaction.md) — related
 - [Experimental-group trainees report higher satisfaction than controls in teaching atmosphere, learning interest, and learning efficiency](digital-cbl-higher-satisfaction-interest-efficiency.md) — a narrower finding that bears on this claim
 - [Residents in the modified Peyton group report higher teaching satisfaction across all surveyed dimensions](modified-peyton-higher-satisfaction.md) — related
+- [Improvements in logical and visual thinking are observed with 3D-lab use](3dl-logical-visual-thinking-improvements.md) — related

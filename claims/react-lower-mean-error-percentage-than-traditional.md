@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-02
 sources:
   - id: sari-2018
     resource: "https://eric.ed.gov/?id=EJ1173659"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across the representation indicators, the REACT group's mean error percentage was 21.74% versus 47.92% for the traditional group. [→ Sari 2018](#sari-2018)
@@ -51,3 +52,4 @@ Posttest error recapitulation (Table 1) from the quasi-experimental static-group
 - [Eighth-grade geometry students taught with the think-talk-write strategy show higher mathematical representation ability than students taught with the expository strategy](ttw-beats-expository-mathematical-representation.md) — related
 - [Higher proportions of think-talk-write students correctly answered the representation problem on all three indicators: visual, mathematical expressions and written texts](ttw-higher-indicator-percentages-representation.md) — related
 - [Misconception prevalence is correlated with visualization errors: students shift from difficult exponential, vector or infinitesimal thinking to straightforward linear thinking](misconception-visualization-error-shift-to-linear-thinking.md) — related
+- [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](geogebra-react-higher-geometry-concept-understanding.md) — related

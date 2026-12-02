@@ -72,3 +72,6 @@ Gray-Lobe, G., Pathak, P. A., & Walters, C. R. (2021). The Long-Term Effects of 
 - [Boston public preschool attendance has no statistically detectable impact on MCAS achievement test scores in grades 3 through 10.](boston-preschool-no-mcas-impact.md) — related
 - [Boston public preschool enrollment increases high school graduation by 6.0 percentage points and SAT test taking by 8.5 percentage points.](boston-preschool-boosts-graduation-and-sat-taking.md) — related
 - [Boston public preschool enrollment has no detectable effect on state achievement test scores (MCAS) in grades 3–10.](boston-preschool-no-mcas-effect.md) — related
+- [ECE participation increases high school graduation rates by 0.24 SD (11.41 percentage points) on average](ece-increases-high-school-graduation.md) — related
+- [ECE effects estimated from only the latest time point and cumulative outcome definitions remain significant but are smaller for graduation](ece-latest-timepoint-sensitivity-estimates.md) — related
+- [ECE participation reduces grade retention by 0.26 SD (8.29 percentage points) on average](ece-reduces-grade-retention.md) — reports the opposite

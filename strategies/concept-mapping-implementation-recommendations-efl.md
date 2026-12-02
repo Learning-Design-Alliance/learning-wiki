@@ -51,6 +51,7 @@ The article recommends EFL teachers incorporate the concept map strategy as a br
 - [Use a familiar-object starter activity to introduce modeling trade-offs before demanding content](familiar-object-starter-modeling-tradeoffs.md)
 - [Sequence basic field experiments with each Maxwell equation, using the GA master equation as an overview mind map](ga-experiment-sequence-master-equation-mind-map.md)
 - [Allow learners to create multiple mind maps across sessions to gain proficiency before testing outcomes](multiple-mind-map-sessions-proficiency-strategy.md)
+- [Concept-map group construction, presentation and reflection lesson sequence for History lessons](concept-map-group-construction-lesson-sequence.md)
 
 ## Examples
 -

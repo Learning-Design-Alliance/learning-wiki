@@ -49,3 +49,5 @@ Comparison of course A and course B performance shown in Fig. 3. The article exp
 - [Weighted simulated multiple-choice scores correlate more highly with rubric-graded free-response performance than dichotomous simulated scores](weighted-mc-correlation-higher-than-dichotomous.md) — related
 - [Performance trends across expertise groups are similar regardless of whether students received multiple-choice or free-response question formats](similar-performance-trends-mc-vs-free-response.md) — related
 - [Scores on the multiple-choice CUE do not differ significantly from scores on the free-response version in an upper-division electrostatics course](mc-cue-scores-match-fr-cue.md) — related
+- [MTF and FR question scores correlate under both partial-credit and all-or-nothing MTF scoring, with all-or-nothing MTF scores closer to FR scores](mtf-fr-score-correlations-scoring-models.md) — related
+- [Incorrect response rates do not correlate significantly between MTF and FR formats](mtf-fr-incorrect-response-rates-uncorrelated.md) — related

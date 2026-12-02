@@ -57,3 +57,4 @@ Descriptive survey results on demand for statistics education (N = 274) from sec
 - [End-of-course surveys showed most students favored the method, but a minority reported no change or worse results](smartphone-app-method-survey-perceptions.md) — related
 - [Most Australian podiatrists are willing to receive further education on DCD, preferring clinical guidelines, factsheets and online presentations](podiatrists-willing-further-dcd-education.md) — related
 - [83% of students in the blended semester preferred the blended format over a traditional lecture format when given the option](students-prefer-blended-format-83-percent.md) — related
+- [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — related

@@ -68,3 +68,4 @@ The same survey's per-indicator analysis of the critical thinking test reported 
 - [Explanation skills (31.00%) were relatively stronger than inference skills (24.00%) among surveyed physics students](explanation-stronger-than-inference-physics.md) — a narrower finding that bears on this claim
 - [Visual learning styles are dominant among surveyed physics students, reaching 53.06% at SHS A](visual-learning-style-dominant-physics-survey.md) — related
 - [Strong-CT students obtained higher PBL tutorial scores than Weak-CT students overall](strong-ct-higher-pbl-scores.md) — related
+- [Eleventh-grade chemistry students taught with a local culture-based 7E learning cycle model show higher critical thinking skills than students taught with discovery learning (overall sample).](culture-based-7e-higher-critical-thinking-overall.md) — related

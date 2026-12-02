@@ -54,6 +54,7 @@ The article recommends that "in place of employing short-term interventions in t
 - [Scale training sustainably through geographic spread, online delivery, community growth and a supported core team](sustainable-scaling-of-community-training-program.md)
 - [Investigate whether empathy training spread over a period of time is more effective and sustainable than one-time training](investigate-distributed-vs-one-time-empathy-training.md)
 - [Plan gamified intervention length and reward timing around short-term motivational affordances](short-term-gamified-reward-design-strategy.md)
+- [Use repeated, standards-aligned outdoor EE spread across the school year to supplement science instruction for all students, including those with ECBD](repeated-standards-aligned-outdoor-ee-strategy.md)
 
 ## Examples
 -

@@ -54,3 +54,4 @@ Aggregate satisfaction result across the 2006–2015 questionnaire series, resta
 - Participant satisfaction with ERN organization efficiency remains high and constant at 92% across years, and 46% of attendees had participated in previous editions — related
 - Trivia Night games with the public revealed that participants valued ERN as a European cooperation opportunity and requested more year-round activities and closer interaction with laboratories — related
 - [Reading and discussing author-email responses changed most students' preconceptions about researchers and research careers](author-emails-changed-preconceptions.md) — related
+- [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related

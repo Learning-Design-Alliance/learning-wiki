@@ -56,3 +56,4 @@ A 12-item five-point Likert survey of 33 experimental-group students, reviewed b
 - [Students surveyed reported highly positive attitudes toward the MCQ-authoring method and perceived benefits for understanding and problem-solving](survey-positive-attitudes-mcq-authoring.md) — related
 - [The RPG group reported more positive engagement and perceived effectiveness than the control group across all survey measures](rpg-higher-engagement-survey-ratings.md) — related
 - [Student feedback improves most teaching quality aspects similarly, with no stable effect for overall ratings of teaching](student-feedback-aspects-differential-effect.md) — related
+- [Omani students hold positive attitudes towards using the 3D-lab in teaching](3dl-positive-student-attitudes-oman.md) — related

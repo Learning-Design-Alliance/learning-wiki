@@ -13,7 +13,7 @@ generated:
 # Academic Self-Concept
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 225 claims (156 show a difference, 51 mixed, 18 no difference) · 120 studies (63 associational, 30 causal, 13 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 33 of 120 report an effect size · 222 claims rest on one study
+> **Evidence** · 226 claims (156 show a difference, 51 mixed, 19 no difference) · 121 studies (63 associational, 31 causal, 13 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 33 of 121 report an effect size · 223 claims rest on one study
 
 ## Description
 Academic self-concept is a learner's self-perception of ability in a domain ("I am good at maths"). It is domain-specific: mathematics self-concept and verbal self-concept are only weakly related, because learners compare their own subjects with one another as well as with other learners (the internal/external frame of reference model). It is formed partly by comparison with classmates, so the same learner may report a lower self-concept in a high-achieving class (the big-fish-little-pond effect). Self-concept and achievement affect each other over time. It is related to but distinct from [self-efficacy](self-efficacy.md), which is confidence about succeeding at specific tasks.
@@ -263,6 +263,7 @@ Academic self-concept is a learner's self-perception of ability in a domain ("I 
 - [Physical education achievement relates positively to physical ability self-concept and intrinsic value in third graders](../claims/physical-ability-within-domain-relations.md) [+M] — learners who differ on it differ in outcomes
 - [Self-concept and intrinsic value form separate but highly correlated factors within domains, with self-concepts more strongly achievement-related](../claims/self-concept-intrinsic-value-separate-factors.md) [+M] — learners who differ on it differ in outcomes
 - [The classic I/E model applies to third-grade elementary school students, with positive within-domain and negative cross-domain achievement–self-concept relations](../claims/ie-model-holds-third-grade.md) [+M] — learners who differ on it differ in outcomes
+- [Ten weeks of home play with educational tablet games produced no pre-to-post gains in total self-concept or in any of the 13 self-concept domains among 4- to 6-year-old children](../claims/tablet-educational-games-no-self-concept-gains.md) [-M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

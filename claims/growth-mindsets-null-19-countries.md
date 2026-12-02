@@ -56,3 +56,5 @@ Weighted country-level regressions (Model 1) on the PISA 2022 sample; "the predi
 - [Growth mindset is positively associated with PISA reading, science and math performance overall (Model B standardized βs .21, .20, .16)](growth-mindset-positive-association-pisa-scores.md) — related
 - [In 26 countries growth mindsets benefited higher-SES students more, while in 7 countries they benefited lower-SES students more](ses-moderation-direction-split-26-7.md) — related
 - [Growth mindsets associate with higher US mathematics scores but slightly lower Chinese mathematics scores (country × mindset interaction)](mindset-math-association-reversed-china-us.md) — related
+- [Students who took the MOOC reported significantly higher growth mindset, perceptions of mathematics as creative, and lower fear of math than control students](mooc-improved-math-mindset-beliefs.md) — related
+- [Students who took the mathematical-mindset MOOC achieved significantly higher scores on SBAC mathematics assessments than control students](mooc-treatment-higher-sbac-math-scores.md) — related

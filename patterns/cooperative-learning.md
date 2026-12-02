@@ -30,7 +30,7 @@ sources:
 # Cooperative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 97 claims (62 for, 34 mixed, 1 against) · 80 studies (41 causal, 19 quant-synthesis, 7 review, 6 design, 4 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 23 of 80 report an effect size · 89 claims rest on one study
+> **Evidence** · 98 claims (63 for, 34 mixed, 1 against) · 81 studies (42 causal, 19 quant-synthesis, 7 review, 6 design, 4 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 24 of 81 report an effect size · 90 claims rest on one study
 
 ## Description and scope
 
@@ -137,6 +137,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Students taught with the Numbered Heads Together model show greater improvement in mathematical creative thinking ability than students taught with conventional learning](../claims/nht-improves-mathematical-creative-thinking.md) [+W] — attached 2026-11-03 from Lince (2016), which proposed "Numbered Heads Together cooperative learning structure with numbered group members and random caller".
 - [NHT learning yields a higher normalized gain in mathematical creative thinking ability than conventional learning](../claims/nht-higher-normalized-gain-than-conventional.md) [+W] — attached 2026-11-03 from Lince (2016), which proposed "Use NHT cooperative learning as an alternative model to enhance mathematical creative thinking ability"; tests this page's relationship.
 - [Students expressed positive anonymous opinions about the tournament as a less stressful, cooperative form of assessment](../claims/students-positive-opinions-tournament-assessment.md) [+W] — attached 2026-11-17 from Daniel Dziob et al. (2015), which proposed "Use a class tournament as summative assessment to merge assessment of, for, and as learning".
+- [Continuity of cooperative methodology over a full academic year produces greater social-skill gains than one semester of use](../claims/cooperative-learning-duration-continuity-effect.md) [+W] — attached 2026-12-02 from Mendo-Lázaro S et al. (2018), which proposed "Sustain the use of cooperative methodology over time to develop teamwork social skills".
 
 ## Illustrative design instance and observation record
 

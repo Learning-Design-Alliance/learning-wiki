@@ -66,3 +66,4 @@ Pairwise comparison following the Kruskal–Wallis result: "Clinical pharmacy st
 ## Related Claims
 - [Pharmacy and other non-clinical-pharmacy majors reported greater difficulty with theoretical courses than clinical pharmacy students](non-clinical-majors-greater-course-difficulty.md) — related
 - [Homogeneous CS-major groups reported higher CPSE in collaborative programming than homogeneous non-CS and heterogeneous groups, with no significant difference between the latter two](cpse-cs-major-groups-higher-collaborative.md) — related
+- [Attitude components differed significantly across teaching methods, favouring GBL and gamification over traditional teaching](attitude-components-differ-favouring-gbl-gamification.md) — related

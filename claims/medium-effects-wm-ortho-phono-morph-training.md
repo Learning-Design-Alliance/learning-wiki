@@ -50,3 +50,7 @@ Meta-regression across intervention methods in the 28 RCTs. The article reports 
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related
 - [Reading interventions significantly improve literacy skills of Chinese children overall (g = 0.68)](reading-interventions-overall-effect-chinese-children.md) — a broader claim this one bears on
 - [Preschool morphological training improved both reading comprehension and word reading at the end of Grade 1 relative to control](morpheme-training-grade1-word-and-text-reading.md) — a narrower finding that bears on this claim
+- [Phonological n-back working memory training did not improve orthographic awareness in Chinese children with dyslexia](phonological-wm-training-no-orthographic-gain.md) — a narrower finding that bears on this claim
+- [Visuospatial n-back working memory training improved orthographic awareness in Chinese children with dyslexia relative to a placebo game](visuospatial-wm-training-improved-orthographic-awareness.md) — a narrower finding that bears on this claim
+- [Visuospatial n-back working memory training did not improve phonological awareness in Chinese children with dyslexia](visuospatial-wm-training-no-phonological-gain.md) — a narrower finding that bears on this claim
+- [Phonological n-back working memory training improved fast word naming speed in Chinese children with dyslexia](phonological-wm-training-improved-fast-word-naming.md) — a narrower finding that bears on this claim

@@ -48,3 +48,4 @@ Spearman rank correlations on pooled initial-survey data (GTAs and faculty toget
 - [Final student ratings of all instructor descriptors except strict correlate significantly with perceived student learning, with strong positive associations for confident, engaging, enthusiastic, organized, relate, relaxed, respect, and understanding](descriptor-ratings-correlate-learning.md) — related
 - [Treatment shows a moderate correlation with argumentation skill while demographic variables show negligible correlations](treatment-moderate-correlation-argumentation-demographics-negligible.md) — related
 - [Demographic and experience-related learner factors show no or only weak relationships with SRL strategies in continuing education](srl-strategies-ce-learner-factors-null-weak.md) — related
+- [Students' perceived program benefits correlate with trained reasoned-action descriptors, especially intentions](program-self-reports-correlate-descriptors.md) — related

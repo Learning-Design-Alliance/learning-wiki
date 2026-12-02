@@ -71,3 +71,5 @@ Dependent samples t-test on the same attitude scale for the Facebook experimenta
 - [Control-group success rates mostly declined from week one to week two](control-group-success-declined-second-week.md) — related
 - [Scores changed significantly across the three observations in both groups, with the experimental group improving and the control group declining over successive observations](divergent-trajectory-rlc-versus-control-repeated-measures.md) — related
 - [Attitudes toward science may be less deeply ingrained than attitudes toward learning, which prior studies found tend to decline or remain unchanged](attitudes-toward-science-less-deeply-ingrained.md) — related
+- [Attitude scores rose markedly in the active learning group while the control group's attitudes stayed almost unchanged](attitude-gain-experimental-only-active-learning.md) — related
+- [Process oriented writing activities improve the attitudes of preservice primary school teachers toward writing](process-writing-improves-preservice-teacher-attitude.md) — related

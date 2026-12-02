@@ -51,3 +51,4 @@ Descriptive comparison of survey means against ACGME milestone standards, report
 - [Radiology residents who received distance learning during the COVID-19 lockdown reported higher self-assessed competencies after adjustment for participant characteristics](distance-learning-higher-self-assessed-competency-radiology-residents.md) — related
 - [Interpersonal and communication skills benefited most from distance learning while patient care and technical skills benefited least](unequal-competency-domain-benefits-from-distance-learning.md) — related
 - [Resilience is positively associated with competency among Chinese radiology residents](resilience-positive-competency-radiology-residents.md) — related
+- [LDA quantified ACGME milestone content and sentiment in attending free-text evaluations of residents (Zhang et al.), but cluster assignments were not validated against attending impression](lda-quantifies-acgme-milestones-sentiment-evaluations.md) — related

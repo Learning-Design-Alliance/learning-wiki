@@ -54,3 +54,4 @@ The two-way ANOVA on CCTST gain scores showed no significant main effect of gend
 - Significant gender difference favoring male students on the e-learning subscale — related
 - [Male students reported higher perceived skill improvements and more favorable domain scores than female students across all journal club domains](journal-club-gender-differences-self-reported.md) — reports the opposite
 - [Overall critical thinking scores did not significantly change from pre-test to post-test in either group](integrated-training-no-critical-thinking-gain.md) — related
+- [No significant interaction between learning model and gender on critical thinking skills](no-model-gender-interaction-critical-thinking.md) — related

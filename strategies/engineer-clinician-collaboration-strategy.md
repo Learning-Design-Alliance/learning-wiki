@@ -42,6 +42,7 @@ The authors attribute failures of similar projects to "a lack of structured coll
 - [Integrate structured team-based IPE training programs and community-based placements in healthcare curricula](integrate-structured-team-based-ipe-training.md)
 - [Implement a systematic faculty development program combining interdisciplinary team formation, structured training, peer observation, and weekly collaborative lesson preparation.](pbl-bridge-faculty-development-program.md)
 - [Policy recommendations for protecting clinical education during health system reforms: protected teaching time, aligned evaluation, teaching-linked compensation, and embedded educational objectives](protecting-education-in-health-system-reforms-strategy.md)
+- [Publish bridge program descriptions, goals, outcomes, and lessons from unsuccessful iterations using design-based research](publish-bridge-program-details-recommendation.md)
 
 ## Examples
 -

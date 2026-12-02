@@ -68,3 +68,4 @@ Authors' interpretation (type e), not a directly tested contrast: the article re
 - [The intelligence–DT correlation is higher under test-like instructions than game-like instructions](test-like-instruction-stronger-dt-intelligence-link.md) — related
 - [The correlation between creativity test scores and IQ scores is small and positive (weighted mean r = .174), indicating a negligible relationship](negligible-iq-creativity-correlation-meta-analysis.md) — a broader claim this one bears on
 - [IQ test type shows significant moderator effects in post hoc contrasts (e.g., CTMM r = .191 vs. STEP r = .096) but not in the weighted regression, so its independent effect is unsupported](iq-test-type-mixed-moderator-evidence.md) — related
+- [Creative thinking and in-game creative performance were positively and very strongly correlated at pre-test, with the correlation decreasing by post-test](creative-thinking-game-creativity-correlation.md) — related

@@ -49,3 +49,4 @@ Control group (n = 52) attended only pre- and retention tests within the same si
 - [The formative-assessment-embedded group retained higher NOS and SK scores than the control group on a retention test four weeks after the intervention](formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) — related
 - [Presentation condition does not differentially affect microstructure comprehension over five weeks, though VNT and NT groups improved while the text-only group did not](mics-pre-post-no-group-differential-effect.md) — related
 - [Brief signed video lessons produced learning gains, but the study could not rule out practice effects because it lacked a no-training control group](practice-effects-no-control-group-limitation.md) — related
+- [Control group showed no significant pre-to-post gain, ruling out cloze practice effects](control-group-no-cloze-practice-effect.md) — related

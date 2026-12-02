@@ -54,3 +54,4 @@ Structured observation of the two experimental groups before and after the semes
 - [Experimental group's total creativity rose significantly from pre-test to post-test after CREACT practice](creact-experimental-prepost-total-gain.md) — related
 - [Twenty-three 5th graders' creativity scores rise after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (effect size .71)](creact-improves-creative-thinking-drawing-arts.md) — related
 - [Working in a team changed significantly in the experimental groups, with learners who worked only individually within the team dropping sharply](working-in-team-changed-experimental-groups.md) — related
+- [The Skills4Genius program increased children's individual in-game creative behavior, mainly through attempts and versatility](skills4genius-increased-in-game-creativity.md) — related

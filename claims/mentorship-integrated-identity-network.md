@@ -55,3 +55,4 @@ ENA network modeling of coded open-ended survey responses from 37 computing-fiel
 - [Undergraduate participation in informal physics outreach is positively associated with growth mindset and sense of belonging in a national survey](outreach-participation-growth-mindset-belonging.md) — related
 - [Peer mentorship helps women in physics engage with their physics community and fosters a sense of belonging](peer-mentorship-belonging-physics-community.md) — related
 - [Public recognition of STEM accomplishments without personal interest in STEM may not meaningfully nurture STEM identity](recognition-without-interest-insufficient-for-stem-identity.md) — related
+- [Psychosocial outcomes (interest, belonging, preparedness, self-efficacy, networking) were measured by few programs and mostly reported positively, with one self-efficacy decrease](bridge-psychosocial-outcomes-review.md) — related

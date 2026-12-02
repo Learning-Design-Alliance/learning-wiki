@@ -54,3 +54,5 @@ Child = 0.26/0.18 for SEL outcomes when using teacher/parent reports."
 - [Sociodemographic covariates outweigh domain-identical pretests for predicting between-classroom and between-school variance in elementary school](sc-outweigh-ip-elementary-group-levels.md) — related
 - Covariates explaining substantial outcome variance efficiently decrease the MDES and reduce required sample size in randomized experiments — a broader claim this one bears on
 - Randomization does not ensure baseline equivalence in small-sample motor learning studies, so unbalanced pre-tests can overstate random-practice benefits — related
+- [Between-school differences and covariate-explained variance vary widely across countries and educational outcomes](design-parameters-vary-widely-across-countries-outcomes.md) — related
+- [Sociodemographic covariates explain outcome variance at both student and school levels in PISA data](sociodemographic-covariates-explain-l1-l2-variance.md) — related

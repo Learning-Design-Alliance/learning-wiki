@@ -76,3 +76,6 @@ Same ITT HLM analysis of the CSRP cluster-randomized trial: the treatment-contro
 - [CSRP significantly reduced low-income preschoolers' internalizing and externalizing behavior problems by spring of the Head Start year](csrp-reduced-child-behavior-problems.md) — related
 - [CSRP intervention services significantly reduced preschool teachers' feelings of stress on the job](csrp-reduced-teacher-job-stress.md) — related
 - [Occurrence of homicide in close proximity to children's homes had clear negative consequences for their attention and impulsivity](local-homicide-proximity-harms-attention-impulsivity.md) — related
+- [End-of-preschool evaluations of CSRP reported reduced behavioral problems (ds = 0.53–0.89) and boosted EF, reading, language, and math skills (ds = 0.20–0.63)](csrp-end-of-preschool-initial-impacts.md) — related
+- [CSRP assignment produced a marginally significant long-term improvement in adolescent executive function (H&F mixed-trial accuracy) once baseline covariates were included](csrp-long-term-executive-function-gain.md) — related
+- [CSRP showed no long-run effects on adolescent internalizing or externalizing behavioral problems](csrp-no-long-term-behavior-effects.md) — related

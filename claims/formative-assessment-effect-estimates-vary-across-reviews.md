@@ -70,3 +70,4 @@ Narrative review of the formative assessment literature in the article's introdu
 ## Related Claims
 
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — related
+- [A 2011 meta-analysis found formative assessment's effect size was only 0.20, far below expectations from feedback research](formative-assessment-meta-analysis-small-effect-size.md) — possibly the same claim (merge candidate)

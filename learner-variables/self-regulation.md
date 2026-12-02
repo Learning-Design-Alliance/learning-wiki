@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 281 claims (199 show a difference, 49 mixed, 33 no difference) · 204 studies (70 causal, 49 associational, 41 review, 18 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 39 of 204 report an effect size · 272 claims rest on one study
+> **Evidence** · 284 claims (201 show a difference, 50 mixed, 33 no difference) · 207 studies (73 causal, 49 associational, 41 review, 18 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 40 of 207 report an effect size · 275 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -340,6 +340,9 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [Executive function is the most consistent cognitive domain affected by PA, though this may reflect assessment prioritization](../claims/executive-function-most-consistent-pa-domain.md) [~M] — measured as an outcome of the instruction studied
 - [Studying with chatbots was associated with more effective learning strategies, greater goal-setting awareness, engagement, self-efficacy and some SRL skill transfer](../claims/chatbots-positive-srl-process-outcomes.md) [~M] — measured as an outcome of the instruction studied
 - [Cognitive training produces a significant low-to-medium overall improvement in executive functions in preschoolers aged 3–6 years](../claims/cognitive-training-overall-ef-effect-preschoolers.md) [+W] — measured as an outcome of the instruction studied
+- [CSRP assignment produced a marginally significant long-term improvement in adolescent executive function (H&F mixed-trial accuracy) once baseline covariates were included](../claims/csrp-long-term-executive-function-gain.md) [~M] — measured as an outcome of the instruction studied
+- [Metacognitive strategies embedded in a science methods course increased prospective teachers’ metacognitive awareness](../claims/metacognitive-strategies-increased-prospective-teacher-metacognitive-awareness.md) [+M] — measured as an outcome of the instruction studied
+- [Participation in a self-regulated learning course (either format) produced significantly higher self-efficacy for self-regulated learning gains than no course among Brazilian preservice teachers](../claims/srl-course-raises-self-efficacy-preservice-teachers.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

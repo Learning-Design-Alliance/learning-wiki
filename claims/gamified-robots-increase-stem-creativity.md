@@ -50,3 +50,4 @@ Independent t-test on the 50-item Creativity Assessment Packet in the same quasi
 - [Learning-motivation subdimensions each positively predict creativity](motivation-subdimensions-predict-creativity.md) — related
 - [Robotics education significantly boosts creativity of primary and junior secondary students but shows no significant effect on senior secondary students](robotics-creativity-education-level-moderator.md) — a broader claim this one bears on
 - [Teaching programs such as hands-on creation, experimental verification, and process participation are exceptionally effective at enhancing student innovation ability](robotics-teaching-programs-innovation-effect.md) — a broader claim this one bears on
+- [The Skills4Genius program increased children's individual in-game creative behavior, mainly through attempts and versatility](skills4genius-increased-in-game-creativity.md) — related

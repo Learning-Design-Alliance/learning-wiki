@@ -59,6 +59,7 @@ This strategy engages a diverse group of end-users and experts as partners acros
 - [Assessment domain: direct, continuous, personalized assessment and feedback, including self-assessment](postgraduate-me-assessment-continuous-personalized.md)
 - [Engage community stakeholders as equal partners to design, pilot, and deliver bias training](community-stakeholder-co-design-bias-training-strategy.md)
 - [Integrate human expertise at each AIG stage in a human-in-the-loop approach](human-in-the-loop-aig-expertise.md)
+- [Participatory, stakeholder-involved design of sexual health games adapted to socio-cultural norms](participatory-stakeholder-design-sexual-health-games.md)
 
 ## Examples
 -

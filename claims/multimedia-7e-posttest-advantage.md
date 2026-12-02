@@ -55,3 +55,4 @@ Independent-groups t-tests comparing post-test scores in the Solomon four-group 
 - [The multimedia-based methodology produced a significantly higher share of students reaching high and medium levels of the integrative cognitive independence indicator than traditional teaching](multimedia-methodology-higher-integrative-cognitive-independence.md) — related
 - [Tablets with an AR application within a modified 5E model yielded better learning outcomes than conventional teaching for the human respiratory and circulatory systems](tablets-ar-5e-outperform-conventional-teaching-body-systems.md) — related
 - [The pre-test was a significant predictor of post-test achievement, alone explaining 19% of post-test variance](pretest-predicts-posttest-19-percent.md) — related
+- [Project-based learning produces significantly higher academic achievement than traditional teaching, explaining 24% of the variance in achievement](pbl-raises-achievement-24-percent-variance.md) — related

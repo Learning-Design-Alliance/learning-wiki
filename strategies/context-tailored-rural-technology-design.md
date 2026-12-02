@@ -49,6 +49,7 @@ The article recommends that future ICT interventions in rural settings be more f
 - [Consider Socio-Cultural Factors](consider_socio-cultural_factors.md)
 - [Tailor m-learning programmes to the cultural and economic realities of the local context](tailor-ml-programmes-cultural-economic-realities.md)
 - [Personalized, subject-specific professional support combining teacher characteristics with school-level collaboration and leadership support](personalized-subject-specific-data-use-support.md)
+- [Use online mentoring to support students in remote areas and socio-economically vulnerable populations](online-mentoring-rural-vulnerable-students.md)
 
 ## Examples
 -

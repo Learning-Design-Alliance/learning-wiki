@@ -71,3 +71,6 @@ Questionnaire and Spearman correlation analysis of teacher attitudes; the articl
 - [The lowest-rated aspects of the flipped classroom concerned time: students most wanted more time per topic and noted long preparation and conduction time](flipped-classroom-time-related-lowest-ratings.md) — related
 - [Teacher preparation time for the flipped classroom was roughly three times that of the traditional classroom, contributing to teacher reluctance](flipped-classroom-teacher-preparation-burden.md) — related
 - [Resistance from specific stakeholders who believed traditional teaching superior to flipped teaching emerged despite preparation](stakeholder-resistance-flipped-teaching.md) — related
+- [Most survey respondents reported increased preparation demands, but fewer than half endorsed the flipped classroom as a useful overall strategy](flipped-classroom-survey-preparation-and-endorsement.md) — related
+- [Majorities of flipped-classroom students reported increased workload and fragmented knowledge delivery](flipped-workload-fragmented-concerns.md) — related
+- [Teachers invested far more preparation time in the flipped classroom than in lecture-based learning](teacher-time-investment-flipped-higher.md) — a narrower finding that bears on this claim

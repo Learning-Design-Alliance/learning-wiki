@@ -86,6 +86,7 @@ Graphic organizers exploit the visual channel to convey relational information t
 - [Run pre-writing strategy instruction as alternating treatments across sessions, with an essay after each strategy](alternate-three-prewriting-activities-sessions.md)
 - [Use digital graphic organizer applications for collaborative concept mapping](digital-graphic-organizer-applications-strategy.md)
 - [Use concept maps to help students articulate how facts connect and to reveal and track their developing understanding](concept-maps-reveal-connections.md)
+- [Concept-map group construction, presentation and reflection lesson sequence for History lessons](concept-map-group-construction-lesson-sequence.md)
 
 ## Examples
 - **[Concept Attainment](../patterns/concept-attainment.md)** — organizers such as T-charts of examples and non-examples support hypothesis testing about category membership.

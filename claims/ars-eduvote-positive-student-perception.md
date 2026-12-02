@@ -50,3 +50,4 @@ Anonymous self-developed questionnaire (externally evaluated in a pilot study) c
 - [Using the audience response system eduVote during seminars does not affect students' summative assessment performance in a controlled crossover study](ars-eduvote-no-summative-assessment-effect.md) — related
 - [Male and female students differ in reported technical difficulties with eduVote and in tendency to join the majority when a teacher asks a question](ars-gender-differences-technical-difficulties.md) — related
 - [Students tend to ask more questions in seminars without an audience response system than with one](ars-fewer-student-questions.md) — related
+- [Students reported positive feedback on differentiated calculus instruction across content, methods, motivation, and learning experience](student-feedback-positive-differentiated-calculus.md) — related

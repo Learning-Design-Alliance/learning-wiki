@@ -58,3 +58,4 @@ Intention-to-treat ANCOVAs across the language and literacy battery in the RCT r
 - [In a Los Angeles RCT, Earobics® plus Open Court improved phonological awareness but not letter knowledge, phonics, or fluency](earobics-cognitive-concepts-2003-phonological-awareness-gains.md) — related
 - [Letter-speech sound integration training produced large gains in total word reading fluency in dyslexic children relative to waiting-list controls](lss-training-large-fluency-gains-dyslexia.md) — related
 - [Preschool phonological awareness training produced no durable effects on Grade 6 reading measures relative to control](phoneme-training-no-grade6-effect.md) — related
+- [Neither intervention improved theory of mind or letter-word literacy relative to BAU](tom-literacy-no-condition-effects.md) — related

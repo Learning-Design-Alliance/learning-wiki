@@ -13,7 +13,7 @@ generated:
 # Writing Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 238 claims (168 show a difference, 42 mixed, 28 no difference) · 139 studies (71 causal, 29 associational, 16 review, 13 quant-synthesis, 5 design, 4 theoretical, 1 qualitative), `q1`–`q4` · 42 of 139 report an effect size · 233 claims rest on one study
+> **Evidence** · 242 claims (169 show a difference, 44 mixed, 29 no difference) · 141 studies (73 causal, 29 associational, 16 review, 13 quant-synthesis, 5 design, 4 theoretical, 1 qualitative), `q1`–`q4` · 43 of 141 report an effect size · 237 claims rest on one study
 
 ## Description
 Writing skills run from the foundational to the compositional. At the foundation are the motor skills of handwriting, knowledge of letters and print, spelling, punctuation, capitalisation and writing speed. Composition is the expression of ideas in writing: setting goals for a piece, deciding on content and structure, and shaping it for an audience and purpose. Genre knowledge is knowing the elements, vocabulary and order a narrative, persuasive or informative text calls for, and argumentative reasoning is the ability to make and support a claim with evidence and judge other people's arguments. The Learner Variability Navigator covers these as five factors across early childhood, the primary and secondary grades and adult learning.
@@ -308,6 +308,10 @@ They are assessed with curriculum-based measures (copying, dictation, spelling, 
 - [Flipped instruction is most effective for writing outcomes and least conclusively effective for vocabulary/grammar outcomes](../claims/flipped-instruction-writing-speaking-strongest.md) [+M] — measured as an outcome of the instruction studied
 - [ChatGPT-based writing instruction improved learners' writing skills and motivation, and in one program teacher self-efficacy, relative to controls](../claims/chatgpt-instruction-improves-writing-skills-motivation.md) [+M] — measured as an outcome of the instruction studied
 - [AWE effects on writing quality proper are mixed: several systems improved text quality, but PEG Writing showed no significant quality gains](../claims/awe-writing-quality-mixed.md) [~M] — measured as an outcome of the instruction studied
+- [Collaborative and individual writing tasks showed similar patterns of intervention effects on text quality](../claims/collaborative-and-individual-tasks-similar-effects.md) [~M] — measured as an outcome of the instruction studied
+- [Experimental class writing quality exceeded control class writing quality across both assignments](../claims/writing-quality-experimental-exceeds-control.md) [+M] — measured as an outcome of the instruction studied
+- [No statistically significant difference between Direct Instruction and Modeling effects on writing quality in either individual or collaborative tasks](../claims/direct-instruction-versus-modeling-no-difference-writing-quality.md) [-M] — measured as an outcome of the instruction studied
+- [Writing quality correlates strongly with conceptual mastery but only weakly with critical thinking skills](../claims/writing-quality-correlates-conceptual-mastery.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Wechsler Individual Achievement Test (Third Edition)** (Breaux & Frey, 2010): This multi-battery test can be used in a variety of settings to measure ability and screen for potential learning disabilities. There are extensive written expression sub-tests to analyze Composition abilities.

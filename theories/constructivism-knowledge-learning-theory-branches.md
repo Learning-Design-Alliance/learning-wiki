@@ -66,6 +66,7 @@ The paper presents Constructivism as a theory of knowledge and learning concerne
 - [Use educational discussion and debate to form ecological and moral convictions](../strategies/discussion-debate-ecological-convictions.md)
 - [Simulation-based mastery learning (SBML) framework integrating constructivist and behavioral learning theories](../designs/sbml-constructivist-behavioral-framework-probing.md)
 - [Embed educational technologies in structured curricula grounded in established learning theories](../strategies/structure-curricula-around-educational-technologies.md)
+- [Collaborative Creativity Learning (CCL) model: a collaborative-based scientific creativity learning model grounded in motivational, cognitive psychology, and social constructivist theory](../designs/ccl-model-theory.md)
 
 ## Key Sources
 - Luppicini, Rocci; Schnackenberg, Heidi. (2000). In Support of Constructivism: Utilizing Rational, Moral and Communicative Frameworks to Address Frequently Posited Criticisms. https://eric.ed.gov/?id=ED455777

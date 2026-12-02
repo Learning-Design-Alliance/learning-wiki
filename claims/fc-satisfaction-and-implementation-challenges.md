@@ -73,3 +73,4 @@ Post-intervention five-point Likert questionnaire completed by all 56 FC partici
 - [Over 98% of students in the video feedback group were satisfied with the smartphone-based video feedback teaching method](high-student-satisfaction-smartphone-video-feedback.md) — related
 - [Student perceptions of the NextGenU/flipped classroom model were highly favorable, with 82% preferring a flipped course and all students comfortable with self-directed online learning](flipped-model-favorable-student-perceptions.md) — related
 - [Students perceived improvements in academic reading, writing, presentation, collaboration, and digital literacy skills after the immersive flipped course](immersive-flipped-perceived-learning-outcomes.md) — related
+- [Most survey respondents reported increased preparation demands, but fewer than half endorsed the flipped classroom as a useful overall strategy](flipped-classroom-survey-preparation-and-endorsement.md) — related

@@ -77,3 +77,5 @@ In the randomized training study, gains appeared in the trained tasks: collectio
 - [Non-symbolic training improved non-symbolic magnitude processing selectively by ratio and numerosity size](non-symbolic-training-ratio-and-size-selective-gains.md) — a narrower finding that bears on this claim
 - [Symbolic number magnitude training, but not non-symbolic or control training, significantly improves preschoolers' exact arithmetic](symbolic-magnitude-training-gains-preschool-exact-addition.md) — related
 - [Symbolic training produced modest improvement in some non-symbolic magnitude processing, consistent with symbolic learning refining the ANS](symbolic-training-refines-non-symbolic-processing.md) — a narrower finding that bears on this claim
+- [The intervention produced a smaller, condition × time interaction on fraction magnitude comparison, with the experimental group's gain only marginal](magnitude-comparison-interaction-study2.md) — related
+- [In a randomized comparison, the game intervention improved number line estimation while practice without feedback did not (condition × time interaction)](feedback-condition-interaction-number-line-study2.md) — related

@@ -54,6 +54,7 @@ Based on the null result, the author recommends that "techniques bas ed on coope
 - [Extend co-operative grammar learning to other levels, subjects and languages](extend-cooperative-learning-other-levels-languages.md)
 - [Explain the jigsaw technique's aim and steps to students beforehand and guide them during implementation](explain-jigsaw-steps-and-guide-implementation.md)
 - [Train both teachers and students in cooperative learning before implementation, with sufficient time to master interpersonal skills and accountability](train-teachers-and-students-in-cooperative-learning.md)
+- [Use cooperative learning as an alternative to lecture method in biology, supported by teacher training and policy guidelines](cl-alternative-to-lecture-biology-strategy.md)
 
 ## Examples
 -

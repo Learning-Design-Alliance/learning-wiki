@@ -13,7 +13,7 @@ generated:
 # Authentic Audiences & Purposes
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 23 claims (18 for, 5 mixed) · 32 studies (9 causal, 6 quant-synthesis, 6 qualitative, 4 review, 4 theoretical, 3 design), `q1`–`q4` · 5 of 32 report an effect size · 16 claims rest on one study
+> **Evidence** · 24 claims (19 for, 5 mixed) · 33 studies (10 causal, 6 quant-synthesis, 6 qualitative, 4 review, 4 theoretical, 3 design), `q1`–`q4` · 6 of 33 report an effect size · 17 claims rest on one study
 
 ## Conditional relationship
 
@@ -82,6 +82,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M] — not settled: the text available could not confirm the entries (abstract)
 - [Writing to younger students produced better mixture understanding than writing to the teacher, while younger-student and peer audiences did not differ](../claims/younger-audience-beats-teacher-audience-posttest.md) [~W] — attached 2026-10-17 from Kingir (2013), which proposed "Use authentic, non-expert audiences in science writing tasks to promote conceptual understanding"; tests this page's relationship.
 - [Writing scores differed significantly by audience, with younger-student letters rated highest and teacher-directed letters lowest](../claims/writing-scores-differ-by-audience.md) [+M] — attached 2026-10-17 from Kingir (2013), which proposed "Use authentic, non-expert audiences in science writing tasks to promote conceptual understanding"; tests this page's relationship.
+- [Writing teaching materials for secondary students produced larger conceptual-mastery gains than writing a paper for the lecturer in modern physics](../claims/teaching-material-writing-larger-conceptual-gains.md) [+M] — attached 2026-12-02 from Sinaga et al. (2017), which proposed "Assign writing for authentic student audiences with multiple representations to promote deeper learning than writing for the instructor"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

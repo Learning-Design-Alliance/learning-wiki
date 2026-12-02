@@ -161,3 +161,4 @@ This meta-analysis synthesised 65 independent evaluations of school tutoring pro
 - [Each agent role produces a distinct qualitative interaction pattern: Tutee elicits scaffolded cognitive acts, Peer sustains collaborative elaboration, Challenger prompts metacognitive self-monitoring, and Control collapses into turn-closing](role-specific-interaction-patterns.md) — related
 - [Students can learn as much by observing peers learn a task as by performing it themselves (vicarious learning)](vicarious-learning-observing-peers-claim.md) — related
 - [Assuming the peer educator role increases students' self-reported preparation time for small-group sessions (Cohen's d 1.3)](peer-educator-role-increases-preparation-time.md) — related
+- [Thirteen subordinate concepts in three categories describe the interactions among tutees, tutors and faculty in CYPT](cypt-three-categories-concepts.md) — related

@@ -55,3 +55,4 @@ Two-sample t-test of post-minus-pre empathic accuracy change scores in a randomi
 - [Adolescents with higher empathic accuracy report higher empathic concern, and improvements in the two track together over training](empathic-accuracy-empathic-concern-association.md) — related
 - [Empathy and caring outcomes showed no notable differences between conditions by study end](ssstp-empathy-caring-null.md) — related
 - [Not all video games equally impact cognition: action video games differ from other commercial genres in their cognitive effects](not-all-games-equally-impact-cognition.md) — related
+- [Playing an unrelated video game produces no change in stigma among secondary students](control-game-no-stigma-change.md) — related

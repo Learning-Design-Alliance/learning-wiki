@@ -52,3 +52,5 @@ The review's synthesis of five training studies with independently rated behavio
 - [Web-based tf-CBT training raised declarative knowledge from 61.9% to 82.1%, reaching proficiency](tf-cbt-web-training-knowledge-proficiency.md) — related
 - [Change in therapist behavior and client outcomes occurs only when training addresses each SC level and includes active learning](behavior-change-requires-all-sc-levels-active-learning.md) — a broader claim this one bears on
 - [Therapist and organizational variables predicted adoption of and adherence to contingency management after a one-day workshop](therapist-organizational-predictors-cm-adoption.md) — related
+- [Web-centered training in CBT-E significantly increases therapist competence scores in both supported and independent forms](web-centered-training-increases-competence-scores.md) — related
+- [Gains in therapist competence from Web-centered training are sustained at 6-month follow-up](web-centered-training-gains-sustained-follow-up.md) — related

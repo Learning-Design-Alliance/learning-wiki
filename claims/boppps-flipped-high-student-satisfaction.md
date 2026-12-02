@@ -54,3 +54,4 @@ Self-report satisfaction survey of the experimental group using a validated ques
 - [Participants rated the BOPPPS-PBL teaching model highly, with a mean teaching-effectiveness score of 56.43 ± 5.17 out of 60](boppps-pbl-high-teaching-effectiveness-ratings.md) — related
 - [BOPPPS-CBL instruction produces significantly higher post-training total test scores than traditional lecture-based teaching in pediatric dentistry clerkship](boppps-cbl-higher-pt-test-total-scores.md) — related
 - [Student satisfaction was highest in the interactive flipped classroom, with 97.7% rating the experience Excellent or Very Good](satisfaction-highest-interactive-flipped-classroom.md) — related
+- [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — related

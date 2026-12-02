@@ -50,3 +50,5 @@ ANCOVA on delay-test scores (administered in the tenth week) with pre-test as co
 - [MIT-based teaching produced significantly higher permanence-test scores three weeks after instruction than conventional teaching](mit-teaching-higher-permanence-scores-visual-arts.md) — related
 - [Computer-assisted Jigsaw II students retained physics concepts significantly better than ICI students on a delayed test.](caj2-retention-gains-over-ici.md) — related
 - [Jigsaw cooperative learning produces higher post-test achievement than lecture-based teaching among Vietnamese university students](jigsaw-higher-achievement-vietnam-mae.md) — related
+- [Cooperative learning produced significantly higher biology post-test scores than lecture teaching among tenth-grade Bhutanese students](cl-raised-grade10-biology-achievement-bhutan.md) — related
+- [Tenth graders' interest, understanding and satisfaction rose and perceived difficulty of biology fell from pre-test to post-test after cooperative learning, in one uncontrolled pre-post study](cl-improved-attitude-toward-biology-eg.md) — related

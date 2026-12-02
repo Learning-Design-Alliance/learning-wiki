@@ -306,6 +306,7 @@ The article recommends that pronunciation-focused audio discussions be embedded 
 ## Examples
 
 - [Attach grade incentives to formative assessments within remediation to boost engagement and performance](../strategies/grade-incentives-in-formative-assessments-remediation-strategy.md)
+- [Use heterogeneous grouping with formative and summative observation to target individual student needs after class](../strategies/heterogeneous-grouping-formative-observation-strategy.md)
 
 ## Key Sources
 

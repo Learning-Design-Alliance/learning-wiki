@@ -67,6 +67,7 @@ Morphological instruction works because it converts vocabulary learning from rot
 - [Word Walls](word-walls.md) — a display structure for keeping taught morphemes and derived words visible over time
 - [Teach decoding and morphological analysis with words connected to unit themes](stari-component-skills-linked-to-themes.md)
 - [Teach word-learning strategies — context clues, word parts (morphology), and cognates — so students can independently figure out word meanings](word-learning-strategies-context-morphology-cognates.md)
+- [Teach morphology systematically and sequentially from the earliest school years via multisensory classroom games](early-systematic-morphological-instruction-classroom-games.md)
 
 ## Related Elements
 - [Direct Instruction](../elements/direct-instruction.md) — the explicit teaching episode that introduces each morpheme

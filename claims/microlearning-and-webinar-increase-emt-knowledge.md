@@ -47,3 +47,4 @@ Repeated measures ANOVA in the three-group quasi-experiment of 75 EMTs. The arti
 ## Related Claims
 - [Both microlearning and webinars significantly increase EMT self-efficacy, while the control group shows no significant change](both-interventions-raise-self-efficacy-control-null.md) — related
 - [Microlearning produces more durable knowledge gains than webinars and routine training in EMTs at one-month follow-up](microlearning-more-durable-knowledge-than-webinar-emts.md) — related
+- [APA and grammar knowledge improved significantly across all three time periods in full participants, and also improved during the time-control period](apa-grammar-knowledge-improved-all-periods.md) — related

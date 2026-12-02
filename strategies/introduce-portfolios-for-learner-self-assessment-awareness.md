@@ -52,6 +52,7 @@ Drawing on the study's findings, the authors recommend that "Teachers can introd
 - [Frequent Student Reflections](frequent_student_reflections.md)
 - [Pizza Box Portfolios](pizza_box_portfolios.md)
 - [Maximise self-assessment as an alternative teaching and learning strategy in writing classes](self-assessment-writing-class-strategy.md)
+- [Include self-reflection and self-assessment activities in teacher education classes to raise students' awareness of their learning behaviors](self-reflection-activities-teacher-education-strategy.md)
 
 ## Examples
 -

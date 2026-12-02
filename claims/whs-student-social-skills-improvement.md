@@ -51,3 +51,4 @@ A multi-level regression on posttest ESBA scores nested under teacher, controlli
 - [Teachers report high satisfaction and willingness to recommend We Have Skills!](whs-high-social-validity-satisfaction.md) — related
 - [Teachers using We Have Skills! show greater improvement in self-efficacy than control teachers](whs-teacher-self-efficacy-improvement.md) — related
 - [Feasibility study found that teachers' self-rated self-efficacy rose from pre-test to post-test after WHS, in one uncontrolled pre-post study](whs-feasibility-self-efficacy-increase.md) — related
+- [In the initial STP1 feasibility assessment, standardized measures showed no pre-post changes, yet students reported learning social, self-advocacy, and classroom readiness skills](stp1-qualitative-learning-gains-null-quantitative.md) — related

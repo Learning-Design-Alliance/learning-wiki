@@ -89,6 +89,7 @@ Equity of access is a precondition for the benefits of any instructional design:
 - [Strategic recommendations for policy makers: digital access plus pedagogical content, metacognition in the curriculum, constructive competition in maths, cooperative learning in reading and science, and family-involving support for disadvantaged students](pisa-policy-strategic-recommendations.md)
 - [Broaden meaningful participation in AIEd system design to equitably serve diverse populations](broaden-participation-aied-design.md)
 - [Design flexible and adaptive technology interventions tailored to the specific socio-technological context of rural areas](context-tailored-rural-technology-design.md)
+- [Use online mentoring to support students in remote areas and socio-economically vulnerable populations](online-mentoring-rural-vulnerable-students.md)
 
 ## Examples
 - **[Kolibri](../products/kolibri.md) (Learning Equality)** — an offline-first platform designed for low-connectivity schools and refugee education settings; content syncs without continuous internet (https://learningequality.org/kolibri/)

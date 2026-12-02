@@ -94,3 +94,4 @@ Descriptive statistics (Table 2) for the same quasi-experiment show the experime
 - [The flipped classroom significantly increased English test scores versus traditional teaching](flipped-classroom-raises-english-test-scores.md) — related
 - [Flipped classroom and traditional lecture groups showed no statistically significant difference in pretest or posttest scores among second-year medical students](fcm-no-achievement-difference-medical-students.md) — related
 - [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) — related
+- [Female English majors' Advanced Writing achievement scores were significantly higher at post-test than pre-test after flipped learning, in one uncontrolled pre-post study](flipped-learning-significant-gain-advanced-writing.md) — related

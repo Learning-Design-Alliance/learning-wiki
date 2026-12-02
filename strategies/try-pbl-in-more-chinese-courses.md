@@ -46,7 +46,9 @@ The authors recommend extending PBL beyond medical psychology as a way of testin
 - [Case-based learning yields significantly higher psychology exam scores than lecture-based teaching, with a pooled Hedges' g of 0.68 under a random effects model](../claims/cbl-psychology-exam-scores-pooled-effect.md) [+W]
 
 ## Related Strategies
+
 - [Problem Based Learning](problem-based-learning.md)
+- [Adopt project-based learning in teaching and learning situations and verify it against traditional methods in Arab countries](adopt-pbl-and-research-arab-countries-strategy.md)
 
 ## Examples
 -

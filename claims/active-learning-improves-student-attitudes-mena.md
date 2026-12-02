@@ -49,3 +49,4 @@ Commentary's report on affective outcomes of the Sultan Qaboos University study:
 - [Active learning in Omani university physics courses raised average course scores by around five points, or 9%](active-learning-mena-mean-gain-g048.md) — related
 - [Students in traditionally taught Omani physics sections were more than 3.5 times as likely to fail as students in active-learning sections](mena-active-learning-lowers-failure-odds.md) — related
 - [Most but not all traditional-versus-active course comparisons in the MENA study passed tests of statistical significance](most-mena-active-learning-comparisons-significant.md) — related
+- [Omani students hold positive attitudes towards using the 3D-lab in teaching](3dl-positive-student-attitudes-oman.md) — related

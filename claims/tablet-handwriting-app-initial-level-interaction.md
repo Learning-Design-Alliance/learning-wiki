@@ -55,3 +55,4 @@ Between-groups quasi-experiment with 233 kindergarteners in 22 classes (tablet g
 - The authors report that traditional paper-and-pencil writing class helped already-skilled writers more, while weaker writers benefited less, over the study's short duration — related
 - [The benefit of simulation training over control is moderated by training level, with residents deriving the greatest benefit (significant interaction, p = 0.02)](simulation-benefit-moderated-by-education-status.md) — related
 - [Change in communication skills over time differed by cohort depending on the specific Interview Rating Scale item (three-way interaction)](time-cohort-item-three-way-interaction.md) — related
+- [When an app level became too challenging, kindergarten children abandoned the app or used trial and error to advance, with weaker children doing so more often](overly-challenging-apps-trigger-abandonment-or-trial-and-error.md) — related

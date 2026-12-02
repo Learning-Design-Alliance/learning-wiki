@@ -46,6 +46,8 @@ The ILSC model follows a five-phase lesson syntax: (1) Introduction — organizi
 - [Three-phase DPBL lesson sequence: introduction and identification, application and solution, evaluation and conclusion](dpbl-three-phase-lesson-sequence.md)
 - [A five-phase problem-solving process enacted in heterogeneous learners' community groups structures PBL for secondary mathematics lessons](pbl-five-phase-problem-solving-lcg-pattern.md)
 - [QASEE five-phase lesson syntax combining individual preparation, group sharing, transfer, and reflection](qasee-five-phase-syntax.md)
+- [Five-phase CCL-PhET lesson syntax: problem identification, exploration of creativity ideas, collaborative creativity, elaboration, and evaluation](ccl-phet-five-phase-syntax.md)
+- [Three-phase RME lesson structure: realistic problem introduction, collaborative contextual work, and discussion-based assessment](rme-three-phase-lesson-structure.md)
 
 ## Examples
 -

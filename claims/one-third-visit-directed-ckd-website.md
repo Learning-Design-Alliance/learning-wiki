@@ -47,3 +47,4 @@ Prospective cohort usage data from the Safe Kidney Care (SKC) study website repo
 ## Related Claims
 - [CKD patients preferred web-based and PDA medication-inquiry platforms over SMS texting](sms-least-preferred-medication-inquiry-ckd.md) — related
 - [Regular use of a chronic-disease smartphone app declined sharply within two months (iNephro)](health-app-use-declines-within-two-months.md) — a broader claim this one bears on
+- [Only 2% of invited GPs accessed an online OSA education module and four completed it over four months](gp-online-osa-module-uptake-2-percent.md) — related

@@ -52,6 +52,7 @@ Based on the significant effects found, the authors recommend that "teachers can
 
 - [Teachers introduce portfolios in language classes so students regularly self-assess and become aware of their learning process](introduce-portfolios-for-learner-self-assessment-awareness.md)
 - [Train faculty and students in rubric use with calibration strategies to maximize agreement and self-assessment accuracy](rubric-calibration-training-strategy.md)
+- [Include self-reflection and self-assessment activities in teacher education classes to raise students' awareness of their learning behaviors](self-reflection-activities-teacher-education-strategy.md)
 
 ## Examples
 -

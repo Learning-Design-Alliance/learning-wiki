@@ -48,6 +48,7 @@ An expert panel lists existing curriculum topics into a Round 1 questionnaire wh
 
 - [Use a two-phase modified Delphi approach with a purposive voting panel to prioritize competencies](two-phase-modified-delphi-competency-prioritization.md)
 - [Six-step structured prioritisation strategy: exclusion criteria, Delphi filtering, significance scoring, usefulness survey, AHP combination, final selection](six-step-competency-prioritisation-strategy.md)
+- [Use expert-defined topics and topic modeling to prioritize and organize FOAM resources for residency curricula](nlp-prioritize-organize-foam-resources.md)
 
 ## Examples
 -

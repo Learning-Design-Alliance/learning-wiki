@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 386 claims (299 show a difference, 51 mixed, 36 no difference) · 304 studies (102 associational, 92 causal, 36 review, 29 qualitative, 23 design, 12 quant-synthesis, 9 theoretical), `q1`–`q4` · 60 of 304 report an effect size · 382 claims rest on one study
+> **Evidence** · 389 claims (301 show a difference, 51 mixed, 37 no difference) · 306 studies (102 associational, 93 causal, 37 review, 29 qualitative, 23 design, 12 quant-synthesis, 9 theoretical), `q1`–`q4` · 60 of 306 report an effect size · 385 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -435,6 +435,9 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [Self-competence source interventions focused on vicarious experience largely failed to improve math self-competence beliefs](../claims/vicarious-source-interventions-largely-null.md) [-M] — measured as an outcome of the instruction studied
 - [Self-referenced feedback increases self-efficacy and control beliefs, while norm-referenced feedback reduces them](../claims/self-vs-norm-referenced-feedback-self-efficacy.md) [+M] — measured as an outcome of the instruction studied
 - [PAL is reported to yield benefits beyond academic performance, including student confidence, motivation, and reduced faculty teaching load](../claims/pal-benefits-beyond-performance.md) [+W] — measured as an outcome of the instruction studied
+- [Metacognitive strategies did not significantly change prospective teachers’ science teaching self efficacy belief](../claims/metacognitive-strategies-no-significant-science-teaching-self-efficacy-gain.md) [-M] — measured as an outcome of the instruction studied
+- [Metacognitive strategies embedded in a science methods course increased prospective teachers’ teacher self efficacy belief](../claims/metacognitive-strategies-increased-teacher-self-efficacy-belief.md) [+M] — measured as an outcome of the instruction studied
+- [Effects of family-centered practices on parent-child interactions and child development are mediated by parents' self-efficacy beliefs and well-being](../claims/family-centered-practices-mediated-by-parent-beliefs.md) [+W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

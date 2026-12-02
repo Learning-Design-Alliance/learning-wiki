@@ -43,7 +43,8 @@ The framework's answer to which concepts and structures act as organizing princi
 - [Qm Difficulty Review Measurement Time Evolution](../claims/qm-difficulty-review-measurement-time-evolution.md) [+M]
 
 ## Related Designs
-- 
+
+- [Learning map systems as an organizing structure integrating curriculum, instruction, and formative assessment](learning-map-systems-organizing-structure.md)
 
 ## Examples
 -

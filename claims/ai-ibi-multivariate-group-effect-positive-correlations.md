@@ -78,3 +78,4 @@ Secondary correlational analysis within both the experimental and control groups
 - Among NMAE-using 2nd–4th graders, intervention condition significantly affected performance across editing, DELV-S DVAR, and writing-task outcomes — a narrower finding that bears on this claim
 - [Students rated both game-based interventions very positively on motivation, learning usefulness, and organization, with only one significant between-group perception difference](positive-perceptions-both-interventions.md) — related
 - [A significant multivariate group effect emerged on post-test cognitive and affective variables after groups were confirmed equivalent at pre-test](manova-multivariate-group-effect-post-test-support-conditions.md) — related
+- [Creative thinking and in-game creative performance were positively and very strongly correlated at pre-test, with the correlation decreasing by post-test](creative-thinking-game-creativity-correlation.md) — related

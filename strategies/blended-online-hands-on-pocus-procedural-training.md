@@ -54,6 +54,7 @@ The article outlines a structured, competency-based training framework combining
 - [Use an animated training video demonstrating the guided-surgery workflow to prepare inexperienced operators before hands-on performance](animated-video-tutorial-novice-surgical-training.md)
 - [Assign e-learning access before the hands-on ultrasound curriculum to improve OSCE performance of novice sonographers](elearning-preview-before-hands-on-curriculum-strategy.md)
 - [Combine preprocedural online didactics, video demonstration, case-based learning, and simulation to address both cognitive and psychomotor procedural learning](comprehensive-multimodal-procedure-education-package.md)
+- [Adopt a blended model combining online modules with in-class learning rather than online modules alone](blended-model-over-modules-alone-pharmacy.md)
 
 ## Examples
 -

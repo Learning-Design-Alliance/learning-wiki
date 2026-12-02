@@ -60,3 +60,4 @@ The page summarizes classroom-approach research on the Classrooms section, asser
 - [Because cognitive, social and emotional processing show no clear demarcation in the brain and dynamically interact with the environment, the ISEE Assessment recommends an integrative CASE (cognitive, academic, social, emotional) approach across learning, teaching and assessment](case-integrative-learner-centric-approach.md) — a broader claim this one bears on
 - [Pedagogy has evolved to include gaming, social interaction and play, and contemplative practices](pedagogy-evolved-new-methods.md) — related
 - [Project-based instruction enhances ESP teaching and learning by promoting self-directed, independent, cooperative and out-of-classroom study habits](pbl-esp-study-habits-qassim.md) — related
+- [Emotional competence can be taught and effectively learned by university students](emotional-competence-can-be-taught-higher-education.md) — a narrower finding that bears on this claim

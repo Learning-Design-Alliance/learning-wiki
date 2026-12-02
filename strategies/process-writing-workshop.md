@@ -71,6 +71,7 @@ The workshop's effectiveness rests on separating the cognitively demanding subpr
 - [Alternate conferencing with grouping and incorporate peer review and editing in collaborative writing tasks](alternate-conferencing-grouping-writing-strategy.md)
 - [Plan multifaceted feedback combining corrective and cognitive feedback, expert worksheet models, and peer observation under rubrics](planned-corrective-cognitive-feedback-case-flipped.md)
 - [Workshop-based mini-research project walking students through the full research cycle](composer-mini-research-workshop-strategy.md)
+- [Use process oriented writing activities in teacher education writing courses](process-oriented-writing-activities-strategy.md)
 
 ## Examples
 - **Teachers College Reading & Writing Project (Calkins Units of Study)** — the most widely implemented workshop curriculum; K–8 sequences of mini-lessons, conferring, and published celebrations ([https://readingandwritingproject.org](https://readingandwritingproject.org))

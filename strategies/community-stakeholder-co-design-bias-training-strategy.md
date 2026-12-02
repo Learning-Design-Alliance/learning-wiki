@@ -43,6 +43,7 @@ The trial used a participatory action research approach in which investigators c
 - [Youth Participatory Action Research (YPAR)](youth-participatory-action-research-ypar.md)
 - [Meaningfully engage end-users and experts as partners throughout e-learning co-development and evaluation using the IKT Guiding Principles](ikt-partner-engagement-elearning-codevelopment-strategy.md)
 - [Inclusive Innovation Process](inclusive_innovation_process.md)
+- [Participatory, stakeholder-involved design of sexual health games adapted to socio-cultural norms](participatory-stakeholder-design-sexual-health-games.md)
 
 ## Examples
 -

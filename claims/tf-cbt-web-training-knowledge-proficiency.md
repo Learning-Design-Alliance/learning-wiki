@@ -49,3 +49,4 @@ A pre–post quasi-experimental study of web-based tf-CBT training reported by t
 - [Higher-dosage training (manual plus didactic training plus supervision) produced the highest adherence and skill in CBT for substance abuse](training-dosage-adherence-skill-sholomskas.md) — related
 - [Trainees rarely reach proficiency in adherence or skill after EBP training, even with gold-standard training](proficiency-adherence-skill-rarely-reached.md) — related
 - [A prior intervention (Healthy Start Program) was associated with increased educator confidence, skills and knowledge at six months, but gains were not retained at 12 months.](healthy-start-gains-not-retained-12-months.md) — related
+- [Web-centered training in CBT-E significantly increases therapist competence scores in both supported and independent forms](web-centered-training-increases-competence-scores.md) — related

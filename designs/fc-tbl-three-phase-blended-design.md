@@ -50,6 +50,7 @@ The article's blended learning design organizes an 8-week public healthcare cour
 - [FC-TBL literature seminar course design: pre-class preparation, in-class team application, and post-class reflection across thematic research units](fc-tbl-literature-seminar-course-design.md)
 - [Virtual TBL delivery structure: three phases using Zoom breakout rooms with remotely administered readiness assurance and proctored summative assessments](virtual-tbl-three-phase-zoom-structure.md)
 - [FC with TBL model grounded in Piaget's active learning theory and Bloom's taxonomy](fc-tbl-pedagogical-theory-basis.md)
+- [Four-stage 135-minute flipped ECG unit structure with pre-class micro-videos and group work](flipped-ecg-unit-four-stage-structure.md)
 
 ## Examples
 -

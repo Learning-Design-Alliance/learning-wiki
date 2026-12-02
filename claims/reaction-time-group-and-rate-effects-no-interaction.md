@@ -52,3 +52,4 @@ A 3x2 repeated measures ANOVA on in-scanner reaction time found significant main
 - [In-scanner sentence judgment accuracy correlates significantly with standardized reading fluency and phonological awareness scores across both groups](inscanner-performance-correlates-fluency-phonological.md) — related
 - [Phonologically similar pairs are learned with lower accuracy and slower reaction-time learning than dissimilar pairs, in both groups](phonological-similarity-slows-s-ss-learning.md) — related
 - [Dyslexic adults are less accurate and slower than controls on sentence-completion judgment tasks, with homophone endings hardest](dyslexia-behavioral-accuracy-rt-deficits-sentence-judgment.md) — related
+- [Dyslexic students are slower than controls across conditions but show comparable sensitivity (d') in the word-pair task (Experiment 1)](exp1-dyslexic-slower-comparable-sensitivity.md) — related

@@ -100,3 +100,4 @@ Random effects meta-analysis of 33 RCTs including 3,666 children and adolescents
 - [Mindfulness meditation training shows a small-to-medium pooled effect on executive control in adult RCTs (g = 0.34)](mindfulness-executive-control-pooled-effect.md) — related
 - [Across the 16 reviewed RCTs, 15 of 32 assessed executive control outcomes showed significant effects favoring mindfulness training](mindfulness-rcts-outcome-count-15-of-32.md) — related
 - [Mindfulness-based stress reduction interventions reduce at least one burnout symptom in half of reviewed studies, with effect sizes of g = 0.30–0.70](mindfulness-mbsr-reduces-student-burnout-symptoms.md) — related
+- [Overall intervention effects on self-regulation were limited: hypotheses were only partially confirmed and effect sizes ranged from very small to moderate](srl-intervention-partial-confirmation-small-effects.md) — related

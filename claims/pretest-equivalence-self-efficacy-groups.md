@@ -54,3 +54,4 @@ Independent samples t-test of pretest scores for the 65 prospective teachers: ex
 - [Baseline anxiety and self-efficacy did not differ between the intervention and control groups before the intervention](sps-cbl-baseline-equivalence-observed.md) — related
 - [The two training groups did not differ significantly in any flight task at baseline](baseline-equivalence-flight-tasks.md) — related
 - [The training intervention significantly raises physiotherapy students' patient education self-efficacy after the experiment (d = 1.033)](training-raises-student-self-efficacy-patient-education.md) — related
+- [Metacognitive strategies embedded in a science methods course increased prospective teachers’ teacher self efficacy belief](metacognitive-strategies-increased-teacher-self-efficacy-belief.md) — related

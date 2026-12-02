@@ -55,3 +55,4 @@ Cross-year comparison of an 11-question exam marked by the same individual: 2013
 - [Flipped classroom combined with a human anatomy web-based learning system produced higher post-quiz anatomy scores than traditional classroom teaching in medical freshmen](flipped-classroom-web-system-higher-anatomy-post-quiz.md) — related
 - [Participation in a NextGenU/flipped classroom public health course was followed by a statistically significant increase in students' self-perceived EOH knowledge for every competency](flipped-nextgenu-self-perceived-knowledge-increase.md) — related
 - [Online and classroom PBL statistics students achieved similar examination results, with no meaningful difference between groups](online-pbl-statistics-similar-exam-outcomes.md) — related
+- [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — related

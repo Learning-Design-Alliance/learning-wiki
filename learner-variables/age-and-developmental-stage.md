@@ -13,7 +13,7 @@ generated:
 # Age and Developmental Stage
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 283 claims (183 show a difference, 63 mixed, 37 no difference) · 234 studies (97 associational, 45 causal, 33 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 32 of 234 report an effect size · 280 claims rest on one study
+> **Evidence** · 284 claims (184 show a difference, 63 mixed, 37 no difference) · 235 studies (97 associational, 46 causal, 33 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 32 of 235 report an effect size · 281 claims rest on one study
 
 ## Description
 Age and developmental stage cover a learner's chronological age, grade level, and the cognitive, language and social development that comes with them. Research uses them as a predictor (growth curves, when skills emerge), as a moderator (an approach that works for older students but not younger ones, or for adults but not children) and to define a population (early childhood, adolescents, adult learners). Age is often a stand-in for what actually matters, such as prior knowledge, reading skill or self-regulation, so a finding that differs by age is a reason to ask which of those it reflects.
@@ -328,6 +328,7 @@ Age and developmental stage cover a learner's chronological age, grade level, an
 - [Participant age significantly moderates sex differences in visual-spatial working memory, which first appear in the 13-17 years age group](../claims/age-moderator-differences-appear-13-17.md) [+M] — an instructional effect differs with it
 - [Socioeconomically advantaged German students consistently outperformed disadvantaged students across all domains and grade levels, with gaps smaller in upper secondary (.13–.18) than elementary (.29–.40) education](../claims/german-ses-gaps-smaller-upper-secondary.md) [+W] — an instructional effect differs with it
 - [Role model effectiveness did not differ as a function of student age](../claims/no-age-difference-role-model-effectiveness.md) [-W] — an instructional effect differs with it
+- [Training benefits in character reading and rapid naming were greater for children younger than 10 years old than for older children](../claims/age-under-10-moderates-phonological-training-benefits.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does being older at school entry, or older than one's classmates, give a lasting achievement advantage?* [Being a year older at kindergarten entry leads to higher initial achievement](../claims/older-entry-higher-initial-achievement.md) [+M]

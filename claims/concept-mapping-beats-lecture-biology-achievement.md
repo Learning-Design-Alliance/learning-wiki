@@ -53,3 +53,5 @@ Quasi-experimental pre-test post-test non-equivalent control group study of 122 
 - Mutual learning approach outperforms conventional instruction in academic achievement among B.Ed Optional II English students — related
 - Demonstration method was more effective than lecture method in learning economics concepts among secondary school students in Borno State — related
 - [Concept mapping outperformed lecture instruction for first-year nursing students' critical review skills in one study, but showed no significant advantage over lecture for junior nursing students in another](concept-mapping-versus-lecture-critical-review-mixed.md) — related
+- [Concept map teaching significantly raised Form Two students' overall History achievement compared with conventional teaching](concept-maps-raise-overall-history-achievement.md) — related
+- [Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching](concept-maps-raise-structured-question-history-scores.md) — related

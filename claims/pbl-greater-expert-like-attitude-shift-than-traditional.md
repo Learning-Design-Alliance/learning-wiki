@@ -53,3 +53,4 @@ Quasi-experimental pre-test–post-test control group study of 419 Ugandan 13th-
 - [Students in the Extensive section show a significantly greater expert shift in views about biology and learning biology than Moderate-section students](extensive-section-greater-expert-shift-vass.md) — a narrower finding that bears on this claim
 - [Introducing an end-of-session Performance Grade has been positively experienced as guiding a larger percentage of students towards a positive working attitude in experimental physics](performance-grade-positive-experience.md) — related
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — reports the opposite
+- [Control-group students taught by lecture showed no statistically significant attitude change toward biology](lecture-cg-attitude-change-not-significant.md) — related

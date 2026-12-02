@@ -54,3 +54,4 @@ Author's interpretive summary of the case study experience: OMS videos and anima
 - [The cost analysis suggests the ERWC is a modest investment whose upfront development and training costs become insignificant over time](erwc-modest-investment-cost-analysis.md) — related
 - [A self-service course-level framework lowers the infrastructure barrier to piloting learning analytics interventions](self-service-lai-infrastructure-lowers-barrier.md) — related
 - [The self-directed format carried lower running costs than the teacher-led workshop, after an initial video-production investment](self-directed-format-lower-recurring-costs.md) — related
+- [Teachers invested far more preparation time in the flipped classroom than in lecture-based learning](teacher-time-investment-flipped-higher.md) — a narrower finding that bears on this claim

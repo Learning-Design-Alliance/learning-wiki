@@ -84,3 +84,4 @@ Within the same perception survey, descriptive results show a minority neutralit
 - [Students valued the flipped classroom positively (6.2) and the follow-up sessions (6.4) but preferred traditional teaching](student-satisfaction-flipped-physics.md) — related
 - [Students reported that well-organized pre-lecture notes improved course clarity, though some students used them to be more passive in class](pre-lecture-notes-organization-clarity.md) — related
 - [Students report high confidence, preference for video review, and positive perceptions of the iPod touch videos](student-perceptions-favor-just-in-time-videos.md) — related
+- [A retracted study examined the effectiveness of using a flipped classroom strategy on academic achievement and self-efficacy among education students of Princess Nourah bint Abdulrahman University](retracted-flipped-classroom-achievement-self-efficacy-study.md) — related

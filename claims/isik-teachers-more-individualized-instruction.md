@@ -48,3 +48,4 @@ ANOVA on video-coded fidelity of individualized instruction (0–3 scale) from N
 - [Classroom-level fidelity ratings on individualization, organization, robust vocabulary, and teacher warmth did not significantly differ between ISI and vocabulary classrooms](isi-vocabulary-fidelity-ratings-no-difference.md) — reports the opposite
 - [Intervention teachers provided A2i-recommended amounts of instruction more precisely than comparison teachers](isi-teachers-more-precise-than-comparison.md) — related
 - [Teachers in both conditions provided similarly effective classroom instruction, with no significant differences in organization, warmth, or on-task behavior](instructional-effectiveness-equivalent-conditions.md) — related
+- [Treatment students showed significantly higher teacher-rated classroom engagement, with an effect size of 0.47 SD, participating more in discussions and giving up less quickly](mooc-treatment-higher-classroom-engagement.md) — related

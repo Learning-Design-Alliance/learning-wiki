@@ -152,3 +152,4 @@ Baseline check in the quasi-experimental study: the teacher-made 40-item idiom p
 - [Before the treatment, the experimental and control groups showed no statistically significant difference in conceptual fluency on the idiom pre-test](pretest-equivalence-idiom-groups.md) — possibly the same claim (merge candidate)
 - [Experimental and control groups showed no significant difference in pre-test vocabulary scores, supporting group equivalence at baseline](youtube-study-pretest-equivalence.md) — related
 - [Pre-test quiz scores did not differ statistically between the 2016 and 2017 cohorts (P value 0.58) or between the 2017 video and control groups (P value 0.15), supporting baseline comparability](pretest-quiz-no-baseline-difference.md) — related
+- [Before treatment, the experimental and control groups showed no significant differences in self-efficacy or achievement](pbl-pretest-no-group-differences-jordan.md) — related

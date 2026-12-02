@@ -9,7 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-10-21
+source_checked: 2026-12-02
 sources:
   - id: said-metwaly-2019
     resource: "https://doi.org/10.1007/s10648-020-09547-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-10-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` For fluency, the Grade 3–4 SMD was positive for gifted subjects (0.46) and negative for non-gifted subjects (-0.20), though neither was significantly different from zero; no effect size is printed for the moderation itself. [→ Said-Metwaly 2019](#said-metwaly-2019)

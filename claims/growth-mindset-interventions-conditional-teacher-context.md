@@ -91,3 +91,4 @@ The review reports that meta-analyses find benefits concentrated among "economic
 - [The article reports, citing a study of 150 STEM instructors, that instructors with fixed mindsets about students' ability had larger achievement and motivation gaps for racial and ethnic minority students](instructor-fixed-mindset-larger-achievement-gaps.md) — related
 - [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
 - [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — possibly the same claim (merge candidate)
+- [The growth mindset intervention did not improve students' GPA compared to control](mindset-intervention-no-gpa-improvement.md) — related

@@ -50,3 +50,4 @@ Mixed repeated-measures ANOVA in the randomized controlled trial (three groups, 
 - [SABS scores of nursing students decreased significantly after simulation-based sexual counseling education, with a significant time effect (F = 113.31, p < 0.001)](sabs-decreased-significantly-after-simulation-sexual-counseling-education.md) — related
 - [Total modified SABS scores did not change significantly after the e-learning, despite significant changes on individual items](elearning-total-sabs-no-significant-change.md) — related
 - [Neither the VR application nor the traditional lesson produced a significant positive change in pro-environmental attitudes](no-attitude-change-either-condition.md) — related
+- [Pre-test sexual health knowledge scores did not differ significantly across the three teaching conditions](pretest-scores-similar-across-three-conditions.md) — related

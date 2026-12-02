@@ -67,3 +67,4 @@ ANCOVA with RTOP level as categorical predictor (F2,11 = 4.53, p = 0.04) and Tuk
 - [Classroom alignment between learning objective and assessment Bloom levels does not explain students' higher-order cognitive skill gains](alignment-no-effect-on-critical-thinking-gains.md) — related
 - [The cognitive level of assessments does not explain variation in students' higher-order cognitive skill gains](assessment-bloom-level-no-effect-on-gains.md) — related
 - [Students' higher-order cognitive skills improve over a semester of introductory biology instruction regardless of instruction type](semester-biology-instruction-improves-higher-order-skills.md) — related
+- [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](writing-task-variation-critical-thinking-gains.md) — related

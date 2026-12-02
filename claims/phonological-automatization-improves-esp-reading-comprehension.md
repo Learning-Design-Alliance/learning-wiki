@@ -54,3 +54,4 @@ Randomized experiment with 60 ESP students assigned to experimental (pronunciati
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related
 - [MI-based instruction significantly improved reading comprehension relative to traditional instruction, tested by independent-samples t-test](mi-instruction-improves-reading-comprehension.md) — related
 - The trial group improved L2 pronunciation (grapheme-phoneme decoding) significantly, driven mainly by the digraph category — related
+- [Effects of phonological-based instruction on EFL real word reading are inconsistent: a small median pronunciation effect (0.32) and no significant lexical-access effects](word-reading-effects-inconsistent-efl.md) — related

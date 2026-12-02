@@ -58,3 +58,4 @@ A pre-test–post-test non-equivalent comparison-group quasi-experiment with 72 
 - [Jigsaw-plus-SRL instruction raises nursing students' learning cooperation and information literacy relative to lecture teaching](jigsaw-srl-raises-cooperation-information-literacy.md) — a narrower finding that bears on this claim
 - [Jigsaw cooperative learning produces higher post-test achievement than lecture-based teaching among Vietnamese university students](jigsaw-higher-achievement-vietnam-mae.md) — related
 - [A 16-week FSMPA intervention produced significantly greater overall exercise motivation gains than conventional group running in rural high school students](fsmpa-total-motivation-gains.md) — related
+- [Cooperative learning produced significantly higher biology post-test scores than lecture teaching among tenth-grade Bhutanese students](cl-raised-grade10-biology-achievement-bhutan.md) — related

@@ -26,7 +26,8 @@ A full-school-year, employer-based transition-to-employment programme developed 
 - [Employment support intensity needs decreased significantly over 21 months for the treatment group while remaining unchanged for controls, but not when unemployed participants were excluded](../claims/psasd-support-intensity-decrease.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Project REACH Summer Transition Program](project-reach-summer-transition-program.md)
 
 ## Key Sources
 - Wehman P, Schall CM, McDonough J, Graham C, Brooke V, Riehle JE, Brooke A, Ham W, Lau S, Allen J, Avellone L. (2017). Effects of an employer-based intervention on employment outcomes for youth with significant support needs due to autism. Autism 21(3), 276–290. https://doi.org/10.1177/1362361316635826

@@ -50,3 +50,4 @@ The review's synthesis of training-only studies (e.g., QPR, tf-CBT, DBT, CBT tra
 - [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — related
 - [Higher-dosage training (manual plus didactic training plus supervision) produced the highest adherence and skill in CBT for substance abuse](training-dosage-adherence-skill-sholomskas.md) — related
 - [EBP attitude change depends on measurement timing: immediate post-test measures show no difference while longer-term measures show improvement](ebp-attitude-change-timing-longer-term.md) — related
+- [Web-centered training in CBT-E significantly increases therapist competence scores in both supported and independent forms](web-centered-training-increases-competence-scores.md) — a narrower finding that bears on this claim

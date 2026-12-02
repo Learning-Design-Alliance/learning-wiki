@@ -47,6 +47,7 @@ The article recommends that tutor training be continuous and comprehensive so tu
 - [Support students at the peer-evaluation stage with training and tutoring so all can participate and benefit](training-support-peer-evaluation-stage.md)
 - [Implement structured clinical debriefing programs supported by faculty development and interdisciplinary prompting, with a less active team member as facilitator](interdisciplinary-prompted-clinical-debriefing-strategy.md)
 - [Secure managerial commitment, train collaborators on PBL and collaboration skills, use a memorandum of agreement, and monitor and evaluate the collaboration](pbl-collaboration-implementation-recommendations.md)
+- [Support student tutors with faculty-led tutor training, close monitoring, and reduced responsibilities to manage their psychological burden](tutor-training-support-strategy.md)
 
 ## Examples
 -

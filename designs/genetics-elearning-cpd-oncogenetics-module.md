@@ -45,7 +45,8 @@ A 2-hour online continuing professional development module on oncogenetics for p
 - [High Satisfaction Online Genetics Cpd Module](../claims/high-satisfaction-online-genetics-cpd-module.md) [+M]
 
 ## Related Designs
-- 
+
+- [Interactive online learning module on obstructive sleep apnoea for general practitioners](osa-online-learning-module-gp.md)
 
 ## Examples
 -

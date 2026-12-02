@@ -121,6 +121,7 @@ Morphological analysis converts vocabulary learning from rote memorization of th
 - [Phonics Instruction](../strategies/phonics-instruction.md) — complementary; morphology explains spellings phonics cannot (e.g., *healed* keeps the *e* because of the base word)
 - [Vocabulary Instruction](explicit-vocabulary-instruction.md) — derivational morphology is a high-leverage vocabulary strategy
 - [Word Sorting](word-sort.md) — the primary practice format for morphological study
+- [Teach morphology systematically and sequentially from the earliest school years via multisensory classroom games](early-systematic-morphological-instruction-classroom-games.md)
 
 ## Examples
 - **[REWARDS](https://www.voyagersopris.com/rewards)** (Reading Excellence: Word Attack and Rate Development Strategies) — a widely used intervention teaching adolescent struggling readers to segment multisyllabic words using prefixes and suffixes.

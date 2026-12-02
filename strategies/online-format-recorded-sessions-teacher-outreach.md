@@ -47,6 +47,7 @@ The article's conclusion states that "o formato online e a distribuição dos ho
 - [Offer lectures both live (synchronously) and as posted recordings so students with connectivity, work, or time-zone constraints are not disadvantaged](offer-synchronous-and-recorded-lecture-options.md)
 - [Embed expert and family videos and self-paced flexible delivery in online professional education to widen reach and consistency](elearning-expert-family-videos-self-paced-strategy.md)
 - [Blend asynchronous and synchronous sessions with technical support and virtual simulations when delivering flipped classrooms remotely](blend-async-sync-tech-support-virtual-simulations-remote-flipped.md)
+- [Use online mentoring to support students in remote areas and socio-economically vulnerable populations](online-mentoring-rural-vulnerable-students.md)
 
 ## Examples
 -

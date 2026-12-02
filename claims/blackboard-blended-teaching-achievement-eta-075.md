@@ -76,3 +76,5 @@ Effect-size estimation reported in the Results and Discussion section of the sam
 - [The study reports an eta-squared value of 75% indicating the variance in integral practice accounted for by the main themes](eta-squared-75-percent-integral-practice-variance.md) — related
 - [Both traditional and blended ALS training produced high normalized learning gain (Hake Index g > 0.7) of similar magnitude](als-hake-index-high-gain-both-groups.md) — related
 - [Interactive-whiteboard-supported mathematics teaching produces significantly higher adjusted post-test achievement than blackboard teaching in 7th-grade equation topics](iwb-math-achievement-ancova-7th-grade.md) — related
+- [Project-based learning produces significantly higher academic achievement than traditional teaching, explaining 24% of the variance in achievement](pbl-raises-achievement-24-percent-variance.md) — related
+- [A retracted study examined the effectiveness of using a flipped classroom strategy on academic achievement and self-efficacy among education students of Princess Nourah bint Abdulrahman University](retracted-flipped-classroom-achievement-self-efficacy-study.md) — related

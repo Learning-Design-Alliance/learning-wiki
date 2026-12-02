@@ -35,7 +35,7 @@ sources:
 # Graphic Organizers
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 58 claims (36 for, 19 mixed, 3 against) · 64 studies (37 causal, 11 review, 9 quant-synthesis, 3 theoretical, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 16 of 64 report an effect size · 46 claims rest on one study
+> **Evidence** · 60 claims (38 for, 19 mixed, 3 against) · 65 studies (38 causal, 11 review, 9 quant-synthesis, 3 theoretical, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 16 of 65 report an effect size · 48 claims rest on one study
 
 ## Conditional relationship
 
@@ -155,6 +155,8 @@ Claims on neighbouring questions, found while rewriting this page. Each is cited
 - [Students prompted to draw a diagram were more likely to draw productive diagrams than the diagram-only and no-support groups](../claims/prompt-increases-productive-diagrams.md) [+W] — attached 2026-11-17 from Alexandru Maries et al. (2013), which proposed "Prompt students to draw their own diagrams rather than providing a partial diagram as a hint".
 - [Prompting students to draw a diagram makes them statistically more likely to draw expert-like diagrams than giving no instruction, while providing a pre-drawn diagram leaves many students using an unmodified basic diagram](../claims/prompting-diagrams-expert-like-diagram-use.md) [+W] — attached 2026-11-17 from Alexandru Maries et al. (2010), which proposed "Prompt students to draw their own diagrams rather than providing a basic diagram, and build this prompting into quiz and midterm problems"; tests this page's relationship.
 - [A higher level of relevant detail in a student's diagram corresponds to better problem-solving performance, but the detail gradient differs between the one-dimensional and two-dimensional problems](../claims/relevant-diagram-detail-corresponds-to-better-performance.md) [+W] — attached 2026-11-18 from Alexandru Maries et al. (2018), which proposed "Prompt students to draw their own diagrams rather than providing diagrams, and guide them to include relevant detail".
+- [Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching](../claims/concept-maps-raise-structured-question-history-scores.md) [+W] — attached 2026-12-02 from Nair et al. (2017), which proposed "Education authorities should train History teachers and teacher trainees to use concept maps"; tests this page's relationship.
+- [Concept map teaching significantly raised Form Two students' overall History achievement compared with conventional teaching](../claims/concept-maps-raise-overall-history-achievement.md) [+W] — attached 2026-12-02 from Nair et al. (2017), which proposed "Education authorities should train History teachers and teacher trainees to use concept maps"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -221,6 +223,7 @@ A filled-in organizer, immediate comprehension, delayed retention, transfer and 
 - [Combine a graphic organizer with varied grouping formats to scaffold non-routine problem solving](../strategies/combine-organizer-with-varied-grouping-scaffolds.md)
 - [Use digital graphic organizer applications for collaborative concept mapping](../strategies/digital-graphic-organizer-applications-strategy.md)
 - [Progress from small-group domain-specific mind maps to class-wide integration to fade scaffolding](../strategies/small-group-to-class-wide-mind-map-fading.md)
+- [Concept-map group construction, presentation and reflection lesson sequence for History lessons](../strategies/concept-map-group-construction-lesson-sequence.md)
 
 ## Key Sources
 - Hall, T., & Strangman, N. (2002). *Graphic organizers*. National Center on Accessing the General Curriculum.

@@ -48,6 +48,7 @@ To sustain satisfaction and self-directedness, the article recommends that instr
 - [Design flipped classroom instruction according to subject type, knowledge type, and students' independent learning ability](design-flips-by-subject-knowledge-and-self-learning.md)
 - [Design flipped pre-class materials with limited video length, varied learning formats, and post-video assessment](fc-preclass-material-design-strategy.md)
 - [Use co-regulated learning prompts and multimodal scaffolds to explicitly teach monitoring strategies](co-regulation-prompts-monitoring-strategies.md)
+- [Provide offline alternatives and require out-of-class task completion to handle flipped-learning compliance and access problems](offline-alternatives-and-task-completion-strategy.md)
 
 ## Examples
 -

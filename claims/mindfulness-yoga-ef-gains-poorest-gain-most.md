@@ -79,3 +79,4 @@ The review reports girls aged 10 and 13 randomly assigned to yoga or physical tr
 - [Cognitively engaging PA in the form of yoga combined with meditation showed a moderate effect (g=0.54) versus no treatment in two studies](cognitively-engaging-yoga-pa-large-effects.md) — related
 - [Mindfulness meditation training shows no significant pooled effect on cognitive flexibility (g = 0.09)](mindfulness-cognitive-flexibility-null-effect.md) — related
 - [Yoga and regular PE classes both improved body image and mood with no significant difference between groups (review reports Halliwell et al., 2018)](yoga-versus-pe-body-image-null-difference.md) — related
+- [Training benefits in character reading and rapid naming were greater for children younger than 10 years old than for older children](age-under-10-moderates-phonological-training-benefits.md) — related

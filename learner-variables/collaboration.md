@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 212 claims (167 show a difference, 31 mixed, 14 no difference) · 183 studies (63 causal, 30 review, 27 qualitative, 22 associational, 20 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 21 of 183 report an effect size · 212 claims rest on one study
+> **Evidence** · 219 claims (171 show a difference, 33 mixed, 15 no difference) · 185 studies (64 causal, 31 review, 27 qualitative, 22 associational, 20 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 22 of 185 report an effect size · 219 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -268,6 +268,13 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [Students who copied others' work or did not contribute to group discussion obtained high group scores but low individual test scores](../claims/copiers-and-noncontributors-low-individual-scores.md) [+M] — learners who differ on it differ in outcomes
 - [Full-day kindergarten shows a positive association with children's ability to work and play with others (d ≈ 0.55–0.67)](../claims/fdk-work-play-with-others-positive-association.md) [+M] — measured as an outcome of the instruction studied
 - [Review-reported evidence suggests unplugged CT activities can be as effective as computer programming for K-6 learners, and unplugged programming improved creativity and collaboration but not problem solving](../claims/unplugged-ct-activities-effectiveness-k6.md) [+W] — measured as an outcome of the instruction studied
+- [Academic level moderates social-skill outcomes: high-performing students improve most in imparting information under cooperative learning and decline least in unstructured group work](../claims/academic-level-moderates-information-imparting.md) [~M] — measured as an outcome of the instruction studied
+- [Continuity of cooperative methodology over a full academic year produces greater social-skill gains than one semester of use](../claims/cooperative-learning-duration-continuity-effect.md) [+M] — measured as an outcome of the instruction studied
+- [Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information](../claims/cooperative-learning-improves-teamwork-social-skills-university.md) [+M] — measured as an outcome of the instruction studied
+- [Groups that are gender balanced, ethnically diverse, and mixed in problem-solving approaches exhibit enhanced collaboration.](../claims/diverse-group-composition-enhances-collaboration.md) [+M] — measured as an outcome of the instruction studied
+- [Students' initial basic social skills predict outcomes only in unstructured traditional group work, where low-skill students decline most; under cooperative learning starting skill level is not a determining factor](../claims/basic-social-skills-moderate-only-unstructured-groups.md) [~M] — learners who differ on it differ in outcomes
+- [Team size affects social-skill development: students working in groups of four improved self-assertion skills the most](../claims/team-size-four-favors-self-assertion.md) [+M] — measured as an outcome of the instruction studied
+- [Working in stable formal groups versus changing informal groups shows no significant difference in social-skill development](../claims/formal-informal-grouping-no-effect.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

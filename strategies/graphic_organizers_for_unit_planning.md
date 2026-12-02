@@ -80,6 +80,7 @@ Unit-level organizers function as [Advance Organizers](../elements/advance-organ
 - [Provide concept maps and hypermaps so learners see conceptual relationships and their own location in the system](concept-maps-hypermaps-navigation-support.md)
 - [Teachers present and summarize chemistry topics with concept maps and teach students to construct their own maps](teach-students-to-construct-concept-maps.md)
 - [Provide a prerequisite flowchart so time-limited students can study a reduced unit sequence](prerequisite-flowchart-flexible-sequencing.md)
+- [Concept-map group construction, presentation and reflection lesson sequence for History lessons](concept-map-group-construction-lesson-sequence.md)
 
 ## Examples
 - A science teacher opens a unit on the scientific method with a flowchart of investigation stages, returning to it to mark each stage as lessons progress.

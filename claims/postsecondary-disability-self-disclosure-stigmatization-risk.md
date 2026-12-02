@@ -51,3 +51,4 @@ Review of the legal context for postsecondary accommodations (IDEA, Section 504 
 - [Learners saw the diagnostic label as facilitating understanding and access to support, yet autistic self-advocates experienced disclosure as a disability category conflicting with their identity](diagnostic-label-support-versus-identity-conflict.md) — related
 - [Neurodivergent students cope with collaborative active learning discomfort by self-selecting roles and explicitly disclosing access needs](nd-coping-self-selected-roles-self-disclosure.md) — related
 - [Proactive and reactive investment are complementary types of accessibility work, with proactive strategies benefiting all learners](proactive-reactive-investment-labs.md) — related
+- [At STP2 post-test, mentees provided justified accommodation requests and described evaluating circumstantial factors when deciding whether to disclose their disability](stp2-accommodation-justification-gains.md) — related

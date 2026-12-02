@@ -92,3 +92,4 @@ Post-hoc comparison following the ANCOVA on post-test AT scores in the quasi-exp
 - [The BOPPPS advantage in knowledge and skills remained statistically significant after ANCOVA adjustment for baseline scores](ancova-adjusted-boppps-effects.md) — related
 - [Critique scores did not differ significantly between the blended AI-integrated curriculum group and the traditional lecture group](critique-score-no-significant-difference-blended-ai-curriculum.md) — related
 - [ANCOVA indicated the first-year effects on experimental design skills arose from a combination of factors, mainly the intervention, school ranking and prior knowledge](ancova-eds-factors-intervention-ranking-prior-knowledge.md) — related
+- [Science learning integrated with Islamic values has a significant effect on seventh-grade MTs students' learning results, with a corrected mean score 15.196% higher than conventional learning](islamic-values-integration-improves-science-learning-results.md) — related

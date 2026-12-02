@@ -45,6 +45,7 @@ The article recommends that researchers planning randomized trials first seek th
 ## Related Strategies
 
 - [Use the 1-year lag school-level science pretest as the covariate when planning science CRTs](use-school-level-science-pretest-covariate-strategy.md)
+- [Use country- and outcome-specific design parameters to plan group-randomized trials with school-level assignment](use-design-parameters-plan-group-randomized-trials.md)
 
 ## Examples
 -

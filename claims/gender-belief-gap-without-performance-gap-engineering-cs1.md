@@ -70,3 +70,4 @@ The same gender analysis found female students reported higher perceived difficu
 - [Female students rated their perceived competence higher than male students while external ratings did not differ](female-fyms-higher-perceived-competence.md) — reports the opposite
 - [Students with prior programming experience report higher self-efficacy, lower perceived difficulty, and higher exam scores than students without](prior-programming-experience-beliefs-and-performance-engineering-cs1.md) — related
 - [Self-efficacy is positively associated with exam performance among engineering students in a flipped CS1 course](self-efficacy-positive-exam-performance-engineering-cs1.md) — related
+- [Males in the program scored higher than females on being well-mannered, friendly and tidy](gender-difference-well-mannered-factor.md) — related

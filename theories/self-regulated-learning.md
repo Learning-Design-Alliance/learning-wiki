@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 325 claims (156 for, 154 mixed, 15 against) · 241 studies (72 associational, 70 causal, 32 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 57 of 241 report an effect size · 307 claims rest on one study
+> **Evidence** · 326 claims (157 for, 154 mixed, 15 against) · 242 studies (72 associational, 71 causal, 32 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 58 of 242 report an effect size · 308 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -373,6 +373,7 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Self-assessment alone may not significantly impact academic performance; effects depend on integration into a broader formative framework](../claims/sa-alone-insufficient-for-performance.md) [~W] — attached 2026-12-02 from Zheng B et al. (2024), which proposed "Self-assessment as a cyclical component of self-regulated learning spanning forethought, performance, and reflection phases".
 - [No reviewed educational chatbot provided SRL support across all four Winne and Hadwin phases; most supported only the strategy enactment phase](../claims/chatbots-no-comprehensive-four-phase-srl-support.md) [~W] — attached 2026-12-02 from Rui Guan et al. (2024), which proposed "Winne and Hadwin's SRL model as the review's organizing framework (four phases, five COPES facets)".
 - [Reviewed chatbots supported the cognitive SRL facets (conditions, operations, products) in all studies, with 16 supporting evaluations and 14 supporting standards](../claims/chatbots-srl-facet-coverage-cognitive-heavy.md) [~W] — attached 2026-12-02 from Rui Guan et al. (2024), which proposed "Winne and Hadwin's SRL model as the review's organizing framework (four phases, five COPES facets)".
+- [Participation in a self-regulated learning course (either format) produced significantly higher self-efficacy for self-regulated learning gains than no course among Brazilian preservice teachers](../claims/srl-course-raises-self-efficacy-preservice-teachers.md) [+W] — attached 2026-12-02 from Ganda DR et al. (2018), which proposed "Zimmerman's cyclical three-phase model of self-regulated learning as the intervention's theoretical framework".
 
 ## The evidence by question
 

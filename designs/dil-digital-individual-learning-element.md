@@ -42,7 +42,8 @@ DIL (Digital Individual Learning for body-and-mind) is an individual preschool t
 - [Semla Dil Preschool Intervention Null Effects](../claims/semla-dil-preschool-intervention-null-effects.md) [-M]
 
 ## Related Designs
-- 
+
+- [Game-based preschool math curriculum exercising intuitive number and geometry skills](game-based-preschool-math-curriculum-india.md)
 
 ## Examples
 -

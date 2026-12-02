@@ -59,6 +59,7 @@ Because knowledge and skills declined significantly within about two years of co
 - [Incorporate the two-minute bag and mask training into existing neonatal resuscitation training programs, with frequent repetition](incorporate-two-minute-mask-training-into-nrp-programs.md)
 - [Use retention data to design frequent, shorter refresher courses for high-stakes, low-frequency clinical skills](retention-informed-refresher-courses-strategy.md)
 - [Regular reminder tags after the intervention to sustain positive behaviour change in pain management](reminder-tags-sustain-pain-management-behaviour.md)
+- [Train nearly all eligible personnel and provide at least yearly refresher training to sustain behavior change](train-near-all-personnel-yearly-refreshers.md)
 
 ## Examples
 -

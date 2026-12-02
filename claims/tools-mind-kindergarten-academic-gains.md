@@ -69,3 +69,4 @@ Treatment-by-poverty interaction in the cluster RCT: vocabulary effect specific 
 - [Tools of the Mind speeds children's reaction time on an executive function interference composite, with no overall accuracy effect but larger reaction-time and accuracy effects in high-poverty schools](tools-mind-faster-ef-reaction-time.md) — related
 - [Tools of the Mind alters stress response physiology in high-poverty schools: higher cortisol and lower salivary alpha amylase during assessment](tools-mind-stress-physiology-high-poverty.md) — related
 - [Executive function at 48 months positively predicts mathematics ability at prekindergarten, with effects persisting after cognitive covariate controls](executive-function-predicts-math-persisting-covariates.md) — related
+- [Previous research on the Tools preschool curriculum shows limited, mixed evidence, with positive effects tending to occur in low SES samples](prior-tools-preschool-research-mixed-evidence.md) — related

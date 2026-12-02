@@ -47,3 +47,4 @@ The review reports, citing Mustafa et al., that "about 53% of mHealth apps were 
 ## Related Claims
 - [Low-cost group incentive schemes motivated young drivers to use a safe driving app, but the effect may have been temporary](group-incentives-safe-driving-app-uptake.md) — related
 - [Gamified driving interventions may reduce unsafe driving by reducing boredom, but visual cues can increase cognitive workload and slow reaction times](gamification-reduces-boredom-visual-cues-workload.md) — related
+- [When an app level became too challenging, kindergarten children abandoned the app or used trial and error to advance, with weaker children doing so more often](overly-challenging-apps-trigger-abandonment-or-trial-and-error.md) — related

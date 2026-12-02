@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 728 claims (394 show a difference, 193 mixed, 141 no difference) · 512 studies (294 associational, 132 causal, 28 review, 21 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 71 of 512 report an effect size · 719 claims rest on one study
+> **Evidence** · 729 claims (394 show a difference, 194 mixed, 141 no difference) · 513 studies (294 associational, 133 causal, 28 review, 21 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 71 of 513 report an effect size · 720 claims rest on one study
 
 ## How to read this page
 
@@ -860,6 +860,7 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [Students of different genders, SES, and achievement levels perceive or receive different amounts and types of teacher feedback](../claims/feedback-perception-gender-ses-differences.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Task goal significantly moderates sex differences in navigation: recall and pointing tasks show larger male advantages than distance, learning, and verbal-instruction tasks](../claims/task-goal-moderates-navigation-sex-differences.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Timing condition significantly moderates sex differences: timed tasks show larger male advantages than untimed tasks, but in verbal-instruction tasks timed conditions produced a female advantage](../claims/timing-moderates-navigation-sex-differences.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [EOtC boys spent more daily minutes in MVPA, VPA and MPA than comparison boys, while girls showed no between-group differences](../claims/eotc-boys-more-mvpa-girls-no-difference.md) [~W] — an instructional effect differs by group
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]
