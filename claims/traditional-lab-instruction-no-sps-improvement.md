@@ -51,3 +51,4 @@ Paired samples t-test within the control group (N=29) taught with the TLEI appro
 - [The control group taught with the traditional approach also improved significantly on scientific process skills from pretest to post-test](control-group-spst-also-improved.md) — reports the opposite
 - [Science process skills scores rose significantly from pre-test to post-test among students taught with GIBLEI, in one uncontrolled pre-post study](giblei-within-group-sps-gain-wilcoxon.md) — related
 - [About 79% of students judged traditional learning more effective than e-learning for developing practical, clinical and laboratory skills](traditional-learning-preferred-for-practical-skills-79-percent.md) — related
+- [Replacing one week of a physical biology lab with an accurate computer simulation raises posttest scores by about 1.59 SD over a control lab in undergraduate enzyme-kinetics instruction](simulation-week-raises-biology-lab-posttest-1-59-sd.md) — related

@@ -79,3 +79,4 @@ A repeated-measures ANOVA on the GBS likelihood subscale (two items on a 4-point
 - [A 1-hour framework workshop improves faculty confidence in writing narrative evaluations, sustained at 3 months](framework-workshop-improves-faculty-confidence-sustained.md) — a narrower finding that bears on this claim
 - [The proportion of participants achieving the pass mark increased from 18.2% pretraining to 58.7% posttraining](malnutrition-elearning-pass-mark-increase.md) — related
 - [Student ratings of self-efficacy, attitudes, and behaviors show a significant preference for the blended learning model](bl-significant-preference-self-efficacy-attitudes-behavior.md) — related
+- [Correct responses rose from pre-test to post-test in Study 1 after Behavioral Skills Training, a statistically significant change in one group with no comparison group](bst-increases-correct-responses-school-failure-pre-post.md) — related

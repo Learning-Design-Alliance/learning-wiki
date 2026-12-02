@@ -50,3 +50,4 @@ Secondary outcome of the randomised controlled trial: single-leg standing balanc
 - [Task-specific balance training (FMT) produces greater improvement in somatosensory ratio than no training in children with DCD at 3 and 6 months, without significant within-group change](fmt-improves-somatosensory-ratio-dcd.md) — related
 - [FMT produces no change in MABC total impairment score in children with DCD over 6 months](fmt-no-mabc-tis-change-dcd.md) — related
 - [Balance training improves dynamic balance performance but not functional balance or postural sway](balance-training-improves-dynamic-balance-only.md) — related
+- [Adapted Taekwondo training does not improve static standing balance, EHC reaction time, or finger-pointing accuracy in children with DCD](adapted-tkd-no-balance-reaction-time-accuracy-gains.md) — related

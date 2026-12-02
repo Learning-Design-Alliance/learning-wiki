@@ -52,3 +52,4 @@ Descriptive corrected-mean comparison from Table 4 for the traditional learning 
 - [Under SSCS+MS, low academic students' creative thinking improvement exceeded high academic students' (descriptive corrected means)](sscs-ms-low-academic-exceeds-high-corrected-means.md) — reports the opposite
 - [SSCS+MS learning improves low academic students' creative thinking ability 36.18% more than high academic students](sscs-ms-creative-thinking-low-academic-36-percent.md) — related
 - [Under conventional learning, pre-service teachers at all ability levels obtain the lowest critical thinking scores, with upper and middle groups statistically equal](conventional-learning-lowest-critical-thinking-scores.md) — related
+- [High academic ability students show higher critical thinking skills than low academic ability students](academic-ability-critical-thinking-gap.md) — related

@@ -110,3 +110,4 @@ Meta-analysis of 13 randomized controlled trials with 2030 students pooling tota
 - [Objective outcome assessment is associated with larger blended learning effect sizes than subjective assessment](objective-assessment-larger-effects.md) — related
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the health-records-management module](blended-beats-elearning-knowledge-records-module.md) — related
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the hypertension-management module among rural Chinese primary health care workers](blended-beats-elearning-knowledge-hypertension-module.md) — a narrower finding that bears on this claim
+- [Hybrid-PjBL produces significantly higher learning outcomes than lecture-based instruction in an environmental knowledge course for preservice teachers](hybrid-pjbl-higher-learning-outcomes.md) — related

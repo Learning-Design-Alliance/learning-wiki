@@ -74,3 +74,4 @@ Descriptive comparison of mean pretest and posttest MCTA scores between the ILSC
 - A debate model in yellow book learning can increase students' critical thinking skills relative to conventional learning models — related
 - [DSI alone improves critical thinking skills more than conventional instruction](dsi-beats-conventional-critical-thinking.md) — related
 - [Learning model significantly affects junior high students' critical thinking skills, with DSI combined with mind map producing the highest scores](dsi-mind-map-highest-critical-thinking.md) — related
+- [RICOSRE produces higher critical thinking skills than conventional learning in eleventh-grade biology](ricosre-beats-conventional-critical-thinking.md) — related

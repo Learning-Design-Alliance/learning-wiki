@@ -58,3 +58,4 @@ Frequency analysis of the first questionnaire completed by 36 of the 41 informan
 - [Managers report training gaps in didactic knowledge, IT competencies, and audiovisual systems](manager-reported-training-gaps.md) — related
 - [Students rated video and audio transmission quality, connection stability, case comprehensibility and interaction options consistently good to very good](e-visite-technical-quality-ratings.md) — related
 - [Students valued replayable video explanations in online PBL for repeatedly reviewing material and benchmarking assignments](replayable-video-explanations-valued.md) — related
+- [Students rate instructor-generated videos as more valuable preclass assignments than other reading or textbook reading](videos-rated-more-valuable-than-reading-preclass.md) — related

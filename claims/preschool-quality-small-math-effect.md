@@ -48,3 +48,4 @@ Meta-analytic average across the four studies' residualized-change models predic
 - [Preschool center quality was not reliably related to externalizing problem behaviors, as a main effect or in interactions](preschool-quality-problem-behaviors-null.md) — related
 - [Higher observed preschool center quality is associated with a small but statistically significant advantage in children's language skills at kindergarten entry](preschool-quality-small-language-effect.md) — related
 - [Preschool center quality was not reliably related to social skills, though two small interactions emerged (maternal education and entry cognitive skills)](preschool-quality-social-skills-null-with-interactions.md) — related
+- [Arrangements made in learning centers provide important contributions to the development of preschool children's language, literacy and mathematics skills](learning-center-arrangements-support-language-literacy-math-skills.md) — related

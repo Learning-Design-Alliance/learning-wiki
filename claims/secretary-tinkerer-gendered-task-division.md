@@ -67,3 +67,4 @@ Reflexive ethnographic observations of twelve lab sections (more than 100 hours)
 - [No difference in discourse engagement level observed between female and male students in mixed-gender lab groups](no-gender-engagement-difference-mixed-groups.md) — related
 - [Comfort levels differ significantly by gender: male students report highest comfort with equipment handling, female students with note-taking/calculations/data visualization](gendered-comfort-physics-lab-tasks.md) — related
 - [Task preference differs significantly by gender: male students prefer equipment setup and data collection, female students prefer note-taking/calculations and report writing](gendered-task-preference-physics-labs.md) — related
+- [Adult gender creates reversed participation opportunities by child gender: girls partner with men while boys are relegated to observing, and this reverses with women](gendered-participation-opportunities-boys-girls.md) — related

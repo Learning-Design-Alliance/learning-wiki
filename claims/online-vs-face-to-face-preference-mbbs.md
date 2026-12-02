@@ -47,3 +47,4 @@ In the 40-participant interview study, students reported emotional fatigue, bore
 ## Related Claims
 - [Only a minority of students prefer online teaching for clinical courses, and the primary drawback cited is the lack of a classroom atmosphere](online-teaching-willingness-shortcomings-neurosurgery.md) — related
 - [Most surveyed US K-12 teachers reported knowledge, comfort, and confidence for online teaching during early COVID-19, but only 19% preferred online teaching to classroom teaching](k12-teachers-covid-self-efficacy-online-teaching.md) — related
+- [Interviewed students rated micro-lectures highly but online exercises poorly, and most preferred traditional face-to-face teaching](mbfl-interviews-lectures-vs-exercises.md) — related

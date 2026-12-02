@@ -52,3 +52,4 @@ Whole-brain fMRI analysis of 104 children (55 girls) aged 3–10 during natural 
 - [Math ability predicts neural maturity in the same brain regions for boys and girls, with no gender-by-ability interaction](math-ability-predicts-neural-maturity-no-gender-interaction.md) — related
 - [In one small right posterior parietal region, girls showed greater neural variance than boys at equal mean activation](girls-greater-variance-right-posterior-parietal.md) — related
 - [Whole-brain neural similarity between children is the same for same-gender and different-gender pairs](child-child-neural-similarity-same-different-gender.md) — related
+- [No significant differences were found in parents' and educators' interactive behavior with boys versus girls](no-significant-differences-by-child-gender.md) — related

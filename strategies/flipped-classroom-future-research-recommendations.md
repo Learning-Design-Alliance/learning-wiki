@@ -45,6 +45,7 @@ In their limitations and recommendations section, the authors propose concrete n
 - [Rigorously compare PBL with traditional methods before broad PGME implementation, using larger samples, controls, and follow-up](compare-pbl-traditional-methods-before-pgme-implementation.md)
 - [Plan multi-institutional evaluation and extend the curriculum with more simulations, collaborative activities and conceptual diagnostics](quantum-curriculum-future-development-strategy.md)
 - [Future work: replicate with larger populations and assess retention time of knowledge gained under the two preparation methods](virtual-lab-replication-and-retention-future-work.md)
+- [Future flipped-classroom research should diversify samples, extend outcomes, include female students, and lengthen the study period](jdaitawi-2019-future-flipped-research-recommendations.md)
 
 ## Examples
 -

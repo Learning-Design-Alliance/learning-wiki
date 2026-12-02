@@ -53,3 +53,4 @@ Objective performance metrics in the 80-radiographer study: supervisor evaluatio
 - [Figure 2 boxplots show VR-trained students with higher median preparedness, though the article reports both lower and similar variability](figure2-preparedness-distribution.md) — related
 - Virtual and traditionally taught nursing groups showed no significant difference in practical skills measured by OSCE — related
 - [Meta-analytic evidence cited by the review finds simulation-trained medical students outperformed traditionally trained peers in technical and non-technical skills assessments](meta-analysis-sbt-outperforms-traditional-training.md) — related
+- [No statistically significant difference between virtual and traditional education on OSCE radiographic reporting scores](virtual-education-osce-reporting-no-significant-difference.md) — related

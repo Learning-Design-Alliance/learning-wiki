@@ -52,6 +52,7 @@ The review concludes there is some evidence to recommend mental practice — men
 - [Use brief instructor-guided relaxation and visualization imagery sessions immediately before practicing decomposed surgical skill steps](guided-imagery-before-decomposed-step-practice.md)
 - [Use mental practice as a low-resource adjunct for maintaining procedural competency when clinical opportunities are scarce](mental-practice-low-resource-competency-maintenance.md)
 - [Use subvocal imagery and ideomotoric training, with novices rehearsing systematically and experts focusing on difficult steps](subvocal-ideomotoric-imagery-strategies.md)
+- [Mental imagery and mental chronometry drills to probe and develop spatial memory of a race track](visualization-mental-chronometry-track-memory-drills.md)
 
 ## Examples
 -

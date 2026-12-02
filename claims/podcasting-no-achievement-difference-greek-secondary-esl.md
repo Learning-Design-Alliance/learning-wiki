@@ -1,0 +1,53 @@
+---
+type: claim
+title: No statistically significant difference between the experimental and control groups in final assessment scores after the podcasting intervention
+description: No statistically significant difference between the experimental and control groups in final assessment scores after the podcasting intervention
+id: podcasting-no-achievement-difference-greek-secondary-esl
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-02
+evidence_strength: moderate
+newest_evidence: 2018
+sources:
+  - id: nikolou-2018
+    resource: "https://doi.org/10.5539/ies.v11n11p109"
+    title: "Nikolou, S., & Darra, M. (2018). The Use and Development of Podcasting as a Technological Tool in Secondary Education in Greece: A Case Study. International Education Studies, 11(11). https://doi.org/10.5539/ies.v11n11p109"
+    author: "Nikolou, S., & Darra, M."
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# No statistically significant difference between the experimental and control groups in final assessment scores after the podcasting intervention
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` The experimental group did not have statistically significant better results than the control group on the final assessment. [→ Nikolou 2018](#nikolou-2018)
+
+## Evidence
+
+### Nikolou 2018
+
+Nikolou, S., & Darra, M. (2018). The Use and Development of Podcasting as a Technological Tool in Secondary Education in Greece: A Case Study. International Education Studies, 11(11). https://doi.org/10.5539/ies.v11n11p109
+
+`q2 · i?` · `causal · r1`
+
+Independent-samples t-test comparing final written assessment scores of the experimental group (15 students) and control group (13 students) after the five-week intervention. The article reports that "the studen ts of the experimental group did not have statistically significant better results than the ones of the control group".
+
+> "According to the results of the current study, the studen ts of the experimental group did not have statistically significant better results than the ones of the control group."
+
+## Discussion
+
+
+## Related Claims
+- [Podcasting produced a statistically significant motivation difference between experimental and control group students in Greek secondary ESL classes](podcasting-motivation-eg-cg-significant-greek-secondary-esl.md) — related
+- [No significant difference in recall between video podcast and live lecture holds across topics, genders and prior academic performance subgroups](recall-equivalence-robust-across-subgroups.md) — related
+- [The zero class hour group and the traditionally taught group made statistically similar listening gains after two months](zero-class-hour-equivalent-to-traditional-listening-gains.md) — related
+- [The podcast group significantly outperformed the control group on the listening comprehension post-test](podcast-group-outperformed-control-listening-posttest.md) — reports the opposite
+- [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](podcast-listening-comprehension-gain-saudi-efl.md) — reports the opposite
+- [When final assessment grades were adjusted by learning style, visual and auditory types differed significantly between the groups while kinesthetic types did not](learning-style-adjusted-scores-visual-auditory-significant-kinesthetic-not.md) — related

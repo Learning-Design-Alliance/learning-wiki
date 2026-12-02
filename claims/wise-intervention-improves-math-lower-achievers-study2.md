@@ -49,3 +49,4 @@ Randomized field experiment (N = 209 fifth and sixth graders) comparing a 25-min
 - [An expanded 50-minute intervention raised fourth-quarter GPA for sixth graders, driven by lower-achievers](expanded-intervention-raises-fourth-quarter-gpa-study4.md) — related
 - [Khan Academy use as supplemental mathematics instruction produced no statistically significant difference in post-assessment scores compared to a combined control group](khan-academy-no-significant-difference-vs-control.md) — related
 - [Brief online growth-mindset interventions produce modest academic gains concentrated among students at risk of underperformance](online-growth-mindset-intervention-modest-effects.md) — related
+- [Intervention effectiveness was modulated by initial mathematics competency level (group-by-level interaction)](idr-effectiveness-modulated-by-initial-competency-interaction.md) — related

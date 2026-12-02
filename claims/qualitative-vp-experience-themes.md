@@ -76,3 +76,4 @@ Qualitative inductive content analysis of participants' open-ended responses in 
 - [Students valued the balance, clarity, specificity, and immediacy of AI feedback, but reported mixed emotions, context-recognition failures, and technical problems](student-perceptions-of-ai-feedback-mixed.md) — related
 - [Qualitative feedback indicates students prioritized competence itself over any specific teaching style in AI roles](students-prioritize-competence-over-style.md) — related
 - [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
+- [Students reported mostly positive experiences with video-based assignments, but technical issues posed a barrier to embracing this approach](vba-positive-experience-technical-barriers.md) — related

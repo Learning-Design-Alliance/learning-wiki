@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 181 claims (116 for, 60 mixed, 5 against) · 135 studies (60 associational, 40 causal, 22 review, 6 design, 4 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q3` · 34 of 135 report an effect size · 179 claims rest on one study
+> **Evidence** · 182 claims (117 for, 60 mixed, 5 against) · 136 studies (60 associational, 40 causal, 23 review, 6 design, 4 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q3` · 34 of 136 report an effect size · 180 claims rest on one study
 
 ## Description
 Self-efficacy is "people's beliefs in their ability to perform a course of action required to achieve a specific task" ([Bandura, 1977](https://doi.org/10.1037/0033-295x.84.2.191)). The theory's central claim is specificity: self-efficacy is not a general trait like self-confidence or self-concept, and it is not the same as documented ability. A learner's self-efficacy for "correctly subtracting fractions" is a distinct belief from their self-efficacy for "writing a persuasive essay," even though both might contribute to a broader (and much less predictive) sense of being "good at school" ([Seifert & Sutton, 2018](https://edtechbooks.org/lidtfoundations/motivation_theories_on_learning)). Because self-efficacy beliefs are self-constructed rather than measured, they can diverge from true capability in either direction; the most functional level is at or slightly above actual capacity (Bandura, 1997).
@@ -229,6 +229,7 @@ High self-efficacy for a task produces three effects, each with an upside and a 
 - [Writing self-efficacy improves from pre- to post-course in first-year nursing students taking a discipline-specific scholarly writing course, but remains stable during a time-control period](../claims/wse-improves-pre-post-discipline-specific-writing-course.md) [+W] — attached 2026-12-02 from Mitchell KM et al. (2017), which proposed "Writing self-efficacy as a context-dependent belief that influences writing performance, anxiety and help-seeking".
 - [Writing self-efficacy is negatively correlated with both state and trait anxiety, but anxiety does not change over a discipline-specific writing course](../claims/wse-negatively-correlated-anxiety-stable.md) [~W] — attached 2026-12-02 from Mitchell KM et al. (2017), which proposed "Writing self-efficacy as a context-dependent belief that influences writing performance, anxiety and help-seeking".
 - [Writing self-efficacy correlates with paper and final grades only when measured proximal to performance (T3), not at earlier time points](../claims/wse-grades-correlate-only-proximal-t3.md) [~W] — attached 2026-12-02 from Mitchell KM et al. (2017), which proposed "Writing self-efficacy as a context-dependent belief that influences writing performance, anxiety and help-seeking"; tests this page's relationship.
+- [Academic self-efficacy correlates with academic performance in online learning settings in four of six reviewed studies](../claims/ase-correlates-online-performance-four-of-six.md) [+W] — attached 2026-12-02 from Yokoyama S (2019), which proposed "Bandura's self-efficacy concept as belief in one's ability to succeed in a specific situation".
 
 ## The evidence by question
 

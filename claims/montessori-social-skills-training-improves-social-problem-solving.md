@@ -53,3 +53,5 @@ Same quasi-experimental study of 53 kindergarten children; the article reports a
 - [Experimental-group post-test and six-week follow-up scores on both tests showed no significant difference six weeks after the program ended](montessori-social-skills-gains-maintained-six-weeks.md) — related
 - [Both experimental and control groups improved significantly on social problem-solving over the school period](both-groups-improved-social-problem-solving.md) — related
 - [The TMPT Program improves 5-6-year-old children's social problem-solving skills relative to a control group](tmpt-program-improves-preschool-social-problem-solving.md) — related
+- [After 18 sessions, the Incredible Years Child Training Program produced significant differences in behavioral problems and social problem-solving scores between participating and non-participating children](iy-child-program-improves-behavior-and-problem-solving.md) — related
+- [Social problem-solving gains from the IY program were maintained at permanence measurement, while behavioral problem differences were not reported as significant at follow-up](iy-social-problem-solving-gains-permanence.md) — related

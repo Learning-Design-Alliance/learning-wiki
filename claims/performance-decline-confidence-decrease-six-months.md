@@ -55,3 +55,4 @@ A Wilcoxon signed-rank test on 127 participants' averaged OSCE ratings found per
 - [The skills that decline over the 3–4 months follow-up are predominantly Crew Resources Management (CRM) skills](declining-skills-are-mostly-crm-skills.md) — related
 - [About a third of therapists implemented BeST in practice within six months, with no difference by training method](best-implementation-one-third-no-mode-difference.md) — related
 - [The control group's knowledge decreased significantly over the study period while its confidence in symptom management increased significantly](control-group-knowledge-decrease.md) — related
+- [Theoretical and OSCE scores declined at the 2-month follow-up in both instruction groups, with no significant time-by-instruction-type interaction](scores-declined-2-months-no-time-type-interaction.md) — related

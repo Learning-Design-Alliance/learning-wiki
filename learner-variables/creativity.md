@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 195 claims (148 show a difference, 33 mixed, 14 no difference) · 104 studies (41 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 24 of 104 report an effect size · 193 claims rest on one study
+> **Evidence** · 196 claims (149 show a difference, 33 mixed, 14 no difference) · 105 studies (42 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 24 of 105 report an effect size · 194 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -234,6 +234,7 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [EFL teachers value PBL for fostering critical thinking and creativity but face assessment design and implementation challenges](../claims/efl-teachers-pbl-assessment-challenges.md) [+M] — measured as an outcome of the instruction studied
 - [Habitual physical activity is positively associated with creative ideation performance in cross-sectional studies](../claims/habitual-physical-activity-associated-creative-ideation.md) [+M] — measured as an outcome of the instruction studied
 - [Creative thinking and in-game creative performance were positively and very strongly correlated at pre-test, with the correlation decreasing by post-test](../claims/creative-thinking-game-creativity-correlation.md) [~M] — learners who differ on it differ in outcomes
+- [Hybrid-PjBL produces significantly higher creative thinking skills than conventional instruction in preservice teacher education](../claims/hybrid-pjbl-higher-creative-thinking.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

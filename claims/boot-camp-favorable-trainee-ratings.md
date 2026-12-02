@@ -58,3 +58,4 @@ Post-course evaluation of the boot camp in which students rated training effects
 - [Pediatric residents rated the three-session NICU boot camp highly useful, with 86.95% combined very/extremely useful responses for the overall program](nicu-boot-camp-high-usefulness-ratings.md) — a narrower finding that bears on this claim
 - [Simulation-group trainees rated some elements of the traditional training higher than control trainees, though differences tended to be low in magnitude](simulation-group-rated-traditional-training-higher.md) — related
 - [A single teaching session on digital professionalism for radiology residents was positively evaluated, with 77% of participants finding the format suitable](digital-professionalism-session-radiology-residents-77-percent-suitable.md) — related
+- [More than 80% of participants gave positive responses to all assessed components of MSSITP](mssitp-high-teacher-approval-components.md) — related

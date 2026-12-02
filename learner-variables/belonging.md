@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 203 claims (140 show a difference, 45 mixed, 18 no difference) · 144 studies (34 associational, 31 review, 25 qualitative, 23 causal, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 12 of 144 report an effect size · 198 claims rest on one study
+> **Evidence** · 207 claims (143 show a difference, 46 mixed, 18 no difference) · 147 studies (34 associational, 31 review, 26 causal, 25 qualitative, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 12 of 147 report an effect size · 202 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].
@@ -244,6 +244,10 @@ Whether a learner expects to be treated as a full participant here — and how m
 - [Competence- and relatedness-supportive behaviors explain incremental variance in basic need satisfaction beyond autonomy support](../claims/competence-relatedness-support-incremental-over-autonomy.md) [+M] — measured as an outcome of the instruction studied
 - [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](../claims/need-supports-relate-to-need-satisfaction-and-frustration.md) [+M] — measured as an outcome of the instruction studied
 - [Greater belonging is consistently associated with more positive psychosocial outcomes](../claims/belonging-associated-positive-psychosocial-outcomes.md) [+M] — learners who differ on it differ in outcomes
+- [Flipped classroom instruction produces higher post-test social connectedness scores than traditional lecturing among Saudi preparatory-year university students](../claims/flipped-classroom-raises-social-connectedness-preparatory-2019.md) [+W] — measured as an outcome of the instruction studied
+- [School connectedness mediated the intervention effect on dropout; no mediation was found for the other wellbeing factors](../claims/school-connectedness-mediated-dropout-effect.md) [+M] — learners who differ on it differ in outcomes
+- [The belonging intervention improves end-of-year school trust, social belonging, identification with school, and lowers evaluation anxiety](../claims/belonging-reappraisal-improves-wellbeing-attitudes.md) [+M] — measured as an outcome of the instruction studied
+- [The intervention improved school connectedness and valuing the profession at 10 weeks, but not student support or teacher relatedness](../claims/intervention-improved-connectedness-valuing-profession-only.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]

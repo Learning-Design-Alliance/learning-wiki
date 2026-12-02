@@ -72,3 +72,5 @@ Case study data: a biology student described retaining little across 20-minute v
 - [Free comments from participants indicated the 1-hour practice session was perceived as too short for hands-on practice and that face-to-face training was valued during the pandemic](postcourse-comments-course-too-short-face-to-face-valued.md) — related
 - [Engineering students reported high rates of focus, engagement, motivation and private-space challenges during Spring 2020 online instruction](student-online-learning-challenges-prevalence.md) — related
 - [Segmentation breaks tasks into serial steps that each stay within processing capacity](segmentation-serial-steps-within-capacity.md) — related
+- [Interviewed students rated micro-lectures highly but online exercises poorly, and most preferred traditional face-to-face teaching](mbfl-interviews-lectures-vs-exercises.md) — related
+- [Nearly all students appreciate instructor-generated videos, mainly because they perceive improved understanding](students-appreciate-instructor-generated-videos.md) — related

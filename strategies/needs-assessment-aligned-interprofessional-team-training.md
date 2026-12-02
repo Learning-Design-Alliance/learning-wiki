@@ -49,6 +49,7 @@ The article recommends that educational designs for team trainings be aligned to
 ## Related Strategies
 
 - [Target on-site support outreach by provider role: clinicians need OSS to apply classroom training, while supporting providers need OSS to contribute to emergency team care](oss-targeting-by-provider-role-strategy.md)
+- [Keep communication skills training flexible and responsive to each physician's evolving learning goals and prior skills](flexible-training-individual-learning-goals.md)
 
 ## Examples
 -

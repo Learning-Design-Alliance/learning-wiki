@@ -55,3 +55,4 @@ Quasi-experiment with 40 experimental and 40 control students; Mann-Whitney U po
 - [Across all three inquiry levels, the experimental group's critical and creative thinking gains exceeded the control group's gains](three-level-inquiry-worksheets-overall-effectiveness.md) — a broader claim this one bears on
 - [The integrated approach produced significantly greater critical thinking skill improvement than the conventional method at both universities](integrated-approach-critical-thinking-improvement.md) — related
 - [A special-issue study used a quasi-experimental approach to compare the effects of worksheet scaffolds on student learning and academic achievement in PBL](worksheet-scaffold-quasi-experimental-study.md) — related
+- [MSSITP produced significantly greater gains in elementary teachers' inquiry skills than conventional SITP](mssitp-outperformed-conventional-sitp-inquiry-skills.md) — related

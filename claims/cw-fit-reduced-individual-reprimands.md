@@ -66,3 +66,4 @@ The group reprimand model found "no significant effects for group or gender"; th
 ## Related Claims
 - [CW-FIT significantly decreases teacher reprimands](cw-fit-decreases-reprimands.md) — related
 - [CW-FIT substantially increases teacher praise statements but shows no statistically significant effect on some reprimand measures](cw-fit-increases-teacher-praise-not-reprimands.md) — related
+- [CW-FIT significantly reduced teacher reprimands, with small overall effects that varied by site](cw-fit-reduced-teacher-reprimands.md) — a broader claim this one bears on

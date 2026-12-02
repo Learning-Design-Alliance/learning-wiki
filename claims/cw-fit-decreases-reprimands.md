@@ -55,3 +55,4 @@ GLMM analysis of reprimand frequencies in the randomized trial. Treatment teache
 - [Faculty disciplinary intervention in student-student interactions differs starkly across the three departments: active reprimanding in Study 1, severe lack in Study 2, and unawareness with only temporary effects in Study 3](disciplinary-domain-faculty-intervention-differences.md) — related
 - [Teachers in CW-FIT classes significantly increased praise to individuals and groups while comparison teachers did not change](cw-fit-increased-teacher-praise.md) — related
 - [CW-FIT teachers reduced individual reprimands more than comparison teachers, with no group effect for group reprimands](cw-fit-reduced-individual-reprimands.md) — related
+- [CW-FIT significantly reduced teacher reprimands, with small overall effects that varied by site](cw-fit-reduced-teacher-reprimands.md) — possibly the same claim (merge candidate)

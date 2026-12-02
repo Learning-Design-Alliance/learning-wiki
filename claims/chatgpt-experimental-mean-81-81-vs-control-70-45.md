@@ -62,3 +62,4 @@ Descriptive comparison of final-test means from the results section, with 31 res
 - [Block cohort exam scores were higher than traditional cohort scores (69.49 vs. 65.32 on a hundred-mark system)](block-cohort-higher-exam-scores.md) — related
 - [Students whose TA used ChatGPT with structured prompts scored 16.50 points higher on average than students in traditional TA-only instruction](ta-chatgpt-hybrid-16-point-score-gain.md) — related
 - [Students in the experimental classes scored significantly higher on the final history content exam than the control class](embedding-evaluation-skills-higher-history-exam.md) — related
+- [Seventh-grade social studies students using an interactive e-book achieved significantly higher post-test knowledge scores than students using printed textbooks](interactive-ebook-higher-posttest-social-studies.md) — related

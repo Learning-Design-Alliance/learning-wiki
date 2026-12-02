@@ -66,3 +66,4 @@ Disruptions for the same students fell from a 19.2 baseline to 9.7 during CW-FIT
 ## Related Claims
 - [Students unresponsive to class-wide CW-FIT improved further with the tier 2 self-management enhancement](cw-fit-tier2-self-management-gains.md) — related
 - [CW-FIT group contingency intervention significantly increases class-wide on-task behavior in elementary classrooms](cw-fit-increases-class-wide-on-task-behavior.md) — a broader claim this one bears on
+- [Tier 2 self-management and help cards added only slight additional improvement beyond class-wide CW-FIT](cw-fit-tier2-small-additional-gains.md) — related

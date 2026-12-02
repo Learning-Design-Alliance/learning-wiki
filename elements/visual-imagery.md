@@ -106,6 +106,7 @@ Imagery-based encoding improves recall and comprehension because information sto
 - [Have learners draw their own mental images of idioms to build durable recall](../strategies/draw-mental-images-of-idioms-strategy.md)
 - [Use a short visual-imagery strategy instruction to strengthen diagnostic recollection-based cues before paired-associate learning](../strategies/short-imagery-instruction-monitoring.md)
 - [Use scale-visualization imagery to convey astronomical magnitudes](../strategies/logarithmic-universe-imagery-strategy.md)
+- [Mental imagery and mental chronometry drills to probe and develop spatial memory of a race track](../strategies/visualization-mental-chronometry-track-memory-drills.md)
 
 ## Key Sources
 - Paivio, A. (1971). *Imagery and verbal processes*. Holt, Rinehart and Winston.

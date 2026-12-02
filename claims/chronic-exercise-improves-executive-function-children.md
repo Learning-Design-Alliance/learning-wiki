@@ -87,3 +87,4 @@ Meta-analysis of chronic exercise studies on cognitive flexibility, showing "a s
 - [Acute exercise significantly improves inhibitory control in children and adolescents with a small effect size (SMD = −0.25)](acute-exercise-improves-inhibitory-control-children.md) — related
 - [Acute exercise produces an overall small positive effect on cognition, with executive functions benefiting most and effects lasting up to two hours post-exercise](acute-exercise-small-positive-executive-cognition-effect.md) — related
 - [In-classroom physical activity breaks show no significant effects on children's executive function and attention outcomes](icpab-no-effect-cognition.md) — related
+- [LEAPS produced small significant improvements in children's working memory (Cohen's d = 0.1) and inhibitory control (Cohen's d = 0.2)](leaps-executive-function-small-effects.md) — a narrower finding that bears on this claim

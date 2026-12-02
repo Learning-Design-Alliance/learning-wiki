@@ -48,3 +48,4 @@ SEM analysis of the 1,012-student survey found both indirect paths significant: 
 ## Related Claims
 - [Negative life events had no direct effect on adolescent dropout tendency in a cross-sectional SEM analysis](no-direct-effect-negative-life-events-dropout.md) — related
 - [Distinct behavioral problems uniquely mediate the link between ACEs and high school dropout](distinct-behavioral-problems-uniquely-mediate-aces-dropout.md) — related
+- [School connectedness mediated the intervention effect on dropout; no mediation was found for the other wellbeing factors](school-connectedness-mediated-dropout-effect.md) — related

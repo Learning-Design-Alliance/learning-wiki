@@ -50,3 +50,4 @@ In the Mplus pre–post pilot analysis, the I Control Goal Setting Questionnaire
 ## Related Claims
 - [HF-HRV moderates the link between math anxiety and in-the-moment anxiety, but self-report emotion regulation measures do not](hf-hrv-moderates-state-anxiety-link.md) — related
 - [The intervention improves focus-related mindsets, self-efficacy, and (in Study 1) emotion regulation](focus-coach-mindset-self-efficacy-emotion-regulation-gains.md) — related
+- [Emotion regulation interventions increase lower-income students' reappraisal of test anxiety as enhancing rather than debilitating](emotion-regulation-increases-lower-income-anxiety-reappraisal.md) — related

@@ -53,3 +53,4 @@ Cluster randomized controlled trial rated Meets WWC Group Design Standards Witho
 - [CW-FIT group contingency intervention significantly increases class-wide on-task behavior in elementary classrooms](cw-fit-increases-class-wide-on-task-behavior.md) — related
 - [CW-FIT significantly increases teacher praise and attention to appropriate behaviors](cw-fit-increases-teacher-praise.md) — related
 - [CW-FIT significantly reduced disruptive behavior of students at risk for EBD compared with comparison classes](cw-fit-reduced-disruptive-behavior-at-risk-students.md) — related
+- [CW-FIT significantly reduced disruptive behavior of high-risk students relative to comparison classrooms (d = .58)](cw-fit-reduced-disruptive-behavior.md) — related

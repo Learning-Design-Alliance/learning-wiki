@@ -54,3 +54,4 @@ GLMM analysis of teacher praise/points frequencies in the randomized trial. CW-F
 - [CW-FIT has positive effects on student behavior, with strong WWC evidence across six studies in kindergarten through grade 10](cw-fit-positive-effects-student-behavior.md) — related
 - [CW-FIT significantly decreases teacher reprimands](cw-fit-decreases-reprimands.md) — related
 - [Teachers in CW-FIT classes significantly increased praise to individuals and groups while comparison teachers did not change](cw-fit-increased-teacher-praise.md) — related
+- [CW-FIT significantly increased teacher praise to target students (total praise d = 1.71; individual praise d = .249)](cw-fit-multisite-replication-teacher-praise.md) — related

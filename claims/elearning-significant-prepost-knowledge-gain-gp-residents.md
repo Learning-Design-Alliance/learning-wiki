@@ -48,3 +48,5 @@ Randomized quantitative comparison in a mixed-methods study: 12 GP residents in 
 - [Post-knowledge test scores did not differ significantly between the E-learning group and the traditional teaching group](no-significant-posttest-difference-elearning-vs-traditional.md) — related
 - [GP residents valued the E-learning programme's uniform format and constant availability as a starting point for learning](elearning-uniform-format-starting-point-residents.md) — related
 - [Clinical knowledge scores improved significantly (mean increase 6.7 points, Cohen's d = 0.76) after the VP training program](vp-training-improves-clinical-knowledge.md) — related
+- [Adding a smartphone dermatology e-learning program to conventional teaching significantly improves post-test dermatological knowledge in fourth-year clinical clerkship students](e-learning-dermatology-posttest-gain.md) — related
+- [Students' main incentive for using the program was unfamiliarity with and limited instruction in dermatology, plus its perceived relevance for careers and assessments](ed-incentive-unfamiliarity-dermatology.md) — related

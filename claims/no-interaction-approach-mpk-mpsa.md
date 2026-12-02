@@ -62,3 +62,5 @@ Two-way ANOVA on enhancement of MPSA by MPK category (Table 3): interaction F = 
 - [There is an interaction between learning (SMM vs PK) and school rank in enhancing mathematical reasoning ability, with high-rank schools benefiting most from SMM](learning-school-rank-interaction-kpm.md) — related
 - [Prior knowledge predicts problem-solving ability](prior-knowledge-predicts-problem-solving.md) — related
 - [Mathematics learning strategy positively predicts mathematics achievement (β = .186)](learning-strategy-positive-predictor-math-achievement.md) — related
+- [Learning model significantly influences students' science process skills in Animal Physiology lectures](learning-model-influences-science-process-skills.md) — related
+- [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — related

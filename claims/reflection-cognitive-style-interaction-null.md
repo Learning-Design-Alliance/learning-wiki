@@ -50,3 +50,4 @@ The two-way ANOVA in the completely randomized factorial 2x2 design tested the i
 - Teaching model and cognitive style interact significantly in their effect on science achievement — related
 - Vocabulary instruction type and cognitive style interacted in ESP reading comprehension, with FI students highest overall — related
 - [No pre-treatment differences in biofuels content knowledge existed between adaptive and innovative students before the treatment](pretest-equivalence-adaptive-innovative-groups.md) — related
+- [Teaching model and cognitive style interacted in their effect on science learning achievement](teaching-model-cognitive-style-interaction-science-achievement.md) — related

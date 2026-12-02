@@ -50,3 +50,4 @@ Null finding from the same randomized experiment, stated in the Discussion; the 
 - [Post-learning essays show no significant difference in text complexity or structural measures between LLM and search conditions](no-essay-text-difference-llm-search.md) — related
 - [Intervention students used more correctly spelled forms of instructed words in extended writing, with no difference in general vocabulary or writing fluency](morphological-instruction-extended-writing-transfer-limited.md) — related
 - [Collaborative and individual writing tasks showed similar patterns of intervention effects on text quality](collaborative-and-individual-tasks-similar-effects.md) — related
+- [Planning-strategy instruction did not increase text length relative to control](no-text-length-effect-first-grade.md) — reports the opposite

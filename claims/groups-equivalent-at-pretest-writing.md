@@ -76,3 +76,5 @@ Independent-samples t-test on pre-test essay scores of both groups (N = 25 each)
 - [Blogging and pen-and-paper groups show no significant difference in posttest overall essay writing performance](blogging-pen-paper-no-posttest-overall-difference.md) — related
 - [Both blogging and pen-and-paper groups improve significantly from pretest to posttest in overall writing performance and all five domains](both-groups-pre-post-writing-gains.md) — related
 - [Offline Task 2 essays scored higher than online Task 1 essays in descriptive means, with no statistical test reported](hots-task2-offline-mean-higher-than-task1.md) — related
+- [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
+- [Experimental and control groups did not differ significantly at pretest, but the experimental group scored 1.08 points (out of 10) higher at posttest](kahoot-posttest-1-point-higher.md) — related

@@ -56,3 +56,4 @@ Quasi-experimental pretest-posttest nonequivalent control group study of 107 pre
 - The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [Experimental group scored higher than control group on post-test critical thinking at .05 significance](experimental-higher-critical-thinking-posttest.md) — related
 - [Post-test critical thinking scores significantly higher than pre-test after model instruction](pretest-posttest-critical-thinking-gain.md) — related
+- [Among the four model-by-ability groups, open inquiry with high academic ability scored highest and conventional with low ability lowest](open-inquiry-high-group-highest-metacognitive.md) — related

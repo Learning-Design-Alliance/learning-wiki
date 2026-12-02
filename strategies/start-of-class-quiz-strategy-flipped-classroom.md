@@ -62,6 +62,7 @@ The article recommends that instructors use short quizzes at the beginning of fa
 - [Diagnose computation fluency with brief calculator-free quizzes, then provide practice or a math-for-physical-sciences course before the topic is needed](diagnose-remediate-math-automaticity-strategy.md)
 - [Combine autograded frequent quizzes with few gradetools-graded open-ended assignments when teaching staff is limited](combine-autograded-quizzes-with-few-open-ended-assignments.md)
 - [Use accountability strategies such as mandatory video commenting or quizzes to ensure students do the out-of-class flipped work](accountability-strategies-for-flipped-video-watching.md)
+- [Recommendations for flipped classroom implementation: preparation responsibility, out-of-class materials, and further testing](flipped-classroom-implementation-recommendations-ceylaner.md)
 
 ## Examples
 -

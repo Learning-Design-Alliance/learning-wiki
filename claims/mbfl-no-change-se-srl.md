@@ -1,0 +1,52 @@
+---
+type: claim
+title: "A six-week MOOC-based flipped learning course produced no significant change in students' self-efficacy or self-regulated learning"
+description: "A six-week MOOC-based flipped learning course produced no significant change in students' self-efficacy or self-regulated learning"
+id: mbfl-no-change-se-srl
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-02
+evidence_strength: moderate
+newest_evidence: 2019
+sources:
+  - id: wang-2019
+    resource: "https://doi.org/10.1186/s41239-019-0163-0"
+    title: "Wang, K., & Zhu, C. (2019). MOOC-based flipped learning in higher education: students' participation, experience and learning performance. International Journal of Educational Technology in Higher Education (2019) 16:33. https://doi.org/10.1186/s41239-019-0163-0"
+    author: "Wang, K., & Zhu, C."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# A six-week MOOC-based flipped learning course produced no significant change in students' self-efficacy or self-regulated learning
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q3`
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Paired-samples t-tests found no significant pre-post difference on either the SE or SRL scale in the flipped-learning group. [→ Wang 2019](#wang-2019)
+
+## Evidence
+
+### Wang 2019
+
+Wang, K., & Zhu, C. (2019). MOOC-based flipped learning in higher education: students' participation, experience and learning performance. International Journal of Educational Technology in Higher Education (2019) 16:33. https://doi.org/10.1186/s41239-019-0163-0
+
+`q3 · i?` · `causal · r1`
+
+Paired-samples t-test comparing pre-test and post-test questionnaire scores of the flipped group on six SE items and seven SRL items (five-point Likert scales). The study found "no significant difference before and after the test" (t = 0.80, p > .05); no effect size was printed, so equivalence was not tested.
+
+> "The results showed no significant difference before and after the test for both the SE and SRL scales ( t = 0.80, p > .05). Therefore, students' SE and SRL were not significantly different before and after flipped learning."
+
+## Discussion
+
+
+## Related Claims
+- [Flipped and traditional groups showed no significant pre-test differences in self-regulated learning or social connectedness before the intervention](flipped-vs-traditional-pretest-equivalence-2019.md) — related
+- [Self-efficacy and knowledge rose from pre-test to post-test within the full sample, with the knowledge change significant and self-efficacy change also significant overall](full-sample-pre-post-increases-haematology.md) — related
+- [In a 10-week haematology course, the flipped learning group showed a significantly greater increase in self-efficacy than the traditional lecture group](flipped-learning-self-efficacy-increase-haematology.md) — related
+- [Personalized SRL email interventions increased post-course self-regulation scores relative to control in a MOOC, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — related
+- [Students in a MOOC-based flipped classroom achieved significantly higher post-test scores than students in a traditional classroom in an undergraduate inorganic chemistry course](mbfl-higher-posttest-than-traditional-classroom.md) — related

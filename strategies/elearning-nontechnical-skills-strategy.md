@@ -44,6 +44,7 @@ The article recommends learners enhance teamwork, leadership and clinical decisi
 
 - [Incorporate structured non-technical skills training and structured debriefing sessions within simulation-based education](structured-nts-training-debriefing-recommendation.md)
 - [Make target behaviours and change mechanisms explicit in simulation debriefing design](explicit-target-behaviours-debrief-design.md)
+- [Design serious-game interventions through a structured, theory-based development process](serious-game-design-process-strategy.md)
 
 ## Examples
 -

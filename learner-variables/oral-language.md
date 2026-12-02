@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 200 claims (127 show a difference, 38 mixed, 35 no difference) · 138 studies (58 causal, 31 associational, 23 review, 22 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 40 of 138 report an effect size · 197 claims rest on one study
+> **Evidence** · 202 claims (129 show a difference, 38 mixed, 35 no difference) · 140 studies (60 causal, 31 associational, 23 review, 22 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 40 of 140 report an effect size · 199 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -280,6 +280,8 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [The Adapted Dialogic Reading Program promoted language and early literacy skills of Turkish kindergarteners from low socio-economic backgrounds in treatment conditions including home-based intervention](../claims/adr-effective-language-early-literacy-low-ses-kindergarteners.md) [+M] — measured as an outcome of the instruction studied
 - [The increased-input group significantly outperformed the standard-instruction group on receptive vocabulary at post-test](../claims/between-group-posttest-vocabulary-difference.md) [+W] — measured as an outcome of the instruction studied
 - [The effect of Tools of the Mind did not vary with children's initial language skills](../claims/tools-effect-not-moderated-by-initial-language.md) [-W] — an instructional effect differs with it
+- [Arrangements made in learning centers provide important contributions to the development of preschool children's language, literacy and mathematics skills](../claims/learning-center-arrangements-support-language-literacy-math-skills.md) [+M] — measured as an outcome of the instruction studied
+- [SSEL indirectly improved kindergarten readiness via gains in EF and pre-literacy/language skills](../claims/ssel-indirect-effect-ef-preliteracy.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

@@ -64,3 +64,4 @@ Paired t-tests of providers' standardised HBB OSCE B simulation scores at 4 and 
 - [Among birth attendants, OSCE B resuscitation skill pass rates rose from 81% before to 99% after a half-day refresher training, in one group with no comparison group](hbb-refresher-training-restores-skills.md) — related
 - [Resuscitation skills decline more than knowledge in the months after initial HBB training](hbb-skills-decline-more-than-knowledge.md) — related
 - [First attempt success improves at follow-up but not immediately after simulation training, suggesting continued practice is needed](delayed-first-attempt-success-improvement.md) — reports the opposite
+- [Theoretical and OSCE scores declined at the 2-month follow-up in both instruction groups, with no significant time-by-instruction-type interaction](scores-declined-2-months-no-time-type-interaction.md) — related

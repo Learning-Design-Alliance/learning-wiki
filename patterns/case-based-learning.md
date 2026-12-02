@@ -37,7 +37,7 @@ sources:
 # Case-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 102 claims (59 for, 41 mixed, 2 against) · 78 studies (42 causal, 15 quant-synthesis, 10 review, 5 design, 3 associational, 2 qualitative, 1 theoretical), `q1`–`q4` · 23 of 78 report an effect size · 96 claims rest on one study
+> **Evidence** · 104 claims (60 for, 42 mixed, 2 against) · 79 studies (43 causal, 15 quant-synthesis, 10 review, 5 design, 3 associational, 2 qualitative, 1 theoretical), `q1`–`q4` · 23 of 79 report an effect size · 98 claims rest on one study
 
 ## Description and scope
 
@@ -170,6 +170,8 @@ Claims this page cited before it was rewritten as a conditional model. Both clai
 - [For complex problem-solving, eBook learning produced significantly smaller knowledge gains than both eCase learning and case-based classroom teaching, which performed comparably](../claims/ebook-inferior-for-complex-problem-solving.md) [+W] — attached 2026-11-10 from Bjarne Skjødt Worm (2013), which proposed "Match the learning method to content complexity: case-based formats (eCases or classroom) for complex problem-solving, any method for simple recall"; tests this page's relationship.
 - [Participants reported the case study format and small-group interaction were effective and engaging for learning RAI concepts](../claims/case-study-format-engagement-effectiveness.md) [+W] — attached 2026-11-20 from Julia Stoyanovich et al. (2025), which proposed "Stakeholder-first RAI workshop pattern: moderated case-study breakouts with dual-sentiment handouts and co-created stakeholder matrices".
 - [Experimental batches trained with COPT outperformed the control batch on post-block clinically oriented essay exams.](../claims/copt-experimental-outperformed-control.md) [+W] — attached 2026-12-01 from Abraham R et al. (2008), which proposed "Clinically Oriented Physiology Teaching: cases plus critical thinking questions as an adjunct to didactic physiology lectures."; tests this page's relationship.
+- [GPs' COPD management knowledge scores were significantly higher at 12 months than at baseline in the case method and traditional lecture CME arms, in within-arm pre-test–post-test comparisons](../claims/copd-cme-small-gains-both-methods.md) [+W] — attached 2026-12-02 from Sandelowsky Hanna et al. (2018), which proposed "Challenge single-method short CME sessions as a standalone strategy for improving GPs' management of COPD and other complex chronic diseases characterised by multimorbidity"; tests this page's relationship.
+- [No statistically significant difference between case method and traditional lecture CME in improving GPs' COPD knowledge, and no significant change in the no-CME reference group](../claims/no-difference-case-method-vs-lectures-copd.md) [~W] — attached 2026-12-02 from Sandelowsky Hanna et al. (2018), which proposed "Challenge single-method short CME sessions as a standalone strategy for improving GPs' management of COPD and other complex chronic diseases characterised by multimorbidity"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

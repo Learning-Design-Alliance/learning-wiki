@@ -87,3 +87,5 @@ Controlled intervention study in inner-city kindergarten classrooms with 84 trea
 - [Phonological training improved initial sound identification in both experimental groups while the traditionally taught control group showed no improvement](phonological-training-improves-initial-sound-identification.md) — related
 - [Phonological-based instruction yields a moderate median effect size (Hedge's g = 0.62) on phonemic awareness in primary-school EFL students](pa-instruction-moderate-phonemic-awareness-efl.md) — related
 - [Teacher-led instruction significantly outperformed self-directed use of a phonics application using integrated picture cues in first-year letter-sound learning](tli-outperformed-integrated-cue-phonics-app.md) — related
+- [PASSI significantly improved kindergarteners' invented spelling of words relative to a regular-curriculum control group](passi-improves-invented-spelling-words.md) — a narrower finding that bears on this claim
+- [PASSI produced large significant gains in kindergarteners' knowledge of letters](passi-improves-knowledge-of-letters.md) — related

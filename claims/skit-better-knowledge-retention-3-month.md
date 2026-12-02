@@ -51,3 +51,4 @@ Unannounced 3-month follow-up testing with the same theoretical and OSCE model; 
 - [SKIT improves triage accuracy but not significantly the reasonableness of emergency management plans](skit-triage-accuracy-management-plan-decision-making.md) — related
 - [The course's pedagogical impact was lagged: full superiority across assessment modalities emerged only at 16 months, which the authors interpret via script encapsulation theory](lagged-pedagogical-impact-script-encapsulation.md) — related
 - [Individual-level knowledge change follows a consistent pattern across students in both groups: large gain then smaller decline](individual-level-change-consistent-across-students.md) — related
+- [Theoretical and OSCE scores declined at the 2-month follow-up in both instruction groups, with no significant time-by-instruction-type interaction](scores-declined-2-months-no-time-type-interaction.md) — related

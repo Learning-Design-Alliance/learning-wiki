@@ -47,3 +47,4 @@ Attitudes measured with a five-choice Likert questionnaire (reliability 0.99) in
 ## Related Claims
 - [The experimental group showed significantly more positive attitudes towards learning English than the control group on the post-test attitude scale](e-mind-maps-attitude-posttest-advantage.md) — related
 - [Vocational students taught with JiTT through web technologies showed significantly higher writing ability than conventionally taught students at the .01 level](jitt-web-writing-ability-significant.md) — related
+- [The project-based learning group’s post-test attitudes towards English were significantly higher than the control group’s](pbl-post-test-attitude-exceeds-control.md) — related

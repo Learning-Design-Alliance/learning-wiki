@@ -49,3 +49,4 @@ Meta-analytic combination of parallel residualized-change regressions from the N
 - [Preschool center quality shows a small but statistically significant meta-analytic association with mathematics outcomes at kindergarten entry](preschool-quality-small-math-effect.md) — related
 - [Preschool center quality effects on language favored children of highly educated mothers, supporting accumulated advantages rather than compensatory effects](quality-maternal-education-language-interaction.md) — a narrower finding that bears on this claim
 - [Currently available preschool quality measures may inadequately capture the instructional practices that foster school readiness skills](quality-measures-miss-instructional-practices.md) — related
+- [Arrangements made in learning centers provide important contributions to the development of preschool children's language, literacy and mathematics skills](learning-center-arrangements-support-language-literacy-math-skills.md) — related

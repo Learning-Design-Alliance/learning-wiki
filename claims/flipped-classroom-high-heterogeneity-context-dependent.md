@@ -60,3 +60,4 @@ Synthesis-wide finding from the review's discussion: heterogeneity exceeded I² 
 - Effect sizes across FCM studies are heterogeneous, with a Q statistic of 354.326 exceeding the critical value — related
 - [Effects of flipped language classrooms are heterogeneous across studies, with substantial between-study variability](flipped-language-classroom-effect-heterogeneity.md) — related
 - [Published meta-analyses of flipped learning report highly variable overall effects averaging 0.69 (range 0.19–2.29)](flipped-learning-meta-analyses-variable-effects.md) — related
+- [Evidence on flipped-classroom effects in medical education is mixed, with several studies showing no difference in test scores or satisfaction](flipped-classroom-medical-education-mixed-evidence.md) — related

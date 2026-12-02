@@ -64,3 +64,4 @@ Meta-analysis using random effects model (RevMan 5.2) of eight CCTDI datasets fr
 - [PBL activities improve EFL learners' critical thinking skills compared with traditional teaching methods, according to studies the review narrates](pbl-enhances-cts-versus-traditional-teaching-song-2024.md) — related
 - [PBL significantly improves nursing students' critical thinking compared with traditional lectures, with a small pooled effect size (ES=0.29).](pbl-improves-nursing-critical-thinking-small-effect.md) — related
 - [PBL shows no statistically significant effect on nursing students' problem solving compared with traditional lectures (ES=0.39, p=.11).](pbl-no-significant-effect-problem-solving.md) — related
+- [Teaching philosophy for children increased critical thinking disposition scores among female first-grade junior high students](p4c-increased-critical-thinking-khash-girls.md) — a narrower finding that bears on this claim

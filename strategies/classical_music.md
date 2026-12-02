@@ -78,6 +78,7 @@ Background music is an environmental manipulation of arousal and mood, not an in
 - [Classroom Routines](classroom-routines-and-procedures.md) — the music works as a routine cue, not standalone
 - [Play background music at a moderate sound pressure level (~70 dB) during novice laparoscopic skills training](moderate-spl-background-music-during-skills-training.md)
 - [Replace time-consuming searching for ambient study aids with AI-generated personalized audio and visuals](ai-generated-personalized-study-aids-strategy.md)
+- [Apply unfamiliar relaxing and arousing classical music during imagery to manipulate athletes' arousal level](unfamiliar-music-during-imagery-arousal-strategy.md)
 
 ## Examples
 - A secondary teacher plays Bach cello suites at low volume during the two-minute entry window, then fades them out as the do-now activity begins — music as a transition cue, not a learning aid

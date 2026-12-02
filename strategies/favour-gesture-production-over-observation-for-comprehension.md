@@ -47,7 +47,8 @@ Because gesture production studies yielded significantly larger average comprehe
 - [Producing gestures shows no significant benefit for adult narrative comprehension](../claims/gesture-production-no-benefit-narrative-comprehension.md) [-W]
 
 ## Related Strategies
-- 
+
+- [When designing or studying gesture-supported instruction, deliberately choose the gesture's function, favouring learner-produced gestures where comprehension is the goal](choose-gesture-function-production-for-comprehension.md)
 
 ## Examples
 -

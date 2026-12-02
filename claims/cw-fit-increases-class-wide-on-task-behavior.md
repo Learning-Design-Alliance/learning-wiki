@@ -75,3 +75,4 @@ GLMM analysis with teacher as unit of analysis and repeated observations modeled
 - [Students receiving the tier 2 help-card enhancement improved on-task behavior and reduced disruptions](cw-fit-help-cards-gains.md) — a narrower finding that bears on this claim
 - [CW-FIT significantly increased on-task behavior of students at risk for EBD compared with comparison classes](cw-fit-increased-on-task-at-risk-students.md) — related
 - [Students unresponsive to class-wide CW-FIT improved further with the tier 2 self-management enhancement](cw-fit-tier2-self-management-gains.md) — related
+- [Tier 2 self-management and help cards added only slight additional improvement beyond class-wide CW-FIT](cw-fit-tier2-small-additional-gains.md) — a narrower finding that bears on this claim

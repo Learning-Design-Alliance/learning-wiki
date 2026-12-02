@@ -56,3 +56,4 @@ Anonymous Likert-scale attitude survey administered to the treatment group and a
 - [Students' attitudes, willingness to refer the course, and likelihood of taking a similar course were considerably lower in the simulation condition than in flipped or regular classrooms](simulation-condition-lower-attitudes-referral.md) — related
 - [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — related
 - [Female English majors in both flipped courses reported positive attitudes and satisfaction toward the flipped learning model](positive-student-attitudes-toward-flipped-learning.md) — a narrower finding that bears on this claim
+- [Flipped classroom instruction had a medium effect on higher-education students' attitudes towards the English course compared with traditional instruction](flipped-classroom-medium-effect-attitudes-english-course.md) — related

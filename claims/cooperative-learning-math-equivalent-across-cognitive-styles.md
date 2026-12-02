@@ -54,3 +54,4 @@ In the math ANCOVA (Table 1), the COGNITIVE STYLE factor was non-significant (F=
 - [Before intervention, mathematics performance differed by cognitive style, with field independent students scoring highest and field dependent students lowest](math-pretest-field-dependence-gradient.md) — related
 - [Field-dependent and field-independent pupils differed significantly in numeracy performance, with cognitive style accounting for 12% of variation](cognitive-style-field-dependence-numeracy-variation.md) — reports the opposite
 - Significant interaction effect of treatment and style of categorisation on students' attitudes toward mathematics — reports the opposite
+- [Teaching model and cognitive style interacted in their effect on science learning achievement](teaching-model-cognitive-style-interaction-science-achievement.md) — related

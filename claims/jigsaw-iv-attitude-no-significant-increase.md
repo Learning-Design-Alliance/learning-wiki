@@ -51,3 +51,4 @@ Independent samples t-test on attitude gain scores in the same quasi-experiment 
 - [Both groups improved significantly on the achievement test from pre-test to post-test, with the experimental group reaching a much higher post-test mean](jigsaw-iv-within-group-achievement-gains.md) — related
 - [The experimental group showed significantly more positive attitudes towards learning English than the control group on the post-test attitude scale](e-mind-maps-attitude-posttest-advantage.md) — related
 - [The jigsaw group's post-test attitude mean (24.96) exceeded the conventional group's (17.65) in estimated marginal means](jigsaw-higher-post-mean-than-conventional.md) — related
+- [Project-based learning significantly improved grade-10 students’ attitudes towards English classes from pre-test to post-test](pbl-improves-attitude-toward-english-pre-post.md) — related

@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 221 claims (162 show a difference, 35 mixed, 24 no difference) · 155 studies (71 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 7 qualitative), `q1`–`q3` · 32 of 155 report an effect size · 219 claims rest on one study
+> **Evidence** · 227 claims (167 show a difference, 36 mixed, 24 no difference) · 158 studies (74 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 7 qualitative), `q1`–`q3` · 33 of 158 report an effect size · 225 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -279,6 +279,12 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [No significant interaction between learning model and gender on critical thinking skills](../claims/no-model-gender-interaction-critical-thinking.md) [-M] — measured as an outcome of the instruction studied
 - [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](../claims/writing-task-variation-critical-thinking-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Writing quality correlates strongly with conceptual mastery but only weakly with critical thinking skills](../claims/writing-quality-correlates-conceptual-mastery.md) [~M] — learners who differ on it differ in outcomes
+- [Covariance analysis yielded a significant class effect on posttest critical-thinking skill (F = 13.445, p = 0.001)](../claims/stim-hots-ancova-effect-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
+- [High academic ability students show higher critical thinking skills than low academic ability students](../claims/academic-ability-critical-thinking-gap.md) [+M] — measured as an outcome of the instruction studied
+- [Learning model and academic ability interact in their effect on critical thinking skills](../claims/ricosre-academic-ability-interaction.md) [~M] — measured as an outcome of the instruction studied
+- [RICOSRE produces higher critical thinking skills than conventional learning in eleventh-grade biology](../claims/ricosre-beats-conventional-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
+- [Teaching philosophy for children increased critical thinking disposition scores among female first-grade junior high students](../claims/p4c-increased-critical-thinking-khash-girls.md) [+M] — measured as an outcome of the instruction studied
+- [The learning model had a large effect on empowering critical-thinking skills (Cohen's d = 0.876, Hedges's g = 0.866, Glass's = 0.740)](../claims/stim-hots-large-effect-size-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

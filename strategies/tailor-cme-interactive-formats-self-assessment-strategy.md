@@ -56,6 +56,8 @@ Based on the observed subgroup preferences, the authors recommend adapting CME/C
 - [Targeted achalasia education using case-based discussions, guidelines, and CME, with structured curricula across specialties](targeted-achalasia-education-strategy.md)
 - [Tailor feedback resources: full feedback devices for healthcare professionals, simpler tools and instructional design for lay persons](tailor-cpr-feedback-to-trainee-population.md)
 - [Build genetics CPD as a multifaceted, needs-prioritised set of complementary formats: online module, live interactive module, and an on-demand supportive website](multifaceted-oncogenetics-cpd-module-set-strategy.md)
+- [Keep communication skills training flexible and responsive to each physician's evolving learning goals and prior skills](flexible-training-individual-learning-goals.md)
+- [Include oral health care topics in physicians' CME programs and medical curricula to promote oral health](include-ohc-topics-in-cme-and-curricula.md)
 
 ## Examples
 -

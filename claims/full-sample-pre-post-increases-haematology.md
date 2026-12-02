@@ -55,3 +55,4 @@ In the quasi-experiment's full-sample analysis, pre-to-post change scores were t
 - [Self-efficacy for ultrasound procedural performance increased significantly after training among Korean Medicine students (p < .001, d = 1.44)](ultrasound-training-self-efficacy-increase-km.md) — related
 - [Students’ prompt self-efficacy increased significantly after the scaffolded GenAI course (t = 3.729, p < .001)](prompt-self-efficacy-significant-increase.md) — related
 - [A retracted study examined the effectiveness of using a flipped classroom strategy on academic achievement and self-efficacy among education students of Princess Nourah bint Abdulrahman University](retracted-flipped-classroom-achievement-self-efficacy-study.md) — related
+- [A six-week MOOC-based flipped learning course produced no significant change in students' self-efficacy or self-regulated learning](mbfl-no-change-se-srl.md) — related

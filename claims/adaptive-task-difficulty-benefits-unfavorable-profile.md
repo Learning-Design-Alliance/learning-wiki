@@ -53,3 +53,4 @@ Linear mixed model on post-test fractions-on-number-line knowledge (log-transfor
 - [Lower SES predicts assignment to the inattentive unfavorable and attentive unfavorable learner profiles](lower-ses-predicts-unfavorable-profiles.md) — related
 - [SES differs significantly between school tracks, and academic-track attendance relates to better fraction performance](school-track-ses-and-performance.md) — related
 - [Latent profile analysis of nine cognitive and motivational-affective characteristics identifies three learner profiles (inattentive unfavorable, attentive unfavorable, favorable)](three-profiles-cognitive-motivational-lpa.md) — related
+- [High-achieving students benefited from the fractions curriculum regardless of scaffolds, while for low-achieving students scaffolds were decisive](scaffolds-decisive-low-achievers-fractions-ebook.md) — related

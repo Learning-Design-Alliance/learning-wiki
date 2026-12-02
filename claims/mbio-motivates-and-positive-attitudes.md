@@ -63,3 +63,4 @@ Affective sub-theme of the multimedia-group interview analysis: "'motivating tow
 - Intermediate EFL students hold positive attitudes toward e-portfolio use across awareness, work/activity, and pros and cons — related
 - [Introducing an end-of-session Performance Grade has been positively experienced as guiding a larger percentage of students towards a positive working attitude in experimental physics](performance-grade-positive-experience.md) — related
 - [Digital tool use shows predominantly positive effects on student attitudes toward the subject](digital-tools-positive-attitude-effects.md) — a broader claim this one bears on
+- [Students most often cited fun among the flipped classroom's effects on their attitudes towards the English course](attitudes-qualitative-themes-fun-f52.md) — related

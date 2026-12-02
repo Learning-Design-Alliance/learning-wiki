@@ -55,3 +55,4 @@ One-group quasi-experimental pre-post study of 51 EFL tertiary students in the E
 - [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
 - [Blog-integrated writing instruction produced greater writing-score gains than traditional in-class process-oriented instruction in Chinese tertiary EFL classes](blog-integrated-writing-instruction-better-performance.md) — related
 - [Offline Task 2 essays scored higher than online Task 1 essays in descriptive means, with no statistical test reported](hots-task2-offline-mean-higher-than-task1.md) — related
+- [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related

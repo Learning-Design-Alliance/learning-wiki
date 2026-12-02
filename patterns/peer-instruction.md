@@ -20,7 +20,7 @@ grain_size: lesson
 # Peer Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 39 claims (22 for, 17 mixed) · 41 studies (18 causal, 6 theoretical, 5 quant-synthesis, 5 review, 5 associational, 2 qualitative), `q1`–`q4` · 9 of 41 report an effect size · 33 claims rest on one study
+> **Evidence** · 41 claims (24 for, 17 mixed) · 42 studies (19 causal, 6 theoretical, 5 quant-synthesis, 5 review, 5 associational, 2 qualitative), `q1`–`q4` · 10 of 42 report an effect size · 35 claims rest on one study
 
 ## Description and scope
 
@@ -112,6 +112,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Clickers add no significant conceptual-learning or problem-solving benefit over flashcards within Peer Instruction](../claims/clickers-no-added-learning-benefit-over-flashcards.md) [~W] — attached 2026-11-22 from N. Lasry (2004), which proposed "Implement Peer Instruction with low-budget flashcards when clicker costs are prohibitive, because the pedagogy is effective regardless of response modality".
 - [Clicker and flashcard groups did not differ significantly in FCI score at the start or end of the semester](../claims/clicker-flashcard-fci-pre-post-no-difference.md) [~W] — attached 2026-11-22 from N. Lasry (2004), which proposed "Implement Peer Instruction with low-budget flashcards when clicker costs are prohibitive, because the pedagogy is effective regardless of response modality".
 - [Peer discussion substantially increases the number of students answering a ConcepTest correctly when the initial percentage correct is between 35% and 70%, and students rarely change from correct to incorrect (6%)](../claims/pi-discussion-increases-conceptest-correct-answers.md) [+W] — attached 2026-11-23 from Catherine H. Crouch et al. (2001), which proposed "Select ConcepTests of intermediate difficulty so that 35%–70% of students answer correctly before discussion"; tests this page's relationship.
+- [Peer instruction outperforms self-explanation in improving comprehension of physiological concepts in first-year medical students](../claims/pi-outperforms-se-physiology-comprehension.md) [+W] — attached 2026-12-02 from Marjolein Versteeg et al. (2019), which proposed "Use peer instruction rather than individual self-explanation when the goal is conceptual comprehension of physiology"; tests this page's relationship.
+- [Students with initially incorrect answers can turn correct after peer discussion even with an incorrect peer](../claims/incorrect-peer-discussion-still-improves.md) [+W] — attached 2026-12-02 from Marjolein Versteeg et al. (2019), which proposed "Use peer instruction rather than individual self-explanation when the goal is conceptual comprehension of physiology".
 
 ## Illustrative design instance and observation record
 

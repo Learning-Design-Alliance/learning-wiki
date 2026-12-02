@@ -81,3 +81,4 @@ Format main effect on accuracy in the same ANOVA: symbolic numbers were responde
 - [In a math proofreading task, Montessori-schooled children respond faster than traditionally-schooled children despite similar accuracy](montessori-faster-response-math-fmri.md) — related
 - [Lower accuracy and near-identical reaction-time variances in the high group argue against careful reading as the explanation for their slower responses](reading-habit-explanation-rejected.md) — related
 - [Children with developmental dyscalculia show very consistent deficits in symbolic number comparison, most robustly in global response times](dd-symbolic-comparison-deficit-consistent.md) — related
+- [The numerical-task deficit of children with dyscalculia is accounted for by a single global factor, with group differences growing linearly with condition difficulty (Brinley slope 2.04, R2 = 0.99)](dyscalculia-numerical-deficit-single-global-factor.md) — related

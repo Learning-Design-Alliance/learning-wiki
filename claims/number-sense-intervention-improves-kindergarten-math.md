@@ -74,3 +74,5 @@ Delayed post test eight weeks after the intervention ended showed sustained effe
 - [At-risk learners show lower initial levels and delayed growth in early numeracy components, especially counting skills, relative to typically developing peers](at-risk-lower-initial-delayed-growth.md) — related
 - [The number sense intervention produced large average effects on math measures, with 14 of 20 math comparisons favoring it and no comparison favoring controls](number-sense-intervention-large-effects-14-of-20.md) — a broader claim this one bears on
 - [A 2-week iPad mathematical-apps intervention produced small, non-significant differences in kindergarten number-sense scores compared with traditional play-based activities](ipad-apps-small-nonsignificant-numeracy-gains-kindergarten.md) — reports the opposite
+- [CG students did not improve their informal and formal competencies, especially those with low initial mathematical competency levels](control-group-low-competency-no-improvement.md) — related
+- [The intervention produced a large group main effect on informal and formal competencies](idr-group-main-effect-large-variance.md) — related

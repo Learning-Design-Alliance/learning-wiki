@@ -13,7 +13,7 @@ generated:
 # Multimedia Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 61 claims (41 for, 20 mixed) · 56 studies (30 causal, 7 review, 6 quant-synthesis, 6 associational, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 15 of 56 report an effect size · 56 claims rest on one study
+> **Evidence** · 62 claims (42 for, 20 mixed) · 57 studies (31 causal, 7 review, 6 quant-synthesis, 6 associational, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 15 of 57 report an effect size · 57 claims rest on one study
 
 ## Description
 Multimedia learning is the element in which learners engage with coordinated combinations of words, visuals, audio, animation, or interactive media. It is useful when multiple representations clarify structure, process, or relationship more effectively than a single mode alone.
@@ -102,6 +102,7 @@ Multimedia learning is the element in which learners engage with coordinated com
 - [Oral placement therapists viewing unmodified 2D lecture video scored higher on a knowledge test than those viewing modified stereoscopic 3D VR video (92.00% vs 77.80% average)](../claims/vr-video-lower-knowledge-test-than-2d-lecture.md) [~M] — attached 2026-11-20 from Killough (2018), which proposed "Researcher-built stereoscopic 3D VR anatomy video overlaid on a TalkTools lecture, produced with 3D Organon VR, Oculus Rift, and Final Cut Pro X"; tests this page's relationship.
 - [Participant reception of VR-modified video was polarized: 2D viewers reported higher average enjoyment, knowledge gained, and engagement, while exactly half of 3D viewers preferred VR to traditional lecture](../claims/polarized-reception-vr-vs-2d-video.md) [~M] — attached 2026-11-20 from Killough (2018), which proposed "Researcher-built stereoscopic 3D VR anatomy video overlaid on a TalkTools lecture, produced with 3D Organon VR, Oculus Rift, and Final Cut Pro X".
 - [Physics teachers at the surveyed schools rely on static, non-interactive media and have not widely adopted interactive multimedia](../claims/static-media-dominance-teacher-barriers.md) [+W] — attached 2026-11-21 from Serli Ahzari (2025), which proposed "Interactive multimedia fostering critical thinking through four mechanisms: scenario simulations, data visualization, real-time feedback, and collaborative tasks".
+- [Seventh-grade social studies students using an interactive e-book achieved significantly higher post-test knowledge scores than students using printed textbooks](../claims/interactive-ebook-higher-posttest-social-studies.md) [+W] — attached 2026-12-02 from Asrowi et al. (2019), which proposed "Interactive e-book for seventh-grade Indonesian social studies with videos and self-scoring interactive exercises"; tests this page's relationship.
 
 ## The evidence by question
 

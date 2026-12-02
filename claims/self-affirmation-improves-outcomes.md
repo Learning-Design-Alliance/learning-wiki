@@ -129,3 +129,4 @@ Following an earlier successful large-scale replication in the same Midwestern s
 - [Self-affirmation interventions improve academic performance, with GPA gains of 0.24-0.34 points and achievement-gap reductions of 45-50% in positive studies](affirmation-gpa-gains-gap-reductions.md) — possibly the same claim (merge candidate)
 - [Self-affirmation effects persist over time, with cumulative GPA advantages of 0.52 points by Year 9 and higher graduation and college-entry rates up to seven to nine years later](affirmation-long-term-persistence.md) — reports the opposite
 - [Approximately two-thirds of self-affirmation intervention studies show positive or context-dependent effects on adolescent educational outcomes](two-thirds-affirmation-studies-positive-effects.md) — related
+- [The belonging intervention is highly cost-effective and scalable, at approximately $1.35 per student per academic year](belonging-intervention-low-cost-scalable.md) — related

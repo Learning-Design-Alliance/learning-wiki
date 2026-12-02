@@ -52,3 +52,4 @@ Baseline questionnaire analysis across 34 PHCCs found significant between-centre
 - [GPs' use of interprofessional interventions and pulmonary rehabilitation referrals is low, with only 28% receiving full points](low-gp-use-interprofessional-interventions-copd.md) — related
 - [After adjustment for age and years in the profession, female GPs scored significantly higher than male GPs on three of the 13 questions](female-gps-higher-copd-scores-three-questions.md) — related
 - [GPs frequently choose incorrect corticosteroid treatment for COPD, omitting oral steroids in exacerbations and over-selecting ICS in maintenance therapy](gp-incorrect-corticosteroid-choices-copd.md) — related
+- [Non-responders and GPs in socially deprived areas had lower COPD knowledge scores at baseline](non-responders-deprived-areas-lower-copd-scores.md) — a narrower finding that bears on this claim

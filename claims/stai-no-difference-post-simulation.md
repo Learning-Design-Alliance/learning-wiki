@@ -53,3 +53,4 @@ Post-shift 20-item STAI state-anxiety surveys were collected from 81 physicians 
 - [In one pre-post study, STAI-6 anxiety scores fell from pre-test to post-test in the medical sector but did not significantly change in the nursing sector; self-reported readiness to identify and manage neurological emergencies rose from pre-test to post-test in both sectors](sbme-anxiety-reduction-medical-not-nursing-sector.md) — related
 - [No significant difference in pre-course anxiety levels between e-learning and written material groups](no-anxiety-difference-elearning-preparation.md) — related
 - [Mean physics anxiety scores do not change significantly from pre to post in the active-learning course, though individual students shift](no-mean-anxiety-change-pre-post.md) — related
+- [Anxiety-state levels increased significantly in the experimental group — an unexpected, unfavorable result](happy-12-16-anxiety-state-increase.md) — reports the opposite

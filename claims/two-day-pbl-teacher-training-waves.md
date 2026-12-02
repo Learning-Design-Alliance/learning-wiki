@@ -50,3 +50,4 @@ Professional development session facilitated by a SESEMAT regional trainer and t
 - [Students responded most positively to projects that felt authentic and were organized in a clear sequence with manageable milestones](student-engagement-authenticity-clear-sequence.md) — related
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](students-want-curricular-relevance-and-life-skills.md) — related
 - [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — related
+- [Five-day-per-week PBL problem-finding sessions structured around scenarios were the core activity across the experimental units](pbl-session-scenario-structure-element.md) — related

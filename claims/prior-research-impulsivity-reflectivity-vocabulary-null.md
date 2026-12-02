@@ -53,3 +53,4 @@ The article reports, citing Rastegar and Safari (2017), that these personality l
 - [Reflective EFL learners taught with written output-based instruction significantly outperform control-group learners on vocabulary posttests](reflective-written-output-outperforms-control-vocabulary.md) — related
 - [Reflective EFL learners taught with oral output-based instruction significantly outperform control-group learners on vocabulary posttests](reflective-oral-output-outperforms-control-vocabulary.md) — related
 - [Reflectivity does not have a statistically significant effect on reading comprehension of Iranian EFL learners](reflectivity-no-effect-reading-comprehension-iranian-efl.md) — related
+- [Students with reflective cognitive style achieved higher science learning achievement than impulsive students](reflective-style-higher-science-achievement.md) — related

@@ -52,3 +52,4 @@ The review reports, citing Howard and Scott, a study on flexibility in a technol
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
 - [Students value the ability to pause, rewind and replay video podcasts to suit their own pace](podcast-control-pause-replay-valued.md) — related
 - [Synchronous students felt constrained by the lecturer's schedule while asynchronous students appreciated flexibility in managing their own time](time-management-flexibility-theme.md) — related
+- [Nearly all students appreciate instructor-generated videos, mainly because they perceive improved understanding](students-appreciate-instructor-generated-videos.md) — related

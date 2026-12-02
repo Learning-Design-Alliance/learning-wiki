@@ -63,3 +63,4 @@ Covariate results from Model 2 of the hierarchical regression (n = 1,552 belongi
 - [Students' individual background of gender and academic level significantly positively affects both knowledge and experiential dHealth competences](individual-background-dhealth-competences.md) — related
 - [Gender significantly predicts academic performance: boys score higher on cognitive aptitudes, girls higher on emotional aptitudes and GPA at all three timepoints, and gender explains 8.85% of T3 GPA variance](gender-differences-aptitudes-and-gpa.md) — related
 - [At both timepoints boys reported higher well-being but obtained lower grades than girls](gender-gaps-wellbeing-grades.md) — related
+- [A brief belonging reappraisal intervention raises sixth-grade GPAs and reduces failing grades during the middle school transition](belonging-reappraisal-improves-gpa-middle-school.md) — related

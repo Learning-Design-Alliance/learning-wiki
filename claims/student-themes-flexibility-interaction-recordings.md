@@ -60,3 +60,4 @@ Inductive thematic analysis of open-ended responses from all 149 students, coded
 - [In a survey of 110 ASP2024 participants, attendees appreciated the hybrid arrangement but online participants were less satisfied and mostly desired in-person participation](asp2024-hybrid-format-feedback.md) — related
 - [Students evaluated the remote experimental model positively, reporting improved understanding, motivation, and self-directed learning, while noting time cost, resource limitations, and video quality issues](student-evaluation-remote-model-strengths-weaknesses.md) — related
 - [Learners appreciated pace control and topic repetition in a technology-enhanced language learning program](pace-flexibility-appreciated-language-learning-study.md) — related
+- [Students most often cited time management among the flipped classroom's effects on their self-directed learning readiness](sdlr-qualitative-themes-time-management-f41.md) — related

@@ -47,3 +47,4 @@ Parallel model-selection analysis with low-stakes non-exam points as the outcome
 ## Related Claims
 - [Combined expressive writing and arousal reappraisal interventions raised exam points for all students, with no differential benefit for women or highly anxious students](test-anxiety-interventions-raise-exam-points-for-all-students.md) — related
 - [Women score lower than men in high-stakes final exams across advanced undergraduate STEM courses, with mean differences of 2.5 to ~7 points on a 100-point scale](gender-gap-high-stakes-exams-advanced-stem.md) — related
+- [Combining expressive writing with arousal reappraisal yields no additional benefit over either intervention alone](combined-expressive-writing-reappraisal-no-added-benefit.md) — related

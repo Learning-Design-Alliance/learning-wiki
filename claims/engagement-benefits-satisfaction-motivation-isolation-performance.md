@@ -72,3 +72,4 @@ The article asserts as its framing premise that "Student engagement increases st
 - [Game-based learning can increase student engagement and motivation, and cited studies link it to improved learning outcomes](game-based-learning-engagement-motivation-outcomes.md) — a narrower finding that bears on this claim
 - [Human connections with instructors and peers were the factors most tied to student satisfaction and performance in pandemic online courses](human-connection-tied-to-online-satisfaction.md) — a narrower finding that bears on this claim
 - [Learners show higher motivation and engagement when the course is more interactive](interactive-courses-motivation-engagement.md) — a narrower finding that bears on this claim
+- [Web-based courses show 10%-20% higher dropout rates than traditional courses, with isolation and lack of connection cited as hindering factors](web-courses-dropout-isolation-background.md) — related

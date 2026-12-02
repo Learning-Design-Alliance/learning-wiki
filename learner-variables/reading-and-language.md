@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 338 claims (214 show a difference, 61 mixed, 63 no difference) · 240 studies (92 causal, 60 associational, 37 quant-synthesis, 32 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 54 of 240 report an effect size · 327 claims rest on one study
+> **Evidence** · 340 claims (214 show a difference, 62 mixed, 64 no difference) · 241 studies (93 causal, 60 associational, 37 quant-synthesis, 32 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 54 of 241 report an effect size · 329 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -416,6 +416,8 @@ What a learner can read without effort, and whether the language of instruction 
 - [The Adapted Dialogic Reading Program promoted language and early literacy skills of Turkish kindergarteners from low socio-economic backgrounds in treatment conditions including home-based intervention](../claims/adr-effective-language-early-literacy-low-ses-kindergarteners.md) [+M] — measured as an outcome of the instruction studied
 - [The long-term effect of morpheme training on Grade 6 reading comprehension was not mediated through Grade 1 reading comprehension](../claims/no-mediation-through-grade1-comprehension.md) [-M] — learners who differ on it differ in outcomes
 - [Heritage bilinguals assign gender to novel nonce words in accordance with morphophonological cues, with RR bilinguals patterning with monolinguals in opaque conditions](../claims/nonce-word-gender-cue-sensitivity-heritage-russian.md) [~M] — learners who differ on it differ in outcomes
+- [Reading fluency gains from the paired reading program did not last at five-month follow-up](../claims/paired-reading-fluency-gains-not-maintained-follow-up.md) [~M] — measured as an outcome of the instruction studied
+- [The paired reading program produced no effects on general reading ability at post-test or follow-up](../claims/paired-reading-no-effect-general-reading-ability.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

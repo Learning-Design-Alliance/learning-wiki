@@ -43,6 +43,7 @@ From teacher feedback, the article recommends adjusting activity timing and mate
 - [Provide one-to-one guidance, small groups and flexible pacing for low-grade pupils](individual-guidance-small-groups-extra-time.md)
 - [Provide easily accessible resource repositories and assessment tools to reduce teachers' time spent searching for and adapting OpenSciEd materials](accessible-resource-repositories-for-openscied-teachers.md)
 - [Use two-way communication feedback from online meetings to adjust lecture speed, teaching strategy, and course material, as instructors do in classrooms](tele-instruction-feedback-driven-course-adjustment.md)
+- [Plan generous time allocations and solid preparation when enacting the Jigsaw-PBL collaboration](time-planning-jigsaw-pbl-implementation.md)
 
 ## Examples
 -

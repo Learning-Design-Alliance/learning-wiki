@@ -54,3 +54,4 @@ Mixed-design ANOVA in the two-section quasi-experiment (SCALE-UP n = 34; Traditi
 - [Students in both sections believed SCALE-UP infrastructure would enhance their performance even though measured performance did not differ](students-prefer-scale-up-perceptions.md) — related
 - [Self-efficacy increased significantly over the semester in both sections, with no significant difference between cooperative and individual treatments.](self-efficacy-increases-both-sections-no-peer-effect.md) — related
 - [Post-semester self-efficacy, scientist identity, and career commitment rose significantly in both inquiry and pre-inquiry semesters](post-semester-gains-self-efficacy-identity-commitment.md) — related
+- [Students in the Pathways over Time CURE showed large content-knowledge gains (d = 1.85) over the semester.](pathways-over-time-content-knowledge-gain.md) — related

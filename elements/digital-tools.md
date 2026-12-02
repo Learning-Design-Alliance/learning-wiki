@@ -13,7 +13,7 @@ generated:
 # Digital Tools
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 170 claims (95 for, 64 mixed, 11 against) · 143 studies (57 causal, 25 review, 18 design, 16 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 17 of 143 report an effect size · 169 claims rest on one study
+> **Evidence** · 172 claims (97 for, 64 mixed, 11 against) · 144 studies (58 causal, 25 review, 18 design, 16 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 17 of 144 report an effect size · 171 claims rest on one study
 
 ## Description
 Digital tools are the element in which learners use software, platforms, or digital applications to create, collaborate, practice, or receive feedback. They are useful when a tool meaningfully extends what learners can do.
@@ -211,6 +211,8 @@ Digital tools are the element in which learners use software, platforms, or digi
 - [The review reports that smartphone-generated physics data has been validated by comparison with conventional laboratory equipment, confirming reliable and accurate measurements.](../claims/smartipl-data-validated-vs-lab-equipment.md) [+W] — attached 2026-12-01 from Yiping Zhao (2025), which proposed "SmartIPL app ecosystem: Phyphox, Tracker, Physics Toolbox, and related data-acquisition tools".
 - [Fifteen weeks of iPad use improved school readiness total and all domain scores (motor, language, cognitive, affective/social) from pre- to post-measurement in the experimental group of children with hearing impairments](../claims/ipad-use-improved-all-readiness-domains-experimental-group.md) [+W] — attached 2026-12-02 from Maryam Hafez Turkestani (2015), which proposed "iPad with downloaded games from the application store as a 15-week intervention for preschool children with hearing impairments"; tests this page's relationship.
 - [At post-measurement the iPad experimental group outperformed the control group in language, cognitive and affective/social domains and the total score, with no significant between-group difference in motor](../claims/ipad-group-outperformed-control-post-test.md) [~W] — attached 2026-12-02 from Maryam Hafez Turkestani (2015), which proposed "iPad with downloaded games from the application store as a 15-week intervention for preschool children with hearing impairments"; tests this page's relationship.
+- [EFL learners practicing via voice messages on WhatsApp significantly outperformed text-message peers on an oral post-test](../claims/whatsapp-voice-messages-outperform-text-verbal-interaction.md) [+W] — attached 2026-12-02 from Amir Abdalla Minalla (2018), which proposed "WhatsApp voice-message chat group as an out-of-class verbal practice platform".
+- [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](../claims/reduced-anxiety-voice-chat-rooms.md) [+W] — attached 2026-12-02 from Amir Abdalla Minalla (2018), which proposed "WhatsApp voice-message chat group as an out-of-class verbal practice platform".
 
 ## The evidence by question
 - *Does putting instruction on a digital medium change learning by itself, or only through the method, time and teaching it carries?* [Media comparison studies produce uninterpretable "no significant difference" findings.](../claims/media-comparison-studies-produce-uninterpretable-results.md) [+M]

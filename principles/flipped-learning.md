@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 210 claims (129 for, 76 mixed, 5 against) · 137 studies (80 causal, 22 quant-synthesis, 13 review, 12 design, 5 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 39 of 137 report an effect size · 202 claims rest on one study
+> **Evidence** · 213 claims (130 for, 78 mixed, 5 against) · 139 studies (82 causal, 22 quant-synthesis, 13 review, 12 design, 5 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 40 of 139 report an effect size · 205 claims rest on one study
 
 ## Conditional relationship
 
@@ -251,6 +251,9 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Experimental-group students held positive attitudes toward the flipped classroom and agreed it enhanced communication with teacher and classmates](../claims/positive-attitudes-flipped-classroom-efl-communication.md) [+W] — attached 2026-12-02 from Sarah S. Al-Harbi et al. (2016), which proposed "Use the flipped classroom to free class time for communicative grammar practice in EFL secondary courses".
 - [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](../claims/flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) [~W] — attached 2026-12-02 from Sarah S. Al-Harbi et al. (2016), which proposed "Use the flipped classroom to free class time for communicative grammar practice in EFL secondary courses"; tests this page's relationship.
 - [Pre-shift web modules with chief-complaint-themed shifts did not improve multiple-choice exam scores compared with standard learning in the EM clerkship](../claims/flipped-em-clerkship-no-exam-improvement.md) [~M] — attached 2026-12-02 from Heitz C et al. (2015), which proposed "Prior preparation benefits learning only when the prepared information is reinforced by use during the session"; tests this page's relationship.
+- [Students rate instructor-generated videos as more valuable preclass assignments than other reading or textbook reading](../claims/videos-rated-more-valuable-than-reading-preclass.md) [~M] — attached 2026-12-02 from Cooper Katelyn M. et al. (2018), which proposed "Use instructor-only videos for preclass assignments when student acceptance and lower-achiever performance are the goals".
+- [Students in a MOOC-based flipped classroom achieved significantly higher post-test scores than students in a traditional classroom in an undergraduate inorganic chemistry course](../claims/mbfl-higher-posttest-than-traditional-classroom.md) [+W] — attached 2026-12-02 from Wang et al. (2019), which proposed "MOOC-based flipped learning pattern: pre-class micro-lectures and online exercises followed by in-class group discussion and teacher explanation"; tests this page's relationship.
+- [Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week](../claims/mbfl-participation-videos-vs-exercises.md) [~W] — attached 2026-12-02 from Wang et al. (2019), which proposed "MOOC-based flipped learning pattern: pre-class micro-lectures and online exercises followed by in-class group discussion and teacher explanation".
 
 ## Objective and learner-valued goal
 
@@ -376,6 +379,7 @@ An end-of-course exam advantage, delayed retention, self-efficacy, preparation r
 - [Apply Dong et al.'s five flipped-classroom recommendations step-by-step when integrating flipped simulation into PAL simulation courses](../strategies/flipped-simulation-five-recommendations-strategy.md)
 - [In-class flipped classroom model for nursing practice teaching](../designs/in-class-flipped-classroom-model.md)
 - [Seven-step in-class flipped classroom procedure for nursing skills lab courses](../designs/seven-step-in-class-flipped-procedure.md)
+- [Implement flipped learning in physical education sessions to improve academic indicators](../strategies/flipped-pe-session-implementation-strategy.md)
 
 ### Illustrative
 

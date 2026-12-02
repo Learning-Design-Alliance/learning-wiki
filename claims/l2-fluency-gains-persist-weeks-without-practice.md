@@ -113,3 +113,4 @@ Nothing here says where retention falls off.
 - [Post-game engagement in follow-up activities did not affect retention of quiz gains among follow-up respondents.](venomventure-postgame-engagement-null.md) — related
 - [Gains in patient-centered communication competence are retained at 6-week follow-up regardless of teaching method](pcc-gains-retained-six-week-follow-up.md) — related
 - [Students retained over 80% of learned E&M content after ~10 months without instruction, losing 9.7±2.4% (17.3±4.2% relative) between CUE midtests](cue-midtest-knowledge-decay-ten-months.md) — related
+- [Addition fluency gains from strategy training are maintained at 5-month follow-up but children do not continue to develop after the intensive training ends](fluency-gains-maintained-not-extended-follow-up.md) — related

@@ -50,3 +50,4 @@ Systematic review synthesis of affective outcome studies. The review reports tha
 - [Enjoyment fully mediates the relationship between extroversion and attitude toward the activity](enjoyment-full-mediation-extroversion-attitude.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Viewing 360° scenarios through a head-mounted display generated high presence that elicited emotional awareness and engagement perceived as supporting learning](vr-hmd-presence-elicits-emotional-awareness-learning.md) — related
+- [Students perceive instructor-only videos as more useful and more enjoyable than instructor–tutee videos, with small effect sizes](instructor-only-videos-more-useful-enjoyable.md) — related

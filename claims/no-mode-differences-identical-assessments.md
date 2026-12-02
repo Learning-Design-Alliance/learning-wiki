@@ -51,3 +51,4 @@ Follow-up independent samples t-tests on assessment components in the same quasi
 - [Face-to-face and non-face-to-face formats both improve attitudes, but virtual formats show inconsistent outcomes](virtual-dementia-learning-inconsistent-outcomes.md) — related
 - [Web-based and face-to-face delivery of a falls-prevention short course produced comparable learning outcomes in an RCT](web-f2f-comparable-learning-outcomes-rct.md) — related
 - [No significant main effect of participation mode (online vs face-to-face) on microscopic anatomy learning outcomes](no-significant-main-effect-participation-mode-anatomy.md) — related
+- [No statistically significant difference in self-rated confidence or knowledge outcomes across face-to-face, videoconference, online and blended training modes](four-modes-comparable-training-outcomes.md) — related

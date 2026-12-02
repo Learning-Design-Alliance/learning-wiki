@@ -41,6 +41,7 @@ The article's own future-research recommendation is that generalisation requires
 - [Instructors redesigning higher education courses should implement flipped classrooms as an effective pedagogical practice while attending to subject-specific and pre-class-engagement conditions](flipped-classroom-instructional-redesign-strategy.md)
 - [Future research should replicate the model in diverse educational domains and use experimental and intervention methods](tcm-future-research-replication-and-experimental-designs.md)
 - [Extend meta-analytic synthesis of flipped learning to additional outcomes, samples, and regions](flipped-learning-future-meta-analysis-agenda.md)
+- [Future flipped-classroom research should diversify samples, extend outcomes, include female students, and lengthen the study period](jdaitawi-2019-future-flipped-research-recommendations.md)
 
 ## Examples
 -

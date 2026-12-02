@@ -69,3 +69,4 @@ Independent t-test comparing knowledge gain between groups: intervention gain 3.
 - [Within the high-fidelity simulation group, cardiac auscultation knowledge, skill, and overall scores improved significantly from pretest to post-test, while the traditional-instruction control group's gains were not statistically significant](hfs-within-group-gains-control-null.md) — possibly the same claim (merge candidate)
 - [Post-knowledge test scores did not differ significantly between the E-learning group and the traditional teaching group](no-significant-posttest-difference-elearning-vs-traditional.md) — related
 - [Simulation participants also scored higher on the pulmonary physiology section of the block test](sbe-higher-pulmonary-physiology-section-scores.md) — related
+- [Peer instruction outperforms self-explanation in improving comprehension of physiological concepts in first-year medical students](pi-outperforms-se-physiology-comprehension.md) — related

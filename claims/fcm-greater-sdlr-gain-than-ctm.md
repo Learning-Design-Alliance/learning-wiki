@@ -55,3 +55,4 @@ A quasi-experimental study of 64 fourth-year nursing students at two Southeast N
 - [More than 90% of students reported being more motivated to learn and meet learning targets in the flipped classroom](fcm-motivation-learning-targets.md) — related
 - [A flipped classroom approach produces greater pre-to-post gains than traditional teaching in overall self-directed learning readiness, including the active learning subscale](flipped-classroom-self-directed-learning-readiness-gain.md) — a broader claim this one bears on
 - [A flipped classroom approach produces greater improvement than traditional teaching in the self-modification metacognition subscale of nursing students](flipped-classroom-self-modification-metacognition-gain.md) — related
+- [An eight-week flipped classroom procedure increased ninth graders' self-directed learning readiness relative to traditional instruction](flipped-classroom-increased-self-directed-learning-readiness.md) — related

@@ -53,3 +53,4 @@ Paired comparisons from the crossover trial show state anxiety "was higher than 
 - [Exam performance (pass or fail) was comparable across the auricular stimulation, expressive writing, and no-intervention conditions](exam-performance-comparable-three-conditions.md) — related
 - [Salivary alpha-amylase activity decreased from the evening before the exam to exam morning after both auricular stimulation and expressive writing, but not after no intervention](saa-decreased-after-as-and-ew-not-ni.md) — related
 - [Brief expressive writing before an exam can raise test-anxious students' scores, but across the wider literature its effect on test performance is negligible](expressive-writing-improves-exam-performance.md) — related
+- [Thought-related test anxiety decreased for all three groups at the 2-day online follow-up, indicating a systematic effect of time regardless of condition](universal-follow-up-anxiety-drop-all-groups.md) — related

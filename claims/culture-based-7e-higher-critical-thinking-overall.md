@@ -52,3 +52,4 @@ Post-test only control group experiment with 111 eleventh-grade students (57 exp
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [The effect of the 7E learning cycle on achievement differs significantly by subject matter, with the largest average for chemistry and the smallest for science](7e-effect-varies-by-subject-matter.md) — related
 - [Eleventh-grade physics students show critically low critical thinking skills, averaging 27.80% across five indicators](critical-thinking-low-27-80-percent-physics-survey.md) — related
+- [RICOSRE produces higher critical thinking skills than conventional learning in eleventh-grade biology](ricosre-beats-conventional-critical-thinking.md) — related

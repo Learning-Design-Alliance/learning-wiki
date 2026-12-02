@@ -53,3 +53,4 @@ Narrative review of DCCS studies of preschoolers, citing Zelazo and Doebel and Z
 - [Feedback on post-switch sorting improves preschoolers' DCCS performance and transfers to a novel DCCS version](feedback-improves-preschool-dccs.md) — related
 - [Metacognitive reflection training improves young children's DCCS performance, with behavioral and neural changes](reflection-training-improves-dccs.md) — related
 - [Foster children who received the control intervention scored significantly lower on the post-switch task than never-fostered comparison children](foster-control-children-lower-post-switch-than-comparison.md) — related
+- [Three-year-olds in the same Montessori preschool improved significantly on the DCCS cognitive flexibility task, with a robust effect size](montessori-3yo-dccs-improvement.md) — related

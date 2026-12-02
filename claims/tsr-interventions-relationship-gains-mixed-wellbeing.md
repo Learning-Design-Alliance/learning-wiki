@@ -68,3 +68,4 @@ The review's summary of Molina et al. (2022) (30 teachers, 15 middle schools, 15
 - [Conflictual teacher-student relationships are more strongly linked to teacher stress and burnout than relationship closeness](conflict-tsr-stronger-link-stress-burnout.md) — related
 - [Positive teacher-student relationships are associated with each PERMA wellbeing element and overall wellbeing in middle and secondary school teachers](positive-tsr-associated-perma-wellbeing-secondary-teachers.md) — a broader claim this one bears on
 - [Teacher-student relationship measurement in middle/secondary wellbeing research is highly varied and mostly relies on tools formulated for primary school relationships](tsr-measurement-primary-tools-secondary-wellbeing-studies.md) — related
+- [The intervention improved school connectedness and valuing the profession at 10 weeks, but not student support or teacher relatedness](intervention-improved-connectedness-valuing-profession-only.md) — related

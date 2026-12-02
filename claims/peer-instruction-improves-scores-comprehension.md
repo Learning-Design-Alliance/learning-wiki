@@ -47,3 +47,5 @@ A randomized comparison of peer instruction against self-explanation reported in
 ## Related Claims
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — related
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
+- [Both peer instruction and self-explanation significantly improve post-test comprehension scores relative to pre-test](pi-and-se-improve-comprehension-prepost.md) — related
+- [Peer instruction outperforms self-explanation in improving comprehension of physiological concepts in first-year medical students](pi-outperforms-se-physiology-comprehension.md) — possibly the same claim (merge candidate)

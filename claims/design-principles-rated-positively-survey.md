@@ -80,3 +80,4 @@ Same end-of-term survey (176 respondents). The article contrasts the two DP2 sub
 - [Students consider open-ended assignment grading fair but many find open-ended questions hard to answer](open-ended-assignments-fair-but-challenging.md) — related
 - [Students in a large statics lecture rated the individual exercise assignments positively, with perceived usefulness and usability above the scale mean](individual-exercise-assignments-positive-acceptance.md) — related
 - [Students rate the lecture component satisfactorily but with high variability](lecture-ratings-variable-3-7.md) — related
+- [Interviewed students rated micro-lectures highly but online exercises poorly, and most preferred traditional face-to-face teaching](mbfl-interviews-lectures-vs-exercises.md) — reports the opposite

@@ -100,3 +100,5 @@ The editorial reports that Scarborough, Sabatini, Shore, Cutting, Pugh, and Katz
 - [No significant section effect on normalized gain scores, overall or within either treatment group](no-section-effect-meiosis-gains.md) — related
 - [Instructional moderators — tutor assignment, attendance, and school-provided additional intervention — did not significantly affect reading gains in the Tier 3 trial](tier3-instructional-moderators-null.md) — related
 - [Program group students received 48 minutes of additional reading instruction per week relative to the control group, so impacts should be interpreted as relative to other supplemental service receipt.](service-contrast-48-minutes-additional-instruction.md) — related
+- [The paired reading program produced no effects on general reading ability at post-test or follow-up](paired-reading-no-effect-general-reading-ability.md) — related
+- [Math outcomes did not differ significantly between Tools and control classes, though Tools classes tended to be better](tools-rct-math-null-result.md) — related

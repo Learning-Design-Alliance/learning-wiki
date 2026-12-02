@@ -70,3 +70,4 @@ Self-reported preparedness data from the same Snowmass survey, shown in Figure 5
 - [Supervisors and mentors in HEPA report support for preparing students for industry careers and for HEPA-industry partnerships, provided funding comes from a source separate from core research support](supervisors-support-industry-preparation-separate-funding.md) — related
 - [Networking and co-workers were the most important resource HEPA alumni used to obtain industry jobs](networking-most-important-resource-industry-jobs-hepa-alumni.md) — related
 - [Secondments in a cross-sector doctoral network built dual-sector competencies and exposed shared real-time constraints between academia and industry](smarthep-secondment-dual-sector-competencies.md) — related
+- [Postdocs adhering to the academic discourses believe their research skills are not transferable and see no plan B beyond academia.](postdocs-believe-research-skills-not-transferable.md) — related

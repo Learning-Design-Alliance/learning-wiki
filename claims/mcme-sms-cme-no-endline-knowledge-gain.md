@@ -53,3 +53,4 @@ Primary endpoint comparison in the three-arm randomized controlled trial, analyz
 - [Performance on daily SMS quizzes is the strongest predictor of endline medical knowledge scores among HIV clinicians in an mCME intervention](sms-quiz-performance-predicts-endline-knowledge.md) — related
 - [Intervention participants reported high satisfaction with the mCME intervention and judged the SMS content highly relevant to their clinical work](mcme-sms-intervention-high-acceptability.md) — related
 - [Accessing online CME courses and independent study behaviors show positive but statistically non-significant associations with endline test scores](cme-courses-independent-behaviors-not-significant.md) — related
+- [Text-based continuing medical education does not reduce undertriage compared with passive control](text-based-cme-no-undertriage-reduction.md) — related

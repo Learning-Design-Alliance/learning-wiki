@@ -61,3 +61,4 @@ In the same randomized ANOVA design, the within-subjects test-time factor showed
 - [Knowledge scores decline significantly between an immediate quiz and an eight-week quiz after both eModule and Wikipedia-like learning activities](significant-knowledge-decline-after-both-cal-activities.md) — a narrower finding that bears on this claim
 - [Real-world practice yields higher instrument-identification accuracy than tablet-based simulation or text-based study, with all conditions declining after one week](real-world-practice-beats-tablet-text-accuracy.md) — related
 - [Comprehension of the same instructional material does not differ between audiobook and e-text modes, but declines after two weeks](audiobook-etext-equivalent-comprehension-decline.md) — related
+- [Retention of CVS declined over one week in the reading condition but remained stable in the self-generation condition](retention-decline-reading-stable-generation.md) — related

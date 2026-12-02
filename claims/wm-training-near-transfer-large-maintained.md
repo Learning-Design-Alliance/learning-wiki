@@ -48,3 +48,4 @@ Meta-analysis of near-transfer (criterion) measures. Table 1 reports treated-con
 - [Near transfer after working memory training is greatest on tasks structurally similar to the training tasks, and metacognitive strategy training extends transfer to the least similar task](near-transfer-depends-on-task-similarity.md) — related
 - [Integrated intervention outperforms full fraction intervention only on decimal tasks closely paralleling those practiced during intervention](integrated-advantage-limited-to-paralleling-decimal-tasks.md) — a narrower finding that bears on this claim
 - [Test-score increases occurred only for identical and near-transfer problems; no increases were found for far-transfer problems in any of the three conditions](germane-load-gains-limited-to-identical-and-near-transfer-problems.md) — related
+- [Near transfer questions are answered better than far transfer questions regardless of intervention](near-transfer-exceeds-far-transfer.md) — related

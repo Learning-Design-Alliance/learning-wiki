@@ -54,3 +54,4 @@ Randomized experiment in which 47 pre-schoolers were allocated to a ToM training
 - [The training group outperforms controls on social problem resolution, with a significant group effect and a marginal interaction](social-problem-resolution-group-effect-marginal-interaction.md) — related
 - [Short-term ToM and SIP training sessions improve ToM and SIP performance in preschoolers with externalizing behavior](short-term-tom-sip-training-improves-preschoolers-eb.md) — possibly the same claim (merge candidate)
 - [ToM and SIP trainings show transfer of learning between the two training types in children with externalizing behavior](transfer-between-tom-and-sip-training-eb.md) — related
+- [After 18 sessions, the Incredible Years Child Training Program produced significant differences in behavioral problems and social problem-solving scores between participating and non-participating children](iy-child-program-improves-behavior-and-problem-solving.md) — related

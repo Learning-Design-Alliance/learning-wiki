@@ -72,3 +72,4 @@ Disposition outcomes measured with critical thinking assessment instruments in t
 - [Critical thinking gains favour TA+CBL rounds on six of seven dimensions, with no significant difference on cognitive maturity](ta-cbl-critical-thinking-dimensions-cognitive-maturity-null.md) — related
 - [MOOC-based blended teaching improves most critical thinking subdomains but is inferior for open mindedness and systemic capacity](mooc-blended-critical-thinking-mixed.md) — related
 - [Enrollment year predicts critical thinking dispositions, with undergraduate 2012 students scoring higher; age shows a small negative association with open-mindedness](enrollment-year-and-age-predict-ct-dispositions.md) — related
+- [Teaching philosophy for children increased critical thinking disposition scores among female first-grade junior high students](p4c-increased-critical-thinking-khash-girls.md) — a narrower finding that bears on this claim

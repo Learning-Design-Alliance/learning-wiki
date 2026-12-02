@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 326 claims (194 show a difference, 87 mixed, 45 no difference) · 258 studies (83 causal, 54 associational, 41 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 42 of 258 report an effect size · 308 claims rest on one study
+> **Evidence** · 327 claims (195 show a difference, 87 mixed, 45 no difference) · 259 studies (84 causal, 54 associational, 41 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 42 of 259 report an effect size · 309 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -396,6 +396,7 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [Novice learners benefit most from e-learning for POCUS](../claims/novices-benefit-most-pocus-e-learning.md) [+M] — an instructional effect differs with it
 - [Experienced welders scored higher than novices on welding quality when using a VR welding simulator](../claims/experienced-welders-outscore-novices-vr-simulator.md) [+M] — learners who differ on it differ in outcomes
 - [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](../claims/no-expertise-reversal-context.md) [+M] — learners who differ on it differ in outcomes
+- [Pretest, quiz 1, and quiz 2 scores significantly predict posttest, while female and English-language-learner indicators do not](../claims/prior-scores-predict-posttest-gender-ell-do-not.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

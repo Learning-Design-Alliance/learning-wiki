@@ -65,3 +65,4 @@ From the same N = 8 interviews: the profession-oriented linking, delivered throu
 
 ## Related Claims
 - [Students value bonus exercises, but tailored and untailored exercises were rated similarly](bonus-exercise-tailoring-no-perception-difference.md) — related
+- [Interviewed students rated micro-lectures highly but online exercises poorly, and most preferred traditional face-to-face teaching](mbfl-interviews-lectures-vs-exercises.md) — reports the opposite

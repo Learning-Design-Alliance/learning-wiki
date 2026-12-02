@@ -122,3 +122,4 @@ Narrative review attributing to Li, Kizilcec, Bailenson, and Ju (2016) an examin
 - [Adult learners report similar affect toward the human instructor video and the AI synthetic video](affect-similar-human-and-ai-video.md) — related
 - [Video preference correlated positively with total academic scores and especially with the oral presentation component](video-preference-positive-correlation-scores.md) — related
 - [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](instructor-presence-cognitive-outcomes-inconclusive.md) — related
+- [The majority of students prefer instructor-only videos over instructor–tutee videos](students-prefer-instructor-only-videos.md) — related

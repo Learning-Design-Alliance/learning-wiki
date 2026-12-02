@@ -82,6 +82,7 @@ Token economies reliably increase the frequency of targeted behaviors, especiall
 - [Use a themed token-reward system (moon rocks) to motivate on-task behavior during tutoring](themed-token-rewards-moon-rocks.md)
 - [Praise and specific feedback](praise-specific-feedback.md) — the verbal counterpart that should gradually replace tokens
 - [Classroom routines and procedures](establishing-classroom-routines.md) — the behaviors token economies most often target
+- [Introduce a token economy to motivate children with school failure during training](token-economy-motivate-school-failure-training.md)
 
 ## Examples
 - **[Good Behavior Game](../products/good-behavior-game.md)** — a well-researched group contingency in which teams earn privileges by keeping disruptive behavior below a criterion; decades of classroom trials support it [~S]

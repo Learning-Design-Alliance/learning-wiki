@@ -52,3 +52,4 @@ Thematic analysis of the 12 interviews found that "All 12 participants mentioned
 - [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](parent-involvement-improves-achievement.md) — related
 - [Students who learned mindfulness-based conflict resolution strategies used them outside school with siblings and friends](mindfulness-conflict-resolution-transfer-out-of-school.md) — related
 - [Chinese parents show gendered involvement patterns: more educational trips, discussion, and control for daughters, more school contact for sons](gendered-forms-of-parental-involvement.md) — related
+- [Active parental encouragement of educational aspirations and open parent-daughter communication foster girls' agency to communicate at home and school and allow subtle changes to gender performance](open-communication-fosters-girls-agency-retention.md) — related

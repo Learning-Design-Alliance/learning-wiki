@@ -52,3 +52,4 @@ Homeroom teacher ADHD-RS ratings in the same RCT. For teacher-rated inattention 
 - [Behavioral classroom management improves teacher-rated ADHD symptoms (SMD = 0.66) and teacher-rated impairment (SMD = 0.72) in children with ADHD](behavioral-classroom-management-teacher-ratings-066-072.md) — related
 - [By parent report, 62% of intervention children versus 21% of controls responded or improved on ADHD symptom criteria](pfs-responder-analysis-parent-report-clinical-response.md) — related
 - [Behavioral functioning improves significantly across all intervention groups in similar magnitude](behavioral-improvement-equivalent-across-groups.md) — reports the opposite
+- [The serious-game intervention produced no statistically significant group differences on parent-rated observation measures of attention deficit and hyperactivity/impulsivity (EDAH)](serious-game-intervention-no-edah-observation-change.md) — related

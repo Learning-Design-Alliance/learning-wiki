@@ -49,3 +49,4 @@ Univariate permutation-median analyses of first midterm scores from two instruct
 - [Opportunity gaps in incoming chemistry content knowledge are present: prequiz scores varied widely and were predicted by coursework, PEER/first-generation status, and gender](prequiz-opportunity-gaps-chemistry-knowledge.md) — related
 - [Student academic ability varied across quarters but not systematically with changes in course structure](student-ability-varied-not-with-structure.md) — related
 - [High course structure significantly reduces failure rates in introductory biology independent of student ability, while moderate structure has a marginal effect](high-structure-reduces-failure-intro-biology.md) — related
+- [Pre-exam emotion regulation exercises cut the course failure rate for lower-income students in half (39% to 18%)](emotion-regulation-halves-lower-income-course-failure-rate.md) — related

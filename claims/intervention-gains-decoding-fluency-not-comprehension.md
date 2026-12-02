@@ -68,3 +68,6 @@ Outcome results from the Vaughn et al. (2019) RCT on which this sample was based
 - [A Tier 2 multi-component intervention improves fourth-grade at-risk readers' knowledge and use of expository comprehension strategies on a researcher-developed measure](tier2-intervention-improves-askit-comprehension.md) — reports the opposite
 - [Multi-component reading interventions are associated with moderate to large effects but rest on only two studies](multi-component-interventions-promise-two-studies.md) — related
 - [Neither intervention improved theory of mind or letter-word literacy relative to BAU](tom-literacy-no-condition-effects.md) — related
+- [Arithmetic fluency improved during the intervention but progress did not differ from business-as-usual controls](arithmetic-fluency-improved-not-differential-from-controls.md) — related
+- [A word- and text-based intervention significantly improved performance on a researcher-developed experimental word reading list for fourth- and fifth-grade struggling readers (ES = 0.58)](word-text-intervention-experimental-word-reading-gain.md) — related
+- [The intervention significantly improved oral reading fluency on AIMSweb progress-monitoring probes (ES = 0.46)](word-text-intervention-oral-reading-fluency-gain.md) — a narrower finding that bears on this claim

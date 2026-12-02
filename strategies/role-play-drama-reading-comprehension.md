@@ -44,6 +44,7 @@ The article recommends role-play, scenarios and other drama techniques as a way 
 - [Use creative drama techniques across different grades and courses to support achievement and affective outcomes](use-creative-drama-across-grades-and-courses.md)
 - [Use modern English drama texts with role-playing tasks to develop speaking fluency in EFL courses](drama-texts-role-playing-fluency-strategy.md)
 - [Incorporate the psychodrama technique of doubling after role plays to deepen affective communication and foster a non-judgemental supervision atmosphere](doubling-after-role-plays-affective-verbalisation.md)
+- [Use teacher-distributed scenarios read and played as improvisation by student groups in drama-supported PBL lessons](scenario-improvisation-group-strategy.md)
 
 ## Examples
 -

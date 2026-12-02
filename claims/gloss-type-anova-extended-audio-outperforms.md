@@ -69,3 +69,4 @@ Tukey HSD post-hoc tests on the four groups' post-test scores; the extended audi
 - [The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881)](groups-homogeneous-placement-test.md) — related
 - [Task type significantly influences vocabulary learning and may marginally affect reading comprehension performance](task-type-significantly-influences-vocabulary-learning.md) — related
 - [Post-test reading comprehension differed significantly across the three multimedia-gloss groups](gloss-type-post-test-anova-significant.md) — related
+- [Saudi EFL learners in glossed-text groups scored significantly higher on reading comprehension than learners in the no-gloss control group.](gloss-groups-outperform-no-gloss-saudi-efl.md) — related

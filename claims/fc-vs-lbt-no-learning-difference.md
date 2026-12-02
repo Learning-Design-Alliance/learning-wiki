@@ -69,3 +69,4 @@ Bonferroni post hoc analysis of learning scores in the three-group quasi-experim
 - [Flipped learning benefits were greatest when the flipped class included a lecture, while labs, case studies, and regular quizzes favored traditional control classes](flipped-lecture-in-class-advantage-over-control.md) — related
 - [After one exposure to self-care material, traditional didactic students outperformed flipped experiential students (66% vs. 55%)](one-exposure-didactic-outperformed-flipped-rotation.md) — reports the opposite
 - [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — related
+- [Flipped-classroom ACLS instruction produces no statistically significant difference in simulation-based competency scores versus lecture-based instruction among senior medical students](flipped-classroom-acls-simulation-competency-null.md) — a narrower finding that bears on this claim

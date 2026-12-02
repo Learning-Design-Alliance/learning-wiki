@@ -49,4 +49,4 @@ The article implements guided inquiry as a six-stage inquiry cycle from Liewelyi
 -
 
 ## Key Sources
-- Margunayasa, I G., Dantes, N., Marhaeni, A.A.I.N., & Suastra, I W. (2019). The Effect of Guided Inquiry Learning and Cognitive Style on Science Learning Achievement. International Journal of Instruction, 12(1), 737-750. https://www.e-iji.net
+- Margunayasa, I G., Dantes, N., Marhaeni, A.A.I.N., & Suastra, I W. (2019). The Effect of Guided Inquiry Learning and Cognitive Style on Science Learning Achievement. International Journal of Instruction, 12(1), 737-750. https://www.e-iji.net. [doi:10.29333/iji.2019.12147a](https://doi.org/10.29333/iji.2019.12147a)

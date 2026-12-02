@@ -102,3 +102,4 @@ Pretest administration of the researcher-devised 50-item vocabulary test to both
 - Experimental and control groups showed no significant difference in English achievement before the intervention. — related
 - [No statistically significant difference existed between the blended and control groups on the pretest (p=0.7)](no-pretest-difference-dermatology-groups.md) — related
 - [The two groups were equivalent on reading comprehension and DM knowledge before the intervention](dm-study-pretest-equivalence.md) — related
+- [Emergent literacy and emergent numeracy are distinct domains: baseline skills were equivalent across groups and measures were largely intercorrelated](emergent-literacy-numeracy-distinct-domains.md) — related

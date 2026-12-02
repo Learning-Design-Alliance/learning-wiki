@@ -54,3 +54,4 @@ Bivariate correlation analysis (n = 430) in the Linear Association section found
 - [Academic procrastination and learned helplessness positively predict cheating tendency, while academic self-efficacy negatively predicts it among university students](psychological-antecedents-predict-cheating-tendency.md) — related
 - SES and individual-characteristic variables relate to academic achievement, with grade retention (ES = 1.616) and college admissions test (ES = 1.416) showing very large effects and procrastination a small negative effect (ES = -.357) — related
 - [Procrastination is highly prevalent, affecting the large majority of college students and roughly 15-20% of adults chronically](procrastination-prevalence-college-students-adults.md) — related
+- [Self-regulated learning correlated negatively with procrastination and positively with course-content knowledge in both modalities](self-regulation-correlates-procrastination-knowledge.md) — related

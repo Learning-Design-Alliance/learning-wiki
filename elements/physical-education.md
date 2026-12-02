@@ -13,7 +13,7 @@ generated:
 # Physical Education
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 16 claims (8 for, 8 mixed) · 20 studies (7 causal, 6 review, 5 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 5 of 20 report an effect size · 12 claims rest on one study
+> **Evidence** · 17 claims (9 for, 8 mixed) · 21 studies (8 causal, 6 review, 5 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 5 of 21 report an effect size · 13 claims rest on one study
 
 ## Description
 Physical Education is a curricular domain in which the primary content is movement itself: motor skills, game tactics, physical fitness, and health-related dispositions. Because performance is embodied and immediate, PE relies on instructional elements — demonstration, practice, feedback, and game play — that operate in real time and in shared physical space, making it a distinctive context for applying learning design principles.
@@ -65,6 +65,7 @@ Effective PE instruction sequences observation, guided practice, and application
 - [Motor and cognitive domains are the most frequent TGfU learning outcomes studied; the social domain is rare and often negative](../claims/tgfu-outcomes-motor-cognitive-dominant-social-rare.md) [~W]
 - [The direct teaching group shows higher (more negative) work perception scores than the sports education group](../claims/sem-lower-work-perception-scores-than-direct-teaching.md) [+W]
 - [The motor skill intervention does not significantly change accelerometer-measured physical activity levels in young children with ASD](../claims/motor-intervention-no-pa-change-asd.md) [~W]
+- [A ten-week therapeutic recreational gymnastic programme is reported to produce significant developments in most gross motor skills of hearing-impaired children aged 6-9](../claims/therapeutic-gymnastics-gross-motor-gains-hearing-impaired.md) [+W] — attached 2026-12-02 from Nurcan Demirel (2018), which proposed "Special movement training programme for gross motor development of hearing-impaired children".
 
 ## The evidence by question
 - *Does feedback improve physical and motor skill outcomes, and does letting learners decide when they receive it help?* [Feedback is more effective for cognitive and physical outcomes than for motivational and behavioral outcomes](../claims/feedback-outcome-measure-moderator-cognitive-physical.md) [+M]

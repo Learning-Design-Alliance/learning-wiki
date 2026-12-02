@@ -110,3 +110,4 @@ Longitudinal multilevel analysis (HLM) of weekly self-reports from 194 universit
 - [Students who dropped out of the trial scored lower on entry measures of self-regulation, self-efficacy and task value, but not mastery or performance goal orientation](attrition-linked-to-lower-self-regulation-self-efficacy-task-value.md) — related
 - [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](high-stakes-exams-reduce-intrinsic-motivation.md) — related
 - [Personality and psychological features shape engagement and outcomes in online peer feedback](psychological-features-shape-peer-feedback-engagement.md) — related
+- [Task value, mastery-approach goal, and intrinsic motivation correlate with online learning outcomes in subsets of the reviewed studies](task-value-mastery-goal-correlate-online.md) — related

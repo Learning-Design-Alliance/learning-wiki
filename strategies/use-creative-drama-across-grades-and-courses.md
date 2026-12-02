@@ -58,6 +58,7 @@ The authors recommend that educators apply creative drama — improvisational, p
 - [Raise stakeholder awareness of drama-based instruction's utility and investigate teacher and student attitudes toward it](raise-stakeholder-awareness-drama-instruction.md)
 - [Integrate creative drama activities into primary IT teaching, especially for hard-to-grasp topics like programming and algorithm creation](integrate-creative-drama-into-it-course.md)
 - [Active and interactive training methods to activate the subject position](active-interactive-methods-activate-subject-position.md)
+- [Use teacher-distributed scenarios read and played as improvisation by student groups in drama-supported PBL lessons](scenario-improvisation-group-strategy.md)
 
 ## Examples
 -

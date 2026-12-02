@@ -1,0 +1,53 @@
+---
+type: claim
+title: Hybrid-PjBL produces significantly higher learning outcomes than lecture-based instruction in an environmental knowledge course for preservice teachers
+description: Hybrid-PjBL produces significantly higher learning outcomes than lecture-based instruction in an environmental knowledge course for preservice teachers
+id: hybrid-pjbl-higher-learning-outcomes
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-02
+evidence_strength: moderate
+newest_evidence: 2019
+sources:
+  - id: rahardjanto-2019
+    resource: "https://doi.org/10.29333/iji.2019.12212a"
+    title: "Rahardjanto, A., Husamah, & Fauzi, A. (2019). Hybrid-PjBL: Learning Outcomes, Creative Thinking Skills, and Learning Motivation of Preservice Teacher. International Journal of Instruction, 12(2), 179-192. https://doi.org/10.29333/iji.2019.12212a"
+    author: "Rahardjanto, A., Husamah, & Fauzi, A."
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Hybrid-PjBL produces significantly higher learning outcomes than lecture-based instruction in an environmental knowledge course for preservice teachers
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2`
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Preservice teachers taught with Hybrid-PjBL achieved significantly higher corrected learning-outcome scores than control-class peers taught by lectures, discussion and individual tasks. [→ Rahardjanto 2019](#rahardjanto-2019)
+
+## Evidence
+
+### Rahardjanto 2019
+
+Rahardjanto, A., Husamah, & Fauzi, A. (2019). Hybrid-PjBL: Learning Outcomes, Creative Thinking Skills, and Learning Motivation of Preservice Teacher. International Journal of Instruction, 12(2), 179-192. https://doi.org/10.29333/iji.2019.12212a
+
+`q2 · i?` · `causal · r2`
+
+Nonrandomized control group pretest-posttest quasi-experiment with two classes of fifty sixth-semester biology education students; ANCOVA on learning-outcome test sheets gave F = 39.586, Sig. < 0.05, with corrected means "86.523 > 73.028" favoring the experimental class.
+
+> "the F value was 39.586 with Sig. < 0.05. Thus, there was a significant difference in the achievement of student learning outcomes in the experimental class with the control class."
+
+## Discussion
+
+
+## Related Claims
+- [Hybrid-PjBL produces significantly higher creative thinking skills than conventional instruction in preservice teacher education](hybrid-pjbl-higher-creative-thinking.md) — related
+- [Hybrid-PjBL does not significantly increase learning motivation relative to conventional instruction, though descriptive trends favor it](hybrid-pjbl-motivation-null.md) — related
+- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — related
+- [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
+- [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related

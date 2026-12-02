@@ -52,3 +52,4 @@ Review discussion of supplemental-model challenges, citing included studies. The
 - [Students value knowing class routines and report that rushed pacing, especially in Advanced Placement courses, is a barrier to mastering content](students-report-routines-help-and-rushed-pacing-hurts.md) — related
 - [Students disengage at a 'skipping threshold', and data logs triangulate self-reported skipping with actual skipping behaviour](vp-skipping-threshold-triangulated.md) — related
 - [In open-ended evaluations, 73% of blended-semester students named a blended learning component as effective, while 15% raised problems with the balance of online and in-class components](open-ended-feedback-favors-blended-elements.md) — related
+- [Reflective summaries reported both merits (improved access, self-paced study) and risks (skipping content, distractibility, competing priorities) of online training](online-training-merits-and-risks-self-reported.md) — related

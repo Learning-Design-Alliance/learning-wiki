@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-02
 sources:
   - id: fettahlıoğlu-2018
     resource: "https://doi.org/10.11114/jets.v6i3.2904"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In qualitative responses, the personal development theme was the most frequent, with critical thinking the largest category within it. [→ Fettahlıoğlu 2018](#fettahloglu-2018)
@@ -50,3 +51,4 @@ Descriptive analysis of open-ended interview responses from the experimental gro
 ## Related Claims
 - [Internet and computer access problems limited participation in the online argumentation implementation](internet-access-limits-online-argumentation.md) — related
 - [Moodle-based online argumentation implementation improved critical thinking disposition of science teacher candidates compared with a control group](moodle-online-argumentation-critical-thinking-disposition.md) — related
+- [After the argumentation implementation, science teacher candidates' perceptions of environmental problems differed according to their self-efficacy beliefs](environmental-problem-perceptions-differ-by-self-efficacy.md) — related

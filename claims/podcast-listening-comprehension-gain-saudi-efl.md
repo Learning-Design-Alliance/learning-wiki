@@ -56,3 +56,5 @@ Independent-sample t-test comparing 25 experimental-group and 21 control-group f
 - [Listening to podcasts improved EFL students' self-regulation more than listening to radio programs](podcasts-improved-efl-self-regulation.md) — related
 - [Traditional classroom listening instruction produced significantly higher post-test achievement than online learning after one month](traditional-classroom-outperformed-online-listening-post-test.md) — related
 - [Saudi EFL students reported positive motivation toward podcast-based listening learning (overall M = 3.77)](podcast-motivation-positive-efl-students.md) — related
+- [Podcasting produced a statistically significant motivation difference between experimental and control group students in Greek secondary ESL classes](podcasting-motivation-eg-cg-significant-greek-secondary-esl.md) — related
+- [No statistically significant difference between the experimental and control groups in final assessment scores after the podcasting intervention](podcasting-no-achievement-difference-greek-secondary-esl.md) — reports the opposite

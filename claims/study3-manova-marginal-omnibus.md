@@ -46,3 +46,4 @@ Omnibus MANOVA over six dependent variables (five IMI scales plus final test) in
 
 ## Related Claims
 - [Personalised print-based instruction produces statistically significant multivariate differences in attitudes toward mathematics word problems compared with non-personalised instruction](personalisation-instruction-improves-attitudes-word-problems.md) — related
+- [The omnibus multivariate test showed an overall treatment effect across eight reading outcomes (Wilks's λ = 0.58)](manova-omnibus-treatment-effect-reading-outcomes.md) — related

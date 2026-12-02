@@ -13,7 +13,7 @@ generated:
 # Learning-Style Preferences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 91 claims (43 show a difference, 19 mixed, 29 no difference) · 53 studies (27 causal, 10 associational, 7 review, 4 design, 2 qualitative, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 11 of 53 report an effect size · 90 claims rest on one study
+> **Evidence** · 93 claims (43 show a difference, 21 mixed, 29 no difference) · 54 studies (28 causal, 10 associational, 7 review, 4 design, 2 qualitative, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 11 of 54 report an effect size · 92 claims rest on one study
 
 ## Bottom line
 
@@ -135,6 +135,8 @@ Learning-style preferences are learners' reported preferences for one mode or fo
 - [Self-reported kinesthetic learners tended to need fewer IV placement attempts, though not significantly](../claims/kinesthetic-learners-fewer-attempts-trend.md) [-M] — learners reporting different styles differed here; not a test of matching instruction to style
 - [Visual word learning style preference does not positively predict reading comprehension aptitude](../claims/visual-word-style-not-predict-reading-aptitude.md) [-M] — learners reporting different styles differed here; not a test of matching instruction to style
 - [Within individual learning styles, knowledge improved significantly for all styles except watching and listening styles](../claims/per-style-gains-except-watching-listening.md) [~M] — an effect differed by reported style in this study; matching to style is not supported overall
+- [Learning styles responded differently to the podcasts: kinesthetic types were a minority attracted by portability while auditory learners were best activated by narrative podcasts](../claims/learning-styles-respond-differently-podcasts-greek-secondary.md) [~M] — an effect differed by reported style in this study; matching to style is not supported overall
+- [When final assessment grades were adjusted by learning style, visual and auditory types differed significantly between the groups while kinesthetic types did not](../claims/learning-style-adjusted-scores-visual-auditory-significant-kinesthetic-not.md) [~M] — an effect differed by reported style in this study; matching to style is not supported overall
 
 ## The evidence by question
 - *What should the adaptation be based on: responses, or learner styles and preferences?* [Learning Styles Matching Does Not Improve Learning](../claims/learning-styles-matching-does-not-improve-learning.md) [+S]

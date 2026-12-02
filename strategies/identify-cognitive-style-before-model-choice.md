@@ -50,4 +50,4 @@ The article recommends that elementary science teachers first diagnose students'
 -
 
 ## Key Sources
-- Margunayasa, I G., Dantes, N., Marhaeni, A.A.I.N., & Suastra, I W. (2019). The Effect of Guided Inquiry Learning and Cognitive Style on Science Learning Achievement. International Journal of Instruction, 12(1), 737-750. https://eric.ed.gov/?id=EJ1201135
+- Margunayasa, I G., Dantes, N., Marhaeni, A.A.I.N., & Suastra, I W. (2019). The Effect of Guided Inquiry Learning and Cognitive Style on Science Learning Achievement. International Journal of Instruction, 12(1), 737-750. https://eric.ed.gov/?id=EJ1201135. [doi:10.29333/iji.2019.12147a](https://doi.org/10.29333/iji.2019.12147a)

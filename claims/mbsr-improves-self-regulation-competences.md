@@ -60,3 +60,4 @@ Pilot non-randomised waitlist-controlled study of 32 self-selected German school
 - [Changes in mindfulness at post-test mediate training effects on self-regulation at 3-month follow-up](mindfulness-mediation-teacher-self-regulation.md) — related
 - CALM improved positive affect and distress tolerance — related
 - [The MBSR intervention prevented a significant drop in mindfulness, which declined significantly in controls](mbsr-maintained-mindfulness-six-months.md) — related
+- [Training effects differed across domains: the control group caught up with the intervention group on structure and checking-understanding items, while change in dealing with emotions was small or non-significant](domain-heterogeneous-training-effects-coaching-oncology.md) — related

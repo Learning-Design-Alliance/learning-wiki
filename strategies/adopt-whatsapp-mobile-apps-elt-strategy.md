@@ -53,6 +53,7 @@ The article closes with recommendations to integrate mobile applications into En
 - [Use WhatsApp mobile learning activities only within a blended course strategy that integrates face-to-face and mobile learning](whatsapp-only-in-blended-course-strategy.md)
 - [Integrate mobile messaging applications such as WhatsApp into the L2 curriculum to promote regular-participation learning communities](integrate-whatsapp-into-l2-curriculum-strategy.md)
 - [Integrate mobile language learning apps into language teaching so students gain additional learning time outside school](mobile-app-additional-learning-time-strategy.md)
+- [Adopt voice-message WhatsApp groups as a basic platform for out-of-class EFL verbal practice](adopt-voice-message-whatsapp-platform-strategy.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ Descriptive results from the randomized posttest-only study (Table 2): experimen
 - [Class X students taught geography principles with the make a match model scored higher on the post-test than students taught with the conventional model](make-a-match-higher-posttest-geography-principles.md) — related
 - [Students responded positively to using recycle materials in science practicum (questionnaire mean 2.82 of 3)](recycle-materials-practicum-positive-student-feedback.md) — related
 - The experimental class XI AP1 averaged 90 on the posttest after using the media, versus 79.7 for control class XI AP2 — related
+- [Among Malay students, PBL through practicum with authentic assessment significantly exceeded both PBL and conventional learning](malay-group-combined-model-significant-gains.md) — related

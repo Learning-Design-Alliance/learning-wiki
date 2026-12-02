@@ -56,3 +56,4 @@ Multisite randomized replication trial rated Meets WWC Group Design Standards Wi
 - [CW-FIT significantly increases teacher praise and attention to appropriate behaviors](cw-fit-increases-teacher-praise.md) — related
 - [CW-FIT significantly increased on-task behavior of students at risk for EBD compared with comparison classes](cw-fit-increased-on-task-at-risk-students.md) — related
 - [Students unresponsive to class-wide CW-FIT improved further with the tier 2 self-management enhancement](cw-fit-tier2-self-management-gains.md) — related
+- [CW-FIT effects replicated across three sites and across lower and upper elementary grade levels](cw-fit-effects-across-sites-and-grades.md) — a broader claim this one bears on

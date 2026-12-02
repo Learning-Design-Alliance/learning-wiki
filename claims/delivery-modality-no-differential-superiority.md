@@ -50,3 +50,4 @@ Authors' summary of the randomized controlled trial's primary outcome models (tw
 - [A brief opioid overdose education intervention produces large knowledge gains in the overdose-response domain, increasing mean percent correct from 41.8% to 73.8%](od-education-large-response-knowledge-gains.md) — a broader claim this one bears on
 - [Media comparison studies produce uninterpretable "no significant difference" findings.](media-comparison-studies-produce-uninterpretable-results.md) — a broader claim this one bears on
 - [All three delivery modalities were rated highly acceptable, with small advantages for computer delivery on ease of understanding and perceived overdose-prevention value](od-education-high-acceptability-all-modalities.md) — related
+- [Receiving only an oral health pamphlet did not improve physicians' knowledge compared with control in any domain](pamphlet-only-no-physician-knowledge-gain.md) — related

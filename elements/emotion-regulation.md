@@ -114,6 +114,7 @@ Emotions are not noise around learning — they shape attention, working memory 
 - [Design emotion awareness tools to support both emotion-oriented and appraisal-oriented regulation strategies](../strategies/design-emotion-awareness-tools-emotion-and-appraisal-regulation.md)
 - [Combine video-based reflection on one’s own teaching with reappraisal and mindfulness-based strategies to foster professional vision and well-being.](../strategies/reflection-reappraisal-mindfulness-combination.md)
 - [Combine short arousal-reappraisal and expressive-writing exercises before each exam to boost performance in large STEM courses](../strategies/combine-reappraisal-expressive-writing-before-exams.md)
+- [Administer two brief, teacher-delivered reappraisal writing exercises early in sixth grade that normalize and temporize belonging worries](../strategies/two-exercise-belonging-reappraisal-strategy.md)
 
 ## Key Sources
 - Gross, J. J. (1998). The emerging field of emotion regulation: An integrative review. *Review of General Psychology, 2*(3), 271–299. [doi:10.1037/1089-2680.2.3.271](https://doi.org/10.1037/1089-2680.2.3.271)

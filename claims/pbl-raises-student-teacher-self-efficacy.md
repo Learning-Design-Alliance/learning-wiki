@@ -47,3 +47,4 @@ ANCOVA (Table 3) on post-test TSES scores of 37 experimental and 42 control stud
 ## Related Claims
 - [With pre-test scores controlled, adjusted post-test problem-solving self-perception differed significantly in favor of the authentic assessment group over the traditionally taught control group](authentic-assessment-ancova-favors-experimental.md) — related
 - [Both blended and traditionally trained teacher groups improved significantly on all four TPACK-based ICT knowledge dimensions from pretest to posttest](both-groups-pre-post-tpack-gains.md) — related
+- [Argumentation implementation in an environmental science course statistically improved science teacher candidates' environmental education self-efficacy beliefs in favor of the post-test](argumentation-improved-environmental-education-self-efficacy.md) — related

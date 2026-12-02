@@ -68,6 +68,7 @@ The article recommends that institutions delivering remote education mix asynchr
 - [Offer teacher continuing education remotely, with distributed dates and times and recorded sessions, to widen participation and scientist contact](online-format-recorded-sessions-teacher-outreach.md)
 - [Design recommendations for immersive flipped learning courses](immersive-flipped-design-recommendations.md)
 - [Balance online delivery with maximised face-to-face engagement across a distributed multi-campus programme](online-lecture-face-to-face-campus-balance.md)
+- [Pair asynchronous online modules with synchronous recitations and monitored discussion forums to support interaction in blended training](recitations-and-discussion-forums-blended-support.md)
 
 ## Examples
 -

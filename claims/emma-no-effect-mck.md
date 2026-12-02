@@ -49,3 +49,4 @@ Repeated measure ANOVA on Rasch-scaled MCK test scores (24 items, secondary scho
 - The EmMa course showed no significant effect on early childhood teachers' process orientation towards mathematics — related
 - The EmMa course significantly reduced early childhood teachers' static orientation towards mathematics — related
 - [Group×time interactions were significant for all four outcomes in two-way repeated measures ANOVA](snpcohs-group-time-interaction-significant.md) — related
+- [The main effect of group on overall IGT scores was non-significant](non-significant-main-effect-group-igt-overall.md) — related

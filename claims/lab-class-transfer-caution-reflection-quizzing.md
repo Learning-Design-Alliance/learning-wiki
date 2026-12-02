@@ -49,3 +49,4 @@ Authors' interpretive argument in the introduction, contrasting the lab finding 
 - [Laboratory-established learning principles do not automatically translate to learning gains for all students in real classrooms](lab-principles-not-automatic-classroom-gains.md) — a broader claim this one bears on
 - [PF students did not outperform DI students when learning social science research methods in two quasi-experimental studies with 10th graders, failing to replicate the STEM-domain PF effect](pf-effect-not-replicated-non-stem-research-methods.md) — related
 - [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Lab-based cognitive science findings favoring instructor–tutee videos did not replicate when embedded in a real classroom](tutee-video-lab-finding-not-replicated-in-classroom.md) — a narrower finding that bears on this claim

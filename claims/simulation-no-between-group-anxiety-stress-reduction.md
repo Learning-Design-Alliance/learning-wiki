@@ -76,3 +76,4 @@ Within-group paired comparisons in the experimental group from T1 to T2 on STAI-
 - [Medical students' state anxiety (STAI-Y) scores rose after both high-fidelity and procedural simulation sessions, with no significant difference between the two procedures](stai-y-anxiety-increased-after-both-hf-and-ps-simulation.md) — related
 - [Anxiety scores fell significantly from pre-test to post-test after high-fidelity simulation in medical students in both of two consecutive sessions, in a single-group pre-post study](anxiety-decreases-after-high-fidelity-simulation.md) — reports the opposite
 - [Flipped-learning pre-simulation briefing did not lower anxiety relative to a general briefing](flipped-briefing-no-anxiety-reduction.md) — related
+- [Anxiety-state levels increased significantly in the experimental group — an unexpected, unfavorable result](happy-12-16-anxiety-state-increase.md) — reports the opposite

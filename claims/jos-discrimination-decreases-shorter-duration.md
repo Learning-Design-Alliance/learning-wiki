@@ -49,3 +49,4 @@ Experiment 1 linear contrast ANOVAs on AS + S JOSs: block × discrimination inte
 - [S JOSs were discriminating but not predictive of later solving success in Experiments 1 and 2](s-jos-not-predictive-of-solving.md) — related
 - [Training improved the predictiveness of AS and NS JOSs but not S JOSs, indicating training increased solving during the JOS task rather than JOS predictiveness](training-improved-as-ns-not-s-jos-predictiveness.md) — related
 - [AS and NS JOSs reliably predicted later solving outcomes, with AS JOSs predicting success and NS JOSs predicting failure](as-ns-jos-predict-solving-outcomes.md) — related
+- [The last-block contrast showed a statistically significant difference between groups in advantageous versus disadvantageous selections, t(18) = −3.02, p = 0.007, d = 1.35](last-block-contrast-significant-d-1-35.md) — related

@@ -51,3 +51,4 @@ Pre-test/post-test quasi-experiment in one Lithuanian secondary school; experime
 - [Emotional comfort, internality and dominance scores did not change significantly after the 7-month exercise intervention](exercise-intervention-no-change-emotional-comfort-internality-dominance.md) — related
 - [Self-esteem, measured by the BASE scale, improved significantly more in the intervention group than controls](steps-for-life-self-esteem-improvement.md) — a narrower finding that bears on this claim
 - [Yoga and regular PE classes both improved body image and mood with no significant difference between groups (review reports Halliwell et al., 2018)](yoga-versus-pe-body-image-null-difference.md) — related
+- [A sport education model physical education programme significantly reduced adolescents' negative affect, with a medium effect size](sport-education-programme-reduced-negative-affect.md) — related

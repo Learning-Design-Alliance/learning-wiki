@@ -52,3 +52,4 @@ Informal feedback from the teachers of the involved classes, reported in the fee
 - [Students in the game group reported significantly more positive attitudes toward the learning experience than the script group on all three questionnaire items](gbel-more-positive-attitudes-fun-confidence.md) — related
 - [Pupils reported high satisfaction with the children-literature program](pupil-satisfaction-children-literature-program.md) — related
 - [83% of students preferred simulation-driven classroom teaching over non-simulation-driven teaching](students-prefer-simulation-driven-teaching.md) — related
+- [Most students in a Computer Architecture course report that playing Kahoot is fun and supports learning, and a majority consider it necessary or essential](kahoot-survey-fun-learn-necessary.md) — related

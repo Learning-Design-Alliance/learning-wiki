@@ -63,6 +63,7 @@ Improv activities function as a form of embodied, socially mediated learning: en
 - [Acting-Role-Play](acting-role-play.md) — the broader role-play strategy of which mathematical improv is a content-specific instance
 - [Activate Background Knowledge](activating-prior-knowledge.md) — improv scenarios work best when they surface and build on what students already know
 - [Relaxed, improvisation-rich rehearsals with teacher checking conceptual consistency](relaxed-improvisation-rehearsals-strategy.md)
+- [Use teacher-distributed scenarios read and played as improvisation by student groups in drama-supported PBL lessons](scenario-improvisation-group-strategy.md)
 
 ## Examples
 - **Human function machine**: students form a "function machine" line, transforming a number passed down the line according to a rule invented on the spot; the class infers the rule from inputs and outputs.

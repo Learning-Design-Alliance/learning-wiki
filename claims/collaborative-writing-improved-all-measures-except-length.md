@@ -51,3 +51,4 @@ Mixed-effect model contrasts on the collaborative assessment task in the same ra
 - [No statistically significant difference between Direct Instruction and Modeling effects on writing quality in either individual or collaborative tasks](direct-instruction-versus-modeling-no-difference-writing-quality.md) — related
 - [Neither intervention increased the length of texts students wrote](no-effect-on-text-length.md) — possibly the same claim (merge candidate)
 - [Direct Instruction outperformed Modeling on sophisticated coherence devices in the collaborative task, and beat control in the individual task, while Modeling did not differ from control there](coherence-devices-direct-instruction-advantage.md) — related
+- [Planning-strategy instruction did not increase text length relative to control](no-text-length-effect-first-grade.md) — related

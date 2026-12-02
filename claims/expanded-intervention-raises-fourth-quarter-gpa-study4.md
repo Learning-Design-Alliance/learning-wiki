@@ -57,3 +57,4 @@ Randomized field experiment with sixth graders (N = 427, ~78% of invited) compar
 - [Among high-GPA students, the short-term amotivation reduction was driven by low-Grit students, whose amotivation dropped by almost 40% at the first post-test](low-grit-students-drove-short-term-amotivation-drop.md) — related
 - [The growth mindset intervention did not improve students' GPA compared to control](mindset-intervention-no-gpa-improvement.md) — reports the opposite
 - [The growth mindset intervention reduced academic amotivation at 3 weeks post-test, but the reduction disappeared by the end of the semester](mindset-intervention-reduced-amotivation-short-term.md) — related
+- [A brief belonging reappraisal intervention raises sixth-grade GPAs and reduces failing grades during the middle school transition](belonging-reappraisal-improves-gpa-middle-school.md) — related

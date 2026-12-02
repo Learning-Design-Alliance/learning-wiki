@@ -70,3 +70,5 @@ A countervailing comparison reported in the review's Table 6: on the photosynthe
 - Guided inquiry's advantage over conventional teaching holds for reflective but not impulsive students — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods — related
+- [Guided inquiry learning produced higher science learning achievement than conventional teaching in fifth-grade science](guided-inquiry-beats-conventional-science-achievement.md) — a narrower finding that bears on this claim
+- [Guided inquiry significantly outperformed conventional teaching among reflective-style students (simple effect)](guided-inquiry-favors-reflective-simple-effect.md) — related

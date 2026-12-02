@@ -44,7 +44,8 @@ The article's tested recipe pairs an online reappraisal assignment (reading pass
 - [Brief expressive writing before an exam can raise test-anxious students' scores, but across the wider literature its effect on test performance is negligible](../claims/expressive-writing-improves-exam-performance.md) [~M]
 
 ## Related Strategies
-- 
+
+- [Run brief 10-minute emotion regulation writing exercises immediately before high-stakes exams school-wide](ten-minute-pre-exam-emotion-regulation-writing-exercises.md)
 
 ## Examples
 -

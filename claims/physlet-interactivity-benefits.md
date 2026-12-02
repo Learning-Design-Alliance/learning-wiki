@@ -66,3 +66,4 @@ Authors' interpretation of student behavior on the mirror problem: some students
 ## Related Claims
 - [Physlet problems with no overt givens require students to conceptualize the problem before computing, making a plug-n-chug approach ineffective](physlet-problems-discourage-plug-n-chug.md) — related
 - [LLM misconception analysis that ties student errors to instructional content reveals insights not apparent from performance data alone](llm-misconception-analysis-reveals-insights-beyond-performance-data.md) — related
+- [The article reports that interactive e-book use encourages teachers to be more creative in providing learning materials suited to student needs](ebook-encourages-teacher-creativity.md) — related

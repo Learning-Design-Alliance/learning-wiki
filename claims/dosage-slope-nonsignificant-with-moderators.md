@@ -91,3 +91,4 @@ Model 3 of the same meta-regression added instructional focus, outcome proximity
 - [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — reports the opposite
 - [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — related
 - [Tested covariates do not significantly predict the effects of SEL interventions for teachers](sel-teacher-intervention-covariates-non-significant.md) — related
+- [The number of training sessions did not predict or moderate reading gains](training-sessions-not-predicting-reading-gains.md) — reports the opposite

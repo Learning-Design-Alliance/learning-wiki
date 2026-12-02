@@ -51,3 +51,4 @@ Randomized controlled trial (ITT analysis, 144 analyzed) in routine urology trai
 - [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — a broader claim this one bears on
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [Instrumental-variable (ITT-AT) analysis corrected for non-compliance shows an even larger effect of the game than standard ITT](itt-at-analysis-larger-gbel-effect.md) — related
+- [Game effects on undertriage are larger for nonrepresentative severe-injury cases, with the adventure game ineffective for representative cases](game-effects-larger-nonrepresentative-cases.md) — related

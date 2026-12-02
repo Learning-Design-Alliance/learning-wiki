@@ -91,3 +91,4 @@ Narrative review attributing this to Lafay et al. (2021): third and fifth grader
 - [Dynamic training shifts children's verbal explanations: fewer non-inductive and more full-inductive explanations, but no significant change for no-answer or partial-inductive categories](dynamic-training-verbal-explanation-shifts.md) — related
 - [Students build new meaning onto durable representations using evanescent representations during problem solving](students-build-meaning-on-durable-representations-with-evanescent.md) — related
 - [Instruction type significantly affects children's success on mathematical equivalence problems, with procedure and analogy groups outperforming feedback-only](instruction-type-affects-equivalence-success.md) — related
+- [Visually-aided mathematics problems produced higher problem-solving success than the same problems without visuals among primary school 4th graders](visuals-aided-problems-improve-problem-solving-success.md) — related

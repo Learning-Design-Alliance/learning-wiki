@@ -52,3 +52,4 @@ Observational finding across seven practices: trainees differed in what patients
 - [Debriefing sessions after patient encounters serve three purposes: exchanging informative questions, reassuring trainees, and checking trainees' performance](debriefing-sessions-three-purposes.md) — related
 - [EPAs interact with workplace learning factors in both helping and hindering ways across learning goals, study, debriefing, motivation, case mix, and supervisors](epa-helping-hindering-factors.md) — related
 - [The supervisor co-regulates all phases of the trainee's SRL cycle, with the perceived supervisor relationship impacting goals chosen, discomfort during performance and receptivity to feedback](supervisor-co-regulation-all-srl-phases.md) — related
+- [The e-learning program increased students' sense of agency, letting them study autonomously independent of supervisors, though clerkship preparations interfered with daily use](ed-agency-autonomous-study.md) — related

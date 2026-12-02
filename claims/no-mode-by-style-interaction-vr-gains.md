@@ -60,3 +60,4 @@ A 3 by 2 two-way ANCOVA of gain score by learning mode and learning style with p
 - The interactive group scored higher on categorical interactivity but lower on perceived effective score than the general group — related
 - [The interaction between learning model and learning style on emotional intelligence is not significant](model-by-learning-style-interaction-not-significant.md) — possibly the same claim (merge candidate)
 - [Significant main effect of examination topic on learning outcomes, with no significant mode × topic interaction](topic-effect-no-mode-topic-interaction-anatomy.md) — related
+- [The time × mode interaction did not significantly improve model fit for confidence or knowledge, indicating parallel trajectories across delivery modes](time-mode-interaction-null-supervision-training.md) — related

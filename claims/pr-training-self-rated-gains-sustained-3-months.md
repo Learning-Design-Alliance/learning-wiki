@@ -86,3 +86,4 @@ Five-point Likert self-ratings (assigned −2 to +2) were collected before and a
 - [A one-day dementia training program was followed by significantly higher physician self-rated confidence in dementia care skills at 6 months, with the largest gains in caregiver education and community referrals](dementia-training-confidence-gains-six-months.md) — related
 - [On-line Biostatistics knowledge scores rose from baseline to 3 months (48% to 63%) within the on-line course group](online-biostatistics-knowledge-gain-sustained.md) — related
 - [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — reports the opposite
+- [Supervision training produced significant, sustained self-rated gains in confidence and knowledge from baseline to 3-month follow-up in all four delivery modes](significant-sustained-knowledge-confidence-gains-supervision-training.md) — related

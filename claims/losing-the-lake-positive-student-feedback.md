@@ -69,3 +69,4 @@ Post-intervention feedback survey administered only to the experimental group (n
 - [Participants reported similar engagement and motivation ratings for the game and video conditions, with no significant effects found](similar-engagement-ratings-game-video.md) — related
 - [Students rated arts-based entropy exercises as interesting and helpful for understanding key concepts, though somewhat complex](entropy-arts-qualitative-questionnaire.md) — related
 - [Open-ended responses and classroom observations showed students valued real-time feedback and competition, with previously passive students becoming involved](missionmotion-student-perceptions-observations.md) — a broader claim this one bears on
+- [Students most often cited fun among the flipped classroom's effects on their attitudes towards the English course](attitudes-qualitative-themes-fun-f52.md) — related
