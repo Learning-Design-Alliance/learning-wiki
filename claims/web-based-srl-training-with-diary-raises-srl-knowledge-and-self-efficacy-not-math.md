@@ -133,3 +133,4 @@ Planned gain contrasts on the seven SRL questionnaire subscales. "Group TD showe
 - [Self-efficacy and knowledge rose from pre-test to post-test within the full sample, with the knowledge change significant and self-efficacy change also significant overall](full-sample-pre-post-increases-haematology.md) — related
 - [Pre-course motivation to learn predicts post-course SEPCQ scores, supporting self-regulated learning theory](motivation-predicts-sepcq-gains.md) — related
 - [A theory-driven SRL learning analytics dashboard improves academic writing knowledge gains in human-AI collaborative writing](srl-lad-improves-writing-knowledge-gains.md) — related
+- [Goal setting did not affect self-efficacy in mathematics for elementary students over eight weeks](goal-setting-no-effect-elementary-math-self-efficacy.md) — related

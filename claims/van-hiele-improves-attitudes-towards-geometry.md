@@ -51,3 +51,4 @@ The same quasi-experiment measured attitudes with a 20-item scale (Cronbach's al
 - [Students taught with structured inquiry report more favourable attitudes and perceptions than conventionally taught students](structured-inquiry-favourable-student-attitudes-perceptions.md) — related
 - [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Students in the generative AI-supported condition reported favorable attitudes toward AI-supported geometry learning, with moderate confidence in technology use](genai-geometry-favorable-attitudes.md) — related
+- [Eighth-grade students taught with the Van Hiele learning model showed higher spatial ability scores than students taught with conventional learning in the platonic solid topic](van-hiele-model-higher-spatial-ability.md) — related

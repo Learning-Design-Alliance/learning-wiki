@@ -71,3 +71,4 @@ Curriculum-effectiveness ratings reported in Results and Fig. 2: 52.87% of face-
 - [Undergraduate course satisfaction dropped sharply after courses moved fully online during COVID-19, with very satisfied students falling from 51 percent to 19 percent](satisfaction-drop-sudden-online-covid.md) — a broader claim this one bears on
 - [Students experiencing more major challenges reported lower satisfaction with their post-COVID STEM course and learning](more-challenges-lower-post-covid-satisfaction.md) — related
 - [Medical students report greater satisfaction with face-to-face than online anatomy teaching](face-to-face-anatomy-greater-satisfaction.md) — related
+- [Participants rated the course with the e-learning module as 'very useful' significantly more often, while overall satisfaction was similar between groups](e-learning-higher-very-useful-rating-satisfaction-similar.md) — related

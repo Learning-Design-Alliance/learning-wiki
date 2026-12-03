@@ -53,3 +53,4 @@ Independent-samples t-test in a pretest-posttest randomized controlled trial of 
 - [The music-based CBT effect on children's test anxiety is maintained at a 2-month follow-up relative to control](cbt-music-test-anxiety-followup-maintained.md) — related
 - [Within the experimental group, test anxiety drops significantly from pretest to posttest and pretest to follow-up, with no significant change between posttest and follow-up](cbt-music-within-group-gains-maintained.md) — related
 - [Experimental and control groups did not differ significantly in test anxiety at pretest](cbt-music-groups-equivalent-at-pretest.md) — related
+- [Experimental-group posttest anxiety scores were significantly lower than control-group posttest scores, with no changes in the control group](peer-tutoring-beats-control-on-anxiety-posttest.md) — related

@@ -180,3 +180,4 @@ Correlational evidence cited in the overview (Simpkins and Davis-Kean 2005; Upde
 - [Gender differences in response to improvement-based relative performance feedback: girls show stronger motivation and math gains, boys report higher self-efficacy and liking of competition](rpf-gender-differences-low-achievers.md) — related
 - [Boys and girls differ in mean levels of self-concepts, intrinsic values, and grades, consistent with gender stereotypes](gender-mean-differences-self-concept-third-grade.md) — related
 - [Evidence was insufficient to evaluate whether demographic similarity matters more for students already identified with STEM](insufficient-evidence-stem-identification-moderator.md) — related
+- [Girls' mathematics self-concept was significantly lower than boys' and the gap persisted throughout the intervention](girls-math-self-concept-lower-persisted.md) — a narrower finding that bears on this claim

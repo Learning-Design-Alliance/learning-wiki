@@ -70,3 +70,4 @@ The review attributes to lab studies (e.g., Pacton et al., 2001; Treiman et al.,
 - [In Morris et al. (2012), the phonological (phonics-including) intervention alone showed no significant reading benefits, while conditions adding orthographic and semantic instruction did](morris-2012-phonology-alone-not-significant.md) — related
 - [There is little or no support for the claim that systematic phonics is effective by itself or within a richer literacy curriculum](little-no-evidence-systematic-phonics-effective.md) — related
 - [Teaching more (including inconsistent) GPCs increases theoretically decodable words, while teaching fewer GPCs increases uniquely decodable words](gpc-set-decodability-tradeoff.md) — a narrower finding that bears on this claim
+- [Explicit and systematic instruction in phonological awareness, letter knowledge, and phonics improves children's word-decoding skills](explicit-systematic-phonics-improves-decoding.md) — related

@@ -86,3 +86,4 @@ For Standard 1, "no signiﬁcant group diﬀerences were found" at post-test; th
 - [The maths tablet intervention outperformed both the non-maths tablet placebo and normal practice on maths curriculum knowledge in Standards 2 and 3](maths-tablet-ck-gains-standards-2-3.md) — a narrower finding that bears on this claim
 - [In Standard 2, the maths tablet intervention produced significantly greater gains in mathematical concepts than normal classroom practice](s2-maths-tablet-mcs-gains.md) — a narrower finding that bears on this claim
 - [Standard 3 curriculum knowledge gained through the maths tablet intervention generalized to a paper-and-pencil test](s3-maths-tablet-ckg-generalization.md) — related
+- [The maths app produces significant gains in visual attention that are attributable only to the maths software, not the tablet device or standard practice](maths-app-gains-visual-attention-only.md) — related

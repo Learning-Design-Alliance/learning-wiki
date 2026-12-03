@@ -79,6 +79,7 @@ The article reports that SpellRead™ implementation is supported by "comprehens
 - [Implement TPSR through teacher co-design, professional development, and existing PE programs](tpsr-codesign-pd-implementation-strategy.md)
 - [Two-day didactic training plus webinars and monthly consultation delivered by program developers to support CAI implementation](teachtown-training-consultation-strategy.md)
 - [District-developed coaching system tailored to individual teachers' curriculum implementation](district-coaching-system-for-curriculum-implementation.md)
+- [Two-phase leader training with weekly tips and motivational-interviewing support calls for afterschool physical literacy delivery](two-phase-leader-training-weekly-support-strategy.md)
 
 ## Examples
 -

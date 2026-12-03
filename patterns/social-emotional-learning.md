@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 81 claims (53 for, 23 mixed, 5 against) · 80 studies (35 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 25 of 80 report an effect size · 67 claims rest on one study
+> **Evidence** · 83 claims (55 for, 23 mixed, 5 against) · 82 studies (37 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 26 of 82 report an effect size · 69 claims rest on one study
 
 ## Description and scope
 
@@ -149,6 +149,8 @@ Claims this page cited before the 2026-10-05 rewrite, or that bear on it, which 
 - [Montessori method supported by a Social Skills Training Program improves kindergarten children's skills of understanding feelings](../claims/montessori-social-skills-training-improves-understanding-feelings.md) [+W] — attached 2026-12-02 from Gökhan Kayılı (2016), which proposed "Combine the Montessori method with an explicit social skills training program to support emotional understanding and social problem solving in early childhood"; tests this page's relationship.
 - [When delivered with the intended intensity, the intervention improved cooperation skills, significantly among girls](../claims/together-at-school-dosage-cooperation-girls.md) [+W] — attached 2026-12-02 from Kiviruusu O et al. (2016), which proposed "Deliver universal school-based SEL programs with a high enough dosage (intended intensity)"; tests this page's relationship.
 - [Intervention implemented below the intended intensity showed no effects on any outcome](../claims/together-at-school-below-intended-intensity-null.md) [~W] — attached 2026-12-02 from Kiviruusu O et al. (2016), which proposed "Deliver universal school-based SEL programs with a high enough dosage (intended intensity)"; tests this page's relationship.
+- [The intervention group showed significantly greater improvement in behavioral regulation (BRI) than controls, contrary to the authors' hypothesis](../claims/aol-greater-bri-improvement.md) [+M] — attached 2026-12-02 from Andersen PN et al. (2019), which proposed "Use arts-rich, globally targeted school programs to support behavioral self-regulation in young children"; tests this page's relationship.
+- [Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach](../claims/ruler-sel-improved-sec-quasi-experiment.md) [+W] — attached 2026-12-02 from Ahmed et al. (2020), which proposed "Integrate the social and emotional learning approach into the secondary school curriculum"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

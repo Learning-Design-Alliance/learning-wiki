@@ -48,3 +48,4 @@ Randomized controlled study: 74 first-clinical-semester dental students randomiz
 - [Computer-assisted learning (virtual patients, digital lectures, video demonstration) is well received and may improve understanding, while eVoting shows no significant exam impact](computer-assisted-learning-dental-materials.md) — related
 - [In authentic undergraduate courses, taking more voluntary practice tests predicts higher final-exam performance, with and without corrective feedback](practice-test-frequency-predicts-exam-performance.md) — related
 - [In an RCT reviewed here, adding AI-generated feedback to a GenAI virtual patient improved medical students' clinical decision-making relative to simulation alone](ai-feedback-improves-clinical-decision-making-rct.md) — reports the opposite
+- [Adding detailed feedback to app-based formative testing does not further improve final exam scores](detailed-feedback-no-exam-score-benefit.md) — related

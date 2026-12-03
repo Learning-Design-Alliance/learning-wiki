@@ -72,3 +72,4 @@ The article reports, citing Therrien (2004), that adult implementation beat peer
 - [Two years of multicomponent fluency intervention produced greater word-reading and fluency growth than one year or control, with no comprehension differences](two-year-fluency-intervention-greater-word-reading-growth.md) — related
 - [Automatic word recognition frees resources for comprehension](automatic-word-recognition-frees-resources-for-comprehension.md) — related
 - [Fluency interventions show mixed results, with adult-paired reading conditions yielding moderate to large effects and peer-paired conditions very low effects](fluency-interventions-mixed-results-adult-pairing.md) — related
+- [Continuous reading produced fluency and comprehension gains comparable to repeated reading, with no significant difference between the two conditions](continuous-reading-comparable-to-repeated-reading.md) — related

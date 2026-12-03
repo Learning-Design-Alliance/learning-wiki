@@ -51,6 +51,7 @@ The review enumerates classroom strategies for constructivism: hands-on learning
 ## Related Strategies
 
 - [Teachers enact agency-building instruction through five moves: valuing strengths, fostering autonomy, encouraging initiative, reinforcing growth mindset, and modeling metacognition](five-teacher-moves-build-el-agency.md)
+- [Implement PjBL through its five-step project cycle](pjbl-five-step-implementation-cycle.md)
 
 ## Examples
 -

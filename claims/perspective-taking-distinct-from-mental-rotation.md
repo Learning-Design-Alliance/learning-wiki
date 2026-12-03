@@ -61,3 +61,4 @@ Which factors the review counts as spatial, and so which can be separated at all
 - [Connection-understanding and connection-perception are independent visual skills, both predictive but independent of content knowledge](connection-understanding-and-perception-independent-skills.md) — related
 - Experimental-group participants who practiced with BlindAid were more successful in 73% of real-space orientation tasks, especially perspective-taking and reverse tasks — related
 - [Exploratory factor analysis of the gamified test yields a 2-factor solution matching the cognitive-abilities versus personality-characteristics distinction, with conformity loading on neither factor](gba-two-factor-structure-cognitive-personality.md) — related
+- [Experimental-class mean scores were higher than control-class means on each of the five types of spatial ability](van-hiele-five-spatial-types-higher.md) — related

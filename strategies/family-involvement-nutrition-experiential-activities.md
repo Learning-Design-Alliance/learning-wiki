@@ -46,6 +46,7 @@ The protocol targets primary caregivers alongside children to create a supportiv
 
 - [Deliver experiential healthy-eating activities through flexible, hands-on sensory play with real food in informal settings](flexible-hands-on-sensory-activities-museum.md)
 - [Use coached, developmentally appropriate play activities with caregivers to promote responsive parenting in low-resource settings](coached-play-activities-responsive-parenting.md)
+- [Involve parents alongside children in health game interventions for childhood obesity](parent-involvement-child-health-games.md)
 
 ## Examples
 -

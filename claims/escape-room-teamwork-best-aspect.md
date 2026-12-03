@@ -71,3 +71,4 @@ Thematic analysis of the improvement question in the same 45-response dataset; c
 - [Educational escape rooms are reported to improve critical thinking, clinical reasoning, teamwork, communication, and soft skills in healthcare students](escape-rooms-improve-healthcare-student-outcomes.md) — related
 - [Students most frequently named collaboration as the competence required for the practice task](collaboration-most-named-required-competence.md) — related
 - [Students liked the escape room more than computer lab sessions but only slightly agreed they learned more from it](escape-room-vs-lab-sessions-preference.md) — related
+- [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and engagement — linked to the escape-room experience](escape-room-qualitative-motivation-cohesion-engagement.md) — related

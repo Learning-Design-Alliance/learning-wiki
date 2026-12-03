@@ -67,6 +67,7 @@ Kagan structures operationalize [Active Learning](../principles/active-learning.
 - [Use structured Cooperative Learning activities — Think-Pair-Share, Numbered Heads Together, Jigsaw, and Circle the Sage — to maximize learner interaction](cl-activity-structures-strategy.md)
 - [Assign a random pair member as reporter in think-pair-share to broaden verbal participation](random-reporter-think-pair-share-strategy.md)
 - [Enlarge lab groups and add structured communication tasks to foster peer communication](enlarged-group-work-communication-tasks.md)
+- [Use named cooperative learning structures (learning teams, co-op play, pairs-check-perform, think-share-perform, collective score, learning groups) in physical education sessions](six-cooperative-structures-pe-sessions.md)
 
 ## Examples
 - **Kagan Publishing & Professional Development** (https://www.kaganonline.com) — the source catalog of structures with training materials.

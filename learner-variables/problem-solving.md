@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 232 claims (166 show a difference, 27 mixed, 39 no difference) · 191 studies (99 causal, 25 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 34 of 191 report an effect size · 225 claims rest on one study
+> **Evidence** · 239 claims (172 show a difference, 27 mixed, 40 no difference) · 195 studies (103 causal, 25 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 36 of 195 report an effect size · 232 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -289,6 +289,13 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](../claims/problem-solving-strategies-positive-effects.md) [+M] — measured as an outcome of the instruction studied
 - [Montessori and control preschool children show no differences in social problem-solving or creativity across the study](../claims/montessori-null-social-problem-solving-creativity.md) [-S] — measured as an outcome of the instruction studied
 - [The earthcomm learning model significantly improves high school students' environmental problem-solving skills compared to conventional learning](../claims/earthcomm-improves-environmental-problem-solving-skills.md) [+M] — measured as an outcome of the instruction studied
+- [Inquiry learning combined with an advance organizer improves high-school students' physics problem-solving skills more than inquiry alone](../claims/inquiry-advance-organizer-improves-problem-solving.md) [+M] — measured as an outcome of the instruction studied
+- [Junior high students taught with Problem-Based Learning show higher problem-solving ability than students taught with Direct Instruction](../claims/pbl-higher-problem-solving-than-direct-instruction-social-studies.md) [+M] — measured as an outcome of the instruction studied
+- [Learning strategy shows a significant multivariate effect on problem-solving ability measures](../claims/learning-strategy-significant-multivariate-effect-problem-solving.md) [+M] — measured as an outcome of the instruction studied
+- [No interaction between learning strategy (PBL vs Direct Instruction) and cognitive style on problem-solving ability](../claims/no-interaction-learning-strategy-cognitive-style-problem-solving.md) [-M] — measured as an outcome of the instruction studied
+- [Posttest problem solving skills were significantly higher for the LWB-ELSII experimental group than the traditional-lecture control group](../claims/lwb-elsii-posttest-problem-solving-advantage.md) [+M] — measured as an outcome of the instruction studied
+- [Problem solving skills and communication skills showed a strong positive and significant correlation (r=.822)](../claims/pss-cs-positive-correlation-r822.md) [+M] — learners who differ on it differ in outcomes
+- [Students with high adversity quotient show better problem-solving ability than students with low adversity quotient](../claims/high-adversity-quotient-better-problem-solving.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

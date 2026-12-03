@@ -97,3 +97,4 @@ Reliability analysis of simulation scoring reported in Results (Table 3), based 
 - [The CTCS-SP shows good inter-rater reliability, with an ICC of .84 for the mean competence score](ctcs-sp-good-inter-rater-reliability.md) — related
 - [VRDC assessments showed strong inter-rater reliability across all five managerial competencies (rwg = 0.82–0.95; ICC(2) = 0.76–0.92)](vrdc-strong-inter-rater-reliability.md) — related
 - [The 12-item BLS observation checklist showed high interrater reliability (ICC = 0.83)](bls-checklist-icc-083.md) — a narrower finding that bears on this claim
+- [The Liverpool Communication Skills Assessment Scale showed high internal consistency (α = 0.83) when completed by simulated patients and faculty across four OSCE stations](lcsas-reliability-local-context.md) — related

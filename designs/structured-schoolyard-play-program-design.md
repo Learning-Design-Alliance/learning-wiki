@@ -17,7 +17,7 @@ sources:
 # Structured schoolyard play program built on traditional games, recyclable materials and small-group collaboration
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size
 
 ## Description
 The intervention was a 4-week program of collaborative playful activities in the schoolyard, delivered 3 times a week for 30 minutes in small groups of about ten or in pairs. Its "main axis of the project involved some traditional games through numbered markings on the ground" and low-cost recyclable materials such as car tires and hoops. It comprised four themed units: transition from individuality to duality, turn-taking and emotional control, team play and communication, and acceptance of others, mutual help and trust.

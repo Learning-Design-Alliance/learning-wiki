@@ -52,6 +52,7 @@ The article presents four common Cooperative Learning activities as concrete str
 - [Modified Jigsaw Activities](modified_jigsaw_activities.md)
 - [Structured Peer Discussion Roles](structured-peer-discussion-roles.md)
 - [Use structured active learning techniques — think-pair-share, brainstorming, demonstration, and group work — in IPLS teaching](active-learning-techniques-tps-brainstorm-demonstration-groupwork.md)
+- [Use named cooperative learning structures (learning teams, co-op play, pairs-check-perform, think-share-perform, collective score, learning groups) in physical education sessions](six-cooperative-structures-pe-sessions.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Knowledge test analysis among the 50 participants with complete paired scores in
 - [Years of professional practice did not affect spirometry test scores before or after training](years-practice-no-effect-test-scores.md) — related
 - [Variability in spirometry knowledge scores fell from pre-test to post-test among participants in one uncontrolled pre-post study](training-reduced-knowledge-score-variability.md) — related
 - [Knowledge scores rose significantly from pre-training to post-training after a short pulmonary rehabilitation training program among primary care physiotherapists and AEPs, in a single-group pre-post study](pr-training-improves-knowledge-primary-care-clinicians.md) — related
+- [Competency scores of non-specialist health workers increased significantly after training regardless of training format](competency-increased-after-hap-training-all-formats.md) — related

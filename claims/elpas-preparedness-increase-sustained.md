@@ -50,3 +50,4 @@ Repeated-measures ANCOVA in the same controlled quasi-experimental study. Prepar
 - [Team training programs in hospitals produce sustained improvements in teamwork knowledge, skills, attitudes, and behaviors on the job, up to 12 months after training](team-training-sustained-ksa-transfer-hospitals.md) — related
 - [A 4-hour WHO-based PFA training program significantly increases community nurses' PFA knowledge immediately after training, with a smaller but sustained advantage at 2 months](pfa-training-increases-community-nurse-knowledge.md) — related
 - [Students trained with standardized patients felt better prepared only for the stroke scenario, not for chest pain or dyspnea/asthma](standardized-patients-preparedness-stroke-only.md) — related
+- [Intervention participants' perceived preparedness to care for patients with HIV rose from 67% at baseline to 83% at endline](mcme-preparedness-baseline-endline-increase.md) — related

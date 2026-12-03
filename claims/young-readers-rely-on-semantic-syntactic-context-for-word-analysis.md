@@ -56,3 +56,4 @@ The review reports Schwantes' (1991) study using "third grade, sixth grade, and 
 - Semantic integration findings are constrained: integration occurs even with nonsense syllables, limiting schema-based interpretation — related
 - [Syntactic rather than semantic processing of input is essential for correcting incomprehensible output](syntactic-processing-corrects-incomprehensible-output.md) — related
 - [Learner age/level moderates the benefit of negotiation of meaning: high school learners relied on it more than college learners](age-moderates-negotiation-benefit.md) — a narrower finding that bears on this claim
+- [The three-cueing approach to early word recognition conflicts with the evidence on orthographic mapping and impedes automatic word recognition](three-cueing-lacks-support.md) — related

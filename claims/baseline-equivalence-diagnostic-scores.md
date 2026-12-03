@@ -46,3 +46,4 @@ Pre-test comparison in the randomized controlled study, tested with the Mann-Whi
 
 ## Related Claims
 - [Both feedback conditions improve radiographic diagnostic scores from pre-test to post-test, with the larger within-group gain in the personalized-feedback group](both-groups-pre-post-improvement-radiographic.md) — related
+- [No significant differences in TADI language scores existed between groups at pre-test, supporting baseline equivalence](no-pretest-tadi-differences-groups.md) — related

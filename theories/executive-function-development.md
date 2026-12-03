@@ -13,7 +13,7 @@ generated:
 # Executive Function Development
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 234 claims (110 for, 119 mixed, 5 against) · 137 studies (72 associational, 26 review, 24 causal, 11 quant-synthesis, 4 theoretical), `q1`–`q4` · 50 of 137 report an effect size · 226 claims rest on one study
+> **Evidence** · 235 claims (111 for, 119 mixed, 5 against) · 138 studies (72 associational, 26 review, 25 causal, 11 quant-synthesis, 4 theoretical), `q1`–`q4` · 51 of 138 report an effect size · 227 claims rest on one study
 
 ## Description
 Executive functions are the self-regulatory processes that let a person inhibit an impulsive response, flexibly shift between tasks or perspectives, hold and manipulate information in mind, and organize behavior toward a goal rather than react automatically to the immediate situation. They emerge gradually starting in early childhood and continue developing through adolescence, driven both by brain maturation — particularly of the prefrontal cortex, which matures later than most other brain regions — and by experience (Fay-Stammbach, Hawes, & Meredith, 2014).
@@ -276,6 +276,7 @@ Executive function is closely tied to, but distinct from, adolescent risk-taking
 - [A 20-week classroom PA break program combining high cognitive engagement with high physical exertion improves children's shifting performance more than a low-cognitive-engagement aerobic program](../claims/combo-pa-breaks-improve-shifting.md) [+M] — attached 2026-11-09 from Egger Fabienne et al. (2019), which proposed "Cognitive stimulation hypothesis: cognitively demanding exercise activates brain regions underlying higher-order cognition, producing domain-specific EF benefits"; tests this page's relationship.
 - [CSRP improved low-income children's executive function and pre-academic skills from fall to spring of the Head Start year, with effect sizes ranging from .34 to .63](../claims/csrp-improved-executive-function-and-preacademic-skills.md) [+W] — attached 2026-12-01 from Raver C. Cybele (2012), which proposed "Self-regulation as a key mediating mechanism through which poverty shapes children's educational outcomes"; tests this page's relationship.
 - [Executive functions predict mathematics performance slightly better than language performance in primary education](../claims/ef-better-predictor-math-than-language.md) [+M] — attached 2026-12-01 from Cortés Pascual A et al. (2019), which proposed "Multifactorial model of executive functions (working memory, inhibition, cognitive flexibility, planning) with domain-specific links to school subjects".
+- [Performance-related feedback improves 3-year-olds' accuracy in a flanker inhibition task compared to no feedback](../claims/performance-related-feedback-improves-3-year-old-inhibition-accuracy.md) [+W] — attached 2026-12-02 from Oeri N et al. (2019), which proposed "Goal maintenance as a distinct component of preschool inhibitory task performance".
 
 ## Related Theories
 

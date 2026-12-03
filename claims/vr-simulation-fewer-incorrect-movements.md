@@ -51,3 +51,4 @@ Mann–Whitney U comparison of the two matched cohorts' OSCE scores, where incor
 - [First-year radiography students trained with VR simulation completed an OSCE significantly faster than students trained with physical simulation](vr-simulation-shorter-osce-time-radiography.md) — related
 - [VR training produced more efficient radiography students with fewer errors and faster diagnostic imaging than traditional simulation training](vr-training-more-efficient-fewer-errors-radiography.md) — a broader claim this one bears on
 - [VR training simulators develop perceptual-motor skills for machinery operation, but real-world skill transfer remains difficult to assess](vr-simulators-perceptual-motor-skills-transfer-challenge.md) — related
+- [Simulations improved the efficiency of practical work, being quick to set up, operate, repeat and pack away compared with hands-on equipment](simulation-efficiency-advantage-practical-work.md) — related

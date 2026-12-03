@@ -54,3 +54,4 @@ Explorative analysis of student attitude outcomes across the studies found 16 ef
 - [Experimental-group students report predominantly positive attitudes toward assessment for learning, especially immediate feedback and reduced exam anxiety](afl-positive-student-attitudes-esp.md) — related
 - [Effect of PBL on attitude does not vary significantly by scientific field (science, mathematics, social sciences)](pbl-attitude-scientific-field-moderator-null.md) — related
 - [Digital tool use in secondary mathematics and science classes has a medium positive effect on student learning outcomes (g = 0.65)](digital-tools-secondary-math-science-positive-effect.md) — related
+- [Digital tool use shows positive effects on student attitudes toward the subject in an explorative analysis](digital-tools-attitude-effects-explorative-analysis.md) — possibly the same claim (merge candidate)

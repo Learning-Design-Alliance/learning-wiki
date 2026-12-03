@@ -71,3 +71,4 @@ Tukey's post-hoc test (Table 8, Fig. 1): active group mean 13.8 (n = 34), tradit
 - Patterning instruction produced significantly better performance than reading, mathematics, or social studies instruction on the patterning posttest and far generalization test — a narrower finding that bears on this claim
 - [PSBLW improves mathematical problem-solving ability more than direct instruction](psblw-improves-math-problem-solving-ability.md) — related
 - [Contextualized heuristic instruction with metacognitive control yields dramatic problem-solving gains, and reciprocal teaching yields large reading gains with in-class transfer](contextualized-heuristic-instruction-yields-gains.md) — reports the opposite
+- [Experiential learning produces higher problem-solving ability than direct instruction in accounting vocational college students](experiential-learning-beats-direct-instruction-problem-solving.md) — related

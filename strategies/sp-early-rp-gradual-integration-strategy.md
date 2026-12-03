@@ -50,6 +50,7 @@ The article recommends sequencing patient encounter types across the curriculum:
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)
 - [Sequence interview training stepwise from AI-VPs to standardized patients to real patients](stepwise-ai-vp-to-standardized-to-real-patients.md)
 - [Integrate ECE into dental curricula through hybrid models balancing simulation and real patient contact](hybrid-ece-curriculum-integration-strategy.md)
+- [Embed trained simulated patients in teaching and assessment of communication skills, including a longitudinal Year 1 curriculum thread and an SP patient bank](sp-feedback-communication-curriculum-strategy.md)
 
 ## Examples
 -

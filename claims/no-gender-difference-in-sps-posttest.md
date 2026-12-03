@@ -49,3 +49,5 @@ Secondary analysis comparing male and female posttest SPS scores in both groups 
 - [Science process skills scores fell from pretest to posttest within the control group under traditional laboratory instruction, without a significant change](traditional-lab-instruction-no-sps-improvement.md) — related
 - [ANCOVA controlling for pretest scores confirmed a significant intervention effect of GIBLEI on science process skills post-test scores](ancova-confirms-giblei-effect-on-sps.md) — related
 - [In one uncontrolled pre-post study, learning gains in photosynthesis did not differ between male and female students after the Go-LAB inquiry intervention](golab-photosynthesis-gains-gender-independent.md) — related
+- [No statistically significant gender differences in pretest or posttest mathematics anxiety in either group](peer-tutoring-anxiety-no-gender-differences.md) — related
+- [Boys and girls in both groups developed fitness similarly, showing no significant gender differences in pre-to-post developmental slopes on any component](tgfu-fitness-gender-similar-slopes.md) — related

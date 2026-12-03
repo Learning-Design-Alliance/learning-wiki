@@ -53,3 +53,4 @@ Cluster-randomized trial with 160 at-risk preschoolers randomized at the program
 - [PFS improves parent-reported social skills with smaller effects than teacher-reported outcomes](pfs-improves-parent-reported-social-skills.md) — related
 - [Teachers and parents reported positive social validity of FSS-PSV, with most happy with the program and willing to recommend it](fss-psv-positive-social-validity.md) — related
 - [PATHS produced secondary effects increasing pro-social behavior and engagement among children classified as at-risk at baseline](paths-secondary-sel-gains-at-risk-children.md) — related
+- [A Sport Education Model intervention improved social adjustment, prosocial behavior, and perceived social efficacy in adolescents more than traditional direct instruction, with low effect sizes](sem-improves-social-adjustment-prosocial-behavior-social-efficacy.md) — related

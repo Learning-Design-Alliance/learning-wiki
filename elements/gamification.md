@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 85 claims (62 for, 20 mixed, 3 against) · 53 studies (31 causal, 8 review, 7 quant-synthesis, 4 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 15 of 53 report an effect size · 84 claims rest on one study
+> **Evidence** · 86 claims (62 for, 20 mixed, 4 against) · 54 studies (32 causal, 8 review, 7 quant-synthesis, 4 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 15 of 54 report an effect size · 85 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -114,6 +114,7 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Gamified examinations extend learning beyond the classroom (ubiquity) more than traditional examinations](../claims/gamified-exams-ubiquity-beyond-classroom.md) [+W] — attached 2026-12-02 from Sánchez-Rivas et al. (2019), which proposed "Gamified Trivial-quiz examination with design and application guidelines"; tests this page's relationship.
 - [A game-motivated digital diary achieves higher daily compliance than paper and plain digital diaries in a 5-week RCT with participants aged 6-24 years](../claims/game-motivated-epro-highest-daily-diary-compliance.md) [+M] — attached 2026-12-02 from Taylor S et al. (2019), which proposed "The Guardians: a mobile idle/pet-collection game that rewards daily diary completion with in-game pets"; tests this page's relationship.
 - [Adding in-game rewards did not alter diary response content for 5 of 6 questions, with expected exceptions for outside-duration and game-duration items](../claims/in-game-rewards-no-response-content-shift.md) [~M] — attached 2026-12-02 from Taylor S et al. (2019), which proposed "The Guardians: a mobile idle/pet-collection game that rewards daily diary completion with in-game pets".
+- [The gamified e-learning module showed no statistically significant added value over guidelines alone for improving adequate PPE choice](../claims/gamified-e-learning-no-added-value-ppe-choice.md) [-W] — attached 2026-12-02 from Laurent Suppan et al. (2020), which proposed "Gamified prehospital PPE e-learning module (Storyline 3, 19 sections, 7 embedded videos)"; tests this page's relationship.
 
 ## Examples
 

@@ -56,6 +56,7 @@ The article recommends that universities incorporate spiritual well-being into s
 - [Integrate targeted psychosocial support to mitigate anxiety and loneliness within physiotherapy education](psychosocial-support-integration-physiotherapy-education.md)
 - [Integrate psychosocial support strategies—mentoring, mindfulness-based stress reduction, peer-support groups, and academic skills training—into medical education programs](psychosocial-support-strategies-medical-education.md)
 - [Integrated campus health promotion: physical activity support plus routine screening for disordered eating and depressive symptoms](integrated-campus-health-promotion-strategy.md)
+- [Teachers integrate spirituality aspects when choosing learning models, techniques and activities](integrate-spirituality-aspects-in-learning.md)
 
 ## Examples
 -

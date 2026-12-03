@@ -70,3 +70,4 @@ Authors' interpretation of the PSI results: because high PSI scores indicate per
 - [Well-structured PS instruction improved learners' PS perceptions on PSI total, Problem Solving Confidence and Approach-Avoidance Style, but not Personal Control](ps-instruction-improved-psi-perceptions.md) — related
 - [The guided problem-solving laboratory approach yielded better learning and overall results than the traditional cookbook method, according to the author's own evaluation](guided-problem-solving-better-results-than-traditional.md) — related
 - [EFL learners generally hold positive perceptions of PBL, while also reporting time-management and teamwork challenges](efl-learners-positive-pbl-perceptions.md) — related
+- [No interaction between learning strategy (PBL vs Direct Instruction) and cognitive style on problem-solving ability](no-interaction-learning-strategy-cognitive-style-problem-solving.md) — related

@@ -50,3 +50,4 @@ Mann-Whitney post-test comparison of the 8 experimental vs 7 control children; U
 - [Posttest scores favored the experimental group on fine motor, gross motor, social development, language development, cognitive development and self-care skills](muecip-posttest-favors-experimental.md) — reports the opposite
 - [MUECIP showed no significant advantage over the standard program on personal-social, language (Denver II) and psychomotor outcomes](muecip-no-advantage-personal-social-language-psychomotor.md) — related
 - [School readiness scores at post-measurement showed no significant difference between males and females in the iPad experimental group](no-gender-difference-ipad-experimental-group.md) — related
+- [Post-hoc mean-rank comparisons located the activation and absence-of-negative-effect differences between the control group and the two experimental groups](mann-whitney-posthoc-mean-ranks.md) — related

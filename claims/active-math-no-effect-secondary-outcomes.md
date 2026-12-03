@@ -60,3 +60,4 @@ Mixed effects models on the same cluster-randomized trial (Table 4): interventio
 - [Children performing regular integrated aerobic activity performed significantly better on intelligence testing and state social studies tests, with non-significant gains in English/language arts, math, and science](integrated-apa-better-intelligence-social-studies-not-ela-math-science.md) — related
 - [Integrating task-relevant physical activity into academic lessons improves achievement and health outcomes](integrated-pa-lessons-improve-achievement.md) — reports the opposite
 - [Task-relevant physical activity integrated into math teaching increased math achievement (review reports Have et al., 2018)](task-relevant-activity-math-achievement-gain.md) — related
+- [No significant group differences were found in step count or body mass index following the combined play and mindfulness intervention.](null-step-count-bmi-combined-play-mindfulness.md) — related

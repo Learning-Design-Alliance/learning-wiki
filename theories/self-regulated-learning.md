@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 326 claims (157 for, 154 mixed, 15 against) · 242 studies (72 associational, 71 causal, 32 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 58 of 242 report an effect size · 308 claims rest on one study
+> **Evidence** · 328 claims (158 for, 155 mixed, 15 against) · 244 studies (74 associational, 71 causal, 32 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 59 of 244 report an effect size · 309 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -374,6 +374,8 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [No reviewed educational chatbot provided SRL support across all four Winne and Hadwin phases; most supported only the strategy enactment phase](../claims/chatbots-no-comprehensive-four-phase-srl-support.md) [~W] — attached 2026-12-02 from Rui Guan et al. (2024), which proposed "Winne and Hadwin's SRL model as the review's organizing framework (four phases, five COPES facets)".
 - [Reviewed chatbots supported the cognitive SRL facets (conditions, operations, products) in all studies, with 16 supporting evaluations and 14 supporting standards](../claims/chatbots-srl-facet-coverage-cognitive-heavy.md) [~W] — attached 2026-12-02 from Rui Guan et al. (2024), which proposed "Winne and Hadwin's SRL model as the review's organizing framework (four phases, five COPES facets)".
 - [Participation in a self-regulated learning course (either format) produced significantly higher self-efficacy for self-regulated learning gains than no course among Brazilian preservice teachers](../claims/srl-course-raises-self-efficacy-preservice-teachers.md) [+W] — attached 2026-12-02 from Ganda DR et al. (2018), which proposed "Zimmerman's cyclical three-phase model of self-regulated learning as the intervention's theoretical framework".
+- [The five-level combination of self-regulation and regulatory teaching significantly predicts coping strategies, with higher combinations favoring problem-focused coping](../claims/five-level-combination-predicts-coping.md) [+M] — attached 2026-12-02 from de la Fuente J et al. (2020), which proposed "SRL vs. ERL Theory: combined levels of student self-regulation and external (teaching) regulation determine emotional and coping outcomes".
+- [Self-regulation and regulatory teaching show two independent main effects on coping strategies, with no significant SR × RT interaction](../claims/no-sr-rt-interaction-coping.md) [~M] — attached 2026-12-02 from de la Fuente J et al. (2020), which proposed "SRL vs. ERL Theory: combined levels of student self-regulation and external (teaching) regulation determine emotional and coping outcomes".
 
 ## The evidence by question
 

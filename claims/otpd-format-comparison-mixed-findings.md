@@ -51,3 +51,4 @@ Synthesis of comparative studies (n = 11) examining multiple delivery modalities
 - [In-service teachers rated both the f2f (2019) and online (2020) SATTAA iterations as highly useful for their future astronomy teaching and valued collaboration opportunities in both](sattpd-both-modalities-rated-highly-useful.md) — related
 - [Digitized teacher professional development predominantly leads to positive effects on teachers' competencies and teaching practice](otpd-positive-competency-and-practice-effects.md) — related
 - [Studies of OTPD report positive effects on students' learning performance, and no study reported lower effectiveness, lack of effects, or negative influences on student learning](otpd-student-learning-outcomes-positive.md) — reports the opposite
+- [A single oTPD course can influence teacher knowledge but is unlikely to have a strong impact on student outcomes](single-otpd-course-teacher-knowledge-limited-student-impact.md) — related

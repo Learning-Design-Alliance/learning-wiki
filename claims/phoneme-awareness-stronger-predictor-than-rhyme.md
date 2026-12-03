@@ -155,3 +155,4 @@ In a 2-year longitudinal study beginning at school entry (90 British children st
 - [Onset-rime-level phonological training did not improve lexical tone awareness or orthographic knowledge](no-training-gains-tone-awareness-orthographic-knowledge.md) — related
 - [Effects of phonological-based instruction on rhyme awareness and letter knowledge are inconsistent across EFL comparisons, with only some significant](rhyme-letter-knowledge-effects-inconsistent-efl.md) — related
 - [Training changed the association between rime awareness and Chinese character reading from non-significant to significant in the experimental group only](rime-awareness-reading-correlation-changed-after-training.md) — related
+- [Explicit and systematic instruction in phonological awareness, letter knowledge, and phonics improves children's word-decoding skills](explicit-systematic-phonics-improves-decoding.md) — related

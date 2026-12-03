@@ -52,6 +52,7 @@ The article recommends that teachers learn their students' cognitive style of fi
 ## Related Strategies
 
 - [Identify students' cognitive style before choosing between inquiry and conventional teaching](identify-cognitive-style-before-model-choice.md)
+- [Teachers can emphasize either learning strategy or cognitive style to support problem-solving, since the two do not interact](emphasize-strategy-or-cognitive-style-non-interaction.md)
 
 ## Examples
 -

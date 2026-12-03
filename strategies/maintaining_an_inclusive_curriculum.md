@@ -71,6 +71,7 @@ Inclusive curriculum works through relevance and belonging: when learners see th
 - [Belonging-Centered Instruction: real-world examples and integration of students' culture and community priorities into mathematics curricula](belonging-centered-instruction-components.md)
 - [Organize school inclusion across three directions: inclusive culture, inclusive policy, and inclusive practices](three-directions-culture-policy-practices.md)
 - [Use culturally inclusive pedagogies, such as incorporating indigenous language and values authentically into HPE lessons](culturally-inclusive-hpe-pedagogy-strategy.md)
+- [Raise teachers' awareness of culturally responsive pedagogy uniquely tailored to Māori students to nurture their mathematics self-concept](culturally-responsive-pedagogy-maori-math-self-concept.md)
 
 ## Related Elements
 - [Assigned Readings](../elements/assigned-readings.md) — the primary vehicle for diversifying whose scholarship and voices students encounter

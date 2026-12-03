@@ -47,3 +47,4 @@ Bonferroni-corrected pairwise comparisons on exam grades: active users "obtained
 ## Related Claims
 - [Latent profile analysis of mobile study app log data identifies three distinct student engagement profiles: disengaged, utilitarian, and active](three-engagement-profiles-mobile-retrieval-app.md) — related
 - [Self-efficacy and time-management positively predict exam grades, while self-evaluation shows an inverse relationship](srl-variables-predict-exam-grades.md) — related
+- [Intensive users of a formative-testing app score significantly higher on the final exam than non-users in first-year (bio)medical students](intensive-app-users-score-higher-than-non-users.md) — related

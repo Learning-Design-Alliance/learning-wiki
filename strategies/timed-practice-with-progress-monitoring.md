@@ -66,6 +66,7 @@ Timed practice targets the shift from accurate to *fluent* performance: automati
 - [Use one-minute timed grade-level passages to monitor oral reading fluency progress](one-minute-timed-passage-fluency-monitoring.md)
 - [Use repeated reading probes several grade levels below the student's grade level, with visible goals, extrinsic rewards, and daily progress charting](repeated-reading-lower-level-probes-strategy.md)
 - [Use standard celeration charts with weekly written feedback to monitor and support learner progress during fluency-based practice](celeration-chart-feedback-safmeds.md)
+- [Implement student goal setting with personalized folders, twice-weekly probes, graphing, and weekly reflection in elementary math](goal-setting-folder-probe-graph-reflection-strategy.md)
 
 ## Examples
 - **[XtraMath](https://xtramath.org)** — daily few-minute timed math-fact fluency sessions with automatic progress graphs for teachers and families.

@@ -57,3 +57,4 @@ Forest-plot and heterogeneity analysis of the 273 Meta-Analysis 1 effect sizes: 
 - [Challenge state correlates positively with academic self-efficacy, resilience, grit, and growth mindset](challenge-state-correlates-noncognitive.md) — related
 - [Effect sizes linking self-handicapping to achievement are highly heterogeneous across studies](self-handicapping-effect-heterogeneity.md) — related
 - [Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites](mindset-intervention-effects-small-and-contested.md) — related
+- [Meta-analyses find negligible association between mindset scale scores and academic outcomes among undergraduates, unlike younger students](meta-analyses-negligible-mindset-outcome-undergrads.md) — related

@@ -51,3 +51,4 @@ Nonrandomized control group pretest-posttest quasi-experiment with two classes o
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — related
 - [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
+- [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related

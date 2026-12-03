@@ -52,3 +52,4 @@ Three-group experiment with 60 intermediate Iranian EFL learners (20 per group) 
 - Vocabulary improvement occurred incidentally regardless of subtitles, attributed to target words being contextualized in the cartoons — related
 - [EFL students who watched YouTube clips during reading activities scored significantly higher on a vocabulary post-test than students not exposed to the videos](youtube-vocabulary-posttest-outperformed.md) — related
 - [Post-test ANOVA showed a significant difference among the three instruction groups after ten sessions](anova-posttest-significant-group-differences.md) — related
+- [Ten sessions of compensation and determination strategy instruction improved Iranian upper-intermediate EFL learners' vocabulary scores in both experimental groups](strategy-instruction-improves-efl-vocabulary-gains.md) — related

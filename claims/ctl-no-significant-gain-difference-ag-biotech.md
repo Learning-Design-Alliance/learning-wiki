@@ -50,3 +50,4 @@ Quasi-experimental non-equivalent control-group study with two treatment groups 
 - [Both instructional conditions produced statistically significant pre-test to post-test gains in NOS and SK views, with larger effect sizes in the experimental group](both-conditions-significant-prepost-gains-larger-experimental-effect-sizes.md) — related
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [Both high and low baseline-ability groups improved significantly, with larger raw gains in the low group but no statistically significant between-group difference](low-group-gained-more-than-high-group-dti.md) — related
+- [Treatment and control groups differed significantly in ability at both pre-unit and post-unit tests, despite the non-significant difference-in-differences](baseline-ability-difference-treatment-control.md) — related

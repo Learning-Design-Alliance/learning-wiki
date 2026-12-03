@@ -70,3 +70,4 @@ Measure-type subgroups for content knowledge. Researcher-developed measures show
 - [Integrated instruction did not significantly improve standardized vocabulary outcomes](integrated-instruction-standardized-vocabulary-null.md) — related
 - [Integrated literacy and content-area instruction significantly improves vocabulary in the elementary years (g = 0.91)](integrated-instruction-vocabulary-g-091.md) — related
 - [A randomized 8-week science-literacy integration unit improved science understanding, vocabulary, and writing but not reading comprehension](science-literacy-integration-cervetti-outcomes.md) — a narrower finding that bears on this claim
+- [Combining knowledge building with literacy instruction positively impacts vocabulary and comprehension outcomes for elementary-age children](knowledge-building-literacy-integration-positive.md) — related

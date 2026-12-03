@@ -53,3 +53,4 @@ Multivariate ANOVA in the Results section of the randomized 2×2×2 experiment w
 - [Prior knowledge, worked-example type (full vs completion) and task difficulty show a significant three-way interaction on an algebra posttest, but not on self-reported cognitive load](prior-knowledge-worked-example-task-difficulty-three-way-interaction-on-algebra-posttest.md) — related
 - [Starting with an example strongly benefits first practice problem performance, with a larger effect for gifted students](first-practice-problem-sequence-interaction.md) — related
 - [Exploration-first students show more advanced MVC reasoning on the transfer task than Instruction-first students](exploration-first-transfer-mvc-reasoning.md) — related
+- [No interaction between learning strategy (PBL vs Direct Instruction) and cognitive style on problem-solving ability](no-interaction-learning-strategy-cognitive-style-problem-solving.md) — related

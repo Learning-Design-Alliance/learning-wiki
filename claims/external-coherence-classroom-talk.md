@@ -62,3 +62,4 @@ In one discussion section, while analyzing a mesh circuit problem, Michael reaso
 - [Using graphs effectively in physics requires four general skills](four-skills-graphs-physics.md) — related
 - [Tasks cuing students to extract physical implications from mathematical expressions facilitate generation and connection of ideas and seeking coherence between them](physical-interpretation-of-mathematics-facilitates-sensemaking.md) — related
 - [Tasks that together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](task-features-increase-likelihood-sensemaking-physics.md) — related
+- [Students can productively engage in seeking coherence between formal mathematics and conceptual reasoning](students-engage-coherence-seeking.md) — related

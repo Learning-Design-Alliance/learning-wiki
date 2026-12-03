@@ -50,3 +50,4 @@ Qualitative phase: semi-structured interviews via WhatsApp with 10 virtual educa
 - [Qualitative content analysis of student interviews identified five themes: novelty, engagement, critical awareness of child health determinants, deeper learning through visual contextualization, and practical barriers](photovoice-tbl-five-themes.md) — related
 - [Focus group analysis of simulation participants yields four themes — learning (32.6%), self-efficacy (29%), simulation method (21.3%), and development (16.5%)](focus-group-four-themes-als-simulation.md) — related
 - [Instructors identified clarity of verbal instruction, loss of non-verbal cues and student motivation as key moderators of virtual skills teaching](instructor-themes-clarity-motivation-virtual-teaching.md) — related
+- [Qualitative need analysis found teacher-centred lecturing, weak visualization and low passing rates in primary science classrooms](need-analysis-teacher-centered-science-learning.md) — related

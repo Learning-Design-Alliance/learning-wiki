@@ -62,3 +62,5 @@ Quasi-experimental posttest-only control study with 58 students (29 experimental
 - [Mastery learning approach significantly improves senior school students' achievement in circle geometry compared with conventional teaching](mastery-learning-improves-circle-geometry-achievement.md) — related
 - [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](open-inquiry-higher-metacognitive-skills.md) — related
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — related
+- [Guided inquiry outperforms conventional learning on interpreting, exemplifying, inferring, and explaining indicators of concept understanding, but not on comparing](guided-inquiry-concept-indicators-null-comparing.md) — related
+- [Guided inquiry learning produces a higher normalized gain in physics concept understanding than conventional learning among vocational high school students](guided-inquiry-higher-concept-understanding-gain-smk.md) — related

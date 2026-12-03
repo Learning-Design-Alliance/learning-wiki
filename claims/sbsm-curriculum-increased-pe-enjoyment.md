@@ -49,3 +49,4 @@ Pre/post student surveys (N=640 pre, N=584 post) in five inner-city LAUSD school
 - [The SBSM curriculum significantly improved FITNESSGRAM performance, with passing rates rising from 20% to 60%](sbsm-curriculum-improved-fitnessgram-passing.md) — related
 - [SBSM students outperformed both control groups and district/state averages on FITNESSGRAM passing](sbsm-students-outperformed-controls-fitnessgram.md) — related
 - [Teachers rated the SBSM curriculum highly effective and observed higher student participation than prior curricula](sbsm-teachers-rated-highly-effective-higher-participation.md) — related
+- [Adolescents in the SSV group reported significantly greater enjoyment of activity than the PE-only control group](ssv-greater-enjoyment-than-pe.md) — related

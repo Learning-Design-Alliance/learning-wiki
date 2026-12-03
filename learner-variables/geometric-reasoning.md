@@ -13,7 +13,7 @@ generated:
 # Geometric Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 62 claims (45 show a difference, 10 mixed, 7 no difference) · 39 studies (22 causal, 6 qualitative, 3 associational, 3 design, 2 quant-synthesis, 2 theoretical, 1 review), `q1`–`q3` · 5 of 39 report an effect size · 62 claims rest on one study
+> **Evidence** · 63 claims (46 show a difference, 10 mixed, 7 no difference) · 40 studies (23 causal, 6 qualitative, 3 associational, 3 design, 2 quant-synthesis, 2 theoretical, 1 review), `q1`–`q3` · 5 of 40 report an effect size · 63 claims rest on one study
 
 ## Description
 Geometric reasoning is the abstract thinking used to define shapes, analyse their properties and relationships, and argue about them; in the secondary grades it extends to formalising those arguments as written proofs. The Learner Variability Navigator notes that geometric knowledge gives concrete representations and models for abstract mathematical ideas, which can serve as an entry point to higher-order mathematical thinking. It is assessed with short geometry tasks that ask learners to explain their reasoning in writing or diagrams, which also reveal misconceptions, and with the geometry subtests of diagnostic batteries.
@@ -109,6 +109,7 @@ LVN follows it from grade 3 to grade 10. It is distinct from, but draws on, [spa
 - [At the one-month retention test the between-groups difference remained significant, F(2,91) = 3.98, p < .05, partial η² = .080, but only VH-GSU was significantly different from NVH-CI](../claims/retention-test-only-vh-gsu-significant.md) [+M] — measured as an outcome of the instruction studied
 - [Conventional-instruction students showed retention losses, with L2 students dropping from 11 at post-test to 6 at retention (a 15.7% decrease), while VH-GSU students held their L2 level](../claims/conventional-group-retention-loss-l2.md) [~M] — measured as an outcome of the instruction studied
 - [The VH-GSU group showed the highest progression, with 93.8% of students progressing to the next van Hiele level versus 75.0% for VH-PL and 46.9% for conventional instruction](../claims/vh-gsu-highest-progression-938.md) [+M] — measured as an outcome of the instruction studied
+- [The Van Hiele learning model indirectly improved students' geometrical thinking levels alongside spatial ability](../claims/van-hiele-indirect-geometric-thinking-gain.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Geometry Tasks with Explanation** (e.g., Carroll, 1998): Short geometry tasks that elicit reasoning and argumentation through writing, diagrams, and other representations can be used to assess students' understanding and misconceptions of basic geometric properties while giving insight into students' thinking.

@@ -86,3 +86,4 @@ Tutee interview data in the hesitancy and emotional issues subtheme; participant
 - [Tutees showed high acceptance of the course in post-session questionnaires, with strongly positive ratings for atmosphere, support and integration, and relatively weaker but still positive ratings on exam preparedness and anxiety](peer-exam-prep-high-questionnaire-acceptance.md) — related
 - [Delegated one-on-one tutoring for a blind physics student addressed help-seeking barriers and was associated with improved learning outcomes and work quality in the authors' experience](delegated-tutoring-improved-blind-student-outcomes.md) — related
 - [Students in three courses reported generally positive reactions to oral exams after initial anxiety](oral-exam-student-feedback-positive.md) — related
+- [Focus group interviews confirm that peer tutoring reduced students' learning and evaluation anxiety](focus-groups-confirm-anxiety-reduction.md) — related

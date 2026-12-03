@@ -62,3 +62,4 @@ Descriptive within-cohort comparison of STAI-SA before and after the OSCE in bot
 - [Salivary cortisol measured before an OSCE was not associated with self-reported anxiety and did not differ from reference values](osce-cortisol-anxiety-not-associated.md) — related
 - [A high proportion of physical therapy students showed high trait anxiety before an OSCE, with trait anxiety scores significantly elevated above normative values](osce-students-high-trait-anxiety-elevated.md) — related
 - [Self-reported test anxiety is higher before oral than before written exams in second-year medical students](test-anxiety-higher-before-oral-than-written-exams.md) — related
+- [An anxiety coping program before an OSCE substantially reduced pre- to post-exam anxiety scores among first-year nursing students](anxiety-coping-program-reduced-osce-anxiety.md) — related

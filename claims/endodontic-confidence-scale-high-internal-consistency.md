@@ -53,3 +53,4 @@ Reliability analysis reported in supplementary tables for the adopted Likert-sca
 - [The post-interaction reflection instrument showed satisfactory internal consistency (Cronbach's α = .863)](ai-reflection-instrument-alpha-863.md) — related
 - [SFAILQ shows high reliability, convergent validity with digital literacy (r = 0.49–0.68), and discriminant validity (HTMT below 0.80)](sfailq-reliability-convergent-discriminant.md) — related
 - [The GenAI-SRL scale shows satisfactory reliability, convergent validity, and discriminant validity across its six dimensions](genai-srl-scale-reliability-validity.md) — related
+- [The German collective orientation questionnaire is reliable and applicable to fourth-year medical students](co-questionnaire-applicable-fourth-year-medical-students.md) — related

@@ -61,3 +61,4 @@ Qualitative content analysis of VP descriptions. The Challenges subcategory repo
 - [Technical barriers in the Pebblepad ePortfolio detracted from an otherwise positive student experience, with students spending up to 5 h on a single case](pebblepad-technical-barriers-detracted-engagement.md) — a narrower finding that bears on this claim
 - [Six of thirty-three practices experienced initial technical difficulties with the STAR online training, with video streaming delays causing frustration](star-online-technical-difficulties-six-of-33-practices.md) — related
 - [Students reported mostly positive experiences with video-based assignments, but technical issues posed a barrier to embracing this approach](vba-positive-experience-technical-barriers.md) — related
+- [Digital training was hampered by technical challenges including poor connectivity, app loading failures, and navigation difficulty](technical-challenges-digital-training-pilot.md) — related

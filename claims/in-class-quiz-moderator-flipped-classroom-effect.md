@@ -47,3 +47,4 @@ Random-effects moderator analysis across the 28 studies comparing subgroups with
 ## Related Claims
 - [Flipped classroom design features — start-of-class quizzes, patient case discussion, and short pre-class videos — are each associated with advantages over traditional teaching](flipped-pharmacy-design-features-subgroups.md) — related
 - [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — a broader claim this one bears on
+- [Use of frequent low-stakes quizzes in real classes is moderately associated with students' academic performance in those classes (d = .42)](low-stakes-quizzes-associated-with-class-performance.md) — related

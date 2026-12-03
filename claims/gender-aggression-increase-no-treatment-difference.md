@@ -54,3 +54,4 @@ HLM analysis of the early intervention high-risk sample with gender as a Level 1
 - [Bullied boys show greater behavioral problems than bullied girls in withdrawn/depressed, social, thought, and aggression domains](bullied-boys-greater-behavioral-problems-than-bullied-girls.md) — related
 - [Early-delivered Level A (classroom-only) and Level B (classroom plus small-group) interventions showed no significant effects on high-risk children's aggression](early-level-a-b-no-aggression-effect.md) — related
 - [Effects of the early classroom-centered intervention vary by gender, with larger effects on most outcomes for boys and the only significant effect among girls on high school graduation.](cc-intervention-effects-vary-by-gender.md) — reports the opposite
+- [The SEM-based intervention's effects did not differ between boys and girls on any study variable](sem-effects-similar-boys-girls.md) — related

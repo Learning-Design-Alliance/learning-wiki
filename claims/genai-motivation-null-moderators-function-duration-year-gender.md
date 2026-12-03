@@ -103,3 +103,4 @@ Null moderator analyses within the meta-analysis: intervention duration and moti
 - [Subgroup analysis finds no significant differences in outcomes by training duration or prior EBD education](ebd-subgroup-no-differences-duration-prior-education.md) — possibly the same claim (merge candidate)
 - [Teacher support, basic psychological needs, learning motivation, and psychological well-being differ significantly across demographic subgroups](demographic-differences-embodied-tai-chi.md) — related
 - [Boys are significantly more motivated than girls by computer game-based instruction in both the CGBI and NCGBI classes](boys-more-motivated-than-girls.md) — reports the opposite
+- [Girls using the individual teacher-feedback treatment significantly increase metacognitive skills and motivation more than boys](girls-benefit-more-individual-treatment.md) — related

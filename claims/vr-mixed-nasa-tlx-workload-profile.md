@@ -57,3 +57,4 @@ NASA Task Load Index administered after the physical drilling task to both group
 - [Perceived cognitive load did not differ between VR and slideshow learning conditions](no-cognitive-load-difference-vr-slideshow.md) — related
 - [Mental workload in FlowTrainer (SystemB) significantly decreased with increasing task complexity, while physical workload rose with complexity in the baseline (SystemA) but not in SystemB](flowtrainer-mental-workload-decreases-complexity.md) — related
 - [Switching from long-form videos to LLM-generated reels did not increase cognitive load](reelsed-no-cognitive-load-increase.md) — related
+- [Proctor workload is significantly lower for VR sessions than for HFS across all NASA-TLX domains](vr-proctor-workload-lower-than-hfs.md) — related

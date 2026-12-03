@@ -102,3 +102,4 @@ Planned pre-to-post gain contrasts in the randomized four-group trial: "Groups C
 - [The language intervention group did not differ from controls on any math-related measures, indicating small-group instruction alone did not drive gains](language-intervention-no-math-gains.md) — related
 - [Daily automated feedback had no effect on trait-level self-reported SRL strategies measured pre to post](feedback-no-effect-trait-srl.md) — related
 - [Three bridge programs measuring content knowledge with pre–post math assessments reported significant or substantial score gains](bridge-content-knowledge-pre-post-gains.md) — related
+- [Goal setting did not affect self-efficacy in mathematics for elementary students over eight weeks](goal-setting-no-effect-elementary-math-self-efficacy.md) — related

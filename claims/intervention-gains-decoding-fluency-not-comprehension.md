@@ -71,3 +71,5 @@ Outcome results from the Vaughn et al. (2019) RCT on which this sample was based
 - [Arithmetic fluency improved during the intervention but progress did not differ from business-as-usual controls](arithmetic-fluency-improved-not-differential-from-controls.md) — related
 - [A word- and text-based intervention significantly improved performance on a researcher-developed experimental word reading list for fourth- and fifth-grade struggling readers (ES = 0.58)](word-text-intervention-experimental-word-reading-gain.md) — related
 - [The intervention significantly improved oral reading fluency on AIMSweb progress-monitoring probes (ES = 0.46)](word-text-intervention-oral-reading-fluency-gain.md) — a narrower finding that bears on this claim
+- [Explicit and systematic instruction in phonological awareness, letter knowledge, and phonics improves children's word-decoding skills](explicit-systematic-phonics-improves-decoding.md) — related
+- [Listening-while-reading interventions showed mixed effects on oral reading fluency, and neither study measured comprehension](listening-while-reading-mixed-orf-effects.md) — related

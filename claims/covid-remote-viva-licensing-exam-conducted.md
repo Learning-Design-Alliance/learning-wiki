@@ -47,3 +47,5 @@ Case report by the examination board of their own licencing examination during t
 ## Related Claims
 - [Conducting the examination during the pandemic required 88 additional man-hours and was disrupted by a 2-minute technical hitch affecting two candidates](pandemic-exam-88-extra-man-hours-tech-hitch.md) — a narrower finding that bears on this claim
 - [Candidates and examiners reported satisfaction, perceived fairness and trust in a remotely conducted high-stakes viva voce examination](post-exam-survey-satisfaction-fairness-trust.md) — a narrower finding that bears on this claim
+- [This was the first reported administration of a final-year high-stakes medical school examination both remotely and in open-book format](first-remote-high-stakes-open-book-medical-exam.md) — related
+- [Remote-access open-book final-year high-stakes medical school examinations showed psychometric outcomes comparable to the previous three years of closed-book examinations](remote-obe-psychometrics-comparable-cbe.md) — related

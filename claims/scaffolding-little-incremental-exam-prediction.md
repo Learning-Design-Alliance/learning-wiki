@@ -87,3 +87,4 @@ Appendix C sensitivity analysis replacing mean scaffolding with counts of L4 (So
 - [Math SAT/ACT percentile and concept inventory pre-score together predict roughly 20-30% of variance in physics 1 final exam scores across three institutions](prep-measures-explain-20-30-percent-exam-variance.md) — related
 - [Additional scaffolding (SL2) significantly reduces representational consistency compared to SL1, erasing the benefit of the medium level](sl2-additional-scaffolding-detrimental.md) — related
 - [Motivation and prior knowledge moderate how learning behaviors translate into achievement in an ITS field trial](motivation-moderates-behavior-achievement-relation-its.md) — related
+- [Performance on word-meaning scaffolding strongly predicts global understanding, providing diagnostic information on instructional needs](word-meaning-scaffolding-predicts-global-understanding.md) — related

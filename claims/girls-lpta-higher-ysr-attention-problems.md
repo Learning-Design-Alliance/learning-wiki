@@ -48,3 +48,4 @@ Multiple linear regression on YSR self-report T-scores (girls n = 2387) showed a
 - [Among boys, elevated high-frequency thresholds and speech-in-noise thresholds are associated with higher parent-reported total, social, attention, internalizing, and externalizing problem scores](boys-hpta-srt-higher-cbcl-problem-scores.md) — related
 - [Cross-lagged modeling shows elevated low-frequency hearing at 9–11 years precedes more social problems at 13–15 years, with no reverse association from social problems to later hearing](clpm-lpta-childhood-precedes-adolescent-social-problems.md) — related
 - [Hearing acuity showed no association with CITO standardized academic achievement test scores](no-association-hearing-cito-test-scores.md) — related
+- [At baseline, teachers rated girls higher on social skills and boys higher on problem behaviors, including internalizing problems](preschool-gender-differences-social-skills-baseline.md) — related

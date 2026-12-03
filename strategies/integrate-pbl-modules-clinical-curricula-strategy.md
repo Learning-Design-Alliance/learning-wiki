@@ -57,6 +57,7 @@ In the discussion the authors recommend that clinical nursing education programs
 - [Integrate structured reflective sessions into clinical curricula, tailored to students' developmental stage](integrate-structured-reflection-clinical-curricula.md)
 - [Scaffold method choice by student progression: CBL early, transitioning to PBL and TBL](scaffold-cbl-early-transition-pbl-tbl.md)
 - [Cultivate positive perceptions of pharmacology through case-based, patient-centered teaching and active learning](case-based-pharmacology-perception-strategy.md)
+- [Incorporate S-PBL with varied clinical scenarios into nursing practicum curricula](incorporate-s-pbl-nursing-practicum-strategy.md)
 
 ## Examples
 -

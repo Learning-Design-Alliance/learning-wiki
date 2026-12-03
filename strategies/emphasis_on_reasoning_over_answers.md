@@ -70,6 +70,7 @@ Valuing reasoning over answers converts errors from endpoints into learning oppo
 - [Ask students to explain why wrong multiple-choice answers are wrong and why they chose their answer, then have an AI bot analyze the explanations](ai-analyzed-explanation-strategy.md)
 - [Use process-aware monitoring of SLM reasoning in educational deployments rather than final answers alone](process-aware-monitoring-educational-ai.md)
 - [Trajectory-oriented assessment using prompt histories as process evidence](prompt-trajectory-assessment-rubric.md)
+- [Eliciting and discussing why wrong explanations are wrong during lecture](wrong-explanations-classroom-discussion.md)
 
 ## Examples
 - A teacher puts a worked algebra problem with a sign error on the board and asks, "Find where the reasoning went wrong" — students must articulate the error, not just supply the right answer.

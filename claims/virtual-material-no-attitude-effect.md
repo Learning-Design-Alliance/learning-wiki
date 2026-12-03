@@ -54,3 +54,4 @@ Attitude Scale for Science and Technology lesson (27 items, Cronbach-α 0.919) a
 - Virtual museum application significantly improved open education students' attitudes toward history lessons. — related
 - [Professional attitudes toward physiotherapy did not change under any instructional model](no-attitude-change-any-instructional-model.md) — related
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — related
+- [S-PBL in a maternity nursing practicum significantly improved nursing students' learning attitude compared with a traditional clinical practicum](s-pbl-improves-learning-attitude-nursing.md) — related

@@ -53,3 +53,4 @@ Repeated-measures ANOVA with LSD post-hoc comparisons of four tasks (N = 59) in 
 - [The dictogloss group earned the highest posttest mean (32.20), with discussion (29.15) and control (27.65) groups not significantly different from each other](dictogloss-highest-posttest-mean.md) — related
 - [Tasks carrying the same involvement load index nonetheless differed significantly in immediate vocabulary retention](equal-involvement-load-tasks-differ-immediate-retention.md) — related
 - [Immediate task effects differed by word-knowledge type: spelling and collocation benefited from output tasks, receptive meaning did not](reading-task-effects-immediate-word-knowledge-types.md) — related
+- [The writing task, with the highest involvement load, yields the best immediate and delayed productive vocabulary learning among the compared tasks](writing-task-highest-involvement-best-productive.md) — related

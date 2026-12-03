@@ -52,3 +52,4 @@ Hierarchical reading models showed that "all of the variance in reading comprehe
 - [Cognitive and reading skills share large amounts of genetic variance within domains](cognitive-reading-domains-share-genetic-variance.md) — related
 - [Third-grade reading comprehension is predicted by third-grade word reading and listening comprehension, with no direct attention effect](grade3-comprehension-predicted-by-word-reading-and-listening.md) — related
 - [Reading comprehension retains genetic and nonshared environmental influences independent of both mathematics and word decoding](reading-comprehension-genetic-influences-independent-of-decoding-and-math.md) — related
+- [Listening comprehension and reading comprehension correlate substantially (average weighted r = .603), with age moderating the correlation](listening-reading-comprehension-correlation-603.md) — related

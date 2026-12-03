@@ -52,3 +52,4 @@ Real-data simulation in a military training environment (Research Report 79-5) c
 - Adaptive achievement tests achieve effectively higher validity than conventional tests by reaching equal validity with 25% to 35% fewer items — related
 - Bayesian adaptive design benefits evaluators by allowing smaller and more informative studies — related
 - [Adaptive testing yields better measurement precision than a fixed-form test of the same length](adaptive-testing-beats-fixed-form-precision-same-length.md) — related
+- [Test length under combined word- and sentence-level scaffolding reduced reliability of the global understanding scale, capping subtests at six texts](test-length-reduced-global-understanding-reliability.md) — related

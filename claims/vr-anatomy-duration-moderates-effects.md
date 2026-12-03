@@ -56,3 +56,4 @@ Subgroup analysis by intervention duration across the 15 trials, reported in Tab
 - [Reporting accuracy is not significantly moderated by medium or use category](no-significant-moderators-of-reporting-accuracy.md) — related
 - [Reviewed studies report that application times of gamified strategies were too short to notice significant changes, and researchers recommend larger groups and longer durations](short-application-times-limit-gamification-effects.md) — related
 - [Brief gamified interventions produce larger behavioral-change effects than weeks-long or multi-year interventions](brief-gamification-interventions-more-effective-than-years.md) — reports the opposite
+- [For HOTS, only duration of instruction is a significant moderator, with longer duration more effective; approach and orientation show no significant differences](stem-hots-only-duration-moderator-significant.md) — related

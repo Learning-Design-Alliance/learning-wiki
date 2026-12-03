@@ -48,3 +48,4 @@ Randomized two-group experiment in which 7-year-old club players wore either six
 - [Colour Benefits Prevent Constraining Not Action Effect](colour-benefits-prevent-constraining-not-action-effect.md)
 - [The colour-shoes group completed exercises faster, with a statistically significant time advantage in passing and moderate effects in management and shooting but an unclear result for reception](colour-shoes-faster-execution-times.md) — related
 - [In the shooting test the colour-shoes group performed all kicks properly while the black-shoes group did not](colour-shoes-shot-all-kicks-proper.md) — a narrower finding that bears on this claim
+- [Differential learning exercises integrated into training programmes are more effective than regularly-performed classic football training for dribbling skills in young players](differential-learning-more-effective-for-dribbling-skills.md) — related

@@ -54,3 +54,4 @@ Classroom-based controlled experiment at a large public middle school in Tampa, 
 - [Blocked versus interleaved GPC practice showed no clear difference in first-grade test performance](blocked-interleaved-gpc-null.md) — related
 - [Interleaved mathematics practice nearly doubled delayed test scores compared with blocked practice in a grade 7 classroom experiment using superficially dissimilar problems](interleaved-practice-doubled-delayed-test-scores-grade7.md) — possibly the same claim (merge candidate)
 - [Interleaving lowers practice-session performance while boosting final test performance](interleaving-lowers-practice-boosts-test.md) — a narrower finding that bears on this claim
+- [After the intervention, children in the experimental group almost doubled the quantity of communicative signs compared to control counterparts](experimental-group-doubled-communicative-signs.md) — related

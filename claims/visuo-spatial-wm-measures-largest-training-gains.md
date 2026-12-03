@@ -55,3 +55,4 @@ Within-treatment-group Cohen's d comparisons across T1, T2 and T3 (no control-gr
 - [Music training improves working memory (inverse digit span) while painting improves visuo-spatial reasoning, with no group differences in verbal comprehension or self-esteem](music-training-working-memory-specific-effects.md) — related
 - [Only working-memory training improved children's verbal working-memory span, in both Chinese and English, with no significant gains in the metalinguistic or control groups](wm-training-verbal-span-gains.md) — reports the opposite
 - [ASTM significantly improves digit span performance in preschool children with SLI while controls show no such increase](astm-improves-digit-span-sli.md) — related
+- [8 weeks of street-dance training significantly promotes working memory in preschool children on the backward digit span task](street-dance-training-promotes-working-memory.md) — related

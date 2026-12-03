@@ -57,3 +57,4 @@ Repeated measures ANOVA across T0, T1, and T2 in the RCT (n = 120). Emotion regu
 - [Gender and age did not significantly moderate the intervention effects of the three teaching models](gender-age-no-moderation-swimming-intervention.md) — related
 - [Swimming skill mastery did not differ significantly across the three pedagogical models](swimming-skill-mastery-no-group-difference.md) — related
 - [Understanding (problem-oriented) teaching outperformed traditional teaching on problem solving and emotional expression](understanding-teaching-problem-solving-emotional-expression.md) — related
+- [Cooperative learning in physical education increased students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60), but not emotional recognition](cooperative-learning-increases-emotional-control-empathy.md) — related

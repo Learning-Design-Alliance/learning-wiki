@@ -48,3 +48,4 @@ Generalized linear mixed model on the binary IPAQ-SF-derived indicator (≥150 m
 - [Flipped classroom intervention significantly increases college students' total physical activity and moderate-to-vigorous physical activity compared with traditional instruction immediately post-course.](fc-increases-total-pa-and-mvpa-post-course.md) — related
 - [Students attending all gamification lectures were far more likely to meet physical activity recommendations every week](lecture-attendance-associated-meeting-pa-recommendations.md) — related
 - [Flipped learning effects are moderated by education level, country development, and intervention length](flipped-learning-effect-moderators-level-country-length.md) — related
+- [After the intervention, children in the experimental group almost doubled the quantity of communicative signs compared to control counterparts](experimental-group-doubled-communicative-signs.md) — related

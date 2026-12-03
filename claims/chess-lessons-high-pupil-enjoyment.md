@@ -53,3 +53,4 @@ Complementary process evaluation survey data from intervention schools: "92 perc
 - [Most pupils liked the chess lessons and school teachers were very positive about the intervention](chess-lessons-pupil-teacher-acceptability.md) — possibly the same claim (merge candidate)
 - [One year of chess lessons had no positive impact on Key Stage 2 maths, reading or science attainment in a large English clustered RCT](chess-primary-schools-null-ks2-attainment.md) — related
 - [Chess tutors without strong class management and teaching skills struggled to keep all children engaged in the lessons](chess-tutors-class-management-engagement.md) — related
+- [Game acceptance was high among intervention children, who reported feeling good, strong, and relaxed during play](kop-game-acceptance-children.md) — related

@@ -108,6 +108,7 @@ Peer critique converts assessment into a learning activity: reviewing others' wo
 - [Jigsaw](jigsaw.md) — another reciprocal interdependence structure; critique adds an evaluative layer to cooperation
 - [Peer feedback against success criteria: students locate where peers are in their learning and give actionable clues, hints, suggestions, or wonderings](peer-feedback-against-success-criteria.md)
 - [Alternating inter- and intra-lab peer-review critique groups with guided feedback rounds](alternating-interlab-intralab-peer-review-groups.md)
+- [Whole-class critiquing of the strengths and weaknesses of simulations](whole-class-critiquing-simulation-strengths-weaknesses.md)
 
 ## Examples
 - **Elaborated Feedback in Writing Courses** — Calibrated Peer Review (https://calibratedpeerreview.org) has students first review instructor-seeded calibration essays; only after their judgments align with expert scores do they review classmates, addressing the novice-accuracy problem.

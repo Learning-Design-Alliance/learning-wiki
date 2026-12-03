@@ -52,3 +52,4 @@ Step-level results from the three-group experiment (270 students); the article r
 - [Between-group effect sizes on decision-making gains were large for AI-assisted versus traditional instruction and moderate-to-large for AI-assisted versus inquiry-only](ai-assisted-effect-sizes-large-vs-traditional.md) — related
 - [All three instructional groups began at comparable, mostly low decision-making levels and all improved over the intervention](all-groups-improved-from-low-baseline.md) — related
 - [Within the AI-assisted group, the frequency of checking the AI's claims against sources predicted decision-making gains, with no students flagged for over-reliance](checking-ai-claims-predicts-gains.md) — related
+- [The combined model's advantage appears at every problem-solving stage, with the largest gains for focusing the problem, planning, and implementing the plan](stage-level-n-gain-inquiry-ao.md) — related

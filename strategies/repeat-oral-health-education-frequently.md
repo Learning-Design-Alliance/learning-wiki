@@ -50,6 +50,7 @@ Because improved behavior, attitude and hygiene were temporary, the article reco
 ## Related Strategies
 
 - [Combine RCDP with additional reinforcement methods to sustain long-term skill retention](combine-rcdp-with-reinforcement-for-retention.md)
+- [Involve parents alongside children in health game interventions for childhood obesity](parent-involvement-child-health-games.md)
 
 ## Examples
 -

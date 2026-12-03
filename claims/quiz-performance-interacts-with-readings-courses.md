@@ -70,3 +70,4 @@ The same interaction analysis series found no significant interaction between qu
 - [Performance on daily SMS quizzes is the strongest predictor of endline medical knowledge scores among HIV clinicians in an mCME intervention](sms-quiz-performance-predicts-endline-knowledge.md) — related
 - [Continuing medical education is available at all sites but often inaccessible to clinicians due to time constraints, distance, and understaffing](cme-access-barriers-kenyan-clinics.md) — related
 - [Interactive-model participants answered 43% of daily SMS questions correctly, with no improvement over the six-month intervention](mcme-group3-43-percent-daily-accuracy-flat.md) — related
+- [Daily readings had the lowest utilization of the three intervention components, accessed on average 18.1% (26/144) of the time](daily-readings-low-utilization-18-percent.md) — related

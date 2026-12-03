@@ -51,3 +51,4 @@ As reported in the article's abstract, Study 3 was a quasi-experimental evaluati
 - [Exam grades correlate positively with designing competition and near-zero with designing fun in the Study 1 correlation table](designing-competition-exam-grades.md) — related
 - [Designing fun explains additional variance in peer interactions and popularity beyond core self-evaluations and PsyCap, whereas designing competition does not](designing-fun-social-integration.md) — related
 - [Playful study design fosters engagement, flow, and goal attainment, with strongest effects for students high in proactive personality](playful-study-design-engagement.md) — related
+- [Combined intervention significantly increased playfulness across all domains (extent, intensity, skill) with significant group, time, and group by time effects.](combined-play-mindfulness-increases-playfulness.md) — related

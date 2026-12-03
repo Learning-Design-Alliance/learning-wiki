@@ -52,6 +52,7 @@ The paper distills the eleven reviewed studies and the classical Kuhn studies in
 ## Examples
 
 - [Pair fluency instruction with oral language and vocabulary support before first reading of a new text](../strategies/pair-fluency-instruction-with-vocabulary-support-eb.md)
+- [Deliver fluency interventions one-on-one with a trained adult who models fluent word reading and accuracy, and include decoding support](../strategies/trained-adult-one-on-one-fluency-strategy.md)
 
 ## Key Sources
 - Taboada Barber, A., Urbano Aguilar, S., Lopez Rodriguez, A., and Pan, Y. (2026, September). Performing Is Not Teaching: What the Evidence Says About Reading Fluency Practices for Emergent Bilinguals. Digital Promise. https://doi.org/10.51388/20.500.12265/316

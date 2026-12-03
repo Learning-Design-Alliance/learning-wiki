@@ -70,3 +70,4 @@ Systematic review synthesis of eleven studies meeting inclusion criteria (data c
 - [COVID-19 learning losses in Dutch primary education were larger for students from disadvantaged backgrounds than for their fellow students](covid-learning-loss-unequally-distributed-disadvantaged.md) — a narrower finding that bears on this claim
 - [Recorded Covid-19 learning losses include 0.19 SD in math and 0.29 SD in Dutch for Belgian Grade 6 students and an average 0.08 SD loss for Dutch Grade 4–7 students](recorded-loss-magnitudes-belgium-netherlands.md) — a narrower finding that bears on this claim
 - [Seven of eight early Covid-19 studies recorded student learning loss among at least some participants](seven-of-eight-studies-learning-loss.md) — related
+- [COVID-19 confinement had a significant positive effect on students' assessment performance in higher education](covid-confinement-positive-performance-effect.md) — reports the opposite

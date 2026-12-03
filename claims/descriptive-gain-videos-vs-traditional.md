@@ -46,3 +46,4 @@ Descriptive statistics from Tables 5 and 7: experimental post-test mean 70.6000 
 
 ## Related Claims
 - [Within the experimental group, pre-to-post gains in prosodic ability were significant, while the control group's pre-to-post change was not](paired-gains-experimental-significant-control-not.md) — related
+- [The storybook group's post-test descriptive statistics outperformed the control group's, with a higher mean and lower variability](storybook-group-descriptives-outperformed-control.md) — related

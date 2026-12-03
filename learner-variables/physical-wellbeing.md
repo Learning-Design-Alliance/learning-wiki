@@ -13,7 +13,7 @@ generated:
 # Physical Well-Being
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 267 claims (165 show a difference, 59 mixed, 43 no difference) · 142 studies (57 associational, 38 causal, 19 review, 18 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 37 of 142 report an effect size · 263 claims rest on one study
+> **Evidence** · 271 claims (168 show a difference, 59 mixed, 44 no difference) · 145 studies (58 associational, 40 causal, 19 review, 18 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 39 of 145 report an effect size · 267 claims rest on one study
 
 ## Description
 Physical well-being covers a learner's overall physical health: nutrition, regular physical activity and fitness, and good sleep. The LVN's case for it is that the benefits reach beyond the body: learners in good health benefit in cognitive skills, focus and mood, which can support academic performance, and in the early years it frames the same idea as physical fitness, with regular exercise strengthening cognitive skills. Exercise is described as particularly helpful for learners with ADHD. Physical activity tends to fall during adolescence, and for adults, education can itself improve health as health literacy grows and learners become better able to advocate for their needs. Body mass index is the one measure the LVN lists. It overlaps with [sleep](sleep.md), which is one of its components, and with [attention](attention.md) and [executive function](executive-function.md), which are among the outcomes exercise is linked to.
@@ -313,6 +313,10 @@ Physical well-being covers a learner's overall physical health: nutrition, regul
 - [Physically active lessons show no effect on health outcomes (BMI and cardiovascular fitness)](../claims/active-lessons-no-effect-health-outcomes.md) [-M] — measured as an outcome of the instruction studied
 - [Benefits of PA programs for children with overweight or obesity are at least as great as for normal-weight children](../claims/pa-benefits-overweight-children-at-least-equal.md) [~W] — an instructional effect differs with it
 - [Habitual physical activity is positively associated with creative ideation performance in cross-sectional studies](../claims/habitual-physical-activity-associated-creative-ideation.md) [+M] — learners who differ on it differ in outcomes
+- [After a six-month TGfU-based PE program, pupils obtain significantly higher post-test scores than pupils in traditional sports PE on all components of physical fitness, with low effect sizes for cardiorespiratory fitness and low-limb power and medium-to-large effect sizes for the other components](../claims/tgfu-ancova-fitness-superiority.md) [+M] — measured as an outcome of the instruction studied
+- [Motor competence shows a significant but weak cross-sectional correlation with total physical activity (r = 0.24) and moderate-to-vigorous physical activity (r = 0.23) in preschool children](../claims/mc-pa-weak-cross-sectional-correlation-preschoolers.md) [+M] — learners who differ on it differ in outcomes
+- [Physical activity is not a longitudinal determinant of motor competence in preschoolers, nor motor competence of physical activity (negligible cross-lagged effects)](../claims/null-cross-lagged-mc-pa-preschoolers.md) [-W] — learners who differ on it differ in outcomes
+- [The SSV group showed better physical fitness results (medicine ball throw, YYIRT1) than the control group](../claims/ssv-improves-adolescent-fitness.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Body Mass Index (BMI)**: a measure of body fat calculated from height and weight.

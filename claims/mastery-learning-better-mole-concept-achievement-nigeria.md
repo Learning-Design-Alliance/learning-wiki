@@ -49,3 +49,4 @@ Independent sample t-test analysis (Table 1) in respect of research question 1, 
 - The control group showed no significant pre-test to post-test difference under conventional teaching — related
 - [Gender did not significantly influence the achievement of Nigerian SS1 students taught the mole concept with mastery learning instructional strategy.](mastery-learning-gender-no-significant-effect-mole-concept.md) — related
 - [Mastery learning approach significantly improves senior school students' achievement in circle geometry compared with conventional teaching](mastery-learning-improves-circle-geometry-achievement.md) — related
+- [The literary sociology learning model with CSQ approach yields higher post-test achievement than the conventional learning model](csq-model-more-effective-than-conventional.md) — related

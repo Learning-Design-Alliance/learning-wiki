@@ -55,3 +55,4 @@ Meta-analytic results section: seven contrasts used book-based receptive vocabul
 - [Technology-enhanced stories show no significant additional effect on code-related literacy skills](technology-stories-no-code-related-literacy-effect.md) — related
 - [Preschoolers learn almost no challenging vocabulary from hearing stories without embedded lessons](storybook-exposure-alone-little-learning.md) — related
 - [Digital technology used as a substitution without additional cognitive support shows no significant effect on cognitive learning outcomes in higher education](tel-substitutions-nonsignificant-effects.md) — related
+- [Children read the storybook in any of the three formats outperformed a no-reading control group on most outcome measures](experimental-conditions-outperform-no-reading-control.md) — related

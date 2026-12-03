@@ -71,3 +71,4 @@ Anonymous questionnaire based on the California Critical Thinking Disposition In
 - [The flipped-learning briefing increased critical thinking relative to the control group, despite a pre-intervention difference favouring controls](flipped-briefing-increased-critical-thinking.md) — related
 - [Nursing students reported enhanced analytical and critical thinking skills as learning outcomes of EBP teaching strategies](ebp-teaching-enhances-analytical-skills-nursing.md) — related
 - [Case-based learning significantly improves critical thinking dispositions among Chinese nursing students (pooled MD = 26.39 on CTDI-CV)](cbl-improves-ctdi-cv-chinese-nursing.md) — related
+- [S-PBL significantly improved nursing students' critical thinking, while the control group's critical thinking did not change](s-pbl-improves-critical-thinking-nursing.md) — related

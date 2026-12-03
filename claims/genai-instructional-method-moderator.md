@@ -62,3 +62,4 @@ Moderator analysis (Table 5) of instructional method: lecture-based N = 6, proje
 - [Task-driven learning, role-playing, inquiry-based, and case-based teaching show effects above 0.8 in blended instruction, while Q&A teaching shows no significant effect](blended-instruction-teaching-methods-effect-differences.md) — related
 - Experiment-based learning is most effective when adopted as the dominant course strategy rather than an occasional technique — related
 - [ILS&T instruction with inquiry- or design-based pedagogy yields higher student learning achievement than non-integrated instruction (mean ES d = 0.43)](ilst-instruction-mean-effect-0-43.md) — related
+- [For HOTS, only duration of instruction is a significant moderator, with longer duration more effective; approach and orientation show no significant differences](stem-hots-only-duration-moderator-significant.md) — related

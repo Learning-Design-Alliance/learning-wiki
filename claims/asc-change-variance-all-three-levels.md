@@ -60,3 +60,4 @@ Descriptive three-level base model (Table 1, n = 740) estimating variances and m
 - [Academic self-concept levels are relatively high and stable from fourth to sixth grade of elementary school](asc-stable-fourth-to-sixth-grade.md) — related
 - [All four studies measuring attendance within one academic year found a statistically significant decline across the year](within-year-attendance-decline.md) — related
 - [Adolescents' academic self-concept decreases over 1.5 years in mid-adolescence](asc-declines-over-1-5-years-mid-adolescence.md) — related
+- [Within a 3-year teacher-expectation intervention, students' mathematics self-concept increased slightly over time instead of declining with age](math-self-concept-increase-not-decline-in-intervention.md) — related

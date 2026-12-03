@@ -50,6 +50,7 @@ Based on their evaluation, the authors recommend two changes for future use: "we
 - [Provide preparatory materials, scenario introductions, adequate practice time, and constructive feedback in simulation teaching](simulation-teaching-preparation-practice-feedback.md)
 - [Spread simulation scenarios across multiple sessions, provide preparatory materials in advance, assign structured observer roles, and increase direct participation](ccs-session-design-improvement-strategy.md)
 - [Design and implement VS teaching with simplified interfaces, multimodal feedback, multilingual diverse case libraries, pre-training, and controlled VR session lengths](vs-design-recommendations-strategy.md)
+- [Allow exploration time with simulations before data collection](exploration-time-before-data-collection-simulations.md)
 
 ## Examples
 -

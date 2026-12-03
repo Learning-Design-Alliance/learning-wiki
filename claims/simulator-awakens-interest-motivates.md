@@ -46,3 +46,4 @@ Three-step qualitative analysis (transcription, thematic units, categorization) 
 
 ## Related Claims
 - [Students' open-ended responses in one uncontrolled pre-post study were grouped into categories of understanding, different perspectives, motivation, and social support, while citing scheduling, time, motivation, and communication limits](student-perceived-benefits-limitations-sgl.md) — related
+- [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and engagement — linked to the escape-room experience](escape-room-qualitative-motivation-cohesion-engagement.md) — related

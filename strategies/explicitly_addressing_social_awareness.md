@@ -80,6 +80,7 @@ Social awareness develops through the same mechanisms as other complex skills: o
 - [Check-Ins](../principles/check-ins.md) — the routine mechanism for identifying students' social-emotional states over time
 - [Support peer-to-peer reading interventions, whole-school collaborations, and parent-teacher involvement to address peer problems in reading](peer-to-peer-reading-interventions-social-skills.md)
 - [Deliver EI workshops through a sequence covering self-awareness, empathy, and emotional detection](ei-workshop-sequence-self-awareness-empathy-detection.md)
+- [Perspective-taking, problem-solving and self-management practice through role-play and brainstorming](role-play-perspective-taking-strategy.md)
 
 ## Related Elements
 - [Coaching](../elements/coaching.md) — individualized support as students practice social skills in authentic interactions

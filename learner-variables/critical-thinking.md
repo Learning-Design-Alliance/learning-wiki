@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 228 claims (168 show a difference, 36 mixed, 24 no difference) · 159 studies (75 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 7 qualitative), `q1`–`q3` · 33 of 159 report an effect size · 226 claims rest on one study
+> **Evidence** · 230 claims (170 show a difference, 36 mixed, 24 no difference) · 161 studies (77 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 7 qualitative), `q1`–`q3` · 33 of 161 report an effect size · 228 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -286,6 +286,8 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [Teaching philosophy for children increased critical thinking disposition scores among female first-grade junior high students](../claims/p4c-increased-critical-thinking-khash-girls.md) [+M] — measured as an outcome of the instruction studied
 - [The learning model had a large effect on empowering critical-thinking skills (Cohen's d = 0.876, Hedges's g = 0.866, Glass's = 0.740)](../claims/stim-hots-large-effect-size-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
 - [Experimental-class students produced higher-quality decisions, mostly at Grace levels 3-4 with justified arguments, while control students clustered at level 2](../claims/pbl-module-decision-quality-levels.md) [+M] — measured as an outcome of the instruction studied
+- [Guided inquiry learning yields higher critical thinking skill posttest averages than conventional learning in basic support, inference, advanced clarification, and strategies-and-tactics](../claims/guided-inquiry-higher-critical-thinking-smk.md) [+M] — measured as an outcome of the instruction studied
+- [S-PBL significantly improved nursing students' critical thinking, while the control group's critical thinking did not change](../claims/s-pbl-improves-critical-thinking-nursing.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

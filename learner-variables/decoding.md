@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 177 claims (119 show a difference, 30 mixed, 28 no difference) · 117 studies (44 causal, 30 associational, 26 quant-synthesis, 11 review, 4 design, 2 theoretical), `q1`–`q4` · 44 of 117 report an effect size · 171 claims rest on one study
+> **Evidence** · 180 claims (121 show a difference, 31 mixed, 28 no difference) · 119 studies (44 causal, 30 associational, 26 quant-synthesis, 13 review, 4 design, 2 theoretical), `q1`–`q4` · 44 of 119 report an effect size · 174 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -231,6 +231,9 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [The morpho-phonemic group achieved its word reading gains with significantly less teaching time than the whole word group](../claims/mpa-less-teaching-time.md) [+M] — measured as an outcome of the instruction studied
 - [A word- and text-based intervention significantly improved performance on a researcher-developed experimental word reading list for fourth- and fifth-grade struggling readers (ES = 0.58)](../claims/word-text-intervention-experimental-word-reading-gain.md) [+M] — measured as an outcome of the instruction studied
 - [The intervention produced no statistically significant effects on standardized decoding, sight-word reading, or spelling measures (ES = 0.06–0.10)](../claims/no-significant-effects-standardized-decoding-spelling.md) [-W] — measured as an outcome of the instruction studied
+- [Explicit and systematic instruction in phonological awareness, letter knowledge, and phonics improves children's word-decoding skills](../claims/explicit-systematic-phonics-improves-decoding.md) [+W] — measured as an outcome of the instruction studied
+- [Null fluency effects in some teacher-led interventions were attributed to insufficient decoding instruction or unmastered foundational skills](../claims/decoding-support-null-fluency-findings.md) [~M] — an instructional effect differs with it
+- [The three-cueing approach to early word recognition conflicts with the evidence on orthographic mapping and impedes automatic word recognition](../claims/three-cueing-lacks-support.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

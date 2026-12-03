@@ -56,3 +56,5 @@ Because interaction terms for emotional problems and relatedness were non-signif
 - [Cooperative learning showed no significant main effect on bullying across the full sample](cooperative-learning-no-main-effect-bullying.md) — related
 - [Cooperative learning is associated with greater peer acceptance and cross-group friendships and has been shown to reduce bullying and perceived stress among marginalized students](cooperative-learning-promotes-inclusion.md) — a broader claim this one bears on
 - [The cross-level interaction favoring cooperative learning for higher-pretest students was not found at follow-up, indicating no long-term impact](cl-interaction-not-persistent-follow-up.md) — related
+- [Cooperative games increase students' feeling of social relatedness in physical education class](cooperative-games-increase-social-relatedness.md) — related
+- [Task-approach goals showed only a marginally significant positive tendency (p = 0.060) after the cooperative learning intervention](task-approach-goals-marginal-tendency.md) — related

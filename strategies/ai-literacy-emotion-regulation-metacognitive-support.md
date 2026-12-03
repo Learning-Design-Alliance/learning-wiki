@@ -49,6 +49,7 @@ The article recommends that AI literacy education extend beyond technical profic
 - [Faculty development for GenAI-era teaching innovation should address professional identity, AI literacy, and teaching self-efficacy alongside knowledge](faculty-development-targeting-identity-literacy-and-efficacy.md)
 - [Integrate anxiety management and psychological-safety practices into simulation planning](anxiety-management-in-simulation-planning.md)
 - [Develop job-specific, multidimensional training modules differentiated by occupational role](job-specific-multidimensional-training-modules.md)
+- [Train university students in self-regulation that includes emotional, meta-emotional and behavioral factors, not only metacognition](train-students-sr-emotional-factors.md)
 
 ## Examples
 -

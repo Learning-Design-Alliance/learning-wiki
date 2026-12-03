@@ -57,3 +57,4 @@ Knowledge synthesis of empirical studies and expert advice on STEM PLCs. The syn
 - [Comprehensive induction had no impact on teacher satisfaction or feelings of preparedness](induction-no-impact-satisfaction-preparedness.md) — related
 - [After the PSC Summer Camp, 85% of participants reported increased understanding and competency, with 80% feeling part of a team](psc-summer-camp-understanding-gains.md) — related
 - [Professional development focused on teachers' understanding of mathematics content and pedagogy had little impact on student achievement](pd-content-pedagogy-little-impact-elementary-math.md) — related
+- [During a rural mathematics oTPD, teachers adopted more careful and concise mathematics language and used communities of practice to deepen understanding](otpd-community-practice-math-discourse-language.md) — a narrower finding that bears on this claim

@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 159 claims (112 show a difference, 28 mixed, 19 no difference) · 96 studies (32 causal, 29 associational, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 31 of 96 report an effect size · 156 claims rest on one study
+> **Evidence** · 165 claims (116 show a difference, 29 mixed, 20 no difference) · 100 studies (36 causal, 29 associational, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 34 of 100 report an effect size · 162 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -203,6 +203,12 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [A sport education model physical education programme significantly improved adolescents' trait emotional intelligence, with a medium effect size](../claims/sport-education-programme-improved-trait-emotional-intelligence.md) [+M] — measured as an outcome of the instruction studied
 - [Emotion regulation and social competence subscales showed no statistically significant change, and the global QDE-SEC score was not significant](../claims/happy-12-16-regulation-social-null-results.md) [-W] — measured as an outcome of the instruction studied
 - [Social-emotional skills directly predicted kindergarten readiness although SSEL did not improve them](../claims/se-directly-predicts-readiness.md) [+M] — learners who differ on it differ in outcomes
+- [Aislados did not significantly improve trait emotional intelligence](../claims/aislados-no-trait-ei-improvement.md) [-W] — measured as an outcome of the instruction studied
+- [Cooperative learning in physical education increased students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60), but not emotional recognition](../claims/cooperative-learning-increases-emotional-control-empathy.md) [~M] — measured as an outcome of the instruction studied
+- [EF training improves preschool children's emotional comprehension](../claims/ef-training-improves-emotional-comprehension.md) [+M] — measured as an outcome of the instruction studied
+- [EF training improves preschool children's emotional expression](../claims/ef-training-improves-emotional-expression.md) [+M] — measured as an outcome of the instruction studied
+- [EF training increases preschool children's overall emotional competence more than no-training over 2 months](../claims/ef-training-improves-preschool-emotional-competence.md) [+M] — measured as an outcome of the instruction studied
+- [Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach](../claims/ruler-sel-improved-sec-quasi-experiment.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

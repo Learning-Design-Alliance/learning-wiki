@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 588 claims (378 for, 185 mixed, 25 against) · 380 studies (171 causal, 82 review, 45 design, 41 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 66 of 380 report an effect size · 582 claims rest on one study
+> **Evidence** · 590 claims (378 for, 187 mixed, 25 against) · 382 studies (173 causal, 82 review, 45 design, 41 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 66 of 382 report an effect size · 584 claims rest on one study
 
 ## Conditional relationship
 
@@ -586,6 +586,8 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Active-engagement IVR learning environments are on par with or superior to other media, while passive IVR environments show no clear advantage](../claims/ivr-active-engagement-environments-superior.md) [~W] — attached 2026-12-02 from Matthias Conrad et al. (2024), which proposed "Base didactic planning of IVR interventions on established engagement models such as ICAP and CAMIL".
 - [Simulation-based mastery training added to standard training improves composite procedural protocol adherence during central venous catheter placement by internal medicine interns](../claims/simulation-mastery-training-improves-cvc-protocol-adherence.md) [+W] — attached 2026-12-02 from Peltan Ithan D. et al. (2015), which proposed "In high-performing clinical systems, use protocol adherence as the proxy outcome when evaluating simulation training for procedural skills"; tests this page's relationship.
 - [Omani students taught with the 3D-lab show statistically significant higher achievement than control-group students](../claims/3dl-achievement-favors-experimental-group-oman.md) [+W] — attached 2026-12-02 from Ali Al Musawi et al. (2017), which proposed "Adopt 3D-lab technology in science teaching because it improves achievement, attitudes and thinking"; tests this page's relationship.
+- [Simulation-based instruction produced no statistically significant difference from hands-on instruction in practical-skills test gains for 12–13 year olds studying light](../claims/simulations-no-difference-practical-skills-light.md) [~W] — attached 2026-12-02 from Benjamin K Wood et al. (2019), which proposed "Use physics simulations as a substitute for hands-on equipment when preparing students for practical-skills assessments in low-resource settings"; tests this page's relationship.
+- [Participants rate HFS debriefing as providing significantly better feedback than the VR module](../claims/hfs-feedback-better-than-vr.md) [~W] — attached 2026-12-02 from Katz D et al. (2020), which proposed "Use VR as an ACLS refresher or screening tool and reserve HFS for learners needing in-depth remediation".
 
 ## Objective and learner-valued goal
 

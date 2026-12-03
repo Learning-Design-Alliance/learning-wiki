@@ -46,6 +46,7 @@ To counter low uptake, the authors recommend placing highly immersive stories, o
 - [Integrate online patient simulations into course delivery and learning management platforms to raise uptake and acceptability](integrate-ops-into-curriculum-delivery-strategy.md)
 - [Embed game activities and resources across distributed existing media rather than building a stand-alone immersive game world](distributed-media-altrg-resource-strategy.md)
 - [Incorporate game elements such as rewards, adaptive difficulty, immersive environments, and clear feedback into digital interventions for ADHD](game-elements-strategy-adhd-digital-interventions.md)
+- [Deploy evidence-based serious games as a health promotion tool for disseminating national dietary guidelines, with classroom implementation research](serious-games-dietary-guideline-dissemination-strategy.md)
 
 ## Examples
 -

@@ -69,3 +69,5 @@ Heterogeneity assessment using I², Cochrane's Q and Tau statistics (REML) acros
 - [Sub-group analysis: observational studies show a larger OBE advantage (MD 6.89) than quasi-experimental studies (MD 3.79), with no statistically significant difference between designs](obe-subgroup-observational-versus-quasi-experimental.md) — related
 - [Students prefer open-book exams, citing reduced stress and less intrusive oversight, and OBEs offer institutions logistical advantages](student-preference-and-logistical-advantages-of-obe.md) — related
 - [Open-book assessment was reported by most participants as less stressful than closed-book assessment](open-book-assessment-less-stressful.md) — related
+- [Reliability of remote open-book high-stakes examinations remained above 0.80 Cronbach's alpha, similar to prior closed-book examinations](remote-obe-cronbach-alpha-above-080.md) — related
+- [Remote-access open-book final-year high-stakes medical school examinations showed psychometric outcomes comparable to the previous three years of closed-book examinations](remote-obe-psychometrics-comparable-cbe.md) — related

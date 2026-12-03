@@ -115,3 +115,4 @@ A scoping review of simulation-based education (SBE) for delirium recognition. I
 - [Peer-assessment engagement during simulation training shows no significant benefit on retention-test performance measured two weeks after the course](peer-assessment-no-retention-benefit-two-weeks.md) — related
 - [Prior ICU experience did not significantly moderate the effect of remote simulation training on knowledge scores](ventsim-subgroup-icu-experience-null.md) — related
 - [Confidence improvements with moulage are widely reported but reach statistical significance in only a minority of studies](moulage-confidence-gains-inconsistent.md) — related
+- [Within-arm competency change was significant for F2F and DGT+ but not for DGT alone](wilcoxon-within-arm-competency-change.md) — related

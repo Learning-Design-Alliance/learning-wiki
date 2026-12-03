@@ -47,3 +47,4 @@ Post-survey of the experimental group on user satisfaction (Figure 1). The artic
 ## Related Claims
 - [Students using the busuu mobile app alongside lessons improved language test performance (+2.2%) while the control group declined (-3.1%), a statistically significant post-measurement difference (p=.013)](busuu-experimental-group-gains-control-declines.md) — related
 - [Actual app use was sporadic and short — about once per week for 10–15 minutes, roughly 120 minutes total — which the authors say cannot explain the significant difference between groups](busuu-low-usage-cannot-explain-gains.md) — related
+- [Students found the vocabulary wiki usable, simple, and easy-to-use during the wiki-based vocabulary course](wiki-vocabulary-usable-easy.md) — related

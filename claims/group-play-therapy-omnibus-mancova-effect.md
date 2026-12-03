@@ -49,3 +49,4 @@ Omnibus multivariate covariance analysis on posttest and follow-up scores contro
 - [Group play therapy increases assertiveness skills of orphans](group-play-therapy-increases-assertiveness-orphans.md) — related
 - [Group play therapy increases collaboration skills of orphans](group-play-therapy-increases-collaboration-orphans.md) — a narrower finding that bears on this claim
 - [Group play therapy reduces insecure attachment in orphans at posttest and follow-up](group-play-therapy-reduces-insecure-attachment-orphans.md) — a narrower finding that bears on this claim
+- [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related

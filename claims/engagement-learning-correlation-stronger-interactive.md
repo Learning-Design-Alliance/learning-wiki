@@ -71,3 +71,5 @@ Same exploratory correlational analysis. Printed effect sizes: r = .585 (interac
 - [Pseudo-interactive videos also outperformed non-interactive videos by 0.16 standard deviations on science learning](pseudo-interactive-beats-non-interactive.md) — related
 - [Response cards markedly increase student responding and quiz scores compared with hand raising](response-cards-increase-responding-and-quiz-scores.md) — related
 - [Type of reflection-in-action (verbal vs. written) did not significantly affect preservice teachers' content knowledge scores](reflection-type-no-effect-content-knowledge.md) — related
+- [Children's accurate responding to book-relevant prompts correlates with comprehension and vocabulary outcomes, especially in contingent conditions](accurate-responding-correlates-with-outcomes.md) — related
+- [Children respond more to dialogic prompts in contingent Live and Video chat reading than in pseudo-contingent prerecorded reading](responsiveness-higher-contingent-conditions.md) — related

@@ -68,3 +68,4 @@ Same hierarchical regression analyses (Tables 13–14). The article reports that
 - [Interference suppression, but not response inhibition, relates to academic achievement and schooling skills](interference-suppression-not-response-inhibition-predicts-school-competence.md) — related
 - [HRV improvement predicts academic grades, working memory, and self-pressure, but not Stroop cognitive flexibility](hrv-predicts-grades-memory-not-stroop.md) — related
 - [Cognitive learning outcomes dominate the reviewed meta-analyses; skills measures appear in 26–43% and student assessments in only 13–26% of studies](outcome-measures-coverage-imbalance.md) — related
+- [Changes in inhibition control and working memory, but not cognitive flexibility, predict change in children's emotional competence](ic-wm-change-predicts-ec-change.md) — related

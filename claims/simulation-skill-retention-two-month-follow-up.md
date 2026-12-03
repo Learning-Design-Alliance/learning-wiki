@@ -80,3 +80,5 @@ RCT of 120 medical and nursing students comparing VR with live simulation, asses
 - [The VR group showed larger but non-significant cognitive gains than the control group overall and in each cognitive category](vr-larger-cognitive-gains-non-significant.md) — related
 - [Python data-analysis skills acquired in the first semester were largely retained after a three-month interruption, though retention varied across groups](python-skill-retention-three-month-break.md) — related
 - [The program showed a delayed effect on perspective-taking at 6 months, with controls deteriorating while intervention students maintained empathy levels](doremifa-delayed-perspective-taking-effect.md) — related
+- [At 2-month follow-up, ISVS gains were retained in the virtual group but not the simulation group, and ATHCT gains were not retained in either group](followup-isvs-retained-virtual-not-simulation.md) — possibly the same claim (merge candidate)
+- [Teamwork attitudes rose from baseline to immediately after virtual reality or live simulation team training, in within-group pre-post comparisons](team-training-increases-teamwork-attitudes-both-modalities.md) — related

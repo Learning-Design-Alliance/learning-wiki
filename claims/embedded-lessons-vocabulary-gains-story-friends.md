@@ -59,3 +59,4 @@ Cluster randomized trial of 32 preschool classrooms in Ohio and Kansas; the Part
 - [Story Friends treatment participants had greater vocabulary gains than comparison participants on unit tests, with large effect sizes](story-friends-large-vocabulary-gains.md) — possibly the same claim (merge candidate)
 - [Both strategies produced gains in vocabulary knowledge over the course of the treatment](both-strategies-improved-vocabulary-knowledge.md) — a broader claim this one bears on
 - [Playful active lessons improved preschoolers' vocabulary and narrative comprehension (review reports Cámara-Martínez et al., 2022)](active-lessons-preschool-vocabulary-comprehension.md) — related
+- [The storybook group's post-test descriptive statistics outperformed the control group's, with a higher mean and lower variability](storybook-group-descriptives-outperformed-control.md) — related

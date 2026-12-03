@@ -62,3 +62,4 @@ Combined growth model of the 612-student sample (quadratic factors for math, lin
 - [Intrinsic motivation shows a significant linear decrease from third through eighth grade when measured independently of extrinsic motivation](intrinsic-motivation-linear-decline-grades-3-8.md) — related
 - [Adolescents experiencing a 'can't but should' mismatch in classroom decision making showed the largest declines in intrinsic interest in math](cant-but-should-mismatch-intrinsic-interest-decline.md) — related
 - [Math homework effort declines with age across grade levels](math-effort-declines-with-age.md) — related
+- [Within a 3-year teacher-expectation intervention, students' mathematics self-concept increased slightly over time instead of declining with age](math-self-concept-increase-not-decline-in-intervention.md) — reports the opposite

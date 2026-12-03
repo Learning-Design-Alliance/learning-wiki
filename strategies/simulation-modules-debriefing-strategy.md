@@ -82,6 +82,7 @@ The authors recommend that advanced simulation-based scenarios be embedded into 
 - [Use realistic scenario-based learning, digital access, and modeling of clear communication in health literacy instruction](scenario-based-learning-modeling-hl-instruction.md)
 - [Integrate student-centred global health and disaster preparedness courses into undergraduate medical curricula at both pre-clinical and clinical stages](integrate-global-health-disaster-preparedness-curricula.md)
 - [Integrate clinical simulation into the nursing curriculum to build student self-confidence](integrate-simulation-nursing-curriculum-saudi.md)
+- [Embed non-technical skills training in a longitudinal curriculum using anaesthesia simulation courses](longitudinal-nts-curriculum-anaesthesia-simulation.md)
 
 ## Examples
 -

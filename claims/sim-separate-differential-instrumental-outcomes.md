@@ -50,3 +50,4 @@ Summary of results from the longitudinal field experiment with Fitness Castle, r
 - [Prior gamification studies show mixed long-term effects, with some reporting declining motivation over time and competition potentially harming satisfaction](mixed-long-term-gamification-motivation-evidence.md) — related
 - [Cooperation compared with individualistic efforts typically results in higher achievement, greater retention, and greater social competence and self-esteem](cooperation-versus-individualistic-effort-outcomes.md) — related
 - [Educational level, methodological quality, and competitiveness of design do not significantly moderate gamification's effect on mathematics motivation](gamification-mathematics-moderators-nonsignificant.md) — related
+- [The 7-week cooperative-games program worked better than the 14-week program](short-program-outperformed-long-program.md) — related

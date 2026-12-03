@@ -64,3 +64,4 @@ The study's abstract reports a comparison of stability of academic achievement r
 - [The mutualism model predicts low or zero correlation between early-childhood and adult performance, with stability of intelligence increasing during development](mutualism-low-early-predictability-increasing-stability.md) — reports the opposite
 - [Narrow facet-level and maladaptive trait measures are less rank-order stable than broader domain and adaptive trait measures](facet-maladaptive-measures-less-stable.md) — related
 - [State belonging fluctuates frequently while trait belonging is relatively stable, and the two require different measurement](state-versus-trait-belonging-distinction.md) — a narrower finding that bears on this claim
+- [Undergraduates' definitions of intelligence are not stable across contexts or over time](intelligence-definitions-context-unstable.md) — related

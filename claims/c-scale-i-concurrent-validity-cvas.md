@@ -50,3 +50,4 @@ Concurrent validity analysis correlating C-Scale-I total scores with the Confide
 - [VA-MeCo sub-scale scores correlate positively with prior knowledge and experience in medical communication and with study progress](va-meco-convergent-cognitive-validity.md) — related
 - [VA-MeCo scores show only low positive correlations with intelligence, supporting discriminant validity against cognitive ability](va-meco-low-intelligence-correlations.md) — related
 - [Nurses familiar with national dengue guidelines scored higher on the C-Scale-I than those not familiar, supporting known-groups validity](c-scale-i-known-groups-guideline-familiarity.md) — related
+- [Dynamic assessment scales show convergent validity with nationally standardized tests, with word-form knowledge discriminating best among the constructs](dynamic-assessment-scales-mtmm-convergent-validity.md) — related

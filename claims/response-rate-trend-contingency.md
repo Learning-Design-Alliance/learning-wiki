@@ -51,3 +51,4 @@ Multi-level logistic regression on the 156 children in interactive (n = 79) and 
 - [Pseudo-interactive videos also outperformed non-interactive videos by 0.16 standard deviations on science learning](pseudo-interactive-beats-non-interactive.md) — related
 - [Pseudo-interactive responses showed significantly more repetition: a lower type-token ratio than interactive responses (t = 3.371, p = .001)](pseudo-interactive-repetition-type-token.md) — related
 - [Response cards markedly increase student responding and quiz scores compared with hand raising](response-cards-increase-responding-and-quiz-scores.md) — related
+- [Children respond more to dialogic prompts in contingent Live and Video chat reading than in pseudo-contingent prerecorded reading](responsiveness-higher-contingent-conditions.md) — related

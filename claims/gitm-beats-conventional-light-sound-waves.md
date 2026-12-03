@@ -86,3 +86,5 @@ Descriptive results in Table 2 from the quasi-experiment: experimental group pos
 - [Guided inquiry significantly outperformed conventional teaching among reflective-style students (simple effect)](guided-inquiry-favors-reflective-simple-effect.md) — related
 - [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](open-inquiry-higher-metacognitive-skills.md) — related
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — related
+- [Guided inquiry outperforms conventional learning on interpreting, exemplifying, inferring, and explaining indicators of concept understanding, but not on comparing](guided-inquiry-concept-indicators-null-comparing.md) — related
+- [Guided inquiry learning produces a higher normalized gain in physics concept understanding than conventional learning among vocational high school students](guided-inquiry-higher-concept-understanding-gain-smk.md) — related

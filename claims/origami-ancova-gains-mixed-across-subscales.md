@@ -51,3 +51,4 @@ Covariate-adjusted univariate ANOVAs in the quasi-experiment (experimental n = 5
 - [Origami instruction yields statistically significant posttest gains in geometric knowledge for teaching shape and space relative to conventional instruction](origami-geometric-knowledge-significant-gain.md) — related
 - [Origami instruction yields statistically significant posttest differences in spatial orientation relative to conventional instruction](origami-spatial-orientation-significant-gain.md) — related
 - [Origami instruction shows no statistically significant posttest advantage over conventional instruction in spatial visualization, despite descriptive gains](origami-spatial-visualization-null-result.md) — related
+- [Spatial ability contributes substantially to primary students' geometric ability (cited background evidence)](spatial-ability-contributes-geometric-ability.md) — related

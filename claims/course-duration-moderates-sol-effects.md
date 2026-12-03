@@ -51,3 +51,4 @@ Mixed-effects moderator analysis on course duration in the synchronous vs. face-
 - [Interventions lasting ≥24 weeks show larger effects on mathematics and overall academic achievement than shorter interventions](longer-interventions-improve-mathematics-and-overall-achievement.md) — related
 - [Interactive lessons yield larger synchronous-versus-asynchronous affective effects than lectures (Q = 10.756, p = .001)](instructional-method-moderates-sol-affective.md) — related
 - [Synchronous online learning does not significantly improve affective outcomes compared with face-to-face learning (g = 0.20, p = .34)](sol-f2f-affective-null.md) — related
+- [For HOTS, only duration of instruction is a significant moderator, with longer duration more effective; approach and orientation show no significant differences](stem-hots-only-duration-moderator-significant.md) — related

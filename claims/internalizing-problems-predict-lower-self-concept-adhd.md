@@ -68,3 +68,4 @@ Linear multiple regression with total self-concept as dependent variable and int
 - [Older children and adolescents with ADHD have lower self-concept scores](older-age-lower-self-concept-adhd.md) — related
 - [Total behavior problems show a moderate negative correlation with self-concept in children with ADHD](total-behavior-problems-negative-correlation-self-concept-adhd.md) — related
 - [No significant ethnic differences in behavior problems or self-concept among children with ADHD, though Caucasian children had the lowest mean self-concept](no-significant-ethnic-differences-self-concept-adhd.md) — related
+- [Social skills and problem behavior scores were negatively and moderately correlated at initial measurement](social-skills-problem-behavior-negative-correlation.md) — related

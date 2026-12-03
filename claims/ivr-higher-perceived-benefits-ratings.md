@@ -60,3 +60,4 @@ Post-operation Likert questionnaire in the randomized trial: "the participants r
 - [Students were significantly more satisfied learning with the traditional instructional format than with the VR format](control-format-higher-satisfaction-than-vr.md) — reports the opposite
 - [Participants rated AR training higher than video on perceived usefulness, engagement, and behavioral intention, with no difference in ease of use](ar-higher-tam-ratings-than-video.md) — related
 - [Nurses rated the dynamic scenario-based module significantly higher than the static module on all five engagement and satisfaction domains](dynamic-education-module-higher-nurse-satisfaction.md) — related
+- [Participants rated the course with the e-learning module as 'very useful' significantly more often, while overall satisfaction was similar between groups](e-learning-higher-very-useful-rating-satisfaction-similar.md) — related

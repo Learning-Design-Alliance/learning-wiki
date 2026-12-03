@@ -48,3 +48,4 @@ Pre-post feasibility study at one secondary school with 15 maths and English tea
 - [Students and senior leaders reported good acceptability of PAL across both studies, with most participating students wanting PAL to continue](student-senior-leader-acceptability-pal.md) — related
 - [In the pilot study, teachers' acceptability of the PAL training was lower, with teachers judging activities insufficiently challenging for secondary students](pilot-teacher-acceptability-lower-training-review.md) — reports the opposite
 - [Teachers perceive that the PAL program improves student attention and focus immediately after sessions, an effect that faded over the course of the day](pal-temporary-attention-focus-benefit.md) — related
+- [Program leaders rated the physical literacy program feasible and acceptable, recommending it despite equipment and behavioral challenges](afterschool-physical-literacy-program-feasibility-acceptability.md) — related

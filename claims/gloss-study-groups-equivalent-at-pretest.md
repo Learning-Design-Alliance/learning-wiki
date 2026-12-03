@@ -105,3 +105,4 @@ Pretest administration of the researcher-devised 50-item vocabulary test to both
 - [Emergent literacy and emergent numeracy are distinct domains: baseline skills were equivalent across groups and measures were largely intercorrelated](emergent-literacy-numeracy-distinct-domains.md) — related
 - [The mentoring and conventional groups did not differ significantly in pedagogical knowledge at pretest.](mentoring-pretest-no-significant-difference.md) — related
 - [The two groups were statistically homogeneous in low knowledge of the target words before the experiment](pretest-homogeneity-semantic-mapping-rote-groups.md) — related
+- [No significant differences in TADI language scores existed between groups at pre-test, supporting baseline equivalence](no-pretest-tadi-differences-groups.md) — related

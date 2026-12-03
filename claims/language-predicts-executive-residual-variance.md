@@ -52,3 +52,4 @@ In the age-3 multidimensional model, executive task residuals were regressed on 
 - [Vocabulary scores predicted executive-loaded non-verbal working memory scores beyond age and non-verbal reasoning](vocabulary-predicts-executive-loaded-nvwm.md) — related
 - [Latent EC at age 3 does not predict mathematics achievement, but EC at ages 3.75, 4.5, and 5.25 shows independent prospective links with mathematics](ec-predicts-math-from-3-75-onward.md) — related
 - [EC factor loadings on executive tasks strengthen and stabilize across the preschool period](ec-loadings-strengthen-stabilize-preschool.md) — related
+- [Text length explains additional variance in expert text quality ratings beyond English language proficiency](text-length-incremental-variance-beyond-proficiency.md) — related

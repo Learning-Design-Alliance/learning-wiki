@@ -50,6 +50,7 @@ From the study's findings the authors recommend that "Classroom teachers should 
 
 - [Recommend more concentrated use of the 5E model in classrooms to support productive and effective education](more-concentrated-5e-model-use-recommendation.md)
 - [Habituate students to be active and prepared before using the culture-based 7E learning cycle](habituate-active-learning-before-7e-cycle.md)
+- [Design ELA lessons aligned with the authenticity framework and 5E model to maintain student interest and prevent boredom](authenticity-framework-5e-lesson-design-strategy.md)
 
 ## Examples
 -

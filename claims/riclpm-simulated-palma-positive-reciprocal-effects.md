@@ -70,3 +70,4 @@ SEM analysis of simulated data with the same correlations and sample size (N = 3
 - [Math achievement influences children's performance-avoidance goal orientation rather than vice versa in the primary grades](achievement-drives-performance-avoidance-primary-math.md) — related
 - [Longitudinal studies of the anxiety–achievement direction yield mixed evidence: one bidirectional, one achievement-to-anxiety only](reading-anxiety-longitudinal-direction-mixed.md) — related
 - [A majority of longitudinal samples report reciprocal motivation–achievement relations, with a stronger pathway from achievement to motivation](systematic-review-reciprocity-majority.md) — related
+- [Higher mathematics achievement was statistically significantly associated with higher mathematics self-concept](math-achievement-associated-with-self-concept.md) — related

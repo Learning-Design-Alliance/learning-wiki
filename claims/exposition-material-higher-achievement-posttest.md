@@ -48,3 +48,4 @@ Quasi-experiment at SMA 5 Medan with four purposively selected classes, 30 analy
 - [Students using the developed learning material produced higher-marked exposition essays than control students across four writing projects](exposition-material-higher-essay-marks.md) — related
 - [Foreign learners of Turkish taught grammar with personalized texts scored significantly higher on the post-test than learners taught with ordinary textbook examples](personalized-texts-higher-turkish-grammar-achievement.md) — related
 - [Expert lecturers and teachers rated the developed learning material as an excellent learning resource meeting BSNP criteria](exposition-material-validation-rating.md) — related
+- [Using the East Java poetry textbook produces significantly higher Literary History achievement than the previously common textbook](east-java-textbook-more-effective-than-common-textbook.md) — related

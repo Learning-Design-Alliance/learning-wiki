@@ -52,3 +52,4 @@ Notational analysis (CBATS) of 3-a-side small-sided football games before and af
 - [Creative action increased in both experimental groups, with learners working creatively only fragmentally rising sharply](creative-action-increased-experimental-groups.md) — related
 - [Gamified educational robots increase creativity in a STEM curriculum](gamified-robots-increase-stem-creativity.md) — related
 - [Individual engagement with an educational robot yielded greater divergent-thinking gains than pair work](individual-robot-engagement-beats-pairs-divergent-thinking.md) — related
+- [Differential learning training produces greater skill development than traditional training in Illinois agility, creative speed and ball-dribbling performance in young football players](differential-learning-beats-traditional-training-ill-cst-dt.md) — related

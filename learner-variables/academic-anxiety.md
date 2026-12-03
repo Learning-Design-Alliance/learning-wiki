@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 345 claims (228 show a difference, 62 mixed, 55 no difference) · 222 studies (84 associational, 70 causal, 29 review, 14 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 56 of 222 report an effect size · 335 claims rest on one study
+> **Evidence** · 351 claims (233 show a difference, 62 mixed, 56 no difference) · 224 studies (84 associational, 72 causal, 29 review, 14 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 57 of 224 report an effect size · 341 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -400,6 +400,12 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [The belonging intervention improves end-of-year school trust, social belonging, identification with school, and lowers evaluation anxiety](../claims/belonging-reappraisal-improves-wellbeing-attitudes.md) [+M] — measured as an outcome of the instruction studied
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](../claims/reduced-anxiety-voice-chat-rooms.md) [+W] — measured as an outcome of the instruction studied
 - [Thought-related test anxiety decreased for all three groups at the 2-day online follow-up, indicating a systematic effect of time regardless of condition](../claims/universal-follow-up-anxiety-drop-all-groups.md) [+M] — measured as an outcome of the instruction studied
+- [An anxiety coping program before an OSCE substantially reduced pre- to post-exam anxiety scores among first-year nursing students](../claims/anxiety-coping-program-reduced-osce-anxiety.md) [+M] — measured as an outcome of the instruction studied
+- [Experimental-group posttest anxiety scores were significantly lower than control-group posttest scores, with no changes in the control group](../claims/peer-tutoring-beats-control-on-anxiety-posttest.md) [+M] — measured as an outcome of the instruction studied
+- [Focus group interviews confirm that peer tutoring reduced students' learning and evaluation anxiety](../claims/focus-groups-confirm-anxiety-reduction.md) [+M] — measured as an outcome of the instruction studied
+- [No statistically significant differences in anxiety reduction across 7th, 8th, and 9th grade students](../claims/peer-tutoring-anxiety-no-grade-differences.md) [-M] — an instructional effect differs with it
+- [Reciprocal peer tutoring reduces mathematics evaluation anxiety with a moderate effect (Hedges' g = 0.42)](../claims/peer-tutoring-evaluation-anxiety-moderate-effect.md) [+M] — measured as an outcome of the instruction studied
+- [Reciprocal peer tutoring reduces middle school students' mathematics learning anxiety with a large effect (Hedges' g = 0.84)](../claims/peer-tutoring-learning-anxiety-large-effect.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]

@@ -49,3 +49,4 @@ Across all three academic years of the two Cardiff medical cohorts, t-tests comp
 - [Stage 4 exam score drop was significantly smaller in cohorts after PeerWise introduction than in cohorts before it](peerwise-smaller-stage4-score-drop-post-introduction.md) — related
 - [Question writing frequency correlates most strongly with summative examination performance among PeerWise activities](question-writing-frequency-correlates-summative-performance.md) — related
 - [In a cohort study, frequency of writing, answering, and commenting on peer MCQs correlated with summative exam performance, and PeerWise users outperformed non-users](peerwise-engagement-correlates-exam-performance.md) — possibly the same claim (merge candidate)
+- [Intensive users of a formative-testing app score significantly higher on the final exam than non-users in first-year (bio)medical students](intensive-app-users-score-higher-than-non-users.md) — related

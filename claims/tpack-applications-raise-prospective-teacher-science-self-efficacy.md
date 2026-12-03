@@ -58,3 +58,4 @@ Quasi-experimental pretest-posttest control-group study of 65 third-year prospec
 - [Teacher education workshop paired with robot curriculum improves teachers' relevance and self-efficacy beliefs](teacher-workshop-improves-relevance-and-self-efficacy.md) — related
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ teacher self efficacy belief](metacognitive-strategies-increased-teacher-self-efficacy-belief.md) — related
 - [Metacognitive strategies did not significantly change prospective teachers’ science teaching self efficacy belief](metacognitive-strategies-no-significant-science-teaching-self-efficacy-gain.md) — related
+- [Experimental science teachers showed significantly greater self-efficacy gains than control science teachers across all test comparisons](trails-science-experimental-vs-control-self-efficacy-differences.md) — related

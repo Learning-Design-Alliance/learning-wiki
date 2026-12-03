@@ -70,3 +70,4 @@ Quasi-experimental study with non-equivalent groups (20 experimental, 20 control
 - [Tablets with an AR application within a modified 5E model yielded better learning outcomes than conventional teaching for the human respiratory and circulatory systems](tablets-ar-5e-outperform-conventional-teaching-body-systems.md) — related
 - [Guided inquiry produces higher cognitive learning outcomes than conventional learning in chemistry](guided-inquiry-higher-cognitive-outcomes.md) — related
 - [Guided inquiry learning produced higher science learning achievement than conventional teaching in fifth-grade science](guided-inquiry-beats-conventional-science-achievement.md) — related
+- [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related

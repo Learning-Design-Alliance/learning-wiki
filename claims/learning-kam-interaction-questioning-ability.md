@@ -52,3 +52,4 @@ Two-Way ANOVA interaction term (A x B) in the 82-teacher experiment: RJK 3,883, 
 - [No interaction was found between learning approach and students' prior mathematical ability on critical thinking (with inconsistent printed F values)](no-interaction-learning-pma.md) — related
 - [Junior high mathematics teachers taught with metaphorical thinking learning show better mathematical questioning ability than teachers taught conventionally](metaphorical-thinking-improves-teacher-questioning-ability.md) — related
 - [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — related
+- [Experiential learning and adversity quotient interact significantly, though weakly, on problem-solving ability](experiential-learning-adversity-quotient-interaction.md) — related

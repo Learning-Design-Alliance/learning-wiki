@@ -49,3 +49,4 @@ Per-food-group repeated measures ANOVA of self-reported dietary behavior in the 
 - [A six-lesson constructivist-oriented nutrition curriculum significantly increased urban middle school students' nutrition knowledge relative to controls](constructivist-nutrition-education-knowledge-gains.md) — related
 - [The constructivist nutrition intervention significantly increased students' dietary self-efficacy in four of five areas, but not for drinking less soda/pop](constructivist-nutrition-education-self-efficacy-gains.md) — related
 - [The intervention changed dietary behaviors for fruits, vegetables, meats and 'other' foods, but not for dairy or grains](constructivist-nutrition-education-behavior-changes.md) — related
+- [Foodbot Factory produced significant gains in the Vegetables and Fruits, Protein Foods, and Whole Grain Foods sub-scores, but not in the Drinks sub-score](foodbot-factory-subscore-gains-drinks-null.md) — related

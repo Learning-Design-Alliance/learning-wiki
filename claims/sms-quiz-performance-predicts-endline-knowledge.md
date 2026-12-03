@@ -72,3 +72,5 @@ Bivariate correlation analysis among intervention participants (n=48, Table 3) s
 - [Endline examination scores were predicted by female gender, younger age, and higher baseline scores, and by daily-question accuracy but not group allocation or years of experience](mcme-endline-score-predictors-regression.md) — related
 - [Interactive-model participants answered 43% of daily SMS questions correctly, with no improvement over the six-month intervention](mcme-group3-43-percent-daily-accuracy-flat.md) — related
 - [A six-month SMS-based mCME intervention, in both passive and interactive models, did not improve medical knowledge examination scores compared with control among Vietnamese CBPAs](mcme-sms-cme-no-endline-knowledge-gain.md) — related
+- [Intervention participants' perceived preparedness to care for patients with HIV rose from 67% at baseline to 83% at endline](mcme-preparedness-baseline-endline-increase.md) — related
+- [Self-assessed HIV knowledge and self-efficacy did not differ significantly from controls, except for confidence in identifying patients requiring methadone treatment](self-efficacy-assessments-null-versus-control.md) — related

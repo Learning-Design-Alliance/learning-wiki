@@ -54,3 +54,4 @@ Planned pairwise contrast within the randomized TSST-G experiment (Berg Card Sor
 - [The TSST-G stress induction increased negative affect and cortisol relative to control](tsst-g-manipulation-check-affect-cortisol.md) — related
 - [Manipulation check: instructional condition significantly affected errors made during training, with exploratory learning producing more errors](manipulation-check-exploratory-more-errors.md) — related
 - [Acute stress impairs working memory, cognitive flexibility and cognitive inhibition but enhances response inhibition](acute-stress-executive-functions-meta-analysis.md) — a broader claim this one bears on
+- [Children made virtually no perseverative errors in either task, contrasting with typical search-task error patterns.](no-perseverative-errors-tablet-tasks.md) — related

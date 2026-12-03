@@ -74,3 +74,4 @@ Moderator analysis in the three-level meta-analysis testing five regions. Europe
 - [Study location has significant moderating effects on the effectiveness of MR interventions at grade level](location-moderates-mr-effectiveness-asia-europe-usa.md) — related
 - [Country of origin moderates the validity of Extraversion for college grades, with substantial positive validity only for East Asian studies](country-moderates-extraversion-grades-validity.md) — related
 - [The effect of embodied learning does not vary significantly across regions](embodied-learning-region-null-moderator.md) — related
+- [STEM enactment effectiveness differs significantly by Asian region, with Southeast Asia showing the largest effect (E.S. = 1.211)](stem-effectiveness-southeast-asia-highest-region.md) — related

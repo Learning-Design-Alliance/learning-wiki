@@ -45,3 +45,4 @@ MANOVA of the five SR-RT combination types on achievement emotions among the sel
 ## Related Claims
 - [Higher personal self-regulation levels are associated with more positive and fewer negative class, study and test achievement emotions](self-regulation-level-achievement-emotions.md) — a broader claim this one bears on
 - [Higher self-regulation is associated with higher engagement and lower burnout in university students](self-regulation-engagement-burnout.md) — a broader claim this one bears on
+- [The five-level combination of self-regulation and regulatory teaching significantly predicts coping strategies, with higher combinations favoring problem-focused coping](five-level-combination-predicts-coping.md) — related

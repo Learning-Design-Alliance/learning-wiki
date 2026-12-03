@@ -50,3 +50,4 @@ Three-level meta-analysis of 32 studies (27 papers) with 123 contrasts, 977 trai
 - [Mindfulness meditation training shows a small-to-medium pooled effect on executive control in adult RCTs (g = 0.34)](mindfulness-executive-control-pooled-effect.md) — related
 - [Post-intervention executive functions are predicted by pre-intervention EF, age, and socioeconomic status in preschool children](ef-post-predicted-by-pre-age-ses.md) — related
 - [Children with lower pre-test executive function and social cognition skills improve more, while attendance, teacher involvement, age and school year do not predict gains](lower-pretest-skills-greater-gains-moderators-null.md) — related
+- [EF training improves preschool children's emotional regulation](ef-training-improves-emotional-regulation.md) — related

@@ -54,3 +54,4 @@ Information comparison study (Research Report 77-7) administering conventional a
 - [The ELA placement test was most precise for students whose scores would place them into developmental courses, with precision declining above the 40th percentile](cmi-ela-test-precision-declines-above-40th-percentile.md) — related
 - [Adaptive testing yields better measurement precision than a fixed-form test of the same length](adaptive-testing-beats-fixed-form-precision-same-length.md) — related
 - [MAP Growth's adaptive engine produces better measurement precision across the scale than a same-length fixed-form test](cat-better-precision-than-fixed-form.md) — a narrower finding that bears on this claim
+- [Test length under combined word- and sentence-level scaffolding reduced reliability of the global understanding scale, capping subtests at six texts](test-length-reduced-global-understanding-reliability.md) — related

@@ -52,3 +52,4 @@ Descriptive comparison of a 20-question attitude and perception questionnaire (i
 - [The inquiry-based integrated thematic model was implemented at a very good level (mean RPP implementation score 92) versus good (83) for thematic instruction](implementation-fidelity-inquiry-thematic-model.md) — related
 - [Affective responses favour standard recitation tasks: curiosity and interest were higher for Rec than for Exp and Pro tasks, and reference to reality was higher for Rec and Exp than Pro](affective-responses-rec-favoured.md) — related
 - [Van Hiele model instruction improves students' attitudes towards geometry more than conventional teaching](van-hiele-improves-attitudes-towards-geometry.md) — related
+- [MAR-assisted STEM-based learning yields higher scientific-attitude indicator scores than conventional learning across interest, inquiry, and sensitivity/responsibility](mar-stem-scientific-attitudes.md) — related

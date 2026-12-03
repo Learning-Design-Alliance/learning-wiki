@@ -98,3 +98,4 @@ The same multiple regression on motivational factors found no significant predic
 - [Motivational strategy use differed little between blended and didactic learning, and test anxiety, time management and effort regulation showed no group differences](motivational-strategies-little-difference-bl-dt.md) — related
 - [Self-efficacy correlated positively and test anxiety negatively with FCI post-test and exam scores](self-efficacy-test-anxiety-correlate-with-scores.md) — related
 - [SRL interventions can be successful in improving language proficiency, language learning strategies, motivation, and self-efficacy in tertiary foreign language learning](srl-interventions-improve-fll-outcomes-tertiary.md) — related
+- [TSDCLS correlated significantly with reading factors including reading anxiety, whereas the correlation between SCLS and reading anxiety was not significant](learning-style-correlation-patterns-reading-factors.md) — related

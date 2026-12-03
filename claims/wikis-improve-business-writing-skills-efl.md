@@ -55,3 +55,4 @@ Pre-test/post-test experimental and control group design with 60 randomly chosen
 - [Flipped classroom instruction produces higher functional writing skills than traditional teaching among third-year ESP business majors](flipped-classroom-improves-functional-writing-esp-business-majors.md) — related
 - [Brainstorming-strategy instruction produced significantly higher post-test writing performance than traditional instruction among English-major university students](brainstorming-improves-efl-writing-performance.md) — related
 - Wiki-based writing environments increase EFL writing achievement in content compared with traditional pen-and-paper process writing. — a narrower finding that bears on this claim
+- [Vocabulary scores rose significantly from pre-test to post-test among Saudi first-secondary graders in a one-group study of wiki-based vocabulary instruction, with a low effect size (d = 0.32)](wiki-vocabulary-instruction-low-effect-size-gain.md) — related

@@ -46,6 +46,7 @@ The article recommends that research on physical activity and academic performan
 
 - [Future research should test whether physical tasks with heavier cognitive loads produce greater cognitive gains than low-cognitive-demand activity](cognitive-load-movement-directionality-research-strategy.md)
 - [Future physical activity intervention studies should report activity intensity and include physical fitness measures as objective indicators](report-pa-intensity-and-fitness-measures-in-interventions.md)
+- [Future research and intervention design should examine what type of physical activity supports motor skill development in early childhood](examine-pa-type-for-motor-development-strategy.md)
 
 ## Examples
 -

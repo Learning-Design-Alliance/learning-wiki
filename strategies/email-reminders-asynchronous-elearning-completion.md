@@ -48,6 +48,7 @@ The article recommends structured reminders as crucial to asynchronous Web-based
 - [Use four recommended practices — multiple email reminders, multiple in-class announcements, and participation credit for pretest and posttest — to maximize online assessment participation](four-recommended-practices-online-assessment-participation.md)
 - [Lower the barriers to first use and stimulate adherence with new content, reminders, and explicit usage expectations](reduce-startup-barriers-reminders-new-content.md)
 - [Personal guidance of course participants by email or MMS, including discussion of real practice cases with photographs](email-mms-personal-guidance-cme.md)
+- [Deliver guideline-based continuing education through a closed web-based platform with unique links when in-person sessions are disrupted](closed-web-based-guideline-education-strategy.md)
 
 ## Examples
 -

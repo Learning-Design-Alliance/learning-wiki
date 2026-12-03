@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 215 claims (155 show a difference, 30 mixed, 30 no difference) · 149 studies (85 causal, 32 associational, 15 quant-synthesis, 12 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 34 of 149 report an effect size · 210 claims rest on one study
+> **Evidence** · 221 claims (159 show a difference, 32 mixed, 30 no difference) · 152 studies (87 causal, 32 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 34 of 152 report an effect size · 216 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -286,6 +286,12 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [Expressive vocabulary of treated children with CG was mixed: two treated children scored within normal limits while the control child and two treated children scored below expectation](../claims/bbc-expressive-vocabulary-mixed.md) [~M] — measured as an outcome of the instruction studied
 - [In HSIS grantee fixed-effects models, children in Scholastic and HighScope classrooms outperformed children in Creative Curriculum classrooms on some academic subtests, while High Reach children scored worse on receptive vocabulary](../claims/hsis-grantee-fe-curricular-package-outcomes.md) [+M] — measured as an outcome of the instruction studied
 - [The IES group scored marginally significantly higher than the Read-Aloud group on expressive target vocabulary (group effect, not a gain difference)](../claims/ies-marginal-expressive-vocabulary-advantage.md) [+M] — measured as an outcome of the instruction studied
+- [All output vocabulary tasks are more effective than a no-focus control task for EFL learners' receptive and productive vocabulary knowledge](../claims/output-tasks-beat-control-vocabulary-efl.md) [+M] — measured as an outcome of the instruction studied
+- [Combining knowledge building with literacy instruction positively impacts vocabulary and comprehension outcomes for elementary-age children](../claims/knowledge-building-literacy-integration-positive.md) [+M] — measured as an outcome of the instruction studied
+- [Task type has a statistically significant main effect on both receptive and productive vocabulary test scores](../claims/task-type-main-effect-receptive-productive.md) [+M] — measured as an outcome of the instruction studied
+- [Students' vocabulary rose slightly from pre-test to post-test after the vocabulary wiki course, in one group with no comparison group](../claims/wiki-vocabulary-slight-improvement-observed.md) [+M] — measured as an outcome of the instruction studied
+- [The writing task's delayed receptive vocabulary advantage holds against the combining and control groups but not against all groups](../claims/writing-delayed-receptive-advantage-partial.md) [~M] — measured as an outcome of the instruction studied
+- [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](../claims/vocabulary-instruction-limited-transfer.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

@@ -52,3 +52,4 @@ Parallel-group cluster-RCT (intention-to-treat) with 190 students completing at 
 - [No group difference appeared on any of the three subtest video cases used for follow-up assessment](no-subtest-video-group-differences-mse.md) — related
 - [NSTIS use did not significantly improve case workshop scores compared with printed materials](nstis-no-workshop-score-improvement.md) — related
 - [Adding open patient cases, whether low-fidelity text-based or high-fidelity game-based, did not improve novice medical students' emergency care skills over an e-module alone](open-cases-no-skill-gain-novices-emergency-care.md) — related
+- [The gamified e-learning module showed no statistically significant added value over guidelines alone for improving adequate PPE choice](gamified-e-learning-no-added-value-ppe-choice.md) — related

@@ -179,3 +179,5 @@ The chapter reports Lindsey et al. (2014), whose personalized review system impl
 - [Weeks with LLM-generated multiple-choice retrieval practice produced significantly higher quiz scores than weeks without retrieval practice in college data science courses (r = 0.5860)](llm-generated-retrieval-practice-higher-quiz-accuracy.md) — a narrower finding that bears on this claim
 - [Regular low-stakes tests during the semester support knowledge retention better than single high-stakes final examinations](low-stakes-regular-tests-beat-final-exams-for-retention.md) — a narrower finding that bears on this claim
 - [Students under cumulative assessment scored slightly higher on questions concerning the content of the last part of the course](cumulative-assessment-slightly-higher-last-part-scores.md) — related
+- [Use of frequent low-stakes quizzes in real classes is moderately associated with students' academic performance in those classes (d = .42)](low-stakes-quizzes-associated-with-class-performance.md) — related
+- [Performance on quizzes is strongly correlated with later academic performance (r = .57)](quiz-performance-predicts-exam-performance.md) — related

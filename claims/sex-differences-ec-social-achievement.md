@@ -68,3 +68,4 @@ T tests in the longitudinal sample (N=214 at T1) showed girls higher on all thre
 - [Boys and girls showed no significant differences in GPA or any motor competence or fitness measure](no-gender-differences-gpa-motor-fitness.md) — reports the opposite
 - [Girls outperform boys in academic achievement and executive functioning across all three physical activity groups in this sample](girls-outperform-boys-all-pa-groups.md) — related
 - [Transition-path groups did not differ in gender composition or age distribution](no-gender-age-differences-transition-paths.md) — related
+- [Baseline scores, older age, and male gender predicted post-intervention motor competence](baseline-age-gender-predict-post-motor-competence.md) — related

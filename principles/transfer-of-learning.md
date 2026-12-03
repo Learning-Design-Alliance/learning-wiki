@@ -24,7 +24,7 @@ sources:
 # Transfer of Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 42 claims (28 for, 13 mixed, 1 against) · 45 studies (20 causal, 9 review, 5 quant-synthesis, 5 theoretical, 3 qualitative, 2 associational, 1 design), `q1`–`q4` · 9 of 45 report an effect size · 38 claims rest on one study
+> **Evidence** · 43 claims (29 for, 13 mixed, 1 against) · 46 studies (21 causal, 9 review, 5 quant-synthesis, 5 theoretical, 3 qualitative, 2 associational, 1 design), `q1`–`q4` · 9 of 46 report an effect size · 39 claims rest on one study
 
 ## Conditional relationship
 
@@ -131,6 +131,7 @@ Claims bearing on transfer that the wiki holds and this model does not use. None
 - [After working through the tutorial, all eight interviewed students drew correct free body diagrams and Newton's second law equations for a near-transfer three-box problem](../claims/post-tutorial-near-far-transfer-success.md) [+W] — attached 2026-11-17 from Chandralekha Singh (2016), which proposed "Five-stage problem solving structure with paired transfer problems"; tests this page's relationship.
 - [Many students fail to spontaneously activate boundary conditions when not explicitly prompted, especially outside the wave context](../claims/students-fail-to-activate-bcs-without-explicit-prompt.md) [+W] — attached 2026-11-17 from Ryan et al. (2017), which proposed "Vary boundary-condition problem contexts and require explicit reflection practice to address student difficulties".
 - [Unique learning opportunities produce significantly better knowledge generalization to unseen items than repeated questions](../claims/unique-questions-better-generalization-than-repeated.md) [+W] — attached 2026-11-20 from Beyond Repetition: The Role of Varied Questioning and Feedback in Knowledge Generalization, which proposed "Prioritize varied, unique practice questions over repeating identical questions to support knowledge generalization"; tests this page's relationship.
+- [Successful prior experience with the Search task transferred to improve performance on the Point task in 2-year-olds.](../claims/search-task-experience-transfers-to-point-task.md) [+W] — attached 2026-12-02 from Jauck et al. (2019), which proposed "Successful symbolic experience with an easier task (using images as sources of information) can be leveraged to scaffold a harder task (using images as means of communication)."; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

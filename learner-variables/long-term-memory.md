@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 301 claims (179 show a difference, 75 mixed, 47 no difference) · 199 studies (109 causal, 40 review, 18 quant-synthesis, 13 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 62 of 199 report an effect size · 291 claims rest on one study
+> **Evidence** · 303 claims (180 show a difference, 75 mixed, 48 no difference) · 201 studies (110 causal, 41 review, 18 quant-synthesis, 13 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 62 of 201 report an effect size · 293 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.
@@ -351,6 +351,8 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [Focal analyses: NREM TMR significantly benefits spatial memory, associative learning, language acquisition, skill learning, and cognitive bias modification, but not false memories or fear extinction](../claims/tmr-focal-analyses-nrem-domains.md) [~W] — measured as an outcome of the instruction studied
 - [All 15 bridge programs that measured retention reported positive impacts, though retention measures and comparison groups varied widely](../claims/bridge-retention-positive-reports-varied-designs.md) [+M] — measured as an outcome of the instruction studied
 - [Conventional-instruction students showed retention losses, with L2 students dropping from 11 at post-test to 6 at retention (a 15.7% decrease), while VH-GSU students held their L2 level](../claims/conventional-group-retention-loss-l2.md) [+M] — measured as an outcome of the instruction studied
+- [Failure in the Point task cannot be attributed to forgetting the hiding location, as memory-test retrieval was high across groups.](../claims/point-task-failure-not-memory-failure.md) [-W] — learners who differ on it differ in outcomes
+- [The three-cueing approach to early word recognition conflicts with the evidence on orthographic mapping and impedes automatic word recognition](../claims/three-cueing-lacks-support.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

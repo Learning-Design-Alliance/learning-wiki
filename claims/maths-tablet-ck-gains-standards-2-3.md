@@ -68,3 +68,5 @@ Standard 3 mixed ANOVA on maths curriculum knowledge also showed a significant T
 - [In Standard 2, the maths tablet intervention produced significantly greater gains in mathematical concepts than normal classroom practice](s2-maths-tablet-mcs-gains.md) — a narrower finding that bears on this claim
 - [Intervention effect sizes varied by Standard: Standard 2 was optimal for conceptual and curriculum knowledge, and Standard 3 showed the largest generalization effect](maths-tablet-effect-sizes-by-standard.md) — a broader claim this one bears on
 - [Standard 3 curriculum knowledge gained through the maths tablet intervention generalized to a paper-and-pencil test](s3-maths-tablet-ckg-generalization.md) — related
+- [The maths app produces significant gains in visual attention that are attributable only to the maths software, not the tablet device or standard practice](maths-app-gains-visual-attention-only.md) — related
+- [Children using an interactive maths app make significantly greater mathematics gains than peers using a non-maths app or standard teacher-led practice](maths-app-greater-math-gains-than-placebo-and-control.md) — related

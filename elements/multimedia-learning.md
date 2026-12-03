@@ -131,6 +131,7 @@ Multimedia learning is the element in which learners engage with coordinated com
 - [Integrate animated video education into pre-procedural patient education](../strategies/animated-video-preprocedural-education-strategy.md)
 - [Use parallel, standardized interactive computer presentations with multimodal demonstrations for technique-skill training](../strategies/parallel-standardized-computer-presentations-strategy.md)
 - [Embed the navigation activity in a historical and multimedia context using documentaries, oral presentations and cross-curricular links](../strategies/navigation-history-multimedia-context.md)
+- [Combine motion graphic video with student-centred group discussion and presentation](../strategies/motion-graphic-with-student-centered-discussion.md)
 
 ## Key Sources
 - Mayer, R. E. (2009). *Multimedia learning* (2nd ed.). Cambridge University Press. [doi:10.1017/cbo9780511811678](https://doi.org/10.1017/cbo9780511811678)

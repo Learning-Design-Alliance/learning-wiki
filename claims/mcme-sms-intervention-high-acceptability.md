@@ -68,3 +68,4 @@ Endline relevance survey in the same trial: 93.1% of Group 2 and 93.5% of Group 
 - [Response rates to daily SMS messages were high in both intervention groups and consistently higher in the interactive group than the passive group](mcme-response-rates-higher-interactive-group.md) — related
 - [A six-month SMS-based mCME intervention, in both passive and interactive models, did not improve medical knowledge examination scores compared with control among Vietnamese CBPAs](mcme-sms-cme-no-endline-knowledge-gain.md) — related
 - [The mCME intervention did not increase weekly self-study time, though intervention participants reported more internet information-seeking than controls](mcme-no-self-study-increase-internet-seeking.md) — related
+- [Daily SMS quizzes were highly acceptable and reported by 90% of intervention participants as motivating study for continuing medical education](sms-daily-quizzes-motivate-cme-study.md) — related

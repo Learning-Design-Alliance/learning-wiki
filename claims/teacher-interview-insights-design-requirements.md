@@ -47,3 +47,4 @@ Qualitative interview study with 1 former and 2 current school teachers who teac
 ## Related Claims
 - [Students identify six themes for optimal implementation of Virtual Patients in a clerkship, including increasing complexity and a lecture–VP–small-group–real-patient sequence](vp-implementation-six-themes-clerkship.md) — related
 - [Most surveyed teachers make small customizations to OpenSciEd materials often or daily, commonly to shorten lessons, increase engagement, support prior knowledge and increase relevance](teacher-customizations-storyline-curriculum.md) — related
+- [Qualitative need analysis found teacher-centred lecturing, weak visualization and low passing rates in primary science classrooms](need-analysis-teacher-centered-science-learning.md) — related

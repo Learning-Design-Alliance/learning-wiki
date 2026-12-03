@@ -55,3 +55,4 @@ Cluster randomized classroom experiment with 55 Hungarian 10th graders with high
 - [The growth mindset intervention reduced fixed-mindset beliefs among lower-achieving adolescents, with no significant variation in this effect detected across schools](growth-mindset-reduces-fixed-mindset-beliefs.md) — related
 - [A short online growth mindset intervention improved ninth-grade core-course GPAs among lower-achieving students in a nationally representative US sample](growth-mindset-raises-lower-achiever-gpas-national-experiment.md) — related
 - [GPA treatment effects among lower-achieving students were larger in schools whose peer norms supported challenge-seeking](peer-norms-sustain-mindset-gpa-effects.md) — related
+- [Teachers' growth mindset decreased over the academic year in both experimental and control groups, with no significant group difference](growth-mindset-decreased-both-groups.md) — related

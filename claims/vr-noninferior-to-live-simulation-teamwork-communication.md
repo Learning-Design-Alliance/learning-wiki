@@ -60,3 +60,5 @@ RCT comparing immersive VR with conventional live simulation in 120 medical and 
 - [VR and conventional teaching produce equivalent medium-term learning success after one month](vr-unit-equivalent-medium-term-learning-success.md) — related
 - [No significant performance difference between VR and small group fellows on any of the 4 individual tracheostomy emergency cases](vr-small-group-no-case-level-difference.md) — related
 - [Remote AR simulation is noninferior to in-person simulation across all four BARS nontechnical behavior domains](remote-ar-noninferior-bars-domains.md) — related
+- [Teamwork attitudes rose from baseline to immediately after virtual reality or live simulation team training, in within-group pre-post comparisons](team-training-increases-teamwork-attitudes-both-modalities.md) — related
+- [Virtual reality team training produced communication performance posttest scores not significantly different from live simulation training](vr-live-simulation-no-difference-communication-performance.md) — a narrower finding that bears on this claim

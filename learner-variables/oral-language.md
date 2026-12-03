@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 204 claims (131 show a difference, 38 mixed, 35 no difference) · 141 studies (61 causal, 31 associational, 23 review, 22 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 40 of 141 report an effect size · 201 claims rest on one study
+> **Evidence** · 205 claims (132 show a difference, 38 mixed, 35 no difference) · 142 studies (61 causal, 31 associational, 23 quant-synthesis, 23 review, 2 design, 2 theoretical), `q1`–`q4` · 41 of 142 report an effect size · 202 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -284,6 +284,7 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [SSEL indirectly improved kindergarten readiness via gains in EF and pre-literacy/language skills](../claims/ssel-indirect-effect-ef-preliteracy.md) [+M] — measured as an outcome of the instruction studied
 - [The pre-test to post-test difference in listening comprehension showed a large effect size by Eta squared](../claims/vodcasting-listening-large-eta-squared.md) [+M] — measured as an outcome of the instruction studied
 - [Iranian intermediate EFL learners' listening comprehension scores rose significantly from pre-test to post-test after twelve weeks of vodcasting tasks, in one uncontrolled pre-post study](../claims/vodcasting-tasks-improve-efl-listening-comprehension.md) [+M] — measured as an outcome of the instruction studied
+- [Listening comprehension and reading comprehension correlate substantially (average weighted r = .603), with age moderating the correlation](../claims/listening-reading-comprehension-correlation-603.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

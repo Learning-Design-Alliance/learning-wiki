@@ -56,3 +56,4 @@ Randomised trial measuring the Safety Attitudes Questionnaire 1 month before and
 - [SBTT improved nurse assistants' teamwork climate, safety climate and working conditions, and nurses' safety climate, but not physicians' SAQ scores](sbtt-saq-factors-profession-divergence.md) — related
 - [Stress recognition scores decreased for nurses and nurse assistants after SBTT](sbtt-stress-recognition-decrease.md) — related
 - [Prior in situ simulation interventions with healthcare professionals were associated with improvements in teamwork climate, safety climate, job satisfaction, perceptions of management, and working conditions](prior-insitu-simulation-safety-culture-improvements.md) — related
+- [The Web-based course produced no significant change in team climate or any of its four subscales](web-course-no-team-climate-change.md) — related

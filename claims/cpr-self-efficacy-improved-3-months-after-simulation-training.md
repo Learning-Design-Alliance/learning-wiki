@@ -56,3 +56,4 @@ Prospective pilot case-control study measuring CPR-SES (range 20–160) before a
 - [Before training, the two groups showed no significant differences in CPR knowledge, skill scores, or technique performance](no-pre-training-differences-between-groups.md) — related
 - [Students' self-perceived ability to perform CPR was similar in both groups immediately and at seven months, with higher means in the blended group](als-cpr-self-perception-similar.md) — related
 - [Simulation-based training improves immediate knowledge-test scores of primary care professionals in critical patient care](simulation-training-improves-pc-knowledge-critical-care.md) — related
+- [Health care professionals' self-efficacy scores rose from baseline to 6 months after a Web-based patient-education course, in one single-group pre-post study (Cohen d=0.48)](web-course-increased-staff-self-efficacy.md) — related

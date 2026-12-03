@@ -123,3 +123,5 @@ A meta-analysis of 24 identified studies (15 quasi-experimental and 9 randomized
 - [Individual remediation programs benefited reading while small groups of roughly 2-5 students benefited mathematics](group-size-individual-reading-small-group-math.md) — related
 - [An 8-month Grade 2-3 explicit reading intervention yields statistically significant word-recognition advantages over comparison peers more than a decade later](long-term-word-recognition-advantage-decade-after-remediation.md) — related
 - [Read-aloud interventions did not produce a statistically significant effect on word recognition outcomes](read-alouds-no-word-recognition-effect.md) — related
+- [Null fluency effects in some teacher-led interventions were attributed to insufficient decoding instruction or unmastered foundational skills](decoding-support-null-fluency-findings.md) — related
+- [Explicit and systematic instruction in phonological awareness, letter knowledge, and phonics improves children's word-decoding skills](explicit-systematic-phonics-improves-decoding.md) — a broader claim this one bears on

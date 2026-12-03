@@ -13,7 +13,7 @@ generated:
 # Goal Orientation Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 88 claims (65 for, 22 mixed, 1 against) · 47 studies (26 associational, 11 causal, 5 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 13 of 47 report an effect size · 88 claims rest on one study
+> **Evidence** · 90 claims (66 for, 23 mixed, 1 against) · 48 studies (26 associational, 12 causal, 5 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 14 of 48 report an effect size · 90 claims rest on one study
 
 ## Description
 Goal setting is itself a key motivational process (Locke & Latham, 1984, 2006) — the goals learners choose, and how committed they are to attaining them, shape motivation to learn (Wentzel, 2000). But beyond goal *content* (what a learner wants to achieve), goal orientation theory argues that the *reason* a learner pursues a goal has its own independent effect on learning and performance, explaining differences in how individuals approach and respond to achievement situations (Ames & Archer, 1988; Meece, Anderman, & Anderman, 2006).
@@ -150,6 +150,8 @@ Because mastery-approach goals reliably support the more sustained, thoughtful l
 - [Power values are positively related to performance-approach goal orientation, though the relation was only marginal in the work sample](../claims/power-values-related-performance-approach.md) [+W] — attached 2026-12-02 from Levontin L et al. (2019), which proposed "Values as the motivational basis of achievement goal orientations".
 - [Self-direction values are positively related to mastery goal orientation across all three studies](../claims/self-direction-values-related-mastery.md) [+M] — attached 2026-12-02 from Levontin L et al. (2019), which proposed "Values as the motivational basis of achievement goal orientations".
 - [Security values are positively related to performance-avoidance goal orientation, but this held only in the academic samples and not in the work sample](../claims/security-values-related-performance-avoidance.md) [~W] — attached 2026-12-02 from Levontin L et al. (2019), which proposed "Values as the motivational basis of achievement goal orientations".
+- [An 8-week cooperative learning intervention in physical education significantly increased primary students' self-approach goals (d = 0.32)](../claims/cooperative-learning-increases-self-approach-goals.md) [+W] — attached 2026-12-02 from Sergio Rivera-Pérez et al. (2021), which proposed "The 3 × 2 achievement goal framework: six goals from three standards of competence (task, self, other) and two valences".
+- [Task-approach goals showed only a marginally significant positive tendency (p = 0.060) after the cooperative learning intervention](../claims/task-approach-goals-marginal-tendency.md) [~W] — attached 2026-12-02 from Sergio Rivera-Pérez et al. (2021), which proposed "The 3 × 2 achievement goal framework: six goals from three standards of competence (task, self, other) and two valences".
 
 ## The evidence by question
 

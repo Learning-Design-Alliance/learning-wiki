@@ -55,3 +55,4 @@ Pre-post assessment of all 53 healthcare workers using the standardised EENC wri
 - [Endline skill scores for managing a non-breathing baby were 2.89 points higher in the intervention arm, the largest between-arm difference among the skill subtests](eenc-non-breathing-baby-skill-2-89-points-higher.md) — related
 - [A short breastfeeding training DVD significantly increases healthcare professionals' total knowledge of positioning and attachment and hand expression immediately after viewing](dvd-training-increases-breastfeeding-knowledge.md) — related
 - [At endline, the partial intervention group significantly outperformed the control and full groups on the care-of-newborn composite outcome](partial-group-outperformed-care-of-newborn-composite.md) — related
+- [Competency scores of non-specialist health workers increased significantly after training regardless of training format](competency-increased-after-hap-training-all-formats.md) — related

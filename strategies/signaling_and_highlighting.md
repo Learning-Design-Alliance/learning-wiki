@@ -65,6 +65,7 @@ Signaling works by guiding selective attention and reducing extraneous processin
 - [Teach signaling words to help students identify text structures](teach-signaling-words-text-structures.md)
 - [Use arrows as visuospatial cues to direct the learner's attention to relevant regions of an animation.](arrows-visuospatial-cues-animation-strategy.md)
 - [Use strategic (intermittent) instructor presentation to guide attention and reduce cognitive load](strategic-instructor-presentation-strategy.md)
+- [Reduce task-switching cognitive workload in dynamic reading assessment by signaling task type and adding intermediate steps or direct highlighting](reduce-task-switching-workload-dynamic-reading-assessment.md)
 
 ## Examples
 - **Khan Academy** videos use on-screen writing and color emphasis synchronized with narration, cueing each step of a solution as it is explained.

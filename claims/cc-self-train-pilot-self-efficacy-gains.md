@@ -87,3 +87,4 @@ Non-parametric confirmation of the overall pre/post gain in the same pilot. The 
 - [Engagement profiles showed no significant pre-to-post changes in motivation or academic self-efficacy, and attitudes toward AI increased only among active completers](affective-outcomes-engagement-profiles-maic.md) — related
 - [SIREN participants showed large pre-to-post gains across all 12 assessed skill domains, with Cohen's d ranging from 1.10 to 2.52](siren-pre-post-skill-gains-large-effects.md) — related
 - [Overall intervention effects on self-regulation were limited: hypotheses were only partially confirmed and effect sizes ranged from very small to moderate](srl-intervention-partial-confirmation-small-effects.md) — related
+- [Health care professionals' self-efficacy scores rose from baseline to 6 months after a Web-based patient-education course, in one single-group pre-post study (Cohen d=0.48)](web-course-increased-staff-self-efficacy.md) — related

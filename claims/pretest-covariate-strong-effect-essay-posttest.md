@@ -54,3 +54,4 @@ Secondary analysis within the robust ANCOVA of the five-group experiment: the co
 - [After treatment, demonstration-method students significantly outperform conventional-approach students in financial accounting achievement, with a large effect](demonstration-method-posttest-advantage-financial-accounting.md) — related
 - Pretest computation score was a large predictor of posttest computation competence, indicating high continuity in performance — related
 - [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related
+- [Pretest (initial achievement) covariate significantly predicted posttest physics achievement](pretest-covariate-physics-achievement.md) — related

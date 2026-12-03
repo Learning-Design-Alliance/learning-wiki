@@ -49,3 +49,4 @@ Descriptive satisfaction survey results from the SBME cohort, rated on a VAS sca
 - [Self-readiness to manage each of five emergency neurology scenarios increases significantly after simulation training](sbme-scenario-specific-readiness-gains.md) — related
 - [Providers reported increased skill, knowledge, and confidence after training interventions](provider-confidence-knowledge-skill-increased-after-training.md) — related
 - [Learners rated RCDP-based simulations highly acceptable and educationally valuable, with most reporting positive impact on task ability, rotation objectives, and comfort managing deteriorating patients](rcdp-high-acceptability-perceived-impact.md) — related
+- [Students perceived the character-education simulation positively (mean 3.22)](students-perceive-character-simulation-positively.md) — related

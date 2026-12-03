@@ -51,3 +51,4 @@ Semi-experimental pretest-posttest control-group study; 25 study-group and 25 co
 - Disadvantaged 60-72-month-old children who participated in a play-supported readiness program scored significantly higher than control-group children on most MPERS sub-scales at posttest — related
 - [The program significantly improved personal and social life skills versus control](childrens-literature-program-improves-personal-social-skills.md) — related
 - [Teacher training in natural communication strategies and social stories improved social skills of students with autism versus control](teacher-training-natural-communication-social-stories-improved-social-skills-autism.md) — related
+- [Posttest communication skills were significantly higher for the LWB-ELSII experimental group than the control group in all subskills](lwb-elsii-posttest-communication-advantage.md) — related

@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 71 claims (43 for, 28 mixed) · 75 studies (26 causal, 14 review, 13 quant-synthesis, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 19 of 75 report an effect size · 58 claims rest on one study
+> **Evidence** · 73 claims (45 for, 28 mixed) · 76 studies (26 causal, 14 quant-synthesis, 14 review, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 20 of 76 report an effect size · 60 claims rest on one study
 
 ## Description
 
@@ -160,6 +160,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [EVS use increased higher-order lecturer-student interactions for one lecturer and reduced them for the other, and interaction occurred only while EVS questions were posed](../claims/evs-interaction-only-when-questions-posed.md) [~M] — attached 2026-12-01 from Duggan et al. (2007), which proposed "Recommend electronic voting systems as formative assessment only to lecturers confident with the technology, willing to deviate from their prepared lecture, and able to invest substantial preparation time".
 - [Dynamic assessment produced significantly higher EFL reading comprehension scores than non-dynamic assessment on an immediate non-dynamic post-test](../claims/dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) [+W] — attached 2026-12-01 from Ajideh et al. (2012), which proposed "Use dynamic assessment to align testing with teaching, foster learner autonomy, and reduce test stress"; tests this page's relationship.
 - [The effect of dynamic assessment on EFL reading comprehension persisted over a five-week interval, with no significant decrease at delayed post-test](../claims/dynamic-assessment-delayed-effect-persists-five-weeks.md) [~W] — attached 2026-12-01 from Ajideh et al. (2012), which proposed "Use dynamic assessment to align testing with teaching, foster learner autonomy, and reduce test stress"; tests this page's relationship.
+- [Use of frequent low-stakes quizzes in real classes is moderately associated with students' academic performance in those classes (d = .42)](../claims/low-stakes-quizzes-associated-with-class-performance.md) [+W] — attached 2026-12-02 from Sotola et al. (2021), which proposed "Incorporate frequent low-stakes quizzes into real classes, ideally with quiz performance contributing to course grades"; tests this page's relationship.
+- [Use of quizzes is associated with a large increase in the odds of passing a class (odds ratio = 2.566)](../claims/quizzes-associated-with-increased-odds-of-passing.md) [+W] — attached 2026-12-02 from Sotola et al. (2021), which proposed "Incorporate frequent low-stakes quizzes into real classes, ideally with quiz performance contributing to course grades"; tests this page's relationship.
 
 ## Source verification and open tests
 

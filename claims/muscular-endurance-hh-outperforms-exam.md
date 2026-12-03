@@ -52,3 +52,4 @@ Adjusted ANOVA in the same nationwide sample tested four muscular-endurance-chan
 - [Students high-fit in aerobic fitness in both years 1 and 3 outperformed all other aerobic-fitness-change groups on the BCTJH exam](aerobic-hh-group-outperforms-exam.md) — related
 - [Students high-fit in muscular strength in both years outperformed other strength-change groups on the exam](muscular-strength-hh-outperforms-exam.md) — related
 - [Fitness-related exam score differences corresponded to percentile-rank gaps large enough to affect high school placement in Taiwan](fitness-pr-gaps-school-placement.md) — related
+- [In the control group receiving traditional PE, muscular endurance measured by the 30-s abdominal test showed no statistically significant pre-post change, while speed actually decreased significantly](cg-abdominals-null-speed-decline.md) — related

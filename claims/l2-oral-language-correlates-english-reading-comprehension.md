@@ -58,3 +58,4 @@ Meta-analysis of eight independent correlations from eight studies covering 1,03
 - [L2 oral language proficiency predicts reading comprehension more strongly than decoding skills](oral-proficiency-predicts-l2-reading-comprehension.md) — related
 - [The effect of CMC on L2 learning was not equal across the four language skills (listening, speaking, reading, writing)](cmc-effect-unequal-across-language-skills.md) — related
 - [Code-related skills remain important predictors throughout development even as oral language gains importance for comprehension](code-related-skills-remain-important-throughout.md) — possibly the same claim (merge candidate)
+- [Listening comprehension and reading comprehension correlate substantially (average weighted r = .603), with age moderating the correlation](listening-reading-comprehension-correlation-603.md) — related

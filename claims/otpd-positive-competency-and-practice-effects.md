@@ -50,3 +50,4 @@ Narrative research synthesis of 115 peer-reviewed empirical studies (2012–2022
 - [Studies of OTPD report positive effects on students' learning performance, and no study reported lower effectiveness, lack of effects, or negative influences on student learning](otpd-student-learning-outcomes-positive.md) — related
 - [OTPD participation increases teachers' self-efficacy in many studies, but the proportion varies and one f2f-versus-BL comparison found higher increases in the f2f format](otpd-self-efficacy-gains-vary-by-format.md) — related
 - [Comparative studies of delivery formats show mixed results: one found higher competency gains online-only, others found no format differences or f2f-driven gains](otpd-format-comparison-mixed-findings.md) — related
+- [A single oTPD course can influence teacher knowledge but is unlikely to have a strong impact on student outcomes](single-otpd-course-teacher-knowledge-limited-student-impact.md) — related

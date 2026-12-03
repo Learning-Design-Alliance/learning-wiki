@@ -85,3 +85,5 @@ ANCOVA on post-test SAS-T scores in the same quasi-experimental study. The artic
 ## Related Claims
 - [A sport education model physical education programme significantly reduced adolescents' negative affect, with a medium effect size](sport-education-programme-reduced-negative-affect.md) — related
 - [The sport education programme produced significant overall pre-test–post-test differences between conditions across the five outcome measures](sport-education-manicova-omnibus-effect.md) — related
+- [Aislados produced a small significant improvement in adolescent health-related quality of life (d = 0.22)](aislados-increased-health-related-quality-of-life.md) — reports the opposite
+- [Aislados did not significantly improve trait emotional intelligence](aislados-no-trait-ei-improvement.md) — related

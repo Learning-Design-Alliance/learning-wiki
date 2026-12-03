@@ -70,3 +70,4 @@ Within-group over-time comparisons reported in Figure 4 for the second semester 
 - [First-semester students who performed unequally across 2-D and 3-D formats had lower quantification accuracy than equal performers](equal-vs-unequal-quantification-accuracy-semester1.md) — related
 - [Most dietetic students supported integrating digital food models into the formal course and found the 2-D and 3-D combination helpful for virtual dietary assessment training](student-receptiveness-digital-food-models.md) — related
 - [Students' estimated total calories from 3-D and 2-D food models correlate moderately to strongly across food items (Spearman r = 0.69–0.93)](spearman-agreement-2d-3d-calorie-estimates.md) — related
+- [After DED education, children classified unknown foods as accurately as known foods under time pressure, but decided more slowly on unknown foods](kop-ded-application-time-pressure.md) — related

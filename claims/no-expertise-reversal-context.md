@@ -56,3 +56,4 @@ Secondary analysis in the ANCOVA of 145 first-year medical students, with pretes
 - [Pretest scores strongly predict posttest essay performance in the planning experiment](pretest-covariate-strong-effect-essay-posttest.md) — related
 - [Both treatment groups significantly improved complex systems explanatory knowledge, and students taught by the content-expert teacher learned more than those taught by less expert teachers](pf-complex-systems-knowledge-teacher-expertise-effect.md) — related
 - [High- and low-prior-knowledge learners differ significantly on an algebra posttest and on intrinsic and germane cognitive load, but not on extraneous load](high-and-low-prior-knowledge-learners-differ-in-posttest-intrinsic-and-germane-load.md) — related
+- [Performance on word-meaning scaffolding strongly predicts global understanding, providing diagnostic information on instructional needs](word-meaning-scaffolding-predicts-global-understanding.md) — related

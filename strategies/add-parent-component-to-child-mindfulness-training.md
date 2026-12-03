@@ -45,6 +45,7 @@ The authors recommend that future work explore combining child training with par
 
 - Kindness Curriculum Preschool Element
 - [Mindfulness Techniques for Managing Emotional Impulses](mindfulness_techniques_for_managing_emotional_impulses.md)
+- [Extend mindfulness session duration beyond 15 min per day to promote behavioral control during unstructured play](brief-mindfulness-insufficient-behavioral-control.md)
 
 ## Examples
 -

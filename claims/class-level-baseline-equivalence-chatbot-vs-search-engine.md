@@ -80,3 +80,4 @@ Quasi-experimental baseline check comparing the two intact classes on previous-s
 - [Baseline equivalence checks show treatment and control groups did not differ in prior grades or gender distribution](baseline-equivalence-checks-fa-experiment.md) — related
 - [No statistically significant difference existed between the blended and control groups on the pretest (p=0.7)](no-pretest-difference-dermatology-groups.md) — related
 - [The intervention's benefit on composite scores was consistent across baseline classes two, three and four](stripes-effect-consistent-across-classes.md) — related
+- [Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test](inochemlaw-pretest-equivalence.md) — related

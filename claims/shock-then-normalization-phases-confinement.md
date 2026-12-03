@@ -66,3 +66,4 @@ The article reports that "After the first phase, the students enter a normalizat
 
 ## Related Claims
 - [Skill scores decline within seven days after video-based acquisition, while self-study after an initial low score raises performance](skill-decline-seven-days-after-video.md) — related
+- [Students in non-confinement years did not study continuously, concentrating autonomous work in the final days before exams](students-cram-before-final-exams.md) — related

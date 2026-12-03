@@ -76,3 +76,5 @@ Post-test bar-chart analysis (Figure 4) of van Hiele levels in the experimental 
 - [Van Hiele model instruction improves students' attitudes towards geometry more than conventional teaching](van-hiele-improves-attitudes-towards-geometry.md) — related
 - [Van Hiele model instruction improves third-grade students' geometric concepts acquisition more than conventional teaching](van-hiele-improves-geometric-concepts-acquisition.md) — related
 - [Van Hiele model instruction improves third-grade students' learning transfer in geometry more than conventional teaching](van-hiele-improves-learning-transfer-geometry.md) — related
+- [The Van Hiele learning model indirectly improved students' geometrical thinking levels alongside spatial ability](van-hiele-indirect-geometric-thinking-gain.md) — related
+- [Eighth-grade students taught with the Van Hiele learning model showed higher spatial ability scores than students taught with conventional learning in the platonic solid topic](van-hiele-model-higher-spatial-ability.md) — related

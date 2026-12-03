@@ -66,3 +66,4 @@ Rank-order (z-score) analysis of the EF composite showed M+R ranks rising while 
 ## Related Claims
 - [Mindfulness + Reflection group outperformed BAU on HTKS at follow-up, the EF measure most similar to the trained games](htks-mindfulness-reflection-advantage-followup.md) — a narrower finding that bears on this claim
 - [No significant Mindfulness + Reflection advantage on Peg Tapping or the MEFS at any time point](no-condition-advantage-peg-tapping-mefs.md) — related
+- [EF training increases preschool children's overall emotional competence more than no-training over 2 months](ef-training-improves-preschool-emotional-competence.md) — related

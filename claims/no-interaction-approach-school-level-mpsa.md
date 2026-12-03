@@ -52,3 +52,4 @@ Two-way ANOVA on enhancement of MPSA (Table 2): interaction F = 0.021, Sig. 0.88
 - [Learning approach and school level each had a significant main effect on mathematics critical thinking ability in a two-way ANOVA](anova-main-effects-learning-and-school-level.md) — related
 - [There is an interaction between learning (SMM vs PK) and school rank in enhancing mathematical reasoning ability, with high-rank schools benefiting most from SMM](learning-school-rank-interaction-kpm.md) — related
 - [Learning model significantly influences students' science process skills in Animal Physiology lectures](learning-model-influences-science-process-skills.md) — related
+- [Experiential learning and adversity quotient interact significantly, though weakly, on problem-solving ability](experiential-learning-adversity-quotient-interaction.md) — related

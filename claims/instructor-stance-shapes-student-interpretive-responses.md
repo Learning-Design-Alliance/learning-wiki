@@ -63,3 +63,4 @@ Aggregate analysis of end-of-term online survey responses across four courses wi
 - [Student responses to a double-slit interpretation essay question generally aligned with the type of instruction they received](instruction-aligns-double-slit-essay-responses.md) — possibly the same claim (merge candidate)
 - [Students' ontological perspectives on electrons are not necessarily stable across contexts, though explicit instruction influences them measurably](quantum-ontologies-context-dependent.md) — related
 - [Existing quantum assessment instruments are unsuitable for courses teaching destructive real-world measurement](standard-quantum-assessments-unsuitable-destructive-measurement.md) — related
+- [Undergraduates' definitions of intelligence are not stable across contexts or over time](intelligence-definitions-context-unstable.md) — related

@@ -72,3 +72,4 @@ Secondary Likert outcome on recommendation likelihood in the same trial. 23/35 e
 - [Respondents rated online class usefulness modestly: 31.5% very helpful, 44.9% somewhat helpful, 23.5% not helpful on a 1–10 Likert scale](likert-usefulness-online-classes-distribution.md) — related
 - [Paramedics who used the e-learning module were more likely to recommend the course to a colleague than those who used the video](elearning-higher-recommendation-nihss-paramedics.md) — related
 - [Intervention PCPs were more satisfied with the web curriculum and most preferred it over reading materials or CME classes](higher-satisfaction-web-curriculum.md) — related
+- [Participants rated the course with the e-learning module as 'very useful' significantly more often, while overall satisfaction was similar between groups](e-learning-higher-very-useful-rating-satisfaction-similar.md) — reports the opposite

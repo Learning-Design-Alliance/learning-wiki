@@ -48,3 +48,5 @@ Pre-test/post-test control-group study of 60 pre-school children; the experiment
 - [Daily physical activity alone improved pre-school children's running, long jump and vertical jump but not stopping, throwing or catching](daily-physical-activity-limited-motor-gains.md) — related
 - [Game education improved girls' performance on all measured skills except stopping, and boys' on all except stopping and catching, with ball catching favouring girls](gender-patterns-game-education-motor-gains.md) — a narrower finding that bears on this claim
 - [The stopping skill was resistant to improvement through game education in pre-school children](stopping-skill-resistant-to-game-education.md) — a narrower finding that bears on this claim
+- [On average, preschool children performed better on motor competence tests and were more physically active at one-year follow-up than at baseline](preschool-mc-pa-improve-over-one-year.md) — related
+- [Vertical jump improved after SSV training but without significant differences between groups](ssv-cmj-no-group-difference.md) — related

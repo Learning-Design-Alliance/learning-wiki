@@ -45,6 +45,7 @@ The article reports that Durlak, Weissberg, and Pachan (2010) "recommended four 
 ## Related Strategies
 
 - [PE teachers should design programs that develop emotional recognition, relationships and interpersonal communication alongside physical skills](pe-programs-emotion-focused-design.md)
+- [Design SEL interventions following the CASEL features of sequenced, active, focused and explicit activities](casel-sequenced-active-focused-explicit-design.md)
 
 ## Examples
 -

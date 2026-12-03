@@ -51,3 +51,4 @@ Synthesis of teacher evaluation findings from 85 studies, coded into evaluation 
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related
 - [Teachers perceived OUA as useful and easy to use, with positive cognitive evaluations suggesting low academic resistance](teachers-perceive-oua-useful-easy.md) — a narrower finding that bears on this claim
 - [Studies of OTPD report positive effects on students' learning performance, and no study reported lower effectiveness, lack of effects, or negative influences on student learning](otpd-student-learning-outcomes-positive.md) — related
+- [A single oTPD course can influence teacher knowledge but is unlikely to have a strong impact on student outcomes](single-otpd-course-teacher-knowledge-limited-student-impact.md) — related

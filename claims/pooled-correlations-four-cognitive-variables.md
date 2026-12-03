@@ -54,3 +54,4 @@ First-stage TSSEM pooling of correlation matrices across studies under the CHE m
 - [Spatial ability correlates moderately with mathematics achievement (r = .25), less strongly than verbal ability](spatial-ability-correlates-moderately-with-math-achievement.md) — related
 - [Verbal achievement, reading and language abilities correlate strongly with mathematics achievement (r = .42 to .67)](verbal-and-reading-skills-correlate-strongly-with-math-achievement.md) — related
 - [Longitudinal evidence shows spatial ability predicts STEM educational and occupational outcomes beyond mathematical and verbal ability](spatial-ability-longitudinal-stem-prediction.md) — related
+- [In CORE-model classes, mathematical communication, connection and disposition are significantly intercorrelated](core-class-communication-connection-disposition-correlations.md) — related

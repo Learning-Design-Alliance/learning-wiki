@@ -54,3 +54,4 @@ Independent-sample t-tests on pre- and post-test reading comprehension scores in
 - Trained raters given quality children's books rate their design qualities significantly higher than raters given non-quality books — related
 - [Self-regulation based strategic reading education produces significantly higher reading comprehension post-test scores than the current program in 5th grade students](srl-reading-education-improves-comprehension.md) — related
 - [Training on speed reading strategies (skimming and scanning) significantly improves reading comprehension among second secondary literary students in English language](speed-reading-strategies-training-improves-reading-comprehension.md) — related
+- [The literary sociology learning model with CSQ approach yields higher post-test achievement than the conventional learning model](csq-model-more-effective-than-conventional.md) — related

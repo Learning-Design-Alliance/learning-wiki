@@ -65,3 +65,5 @@ Two-way ANOVA on enhancement of MPSA by MPK category (Table 3): interaction F = 
 - [Learning model significantly influences students' science process skills in Animal Physiology lectures](learning-model-influences-science-process-skills.md) — related
 - [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — related
 - [SCT-Exploration learning enhances students' mathematical problem-solving ability significantly more than Direct-Exploration and expository learning across all students](sct-exploration-beats-direct-expository-mpsa.md) — related
+- [Experiential learning and adversity quotient interact significantly, though weakly, on problem-solving ability](experiential-learning-adversity-quotient-interaction.md) — related
+- [GeoGebra-assisted learning significantly benefits students with high and medium prior mathematical ability but shows no significant difference for students with low prior ability](geogebra-benefit-moderated-by-prior-mathematical-ability.md) — related

@@ -47,3 +47,5 @@ Validation proceeded in three rounds: expert lecturer review, experienced high-s
 ## Related Claims
 - [Students taught with the developed exposition-text learning material scored higher on a Bahasa Indonesia achievement post-test than students taught with the ordinary book](exposition-material-higher-achievement-posttest.md) — related
 - Expert validators rated the Corel VideoStudio Pro X7-based media very valid (97.7% material expert, 76.5% media expert) and a limited trial group rated it 93.06% — related
+- [Existing conventional chemistry laboratory workbooks fell short of BSNP feasibility standards and lacked project-based learning, laboratory skills content and daily-life applications](conchemlaw-needs-analysis-shortcomings.md) — related
+- [Expert standardization judged the InoChemLaW package highly valid or valid on all four BSNP feasibility indicators](inochemlaw-expert-standardization-valid.md) — related

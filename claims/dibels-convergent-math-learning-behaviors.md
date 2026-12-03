@@ -71,3 +71,4 @@ Bivariate correlations with the Learning Behaviors Scale showed "Significant ass
 - [Kindergarten DIBELS subtests show significant concurrent positive relationships with standardized early literacy measures in urban kindergartners](dibels-kindergarten-concurrent-literacy-validity.md) — related
 - [DIBELS subtests show significant negative relationships with peer-play difficulties and weaker links to social-behavioral than cognitive measures](dibels-discriminant-social-behavioral-validity.md) — related
 - [DIBELS subtests share a significant multivariate relationship with TERA early reading dimensions (Early Literacy Competence variate)](dibels-tera-canonical-early-literacy-competence.md) — related
+- [Dynamic assessment scales show convergent validity with nationally standardized tests, with word-form knowledge discriminating best among the constructs](dynamic-assessment-scales-mtmm-convergent-validity.md) — related

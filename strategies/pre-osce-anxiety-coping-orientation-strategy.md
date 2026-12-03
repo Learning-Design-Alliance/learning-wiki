@@ -49,6 +49,7 @@ The article recommends preparing students for the anxiety of high-stakes OSCE as
 - [Offer a brief pre-assessment relaxation, breathing and positive-reinforcement session to reduce student anxiety before high-stakes performance examinations](brief-pre-osce-relaxation-session-strategy.md)
 - [Screen students for elevated simulation anxiety with STAI and pupillometry, then support predisposed learners with pre-visit, presession-viewing, and breathing-relaxation interventions](anxiety-screening-and-support-strategy-simulation.md)
 - [Increase practice questions, simulated examinations, and peer tutoring to strengthen test strategies](practice-questions-simulated-exams-peer-tutoring-strategy.md)
+- [Educators implement anxiety coping programs prior to evaluations to better assess student knowledge, attitude, and performance](implement-coping-programs-before-evaluations.md)
 
 ## Examples
 -
