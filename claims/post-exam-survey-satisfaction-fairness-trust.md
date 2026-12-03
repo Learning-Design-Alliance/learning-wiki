@@ -52,3 +52,4 @@ Anonymised web-based survey of all 11 candidates and 8 examiners after the exami
 - [Structured oral examinations show higher reliability than traditional formats, with median Cronbach's alpha of 0.75 across studies](soe-outperform-traditional-reliability.md) — related
 - [Examinees in both formats perceived the oral examination as realistic, fair, objective, and efficient](both-exam-forms-perceived-realistic-fair-efficient.md) — related
 - [EM residents found the virtual oral examination less intimidating and most preferred it over the traditional format](virtual-oral-exam-less-intimidating-preferred.md) — related
+- [This was the first reported administration of a final-year high-stakes medical school examination both remotely and in open-book format](first-remote-high-stakes-open-book-medical-exam.md) — related

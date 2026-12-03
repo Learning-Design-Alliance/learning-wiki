@@ -49,6 +49,7 @@ The article recommends that instruction of mathematics subjects known to be diff
 - [Use concrete props and algebraic patterns to scaffold analogical skill in geometry discovery lessons](props-and-algebraic-patterns-analogy-scaffolding.md)
 - [Implement DGE activities within collaborative group learning with instructor facilitation](dge-collaborative-group-implementation-strategy.md)
 - [Use the GeoGebra-aided REACT strategy in junior high school mathematics, especially geometry](adopt-geogebra-react-strategy-junior-high-geometry.md)
+- [Use GeoGebra in three-dimensional geometry lessons to support mathematical communication](geogebra-three-dimensional-geometry-lessons-strategy.md)
 
 ## Examples
 -

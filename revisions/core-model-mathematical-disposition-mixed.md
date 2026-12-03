@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/core-model-mathematical-disposition-mixed.md
+---
+
+# Revision history: [claims/core-model-mathematical-disposition-mixed](../claims/core-model-mathematical-disposition-mixed.md)
+
+### 2026-12-02 · ingest · process:wiki-ingest
+Ingested from oa-w2993258305 (Core Model on Improving Mathematical Communication and Connection, Analysis of Students’ Mathematical Disposition) via eval_harness.py + ingest_extractions.py

@@ -52,3 +52,4 @@ Second hierarchical regression using ANT performance tasks (n = 38 for ANT corre
 - [Cognitive flexibility does not add unique explained variance to literacy or mathematics achievement in Grade 2](cognitive-flexibility-no-unique-contribution-grade-2.md) — related
 - [EF explains substantial achievement variance (about 20–60% in school children) while SRL shows positive but low-effect-size relations to achievement](ef-achievement-variance-srl-low-effect.md) — related
 - [Adding self-reported daily EF (plan/organize) to autism symptom severity triples explained variance in academic progress to 36% in higher-education students with ASD](brief-a-plan-organize-triples-variance-academic-progress-asd.md) — related
+- [Changes in inhibition control and working memory, but not cognitive flexibility, predict change in children's emotional competence](ic-wm-change-predicts-ec-change.md) — related

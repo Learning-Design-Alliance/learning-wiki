@@ -60,3 +60,4 @@ Phase 1b qualitative analysis of Pat's response to the explain-the-equation prom
 - [Interviewed faculty flexibly moved between conceptual and quantitative reasoning, checking intuition with approximations, estimations and calculations](faculty-flexible-conceptual-quantitative-reasoning.md) — related
 - [Hybrid reasoning integrating formal and everyday/intuitive ideas appeared in 13 of 106 coded lines, mostly where connections were transparent or repeatedly stressed by the instructor](hybrid-reasoning-instructor-scaffolded.md) — related
 - [Students hold isolated schemas for qualitative and quantitative physics knowledge that can contradict each other](isolated-qualitative-quantitative-schemas.md) — reports the opposite
+- [Students can productively engage in seeking coherence between formal mathematics and conceptual reasoning](students-engage-coherence-seeking.md) — related

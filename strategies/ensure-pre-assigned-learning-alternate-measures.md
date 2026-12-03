@@ -44,7 +44,8 @@ The authors' design recommendation for future studies of flipped clinical clerks
 - [Nearly one third of students (31.1%) reported being unable to adhere to the flipped-clerkship protocol](../claims/third-of-students-unable-to-adhere-flipped-protocol.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Verify content-format fit before comparing a new interactive format's performance against an established one](verify-content-format-fit-before-comparison.md)
 
 ## Examples
 -

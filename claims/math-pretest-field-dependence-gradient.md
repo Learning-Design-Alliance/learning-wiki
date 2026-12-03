@@ -54,3 +54,4 @@ Pretest ANOVA on math scores by cognitive style subgroup in the 76-student sampl
 - No significant main effect of style of categorisation on students' attitudes toward mathematics — related
 - [Field independent students outperform field dependent students on trigonometry concept understanding in both conditions](fi-outperform-fd-trigonometry-understanding.md) — related
 - [No interaction between collaborative TPS/m-Learning instruction and cognitive style on trigonometry concept understanding](no-interaction-tps-mlearning-cognitive-style.md) — related
+- [Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies](field-independent-higher-problem-solving-than-field-dependent.md) — related

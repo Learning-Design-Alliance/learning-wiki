@@ -54,3 +54,4 @@ Teacher report on the digital game during in-school implementation, where most t
 - [Students experienced technical challenges, internet issues and navigation issues during engagement with online simulation approaches](students-experienced-technical-internet-navigation-issues.md) — related
 - Digital test administration caused data-collection difficulties in the pilot, while paper-based tests were administered without problems — related
 - [Fifty-two of 169 entrants exited during camera setup, mostly citing camera connection or stable-view difficulties](camera-setup-exits-52-of-169.md) — related
+- [Digital training was hampered by technical challenges including poor connectivity, app loading failures, and navigation difficulty](technical-challenges-digital-training-pilot.md) — related

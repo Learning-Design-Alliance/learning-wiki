@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 399 claims (304 show a difference, 56 mixed, 39 no difference) · 313 studies (102 associational, 100 causal, 37 review, 29 qualitative, 23 design, 12 quant-synthesis, 9 theoretical), `q1`–`q4` · 63 of 313 report an effect size · 394 claims rest on one study
+> **Evidence** · 401 claims (306 show a difference, 56 mixed, 39 no difference) · 315 studies (102 causal, 102 associational, 37 review, 29 qualitative, 23 design, 12 quant-synthesis, 9 theoretical), `q1`–`q4` · 64 of 315 report an effect size · 396 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -448,6 +448,8 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [Perceived ability to conduct life skills workshops without assistance increased only modestly after training, reaching 29.8–36.8% across domains](../claims/ylsecs-modest-increase-independent-workshop-ability.md) [+W] — measured as an outcome of the instruction studied
 - [SDL_BC does not significantly change perceived clinical competency compared with offline self-directed learning](../claims/sdl-bc-no-clinical-competency-gain.md) [-W] — measured as an outcome of the instruction studied
 - [Self-efficacy beliefs were weakly but significantly correlated with academic writing performance, more strongly in the learning-by-doing and reflection conditions](../claims/self-efficacy-writing-performance-correlation.md) [~M] — learners who differ on it differ in outcomes
+- [Confidence in the ability to use PPE was maintained in the e-learning group but significantly decreased in the control group](../claims/e-learning-preserved-ppe-confidence.md) [+M] — measured as an outcome of the instruction studied
+- [Cooperative games increase students' perceived competence in physical education class](../claims/cooperative-games-increase-perceived-competence.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

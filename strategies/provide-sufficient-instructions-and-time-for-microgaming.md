@@ -45,7 +45,8 @@ The study's most critical implication is to "provide sufficient instructions and
 - [Teachers designed microgame-based learning with varied microgames and debriefing methods but shared similar scenarios, inserting microgame-based learning into the middle of the main session](../claims/teachers-designed-varied-microgames-similar-middle-scenarios.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Include collaborative assessment and sufficient time when designing PjBL units](collaborative-assessment-and-time-design-strategy.md)
 
 ## Examples
 -

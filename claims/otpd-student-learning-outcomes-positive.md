@@ -49,3 +49,4 @@ Synthesis section on student learning performance, drawing on 15 studies, of whi
 - [Comparative studies of delivery formats show mixed results: one found higher competency gains online-only, others found no format differences or f2f-driven gains](otpd-format-comparison-mixed-findings.md) — reports the opposite
 - [Teachers evaluate digital professional development positively overall, though often with criticism or suggestions for improvement](otpd-positive-teacher-evaluations.md) — related
 - [OTPD participation increases teachers' self-efficacy in many studies, but the proportion varies and one f2f-versus-BL comparison found higher increases in the f2f format](otpd-self-efficacy-gains-vary-by-format.md) — related
+- [A single oTPD course can influence teacher knowledge but is unlikely to have a strong impact on student outcomes](single-otpd-course-teacher-knowledge-limited-student-impact.md) — reports the opposite

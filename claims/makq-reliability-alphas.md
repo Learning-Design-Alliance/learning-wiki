@@ -92,3 +92,4 @@ Reliability analysis in Study One (N = 293) using Cronbach's alpha on the finali
 - [The DKA simulator scoring system shows adequate internal consistency (Cronbach's α = 0.795) across its seven subscales](dka-simulator-internal-consistency.md) — related
 - [The German-language DTI shows good total-score reliability but meagre subscale reliability in this sample](german-dti-reliability-total-good-subscale-meagre.md) — related
 - [The C-SCCS shows high internal consistency (Cronbach's alpha .93, .92, .89) and split-half reliability of .84](c-sccs-internal-consistency-alphas-split-half.md) — related
+- [The German collective orientation questionnaire is reliable and applicable to fourth-year medical students](co-questionnaire-applicable-fourth-year-medical-students.md) — related

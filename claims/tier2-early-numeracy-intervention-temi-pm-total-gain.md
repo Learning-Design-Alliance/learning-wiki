@@ -52,3 +52,4 @@ Randomized pretest-posttest control group study with 139 treatment and 65 compar
 - [By the end of first grade, 45% of treatment students versus 22% of comparison students were no longer at risk for mathematics difficulties on the spring TEMI-PM](tier2-numeracy-risk-status-reduction.md) — related
 - [Students receiving a computational thinking intervention significantly outperform control students on intervened mathematics topics in primary school](ct-intervention-improves-intervened-math-topics.md) — a broader claim this one bears on
 - [Children using interactive math apps made significantly greater math learning gains over 12 weeks than children receiving standard math practice only](math-apps-greater-gains-than-standard-practice.md) — related
+- [Children using an interactive maths app make significantly greater mathematics gains than peers using a non-maths app or standard teacher-led practice](maths-app-greater-math-gains-than-placebo-and-control.md) — related

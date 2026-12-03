@@ -73,3 +73,4 @@ The article reports no treatment differences in IMI subscales for boys across th
 - [Brilliance cues reduce stigmatized students' interest and intrinsic motivation, with effects emerging by age 6–7 and persisting into adulthood](brilliance-cues-reduce-intrinsic-motivation.md) — related
 - [Teacher-assisted consolidation (CALT) produced significantly higher long-term retention than computer-aided consolidation (CALC) among computer-aided learners.](teacher-assisted-consolidation-improves-retention.md) — related
 - [Girls outperformed boys on knowledge tests in the teacher-assisted conditions, and this gender advantage persisted at retention.](girls-outperform-boys-teacher-assisted-conditions.md) — related
+- [Girls using the individual teacher-feedback treatment significantly increase metacognitive skills and motivation more than boys](girls-benefit-more-individual-treatment.md) — related

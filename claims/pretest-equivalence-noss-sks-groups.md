@@ -99,3 +99,5 @@ Independent samples t-test on pre-test scores in the quasi-experimental study (n
 - [Emergent literacy and emergent numeracy are distinct domains: baseline skills were equivalent across groups and measures were largely intercorrelated](emergent-literacy-numeracy-distinct-domains.md) — related
 - [Experimental and control groups did not differ significantly at pretest, but the experimental group scored 1.08 points (out of 10) higher at posttest](kahoot-posttest-1-point-higher.md) — related
 - [Post-treatment progress in topic development did not differ significantly between simulation and control groups](topic-development-progress-non-significant.md) — related
+- [Treatment and control groups differed significantly in ability at both pre-unit and post-unit tests, despite the non-significant difference-in-differences](baseline-ability-difference-treatment-control.md) — reports the opposite
+- [Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test](inochemlaw-pretest-equivalence.md) — related

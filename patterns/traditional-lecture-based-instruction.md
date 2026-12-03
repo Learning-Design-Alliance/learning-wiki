@@ -21,7 +21,7 @@ sources:
 # Traditional Lecture-Based Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 112 claims (34 for, 36 mixed, 42 against) · 102 studies (43 causal, 25 quant-synthesis, 16 review, 8 theoretical, 5 qualitative, 3 design, 2 associational), `q1`–`q4` · 21 of 102 report an effect size · 103 claims rest on one study
+> **Evidence** · 113 claims (34 for, 37 mixed, 42 against) · 103 studies (44 causal, 25 quant-synthesis, 16 review, 8 theoretical, 5 qualitative, 3 design, 2 associational), `q1`–`q4` · 21 of 103 report an effect size · 104 claims rest on one study
 
 ## Description and scope
 
@@ -129,6 +129,7 @@ Claims this page cited before the 2026-10-14 rewrite that are not used as core e
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](../claims/students-report-hands-on-learning-most-effective.md) [-W]
 - [Assessment design functions as a pedagogical condition shaping how students engage with GenAI during learning](../claims/assessment-design-shapes-genai-engagement.md) [~W]
 - [Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students](../claims/discussion-method-beats-lecture-chemistry-achievement.md) [+M] — attached 2026-11-01 from Efe M.Omwirhiren (2015), which proposed "Use discussion method rather than lecture to teach organic chemistry in senior secondary schools"; tests this page's relationship.
+- [Lecture, teacher‐guided e‐learning and self‐study take‐home packets produce no significant difference in nurses' knowledge acquisition in a short‐term certification course](../claims/no-difference-three-instructional-methods-nurse-knowledge.md) [~M] — attached 2026-12-02 from Soper (2017), which proposed "When instructional methods are equally effective, hospital educators should choose among them based on efficient use of nurses' time and institutional resources"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

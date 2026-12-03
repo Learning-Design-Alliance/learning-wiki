@@ -52,3 +52,4 @@ Character was measured with a perception scale in the same quasi-experiment (Tab
 - [Culture-based RME outperforms school level: low-school RME students outperformed medium-school conventional students in achievement and gain](rme-effect-exceeds-school-level-effect.md) — related
 - [RME is more effective in Indonesia, Malaysia, Turkey, and Thailand than in Greece and the United States](rme-effect-varies-by-country.md) — related
 - [RME learning has a large positive overall effect on Indonesian students' mathematical literacy (g = 1.031)](rme-large-positive-effect-mathematical-literacy-indonesia.md) — related
+- [Observed student character-education development rose from before to after simulation implementation in learning economics, in one uncontrolled pre-post study](simulation-improves-character-education-economics.md) — related

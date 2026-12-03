@@ -71,3 +71,4 @@ Review synthesis of personality studies concluding Big Five traits are "signific
 - [Neuroticism is positively associated with emotion-focused coping (especially emotional venting and isolation) while conscientiousness is positively associated with problem-focused coping](personality-coping-strategy-profiles.md) — related
 - [Emotion-focused coping strategies positively predict negative achievement emotions, while problem-focused coping strategies predict no type of emotion](emotion-focused-coping-predicts-negative-emotions.md) — related
 - [Teacher Big Five domains show their largest associations with burnout for emotional stability and conscientiousness, but none of the burnout effects are statistically significant](teacher-personality-burnout-null-findings.md) — related
+- [The five-level combination effect holds for problem-focused coping but not for the emotion-focused coping dimension](combination-null-emotion-focused.md) — related

@@ -53,3 +53,4 @@ Descriptive analysis of pretest scores (Table 1) in the quasi-experimental study
 - [The control and experimental groups showed no significant difference in writing performance on the first draft](ocf-ccf-no-draft1-difference.md) — related
 - Initial physics ability differed between the two experimental groups before treatment — related
 - [The experimental and control groups differed significantly on pre-test scores before instruction](iwb-study-pretest-group-difference.md) — reports the opposite
+- [Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test](inochemlaw-pretest-equivalence.md) — related

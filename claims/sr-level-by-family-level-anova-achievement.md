@@ -56,3 +56,4 @@ ANOVA/MANOVA 3 × 3 (SR level × socio-educational context level, n = 430) found
 - [Self‐efficacy showed the strongest differentiation across learner profiles, with resilient students reporting markedly higher self‐efficacy than disadvantaged low achievers and levels comparable to advantaged high achievers](self-efficacy-strongest-differentiator-resilient-profiles.md) — related
 - [Self-regulation is the most potent personal predictor of academic achievement in Colombian adolescents](self-regulation-strongest-personal-predictor-adolescent-achievement.md) — related
 - [Self-regulated learning correlated negatively with procrastination and positively with course-content knowledge in both modalities](self-regulation-correlates-procrastination-knowledge.md) — related
+- [Low academic procrastination students achieved higher physics achievement than high procrastination students](lap-higher-physics-achievement-than-hap.md) — related

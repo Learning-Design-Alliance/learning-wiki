@@ -51,3 +51,4 @@ The essay reports, citing Sherin (2001), that "upper-division physics undergradu
 - [Novice students often treat physics equations as mathematical grammar rather than integrating them with physical meaning, leading to predictable errors](novices-reason-from-mathematical-grammar.md) — related
 - [Introductory physics students can engage in genuine theoretical inquiry by deriving empirical gas laws from a simple particle model of gases](intro-physics-theoretical-inquiry-gas-laws.md) — related
 - [Introductory physics students recognize air-resistance–velocity covariation but engage only incomplete function choosing](physics-students-incomplete-function-choosing.md) — related
+- [Students can productively engage in seeking coherence between formal mathematics and conceptual reasoning](students-engage-coherence-seeking.md) — a narrower finding that bears on this claim

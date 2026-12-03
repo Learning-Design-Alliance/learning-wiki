@@ -70,6 +70,7 @@ Short activity bouts acutely improve on-task attention and classroom behavior, p
 - [Deliver PAL as short (about 10-minute) moderate-intensity movement bursts embedded in normal lessons, using simple, randomly presented movements](short-simple-random-pal-lesson-strategy.md)
 - [Embed brief HIIT-style vigorous activity bursts into regular PE lessons as a scalable school physical activity approach](hiit-style-vpa-bursts-in-pe-strategy.md)
 - [Offer seated and low-amplitude gesture alternatives so embodied learning systems remain accessible to all participants](seated-low-amplitude-gesture-alternatives.md)
+- [Implement short (under 15-minute) cooperative games at the beginning of physical education lessons, selecting games that build positive interdependence and individual accountability](short-cooperative-games-start-of-pe-lessons.md)
 
 ## Examples
 - **TAKE 10!** (International Life Sciences Institute) — published curriculum embedding 10-minute activity bouts into academic lessons for grades K–5.

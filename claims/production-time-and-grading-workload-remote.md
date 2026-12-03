@@ -70,3 +70,4 @@ Authors' interpretation of where the increased preparation time arose after the 
 - [Students invested time and careful planning in producing their videos rather than choosing quick production](students-invest-careful-planning-in-videos.md) — related
 - [Software environment set-up remained a significant pain point for students despite careful course design](environment-setup-pain-point-introductory-coding-course.md) — related
 - [Teachers invested far more preparation time in the flipped classroom than in lecture-based learning](teacher-time-investment-flipped-higher.md) — related
+- [Simulations improved the efficiency of practical work, being quick to set up, operate, repeat and pack away compared with hands-on equipment](simulation-efficiency-advantage-practical-work.md) — related

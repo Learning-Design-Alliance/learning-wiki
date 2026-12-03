@@ -93,6 +93,8 @@ The intervention's delivery strategy is multi-year, job-embedded teacher trainin
 - [Three-phase CPS teacher-updating course: instruction, teacher-as-learner practice, and coached student testing](cps-teacher-updating-course-structure.md)
 - [Deliver Indigenous astronomy integration through educator training, shared assets, and co-presented live programming](indigenous-astronomy-training-assets-liveshows-strategy.md)
 - [Co-create physically active lessons with teachers and provide in-depth teacher training to support sustainable delivery](co-create-active-lessons-with-teachers-strategy.md)
+- [Structure professional development as a three-phase action-research cycle: goals and reality, help and action, deepening and embedding](three-phase-action-research-pdp-strategy.md)
+- [Two-phase leader training with weekly tips and motivational-interviewing support calls for afterschool physical literacy delivery](two-phase-leader-training-weekly-support-strategy.md)
 
 ## Examples
 -

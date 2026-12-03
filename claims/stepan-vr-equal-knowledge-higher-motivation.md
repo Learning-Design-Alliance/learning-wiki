@@ -85,3 +85,4 @@ Randomised controlled study with 66 medical students (33 per group) comparing a 
 - [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — a broader claim this one bears on
 - [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — possibly the same claim (merge candidate)
 - [Nurses rated the dynamic scenario-based module significantly higher than the static module on all five engagement and satisfaction domains](dynamic-education-module-higher-nurse-satisfaction.md) — related
+- [Participants rated the course with the e-learning module as 'very useful' significantly more often, while overall satisfaction was similar between groups](e-learning-higher-very-useful-rating-satisfaction-similar.md) — related

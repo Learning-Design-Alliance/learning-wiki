@@ -70,3 +70,4 @@ Paired t-tests within each group showed significant pre-to-post gains. In the in
 - [After a lecture on game development, students' own ratings of how much their knowledge of the process and the industry had grown were significantly above zero, on one post-lecture survey with no comparison group](lecture-increased-self-reported-gamedev-knowledge.md) — a narrower finding that bears on this claim
 - [Both e-learning and lecture-based EBM courses improve basic EBM knowledge from pre- to post-course](both-formats-improve-ebm-knowledge-post-course.md) — related
 - [Both computer-based and lecture-based EBM sessions significantly improve postgraduate knowledge scores immediately after teaching](both-formats-improve-ebm-knowledge-scores.md) — related
+- [Playing the KOP serious game increased primary-outcome knowledge more in the intervention group than in the control group (adjusted contrast P<.001, η²=0.235)](kop-knowledge-gain-cluster-rct.md) — related

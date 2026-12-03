@@ -59,3 +59,4 @@ A theoretical review in cognitive load theory, which reports two studies by othe
 - [Human Orrery activities with 10 to 16 year old children activate and link cognitive activities about kinematics and dynamics to sensori-motor activities](human-orrery-kinematics-sensorimotor-activation.md) — related
 - [Students' metacognitive reflections recommend instructors use concrete experiments and practical movement situations when teaching graphical representation](instructor-concrete-experiments-recommendation.md) — related
 - [Physics teachers at the surveyed schools rely on static, non-interactive media and have not widely adopted interactive multimedia](static-media-dominance-teacher-barriers.md) — related
+- [Motion graphic animation video produces significantly higher fifth-grade science cognitive achievement than still-picture media](motion-graphic-video-improves-science-achievement.md) — related

@@ -46,6 +46,7 @@ As future work, the authors propose replacing the premade script with large lang
 - [Design VR sales simulations with supportive context, greater realism, minimized technical disruptions, and balanced cognitive load](cave-sales-simulation-lessons-learned.md)
 - [Future direction: integrate large language models into branching virtual simulations for realistic dialogue generation and adaptive feedback](llm-integration-branching-simulation-future-strategy.md)
 - [Replace Wizard of Oz facilitation with generative AI chatbots and automated AI-driven assessment in future simulator iterations](generative-ai-replacement-for-woz-simulation-strategy.md)
+- [Use AI-controlled agents to replace human-controlled avatars for scalable virtual reality team training](ai-agents-replace-human-avatars-scalability.md)
 
 ## Examples
 -

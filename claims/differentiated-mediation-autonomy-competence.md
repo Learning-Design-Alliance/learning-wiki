@@ -71,3 +71,4 @@ Bootstrap mediation for task type in the same model: only the autonomy pathway w
 - [Task performance mediated the reward contrast's effect on task interest but failed to mediate its effect on continuing motivation for the task](task-performance-mediation-task-interest-not-continuing.md) — related
 - Design for learning works indirectly: designed tasks are resources for activity, not determinants of it — related
 - [The authors attribute the motivation decrease to researcher-selected applications limiting autonomy, low technological literacy undermining competence, and weak relatedness](sdt-explanation-motivation-decrease-digital-workshop.md) — related
+- [The effect of cooperative games on enjoyment is partly mediated by social relatedness and by perceived competence](relatedness-competence-mediate-enjoyment.md) — related

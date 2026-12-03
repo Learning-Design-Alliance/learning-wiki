@@ -48,3 +48,4 @@ Zero-inflated negative binomial regression of six-monthly laboratory data (2010�
 - [The programme stabilized the initially stronger downward trend in laboratory-documented HIV testing among the 11 participating GPs](programme-stabilized-downward-testing-trend.md) — related
 - [Self-reported HIV testing decreased after the programme, with a shift from patient-initiated to symptom-based provider-initiated testing](self-reported-testing-shift-provider-initiated.md) — related
 - [GPs spent an average of 43 minutes on the Hygie game over the access week, with self-reported time more than twice that of the reading group](hygie-time-spent-43-minutes-engaging.md) — related
+- [After the intervention, children in the experimental group almost doubled the quantity of communicative signs compared to control counterparts](experimental-group-doubled-communicative-signs.md) — related

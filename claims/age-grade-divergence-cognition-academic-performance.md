@@ -55,3 +55,4 @@ Kruskal–Wallis group comparisons across age groups in the cross-sectional samp
 - [Older age groups report lower global performance judgments of their mathematical competence, controlling for education](age-lower-math-performance-judgment-adults.md) — related
 - [Age interacts with sample type in predicting WM change: younger participants changed more during 2-year development, while older participants improved more during 25-day training (interaction p = 0.04).](age-by-sample-interaction-wm-change.md) — related
 - [No consistent associations are found between micronutrient intake and academic performance](no-consistent-nutrient-academic-performance-association.md) — related
+- [Mathematics self-concept was negatively and significantly associated with student age at each time point](math-self-concept-negatively-associated-with-age.md) — related

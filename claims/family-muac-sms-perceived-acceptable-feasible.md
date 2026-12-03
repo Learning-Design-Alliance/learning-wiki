@@ -52,3 +52,4 @@ Qualitative analysis of eight focus group discussions with 51 caregivers and 32 
 - [Direct SMS communication with healthcare workers strengthened patient-provider relationships and trust](sms-communication-strengthens-patient-provider-relationships.md) — related
 - [Inconsistent MUAC measurements, negative social influences, and phone sharing compromised uptake, especially among low interactors](family-muac-uptake-barriers.md) — related
 - [Student observers report that local health worker involvement improved project participation rates and trust](local-health-workers-improved-participation-trust.md) — related
+- [Participants rated all three training programs favorably on feasibility, acceptability, and adoption, with appropriateness ranked lowest](satisfaction-ratings-favorable-appropriateness-lowest.md) — related

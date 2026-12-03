@@ -58,6 +58,8 @@ The article recommends structural, school-level approaches over individual bias-
 - [Combine individual and organisational interventions, plus burnout awareness-raising, to protect achievement](combined-individual-organisational-burnout-interventions.md)
 - [Combine socioeconomic opportunity improvements, immigrant family mental-health support, and school-based support for immigrant children to narrow the performance gap](multi-level-support-second-generation-immigrant-students.md)
 - [Implement structured group roles, open communication, and bias-awareness training to promote inclusivity in physics labs](structured-roles-bias-training-inclusive-physics-labs.md)
+- [Raise teachers' awareness of culturally responsive pedagogy uniquely tailored to Māori students to nurture their mathematics self-concept](culturally-responsive-pedagogy-maori-math-self-concept.md)
+- [Train teachers to identify their own gender biases and reduce gender salience in classroom climates to support girls' mathematics self-concept](teacher-gender-bias-training-strategy.md)
 
 ## Examples
 -

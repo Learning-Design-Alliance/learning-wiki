@@ -67,3 +67,4 @@ Gender was included in the dominance models because it had a significant effect 
 - [Girls outperform boys on effortful control, teacher-rated social competence, and achievement in this sample](sex-differences-ec-social-achievement.md) — a broader claim this one bears on
 - [Latino girls reported higher belonging and achievement than boys, and Latino subgroup and parent-education differences emerged in the sixth grade](latino-gender-subgroup-covariate-differences.md) — related
 - [Additional aptitude measures (HS GPA, standardized test scores) narrow but do not eliminate gendered performance differences](covariates-do-not-explain-gpd.md) — related
+- [At baseline, teachers rated girls higher on social skills and boys higher on problem behaviors, including internalizing problems](preschool-gender-differences-social-skills-baseline.md) — related

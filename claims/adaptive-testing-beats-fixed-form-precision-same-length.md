@@ -81,3 +81,4 @@ A design assertion in the assessment-design section of the white paper, not an e
 - [Content Proximity math scores were consistently higher than traditional MAP Growth math scores, with effects ranging from negligible to small by grade](content-proximity-math-scores-higher.md) — related
 - [MAP Growth's adaptive engine produces better measurement precision across the scale than a same-length fixed-form test](cat-better-precision-than-fixed-form.md) — possibly the same claim (merge candidate)
 - [In simulation, the adaptive selection policy did not classify mastery more accurately than a fixed sequence of the same length (0.836 under both policies)](aimas8-adaptive-no-measurement-advantage-simulation.md) — reports the opposite
+- [Test length under combined word- and sentence-level scaffolding reduced reliability of the global understanding scale, capping subtests at six texts](test-length-reduced-global-understanding-reliability.md) — related

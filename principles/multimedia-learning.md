@@ -27,7 +27,7 @@ sources:
 # Multimedia Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 136 claims (63 for, 69 mixed, 4 against) · 107 studies (62 causal, 17 review, 15 quant-synthesis, 5 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 25 of 107 report an effect size · 126 claims rest on one study
+> **Evidence** · 137 claims (64 for, 69 mixed, 4 against) · 108 studies (63 causal, 17 review, 15 quant-synthesis, 5 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 25 of 108 report an effect size · 127 claims rest on one study
 
 ## Conditional relationship
 
@@ -159,6 +159,7 @@ Claims linked to this page later go here until they are read against the model. 
 - [Picto-textual glosses beat pictorial glosses, which beat textual glosses, with all three pairwise differences significant](../claims/picto-textual-pictorial-textual-gloss-ordering.md) [+W] — attached 2026-12-01 from Babaie Shalmani et al. (2010), which proposed "Use picto-textual multimedia glosses in place of the dictionary-based guessing technique for academic EFL reading"; tests this page's relationship.
 - [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](../claims/multimedia-glosses-improve-efl-reading-comprehension.md) [+W] — attached 2026-12-01 from Babaie Shalmani et al. (2010), which proposed "Use picto-textual multimedia glosses in place of the dictionary-based guessing technique for academic EFL reading".
 - [Visually-aided mathematics problems produced higher problem-solving success than the same problems without visuals among primary school 4th graders](../claims/visuals-aided-problems-improve-problem-solving-success.md) [+W] — attached 2026-12-02 from Usta et al. (2018), which proposed "Use more visuals for problems in course books and other materials prepared for primary school children"; tests this page's relationship.
+- [Local culture-based storybook instruction produced a statistically significant effect on sixth graders' reading competence compared with text-based story instruction](../claims/storybook-significant-effect-reading-competence.md) [+M] — attached 2026-12-02 from Ratminingsih et al. (2020), which proposed "Teachers should regularly use stories, particularly local culture-based storybooks with pictures, for improving young learners' reading competence"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

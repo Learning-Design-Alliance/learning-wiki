@@ -52,3 +52,4 @@ Age main effect in the descriptive analysis of the 1100-adolescent cross-section
 - [The relationship between parental support and the outcomes is moderated by gender and age, with significant interaction effects in the multivariate analysis](parental-support-moderated-by-gender-and-age.md) — related
 - [Children aged 7–10 years had significantly higher odds of good academic performance than children aged 11–14 years in northern Ethiopian urban primary schools](younger-age-better-academic-performance-ethiopia.md) — related
 - [Girls experience more boredom, less fun, less physical activity practice and higher academic performance than boys, with no gender difference in alcohol consumption](gender-differences-boredom-fun-pa-grades.md) — related
+- [Mathematics self-concept was negatively and significantly associated with student age at each time point](math-self-concept-negatively-associated-with-age.md) — related

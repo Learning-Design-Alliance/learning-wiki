@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 491 claims (316 show a difference, 122 mixed, 53 no difference) · 353 studies (141 associational, 104 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 94 of 353 report an effect size · 479 claims rest on one study
+> **Evidence** · 492 claims (317 show a difference, 122 mixed, 53 no difference) · 354 studies (141 associational, 105 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 94 of 354 report an effect size · 480 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -567,6 +567,7 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [The current curriculum produced significant gains on positive and general self-efficacy but no significant difference on geometry knowledge use and negative self-efficacy sub-dimensions](../claims/control-curriculum-mixed-self-efficacy-gains.md) [~M] — measured as an outcome of the instruction studied
 - [Within the experimental group, weekly engagement during video-based assignment weeks did not differ significantly from engagement during written-based assignment weeks](../claims/vba-vs-wba-weeks-engagement-null.md) [-M] — measured as an outcome of the instruction studied
 - [Students with high reading motivation show higher analytical thinking skills than students with low reading motivation](../claims/reading-motivation-predicts-analytical-thinking.md) [+M] — learners who differ on it differ in outcomes
+- [The vocabulary wiki motivated students to learn vocabulary, with the motivation axis significantly above standard](../claims/wiki-vocabulary-motivating.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

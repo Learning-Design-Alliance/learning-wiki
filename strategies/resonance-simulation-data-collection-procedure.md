@@ -38,7 +38,8 @@ Students "select the desired damping option from the dropdown menu" and click pl
 - collecting steady-state amplitude data across damping levels
 
 ## Related Strategies
-- 
+
+- [Allow exploration time with simulations before data collection](exploration-time-before-data-collection-simulations.md)
 
 ## Examples
 -

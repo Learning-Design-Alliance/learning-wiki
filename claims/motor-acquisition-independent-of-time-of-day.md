@@ -57,3 +57,4 @@ Main experiment: 36 healthy adults randomly assigned to G10am, G3pm, or G8pm tra
 - [Mere passage of time awake after evening training does not produce offline skill improvement; the night of sleep is the key factor](passage-of-time-awake-does-not-consolidate.md) — related
 - [Sequence learning on the tapping task was greater in the first session than the second for both groups, suggesting a ceiling or session effect](srtt-learning-greater-first-session.md) — related
 - [Learning performance did not differ between evening and morning learning sessions, and there were no order effects of the counterbalanced conditions](no-order-effect-equal-learning-evening-morning.md) — related
+- [Moving the daily quiz send time from morning to afternoon did not significantly change response or correct-answer rates despite participant protest](quiz-send-timing-no-significant-effect.md) — related

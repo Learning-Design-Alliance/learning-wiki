@@ -115,6 +115,7 @@ Coaching accelerates skill development by keeping learners in a productive strug
 - [Support struggling readers and writers with increased practice time, skill diagnosis and guidance, and targeted feedback during practice](../strategies/practice-diagnosis-targeted-feedback-reading-writing.md)
 - [Provide remote real-time guidance during student practice, allowing the teacher to observe operations and correct technique from a distance](../strategies/remote-real-time-practice-guidance-strategy.md)
 - [Deploy AI teacher models for guided practice with real-time feedback in writing, art, music, and VR/AR motor training](../strategies/ai-teacher-motor-domain-applications-strategy.md)
+- [Train under periodic pressure and modify coaching instructions for critical moments](../strategies/pressure-training-and-modified-instructions-strategy.md)
 
 ## Key Sources
 - Collins, A., Brown, J. S., & Newman, S. E. (1989). Cognitive apprenticeship: Teaching the crafts of reading, writing, and mathematics. In L. B. Resnick (Ed.), *Knowing, learning, and instruction: Essays in honor of Robert Glaser* (pp. 453–494). Lawrence Erlbaum Associates. [doi:10.4324/9781315044408-14](https://doi.org/10.4324/9781315044408-14)

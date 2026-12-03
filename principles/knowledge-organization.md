@@ -178,6 +178,7 @@ Assisted sorting, unaided rebuilding, integrative-task performance, detail recal
 - [Task Trees: hierarchical knowledge representation for task recognition and event selection](../designs/task-trees-knowledge-representation.md)
 - [Build the chart from scratch at each event so participants actively construct it and gain a hands-on sense of nuclear scales](../strategies/build-chart-from-scratch-at-each-event.md)
 - [Concept-map group construction, presentation and reflection lesson sequence for History lessons](../strategies/concept-map-group-construction-lesson-sequence.md)
+- [Integrative reconciliation closing activities to strengthen cognitive structure](../strategies/integrative-reconciliation-closing-activities.md)
 
 ### Illustrative
 

@@ -89,6 +89,7 @@ Effective PE instruction sequences observation, guided practice, and application
 **Sport Education (Siedentop)** — Season-long units with team affiliation, roles (captain, coach, referee), and culminating festivals; improves engagement and inclusive participation [~M].
 
 **SPARK (https://sparkpe.org)** — A researched PE program emphasizing high activity time and health-fitness outcomes, with published lesson structures and training.
+- [Use TGfU-based PE units not only for cognitive and psychological aims but also to develop overall physical fitness in primary school pupils](../strategies/tgfu-units-for-fitness-development-strategy.md)
 
 ## Key Sources
 - Bunker, D., & Thorpe, R. (1982). A model for the teaching of games in secondary schools. *Bulletin of Physical Education, 18*(1), 5–8.

@@ -75,3 +75,4 @@ Second meta-analysis of mind-set interventions (k = 43 effect sizes, N = 57,155)
 - [Across all growth mindset intervention studies, the meta-analytic effect on academic achievement is small and non-significant after correcting for publication bias](growth-mindset-interventions-small-effect-nonsignificant-after-bias-correction.md) — related
 - [The association between students' mindsets and academic achievement is weak, accounting for about 1% of variance](mindset-achievement-association-weak.md) — related
 - [No theoretically-meaningful moderators of the growth mindset intervention effect were significant](no-significant-theoretical-moderators.md) — related
+- [Meta-analyses find negligible association between mindset scale scores and academic outcomes among undergraduates, unlike younger students](meta-analyses-negligible-mindset-outcome-undergrads.md) — related

@@ -50,3 +50,4 @@ A demonstration of the pipeline to a group of students and teachers with collect
 - [PIVOT achieves the best automatic video-quality scores among the compared educational video generation methods on 40 STEM topics](pivot-best-automatic-video-quality-scores.md) — related
 - [Expert evaluators rate PIVOT higher than TheoremExplainAgent across nearly all instructional dimensions, with the largest gains in Physics and Computer Science](expert-evaluation-pivot-outperforms-baseline.md) — related
 - [Students find reflective prompts accompanied by visual elements more actionable and easier to interpret than plain-text prompts](visual-prompts-more-actionable-than-plain-text.md) — related
+- [Lecturers and students respond positively to using the modern Indonesian literary history textbook (Poetry in East Java) in Literary History courses](positive-perception-east-java-poetry-textbook.md) — related

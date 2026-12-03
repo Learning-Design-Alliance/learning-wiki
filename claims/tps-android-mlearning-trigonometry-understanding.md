@@ -49,3 +49,4 @@ Quasi-experimental study with control class without pre-test; 40 experimental st
 - [No interaction between collaborative TPS/m-Learning instruction and cognitive style on trigonometry concept understanding](no-interaction-tps-mlearning-cognitive-style.md) — related
 - [SSII students taught trigonometry with concept mapping or cooperative learning achieved significantly higher post-test scores than students taught with conventional methods](concept-mapping-cooperative-learning-beat-conventional-trigonometry.md) — related
 - [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](geogebra-react-higher-geometry-concept-understanding.md) — related
+- [The CORE learning model improves students' mathematical communication skills more than expository learning in grade X trigonometry](core-model-improves-mathematical-communication.md) — related

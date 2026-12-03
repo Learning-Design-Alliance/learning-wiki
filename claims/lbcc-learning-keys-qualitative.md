@@ -49,3 +49,4 @@ Inductive content analysis of interviews with six LBCC group pre-service teacher
 - [PBL supports deep, meaningful, and permanent learning while LBCC is associated with superficial learning](pbl-deep-learning-vs-lbcc-superficial.md) — related
 - [PBL group pre-service teachers report challenging, creative, cognitive, affective, and group-related positive learning keys](pbl-positive-learning-keys-qualitative.md) — related
 - [Pre-service teachers in PBL groups achieve significantly higher post-test scores than those in lecture-based computer course groups](pbl-higher-achievement-than-lbcc-pre-service-teachers.md) — related
+- [Teachers were dissatisfied with the PDP's results, finding it too superficial, too short, and insufficiently guided by the coach](teacher-dissatisfaction-pdp-guidance.md) — related

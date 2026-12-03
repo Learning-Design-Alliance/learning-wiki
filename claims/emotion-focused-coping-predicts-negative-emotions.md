@@ -53,3 +53,4 @@ SEM analysis across the three emotional contexts (Tables 5–7). The article rep
 - [Neuroticism is positively associated with emotion-focused coping (especially emotional venting and isolation) while conscientiousness is positively associated with problem-focused coping](personality-coping-strategy-profiles.md) — related
 - [In SEM models for each emotional context, self-regulation negatively predicts coping strategies and negative emotions but does not positively predict positive emotions](sem-self-regulation-negative-emotions-buffering.md) — related
 - [Individual factors — Big Five personality traits and coping strategies — differentially moderate burnout](individual-factors-moderate-burnout.md) — related
+- [The five-level combination effect holds for problem-focused coping but not for the emotion-focused coping dimension](combination-null-emotion-focused.md) — related

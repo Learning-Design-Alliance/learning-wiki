@@ -25,7 +25,7 @@ sources:
 # Debriefing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 47 claims (30 for, 15 mixed, 2 against) · 60 studies (17 causal, 15 review, 13 quant-synthesis, 7 qualitative, 4 design, 2 associational, 2 theoretical), `q1`–`q4` · 9 of 60 report an effect size · 36 claims rest on one study
+> **Evidence** · 48 claims (30 for, 16 mixed, 2 against) · 61 studies (18 causal, 15 review, 13 quant-synthesis, 7 qualitative, 4 design, 2 associational, 2 theoretical), `q1`–`q4` · 10 of 61 report an effect size · 37 claims rest on one study
 
 ## Conditional relationship
 
@@ -148,6 +148,7 @@ Claims about debriefs or group reflection that the earlier page did not cite, an
 - [Structured instructor-guided oral debriefing and video-assisted oral debriefing both improve neonatal resuscitation skills, with neither strategy superior to the other](../claims/oral-versus-video-debriefing-no-superiority-neonatal-resuscitation.md) [+W] — attached 2026-11-09 from Gamboa Oscar Andrés et al. (2018), which proposed "Three-stage structured debriefing: descriptive, analytical, and transference phases led by an instructor".
 - [Neither imposed structure nor lack of structure made interprofessional collaboration a salient debriefing topic despite it being an explicit learning objective](../claims/debriefing-patterns-block-interprofessional-reflection.md) [~W] — attached 2026-11-09 from Nyström S et al. (2016), which proposed "Debriefing as algorithm: a protocol-based, closed inquiry pattern".
 - [In the pig transport role play, students only recognise the performative impact of their own behaviour when observers report it back to them](../claims/observer-feedback-reveals-performative-impact.md) [+W] — attached 2026-11-10 from Doorn Neelke N. (2011), which proposed "Every role play should include a systematic plan for observation and feedback, preferably by the students themselves"; tests this page's relationship.
+- [Affiliation declined from pre-test to post-test in the medical debriefing group but did not change from pre-test to post-test in the TeamGAINS group](../claims/affiliation-declines-medical-debriefing-unchanged-teamgains.md) [~M] — attached 2026-12-02 from Eismann H et al. (2019), which proposed "Use TeamGAINS-style debriefing covering non-technical skills in medical student simulation courses to avoid negative affiliation effects".
 
 ## Objective and learner-valued goal
 

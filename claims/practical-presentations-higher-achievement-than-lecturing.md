@@ -61,3 +61,4 @@ Quasi-experiment with 92 ninth graders in four Shobak district schools (46 exper
 - [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
 - Students taught with the Target-Task Problem-Solving Model significantly outperformed lecture-method students on the Performance Test on Current Electricity — related
 - GIS-based teaching produced significantly higher post-test achievement scores than traditional teaching among underachieving Geography students, with a large-sized between-group effect — related
+- [Experiential learning produces higher problem-solving ability than direct instruction in accounting vocational college students](experiential-learning-beats-direct-instruction-problem-solving.md) — related

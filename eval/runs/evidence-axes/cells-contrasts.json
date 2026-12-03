@@ -138762,5 +138762,305 @@
  "media-design\tvisually-based learning\tother course-based learning methods": {
   "label": "visually based learning vs other course-based learning methods",
   "treatment_is_a": true
+ },
+ "active-learning\tCORE learning model\texpository learning": {
+  "label": "CORE learning model vs expository learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL versus Direct Instruction across cognitive styles\tno strategy-by-cognitive-style interaction": {
+  "label": "Problem-Based Learning vs Direct Instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tProblem-Based Learning strategy\tDirect Instruction strategy": {
+  "label": "Problem-Based Learning vs Direct Instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tauthentic 5E instruction\tdirect instruction": {
+  "label": "5E instruction vs Direct Instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tauthentic, student-centered 5E instruction\tdirect instruction": {
+  "label": "Student-centered 5E instruction vs Direct Instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\textended discussion of texts\tnot stated": {
+  "label": "Extended discussion of texts vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "active-learning\treciprocal peer tutoring\texperimental-group pretest/baseline": {
+  "label": "Reciprocal peer tutoring vs pretest/baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\treciprocal peer tutoring\ttraditional instruction control group": {
+  "label": "Reciprocal peer tutoring vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tsame-age reciprocal peer tutoring\texperimental-group pretest": {
+  "label": "Same-age reciprocal peer tutoring vs pretest/baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tsame-age reciprocal peer tutoring\ttraditional one-way learning methods": {
+  "label": "Same-age reciprocal peer tutoring vs traditional one-way learning",
+  "treatment_is_a": true
+ },
+ "debriefing\tVR module with binary feedback and no formal debrief\tHFS with structured debrief": {
+  "label": "structured debriefing vs no formal debrief",
+  "treatment_is_a": false
+ },
+ "debriefing\tVR with binary feedback on missed items\tHFS with structured debrief": {
+  "label": "structured debriefing vs binary feedback",
+  "treatment_is_a": false
+ },
+ "debriefing\tanaesthesia simulation with TeamGAINS debriefing\tpre-course baseline": {
+  "label": "TeamGAINS debriefing vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "debriefing\tanaesthesia simulation with medical debriefing\tpre-course baseline": {
+  "label": "medical debriefing vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tavoidant instruction under high anxiety\tthe same instruction under low anxiety": {
+  "label": "high anxiety vs low anxiety",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit instruction in key vocabulary\tnot stated": {
+  "label": "explicit vocabulary instruction vs unspecified/no instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinstruction in comprehension strategies\tunspecified comparison": {
+  "label": "comprehension-strategy instruction vs unspecified/no instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinstruction on foundational reading skills\tnot stated": {
+  "label": "foundational reading-skills instruction vs unspecified/no instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tphonological awareness and letter knowledge instruction, particularly when combined\tunspecified comparison": {
+  "label": "combined phonological-awareness and letter-knowledge instruction vs unspecified/no instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsystematic and explicit phonics instruction\tunspecified comparison": {
+  "label": "systematic explicit phonics instruction vs unspecified/no instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher-led repeated reading with vocabulary extension activity\tcontrol condition": {
+  "label": "teacher-led repeated reading with vocabulary extension vs control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher-led repeated reading without mastered foundational skills\tcontrol condition": {
+  "label": "teacher-led repeated reading without mastered foundational skills vs control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteaching comprehension strategies\tnot stated": {
+  "label": "comprehension-strategy instruction vs unspecified/no instruction",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tSimulated patient verbal feedback after OSCE encounters\tFeedback provided at the end of the study": {
+  "label": "Feedback after each OSCE encounter vs feedback at end of study",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tSimulated-patient verbal feedback after each OSCE station\tFeedback provided at the end of the study": {
+  "label": "Feedback after each OSCE encounter vs feedback at end of study",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tconstant performance-related feedback\tno feedback": {
+  "label": "Constant performance-related feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tcooperative peer discussions plus teacher feedback\tSocrative questions without teacher or peer feedback": {
+  "label": "Peer discussion plus teacher feedback vs questions without formative feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfive minutes of verbal simulated-patient feedback after each OSCE encounter\tfeedback provided at the end of the study": {
+  "label": "Feedback after each OSCE encounter vs feedback at end of study",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tintermittent performance-related feedback\tno feedback": {
+  "label": "Intermittent performance-related feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tpeer discussions plus teacher feedback\tpolling questions without formative feedback": {
+  "label": "Peer discussion plus teacher feedback vs questions without formative feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tpeer discussions plus teacher feedback using Socrative\tSocrative questions without formative feedback": {
+  "label": "Peer discussion plus teacher feedback vs questions without formative feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tpeer discussions plus teacher feedback with polling technology\tpolling technology without formative feedback": {
+  "label": "Peer discussion plus teacher feedback vs questions without formative feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tperformance-related feedback\tno feedback": {
+  "label": "Performance-related feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tperformance-unrelated feedback\tno feedback": {
+  "label": "Performance-unrelated feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tpositive normative feedback\tno feedback": {
+  "label": "Positive normative feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tpositive normative feedback after Task 1\tno feedback after Task 1": {
+  "label": "Positive normative feedback after Task 1 vs no feedback after Task 1",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tpositive normative feedback after the first arithmetic task\tno feedback after the first arithmetic task": {
+  "label": "Positive normative feedback after Task 1 vs no feedback after Task 1",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tsimulated patient verbal feedback\tno feedback until end of study": {
+  "label": "Feedback after each OSCE encounter vs feedback at end of study",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tteacher feedback\tSocrative questions without teacher or peer feedback": {
+  "label": "Teacher feedback vs questions without formative feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tteacher feedback using Socrative\tSocrative questions without formative feedback": {
+  "label": "Teacher feedback vs questions without formative feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tdetailed feedback on incorrect answers\tminimal feedback with answer references": {
+  "label": "detailed feedback vs minimal feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfeedback conditions\tno-feedback condition": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tformative testing with immediate detailed feedback\tformative testing with minimal feedback and answer references": {
+  "label": "detailed feedback vs minimal feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tformative-testing app with detailed feedback\tformative-testing app without detailed feedback": {
+  "label": "detailed feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tperformance-related feedback\tno feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tonline formative assessment interface with feedback and adaptive assignments\twaiting condition": {
+  "label": "online formative assessment with feedback and adaptive assignments vs waiting/no formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tonline formative-assessment interface with feedback and adaptive assignments\tpre-test motivation before using the interface": {
+  "label": "online formative assessment with feedback and adaptive assignments vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tonline formative-assessment interface with feedback and adaptive assignments\tpre-test performance before using the interface": {
+  "label": "online formative assessment with feedback and adaptive assignments vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tonline-based formative assessment interface during the course\tpre-test baseline before using the interface": {
+  "label": "online formative assessment during the course vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpost-test after using the online formative-assessment interface\tpre-test before using the interface": {
+  "label": "post-intervention assessment vs pre-intervention assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tprofessional development programme on inclusive education and differentiated instruction\tcontrol condition without the programme": {
+  "label": "professional development on inclusive education and differentiated instruction vs no professional development",
+  "treatment_is_a": true
+ },
+ "gamification\tAislados video game intervention\tcontrol group without the intervention": {
+  "label": "Aislados video-game intervention vs no intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tAislados video-game SEL intervention with teacher-led sessions\tcontrol group without the intervention": {
+  "label": "Aislados video-game intervention with teacher-led sessions vs no intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tAislados video-game SEL program\tcontrol condition": {
+  "label": "Aislados video-game intervention vs no intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tAislados video-game intervention with teacher-led sessions\tcontrol condition without the intervention": {
+  "label": "Aislados video-game intervention with teacher-led sessions vs no intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tAislados video-game intervention with teacher-led sessions\tcontrol condition without the program": {
+  "label": "Aislados video-game intervention with teacher-led sessions vs no intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tFoodbot Factory serious game\tMy Salad Shop Bar control app": {
+  "label": "Foodbot Factory serious game vs alternative health app",
+  "treatment_is_a": true
+ },
+ "gamification\teducational escape rooms\ttraditional methodology": {
+  "label": "Educational escape rooms vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\teducational escape rooms\ttraditional teaching methodology": {
+  "label": "Educational escape rooms vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tescape room, experimental group 1\ttraditional methodology, control group": {
+  "label": "Educational escape rooms vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tescape room, experimental group 2\ttraditional methodology, control group": {
+  "label": "Educational escape rooms vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tescape-room gamification (experimental group 1)\ttraditional methodology (control group)": {
+  "label": "Educational escape rooms vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tescape-room gamification (experimental group 2)\ttraditional methodology (control group)": {
+  "label": "Educational escape rooms vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification through educational escape rooms\ttraditional methodology": {
+  "label": "Educational escape rooms vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified e-learning module\tCOVID-19 guidelines": {
+  "label": "Gamified e-learning module vs COVID-19 guidelines",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified educational escape rooms\ttraditional expository methodology": {
+  "label": "Educational escape rooms vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified educational escape rooms\ttraditional expository teaching with small-group work": {
+  "label": "Educational escape rooms vs traditional teaching with small-group work",
+  "treatment_is_a": true
+ },
+ "gamification\tguidelines followed by gamified e-learning module\tguidelines alone before the postintervention quiz": {
+  "label": "Guidelines plus gamified e-learning module vs guidelines alone",
+  "treatment_is_a": true
+ },
+ "gamification\tguidelines followed by gamified e-learning module\tguidelines before assessment": {
+  "label": "Guidelines plus gamified e-learning module vs guidelines alone",
+  "treatment_is_a": true
+ },
+ "gamification\tguidelines followed by gamified e-learning module\tpreintervention baseline": {
+  "label": "Guidelines plus gamified e-learning module vs preintervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tmotion-controlled serious game\thealthy-lifestyle brochure": {
+  "label": "Motion-controlled serious game vs healthy-lifestyle brochure",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided inquiry learning\tconventional learning": {
+  "label": "guided discovery vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tBalinese local culture-based picture storybook with dialogic reading\tsame story as text-only material with translation, memorization, and comprehension questions": {
+  "label": "picture-based dialogic reading vs text-only study",
+  "treatment_is_a": true
+ },
+ "media-design\tlocal culture-based picture storybook with dialogic reading\tsame story as text-only story using translation, memorization, and comprehension questions": {
+  "label": "picture-based dialogic reading vs text-only study",
+  "treatment_is_a": true
+ },
+ "media-design\tlocal culture-based picture storybook with dialogic reading\ttext-based story without pictures using translation, memorization, and comprehension questions": {
+  "label": "picture-based dialogic reading vs text-only study",
+  "treatment_is_a": true
  }
 }

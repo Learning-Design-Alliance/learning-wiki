@@ -53,3 +53,4 @@ Bootstrapped mediation in the SEM (n = 632) showed the direct pathway from socia
 - [Perceived controlling teaching negatively predicts university EFL students' agentic engagement despite a positive indirect path through performance-approach goals](controlling-teaching-negatively-predicts-agentic-engagement.md) — related
 - [All three perceived teaching styles correlate positively with agentic engagement, except controlling shows no significant correlation with mastery-approach goals](teaching-style-bivariate-correlations-agentic-engagement.md) — related
 - [In agentic AI-supported online learning, perceived autonomy, competence, and relatedness are each positively associated with learning motivation](sdt-needs-positive-learning-motivation-agentic-ai.md) — related
+- [The effect of cooperative games on enjoyment is partly mediated by social relatedness and by perceived competence](relatedness-competence-mediate-enjoyment.md) — related

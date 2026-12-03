@@ -52,3 +52,4 @@ Descriptive results from the knowledge section of the cross-sectional questionna
 - [Students most frequently recommend regular infection control training sessions, easier access to PPE and supplies, and more faculty supervision to improve adherence](student-proposed-adherence-improvement-methods.md) — related
 - [Pre-clinical and clinical medical students show no significant difference in baseline PPE donning and doffing performance.](no-baseline-ppe-difference-preclinical-clinical.md) — related
 - [Medical students almost universally fail a proficiency standard for PPE donning and doffing after standard hospital training, including mandatory CDC video viewing.](standard-ppe-training-insufficient-procedural-proficiency.md) — related
+- [Most prehospital personnel could not accurately reconstruct PPE donning or doffing sequences despite improved PPE choice](donning-doffing-sequence-reconstruction-failure.md) — related

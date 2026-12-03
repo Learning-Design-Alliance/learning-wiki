@@ -54,6 +54,7 @@ The authors position the system as supporting deliberate practice — repeated, 
 - [Use AI-powered virtual patients for deliberate, psychologically safe communication practice with automated personalized feedback](ai-virtual-patient-deliberate-practice-strategy.md)
 - [Use particularly challenging procedural steps as the basis for targeted simulation-based training enabling deliberate practice](challenging-steps-drive-simulation-training-strategy.md)
 - [Implement E-learning in pharmacology as a blended complement to didactic teaching, attending to self-directed learning dimensions, IT access and user support](blended-elearning-complement-didactic-pharmacology.md)
+- [Use AI-controlled agents to replace human-controlled avatars for scalable virtual reality team training](ai-agents-replace-human-avatars-scalability.md)
 
 ## Examples
 -

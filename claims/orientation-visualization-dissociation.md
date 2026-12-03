@@ -48,3 +48,4 @@ Narrative review of behavioral and neuroscience evidence: perspective rotation t
 - [Aggregating versus separating mental rotation and non-rotational spatial visualization factors can yield conflicting interpretations of their relevance to mathematics](factor-aggregation-changes-interpretations-schenck-2022.md) — related
 - [Perspective-taking (spatial orientation) shows evidence of uniqueness from mental rotation factors](perspective-taking-distinct-from-mental-rotation.md) — a narrower finding that bears on this claim
 - [Structural equation models of RIF platform data support mental rotation and visualisation task groups as two discrete factors](rif-two-factor-discriminant-validity.md) — a narrower finding that bears on this claim
+- [Experimental-class mean scores were higher than control-class means on each of the five types of spatial ability](van-hiele-five-spatial-types-higher.md) — related

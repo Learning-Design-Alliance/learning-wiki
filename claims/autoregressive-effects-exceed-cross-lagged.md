@@ -52,3 +52,4 @@ Results section of the CLPN analysis of the total sample (n = 4330). The article
 - [Learning outcomes and skill transfer/retention show a bidirectional but developmentally asymmetrical longitudinal relationship, with prior learning exerting the stronger forward influence](lo-str-bidirectional-asymmetrical-coupling.md) — related
 - [Adding lag-2 paths to CLPMs substantially improves fit and provides stronger controls for preexisting differences, positioning extended CLPMs as viable alternatives to RI-CLPMs](lag-2-paths-improve-clpm-fit-and-control.md) — related
 - [CLPM estimates on ECLS-K:2011 replicate prior findings of asymmetric cross-lagged prediction and very high autoregressive paths (.74-.81)](clpm-replicates-asymmetric-prediction-high-autoregressive.md) — related
+- [Alternative operational definitions of dyslexia show poor agreement and poor one-year longitudinal stability](poor-agreement-stability-dyslexia-definitions.md) — related

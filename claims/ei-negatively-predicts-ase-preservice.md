@@ -54,3 +54,4 @@ ASE outcome model of the cross-sectional survey of 660 pre-service teachers; EI 
 - [Emotional intelligence does not significantly moderate the relationship between psychological well-being and academic self-efficacy](ei-no-moderation-pwb-ase.md) — related
 - [Emotional intelligence significantly moderates the relationship between psychological well-being and CGPA, with the association strongest at high EI](ei-moderates-pwb-cgpa-link.md) — related
 - [Psychological well-being significantly and positively predicts academic self-efficacy among pre-service teachers](pwb-predicts-ase-preservice-teachers.md) — related
+- [Self-efficacy transmits a positive — not negative — indirect effect of positive feedback on performance quality, contrary to perceptual control theory predictions](self-efficacy-mediation-performance-quality-positive.md) — related

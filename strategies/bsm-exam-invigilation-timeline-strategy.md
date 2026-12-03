@@ -49,6 +49,7 @@ A step-by-step proctoring protocol taken from the BSM common examination proctor
 - [Announce assessment results with privacy protection and a bounded inquiry period](assessment-result-announcement-inquiry-strategy.md)
 - [Mark assessments with visible symbols, identity checks, and integer scores](ta-marking-assessment-symbols-strategy.md)
 - [Match exam format to question type: use open-book for long-answer deep-thinking questions and closed-book or AI-restricted invigilated formats for short-answer recall questions](match-exam-format-to-question-type-llm-era.md)
+- [Mitigate conferral risk in remote open-book examinations by randomising item order for all candidates and accepting only answers submitted within the approved time frame](randomised-item-order-timeframe-remote-obe.md)
 
 ## Examples
 -

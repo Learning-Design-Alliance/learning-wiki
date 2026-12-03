@@ -52,3 +52,4 @@ Follow‐up assessment in the same RCT after sample loss (n = 22 IVR, n = 23 con
 - [The training effect on agreement with experts (MAD) was not maintained at the 2-week follow-up once the training resource was withdrawn](oracles-mad-effect-not-maintained-two-weeks.md) — related
 - [In one group measured before and after a single virtual patient session, knowledge scores were higher at the follow-up test several weeks later than at baseline, but the difference was not statistically significant](vp-knowledge-gain-not-sustained.md) — related
 - [In Physics Playground's classroom deployment, IVR and control retained more factual knowledge at two weeks than DVR](ivr-retention-advantage-physics-playground.md) — related
+- [Knowledge gains from the KOP game were maintained over 4 weeks and matched the control group's performance immediately after its own game play](kop-knowledge-maintenance-4-weeks.md) — related

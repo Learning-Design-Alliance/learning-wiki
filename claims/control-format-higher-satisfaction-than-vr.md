@@ -49,3 +49,4 @@ Subjective learning-experience questionnaire comparing the VR and control groups
 - [HFS participants reported higher overall satisfaction, tutor guidance, and authenticity than VR participants, though both groups were highly satisfied](hfs-higher-satisfaction-authenticity.md) — related
 - [VR teaching raises teaching interest and teaching satisfaction relative to traditional approaches](vr-teaching-interest-satisfaction.md) — reports the opposite
 - [Students in the inverted classroom group were significantly less satisfied with the course than control students](ic-lower-student-satisfaction.md) — related
+- [Participants rate HFS debriefing as providing significantly better feedback than the VR module](hfs-feedback-better-than-vr.md) — related

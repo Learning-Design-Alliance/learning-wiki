@@ -72,6 +72,7 @@ Test anxiety consumes working-memory resources during assessment, so its reducti
 - [Identify highly anxious adolescent girls and provide graduated coping supports, from lifestyle regulation to psychotherapy](identify-anxious-girls-coping-support-strategy.md)
 - [Repeat clinical skills assessments with formative feedback to build self-efficacy and buffer the negative effects of assessment anxiety](repeated-osce-exposure-with-formative-feedback-strategy.md)
 - [Manage poor performers by increasing practice and exposure, providing positive rather than negative feedback, and moving students back a step on the teaching continuum to reduce complexity](remediation-strategies-poor-performers-scalpel.md)
+- [Educators implement anxiety coping programs prior to evaluations to better assess student knowledge, attitude, and performance](implement-coping-programs-before-evaluations.md)
 
 ## Examples
 - **Expressive writing before exams** — Ramirez & Beilock's classroom study had students write about test worries for 10 minutes before the final exam; anxious students nearly closed the performance gap with non-anxious peers.

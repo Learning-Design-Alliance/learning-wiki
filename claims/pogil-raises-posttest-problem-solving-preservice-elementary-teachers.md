@@ -58,3 +58,5 @@ Same quasi-experimental pretest-posttest study (N=48, two intact classes); Mann-
 - [Reflective learning produces significantly higher mean gains in problem solving than lecture-discussion](reflective-learning-higher-problem-solving-gains.md) — related
 - [Understanding (problem-oriented) teaching outperformed traditional teaching on problem solving and emotional expression](understanding-teaching-problem-solving-emotional-expression.md) — related
 - [Students in traditional-instruction courses scored higher on quantitative problems than students in courses emphasizing conceptual learning](traditional-courses-higher-quantitative-problem-scores.md) — reports the opposite
+- [Posttest problem solving skills were significantly higher for the LWB-ELSII experimental group than the traditional-lecture control group](lwb-elsii-posttest-problem-solving-advantage.md) — related
+- [Problem solving skills and communication skills showed a strong positive and significant correlation (r=.822)](pss-cs-positive-correlation-r822.md) — related

@@ -95,6 +95,7 @@ RPT converts review and practice into an active, social format: explaining mater
 - [Use peer tutoring role experience in university classrooms to build pre-service teachers' awareness of CL implementation factors](pt-role-experience-strategy.md)
 - [Engage stronger students as informal tutors of weaker peers within a mixed-ability cohort](informal-tutoring-mixed-ability-strategy.md)
 - [Municipalized after-school science tutoring with individual attention plus peer discussion groups](doposcuola-scientifico-individual-plus-peer-discussion.md)
+- [Implement same-age reciprocal peer tutoring in mathematics with trained pairs and structured sessions to lower anxiety](same-age-reciprocal-peer-tutoring-protocol.md)
 
 ## Examples
 - **Classwide Student Teams–Achievement Divisions adaptations and Fantuzzo's reciprocal tutoring** — classwide RPT in elementary mathematics where dyads alternate tutor/tutee roles weekly with structured materials and reward systems; improved computation fluency and conduct.

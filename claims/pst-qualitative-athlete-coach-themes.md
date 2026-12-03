@@ -51,3 +51,5 @@ Qualitative follow-up interviews with six purposively selected athletes and the 
 - Teachers and pupils reported positive experiences of the Saturday programme, including improved social skills, relationships and confidence — related
 - [Good quality coach-athlete relationships are associated with satisfaction with performance, personal treatment and training, higher motivation and physical self-concept, and greater team cohesion and collective efficacy](relationship-quality-consequent-outcomes.md) — related
 - After-school basketball program improved student behavior and teacher perceptions of students — related
+- [PST increased athletes' use of mental techniques compared with wait-list control](pst-increased-use-of-mental-techniques.md) — related
+- [Both MT and PST equally improved athletes' emotional control in training and competition](shared-emotional-control-improvement.md) — related

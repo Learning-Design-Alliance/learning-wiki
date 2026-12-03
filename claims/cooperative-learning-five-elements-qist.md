@@ -52,3 +52,4 @@ The article asserts, citing prior empirical work, that "cooperation is more effe
 - [Prior meta-analysis reported an effect size of 0.76 for academic controversy versus individualistic learning on achievement](johnson-johnson-controversy-meta-analysis-076.md) — related
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — related
 - [Meta-analytic evidence cited by the article shows cooperative goal structures outperform competitive ones in most offline task scenarios](sit-meta-analysis-cooperation-outperforms-competition-offline.md) — related
+- [Self-rated scores for all five cooperative learning elements and the global cooperation factor rose significantly from pre-test to post-test, with large effect sizes, in one uncontrolled pre-post study](cooperative-learning-elements-increased-fidelity.md) — a narrower finding that bears on this claim

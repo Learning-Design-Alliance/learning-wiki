@@ -49,3 +49,4 @@ Pairwise correlation in the full analytic sample (n = 310): "a weak but positive
 - [Delayed re-quizzing predicts higher low-stakes cumulative posttest scores when controlling for preparation](delayed-requizzing-posttest-gain.md) — related
 - [Re-quizzing participation was not correlated with self-reported study time, and re-quizzing required only about one hour per semester](no-study-time-correlation-requizzing.md) — related
 - [Delayed re-quizzing benefits final exam performance more for students who previously struggled in General Chemistry I](requizzing-benefit-lower-chemistry-students.md) — related
+- [Performance on quizzes is strongly correlated with later academic performance (r = .57)](quiz-performance-predicts-exam-performance.md) — related

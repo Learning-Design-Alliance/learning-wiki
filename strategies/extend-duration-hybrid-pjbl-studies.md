@@ -46,7 +46,8 @@ The authors recommend lengthening the treatment period when evaluating Hybrid-Pj
 - [Hybrid-PjBL does not significantly increase learning motivation relative to conventional instruction, though descriptive trends favor it](../claims/hybrid-pjbl-motivation-null.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Include collaborative assessment and sufficient time when designing PjBL units](collaborative-assessment-and-time-design-strategy.md)
 
 ## Examples
 -

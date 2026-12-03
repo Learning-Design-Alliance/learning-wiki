@@ -45,6 +45,7 @@ The article recommends drawing on Web 2.0, or social software, in education: wik
 - [Use communication technologies (newspapers, television, video, news blogs) in teaching global-education attainments to raise attention, achievement and retention](communication-technologies-global-education-teaching-strategy.md)
 - [Recommended uses of blogs for language learning: teacher's blog, other skills, and e-portfolio](blog-language-learning-recommendations.md)
 - [Encourage daily student blogging as a feedback channel on lessons](daily-student-blogging-feedback.md)
+- [Design wiki-based vocabulary courses drawing on schoolbook words with embedded multimedia and hyperlinked resources](wiki-vocabulary-course-design-strategy.md)
 
 ## Examples
 -

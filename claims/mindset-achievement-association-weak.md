@@ -72,3 +72,4 @@ The review reports, citing Burnette et al. (2013), a meta-analysis testing a hyp
 - [In the highest-quality evidence (six studies meeting at least 60% of best-practices criteria), the effect of growth mindset interventions on achievement is non-significant (d = 0.02)](highest-quality-studies-null-effect.md) — related
 - [Mind-set interventions show weak overall effects on achievement, with some support that low-SES or academically at-risk students might benefit](mindset-intervention-effects-weak-subgroup-benefit.md) — related
 - [Growth mindset correlates positively with grit and grit correlates positively with mathematics achievement](growth-mindset-grit-correlations.md) — related
+- [Meta-analyses find negligible association between mindset scale scores and academic outcomes among undergraduates, unlike younger students](meta-analyses-negligible-mindset-outcome-undergrads.md) — a narrower finding that bears on this claim

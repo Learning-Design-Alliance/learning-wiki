@@ -47,3 +47,4 @@ Retrospective one-way ANOVA with Bonferroni post hoc across the four groups; the
 ## Related Claims
 - [Law enforcement recruits who graduated were significantly faster in the 75-yard pursuit run than recruits who separated due to physical training failures or injury](grad-faster-75pr-than-sepfi.md) — related
 - [Graduating recruits completed significantly more MSFT shuttles than recruits who separated for personal reasons or for physical training failures or injury](grad-more-msft-shuttles-than-seppr-sepfi.md) — related
+- [After-school small-sided volleyball produces significant group×time interaction effects on physical aggression, verbal aggression, anger, medicine ball throw, and YYIRT1 in 14–16-year-olds](ssv-interaction-aggression-fitness-total-sample.md) — related

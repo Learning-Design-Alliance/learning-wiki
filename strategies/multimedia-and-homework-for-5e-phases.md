@@ -50,6 +50,7 @@ In the Suggestions section the author recommends that teachers use "multimedia c
 - [Digital Storytelling](digital_storytelling.md)
 - [Use AR overlays aligned with multimedia learning principles: pair words with nearby, simultaneous images and segment lessons into self-paced chunks](ar-design-multimedia-principles-strategy.md)
 - [Use multimedia learning to concretise abstract networking concepts and raise student interest](multimedia-concretise-abstract-networking-concepts.md)
+- [Design ELA lessons aligned with the authenticity framework and 5E model to maintain student interest and prevent boredom](authenticity-framework-5e-lesson-design-strategy.md)
 
 ## Examples
 -

@@ -59,6 +59,7 @@ The commentary recommends moving beyond isolated laboratory tasks toward real-wo
 - [Prioritize longer-term longitudinal studies and analysis of learners' virtual-world behaviors for SLA research](longitudinal-virtual-world-sla-research-agenda.md)
 - [Deploy EEG-based attention monitoring with personalization, portable devices, and naturalistic validation](eeg-attention-monitoring-deployment-strategy.md)
 - [Deepen personalization for low-motivation learners with narrative elements, everyday-life relevance, and fewer tasks to prevent overload](narrative-relevance-reduced-tasks-low-motivation.md)
+- [Train university students in self-regulation that includes emotional, meta-emotional and behavioral factors, not only metacognition](train-students-sr-emotional-factors.md)
 
 ## Examples
 -

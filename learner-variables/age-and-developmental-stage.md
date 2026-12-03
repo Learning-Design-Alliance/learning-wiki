@@ -13,7 +13,7 @@ generated:
 # Age and Developmental Stage
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 286 claims (185 show a difference, 63 mixed, 38 no difference) · 237 studies (98 associational, 47 causal, 33 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 32 of 237 report an effect size · 283 claims rest on one study
+> **Evidence** · 287 claims (186 show a difference, 63 mixed, 38 no difference) · 238 studies (99 associational, 47 causal, 33 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 32 of 238 report an effect size · 284 claims rest on one study
 
 ## Description
 Age and developmental stage cover a learner's chronological age, grade level, and the cognitive, language and social development that comes with them. Research uses them as a predictor (growth curves, when skills emerge), as a moderator (an approach that works for older students but not younger ones, or for adults but not children) and to define a population (early childhood, adolescents, adult learners). Age is often a stand-in for what actually matters, such as prior knowledge, reading skill or self-regulation, so a finding that differs by age is a reason to ask which of those it reflects.
@@ -331,6 +331,7 @@ Age and developmental stage cover a learner's chronological age, grade level, an
 - [Training benefits in character reading and rapid naming were greater for children younger than 10 years old than for older children](../claims/age-under-10-moderates-phonological-training-benefits.md) [+M] — an instructional effect differs with it
 - [No significant difference in EF scores between mixed-age (3–6) and single-age (3-year-olds only) Montessori classrooms](../claims/no-ef-difference-mixed-vs-single-age-classroom.md) [-M] — learners who differ on it differ in outcomes
 - [Media multitasking level in school-age children is related to age but not to sex, with older children multitasking more](../claims/mml-related-to-age-not-sex.md) [+M] — learners who differ on it differ in outcomes
+- [Older adults engaged in foreign language learning report higher subjective wellbeing and happiness than both younger adult language learners and seniors without language courses](../claims/fll-improves-senior-subjective-wellbeing.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does being older at school entry, or older than one's classmates, give a lasting achievement advantage?* [Being a year older at kindergarten entry leads to higher initial achievement](../claims/older-entry-higher-initial-achievement.md) [+M]

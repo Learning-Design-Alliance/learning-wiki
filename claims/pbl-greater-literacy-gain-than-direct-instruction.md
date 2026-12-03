@@ -49,3 +49,4 @@ Quasi-experimental nonequivalent pretest-posttest study of fifth graders in Band
 - [In transition-area primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-transition-schools.md) — a narrower finding that bears on this claim
 - [In village-located primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-village-schools.md) — a narrower finding that bears on this claim
 - Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test — related
+- [Junior high students taught with Problem-Based Learning show higher problem-solving ability than students taught with Direct Instruction](pbl-higher-problem-solving-than-direct-instruction-social-studies.md) — related

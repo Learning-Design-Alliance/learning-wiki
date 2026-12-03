@@ -51,3 +51,4 @@ In the same repeated-measures simulation study, NASA-TLX questionnaires complete
 - [No participant developed PTSD during one year of repeated simulations, and IES-R scores declined in the frequently-repeating group](no-ptsd-ies-r-declines-with-repetition.md) — related
 - [OSATS-assessed technical skill improves over six repeated high-fidelity ureterorenoscopy simulation sessions with evidence of plateauing in both tasks](osats-improves-plateau-six-sessions-ureterorenoscopy.md) — related
 - [Perceived cognitive workload decreases over the training in both feedback groups without between-group differences](workload-decreases-over-training-both-groups.md) — a narrower finding that bears on this claim
+- [The confinement performance improvement occurred both in subjects with additional autonomous tasks and in subjects with unchanged workload](improvement-independent-of-added-tasks.md) — related

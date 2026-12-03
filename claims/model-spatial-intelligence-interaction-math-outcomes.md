@@ -49,3 +49,4 @@ Two-way ANCOVA in the quasi-experiment found a significant A×B interaction (F =
 - [Instructional model interacts with interpersonal intelligence in affecting social studies learning outcomes](instruction-model-interpersonal-intelligence-interaction.md) — related
 - [Students taught by an integrative instructional model achieve higher mathematics learning outcomes than students taught by direct instruction after controlling for initial competence](integrative-model-higher-math-outcomes-than-direct-after-covariate.md) — related
 - [Students with low spatial intelligence taught by the integrative model achieve lower mathematics learning outcomes than those taught by direct instruction after controlling for initial competence](low-spatial-intelligence-direct-beats-integrative.md) — related
+- [The learning model and self-directed learning (SDL) interact on mathematics learning outcomes](model-sdl-interaction-math-outcomes.md) — related

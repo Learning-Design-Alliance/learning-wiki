@@ -54,3 +54,4 @@ Path model analyses (Fig. 1, bootstrapped indirect effects with 5000 samples) te
 - [Negative performance feedback raises expected future mental effort and affects perceived effort and willingness to invest effort via challenge and threat (van Gog et al., 2024)](feedback-valence-affects-effort-via-challenge-threat.md) — possibly the same claim (merge candidate)
 - [Achievement goals mediate the influence of anticipated feedback on achievement emotions, with mediation documented for seven of eight focal emotions](goals-mediate-feedback-emotion-link.md) — related
 - [Positive math attitudes enhance performance through increased effort investment](attitudes-enhance-performance-through-effort.md) — related
+- [Specific self-efficacy mediates a positive indirect effect of positive feedback on flow experience in a subsequent task](self-efficacy-mediation-flow.md) — related

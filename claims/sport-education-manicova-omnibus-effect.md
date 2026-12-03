@@ -48,3 +48,4 @@ Omnibus MANCOVA over the five dependent measures in the quasi-experimental study
 - [Team size affects social-skill development: students working in groups of four improved self-assertion skills the most](team-size-four-favors-self-assertion.md) — related
 - [The sport education programme did not significantly improve health-related quality of life or positive affect, and did not reduce social anxiety](sport-education-no-effects-hrql-pa-social-anxiety.md) — related
 - [A sport education model physical education programme significantly improved adolescents' trait emotional intelligence, with a medium effect size](sport-education-programme-improved-trait-emotional-intelligence.md) — a narrower finding that bears on this claim
+- [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related

@@ -52,3 +52,4 @@ Path analyses (Table 5, N = 585) showed "ASE exhibited a mediating effect via th
 - [Academic self-efficacy positively predicts clinical performance in nursing internship students](ase-positive-prediction-clinical-performance.md) — related
 - [In the 2024 survey sample, 37.08% of students showed technology addiction and 63.15% reported poor academic performance](prevalence-tech-addiction-poor-performance-445-latin-american-students.md) — related
 - [About 23% of the sampled students showed a tendency towards study addiction, exceeding international prevalence rates](study-addiction-tendency-prevalence-german-sample.md) — related
+- [Self-efficacy transmits a positive — not negative — indirect effect of positive feedback on performance quality, contrary to perceptual control theory predictions](self-efficacy-mediation-performance-quality-positive.md) — related

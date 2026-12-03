@@ -48,3 +48,4 @@ Survey and facilitator feedback on wiki use during year 1 CBL found "Use of the 
 - [Twenty-five of 30 groups used Scoop.it, with 91 students posting 704 scoops by end of year](scoop-it-usage-25-groups-91-curators.md) — related
 - [ITS adoption is limited by instructors' lack of programming skills and high outsourcing costs](its-barriers-programming-skills-and-cost.md) — related
 - [Participants found the true/false quizzes relatively easy but the detailed descriptions difficult because they contained many technical words, and sentences were too long](ebm-elearning-quizzes-easy-explanations-technical-words-difficult.md) — related
+- [Students found the vocabulary wiki usable, simple, and easy-to-use during the wiki-based vocabulary course](wiki-vocabulary-usable-easy.md) — related

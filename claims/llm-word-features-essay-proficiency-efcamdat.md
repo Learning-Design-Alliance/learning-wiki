@@ -68,3 +68,4 @@ Figure-based analysis (Figures 5 and 6) of the predicted normalised distribution
 - [On ELLIPSE, SVR predictions from LLM-extracted word-level vocabulary features correlate most strongly with the Vocabulary and Phraseology analytic scores](ellipse-vocabulary-analytic-correlation.md) — related
 - [LLMs outperform a PoS-based baseline and a random baseline on word-level CEFR prediction of L2 learner writing, with the largest gains on ambiguous words](llms-beat-pos-baseline-word-level-cefr.md) — related
 - [Rank-based metrics can be misleading for analytic assessment: systems prompted for holistic scoring achieve strong, sometimes stronger, correlations with analytic scores than when prompted for those aspects](rank-based-metrics-misleading-analytic-assessment.md) — related
+- [Essay length is only moderately positively correlated with latent English language proficiency in upper-secondary students](essay-length-moderately-correlated-proficiency.md) — related

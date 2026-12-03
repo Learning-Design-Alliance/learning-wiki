@@ -51,6 +51,7 @@ Pair low-achieving tutees with high-achieving tutors from the same classroom, pr
 - [Peer Tutoring](peer-tutoring.md)
 - [Reciprocal Peer Tutoring](reciprocal-peer-tutoring.md)
 - [Cross Age Tutoring](cross-age-tutoring.md)
+- [Use peer tutoring to reduce postponement opportunities for high-procrastination students](peer-tutoring-lap-helping-hap-strategy.md)
 
 ## Examples
 -

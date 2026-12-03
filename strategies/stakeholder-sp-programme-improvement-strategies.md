@@ -53,6 +53,7 @@ Participants proposed concrete programme improvements: increasing SP pay to rais
 - [Involve standardized patients in assessment and allow flexible portrayals, with training that standardizes responses to unsatisfactory, intermediate, and good examinee behavior](sp-assessment-flexible-portrayal-strategy.md)
 - [Use feedback after standardized patient encounters and flexible delivery modes to improve future clinic-based STI training](sp-feedback-and-flexible-delivery-sti-training-strategy.md)
 - [Action guidelines for recruiting, informing and briefing standardized patients for intimate examination (DRE) programs](sp-dre-recruitment-briefing-guidelines.md)
+- [Embed trained simulated patients in teaching and assessment of communication skills, including a longitudinal Year 1 curriculum thread and an SP patient bank](sp-feedback-communication-curriculum-strategy.md)
 
 ## Examples
 -

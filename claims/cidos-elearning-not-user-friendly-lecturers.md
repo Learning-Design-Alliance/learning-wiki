@@ -55,3 +55,4 @@ Likert-scale (1-5) questionnaire administered voluntarily to respondents from fo
 - [Well-designed courseware enhances efficiency, supports independent student navigation, and lets faculty focus on teaching rather than technical challenges](courseware-efficiency-usability-gateway-math.md) — related
 - [Heuristic evaluation by a human factors engineer identified no critical usability issues but several major or moderate issues, which were addressed through simulator refinement](dka-simulator-usability-testing.md) — related
 - [Interview participants experienced the e-portfolio as simple, accessible and user-friendly, improving on the paper portfolio.](eportfolio-experienced-simple-and-accessible.md) — reports the opposite
+- [Students found the vocabulary wiki usable, simple, and easy-to-use during the wiki-based vocabulary course](wiki-vocabulary-usable-easy.md) — related

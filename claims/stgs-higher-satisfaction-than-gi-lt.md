@@ -46,3 +46,4 @@ One-way ANOVA (Welch's F used after Levene's test showed unequal variances) on a
 
 ## Related Claims
 - [Scaffolded Think-Group-Share students significantly outperformed Group Investigation and Learning Together students on all three comprehension tests, with the smallest margin against Group Investigation on the third test](stgs-outperformed-on-comprehension-tests.md) — related
+- [The GIL and PBL models produced a statistically significant difference in fifth-graders' explanatory writing skill improvement (one-way ANOVA)](gil-pbl-significant-difference-explanatory-writing-improvement.md) — related

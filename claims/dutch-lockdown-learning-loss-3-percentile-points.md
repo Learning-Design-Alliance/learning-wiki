@@ -82,3 +82,4 @@ Difference-in-differences analysis of biannual national test scores (n ≈ 350,0
 - [COVID-19 impact on cognitive and social skills was visible in the 2021 edition, with lower average grades and the first exam failures in ten editions](covid-impact-lower-grades-first-failures.md) — a narrower finding that bears on this claim
 - [Each unscheduled school closure day reduces 3rd grade reading pass rates by 0.508 percentage points](closures-reduce-third-grade-pass-rates.md) — related
 - [Recorded Covid-19 learning losses include 0.19 SD in math and 0.29 SD in Dutch for Belgian Grade 6 students and an average 0.08 SD loss for Dutch Grade 4–7 students](recorded-loss-magnitudes-belgium-netherlands.md) — possibly the same claim (merge candidate)
+- [COVID-19 confinement had a significant positive effect on students' assessment performance in higher education](covid-confinement-positive-performance-effect.md) — reports the opposite

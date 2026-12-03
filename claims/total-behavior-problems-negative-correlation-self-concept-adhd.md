@@ -50,3 +50,4 @@ Correlation analysis in the same descriptive correlational study of 145 children
 - [No significant ethnic differences in behavior problems or self-concept among children with ADHD, though Caucasian children had the lowest mean self-concept](no-significant-ethnic-differences-self-concept-adhd.md) — related
 - [Older children and adolescents with ADHD have lower self-concept scores](older-age-lower-self-concept-adhd.md) — related
 - [AP participation did not significantly improve self-concept as measured by the Piers-Harris Self-Concept Scale](ap-self-concept-null-finding.md) — related
+- [Social skills and problem behavior scores were negatively and moderately correlated at initial measurement](social-skills-problem-behavior-negative-correlation.md) — related

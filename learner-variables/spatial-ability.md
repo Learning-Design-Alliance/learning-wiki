@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 150 claims (99 show a difference, 31 mixed, 20 no difference) · 93 studies (39 causal, 28 associational, 13 review, 8 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 22 of 93 report an effect size · 148 claims rest on one study
+> **Evidence** · 154 claims (103 show a difference, 31 mixed, 20 no difference) · 94 studies (40 causal, 28 associational, 13 review, 8 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 22 of 94 report an effect size · 152 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -195,6 +195,10 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [Students with high spatial ability score higher on understanding of geometry concepts than students with low spatial ability in both teaching conditions](../claims/spatial-ability-main-effect-geometry-understanding.md) [+M] — learners who differ on it differ in outcomes
 - [No significant between-group difference in pre-literacy visual analysis and spatial orientation skills after the physical education program](../claims/pep-no-between-group-pre-literacy-difference.md) [-M] — measured as an outcome of the instruction studied
 - [Preschool children in the intervention group had decreased errors or execution times on visual analysis and spatial orientation pre-literacy tasks from baseline to post-test](../claims/pep-within-group-pre-literacy-improvements.md) [+M] — measured as an outcome of the instruction studied
+- [Eighth-grade students taught with the Van Hiele learning model showed higher spatial ability scores than students taught with conventional learning in the platonic solid topic](../claims/van-hiele-model-higher-spatial-ability.md) [+M] — measured as an outcome of the instruction studied
+- [Experimental-class mean scores were higher than control-class means on each of the five types of spatial ability](../claims/van-hiele-five-spatial-types-higher.md) [+M] — measured as an outcome of the instruction studied
+- [Spatial ability contributes substantially to primary students' geometric ability (cited background evidence)](../claims/spatial-ability-contributes-geometric-ability.md) [+M] — learners who differ on it differ in outcomes
+- [The Van Hiele learning model indirectly improved students' geometrical thinking levels alongside spatial ability](../claims/van-hiele-indirect-geometric-thinking-gain.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

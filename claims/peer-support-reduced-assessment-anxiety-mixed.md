@@ -70,3 +70,4 @@ A participant comment reported in the discussion section of the same qualitative
 - [Most interviewees attributed writing improvement to explicit instruction, scaffolding and collaborative learning, and self-regulated writing, though some felt uncomfortable in pair work](gbsri-interview-attributions-and-pair-work-discomfort.md) — related
 - [Students felt overwhelmed by the course workload and found contact time with lecturers inadequate](students-overwhelmed-workload-inadequate-contact-time.md) — related
 - [Focus group students reported the PALS space was conducive to learning and helped them engage with peers](focus-groups-space-conducive-to-learning.md) — related
+- [Focus group interviews confirm that peer tutoring reduced students' learning and evaluation anxiety](focus-groups-confirm-anxiety-reduction.md) — related

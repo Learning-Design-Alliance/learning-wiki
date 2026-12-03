@@ -53,6 +53,7 @@ The article recommends implementing JAS through student-centered learning models
 - [Use named cooperative learning structures adapted to adult classrooms, including Student Team Learning, Think-Pair-Share, Jigsaw, Teaming Together, and Group Investigation](cooperative-structures-for-adult-classrooms.md)
 - [Home Living Center Role Play](home_living_center_role_play.md)
 - [Use active-learning techniques throughout — dice-rolling, think–pair–share, and role-playing — to elicit and combat probability misconceptions](dice-rolling-think-pair-share-roleplay-strategy.md)
+- [Use named cooperative learning structures (learning teams, co-op play, pairs-check-perform, think-share-perform, collective score, learning groups) in physical education sessions](six-cooperative-structures-pe-sessions.md)
 
 ## Examples
 -

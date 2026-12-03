@@ -47,6 +47,7 @@ Because the combined procedure is time-consuming, the authors recommend that imp
 
 - [Allocate at least double the session time and favor oral questions and peer instruction](double-time-oral-questions-peer-instruction.md)
 - [Adapt quantum activity time allocations and materials by grade level, and provide extra resources for harder questions](grade-level-adaptation-quantum-activities.md)
+- [Plan Web-based course schedules generously and allow extra time for patient recruitment in shift-work hospital settings](schedule-web-course-around-shift-work.md)
 
 ## Examples
 -

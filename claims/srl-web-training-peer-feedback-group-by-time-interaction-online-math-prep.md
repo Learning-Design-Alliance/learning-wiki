@@ -142,3 +142,4 @@ Follow-up univariate repeated-measures ANOVAs in the same randomized trial: SRL 
 - [Studying with chatbots was associated with more effective learning strategies, greater goal-setting awareness, engagement, self-efficacy and some SRL skill transfer](chatbots-positive-srl-process-outcomes.md) — related
 - [The innovative self-reflection-based course did not significantly outperform the traditional theoretical course on self-efficacy or learning-strategy outcomes](intervention-not-superior-to-traditional-course.md) — related
 - [The intervention group did not show greater improvement than controls on the metacognition index](aol-no-mi-differential-improvement.md) — related
+- [Goal setting did not affect self-efficacy in mathematics for elementary students over eight weeks](goal-setting-no-effect-elementary-math-self-efficacy.md) — related

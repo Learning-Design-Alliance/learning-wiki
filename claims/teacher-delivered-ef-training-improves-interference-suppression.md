@@ -48,3 +48,4 @@ Repeated measures linear mixed model analysis of 126 children (69 experimental, 
 - [Children with lower pre-test executive function and social cognition skills improve more, while attendance, teacher involvement, age and school year do not predict gains](lower-pretest-skills-greater-gains-moderators-null.md) — related
 - [Task-switching training improves untrained switching and other executive functions in school-aged children, though transfer findings are heterogeneous](task-switching-training-transfer-ef.md) — related
 - [Teacher-delivered EF training did not improve response inhibition or working memory in preschoolers](ef-training-no-response-inhibition-wm-gains.md) — related
+- [EF training increases preschool children's overall emotional competence more than no-training over 2 months](ef-training-improves-preschool-emotional-competence.md) — related

@@ -49,3 +49,4 @@ A self-assessment questionnaire on difficulty and confidence completed after eac
 - [Subjective mental workload (NASA-TLX) declines continually across repeated ureterorenoscopy simulation sessions without plateauing in both tasks](mental-workload-declines-without-plateau-repeated-simulation.md) — related
 - [Subjective cognitive workload decreases across teleoperation training and lower workload is associated with higher performance](workload-decreases-with-teleoperation-skill.md) — related
 - [VR training after crossover was associated with significantly lower subjective workload (TLX) than theory-based training](vr-training-lower-subjective-workload-tlx.md) — related
+- [The confinement performance improvement occurred both in subjects with additional autonomous tasks and in subjects with unchanged workload](improvement-independent-of-added-tasks.md) — related

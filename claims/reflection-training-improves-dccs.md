@@ -104,3 +104,4 @@ The review reports, citing Chevalier and Blaye (2016), a study recording gaze po
 - [Four weeks of cognitive training produced larger increases in growth mindset in children than business-as-usual schooling](cognitive-training-increases-growth-mindset-children.md) — related
 - [The untrained control group improved substantially from repeated exposure to the assessment tasks, which may have underestimated differences between structured and unstructured training](control-group-improvement-repeated-exposure.md) — related
 - [Three-year-olds in the same Montessori preschool improved significantly on the DCCS cognitive flexibility task, with a robust effect size](montessori-3yo-dccs-improvement.md) — related
+- [8 weeks of street-dance training significantly promotes cognitive flexibility in preschool children on the DCCS task](street-dance-training-promotes-cognitive-flexibility.md) — related

@@ -49,3 +49,4 @@ Supplementary structural equation modelling of RIF platform data comparing a one
 - [Perspective-taking (spatial orientation) shows evidence of uniqueness from mental rotation factors](perspective-taking-distinct-from-mental-rotation.md) — related
 - [A small gender difference in visualisation favouring boys exists across adolescence and is robust across measurement instruments](visualisation-gender-gap-adolescence-small.md) — related
 - [Spatial orientation/perspective-taking and spatial visualization/mental rotation are psychometrically and neurally dissociable skills](orientation-visualization-dissociation.md) — a broader claim this one bears on
+- [Experimental-class mean scores were higher than control-class means on each of the five types of spatial ability](van-hiele-five-spatial-types-higher.md) — related

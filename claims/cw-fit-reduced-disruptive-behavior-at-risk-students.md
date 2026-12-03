@@ -69,3 +69,4 @@ Adjusted means from the same model showed intervention disruptions "decreasing f
 - [CW-FIT shows no significant effect on teacher ratings of problem behaviors at post-test](cw-fit-no-effect-teacher-rated-problem-behaviors.md) — related
 - [CW-FIT significantly increased engagement of students at risk for behavioral problems relative to comparison classrooms (d = .94)](cw-fit-increased-engagement-high-risk-students.md) — related
 - [CW-FIT significantly reduced disruptive behavior of high-risk students relative to comparison classrooms (d = .58)](cw-fit-reduced-disruptive-behavior.md) — possibly the same claim (merge candidate)
+- [Combined intervention group showed significantly increased disruptive behaviors during play compared to the control group at post-test.](combined-play-mindfulness-increases-disruption.md) — related

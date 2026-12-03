@@ -21,6 +21,7 @@ A researcher-developed test by Sari et al. for assessing eighth-grade students' 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **Test of mathematical representation ability with three indicators (visual, verbal, symbolic) and reliability coefficient 0.56**: The study's instrument was a test to measure students' mathematical representation ability, with a reliability coefficient of 0.56, which the article classifies as "the medium reliability level". Following Mudzakir (2006), it measured three indicators: visual representation (making the image of a real world situation to clarify the problem), verbal representation (answering using words or written text), and symbolic representation (solving problems involving arithmetic symbols). The same items were used as a 60-minute posttest in both classes. (Sari et al. (2018))
+- **Three-indicator framework of mathematical communication ability**: The article organizes mathematical communication ability into three aspects, stating that "In this study three indicators of mathematical communication ability are used, namely written text, drawing, mathematical expression". Written text covers answering in one's own language, modeling with writing and algebra, and compiling arguments and generalizations; drawing covers reflecting real objects, images, and diagrams into mathematical ideas and vice versa; mathematical expression covers expressing daily events in mathematical language or symbols. The study's test instrument measured these three aspects. (Kusumah et al. (2020))
 
 ### Claims
 - [The most prominent errors in mathematical representation for both REACT and traditionally taught students occur on the symbolic representation indicator (solving problems involving arithmetic symbols)](../claims/symbolic-representation-most-prominent-error-react-and-traditional.md) [+M]
@@ -30,3 +31,4 @@ A researcher-developed test by Sari et al. for assessing eighth-grade students' 
 
 ## Key Sources
 - Sari, D.P., Darhim, & Rosjanuardi, R. (2018). Errors of students learning with REACT strategy in solving the problems of mathematical representation ability. Journal on Mathematics Education, 9(1), 121-128. https://jme.ejournal.uns.ac.id
+- Kusumah, Y. S., Kustiawati, D., & Herman, T. (2020). The Effect of GeoGebra in Three-Dimensional Geometry Learning on Students' Mathematical Communication Ability. International Journal of Instruction, 13(2), 895-908. https://doi.org/10.29333/iji.2020.13260a

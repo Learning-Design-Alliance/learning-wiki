@@ -54,3 +54,4 @@ Primary endpoint comparison in the three-arm randomized controlled trial, analyz
 - [Intervention participants reported high satisfaction with the mCME intervention and judged the SMS content highly relevant to their clinical work](mcme-sms-intervention-high-acceptability.md) — related
 - [Accessing online CME courses and independent study behaviors show positive but statistically non-significant associations with endline test scores](cme-courses-independent-behaviors-not-significant.md) — related
 - [Text-based continuing medical education does not reduce undertriage compared with passive control](text-based-cme-no-undertriage-reduction.md) — related
+- [Self-assessed HIV knowledge and self-efficacy did not differ significantly from controls, except for confidence in identifying patients requiring methadone treatment](self-efficacy-assessments-null-versus-control.md) — related

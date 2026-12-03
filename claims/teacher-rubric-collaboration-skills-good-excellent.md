@@ -47,3 +47,4 @@ Teacher assessment of the 25 experimental-group students during the intervention
 ## Related Claims
 - [Experimental-group students showed a larger positive shift in collaboration attitudes across criteria than control-group students after the intervention](experimental-group-larger-attitude-shift-than-control.md) — related
 - [Experimental-group students' attitudes toward collaboration became more positive after a wiki-supported CSCL intervention in Lyceum Literature teaching](cscl-wiki-improves-collaboration-attitudes-pre-post.md) — related
+- [Students' vocabulary rose slightly from pre-test to post-test after the vocabulary wiki course, in one group with no comparison group](wiki-vocabulary-slight-improvement-observed.md) — related

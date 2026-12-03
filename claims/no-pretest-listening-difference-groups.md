@@ -93,3 +93,4 @@ Independent t-test on the 20-question listening pre-test (Table 5 reports t = 0.
 - Game-based and traditional-instruction students show no significant difference in learning achievement at pre-test — related
 - Pretest scores showed the two groups were statistically equivalent before the intervention — related
 - [No statistically significant difference existed between the blended and control groups on the pretest (p=0.7)](no-pretest-difference-dermatology-groups.md) — related
+- [Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test](inochemlaw-pretest-equivalence.md) — related

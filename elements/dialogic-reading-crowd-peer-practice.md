@@ -55,6 +55,7 @@ Dialogic Reading is an interactive shared picture-book reading practice in which
 
 - [Train teachers in Dialogic Reading via videotape, role-play, and group discussion](../strategies/videotape-roleplay-training-dialogic-reading.md)
 - [Gradually shift the adult role from reading to listening and higher-level prompting as the child becomes familiar with a book](../strategies/gradual-shift-to-higher-level-prompts.md)
+- [Use video chat storytime with dialogic reading prompts as a viable option for shared book reading with preschoolers](../strategies/video-chat-dialogic-storytime-strategy.md)
 
 ## Key Sources
 - WWC Intervention Report: Dialogic Reading. (2007). What Works Clearinghouse, U.S. Department of Education, Revised February 8, 2007. https://ies.ed.gov/ncee/wwc

@@ -13,7 +13,7 @@ generated:
 # Processing Speed
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 114 claims (64 show a difference, 33 mixed, 17 no difference) · 80 studies (34 causal, 30 associational, 8 quant-synthesis, 5 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 21 of 80 report an effect size · 112 claims rest on one study
+> **Evidence** · 116 claims (65 show a difference, 33 mixed, 18 no difference) · 82 studies (35 causal, 31 associational, 8 quant-synthesis, 5 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 22 of 82 report an effect size · 114 claims rest on one study
 
 ## Description
 Processing speed (the LVN calls it speed of processing) is how quickly a learner perceives and processes information and formulates a response. Reading and mathematics both require it constantly: a reader takes in letters, words, punctuation and layout, a mathematics learner numbers, shapes and symbols, and each has to choose and apply the right skills fast enough to keep the whole task in view. It grows quickly in the early years and keeps improving through adolescence, may dip during puberty, and declines with age in older adults. It is measured with timed tasks, such as pattern-matching and cancellation subtests of cognitive batteries and rapid automatised naming, though naming tasks also draw on vocabulary. It is related to [working memory](working-memory.md), since faster processing lets more be rehearsed and held, and to fluid reasoning in [general cognitive ability](general-cognitive-ability.md). Slow processing is also reported in learners with hearing loss and with dyslexia, which overlaps [learning disabilities](learning-disabilities.md).
@@ -154,6 +154,8 @@ Processing speed (the LVN calls it speed of processing) is how quickly a learner
 - [P3a amplitudes correlate with reaction times, linking attentional engagement during word analysis to processing efficiency](../claims/p3a-amplitude-correlates-reaction-times.md) [+M] — learners who differ on it differ in outcomes
 - [Phonological processing shows a non-negligible deficit in students with dyslexia, driven largely by processing speed rather than accuracy](../claims/dyslexia-he-phonological-speed-driven.md) [+W] — learners who differ on it differ in outcomes
 - [Tools of the Mind speeds children's reaction time on an executive function interference composite, with no overall accuracy effect but larger reaction-time and accuracy effects in high-poverty schools](../claims/tools-mind-faster-ef-reaction-time.md) [+M] — measured as an outcome of the instruction studied
+- [An 8-week maths app intervention produces no significant group differences in short-term memory or manual processing speed gains](../claims/no-gains-stm-processing-speed.md) [-M] — measured as an outcome of the instruction studied
+- [Phonological awareness, rapid automatized naming, and orthographic awareness are negatively associated with dyslexia in multivariate logistic regression](../claims/phonological-ran-orthographic-deficits-associated-dyslexia.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Woodcock-Johnson Tests of Cognitive Abilities** (Schrank, Mather, & McGrew, 2014): includes number-pattern matching, pair cancellation and letter-pattern matching subtests of processing speed.

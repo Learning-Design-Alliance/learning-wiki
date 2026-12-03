@@ -72,3 +72,4 @@ Same correlational analysis (Table 2): neuroticism's profile is opposite to cons
 - [Big Five factors are positively associated with undergraduate self-regulation except neuroticism, which is negatively associated](big-five-self-regulation-associations-undergraduates.md) — related
 - [Students selected through a knowledge-based exam show a more diligent profile, with higher conscientiousness, deep learning approach, and task-focused coping](knowledge-exam-selects-diligent-students.md) — related
 - [Individual factors — Big Five personality traits and coping strategies — differentially moderate burnout](individual-factors-moderate-burnout.md) — related
+- [The five-level combination effect holds for problem-focused coping but not for the emotion-focused coping dimension](combination-null-emotion-focused.md) — related

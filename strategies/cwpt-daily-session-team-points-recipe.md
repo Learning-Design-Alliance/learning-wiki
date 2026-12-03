@@ -47,6 +47,7 @@ The report describes a concrete implementation routine for CWPT: practice 30 min
 - [In-class peer tutoring structured as 30 minutes of note comparison, feedback and doubt clarification after the teacher's explanation](in-class-peer-tutoring-session-structure.md)
 - [Open the adaptation process with a briefing session introducing criteria for adapting listening materials, then keep the teacher available as consultant](briefing-session-then-teacher-consultant-role.md)
 - [Integrate AI into structured peer teaching in four modes with training and quality safeguards](four-mode-ai-integration-peer-teaching-strategy.md)
+- [Implement same-age reciprocal peer tutoring in mathematics with trained pairs and structured sessions to lower anxiety](same-age-reciprocal-peer-tutoring-protocol.md)
 
 ## Examples
 -

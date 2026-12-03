@@ -48,3 +48,4 @@ Randomized controlled trial of 42 fifth-semester nursing students randomized to 
 ## Related Claims
 - [BAM game group achieved higher burn-assessment knowledge scores than the feedback lecture group](bam-game-higher-burn-assessment-knowledge.md) — related
 - [BAM game skill advantage held at eight of ten OSCE stations but not at the burn extent and depth stations](bam-game-station-level-skill-advantage.md) — related
+- [Playing the KOP serious game increased primary-outcome knowledge more in the intervention group than in the control group (adjusted contrast P<.001, η²=0.235)](kop-knowledge-gain-cluster-rct.md) — related

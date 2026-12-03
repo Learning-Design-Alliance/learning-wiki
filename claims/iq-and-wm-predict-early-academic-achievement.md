@@ -99,3 +99,4 @@ Hierarchical regression analyses of the LOGIC longitudinal sample (assessments a
 - [Residual verbal ability (orthogonal to g) adds a small, significant contribution to GCSE performance, from zero in Mathematics to about 7% in English](residual-verbal-adds-small-gcse-variance.md) — related
 - [Average working memory performance predicts report card grades beyond prior grades, but average self-regulation and achievement goals do not](average-wm-predicts-report-card-grades.md) — related
 - [EFs measured at baseline significantly predicted mathematics performance at follow-up but had no predictive value for language performance](t1-efs-predict-math-not-language.md) — related
+- [Changes in inhibition control and working memory, but not cognitive flexibility, predict change in children's emotional competence](ic-wm-change-predicts-ec-change.md) — related

@@ -167,3 +167,4 @@ This was a single-group, cross-sectional observational pilot (19 residents) with
 - [A single flashcard review plus didactic lectures produced only a small (~10%) score increase in residents, but residents uniformly endorsed the flashcard method](pilot-flashcard-review-small-score-rise-residents-endorse.md) — related
 - [Both card-game reinforcement and traditional reinforcement produced significant pretest-to-posttest score increases](both-methods-significant-gains.md) — related
 - [Game-based learning significantly increased knowledge outcomes for both groups](gamedevdojo-significant-knowledge-gains.md) — related
+- [Playing the KOP serious game increased primary-outcome knowledge more in the intervention group than in the control group (adjusted contrast P<.001, η²=0.235)](kop-knowledge-gain-cluster-rct.md) — related

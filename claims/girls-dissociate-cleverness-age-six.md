@@ -55,3 +55,4 @@ The article reports, citing Bian et al. (2017, 2018) and Archer et al. (2012), t
 - [Maths interest in adolescence is a significant independent predictor of STEM career choice in emerging adulthood, for both males and females, including after adjusting for maths achievement and SES](maths-interest-predicts-stem-career-choice.md) — related
 - [Lack of diversity in computing stems from social and structural barriers, not ability or interest](structural-barriers-not-ability-limit-computing-diversity.md) — related
 - [Among five tested factors, only discussing the underrepresentation of women positively correlated with high-school girls' interest in physical science careers](discussing-underrepresentation-boosts-girls-interest.md) — related
+- [Cleverness attribution favored the in-group demonstrator only when both models succeeded, and efficacy did not drive cleverness attribution](cleverness-attribution-group-control-only.md) — related

@@ -55,3 +55,4 @@ Pre-test Mann-Whitney analysis of both twenty-student groups on the EFL Teaching
 - The control and experimental groups were statistically equivalent on the ESP pre-test before the clicker implementation — possibly the same claim (merge candidate)
 - [At the beginning of the experiment the experimental and control groups showed no significant differences in integrative collaboration](no-baseline-differences-integrative-collaboration.md) — a narrower finding that bears on this claim
 - [Pre-test multiplication facts achievement does not differ significantly between the MFTM and CTM groups](pretest-equivalent-mftm-ctm-groups.md) — possibly the same claim (merge candidate)
+- [No significant differences in TADI language scores existed between groups at pre-test, supporting baseline equivalence](no-pretest-tadi-differences-groups.md) — possibly the same claim (merge candidate)

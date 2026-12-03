@@ -64,6 +64,7 @@ Emotion check ins operationalize the premise that affect and cognition are inter
 - [Belonging Interventions](belonging-interventions.md) — check ins contribute to the climate work that belonging interventions formalize
 - [Mood Meters](mood-meters.md) — a structured tool variant adding valence–arousal dimensions
 - [Tailor the emotional content of simulation sessions to individual learners' anxiety levels](tailor-simulation-emotional-content-to-learner-anxiety.md)
+- [Implement short (under 15-minute) cooperative games at the beginning of physical education lessons, selecting games that build positive interdependence and individual accountability](short-cooperative-games-start-of-pe-lessons.md)
 
 ## Examples
 - **RULER Mood Meter** ([Yale Center for Emotional Intelligence](https://ei.yale.edu/ruler)) — classrooms open with learners placing themselves on a color-coded valence/arousal grid, then optionally moving to a target quadrant via a regulation strategy.

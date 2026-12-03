@@ -54,3 +54,4 @@ Robust variance estimation meta-analysis of 16 RCTs providing 24 effect sizes fr
 - [Improvements in caregiver book-sharing behaviour mediate the intervention's impact on child language (one mediation analysis)](caregiver-book-sharing-competence-mediation.md) — related
 - [Intervention dosage moderates child language outcomes: brief interventions under 60 minutes show no significant effect](book-sharing-dosage-moderates-language-outcomes.md) — related
 - [Language and print knowledge instructional features produced statistically comparable performance within their domains, leaving unclear which features are most effective](instructional-features-comparable-within-domains.md) — related
+- [A 6-week shared book-reading intervention produces a significant effect on infants' TADI language scores compared to controls](shared-reading-intervention-tadi-language-effect.md) — a narrower finding that bears on this claim

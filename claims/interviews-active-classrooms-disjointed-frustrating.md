@@ -76,3 +76,4 @@ Follow-up one-on-one structured interviews with 17 students drawn from both seme
 - [Students in active classrooms report a lower feeling of learning than students in passive lectures](active-learning-lower-fol-randomized-crossover.md) — related
 - [Students in passive lectures agree more strongly that the class involved them as listeners](passive-lecture-rated-more-listener-focused.md) — related
 - [Perceived instructor fluency, not instruction type, predicted students' feeling of learning (0.51 SD, P < 0.001)](perceived-instructor-fluency-predicts-feeling-of-learning.md) — related
+- [Qualitative need analysis found teacher-centred lecturing, weak visualization and low passing rates in primary science classrooms](need-analysis-teacher-centered-science-learning.md) — related

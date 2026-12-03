@@ -53,3 +53,4 @@ Two-way ANOVA of the quasi-experiment (60 Grade 8 students, 15 high and 15 low s
 - [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](geogebra-react-higher-geometry-concept-understanding.md) — related
 - [Students with high spatial ability score higher on understanding of geometry concepts than students with low spatial ability in both teaching conditions](spatial-ability-main-effect-geometry-understanding.md) — related
 - [Learning strategy and self-efficacy interact in their effect on mathematical representation ability](strategy-self-efficacy-interaction-mathematical-representation.md) — related
+- [Spatial ability contributes substantially to primary students' geometric ability (cited background evidence)](spatial-ability-contributes-geometric-ability.md) — related

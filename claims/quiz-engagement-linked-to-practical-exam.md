@@ -57,3 +57,5 @@ Observational comparison of quiz participants (both quizzes n=45; at least one n
 - [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
 - [In online introductory physics courses, score distributions on unsupervised online quizzes differ significantly from those on supervised on-campus quizzes](online-vs-supervised-quiz-score-gap-physics.md) — related
 - [Students who completed the AMES mathematics quizzes before the first in-class exam show a different, higher grade distribution on that exam than students who did not](ames-completion-first-exam-grade-distribution.md) — related
+- [Use of frequent low-stakes quizzes in real classes is moderately associated with students' academic performance in those classes (d = .42)](low-stakes-quizzes-associated-with-class-performance.md) — related
+- [Performance on quizzes is strongly correlated with later academic performance (r = .57)](quiz-performance-predicts-exam-performance.md) — related

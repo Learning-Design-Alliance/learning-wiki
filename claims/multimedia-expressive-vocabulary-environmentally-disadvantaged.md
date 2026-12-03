@@ -59,3 +59,4 @@ Meta-analytic subgroup analysis of expressive vocabulary among disadvantaged chi
 - [A language-based bedtime routine at age 3 predicted longer nighttime sleep duration at age 5 and higher language abilities and receptive vocabulary at age 5](language-based-bedtime-routine-predicts-sleep-and-language.md) — related
 - Children whose parents received dialogic reading training acquire significantly more expressive vocabulary words from pre-test to post-test — related
 - A comprehensive summer parent-involved book reading program improved receptive vocabulary but not expressive vocabulary — related
+- [Children read the storybook in any of the three formats outperformed a no-reading control group on most outcome measures](experimental-conditions-outperform-no-reading-control.md) — related

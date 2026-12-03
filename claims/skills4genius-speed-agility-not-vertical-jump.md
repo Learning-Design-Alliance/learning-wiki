@@ -51,3 +51,5 @@ Motor tests (countermovement jump, 15m straight sprint, modified agility T-test)
 - [A 10-week coordination-based teaching program produced statistically significant pre-to-post gains on all six measured motor skills in 6-year-olds](coordination-program-significant-pre-post-motor-gains.md) — related
 - [Speed and agility show very weak-to-weak positive associations with mathematics performance, with strong review-level evidence](speed-agility-positive-mathematics-association.md) — related
 - [At post-test the experimental group significantly outperformed the control group on all six motor tests, at significance levels varying from p<0.05 to p<0.001](post-test-experimental-outperforms-control-motor-tests.md) — related
+- [Differential learning training produces greater skill development than traditional training in Illinois agility, creative speed and ball-dribbling performance in young football players](differential-learning-beats-traditional-training-ill-cst-dt.md) — related
+- [Vertical jump improved after SSV training but without significant differences between groups](ssv-cmj-no-group-difference.md) — related

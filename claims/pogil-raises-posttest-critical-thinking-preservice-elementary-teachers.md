@@ -53,3 +53,4 @@ Quasi-experimental pretest-posttest study with 24 POGIL and 24 control students 
 - [Critical thinking skills and problem solving skills are highly positively and significantly correlated in preservice elementary teachers](cts-pss-high-positive-correlation-preservice-teachers.md) — related
 - [POGIL instruction produces significantly higher posttest problem solving skills than traditional lecture among preservice elementary teachers](pogil-raises-posttest-problem-solving-preservice-elementary-teachers.md) — related
 - [POGIL and traditional-lecture groups showed no significant pretest differences in critical thinking or problem solving skills](pogil-study-pretest-equivalence-cts-pss.md) — related
+- [Guided inquiry learning yields higher critical thinking skill posttest averages than conventional learning in basic support, inference, advanced clarification, and strategies-and-tactics](guided-inquiry-higher-critical-thinking-smk.md) — related

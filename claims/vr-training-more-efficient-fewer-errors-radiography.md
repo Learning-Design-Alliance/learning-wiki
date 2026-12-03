@@ -53,3 +53,4 @@ The editorial reports, citing Rowe et al.'s comparison study in the same issue, 
 - [VR in radiography focuses on image acquisition with little support for building patient relationships, which hybrid simulation may address](vr-limits-non-technical-skills-hybrid-simulation.md) — related
 - [Simulation-trained residents complete the 11-view pediatric TEE protocol significantly faster than apprenticeship-trained residents](simulation-training-shorter-tee-examination-duration.md) — related
 - [VR-trained surgical residents outperform non-VR-trained peers in laparoscopic procedures](vr-trained-residents-fewer-errors-laparoscopy.md) — related
+- [Simulations improved the efficiency of practical work, being quick to set up, operate, repeat and pack away compared with hands-on equipment](simulation-efficiency-advantage-practical-work.md) — possibly the same claim (merge candidate)

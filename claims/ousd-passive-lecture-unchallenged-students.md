@@ -56,3 +56,4 @@ Classroom observations conducted as part of the OUSD equity review, alongside st
 - [Students in passive lectures agree more strongly that the class involved them as listeners](passive-lecture-rated-more-listener-focused.md) — related
 - [Students reported that well-organized pre-lecture notes improved course clarity, though some students used them to be more passive in class](pre-lecture-notes-organization-clarity.md) — related
 - [The lecturing-based learning process in the Biology Education program showed low student involvement and did not build pedagogical knowledge.](lecturing-low-involvement-pedagogical-gap.md) — related
+- [Qualitative need analysis found teacher-centred lecturing, weak visualization and low passing rates in primary science classrooms](need-analysis-teacher-centered-science-learning.md) — related

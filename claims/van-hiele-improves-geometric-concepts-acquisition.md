@@ -52,3 +52,4 @@ Quasi-experiment with 60 third-graders randomly split into an experimental group
 - [Van Hiele model instruction improves students' attitudes towards geometry more than conventional teaching](van-hiele-improves-attitudes-towards-geometry.md) — related
 - [Van Hiele model instruction improves third-grade students' learning transfer in geometry more than conventional teaching](van-hiele-improves-learning-transfer-geometry.md) — related
 - [Pre-service teachers taught with van Hiele Phase-based Instruction attained significantly higher van Hiele levels of geometric thinking than those taught with conventional instruction](vhpi-higher-geometric-thinking-levels-than-conventional.md) — related
+- [Eighth-grade students taught with the Van Hiele learning model showed higher spatial ability scores than students taught with conventional learning in the platonic solid topic](van-hiele-model-higher-spatial-ability.md) — related

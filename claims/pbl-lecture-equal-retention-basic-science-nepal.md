@@ -55,3 +55,4 @@ Cross-sectional study of PAHS medical students; 99 of 107 completed a 50-item vi
 - [Objective AI knowledge scores rose from pretest to posttest among Japanese medical students after a 1-day PBL program on AI ethics, in a single-group pre-post study](pbl-ai-ethics-mcq-knowledge-gain.md) — related
 - [Students' self-reported mastery of knowledge improved after the flipped classroom across all four measured knowledge factors](flipped-classroom-knowledge-mastery-improvement-radiology.md) — related
 - [Knowledge measured by MCQ decays significantly between immediate post-lecture testing and delayed testing 8–12 weeks later, regardless of lecture format](mcq-decay-8-12-weeks-after-lectures.md) — related
+- [Pharmacy students taught by recorded lecture scored higher on the post-instruction assignment and retained more knowledge at end of semester than students taught via an interactive Moodle lesson](lecture-beats-moodle-lesson-di-retention.md) — related

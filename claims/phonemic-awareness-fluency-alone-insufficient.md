@@ -51,3 +51,4 @@ Random-effects meta-analysis of three phonemic awareness instruction comparisons
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — reports the opposite
 - [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — related
 - [Phonemic awareness training alone has a limited impact on reading, especially fluent reading](phonemic-awareness-alone-limited-reading-impact.md) — possibly the same claim (merge candidate)
+- [Null fluency effects in some teacher-led interventions were attributed to insufficient decoding instruction or unmastered foundational skills](decoding-support-null-fluency-findings.md) — a narrower finding that bears on this claim

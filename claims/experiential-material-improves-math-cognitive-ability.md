@@ -55,3 +55,4 @@ Quasi-experimental matching-only pretest-posttest control group study in two Gun
 - [Instruction through the situated learning model significantly reduces mathematics anxiety of seventh-grade students compared with traditional teaching](situated-learning-reduces-mathematics-anxiety.md) — related
 - Second graders learning multiplication with the JCLS rated experiential learning significantly higher than peers learning with a traditional blackboard — related
 - [Students taught with instructional materials performed better than those taught without in Social Studies](instructional-materials-better-achievement-social-studies.md) — a narrower finding that bears on this claim
+- [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related

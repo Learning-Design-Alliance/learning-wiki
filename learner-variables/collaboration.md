@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 219 claims (171 show a difference, 33 mixed, 15 no difference) · 185 studies (64 causal, 31 review, 27 qualitative, 22 associational, 20 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 22 of 185 report an effect size · 219 claims rest on one study
+> **Evidence** · 220 claims (171 show a difference, 33 mixed, 16 no difference) · 186 studies (65 causal, 31 review, 27 qualitative, 22 associational, 20 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 22 of 186 report an effect size · 220 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -275,6 +275,7 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [Students' initial basic social skills predict outcomes only in unstructured traditional group work, where low-skill students decline most; under cooperative learning starting skill level is not a determining factor](../claims/basic-social-skills-moderate-only-unstructured-groups.md) [~M] — learners who differ on it differ in outcomes
 - [Team size affects social-skill development: students working in groups of four improved self-assertion skills the most](../claims/team-size-four-favors-self-assertion.md) [+M] — measured as an outcome of the instruction studied
 - [Working in stable formal groups versus changing informal groups shows no significant difference in social-skill development](../claims/formal-informal-grouping-no-effect.md) [-M] — measured as an outcome of the instruction studied
+- [The vocabulary wiki failed to enhance collaborative learning, with the collaboration axis significantly below standard](../claims/wiki-vocabulary-collaboration-low.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

@@ -53,3 +53,5 @@ Null-result t-test comparisons between boys (N = 51) and girls (N = 79) reported
 - [Girls show significantly higher academic competence than boys across most measures in the sample](girls-higher-academic-competence-than-boys.md) — reports the opposite
 - [Fitness variables show significant correlations with academic achievement and executive function, with consistently higher coefficients in girls than boys](fitness-correlations-aa-ef-higher-girls.md) — reports the opposite
 - [Sex was the second most important RFR predictor for Slovak language, and girls showed higher Slovak-language performance than boys](sex-second-predictor-slovak-girls-advantage.md) — reports the opposite
+- [Baseline scores, older age, and male gender predicted post-intervention motor competence](baseline-age-gender-predict-post-motor-competence.md) — reports the opposite
+- [Boys and girls in both groups developed fitness similarly, showing no significant gender differences in pre-to-post developmental slopes on any component](tgfu-fitness-gender-similar-slopes.md) — related

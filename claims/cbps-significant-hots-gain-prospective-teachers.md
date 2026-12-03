@@ -57,3 +57,4 @@ Quasi-experiment with pre-test/post-test control group design; 18 prospective te
 - [Reflective learning produces significantly higher mean gains in problem solving than lecture-discussion](reflective-learning-higher-problem-solving-gains.md) — related
 - [Students receiving a computational thinking intervention significantly outperform control students on intervened mathematics topics in primary school](ct-intervention-improves-intervened-math-topics.md) — related
 - [A model-and-methodology intervention significantly improves pre-service primary teachers' skills in using conceptual tables and graphic organizers compared with traditional instruction](model-forms-organizer-skills-quasi-experiment.md) — related
+- [Posttest problem solving skills were significantly higher for the LWB-ELSII experimental group than the traditional-lecture control group](lwb-elsii-posttest-problem-solving-advantage.md) — related

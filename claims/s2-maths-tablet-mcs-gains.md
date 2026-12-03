@@ -67,3 +67,5 @@ Bonferroni-corrected post hoc comparisons at post-test showed the maths tablet g
 - [The maths tablet intervention outperformed both the non-maths tablet placebo and normal practice on maths curriculum knowledge in Standards 2 and 3](maths-tablet-ck-gains-standards-2-3.md) — a broader claim this one bears on
 - [The non-maths tablet placebo group did not differ significantly from normal practice on maths outcomes](non-maths-tablet-placebo-null.md) — related
 - [Intervention effect sizes varied by Standard: Standard 2 was optimal for conceptual and curriculum knowledge, and Standard 3 showed the largest generalization effect](maths-tablet-effect-sizes-by-standard.md) — a broader claim this one bears on
+- [The maths app produces significant gains in visual attention that are attributable only to the maths software, not the tablet device or standard practice](maths-app-gains-visual-attention-only.md) — related
+- [Children using an interactive maths app make significantly greater mathematics gains than peers using a non-maths app or standard teacher-led practice](maths-app-greater-math-gains-than-placebo-and-control.md) — related

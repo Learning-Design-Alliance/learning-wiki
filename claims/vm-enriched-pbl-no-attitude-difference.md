@@ -61,3 +61,4 @@ In the quasi-experimental comparison, the Mathematics Attitude Questionnaire (38
 - [Posttest attitudes towards mathematics differed significantly in favor of the manipulatives group over the traditional-instruction group](manipulatives-posttest-attitude-advantage-grade7.md) — related
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — related
 - [Reading-skill gains after WM training were not attributable to group differences in motivation or attitude](wm-training-gains-not-motivation-artifact.md) — related
+- [S-PBL in a maternity nursing practicum significantly improved nursing students' learning attitude compared with a traditional clinical practicum](s-pbl-improves-learning-attitude-nursing.md) — related

@@ -68,3 +68,4 @@ Adjusted linear regression Model 3 (n=48) testing daily readings access alone; t
 - [Quiz performance has a stronger, though not statistically significant, association with endline scores when daily readings or online CME courses are also accessed](quiz-performance-interacts-with-readings-courses.md) — related
 - [Intervention-prompted behaviors explain a substantial share of endline score variance, led by quiz performance (43%), then daily readings (10%) and CME courses (3%)](variance-decomposition-intervention-prompted-behaviors.md) — related
 - [Performance on daily SMS quizzes is the strongest predictor of endline medical knowledge scores among HIV clinicians in an mCME intervention](sms-quiz-performance-predicts-endline-knowledge.md) — related
+- [Daily readings had the lowest utilization of the three intervention components, accessed on average 18.1% (26/144) of the time](daily-readings-low-utilization-18-percent.md) — related

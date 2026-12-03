@@ -53,3 +53,4 @@ Two-way ANOVA main effect of spatial ability in the same quasi-experiment (n = 6
 - [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](geogebra-react-higher-geometry-concept-understanding.md) — related
 - [No interaction between learning strategy and spatial ability on understanding of geometry concepts: the GeoGebra-aided REACT advantage holds for both high and low spatial ability students](no-strategy-spatial-ability-interaction-geometry.md) — related
 - [Spatial Training Improves Math Performance](spatial-training-improves-math-performance.md) — a broader claim this one bears on
+- [Spatial ability contributes substantially to primary students' geometric ability (cited background evidence)](spatial-ability-contributes-geometric-ability.md) — related

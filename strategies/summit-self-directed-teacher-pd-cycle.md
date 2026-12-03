@@ -44,6 +44,7 @@ The paper profiles Summit Public Schools, where every teacher participates in at
 - [Collaborative Autoethnography for Teacher PD](collaborative-autoethnography-for-teacher-pd.md)
 - [Provide implementation professional development and support approximately every three weeks](sipps-three-week-pd-support-cadence.md)
 - [Self-Organized Learning Groups](self-organized_learning_groups.md)
+- [Structure professional development as a three-phase action-research cycle: goals and reality, help and action, deepening and embedding](three-phase-action-research-pdp-strategy.md)
 
 ## Examples
 -

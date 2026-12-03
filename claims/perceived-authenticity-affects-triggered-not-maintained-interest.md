@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-02
 sources:
   - id: hagenkötter-2024
     resource: "https://doi.org/10.1007/s10212-024-00843-4"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The mediator perceived authenticity of the observed models significantly affected triggered situational interest but not maintained situational interest. [→ Hagenkötter 2024](#hagenkotter-2024)
@@ -54,3 +55,4 @@ Mediation analyses in the 105-student experiment with catch and hold situational
 - [In an out-of-school lab for social sciences, the authenticity level of the learning activity (Productive Failure vs. Direct Instruction) did not affect students' perceived authenticity or situational interest](pf-vs-di-no-effect-perceived-authenticity-situational-interest.md) — related
 - [Instructor body posture shows no direct effects on students' situational interest, but indirect-only mediation effects through perceived enthusiasm](posture-interest-indirect-enthusiasm-mediation.md) — related
 - [Tenth graders perceive scientist video models as more authentic than peer models, specifically regarding the models themselves but not other authenticity dimensions](scientist-models-perceived-more-authentic-than-peer-models.md) — related
+- [Direct instruction decreases topic interest in high school ELA students, while authentic 5E instruction maintains interest](direct-instruction-decreases-topic-interest-ela.md) — related

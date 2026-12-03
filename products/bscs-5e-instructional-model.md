@@ -13,7 +13,7 @@ generated:
 # BSCS 5E Instructional Model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 12 claims (11 for, 1 mixed) · 9 studies (5 causal, 3 quant-synthesis, 1 review), `q2`–`q3` · 2 of 9 report an effect size · 12 claims rest on one study
+> **Evidence** · 13 claims (12 for, 1 mixed) · 10 studies (6 causal, 3 quant-synthesis, 1 review), `q2`–`q3` · 3 of 10 report an effect size · 13 claims rest on one study
 
 ## Description
 A Biological Science Curriculum Study framework for sequencing instruction through engagement, exploration, explanation, elaboration, and evaluation.
@@ -34,6 +34,7 @@ A Biological Science Curriculum Study framework for sequencing instruction throu
 - **5-E learning cycle (engage, explore, explain, elaborate, evaluate)**: The 5-E learning cycle is a constructivist instructional model with five phases: "Engage serves to interest the students in the material and engage them in the process of learning"; Explore lets students construct understanding before terminology; Explain introduces terms; Elaborate applies concepts to novel situations; Evaluate assesses formatively and summatively. The first three phases serve content attainment and elaborate serves concept application. The study used it in both flipped and nonflipped conditions. (Jensen Jamie L. et al. (2015))
 - **5E lesson design framework for inquiry-based lessons with computer models**: The article uses the 5E lesson design framework, described as "commonly used in the public schools", to structure inquiry-based lessons with computer models. Its phases are Engage (e.g. the 2013 Chelyabinsk meteorite event), Explore (worksheets detailing planning, experimenting and measuring), Explain (student collaboration and evidence-based discussion), Elaborate (teacher questioning), and Evaluate (student presentations). (Loo Kang WEE et al. (2013))
 - **5E learning cycle instructional model (Engage, Explore, Explain, Elaborate, Evaluate)**: The 5E model is a learning-cycle instructional approach extending Karplus's exploration, concept introduction, and concept application phases into the categories of “Engage, Explore, Explain, Elaborate, and Evaluate”. Engagement elicits prior knowledge and curiosity; exploration provides a common base facilitating conceptual change; explanation focuses attention and introduces concepts; elaboration extends understanding; evaluation assesses progress toward objectives. (Stephen M. Pompea et al. (2019))
+- **5E lesson design model (Engage, Explore, Explain, Extend, Evaluate) as a framework for ELA instruction**: The 5E model, crafted by the Biological Sciences Curriculum Study in the late 1980s, organizes lessons into five recursive phases: "The 5E model consists of ﬁve phases: Engage, Explore, Explain, Extend, and Evaluate." Students connect to prior knowledge, actively explore concepts through shared experiences, explain new understandings through formative assessment, extend learning to unique contexts, and evaluate their learning processes and products. Although traditionally employed in science classrooms, the article extends the model to secondary English language arts, where little research has examined its implementation, pairing it with the authenticity framework in the authentic instruction condition. (Jeter G et al. (2019))
 
 ### Claims
 - [The 5E instructional model shows a large, significant pooled effect on academic achievement versus traditional teaching methods in Turkish studies (2008-2014)](../claims/5e-model-large-effect-academic-achievement.md) [+M]
@@ -48,6 +49,7 @@ A Biological Science Curriculum Study framework for sequencing instruction throu
 - [Animation-supported 5E instruction produced significantly higher post-test grammar success than the current teaching programme in 7th grade Turkish](../claims/animation-5e-higher-posttest-grammar-success.md) [+M]
 - [Animation-supported 5E instruction produced significantly higher retention scores than the current programme five weeks after implementation](../claims/animation-5e-higher-retention-scores.md) [+M]
 - [Best-evidence syntheses find inquiry-oriented approaches with teacher professional development most effective in primary science, and professional development, technology and support most effective in secondary science](../claims/best-evidence-synthesis-effective-school-science-programs.md) [+W]
+- [Direct instruction decreases topic interest in high school ELA students, while authentic 5E instruction maintains interest](../claims/direct-instruction-decreases-topic-interest-ela.md) [+M]
 
 ## Related Products and Programmes
 
@@ -68,3 +70,4 @@ A Biological Science Curriculum Study framework for sequencing instruction throu
 - Jensen Jamie L., Kummer Tyler A., Godoy Patricia D. d. M. (2015). Improvements from a Flipped Classroom May Simply Be the Fruits of Active Learning. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.14-08-0129
 - Loo Kang WEE, Giam Hwee GOH, Ee-Peow LIM. (2013). Easy Java Simulation, Innovative Tool for Teachers as Designers of Gravity-Physics Computer Models. MPTL18, Madrid. http://weelookang.blogspot.sg/2013/04/mptl18-easy-java-simulation-innovative.html
 - Stephen M. Pompea and Pedro Russo (2019). The Roles of Astronomers in the Astronomy Education Ecosystem: A Research-Based Perspective. https://scholar.google.com/scholar?q=The+Roles+of+Astronomers+in+the+Astronomy+Education+Ecosystem
+- Jeter G, Baber J, Heddy B, Wilson S, Williams L, Atkinson L, Dean S and Gam G (2019) Students at the Center: Insights and Implications of Authentic, 5E Instruction in High School English Language Arts. Front. Educ. 4:91. https://doi.org/10.3389/feduc.2019.00091

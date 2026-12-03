@@ -77,3 +77,4 @@ Bonferroni-adjusted pairwise comparison in the same repeated measures ANOVA show
 - [Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
 - [Dementia knowledge increased after training in both groups, but at three months only the intervention group's knowledge gain remained significant](knowledge-gain-fades-in-control-group.md) — related
 - [Supervision training produced significant, sustained self-rated gains in confidence and knowledge from baseline to 3-month follow-up in all four delivery modes](significant-sustained-knowledge-confidence-gains-supervision-training.md) — related
+- [Knowledge gains from the KOP game were maintained over 4 weeks and matched the control group's performance immediately after its own game play](kop-knowledge-maintenance-4-weeks.md) — related

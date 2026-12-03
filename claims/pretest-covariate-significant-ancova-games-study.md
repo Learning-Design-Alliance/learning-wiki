@@ -57,3 +57,5 @@ Secondary analysis within the same ANCOVA of the three groups (n = 90 as printed
 - The pre-test covariate had no statistically significant effect on post-test concept acquisition — reports the opposite
 - [Group (AR vs non-AR) had no significant impact on math post-test scores when pre-test was the covariate](ancova-group-no-significant-impact-math-posttest.md) — related
 - [Pretest, quiz 1, and quiz 2 scores significantly predict posttest, while female and English-language-learner indicators do not](prior-scores-predict-posttest-gender-ell-do-not.md) — a broader claim this one bears on
+- [Aislados produced a small significant improvement in adolescent health-related quality of life (d = 0.22)](aislados-increased-health-related-quality-of-life.md) — related
+- [Pretest (initial achievement) covariate significantly predicted posttest physics achievement](pretest-covariate-physics-achievement.md) — possibly the same claim (merge candidate)

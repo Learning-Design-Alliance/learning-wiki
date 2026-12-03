@@ -67,3 +67,4 @@ Duration moderator from the reduced motivation meta-regression: enactments of at
 ## Related Claims
 - [Duration of 7E interventions was not significantly correlated with effect size; short interventions did not yield smaller effects than long ones](7e-duration-effect-size-null-correlation.md) — related
 - [The 7E model showed larger science effects than the 3E model, but evidence for 7E superiority is limited by few and geographically concentrated studies](7e-larger-effects-than-3e-science.md) — related
+- [No moderator variable significantly affects the motivation outcomes of STEM enactment in Asia](stem-motivation-no-significant-moderators.md) — reports the opposite

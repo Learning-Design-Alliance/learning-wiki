@@ -49,3 +49,4 @@ ANCOVA on math post-test scores with group as independent variable and pre-test 
 - [Objective learning gains did not differ significantly by condition in the primary ANCOVA, but KBD showed a significant positive effect on learning gains in exploratory regressions accounting for learner covariates](kbd-objective-learning-gains-ancova-null-exploratory-positive.md) — related
 - [Neither group, field of study, nor gender significantly predicted math post-test scores in the extended ANCOVA model](ancova-field-gender-no-significant-impact.md) — related
 - [Students' math scores on transformation matrices rose significantly from pre-test to post-test within both AR and non-AR workshop groups, with a larger observed rise in the AR group](brickxart-math-scores-improve-both-workshops.md) — related
+- [Pretest (initial achievement) covariate significantly predicted posttest physics achievement](pretest-covariate-physics-achievement.md) — related

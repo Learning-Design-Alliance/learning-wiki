@@ -53,3 +53,4 @@ Multiple linear regression on CBCL T-scores, stratified after a significant hear
 - [Children's speech perception in noise is more impaired than adults', requiring higher signal-to-noise ratios for comparable performance](children-speech-perception-noise-more-impaired-than-adults.md) — related
 - [Cross-lagged modeling shows elevated low-frequency hearing at 9–11 years precedes more social problems at 13–15 years, with no reverse association from social problems to later hearing](clpm-lpta-childhood-precedes-adolescent-social-problems.md) — related
 - [Hearing acuity showed no association with CITO standardized academic achievement test scores](no-association-hearing-cito-test-scores.md) — related
+- [At baseline, teachers rated girls higher on social skills and boys higher on problem behaviors, including internalizing problems](preschool-gender-differences-social-skills-baseline.md) — related

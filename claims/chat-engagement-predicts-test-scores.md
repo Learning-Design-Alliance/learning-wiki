@@ -67,3 +67,4 @@ Correlational analysis of over 100,000 learning records from the MAIC pilot, reg
 - [Class participation significantly moderates the knowledge-score change from mid-test to post-test in flipped classroom learning](class-participation-moderates-flipped-gain.md) — related
 - [Student engagement predicts lab exam performance after controlling for pre-test scores](engagement-correlates-lab-learning.md) — related
 - [Course grades significantly predict participation: A students participate at far higher rates than F students, but practices did not differentially motivate high and low performers](course-grade-predicts-assessment-participation.md) — related
+- [Students of AP science teachers who spent time in an online forum subsequently performed higher on AP exams, even when teachers were passive participants](otpd-forum-participation-higher-ap-exam-scores.md) — related

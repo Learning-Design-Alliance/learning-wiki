@@ -53,3 +53,4 @@ Narrative synthesis of feasibility outcomes across seven PAL and four CMB studie
 - [Perceived pupil benefits of PAL were the most widely reported theme, led by educational outcomes](pal-benefits-most-widely-reported-theme.md) — related
 - [No preliminary effectiveness of PAL training on students' sedentary time was demonstrated in either study, despite a measured increase in PAL delivery in the pilot](no-preliminary-effectiveness-sedentary-time.md) — related
 - [Students and senior leaders reported good acceptability of PAL across both studies, with most participating students wanting PAL to continue](student-senior-leader-acceptability-pal.md) — possibly the same claim (merge candidate)
+- [Program leaders rated the physical literacy program feasible and acceptable, recommending it despite equipment and behavioral challenges](afterschool-physical-literacy-program-feasibility-acceptability.md) — related

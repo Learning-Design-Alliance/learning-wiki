@@ -104,3 +104,4 @@ Same thematic analysis of open-ended responses: constraints included needing mor
 - [Students rated student-student interaction, learning materials and effort positively, but only a minority wanted to continue studying in the MOOC-based flipped format](mbfl-experience-survey-mixed.md) — related
 - [Students most often cited time management among the flipped classroom's effects on their self-directed learning readiness](sdlr-qualitative-themes-time-management-f41.md) — related
 - [Students and teachers hold positive views on flipped learning](flipped-learning-positive-views.md) — related
+- [Log records showed intensive interface use: 28 video assignments totalling 315.07 min, with PSTs averaging 1192 min watching time and spending more than four times the original video length per assignment](interface-log-records-intensive-video-engagement.md) — related

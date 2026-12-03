@@ -53,3 +53,4 @@ Individual-level estimate from the same final three-level model (model 4) in the
 - [Class-average achievement negatively predicts mathematics self-concept after controlling individual achievement (BFLPE replication in TIMSS 2019)](bflpe-replication-timss-2019-contextual-mean-effect.md) — related
 - [Across basic and extended RI-CLPMs and CLPMs of five-wave secondary-school data, math self-concept and achievement show consistent reciprocal (bidirectional) directional ordering](rem-reciprocal-effects-ri-clpm-clpm-palma.md) — related
 - [No statistically significant assimilation effect (BIRGE) of belonging to a higher-achieving clique within the classroom on ASC change](no-birge-assimilation-clique-level.md) — related
+- [Higher mathematics achievement was statistically significantly associated with higher mathematics self-concept](math-achievement-associated-with-self-concept.md) — possibly the same claim (merge candidate)

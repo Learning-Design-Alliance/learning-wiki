@@ -50,3 +50,4 @@ Pretest–posttest comparison within the 14-child control group receiving the Mi
 - [A metacognition-based instructional practice produced higher post-test metacognitive awareness than current training in planning, awareness, regulation and questioning sub-dimensions and scale-wide among prospective teachers](metacognition-practice-posttest-group-differences.md) — related
 - [MUECIP showed no significant advantage over the standard program on personal-social, language (Denver II) and psychomotor outcomes](muecip-no-advantage-personal-social-language-psychomotor.md) — related
 - [Parental perceptions of child fitness and activity did not change significantly after the curriculum](sbsm-parental-perceptions-no-significant-change.md) — related
+- [Control-group improvement was limited to compliance with social norms, so that gain cannot be attributed to service learning](control-group-only-social-norms-improved.md) — related

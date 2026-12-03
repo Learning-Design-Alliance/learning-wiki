@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 156 claims (98 for, 56 mixed, 2 against) · 140 studies (40 causal, 31 review, 27 associational, 13 theoretical, 12 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 22 of 140 report an effect size · 141 claims rest on one study
+> **Evidence** · 158 claims (100 for, 56 mixed, 2 against) · 141 studies (41 causal, 31 review, 27 associational, 13 theoretical, 12 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 23 of 141 report an effect size · 143 claims rest on one study
 
 ## Conditional relationship
 
@@ -237,6 +237,8 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](../claims/self-belief-constructs-stronger-reciprocity.md) [+W] — attached 2026-12-02 from Tuong Van Vu et al. (2024), which proposed "Prioritise building academic skills first, then help students integrate those achievements into their academic self-concept".
 - [Among sixth-graders with severe reading difficulties, higher attainment value in reading is related to more positive emotions during a reading task, whereas attainment value is unrelated to positive emotions for students with No or Mild RD](../claims/severe-rd-attainment-value-positive-emotions-during-task.md) [+W] — attached 2026-12-02 from Maria Päivinen et al. (2019), which proposed "When rehabilitating students with reading difficulties, support the attainment value students attribute to reading".
 - [Among students with severe reading difficulties, higher attainment value is related to fewer negative emotions before a reading task, while attainment value is unrelated to anticipatory negative emotions for students with No or Mild RD](../claims/severe-rd-attainment-value-negative-emotions-before-task.md) [+W] — attached 2026-12-02 from Maria Päivinen et al. (2019), which proposed "When rehabilitating students with reading difficulties, support the attainment value students attribute to reading".
+- [False positive normative feedback after a mental arithmetic task increases specific self-efficacy for mental arithmetic](../claims/positive-feedback-increases-specific-self-efficacy.md) [+M] — attached 2026-12-02 from Peifer C et al. (2020), which proposed "Use positive feedback as an intervention to enhance self-efficacy, which in turn supports flow and performance".
+- [Specific self-efficacy mediates a positive indirect effect of positive feedback on flow experience in a subsequent task](../claims/self-efficacy-mediation-flow.md) [+W] — attached 2026-12-02 from Peifer C et al. (2020), which proposed "Use positive feedback as an intervention to enhance self-efficacy, which in turn supports flow and performance".
 
 ## Objective and learner-valued goal
 

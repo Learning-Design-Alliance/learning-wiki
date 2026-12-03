@@ -137,6 +137,8 @@ Cooperative learning reliably improves achievement when both interdependence and
 - [Promote student accountability for team answers through simultaneous report and individual random call](simultaneous-report-and-random-call-accountability-strategy.md)
 - [Implement cooperative learning through four named practices and a balance of group and individual grades](bioled-cooperative-learning-practices.md)
 - [Assign a random pair member as reporter in think-pair-share to broaden verbal participation](random-reporter-think-pair-share-strategy.md)
+- [Implement short (under 15-minute) cooperative games at the beginning of physical education lessons, selecting games that build positive interdependence and individual accountability](short-cooperative-games-start-of-pe-lessons.md)
+- [Use named cooperative learning structures (learning teams, co-op play, pairs-check-perform, think-share-perform, collective score, learning groups) in physical education sessions](six-cooperative-structures-pe-sessions.md)
 
 ## Examples
 - **[Jigsaw Classroom](jigsaw-classroom.md)** (Aronson, 1978) — students in desegregated Texas classrooms each mastered one segment of material and taught it to teammates, reducing intergroup hostility while raising achievement for minority students. See https://www.jigsaw.org

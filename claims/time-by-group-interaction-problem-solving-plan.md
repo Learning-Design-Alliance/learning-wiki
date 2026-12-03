@@ -91,3 +91,4 @@ The interaction is described as disordinal and strongest for females who receive
 - [Course-script knowledge shows a significant time-by-condition interaction: the treatment group increases continuously while the control group first decreases](time-condition-interaction-course-script-knowledge.md) — related
 - [A significant mastery-by-time interaction emerged for substance use knowledge in repeated measures ANOVA](mastery-by-time-interaction-substance-use-knowledge.md) — related
 - [No significant Time × Group interactions for any of the four components of mathematical proficiency](no-component-specific-interaction-four-math-components.md) — reports the opposite
+- [Learning strategy shows a significant multivariate effect on problem-solving ability measures](learning-strategy-significant-multivariate-effect-problem-solving.md) — related

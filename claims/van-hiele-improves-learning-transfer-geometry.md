@@ -49,3 +49,4 @@ Learning transfer was measured with a five-question, ten-mark test (KR-20 reliab
 - [Van Hiele model instruction improves students' attitudes towards geometry more than conventional teaching](van-hiele-improves-attitudes-towards-geometry.md) — related
 - [Van Hiele model instruction improves third-grade students' geometric concepts acquisition more than conventional teaching](van-hiele-improves-geometric-concepts-acquisition.md) — related
 - [Pre-service teachers taught with van Hiele Phase-based Instruction attained significantly higher van Hiele levels of geometric thinking than those taught with conventional instruction](vhpi-higher-geometric-thinking-levels-than-conventional.md) — related
+- [Eighth-grade students taught with the Van Hiele learning model showed higher spatial ability scores than students taught with conventional learning in the platonic solid topic](van-hiele-model-higher-spatial-ability.md) — related

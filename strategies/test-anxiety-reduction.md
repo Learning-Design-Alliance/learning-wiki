@@ -73,6 +73,7 @@ Test anxiety is a situational form of state anxiety that consumes working-memory
 - [Identify highly anxious adolescent girls and provide graduated coping supports, from lifestyle regulation to psychotherapy](identify-anxious-girls-coping-support-strategy.md)
 - [Change assessment approaches under emergency online conditions: low-stakes assessments, group projects, honor-code exams, and equitable grading accommodations](flexible-online-assessment-low-stakes-group-projects-equity.md)
 - [Run brief 10-minute emotion regulation writing exercises immediately before high-stakes exams school-wide](ten-minute-pre-exam-emotion-regulation-writing-exercises.md)
+- [Educators implement anxiety coping programs prior to evaluations to better assess student knowledge, attitude, and performance](implement-coping-programs-before-evaluations.md)
 
 ## Examples
 - **Ramirez & Beilock (2011)**: Ninth-grade students wrote about their exam worries for 10 minutes before final exams; anxious students' performance improved to match non-anxious peers. [doi:10.1126/science.1199427](https://doi.org/10.1126/science.1199427)

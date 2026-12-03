@@ -50,3 +50,4 @@ Between-group comparison on the Jefferson Scale of Empathy – Health Profession
 - [The 7E instructional model improved positive attitudes toward communication skills but did not significantly change negative attitudes](7e-model-positive-communication-attitudes.md) — related
 - [Humanistic care-integrated Mini-CEX teaching improves humanistic care ability across cognition, courage, and patience dimensions](mini-cex-humanistic-care-ability-gains.md) — related
 - [BOPPPS with virtual simulation improves humanistic care ability overall (d = 0.46), with gains in cognition and patience but not courage](boppps-virtual-simulation-humanistic-care.md) — related
+- [Cooperative learning in physical education increased students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60), but not emotional recognition](cooperative-learning-increases-emotional-control-empathy.md) — related

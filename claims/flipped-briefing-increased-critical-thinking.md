@@ -51,3 +51,4 @@ Same quasi-experiment (N = 65); critical thinking measured with Yoon's 27-item C
 - [Flipped-learning pre-simulation briefing did not improve neonatal emergency care knowledge relative to a general briefing](flipped-briefing-no-knowledge-gain.md) — related
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
 - [Flipped-learning pre-simulation briefing did not change satisfaction with simulation practice relative to a general briefing](flipped-briefing-no-satisfaction-difference.md) — related
+- [S-PBL significantly improved nursing students' critical thinking, while the control group's critical thinking did not change](s-pbl-improves-critical-thinking-nursing.md) — related

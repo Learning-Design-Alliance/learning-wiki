@@ -72,3 +72,4 @@ The same paired t-test analysis (Table 2, n = 65) shows the motivation post mean
 - [AR and non-AR groups showed no significant difference in motivation (intrinsic value, task anxiety, self-regulated learning) on the MSLQ-based survey](mslq-motivation-no-group-differences.md) — reports the opposite
 - [Blended learning students' intrinsic motivation, attitudes, and satisfaction rose significantly from pre-test to post-test, while face-to-face students' did not change](blended-learning-pre-post-gains-control-flat.md) — related
 - [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related
+- [The online formative assessment interface produced significant pre-to-post differences in 12 of 20 motivation survey questions, grouped into view of society about science, enjoyment of science, and anxiety about science](interface-motivation-12-of-20-questions-significant.md) — related

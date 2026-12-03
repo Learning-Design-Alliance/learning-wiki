@@ -56,6 +56,7 @@ The authors' forward-looking recommendation for university educators: because wo
 - [Gather undergraduate women's own suggestions, separated into personal advice for peers and suggestions for physics instructors](women-suggestions-peers-and-instructors-strategy.md)
 - [Interventions that strengthen belonging, academic confidence, and social connection—particularly for women in male-dominated STEM fields](belonging-confidence-connection-interventions.md)
 - [Invest in women's dormitories and safe housing, female faculty, targeted STEM scholarships and mentorship, and cultural legitimacy across fields](dormitories-female-faculty-stem-scholarship-strategy.md)
+- [Train teachers to identify their own gender biases and reduce gender salience in classroom climates to support girls' mathematics self-concept](teacher-gender-bias-training-strategy.md)
 
 ## Examples
 -

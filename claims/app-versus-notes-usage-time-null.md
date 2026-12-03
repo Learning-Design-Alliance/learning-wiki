@@ -52,3 +52,5 @@ Longitudinal usage evaluation (secondary hypothesis 1) in the randomized pilot, 
 - [Flipped classroom students spent more time preparing before class but less time reviewing after class than lecture students](flipped-classroom-shifts-study-time-pre-post.md) — related
 - [GPs spent an average of 43 minutes on the Hygie game over the access week, with self-reported time more than twice that of the reading group](hygie-time-spent-43-minutes-engaging.md) — related
 - [Self-reported exam preparation time did not differ between groups and did not positively correlate with examination scores](prep-time-null-correlation.md) — related
+- [Adding detailed feedback to the app does not alter study behaviour](detailed-feedback-no-study-behaviour-change.md) — related
+- [Students receiving detailed feedback review information in the app more frequently, while overall app use is similar between groups](feedback-group-reviews-information-more.md) — related

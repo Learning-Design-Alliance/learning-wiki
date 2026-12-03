@@ -55,3 +55,4 @@ Randomized two-group experiment with 30 beginning L1-Persian EFL learners (15 pe
 - [All three groups benefited from the instructional intervention, with both experimental groups benefiting the most](all-groups-benefited-experimental-most.md) — related
 - [Absence of any of the three model components slows EFL language development](missing-component-slows-development.md) — a broader claim this one bears on
 - Listening input is prioritized over speaking output: comprehension is deemed more vital than production in L2 acquisition — reports the opposite
+- [All output vocabulary tasks are more effective than a no-focus control task for EFL learners' receptive and productive vocabulary knowledge](output-tasks-beat-control-vocabulary-efl.md) — related

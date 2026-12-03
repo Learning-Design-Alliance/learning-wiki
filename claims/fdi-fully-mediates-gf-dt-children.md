@@ -55,3 +55,4 @@ Bootstrapped mediation analysis (PROCESS Model 4, 5000 samples) in 101 children 
 - [The intelligence–DT correlation does not differ across intelligence facets g, gf, and gc](intelligence-facet-does-not-moderate-dt-link.md) — related
 - [The moderated mediation model explains 41% of variance in DT-creativity, with a significant FDI × Gender interaction](moderated-mediation-model-fit-children.md) — related
 - [Creativity, crystallized intelligence, fluid intelligence and executive functions are all correlated in children aged 8 to 13](cognitive-variables-creativity-correlations-children.md) — related
+- [Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies](field-independent-higher-problem-solving-than-field-dependent.md) — related

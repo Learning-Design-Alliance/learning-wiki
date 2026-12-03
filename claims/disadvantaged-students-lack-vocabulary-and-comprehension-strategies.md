@@ -59,3 +59,4 @@ The authors' motivating premise, stated without cited evidence on this page: dis
 - [Higher background knowledge enables better reading comprehension for both skilled and low-skilled primary readers](background-knowledge-improves-comprehension-primary.md) — related
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — related
 - [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — related
+- [Comprehension-strategy instruction, explicit vocabulary teaching, extended text discussion, and foundational-skills instruction have strong or moderate supporting evidence for reading comprehension](comprehension-strategy-instruction-evidence.md) — related

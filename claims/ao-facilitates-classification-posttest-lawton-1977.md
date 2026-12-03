@@ -52,3 +52,4 @@ Phase 1 of a randomized two-group experiment (N = 60 six-year-olds and 60 ten-ye
 - [Hierarchical versus single-level organization does not significantly affect performance on local tasks relying only on individual detailed steps](no-organization-effect-on-local-tasks.md) — related
 - [A hierarchical internal knowledge organization facilitates performance on complex recall and problem-solving tasks more than a single-level organization of the same knowledge](hierarchical-organization-improves-complex-task-performance.md) — related
 - [Phase 2 cross-classification performance was lower than phase 1 additive-classification posttest performance within the experimental groups](no-transfer-cross-classification-task-complexity-lawton-1977.md) — related
+- [Inquiry learning combined with an advance organizer improves high-school students' physics problem-solving skills more than inquiry alone](inquiry-advance-organizer-improves-problem-solving.md) — related

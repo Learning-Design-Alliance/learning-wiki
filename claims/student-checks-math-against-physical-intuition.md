@@ -59,3 +59,4 @@ Authors' analysis of the interview transcript, describing valuable habits of min
 - [Students self-reported increased conceptual understanding of the physical systems they modeled, including mechanisms, vector-field intuition, and physically reasonable magnitudes](self-reported-conceptual-gains-from-essays.md) — related
 - [Tasks that together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](task-features-increase-likelihood-sensemaking-physics.md) — related
 - [Students choose incorrect symbolic representations of the temperature gradient by including temporal rate of change](apos-gradient-symbolic-temporal-error.md) — related
+- [Students can productively engage in seeking coherence between formal mathematics and conceptual reasoning](students-engage-coherence-seeking.md) — related

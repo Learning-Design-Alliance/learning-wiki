@@ -40,6 +40,7 @@ The article recommends that because learners within one educational level differ
 
 - [Educators should internalize individual differences and consider the advantages and disadvantages of students' learning styles](educators-consider-learning-style-differences.md)
 - [Incorporate explicit direct instruction of metacognitive reading strategies into the reading curriculum](direct-metacognitive-strategy-instruction-reading-curriculum.md)
+- [Lecturers should regularly renew teaching materials to match student motivation, curiosity, independence, and needs](renew-teaching-materials-to-student-needs.md)
 
 ## Examples
 -

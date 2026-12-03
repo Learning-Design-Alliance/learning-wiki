@@ -49,3 +49,4 @@ In report design, participants proposed differentiating human versus AI tasks be
 - [College students envisioned over 100 AI usages in project-based learning serving six purposes, from automating tedious tasks to guiding learning](envisioned-ai-usage-six-purposes-pbl.md) — related
 - [Students proposed new assessment traits for an AI-rich future, with efficacy in using AI the most frequently mentioned](new-assessment-traits-ai-adoption-pbl.md) — related
 - [Students viewed traditional artifact-based PBL assessment as inadequate for evaluating traits like creative thinking given generative AI's capabilities](artifact-assessment-inadequacy-genai-pbl.md) — related
+- [Brainstorming within PBL is proposed as the mechanism training lateral thinking](pbl-brainstorming-trains-lateral-thinking.md) — related

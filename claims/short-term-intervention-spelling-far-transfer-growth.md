@@ -51,3 +51,4 @@ Growth curve analysis in the same randomized trial found a significant Group × 
 - [Visualisation strategies significantly improve L2 students' spelling skills compared to traditional memorisation methods.](visualisation-strategies-improve-l2-spelling-skills.md) — related
 - [Variation-theory-based teaching significantly improves students' alternation of points of view on novel, untaught societal issues (transfer), with smaller effects than on the taught task](variation-theory-transfer-novel-issues.md) — related
 - [Prosodiya training significantly improves standardized spelling scores (DRT) in primary school children](prosodiya-improves-standardized-spelling.md) — related
+- [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](vocabulary-instruction-limited-transfer.md) — related

@@ -85,3 +85,5 @@ The review attributes this to Liaw et al.'s 2020 integration of computer-based V
 - [No statistically significant differences in self-efficacy between professional groups](se-12-profession-ranking-not-significant.md) — related
 - [Technology-enhanced simulation improves knowledge, procedural skills, teamwork behaviors, and transfer to practice](simulation-improves-knowledge-skills-teamwork-transfer.md) — a broader claim this one bears on
 - [Desktop VR and face-to-face simulation with simulated patients produce no significant difference in psychological stress responses during team training for clinical deterioration](desktop-vr-similar-psychological-stress-to-face-to-face-simulation.md) — related
+- [Teamwork attitudes rose from baseline to immediately after virtual reality or live simulation team training, in within-group pre-post comparisons](team-training-increases-teamwork-attitudes-both-modalities.md) — related
+- [Virtual reality team training produced communication performance posttest scores not significantly different from live simulation training](vr-live-simulation-no-difference-communication-performance.md) — related

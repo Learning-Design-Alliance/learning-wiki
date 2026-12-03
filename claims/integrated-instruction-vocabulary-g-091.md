@@ -51,3 +51,4 @@ Random-effects meta-analysis (Robumeta, robust variance estimation) of 35 (quasi
 - [Integrating oral and written English language instruction into content-area teaching shows positive impacts on content-area acquisition in five RCTs](integrate-oral-written-language-content-teaching.md) — related
 - [No significant moderators of effects among research design features or intervention characteristics](integrated-instruction-no-significant-moderators.md) — related
 - Academic vocabulary instruction improves standardized written expression — related
+- [Combining knowledge building with literacy instruction positively impacts vocabulary and comprehension outcomes for elementary-age children](knowledge-building-literacy-integration-positive.md) — a broader claim this one bears on

@@ -65,3 +65,4 @@ Qualitative interviews with ten randomly selected students after post-testing, p
 - [Teachers reported the game elicited graph reflections rarely surfacing in traditional lessons and expressed interest in adopting it](missionmotion-teacher-feedback.md) — related
 - [Group interviews found that films kept students' attention better than lecture and helped them remember the concepts illustrated in the films](student-interviews-films-aid-attention-and-memory.md) — related
 - [A 28-session serious-game intervention based on multiple intelligences produced significantly higher posttest visual attention performance than control in students with ADHD and SLD](serious-game-mi-intervention-improves-d2-attention.md) — related
+- [The insertion of Balinese local culture helped both groups find the English reading content easier to understand](local-culture-insertion-eases-reading-both-groups.md) — related

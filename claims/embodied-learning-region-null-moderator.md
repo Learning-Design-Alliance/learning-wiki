@@ -51,3 +51,4 @@ Moderator analysis across regions (Asia, Australia, North America, Africa, Europ
 - [The effect of traditional methods does not differ significantly by learning domain, department, grade, or geographical region](no-moderator-differences-categorical.md) — related
 - [Pre-primary–test-score associations vary by country income group and region, being slightly larger in lower-middle- and high-income countries and largest in East Asia and Pacific](pre-primary-association-regional-variation.md) — related
 - [Embodied intervention groups with more than 50 participants show the best effect on learning performance](embodied-learning-sample-size-moderator.md) — related
+- [STEM enactment effectiveness differs significantly by Asian region, with Southeast Asia showing the largest effect (E.S. = 1.211)](stem-effectiveness-southeast-asia-highest-region.md) — related

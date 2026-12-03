@@ -54,3 +54,4 @@ Cross-sectional correlational analysis of 130 Serbian elementary children using 
 - [Only plate tapping and sit and reach significantly predicted GPA in the full hierarchical regression model](plate-tapping-sit-reach-significant-gpa-predictors.md) — related
 - [BMI is negatively correlated with science and mathematics GPA in schoolchild handball players](bmi-negatively-correlated-academic-gpa-handball-players.md) — a narrower finding that bears on this claim
 - [The change in motor skills has a borderline significant association with the change in academic achievement.](motor-skills-change-gpa-borderline.md) — related
+- [Motor competence shows a significant but weak cross-sectional correlation with total physical activity (r = 0.24) and moderate-to-vigorous physical activity (r = 0.23) in preschool children](mc-pa-weak-cross-sectional-correlation-preschoolers.md) — related

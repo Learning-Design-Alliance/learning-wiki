@@ -49,6 +49,7 @@ Because follow-up knowledge showed a small decrease that the authors attributed 
 - [Train educators through a Summer Institute plus PLC and coaching cycles on data use and instructional routines](summer-institute-plc-coaching-data-routines.md)
 - [Train research assistants/teachers with lesson packages and experimental guides before practical instruction](one-week-teacher-training-practical-science.md)
 - [Support clinician behaviour-change skill learning with a comprehensive training package beyond a one-off workshop](comprehensive-multi-component-clinician-training-package.md)
+- [Use delayed posttest assessments after lesson implementation to capture sustained professional development effects on teacher self-efficacy](delayed-posttest-after-lesson-implementation-strategy.md)
 
 ## Examples
 -

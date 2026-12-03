@@ -144,3 +144,5 @@ either. Any design that rests on this claim is resting on a mechanism, and shoul
 - [Novices' limited attentional capacity makes early implant training unmanageable; simulation-based deliberate practice automates skills and frees attentional resources](attentional-capacity-novice-implant-automation.md) — a narrower finding that bears on this claim
 - [Peer attention cues improve accuracy on hard comprehension questions and overall test scores, but not easy recognition questions](peer-attention-improves-hard-question-accuracy.md) — related
 - [Training with consistent mapping in visual search yields automatic, load-insensitive performance](consistent-mapping-yields-automatic-processing.md) — a narrower finding that bears on this claim
+- [Null fluency effects in some teacher-led interventions were attributed to insufficient decoding instruction or unmastered foundational skills](decoding-support-null-fluency-findings.md) — related
+- [The three-cueing approach to early word recognition conflicts with the evidence on orthographic mapping and impedes automatic word recognition](three-cueing-lacks-support.md) — a narrower finding that bears on this claim

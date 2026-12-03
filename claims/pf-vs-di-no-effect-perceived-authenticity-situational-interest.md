@@ -55,3 +55,4 @@ Quasi-experimental study of 152 10th graders (PF n=80, DI n=72, whole classes as
 - [Observing scientist versus peer models has no direct or authenticity-mediated effect on students' situational interest](model-authenticity-no-effect-situational-interest.md) — related
 - [Perceived authenticity of the observed models significantly affects triggered but not maintained situational interest](perceived-authenticity-affects-triggered-not-maintained-interest.md) — related
 - [Tenth graders perceive scientist video models as more authentic than peer models, specifically regarding the models themselves but not other authenticity dimensions](scientist-models-perceived-more-authentic-than-peer-models.md) — related
+- [Direct instruction decreases topic interest in high school ELA students, while authentic 5E instruction maintains interest](direct-instruction-decreases-topic-interest-ela.md) — related

@@ -61,3 +61,4 @@ Cross-sectional ABCD analysis using caregiver-reported CBCL. The study reports "
 - [Emotion regulation difficulties are reliably associated with maladaptive trajectories including non-suicidal self-injury, aggression, bullying, and social withdrawal in at-risk adolescents](er-difficulties-maladaptive-trajectories-at-risk-adolescents.md) — related
 - [Bullying at age 9 predicts psychological difficulties at age 13, and difficulties at 13 predict lower mathematics and literacy scores at age 15](bullying-predicts-difficulties-which-predict-achievement.md) — related
 - [Trajectories of problems from 1½ to 10 years show decreasing aggressive behavior but stable emotional and attention problems](problem-trajectories-aggression-decreases.md) — related
+- [At baseline, teachers rated girls higher on social skills and boys higher on problem behaviors, including internalizing problems](preschool-gender-differences-social-skills-baseline.md) — related

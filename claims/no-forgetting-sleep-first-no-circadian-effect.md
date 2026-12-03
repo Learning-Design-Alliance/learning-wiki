@@ -79,3 +79,4 @@ ANOVA on immediate retrieval data with time of learning (morning/evening) as bet
 - [At 12 hr retest, word pair recall is superior after a night of sleep than after a day of wakefulness, driven by a sleep-wake difference for unrelated but not related pairs](sleep-vs-wake-12hr-word-pair-recall.md) — related
 - [Sleep deprivation after learning detrimentally affects memory even after a night of recovery sleep](sleep-deprivation-detrimental-after-recovery-sleep.md) — related
 - [The sleep effect on declarative vocabulary memory is independent of time of day and of interference during retention](sleep-effect-independent-of-time-of-day-and-interference.md) — related
+- [Failure in the Point task cannot be attributed to forgetting the hiding location, as memory-test retrieval was high across groups.](point-task-failure-not-memory-failure.md) — related

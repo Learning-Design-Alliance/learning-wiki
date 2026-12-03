@@ -78,3 +78,4 @@ Same subgroup analysis: readiness improved in both sectors, with smaller statist
 - [Debriefing reduces state-anxiety associated with high-fidelity clinical simulation, which peaks after the scenario](debriefing-reduces-simulation-state-anxiety.md) — related
 - [Residents did not report significant decreases in anxiety or improvements in management of emotions after PERCS-ICU](percs-icu-no-anxiety-or-emotion-management-gains.md) — related
 - [Individual anxiety items decrease after simulation, but not all significantly in both sessions](anxiety-item-level-changes-mixed.md) — related
+- [Control-group nursing students' anxiety scores increased significantly after the OSCE](osce-increased-control-group-anxiety.md) — related

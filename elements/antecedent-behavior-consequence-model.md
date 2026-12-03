@@ -55,8 +55,10 @@ Only observable actions qualify as "behaviors" in this sense — attitudes, valu
 - [Fading Scaffolding](fading-scaffolding.md) — the ABA five-step procedure's step 5 (fading punishment/reinforcement once behavior change is established) parallels general fading logic elsewhere in instructional design
 
 ## Examples
+
 - [Kounin's Classroom Management Research](../theories/kounins-classroom-management-research.md) — an independently developed, prevention-oriented tradition that converges on similar antecedent-management advice (arranging space and routines to prevent disruption before it starts)
 - [Low-Profile Classroom Control](../strategies/low-profile-classroom-control.md) — Rinne's anticipation phase is essentially antecedent-monitoring in practice
+- [Show both good and bad economic behavior in the simulation so students see consequences of bad ways](../strategies/show-good-and-bad-economic-behavior-strategy.md)
 
 ## Key Sources
 - Lovitt, T. C. (1994). Tactics for teaching (2nd ed.). Merrill.

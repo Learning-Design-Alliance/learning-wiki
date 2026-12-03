@@ -74,3 +74,4 @@ Same four-experiment study by van Gog et al. (2024), reporting the indirect path
 - [Structuring means interdependence via Jigsaw in Minecraft increased learning outcomes and invested mental effort but not perceived cognitive load](jigsaw-interdependence-mental-effort.md) — related
 - Negative game reviews are often short but written earlier, while positive reviews require more effort to write — related
 - [Adverse clinical outcomes increase negative feedback quantity via an outcome-by-valence interaction](adverse-outcomes-increase-negative-feedback-quantity.md) — related
+- [False positive normative feedback after a mental arithmetic task increases specific self-efficacy for mental arithmetic](positive-feedback-increases-specific-self-efficacy.md) — related

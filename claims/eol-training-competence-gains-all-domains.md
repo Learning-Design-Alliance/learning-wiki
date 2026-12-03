@@ -55,3 +55,4 @@ Self-rated competence survey (36-item, 5-point Likert) administered pre and post
 - [The training workshop significantly improves healthcare workers' self-assessed diabetes care and psychosocial skills](filtdare-workshop-improves-self-assessed-skills.md) — related
 - [Self-assessment of knowledge improved in all branches, led by the e-learning group](self-assessment-improved-el-led.md) — related
 - [Perceived ability to conduct life skills workshops without assistance increased only modestly after training, reaching 29.8–36.8% across domains](ylsecs-modest-increase-independent-workshop-ability.md) — related
+- [Competency scores of non-specialist health workers increased significantly after training regardless of training format](competency-increased-after-hap-training-all-formats.md) — related

@@ -50,3 +50,4 @@ ANOVAs on attendance and satisfaction in the randomized trial found no overall a
 - [Adding social–emotional and self-regulation training to an intensive summer readiness class yields greater growth in academic achievement than parent training or standard summer programming](stp-prek-enhanced-academic-growth.md) — related
 - [The STP was highly acceptable and satisfying: the online format was rated 9.12/10 and 69.2% of participants were very satisfied](stp-high-satisfaction-acceptability.md) — related
 - [Parents rated the XtraMath math training as more generally feasible than the Cogmed control training (d = 0.56)](xtramath-higher-parent-rated-feasibility.md) — related
+- [Participants rated all three training programs favorably on feasibility, acceptability, and adoption, with appropriateness ranked lowest](satisfaction-ratings-favorable-appropriateness-lowest.md) — related

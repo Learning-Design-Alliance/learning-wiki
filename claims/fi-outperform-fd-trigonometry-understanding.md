@@ -51,3 +51,4 @@ In the 2×2 factorial quasi-experiment, the cognitive style main effect was sign
 - [Classical field-dependent learners show no significant knowledge or competence gains after M-TEL, unlike classical field-independent learners](classical-fd-learners-no-significant-gains.md) — related
 - [Field-dependent learners are more sensitive to task type: they perform best of all subgroups under dynamic instruction and worst under static instruction](field-dependent-learners-sensitive-to-task-type.md) — related
 - [Before intervention, mathematics performance differed by cognitive style, with field independent students scoring highest and field dependent students lowest](math-pretest-field-dependence-gradient.md) — related
+- [Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies](field-independent-higher-problem-solving-than-field-dependent.md) — related

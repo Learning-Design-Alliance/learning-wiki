@@ -44,6 +44,7 @@ The article recommends designing small-sided games whose level of opposition fit
 ## Related Strategies
 
 - [Use small-sided games with manipulated constraints and differential learning to foster exploratory creative behavior in team sports](small-sided-games-differential-learning-creativity.md)
+- [Modify small-sided games toward higher intensity to improve fitness effects, particularly for girls](modify-small-sided-games-higher-intensity-girls.md)
 
 ## Examples
 -

@@ -59,3 +59,4 @@ Same pre-post survey (N = 13) with descriptive statistics. Scenario-specific com
 - [A four-hour simulation-based breaking bad news training significantly improves adherence to the SPIKES BBN process versus a traditional ED rotation alone](bbn-simulation-training-improves-spikes-process.md) — related
 - [In a single-group pre-post survey, residents self-reported being most comfortable with delivering bad news and symptom management and least comfortable with disease prognostication](residents-least-comfortable-prognostication.md) — related
 - [Programs substitute simulation for required skills more often than for clinical or field internship hours, and most programs want to use more simulation](simulation-substitutes-skills-more-than-hours.md) — related
+- [Simulated patient feedback improved scores on counseling, informed consent and history-taking stations but not on the breaking-bad-news station](sp-feedback-station-level-mixed.md) — related

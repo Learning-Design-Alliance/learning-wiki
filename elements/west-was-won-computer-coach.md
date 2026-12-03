@@ -44,7 +44,8 @@ Burton and Brown's (1982) coach for the Plato arithmetic game "How the West Was 
 - [Summit: an arithmetic tutoring system combining visual animation with spoken explanation in two representations](../products/summit.md)
 
 ## Examples
--
+
+- [Train under periodic pressure and modify coaching instructions for critical moments](../strategies/pressure-training-and-modified-instructions-strategy.md)
 
 ## Key Sources
 - Collins, Allan. (1988). Cognitive Apprenticeship and Instructional Technology. Technical Report. BBN Report No. 6899, BBN Labs, Inc. https://eric.ed.gov/?id=ED331465

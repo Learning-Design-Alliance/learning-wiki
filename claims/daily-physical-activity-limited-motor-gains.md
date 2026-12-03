@@ -48,3 +48,6 @@ Control group (n=30) did 10 minutes of physical activity every morning, 5 days a
 - [Twelve weeks of structured game education significantly improved pre-school children's running, ball throwing, ball catching, long jump and vertical jump, but not stopping](game-education-improves-preschool-motor-skills.md) — related
 - [Game education improved girls' performance on all measured skills except stopping, and boys' on all except stopping and catching, with ball catching favouring girls](gender-patterns-game-education-motor-gains.md) — related
 - [The stopping skill was resistant to improvement through game education in pre-school children](stopping-skill-resistant-to-game-education.md) — related
+- [On average, preschool children performed better on motor competence tests and were more physically active at one-year follow-up than at baseline](preschool-mc-pa-improve-over-one-year.md) — related
+- [Vertical jump improved after SSV training but without significant differences between groups](ssv-cmj-no-group-difference.md) — related
+- [After-school small-sided volleyball produces significant group×time interaction effects on physical aggression, verbal aggression, anger, medicine ball throw, and YYIRT1 in 14–16-year-olds](ssv-interaction-aggression-fitness-total-sample.md) — related

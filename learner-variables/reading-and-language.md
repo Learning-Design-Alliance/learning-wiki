@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 344 claims (217 show a difference, 63 mixed, 64 no difference) · 243 studies (95 causal, 60 associational, 37 quant-synthesis, 32 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 56 of 243 report an effect size · 333 claims rest on one study
+> **Evidence** · 352 claims (224 show a difference, 64 mixed, 64 no difference) · 248 studies (97 causal, 61 associational, 38 quant-synthesis, 33 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 56 of 248 report an effect size · 341 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -422,6 +422,14 @@ What a learner can read without effort, and whether the language of instruction 
 - [Bilingualism × Dyslexia interaction in accuracy: the negative effect of dyslexia was limited to monolingual children, with bilingual dyslexics performing more accurately than monolingual dyslexics](../claims/bilingual-dyslexics-more-accurate-than-monolingual-dyslexics.md) [~M] — an instructional effect differs with it
 - [In a Grade 2 randomized quasi-experiment, MVRC produced significantly greater reading-fluency improvement than an alternative online reading program and instruction as usual](../claims/mvrc-grade2-fluency-gains-exceed-controls.md) [+M] — measured as an outcome of the instruction studied
 - [MVRC time and condition affected reading-fluency improvement more than phonics or listening-vocabulary improvement](../claims/mvrc-affects-fluency-more-than-control-measures.md) [+W] — measured as an outcome of the instruction studied
+- [A 6-week shared book-reading intervention produces a significant effect on infants' TADI language scores compared to controls](../claims/shared-reading-intervention-tadi-language-effect.md) [+M] — measured as an outcome of the instruction studied
+- [All output vocabulary tasks are more effective than a no-focus control task for EFL learners' receptive and productive vocabulary knowledge](../claims/output-tasks-beat-control-vocabulary-efl.md) [+M] — measured as an outcome of the instruction studied
+- [Children with dyslexia scored significantly lower than normally developing controls on all five subscales of the Chinese Reading Ability Test](../claims/dyslexic-children-lower-all-five-crat-subscales.md) [+M] — learners who differ on it differ in outcomes
+- [Combining knowledge building with literacy instruction positively impacts vocabulary and comprehension outcomes for elementary-age children](../claims/knowledge-building-literacy-integration-positive.md) [+M] — measured as an outcome of the instruction studied
+- [Comprehension-strategy instruction, explicit vocabulary teaching, extended text discussion, and foundational-skills instruction have strong or moderate supporting evidence for reading comprehension](../claims/comprehension-strategy-instruction-evidence.md) [+M] — measured as an outcome of the instruction studied
+- [Continuous reading produced fluency and comprehension gains comparable to repeated reading, with no significant difference between the two conditions](../claims/continuous-reading-comparable-to-repeated-reading.md) [+M] — measured as an outcome of the instruction studied
+- [Repeated reading interventions with multiple features improve oral reading fluency of elementary students with reading difficulties, with widely varying effect sizes](../claims/repeated-reading-improves-orf-reading-difficulties.md) [+M] — measured as an outcome of the instruction studied
+- [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](../claims/vocabulary-instruction-limited-transfer.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

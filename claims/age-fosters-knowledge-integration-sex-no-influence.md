@@ -68,3 +68,4 @@ Binomial linear models of coexistence (Table 2) showed age and educational backg
 - [Educational background is the major determinant of expression of scientific conceptions, with freshmen expressing more scientific conceptions than school students](educational-background-determinant-scientific-conceptions.md) — related
 - [Older age is associated with lower knowledge revision scores, with each additional year predicting a 0.04-unit reduction](age-negative-predictor-knowledge-revision.md) — related
 - [Significantly more scientific conceptions are expressed for the basic enumeration question than for the complex wood-synthesis question, independent of educational background](question-complexity-reduces-scientific-conceptions.md) — related
+- [Mathematics self-concept was negatively and significantly associated with student age at each time point](math-self-concept-negatively-associated-with-age.md) — related

@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 720 claims (500 for, 193 mixed, 27 against) · 464 studies (208 causal, 93 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 63 of 464 report an effect size · 707 claims rest on one study
+> **Evidence** · 721 claims (501 for, 193 mixed, 27 against) · 465 studies (209 causal, 93 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 64 of 465 report an effect size · 708 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -787,6 +787,7 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Medical students receiving lecture plus a 1-hour cardiovascular simulation are significantly more likely to pass related summative exam questions than students receiving lecture only, after adjusting for academic and demographic predictors](../claims/simulation-plus-lecture-higher-summative-pass-odds.md) [+W] — attached 2026-12-02 from Sheakley Maria L. et al. (2016), which proposed "One-hour small-group high-fidelity cardiovascular simulation exercise using the Harvey Cardiopulmonary Patient Simulator"; tests this page's relationship.
 - [Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders](../claims/game-based-instruction-beats-etextbook-science-outcomes.md) [+W] — attached 2026-12-02 from Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang (2019), which proposed "Scenario simulation game-based instruction unit on carbon footprint (RPG with levels, quizzes, and instant feedback)".
 - [Real-time triage accuracy data can be collected during telesimulation virtual simulation, with accuracy varying by profession](../claims/telesimulation-triage-accuracy-collection.md) [+W] — attached 2026-12-02 from McCoy CE et al. (2019), which proposed "Google Glass wearable technology for creating and delivering MCI triage training".
+- [Dominance (reverse-coded cooperative working style) increases overall after the simulation course regardless of debriefing type](../claims/dominance-increases-overall-regardless-of-debriefing.md) [+M] — attached 2026-12-02 from Eismann H et al. (2019), which proposed "Four-hour anaesthesia simulation course with team scenarios and a simulated nurse speaking up".
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

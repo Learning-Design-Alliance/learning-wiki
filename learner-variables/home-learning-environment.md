@@ -191,6 +191,7 @@ The home learning environment is what families, caregivers and communities provi
 
 - [Start early: foster a positive math climate at home and school to prevent the distal avoidance pathway](../strategies/early-positive-math-climate-prevention.md)
 - [Engage students, families, and communities in literacy activities outside of school](../strategies/engage-families-communities-out-of-school-literacy-activities.md)
+- [Involve parents alongside children in health game interventions for childhood obesity](../strategies/parent-involvement-child-health-games.md)
 
 ## Key Sources
 - Digital Promise. *Learner Variability Navigator*: Home Learning Environment (Building Math PK-2, Portrait of a Learner 4-8, Portrait of a Learner PK-3). [lvp.digitalpromiseglobal.org](https://lvp.digitalpromiseglobal.org/content-area/math-pk-2/factors/home-learning-environment-math-pk-2/summary). Licensed CC BY-NC 4.0.

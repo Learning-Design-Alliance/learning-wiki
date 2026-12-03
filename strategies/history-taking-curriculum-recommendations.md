@@ -48,7 +48,8 @@ For curriculum planners and medical teachers, the review recommends small-group 
 - [Authentic cases incorporating patient encounters, role-plays or multimedia motivate preclinical students' engagement and support knowledge gains](../claims/cbl-authentic-cases-motivate-engagement-knowledge.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Embed trained simulated patients in teaching and assessment of communication skills, including a longitudinal Year 1 curriculum thread and an SP patient bank](sp-feedback-communication-curriculum-strategy.md)
 
 ## Examples
 -

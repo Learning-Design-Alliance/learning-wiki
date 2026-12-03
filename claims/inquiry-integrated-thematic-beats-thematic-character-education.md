@@ -49,3 +49,4 @@ Quasi-experiment using a Randomized Static Group Comparison Design with 129 expe
 - [Learning with a textbook thematic based character education produces higher thematic-learning outcomes than a conventional textbook for fourth-grade primary students](character-education-textbook-higher-thematic-learning-outcomes.md) — related
 - [The character-education thematic textbook also raises experimental-class posttest means well above pretest means](character-textbook-pretest-posttest-gain.md) — related
 - [Demonstration strategy produces significantly better academic performance in Electrical Installation than inquiry strategy](demonstration-beats-inquiry-electrical-installation.md) — related
+- [Observed student character-education development rose from before to after simulation implementation in learning economics, in one uncontrolled pre-post study](simulation-improves-character-education-economics.md) — related

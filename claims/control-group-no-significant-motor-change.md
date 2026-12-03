@@ -51,3 +51,4 @@ Paired-samples t tests on the control group, which took the regular Games and Ph
 - [Control-group students who received no intervention showed no improvements in reading fluency](control-group-no-improvement-reading-fluency.md) — a narrower finding that bears on this claim
 - [Mean physics anxiety scores do not change significantly from pre to post in the active-learning course, though individual students shift](no-mean-anxiety-change-pre-post.md) — related
 - [Post-test motor performance differences between the game-education and control groups favoured the experimental group](game-education-outperforms-daily-activity-posttest.md) — related
+- [On average, preschool children performed better on motor competence tests and were more physically active at one-year follow-up than at baseline](preschool-mc-pa-improve-over-one-year.md) — related

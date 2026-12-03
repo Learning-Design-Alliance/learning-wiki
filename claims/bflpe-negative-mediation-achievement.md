@@ -62,3 +62,4 @@ Exploratory supplementary path analysis with SIMS80 data modeling mathematics se
 - [Self-efficacy showed a slightly negative meta-analytic mediation effect, with negative mediation in some countries and positive in others](self-efficacy-negative-mediation-effect.md) — related
 - [School-average achievement negatively affects academic self-concept (the BFLPE) in all 26 countries studied](bflpe-negative-school-average-achievement-26-countries.md) — related
 - [Class-average achievement has negative BFLPE effects on matching-domain self-concepts of fourth-graders, strong for mathematics and smaller for reading and science](bflpe-negative-primary-math-stronger-reading-science.md) — related
+- [Higher mathematics achievement was statistically significantly associated with higher mathematics self-concept](math-achievement-associated-with-self-concept.md) — related

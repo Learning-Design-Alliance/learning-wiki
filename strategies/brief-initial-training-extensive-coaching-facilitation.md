@@ -103,6 +103,7 @@ The SFA® staff development model "emphasizes a relatively brief initial trainin
 - [Implement structured professional development that pairs technical skills with pedagogical strategies, hands-on workshops, peer collaboration, and ongoing mentorship](strategy-pedagogy-focused-digital-pd-programs.md)
 - [Implement TPSR through teacher co-design, professional development, and existing PE programs](tpsr-codesign-pd-implementation-strategy.md)
 - [Use immediate online feedback, shared materials, and online discussion during clinical practice to support self-management and satisfaction](blended-coaching-immediate-feedback-strategy.md)
+- [Two-phase leader training with weekly tips and motivational-interviewing support calls for afterschool physical literacy delivery](two-phase-leader-training-weekly-support-strategy.md)
 
 ## Examples
 -

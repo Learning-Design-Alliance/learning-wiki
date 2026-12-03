@@ -52,6 +52,7 @@ The article recommends that lecturers improve students' higher-order thinking sk
 ## Related Strategies
 
 - [Combine HOCS clicker questions with other critical-thinking techniques rather than relying on them alone](combine-hocs-clickers-with-critical-thinking-techniques.md)
+- [Lecturers apply collaborative, innovative, local wisdom-based learning models to develop students' 21st century skills](apply-collaborative-local-wisdom-models-strategy.md)
 
 ## Examples
 -

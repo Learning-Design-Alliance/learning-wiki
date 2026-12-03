@@ -49,3 +49,4 @@ Descriptive table of average normalized gain per MPSA aspect (understanding prob
 - [Post hoc comparisons show SCT-Exploration significantly better than each other condition, and Direct-Exploration better than expository, on MPSA gains](sct-posthoc-pairwise-mpsa.md) — related
 - [The advantage of SCT-Exploration over Direct-Exploration holds in top and middle category schools but not in lower category schools, where both exploration conditions beat expository only](sct-advantage-school-category-mixed.md) — related
 - [Within SCT-Exploration learning, middle category school students gained significantly more than top and lower category students, with no significant difference between top and lower](sct-middle-category-best-gain.md) — related
+- [The combined model's advantage appears at every problem-solving stage, with the largest gains for focusing the problem, planning, and implementing the plan](stage-level-n-gain-inquiry-ao.md) — related

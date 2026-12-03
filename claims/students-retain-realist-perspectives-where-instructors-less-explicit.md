@@ -63,3 +63,4 @@ Post-instruction survey responses (~100 students per course) to the statement 'A
 - [Student responses to a double-slit interpretation essay question generally aligned with the type of instruction they received](instruction-aligns-double-slit-essay-responses.md) — related
 - [Students' ontological perspectives on electrons are not necessarily stable across contexts, though explicit instruction influences them measurably](quantum-ontologies-context-dependent.md) — a broader claim this one bears on
 - [Students bridge between particle and wave descriptions of electrons, switching within and across contexts](students-bridge-particle-wave-descriptions.md) — related
+- [Undergraduates' definitions of intelligence are not stable across contexts or over time](intelligence-definitions-context-unstable.md) — related

@@ -51,3 +51,4 @@ Formative field usability testing by the development team and senior RoR researc
 - [Teachers use the portal primarily to search for and download material rather than to share or upload it](portal-use-downloading-over-uploading.md) — related
 - [WriteSim TCExam has been used informally to train roughly 25-30 novice researchers, with positive informal reports but no measured outcomes](writesim-informally-trained-novice-researchers.md) — related
 - [Formative interviews identified contribution anxiety, navigation barriers, material-connection difficulty, and unmet reflection needs in pre-class asynchronous discussion](pre-class-discussion-contribution-anxiety-challenges.md) — related
+- [Digital training was hampered by technical challenges including poor connectivity, app loading failures, and navigation difficulty](technical-challenges-digital-training-pilot.md) — related

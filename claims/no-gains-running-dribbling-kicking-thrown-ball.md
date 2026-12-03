@@ -46,3 +46,4 @@ The same pre-post study's results paragraph reports null outcomes for three of t
 
 ## Related Claims
 - [A ten-week therapeutic recreational gymnastic programme is reported to produce significant developments in most gross motor skills of hearing-impaired children aged 6-9](therapeutic-gymnastics-gross-motor-gains-hearing-impaired.md) — related
+- [Differential learning exercises integrated into training programmes are more effective than regularly-performed classic football training for dribbling skills in young players](differential-learning-more-effective-for-dribbling-skills.md) — related

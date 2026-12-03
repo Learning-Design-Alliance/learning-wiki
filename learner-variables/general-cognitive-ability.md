@@ -13,7 +13,7 @@ generated:
 # General Cognitive Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 261 claims (167 show a difference, 54 mixed, 40 no difference) · 175 studies (69 associational, 60 causal, 23 quant-synthesis, 15 review, 4 design, 4 theoretical), `q1`–`q4` · 42 of 175 report an effect size · 258 claims rest on one study
+> **Evidence** · 262 claims (167 show a difference, 55 mixed, 40 no difference) · 176 studies (69 associational, 61 causal, 23 quant-synthesis, 15 review, 4 design, 4 theoretical), `q1`–`q4` · 42 of 176 report an effect size · 259 claims rest on one study
 
 ## Description
 General cognitive ability is what intelligence and reasoning tests measure: fluid reasoning, crystallised knowledge and processing speed. It is a strong predictor of achievement, and research uses it as a covariate and as a moderator: some designs, such as highly structured instruction, help lower-ability learners more, while discovery-based designs can favour higher-ability learners (aptitude-treatment interactions). It overlaps with [prior knowledge](prior-knowledge.md) and [working memory](working-memory.md), and studies often cannot separate them.
@@ -317,6 +317,7 @@ General cognitive ability is what intelligence and reasoning tests measure: flui
 - [High academic ability students show higher critical thinking skills than low academic ability students](../claims/academic-ability-critical-thinking-gap.md) [+W] — learners who differ on it differ in outcomes
 - [RICOSRE raises low-ability students' critical thinking to the level high-ability students attain under conventional instruction](../claims/ricosre-closes-critical-thinking-gap.md) [+W] — an instructional effect differs with it
 - [Students with high academic ability show higher metacognitive skills than students with low academic ability](../claims/high-ability-higher-metacognitive-skills.md) [+W] — learners who differ on it differ in outcomes
+- [GeoGebra-assisted learning significantly benefits students with high and medium prior mathematical ability but shows no significant difference for students with low prior ability](../claims/geogebra-benefit-moderated-by-prior-mathematical-ability.md) [~M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does a learner's general cognitive ability predict how well they achieve, and how much of achievement does it explain?* [Secondary academic performance is predicted by cognitive ability more strongly than by curiosity](../claims/cognitive-ability-predicts-secondary-gpa-more-than-curiosity.md) [+M]

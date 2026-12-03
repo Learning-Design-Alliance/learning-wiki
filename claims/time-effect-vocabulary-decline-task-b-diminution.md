@@ -66,3 +66,5 @@ Delayed posttest Scheffe comparison in section 4.2.1: "Task B lost its obvious a
 ## Related Claims
 - [Output tasks with higher involvement load improved immediate L2 vocabulary retention over a comprehension task, but sentence-making did not significantly beat blank-filling](ilh-partial-support-immediate-overall-retention.md) — related
 - [Most individual control-group learners' vocabulary scores declined from post-test to delayed post-test](control-group-individual-sharp-decline-delayed-posttest.md) — related
+- [All output vocabulary tasks are more effective than a no-focus control task for EFL learners' receptive and productive vocabulary knowledge](output-tasks-beat-control-vocabulary-efl.md) — related
+- [The writing task's delayed receptive vocabulary advantage holds against the combining and control groups but not against all groups](writing-delayed-receptive-advantage-partial.md) — related

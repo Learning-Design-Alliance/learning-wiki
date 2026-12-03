@@ -138,3 +138,4 @@ Observational and interview study of four after-school sites; educators reported
 - [Technical issues and reduced teacher-student interaction are the factors the review identifies behind lower satisfaction with online anatomy teaching](technical-issues-interaction-drive-online-satisfaction.md) — related
 - [A minority of students preferred the offline task over the online task because of poor internet access](quarter-preferred-offline-due-poor-internet.md) — related
 - [Students reported mostly positive experiences with video-based assignments, but technical issues posed a barrier to embracing this approach](vba-positive-experience-technical-barriers.md) — related
+- [Digital training was hampered by technical challenges including poor connectivity, app loading failures, and navigation difficulty](technical-challenges-digital-training-pilot.md) — related

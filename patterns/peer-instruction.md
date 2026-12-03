@@ -20,7 +20,7 @@ grain_size: lesson
 # Peer Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 41 claims (24 for, 17 mixed) · 42 studies (19 causal, 6 theoretical, 5 quant-synthesis, 5 review, 5 associational, 2 qualitative), `q1`–`q4` · 10 of 42 report an effect size · 35 claims rest on one study
+> **Evidence** · 43 claims (26 for, 17 mixed) · 43 studies (20 causal, 6 theoretical, 5 quant-synthesis, 5 review, 5 associational, 2 qualitative), `q1`–`q4` · 11 of 43 report an effect size · 37 claims rest on one study
 
 ## Description and scope
 
@@ -114,6 +114,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Peer discussion substantially increases the number of students answering a ConcepTest correctly when the initial percentage correct is between 35% and 70%, and students rarely change from correct to incorrect (6%)](../claims/pi-discussion-increases-conceptest-correct-answers.md) [+W] — attached 2026-11-23 from Catherine H. Crouch et al. (2001), which proposed "Select ConcepTests of intermediate difficulty so that 35%–70% of students answer correctly before discussion"; tests this page's relationship.
 - [Peer instruction outperforms self-explanation in improving comprehension of physiological concepts in first-year medical students](../claims/pi-outperforms-se-physiology-comprehension.md) [+W] — attached 2026-12-02 from Marjolein Versteeg et al. (2019), which proposed "Use peer instruction rather than individual self-explanation when the goal is conceptual comprehension of physiology"; tests this page's relationship.
 - [Students with initially incorrect answers can turn correct after peer discussion even with an incorrect peer](../claims/incorrect-peer-discussion-still-improves.md) [+W] — attached 2026-12-02 from Marjolein Versteeg et al. (2019), which proposed "Use peer instruction rather than individual self-explanation when the goal is conceptual comprehension of physiology".
+- [A cooperative feedback treatment combining peer discussions with teacher feedback during Socrative polling significantly improves secondary students' metacognitive skills](../claims/cooperative-polling-feedback-improves-metacognition.md) [+W] — attached 2026-12-02 from François Molin et al. (2020), which proposed "Combine peer discussions with teacher feedback when using polling technology for formative assessment".
+- [The cooperative polling feedback treatment significantly improves secondary students' motivation to learn physics](../claims/cooperative-polling-feedback-improves-motivation.md) [+W] — attached 2026-12-02 from François Molin et al. (2020), which proposed "Combine peer discussions with teacher feedback when using polling technology for formative assessment".
 
 ## Illustrative design instance and observation record
 

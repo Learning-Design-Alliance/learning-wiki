@@ -57,3 +57,5 @@ A review synthesising eleven studies of reading fluency practices for emergent b
 - [Interventions combining repeated reading, modeled/assisted reading, and explicit feedback outperformed control groups in English reading fluency for emergent bilinguals](repeated-reading-modeling-feedback-outperform-control-eb-fluency.md) — related
 - [Effects of performance feedback during oral reading are mixed across studies, precluding clear conclusions](performance-feedback-oral-reading-mixed-effects.md) — related
 - Third-grade EFL students taught pronunciation with ASR software significantly outperformed peers taught with regular instruction — related
+- [Interventions produced large, significant effects on prosody in the three studies that measured it](fluency-interventions-prosody-large-effects.md) — related
+- [Repeated reading interventions with multiple features improve oral reading fluency of elementary students with reading difficulties, with widely varying effect sizes](repeated-reading-improves-orf-reading-difficulties.md) — related

@@ -50,3 +50,4 @@ Paired-samples t-tests on the externalized problems subscale of the PKBS problem
 - [FSS-PSV implementation did not produce a group difference in social skills: both experimental and control groups increased significantly](fss-psv-no-social-skill-group-effect.md) — related
 - [Teachers and parents reported positive social validity of FSS-PSV, with most happy with the program and willing to recommend it](fss-psv-positive-social-validity.md) — related
 - [Swimming training reduces parent-rated externalizing behavior problems in children with ADHD](swimming-reduces-externalizing-behavior-adhd.md) — related
+- [The intervention group showed significantly greater improvement than the control group on externalizing problems at posttest](play-program-greater-externalizing-improvement.md) — related

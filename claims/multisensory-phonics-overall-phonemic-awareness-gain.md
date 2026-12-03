@@ -58,3 +58,4 @@ One-group pre-post quasi-experiment with 40 fourth-year kindergarten pre-service
 - [Educational games instruction produced significantly higher literacy skill assessment scores than TIP instruction among Saudi kindergarten children after eight weeks](educational-games-outperform-tip-kindergarten-literacy-saudi.md) — related
 - [Phonics instruction significantly improved EFL reading comprehension in three of four reviewed comparisons, with printed effect sizes of 2.35, 1.05, and 0.50](comprehension-phonics-favoring-efl-mixed.md) — related
 - [Onset-rime-level phonological training did not improve lexical tone awareness or orthographic knowledge](no-training-gains-tone-awareness-orthographic-knowledge.md) — related
+- [Several commonplace practices—decodable text use, multisensory approaches, and sustained silent reading—lack generalizable empirical support](common-practices-lack-generalizable-support.md) — related

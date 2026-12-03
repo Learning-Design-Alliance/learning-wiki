@@ -51,6 +51,7 @@ The article's forward-looking recommendation is that "it is important to develop
 - [Future red flag trainings should keep asynchronous flexible learning, vary formats, and add complex vignettes with detailed background information](red-flag-training-enhancement-strategy.md)
 - [Sustain technology integration through ongoing professional development, technical support, and sharing of best practices](sustained-institutional-support-digital-pedagogy.md)
 - [Implement continuous virtual professional development programs for faculty](continuous-virtual-faculty-professional-development.md)
+- [Design mobile CME content around participant feedback and consider combining online learning with direct training](mobile-cme-feedback-responsive-design-strategy.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Post-test comparison in the quasi-experimental pre-test-post-test study of 30 pr
 - [In the SRL-AIDE group, MCS explicitness showed a larger pre-post gain (d = 2.08) than KC explicitness (d = 1.03), and SRL-AIDE's KC gain exceeded the comparison group's (d = 1.03 vs d = 0.31)](mcs-explicitness-effect-size-d208.md) — related
 - [Explicit instruction in reading strategies was essential to bring about increased use of reading strategies by experimental-group learners](explicit-instruction-increases-reading-strategy-use.md) — related
 - [Professional development workshops and instructional support interventions positively impact teachers' performance in standard assessments](pdp-workshops-isi-positive-impact-standard-assessments.md) — related
+- [A one-year professional development programme for differentiated instruction was not effective in changing primary teachers' self-reported DI philosophies and practices](pdp-not-effective-changing-di-competences.md) — related

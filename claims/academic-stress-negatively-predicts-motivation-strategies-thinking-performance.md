@@ -53,3 +53,4 @@ Same SEM of 2456 university students with adequate fit (IFI = 0.97, SRMR = 0.042
 - [Pre-actional metacognitive, motivational, and positive-emotional components are positively associated with regulatory behavior in the actional phase, while anger and anxiety are negatively associated](pre-actional-components-predict-actional-regulation.md) — related
 - [Self-efficacy positively and test anxiety negatively predicted classroom grades, while test anxiety positively predicted cognitive strategy use but negatively predicted regulatory strategy use](self-efficacy-and-test-anxiety-predict-performance.md) — related
 - [Flipped learning has a positive effect on academic achievement, motivation, metacognitive awareness and related outcomes](flipped-learning-positive-outcomes.md) — related
+- [Learning attitude, metacognition, and critical thinking were strongly positively correlated among nursing students](attitude-metacognition-critical-thinking-correlated.md) — related

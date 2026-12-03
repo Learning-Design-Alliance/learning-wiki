@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 379 claims (262 show a difference, 72 mixed, 45 no difference) · 250 studies (100 associational, 65 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 60 of 250 report an effect size · 370 claims rest on one study
+> **Evidence** · 387 claims (269 show a difference, 73 mixed, 45 no difference) · 255 studies (102 associational, 68 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 63 of 255 report an effect size · 375 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -437,6 +437,14 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Emotion regulation interventions increase lower-income students' reappraisal of test anxiety as enhancing rather than debilitating](../claims/emotion-regulation-increases-lower-income-anxiety-reappraisal.md) [~M] — measured as an outcome of the instruction studied
 - [Thought-related test anxiety decreased for all three groups at the 2-day online follow-up, indicating a systematic effect of time regardless of condition](../claims/universal-follow-up-anxiety-drop-all-groups.md) [+W] — measured as an outcome of the instruction studied
 - [Higher personal self-regulation levels are associated with more positive and fewer negative class, study and test achievement emotions](../claims/self-regulation-level-achievement-emotions.md) [+M] — learners who differ on it differ in outcomes
+- [An anxiety coping program before an OSCE substantially reduced pre- to post-exam anxiety scores among first-year nursing students](../claims/anxiety-coping-program-reduced-osce-anxiety.md) [+W] — measured as an outcome of the instruction studied
+- [Cooperative learning in physical education increased students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60), but not emotional recognition](../claims/cooperative-learning-increases-emotional-control-empathy.md) [+M] — measured as an outcome of the instruction studied
+- [EF training improves preschool children's emotional regulation](../claims/ef-training-improves-emotional-regulation.md) [+W] — measured as an outcome of the instruction studied
+- [Regulatory teaching level significantly affects coping strategies, with higher regulatory teaching associated with more problem-focused coping](../claims/rt-level-affects-coping-strategies.md) [+M] — measured as an outcome of the instruction studied
+- [Self-regulation and regulatory teaching show two independent main effects on coping strategies, with no significant SR × RT interaction](../claims/no-sr-rt-interaction-coping.md) [+W] — learners who differ on it differ in outcomes
+- [Students' self-regulation level significantly affects coping strategy use, with higher self-regulation associated with more problem-focused and less emotion-focused coping](../claims/sr-level-affects-coping-strategies.md) [+M] — learners who differ on it differ in outcomes
+- [The five-level combination effect holds for problem-focused coping but not for the emotion-focused coping dimension](../claims/combination-null-emotion-focused.md) [~W] — an instructional effect differs with it
+- [The five-level combination of self-regulation and regulatory teaching significantly predicts coping strategies, with higher combinations favoring problem-focused coping](../claims/five-level-combination-predicts-coping.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 

@@ -108,3 +108,4 @@ The two meta-analyses support the first half of this claim, that explicit attent
 - [Instruction on contrastive stress significantly improves rated comprehensibility of intermediate ESL learners' spontaneous picture-comparison speech](contrastive-stress-instruction-improves-comprehensibility.md) — a narrower finding that bears on this claim
 - All three groups improved over ten weeks, with intonation gains preceding gains in timing and segmental pronunciation — related
 - [Students reverted to previous pronunciation habits in routine classroom instruction despite test performance gains](aam-gains-not-maintained-routine-classroom.md) — a narrower finding that bears on this claim
+- [Interventions produced large, significant effects on prosody in the three studies that measured it](fluency-interventions-prosody-large-effects.md) — related

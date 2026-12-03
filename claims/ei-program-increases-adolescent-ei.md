@@ -73,3 +73,4 @@ Pretest–posttest ANCOVAs with pretest scores as covariates compared the experi
 - [Nursing students showed adequate baseline emotional intelligence with no differences between groups](baseline-emotional-intelligence-adequate-no-group-differences.md) — related
 - [The program significantly increased assertive social-conflict resolution strategies in adolescents](ei-program-increases-assertive-strategies.md) — a narrower finding that bears on this claim
 - [MIT-based instruction produced a statistically significant post-test emotional-yield advantage over traditional instruction](mit-emotional-posttest-advantage.md) — related
+- [Aislados produced a small significant improvement in adolescent mental health (d = 0.29)](aislados-increased-mental-health.md) — related

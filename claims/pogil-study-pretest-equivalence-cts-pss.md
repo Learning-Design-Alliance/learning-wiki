@@ -68,3 +68,5 @@ Mann-Whitney U-test on pretest problem solving scores found no significant diffe
 - [POGIL instruction produces significantly higher posttest critical thinking skills than traditional lecture among preservice elementary teachers](pogil-raises-posttest-critical-thinking-preservice-elementary-teachers.md) — related
 - [POGIL instruction produces significantly higher posttest problem solving skills than traditional lecture among preservice elementary teachers](pogil-raises-posttest-problem-solving-preservice-elementary-teachers.md) — related
 - [Active-learning sequence did not significantly improve critical thinking scores over control](active-learning-no-significant-critical-thinking-gain.md) — related
+- [Pretest communication skills showed no significant overall group difference, though written communication differed](cs-pretest-null-written-exception.md) — related
+- [Posttest problem solving skills were significantly higher for the LWB-ELSII experimental group than the traditional-lecture control group](lwb-elsii-posttest-problem-solving-advantage.md) — related

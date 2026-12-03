@@ -53,3 +53,4 @@ One-way MANCOVA comparing TROR, TR, and comparison groups on posttest rate and c
 - [The TROR group showed significant comprehension gains on the average and last-minus-first scoring methods, but not on the extreme methods](tror-comprehension-gains-mixed-by-method.md) — related
 - [The TROR group (timed reading plus repeated oral reading with chunking and prosody) made statistically significant reading rate gains of about 13 to 27 swpm across four scoring methods](tror-group-significant-rate-gains-four-scoring-methods.md) — related
 - [Reading fluency gains from the paired reading program did not last at five-month follow-up](paired-reading-fluency-gains-not-maintained-follow-up.md) — related
+- [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related

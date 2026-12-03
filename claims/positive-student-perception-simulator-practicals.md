@@ -49,3 +49,4 @@ Anonymous online questionnaire administered at the end of the practical session 
 - [Most students (90.3%) reported real prescriptions enhanced understanding of cardiovascular pharmacotherapy](real-prescriptions-learning-rating-pilot.md) — related
 - [Sixth-year simulation students rated the training as more helpful and were more likely to recommend it to peers than fifth-year lecture students](simulation-higher-satisfaction-and-recommendation.md) — related
 - [Students perceive that contextualizing physiology in clinical cases improves conceptual clarity, retention and understanding of abstract mechanisms](cbl-perceived-conceptual-clarity-retention.md) — related
+- [Students perceived the character-education simulation positively (mean 3.22)](students-perceive-character-simulation-positively.md) — related

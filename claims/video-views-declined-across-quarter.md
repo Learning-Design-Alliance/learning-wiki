@@ -74,3 +74,4 @@ YouTube analytics across two course offerings (534 students). The article report
 - [Assignment completion declined over the semester, but post-test completers largely completed all assignments, so low participation does not explain the null result](assignment-completion-declined-but-completers-did-all.md) — related
 - [Students taught with AI-generated instructional videos perform comparably to students taught with human instructional videos on course quizzes](aiiv-comparable-quiz-performance-hiv.md) — related
 - [Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week](mbfl-participation-videos-vs-exercises.md) — related
+- [Log records showed intensive interface use: 28 video assignments totalling 315.07 min, with PSTs averaging 1192 min watching time and spending more than four times the original video length per assignment](interface-log-records-intensive-video-engagement.md) — related

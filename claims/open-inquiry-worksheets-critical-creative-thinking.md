@@ -57,3 +57,4 @@ Quasi-experiment comparing open inquiry and conventional classes; post-test Mann
 - [MSSITP produced significantly greater gains in elementary teachers' inquiry skills than conventional SITP](mssitp-outperformed-conventional-sitp-inquiry-skills.md) — related
 - [Posttest mean scores ranged from 34.7 to 56.9 for the control group and 58.3 to 98.6 for the experimental group](mssitp-posttest-score-ranges.md) — related
 - [The three levels of inquiry sequence is more effective than conventional teaching for scientific reasoning overall](three-levels-inquiry-more-effective-than-conventional.md) — a broader claim this one bears on
+- [Guided inquiry learning yields higher critical thinking skill posttest averages than conventional learning in basic support, inference, advanced clarification, and strategies-and-tactics](guided-inquiry-higher-critical-thinking-smk.md) — related

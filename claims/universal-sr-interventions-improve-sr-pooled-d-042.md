@@ -57,3 +57,4 @@ Meta-analysis of 19 studies reporting SR outcomes based on task performance scor
 - [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](mindfulness-preschool-sr-ef-efficacy.md) — related
 - [Most preschool SR/EF interventions report at least one significant outcome, but only about half of evaluated effects are significant](preschool-sr-ef-intervention-efficacy-overview.md) — related
 - [The EF training improved preschoolers' spontaneous writing performance](ef-training-improves-writing-task.md) — a narrower finding that bears on this claim
+- [EF training improves preschool children's emotional regulation](ef-training-improves-emotional-regulation.md) — related

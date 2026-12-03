@@ -55,3 +55,4 @@ ANCOVA of the quasi-experiment (Table 1) reports the field-dependent/independent
 - [Meta-cognitive training has a significant effect on primary school pupils' performance of learned numeracy concepts in computer-mediated classrooms](metacognitive-training-significant-numeracy-effect.md) — related
 - [Without scaffolding, field-independent students outperform field-dependent students in learning achievement](control-group-field-independent-outperform-field-dependent.md) — related
 - [Assignment to study branches was independent of students' learning styles](branch-assignment-independent-of-learning-style.md) — related
+- [Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies](field-independent-higher-problem-solving-than-field-dependent.md) — related

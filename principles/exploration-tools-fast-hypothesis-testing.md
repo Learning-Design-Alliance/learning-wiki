@@ -189,6 +189,7 @@ Speed of the test cycle, number of cycles, guidance, immediate understanding, de
 - [Just-in-time evaluation: let students examine the process and parameters during the experiment and compare outcomes to theoretical predictions immediately](../strategies/just-in-time-mr-data-evaluation.md)
 - [Open-ended group exploration: let students build the largest and most exotic nuclei and submit their discoveries](../strategies/open-group-exotic-nuclei-building-strategy.md)
 - [Use accurate simulations as tools for students to actively explore variable–outcome relationships with repeated testing and immediate feedback, rather than single prescribed runs](../strategies/simulation-active-exploration-immediate-feedback-strategy.md)
+- [Allow exploration time with simulations before data collection](../strategies/exploration-time-before-data-collection-simulations.md)
 
 ## Key Sources
 - Collins, Allan. (1988). Cognitive Apprenticeship and Instructional Technology. Technical Report. BBN Report No. 6899, BBN Labs, Inc. https://eric.ed.gov/?id=ED331465

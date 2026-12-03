@@ -48,3 +48,4 @@ Partial effects of the regulatory teaching variable in the class-emotions MANOVA
 ## Related Claims
 - [Higher personal self-regulation levels are associated with more positive and fewer negative class, study and test achievement emotions](self-regulation-level-achievement-emotions.md) — related
 - [Higher efficacy beliefs predict fewer negative emotions before a reading task and especially during a challenging reading task, with no such association for the non-challenging task](efficacy-beliefs-negative-emotions-challenging-task.md) — related
+- [Regulatory teaching level significantly affects coping strategies, with higher regulatory teaching associated with more problem-focused coping](rt-level-affects-coping-strategies.md) — related

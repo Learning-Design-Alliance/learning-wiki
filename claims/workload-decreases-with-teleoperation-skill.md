@@ -85,3 +85,4 @@ Within-subject Pearson correlations between NASA-TLX and performance score acros
 - [Participants report improved self-confidence after repeated simulation training, consistent with their NASA-TLX workload ratings](self-confidence-improves-with-repeated-training.md) — related
 - [Perceived cognitive workload decreases over the training in both feedback groups without between-group differences](workload-decreases-over-training-both-groups.md) — a narrower finding that bears on this claim
 - [VR-trained students reported mixed workload profiles: less temporal demand but more mental demand, physical demand, and effort than controls, none statistically significant](vr-mixed-nasa-tlx-workload-profile.md) — related
+- [The confinement performance improvement occurred both in subjects with additional autonomous tasks and in subjects with unchanged workload](improvement-independent-of-added-tasks.md) — related

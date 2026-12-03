@@ -54,6 +54,7 @@ The review recommends differentiating exam delivery by question style in the LLM
 - [Provisional assessment-defence strategies: question styles AI struggles with, pre-approval open-book exams, and routine AI-capability monitoring](provisional-ai-assessment-defence-strategies.md)
 - [Retire unsupervised closed-response online assessment and shift credit toward process evidence, supervised settings, and AI-transparent work](retire-unsupervised-online-assessment-shift-process-evidence.md)
 - [Use multiple or hybrid question formats, matching format to assessment purpose](multi-format-assessment-recommendations.md)
+- [Combine remote-access online open-book examinations with proctored closed-book examinations to balance authenticity and validity in high-stakes assessment programmes](combine-remote-obe-proctored-cbe.md)
 
 ## Examples
 -

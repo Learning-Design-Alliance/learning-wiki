@@ -59,9 +59,11 @@ Emotions direct attention and consume working-memory resources; unacknowledged a
 5. **Bridge to regulation, not just identification** — pair naming with a brief reset (breathing, goal-setting, choice of entry task) so surfacing emotion leads somewhere ([Choice Boards](../elements/choice-boards.md) can give students autonomy over their re-entry into work, supporting the need for control [Autonomy supports intrinsic motivation.](../claims/autonomy-supports-intrinsic-motivation.md) [+S]).
 
 ## Related Strategies
+
 - [Check-Ins](../principles/check-ins.md) — the broader family of routines this strategy instantiates at the start of learning
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the cognitive counterpart: surfacing what students know before instruction, just as this surfaces what they feel
 - [Achievable Micro-Goals](achievable_micro-goals.md) — a common follow-on that converts surfaced affect into an actionable first step
+- [Regular mood plotting with the mood meter to build self-regulation and relationship management](mood-meter-plotting-strategy.md)
 
 ## Examples
 - **RULER / Mood Meter (Yale Center for Emotional Intelligence)** — students plot their state on a two-axis energy/pleasantness grid at the start of class; the shared vocabulary enables later self-regulation conversations. https://ei.yale.edu

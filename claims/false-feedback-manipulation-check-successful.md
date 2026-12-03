@@ -54,3 +54,4 @@ Age (young, old) × Feedback (high, low) ANOVA on final self-evaluation of perfo
 - [Problem solving accuracy showed age-related declines but no significant main effect of feedback; a marginal Age × Feedback interaction reflected age differences only within the high-PFB group](problem-solving-accuracy-age-declines-no-feedback-effect.md) — related
 - [Learners rarely detect manipulation of offloaded information and may replace internal memory with altered external content](offloaded-memory-manipulation.md) — related
 - [Overall intervention effects on self-regulation were limited: hypotheses were only partially confirmed and effect sizes ranged from very small to moderate](srl-intervention-partial-confirmation-small-effects.md) — related
+- [False positive normative feedback after a mental arithmetic task increases specific self-efficacy for mental arithmetic](positive-feedback-increases-specific-self-efficacy.md) — related

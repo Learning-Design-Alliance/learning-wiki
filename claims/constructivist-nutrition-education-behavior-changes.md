@@ -59,3 +59,5 @@ Self-reported dietary behaviors by food group from the quasi-experimental study,
 - [Residents reported no perceived dietary change after the course, yet reported fruit and vegetable intake increased post-course](diet-change-contradiction-fruit-veg-increase.md) — related
 - [The brief food-model intervention does not change adolescents' self-efficacy to limit sugar or their reported frequency of limiting sugary foods and reading labels](food-models-no-effect-self-efficacy-behavior-frequency.md) — related
 - [Low-GI education used as a supplement to standard care does not diverge from current dietary recommendations](low-gi-education-supplement-not-diverging-guidelines.md) — related
+- [Foodbot Factory produced significant gains in the Vegetables and Fruits, Protein Foods, and Whole Grain Foods sub-scores, but not in the Drinks sub-score](foodbot-factory-subscore-gains-drinks-null.md) — related
+- [No between-group behavioral changes occurred, while physical activity decreased and dietary behavior improved over time in both groups](kop-no-behavioral-group-changes.md) — related

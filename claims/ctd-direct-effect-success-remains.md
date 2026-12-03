@@ -51,3 +51,4 @@ Direct-effect model comparison following Baron and Kenny's sequential steps in t
 - [Problem-solving and decision-making skills partially mediate the link between critical thinking dispositions and perceptions of success](parallel-mediation-ctd-success.md) — possibly the same claim (merge candidate)
 - [Critical thinking dispositions, problem-solving and decision-making skills each positively predict perceptions of success](higher-order-skills-predict-success-perception.md) — related
 - [Critical thinking dispositions positively predict decision-making skills in primary school students](ctd-predicts-decision-making-primary.md) — related
+- [Motivation partially mediates the effect of the cooperative treatment on metacognitive skills](motivation-partially-mediatates-cooperative-metacognition.md) — related

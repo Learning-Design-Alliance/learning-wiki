@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 185 claims (128 show a difference, 32 mixed, 25 no difference) · 155 studies (50 causal, 26 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 20 of 155 report an effect size · 182 claims rest on one study
+> **Evidence** · 187 claims (130 show a difference, 32 mixed, 25 no difference) · 157 studies (52 causal, 26 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 20 of 157 report an effect size · 184 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -248,6 +248,8 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [Observation records indicated that PBL increased students' intragroup and intergroup communication, self-confidence, and presentation and reporting skills](../claims/pbl-observation-communication-confidence.md) [+W] — measured as an outcome of the instruction studied
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](../claims/reduced-anxiety-voice-chat-rooms.md) [+W] — measured as an outcome of the instruction studied
 - [On the paper-based oral comprehension exam, FCM instruction was most successful, and unplugged instruction was more effective than control instruction](../claims/fcm-paper-based-exam-outperformed.md) [+M] — measured as an outcome of the instruction studied
+- [Posttest communication skills were significantly higher for the LWB-ELSII experimental group than the control group in all subskills](../claims/lwb-elsii-posttest-communication-advantage.md) [+M] — measured as an outcome of the instruction studied
+- [The CORE learning model improves students' mathematical communication skills more than expository learning in grade X trigonometry](../claims/core-model-improves-mathematical-communication.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

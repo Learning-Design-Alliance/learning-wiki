@@ -67,3 +67,4 @@ Endline survey of self-education resource use across the three trial groups: "si
 - [The mCME intervention had no impact on job satisfaction or self-efficacy among Vietnamese CBPAs](mcme-no-job-satisfaction-self-efficacy-gain.md) — related
 - [A six-month SMS-based mCME intervention, in both passive and interactive models, did not improve medical knowledge examination scores compared with control among Vietnamese CBPAs](mcme-sms-cme-no-endline-knowledge-gain.md) — related
 - [Intervention participants reported high satisfaction with the mCME intervention and judged the SMS content highly relevant to their clinical work](mcme-sms-intervention-high-acceptability.md) — related
+- [Intervention participants were significantly more likely than controls to ever access the HMU online courses (relative risk 2.3, 95% CI 1.4-3.8)](mcme-intervention-hmu-course-access-rr-2-3.md) — related
