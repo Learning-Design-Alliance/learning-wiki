@@ -61,3 +61,5 @@ Simple-effects analyses within each group across pre-training, post-training, an
 - [Both reflection methods showed good memory retention over two months in large lecture cohorts](both-reflection-methods-good-retention-two-months.md) — related
 - [ICU nurses' MDRO infection control knowledge scores rose from baseline to 2 weeks and remained elevated at 3 months in a one-group pre-post study of repeated education](repeated-education-increased-mdro-knowledge-icu-nurses.md) — related
 - [Knowledge gains from the online oncogenetics module persisted and further increased at 6-month retention testing](online-genetics-cpd-sustained-knowledge-retention.md) — related
+- [Arithmetic fact scores rose from pre-training to follow-up, whereas written calculation scores did not show a significant pre-training-to-follow-up difference, in one uncontrolled pre-post study](arithmetic-facts-maintained-written-calculation-not-at-follow-up.md) — related
+- [Memory of digits improved over time for both trained groups with no group difference or interaction](mt-memory-of-digits-time-effect.md) — related

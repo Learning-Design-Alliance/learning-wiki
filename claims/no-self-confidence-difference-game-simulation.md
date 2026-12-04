@@ -53,3 +53,4 @@ Mann-Whitney U tests on the confidence subscale and total scale in the randomize
 - [INACSL-standard-based simulation training raises midwifery students' satisfaction compared with standard simulation training](inacsl-simulation-raises-midwifery-satisfaction.md) — related
 - [Simulation-assisted application increases nursing students' satisfaction and self-confidence in learning compared with clinical practice alone](simulation-raises-nursing-satisfaction-self-confidence.md) — reports the opposite
 - [Course satisfaction does not differ significantly between the CBL+MOC and traditional CBL teaching models](cbl-moc-satisfaction-unaffected.md) — related
+- [More students in the CBL combined with STEM education concept group were willing to engage in nursing work after graduation compared with the control group](cbl-stem-increased-nursing-career-choice.md) — related

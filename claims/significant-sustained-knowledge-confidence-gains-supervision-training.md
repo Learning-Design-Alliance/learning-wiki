@@ -55,3 +55,4 @@ The same 3 (time) × 4 (mode) ANOVA of self-rated measures on 10-point scales fo
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Participants across all four training modes reported changes to supervision practice at the 3-month follow-up](supervision-training-practice-changes-three-months.md) — related
 - [The time × mode interaction did not significantly improve model fit for confidence or knowledge, indicating parallel trajectories across delivery modes](time-mode-interaction-null-supervision-training.md) — related
+- [Theoretical knowledge and practical skills scores improved significantly across pre-test, post-test and 2 months post-training (main effect of time) in both arms](pocus-scores-improved-main-effect-time.md) — related

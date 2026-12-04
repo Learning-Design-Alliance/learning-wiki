@@ -51,3 +51,4 @@ The article's literature review reports that while games show positive affective
 - [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — related
 - [Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies](prior-math-ability-mixed-moderator.md) — related
 - [Gamification reliably improves behavioral engagement, while effects on deeper cognitive involvement are more variable](gamification-reliably-improves-behavioral-engagement.md) — related
+- [DGBL research in mathematics education shows mixed findings, with some studies reporting positive effects and others no advantage over standard teaching](dgbl-mixed-findings-math.md) — a narrower finding that bears on this claim

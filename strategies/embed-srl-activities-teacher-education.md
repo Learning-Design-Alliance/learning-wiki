@@ -49,6 +49,7 @@ The article recommends that "Post-secondary instructors who have a role in educa
 - [Embed adaptive SRL scaffolding and short learning-skills training into online courses, with targeted social-engagement support for students with limited socialization skills](adaptive-srl-scaffolding-online-courses.md)
 - [Foster autonomy and curiosity-driven learning by embedding metacognitive processes and self-regulation elements into education](embed-metacognitive-srl-support-post-pandemic.md)
 - [Design teacher PD on SRL to combine situated learning with cognitive instruction, and use short workshops as an economical entry point](combine-situated-and-cognitive-approaches-teacher-pd.md)
+- [Teacher education institutions should provide structured or conjunct SRL strategy courses](structured-srl-course-in-teacher-education.md)
 
 ## Examples
 -

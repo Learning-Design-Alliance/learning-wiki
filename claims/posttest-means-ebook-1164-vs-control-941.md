@@ -66,3 +66,4 @@ Descriptive statistics from Table 2 of the quasi-experiment (experimental n = 30
 - [Control group showed no significant improvement in CT skills after a writing course without CT instruction](control-group-no-ct-gain.md) — related
 - [Experimental group's CT scores rose significantly from pretest to posttest after CT-infused writing instruction](eg-prepost-significant-gain.md) — related
 - [Post-test critical-thinking means differed (82.61 vs 74.66) after near-identical pretest means (50.18 vs 49.57)](stim-hots-posttest-means-8261-vs-7466.md) — related
+- [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related

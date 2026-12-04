@@ -54,3 +54,4 @@ Semi-randomized controlled trial with cross-over design: 54 QT students vs 39 wa
 - [The karate intervention produced no significant benefits on total psychosocial difficulties or most SDQ subscales](karate-intervention-no-psychosocial-benefits.md) — related
 - [A 1-year school-based karate intervention reduced conduct problems in children aged 7–8 years compared with traditional PE lessons](karate-intervention-reduces-conduct-problems.md) — related
 - [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](mindfulness-sel-reduces-preschool-mental-health-difficulties.md) — related
+- [B2S was associated with significant improvements in emotional, behavioral symptoms and in youth and parent self-efficacy, with mixed results across SDQ subscales](b2s-symptom-and-self-efficacy-improvements.md) — related

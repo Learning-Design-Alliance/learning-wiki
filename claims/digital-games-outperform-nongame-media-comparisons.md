@@ -90,3 +90,4 @@ Random-effects meta-regression with robust variance estimation of 209 pairwise m
 - [Single noncollaborative, noncompetitive play shows the largest learning effects, significantly larger than single competitive play](single-noncompetitive-play-largest-media-effects.md) — a narrower finding that bears on this claim
 - [Media comparison results favor games in some studies but favor slideshows for games with intrusive narrative themes](media-comparison-game-versus-conventional-media-mixed.md) — a narrower finding that bears on this claim
 - [Digital game-based ICT was associated with significantly smaller effects on writing quality, but the finding rests on a single study](digital-games-smaller-writing-effects-single-study.md) — related
+- [A meta-analysis of 17 studies finds digital games have a small overall weighted effect (d = 0.37) on mathematics learning, with effect sizes varying widely across studies](dgbl-mathematics-meta-analysis-d-037.md) — related

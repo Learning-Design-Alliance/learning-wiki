@@ -48,3 +48,4 @@ Repeated measures ANOVA of burnout dimensions in Table 2: depersonalization 3.9 
 - [Primary school teachers’ emotional exhaustion scores fell from pretest to post-test after happiness training and remained lower at follow-up, in one uncontrolled pre-post study](happiness-training-reduces-emotional-exhaustion.md) — related
 - [Teacher burnout dimensions show the strongest correlations with CMSE among teacher-level psychometric constructs](cmse-teacher-burnout-strongest-teacher-level-correlate.md) — related
 - [Happiness training significantly improves primary school teachers’ teaching effectiveness across lesson planning, classroom management and student engagement](happiness-training-improves-teaching-effectiveness.md) — related
+- [The training program decreases emotional exhaustion and depersonalization and increases personal accomplishment on the MBI](teacher-training-decreases-burnout-mbi.md) — related

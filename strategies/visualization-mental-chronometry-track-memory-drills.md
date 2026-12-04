@@ -45,6 +45,7 @@ Two visualization techniques help drivers probe the accuracy and detail of spati
 
 - [Use mental practice as an addition to physical practice for procedural skill learning in medical education](mental-practice-for-procedural-learning-strategy.md)
 - [Peripheral vision and covert attention drills developing a 'widescreen' state of vision](widescreen-peripheral-attention-drill.md)
+- [Three-step motor imagery training sessions (external then internal imagery with video priming) after regular workouts](three-step-motor-imagery-session-protocol.md)
 
 ## Examples
 -

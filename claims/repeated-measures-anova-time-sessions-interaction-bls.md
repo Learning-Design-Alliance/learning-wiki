@@ -48,3 +48,4 @@ Repeated-measures ANOVA in the quasi-experimental study of 106 nursing students 
 - [Group×time interactions were significant for all four outcomes in two-way repeated measures ANOVA](snpcohs-group-time-interaction-significant.md) — related
 - [Repeated measures ANOVA confirms significant within-group improvement over time in both intervention groups but not control](repeated-anova-within-group-improvement.md) — related
 - [Significant Time × Group interaction shows experimental group maintained scores while control group declined at final examination](mooc-hfs-time-group-interaction-retention.md) — related
+- [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — related

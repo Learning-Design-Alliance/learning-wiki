@@ -56,3 +56,4 @@ Anonymous 20-item validated questionnaire (100 points) completed by all 58 stude
 - [Experimental-group students report high satisfaction with VSO but note limited emotional interaction and virtual-to-real transfer issues](vso-student-survey-feedback.md) — related
 - [The two teaching modes showed no significant difference in shaping physicians' sense of professionalism after the cardiac surgery internship](pbl-online-no-professionalism-difference.md) — related
 - [All students with access to the PBL modules considered them useful for learning medical statistics, and total satisfaction with the course was significantly higher in the hPBL group](pbl-modules-satisfaction-usefulness-medical-statistics.md) — related
+- [MF + CBL students were more satisfied than LBL students with lecture content, teaching method and student self-efficacy](mf-cbl-satisfaction-three-dimensions.md) — related

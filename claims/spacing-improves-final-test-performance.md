@@ -54,3 +54,4 @@ The review reports, as an established finding of research on human learning, tha
 - [Distributed (spaced) learning is reported to work best compared with massed study in one long session](distributed-practice-beats-cramming-principle.md) — possibly the same claim (merge candidate)
 - [Distributed (spaced) practice retains surgical skills better than massed practice, though no optimal gap has been identified](distributed-practice-retains-surgical-skills-better-than-massed.md) — a narrower finding that bears on this claim
 - [Spaced (distributed) practice sessions produced better retention of technical skills than massed practice for novice learners](spaced-practice-better-retention-than-massed.md) — a narrower finding that bears on this claim
+- [Spacing learning sessions more than a week apart significantly reduced normalized learning gains](spacing-over-week-reduces-normalized-learning-gains.md) — a narrower finding that bears on this claim

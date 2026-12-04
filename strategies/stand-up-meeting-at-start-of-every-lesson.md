@@ -48,6 +48,7 @@ In the implemented Scrum module, "At the start of every lesson each group gather
 ## Related Strategies
 
 - [Scrum methodology as an educational scaffold: a project-management framework with ceremonies, roles and artefacts that structures planning, monitoring and reflection in complex context-based learning environments](../designs/scrum-methodology-educational-scaffold-framework.md): the Scrum framework this ceremony belongs to
+- [Begin every exercise week with a Daily Scrum in which each group's Scrum Master reports what was learned, what the problem was and what will be done, so the teacher can decide between frontal and group-level remediation.](daily-scrum-opening-exercise-weeks.md)
 
 ## Examples
 -

@@ -78,3 +78,4 @@ Longer-term outcomes from the same enrollment-effect models: the article reports
 - [Reinstating high-stakes testing to measure learning loss narrows the curriculum and does not benefit long-term achievement](high-stakes-testing-narrows-curriculum.md) — related
 - [The intervention showed a selective protective effect against deterioration of math grades at 1-year follow-up (d = .36), driven by math rather than GPA overall.](explore-your-brain-protective-math-grade-effect.md) — related
 - [The intervention increased rates of earning college credit graded by professors blind to the intervention, including in majority low-SES classrooms](college-credit-outcome-rules-out-lenient-grading.md) — related
+- [The intervention effect on algebraic reasoning weakened slightly on delayed measurements](balance-model-intervention-effect-weakening.md) — related

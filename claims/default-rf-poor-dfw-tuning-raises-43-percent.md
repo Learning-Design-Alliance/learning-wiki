@@ -72,3 +72,4 @@ Threshold-tuned Sample 1 model balancing DFW accuracy and precision. The article
 - [Classification accuracy of the optimized physics-grade model varies across demographic subgroups](subgroup-variation-physics-grade-classification.md) — related
 - [A random forest model trained on U.S. PISA data identifies top-decile U.S. science achievers with 71.6% accuracy](us-trained-model-71-6-accuracy-top-decile.md) — related
 - [Customized evaluation thresholds improve deployed transfer models: overall-optimal and group-optimal thresholds improve specificity without compromising MCC, and group-optimal thresholds further enhance fairness](customized-evaluation-thresholds-improve-specificity-and-fairness.md) — related
+- [A classification tree combining process-data indicators detects cheaters with 0.95 accuracy but low sensitivity (0.42) and high specificity (0.99)](classification-tree-detects-cheaters-accuracy-095.md) — related

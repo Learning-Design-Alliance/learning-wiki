@@ -80,3 +80,4 @@ Meta-analysis of 30 comparative studies involving 4119 participants reporting ex
 - [Students in an integrated PBL pharmacology/CPT programme had significantly higher prescribing knowledge scores than students in a traditional programme](pbl-programme-higher-prescribing-knowledge.md) — a narrower finding that bears on this claim
 - [PBL effect sizes on examination scores increase with the methodological quality score of the included studies](pbl-effect-larger-higher-quality-studies.md) — related
 - [TBL produces significantly higher academic knowledge or clinical performance scores than LBL in nursing students across all seven trials reporting these outcomes](tbl-higher-academic-knowledge-clinical-performance-nursing.md) — related
+- [Senior medical students taught with the MF + CBL model scored higher on the aggregate final examination than students taught with LBL](mf-cbl-higher-final-exam-score.md) — related

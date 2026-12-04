@@ -73,3 +73,4 @@ satisfaction 40.86±2.71 50.17±7.34 6.51 0.001"
 - [Self-rated learning motivation scores across all four ARCS dimensions rose significantly from pre-test to post-test in one uncontrolled pre-post study of Code.org instruction](codeorg-imms-motivation-gains.md) — related
 - [Learning with AI-generated explanations raises sixth-graders' positive-activating emotions compared with textbook materials](ai-explanations-raise-positive-activating-emotions.md) — related
 - [Students in GBL and gamification conditions reported higher motivation than traditional teaching students across ARCS components](gbl-gamification-higher-motivation-arcs.md) — related
+- [Learning motivation increased significantly more for students taught reading with EBMA than for control students](ebma-increases-learning-motivation.md) — related

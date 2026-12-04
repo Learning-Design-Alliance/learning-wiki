@@ -52,3 +52,4 @@ Independent-samples t-test on BLAT posttest scores in a quasi-experimental prete
 - In one quasi-experiment with two intact senior secondary classes in Ilorin, Nigeria, students taught Civic Education with the 5Es strategy scored higher on civic literacy than a conventionally taught class — related
 - [Both groups improved significantly from pretest to posttest on the BLAT](blat-within-group-gains-both-groups.md) — related
 - [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related
+- [The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course](5e-cycle-spatial-textbook-higher-gain-score.md) — related

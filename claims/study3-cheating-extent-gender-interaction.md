@@ -68,3 +68,4 @@ Post hoc tests following the significant gender by exam type interaction (F(1, 2
 - [With academic integrity reminders present, the exam-format effect on cheating rate disappears (Study 3 null)](reminders-eliminate-exam-format-rate-effect.md) — related
 - [Study 4 replicated lower cheating rates in unproctored exams with reminders present, though with anecdotal Bayes evidence](study4-unproctored-rate-replication-reminders.md) — related
 - [Unproctored exams produce significantly lower cheating rates than teacher-proctored exams in actual course exams without integrity reminders](unproctored-exams-lower-cheating-rate.md) — related
+- [Priming the concept of honesty via a signed honor statement did not significantly reduce cheating among college freshmen in a real examination setting](priming-honesty-no-reduction-exam-cheating.md) — related

@@ -99,6 +99,7 @@ Errors generate learning when they are *explained*, not merely committed: the be
 - [Immediate computer-graded feedback with multiple attempts at full credit to promote growth mindset](immediate-feedback-multiple-attempts-growth-mindset.md)
 - [Normalize mistakes by instructors modeling error, saying I don't know, and inviting questions](normalize-mistakes-model-error.md)
 - [Provide a visual percentage bar of incorrect answers per question so teachers can quickly identify which questions to discuss in class](ejss-incorrect-percentage-feedback-bar-strategy.md)
+- [Use elaborative feedback explaining why answers were wrong rather than reflective hints about right answers](elaborative-feedback-over-reflective-hints.md)
 
 ## Examples
 - **Youcubed (Stanford)** — Jo Boaler's [mathematical mindset lessons](https://www.youcubed.org) include activities built around discussing mistakes and the brain science of error-based learning.

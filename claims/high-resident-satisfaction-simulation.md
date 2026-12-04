@@ -71,3 +71,5 @@ Post-simulation reaction survey (Kirkpatrick level 1) completed anonymously by 2
 - [Students rated the gamified board game very positively, with all survey items averaging above 4.21 out of 5](board-game-survey-items-above-4-21.md) — related
 - [Teams self-rate their collaboration quality highly (8.6 ± 0.9 on a 10-point scale) after simulated laparoscopic tasks](post-test-self-rated-team-collaboration-quality.md) — related
 - [Trainees rated the utility of integrating simulation into routine residency training very highly despite no measured knowledge gain](ventsim-high-rated-utility-of-simulation.md) — related
+- [Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale](np-workshop-evaluations-highly-positive.md) — related
+- [Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale](workshop-high-satisfaction-kirkpatrick-level-1.md) — related

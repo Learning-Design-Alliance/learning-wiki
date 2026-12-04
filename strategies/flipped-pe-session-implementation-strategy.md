@@ -50,7 +50,8 @@ The article's authors recommend, on the basis of their experimental results, tha
 - [Flipped learning is equally effective in primary and secondary physical education, with autonomy the only variable significantly higher in secondary education](../claims/flipped-pe-stage-comparison-autonomy-secondary.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Implement flipped learning via pre-class audiovisual content, in-class practical activities, and post-class digital reinforcement](flipped-learning-three-phase-implementation-strategy.md)
 
 ## Examples
 -

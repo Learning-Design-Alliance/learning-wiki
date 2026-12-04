@@ -51,6 +51,7 @@ The article proposes building explicit group roles into lab curricula, similar t
 - [Add structured role assignments to inquiry-lab group work while preserving student decision-making agency](structured-roles-inquiry-lab-group-work.md)
 - [Explicitly assign and rotate lab group roles, with reflection on role participation](assign-rotate-lab-group-roles.md)
 - [Promote gender equity in physics labs through structured role rotation, intentional group composition, instructor facilitation, and bias awareness training](equitable-physics-lab-engagement-strategies.md)
+- [Plan cooperative tasks and structures in CLIL Physical Education lessons to promote target-language use](cooperative-tasks-clil-pe-language-use.md)
 
 ## Examples
 -

@@ -44,6 +44,7 @@ The article pairs a quantitative hierarchical linear model with a qualitative ex
 ## Related Strategies
 
 - [Use a multi-study mixed method design combining process data (eye tracking), concurrent think-aloud, and retrospective interviews to study SRL adaptation](mixed-method-eye-tracking-think-aloud-retrospective-srl-strategy.md)
+- [Use a sequential exploratory mixed-methods design to identify and then objectively test the effects of a pedagogical approach](sequential-exploratory-mixed-methods-pedagogy-effects.md)
 
 ## Examples
 -

@@ -67,3 +67,4 @@ During the 6 month trial, "A total of 32 educational requests were received via 
 - [Non-usage of the web-based intervention was high, and per-protocol subgroup analyses did not change the intention-to-treat findings](high-non-usage-attrition-web-trial.md) — related
 - [Most participants assigned to the app downloaded it, but fewer engaged, averaging about 11 days and 128 minutes of practice over four weeks](hmp-app-engagement-adherence-pattern.md) — related
 - [General practitioners with access to a Web-based atopic dermatitis course plus email/MMS guidance referred a smaller share of patient treatments to specialists than control physicians in a randomized trial](web-cme-reduced-ad-referrals.md) — related
+- [Only 51% of treated underperforming students completed at least four of the seven self-reflection assignments, with dropout increasing gradually over the intervention period](self-reflection-assignment-dropout-51-percent-compliance.md) — related

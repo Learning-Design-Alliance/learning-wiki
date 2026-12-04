@@ -13,7 +13,7 @@ generated:
 # Syntax
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 86 claims (55 show a difference, 13 mixed, 18 no difference) · 64 studies (38 causal, 9 associational, 7 review, 5 quant-synthesis, 3 design, 2 theoretical), `q1`–`q3` · 5 of 64 report an effect size · 83 claims rest on one study
+> **Evidence** · 87 claims (56 show a difference, 13 mixed, 18 no difference) · 65 studies (39 causal, 9 associational, 7 review, 5 quant-synthesis, 3 design, 2 theoretical), `q1`–`q3` · 6 of 65 report an effect size · 84 claims rest on one study
 
 ## Description
 Syntax is knowledge of how sentences work: how the order of words, the arrangement of clauses and the use of punctuation change what a sentence means. Readers draw on it to work out who did what to whom in a long sentence, and writers draw on it to turn an idea into a sentence that says what they intend. It is assessed through samples of a learner's speech or writing, coded for features such as words per clause and clauses per sentence, and through standardised language batteries with syntax subtests.
@@ -149,6 +149,7 @@ Syntactic knowledge starts to develop in early childhood and keeps growing throu
 - [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](../claims/flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) [-M] — measured as an outcome of the instruction studied
 - [STARI showed positive but statistically non-significant effects on sentence processing, vocabulary, and reading comprehension](../claims/stari-nonsignificant-vocabulary-comprehension-sentence.md) [-M] — measured as an outcome of the instruction studied
 - [APA and grammar knowledge improved significantly across all three time periods in full participants, and also improved during the time-control period](../claims/apa-grammar-knowledge-improved-all-periods.md) [+M] — measured as an outcome of the instruction studied
+- [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](../claims/flipped-vs-nonflipped-grammar-posttest.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measures of syntactic complexity** (Beers & Nagy, 2007): Student writing samples are coded to identify how many words per clause and clauses per T-units (sentences) students use.

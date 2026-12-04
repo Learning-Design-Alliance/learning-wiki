@@ -55,6 +55,7 @@ The article organizes its intervention around three robust and complementary lea
 
 - [Augment a single-session financial education workshop with spaced retrieval practice opportunities scheduled days and weeks later](../principles/spaced-learning.md)
 - [Teachers employ cognitive learning strategies — spaced practice, interleaving, elaboration, retrieval practice, reflection and mindfulness — to deepen knowledge processing](../strategies/cognitive-learning-strategies-to-enhance-cognition.md)
+- [Use elaborative feedback explaining why answers were wrong rather than reflective hints about right answers](../strategies/elaborative-feedback-over-reflective-hints.md)
 
 ## Key Sources
 - Kang, S. H. K., Eglington, L. G., Schuetze, B. A., Lu, X., Hinterstoisser, T. M., & Huaco, J. (2023). Using Cognitive Science and Technology to Enhance Financial Education: The Effect of Spaced Retrieval Practice. Journal of Financial Counseling and Planning, 34(1), 20–31. https://doi.org/10.1891/JFCP-2021-0032

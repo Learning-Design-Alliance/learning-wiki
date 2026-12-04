@@ -56,3 +56,4 @@ Correlational and hierarchical regression analysis in the same 148-student sampl
 - [A reduced set of non-cognitive factors alone explains 17–25% of the variance in university GPA across three years of a degree](noncognitive-factors-explain-17-25-percent-gpa-variance-three-years.md) — related
 - [Non-cognitive traits (narcissism, aloofness, irrational thinking, conscientiousness, confidence, INVOLVEMENT) predict examination performance, but not Theme C](non-cognitive-traits-predict-exam-outcomes.md) — related
 - [After controlling for attractiveness (and age and sex), perceived conscientiousness from faces significantly predicts actual academic performance](perceived-conscientiousness-predicts-actual-gpa-after-controls.md) — related
+- [SET adds a significant 7% of variance to final achievement beyond prior achievement in hierarchical regression](set-unique-variance-hierarchical-regression.md) — related

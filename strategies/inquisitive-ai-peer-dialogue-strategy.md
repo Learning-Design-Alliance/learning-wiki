@@ -48,6 +48,7 @@ Based on grader feedback, the article recommends the AI "should first identify t
 - [Directly teach students when, why, and how to elaborate on new information](directly-teach-elaborative-processing-strategies.md)
 - [Three recommendations for effective feedback practice: open up the floor, leave the floor open, and be careful in mitigating feedback](open-and-leave-open-floor-careful-mitigation-strategy.md)
 - [Describe AI instructional role and learner–AI interaction design in detail (prompts, scaffolds, modality, dialogue structures)](describe-ai-role-and-interaction-design-in-detail.md)
+- [Use elaborative feedback explaining why answers were wrong rather than reflective hints about right answers](elaborative-feedback-over-reflective-hints.md)
 
 ## Examples
 -

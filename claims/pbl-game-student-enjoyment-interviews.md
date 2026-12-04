@@ -90,3 +90,5 @@ Qualitative interviews with experimental-group participants. Student C said "The
 - [Teachers reported the game elicited graph reflections rarely surfacing in traditional lessons and expressed interest in adopting it](missionmotion-teacher-feedback.md) — related
 - [In a preliminary classroom deployment, students rated Insight's feedback neutral-to-somewhat-agreeable, with 53.6% wanting to continue using it](insight-classroom-survey-positive-perceptions.md) — related
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
+- [Participants rated the educational board game extremely positively on satisfaction, enjoyment, usefulness and willingness to recommend it.](board-game-high-satisfaction-ratings.md) — related
+- [Pupils' negative attitudes towards physics were attributed mainly to the lack of practical examples during traditional learning and boredom during classes](negative-physics-attitudes-lack-practical-examples.md) — related

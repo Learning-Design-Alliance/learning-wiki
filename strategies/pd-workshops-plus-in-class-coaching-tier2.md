@@ -64,6 +64,7 @@ The article describes a support model in which interventionists attended two fiv
 - [Train peer tutors in a pre-session workshop and sustain quality with feedback questionnaires and incentive awards](peer-tutor-training-and-incentive-strategy.md)
 - [Train-the-trainer workshop to build coach competency and self-efficacy before delivery](train-the-trainer-coach-workshop.md)
 - [Structure teacher professional development workshops as short, off-site events with grouped collaboration and iterative feedback rounds](nice-workshop-structure-strategy.md)
+- [Sustain program gains by providing teachers additional training or coaching to embed program language after formal lessons end](ongoing-teacher-coaching-embed-program-language.md)
 
 ## Examples
 -

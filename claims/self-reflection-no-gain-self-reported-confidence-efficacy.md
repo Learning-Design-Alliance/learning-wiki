@@ -54,3 +54,4 @@ ANCOVA on PCSC self-report subscales in the RCT found no group differences; Tabl
 - [Reflection prompts combined with tutor feedback had positive effects on the development of students' self-regulated learning competence](reflection-prompts-tutor-feedback-self-regulation.md) — related
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — reports the opposite
 - [Between-group differences in pre-post change scores across the three course lengths were not statistically significant](no-significant-between-dose-differences.md) — related
+- [Post-test SRL scores do not differ significantly between intervention and control groups](srl-posttest-no-group-difference.md) — related

@@ -50,6 +50,7 @@ The article recommends that a cost-effective intervention programme could enable
 - [Non-intensive Home Numeracy Environment (HNE) Intervention Program](non-intensive-home-numeracy-environment-hne-intervention-program.md)
 - [Promote a consistent bedtime routine as a feasible, cost-effective method to support early childhood development, particularly for at-risk children](promote-bedtime-routine-public-health-strategy.md)
 - [Weekly home visits by trained community health workers teaching parenting skills as an early childhood stimulation strategy for disadvantaged children in developing countries](weekly-community-health-worker-home-visit-stimulation.md)
+- [Increase intervention intensity and add a parenting component to preschool social skills programs](minipally-intensity-parent-component-strategy.md)
 
 ## Examples
 -

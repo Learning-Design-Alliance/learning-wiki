@@ -75,3 +75,4 @@ Same survey's engagement category: the prize-focus item was the lowest-rated, at
 - [Students enjoyed the first day's microcycle lectures and activities (lecture ratings 3.71–4.42 on a 5-point scale), but second-day competition participants were neutral on feeling motivated to complete challenges](quantum-hackathon-enjoyment-motivation-ratings.md) — related
 - [Preliminary survey preferences shaped QubitQuest's design: visualisations and feedback ranked most helpful, narrative and leaderboards least valued](qubitquest-survey-informed-design.md) — related
 - [Competition-widget users report significantly higher motivation and stronger competitive drive, with equal enjoyment and relevance ratings](competition-widgets-higher-motivation-ratings.md) — related
+- [CRUSH participants reported positive perceptions of gamification and unanimously found the hands-on ultrasound games enjoyable](crush-participants-positive-gamification-perceptions.md) — related

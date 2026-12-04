@@ -59,3 +59,4 @@ Repeated-measures ANCOVA on retention scores in the modality analysis of the exp
 - [Knowledge measured by MCQ decays significantly between immediate post-lecture testing and delayed testing 8–12 weeks later, regardless of lecture format](mcq-decay-8-12-weeks-after-lectures.md) — related
 - [Prior knowledge and self-generation success are the strongest predictors of short- and long-term CVS retention in the generation condition](pretest-and-success-predict-retention.md) — related
 - [Retention of CVS declined over one week in the reading condition but remained stable in the self-generation condition](retention-decline-reading-stable-generation.md) — reports the opposite
+- [The intervention effect on algebraic reasoning weakened slightly on delayed measurements](balance-model-intervention-effect-weakening.md) — related

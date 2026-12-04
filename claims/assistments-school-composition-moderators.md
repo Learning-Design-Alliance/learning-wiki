@@ -131,3 +131,4 @@ Companion school-level moderator analysis using average percentage of White stud
 - [Socioeconomic disadvantage may moderate the association between growth mindset and SRL, with smaller correlations in more disadvantaged subgroups](socioeconomic-disadvantage-may-moderate-mindset-srl.md) — related
 - [Some students transform early socio-economic disadvantage into better academic performance, described as educational resilience](educational-resilience-ses-disadvantage.md) — related
 - [Socioeconomically advantaged German students consistently outperformed disadvantaged students across all domains and grade levels, with gaps smaller in upper secondary (.13–.18) than elementary (.29–.40) education](german-ses-gaps-smaller-upper-secondary.md) — related
+- [Hispanic children scored significantly lower than non-Hispanic children on post-intervention 12-skills, while boys and girls were not differentially impacted](all4kids-ethnicity-gap-no-sex-difference.md) — related

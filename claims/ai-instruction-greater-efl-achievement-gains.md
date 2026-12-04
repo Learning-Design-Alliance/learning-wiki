@@ -75,3 +75,4 @@ Mixed-design ANOVA on pre/post English achievement tests (grammar, vocabulary, r
 - [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](pbl-improves-efl-language-skills.md) — related
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — related
 - [Simulation-based flipped instruction produced significantly greater progress in EFL written production than traditional instruction, regardless of pre-treatment level](simulation-instruction-greater-writing-progress.md) — related
+- [Fourth-grade EFL students taught with a Power Point game show significantly higher learning motivation than students taught with visualization through pictures](powerpoint-game-higher-learning-motivation.md) — related

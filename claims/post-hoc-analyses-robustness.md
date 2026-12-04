@@ -46,3 +46,4 @@ Post hoc sensitivity analyses in the same register cohort, reported in the Resul
 
 ## Related Claims
 - [Children born extremely preterm have the lowest adjusted odds of graduating lower secondary education, upper secondary education, and appearing before the conscription board compared to children born at term](extremely-preterm-lowest-odds-graduation-conscription.md) — related
+- [Including FASD diagnosis as a covariate did not change the pattern of intervention results](fasd-covariate-sensitivity-consistent.md) — related

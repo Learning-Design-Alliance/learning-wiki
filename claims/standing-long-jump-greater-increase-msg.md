@@ -1,0 +1,50 @@
+---
+type: claim
+title: The multisport group showed a significantly larger increase in standing long jump performance than the control group over nine months
+description: The multisport group showed a significantly larger increase in standing long jump performance than the control group over nine months
+id: standing-long-jump-greater-increase-msg
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-04
+evidence_strength: moderate
+newest_evidence: 2020
+sources:
+  - id: popović-2020
+    resource: "https://doi.org/10.3390/ijerph17144935"
+    title: "Popović, B.; Cvetković, M.; Mačak, D.; Šćepanović, T.; Čokorilo, N.; Belić, A.; Trajković, N.; Andrašić, S.; Bogataj, Š. (2020). Nine Months of a Structured Multisport Program Improve Physical Fitness in Preschool Children: A Quasi-Experimental Study. Int. J. Environ. Res. Public Health 17(14), 4935. https://doi.org/10.3390/ijerph17144935"
+    author: Popović, B.; Cvetković, M.; Mačak, D.; Šćepanović, T.; Čokorilo, N.; Belić, A.; Trajković, N.; Andrašić, S.; Bogataj, Š
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# The multisport group showed a significantly larger increase in standing long jump performance than the control group over nine months
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` The increase in mean standing long jump length was significantly greater in the multisport group than in the control group (p = 0.032). [→ Popović 2020](#popovic-2020)
+
+## Evidence
+
+### Popović 2020
+
+Popović, B.; Cvetković, M.; Mačak, D.; Šćepanović, T.; Čokorilo, N.; Belić, A.; Trajković, N.; Andrašić, S.; Bogataj, Š. (2020). Nine Months of a Structured Multisport Program Improve Physical Fitness in Preschool Children: A Quasi-Experimental Study. Int. J. Environ. Res. Public Health 17(14), 4935. https://doi.org/10.3390/ijerph17144935
+
+`q2 · i?` · `causal · r1`
+
+Results-section mixed ANOVA of the primary standing long jump outcome in the quasi-experimental preschool study; the printed test statistic is p = 0.032, with no effect size in this sentence.
+
+> "However, a group-by-time interaction effect showed a significantly higher increase in the mean length of the standing long jump in the MSG than in the CG ( p = 0.032)."
+
+## Discussion
+
+
+## Related Claims
+- [A nine-month structured multisport program produced significant group-by-time interaction effects for the 4 × 10 m shuttle run, standing long jump, sit-ups, bent-arm hang, grip strength, and sit and reach tests in preschool children](multisport-program-fitness-interaction-effects-preschool.md) — a broader claim this one bears on
+- [The PLUS intervention showed no significant effects on musculoskeletal fitness (standing long jump and grip strength)](plus-no-musculoskeletal-fitness-effect.md) — related
+- [The multisport group had significantly larger gains in sit-ups, bent-arm hang, and 4 × 10 m shuttle run performance than the control group](muscular-endurance-agility-larger-gains-msg.md) — related

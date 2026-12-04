@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 165 claims (116 show a difference, 29 mixed, 20 no difference) · 100 studies (36 causal, 29 associational, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 34 of 100 report an effect size · 162 claims rest on one study
+> **Evidence** · 174 claims (121 show a difference, 31 mixed, 22 no difference) · 103 studies (39 causal, 29 associational, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 36 of 103 report an effect size · 171 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -209,6 +209,15 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [EF training improves preschool children's emotional expression](../claims/ef-training-improves-emotional-expression.md) [+M] — measured as an outcome of the instruction studied
 - [EF training increases preschool children's overall emotional competence more than no-training over 2 months](../claims/ef-training-improves-preschool-emotional-competence.md) [+M] — measured as an outcome of the instruction studied
 - [Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach](../claims/ruler-sel-improved-sec-quasi-experiment.md) [+M] — measured as an outcome of the instruction studied
+- [A 16-week SEM-SEL volleyball program produced significantly higher posttest emotional intelligence scores than the current curriculum, favoring the experimental group](../claims/sem-sel-volleyball-raises-emotional-intelligence.md) [+M] — measured as an outcome of the instruction studied
+- [A 16-week TPSR-SEL program significantly raises students' emotional intelligence total scores relative to a control group](../claims/tpsr-sel-program-raises-emotional-intelligence.md) [+M] — measured as an outcome of the instruction studied
+- [Descriptive gains in emotional intelligence are largest in Sports High School, medium in VTAS, and lowest in Anatolian High School](../claims/tpsr-sel-gains-largest-sports-high-school.md) [+W] — measured as an outcome of the instruction studied
+- [Descriptively, experimental-group students' emotional intelligence totals rose over the program while control-group totals fell, with divergent sub-dimension patterns](../claims/descriptive-ei-gains-experimental-declines-control.md) [~M] — measured as an outcome of the instruction studied
+- [The joint effect of TPSR-SEL participation and school type on emotional intelligence scores is significant](../claims/tpsr-sel-school-type-interaction.md) [+M] — an instructional effect differs with it
+- [The largest descriptive emotional-intelligence increase occurred in Anatolian High School students and a notable decline occurred in Sports High School students](../claims/anatolian-gain-sports-high-school-decline.md) [~W] — measured as an outcome of the instruction studied
+- [The SEM-SEL program's effect on emotional intelligence did not differ significantly by school type (main effect and interaction both non-significant)](../claims/sem-sel-effect-no-school-type-difference.md) [-M] — an instructional effect differs with it
+- [The TPSR-SEL program effect on emotional intelligence does not differ significantly by school type as a main effect](../claims/tpsr-sel-no-school-type-main-effect.md) [-W] — an instructional effect differs with it
+- [The training program increases teachers' emotional intelligence on the EQ-i](../claims/teacher-training-increases-emotional-intelligence-eqi.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

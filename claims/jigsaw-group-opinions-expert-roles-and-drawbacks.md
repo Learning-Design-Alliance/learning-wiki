@@ -58,3 +58,4 @@ We got bored as we conducted some of the experiments in the previous laboratory 
 - [Students valued individual presentations in the tutorial as a good idea but mostly declined to give them because preparation was too time-consuming](individual-presentations-valued-but-skipped-time-cost.md) — related
 - [The main drawbacks teachers identified were the limited number of students who can participate at once and a too-passive role for some participants](vr-lab-visit-capacity-and-passivity-drawbacks.md) — related
 - [Only two groups presented their discussion results, and most groups did not receive whole-class feedback; the authors noted that this did not align with ideal Jigsaw and PBL theory, in one single-group pre-post study](two-groups-only-presented-time-limit.md) — related
+- [A small number of MF + CBL students did not favour the model because it was more time consuming and energy consuming than self-study](mf-cbl-time-energy-dissatisfaction.md) — related

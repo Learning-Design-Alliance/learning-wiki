@@ -69,3 +69,4 @@ Table 3 prints 88.7% versus 65.6% agreement on improving independent learning ab
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — related
 - [Most experimental-group students reported agreement with, interest in, and engagement from the flipped classroom plus web-based learning system](student-perceptions-flipped-anatomy-web-system.md) — related
 - [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — reports the opposite
+- [Experimental-group students unanimously reported that flipped classroom learning triggered their motivation, and large majorities reported it made cake-making learning easier and more creative.](flipped-classroom-club-motivation-and-satisfaction.md) — related

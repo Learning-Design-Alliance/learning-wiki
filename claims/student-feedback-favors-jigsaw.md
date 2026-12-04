@@ -51,3 +51,4 @@ Self-reported structured feedback from all 150 students using a pre-validated Li
 - [Most students endorse the service learning model and would recommend it for future students](service-learning-student-endorsement-recommendation.md) — related
 - [Learners rated the microlearning-based pharmacovigilance e-learning modules very highly, with over 90% selecting 'excellent' or 'good'](over-90-percent-rated-modules-excellent-or-good.md) — related
 - [Interns evaluate the 5-day intensive curriculum very positively, with most endorsing continuation and expansion](bootcamp-positive-evaluation-feedback.md) — related
+- [Students taught with the Power Point game report very good perceptions of its effectiveness, with percentages of 90.6, 89.3 and 93.1 across three vocabulary-related aspects](powerpoint-game-very-good-student-perception.md) — related

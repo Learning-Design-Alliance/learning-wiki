@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 721 claims (501 for, 193 mixed, 27 against) · 465 studies (209 causal, 93 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 64 of 465 report an effect size · 708 claims rest on one study
+> **Evidence** · 724 claims (504 for, 193 mixed, 27 against) · 467 studies (211 causal, 93 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 64 of 467 report an effect size · 711 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -788,6 +788,9 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders](../claims/game-based-instruction-beats-etextbook-science-outcomes.md) [+W] — attached 2026-12-02 from Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang (2019), which proposed "Scenario simulation game-based instruction unit on carbon footprint (RPG with levels, quizzes, and instant feedback)".
 - [Real-time triage accuracy data can be collected during telesimulation virtual simulation, with accuracy varying by profession](../claims/telesimulation-triage-accuracy-collection.md) [+W] — attached 2026-12-02 from McCoy CE et al. (2019), which proposed "Google Glass wearable technology for creating and delivering MCI triage training".
 - [Dominance (reverse-coded cooperative working style) increases overall after the simulation course regardless of debriefing type](../claims/dominance-increases-overall-regardless-of-debriefing.md) [+M] — attached 2026-12-02 from Eismann H et al. (2019), which proposed "Four-hour anaesthesia simulation course with team scenarios and a simulated nurse speaking up".
+- [Participation in the simulation based Difficult Conversations Workshop increases neonatal NPs' use of communication skills in a simulated clinical encounter](../claims/dc-workshop-increases-communication-skills-nicu-nps.md) [+W] — attached 2026-12-04 from Bowen R et al. (2020), which proposed "Simulation based Difficult Conversations Workshop for neonatal nurse practitioners".
+- [Participation in the simulation based Difficult Conversations Workshop increases neonatal NPs' empathy score in a simulated clinical encounter](../claims/dc-workshop-increases-empathy-score-nicu-nps.md) [+W] — attached 2026-12-04 from Bowen R et al. (2020), which proposed "Simulation based Difficult Conversations Workshop for neonatal nurse practitioners".
+- [Nursing student groups whose education included vSim showed larger knowledge gains than the HFS-only group in pediatric asthma care](../claims/vsim-groups-larger-knowledge-gains-than-hfs-only-asthma.md) [+W] — attached 2026-12-04 from Kang et al. (2020), which proposed "vSim pediatric asthma scenario (Laerdal) with pre-quiz, simulation, and post-quiz sequence"; tests this page's relationship.
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

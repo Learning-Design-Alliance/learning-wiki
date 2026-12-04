@@ -50,3 +50,4 @@ Mann-Whitney U comparison of annotation-to-re-annotation time gaps pooled within
 - [Epistemic network analysis shows high-learning groups integrate re-annotations with knowledge-confirming discourse more densely than low-learning groups](ena-high-learning-dense-reannotation-discourse-networks.md) — related
 - [Initiating annotation frequency strongly correlates with re-annotation frequency across groups (Kendall's tau = 0.95)](initiating-and-reannotation-strong-correlation.md) — related
 - [Group-level annotation activity shows no significant association with verbal knowledge-construction frequency](annotation-frequency-uncoupled-verbal-discourse.md) — related
+- [The strength of association for the significant dimensions is medium, except collaboration and resolution where it is low](makey-makey-association-medium-low.md) — related

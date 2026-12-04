@@ -51,3 +51,4 @@ Anonymous 10-item post-workshop self-assessment by the 23 workshop participants 
 - [Students were highly satisfied with the FC-EBM course, rating every surveyed aspect above 4 on a 5-point scale](fc-ebm-student-satisfaction-above-four.md) — related
 - [Perceived knowledge and skills in student assessment topics increase significantly immediately after the faculty development workshops](fd-workshops-significant-perceived-knowledge-gains.md) — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
+- [Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale](np-workshop-evaluations-highly-positive.md) — related

@@ -48,3 +48,4 @@ Paired-sample t-test on pre/post AMTB motivation scores of the 30-learner self-a
 - [The self-assessment group scored higher than the teacher-assessment group on the motivation post-test, reported as significant](self-assessment-higher-post-motivation-than-teacher-assessment.md) — related
 - [Teacher-assessment produced no statistically significant pre-to-post change in academic motivation](teacher-assessment-no-significant-motivation-change.md) — related
 - [The self-assessment and teacher-assessment groups did not differ significantly in motivation at pre-test](no-pre-test-motivation-difference-between-groups.md) — related
+- [Within the experimental group, motivation and behavior scores rose significantly from pre-test to post-test, while cognition scores did not change significantly](paired-prepost-srl-variables-mixed.md) — a broader claim this one bears on

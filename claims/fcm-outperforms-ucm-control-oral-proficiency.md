@@ -47,3 +47,4 @@ Kruskal-Wallis analysis of IELTS Style Interview scores for 90 upper-intermediat
 ## Related Claims
 - [EFL learners' oral-proficiency interview scores rose significantly from pretest to posttest within the flipped, unplugged, and textbook-based groups](all-three-instructions-improved-oral-proficiency.md) — related
 - [On the paper-based oral comprehension exam, FCM instruction was most successful, and unplugged instruction was more effective than control instruction](fcm-paper-based-exam-outperformed.md) — related
+- [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](flipped-vs-nonflipped-grammar-posttest.md) — related

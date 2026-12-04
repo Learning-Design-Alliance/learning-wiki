@@ -57,6 +57,7 @@ An implementable session recipe drawn from the article's experimental group proc
 - [Before/during/after CBL session recipe: pre-class case distribution and student-led preparation, student-facilitated in-class discussion, and post-class self-assessment and homework](three-phase-student-led-cbl-session-strategy.md)
 - [Design virtual case-based learning as a three-phase, three-day flipped sequence combining team case discussion, peer presentation, and expert-supported conclusion](three-day-virtual-cbl-session-structure-strategy.md)
 - [Organize PPOL teams of 3–4 students per solution method with staged data collection](ppol-team-organization-data-collection-strategy.md)
+- [Run the MF + CBL course as a two-period sequence: teacher-led CBL discussion first, student micro-film presentations with expert comments second](two-period-cbl-then-micro-film-presentation.md)
 
 ## Examples
 -

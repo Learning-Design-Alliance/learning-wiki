@@ -57,3 +57,4 @@ Self-made 14-question Likert 5-point satisfaction survey completed by the 38 FC-
 - [A large majority of students in both transformed semesters rated the course aspects as useful or very useful for their learning](transformed-em-ii-student-approval.md) — related
 - [Students rated the redesigned introductory physics course very positively, with increased interest in studying physics](intro-physics-survey-high-ratings-increased-interest.md) — related
 - [Participants were highly satisfied with the Web-based simulation and rated its quality positively](web-simulation-high-satisfaction-ratings.md) — related
+- [Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale](np-workshop-evaluations-highly-positive.md) — related

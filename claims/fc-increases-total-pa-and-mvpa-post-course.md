@@ -52,3 +52,4 @@ Linear mixed models in the two-arm cluster quasi-experimental study (308 valid c
 - [Objectively measured physical activity shows no significant association with academic achievement in children with overweight/obesity](physical-activity-no-association-academic-achievement.md) — reports the opposite
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — a broader claim this one bears on
 - [Providing students with choice of activities and brief periods of free choice increases physical activity and MVPA during PE lessons](student-choice-increases-pe-physical-activity.md) — related
+- [Physical activity levels improved in both intervention and control groups, suggesting a measurement-related study effect](pa-improved-both-groups-hawthorne.md) — reports the opposite

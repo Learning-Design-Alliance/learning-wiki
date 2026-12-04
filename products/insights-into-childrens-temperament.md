@@ -19,7 +19,7 @@ sources:
 # INSIGHTS into Children's Temperament
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (3 causal), `q3` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 4 studies (4 causal), `q3` · 0 of 4 report an effect size · 7 claims rest on one study
 
 ## Description
 INSIGHTS into Children's Temperament is an evidence-based intervention programme that equips educators, parents, and young children to understand and respond to children's temperament through professional development, classroom sessions, and facilitated parent lessons.
@@ -27,6 +27,7 @@ INSIGHTS into Children's Temperament is an evidence-based intervention programme
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **INSIGHTS into Children's Temperament SEL program**: INSIGHTS is "a comprehensive SEL program that supports children's ability to self-regulate by enhancing their attention and behavior management". It trains teachers to use information on children's unique temperaments to apply differentiated strategies for responding to individual child behaviors, delivered in kindergarten and first grade. The article describes it as comparatively easier to implement and less intensive than prior SEL interventions, making it potentially more scalable. (McCormick et al. (2019))
+- **INSIGHTS into Children's Temperament intervention**: INSIGHTS is a universal social-emotional learning intervention for kindergarten and first grade that the article describes as "temperament-based". It "includes parent, teacher, and classroom components": teachers receive professional development and weekly coaching, facilitators deliver roughly 30-minute weekly classroom lessons using puppets, videos, and vignettes, and parents receive separate training. The article reports intended and actual dosage (duration, frequency, amount) and fidelity checks including recorded-session review and weekly facilitator ratings. (Kathleen Moritz Rudasill et al. (2020))
 
 ### Claims
 - [INSIGHTS improved math and reading achievement for low parent dosage participants, with no average impacts for high dosage participants](../claims/insights-achievement-impacts-low-parent-dosage.md) [+M]
@@ -34,6 +35,8 @@ INSIGHTS into Children's Temperament is an evidence-based intervention programme
 - [INSIGHTS produced differential benefits for children with high-maintenance temperaments in behavior problems, engagement, and off-task behavior](../claims/insights-differential-effects-high-maintenance-temperament.md) [+M]
 - [INSIGHTS slowed growth in behavior problems for the full sample of low-income kindergarten and first-grade students](../claims/insights-slower-growth-behavior-problems-full-sample.md) [+M]
 - [INSIGHTS reduced SPED receipt for low-income students by 6 percentage points, an effect that replicated across models](../claims/insights-reduced-sped-low-income-students.md) [+M]
+- [The INSIGHTS intervention increases kindergarten teachers' perceived closeness with children in rural schools, regardless of child temperament](../claims/insights-increases-teacher-child-closeness-rural-kindergarten.md) [+M]
+- [INSIGHTS is protective against conflictual teacher–child relationships for kindergarten children high in negative reactivity](../claims/insights-protective-against-conflict-negative-reactivity.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -44,6 +47,7 @@ INSIGHTS into Children's Temperament is an evidence-based intervention programme
 - McCormick, M. P., Cappella, E., O'Connor, E. E., Hill, J., & McClowry, S. G. (2016). Do Effects of Social-Emotional Learning Programs Vary by Level of Parent Participation? Evidence from a Randomized Trial. SREE Spring 2016 Conference Abstract. [doi:10.1080/19345747.2015.1105892](https://doi.org/10.1080/19345747.2015.1105892)
 - O'Connor, E. E., McCormick, M. P., Cappella, E., & McClowry, S. G. (2014). Getting a Good Start in School: Differential Effects of INSIGHTS on the Behaviors and Engagement of Children with Challenging Temperaments. SREE Spring 2014 Conference. https://sree.org/
 - McCormick, M. P., Neuhaus, R., Horn, E. P., O'Connor, E. E., White, H. S., Harding, S., Cappella, E., & McClowry, S. (2019). Long-Term Effects of Social–Emotional Learning on Receipt of Special Education and Grade Retention: Evidence From a Randomized Trial of INSIGHTS. AERA Open. https://doi.org/10.1177/2332858419867290
+- Kathleen Moritz Rudasill, Ray E. Reichenberg, Jungwon Eum, Jentry Stoneman Barrett, Yuenjung Joo, Emily Wilson and Martinique Sealy. (2020). Promoting Higher Quality Teacher–Child Relationships: The INSIGHTS Intervention in Rural Schools. Int. J. Environ. Res. Public Health 2020, 17(24), 9371. https://doi.org/10.3390/ijerph17249371
 
 # INSIGHTS into Children's Temperament program
 

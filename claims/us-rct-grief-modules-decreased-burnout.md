@@ -52,3 +52,4 @@ The review reports a US randomized controlled trial (cited as reference 34, Medi
 - [Emotional exhaustion and depersonalization show no significant bivariate correlation with patient safety competency](burnout-dimensions-null-bivariate-psc.md) — related
 - [Burnout affects up to 70% of residents and negatively affects clinical performance and decision-making](resident-burnout-up-to-70-percent-impairs-performance.md) — related
 - [In Study 2, attending a reflection-oriented seminar accompanying an internship was related to a decrease in perceived emotional exhaustion at the end of the semester](reflective-seminar-lowered-emotional-exhaustion.md) — related
+- [The training program decreases emotional exhaustion and depersonalization and increases personal accomplishment on the MBI](teacher-training-decreases-burnout-mbi.md) — related

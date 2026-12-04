@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 198 claims (150 show a difference, 34 mixed, 14 no difference) · 106 studies (43 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 24 of 106 report an effect size · 196 claims rest on one study
+> **Evidence** · 199 claims (151 show a difference, 34 mixed, 14 no difference) · 107 studies (44 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 24 of 107 report an effect size · 197 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -237,6 +237,7 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Hybrid-PjBL produces significantly higher creative thinking skills than conventional instruction in preservice teacher education](../claims/hybrid-pjbl-higher-creative-thinking.md) [+M] — measured as an outcome of the instruction studied
 - [Mediation in dynamic assessment significantly improved the DA group's creative potential on all EPoC subscores compared to the control group](../claims/da-mediation-improves-epoc-creative-potential.md) [+M] — measured as an outcome of the instruction studied
 - [The control group showed only small significant gains in abstract and convergent thinking and non-significant changes in total EPoC and divergent thinking](../claims/control-group-small-or-null-time-effects.md) [~M] — measured as an outcome of the instruction studied
+- [MF + CBL students surpassed LBL students on five self-assessed capacities: fundamental knowledge, clinical thinking, situation coping, critical thinking and learning creativity](../claims/mf-cbl-self-assessment-five-dimensions.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

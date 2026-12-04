@@ -82,3 +82,4 @@ As hypothesized, the treatment-by-ability interaction was non-significant on bot
 - [Learning model and students' early mathematical ability (KAM) interact in increasing mathematical problem-solving ability](interaction-learning-kam-problem-solving.md) — reports the opposite
 - [Prior mathematical ability (KAM) significantly affects teachers' mathematical questioning ability, with Good and Low KAM differing significantly](kam-affects-teacher-questioning-ability.md) — related
 - [Increased expertise in algebra manipulation is associated with greater resistance to Einstellung effects](einstellung-resistance-indicates-expertise.md) — related
+- [Students' written mathematical communication ability differed by self-confidence level: high-confidence students met all indicators, medium-confidence several, low-confidence only the first](self-confidence-levels-differentiate-communication-indicators.md) — related

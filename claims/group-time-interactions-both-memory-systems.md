@@ -73,3 +73,4 @@ Omnibus repeated-measures ANOVA on finger-tapping performance in the same random
 - [Twenty-four-hour consolidation of motor skill differs according to the time of day of training, with deterioration in the morning, stabilization in the afternoon, and improvement in the evening](consolidation-depends-on-training-time-of-day.md) — related
 - [Skill acquisition during a finger-tapping training session does not differ according to time of day of training](motor-acquisition-independent-of-time-of-day.md) — related
 - [Working-memory performance on the letter-number control task was not affected by time of day or relation to sleep in adolescents](working-memory-unaffected-by-sleep-or-time-of-day.md) — related
+- [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — related

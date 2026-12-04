@@ -54,3 +54,4 @@ A one-group pre-posttest quasi-experimental study with 34 third-year EFL majors 
 - [The listening comprehension test measured ten sub-skills with high criterion validity and test-retest reliability](listening-comprehension-test-ten-skills-validity-reliability.md) — related
 - [Ahmad (2016) identified blended learning, student-centered learning, and active learning as theoretical foundations of the flipped classroom](flipped-classroom-theoretical-foundations.md) — related
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
+- [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](flipped-vs-nonflipped-grammar-posttest.md) — related

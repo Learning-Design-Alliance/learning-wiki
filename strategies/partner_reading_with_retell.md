@@ -64,6 +64,7 @@ The strategy combines two well-supported mechanisms: repeated and modeled oral r
 - Repeated Reading — isolates the fluency mechanism without the comprehension retell
 - Think-Pair-Share — a general discussion structure that Partner Reading with Retell embeds within a reading task
 - [Teach the RAP paraphrasing strategy with reading strategy charts as the portfolio entry routine](rap-strategy-chart-portfolio-routine.md)
+- [Pair-based timed quiz game with points as the EBMA reading activity routine](ebma-pair-timed-quiz-points-strategy.md)
 
 ## Examples
 - **PALS Reading (Vanderbilt University)** — the source program, classwide and validated across Grades K–6: https://iris.peabody.vanderbilt.edu/modules/pals/

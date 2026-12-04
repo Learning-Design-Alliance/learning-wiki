@@ -52,3 +52,4 @@ Hierarchical meta-regression across the four studies entered reminders after exa
 - [Displaying a honor code reminder during an unproctored online test lowers the odds of cheating compared to a control condition](honor-code-reminder-lowers-cheating-odds.md) — related
 - [Anti-cheating interventions do not significantly affect test-taking self-efficacy](interventions-no-self-efficacy-effect.md) — related
 - [Warning messages about punitive measures lower the odds of cheating in unproctored online tests](warning-message-lowers-cheating-odds.md) — related
+- [A registered replication report of 25 direct replications found moral reminders had no effect on cheating, consistent with this study's null results](rrr-moral-reminders-no-effect-cheating.md) — reports the opposite

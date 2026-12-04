@@ -53,3 +53,4 @@ The comparison doubled practice from two problems to four, so it says nothing ab
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — the same article's second experiment
 - [Spaced quizzing reduces overall performance on calculus practice quizzes relative to massed quizzing](spacing-reduces-quiz-practice-performance.md) — related
 - [A second interim assessment taken within the same session adds no measurable benefit over a single interim assessment](second-interim-assessment-no-added-value.md) — related
+- [Spacing learning sessions more than a week apart significantly reduced normalized learning gains](spacing-over-week-reduces-normalized-learning-gains.md) — related

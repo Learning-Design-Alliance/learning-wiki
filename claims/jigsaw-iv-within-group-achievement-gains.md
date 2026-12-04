@@ -62,3 +62,4 @@ Paired samples t-tests within the quasi-experiment: experimental group t = -30.9
 - [Both groups improved stoma care knowledge after training, with larger gains in the experimental group](within-group-knowledge-gains-both-groups.md) — related
 - [The jigsaw group showed a statistically significant pre-to-post achievement gain, while the tutorial group's within-group gain was not statistically significant](jigsaw-within-group-achievement-gain-dental.md) — related
 - [Both the SSI and Conventional groups showed significant pre-to-post gains in bioethical decision-making scores, with the SSI Group's gain reaching a higher mean](within-group-dmss-gains-both-groups.md) — related
+- [Both groups improved from pre-test to post-test, but the experimental group's gain was much larger](blended-learning-larger-prepost-gain.md) — related

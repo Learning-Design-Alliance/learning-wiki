@@ -53,3 +53,4 @@ Experiment with 61 third-year secondary students (mean age 14.7) randomly assign
 - Group self-efficacy means increased across all five questionnaire trials, from a baseline mean of 6.14 to 9.51 post-intervention — related
 - [Self-efficacy (GSES) scores were significantly higher in the intervention group at 1 month after on-call initiation](sps-cbl-higher-gses-one-month.md) — related
 - [Physical therapy self-efficacy increases during year two regardless of educational approach](pt-self-efficacy-increases-both-conditions.md) — related
+- [Research skills self-efficacy increases significantly during the first semester of doctoral training, with significant gains in 11 of 14 items](research-self-efficacy-significant-increase-first-semester.md) — a narrower finding that bears on this claim

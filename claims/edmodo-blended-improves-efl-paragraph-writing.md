@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-04
 sources:
   - id: nuha-abdullah-alsmari-2019
     resource: "https://doi.org/10.5539/elt.v12n10p44"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group (M = 70.15) scored significantly higher than the control group (M = 61.17) on the post-test paragraph writing test (p = .007). [→ Nuha Abdullah Alsmari 2019](#nuha-abdullah-alsmari-2019)
@@ -52,3 +53,5 @@ Independent samples t-test on Post-PWT scores in a pre-test/post-test experiment
 - [Tertiary EFL students whose instruction was supplemented with Facebook tasks showed almost double the average test improvement of a traditionally taught comparison group over one semester](facebook-supplemented-efl-larger-average-improvement.md) — related
 - [Students receiving RG-UClass-based blended teaching consistently outperform traditionally taught peers on pre-course, in-class, and post-course tests](rg-uclass-blended-teaching-higher-stage-test-scores.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
+- [Blended learning produced higher overall post-test paragraph writing scores than traditional instruction among Saudi EFL students](blended-learning-higher-paragraph-writing-posttest.md) — a broader claim this one bears on
+- [Students using Facebook with Big Six approaches achieved higher project learning performance than students using traditional classroom tools with Big Six approaches](facebook-big-six-higher-project-performance.md) — related

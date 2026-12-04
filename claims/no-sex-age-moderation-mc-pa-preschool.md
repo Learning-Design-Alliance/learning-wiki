@@ -52,3 +52,4 @@ Robustness analyses of the SPLASHY panel model (550 children): "nei ther age gro
 - [Included studies did not provide evidence for a consistent moderating role of age and sex in the motor competence–cognitive/social-emotional relationship](age-sex-moderation-not-consistent.md) — related
 - [Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample](sex-differences-fitness-activity-not-achievement.md) — related
 - [Physical activity is not a longitudinal determinant of motor competence in preschoolers, nor motor competence of physical activity (negligible cross-lagged effects)](null-cross-lagged-mc-pa-preschoolers.md) — related
+- [Preschoolers receiving the All 4 Kids© intervention improved more in the 12-skill composite than children receiving usual physical activity programming](all4kids-12skills-intervention-beats-comparison.md) — related

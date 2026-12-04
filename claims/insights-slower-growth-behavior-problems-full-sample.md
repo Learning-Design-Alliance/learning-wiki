@@ -49,3 +49,4 @@ School-randomized growth curve analysis (Model 1, Table 3) of N = 435 children i
 - [INSIGHTS produced significant growth effects for high-maintenance children in reducing behavior problems and off-task behaviors over time](insights-growth-effects-high-maintenance-behavior-offtask.md) — related
 - [INSIGHTS showed no significant main effects on behavioral engagement or off-task behaviors for the full sample](insights-no-main-effect-engagement-offtask-full-sample.md) — related
 - [Growth in sustained attention was faster and disruptive behavior reductions faster for INSIGHTS students, with larger growth effects for the low parent participation group](insights-growth-effects-larger-low-parent-dosage.md) — related
+- [The INSIGHTS intervention increases kindergarten teachers' perceived closeness with children in rural schools, regardless of child temperament](insights-increases-teacher-child-closeness-rural-kindergarten.md) — related

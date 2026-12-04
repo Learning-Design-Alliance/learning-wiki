@@ -53,6 +53,7 @@ This strategy adapts existing multiple-choice or concept-inventory questions by 
 - [Emphasis on Reasoning over Answers](emphasis_on_reasoning_over_answers.md)
 - [De-emphasize Answers, Emphasize Reasoning](de-emphasize-answers-emphasize-reasoning.md)
 - [Use appropriately prompted LLMs to assess students' written explanations at scale in large-enrollment courses](llm-written-explanation-assessment-at-scale-strategy.md)
+- [Use elaborative feedback explaining why answers were wrong rather than reflective hints about right answers](elaborative-feedback-over-reflective-hints.md)
 
 ## Examples
 -

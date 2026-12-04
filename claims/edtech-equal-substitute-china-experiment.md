@@ -48,3 +48,4 @@ A large-scale randomized experiment in China with ~10,000 primary school student
 - [The large-scale trials indicate schools should be careful about using EdTech as a full-scale substitute for traditional instruction](caution-full-scale-edtech-substitute.md) — reports the opposite
 - [In a randomized experiment in Russia, doubling the amount of EdTech use did not double test-score performance, indicating a diminishing marginal rate of substitution for traditional learning](edtech-diminishing-substitution-russia-experiment.md) — related
 - [Additional time on EdTech decreases schoolchildren's motivation and engagement in subject material](additional-edtech-time-decreases-motivation-engagement.md) — related
+- [The online version of the same PAC exercises achieved double the effect of the paper-based PAC program, despite only one weekly session for one semester](online-version-doubles-paper-based-pac-effect.md) — reports the opposite

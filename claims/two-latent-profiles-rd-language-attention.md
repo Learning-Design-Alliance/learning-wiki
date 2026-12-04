@@ -70,3 +70,4 @@ Profile comparisons from the latent profile solution (Table 3 and Figure 1) show
 - [Elementary school children show distinct latent profiles of procedural metacognition combining monitoring accuracy, restudy effectiveness, and decision accuracy across tasks](distinct-metacognition-profiles-lpa-children.md) — related
 - [Four distinct action-control belief profiles (agentic, moderate, avoidant, and mixed) emerge among Finnish ninth graders](four-action-control-belief-profiles-ninth-graders.md) — related
 - [Poor readers are highly heterogeneous and do not all display the same type of reading impairment](poor-readers-heterogeneous-reading-behaviours.md) — a broader claim this one bears on
+- [Latent profile analysis of word reading across three time points identified four response profiles rather than a binary response/no response among treated at-risk first-grade readers](four-response-profiles-latent-profile-analysis.md) — related

@@ -53,3 +53,6 @@ OLS regression models (Table 1) on information-seeking networks from three class
 - [High problem elaboration improved physics grades only for students with low degree centrality and for students not nominated as good students](elaboration-grades-moderated-by-centrality-and-status.md) — related
 - [Gatekeeper brokerage positively predicted problem elaboration but negatively predicted physics grades](gatekeeper-brokerage-elaboration-grades-contrast.md) — related
 - [During remote teaching, overall collaboration degree centrality positively predicts high-school physics grades](collaboration-centrality-positive-remote-physics-grades.md) — related
+- [Seeking information from more peers in the classroom network predicted lower physics grades on well-structured algebra-based problems](information-seeking-outdegree-negative-physics-grades.md) — related
+- [Creating highly elaborated problems improved physics grades only for students with low information-seeking degree centrality](problem-elaboration-grades-moderated-degree.md) — related
+- [Problem elaboration translated into better physics grades for students not nominated as good physics problem solvers](problem-elaboration-grades-moderated-good-student.md) — related

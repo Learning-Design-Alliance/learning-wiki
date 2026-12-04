@@ -47,3 +47,7 @@ This is the protocol's stated hypothesis in the Objectives and hypothesis sectio
 
 ## Related Claims
 - [The authors hypothesize that instructor feedback during VR laparoscopic training significantly improves surgical skills and self-perception compared with simulator-generated automated feedback alone](instructor-feedback-hypothesized-to-improve-vr-laparoscopic-training.md) — a broader claim this one bears on
+- [A semester of multisource feedback in simulated student-led consultations improved patient-rated rapport in medical students](msf-improves-patient-rated-rapport-medical-students.md) — related
+- [A semester of multisource feedback improved tutor-rated overall consultation skills and patient-centeredness in medical students](msf-improves-tutor-rated-consultation-skills.md) — related
+- [Written patient-satisfaction feedback did not improve overall patient-rated satisfaction compared with multisource feedback alone](written-feedback-no-satisfaction-difference.md) — related
+- [Additional written patient-satisfaction feedback with guided self-reflection improved tutor-rated patient-centeredness compared with multisource feedback alone](written-patient-feedback-improves-patient-centeredness.md) — related

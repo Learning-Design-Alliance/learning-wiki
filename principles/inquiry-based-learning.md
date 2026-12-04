@@ -51,7 +51,7 @@ sources:
 # Inquiry-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 117 claims (71 for, 36 mixed, 10 against) · 115 studies (48 causal, 20 quant-synthesis, 13 theoretical, 12 review, 11 design, 7 qualitative, 4 associational), `q1`–`q4` · 28 of 115 report an effect size · 103 claims rest on one study
+> **Evidence** · 118 claims (72 for, 36 mixed, 10 against) · 116 studies (49 causal, 20 quant-synthesis, 13 theoretical, 12 review, 11 design, 7 qualitative, 4 associational), `q1`–`q4` · 28 of 116 report an effect size · 104 claims rest on one study
 
 ## Conditional relationship
 
@@ -190,6 +190,7 @@ The heading is kept because tools look for it; new links land here unread. Re-re
 - [Guided inquiry learning produced higher science learning achievement than conventional teaching in fifth-grade science](../claims/guided-inquiry-beats-conventional-science-achievement.md) [+W] — attached 2026-12-02 from Margunayasa et al. (2019), which proposed "Six-stage guided inquiry cycle (Inquisition to Exhibition)"; tests this page's relationship.
 - [The three levels of inquiry sequence is more effective than conventional teaching for scientific reasoning overall](../claims/three-levels-inquiry-more-effective-than-conventional.md) [~W] — attached 2026-12-02 from Yanto et al. (2019), which proposed "Three levels of inquiry: a sequenced progression from structured to guided to free inquiry".
 - [Guided inquiry learning produces a higher normalized gain in physics concept understanding than conventional learning among vocational high school students](../claims/guided-inquiry-higher-concept-understanding-gain-smk.md) [+W] — attached 2026-12-02 from Maknun (2020), which proposed "Let students independently construct concepts through problem presentation, hypothesis formulation, data collection, analysis, and conclusions"; tests this page's relationship.
+- [Grade 8 learners taught atomic and molecular structures through simulation-supported inquiry outperformed peers taught by traditional direct teaching on a conceptual post-test](../claims/simulation-inquiry-outperformed-direct-teaching-atomic-structures.md) [+W] — attached 2026-12-04 from Justin Dunn et al. (2020), which proposed "Use simulation-supported inquiry as a viable alternative to physical laboratory experimentation in resource-constrained science classrooms"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

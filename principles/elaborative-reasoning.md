@@ -207,6 +207,7 @@ Immediate recall, delayed recall, explanation and transfer are separate claims; 
 - A student contributes "3 × 8" with layering gestures already partly justified; the teacher asks her to explain, eliciting "3 floors, 8 cubes per floor," which becomes a shared reference point the rest of the class can build on.
 - [Use elaboration, reactivation of prior knowledge, and desirable difficulty during encoding to build connected, detailed memories](../strategies/encoding-elaboration-reactivation-strategy.md)
 - [Use didactic challenge questions that demand explanation rather than regurgitation of theory or equations](../strategies/didactic-challenge-explanation-questions.md)
+- [Use elaborative feedback explaining why answers were wrong rather than reflective hints about right answers](../strategies/elaborative-feedback-over-reflective-hints.md)
 
 ### Validated
 - [Comparing contrasting cases improves learning.](../claims/comparing-contrasting-cases-improves-learning.md) [+M] — Schwartz & Bransford's (1998) "time for telling" studies showed that learners who first compared and elaborated on contrasting cases of bird-adaptation data learned far more from a subsequent lecture than lecture-only controls.

@@ -50,6 +50,7 @@ The authors recommend implementing regular yoga classes at preschools as an enjo
 ## Related Strategies
 
 - [Regular Physical Education (PE) Classes](regular-physical-education-pe-classes.md)
+- [Implement structured multisport sessions twice per week indoors as an addition to kindergarten activities](two-indoor-sessions-per-week-multisport-strategy.md)
 
 ## Examples
 -

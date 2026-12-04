@@ -52,3 +52,4 @@ Wilcoxon signed-rank within-group comparisons. Control improved from 75.66 to 84
 - [Patient interaction scores increased significantly within both the hybrid simulation and control groups after training (p < 0.001 for both)](patient-interaction-improved-within-both-groups.md) — a narrower finding that bears on this claim
 - [Simulation-based training improves immediate knowledge-test scores of primary care professionals in critical patient care](simulation-training-improves-pc-knowledge-critical-care.md) — related
 - [Moulage shows minimal improvement in knowledge, with varied results across pre-post-test studies](moulage-minimal-knowledge-improvement.md) — related
+- [Both groups improved from pre-test to post-test, but the experimental group's gain was much larger](blended-learning-larger-prepost-gain.md) — related

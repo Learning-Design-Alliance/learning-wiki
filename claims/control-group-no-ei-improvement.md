@@ -51,3 +51,4 @@ Marginal means table (Table 3) for the control group (Group 4, n = 48): Total EQ
 - [The coaching modality achieved the best results in teaching emotional intelligence among the three EITP modalities](coaching-modality-best-ei-results.md) — related
 - [The EITP significantly improves university students' emotional intelligence in all three delivery modalities compared with a control group](eitp-improves-ei-three-modalities.md) — related
 - [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — related
+- [The training program increases teachers' emotional intelligence on the EQ-i](teacher-training-increases-emotional-intelligence-eqi.md) — related

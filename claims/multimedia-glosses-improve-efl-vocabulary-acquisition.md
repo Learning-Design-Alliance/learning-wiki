@@ -82,3 +82,4 @@ Quasi-experimental pretest-posttest control group study of 45 first-year EFL stu
 - [Evidence for vocabulary instruction effects in the upper elementary grades is limited to a single study](vocabulary-instruction-limited-evidence-one-study.md) — related
 - [Saudi EFL learners in glossed-text groups scored significantly higher on reading comprehension than learners in the no-gloss control group.](gloss-groups-outperform-no-gloss-saudi-efl.md) — related
 - [Ten sessions of compensation and determination strategy instruction improved Iranian upper-intermediate EFL learners' vocabulary scores in both experimental groups](strategy-instruction-improves-efl-vocabulary-gains.md) — related
+- [Fourth-grade EFL students taught with a Power Point game show significantly higher learning motivation than students taught with visualization through pictures](powerpoint-game-higher-learning-motivation.md) — related

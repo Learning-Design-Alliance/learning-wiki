@@ -55,3 +55,4 @@ This is the review authors' interpretive statement in the Discussion, not a test
 - [Rigorous research is still needed on the educational impact, scalability, cost-effectiveness, and fitness-to-practice effects of blending simulation and e-learning](blended-simulation-elearning-research-gap.md) — related
 - [Video is a credible teaching method when a learner is mastering clinical psychomotor skills in nursing, with six of eight included studies concluding video is beneficial](video-teaching-psychomotor-skills-nursing-review.md) — related
 - [The authors conclude there is still equipoise about flipped classroom effectiveness, with outcomes conditional on context](flipped-classroom-equipoise-context-dependent.md) — related
+- [E-mentoring supplements but cannot replace face-to-face mentoring, while enhancing access to support and feedback](e-mentoring-supplements-not-replaces-face-to-face.md) — related

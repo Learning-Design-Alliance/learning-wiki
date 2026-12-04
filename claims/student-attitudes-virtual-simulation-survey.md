@@ -83,3 +83,4 @@ Descriptive results from the attitude items (A1–A5) of the cross-sectional que
 - [Most student participants are extremely willing to use pedagogical prompts in future learning, though a minority express reluctance](student-willingness-to-use-pedagogical-prompts.md) — related
 - [Students' attitudes, willingness to refer the course, and likelihood of taking a similar course were considerably lower in the simulation condition than in flipped or regular classrooms](simulation-condition-lower-attitudes-referral.md) — related
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](blended-higher-satisfaction-interest-interaction.md) — related
+- [Learners wanted more simulation lessons in future (91.2% agreeing or strongly agreeing) and 78.1% reported no difficulty manipulating the simulation](learners-prefer-future-simulation-lessons-low-difficulty.md) — related

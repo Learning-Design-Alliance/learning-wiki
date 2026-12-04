@@ -43,6 +43,7 @@ Based on findings that home and community environments relate to reading outcome
 
 - [Future research agenda: detailed implementation data, qualitative study, and cross-setting comparison](future-research-life-wide-learning-agenda.md)
 - [Design pharmaceutical care learning environments that combine settings inside and outside the university and adapt to learning styles and contexts](combine-environments-inside-outside-university-pharmcare.md)
+- [Deliver self-regulation interventions multimodally across home, school and community settings to maximize children's exposure](multimodal-delivery-self-regulation-programs.md)
 
 ## Examples
 -

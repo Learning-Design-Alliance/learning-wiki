@@ -68,3 +68,4 @@ Descriptive statistical analysis of the pilot's 5-point Likert questionnaire (1 
 - [Users rated SAM positively on satisfaction, response quality, and trust in accuracy](sam-positive-usability-ratings.md) — a narrower finding that bears on this claim
 - [In the 2025 pilot, 54 students reported moderate-to-high learning (M = 3.81) and mostly positive gameplay experiences](sparc-2025-survey-perceptions.md) — related
 - [User satisfaction and motivation metrics consistently exceeded 4.75/5 across all measured dimensions](satisfaction-motivation-above-4-75.md) — related
+- [Participants rated the educational board game extremely positively on satisfaction, enjoyment, usefulness and willingness to recommend it.](board-game-high-satisfaction-ratings.md) — related

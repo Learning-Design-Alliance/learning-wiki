@@ -45,6 +45,7 @@ After announcing the correct answer, instructors give detailed spoken feedback r
 
 - [Behavioral Feedback for Correct and Incorrect Responses](behavioral-feedback-for-responses.md)
 - [Elaborative Interrogation](elaborative-interrogation.md)
+- [Use elaborative feedback explaining why answers were wrong rather than reflective hints about right answers](elaborative-feedback-over-reflective-hints.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ Within-subjects user study with 20 programming learners comparing EDBook to equi
 - [Both hint conditions took more time-on-task than control, but ChatGPT and human tutor conditions did not differ in session time](hint-conditions-time-on-task.md) — related
 - [Participants found it easier to navigate and search tutorial content in the webpage-plus-ChatGPT condition than in EDBook](webpage-easier-navigation-than-edbook.md) — related
 - [Students learning with LLM-personalized content scored higher on a post-session knowledge assessment than students using standardized materials](page-personalized-content-knowledge-assessment-gain.md) — related
+- [Longer time on learning tasks and higher feedback-hint ratios were associated with lower normalized learning gains](time-and-hint-ratio-negatively-associated-gains.md) — related

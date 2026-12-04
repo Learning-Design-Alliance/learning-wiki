@@ -84,3 +84,4 @@ Boundary conditions and open questions remain. Gains are expected to be largest 
 - [Four months of preschool math game play yields marked and enduring improvement on exercised intuitive mathematical abilities relative to no-treatment and active controls](math-games-durable-intuitive-gains.md) — related
 - [Math-trained preschool children show immediate gains on symbolic mathematical skills](math-games-immediate-symbolic-gains.md) — related
 - [Math game training confers no advantage in subsequent learning of the language and concepts of school mathematics](math-games-no-formal-math-advantage.md) — related
+- [DGBL research in mathematics education shows mixed findings, with some studies reporting positive effects and others no advantage over standard teaching](dgbl-mixed-findings-math.md) — a broader claim this one bears on

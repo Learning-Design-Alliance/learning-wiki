@@ -44,7 +44,8 @@ A modified audit-and-feedback protocol in which parents or caregivers carry a co
 - [Pediatric residents probed only 6 of 50 contextual red flags in covertly recorded visits, leaving most parent life-context challenges unexplored](../claims/residents-probe-few-contextual-red-flags-pediatrics.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Four-step individual parent coaching appointment: linguistic feedback, own-recording audio clips, daily-routine language activities, and next-milestone strategies](four-step-parent-coaching-appointment.md)
 
 ## Examples
 -

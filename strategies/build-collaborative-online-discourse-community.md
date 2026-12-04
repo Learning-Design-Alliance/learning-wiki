@@ -47,6 +47,7 @@ The article recommends that reading and writing teachers attend to systemic use 
 
 - [Establish clear peer editing norms and structured guidelines early in online collaborative writing](establish-peer-editing-norms-early.md)
 - [Encourage Feedback and Sharing](encourage_feedback_and_sharing.md)
+- [Use blended learning with online discussion boards and direct feedback to support EFL paragraph writing, including participation by shy learners](blended-learning-efl-paragraph-writing-strategy.md)
 
 ## Examples
 -

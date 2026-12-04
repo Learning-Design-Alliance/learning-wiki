@@ -65,3 +65,4 @@ Paired pre-post t-tests within each group of 30 teachers showed significant impr
 - [Scores in all three experimental groups rose significantly from pretest to posttest, with gains between 25% and 35%](proof-blocks-within-group-induction-gains.md) — related
 - [Within-group knowledge, confidence, and skills improve significantly after the blended training in each group when it receives the intervention](within-group-pivc-gains-after-training.md) — related
 - [Project-based learning produces statistically significant post-test gains in student-teacher self-efficacy in favor of the experimental group](pbl-raises-student-teacher-self-efficacy.md) — related
+- [Both study arms showed large learning gains of about 30% above pretest scores from using the LIFE app](large-learning-gain-both-arms-life-app.md) — related

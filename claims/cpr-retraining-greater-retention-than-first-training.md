@@ -50,3 +50,4 @@ Prospective intervention study of 56 nursing professionals at a single Brazilian
 - [No statistically significant reduction in CPR knowledge or skills was detected between six and nine months after the first training](cpr-no-significant-decline-six-to-nine-months.md) — related
 - [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on
 - [Short theoretical-practical CPR training significantly increased nursing professionals' knowledge and skills immediately after both trainings](cpr-training-immediate-knowledge-skill-gains.md) — related
+- [No statistically significant difference between post-test and 2 months post-training scores for theoretical knowledge or practical skills](no-difference-post-test-2-month-pocus-scores.md) — related

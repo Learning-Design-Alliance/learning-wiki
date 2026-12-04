@@ -13,7 +13,7 @@ generated:
 # GraphoGame
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (2 causal, 1 review), `q3` · 1 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 GraphoGame is a computerized phonics-training program developed for repeated and progressively sequenced practice of grapheme–phoneme correspondences and reading fluency, used with children at risk for reading difficulties or with dyslexia.
@@ -21,13 +21,17 @@ GraphoGame is a computerized phonics-training program developed for repeated and
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **GraphoGame computerized phonics training program**: GraphoGame is a computerized phonics training program whose aim is "to strengthen the binding between the orthographic and phonological encodings of words." The method is mainly based on training grapheme-phoneme correspondences, progressing "from the simultaneous and repeated presentation of grapheme–phoneme correspondences (ﬁrst in isolation, then included in syllables, and afterward in words) to ﬂuency training with words and sentences." Its effectiveness has been demonstrated in Finnish, German, and English studies, and the review judges it may surpass the limits of classical phonics programs, particularly for reading fluency. (Serniclaes W et al. (2015))
+- **GraphoGame Rime: an adaptive rime-based phonics gaming App for young struggling readers**: GraphoGame Rime is an adaptive computer-assisted reading instruction App, available from Grapho Group Oy, that teaches English grapheme–phoneme correspondences using rhyme families. The article describes it as providing "highly repetitive and individualized intervention aimed at developing phonics skills in young learners". Children match auditory targets to letters and letter sequences across 25 graduated game streams, earn tokens for an avatar shop, and practice word formation with onset and rime patterns. The teaching sequence blends GPCs into orthographic rime units, then onsets onto rimes to create CVC words, then segments words back into GPCs. (Ahmed H et al. (2020))
 
 ### Claims
 - [Computer-assisted GraphoGame remediation outperformed regular remedial phonics on word reading fluency in at-risk Finnish first graders](../claims/graphogame-outperformed-regular-remedial-phonics-fluency.md) [+M]
 - [Only 11% of the GraphoGame group versus 44% of the regular-remediation group still showed severe word reading fluency deficits one year later](../claims/graphogame-severe-deficit-11-versus-44-percent.md) [+M]
+- [For the top half of GraphoGame Rime players in the RCT, playing the game led to significantly more progress in phonic decoding than business-as-usual, with a small effect size](../claims/gg-rime-top-half-phonic-decoding-gains.md) [+M]
+- [For children with IEPs who played above the mean progress point, GG Rime significantly enhanced spelling compared to business-as-usual, with a medium effect size, but no significant decoding advantage](../claims/gg-rime-iep-spelling-gains.md) [+M]
 
 ## Related Products and Programmes
 -
 
 ## Key Sources
 - Serniclaes W, Collet G and Sprenger-Charolles L (2015) Review of neural rehabilitation programs for dyslexia: how can an allophonic system be changed into a phonemic one? Front. Psychol. 6:190. https://doi.org/10.3389/fpsyg.2015.00190
+- Ahmed H, Wilson A, Mead N, Noble H, Richardson U, Wolpert MA and Goswami U (2020) An Evaluation of the Efficacy of GraphoGame Rime for Promoting English Phonics Knowledge in Poor Readers. Front. Educ. 5:132. https://doi.org/10.3389/feduc.2020.00132

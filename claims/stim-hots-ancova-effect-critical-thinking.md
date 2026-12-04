@@ -52,3 +52,5 @@ Quasi-experimental pretest-posttest control-group study in one Surakarta high sc
 - [Post-test critical-thinking means differed (82.61 vs 74.66) after near-identical pretest means (50.18 vs 49.57)](stim-hots-posttest-means-8261-vs-7466.md) — related
 - [Gain score was higher in the experimental class (0.66) than the existing class (0.51), both in the medium category, with gains in every critical-thinking aspect](stim-hots-gain-score-066-vs-051-medium.md) — related
 - [The learning model had a large effect on empowering critical-thinking skills (Cohen's d = 0.876, Hedges's g = 0.866, Glass's = 0.740)](stim-hots-large-effect-size-critical-thinking.md) — related
+- [The CEL-BaDiS model showed a large effect size on creative-thinking N-gain in the experimental class (Cohen's d 1.450, Hedges's 1.432, Glass's 1.600)](cel-badis-large-effect-size-on-creative-thinking.md) — related
+- [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related

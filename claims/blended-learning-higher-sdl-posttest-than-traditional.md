@@ -56,3 +56,4 @@ Kruskal-Wallis comparison of self-directed learning post-test scores across the 
 - [An eight-week flipped classroom procedure increased ninth graders' self-directed learning readiness relative to traditional instruction](flipped-classroom-increased-self-directed-learning-readiness.md) — related
 - [Flipped classroom instruction produces higher post-test self-regulation scores than traditional lecturing among Saudi preparatory-year university students](flipped-classroom-raises-srl-saudi-preparatory-2019.md) — related
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — related
+- [Blended learning produced higher overall post-test paragraph writing scores than traditional instruction among Saudi EFL students](blended-learning-higher-paragraph-writing-posttest.md) — related

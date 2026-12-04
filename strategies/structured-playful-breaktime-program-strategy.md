@@ -40,7 +40,8 @@ The article describes a structured, playful activity program delivered during th
 - reduction of externalizing and internalizing problem behaviors
 
 ## Related Strategies
-- 
+
+- [Implement structured multisport sessions twice per week indoors as an addition to kindergarten activities](two-indoor-sessions-per-week-multisport-strategy.md)
 
 ## Examples
 -

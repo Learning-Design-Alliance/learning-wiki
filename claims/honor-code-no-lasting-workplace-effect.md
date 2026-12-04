@@ -46,3 +46,4 @@ The article reports this second-hand finding from McCabe et al. (1996), a compar
 
 ## Related Claims
 - [A gap exists between students' ethical awareness and their GenAI practices, with students who frequently engage in behaviours they view as unethical and rationalisations normalising such use](awareness-behaviour-gap-genai-integrity.md) — related
+- [Priming the concept of honesty via a signed honor statement did not significantly reduce cheating among college freshmen in a real examination setting](priming-honesty-no-reduction-exam-cheating.md) — related

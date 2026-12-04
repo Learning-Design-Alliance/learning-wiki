@@ -92,3 +92,4 @@ Baseline equivalence analysis using independent-samples t-tests on pretest score
 - [AI-mediated active learning advantages in EFL writing emerge after roughly 6-8 weeks of partnership development](cognitive-partnership-6-8-week-maturation.md) — related
 - [Simulation-based flipped instruction produced significantly greater progress in EFL written production than traditional instruction, regardless of pre-treatment level](simulation-instruction-greater-writing-progress.md) — related
 - [Process writing approach combined with video-based mobile learning produced higher post-test writing scores than conventional process writing instruction for Indonesian vocational EFL learners](video-based-mobile-learning-process-writing-improves-efl-writing.md) — related
+- [Blended learning produced higher overall post-test paragraph writing scores than traditional instruction among Saudi EFL students](blended-learning-higher-paragraph-writing-posttest.md) — related

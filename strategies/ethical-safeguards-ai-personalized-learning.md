@@ -75,6 +75,7 @@ The review identifies three central ethical challenges for AI-driven personalize
 - [Prioritize robust ethical frameworks, enhanced memory architectures, and culturally adaptive designs coordinating cultural intelligence, emotional responsiveness, and memory-driven personalization in virtual and robotic AI agents](future-priorities-culturally-adaptive-ai-agents.md)
 - [Teach AI ethics through real-life case studies covering bias, privacy, consent, transparency, and automation bias](ai-ethics-case-based-curriculum-topics.md)
 - [Responsible-AI design choices: subgroup calibration checks, teacher override dashboard, and no live generative AI in student-facing feedback](responsible-ai-design-choices-aimas8.md)
+- [Use cost-effective non-digital or simple digital games, embodiment principles, and data-protection safeguards to address the limitations of DGBL](dgbl-limitations-mitigation-strategies.md)
 
 ## Examples
 -

@@ -48,3 +48,4 @@ Random-effects meta-analysis (DerSimonian-Laird) of 13 controlled studies, 1,396
 ## Related Claims
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
 - [Critical thinking gains favour TA+CBL rounds on six of seven dimensions, with no significant difference on cognitive maturity](ta-cbl-critical-thinking-dimensions-cognitive-maturity-null.md) — related
+- [CBL combined with the STEM education concept improved undergraduate nursing students' overall critical thinking disposition, self-directed learning and self-efficacy compared with traditional education over one semester](cbl-stem-improved-ctdi-cv-overall.md) — related

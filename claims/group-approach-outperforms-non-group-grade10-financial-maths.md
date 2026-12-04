@@ -52,3 +52,4 @@ Quasi-experimental classroom study with a non-equivalent control group: 413 lear
 - [All three experimental approaches were equally effective for spelling achievement and significantly better than conventional instruction](three-approaches-equal-spelling-achievement.md) — related
 - Small-group problem-based instruction (PBIS) produced the highest adjusted mathematics achievement among the four treatment conditions — related
 - Paired sample t-test confirms significantly higher post-test scores for the experimental group — related
+- [A cooperative/cooperative-learning-and-projects intervention significantly improves primary students' overall academic performance in language and mathematics in vulnerable-context schools](cooperative-learning-intervention-improves-academic-performance.md) — related

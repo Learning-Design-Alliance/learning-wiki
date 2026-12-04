@@ -70,3 +70,5 @@ The same OLS grade models show the gatekeeper coefficient was negative and signi
 - [In a Modeling Instruction physics course, classroom network centrality predicts final course grade over and above prior GPA for three of four centrality measures tested](centrality-predicts-grade-beyond-gpa.md) — related
 - [Collaboration during problem generation occurred mostly within groups, consistent with interrogation logic, while algebra-based problems motivated information seeking across groups](within-group-interrogation-logic-collaboration.md) — related
 - [Degree centrality in the collaboration network positively predicts physics grades in remote secondary classrooms](collaboration-centrality-positive-remote-physics-grades.md) — related
+- [Gatekeeper brokerage positively predicted problem elaboration, with the relationship negative in the Mixed section relative to the Traditional section](gatekeeper-brokerage-positive-problem-elaboration.md) — related
+- [Creating highly elaborated problems improved physics grades only for students with low information-seeking degree centrality](problem-elaboration-grades-moderated-degree.md) — related

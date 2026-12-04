@@ -50,3 +50,4 @@ Baseline participant comparison across the three cohorts (PCR-TL n=89, FVCR-BL n
 - [Chi-square analysis finds no significant difference between virtual and in-person ALG cohorts on education, participation, or teamwork](no-significant-difference-virtual-in-person-alg-cohorts.md) — related
 - [Sex differences in OSCE outcome appear in univariate analysis but are not significant in the path model, and SSC mitigates them](ssc-mitigates-sex-differences-osce.md) — related
 - [Male sex showed higher first-sitting pass rates in this cohort, contrasting with earlier MRCP studies that found no difference or the reverse direction](mrcp-part1-male-higher-pass-rate-vs-prior-studies.md) — related
+- [Demographic composition of the trial sample: no significant gender difference, but significant differences in age and tribe](cti-trial-demographic-differences.md) — related

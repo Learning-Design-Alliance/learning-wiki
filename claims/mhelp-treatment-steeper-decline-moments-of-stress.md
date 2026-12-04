@@ -53,3 +53,4 @@ GLMM analysis (Gamma distribution, log link) of daily Moments of Stress from the
 - The control group showed significant ADHD symptom decline during baseline but a smaller-than-expected decline during the subsequent phase — related
 - [PHQ-8 depression scores showed no significant change over time or between groups](phq8-no-significant-depression-change.md) — related
 - Daily stress trajectories diverged over the 14-day intervention, with a significant group×time interaction (LMM p=.006) and lower VAS scores in the intervention group after day 10 — related
+- [A 14-week teacher training program reduces primary school teachers' perceived stress relative to a no-training control group](teacher-training-reduces-teacher-perceived-stress.md) — related

@@ -78,6 +78,7 @@ The article conceptualizes asynchronous videos not merely as supplementary resou
 - [Integrate visual slide materials with hands-on activities to support concept retention](visual-slides-paired-with-hands-on-robotics.md)
 - [Use instructional multimedia as pre-class preparation to improve classroom efficiency in psychomotor skill courses](multimedia-preclass-preparation-efficiency-strategy.md)
 - [Having students record and share their own course videos](students-record-share-own-videos-strategy.md)
+- [Implement flipped learning via pre-class audiovisual content, in-class practical activities, and post-class digital reinforcement](flipped-learning-three-phase-implementation-strategy.md)
 
 ## Examples
 -

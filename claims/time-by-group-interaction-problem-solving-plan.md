@@ -92,3 +92,4 @@ The interaction is described as disordinal and strongest for females who receive
 - [A significant mastery-by-time interaction emerged for substance use knowledge in repeated measures ANOVA](mastery-by-time-interaction-substance-use-knowledge.md) — related
 - [No significant Time × Group interactions for any of the four components of mathematical proficiency](no-component-specific-interaction-four-math-components.md) — reports the opposite
 - [Learning strategy shows a significant multivariate effect on problem-solving ability measures](learning-strategy-significant-multivariate-effect-problem-solving.md) — related
+- [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — related

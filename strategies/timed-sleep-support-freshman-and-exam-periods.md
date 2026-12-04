@@ -49,6 +49,7 @@ The article recommends that student wellness programs and academic support servi
 - [Universities should implement targeted institutional strategies supporting student health during exam periods, including caffeine guidance, smoking cessation, sleep hygiene, and physical activity promotion](exam-period-institutional-health-strategies.md)
 - [Institutions serving Native American students should offer culturally responsive wellness initiatives promoting restorative sleep and meaningful movement](culturally-responsive-wellness-initiatives-indigenous-students.md)
 - [Tailored institutional support for fasting students: flexible schedules, sleep hygiene programs, and fatigue monitoring](ramadan-student-support-flexible-schedules-fatigue-monitoring.md)
+- [Design PL-based transition interventions as fun, group-based novel movement skill programs to bridge the intention–behaviour gap](plus-group-based-novel-movement-strategy.md)
 
 ## Examples
 -

@@ -104,6 +104,7 @@ RTI replaces a wait-to-fail referral model with proactive, data-based prevention
 - [Return graded three-tier tests, guide student reflection on learning-risk topics, and re-evaluate to monitor progress](return-tests-guide-reflection-reevaluate-risks.md)
 - [Screen children HEU for risk of poor academic achievement and study modifiable contributors with multi-level mixed methods](screen-heu-children-academic-risk-strategy.md)
 - [Use diagnostic and biweekly progress-monitoring data to individualize intensive small-group reading instruction within a clinical teaching model](data-driven-individualized-small-group-reading-strategy.md)
+- [Differentiate non-responsive students into subgroups and match them to qualitatively different or more intensive interventions](differentiate-nonresponders-tailored-instruction.md)
 
 ## Examples
 - **Early reading RTI in Minnesota and Ohio statewide initiatives** — universal DIBELS screening three times per year, with Tier 2 small-group phonics intervention and weekly oral-reading-fluency monitoring; both states documented reduced special education identification rates in participating districts.

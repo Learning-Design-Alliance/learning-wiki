@@ -50,3 +50,4 @@ Repeated-measures univariate ANOVA (Table 2) on 192 students: Intra*Entre effect
 - [Control-group students showed no improvement in emotional competence over the seven-week period](control-group-no-ei-improvement.md) — related
 - [The EITP significantly improves university students' emotional intelligence in all three delivery modalities compared with a control group](eitp-improves-ei-three-modalities.md) — related
 - [Emotional competence can be taught and effectively learned by university students](emotional-competence-can-be-taught-higher-education.md) — a broader claim this one bears on
+- [The training program increases teachers' emotional intelligence on the EQ-i](teacher-training-increases-emotional-intelligence-eqi.md) — related

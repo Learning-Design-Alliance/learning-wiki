@@ -162,6 +162,7 @@ Child talk during sessions, vocabulary on taught words, general expressive langu
 - [Dialogic Reading](../strategies/dialogic_reading.md) — a structured way to create responsive back-and-forth during shared reading
 - [Dialogic Reading (element)](../elements/dialogic-reading.md) — the prompt-and-expand routine as an instructional element
 - [Interventions aimed at increasing parents' verbal engagement with their infants to strengthen processing skills and vocabulary growth](../strategies/increase-parental-verbal-engagement-infants.md)
+- [Four-step individual parent coaching appointment: linguistic feedback, own-recording audio clips, daily-routine language activities, and next-milestone strategies](../strategies/four-step-parent-coaching-appointment.md)
 
 ## Key Sources
 - Hart, B., & Risley, T. R. (1995). *Meaningful differences in the everyday experience of young American children*. Paul H. Brookes.

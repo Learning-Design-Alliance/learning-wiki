@@ -1,0 +1,51 @@
+---
+type: claim
+title: "Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' oral comprehension more than repeated read-aloud alone"
+description: "Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' oral comprehension more than repeated read-aloud alone"
+id: embedded-read-aloud-improves-oral-comprehension
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-04
+evidence_strength: moderate
+newest_evidence: 2020
+sources:
+  - id: chien-hy-2020
+    resource: "https://doi.org/10.3389/fpsyg.2019.02932"
+    title: "Chien HY (2020). Effects of Two Teaching Strategies on Preschoolers' Oral Language Skills: Repeated Read-Aloud With Question and Answer Teaching Embedded and Repeated Read-Aloud With Executive Function Activities Embedded. Front. Psychol. 10:2932. https://doi.org/10.3389/fpsyg.2019.02932"
+    author: Chien HY
+    q: 3
+    i: 3
+    kind: causal
+    rigour: 2
+---
+
+# Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' oral comprehension more than repeated read-aloud alone
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i3` Both the Q&A group (post-test 21.83) and the EF group (22.17) scored significantly higher on oral comprehension than the control group (15.06), with no significant difference between the two experimental groups. [→ Chien HY 2020](#chien-hy-2020)
+
+## Evidence
+
+### Chien HY 2020
+
+Chien HY (2020). Effects of Two Teaching Strategies on Preschoolers' Oral Language Skills: Repeated Read-Aloud With Question and Answer Teaching Embedded and Repeated Read-Aloud With Executive Function Activities Embedded. Front. Psychol. 10:2932. https://doi.org/10.3389/fpsyg.2019.02932
+
+`q3 · i3` · `causal · r2`
+
+ANCOVA on the standardized oral comprehension test for young children (25 items) in the same 53-child quasi-experiment showed "a main eﬀect" with η2 = 0.212; post hoc analysis showed both experimental groups significantly higher than the control group.
+
+> "Analysis results showed a main eﬀect [ F(2,46) = 6.17, p = 0.004, η2 = 0.212, observed power = 0.89], indicating signiﬁcant contributory eﬀects of diﬀerent teaching strategies on children’s oral comprehension."
+
+## Discussion
+
+
+## Related Claims
+- [Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' receptive vocabulary more than repeated read-aloud alone](embedded-read-aloud-improves-receptive-vocabulary.md) — related
+- [Neither embedded Q&A teaching nor embedded EF activities significantly improves preschoolers' inferential comprehension relative to read-aloud alone](embedded-read-aloud-no-inferential-comprehension-gain.md) — related
+- [The two embedded interventions did not differ significantly from each other on any oral language outcome](qa-and-ef-embeddings-equally-effective.md) — related
+- [Embedded comprehension lessons did not improve story comprehension relative to story exposure alone](no-comprehension-effect-asc.md) — related

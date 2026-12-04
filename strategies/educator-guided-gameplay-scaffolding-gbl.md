@@ -44,6 +44,7 @@ The review's discussion identifies educator involvement as a condition for effec
 
 - [Design guidelines for competitive and collaborative MAR games for primary school children (DG1-DG7)](mar-game-design-guidelines-dg1-dg7.md)
 - [Deliberate Play](deliberate-play.md)
+- [Maximize Power Point game as an alternative teaching and learning strategy for young learners](powerpoint-game-teaching-young-learners-strategy.md)
 
 ## Examples
 -

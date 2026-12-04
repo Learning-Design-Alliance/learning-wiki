@@ -51,3 +51,4 @@ Secondary t-test on problem 2 comparing comparison-group students who skipped dr
 - [Students given an instructor-drawn diagram scored significantly worse on two physics problems involving initial and final conditions, with averages lower by roughly 20% than other groups](given-diagram-worse-initial-final-conditions-problems.md) — a broader claim this one bears on
 - [A significantly larger percentage of diagram-given students scored below 5 out of 10 on the two problems than in the other groups](diagram-group-more-very-poor-performers.md) — related
 - [Students given a partial diagram (empty tube) scored significantly worse on the standing-wave quiz than students prompted to draw a diagram or given no support](partial-diagram-intervention-worse-quiz-performance.md) — related
+- [Instructing students to make a drawing significantly lowers performance on non-linear geometry problems](drawing-hinders-nonlinear-geometry-performance.md) — related

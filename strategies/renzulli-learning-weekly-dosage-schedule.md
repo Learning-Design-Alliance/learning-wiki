@@ -40,6 +40,7 @@ The evaluated implementation assigned treatment classrooms to use Renzulli Learn
 ## Related Strategies
 
 - [Plan school-based intervention research around recruitment, scheduling, dosage, and fidelity challenges](school-based-intervention-research-challenges-strategies.md)
+- [Schedule the improvement program as three weekly 45-minute sessions across roughly half a school year](three-weekly-45min-sessions-january-june.md)
 
 ## Examples
 -

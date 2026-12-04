@@ -1,0 +1,51 @@
+---
+type: claim
+title: Students with spatial intelligence taught with the PBL model achieved significantly higher mathematics achievement than those taught with the direct learning model
+description: Students with spatial intelligence taught with the PBL model achieved significantly higher mathematics achievement than those taught with the direct learning model
+id: spatial-intelligence-pbl-beats-direct
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-04
+evidence_strength: moderate
+newest_evidence: 2020
+sources:
+  - id: ndia-2020
+    resource: "https://doi.org/10.29333/iji.2020.13220a"
+    title: "Ndia, L., Solihati, E., & Syahrial, Z. (2020). The Effect of Learning Models and Multiple Intelligences on Mathematics Achievement. International Journal of Instruction, 13(2), 285-302. https://doi.org/10.29333/iji.2020.13220a"
+    author: "Ndia, L., Solihati, E., & Syahrial, Z."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Students with spatial intelligence taught with the PBL model achieved significantly higher mathematics achievement than those taught with the direct learning model
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` The average of students with spatial intelligence taught with the PBL model was significantly higher than that of students with spatial intelligence taught with the direct learning model. [→ Ndia 2020](#ndia-2020)
+
+## Evidence
+
+### Ndia 2020
+
+Ndia, L., Solihati, E., & Syahrial, Z. (2020). The Effect of Learning Models and Multiple Intelligences on Mathematics Achievement. International Journal of Instruction, 13(2), 285-302. https://doi.org/10.29333/iji.2020.13220a
+
+`q3 · i?` · `causal · r2`
+
+Follow-up t-test comparing the two spatial-intelligence cells (n=17 PBL, n=16 direct) in the quasi-experiment; descriptive means were 77.32 versus 60.28, favouring the PBL group.
+
+> "The results of the t -test (Table 9) showed that t -count (A1B2 vs A 2B2) = 5.0267 was greater than t -table= 2.0369, with α = 0.05."
+
+## Discussion
+
+
+## Related Claims
+- [Students with mathematical logic intelligence taught with the direct learning model achieved significantly higher mathematics achievement than students with spatial intelligence taught with the direct learning model](direct-model-favours-logic-over-spatial.md) — related
+- [Students with mathematical logic intelligence taught with the PBL model achieved significantly higher mathematics achievement than those taught with the direct learning model](logic-intelligence-pbl-beats-direct.md) — related
+- [Under the PBL model, mathematics achievement did not differ significantly between students with spatial intelligence and students with mathematical logic intelligence](pbl-equalizes-logic-and-spatial-achievement.md) — related
+- [Eighth-grade students taught mathematics with the PBL model using PMR achieved significantly higher mathematics achievement than students taught with the direct learning model](pbl-pmr-higher-math-achievement-than-direct-model.md) — related

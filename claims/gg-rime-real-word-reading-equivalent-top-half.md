@@ -1,0 +1,50 @@
+---
+type: claim
+title: Real word reading progressed to an equivalent extent for the top-half GG Rime players and the business-as-usual control group
+description: Real word reading progressed to an equivalent extent for the top-half GG Rime players and the business-as-usual control group
+id: gg-rime-real-word-reading-equivalent-top-half
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-04
+evidence_strength: moderate
+newest_evidence: 2020
+sources:
+  - id: ahmed-h-2020
+    title: Ahmed H 2020
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# Real word reading progressed to an equivalent extent for the top-half GG Rime players and the business-as-usual control group
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q3`
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` The NGRT and TOWRE SWE data did not show a significant Group × Test interaction, but showed significant main effects of Test, indicating equivalent real word reading progress for both groups. [→ Ahmed H 2020](#ahmed-h-2020)
+
+## Evidence
+
+### Ahmed H 2020
+
+Ahmed H, Wilson A, Mead N, Noble H, Richardson U, Wolpert MA and Goswami U (2020) An Evaluation of the Efficacy of GraphoGame Rime for Promoting English Phonics Knowledge in Poor Readers. Front. Educ. 5:132. https://doi.org/10.3389/feduc.2020.00132
+
+`q3 · i?` · `causal · r1`
+
+2×2 (Group × Test) repeated measures ANOVAs comparing top-half GG Rime players with the full control group on NGRT and TOWRE SWE raw scores. No significant Group × Test interaction; the article states "real word reading progressed to an equivalent extent for both groups".
+
+> "The NGRT and TOWRE SWE data did not show the critical interaction between Group and Test, but did each show a significant main effect of Test, NGRT F(1,267) = 170.5, p < 0.001, η2p = 0.390; TOWRE SWE F(1,285) = 462.7, p < 0.001, η2p = 0.619, showing that real word reading progressed to an equivalent extent for both groups."
+
+## Discussion
+
+
+## Related Claims
+- [Many children in the RCT played GG Rime far less than intended, motivating the top-half re-analysis on playing-density grounds](gg-rime-play-density-rationale.md) — related
+- [For the top half of GraphoGame Rime players in the RCT, playing the game led to significantly more progress in phonic decoding than business-as-usual, with a small effect size](gg-rime-top-half-phonic-decoding-gains.md) — related
+- [For children in schools rated as requiring improvement by OFSTED, GG Rime led to significantly greater gains in both real word reading and phonic decoding, with decoding gains maintained over the summer holidays](gg-rime-requiring-improvement-schools-gains.md) — related
+- [For Spring and Summer-born children in the top half of players, GG Rime significantly enhanced phonic decoding, and these gains were maintained over the school summer holidays](gg-rime-younger-children-decoding-maintained.md) — related
+- [For children with IEPs who played above the mean progress point, GG Rime significantly enhanced spelling compared to business-as-usual, with a medium effect size, but no significant decoding advantage](gg-rime-iep-spelling-gains.md) — related

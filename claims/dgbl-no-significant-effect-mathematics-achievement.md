@@ -47,3 +47,4 @@ Same quasi-experimental study; SME scores in the treatment group required log tr
 ## Related Claims
 - [A serious digital game produced no statistically significant effect on secondary students' animal science competence, as measured by a swine health and management examination, compared with lecture and discussion](dgbl-no-significant-effect-animal-science-competence.md) — related
 - [A serious virtual world class does not produce statistically significant differences in learning effectiveness compared with a traditional class of identical learning objectives and contents](svw-no-learning-effectiveness-difference-e-junior.md) — related
+- [DGBL research in mathematics education shows mixed findings, with some studies reporting positive effects and others no advantage over standard teaching](dgbl-mixed-findings-math.md) — a broader claim this one bears on

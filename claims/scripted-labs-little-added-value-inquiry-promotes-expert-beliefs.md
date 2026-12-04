@@ -53,3 +53,4 @@ Background literature cited in the introduction, attributed to prior work (Wilco
 - [Effect sizes for inquiry-based biology labs appear greatest in introductory courses and course-based research experiences, with the largest gains in disciplinary content knowledge](inquiry-lab-effect-sizes-greatest-introductory-research.md) — related
 - [Student preference for inquiry-based versus scripted laboratory exercises varies by exercise, with one exercise showing greater preference for scripted versions](scripted-lab-preference-exception-one-exercise.md) — related
 - [Secret objectives bridge inquiry-style laboratories and problem-based learning by letting students create the problem themselves](secret-objectives-bridge-pbl-inquiry.md) — related
+- [Students differentially attribute laboratory research as the primary contributor to experimental design experience versus comfort](lab-research-attributed-to-experience-not-comfort.md) — related

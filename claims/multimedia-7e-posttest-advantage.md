@@ -56,3 +56,4 @@ Independent-groups t-tests comparing post-test scores in the Solomon four-group 
 - [Tablets with an AR application within a modified 5E model yielded better learning outcomes than conventional teaching for the human respiratory and circulatory systems](tablets-ar-5e-outperform-conventional-teaching-body-systems.md) — related
 - [The pre-test was a significant predictor of post-test achievement, alone explaining 19% of post-test variance](pretest-predicts-posttest-19-percent.md) — related
 - [Project-based learning produces significantly higher academic achievement than traditional teaching, explaining 24% of the variance in achievement](pbl-raises-achievement-24-percent-variance.md) — related
+- [Robotic-assisted science education with LEGO WeDo 2.0 produced significantly higher academic achievement than traditional direct instruction in 5th grade science](lego-wedo-robotics-science-achievement.md) — related

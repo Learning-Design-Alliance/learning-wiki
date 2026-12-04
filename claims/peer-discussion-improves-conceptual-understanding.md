@@ -157,3 +157,4 @@ An open question is how much of the benefit comes from the discussion itself ver
 - [Correctness of an answer predicts switching beyond what confidence alone would produce, indicating process gain](correctness-predicts-switching-beyond-confidence.md) — a narrower finding that bears on this claim
 - [Students pair with neighbors who share their level of understanding more than expected by chance](students-self-pair-by-similar-understanding.md) — related
 - [Project-based learning is widely used in SynBio course designs and is associated with improved achievement, motivation, conceptual understanding, and collaboration skills](pbl-synbio-course-effectiveness.md) — related
+- [Allowing students to talk to one another before random call is a hypothesized critical component that instructors use to relieve anxiety](random-call-peer-discussion-before-call.md) — related

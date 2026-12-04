@@ -83,3 +83,4 @@ Dependent t-test within the 38 control children showed a significant pre-to-post
 - [Montessori method supported by a Social Skills Training Program improves kindergarten children's social problem-solving skills](montessori-social-skills-training-improves-social-problem-solving.md) — related
 - [Montessori and control preschool children show no differences in social problem-solving or creativity across the study](montessori-null-social-problem-solving-creativity.md) — related
 - [A 4-week structured playful activity program during kindergarten break time significantly improved experimental-group children's total social skills from pretest to posttest](structured-playfulness-program-improves-kindergarten-social-skills.md) — related
+- [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — related

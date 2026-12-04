@@ -59,3 +59,4 @@ One-way ANCOVA on post-test scores of a 30-item teacher-made achievement test, c
 - [Traditional teaching strategies dominated the classroom (87%) with no multiple intelligences activities before the intervention](traditional-strategies-dominated-baseline.md) — related
 - [Science learning integrated with Islamic values has a significant effect on seventh-grade MTs students' learning results, with a corrected mean score 15.196% higher than conventional learning](islamic-values-integration-improves-science-learning-results.md) — related
 - [Guided inquiry learning produced higher science learning achievement than conventional teaching in fifth-grade science](guided-inquiry-beats-conventional-science-achievement.md) — related
+- [Robotic-assisted science education with LEGO WeDo 2.0 produced significantly more positive attitudes toward science than traditional direct instruction](lego-wedo-robotics-science-attitude.md) — related

@@ -48,3 +48,4 @@ Gender-stratified analysis of the randomized trial (boys' results, Table 2). The
 - [In girls, SSV produced significant interactions for physical aggression, verbal aggression, and anger](ssv-girls-significant-interactions.md) — related
 - [Eight months of after-school small-sided volleyball is accompanied by a significant decrease in aggression compared to physical education classes only](ssv-reduces-adolescent-aggression.md) — related
 - [Adolescents in the SSV group reported significantly greater enjoyment of activity than the PE-only control group](ssv-greater-enjoyment-than-pe.md) — related
+- [No significant group-by-time interaction effects were found for the 20 m sprint, the 20 m shuttle run, or the medicine ball throw](no-interaction-sprint-shuttle-mbt.md) — related

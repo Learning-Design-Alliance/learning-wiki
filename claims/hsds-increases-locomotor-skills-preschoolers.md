@@ -1,0 +1,54 @@
+---
+type: claim
+title: "The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres"
+description: "The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres"
+id: hsds-increases-locomotor-skills-preschoolers
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-04
+evidence_strength: moderate
+newest_evidence: 2020
+sources:
+  - id: leis-a-2020
+    resource: "https://doi.org/10.1186/s12889-020-08621-9"
+    title: "Leis A, Ward S, Vatanparast H, Humbert ML, Froehlich Chow A, Muhajarine N, Engler-Stringer R, Bélanger M. (2020). Effectiveness of the Healthy Start-Départ Santé approach on physical activity, healthy eating and fundamental movement skills of preschoolers attending childcare centres: a randomized controlled trial. BMC Public Health 20:523. https://doi.org/10.1186/s12889-020-08621-9"
+    author: Leis A, Ward S, Vatanparast H, Humbert ML, Froehlich Chow A, Muhajarine N, Engler-Stringer R, Bélanger M.
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Children in the HSDS intervention group had, on average, a 3.33 greater point increase in locomotor motor skills scores than children in the control group (β = 3.33, p = 0.009). [→ Leis A 2020](#leis-a-2020)
+
+## Evidence
+
+### Leis A 2020
+
+Leis A, Ward S, Vatanparast H, Humbert ML, Froehlich Chow A, Muhajarine N, Engler-Stringer R, Bélanger M. (2020). Effectiveness of the Healthy Start-Départ Santé approach on physical activity, healthy eating and fundamental movement skills of preschoolers attending childcare centres: a randomized controlled trial. BMC Public Health 20:523. https://doi.org/10.1186/s12889-020-08621-9
+
+`q3 · i?` · `causal · r2`
+
+Cluster randomized controlled trial of 61 childcare centres; adjusted mixed-effect model (Model 2) controlling for confounders showed the locomotor difference: "a 3.33 greater point increase in their locomotor motor skills scores" (β = 3.33, p = 0.009; n = 492 with valid data at both time points).
+
+> "children in the intervention group had, on average, a 3.33 greater point increase in their locomotor motor skills scores than children in the control group"
+
+## Discussion
+
+
+## Related Claims
+- [An 8-week intensive motor skill intervention produces significantly greater locomotor skill gains than no intervention in young children with ASD](motor-intervention-improves-locomotor-asd-preschoolers.md) — related
+- [A 16-week physical education program raises the quotient of gross motor development (QGMD) more in intervention children than in controls](pep-raises-qgmd-preschoolers.md) — related
+- [Locomotor skill gains plateau after about 4 weeks of the high-dosage intervention, while object control gains continue between weeks 4 and 8](motor-intervention-dosage-plateau-pattern.md) — a narrower finding that bears on this claim
+- [The HSDS intervention shows no significant effect on object control skills, physical activity, or food intake of preschoolers](hsds-null-object-control-pa-food-intake.md) — related
+- [A 16-week physical education program significantly raises preschoolers' locomotor skills compared with a control group](pep-improves-preschool-locomotor-skills.md) — related
+- [The intervention produces significantly greater overall gross motor quotient gains than no intervention in young children with ASD](motor-intervention-improves-gross-quotient-asd.md) — related
+- [The intervention produces significantly greater object control skill gains than no intervention in young children with ASD](motor-intervention-improves-object-control-asd.md) — related

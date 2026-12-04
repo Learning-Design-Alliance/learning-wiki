@@ -62,6 +62,7 @@ Movement supports learning through two complementary routes: embodied encoding, 
 - [Active Learning](../principles/active-learning.md) — the broader family of strategies replacing passive reception; movement is one modality
 - [Gamification](gamification.md) — movement-based games combine physical activity with motivational structure
 - [Create physical learning activities with gesture recognition for preschoolers by strengthening connections between life experiences and tasks](gesture-recognition-physical-activity-life-experience-connection.md)
+- [Use 10 minutes of fine motor-enriched gesture-based 'b'/'d' training as a method for early letter recognition](fine-motor-gesture-bd-training-strategy.md)
 
 ## Examples
 - **Kinesthetic math routines** (e.g., Math & Movement, https://mathandmovement.com) — learners hop on numbered floor mats to rehearse arithmetic facts, pairing motor action with number recognition.

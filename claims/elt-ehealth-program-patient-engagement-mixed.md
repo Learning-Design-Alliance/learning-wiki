@@ -53,3 +53,4 @@ GEE analysis of the Patient Health Engagement Scale in the same RCT. The engagem
 - [Overall PFA competence (total score) is significantly higher in the trained group only immediately after training, not at the 2-month follow-up](pfa-total-competence-t1-only.md) — related
 - [After the experiential learning program, intervention-group supporters' SOC-13J meaningfulness subscale scores increased significantly, with no significant SOC-13J change in the control group](meaningfulness-subscale-increase-experiential-program.md) — related
 - [Speechreading training produces short-term vocabulary gains at immediate post-test that are not sustained at later follow-ups](speechreading-training-short-term-vocabulary-gains.md) — a narrower finding that bears on this claim
+- [Improved school engagement was sustained at 3-month follow-up, with no significant post-test to follow-up difference in the intervention group](engagement-gains-sustained-follow-up.md) — related

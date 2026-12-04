@@ -67,6 +67,7 @@ Elaborative interrogation is one of the most consistently supported learning tec
 - [Use elaboration, reactivation of prior knowledge, and desirable difficulty during encoding to build connected, detailed memories](encoding-elaboration-reactivation-strategy.md)
 - [Deliver elaborate immediate spoken feedback after ARS questions, covering why the correct answer is right and why alternatives fail](elaborate-spoken-feedback-after-ars-questions.md)
 - [Ask students to explain why wrong multiple-choice answers are wrong and why they chose their answer, then have an AI bot analyze the explanations](ai-analyzed-explanation-strategy.md)
+- [Use elaborative feedback explaining why answers were wrong rather than reflective hints about right answers](elaborative-feedback-over-reflective-hints.md)
 
 ## Examples
 - **Biology study guide:** after reading "capillaries have thin walls," students answer "Why would thin walls be useful for capillaries' function?" before checking the provided rationale.

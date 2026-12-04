@@ -13,7 +13,7 @@ generated:
 # Flipped Classroom
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 90 claims (54 for, 30 mixed, 6 against) · 55 studies (35 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 16 of 55 report an effect size · 88 claims rest on one study
+> **Evidence** · 91 claims (55 for, 30 mixed, 6 against) · 56 studies (36 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 16 of 56 report an effect size · 89 claims rest on one study
 
 ## Description
 Flipped classroom is the element in which initial content exposure happens before class so in-class time can focus on application and feedback.
@@ -116,6 +116,7 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [Flipped classroom instruction had a medium effect on higher-education students' academic achievement in English grammar compared with traditional instruction](../claims/flipped-classroom-medium-effect-english-grammar-achievement.md) [+W] — attached 2026-12-02 from Duygu Saglam (2018), which proposed "Flipped classroom model for English grammar instruction in higher-education preparatory classes".
 - [Flipped classroom instruction had a medium effect on higher-education students' attitudes towards the English course compared with traditional instruction](../claims/flipped-classroom-medium-effect-attitudes-english-course.md) [+W] — attached 2026-12-02 from Duygu Saglam (2018), which proposed "Flipped classroom model for English grammar instruction in higher-education preparatory classes".
 - [Flipped-classroom ACLS instruction produces no statistically significant difference in simulation-based competency scores versus lecture-based instruction among senior medical students](../claims/flipped-classroom-acls-simulation-competency-null.md) [-W] — attached 2026-12-02 from Beom JH et al. (2018), which proposed "Flipped-classroom ACLS training protocol with pre-class recorded materials, error-finding video discussion, and simulation-based team assessment"; tests this page's relationship.
+- [Simulation practicum using flipped learning produced higher nursing competency, subcutaneous injection skill performance, self-efficacy, and learning satisfaction than simulation alone or lecture-based practicum immediately after intervention](../claims/flipped-simulation-highest-immediate-outcomes-nursing.md) [+W] — attached 2026-12-04 from Minkyung Gu et al. (2020), which proposed "Simulation practicum using flipped learning for hyperglycemic patient nursing care"; tests this page's relationship.
 
 ## Examples
 

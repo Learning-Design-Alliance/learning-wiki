@@ -72,3 +72,4 @@ Feature importance analysis of the random forest classifier using mean decrease 
 - [Lecture length features are the most influential predictors of engagement, and the top five features span all quality verticals](shap-length-features-most-influential.md) — related
 - [Traditional readability formulas rely on surface features and predict comprehension judgments poorly](readability-formulas-surface-limitations.md) — related
 - [Very few postings in either group reached the top level of cognitive engagement](few-postings-reached-top-cognitive-level.md) — related
+- [A QUEST classification tree predicted team strategic conduct with 64.1% correctly classified, with outcome and role as explanatory variables and decision risk not explanatory](marro-quest-tree-predicts-strategic-conduct.md) — related

@@ -54,3 +54,4 @@ Qualitative content analysis of semi-structured interviews with 10 randomly sele
 - [A social responsibility education program significantly improves the respect component among football sports school students](sr-program-improves-respect-sports-school.md) — related
 - [End-of-program self-report surveys systematically flatter leadership programs via honeymoon and horizon effects](end-of-program-self-report-inflates-growth.md) — related
 - [International TPSR-based interventions have shown promising improvements in social outcomes](tpsr-international-positive-findings.md) — a broader claim this one bears on
+- [TPSR students started with significantly lower personal responsibility than controls but the gap disappeared by post-test](tpsr-personal-responsibility-gap-closed.md) — related

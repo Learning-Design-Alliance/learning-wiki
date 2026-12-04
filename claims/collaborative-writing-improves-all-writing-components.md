@@ -51,3 +51,5 @@ Component-level independent-sample t tests in the same 12-session pretest/postte
 - Online-instruction group fails to improve content-building skill despite gains in other writing components — related
 - [The writing scoring rubric weighted content most heavily, with five components adapted from Reid (1993) and Brown (2006)](five-component-writing-rubric-procedure-text.md) — related
 - [The vocabulary wiki failed to enhance collaborative learning, with the collaboration axis significantly below standard](wiki-vocabulary-collaboration-low.md) — related
+- [Within the experimental group, organization, vocabulary, and language-use scores rose significantly from pre-test to post-test, while content and mechanics scores did not significantly change](blended-writing-components-improved-except-mechanics.md) — related
+- [Between-group post-test differences were significant for content, marginal for vocabulary, and not significant for organization, language use, or mechanics](posttest-component-comparisons-mixed-significance.md) — reports the opposite

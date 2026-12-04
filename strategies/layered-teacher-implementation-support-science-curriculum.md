@@ -96,6 +96,7 @@ In the evaluated trial, intervention teachers received a layered support package
 - [Four-module progressive teacher training curriculum totaling 72 hours with optional authoring module](four-module-minecraft-teacher-training-bangladesh.md)
 - [Support clinician behaviour-change skill learning with a comprehensive training package beyond a one-off workshop](comprehensive-multi-component-clinician-training-package.md)
 - [Two-day didactic training plus webinars and monthly consultation delivered by program developers to support CAI implementation](teachtown-training-consultation-strategy.md)
+- [Sustain program gains by providing teachers additional training or coaching to embed program language after formal lessons end](ongoing-teacher-coaching-embed-program-language.md)
 
 ## Examples
 -

@@ -60,6 +60,7 @@ The commentary recommends moving beyond isolated laboratory tasks toward real-wo
 - [Deploy EEG-based attention monitoring with personalization, portable devices, and naturalistic validation](eeg-attention-monitoring-deployment-strategy.md)
 - [Deepen personalization for low-motivation learners with narrative elements, everyday-life relevance, and fewer tasks to prevent overload](narrative-relevance-reduced-tasks-low-motivation.md)
 - [Train university students in self-regulation that includes emotional, meta-emotional and behavioral factors, not only metacognition](train-students-sr-emotional-factors.md)
+- [Test psychological anti-cheating manipulations in ecological situations before deployment](test-antidishonesty-manipulations-in-ecological-situations.md)
 
 ## Examples
 -

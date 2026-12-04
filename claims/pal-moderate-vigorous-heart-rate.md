@@ -54,3 +54,4 @@ Heart-rate monitoring (Polar RS400) in a subset of eight participants across all
 - [Mean heart rate is higher in Assembly (109.4 bpm) than in PE (101.3 bpm), with both courses showing shorter NNI intervals than other courses](assembly-heart-rate-exceeds-pe.md) — related
 - [A pilot with fifteen adolescents wearing heart rate monitors indicated that the intervention's warm-up and infusions produced heart rates in the vigorous zone](vpa-warm-up-infusions-pilot-heart-rate-vigorous-zone.md) — related
 - [Enriched and traditional PE lessons did not differ in exercise intensity, supporting that effects reflect PE quality rather than quantity](pe-intensity-did-not-differ-between-conditions.md) — reports the opposite
+- [CLIL Physical Education lessons produce higher moderate-to-vigorous physical activity than non-CLIL lessons](clil-pe-higher-mvpa-than-non-clil.md) — related

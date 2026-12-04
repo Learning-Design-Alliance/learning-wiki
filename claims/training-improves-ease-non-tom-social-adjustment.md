@@ -48,3 +48,4 @@ In the randomized training experiment, the EASE non-ToM pre/post effect appeared
 - [Middle-term ToM and SIP training improves preschoolers' social problem solving more than free play](middle-term-sip-training-improves-preschool-social-problem-solving.md) — related
 - [Preschoolers' social cognition correlates with age, IQ, personality factors and social adjustment](preschool-social-cognition-correlates-age-iq-personality.md) — related
 - [Five-month implementation of the CIEA produced significant group-by-time interactions favouring the experimental group on five of eight basic social-behaviour scales](ciea-improved-five-basic-social-behaviour-scales.md) — related
+- [Children with IDs who received ToM training are perceived as more socially adjusted by teachers at post-test](tom-training-social-adjustment-teacher-rated.md) — related

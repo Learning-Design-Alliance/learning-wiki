@@ -49,3 +49,4 @@ Authors' interpretation of their own randomized comparison, in which the SG grou
 - [No significant difference in deterioration-detection clinical reasoning between serious-game and traditional teaching groups persists one month after training](sg-vs-tt-no-one-month-sct-difference.md) — possibly the same claim (merge candidate)
 - [Nursing students report significantly greater satisfaction and motivation after serious-game simulation than after traditional teaching](sg-greater-satisfaction-motivation.md) — related
 - [Both serious-game and traditional-teaching groups similarly expect positive professional impact, with no significant difference between groups](sg-tt-no-professional-impact-difference.md) — related
+- [Mindfulness changes and gaming acceptance covaried with debriefing group structure and immediate feedback sessions](session-structure-and-feedback-covary-with-learning.md) — related

@@ -53,3 +53,4 @@ Multiple linear regression in the same 402-participant cross-sectional survey; t
 - [Gaza healthcare workers' BLS knowledge is strongest on CPR ratio, compression location and myocardial infarction recognition, moderate on trauma and airway items](gaza-bls-knowledge-strengths.md) — related
 - [BLS competency is significantly associated with education level and professional rank, with bachelor's-degree nurses and professional nurses scoring higher](bls-competency-education-rank-association.md) — related
 - [Nurses score significantly lower than physicians on knowledge outcomes at all time points](nurses-score-lower-than-physicians-scl-ahit.md) — related
+- [Doctors had significantly higher normalized learning gains than nurses, while other cadre and training-level differences showed no significant effect](doctor-cadre-higher-learning-gains.md) — related

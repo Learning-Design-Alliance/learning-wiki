@@ -51,6 +51,7 @@ An implementable tactic for flipped and blended courses: the teacher prepares ed
 - [Use peer tutors and a deliberately planned digital preparation phase when delivering ultrasound training to undergraduates](peer-tutors-digital-preparation-undergraduate-ultrasound.md)
 - [Integrate AI-assisted virtual patient pre-class work with flipped classroom in-class discussion for clinical decision-making training](ai-assisted-cbl-fc-blended-strategy.md)
 - [Deliver infographic-based CPR education through a messaging group with scheduled nightly content and discussion time](telegram-infographic-delivery-strategy.md)
+- [Implement flipped learning via pre-class audiovisual content, in-class practical activities, and post-class digital reinforcement](flipped-learning-three-phase-implementation-strategy.md)
 
 ## Examples
 -

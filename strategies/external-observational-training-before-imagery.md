@@ -46,6 +46,7 @@ The article recommends that when a surgeon is not familiar with a procedure and 
 - [Staged supervised introduction for surgeons learning LASPME: experienced-center observation, cadaver course, then supervised performance with periodic video review](staged-supervised-laspme-adoption-pathway.md)
 - [Use simulation training prior to actual surgery when elective surgical experience for trainees is disrupted](simulation-training-before-surgery-during-disruption.md)
 - [Combine instructional video viewing with hands-on practice on a 3D-printed procedure-specific model before live performance](video-plus-3d-printed-model-training-strategy.md)
+- [Three-step motor imagery training sessions (external then internal imagery with video priming) after regular workouts](three-step-motor-imagery-session-protocol.md)
 
 ## Examples
 -

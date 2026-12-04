@@ -48,3 +48,4 @@ Open-ended self-reflection questionnaires completed by four elementary school te
 - [Students enjoyed learning by playing user-generated microgames despite disadvantages such as missing learning instructions and inadequate interfaces](students-enjoyed-microgames-despite-disadvantages.md) — related
 - [Teachers designed microgame-based learning with varied microgames and debriefing methods but shared similar scenarios, inserting microgame-based learning into the middle of the main session](teachers-designed-varied-microgames-similar-middle-scenarios.md) — related
 - [User experience challenges include poor matching, inadequate scaffolding, and suboptimal interface design](user-experience-challenges-srl-recommenders.md) — related
+- [Mindfulness changes and gaming acceptance covaried with debriefing group structure and immediate feedback sessions](session-structure-and-feedback-covary-with-learning.md) — related

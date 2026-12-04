@@ -13,7 +13,7 @@ generated:
 # Arithmetic Fact Retrieval
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 59 claims (37 show a difference, 9 mixed, 13 no difference) · 25 studies (13 causal, 11 associational, 1 review), `q2`–`q3` · 9 of 25 report an effect size · 57 claims rest on one study
+> **Evidence** · 61 claims (39 show a difference, 9 mixed, 13 no difference) · 28 studies (16 causal, 11 associational, 1 review), `q2`–`q3` · 11 of 28 report an effect size · 58 claims rest on one study
 
 ## Description
 Arithmetic fact retrieval is the ability to pull basic number combinations (3 + 4, 6 × 7) from long-term memory efficiently, accurately and flexibly, rather than working them out each time, so that they can be used inside larger calculations. It is usually assessed by having learners solve simple problems while their strategy is observed or self-reported (did they retrieve the answer or count it out?), and, for a fuller picture of accuracy, flexibility and efficiency, through interviews, observations and short untimed quizzes.
@@ -106,6 +106,8 @@ Facts are usually in place by the end of primary school, but the Learner Variabi
 - [No transfer effect from addition strategy training to subtraction fluency](../claims/no-transfer-to-subtraction-fluency.md) [-W] — measured as an outcome of the instruction studied
 - [Strategy training shifts strategy use: increases in fact retrieval and derived fact/decomposition and decreases in counting-based strategies among math intervention children](../claims/strategy-use-shift-toward-retrieval-and-derived-fact.md) [+M] — measured as an outcome of the instruction studied
 - [Goal setting with progress monitoring increased multiplication fact fluency and accuracy in elementary students](../claims/goal-setting-increases-elementary-math-fact-fluency.md) [+M] — measured as an outcome of the instruction studied
+- [Arithmetic fact scores rose from pre-training to follow-up, whereas written calculation scores did not show a significant pre-training-to-follow-up difference, in one uncontrolled pre-post study](../claims/arithmetic-facts-maintained-written-calculation-not-at-follow-up.md) [+S] — measured as an outcome of the instruction studied
+- [Specialized training with a home Web App produced significantly greater pre-to-post gains in arithmetic facts than general curriculum-based training in children with mathematical difficulty](../claims/arithmetic-facts-gains-favor-webapp-specialized-training.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Open-ended formats** (Kling & Bay-William, 2014): Using a range of measures including student interviews, observations, writing prompts, and short, untimed quizzes around solving simple arithmetic problems can help capture students' accuracy, flexibility, and efficiency which are core components of Arithmetic Fact Retrieval.

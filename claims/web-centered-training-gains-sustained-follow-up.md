@@ -50,3 +50,4 @@ Second mixed effects model without training-group effects assessed change from e
 - [Supported and independent Web-centered training produce no difference in therapist competence scores after 20 weeks of training](web-centered-training-support-no-difference-competence.md) — related
 - [Roughly half of therapists reach the validated competence threshold after Web-centered training, with no difference between supported and independent forms](competence-threshold-crossing-web-centered-training.md) — related
 - [Trainees rarely reach proficiency in adherence or skill after EBP training, even with gold-standard training](proficiency-adherence-skill-rarely-reached.md) — related
+- [VSP training effects on MI fidelity are maintained at 3-month follow-up without human instruction](vsp-skill-maintenance-three-months.md) — related

@@ -49,6 +49,7 @@ The review recommends that future studies of bilingualism combine qualitative an
 - [Conduct large-scale, well-designed RCTs with multiple outcome indicators to evaluate new teaching methods](large-scale-rcts-multiple-outcome-indicators-teaching-methods.md)
 - [Use large samples, true experimental designs, and moderate treatment durations when evaluating SRL scaffolds](meta-analysis-design-recommendations-srl-scaffolds.md)
 - [Combine qualitative and quantitative methods with theory-based analysis when evaluating exchange programs](combine-qual-quant-theory-based-exchange-evaluation.md)
+- [Use a sequential exploratory mixed-methods design to identify and then objectively test the effects of a pedagogical approach](sequential-exploratory-mixed-methods-pedagogy-effects.md)
 
 ## Examples
 -

@@ -16,12 +16,14 @@ sources:
     author: "Surur, M., Degeng, I. N. S., Setyosari, P., & Kuswandi, D."
     q: 2
     i: "?"
+    kind: causal
+    rigour: 2
 ---
 
 # Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · `q2` quasi-experiment
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -33,7 +35,7 @@ sources:
 
 Surur, M., Degeng, I. N. S., Setyosari, P., & Kuswandi, D. (2020). The Effect of Problem-Based Learning Strategies and Cognitive Styles on Junior High School Students' Problem-Solving Abilities. International Journal of Instruction, 13(4), 35-48. https://doi.org/10.29333/iji.2020.1343a
 
-`q2 · i?`
+`q2 · i?` · `causal · r2`
 
 Between-subjects MANOVA test in the same quasi-experiment (n=120) comparing cognitive-style groups classified by GEFT scores. Descriptively, "students who ha ve field -independent cognitive styles have an average value of 6.64 and students who have field -dependent cognitive styles have an average value of 5.19."
 

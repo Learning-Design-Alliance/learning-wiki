@@ -50,3 +50,4 @@ Within-group pre/post comparison of the SRLSs scale for the 30 experimental-grou
 - Students taught with the flipped classroom strategy scored significantly higher on a self-regulated learning skills scale than traditionally taught students — related
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — related
 - [The self-awareness metacognition subscale improved more in the traditionally taught control group than in the flipped classroom group](self-awareness-gain-greater-in-control-group.md) — related
+- [In a cake-decorating art club, students taught with a flipped classroom strategy scored significantly higher on creative product post-tests than students taught with traditional strategies.](flipped-classroom-outperforms-traditional-cake-decorating-creativity.md) — related

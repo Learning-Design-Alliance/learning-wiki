@@ -55,3 +55,4 @@ Single-section quasi-experimental report: one Spring 2011 Investigative Science 
 - [Classroom exposure to Thinking Science interventions changed pre-service teachers' classroom behavior, with lesson vocabulary spreading and discussions deepening](thinking-science-classroom-behavior-changes.md) — related
 - [Typical CTSR gains in local science classes are about 1 point, with many classes showing gains of zero](typical-ctsr-gain-about-one-point.md) — related
 - [Learning Assistants showed no significant increase in CTSR scores, which the authors attribute to ceiling effects from selective recruitment](la-ctsr-no-significant-increase.md) — related
+- [The online version of the same PAC exercises achieved double the effect of the paper-based PAC program, despite only one weekly session for one semester](online-version-doubles-paper-based-pac-effect.md) — related

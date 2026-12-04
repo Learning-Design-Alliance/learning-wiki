@@ -49,6 +49,7 @@ The article recommends that intelligent game-based learning environments use ind
 - [Recognize high-spendency behavior and prompt students toward less spending and more generative practice](prompt-high-spendency-students-toward-generative-practice.md)
 - [Use playing analytics to understand and adapt game-based learning](playing-analytics-dgbl-strategy.md)
 - [Co-design adaptive game-based learning with educators and developers from the outset; use static supportive scaffolds when adaptivity is not feasible](codesign-adaptive-gbl-from-outset-strategy.md)
+- [Implement software adaptivity in learning games by combining Affective Computing with Optimal Experimental Design, treating game-play situations as mini-experiments](affective-computing-oed-adaptivity.md)
 
 ## Examples
 -

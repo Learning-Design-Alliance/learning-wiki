@@ -53,3 +53,4 @@ Qualitative grounded theory study using open-ended LED surveys from Spiritfarer 
 - [Players formed personal connections with Spiritfarer characters, often because spirits reminded them of real loved ones](spiritfarer-personal-connection-characters.md) — a narrower finding that bears on this claim
 - [Players of RPGs engage in ethical decision making as part of their game play, and games under the right conditions have the potential to foster critical ethical reasoning](rpg-players-engage-ethical-decision-making.md) — a broader claim this one bears on
 - [Players rate the NICU serious game highly on story empathy, knowledge acquisition, and perceived effectiveness of serious games for learning](nicu-serious-game-high-educational-usefulness-ratings.md) — related
+- [The authors define empathy as a cognitive, behavioral trait that lends itself to modification by training](empathy-as-cognitive-trainable-trait.md) — related

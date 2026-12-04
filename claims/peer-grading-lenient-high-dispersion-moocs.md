@@ -50,3 +50,4 @@ Comparison of instructor and peer mean grades for the same questions (Table 4), 
 - [LLM grading performance is markedly worse for open-ended history and philosophy questions than for content-based astronomy and astrobiology questions](llm-grading-worse-on-open-ended-questions.md) — related
 - [Human Graders of Open-Ended Work Agree With Each Other Less Than Treating One Grade as Ground Truth Implies](human-graders-agree-less-than-single-grade-ground-truth-implies.md) — a broader claim this one bears on
 - [Blind LLM grading of undergraduate physics solutions is substantially more lenient than human grading, driven by mathematical hallucinations](llm-blind-grading-lenient-hallucinations.md) — related
+- [Responses in the robotics group are less dispersed than in the control group, indicating greater agreement among experimental-group students](makey-makey-less-dispersion-experimental-group.md) — a narrower finding that bears on this claim

@@ -61,3 +61,4 @@ Independent-samples t-test (SPSS 13) on pretest listening scores of the experime
 - [The intervention and control groups did not differ significantly in GPA, supporting the intervention rather than baseline ability as the source of the competence difference](no-gpa-difference-between-groups.md) — related
 - [The two groups were equivalent on reading comprehension and DM knowledge before the intervention](dm-study-pretest-equivalence.md) — related
 - [Podcasting produced a statistically significant motivation difference between experimental and control group students in Greek secondary ESL classes](podcasting-motivation-eg-cg-significant-greek-secondary-esl.md) — related
+- [The experimental and control groups did not differ significantly in paragraph writing before the intervention](no-pretest-difference-between-groups.md) — related

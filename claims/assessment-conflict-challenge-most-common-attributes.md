@@ -48,3 +48,4 @@ Review categorization of game elements across the 44 included studies using Land
 - [Assessment plus conflict/challenge combinations increased use of learning material and sometimes improved learning outcomes](assessment-challenge-combo-increases-use-and-outcomes.md) — related
 - [Competition was a constant source of enjoyment for math circle participants, with evaluation focused on the task rather than the individual](competition-enjoyment-task-focused-evaluation.md) — related
 - [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](gamification-all-elements-learning-performance-gain.md) — related
+- [Game-families attributed increased willingness to taste during home assignments to the competitive element of the game](competitive-element-motivated-tasting-in-game-families.md) — related

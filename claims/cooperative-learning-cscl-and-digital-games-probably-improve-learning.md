@@ -53,3 +53,4 @@ The overview authors prepared plain language summaries for 37 teaching strategie
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — a narrower finding that bears on this claim
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — a narrower finding that bears on this claim
 - Attitudes and expectations toward course gamification differed between avid gamers and non-gamers — related
+- [Evidence-based digital learning games for computer science in primary education are rare, with only two low-quality studies identified in a systematic review](dgbl-primary-computer-science-rare.md) — a narrower finding that bears on this claim

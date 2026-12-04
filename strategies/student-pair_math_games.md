@@ -70,6 +70,7 @@ Pair games convert drill into a fast-paced social activity, increasing time-on-t
 - [Peer Tutoring](../strategies/peer-tutoring.md) — structured pair work with asymmetric roles; a cooperative alternative to competitive pair games
 - [Retrieval Practice](retrieval-practice-activities.md) — the mechanism pair games exploit; each turn is a retrieval attempt with immediate feedback
 - [Use computer games as a supplementary practice method for basic mathematics skills](computer-games-supplementary-math-practice.md)
+- [Pair-based timed quiz game with points as the EBMA reading activity routine](ebma-pair-timed-quiz-points-strategy.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — the game is a delivery vehicle for distributed, high-frequency practice

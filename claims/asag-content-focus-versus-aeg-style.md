@@ -47,3 +47,4 @@ Narrative review synthesis in the Question Type section, supported by cited ETS 
 ## Related Claims
 - [LLM grading performance is markedly worse for open-ended history and philosophy questions than for content-based astronomy and astrobiology questions](llm-grading-worse-on-open-ended-questions.md) — related
 - [LLMs perform worse on complex, open-ended, or subjective assignments than on short, clearly formulated answers](llm-struggle-open-ended-subjective-tasks.md) — a broader claim this one bears on
+- [Average length of students' written answers to open-ended math questions grew significantly from August to November during the implementation](answer-length-grew-over-semester.md) — related

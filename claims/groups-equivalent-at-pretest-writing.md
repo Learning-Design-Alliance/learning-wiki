@@ -79,3 +79,4 @@ Independent-samples t-test on pre-test essay scores of both groups (N = 25 each)
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
 - [Experimental and control groups did not differ significantly at pretest, but the experimental group scored 1.08 points (out of 10) higher at posttest](kahoot-posttest-1-point-higher.md) — related
 - [Creativity level (high vs low) showed no significant effect on writing skill among learners taught with process writing combined with video-based mobile learning](creativity-level-no-effect-video-mobile-writing.md) — related
+- [Scientific writing gains varied across rubric indicators: the PBSL group was higher on six indicators and the control group higher on two](pbsl-writing-indicator-differences.md) — related

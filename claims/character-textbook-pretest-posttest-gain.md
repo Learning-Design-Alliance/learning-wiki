@@ -51,3 +51,4 @@ Descriptive score distributions from the experimental class (N=30 per the table 
 - [Mean student test scores rose from pretest 62.46 to posttest 81.21 after using the PBL-based civic education material](pbl-civic-pretest-posttest-gain.md) — related
 - [Inquiry-based integrated thematic instruction produces significantly higher character education scores than thematic instruction in primary school students](inquiry-integrated-thematic-beats-thematic-character-education.md) — related
 - [Both groups improved significantly from pretest to posttest, with the overall median rising from 75 to 86](pretest-posttest-gain-both-groups-ultrasound-training.md) — related
+- [Both study arms showed large learning gains of about 30% above pretest scores from using the LIFE app](large-learning-gain-both-arms-life-app.md) — related

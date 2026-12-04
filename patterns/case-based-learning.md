@@ -37,7 +37,7 @@ sources:
 # Case-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 105 claims (61 for, 42 mixed, 2 against) · 80 studies (44 causal, 15 quant-synthesis, 10 review, 5 design, 3 associational, 2 qualitative, 1 theoretical), `q1`–`q4` · 24 of 80 report an effect size · 99 claims rest on one study
+> **Evidence** · 107 claims (61 for, 44 mixed, 2 against) · 82 studies (45 causal, 15 quant-synthesis, 10 review, 5 design, 3 associational, 3 qualitative, 1 theoretical), `q1`–`q4` · 24 of 82 report an effect size · 101 claims rest on one study
 
 ## Description and scope
 
@@ -173,6 +173,8 @@ Claims this page cited before it was rewritten as a conditional model. Both clai
 - [GPs' COPD management knowledge scores were significantly higher at 12 months than at baseline in the case method and traditional lecture CME arms, in within-arm pre-test–post-test comparisons](../claims/copd-cme-small-gains-both-methods.md) [+W] — attached 2026-12-02 from Sandelowsky Hanna et al. (2018), which proposed "Challenge single-method short CME sessions as a standalone strategy for improving GPs' management of COPD and other complex chronic diseases characterised by multimorbidity"; tests this page's relationship.
 - [No statistically significant difference between case method and traditional lecture CME in improving GPs' COPD knowledge, and no significant change in the no-CME reference group](../claims/no-difference-case-method-vs-lectures-copd.md) [~W] — attached 2026-12-02 from Sandelowsky Hanna et al. (2018), which proposed "Challenge single-method short CME sessions as a standalone strategy for improving GPs' management of COPD and other complex chronic diseases characterised by multimorbidity"; tests this page's relationship.
 - [First-year participants in a blinded prospective case-based course self-assessed significantly greater improvement than controls in step-by-step clinical reasoning, longitudinal case work-through, and sharing information with patients](../claims/cl-first-year-blinded-cbl-reasoning-gains.md) [+W] — attached 2026-12-02 from Waliany S et al. (2019), which proposed "Emphasize longitudinal patient care and chronic illness management in preclinical case-based curricula".
+- [A small number of MF + CBL students did not favour the model because it was more time consuming and energy consuming than self-study](../claims/mf-cbl-time-energy-dissatisfaction.md) [~W] — attached 2026-12-04 from Pan Y et al. (2020), which proposed "Blend case-based learning with micro-film production to develop comprehensive capacity beyond what lectures achieve".
+- [CBL combined with the STEM education concept improved undergraduate nursing students' overall critical thinking disposition, self-directed learning and self-efficacy compared with traditional education over one semester](../claims/cbl-stem-improved-ctdi-cv-overall.md) [~W] — attached 2026-12-04 from Zhu Xinhong et al. (2020), which proposed "A semester-long CBL-plus-STEM clinical thinking training cycle of pre-class case preparation, in-class mutual evaluation, scenario simulation and heuristic guidance, and extracurricular video review".
 
 ## Illustrative design instance and observation record
 

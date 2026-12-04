@@ -52,3 +52,4 @@ Quasi-experimental pre-test comparison of 18 experimental and 17 control B2 lear
 - The experiment assessed communicative-skill formation across seven printed criteria with groups similar at assertion stage — related
 - Test and control groups showed no significant pretest difference in creative writing — related
 - Before the intervention, the two groups did not differ significantly in argumentation, organization, or language use — related
+- [The experimental and control groups did not differ significantly in paragraph writing before the intervention](no-pretest-difference-between-groups.md) — related

@@ -1,0 +1,53 @@
+---
+type: claim
+title: The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course
+description: The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course
+id: 5e-cycle-spatial-textbook-higher-gain-score
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-04
+evidence_strength: moderate
+newest_evidence: 2020
+source_checked: 2026-12-04
+sources:
+  - id: suwito-2020
+    resource: "https://doi.org/10.29333/iji.2020.13121a"
+    title: "Suwito, Budijanto, Handoyo, B., & Susilo, S. (2020). The Effects of 5E Learning Cycle Assisted with Spatial Based Population Geography Textbook on Students' Achievement. International Journal of Instruction, 13(1), 315-324. https://doi.org/10.29333/iji.2020.13121a"
+    author: "Suwito, Budijanto, Handoyo, B., & Susilo, S."
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+
+## Subclaims
+`q2 i?` The experimental group's mean gain score (40.00 ± 10.80) was significantly higher than the control group's (27.14 ± 10.40), t = 4.53, p = .00. [→ Suwito 2020](#suwito-2020)
+
+## Evidence
+
+### Suwito 2020
+
+Suwito, Budijanto, Handoyo, B., & Susilo, S. (2020). The Effects of 5E Learning Cycle Assisted with Spatial Based Population Geography Textbook on Students' Achievement. International Journal of Instruction, 13(1), 315-324. https://doi.org/10.29333/iji.2020.13121a
+
+`q2 · i?` · `causal · r1`
+
+Quasi-experiment with nonequivalent control group design: two classes of geography education students (forty each) at State University of Malang over four weeks on population mobility. The experimental group "showed a significantly higher gain score than the control group" (t = 4.53, p = .00).
+
+> "The experimental group gained 40.00 ± 10.80 on average. At the same time, the control group's gain score averaged 27.14 ± 10.40. The experimental group showed a significantly higher gain score than the control group, even the value of p was near zero (t = 4.53, p = .00)."
+
+## Discussion
+
+
+## Related Claims
+- [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related
+- [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
+- [Descriptive post-test means favoured the 5E inquiry group (7.30 vs 6.35) over the traditional group](5e-study-descriptive-posttest-means.md) — related
+- [5E-model teaching of lamp brightness produced higher posttest achievement than traditional teaching in a quasi-experiment with 62 11th-grade students](5e-model-lamp-brightness-posttest-achievement.md) — related
+- [Learning cycle approach-based science teaching produced higher academic achievement post-test scores than teacher-centered teaching in 4th-grade students](learning-cycle-higher-achievement-posttest.md) — related

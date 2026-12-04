@@ -59,6 +59,7 @@ The report recommends an iterative approach in which researchers use existing da
 - [Use small-scale, low-stakes incremental testing with both confirmatory and exploratory measures, scaling up progressively](incremental-testing-confirmatory-exploratory.md)
 - [Use conditioned distractor generation as a rapid proxy evaluation of educational AI instead of lengthy learning-outcome studies](conditioned-distractor-rapid-evaluation-strategy.md)
 - [Two consecutive implementation-and-evaluation cycles informed by Comprehensive Dynamic Trials](comprehensive-dynamic-trial-iterative-cycles.md)
+- [Use a sequential exploratory mixed-methods design to identify and then objectively test the effects of a pedagogical approach](sequential-exploratory-mixed-methods-pedagogy-effects.md)
 
 ## Examples
 -

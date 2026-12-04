@@ -51,3 +51,4 @@ Regression model including two-way and three-way interactions, run on the same 2
 ## Related Claims
 - [Birth month exerts the strongest influence on both EF abilities and their indirect contribution to pre-academic abilities at age 3](birth-month-strongest-ef-predictor-and-indirect-effect.md) — related
 - [Family SES, gender and birth month each independently predict pre-academic abilities in French preschoolers at age 3](ses-gender-birth-month-independently-predict-preacademic-abilities.md) — related
+- [Student age and gender had no significant effect on scores in either French or mathematics](age-gender-no-effect-plc-study.md) — related

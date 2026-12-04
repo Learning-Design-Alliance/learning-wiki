@@ -57,3 +57,4 @@ A 12-item five-point Likert survey of 33 experimental-group students, reviewed b
 - [The RPG group reported more positive engagement and perceived effectiveness than the control group across all survey measures](rpg-higher-engagement-survey-ratings.md) — related
 - [Student feedback improves most teaching quality aspects similarly, with no stable effect for overall ratings of teaching](student-feedback-aspects-differential-effect.md) — related
 - [Omani students hold positive attitudes towards using the 3D-lab in teaching](3dl-positive-student-attitudes-oman.md) — related
+- [Students taught with the Power Point game report very good perceptions of its effectiveness, with percentages of 90.6, 89.3 and 93.1 across three vocabulary-related aspects](powerpoint-game-very-good-student-perception.md) — related

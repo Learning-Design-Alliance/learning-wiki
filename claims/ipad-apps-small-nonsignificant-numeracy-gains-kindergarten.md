@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-04
 sources:
   - id: tess-miller-2018
     resource: "https://doi.org/10.1186/s40594-018-0135-2"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a small experimental study (n = 13), the experimental group increased slightly (+0.02) and the control group decreased slightly (−0.04) after the intervention, with differences too small to suggest the intervention affected mathematics ability. [→ Tess Miller 2018](#tess-miller-2018)
@@ -56,3 +57,4 @@ Experimental component of a mixed-methods study: 13 kindergarten children aged 4
 - [Four months of preschool math game play yields marked and enduring improvement on exercised intuitive mathematical abilities relative to no-treatment and active controls](math-games-durable-intuitive-gains.md) — related
 - [Ten weeks of home play with educational tablet games produced no pre-to-post gains in total self-concept or in any of the 13 self-concept domains among 4- to 6-year-old children](tablet-educational-games-no-self-concept-gains.md) — related
 - [No significant difference in learning gains between using the math apps in addition to standard practice versus instead of a small-group activity](no-difference-treatment-versus-time-equivalent-app-implementation.md) — related
+- [Specialized training with a home Web App produced significantly greater pre-to-post gains in arithmetic facts than general curriculum-based training in children with mathematical difficulty](arithmetic-facts-gains-favor-webapp-specialized-training.md) — related

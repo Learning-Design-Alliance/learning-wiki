@@ -50,6 +50,7 @@ The protocol's implementation recipe has regular PE teachers facilitate the inte
 - [Brief initial training with extensive follow-up coaching and on-site facilitation for whole-school program implementation](brief-initial-training-extensive-coaching-facilitation.md)
 - [Implement Reading Edge with two days of initial teacher training plus monthly in-class coaching and peer support structures](reading-edge-training-coaching-rollout.md)
 - [Provide comprehensive professional development and ongoing coaching when implementing a structured literacy program](spellread-professional-development-support.md)
+- [Extend TPSR implementation to a full school year with early teacher training to stabilise behavioural gains](full-year-tpsr-implementation-strategy.md)
 
 ## Examples
 -

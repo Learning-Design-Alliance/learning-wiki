@@ -54,3 +54,4 @@ The review's synthesis of five training studies with independently rated behavio
 - [Therapist and organizational variables predicted adoption of and adherence to contingency management after a one-day workshop](therapist-organizational-predictors-cm-adoption.md) — related
 - [Web-centered training in CBT-E significantly increases therapist competence scores in both supported and independent forms](web-centered-training-increases-competence-scores.md) — related
 - [Gains in therapist competence from Web-centered training are sustained at 6-month follow-up](web-centered-training-gains-sustained-follow-up.md) — related
+- [VSP training effects on MI fidelity are maintained at 3-month follow-up without human instruction](vsp-skill-maintenance-three-months.md) — related

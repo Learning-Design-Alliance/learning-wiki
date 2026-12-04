@@ -50,3 +50,4 @@ Quasi-experiment with two intact seventh-grade classes (36 students each) at SMP
 - [No significant interaction between learning method and initial ability category on mathematical analogical gain](no-method-ability-interaction-analogical-gain.md) — related
 - CPS-ALM instruction produces greater statistical literacy enhancement than expository learning in elementary school student teachers — related
 - [GLBCC instruction produced significantly higher science literacy scores than expository learning in Grade XI physics (p < 0.001)](glbcc-higher-science-literacy-than-expository.md) — a narrower finding that bears on this claim
+- [The improvement (normalized gain) in written mathematical communication ability was higher under generative learning assisted by teaching aids than under discovery learning](generative-gain-improvement-higher-than-discovery.md) — related

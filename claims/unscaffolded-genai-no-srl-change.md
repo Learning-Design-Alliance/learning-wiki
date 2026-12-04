@@ -55,3 +55,4 @@ One-way ANCOVA on SRL (seven-item scale) with pretest as covariate in the quasi-
 - [How genAI is used, not who uses it, predicts whether independent performance declines or improves](persistence-costs-concentrated-among-direct-solution-users.md) — related
 - [AI-mediated language instruction fosters self-regulated learning among EFL learners more than traditional instruction](ai-instruction-fosters-self-regulated-learning.md) — reports the opposite
 - [Using learning journals produces statistically significant gains in pre-service teachers' self-regulated learning relative to traditional instruction](learning-journals-improve-self-regulated-learning.md) — related
+- [Post-test SRL scores do not differ significantly between intervention and control groups](srl-posttest-no-group-difference.md) — related

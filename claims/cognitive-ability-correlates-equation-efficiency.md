@@ -52,3 +52,4 @@ Partial correlation between inverse efficiency and Raven's scores controlling fo
 - [Students' difficulty rankings of equation types partly mismatch their measured performance, though metacognitive accuracy improves with age](equation-difficulty-self-ranks-mismatch-performance.md) — related
 - [Accuracy and speed of simple equation rearrangement increase with students' age across grades 7–12](equation-rearrangement-accuracy-speed-increase-with-age.md) — related
 - [TORR scores correlate positively with Raven's Matrices scores but are more difficult for participants](torr-correlates-with-ravens-but-more-difficult.md)
+- [General reasoning ability predicted students' baseline algebraic reasoning level](general-reasoning-predicts-baseline-algebraic-reasoning.md) — related

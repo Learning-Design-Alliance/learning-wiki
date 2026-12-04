@@ -51,3 +51,4 @@ Independent-samples t tests comparing post-test means of the experimental (n=30)
 - The content of coordination programs that most effectively improves agility remains unclear — related
 - [The Skills4Genius program improved speed and agility but not vertical jump in 9-10-year-old children](skills4genius-speed-agility-not-vertical-jump.md) — related
 - [Post-test motor performance differences between the game-education and control groups favoured the experimental group](game-education-outperforms-daily-activity-posttest.md) — possibly the same claim (merge candidate)
+- [Coordination showed the largest improvement from the Kin-Ball program, with a moderate effect size (d = 0.779)](kin-ball-coordination-moderate-effect.md) — related

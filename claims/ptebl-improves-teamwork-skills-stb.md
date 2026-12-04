@@ -53,3 +53,4 @@ Randomized controlled trial of 153 third-year medical students randomized 1:1 to
 - [Performance assessment scores after PTEBL and traditional teaching do not differ significantly (both 92.9)](ptebl-performance-scores-equivalent.md) — related
 - [PTEBL and traditional teaching are equally effective for teaching fundamental hemostasis skills (no significant between-group differences)](ptebl-noninferior-hemostasis-skills.md) — related
 - [Improved clinical thinking skills correlate strongly with improved teamwork skills after Stop the Bleed training (R = 0.82)](clinical-thinking-teamwork-correlation-stb.md) — related
+- [Prevailing opinion among SCRUM pilot-group respondents was that communication skills (82%), teamwork skills (77%) and presentation skills (73%) improved after completing the course.](scrum-pilot-perceived-soft-skill-improvements.md) — related

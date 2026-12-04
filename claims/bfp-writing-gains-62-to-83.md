@@ -48,3 +48,4 @@ Identical pre- and postwriting assignments administered in the first and penulti
 - [BFP students' Scientific Literature Test scores rose from 32% to 86% in one uncontrolled pre-post study](bfp-slt-gains-32-to-86.md) — related
 - [A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
 - [Both the treatment and control groups achieved significant pre-to-post gains on all six writing subscales](both-groups-significant-gains-all-six-subscales.md) — related
+- [Scientific writing gains varied across rubric indicators: the PBSL group was higher on six indicators and the control group higher on two](pbsl-writing-indicator-differences.md) — related
