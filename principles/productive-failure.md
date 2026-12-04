@@ -7,8 +7,8 @@ description: "When the goal is conceptual understanding and transfer of a new co
 canonical: true
 status: review
 generated:
-  by: claude/unspecified
-  at: 2026-10-19
+  by: "process:article-ingest"
+  at: 2026-12-04
 sources:
   - id: sinha-kapur-2021
     resource: "https://doi.org/10.3102/00346543211019105"
@@ -198,6 +198,7 @@ Read 2026-10-19 (second pass, claims linked overnight); the others linked then m
 - [The proposed cognitive mechanisms explain both positive and negative effects of PS-I](../claims/mechanisms-explain-positive-and-negative-ps-i-effects.md) [~W]: Loibl, Roll & Rummel's (2017) theoretical move; the review's design findings are already in the fidelity row.
 - [The intervention significantly benefited 6th-grade students but showed no significant effects for 7th or 8th graders](../claims/assistments-grade-6-differential-impact.md) [~W] (not about this page): an evaluation of ASSISTments homework support with teacher professional development, not an attempt-before-instruction design.
 - [Struggling with a challenging task before receiving instruction prepares learners to benefit from explicit connections](../claims/struggle-before-instruction-prepares-for-learning.md) [+W] — attached 2026-10-20 from Fries et al. (2020), which proposed "Engage students in productive struggle before presenting explicit connections and solutions"; tests this page's relationship.
+- [Generating solutions before instruction beat studying peers' failed solutions on conceptual understanding and transfer, while studying them beat instruction first on conceptual understanding only](../claims/generating-solutions-beats-studying-peer-failures.md) [~M] — attached 2026-12-04 from Kapur (2014), Study 2, 111 ninth-graders randomised to three conditions: attempting oneself beat studying six typical failed solutions as finished worked examples (d = 1.35 conceptual, 1.23 transfer), immediate post-test only. It runs against the vicarious-failure row above, where observers saw a modelled process or a designed spread of solutions; what observers are shown may be the difference, and the row should be re-read with it.
 - [Initial PF activities were too frustrating and were refined with moderate metacognitive support so students struggled without giving up](../claims/pf-moderate-support-refinement.md) [~W] — attached 2026-10-26 from Sunita G. Chowrira et al. (2019), which proposed "DIY productive failure cycle for large university classes: Exploration then Consolidation with pre-reading".
 - [PF students outperformed AL students on condition-topic midterm items by nearly five percentage points after controlling for prior performance](../claims/pf-beats-al-midterm-biology.md) [+M] — attached 2026-10-26 from Sunita G. Chowrira et al. (2019), which proposed "DIY productive failure cycle for large university classes: Exploration then Consolidation with pre-reading"; tests this page's relationship.
 - [Number of generated solution methods is the strongest measured predictor of posttest learning from Productive Failure in both topics](../claims/inventive-production-strongest-predictor-pf-learning.md) [+W] — attached 2026-10-26 from Manu Kapur et al. (2023), which proposed "Facilitate learning environments that give space to inventive production, since generating more solution methods promotes learning regardless of prior achievement".
