@@ -51,3 +51,4 @@ The 2×2 repeated-measures ANOVA over the two classes (n = 30 each) on backward 
 - [Visuo-spatial WM measures (Span board forward and back) showed the largest improvements after training, while verbal measures improved less](visuo-spatial-wm-measures-largest-training-gains.md) — related
 - [Music training RCTs show improved verbal working memory (backward digit span), but not visuospatial or forward-span tasks](music-training-verbal-working-memory-backward-span.md) — related
 - [The integrated program was associated with improved Digit Span Backward (working memory) performance but not Digit Span Forward performance](breakfast-morning-sport-improves-digit-span-backward-not-forward.md) — related
+- [Memory of digits improved over time for both trained groups with no group difference or interaction](mt-memory-of-digits-time-effect.md) — related

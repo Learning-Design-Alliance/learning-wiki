@@ -83,3 +83,4 @@ Test-set evaluation of three classifiers trained on 104 Coh-Metrix indicators pl
 - [Extracting a decision tree from a random forest outperformed traditional DT, RFC, and RFR classifiers on this prediction task](dt-from-rfc-outperforms-standard-classifiers.md) — related
 - [The random forest classifier exhibited poor performance for abstract classification (recall 0.60, precision 0.13, F score 0.21)](random-forest-poor-abstract-classification.md) — related
 - [The support vector machine classifier achieved the highest recall (84%) on the test set, improving on regularized logistic regression](svm-highest-recall-test-set.md) — related
+- [A QUEST classification tree predicted team strategic conduct with 64.1% correctly classified, with outcome and role as explanatory variables and decision risk not explanatory](marro-quest-tree-predicts-strategic-conduct.md) — related

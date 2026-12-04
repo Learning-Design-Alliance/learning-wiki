@@ -61,3 +61,4 @@ Retention analysis by race/ethnicity across the 2017 and 2018 cohorts using Leas
 - [There was no difference by experimental condition in the trajectory of GPA across terms for Black and Hispanic students in cohort 2.](no-trajectory-difference-cohort2.md) — related
 - [Mean racial group differences on cognitive tests, roughly 1.0 SD for African-Americans and 0.70 SD for Hispanics, explain minority underrepresentation in medical education](cognitive-test-group-differences-explain-underrepresentation.md) — related
 - Retention disproportionately affects males, non-Hispanic Black students, and students from lower income families — related
+- [Attendance dropped significantly from the first to the second semester for both treatment and control groups during the social turmoil](attendance-drop-social-turmoil-both-groups.md) — related

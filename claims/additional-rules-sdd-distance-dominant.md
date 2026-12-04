@@ -69,3 +69,4 @@ In the conflict–balance analysis, the fourth latent class (estimated proportio
 - [Some children were sensitive to quantitative variations within item types, answering distance items with larger distance differences more accurately](distance-difference-sensitivity-within-item-type.md) — related
 - [Children use rules when solving balance scale problems, as shown by readily interpretable latent classes in well-fitting latent class models](children-use-rules-balance-scale-lca.md) — a broader claim this one bears on
 - [Children of different ages use different rules on the balance scale task](age-differences-balance-scale-rules.md) — related
+- [Latent transition analysis identified five classes of balance beam strategy use, broadly matching Siegler's strategies and prior LCA findings](lta-five-classes-balance-beam-strategies.md) — related

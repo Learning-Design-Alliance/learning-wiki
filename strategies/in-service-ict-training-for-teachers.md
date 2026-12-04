@@ -57,6 +57,7 @@ The article recommends ongoing professional development so teachers can handle I
 - [Use in-service training to increase teacher knowledge, skills, and confidence, funded through BOS budget slots](in-service-training-bos-funding-teacher-competence.md)
 - [Provide pre-service training and professional development in CAI for teachers](pre-service-and-pd-training-in-cai.md)
 - [Strengthen organisational support for teachers through professional workshops, intervention and training programmes, workload review, and socioemotional competence enhancement](organisational-support-teacher-wellbeing-strategy.md)
+- [Provide video-guided educational technology interventions in physical education courses for students with hearing impairment](video-guided-interventions-physical-education-hearing-impairment.md)
 
 ## Examples
 -

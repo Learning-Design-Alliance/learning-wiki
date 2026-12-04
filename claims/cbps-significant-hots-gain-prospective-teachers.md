@@ -58,3 +58,4 @@ Quasi-experiment with pre-test/post-test control group design; 18 prospective te
 - [Students receiving a computational thinking intervention significantly outperform control students on intervened mathematics topics in primary school](ct-intervention-improves-intervened-math-topics.md) — related
 - [A model-and-methodology intervention significantly improves pre-service primary teachers' skills in using conceptual tables and graphic organizers compared with traditional instruction](model-forms-organizer-skills-quasi-experiment.md) — related
 - [Posttest problem solving skills were significantly higher for the LWB-ELSII experimental group than the traditional-lecture control group](lwb-elsii-posttest-problem-solving-advantage.md) — related
+- [Problem-based learning outperforms lecture-based learning in enhancing higher-order thinking skills of highly passive learners in a Financial Management class](pbl-outperforms-lecture-higher-order-thinking.md) — related

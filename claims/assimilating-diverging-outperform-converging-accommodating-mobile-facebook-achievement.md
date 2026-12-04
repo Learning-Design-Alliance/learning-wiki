@@ -56,3 +56,4 @@ A quasi-experimental study of 134 university students in an Electronic Commerce 
 - Students across all learning styles found mobile Facebook convenient and easy to use for uploading, editing, and viewing ideas — related
 - Convergent tasks improve EFL learners' writing significantly more than divergent tasks — related
 - [No included study used a pre-posttest or controlled trial design, and there is no conclusive evidence that medical students benefit from Facebook as a learning environment on higher competence levels](no-controlled-studies-facebook-educational-effectiveness.md) — related
+- [Students using Facebook with Big Six approaches achieved higher project learning performance than students using traditional classroom tools with Big Six approaches](facebook-big-six-higher-project-performance.md) — related

@@ -53,3 +53,4 @@ Study 3 (N = 191, Foundations of Psychology) added academic integrity reminders 
 - [Displaying a honor code reminder during an unproctored online test lowers the odds of cheating compared to a control condition](honor-code-reminder-lowers-cheating-odds.md) — related
 - [Anti-cheating interventions do not significantly affect test-taking self-efficacy](interventions-no-self-efficacy-effect.md) — related
 - [Monitoring messages do not significantly reduce cheating in unproctored online assessments](monitoring-message-no-significant-cheating-reduction.md) — related
+- [A registered replication report of 25 direct replications found moral reminders had no effect on cheating, consistent with this study's null results](rrr-moral-reminders-no-effect-cheating.md) — related

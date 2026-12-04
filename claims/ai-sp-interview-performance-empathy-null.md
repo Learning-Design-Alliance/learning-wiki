@@ -98,3 +98,4 @@ Same blinded simulated interview assessment; Table 3 reports empathy 4.02 ± 0.6
 - [Previous voluntary history-taking group participation is associated with better self-rated conversational structure](history-taking-groups-better-self-rated-structure.md) — related
 - [Training improves self-rated empathy alongside other communication skills items](cst-empathy-item-improvement.md) — related
 - [First-year participants in a blinded prospective case-based course self-assessed significantly greater improvement than controls in step-by-step clinical reasoning, longitudinal case work-through, and sharing information with patients](cl-first-year-blinded-cbl-reasoning-gains.md) — related
+- [Participation in the simulation based Difficult Conversations Workshop increases neonatal NPs' empathy score in a simulated clinical encounter](dc-workshop-increases-empathy-score-nicu-nps.md) — related

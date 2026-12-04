@@ -81,3 +81,4 @@ Table 4 entry for Ruiter et al. (2019), a non-randomized trial in which grade-8 
 - [Combined breakfast and exercise improves mathematics test score over a morning in adolescents compared with fasting and sedentary behavior](breakfast-exercise-improve-math-score-adolescents.md) — related
 - [Standing desk use shows no meaningful group or group × time effects on inhibitory control (Eriksen flanker task)](standing-desks-no-flanker-effect.md) — related
 - [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) — related
+- [In the Stroop task incongruent block, the low-performing intervention group benefited the most from training while maintaining pre-training reaction times](stroop-lpg-int-greatest-incongruent-gain.md) — related

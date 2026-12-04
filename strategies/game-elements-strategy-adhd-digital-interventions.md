@@ -57,6 +57,7 @@ The review identifies several game elements used across studies: "points, badges
 - [Provide more direct instructions and adapt game difficulty and content to the setting and audience](setting-specific-game-instructions-and-difficulty.md)
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
 - [Use immersive novellas and embedding in existing student tracking systems to raise engagement with serious game interventions](novellas-and-tracking-system-embedding-for-game-engagement.md)
+- [Extend gamified POCUS training research using digital game elements and broader populations and assessment](future-digital-gamified-pocus-populations.md)
 
 ## Examples
 -

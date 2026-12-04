@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 280 claims (176 show a difference, 70 mixed, 34 no difference) · 235 studies (100 causal, 60 associational, 26 review, 19 quant-synthesis, 14 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 43 of 235 report an effect size · 275 claims rest on one study
+> **Evidence** · 283 claims (179 show a difference, 70 mixed, 34 no difference) · 237 studies (101 causal, 60 associational, 26 review, 19 quant-synthesis, 15 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 44 of 237 report an effect size · 278 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -370,6 +370,9 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Time pressure moderates the relative effectiveness of induced achievement goals on task performance](../claims/time-pressure-moderates-goal-effects.md) [+M] — an instructional effect differs with it
 - [Timing condition significantly moderates sex differences: timed tasks show larger male advantages than untimed tasks, but in verbal-instruction tasks timed conditions produced a female advantage](../claims/timing-moderates-navigation-sex-differences.md) [~M] — an instructional effect differs with it
 - [In the LEIP trial, treatment pupils who attended fewer than 10 of both group and one-to-one sessions self-reported more exclusions than controls, while high attenders and non-attenders did not differ from controls](../claims/leip-low-attendance-higher-self-reported-exclusion.md) [~W] — learners who differ on it differ in outcomes
+- [At 12-month follow-up, 67% of participants no longer met the 10% absenteeism inclusion criterion](../claims/b2s-12month-attendance-categorization.md) [+M] — measured as an outcome of the instruction studied
+- [B2S participation was associated with a significant large reduction in school absenteeism from baseline to 12-month follow-up](../claims/b2s-reduced-school-absenteeism.md) [+M] — measured as an outcome of the instruction studied
+- [Longer time on learning tasks and higher feedback-hint ratios were associated with lower normalized learning gains](../claims/time-and-hint-ratio-negatively-associated-gains.md) [+W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

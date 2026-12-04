@@ -29,7 +29,7 @@ grain_size: unit
 # Problem-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 199 claims (88 for, 96 mixed, 15 against) · 112 studies (41 causal, 33 quant-synthesis, 12 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 28 of 112 report an effect size · 194 claims rest on one study
+> **Evidence** · 202 claims (91 for, 96 mixed, 15 against) · 113 studies (42 causal, 33 quant-synthesis, 12 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 28 of 113 report an effect size · 197 claims rest on one study
 
 ## Description and scope
 
@@ -171,6 +171,9 @@ The twelve claims listed here before that wave were read against the model on 20
 - [PBL significantly improves nursing students' critical thinking compared with traditional lectures, with a small pooled effect size (ES=0.29).](../claims/pbl-improves-nursing-critical-thinking-small-effect.md) [+W] — attached 2026-12-02 from Song et al. (2020), which proposed "Apply PBL even in short 4–5 week formats to raise nursing students' critical thinking, since short applications can still be effective."; tests this page's relationship.
 - [Problem-based learning produces significantly higher lateral thinking skill gains than conventional instruction in high school biology](../claims/pbl-higher-lateral-thinking-gains-biology.md) [+W] — attached 2026-12-02 from Mustofa et al. (2020), which proposed "Seven-step PBL session syntax"; tests this page's relationship.
 - [Explanatory writing scores rose with statistically significant pretest-to-posttest differences within both the GIL and PBL groups in a pre-post study](../claims/gil-pbl-prepost-significant-improvement-explanatory-writing.md) [+W] — attached 2026-12-02 from Palupi et al. (2020), which proposed "Use problem formulation as the shared learning framework to build cognitive skills through collaborative teamwork".
+- [Eighth-grade students taught mathematics with the PBL model using PMR achieved significantly higher mathematics achievement than students taught with the direct learning model](../claims/pbl-pmr-higher-math-achievement-than-direct-model.md) [+W] — attached 2026-12-04 from Ndia et al. (2020), which proposed "Use the PBL model with a Realistic Mathematics Approach to improve student mathematics achievement, considering students' intelligence characteristics when choosing the learning model"; tests this page's relationship.
+- [Students with spatial intelligence taught with the PBL model achieved significantly higher mathematics achievement than those taught with the direct learning model](../claims/spatial-intelligence-pbl-beats-direct.md) [+W] — attached 2026-12-04 from Ndia et al. (2020), which proposed "Use the PBL model with a Realistic Mathematics Approach to improve student mathematics achievement, considering students' intelligence characteristics when choosing the learning model"; tests this page's relationship.
+- [Students with mathematical logic intelligence taught with the PBL model achieved significantly higher mathematics achievement than those taught with the direct learning model](../claims/logic-intelligence-pbl-beats-direct.md) [+W] — attached 2026-12-04 from Ndia et al. (2020), which proposed "Use the PBL model with a Realistic Mathematics Approach to improve student mathematics achievement, considering students' intelligence characteristics when choosing the learning model"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

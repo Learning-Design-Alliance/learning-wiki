@@ -47,7 +47,8 @@ The authors recommend that, on the basis of quality physical education and the s
 - [A sport education model physical education programme significantly reduced adolescents' negative affect, with a medium effect size](../claims/sport-education-programme-reduced-negative-affect.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use models like SEM within sports to develop students' emotional areas, and embed emotional-intelligence development across all education levels](use-sem-models-to-develop-emotional-areas.md)
 
 ## Examples
 -

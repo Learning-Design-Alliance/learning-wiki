@@ -53,3 +53,4 @@ Linear regression on the CRYSTAL ISLAND study data using emotion-difference cova
 - [Students experienced less confusion after positive scan results than after negative scan results](less-confusion-after-positive-scan.md) — related
 - [No significant correlations between contextual emotion differences and overall game score after Holm-Bonferroni correction](no-significant-emotion-game-score-correlations.md) — related
 - [Students' emotion durations differed significantly between positive and negative scan outcomes, but not during book reading or after diagnosis submission](emotions-differ-scan-outcomes-not-book-submission.md) — related
+- [The two Marro teams differed significantly in their game outcomes (scores), with the scoreboard the most relevant variable for multimodal strategic chains](marro-teams-differ-in-outcome-scores.md) — related

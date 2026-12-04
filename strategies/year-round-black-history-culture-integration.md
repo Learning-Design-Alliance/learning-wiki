@@ -47,6 +47,7 @@ Under the Embracing Black Identity element, the brief recommends the Center "Int
 - [Enrichment Through Art and Music](enrichment_through_art_and_music.md)
 - [Incorporate culturally responsive, anti-racist, and multicultural curricula in higher education STEM programs](culturally-responsive-antiracist-stem-curricula.md)
 - [Combine cognitive stimulation with racial socialization by selecting enriching activities that highlight African American art, history, and culture](culturally-relevant-cognitive-stimulation-activities.md)
+- [Sequence cultural grounding and soft-skills development before didactic entrepreneurship and financial training](cultural-grounding-before-entrepreneurship-training-strategy.md)
 
 ## Examples
 -

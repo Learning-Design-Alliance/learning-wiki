@@ -56,3 +56,4 @@ Subgroup analysis of the 32 underrepresented minority students in the STAT 119 c
 - [Final grade, but not commitment to active learning, varies by race/ethnicity in this course](race-ethnicity-grade-difference-active-learning.md) — related
 - [Communication Access scores were higher for underrepresented-minority mentees, a difference the authors attribute to chance](communication-access-minority-chance-finding.md) — related
 - [White students earned higher final course grades than underrepresented minority students in this course](racial-grade-gap-active-learning-course.md) — related
+- [Exploratory subgroup analysis found no differences in treatment effects for underrepresented minority, nonmale, and non-PI respondents compared with white male PIs](ireds-subgroup-effects-null.md) — related

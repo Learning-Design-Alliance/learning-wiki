@@ -49,3 +49,4 @@ Authors' interpretation (e) of the survey findings: district assessment data on 
 - [Null results for Cognitive Tutors may reflect poor implementation rather than ineffectiveness, and policy-level experiments should be distinguished from effectiveness studies](null-results-may-reflect-poor-implementation.md) — related
 - [Demonstration and comparable school teachers show no significant difference in self-reported data collection responsibilities within RTI](rti-data-collection-responsibilities-no-difference.md) — related
 - [Demonstration and comparable school teachers show no significant difference in self-reported RTI implementation success rates](rti-implementation-success-rates-no-difference.md) — related
+- [The authors attribute the absent PLC effect on student learning to the PLC being in its initiation stage after one year of operation](plc-initiation-stage-explains-null-effect.md) — related

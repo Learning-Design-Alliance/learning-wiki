@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-04
 sources:
   - id: uge-2019
     resource: "https://doi.org/10.29333/iji.2019.12323a"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After one semester, the experimental group's knowledge test results were higher than the control group's (t count = 18.61 > t table = 1.98 at α = 0.05). [→ Uge 2019](#uge-2019)
@@ -48,3 +49,4 @@ One-semester implementation (August–December 2017) with experimental and contr
 - [Experimental classes taught with local-wisdom-based social studies materials scored higher on social attitudes than control classes after one semester](local-wisdom-materials-higher-social-attitude-ttest.md) — related
 - [A local-wisdom-based social studies learning model is judged feasible by expert panels, with CVR > 0 on every assessed item](local-wisdom-model-expert-feasibility-cvr.md) — related
 - [Experiential learning-based Mathematics teaching material improves fifth-graders' Mathematics cognitive ability more than conventional teaching material](experiential-material-improves-math-cognitive-ability.md) — related
+- [PBSL based on the local wisdom of gugur gunung produced significantly higher environmental concern scores than conventional learning](pbsl-gugur-gunung-environmental-concern-effect.md) — related

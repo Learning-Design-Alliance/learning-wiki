@@ -112,3 +112,4 @@ Longitudinal multilevel analysis (HLM) of weekly self-reports from 194 universit
 - [Personality and psychological features shape engagement and outcomes in online peer feedback](psychological-features-shape-peer-feedback-engagement.md) — related
 - [Task value, mastery-approach goal, and intrinsic motivation correlate with online learning outcomes in subsets of the reviewed studies](task-value-mastery-goal-correlate-online.md) — related
 - [Students report significantly higher positive emotions during ESL lessons, with no significant change in negative emotions or anxiety](esl-increases-student-positive-emotions.md) — related
+- [Brazilian pre-service teacher students report moderate use of learning and study strategies, with the lowest scores in anxiety, using academic resources, self-testing and time management, and a moderate sense of self-efficacy for learning](brazilian-preteachers-moderate-strategy-use-lassi.md) — related

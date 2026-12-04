@@ -48,3 +48,4 @@ Interview-study finding: participants recognized the videotaped behaviour as rep
 - [Specialists reflecting on their own consultations focused on generic communication skills rather than specific intercultural communication skills](specialists-focus-generic-not-icc-skills.md) — possibly the same claim (merge candidate)
 - [Residents reported discomfort being videotaped and watched in groups, and facilitators struggled to link video feedback with theoretical references](vf-real-consultations-challenges-discomfort-theory-linkage.md) — related
 - Feedback on videotaped patient consultations is reported to increase trainees' powers of perception and support adaptive, case-tailored application of expertise — related
+- [A subset of patients perceived improved self-awareness in daily social interactions, explained as a confrontation with themselves reflecting self-discrepancies](confrontation-with-yourself-self-awareness-mechanism.md) — related

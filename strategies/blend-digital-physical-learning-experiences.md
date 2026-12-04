@@ -49,6 +49,7 @@ The article recommends technology usage that blends digital and physical learnin
 - [Blend virtual ed-tech practice with regular in-person meetings and check-ins in summer learning programs](blended-summer-edtech-in-person-checkins.md)
 - [Implement home-based digital SEC trainings with screen-time limits and family-participation options](digital-sec-training-implementation-safeguards.md)
 - [Incorporate real-time personalization in immersive learning environments for future deployments](real-time-personalization-immersive-learning.md)
+- [Use cost-effective non-digital or simple digital games, embodiment principles, and data-protection safeguards to address the limitations of DGBL](dgbl-limitations-mitigation-strategies.md)
 
 ## Examples
 -

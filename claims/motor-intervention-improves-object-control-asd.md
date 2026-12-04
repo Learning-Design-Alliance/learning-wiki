@@ -49,3 +49,4 @@ Same repeated-measures ANCOVA of the 8-week intervention (n = 11 experimental, n
 - [An 8-week intensive motor skill intervention produces significantly greater locomotor skill gains than no intervention in young children with ASD](motor-intervention-improves-locomotor-asd-preschoolers.md) — related
 - [Locomotor skill gains plateau after about 4 weeks of the high-dosage intervention, while object control gains continue between weeks 4 and 8](motor-intervention-dosage-plateau-pattern.md) — related
 - [The motor skill intervention does not significantly change accelerometer-measured physical activity levels in young children with ASD](motor-intervention-no-pa-change-asd.md) — related
+- [The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres](hsds-increases-locomotor-skills-preschoolers.md) — related

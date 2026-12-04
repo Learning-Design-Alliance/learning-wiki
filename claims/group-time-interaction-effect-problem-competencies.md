@@ -66,3 +66,4 @@ Omnibus group-time interaction effect reported from Figure 2 (problem-solving sc
 ## Related Claims
 - [Applying the intervention to the control group produced statistically and practically significant gains in both problem recognition (d = 1.5) and problem-solving (d = 2.2)](control-group-gains-after-second-intervention.md) — related
 - [The experimental group's gains were not sustained: at post-test 2 its problem recognition was lower than both the control group and its own post-test 1, and problem-solving showed no significant change](intervention-effect-not-sustained-without-continued-implementation.md) — related
+- [A significant global group-time interaction was found for 'b'/'d' recognition accuracy across the three training groups](global-group-time-interaction-bd-accuracy.md) — related

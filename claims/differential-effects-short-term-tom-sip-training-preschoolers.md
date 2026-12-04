@@ -55,3 +55,5 @@ Randomized experiment in which 47 pre-schoolers were allocated to a ToM training
 - [Short-term ToM and SIP training sessions improve ToM and SIP performance in preschoolers with externalizing behavior](short-term-tom-sip-training-improves-preschoolers-eb.md) — possibly the same claim (merge candidate)
 - [ToM and SIP trainings show transfer of learning between the two training types in children with externalizing behavior](transfer-between-tom-and-sip-training-eb.md) — related
 - [After 18 sessions, the Incredible Years Child Training Program produced significant differences in behavioral problems and social problem-solving scores between participating and non-participating children](iy-child-program-improves-behavior-and-problem-solving.md) — related
+- [After ToM training, children with IDs showed better understanding of cognitive mental states and of consequences of emotions](tom-training-cognitive-mental-states-emotion-consequences.md) — related
+- [ToM training significantly improves affective and cognitive Theory of Mind abilities in children with intellectual disabilities](tom-training-improves-tom-children-ids.md) — related

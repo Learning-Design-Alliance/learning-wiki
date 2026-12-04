@@ -51,3 +51,4 @@ Paired-samples t-tests for the experimental group (n = 27). Pretest-to-postt
 - [Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
 - [Within the flipped learning experimental group, pretest-posttest and pretest-follow-up gains were significant while the posttest-follow-up difference was not](flipped-group-within-gains-significant-retention.md) — related
 - [Experimental-group posttest anxiety scores were significantly lower than control-group posttest scores, with no changes in the control group](peer-tutoring-beats-control-on-anxiety-posttest.md) — related
+- [Within the experimental group, mean stress decreased significantly from pre-test to post-test and from pre-test to follow-up](cti-within-group-pre-post-stress-decrease.md) — related

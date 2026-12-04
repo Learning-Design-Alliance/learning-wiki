@@ -81,3 +81,4 @@ Same end-of-term survey (176 respondents). The article contrasts the two DP2 sub
 - [Students in a large statics lecture rated the individual exercise assignments positively, with perceived usefulness and usability above the scale mean](individual-exercise-assignments-positive-acceptance.md) — related
 - [Students rate the lecture component satisfactorily but with high variability](lecture-ratings-variable-3-7.md) — related
 - [Interviewed students rated micro-lectures highly but online exercises poorly, and most preferred traditional face-to-face teaching](mbfl-interviews-lectures-vs-exercises.md) — reports the opposite
+- [Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale](workshop-high-satisfaction-kirkpatrick-level-1.md) — related

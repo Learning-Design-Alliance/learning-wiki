@@ -70,3 +70,4 @@ Study 2 replicated Study 1 with N = 158 students in Foundations of Education, sa
 - [Study 4 replicated lower cheating rates in unproctored exams with reminders present, though with anecdotal Bayes evidence](study4-unproctored-rate-replication-reminders.md) — related
 - [With academic integrity reminders present, the exam-format effect on cheating rate disappears (Study 3 null)](reminders-eliminate-exam-format-rate-effect.md) — reports the opposite
 - [Reducing cheating will not necessarily improve learning](curbing-cheating-does-not-necessarily-improve-learning.md) — related
+- [A registered replication report of 25 direct replications found moral reminders had no effect on cheating, consistent with this study's null results](rrr-moral-reminders-no-effect-cheating.md) — related

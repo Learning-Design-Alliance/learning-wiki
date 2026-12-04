@@ -48,3 +48,5 @@ Pre-post analysis in the traditionally taught control group (n = 55) showed sign
 - [The control group also improved significantly on most sub-dimensions, but no sub-dimension reached full development and its general developmental level did not change significantly](control-group-prepost-gains-limited.md) — related
 - [The study cannot attribute the observed gains to any single component of the combined intervention, and its evidence is limited by small sample, short duration and possible assessor bias](combined-intervention-confounding-limitations-ultrasound-study.md) — related
 - [Service learning had a limited influence on PETE students' subjective happiness, with significant improvement only on the item comparing happiness with peers](sl-limited-effect-subjective-happiness-pete.md) — related
+- [Service-learning does not produce statistically significant changes in PETE students' academic self-efficacy](sl-academic-self-efficacy-no-significant-change.md) — related
+- [Service-learning produces a small but statistically significant global improvement in PETE students' Effective Personality](sl-global-ep-improvement.md) — related

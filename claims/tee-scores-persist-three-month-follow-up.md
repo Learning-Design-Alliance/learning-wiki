@@ -52,3 +52,4 @@ Follow-up test three months after training, comprising a multiple-choice test an
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — a broader claim this one bears on
 - [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — reports the opposite
 - [Newly acquired ECG interpretation skills decline significantly between post-test and retention-test at every follow-up interval](ecg-skills-decline-after-tutorial.md) — related
+- [No statistically significant difference between post-test and 2 months post-training scores for theoretical knowledge or practical skills](no-difference-post-test-2-month-pocus-scores.md) — related

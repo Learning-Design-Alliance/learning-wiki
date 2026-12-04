@@ -13,7 +13,7 @@ generated:
 # Academic Self-Concept
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 230 claims (158 show a difference, 53 mixed, 19 no difference) · 122 studies (64 associational, 31 causal, 13 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 33 of 122 report an effect size · 227 claims rest on one study
+> **Evidence** · 235 claims (161 show a difference, 53 mixed, 21 no difference) · 124 studies (64 associational, 33 causal, 13 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 33 of 124 report an effect size · 232 claims rest on one study
 
 ## Description
 Academic self-concept is a learner's self-perception of ability in a domain ("I am good at maths"). It is domain-specific: mathematics self-concept and verbal self-concept are only weakly related, because learners compare their own subjects with one another as well as with other learners (the internal/external frame of reference model). It is formed partly by comparison with classmates, so the same learner may report a lower self-concept in a high-achieving class (the big-fish-little-pond effect). Self-concept and achievement affect each other over time. It is related to but distinct from [self-efficacy](self-efficacy.md), which is confidence about succeeding at specific tasks.
@@ -268,6 +268,11 @@ Academic self-concept is a learner's self-perception of ability in a domain ("I 
 - [Higher mathematics achievement was statistically significantly associated with higher mathematics self-concept](../claims/math-achievement-associated-with-self-concept.md) [+M] — learners who differ on it differ in outcomes
 - [Māori students alone showed a statistically significant decline in mathematics self-concept over the 3 years, while other ethnic groups' rose after controlling for achievement](../claims/maori-students-math-self-concept-declined.md) [~M] — measured as an outcome of the instruction studied
 - [Within a 3-year teacher-expectation intervention, students' mathematics self-concept increased slightly over time instead of declining with age](../claims/math-self-concept-increase-not-decline-in-intervention.md) [+M] — measured as an outcome of the instruction studied
+- [A video-guided educational technology intervention improved academic self-concept of adolescents with hearing impairment more than care-as-usual at posttreatment](../claims/video-guided-intervention-improves-academic-self-concept-hearing-impairment.md) [+M] — measured as an outcome of the instruction studied
+- [Academic self-concept gains from the video-guided intervention were sustained at three-month follow-up](../claims/video-guided-intervention-gains-sustained-follow-up.md) [+M] — measured as an outcome of the instruction studied
+- [Care-as-usual control participants showed no significant change in academic self-concept across time](../claims/care-as-usual-no-academic-self-concept-change.md) [-M] — measured as an outcome of the instruction studied
+- [No significant treatment effects on school motivation, hours spent on homework, or self-concept of school tasks of underperforming students](../claims/no-effects-engagement-school-task-self-concept.md) [-M] — measured as an outcome of the instruction studied
+- [Treatment group academic self-concept rose markedly from baseline to posttreatment while control scores stayed nearly flat](../claims/treatment-descriptive-gain-baseline-posttreatment.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

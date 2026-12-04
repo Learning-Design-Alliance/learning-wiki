@@ -52,3 +52,4 @@ Binary logistic regression on the 431-student survey data tested age, gender, GP
 - [Nearly three-quarters of Year 1 medical students report a positive or very positive overall experience of integrated team-based learning.](three-quarters-positive-overall-tbl-experience.md) — related
 - [Male students reported higher e-learning readiness than female students, with no difference by age](e-learning-readiness-higher-males.md) — related
 - [Female gender and previous training in biostatistics and epidemiology are associated with more positive attitudes toward biostatistics among residents](gender-and-prior-training-attitudes-biostatistics.md) — related
+- [Gender, interest in nursing, satisfaction and learning difficulties were associated with metacognition alongside the intervention](demographic-factors-metacognition-nursing.md) — related

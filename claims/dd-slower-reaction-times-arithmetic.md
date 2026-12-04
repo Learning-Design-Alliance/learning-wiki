@@ -61,3 +61,4 @@ Two-way ANOVA on reaction times in the same 16 DD and 20 TD children during addi
 - A significant three-way interaction of group, prime type and arithmetic operation governs arithmetic-affective priming, with DD children slower overall than controls — related
 - [Spatial processing is preserved but slower in developmental dyscalculia, with slow trail-making and mental rotation speed attributed to WM/inhibition impairment](dd-spatial-processing-preserved-but-slow.md) — a narrower finding that bears on this claim
 - [Disabilities are little studied in physics education research despite affecting many students](disabilities-little-studied-per.md) — related
+- [TD children outperformed DD children at baseline on number sense, number production, number comprehension, and calculation](dd-td-baseline-numerical-deficits.md) — related

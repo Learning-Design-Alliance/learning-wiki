@@ -47,3 +47,4 @@ Authors' claim in the Discussion section of the protocol, asserting the novelty 
 ## Related Claims
 - [Feedback from well-implemented workplace based assessments, particularly multisource feedback, leads to a perceived positive effect on doctors' practice](wba-feedback-perceived-positive-effect-practice.md) — a broader claim this one bears on
 - [Feedback usefulness from multisource feedback is enhanced by increasing its specificity, and specific, patient-sourced feedback on communication skills is most consistently used](msf-feedback-specificity-enhances-usefulness.md) — related
+- [A semester of multisource feedback in simulated student-led consultations improved patient-rated rapport in medical students](msf-improves-patient-rated-rapport-medical-students.md) — related

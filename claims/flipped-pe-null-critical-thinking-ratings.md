@@ -53,3 +53,4 @@ Conclusions drawn from the control-versus-experimental comparisons (Table 6 repo
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — related
 - [FC-TBL students reported greater perceived gains in independent learning, teamwork, thinking, communication and problem-solving than LBL students](fc-tbl-perceived-competency-gains.md) — related
 - [Flipped learning improves higher-order thinking skills (analyzing, evaluating, creating) of college business ESP students more than traditional teaching](flipped-learning-improves-hots-business-esp-students.md) — related
+- [In primary education, flipped learning significantly improved only teacher–student interaction, autonomy, content deepening, class time, and ratings](flipped-learning-primary-limited-significant-variables.md) — reports the opposite

@@ -72,3 +72,4 @@ Bootstrap mediation analysis (Table 7) with step count as independent variable; 
 - [BMI and aerobic fitness were eliminated from the regression models and showed no effect on mathematics scores](bmi-aerobic-fitness-no-math-effect.md) — related
 - [Sustained attention predicted mathematics scores in boys but not in girls, a sex difference the study reports as contradicting its assumption](sustained-attention-math-boys-only.md) — related
 - [The A + PAAC trial will test cognitive function, cardiovascular fitness, daily physical activity, BMI and attention-to-task as potential mediators of any achievement effect](a-paac-mediator-measures.md) — related
+- [Changes in physical literacy did not significantly mediate the intervention's effects on physical activity or aerobic fitness](pl-did-not-mediate-plus-effects.md) — related

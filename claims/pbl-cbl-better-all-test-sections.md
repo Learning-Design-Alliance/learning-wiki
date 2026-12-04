@@ -51,3 +51,4 @@ Results section reporting Table 1 post-class test scores for the two randomized 
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
 - [The PBL-CBL group achieved significantly higher total post-course test scores than the traditional LBL group in fundamental nursing](pbl-cbl-higher-total-test-scores-anaphylactic-shock.md) — related
 - [Periodic evaluations showed active student participation and tutor-reported improvement in theoretical study and scientific research abilities](wechat-pbl-periodic-evaluation-participation.md) — related
+- [The MF + CBL group outperformed the LBL group on both final-examination components, fundamental knowledge and case study](mf-cbl-exam-subcomponent-scores.md) — related

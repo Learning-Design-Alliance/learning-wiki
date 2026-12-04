@@ -50,3 +50,4 @@ RCT of 56 children with ADHD (30 intervention, 26 control) aged 5-9; parent ADHD
 - [By parent report, 62% of intervention children versus 21% of controls responded or improved on ADHD symptom criteria](pfs-responder-analysis-parent-report-clinical-response.md) — related
 - [Behavioral functioning improves significantly across all intervention groups in similar magnitude](behavioral-improvement-equivalent-across-groups.md) — reports the opposite
 - Both intervention and control groups remained significantly more symptomatic than the normal comparison group at post-assessment — related
+- [Parents' post-test suffered-violence scores differed significantly by group, with contradictory direction across analyses](parent-suffered-violence-group-difference.md) — related

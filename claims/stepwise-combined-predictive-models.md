@@ -52,3 +52,4 @@ BIC-based forward and backward stepwise regression on the Cognitive Tutor datase
 - [Early starters (<5 min delay) show greater outcome growth while chronic delayers (>13 min) show negative trends relative to regular starters](early-starter-chronic-delayer-subgroups.md) — related
 - [Classroom-relativized delayed start shows stronger predictive power and model fit than raw minutes, especially for ELA outcomes](relative-delayed-start-stronger-fit.md) — related
 - [BIC stepwise search simplified canonical AFM and BestLR starting models, and empty starts matched expert-chosen starts](stepwise-simplifies-canonical-lkt-models.md) — related
+- [Student attendance had a negative effect on SEPA-math post-test scores in the final model](attendance-negatively-related-to-posttest.md) — related

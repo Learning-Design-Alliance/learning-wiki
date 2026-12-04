@@ -47,3 +47,4 @@ Post-course Likert-scale survey of Web-based participants in the randomized tria
 ## Related Claims
 - [Lecturers initially experience anxiety and intimidation when teaching in virtual worlds, but develop an enhanced sense of agency over time.](initial-vw-anxiety-then-enhanced-agency.md) — related
 - [Participant feedback on ASP2022 was generally positive, with most participants satisfied and willing to recommend ASP to colleagues](asp2022-feedback-generally-positive.md) — related
+- [Most invited doctoral supervisors (17 of 24, 71%) were willing to undertake faculty development training despite hectic schedules](supervisors-willing-faculty-development-training.md) — related

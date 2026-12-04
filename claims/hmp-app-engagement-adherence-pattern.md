@@ -55,3 +55,4 @@ Descriptive app-usage statistics reported in the Results for the 344 HMP-assigne
 - [Only half of the facultative-group participants chose to use the app, and the authors attribute actual use to differences in familiarization](half-facultative-used-app-familiarization.md) — related
 - [During the intervention period, DHH participants worked with Omega-is-d2 for an average of 12 days and about 33 minutes per day, more than three times the recommended minimum](omega-is-d2-dose-12-days-33-minutes-day.md) — related
 - [Most intervention physicians engaged with the Web-based intervention at least once, but fewer than half completed the course](low-completion-high-partial-engagement.md) — related
+- [Low intervention exposure — students attended a mean of 4.2 of eight lessons and only about half attended five or more — may have limited detectable effects](low-lesson-attendance-limited-exposure.md) — related

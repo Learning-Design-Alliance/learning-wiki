@@ -48,3 +48,6 @@ Quasi-experimental classroom study of 29 intermediate French learners in two int
 - [Individual differences produced highly variable vocabulary gains among PàN players, with some participants benefiting far more than others](pan-individual-differences-vocabulary-gains.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
 - [Solomon four-group pilot found significant pre-post gains from EPIGAME play with no testing effects and no pretest-by-treatment interaction](study1-solomon-no-testing-effect.md) — related
+- [French scores improved significantly over the year in both groups, with a significant group-by-time interaction (p = 0.04)](french-group-time-interaction-significant.md) — reports the opposite
+- [ANOVA of score variation attributed differences in improvement between groups to classroom and student levels, not the school level, in both subjects](improvement-variation-classroom-student-not-school.md) — related
+- [After one year, PLC schools showed no significant difference from control schools in French achievement at either pre-test or post-test](plc-no-french-achievement-effect-year-one.md) — related

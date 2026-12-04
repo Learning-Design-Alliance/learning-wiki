@@ -51,3 +51,4 @@ Bivariate Pearson correlation among behavioural and demographic measures in 49 s
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — related
 - [Average performers report higher perceived stress than Excellent performers](average-performers-higher-perceived-stress.md) — related
 - [Positive teacher–student relationships foster teacher occupational wellbeing, while student misbehaviour and difficulty regulating emotions are associated with stress](teacher-student-relationships-wellbeing.md) — possibly the same claim (merge candidate)
+- [A 14-week teacher training program reduces primary school teachers' perceived stress relative to a no-training control group](teacher-training-reduces-teacher-perceived-stress.md) — related

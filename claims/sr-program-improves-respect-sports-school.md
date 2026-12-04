@@ -69,3 +69,4 @@ Dependent-samples t tests comparing the experimental group before and after the 
 - [A 16-lesson TPSR leadership program significantly improved personal and social responsibility scores of sports high school students compared with a control group](tpsr-program-improves-responsibility-scores.md) — related
 - [Students in the TPSR leadership program reported gains in self-confidence, taking responsibility, cooperation, and leading behaviors in post-program interviews](student-interviews-report-leadership-gains.md) — related
 - [The TPSR leadership program significantly improved leadership behavior scores (initiation of structure and consideration) on the LBDQ compared with the control group](tpsr-program-improves-lbdq-leadership-scores.md) — related
+- [Observed-violence perceptions differed in favour of the TPSR experimental group at post-test](tpsr-observed-violence-posttest-advantage.md) — related

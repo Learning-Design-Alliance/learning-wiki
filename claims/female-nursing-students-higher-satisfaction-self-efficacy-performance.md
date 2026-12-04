@@ -64,3 +64,4 @@ Independent samples t-test comparing male (n=73) and female (n=90) nursing stude
 - [The effect of raising the Year-1 standard on pass rates was greater for male than for female students](standard-raising-effect-stronger-male-students.md) — related
 - [Male physicians report higher achalasia knowledge and diagnostic recognition, while female physicians report more self-perceived deficiencies](gender-differences-achalasia-knowledge-turkiye.md) — reports the opposite
 - [Male and female learners do not differ in their enjoyment or anxiety within technology-based learning settings](tble-gender-null-enjoyment-anxiety.md) — related
+- [Gender, interest in nursing, satisfaction and learning difficulties were associated with metacognition alongside the intervention](demographic-factors-metacognition-nursing.md) — related

@@ -68,3 +68,4 @@ Mann–Whitney between-group comparisons of quiz scores in the same study. No st
 - [Knowledge gains from high-fidelity simulation training were more durable over two years than gains from interactive video-case training](hfs-better-two-year-knowledge-retention.md) — related
 - [Groups were equivalent on baseline acute asthma knowledge before training, with no statistically significant pre-test difference](no-pretest-difference-hfs-ivc.md) — related
 - [Prior simulation exposure improves communication skills and medical humanistic care in subsequent asthma simulation training](prior-sbt-exposure-improves-communication-humanistic-care.md) — related
+- [Nursing student groups whose education included vSim showed larger knowledge gains than the HFS-only group in pediatric asthma care](vsim-groups-larger-knowledge-gains-than-hfs-only-asthma.md) — related

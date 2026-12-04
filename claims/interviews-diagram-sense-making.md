@@ -53,3 +53,4 @@ Think-aloud interviews with eight students using Ericsson and Simon's protocol, 
 - [In observational interviews, students spent on average 71% more time conceptually planning the problem without a provided diagram than the problems with diagrams](provided-diagram-less-conceptual-planning-time.md) — related
 - [Think-aloud interviews reveal students modifying the problem to fit their diagram and failing to use knowledge they possessed when drawing diagrams of standing waves](diagram-difficulties-standing-waves-interviews.md) — related
 - [Scaffolding with explicit assumption and free-body-diagram prompts increased students' blending of everyday and formal knowledge](scaffolding-boosts-student-knowledge-blending.md) — related
+- [Instructing students to make a drawing increases linear overgeneralizations when solving non-linear geometry problems](drawing-increases-linear-overgeneralizations.md) — related

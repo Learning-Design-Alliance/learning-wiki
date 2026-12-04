@@ -71,3 +71,7 @@ Quasi-experimental study with non-equivalent groups (20 experimental, 20 control
 - [Guided inquiry produces higher cognitive learning outcomes than conventional learning in chemistry](guided-inquiry-higher-cognitive-outcomes.md) — related
 - [Guided inquiry learning produced higher science learning achievement than conventional teaching in fifth-grade science](guided-inquiry-beats-conventional-science-achievement.md) — related
 - [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related
+- [The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course](5e-cycle-spatial-textbook-higher-gain-score.md) — related
+- [Robotic-assisted science education with LEGO WeDo 2.0 produced significantly higher academic achievement than traditional direct instruction in 5th grade science](lego-wedo-robotics-science-achievement.md) — related
+- [Robotic-assisted science education with LEGO WeDo 2.0 produced significantly more positive attitudes toward science than traditional direct instruction](lego-wedo-robotics-science-attitude.md) — a narrower finding that bears on this claim
+- [Grade 8 learners taught atomic and molecular structures through simulation-supported inquiry outperformed peers taught by traditional direct teaching on a conceptual post-test](simulation-inquiry-outperformed-direct-teaching-atomic-structures.md) — related

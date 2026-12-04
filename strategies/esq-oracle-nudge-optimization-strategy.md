@@ -46,6 +46,7 @@ The article recommends treating the fitted ESQ model as an Oracle that returns t
 
 - [Mask the reinforcement learning policy's action space to a zone-of-proximal-development difficulty band (success probability 0.4–0.8)](zpd-masked-rl-content-sequencing.md)
 - [Align AI learning-support communication and nudges with empirically observed usage windows and adapt support to learner groups](align-ai-support-nudges-observed-usage-windows.md)
+- [Implement software adaptivity in learning games by combining Affective Computing with Optimal Experimental Design, treating game-play situations as mini-experiments](affective-computing-oed-adaptivity.md)
 
 ## Examples
 -

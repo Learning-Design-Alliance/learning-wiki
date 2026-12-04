@@ -47,3 +47,4 @@ Left-hand transfer was tested in mechanical channels in sessions 1, 4, 7 and rec
 ## Related Claims
 - [Force compensation in curl-field adaptation rose from about 80% to over 90% across sessions in single-group pre-post measurements; predictive force compensation exceeded 95% from session 4 onward](extended-training-compensation-over-95.md) — related
 - [Between-session retention of the learned force profile rose over sessions and remained around 60% after 15 weeks without practice, in one uncontrolled pre-post study](retention-increases-60-percent-15-weeks.md) — related
+- [Six-week transfer training shortened completion times on the dominant (right) hand for tests 5 and 7 immediately after training, with effects gone at the four-week retention test](transfer-training-dominant-hand-accuracy-gains-short-term.md) — related

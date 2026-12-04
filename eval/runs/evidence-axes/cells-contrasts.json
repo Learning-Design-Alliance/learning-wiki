@@ -139062,5 +139062,337 @@
  "media-design\tlocal culture-based picture storybook with dialogic reading\ttext-based story without pictures using translation, memorization, and comprehension questions": {
   "label": "picture-based dialogic reading vs text-only study",
   "treatment_is_a": true
+ },
+ "?\tMixed section\tTraditional section": {
+  "label": "Mixed/alternative instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "?\tTreatment section\tTraditional section": {
+  "label": "Treatment/alternative instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL through Realistic Mathematics Approach\tdirect learning model": {
+  "label": "problem-based learning vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL through Realistic Mathematics Approach among mathematical-logic-intelligence students\tdirect learning model among mathematical-logic-intelligence students": {
+  "label": "problem-based learning vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL through Realistic Mathematics Approach among spatial-intelligence students\tdirect learning model among spatial-intelligence students": {
+  "label": "problem-based learning vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tfacilitation in a problem-based environment\tconventional instructional method": {
+  "label": "problem-based learning/facilitation vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tfacilitation in a problem-based environment\tconventional instructional teaching": {
+  "label": "problem-based learning/facilitation vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning\ttraditional teacher-led instruction": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning methodology\ttraditional instructional methodology": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning with audiovisual material and active classroom tasks\ttraditional teacher-led instruction without digital tools": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tiREDS project-based peer ethics-discussion training\tcontrol laboratories receiving surveys but no intervention": {
+  "label": "project-based peer ethics-discussion training vs no intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tlab-embedded iREDS discourse training\tno intervention control": {
+  "label": "project-based peer ethics-discussion training vs no intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tlab-embedded project-based ethics discourse training\tno intervention; standard ethics training": {
+  "label": "project-based peer ethics-discussion training vs no intervention or standard ethics training",
+  "treatment_is_a": true
+ },
+ "active-learning\tmicro-film case-based learning\tlecture-based learning": {
+  "label": "case-based learning vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tmicro-film case-based learning model\tlecture-based learning model": {
+  "label": "case-based learning vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer discussion before random selection\tno peer discussion before selection": {
+  "label": "peer discussion before selection vs no peer discussion",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-based facilitatory teaching approach\tconventional instructional teaching method": {
+  "label": "problem-based learning/facilitation vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-based learning\tconventional lecture-based learning": {
+  "label": "problem-based learning vs conventional lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tproject-based peer-involved ethics discussions in laboratories\tno intervention during the study period": {
+  "label": "project-based peer ethics-discussion training vs no intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tproject-based peer-involved ethics discussions with OSF demonstration\tsurveys only; no intervention": {
+  "label": "project-based peer ethics-discussion training vs no intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\trepeated read-aloud with question-and-answer teaching embedded\trepeated read-aloud only": {
+  "label": "repeated read-aloud with embedded question-and-answer vs repeated read-aloud only",
+  "treatment_is_a": true
+ },
+ "active-learning\tsemi-flipped instruction\tnon-flipped lecture-based instruction": {
+  "label": "semi-flipped instruction vs non-flipped lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tsemi-flipped pedagogy\tnon-flipped lecture-based pedagogy": {
+  "label": "semi-flipped instruction vs non-flipped lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tAll 4 Kids dance-based movement instruction\tusual physical activity programming": {
+  "label": "dance-based movement instruction vs usual physical-activity programming",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSRL strategies intervention\texperimental group pre-test": {
+  "label": "SRL strategy instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSRL theoretical content only\tassessment-only control": {
+  "label": "theoretical SRL content vs assessment-only control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSRL theory only\tassessment-only control": {
+  "label": "theoretical SRL content vs assessment-only control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfirst-semester course with embedded experimental-design training\tbeginning-of-semester baseline": {
+  "label": "experimental-design training vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfirst-semester course with embedded experimental-design training\tprecourse baseline": {
+  "label": "experimental-design training vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfirst-semester course with explicit experimental-design training\tprecourse baseline": {
+  "label": "experimental-design training vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfollow-up after Alert Program\tpre-intervention baseline": {
+  "label": "Alert Program follow-up vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tnon-flipped intervention\tpre-intervention": {
+  "label": "non-flipped intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tnon-flipped intervention\tpre-intervention performance": {
+  "label": "non-flipped intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpost-intervention Alert Program\tpre-intervention baseline": {
+  "label": "Alert Program post-intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tself-regulated learning strategies intervention\texperimental-group pre-test baseline": {
+  "label": "SRL strategy instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tself-regulated learning strategies intervention\tno intervention": {
+  "label": "SRL strategy instruction vs no-intervention control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tself-regulated learning strategies intervention\tno-intervention control class": {
+  "label": "SRL strategy instruction vs no-intervention control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttheoretical SRL content only\tassessment-only control with open study hall": {
+  "label": "theoretical SRL content vs open study hall",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttheoretical SRL content only\topen study hall without SRL instruction": {
+  "label": "theoretical SRL content vs open study hall",
+  "treatment_is_a": true
+ },
+ "fading\tintervention effect at delayed measures\tintervention effect at earlier post-intervention measures": {
+  "label": "delayed vs earlier post-intervention measures",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tmultisource feedback program\tbaseline before the program": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\trepeated multisource feedback\tbaseline before multisource feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\trepeated multisource feedback in the teaching clinic\tbaseline before the multisource-feedback program": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\trepeated multisource feedback over one semester\tbaseline before the feedback program": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-timing\tgroup structure and immediate feedback sessions after serious gaming\tother session arrangements": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tadaptive differentiated immediate feedback\tstandardized nonadapted immediate feedback": {
+  "label": "adaptive vs standardized feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tadaptive differentiated immediate feedback with immediate repetition\tstandardized nonadapted immediate feedback with immediate repetition": {
+  "label": "adaptive vs standardized feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tadaptive individualized feedback\tstandardized feedback": {
+  "label": "adaptive vs standardized feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\twritten MISS-21 patient-satisfaction feedback plus guided self-reflection\tusual oral multisource feedback and written tutor feedback": {
+  "label": "written patient-satisfaction feedback with guided self-reflection vs usual oral multisource and written tutor feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\twritten patient satisfaction feedback with guided self-reflection\tusual oral multisource feedback and written tutor feedback": {
+  "label": "written patient-satisfaction feedback with guided self-reflection vs usual oral multisource and written tutor feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tDQEST with feedback and remediation\tcontrol group": {
+  "label": "Feedback and remediation vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tDQEST with feedback and remediation\tother treatment and control groups": {
+  "label": "Feedback and remediation vs alternative treatment or control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpost-workshop supervisee ratings of supervisors’ feedback practices\tpre-workshop supervisee ratings of supervisors’ feedback practices": {
+  "label": "Post-workshop vs pre-workshop assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpost-workshop supervisor feedback-practice perceptions\tpre-workshop supervisor feedback-practice perceptions": {
+  "label": "Post-workshop vs pre-workshop assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpost-workshop supervisor-supervisee perception comparison\tpre-workshop supervisor-supervisee perception comparison": {
+  "label": "Post-workshop vs pre-workshop assessment",
+  "treatment_is_a": true
+ },
+ "gamification\t12-week game-based physical literacy program\tusual university support": {
+  "label": "game-based/gamified learning vs non-gamified conventional support",
+  "treatment_is_a": true
+ },
+ "gamification\tAMR board game\tconventional lecture": {
+  "label": "game-based/gamified learning vs non-gamified conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tAMR educational board game\tconventional AMR lecture": {
+  "label": "game-based/gamified learning vs non-gamified conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tAMR educational board game\tconventional lecture with the same information": {
+  "label": "game-based/gamified learning vs non-gamified conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tCRUSH competition-based gamified POCUS training\tconventional POCUS training": {
+  "label": "game-based/gamified learning vs non-gamified conventional training",
+  "treatment_is_a": true
+ },
+ "gamification\tCRUSH competition-based gamified training\tconventional written quizzes and individual skills training": {
+  "label": "game-based/gamified learning vs non-gamified conventional training",
+  "treatment_is_a": true
+ },
+ "gamification\tCRUSH gamified POCUS training\tconventional POCUS training": {
+  "label": "game-based/gamified learning vs non-gamified conventional training",
+  "treatment_is_a": true
+ },
+ "gamification\tLAKA serious gaming plus multidisciplinary rehabilitation\tregular multidisciplinary rehabilitation without gaming": {
+  "label": "game-based/gamified learning vs non-gamified conventional rehabilitation",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetition-based CRUSH gamification\tconventional educational approach": {
+  "label": "game-based/gamified learning vs non-gamified conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetition-based CRUSH gamification approach\tconventional POCUS training": {
+  "label": "game-based/gamified learning vs non-gamified conventional training",
+  "treatment_is_a": true
+ },
+ "gamification\tmultidisciplinary rehabilitation plus LAKA serious game\tmultidisciplinary rehabilitation without serious gaming": {
+  "label": "game-based/gamified learning vs non-gamified conventional rehabilitation",
+  "treatment_is_a": true
+ },
+ "gamification\tmultidisciplinary rehabilitation plus LAKA serious gaming\tregular multidisciplinary rehabilitation without gaming": {
+  "label": "game-based/gamified learning vs non-gamified conventional rehabilitation",
+  "treatment_is_a": true
+ },
+ "gamification\tserious game group\tnon-game task group": {
+  "label": "serious game vs non-game task",
+  "treatment_is_a": true
+ },
+ "gamification\tserious game performed as a family\tsimilar tastings and tasks performed as a family without game elements": {
+  "label": "serious game vs non-game family activity",
+  "treatment_is_a": true
+ },
+ "gamification\tserious game with competitive elements\tsimilar tasting and food tasks without the game element": {
+  "label": "serious game vs non-game food-related activity",
+  "treatment_is_a": true
+ },
+ "gamification\tserious game with descriptive food tasks\tsimilar descriptive food tasks without the game context": {
+  "label": "serious game vs non-game food-description activity",
+  "treatment_is_a": true
+ },
+ "gamification\tserious game with food-description tasks\tsame food-description tasks without game context": {
+  "label": "serious game vs non-game food-description activity",
+  "treatment_is_a": true
+ },
+ "gamification\tserious game with food-related tasks and tastings\tsimilar food-related tasks and tastings without the game context": {
+  "label": "serious game vs non-game food-related activity",
+  "treatment_is_a": true
+ },
+ "gamification\tserious game with tasting and food-related tasks\tsame types of tasting and food-related tasks without the game context": {
+  "label": "serious game vs non-game food-related activity",
+  "treatment_is_a": true
+ },
+ "gamification\tthree-week serious-game intervention\tbaseline": {
+  "label": "serious-game intervention vs baseline",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tdigital inquiry-based balance-beam lesson\tdigital inquiry-based gears lesson": {
+  "label": "balance-beam inquiry lesson vs gears inquiry lesson",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tdigital inquiry-based lesson about balance beams\tbalance beam pretest": {
+  "label": "digital inquiry-based balance-beam lesson vs balance-beam pretest",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tdigital inquiry-based lesson about balance beams\tsimilar inquiry-based lesson about gears": {
+  "label": "balance-beam inquiry lesson vs gears inquiry lesson",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tdigital inquiry-based lesson about gears\tbalance beam pretest": {
+  "label": "digital inquiry-based gears lesson vs balance-beam pretest",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tsix-lesson algebra intervention with balance models\tsix-lesson probability intervention": {
+  "label": "algebra intervention with balance models vs probability intervention",
+  "treatment_is_a": true
+ },
+ "media-design\tbalance-model lessons with physical and pictorial representations\tbalance-model lessons with pictorial representations only": {
+  "label": "physical and pictorial representations vs pictorial representations only",
+  "treatment_is_a": true
+ },
+ "media-design\tphysical and pictorial balance model\tpictorial balance model on paper": {
+  "label": "physical and pictorial representations vs pictorial representations only",
+  "treatment_is_a": true
+ },
+ "media-design\tphysical and pictorial balance model\tpictorial balance model only": {
+  "label": "physical and pictorial representations vs pictorial representations only",
+  "treatment_is_a": true
  }
 }

@@ -51,3 +51,4 @@ Two-year follow-up: students retook the same MCQ online. Relative improvement ov
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
 - [Knowledge of asthma diagnosis and treatment improves after simulation training in both groups, with no between-group difference](knowledge-improves-after-asthma-simulation.md) — related
 - [ViPS simulation-with-tutoring improved virtual-only learners from pretest to posttest, with no significant final-gain difference between virtual–physical sequences](vips-virtual-tutoring-prepost-gains.md) — related
+- [Nursing student groups whose education included vSim showed larger knowledge gains than the HFS-only group in pediatric asthma care](vsim-groups-larger-knowledge-gains-than-hfs-only-asthma.md) — related

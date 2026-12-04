@@ -47,3 +47,4 @@ Gain-score analysis in the non-randomized pilot trial found the IG QGMD gain "si
 ## Related Claims
 - [A 16-week physical education program significantly raises preschoolers' locomotor skills compared with a control group](pep-improves-preschool-locomotor-skills.md) — a narrower finding that bears on this claim
 - [The intervention produces significantly greater overall gross motor quotient gains than no intervention in young children with ASD](motor-intervention-improves-gross-quotient-asd.md) — related
+- [The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres](hsds-increases-locomotor-skills-preschoolers.md) — related

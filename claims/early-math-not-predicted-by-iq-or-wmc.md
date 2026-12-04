@@ -56,3 +56,4 @@ Regression analyses predicting Grade 2 mathematics in the LOGIC sample with age,
 - [Grade level, nonverbal intelligence, and working memory predicted mathematics achievement, explaining 88% of intercept variance but only 16-22% of slope variance](covariates-predict-math-growth.md) — related
 - [The confounded variance of prior knowledge and intelligence predicts learning outcome and expertise better than either variable alone](prior-knowledge-and-intelligence-conjoint-prediction.md) — related
 - [In SEM, only teachers' SEL reports significantly predicted students' academic scores, with students' and parents' contributions non-significant](sem-only-teachers-sel-predicts-academic-scores.md) — related
+- [General reasoning ability predicted students' baseline algebraic reasoning level](general-reasoning-predicts-baseline-algebraic-reasoning.md) — related

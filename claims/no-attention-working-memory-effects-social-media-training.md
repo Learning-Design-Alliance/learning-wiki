@@ -53,3 +53,4 @@ Mixed ANOVA results for the symbol digit modalities test (attention) and Wechsle
 - [Across all modalities, training interventions improved either performance or safety outcomes](training-interventions-improve-performance-or-safety-across-modalities.md) — related
 - [Selective attention (d2 test accuracy) showed no significant changes in either group over the 16-week intervention](d2-attention-no-significant-change.md) — related
 - [Both intervention and control groups improved over time in academic achievement, memory span, and inhibitory function, with no between-group difference](time-effects-achievement-memory-inhibition-both-groups.md) — related
+- [Memory of digits improved over time for both trained groups with no group difference or interaction](mt-memory-of-digits-time-effect.md) — related

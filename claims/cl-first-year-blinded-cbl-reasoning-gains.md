@@ -93,3 +93,4 @@ Same quasi-experimental pre/post survey study; first-year participants (n = 7) v
 - [OSCAR-based training produced greater improvement in skill-related statements 1–2 than regular framework training](oscar-greater-skill-statement-improvement.md) — related
 - [AI-SP training was associated with higher simulated clinical interview scores in information collection, communication, and diagnostic reasoning, but not empathy](ai-sp-interview-performance-empathy-null.md) — related
 - [Physician assessments showed greater competency improvement in the intervention group, with the A-step again highest](physician-assessment-oscar-greater-improvement.md) — related
+- [The largest self-efficacy gains align with experimental design material covered in first-year course work, particularly hypotheses and controls](self-efficacy-gains-aligned-with-coursework.md) — related

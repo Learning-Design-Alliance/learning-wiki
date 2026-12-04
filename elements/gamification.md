@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 86 claims (62 for, 20 mixed, 4 against) · 54 studies (32 causal, 8 review, 7 quant-synthesis, 4 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 15 of 54 report an effect size · 85 claims rest on one study
+> **Evidence** · 89 claims (65 for, 20 mixed, 4 against) · 56 studies (34 causal, 8 review, 7 quant-synthesis, 4 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 15 of 56 report an effect size · 88 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -115,6 +115,9 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [A game-motivated digital diary achieves higher daily compliance than paper and plain digital diaries in a 5-week RCT with participants aged 6-24 years](../claims/game-motivated-epro-highest-daily-diary-compliance.md) [+M] — attached 2026-12-02 from Taylor S et al. (2019), which proposed "The Guardians: a mobile idle/pet-collection game that rewards daily diary completion with in-game pets"; tests this page's relationship.
 - [Adding in-game rewards did not alter diary response content for 5 of 6 questions, with expected exceptions for outside-duration and game-duration items](../claims/in-game-rewards-no-response-content-shift.md) [~M] — attached 2026-12-02 from Taylor S et al. (2019), which proposed "The Guardians: a mobile idle/pet-collection game that rewards daily diary completion with in-game pets".
 - [The gamified e-learning module showed no statistically significant added value over guidelines alone for improving adequate PPE choice](../claims/gamified-e-learning-no-added-value-ppe-choice.md) [-W] — attached 2026-12-02 from Laurent Suppan et al. (2020), which proposed "Gamified prehospital PPE e-learning module (Storyline 3, 19 sections, 7 embedded videos)"; tests this page's relationship.
+- [Fourth-grade EFL students taught with a Power Point game show significantly higher learning motivation than students taught with visualization through pictures](../claims/powerpoint-game-higher-learning-motivation.md) [+W] — attached 2026-12-04 from Budasi et al. (2020), which proposed "Power Point game as a technology-integrated medium for teaching English to young learners"; tests this page's relationship.
+- [Students taught with the Power Point game report very good perceptions of its effectiveness, with percentages of 90.6, 89.3 and 93.1 across three vocabulary-related aspects](../claims/powerpoint-game-very-good-student-perception.md) [+W] — attached 2026-12-04 from Budasi et al. (2020), which proposed "Power Point game as a technology-integrated medium for teaching English to young learners".
+- [A board-game gamification intervention produced significantly greater one-month AMR knowledge retention than a conventional lecture covering the same information.](../claims/board-game-better-amr-retention-than-lecture.md) [+M] — attached 2026-12-04 from Khalid Aboalshamat et al. (2020), which proposed "The Chancellor: a custom-made two-player competitive educational board game for AMR knowledge"; tests this page's relationship.
 
 ## Examples
 

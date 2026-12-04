@@ -80,3 +80,4 @@ Mann–Whitney U test on age in the same survey found "a lack of substantial age
 - [Female students had a significantly lower error frequency than male students in cardiac examination, driven by inspection and palpation, while percussion was more error-prone in females](cardiac-exam-gender-skill-differences.md) — related
 - [No apparent patterns between gender and control or agreement scores in the preliminary subset](no-gender-pattern-dominance-scores-preliminary.md) — related
 - [Blended learning outcomes did not differ by gender among Thai EFL students](blended-learning-outcomes-no-gender-difference.md) — related
+- [Demographic composition of the trial sample: no significant gender difference, but significant differences in age and tribe](cti-trial-demographic-differences.md) — related

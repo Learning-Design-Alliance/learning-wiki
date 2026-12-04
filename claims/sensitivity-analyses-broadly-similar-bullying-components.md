@@ -49,3 +49,4 @@ Sensitivity analyses repeating the individual-mediator models using overt and re
 - [Child-level demographic factors (male gender, deprivation, Black ethnicity, SEN status) predict self-reported bullying behaviour in primary school](child-demographics-predict-primary-bullying.md) — related
 - [School size, gender balance, ethnicity, SEN and EAL composition do not significantly predict bullying, and child-by-school-climate interactions are null](school-composition-null-predictors-bullying.md) — related
 - [Bullying involvement is associated with lower academic engagement, motivation and self-esteem, but not significantly with self-concept or self-efficacy](bullying-engagement-motivation-self-esteem-significant.md) — related
+- [Including FASD diagnosis as a covariate did not change the pattern of intervention results](fasd-covariate-sensitivity-consistent.md) — related

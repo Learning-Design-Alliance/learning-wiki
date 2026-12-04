@@ -61,3 +61,4 @@ Correlational analysis of 29 low-SES Spanish-learning infants using all-day LENA
 - [The mediation of child-directed speech effects through processing efficiency holds after controlling for knowledge of the target words and excluding at-chance performers](mediation-robust-to-word-knowledge-controls.md) — related
 - [Infants' preference for and learning benefit from child-directed speech change over development, with CDS advantages diminishing by the third year](cds-benefits-vary-developmental-window.md) — related
 - [Social contingency in parent–child interaction supports early language learning, and infants actively elicit higher-quality input through a social feedback loop](social-feedback-loop-contingency-language.md) — related
+- [Intervention effects on parentese, turn-taking, and child vocalizations are not related to family socioeconomic status](parent-coaching-effects-independent-of-ses.md) — related

@@ -77,3 +77,4 @@ Paired-samples t-tests within the control group (n = 26) in the same quasi-exper
 - [Both experimental and control groups improved significantly from pretest to posttest over the four-month period](both-groups-significant-pretest-posttest-gains.md) — related
 - [Knowledge scores increased significantly from pretest to immediate posttest in both instruction-order groups](dramatization-pretest-posttest-gain-both-groups.md) — related
 - [Both groups gained in thinking ability pre-to-post, but CoBl and traditional instruction did not differ in thinking ability (p = .501)](cobl-thinking-ability-no-group-difference.md) — related
+- [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — related

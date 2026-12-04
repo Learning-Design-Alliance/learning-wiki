@@ -82,3 +82,4 @@ Mann-Whitney test on questionnaire pretest scores; mean ranks were 42.04 (experi
 - [No pre-treatment differences in biofuels content knowledge existed between adaptive and innovative students before the treatment](pretest-equivalence-adaptive-innovative-groups.md) — related
 - [The mentoring and conventional groups did not differ significantly in pedagogical knowledge at pretest.](mentoring-pretest-no-significant-difference.md) — related
 - [No significant differences in TADI language scores existed between groups at pre-test, supporting baseline equivalence](no-pretest-tadi-differences-groups.md) — related
+- [Before treatment, the flipped and non-flipped groups showed no significant difference in grammatical competence or paragraph writing pretest scores.](pretest-group-equivalence-grammar-writing.md) — a broader claim this one bears on

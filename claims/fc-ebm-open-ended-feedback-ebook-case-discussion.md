@@ -71,3 +71,4 @@ Student feedback quoted verbatim in the open-ended questions analysis; some stud
 - [Students were highly satisfied with the FC-EBM course, rating every surveyed aspect above 4 on a 5-point scale](fc-ebm-student-satisfaction-above-four.md) — related
 - [The eBook group showed higher learning efficiency (improvement per minute) on complex content despite its lower knowledge gains](ebook-higher-learning-efficiency-complex.md) — related
 - [For complex problem-solving, eBook learning produced significantly smaller knowledge gains than both eCase learning and case-based classroom teaching, which performed comparably](ebook-inferior-for-complex-problem-solving.md) — related
+- [A small number of MF + CBL students did not favour the model because it was more time consuming and energy consuming than self-study](mf-cbl-time-energy-dissatisfaction.md) — related

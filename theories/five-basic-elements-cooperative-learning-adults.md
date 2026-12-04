@@ -55,6 +55,7 @@ The handbook sets out five basic elements, attributed to cooperative learning re
 - [Personal and group evaluation forms for cooperative learning participation](../elements/personal-group-evaluation-forms-cooperative-learning.md)
 - [Design CSCL assignments with individual accountability and positive interdependence](../strategies/cscl-individual-accountability-positive-interdependence.md)
 - [Implement cooperative learning through four named practices and a balance of group and individual grades](../strategies/bioled-cooperative-learning-practices.md)
+- [Plan cooperative tasks and structures in CLIL Physical Education lessons to promote target-language use](../strategies/cooperative-tasks-clil-pe-language-use.md)
 
 ## Key Sources
 - You Can Be in a Group and Still Not Cooperate: Collaborative Approaches and Cooperative Learning Activities for Adult Learners. (1993). Parma City School District. https://eric.ed.gov/?id=ED361492

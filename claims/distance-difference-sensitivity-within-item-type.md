@@ -49,3 +49,4 @@ In the distance-item latent class analysis, the third class (estimated proportio
 - [Children use rules when solving balance scale problems, as shown by readily interpretable latent classes in well-fitting latent class models](children-use-rules-balance-scale-lca.md) — related
 - [A seven-class latent class model combining distance, conflict–weight, and conflict–balance items from Blocks 4 and 5 fit the data with the lowest BIC](seven-class-combined-item-type-model.md) — related
 - [Students most often vacillate in interpretive responses when intuitive sense conflicts with what they consider a correct response](students-vacillate-personal-versus-public-perspectives.md) — related
+- [Latent transition analysis identified five classes of balance beam strategy use, broadly matching Siegler's strategies and prior LCA findings](lta-five-classes-balance-beam-strategies.md) — related

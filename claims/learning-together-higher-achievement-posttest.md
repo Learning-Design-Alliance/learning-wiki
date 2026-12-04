@@ -52,3 +52,4 @@ Quasi-experimental pretest-posttest comparison of two intact classes of 55 first
 - The experimental class XI AP1 averaged 90 on the posttest after using the media, versus 79.7 for control class XI AP2 — related
 - [Learning Together technique significantly raised learning achievement in a Modern French Literature course, with the lowest pre-test students gaining the most](lt-technique-significant-achievement-gains-french-literature.md) — related
 - [Cooperative learning improves course exam achievement more than lecture teaching in college Comprehensive English classes](cooperative-learning-improves-course-exam-achievement-college.md) — related
+- [A cooperative/cooperative-learning-and-projects intervention significantly improves primary students' overall academic performance in language and mathematics in vulnerable-context schools](cooperative-learning-intervention-improves-academic-performance.md) — related

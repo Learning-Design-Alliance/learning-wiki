@@ -90,3 +90,4 @@ One-way repeated-measures ANOVA on experiment-1's pre-test, post-test and retent
 - [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — related
 - [The ANOVA model showed branch and pre-test scores accounted for much post-test variance (adj. R² = 0.42)](anova-model-branch-and-pretest-variance.md) — related
 - [The pre-test was a significant predictor of post-test achievement, alone explaining 19% of post-test variance](pretest-predicts-posttest-19-percent.md) — related
+- [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — related

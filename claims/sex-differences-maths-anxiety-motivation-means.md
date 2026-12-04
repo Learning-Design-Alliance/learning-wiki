@@ -87,3 +87,4 @@ Univariate ANOVAs across TEDS continuous variables; the article reports sex expl
 - [All six female ISS project participants succeeded in a STEM major, suggesting the contest helped reduce the gender gap](iss-female-participants-stem-success.md) — related
 - [Female students rated aesthetic pictures higher than male students (d around 0.4), while motivation and interest in physics showed only weak correlations with aesthetic ratings](gender-motivation-interest-predictors-picture-ratings.md) — related
 - [Male and female learners do not differ in their enjoyment or anxiety within technology-based learning settings](tble-gender-null-enjoyment-anxiety.md) — reports the opposite
+- [Gender, interest in nursing, satisfaction and learning difficulties were associated with metacognition alongside the intervention](demographic-factors-metacognition-nursing.md) — related

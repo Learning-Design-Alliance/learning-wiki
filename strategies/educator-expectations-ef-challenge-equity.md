@@ -45,6 +45,7 @@ Drawing on the EF + Math program's synthesis, the review warns that lower expect
 ## Related Strategies
 
 - [Embed adaptive, intentional EF challenge within age-appropriate mathematics activities rather than reducing EF demands](adaptive-ef-challenge-in-mathematics-activities.md)
+- [Six design principles for executive function training in young children](six-ef-training-design-principles.md)
 
 ## Examples
 -

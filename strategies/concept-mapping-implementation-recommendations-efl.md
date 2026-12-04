@@ -52,6 +52,7 @@ The article recommends EFL teachers incorporate the concept map strategy as a br
 - [Sequence basic field experiments with each Maxwell equation, using the GA master equation as an overview mind map](ga-experiment-sequence-master-equation-mind-map.md)
 - [Allow learners to create multiple mind maps across sessions to gain proficiency before testing outcomes](multiple-mind-map-sessions-proficiency-strategy.md)
 - [Concept-map group construction, presentation and reflection lesson sequence for History lessons](concept-map-group-construction-lesson-sequence.md)
+- [Nursing educators implementing STEM-concept education should use concept mapping, case-based multidisciplinary sessions, dynamic group sessions and reflective writing, and examine effects over a longer period](nursing-stem-educators-concept-mapping-strategy.md)
 
 ## Examples
 -

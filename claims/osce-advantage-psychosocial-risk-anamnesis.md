@@ -66,3 +66,4 @@ Subcategory analysis for the tutor-led comparison: risk-related and psychosocial
 ## Related Claims
 - [In an SP-based history-taking course, students taught by a lecturer achieve significantly better OSCE performance than students taught by a peer tutor](sp-lecturer-osce-beats-sp-tutor.md) — a broader claim this one bears on
 - [Tutor-led students trained mainly with role-play achieve significantly better OSCE scores than tutor-led students trained with simulated patients](rp-tutor-osce-beats-sp-tutor.md) — related
+- [In performance subcategories, the HFS-only group scored higher than both other groups in assessment and education, while implementation showed no significant difference](hfs-only-highest-assessment-education-performance-subcategories.md) — related

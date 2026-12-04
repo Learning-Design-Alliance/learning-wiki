@@ -54,3 +54,4 @@ Randomized controlled comparison of 19 experimental versus 19 control master's s
 - [No significant difference between CBL-FC and LBL groups in theoretical knowledge after intervention](cbl-fc-no-gain-theoretical-knowledge.md) — reports the opposite
 - [Adopting CBL combined with BOPPPS raises teachers' Personal Teaching Efficiency and Sense of Teaching Efficiency scores](cbl-boppps-raises-teacher-teaching-efficacy.md) — related
 - [Undergraduate medical laboratory students taught with the BOPPPS-PBL model achieved significantly higher summative assessment scores than students taught with traditional methods](boppps-pbl-higher-summative-scores-hematology.md) — related
+- [The MF + CBL group outperformed the LBL group on both final-examination components, fundamental knowledge and case study](mf-cbl-exam-subcomponent-scores.md) — related

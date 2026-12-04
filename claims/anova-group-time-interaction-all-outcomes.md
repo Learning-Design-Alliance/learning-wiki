@@ -56,3 +56,4 @@ Repeated-measures ANOVA (Table 4) in the pilot RCT testing group (experimental v
 - [GAD-7 and PSS declined significantly over time in both groups, but treatment-by-time interactions were not significant](gad7-pss-time-decline-no-group-interaction.md) — reports the opposite
 - [Over an 8-week pilot, students using the agent showed statistically significant pre-post reductions in stress and anxiety and gains in motivation with large effect sizes (Cohen's d 0.87–1.20)](pilot-psychometric-gains-stress-anxiety-motivation.md) — related
 - [A change from graded to pass/fail grading was associated with improved student well-being, while seeking honours increased stress](pass-fail-grading-improves-wellbeing.md) — related
+- [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — related

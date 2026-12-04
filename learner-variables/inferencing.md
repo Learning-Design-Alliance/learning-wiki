@@ -13,7 +13,7 @@ generated:
 # Inferencing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 56 claims (43 show a difference, 8 mixed, 5 no difference) · 37 studies (20 causal, 6 associational, 4 review, 3 design, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 9 of 37 report an effect size · 55 claims rest on one study
+> **Evidence** · 57 claims (43 show a difference, 8 mixed, 6 no difference) · 38 studies (21 causal, 6 associational, 4 review, 3 design, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 9 of 38 report an effect size · 56 claims rest on one study
 
 ## Description
 Inferencing is the work a reader does to supply meaning a text does not state outright: linking one sentence to another, connecting the text to what the reader already knows or has experienced, and adding what is learned to existing knowledge. It supports reading comprehension, and the Learner Variability Navigator notes that it develops with age, moving from inferences drawn from within the text towards deeper inferences that draw on the reader's own knowledge. It is usually assessed through comprehension questions that ask for information the text implies rather than states; LVN lists no dedicated measure for it.
@@ -95,6 +95,7 @@ It matters most in middle and high school, where subject-specific texts assume b
 - [MPOIS-coded student essays show speculative and motivational sentences declining after feedback while inference statements do not increase](../claims/mpois-essay-coding-shifts-speculation-down-inference-flat.md) [-M] — measured as an outcome of the instruction studied
 - [Integrated worked examples elicited more correct inferences and more solution-linked rereads than split-source examples](../claims/integrated-examples-inference-making-rereads.md) [+M] — measured as an outcome of the instruction studied
 - [The screen disadvantage in reading performance holds for both literal (g = .33) and inferential (g = .26) measures](../claims/literal-inferential-both-screen-disadvantage.md) [+W] — measured as an outcome of the instruction studied
+- [Neither embedded Q&A teaching nor embedded EF activities significantly improves preschoolers' inferential comprehension relative to read-aloud alone](../claims/embedded-read-aloud-no-inferential-comprehension-gain.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 <!-- The Learner Variability Navigator lists no measures for this factor. -->

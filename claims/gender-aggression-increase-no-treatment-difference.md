@@ -55,3 +55,5 @@ HLM analysis of the early intervention high-risk sample with gender as a Level 1
 - [Early-delivered Level A (classroom-only) and Level B (classroom plus small-group) interventions showed no significant effects on high-risk children's aggression](early-level-a-b-no-aggression-effect.md) — related
 - [Effects of the early classroom-centered intervention vary by gender, with larger effects on most outcomes for boys and the only significant effect among girls on high school graduation.](cc-intervention-effects-vary-by-gender.md) — reports the opposite
 - [The SEM-based intervention's effects did not differ between boys and girls on any study variable](sem-effects-similar-boys-girls.md) — related
+- [The intervention had no effect on prosocial behaviors for girls or boys](minipally-no-effect-prosocial.md) — related
+- [A social skills training program reduced post-intervention disruptive behaviors for girls but not boys in child care centers](minipally-reduced-disruptive-behaviors-girls-only.md) — reports the opposite

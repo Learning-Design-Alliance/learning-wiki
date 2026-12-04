@@ -63,3 +63,5 @@ Quasi-experiment with 38 intermediate-level university EFL students: treatment g
 - Contextual teaching and learning produces higher argumentative writing scores than non-contextual instruction in university students — related
 - EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach. — related
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
+- [PBSL based on gugur gunung produced significantly higher ability to write scientific papers than conventional learning](pbsl-gugur-gunung-scientific-writing-effect.md) — related
+- [Scientific writing gains varied across rubric indicators: the PBSL group was higher on six indicators and the control group higher on two](pbsl-writing-indicator-differences.md) — related

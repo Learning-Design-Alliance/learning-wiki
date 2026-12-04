@@ -48,3 +48,4 @@ Comparison between the primary and secondary experimental groups (Table 7; auton
 - [Under flipped learning, eight of nine analyzed variables exceeded the central score in both stages, while control-group scores were very low](flipped-pe-descriptive-means-pattern.md) — related
 - [Flipped learning in physical education significantly improves student interaction with teachers and peers in both primary and secondary education](flipped-pe-improves-teacher-peer-interaction.md) — related
 - [Flipped learning significantly improves motivation and autonomy in physical education in both educational stages, with a medium-low association](flipped-pe-motivation-autonomy-significant.md) — related
+- [Effect sizes for flipped learning versus traditional teaching were very low across analyzed aspects, except autonomy in the control group](flipped-learning-dietary-small-effect-sizes.md) — related

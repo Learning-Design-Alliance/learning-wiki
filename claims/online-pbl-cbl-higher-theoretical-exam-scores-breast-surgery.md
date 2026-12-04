@@ -122,3 +122,4 @@ Same RCT, Results section, reporting the two examination subsections. Basic theo
 - [Randomized trial: flipped classroom combined with PBL yields significantly higher post-quiz total scores than traditional lecture-based teaching in a hyperthyroidism endocrinology internship](flipped-pbl-combination-higher-post-quiz-hyperthyroidism.md) — related
 - [Online lectures with integrated assessment can produce results superior to the classroom for large courses, per some experimental evidence](online-integrated-assessment-superior-large-courses.md) — related
 - [Other blended learning technologies show mixed effects on theoretical knowledge acquisition across individual studies](blended-other-technologies-knowledge-mixed.md) — related
+- [Senior medical students taught with the MF + CBL model scored higher on the aggregate final examination than students taught with LBL](mf-cbl-higher-final-exam-score.md) — related

@@ -54,3 +54,4 @@ Follow-up assessment conducted 5 months after the 12-week intervention ended. Th
 - [Onsite training skill effects are larger at immediate post‐intervention than at follow‐up, while hybrid skill effects do not differ by assessment point](onsite-skill-effects-larger-immediate-post-intervention.md) — related
 - [No transfer effect from addition strategy training to subtraction fluency](no-transfer-to-subtraction-fluency.md) — related
 - [Reading fluency gains from the paired reading program did not last at five-month follow-up](paired-reading-fluency-gains-not-maintained-follow-up.md) — related
+- [Arithmetic fact scores rose from pre-training to follow-up, whereas written calculation scores did not show a significant pre-training-to-follow-up difference, in one uncontrolled pre-post study](arithmetic-facts-maintained-written-calculation-not-at-follow-up.md) — related

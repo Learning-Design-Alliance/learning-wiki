@@ -69,3 +69,4 @@ Style analysis of representative good answers (Table 3.1) and word-count categor
 - [When unable to answer a question, American students attempted answers while most Romanian students left the page blank, which the authors link to MC-generated confidence](us-students-attempt-answers-romanian-blank.md) — related
 - [No American student identified the spiral trajectory for a charge entering the field at an angle other than 90 degrees, while 19.2% of Romanian students did](spiral-trajectory-none-american-19-percent-romanian.md) — related
 - [American students answered slightly more survey items correctly than Romanian students, but the authors state the comparison has no relevance because the Romanian sample was smaller](us-students-slightly-better-survey-scores-unequal-samples.md) — related
+- [Longer average written answers to open-ended math questions positively and significantly predicted SEPA-math post-test scores](answer-length-predicts-math-posttest.md) — related

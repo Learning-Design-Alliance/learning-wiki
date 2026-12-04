@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 73 claims (45 for, 28 mixed) · 76 studies (26 causal, 14 quant-synthesis, 14 review, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 20 of 76 report an effect size · 60 claims rest on one study
+> **Evidence** · 74 claims (46 for, 28 mixed) · 77 studies (27 causal, 14 quant-synthesis, 14 review, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 20 of 77 report an effect size · 61 claims rest on one study
 
 ## Description
 
@@ -162,6 +162,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [The effect of dynamic assessment on EFL reading comprehension persisted over a five-week interval, with no significant decrease at delayed post-test](../claims/dynamic-assessment-delayed-effect-persists-five-weeks.md) [~W] — attached 2026-12-01 from Ajideh et al. (2012), which proposed "Use dynamic assessment to align testing with teaching, foster learner autonomy, and reduce test stress"; tests this page's relationship.
 - [Use of frequent low-stakes quizzes in real classes is moderately associated with students' academic performance in those classes (d = .42)](../claims/low-stakes-quizzes-associated-with-class-performance.md) [+W] — attached 2026-12-02 from Sotola et al. (2021), which proposed "Incorporate frequent low-stakes quizzes into real classes, ideally with quiz performance contributing to course grades"; tests this page's relationship.
 - [Use of quizzes is associated with a large increase in the odds of passing a class (odds ratio = 2.566)](../claims/quizzes-associated-with-increased-odds-of-passing.md) [+W] — attached 2026-12-02 from Sotola et al. (2021), which proposed "Incorporate frequent low-stakes quizzes into real classes, ideally with quiz performance contributing to course grades"; tests this page's relationship.
+- [Diagnostic testing produced a significant treatment effect on SS3 students’ achievement in quantitative economics in favor of the DQEST with feedback and remediation group only](../claims/dqest-feedback-remediation-achievement-effect.md) [+W] — attached 2026-12-04 from Nkechi Patricia-Mary Esomonu (2020), which proposed "Use diagnostic tests together with feedback and remediation rather than alone"; tests this page's relationship.
 
 ## Source verification and open tests
 

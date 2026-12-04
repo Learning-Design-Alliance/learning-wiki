@@ -47,6 +47,7 @@ The authors recommend that future Web-based computer-tailored interventions ensu
 ## Related Strategies
 
 - [Providing tailored objective feedback on local supermarket availability and price of healthy foods](tailored-local-supermarket-environmental-feedback.md)
+- [Deliver self-regulation interventions multimodally across home, school and community settings to maximize children's exposure](multimodal-delivery-self-regulation-programs.md)
 
 ## Examples
 -

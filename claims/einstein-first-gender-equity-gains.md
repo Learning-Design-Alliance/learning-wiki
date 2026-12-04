@@ -80,3 +80,4 @@ Year 10 program results at School 1. The article reports "the girls performed lo
 - [Attitudinal scores rose modestly from pre-test to post-test after the intervention, in one uncontrolled pre-post study, despite ceiling effects; girls' conceptual scores rose more than boys'](attitude-gender-improvement-einsteinian-intervention.md) — related
 - [The IAYC's participant gender gap trended towards parity and was closed around 2012, continuing towards increasing female share](iayc-gender-parity-trend.md) — related
 - [Female students rated aesthetic pictures higher than male students (d around 0.4), while motivation and interest in physics showed only weak correlations with aesthetic ratings](gender-motivation-interest-predictors-picture-ratings.md) — related
+- [Sociometric responses to CLIL Physical Education show opposing pre-post trends by gender on three of four questions](clil-pe-sociometric-gender-divergence.md) — related

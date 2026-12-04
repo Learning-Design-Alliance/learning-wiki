@@ -51,3 +51,5 @@ MANOVA on the two dependent variables (SHME and SME scores) in the quasi-experim
 - [Experiential learning and direct instruction produce no statistically significant difference in secondary agriculture students' ARCS motivation](experiential-vs-direct-instruction-no-motivation-difference.md) — related
 - [Initial representational competences do not differ across feedback-strategy clusters](competences-do-not-predict-mer-strategy.md) — related
 - [Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education](primary-education-largest-dgbl-effect.md) — related
+- [No significant multivariate time or group×time interaction effects on student outcomes over the intervention](no-significant-student-multivariate-time-effects.md) — related
+- [Power Point game has a significant simultaneous effect on students' learning motivation and English achievement in MANOVA](powerpoint-game-simultaneous-effect-manova.md) — related

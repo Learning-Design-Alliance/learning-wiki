@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 387 claims (269 show a difference, 73 mixed, 45 no difference) · 255 studies (102 associational, 68 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 63 of 255 report an effect size · 375 claims rest on one study
+> **Evidence** · 389 claims (270 show a difference, 74 mixed, 45 no difference) · 257 studies (102 associational, 70 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 63 of 257 report an effect size · 377 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -445,6 +445,8 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Students' self-regulation level significantly affects coping strategy use, with higher self-regulation associated with more problem-focused and less emotion-focused coping](../claims/sr-level-affects-coping-strategies.md) [+M] — learners who differ on it differ in outcomes
 - [The five-level combination effect holds for problem-focused coping but not for the emotion-focused coping dimension](../claims/combination-null-emotion-focused.md) [~W] — an instructional effect differs with it
 - [The five-level combination of self-regulation and regulatory teaching significantly predicts coping strategies, with higher combinations favoring problem-focused coping](../claims/five-level-combination-predicts-coping.md) [+M] — an instructional effect differs with it
+- [Health outcome changes reached up to medium size in patients with lower active coping and lower pain coping before serious gaming](../claims/larger-gains-in-low-coping-patients.md) [+M] — an instructional effect differs with it
+- [SEI-S sub-dimension scores moved differently: optimism/mood regulation rose in both groups, utilization of emotions fell, and appraisal of emotions rose only in the experimental group](../claims/tpsr-sel-subdimension-patterns.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

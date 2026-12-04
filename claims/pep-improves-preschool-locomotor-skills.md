@@ -47,3 +47,4 @@ School-based non-randomized pilot trial comparing an intervention group (IG, n =
 ## Related Claims
 - [A 16-week physical education program raises the quotient of gross motor development (QGMD) more in intervention children than in controls](pep-raises-qgmd-preschoolers.md) — a broader claim this one bears on
 - [No significant between-group difference in pre-literacy visual analysis and spatial orientation skills after the physical education program](pep-no-between-group-pre-literacy-difference.md) — related
+- [The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres](hsds-increases-locomotor-skills-preschoolers.md) — related

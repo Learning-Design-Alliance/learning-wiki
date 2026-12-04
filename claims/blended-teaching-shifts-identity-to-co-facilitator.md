@@ -51,3 +51,4 @@ Written Reflection data from one teacher at semester's end. The article gives tw
 - [One adult educator's first-person reflection reports that facilitated class discussions left her feeling empowered as an individual contributor](facilitated-self-directed-learning-empowers-adults.md) — related
 - [Teachers perceive their role shifting from knowledge transmitters to facilitators, co-investigators, and ethical supervisors of AI use](teacher-role-shift-facilitator-ethical-supervisor.md) — related
 - [Short online pedagogy courses shifted university teachers’ interpretations of a learning-focused teaching video from knowledge transmission toward learning facilitation](short-online-training-shifts-interpretations-learning-focused-video.md) — related
+- [Brief video-based training shifts pre-kindergarten teachers from identity-cuing to action-focused language when teaching science](video-training-shifts-teacher-science-language.md) — related

@@ -53,3 +53,4 @@ Human expert evaluation with 20 teachers rating all three systems; the article r
 - [The revised Round II grading workflow reduced AI over-awarding and total-score MAD, most clearly for OE1 (7.1% to 4.8%) and QM (9.4% to 3.8%)](revised-workflow-reduces-overawarding-mad.md) — related
 - [Teachers qualitatively preferred MAS-CMD activities for creativity, real-world context, and classroom-ready completeness](teachers-prefer-mas-cmd-creativity-context-completeness.md) — related
 - [IADE confusion rates showed a nominally significant omnibus difference of negligible magnitude not corroborated by pairwise analysis](iade-confusion-nominal-omnibus-negligible.md) — related
+- [Physical literacy scores showed a significant time-by-condition interaction favouring the intervention, though post-hoc within-group changes did not reach significance](plus-physical-literacy-interaction.md) — related

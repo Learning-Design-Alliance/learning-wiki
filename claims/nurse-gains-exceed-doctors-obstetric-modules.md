@@ -47,3 +47,4 @@ Kruskal-Wallis comparisons of percent score change between professional cadres i
 ## Related Claims
 - [Average proportional score change was similar across hemorrhage, sepsis and resuscitation modules and significantly higher than in the hypertension module (p = 0.019)](hemorrhage-sepsis-resuscitation-gains-exceed-hypertension.md) — related
 - [In one uncontrolled pre-post study, test scores rose from pre-course to immediate post-course in all four modules of a 16-hour simulation-based obstetric emergency course (p < 0.001)](simulation-course-significant-score-increase-all-modules.md) — related
+- [Doctors had significantly higher normalized learning gains than nurses, while other cadre and training-level differences showed no significant effect](doctor-cadre-higher-learning-gains.md) — reports the opposite

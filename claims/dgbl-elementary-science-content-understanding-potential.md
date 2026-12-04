@@ -48,3 +48,4 @@ Systematic review of Web of Science and SCOPUS literature (2006–2017), screeni
 - [All 17 reviewed knowledge-construction DGBL studies reported positive gains, but nearly all lacked a traditional-teaching comparison](dgbl-knowledge-construction-studies-positive-gains-no-traditional-comparison.md) — possibly the same claim (merge candidate)
 - [Only six reviewed studies addressed motivational and skills outcomes, all reporting positive findings](dgbl-motivation-skills-outcomes-studies-positive.md) — related
 - [Parental and teacher attitudes and technology infrastructure costs are barriers to adopting games in schools](barriers-to-dgbl-adoption-attitudes-and-infrastructure.md) — related
+- [Evidence-based digital learning games for computer science in primary education are rare, with only two low-quality studies identified in a systematic review](dgbl-primary-computer-science-rare.md) — related

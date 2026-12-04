@@ -47,6 +47,7 @@ A strategy where the teacher delivers lesson content through Facebook social net
 
 - [Integrate mobile messaging applications such as WhatsApp into the L2 curriculum to promote regular-participation learning communities](integrate-whatsapp-into-l2-curriculum-strategy.md)
 - [Text Chats in Instruction](text_chats_in_instruction.md)
+- [Market student-made fermented products through social media persuasion in the PNE stage](pne-social-media-product-marketing.md)
 
 ## Examples
 -

@@ -47,6 +47,7 @@ The authors recommend that school personnel be trained in emotional intelligence
 - [Social Emotional Learning Integration](social-emotional-learning-integration.md)
 - [Deliver EI workshops through a sequence covering self-awareness, empathy, and emotional detection](ei-workshop-sequence-self-awareness-empathy-detection.md)
 - [Integrate emotional intelligence development into residency training through humanistic care courses and social activities](ei-development-in-residency-training-strategy.md)
+- [Use models like SEM within sports to develop students' emotional areas, and embed emotional-intelligence development across all education levels](use-sem-models-to-develop-emotional-areas.md)
 
 ## Examples
 -

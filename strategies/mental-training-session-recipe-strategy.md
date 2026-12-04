@@ -50,6 +50,7 @@ The article's Mental Training protocol fits in a 60-minute session: students fir
 
 - [Deliver a mental imagery session combining relaxation, teacher-guided mentalization of each protocol step, and independent rehearsal within time matched to conventional review](relaxation-guided-mentalization-rehearsal-protocol.md)
 - [Sequence small-group tutorials from supervised peer examination to independent peer examination to supervised patient examination](three-step-peer-to-patient-tutorial-sequence.md)
+- [Three-step motor imagery training sessions (external then internal imagery with video priming) after regular workouts](three-step-motor-imagery-session-protocol.md)
 
 ## Examples
 -

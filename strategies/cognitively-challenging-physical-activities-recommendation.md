@@ -45,6 +45,7 @@ The article's concluding recommendation is that "school-aged children are alloca
 - [Government–school–family coordination with autonomy-supportive, feedback-rich school sports plans to promote participation](sports-participation-three-party-intervention-strategy.md)
 - [Regular Physical Education (PE) Classes](regular-physical-education-pe-classes.md)
 - [Design creative and challenging motor tasks during sensitive periods to support confidence, memory, and anticipation](creative-challenging-motor-tasks-sensitive-periods.md)
+- [Six design principles for executive function training in young children](six-ef-training-design-principles.md)
 
 ## Examples
 -

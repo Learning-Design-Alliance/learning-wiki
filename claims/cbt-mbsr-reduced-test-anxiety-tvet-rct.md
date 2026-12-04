@@ -57,3 +57,4 @@ Mixed repeated-measures ANOVA in an RCT of 483 TVET students randomized to treat
 - [MBSR training significantly reduces teacher strain, with large between-group effect sizes sustained at follow-up](mbsr-reduces-teacher-strain.md) — a broader claim this one bears on
 - [The program's effects on positive future expectations, trait anxiety, and anxiety of making mistakes persisted at four-week follow-up](cbt-skill-training-effects-persist-four-weeks.md) — related
 - [Treatment-by-group interaction effects in the MANCOVA were significant across all three outcomes, suggesting tailored CBT-MBSR strategies were especially effective](cbt-mbsr-treatment-group-interaction-effects.md) — related
+- [A 14-week teacher training program reduces primary school teachers' perceived stress relative to a no-training control group](teacher-training-reduces-teacher-perceived-stress.md) — related

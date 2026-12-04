@@ -47,3 +47,4 @@ Review classification of motivation/skills studies. The review states "every art
 ## Related Claims
 - [DGBL shows promising potential in elementary science education, particularly for content understanding](dgbl-elementary-science-content-understanding-potential.md) — related
 - [All 17 reviewed knowledge-construction DGBL studies reported positive gains, but nearly all lacked a traditional-teaching comparison](dgbl-knowledge-construction-studies-positive-gains-no-traditional-comparison.md) — related
+- [Evidence-based digital learning games for computer science in primary education are rare, with only two low-quality studies identified in a systematic review](dgbl-primary-computer-science-rare.md) — related

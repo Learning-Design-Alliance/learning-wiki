@@ -71,3 +71,4 @@ Correlational checks on the same 29-family sample: child-directed speech was als
 - [Amount of child-directed speech at 19 months predicts expressive vocabulary size at 24 months in low-SES Spanish-learning infants](child-directed-speech-predicts-vocabulary-low-ses.md) — related
 - [LENA automated adult word counts are reliable for Spanish-language home environments](lena-adult-word-estimates-reliable-spanish.md) — related
 - [Overheard adult speech is unrelated to 24-month vocabulary, unlike child-directed speech](overheard-speech-unrelated-vocabulary.md) — related
+- [Intervention effects on parentese, turn-taking, and child vocalizations are not related to family socioeconomic status](parent-coaching-effects-independent-of-ses.md) — related

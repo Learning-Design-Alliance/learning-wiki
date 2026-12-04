@@ -13,7 +13,7 @@ generated:
 # Alphabet Knowledge and Print Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 86 claims (47 show a difference, 17 mixed, 22 no difference) · 50 studies (30 causal, 9 quant-synthesis, 6 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 28 of 50 report an effect size · 83 claims rest on one study
+> **Evidence** · 87 claims (48 show a difference, 17 mixed, 22 no difference) · 51 studies (31 causal, 9 quant-synthesis, 6 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 28 of 51 report an effect size · 84 claims rest on one study
 
 ## Description
 Alphabet knowledge is knowing the names, written forms and sounds of letters, including letter combinations that represent a single sound. Print awareness is the understanding that print carries meaning and has different functions, and of how it works on the page (that text is read in a set direction, that words are separated by spaces, and so on), something experienced readers forget they had to learn. Both are measured in early childhood: alphabet knowledge by asking children to name and sound out randomly ordered upper- and lower-case letters, print awareness by informal assessments in which a child handles a book.
@@ -127,6 +127,7 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 - [PASSI produced large significant gains in kindergarteners' knowledge of letters](../claims/passi-improves-knowledge-of-letters.md) [+M] — measured as an outcome of the instruction studied
 - [PASSI significantly improved kindergarteners' orthographic awareness, with growth also explained by pre-test letter knowledge and visual-motor integration](../claims/passi-improves-orthographic-awareness.md) [+S] — measured as an outcome of the instruction studied
 - [Null fluency effects in some teacher-led interventions were attributed to insufficient decoding instruction or unmastered foundational skills](../claims/decoding-support-null-fluency-findings.md) [-W] — an instructional effect differs with it
+- [Fine motor-enriched 'b'/'d' training improved first-grade children's letter recognition accuracy more than non-motor training, immediately and at one-day retention](../claims/fine-motor-enriched-letter-recognition-better-than-control.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Concepts About Print (CAP)** (Clay, 2000): informal assessment of print awareness for kindergarten and first-grade children.

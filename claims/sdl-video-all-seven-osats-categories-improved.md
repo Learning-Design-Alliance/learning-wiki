@@ -48,3 +48,4 @@ Repeated-measures two-way ANOVA on seven OSATS category scores in the RCT (11 pe
 ## Related Claims
 - [Both control and SDL-V groups significantly improved total OSATS score between the two anastomoses three weeks apart](both-groups-improved-osats-over-three-weeks.md) — related
 - [Self-directed learning by video did not produce a statistically significant difference in total OSATS score between surgery resident groups](sdl-video-no-significant-osats-difference.md) — possibly the same claim (merge candidate)
+- [In performance subcategories, the HFS-only group scored higher than both other groups in assessment and education, while implementation showed no significant difference](hfs-only-highest-assessment-education-performance-subcategories.md) — related

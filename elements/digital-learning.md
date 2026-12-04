@@ -13,7 +13,7 @@ generated:
 # Digital Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 78 claims (42 for, 32 mixed, 4 against) · 62 studies (28 causal, 9 review, 7 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 6 of 62 report an effect size · 77 claims rest on one study
+> **Evidence** · 79 claims (43 for, 32 mixed, 4 against) · 63 studies (29 causal, 9 review, 7 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 6 of 63 report an effect size · 78 claims rest on one study
 
 ## Description
 Digital learning is the element in which instruction, resources, or interaction are mediated through digital tools, platforms, or networks. It is useful when learners need flexible access, interactive media, or non-linear exploration.
@@ -117,6 +117,7 @@ Digital learning is the element in which instruction, resources, or interaction 
 - [Podcasting produced a statistically significant motivation difference between experimental and control group students in Greek secondary ESL classes](../claims/podcasting-motivation-eg-cg-significant-greek-secondary-esl.md) [+W] — attached 2026-12-02 from Nikolou et al. (2018), which proposed "Five-week 5E-based podcasting intervention for Greek secondary ESL"; tests this page's relationship.
 - [No statistically significant difference between the experimental and control groups in final assessment scores after the podcasting intervention](../claims/podcasting-no-achievement-difference-greek-secondary-esl.md) [-W] — attached 2026-12-02 from Nikolou et al. (2018), which proposed "Five-week 5E-based podcasting intervention for Greek secondary ESL"; tests this page's relationship.
 - [Digital training was hampered by technical challenges including poor connectivity, app loading failures, and navigation difficulty](../claims/technical-challenges-digital-training-pilot.md) [~W] — attached 2026-12-02 from Shital S. Muke et al. (2020), which proposed "Smartphone-based digital training program delivering the HAP manuals via Moodle across 16 modules".
+- [Blended learning produced higher overall post-test paragraph writing scores than traditional instruction among Saudi EFL students](../claims/blended-learning-higher-paragraph-writing-posttest.md) [+W] — attached 2026-12-04 from Omar Obaid Alrouji (2020), which proposed "Blended learning paragraph-writing intervention at Shaqra University"; tests this page's relationship.
 
 ## Related Elements
 

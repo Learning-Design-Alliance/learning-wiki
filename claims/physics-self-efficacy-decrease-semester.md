@@ -65,3 +65,4 @@ Repeated administration of the Marshman et al. six-question Likert self-efficacy
 - [Self-efficacy declines for both genders over the first CEGEP semester, with males consistently more confident than females](self-efficacy-declines-first-semester-gender-gap.md) — reports the opposite
 - [Sense of belonging to math declined linearly over the calculus semester, with men higher than women at mid-semester](belonging-declines-over-semester.md) — related
 - [The physics self-efficacy gender gap persists across introductory courses even after controlling for grades, and can widen by Physics II](self-efficacy-gender-gap-persists-physics.md) — related
+- [Men and women show no significant difference in total research skills self-efficacy at either the beginning or end of the first semester](no-gender-difference-total-research-self-efficacy.md) — related

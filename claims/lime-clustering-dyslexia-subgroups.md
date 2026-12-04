@@ -60,3 +60,4 @@ K-Means clustering of LIME coefficients from a Gaussian Naive Bayes model (F1 = 
 - [Latent class analysis of pretest strategy-use identifies two subgroups of children, analogical and non-analogical reasoners, of roughly equal size](lca-two-strategy-classes-analogical-reasoners.md) — related
 - [Two-step cluster analysis of feature preferences yields two teacher clusters, with pluggability the most important predictor](two-cluster-feature-preferences-pluggability.md) — related
 - [Latent class analysis identifies seven qualitatively different answer patterns, and most students change class between pretest and posttest](lca-seven-classes-class-shifts.md) — related
+- [Latent profile analysis of word reading across three time points identified four response profiles rather than a binary response/no response among treated at-risk first-grade readers](four-response-profiles-latent-profile-analysis.md) — related

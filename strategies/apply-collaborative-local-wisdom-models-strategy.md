@@ -51,6 +51,7 @@ The authors recommend that lecturers adopt collaborative and innovative learning
 ## Related Strategies
 
 - [Use POGIL and higher-order thinking questions to build preservice teachers' critical thinking and problem solving skills](pogil-higher-order-questions-strategy.md)
+- [Use PBSL based on local wisdom to develop environmental concern and scientific writing skills](apply-pbsl-local-wisdom-geography-strategy.md)
 
 ## Examples
 -

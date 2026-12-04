@@ -48,6 +48,7 @@ The program's professional development model provides school staff with 10 days 
 - [Provide implementation professional development and support approximately every three weeks](sipps-three-week-pd-support-cadence.md)
 - [Select tutoring providers that tailor professional development to tutor experience levels and invest in student-tutor relationship building](select-providers-tailoring-pd-and-relationship-building.md)
 - [Transportable tutoring protocol with structured tutor training and supervision](fact-retrieval-tutoring-training-transportability.md)
+- [Deliver childcare-centre health interventions as on-site educator training plus resources and ongoing support](hsds-educator-training-support-strategy.md)
 
 ## Examples
 -

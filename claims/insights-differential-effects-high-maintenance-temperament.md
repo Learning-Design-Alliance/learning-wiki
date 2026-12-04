@@ -49,3 +49,4 @@ Model 2 cross-level interaction (Treatment x high maintenance temperament) in th
 - [Improvements in student-teacher relationship quality partially mediated INSIGHTS effects on behavior problems and off-task behaviors, but not on engagement, for high-maintenance children](strq-partially-mediates-insights-effects-high-maintenance.md) — related
 - [INSIGHTS showed no significant main effects on behavioral engagement or off-task behaviors for the full sample](insights-no-main-effect-engagement-offtask-full-sample.md) — related
 - [INSIGHTS slowed growth in behavior problems for the full sample of low-income kindergarten and first-grade students](insights-slower-growth-behavior-problems-full-sample.md) — related
+- [The INSIGHTS intervention increases kindergarten teachers' perceived closeness with children in rural schools, regardless of child temperament](insights-increases-teacher-child-closeness-rural-kindergarten.md) — related

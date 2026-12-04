@@ -81,3 +81,4 @@ Descriptive comparison of weighted bias indicators showed men's and women's bias
 - [No significant gender difference in scenario scores before or after training.](no-gender-difference-trauma-scenario-scores.md) — related
 - [In culturally discordant OSCE encounters, stereotype activation can influence decision-making and the judgments reached regardless of whether performances are stereotypical](cultural-discordance-stereotype-activation-osce-judgments.md) — related
 - [Patient satisfaction differs significantly by patient age and gender but not by monthly income or residence](patient-satisfaction-differs-by-age-gender-not-income-residence.md) — related
+- [Student age and gender had no significant effect on scores in either French or mathematics](age-gender-no-effect-plc-study.md) — related

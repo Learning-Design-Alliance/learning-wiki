@@ -47,3 +47,4 @@ Round 2 subcategory ranking results (Additional file 1: Table S3) of the Delphi 
 ## Related Claims
 - [Communication Skills and Environmental Issues Related to Work Practice show the most intergroup variance in competency domain rankings](communication-environmental-domain-variance.md) — related
 - [Occupational physicians in Physician and Manager/Physician groups show good agreement on competency priorities, while the Academic/Physician group deviates the most](op-competency-agreement-by-field-of-practice.md) — related
+- [In performance subcategories, the HFS-only group scored higher than both other groups in assessment and education, while implementation showed no significant difference](hfs-only-highest-assessment-education-performance-subcategories.md) — related

@@ -49,6 +49,7 @@ The article recommends that educators give students structured guidance on regul
 - [Apply seven principles for blending positive aspects of web-facilitated, hybrid, and online environments in undergraduate education](seven-principles-blended-undergraduate-education.md)
 - [Train trainees, teachers and supervisors in documenting SRL, not only in the technical and assessment aspects of an e-portfolio](srl-documentation-training-for-portfolio-users.md)
 - [Blend collaborative, technological, and self-regulated learning strategies in middle-school math instruction](blend-collaboration-technology-self-regulation-math.md)
+- [Teacher education institutions should provide structured or conjunct SRL strategy courses](structured-srl-course-in-teacher-education.md)
 
 ## Examples
 -

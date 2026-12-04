@@ -52,3 +52,4 @@ Qualitative coding of discourse across three KF views found the Bidea^ dimension
 - [Grade 5 Science students predominantly engaged in fact-oriented, repetitive, and cumulative discourse, suggesting difficulty sustaining conversational exchanges online](grade5-fact-oriented-repetitive-cumulative-discourse.md) — related
 - [Only Grade 10 Liberal Studies students engaged in simple argumentation, complex argumentation, and theory-oriented interactions, possibly due to the subject's emphasis on argumentation](argumentation-only-in-liberal-studies.md) — related
 - [Sharing-oriented discourse predicted knowing-what (35.1% of variance) and knowing-how (58.1%, plus 5.1% from argument-oriented)](sharing-discourse-predicts-knowing-what-and-how.md) — related
+- [Experimental students spent little time searching for information (S3), relying instead on peer-shared information and careful fact-opinion examination](facebook-reduced-searching-more-evaluation.md) — related

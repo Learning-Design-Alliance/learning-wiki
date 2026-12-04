@@ -47,6 +47,7 @@ To make the materials accessible where internet is slow or geographically limite
 - [Three solutions for data costs in mobile learning: avoid data, batch data, and transfer data locally](data-cost-mitigation-three-solutions.md)
 - [Deploy quantized adapted small models offline with a teacher in the loop rather than as autonomous graders](teacher-in-the-loop-offline-small-model-deployment.md)
 - [Platform Agnostic Design](platform_agnostic_design.md)
+- [Use board games rather than web-based games for health promotion in communities with limited internet or computer access.](board-games-for-low-connectivity-health-promotion.md)
 
 ## Examples
 -

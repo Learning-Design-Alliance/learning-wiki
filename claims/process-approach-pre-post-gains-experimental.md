@@ -56,3 +56,4 @@ Paired t-test comparison of pre-test and post-test scores for the 40 Experimenta
 - [Writing performance improved significantly from pre-test to post-test across the writing-instruction groups](pretest-posttest-writing-gain-significant.md) — related
 - Online-based writing instruction produces equivalent overall essay performance gains compared to classroom-based instruction for ESL students — related
 - EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach. — related
+- [Within the experimental group, organization, vocabulary, and language-use scores rose significantly from pre-test to post-test, while content and mechanics scores did not significantly change](blended-writing-components-improved-except-mechanics.md) — related

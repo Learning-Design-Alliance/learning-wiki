@@ -70,3 +70,4 @@ Paired-samples t-tests within the control group (n = 48) continuing routine 30-m
 - [A 16-week FSMPA intervention produced significantly greater overall exercise motivation gains than conventional group running in rural high school students](fsmpa-total-motivation-gains.md) — a broader claim this one bears on
 - [The three teaching methods showed no significant post-test differences on the other five SMTML motivation dimensions](no-between-group-differences-other-motivation-dimensions.md) — related
 - [The experimental group improved significantly from pre-test to post-test (p<0.001) while the control group showed no statistically significant change](history-informed-group-pretest-posttest-improvement.md) — related
+- [Within the experimental group, motivation and behavior scores rose significantly from pre-test to post-test, while cognition scores did not change significantly](paired-prepost-srl-variables-mixed.md) — a broader claim this one bears on

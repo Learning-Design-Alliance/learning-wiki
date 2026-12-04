@@ -76,3 +76,4 @@ The review reports, citing van de Pol et al., that visualization activities impr
 - [Generative activities improve students' monitoring accuracy but not their actual learning after restudy](generative-activities-improve-monitoring-not-restudy-learning.md) — possibly the same claim (merge candidate)
 - [Situation-model-approach interventions show a medium-sized positive effect on metacomprehension accuracy and a small direct effect on comprehension](situation-model-interventions-metacomprehension-effect.md) — related
 - [Retrieval practice mainly improves metamemory whereas generative activities mainly improve metacomprehension](metamemory-versus-metacomprehension-indirect-effects.md) — related
+- [Small scaling factors raise students' perceived performance without raising actual performance](small-scaling-factors-raise-perceived-performance.md) — related

@@ -47,3 +47,4 @@ Independent-samples t test comparing the two groups' posttest Stress Level Scale
 ## Related Claims
 - [The control group showed no significant change in stress scores from pretest to posttest while continuing normal daily life](control-group-stress-unchanged-without-swimming-training.md) — related
 - [Within the experimental group, stress-scale scores decreased significantly from pretest to posttest after the 8-week swimming training program](swimming-training-reduced-stress-experimental-group-11-13.md) — related
+- [Experimental-group mean stress continued to decrease from post-test to follow-up, indicating a sustained CTI effect](cti-posttest-to-followup-continued-decrease.md) — related

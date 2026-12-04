@@ -58,3 +58,4 @@ ANCOVA validation analysis conducted "with post-test scores as dependent variabl
 - [The BOPPPS-CBL effect on Section D and total Pt-test scores persists after adjusting for age, gender, and baseline academic scores](boppps-cbl-pt-test-regression-adjusted.md) — related
 - [Knowledge-test scores improved for emergency medical knowledge (60% to 72%) and CB-EMS knowledge (2% to 40%), while language skills stayed high (94% to 95%)](knowledge-test-gains-cb-ems.md) — related
 - [Interactive learning students significantly outperformed traditional learning students on the post-test after adjusting for pre-test scores](interactive-posttest-outperforms-traditional.md) — related
+- [Undergraduate students receiving an SRL strategies intervention achieve greater academic performance than control students](srl-intervention-greater-academic-performance.md) — a narrower finding that bears on this claim

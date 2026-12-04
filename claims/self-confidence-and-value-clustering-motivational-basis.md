@@ -63,3 +63,4 @@ Interpretation of the Factor 2 composition (task-value and self-efficacy items) 
 - [Learning model and students' early mathematical ability (KAM) interact in increasing self-confidence](interaction-learning-kam-self-confidence.md) — related
 - [Applying formative evaluation strengthened the teacher's beliefs that every student can learn and boosted students' self-confidence](formative-evaluation-boosts-teacher-beliefs.md) — related
 - [A reliable self-efficacy state measure can be identified in the SSYSD ESM data, with skill, control, and success items loading on a single factor that also includes expectation and self-feeling items.](esm-self-efficacy-state-measure-pca.md) — related
+- [Students' written mathematical communication ability differed by self-confidence level: high-confidence students met all indicators, medium-confidence several, low-confidence only the first](self-confidence-levels-differentiate-communication-indicators.md) — related

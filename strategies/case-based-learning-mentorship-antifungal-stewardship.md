@@ -46,6 +46,7 @@ The article recommends targeted educational interventions to bridge the intentio
 ## Related Strategies
 
 - [Bridge the AI intention-practice gap through digital infrastructure, professional development, and supportive institutional policies](infrastructure-pd-policy-bridge-ai-intention-practice-gap.md)
+- [Design PL-based transition interventions as fun, group-based novel movement skill programs to bridge the intention–behaviour gap](plus-group-based-novel-movement-strategy.md)
 
 ## Examples
 -

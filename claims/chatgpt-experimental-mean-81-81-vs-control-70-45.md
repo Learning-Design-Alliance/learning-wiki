@@ -63,3 +63,4 @@ Descriptive comparison of final-test means from the results section, with 31 res
 - [Students whose TA used ChatGPT with structured prompts scored 16.50 points higher on average than students in traditional TA-only instruction](ta-chatgpt-hybrid-16-point-score-gain.md) — related
 - [Students in the experimental classes scored significantly higher on the final history content exam than the control class](embedding-evaluation-skills-higher-history-exam.md) — related
 - [Seventh-grade social studies students using an interactive e-book achieved significantly higher post-test knowledge scores than students using printed textbooks](interactive-ebook-higher-posttest-social-studies.md) — related
+- [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related

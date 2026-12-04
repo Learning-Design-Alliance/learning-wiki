@@ -69,3 +69,4 @@ T tests in the longitudinal sample (N=214 at T1) showed girls higher on all thre
 - [Girls outperform boys in academic achievement and executive functioning across all three physical activity groups in this sample](girls-outperform-boys-all-pa-groups.md) — related
 - [Transition-path groups did not differ in gender composition or age distribution](no-gender-age-differences-transition-paths.md) — related
 - [Baseline scores, older age, and male gender predicted post-intervention motor competence](baseline-age-gender-predict-post-motor-competence.md) — related
+- [Hispanic children scored significantly lower than non-Hispanic children on post-intervention 12-skills, while boys and girls were not differentially impacted](all4kids-ethnicity-gap-no-sex-difference.md) — related

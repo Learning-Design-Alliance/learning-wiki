@@ -61,3 +61,4 @@ Quasi-experimental group pre-test and post-test comparison of 276 third-year Com
 - [Students reported that the DPBL approach improved knowledge, creative thinking and teamwork skills](dpbl-improves-knowledge-creative-thinking-teamwork.md) — related
 - [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](student-centred-methods-outperform-teacher-centred.md) — a broader claim this one bears on
 - [Networks students taught the OSI model with the Jigsaw method showed more varied outcomes than design patterns students](jigsaw-osi-networks-varied-outcomes.md) — related
+- [Problem-based learning outperforms lecture-based learning in enhancing higher-order thinking skills of highly passive learners in a Financial Management class](pbl-outperforms-lecture-higher-order-thinking.md) — related

@@ -55,6 +55,7 @@ The authors recommend that, following refinement, the e-learning program be embe
 - [Offer multiple training formats alongside each other and blend digital learning with face-to-face expert contact](blended-multi-format-digital-cst-strategy.md)
 - [Regular e-learning followed by a screening test with tailored follow-up for nurses' drug dose calculation skills](e-learning-screening-test-tailored-follow-up-strategy.md)
 - [Adopt a blended model combining online modules with in-class learning rather than online modules alone](blended-model-over-modules-alone-pharmacy.md)
+- [Combine tailored face-to-face sessions with daily home app practice to shorten specialized training for children with mathematical difficulty](tailored-training-plus-home-app-shortens-sessions.md)
 
 ## Examples
 -

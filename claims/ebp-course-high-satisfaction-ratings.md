@@ -90,3 +90,5 @@ Course evaluation survey using a researcher-designed five-point Likert scale adm
 - [Students perceived the interactive E-learning module positively, with average Likert ratings between 4 and 5 for resource material and 4.09–4.61 for the E-learning activity](positive-student-perceptions-elearning-pharmacology.md) — related
 - [Student feedback improves most teaching quality aspects similarly, with no stable effect for overall ratings of teaching](student-feedback-aspects-differential-effect.md) — related
 - [Participants rated all three training programs favorably on feasibility, acceptability, and adoption, with appropriateness ranked lowest](satisfaction-ratings-favorable-appropriateness-lowest.md) — related
+- [Participants reported high satisfaction with the training program, with duration the main point of dissent](high-satisfaction-with-teacher-training-program.md) — related
+- [Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale](workshop-high-satisfaction-kirkpatrick-level-1.md) — related

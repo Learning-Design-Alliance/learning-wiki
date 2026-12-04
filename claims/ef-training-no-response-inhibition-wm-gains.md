@@ -51,3 +51,4 @@ LMM analyses on the response inhibition and WM composite scores found non-signif
 - [Task-switching training improves untrained switching and other executive functions in school-aged children, though transfer findings are heterogeneous](task-switching-training-transfer-ef.md) — related
 - [Computer-based training reliably improves children's working memory and reasoning, but computerized training has not succeeded in improving 4- to 6-year-olds' inhibitory control](computerized-training-wm-reasoning-not-young-inhibition.md) — related
 - [A short-term EF training administered by regular preschool teachers improves 5-year-olds' interference suppression more than usual practice](teacher-delivered-ef-training-improves-interference-suppression.md) — related
+- [ER-Lab training improves response inhibition measures (Little Frogs, Inhibition test) in young school children](er-lab-improves-response-inhibition.md) — related

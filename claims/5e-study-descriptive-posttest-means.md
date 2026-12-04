@@ -50,3 +50,5 @@ Descriptive statistics from Table 1 of the quasi-experiment: post-test means of 
 - Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures — related
 - The practical-work group's post-test scores were more homogeneous (SD 7.9) than the control group's (SD 9.5) — related
 - [Scenario based learning produced higher academic achievement than reflective learning in a 12-week Teaching Practice course](sbl-higher-achievement-than-reflective-learning.md) — related
+- [The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course](5e-cycle-spatial-textbook-higher-gain-score.md) — related
+- [Grade 8 learners taught atomic and molecular structures through simulation-supported inquiry outperformed peers taught by traditional direct teaching on a conceptual post-test](simulation-inquiry-outperformed-direct-teaching-atomic-structures.md) — related

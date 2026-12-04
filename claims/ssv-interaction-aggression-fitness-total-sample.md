@@ -52,3 +52,4 @@ Two-way repeated measures ANOVA (2×2) in a randomized trial of 107 adolescents 
 - [Push-up, sit-up, vertical jump and medicine ball throw performance did not differentiate graduates from recruits who separated for any reason](strength-endurance-power-tests-no-group-differences.md) — related
 - [A 10-week coordination-based teaching program produced statistically significant pre-to-post gains on all six measured motor skills in 6-year-olds](coordination-program-significant-pre-post-motor-gains.md) — related
 - [Daily physical activity alone improved pre-school children's running, long jump and vertical jump but not stopping, throwing or catching](daily-physical-activity-limited-motor-gains.md) — related
+- [No significant group-by-time interaction effects were found for the 20 m sprint, the 20 m shuttle run, or the medicine ball throw](no-interaction-sprint-shuttle-mbt.md) — related

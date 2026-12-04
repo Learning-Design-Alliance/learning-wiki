@@ -49,6 +49,7 @@ The article concludes that a one-off MI training embedded in a comprehensive pro
 - [Sustained teacher professional development with coaching and professional learning communities](sustained-pd-coaching-plc-teacher-training.md)
 - [Brief initial training with extensive follow-up coaching and on-site facilitation for whole-school program implementation](brief-initial-training-extensive-coaching-facilitation.md)
 - [Sustain technology integration through ongoing professional development, technical support, and sharing of best practices](sustained-institutional-support-digital-pedagogy.md)
+- [Sustain program gains by providing teachers additional training or coaching to embed program language after formal lessons end](ongoing-teacher-coaching-embed-program-language.md)
 
 ## Examples
 -

@@ -106,3 +106,4 @@ Homogeneity check on TOEFL pretest scores of the 15-member control and 15-member
 - [Paper-based and weblog-based electronic portfolios produce no significant difference in writing achievement among limited English proficiency students](paper-vs-weblog-portfolio-writing-achievement-no-difference.md) — related
 - [The two groups were statistically homogeneous in low knowledge of the target words before the experiment](pretest-homogeneity-semantic-mapping-rote-groups.md) — a narrower finding that bears on this claim
 - [Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test](inochemlaw-pretest-equivalence.md) — related
+- [The experimental and control groups did not differ significantly in paragraph writing before the intervention](no-pretest-difference-between-groups.md) — related

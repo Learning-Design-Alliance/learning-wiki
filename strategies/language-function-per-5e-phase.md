@@ -47,6 +47,7 @@ The Montebello project added a language column to the 5E template so teachers id
 - [Support English learners with sentence frames, graphic organizers, and word walls—but supplement frames with level-appropriate strategies because frames can limit the range of student responses](sentence-frames-organizers-word-walls-with-limits.md)
 - [Scaffolding Structure and Function in PBL](scaffolding_structure_and_function_in_pbl.md)
 - [Phase-aligned teaching applications for LLM-supported learning across five phases](phase-aligned-llm-teaching-applications.md)
+- [Use a textbook with embedded case studies and activities to facilitate every phase of the 5E learning cycle](textbook-embedded-activities-facilitate-5e-phases.md)
 
 ## Examples
 -

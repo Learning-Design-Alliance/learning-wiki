@@ -94,3 +94,4 @@ Quasi-experimental study of a 1-day lecture and simulated-patient roleplay progr
 - [After brief training, clinicians reported shifting consultations from the clinician’s agenda to the patient’s agenda using Socratic questioning](socratic-questioning-shifts-consultation-to-patient-agenda.md) — related
 - [Online palliative care training significantly increased primary care physicians' confidence in communication with advanced cancer patients, with a low imputated effect size](online-pc-training-confidence-communication.md) — related
 - [Workshop plus coaching produced significant improvements in oncologists' rated communication with real patients between t0 and t2](workshop-plus-coaching-changes-oncologist-behavior.md) — related
+- [Among individual communication skills, only asking parents open-ended questions was significantly higher after the workshop](only-open-ended-questions-individually-significant.md) — a narrower finding that bears on this claim

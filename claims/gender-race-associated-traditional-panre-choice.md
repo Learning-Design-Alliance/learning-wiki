@@ -50,3 +50,4 @@ Multivariate logistic regression results (Figure 5) in the full cohort; the arti
 - [A substantial majority (77.6%) of PAs due for recertification chose the PANRE-LA over the traditional PANRE](pa-majority-choose-panre-la.md) — related
 - [Prior experience taking the traditional PANRE was a strong predictor of choosing it again](prior-panre-experience-predicts-repeat-choice.md) — related
 - [Specialty, degree level, and rural-urban setting were associated with examination choice, with dermatology and surgery subspecialties showing the lowest odds of traditional PANRE selection](specialty-degree-rural-associations-exam-choice.md) — related
+- [Gender, interest in nursing, satisfaction and learning difficulties were associated with metacognition alongside the intervention](demographic-factors-metacognition-nursing.md) — related

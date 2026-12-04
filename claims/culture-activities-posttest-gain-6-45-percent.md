@@ -54,3 +54,4 @@ Comparison of pre- and post-experiment test results across four groups (Table 3)
 - Twelfth-grade students taught Access databases with Moodle-based educational software obtained significantly higher final-test grades than a comparable control class — related
 - Post-test Geography Achievement Test scores of the portfolio-assessment group were significantly higher than those of the discussion-method control group — related
 - [Medical students using the QUESTOURnament competitive learning tool obtained significantly higher final grades than control students](questournament-higher-final-grades-medical-students.md) — related
+- [Problem-based learning outperforms lecture-based learning in enhancing self-regulated learning of highly passive learners in a Financial Management class](pbl-outperforms-lecture-self-regulated-learning-passive-learners.md) — related

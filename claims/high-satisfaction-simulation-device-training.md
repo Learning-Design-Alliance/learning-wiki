@@ -47,3 +47,4 @@ Self-questionnaire data from the cross-over study: 54 caregivers answered the tr
 ## Related Claims
 - [Simulation-based PBLS training increases caregiver confidence and satisfaction with training](simulation-pbls-increases-caregiver-confidence.md) — related
 - [Caregivers of children with Rett syndrome have limited baseline PBLS proficiency prior to training](rett-caregivers-low-baseline-pbls-proficiency.md) — related
+- [Participants reported high levels of satisfaction and motivation towards the Kin-Ball program](kin-ball-high-satisfaction-motivation.md) — related

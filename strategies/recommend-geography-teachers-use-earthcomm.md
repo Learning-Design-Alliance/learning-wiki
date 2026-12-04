@@ -49,7 +49,8 @@ Based on the study's findings, the authors recommend that "Geography teachers ar
 - [Students in the earthcomm experimental class were more active than students in the conventional control class](../claims/earthcomm-students-more-active-than-control.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use PBSL based on local wisdom to develop environmental concern and scientific writing skills](apply-pbsl-local-wisdom-geography-strategy.md)
 
 ## Examples
 -

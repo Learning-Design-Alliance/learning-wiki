@@ -13,7 +13,7 @@ generated:
 # Communication Channels
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 26 claims (8 for, 18 mixed) · 14 studies (4 qualitative, 3 causal, 2 review, 2 associational, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 1 of 14 report an effect size · 26 claims rest on one study
+> **Evidence** · 27 claims (9 for, 18 mixed) · 15 studies (4 causal, 4 qualitative, 2 review, 2 associational, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 1 of 15 report an effect size · 27 claims rest on one study
 
 ## Description
 Communication channels are the element in which learners use designated tools or spaces to coordinate, discuss, ask questions, and share updates during a learning activity. They are useful when collaboration depends on reliable communication pathways.
@@ -61,6 +61,7 @@ Communication channels are the element in which learners use designated tools or
 - [Synchronous online forum discussion produces no statistically significant difference in lexical density compared with asynchronous blog writing](../claims/ofd-blog-no-difference-lexical-density.md) [~W]
 - [Adding web-forum peer interaction to level 2 e-learning did not significantly change test-score improvement](../claims/peer-forum-no-learning-gain-level2plus.md) [~W] — attached 2026-12-01 from Worm Bjarne Skjødt (2013), which proposed "Level 2+ social interaction module: web forum, internal messaging, and visible peer test results".
 - [Web-forum peer interaction produced significantly greater student satisfaction with the social aspect of e-learning](../claims/web-forum-raises-social-satisfaction.md) [+W] — attached 2026-12-01 from Worm Bjarne Skjødt (2013), which proposed "Level 2+ social interaction module: web forum, internal messaging, and visible peer test results"; tests this page's relationship.
+- [Students using Facebook with Big Six approaches achieved higher project learning performance than students using traditional classroom tools with Big Six approaches](../claims/facebook-big-six-higher-project-performance.md) [+W] — attached 2026-12-04 from Yu-Sheng Su et al. (2020), which proposed "Facebook learning community with Big Six approaches in a project course"; tests this page's relationship.
 
 ## The evidence by question
 - *Does the channel learners interact through (face to face, video, text chat, discussion board) change the interaction and what language learners gain from it?* [SCMC interaction shows a small advantage over FTF on overall L2 learning outcomes](../claims/scmc-small-advantage-overall-l2-outcomes.md) [~M]

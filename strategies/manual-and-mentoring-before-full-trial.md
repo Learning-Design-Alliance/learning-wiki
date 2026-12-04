@@ -50,6 +50,7 @@ The evaluation's development recommendation for PAL: address inconsistent delive
 - [Review PAL training content, particularly the outdoor component and the amount of activity introduced, before further secondary-school PAL research](review-pal-training-content-strategy.md)
 - [Train teachers through workshops to design their own task-relevant active math lessons rather than handing out a fixed manual](teacher-workshops-design-active-math-lessons.md)
 - [Co-create physically active lessons with teachers and provide in-depth teacher training to support sustainable delivery](co-create-active-lessons-with-teachers-strategy.md)
+- [Increase school consultation and broaden recruitment when implementing B2S at scale](b2s-scale-up-adaptations-strategy.md)
 
 ## Examples
 -

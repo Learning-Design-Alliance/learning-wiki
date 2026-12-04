@@ -51,3 +51,4 @@ Sub-analysis of the video-rated IPPI, with the eleven items divided into technic
 - [Skills laboratory training of IV cannulation yields better video-assessed clinical performance than bedside teaching in first-year medical students](skills-lab-iv-cannulation-transfer-superior-video-ratings.md) — related
 - [Clinical competence distribution on the IPPI overall-ability item favours the skills laboratory group](competence-distribution-favors-skills-lab-group.md) — related
 - [Patient-rated procedural performance and communication do not differ between skills laboratory and bedside teaching groups](patient-ratings-no-group-difference-iv-cannulation.md) — related
+- [In performance subcategories, the HFS-only group scored higher than both other groups in assessment and education, while implementation showed no significant difference](hfs-only-highest-assessment-education-performance-subcategories.md) — related

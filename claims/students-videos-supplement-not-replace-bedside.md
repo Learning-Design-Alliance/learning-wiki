@@ -52,3 +52,4 @@ Thematic analysis of six focus group discussions (five students per intervention
 - [Faculty endorsed a multimodal, scaffolded teaching structure—skills lab, tutorials, case-based learning, wards and outpatient departments—while favouring a bedside-heavy time split](multimodal-clinical-teaching-structure-faculty-preferences.md) — related
 - [Most students in the electronic ward round cohort reported a subjective knowledge gain from the streamed bedside teaching](e-visite-subjective-knowledge-gain.md) — related
 - [Video demonstration teaching of paediatric abdominal examination is non-inferior to bedside tutorial teaching within a 10% margin on all assessed clinical examination domains](video-noninferior-bedside-paediatric-examination.md) — related
+- [E-mentoring supplements but cannot replace face-to-face mentoring, while enhancing access to support and feedback](e-mentoring-supplements-not-replaces-face-to-face.md) — related

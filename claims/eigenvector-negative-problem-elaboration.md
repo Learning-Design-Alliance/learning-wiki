@@ -50,3 +50,6 @@ OLS regression of problem elaboration on network predictors including eigenvecto
 - [Information-relay centralities and eigenvector centrality are positively correlated with final, clinical and MCQ performance](information-relay-eigenvector-centrality-correlate-performance.md) — reports the opposite
 - [Closeness and betweenness centralities showed negative correlations with performance in approximately 4% of courses](closeness-betweenness-negative-correlations-subset.md) — related
 - [High problem elaboration improved physics grades only for students with low degree centrality and for students not nominated as good students](elaboration-grades-moderated-by-centrality-and-status.md) — related
+- [Gatekeeper brokerage positively predicted problem elaboration, with the relationship negative in the Mixed section relative to the Traditional section](gatekeeper-brokerage-positive-problem-elaboration.md) — related
+- [Creating highly elaborated problems improved physics grades only for students with low information-seeking degree centrality](problem-elaboration-grades-moderated-degree.md) — related
+- [Problem elaboration translated into better physics grades for students not nominated as good physics problem solvers](problem-elaboration-grades-moderated-good-student.md) — related

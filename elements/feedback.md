@@ -13,7 +13,7 @@ generated:
 # Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 293 claims (144 for, 130 mixed, 19 against) · 218 studies (97 causal, 37 review, 27 quant-synthesis, 21 associational, 16 design, 10 qualitative, 10 theoretical), `q1`–`q4` · 51 of 218 report an effect size · 267 claims rest on one study
+> **Evidence** · 295 claims (146 for, 130 mixed, 19 against) · 219 studies (98 causal, 37 review, 27 quant-synthesis, 21 associational, 16 design, 10 qualitative, 10 theoretical), `q1`–`q4` · 51 of 219 report an effect size · 269 claims rest on one study
 
 ## Description
 Feedback is information provided to learners about their performance or understanding, intended to close the gap between current and desired performance. Effective feedback answers three questions: Where am I going? How am I doing? Where to next? ([Hattie & Timperley, 2007](https://doi.org/10.3102/003465430298487)). It functions as the corrective mechanism in any instructional cycle that includes [Practice](practice.md) or [Assessment](assessment.md).
@@ -343,6 +343,8 @@ Feedback is among the most powerful influences on learning, but its effects are 
 - [Quiz-based feedback methods showed a consistent but non-significant trend of stronger performance on novel post-learning tasks involving new concept combinations](../claims/quiz-feedback-trend-novel-task-transfer.md) [~W] — attached 2026-11-21 from Ahana Ghosh et al. (2025), which proposed "Three feedback methods for elementary visual programming: Code-Rec, Code-Quiz, and Plan-Quiz".
 - [Confirmative and transformative feedback predicted better next-day SRL, whereas informative feedback largely did not](../claims/feedback-type-differential-next-day-effects.md) [~M] — attached 2026-12-01 from Bellhäuser H et al. (2023), which proposed "Automated adaptive feedback component delivering confirmative, informative, and transformative feedback based on self-report thresholds".
 - [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction with the study day, and adherence to time schedule over 36 days](../claims/daily-feedback-improves-daily-srl-processes.md) [+M] — attached 2026-12-01 from Bellhäuser H et al. (2023), which proposed "Automated adaptive feedback component delivering confirmative, informative, and transformative feedback based on self-report thresholds".
+- [A semester of multisource feedback improved tutor-rated overall consultation skills and patient-centeredness in medical students](../claims/msf-improves-tutor-rated-consultation-skills.md) [+M] — attached 2026-12-04 from Lai MMY et al. (2020), which proposed "Patient Teaching Associate (PTA) multisource feedback teaching clinic program"; tests this page's relationship.
+- [A semester of multisource feedback in simulated student-led consultations improved patient-rated rapport in medical students](../claims/msf-improves-patient-rated-rapport-medical-students.md) [+M] — attached 2026-12-04 from Lai MMY et al. (2020), which proposed "Patient Teaching Associate (PTA) multisource feedback teaching clinic program"; tests this page's relationship.
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

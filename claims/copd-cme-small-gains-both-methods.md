@@ -48,3 +48,4 @@ Cluster randomised trial; GPs (CM n=87, TL n=93) completed a 13-item COPD questi
 - [No statistically significant difference between case method and traditional lecture CME in improving GPs' COPD knowledge, and no significant change in the no-CME reference group](no-difference-case-method-vs-lectures-copd.md) — related
 - [Swedish GPs' baseline COPD knowledge and management skills are insufficient, with a mean score of 9.9 of a maximum 26 points](gps-insufficient-copd-knowledge-baseline.md) — related
 - [Within-arm item changes were rare: spirometry interpretation improved in the CM arm, follow-up of stable patients improved in the TL arm, and one reference-group item dropped](within-arm-item-level-changes.md) — reports the opposite
+- [Theoretical knowledge and practical skills scores improved significantly across pre-test, post-test and 2 months post-training (main effect of time) in both arms](pocus-scores-improved-main-effect-time.md) — related

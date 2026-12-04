@@ -57,3 +57,5 @@ Paired-samples t-test comparing the experimental group's pre- and post-test spea
 - [Second Life speaking activities increase EFL learners' speaking achievement](sl-speaking-activities-increase-achievement.md) — possibly the same claim (merge candidate)
 - Traditional speaking activities increase EFL learners' speaking achievement — related
 - [Story/narrative writing yielded only a slight significant pre-to-post difference and did not meet the researchers' expectations, performing least effectively](story-writing-least-effective-vocabulary-activity.md) — related
+- [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — related
+- [Both study arms showed large learning gains of about 30% above pretest scores from using the LIFE app](large-learning-gain-both-arms-life-app.md) — related

@@ -52,3 +52,4 @@ Two-level multilevel model of French exam grades (1–10 scale) over the school 
 - [Incentives significantly improved calibration accuracy only among lower-achieving students in a college-course quasi-experiment](incentives-improve-calibration-lower-achievers.md) — related
 - [Bias scores did not improve over the school year, but school year level mattered: year 1 students became less overconfident while year 3 students improved their underconfidence](bias-no-change-year-level-effects.md) — related
 - [Coordinated practice trials with original tasks in Fribourg baccalaureate schools reduced the mean score gap between French-speaking Fribourg candidates and German-speaking candidates from 0.39 to 0.05](practice-trials-reduced-fribourg-gap.md) — related
+- [ANOVA of score variation attributed differences in improvement between groups to classroom and student levels, not the school level, in both subjects](improvement-variation-classroom-student-not-school.md) — related

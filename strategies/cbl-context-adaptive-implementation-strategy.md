@@ -51,6 +51,7 @@ The article's forward-looking recommendation is that CBL be deployed flexibly ac
 
 - [Adapt the guided inquiry policy co-design activity across disciplines, framing AI as a sociotechnical system](adapt-genai-codesign-across-disciplines-sociotechnical-framing.md)
 - [Adapt DL2F to local context by aligning with the national curriculum, using authentic local materials, multilingual approaches, and pragmatic low-bandwidth technology integration](dl2f-philippine-contextual-adaptation-strategy.md)
+- [Nursing educators implementing STEM-concept education should use concept mapping, case-based multidisciplinary sessions, dynamic group sessions and reflective writing, and examine effects over a longer period](nursing-stem-educators-concept-mapping-strategy.md)
 
 ## Examples
 -

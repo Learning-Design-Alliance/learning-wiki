@@ -52,3 +52,4 @@ Pooled one-way repeated-measures bootstrap ANOVAs across the four test sessions 
 - [Mental rotation training significantly increases P300 GFP, which peaks at 20 days post-training and remains elevated at 90 days](p300-gfp-elevated-20-and-90-days.md) — related
 - [HD-tDCS combined with mental rotation training shows no significant group effect or Group × Time interaction on accuracy, response time, or P300 GFP](hd-tdcs-no-added-effect-mental-rotation-training.md) — related
 - [Cognitive training gains are maintained or further enhanced at two-month follow-up](act-cognitive-gains-sustained-follow-up.md) — related
+- [No significant pre-to-post training effects on mental calculation accuracy or response time in either group](mental-calculation-no-significant-training-effects.md) — related

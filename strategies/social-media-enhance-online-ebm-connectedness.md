@@ -46,6 +46,7 @@ The authors recommend supplementing the online EBM module with interactive techn
 
 - [Future SNA e-learning studies should examine two-mode networks and additional communication channels such as chat rooms, wikis, blogs and microblogs](sna-elearning-future-two-mode-networks-channels.md)
 - [Incorporate clinically integrated e-learning into postgraduate EBM curricula for on-the-job, just-in-time learning](elearning-just-in-time-postgraduate-ebm-curricula.md)
+- [Market student-made fermented products through social media persuasion in the PNE stage](pne-social-media-product-marketing.md)
 
 ## Examples
 -

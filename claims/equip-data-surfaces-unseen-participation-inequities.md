@@ -68,3 +68,4 @@ Interview statement by Haley McNamara, a researcher in the PIRT study, describin
 - [Repeated EQUIP data reports across a semester appeared to change community college instructors' opinions about their instruction](repeated-equip-reports-change-instructor-opinions.md) — related
 - [ICT-enabled learning improves schoolgirls' practice and participation in learning, with girls sometimes scoring better than boys](ict-improves-girls-participation.md) — reports the opposite
 - Participating teachers' overall mean EQUIP score was highest during the second observation, taken at the end of the first semester, but these changes in their instructional practices were not sustainable during the second semester. — related
+- [Random call users are motivated primarily by improving equity and diversity of voices heard in class, a benefit they weigh above anxiety costs](random-call-diversity-of-voices-motivation.md) — related

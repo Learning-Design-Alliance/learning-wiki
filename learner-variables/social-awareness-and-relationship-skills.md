@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 315 claims (207 show a difference, 66 mixed, 42 no difference) · 219 studies (76 causal, 49 associational, 45 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 60 of 219 report an effect size · 305 claims rest on one study
+> **Evidence** · 316 claims (208 show a difference, 66 mixed, 42 no difference) · 220 studies (77 causal, 49 associational, 45 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 60 of 220 report an effect size · 306 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -370,6 +370,7 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [The program showed a delayed effect on perspective-taking at 6 months, with controls deteriorating while intervention students maintained empathy levels](../claims/doremifa-delayed-perspective-taking-effect.md) [+W] — measured as an outcome of the instruction studied
 - [No significant post-test differences between intervention and control groups on total social skills or most problem-behavior measures](../claims/no-posttest-group-difference-social-skills.md) [-M] — measured as an outcome of the instruction studied
 - [Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach](../claims/ruler-sel-improved-sec-quasi-experiment.md) [+M] — measured as an outcome of the instruction studied
+- [Control-group students showed a significant increase in antisocial behaviours over the intervention while TPSR students did not](../claims/control-group-antisocial-behaviour-increase.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

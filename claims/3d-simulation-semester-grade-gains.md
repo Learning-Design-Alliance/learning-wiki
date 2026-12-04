@@ -68,3 +68,4 @@ Independent-sample t test comparing post-test semester grades between the experi
 - [Control-group students' attitudes towards geography declined significantly over the six weeks while experimental-group attitudes rose](control-group-attitude-declined.md) — related
 - [The autonomy-supportive intervention program increased students' classroom engagement and decreased their disengagement over the semester](asip-improved-engagement-disengagement.md) — related
 - [With facilitating feedback, cognitive engagement levels of original postings increased over time, while they gradually declined without it](feedback-cognitive-engagement-trajectory-over-time.md) — related
+- [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — possibly the same claim (merge candidate)

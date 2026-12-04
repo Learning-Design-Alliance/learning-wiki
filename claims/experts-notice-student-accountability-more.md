@@ -51,3 +51,4 @@ Quantitative comparison of qualitative content-analysis counts from a lesson-ana
 - [Expert active-learning instructors notice monitoring and responding to student thinking significantly more often than novices](experts-notice-monitoring-student-thinking.md) — related
 - [Expert active-learning instructors notice planning for topic-specific student difficulties significantly more often than novices](experts-notice-topic-specific-difficulties.md) — related
 - [Expert and novice teachers do not differ significantly in the number of classroom events they notice when reflecting on their own MET video footage](expert-novice-no-difference-noticed-events-met.md) — related
+- [Instructors adopt random call to hold students accountable for engaging in cognitive work during class](random-call-accountability-rationale.md) — related

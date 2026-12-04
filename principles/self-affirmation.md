@@ -13,7 +13,7 @@ generated:
 # Self Affirmation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (10 for, 12 mixed, 2 against) · 19 studies (9 causal, 3 review, 3 design, 2 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 5 of 19 report an effect size · 20 claims rest on one study
+> **Evidence** · 25 claims (11 for, 12 mixed, 2 against) · 20 studies (10 causal, 3 review, 3 design, 2 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 6 of 20 report an effect size · 21 claims rest on one study
 
 ## Conditional relationship
 
@@ -111,6 +111,7 @@ Claims that bear on the page more distantly, each with what it is and how far it
 - [Identity-centered making supports simultaneous STEM engagement and identity affirmation for queer youth](../claims/identity-centered-making-supports-stem-engagement-and-identity-affirmation.md) [~W] — "affirmation" in a different sense (a camp that affirmed identity in a making activity; nine youth, no comparison group). Does not test values affirmation.
 - [The self-affirmation intervention significantly improved OSCE performance for both white and ethnic minority students, with no ethnicity by intervention interaction](../claims/self-affirmation-osce-both-groups-improved.md) [+W] — attached 2026-12-01 from Katherine Woolf et al. (2009), which proposed "Formally evaluate seemingly trivial teaching changes, because minimal social interventions can have substantial and unexpected effects on examination performance months later"; tests this page's relationship.
 - [Self-affirmation effects are mixed in some contexts: Dee (2015) found positive outcomes for Hispanic 8th graders but negative effects for female 8th graders, and four studies found no attendance improvement](../claims/affirmation-mixed-null-subgroup-effects.md) [~W] — attached 2026-12-01 from Fuqing Han (2026), which proposed "Assess context for identity threat and environmental support before adopting self-affirmation interventions"; tests this page's relationship.
+- [Reflecting on important social group memberships increases task persistence after negative performance feedback (Experiment 1)](../claims/group-salience-increases-persistence-exp1.md) [+W] — attached 2026-12-04 from Green et al. (2018), which proposed "Make important group memberships salient before tasks where negative performance feedback is expected, to support persistence"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -48,3 +48,4 @@ Repeated measures mixed effects model estimating treatment effect on the Basic N
 - [Gains in training scores were related to gains in Span board back, which correlated most with mathematics among WM measures](training-gains-related-span-board-back-mathematics.md) — related
 - [Boys in the treatment group improved BNST results at both post-tests compared with boys in the control group](wm-training-boys-bnst-improved-t2-and-t3.md) — related
 - [WM training produced no effects on timed addition and subtraction verification tasks](wm-training-no-effect-addition-subtraction.md) — related
+- [Knowledge scores relapsed significantly from immediately after the intervention to one-month follow-up in both groups, with a significantly greater reduction in the lecture group.](knowledge-relapse-t2-to-t3-greater-in-lecture-group.md) — related

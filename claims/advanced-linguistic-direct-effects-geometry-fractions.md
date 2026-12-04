@@ -65,3 +65,4 @@ Longitudinal study of 46 children with Developmental Language Disorder and 122 t
 - [Verbal and visuospatial working memory are indirectly associated with mathematics achievement via number fact knowledge, calculation skills, algebra and geometry](wm-indirect-effects-via-four-math-components.md) — related
 - [Prompting mandatory use of digital fraction-bar tools improves fifth graders' fraction understanding indirectly via higher-level visual and verbal strategies](mandatory-digital-tool-prompts-fraction-conceptual-change.md) — related
 - [Prior knowledge has a significant indirect effect on fraction outcomes via verbal reasoning, smaller than the context effect](prior-knowledge-indirect-effect-fraction-posttest.md) — related
+- [Pretreatment domain-general skills (working memory, non-verbal reasoning) did not significantly predict membership in the four response profiles](domain-general-skills-not-predict-response-profiles.md) — related

@@ -50,3 +50,4 @@ Wilcoxon pre-post comparison in the 37-student cohort: dominant-hand grip fell f
 - [From pre-test to post-test, fingertip sensitivity rose and grip strength fell in both hands in one group with no comparison group](sensitivity-gain-inverse-strength-loss-correlation.md) — related
 - [Manual dexterity improved from pre-test to post-test after an eight-week home training programme in first-year dental students (small effect, both hands)](home-training-improves-dental-student-dexterity.md) — related
 - [Dental students' two-point discrimination thresholds fell in both hands after a home training programme, in a single-group pre-post study with no control (per-finger r up to 0.55)](home-training-improves-tactile-sensitivity-dental-students.md) — related
+- [Transfer training had no effect on hand grip strength (group-by-phase interaction non-significant for both hands)](transfer-training-no-grip-strength-effect.md) — related

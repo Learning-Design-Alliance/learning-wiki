@@ -79,3 +79,4 @@ Investigator-developed supplementary questionnaire of eight items on five-point 
 - [Students reported positive feedback on differentiated calculus instruction across content, methods, motivation, and learning experience](student-feedback-positive-differentiated-calculus.md) — related
 - [Students evaluated the Lego® simulation positively for process visibility, discovery and interactivity, while citing time demands as the main disadvantage](lego-simulation-student-evaluation.md) — related
 - [Problem solving skills and communication skills showed a strong positive and significant correlation (r=.822)](pss-cs-positive-correlation-r822.md) — related
+- [Experimental-group students unanimously reported that flipped classroom learning triggered their motivation, and large majorities reported it made cake-making learning easier and more creative.](flipped-classroom-club-motivation-and-satisfaction.md) — related

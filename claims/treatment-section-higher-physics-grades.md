@@ -3,6 +3,7 @@ type: claim
 title: Students in the Treatment section (ill-structured problems with socialization-and-creativity instruction) scored higher on physics grades than Traditional-section students
 description: Students in the Treatment section (ill-structured problems with socialization-and-creativity instruction) scored higher on physics grades than Traditional-section students
 id: treatment-section-higher-physics-grades
+aliases: [treatment-section-almost-point-higher-physics-grades]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -18,17 +19,28 @@ sources:
     i: "?"
     kind: causal
     rigour: 1
+  - id: j-pulgar-2019-2
+    resource: "https://arxiv.org/abs/1912.06923"
+    title: "J. Pulgar, Cristian Candia, P. Leonardi. (2019). Undergrad classroom cooperation and academic performance: Beneficial for real-world-like problems but detrimental for algebra-based problems. https://arxiv.org/abs/1912.06923"
+    author: J. Pulgar, Cristian Candia, P. Leonardi
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
 ---
 
 # Students in the Treatment section (ill-structured problems with socialization-and-creativity instruction) scored higher on physics grades than Traditional-section students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · J. Pulgar 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-18)
 
 ## Subclaims
+
 `q2 i?` The Treatment section coefficient was positive and significant across all models, with students likely to increase almost a point in grades relative to the Traditional section. [→ J. Pulgar 2019](#j-pulgar-2019)
+
+`q2 i?` Students under the Treatment condition were likely to increase almost a point in their physics grades compared to what Traditional-section students would score under similar conditions. [→ J. Pulgar 2019](#j-pulgar-2019-2)
 
 ## Evidence
 
@@ -42,10 +54,24 @@ OLS regression models predicting physics grades on three algebra-based problems 
 
 > "The regression co- eﬃcient for the Treatment section is positive and signiﬁcant, with a large effect over physics grades in all models, even after controlling for all the confounding variables."
 
+### J. Pulgar 2019 (2)
+
+J. Pulgar, Cristian Candia, P. Leonardi. (2019). Undergrad classroom cooperation and academic performance: Beneficial for real-world-like problems but detrimental for algebra-based problems. https://arxiv.org/abs/1912.06923
+
+`q2 · i?` · `causal · r1`
+
+OLS multiple regression of physics grades, from an algebra-based physics test, on section and network predictors with controls for standardized test scores, school type, major, city and gender. Treatment-section students were 'likely to increase almost a point in their grades'.
+
+> "Students under the Treatment condition are likely to increase almost a point in their grades, compared to what students in the Traditional section would score under similar conditions."
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [Network constraint predicted physics grades positively in Traditional and Treatment sections but negatively in the Mixed section](constraint-section-interaction-physics-grades.md) — related
 - [Treatment-group students were almost twice as likely as control students to earn a B- or better on the final exam](treatment-nearly-twice-likely-b-or-better.md) — related
 - [A participatory teaching strategy combined with ill-structured problems predicts higher classroom network connectivity (betweenness centrality) than a lecture-based strategy with well-structured problems](participatory-strategy-ill-structured-problems-higher-betweenness.md) — related
+- [Active-learning techniques improve STEM student performance relative to traditional lecture, including reduced failure and withdrawal among underrepresented groups](active-learning-outperforms-lecture-stem.md) — a broader claim this one bears on
+- [Active learning reduced failure rate in introductory physics by 9.1 percentage points compared with traditional lectures](active-learning-reduces-failure-rate-intro-physics-chile.md) — related

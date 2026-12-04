@@ -49,3 +49,4 @@ Paired-samples t tests of pre- and posttest writing scores for both groups in th
 - [The treatment group's advantage did not extend to the organization subscale of writing](er-no-advantage-organization-subscale.md) — related
 - [EFL learners in an enhanced extensive reading treatment group significantly outperform a control group on five of six writing subscales](er-treatment-outperforms-control-five-writing-subscales.md) — related
 - [BFP students improved scientific writing from 62% to 83% between pre- and posttests, with significant gains in all six Scientific Writing Rubric categories](bfp-writing-gains-62-to-83.md) — related
+- [Scientific writing gains varied across rubric indicators: the PBSL group was higher on six indicators and the control group higher on two](pbsl-writing-indicator-differences.md) — reports the opposite

@@ -74,3 +74,4 @@ Wilcoxon signed-rank tests within each group (Tables 5-7); self-efficacy and per
 - [Between-group differences in pre-post change scores across the three course lengths were not statistically significant](no-significant-between-dose-differences.md) — related
 - [The language intervention group did not differ from controls on any math-related measures, indicating small-group instruction alone did not drive gains](language-intervention-no-math-gains.md) — related
 - [Self-regulation and instructional teaching interventions improve math outcomes more reliably than self-competence beliefs](self-regulation-instructional-improve-outcomes-over-beliefs.md) — related
+- [Service-learning produces a small-effect improvement in PETE students' resolutive self-efficacy](sl-resolutive-self-efficacy-improvement.md) — related

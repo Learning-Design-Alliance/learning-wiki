@@ -52,3 +52,4 @@ Study 1 secondary analysis of the NS group on problem 2: a null comparison betwe
 - [Students prompted to draw a diagram performed comparably to students given no support on both electrostatics problems](prompted-drawing-comparable-to-no-support.md) — related
 - [Neither prompting nor providing a diagram significantly affected performance on the two-dimensional electric force problem](no-intervention-effect-two-dimensional-problem.md) — related
 - [Unprompted diagram detail was not strongly correlated with selecting the correct answer on the Blocks problem, except non-given forces on the block in question](diagram-detail-not-strongly-correlated-correctness.md) — related
+- [Spontaneous drawing in the control group was not associated with the negative effects of instructed drawing](spontaneous-drawing-not-negative.md) — possibly the same claim (merge candidate)

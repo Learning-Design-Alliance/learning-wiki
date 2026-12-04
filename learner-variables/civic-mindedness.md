@@ -13,7 +13,7 @@ generated:
 # Civic Mindedness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 58 claims (40 show a difference, 9 mixed, 9 no difference) · 28 studies (12 causal, 7 associational, 3 qualitative, 3 theoretical, 2 review, 1 quant-synthesis), `q1`–`q4` · 8 of 28 report an effect size · 56 claims rest on one study
+> **Evidence** · 60 claims (42 show a difference, 9 mixed, 9 no difference) · 29 studies (13 causal, 7 associational, 3 qualitative, 3 theoretical, 2 review, 1 quant-synthesis), `q1`–`q4` · 8 of 29 report an effect size · 58 claims rest on one study
 
 ## Description
 Civic mindedness is a learner's orientation toward their community: seeing themselves as someone who can contribute, being informed about and attentive to the needs and goals of others (including needs that differ from their own), and joining with others to pursue shared aims. It includes thinking critically about civic content and social movements and about the democratic systems that govern communities, including the inequities those systems can produce and how they might be addressed. Prosocial behaviour, acting with others in mind, is described as one of its foundations. It is measured with sets of civic-outcome instruments for elementary classrooms (knowledge, thinking, dispositions and participation) and with critical-consciousness scales for older adolescents and adults.
@@ -101,6 +101,8 @@ It is related to [social awareness and relationship skills](social-awareness-and
 - [MindUP children improved on most peer-nominated prosocial behaviors and decreased in peer-nominated aggression, and increased in peer acceptance, relative to BAU children](../claims/mindup-peer-nominated-prosociality-aggression.md) [+M] — measured as an outcome of the instruction studied
 - [Qualitative interview data support the quantitative findings, with peer-relationship proactivity graded by attendance regularity](../claims/football-united-qualitative-peer-gradient.md) [+W] — measured as an outcome of the instruction studied
 - [Young people participating in Football United report significantly higher other-group orientation than comparison-school peers](../claims/football-united-higher-other-group-orientation.md) [+W] — measured as an outcome of the instruction studied
+- [Control-group students showed a significant increase in antisocial behaviours over the intervention while TPSR students did not](../claims/control-group-antisocial-behaviour-increase.md) [+M] — measured as an outcome of the instruction studied
+- [TPSR students started with significantly lower personal responsibility than controls but the gap disappeared by post-test](../claims/tpsr-personal-responsibility-gap-closed.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Civic Outcomes for Elementary School** (Chi et al., 2006): instruments for civic knowledge, thinking, dispositions and participation in elementary classrooms.

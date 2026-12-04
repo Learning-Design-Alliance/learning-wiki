@@ -66,3 +66,4 @@ Table 3 footnote states that in the control group NTI and BGM were taught during
 ## Related Claims
 - [Within the flipped classroom group, persistence follow-up scores for BGM, NTI and DP skills were significantly higher than first follow-up scores](fcm-experimental-skill-improvement-over-time.md) — related
 - [At first follow-up, the flipped classroom group scored significantly higher than the lecture group on all four assessed nursing skills (BGM, NTI, BPM, DP)](fcm-higher-first-followup-skill-scores.md) — related
+- [The flipped-learning simulation group's advantage on all four outcomes persisted two weeks after the intervention](flipped-simulation-advantage-persists-two-weeks.md) — a narrower finding that bears on this claim

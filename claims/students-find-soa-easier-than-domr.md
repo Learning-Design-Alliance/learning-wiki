@@ -52,3 +52,4 @@ Attitudinal responses from the focus-group interviews with 22 students; "13 chos
 - [Student understanding of wave-particle duality falls into three clusters ranging from classical to quasiquantum description](three-clusters-wave-particle-duality-understanding.md) — related
 - [Most students retain the classical Rutherford or Bohr model of the atom despite later instruction in the quantum-mechanical model](students-retain-bohr-model-despite-quantum-instruction.md) — related
 - [Students struggle with wave-particle duality of single photons, treating a photon as a point particle or as split into two photons after BS1](students-treat-single-photon-as-point-particle-mzi.md) — related
+- [Learners in the experimental class reported that using computers in the classroom helped them better understand atomic structure, with 90.6% strongly agreeing](learners-report-simulations-aided-atomic-structure-understanding.md) — related

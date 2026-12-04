@@ -69,3 +69,6 @@ The same moderation analysis at levels of good-student nomination (Fig. 8B). The
 - [Students who seek information from more peers earn lower grades on well-structured (algebra-based) physics problems](information-seeking-outdegree-negative-physics-grades.md) — related
 - [Being nominated as a good physics student positively predicts both directing information seeking toward others and receiving advice-seeking ties](good-student-nominations-predict-seeking.md) — related
 - [Gatekeeper brokerage positively predicted problem elaboration but negatively predicted physics grades](gatekeeper-brokerage-elaboration-grades-contrast.md) — related
+- [Gatekeeper brokerage positively predicted problem elaboration, with the relationship negative in the Mixed section relative to the Traditional section](gatekeeper-brokerage-positive-problem-elaboration.md) — related
+- [Creating highly elaborated problems improved physics grades only for students with low information-seeking degree centrality](problem-elaboration-grades-moderated-degree.md) — possibly the same claim (merge candidate)
+- [Problem elaboration translated into better physics grades for students not nominated as good physics problem solvers](problem-elaboration-grades-moderated-good-student.md) — possibly the same claim (merge candidate)

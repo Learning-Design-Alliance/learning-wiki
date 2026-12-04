@@ -50,3 +50,4 @@ Secondary analysis of the Scooter in vivo experiment relating supplementary-exer
 - [Scooter the Tutor was associated with a marginally significant reduction in observed gaming among middle-school math students](scooter-reduced-gaming-marginally.md)
 - [An automated agent responding to detected gaming-the-system reduced gaming by half and improved gaming students' learning](gaming-agent-reduced-gaming-improved-learning.md) — related
 - [Supplementary exercises targeting outlining, coherence, and unity developed experimental-group students' writing skills to some extent in a controlled pre/post-test experiment](supplementary-exercises-improve-organized-efl-writing.md) — related
+- [In mathematics, the PLC group started higher but the control group caught up, with a significant group-by-time interaction (p < .0001) and no post-test group difference](math-plc-group-caught-up-by-control.md) — related

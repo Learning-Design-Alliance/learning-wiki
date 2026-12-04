@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 135 claims (78 for, 54 mixed, 3 against) · 103 studies (49 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 28 of 103 report an effect size · 129 claims rest on one study
+> **Evidence** · 137 claims (80 for, 54 mixed, 3 against) · 104 studies (50 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 28 of 104 report an effect size · 131 claims rest on one study
 
 ## Conditional relationship
 
@@ -198,6 +198,8 @@ Claims read against this model that do not change it. Each says what it is and w
 - [A 28-session serious-game intervention based on multiple intelligences produced significantly higher posttest visual attention performance than control in students with ADHD and SLD](../claims/serious-game-mi-intervention-improves-d2-attention.md) [+W] — attached 2026-12-02 from Patricia García-Redondo et al. (2019), which proposed "Use serious games as intervention alternatives for cognitive deficits only when objectives, content, assessment, and skills are well defined"; tests this page's relationship.
 - [Scenario simulation game-based instruction produced significantly greater improvement in carbon footprint knowledge than e-textbook instruction in fifth graders](../claims/game-based-instruction-beats-etextbook-science-outcomes.md) [+W] — attached 2026-12-02 from Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang (2019), which proposed "Design game-based instruction with scenario simulations strongly relevant to the taught course content"; tests this page's relationship.
 - [Low-scoring students (pre-test 60–79) improved more than average/high-scoring students under game-based instruction](../claims/low-score-group-gains-game-based-instruction.md) [+W] — attached 2026-12-02 from Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang (2019), which proposed "Design game-based instruction with scenario simulations strongly relevant to the taught course content".
+- [Eighth-grade EFL students taught reading with an Englishgame-based mobile application achieved higher reading post-test scores than students taught conventionally](../claims/ebma-improves-reading-achievement-jhs.md) [+W] — attached 2026-12-04 from Sofiana et al. (2020), which proposed "Adopt game-based mobile applications as a medium for reading instruction to make classes more effective and interesting"; tests this page's relationship.
+- [Learning motivation increased significantly more for students taught reading with EBMA than for control students](../claims/ebma-increases-learning-motivation.md) [+W] — attached 2026-12-04 from Sofiana et al. (2020), which proposed "Adopt game-based mobile applications as a medium for reading instruction to make classes more effective and interesting"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

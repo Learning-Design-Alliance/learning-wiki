@@ -47,3 +47,4 @@ Rank biserial correlations (Table 4, N = 1188) with printed effect sizes: ChatGP
 
 ## Related Claims
 - [Chatbot self-assessed confidence correlated weakly and positively with the population's exam results but was an unreliable difficulty indicator](chatbot-self-confidence-weakly-tracks-question-difficulty.md) — related
+- [The strength of association for the significant dimensions is medium, except collaboration and resolution where it is low](makey-makey-association-medium-low.md) — related

@@ -63,3 +63,4 @@ Meta-analysis of laboratory outcomes across the 16 RCTs (8 trials verbal WM, 5 v
 - [Working-memory and executive-function training do not differ reliably in their effects, and gains do not vary with training time, adaptivity, or control type](no-moderator-effects-training-type-time-adaptivity.md) — related
 - [Jungle Memory training showed short-term support for verbal working memory gains but not visual working memory gains](jm-short-term-verbal-wm-gains-only.md) — related
 - [Teacher-delivered EF training did not improve response inhibition or working memory in preschoolers](ef-training-no-response-inhibition-wm-gains.md) — related
+- [ER-Lab training improves response inhibition measures (Little Frogs, Inhibition test) in young school children](er-lab-improves-response-inhibition.md) — related

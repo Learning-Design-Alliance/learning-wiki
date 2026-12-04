@@ -51,3 +51,4 @@ Paired-samples t tests on the experimental group (n=30 per the table rows) acros
 - [The Skills4Genius program improved speed and agility but not vertical jump in 9-10-year-old children](skills4genius-speed-agility-not-vertical-jump.md) — related
 - [Post-test motor performance differences between the game-education and control groups favoured the experimental group](game-education-outperforms-daily-activity-posttest.md) — related
 - [After-school small-sided volleyball produces significant group×time interaction effects on physical aggression, verbal aggression, anger, medicine ball throw, and YYIRT1 in 14–16-year-olds](ssv-interaction-aggression-fitness-total-sample.md) — related
+- [Coordination showed the largest improvement from the Kin-Ball program, with a moderate effect size (d = 0.779)](kin-ball-coordination-moderate-effect.md) — related

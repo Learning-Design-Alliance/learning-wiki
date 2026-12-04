@@ -53,3 +53,4 @@ Semi-experimental pretest-posttest control group study with 55 athlete students 
 - [A social responsibility education program significantly improves the caring and helping component among football sports school students](sr-program-improves-caring-helping.md) — a narrower finding that bears on this claim
 - [A social responsibility education program significantly improves the respect component among football sports school students](sr-program-improves-respect-sports-school.md) — related
 - [International TPSR-based interventions have shown promising improvements in social outcomes](tpsr-international-positive-findings.md) — a broader claim this one bears on
+- [TPSR students started with significantly lower personal responsibility than controls but the gap disappeared by post-test](tpsr-personal-responsibility-gap-closed.md) — related

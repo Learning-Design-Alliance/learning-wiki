@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 154 claims (103 show a difference, 31 mixed, 20 no difference) · 94 studies (40 causal, 28 associational, 13 review, 8 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 22 of 94 report an effect size · 152 claims rest on one study
+> **Evidence** · 156 claims (105 show a difference, 31 mixed, 20 no difference) · 95 studies (41 causal, 28 associational, 13 review, 8 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 23 of 95 report an effect size · 154 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -199,6 +199,8 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [Experimental-class mean scores were higher than control-class means on each of the five types of spatial ability](../claims/van-hiele-five-spatial-types-higher.md) [+M] — measured as an outcome of the instruction studied
 - [Spatial ability contributes substantially to primary students' geometric ability (cited background evidence)](../claims/spatial-ability-contributes-geometric-ability.md) [+M] — learners who differ on it differ in outcomes
 - [The Van Hiele learning model indirectly improved students' geometrical thinking levels alongside spatial ability](../claims/van-hiele-indirect-geometric-thinking-gain.md) [+M] — measured as an outcome of the instruction studied
+- [Better planning of complex visuospatial pathways with Bee-Bot correlates with fewer self-correcting responses in a naming task](../claims/mental-anticipation-correlates-fewer-self-corrections.md) [+M] — learners who differ on it differ in outcomes
+- [ER-Lab training with Bee-Bot improves visuospatial working memory (Matrix Path) in 5- and 6-year-olds compared to waitlist control](../claims/er-lab-improves-visuospatial-working-memory-matrix-path.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

@@ -59,3 +59,4 @@ Cross-sectional survey of 400 students analyzed with independent T-test and one-
 - [Female undergraduates were the only subsample without statistically significant overall improvement](female-undergraduates-no-significant-gain.md) — related
 - [Endline examination scores were predicted by female gender, younger age, and higher baseline scores, and by daily-question accuracy but not group allocation or years of experience](mcme-endline-score-predictors-regression.md) — related
 - [In-person superiority varied by subgroup: significant for men, participants over 31, bachelor-level education, and 4+ years of experience, but not significant for women, younger participants, or less-experienced providers](in-person-advantage-subgroup-pattern.md) — related
+- [Demographic composition of the trial sample: no significant gender difference, but significant differences in age and tribe](cti-trial-demographic-differences.md) — related

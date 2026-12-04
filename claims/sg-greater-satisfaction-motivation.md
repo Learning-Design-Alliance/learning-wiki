@@ -70,3 +70,4 @@ Secondary outcome from the same trial's end-of-session Likert questionnaire; the
 - [Both serious-game and traditional-teaching groups similarly expect positive professional impact, with no significant difference between groups](sg-tt-no-professional-impact-difference.md) — related
 - [Students in both SP-TCM groups reported higher satisfaction, confidence, motivation, and perceived skill gains than TT students](sp-tcm-student-feedback-advantage.md) — related
 - [Self-assessed learning of the clinical reasoning process increases in both groups with no significant overall difference after Bonferroni correction](self-assessed-clinical-reasoning-no-difference.md) — related
+- [Mindfulness changes and gaming acceptance covaried with debriefing group structure and immediate feedback sessions](session-structure-and-feedback-covary-with-learning.md) — related

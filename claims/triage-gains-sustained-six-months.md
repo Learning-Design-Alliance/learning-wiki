@@ -47,3 +47,4 @@ Follow-up test of 51 participants (59 %) six months after training, using the sa
 ## Related Claims
 - [No significant difference in follow-up triage scores between trauma card and direct instruction groups](no-group-difference-at-follow-up.md) — related
 - [Firemen's triage accuracy scores rose significantly from pre-test to post-test immediately after one hour of SALT triage training, in one uncontrolled pre-post study](one-hour-salt-training-improves-firemen-triage-accuracy.md) — related
+- [Improved school engagement was sustained at 3-month follow-up, with no significant post-test to follow-up difference in the intervention group](engagement-gains-sustained-follow-up.md) — a narrower finding that bears on this claim

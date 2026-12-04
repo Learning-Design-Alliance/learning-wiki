@@ -55,6 +55,7 @@ The authors recommend that evaluations of international exchange programs be gro
 - [Combine quantitative RAGAS metrics with human rubric-based claim auditing to detect hallucination and weak grounding in LLM-assisted forum analysis](hybrid-quantitative-human-response-evaluation.md)
 - [Integrate quantitative and qualitative approaches in future cardiac arrest simulation feedback research](integrate-quantitative-qualitative-feedback-research.md)
 - [Prioritise qualitative-first and mixed-method research designs, with targeted scales and school collaboration, when investigating music and PSWB](qualitative-first-mixed-method-pswb-research.md)
+- [Use a sequential exploratory mixed-methods design to identify and then objectively test the effects of a pedagogical approach](sequential-exploratory-mixed-methods-pedagogy-effects.md)
 
 ## Examples
 -
