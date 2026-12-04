@@ -50,3 +50,4 @@ Tukey post-hoc comparisons on writing-accuracy composite z-scores from the same 
 ## Related Claims
 - [Kanji reading, semantic comprehension and writing scores all increase with age group from high-school age to middle adulthood in both 2006 and 2016 cohorts](kanji-scores-increase-with-age-group-both-cohorts.md) — reports the opposite
 - [The age pattern of the writing-semantic correlation differs between cohorts: it rose into middle adulthood in 2006 but stagnated after university age in 2016](orthography-semantics-correlation-cohort-stagnation.md) — related
+- [The age of peak vocabulary performance increased across cohorts, by an estimated 0.96 years annually when datasets are combined](vocabulary-peak-age-increasing-across-cohorts.md) — related

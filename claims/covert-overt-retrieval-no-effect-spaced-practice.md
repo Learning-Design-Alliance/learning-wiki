@@ -77,3 +77,4 @@ Preregistered 2 × 2 mixed ANOVA (random 25% vs. random 75% groups) on final acc
 - [No significant difference in learning between overt (observable) and covert (mental) practice during film participation](overt-covert-practice-no-difference.md) — related
 - [Cue-integration learning strongly improves recall of a 50-item word list, including cued delayed recall (Experiment 3)](cue-integration-improves-word-list-recall-exp3.md) — related
 - [Naturalistic retention shows no statistically significant difference in decline between recall and recognition test formats](recall-recognition-equal-decline-naturalistic.md) — related
+- [Spacing study trials across sessions without mixing topics improves recall, but mixing adds no further benefit (Experiment 4)](exp4-spacing-without-mixing-improves-recall-mixing-adds-nothing.md) — related

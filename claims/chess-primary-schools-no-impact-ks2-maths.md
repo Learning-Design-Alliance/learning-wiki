@@ -101,3 +101,4 @@ Robustness analysis via Two-Stage Least Squares instrumental variables, using in
 - [Pupils reported high enjoyment of the chess lessons and many continued playing months after the intervention ended](chess-lessons-high-pupil-enjoyment.md) — related
 - [Prior large-scale studies of chess in schools reported positive attainment effects, in contrast to this trial's null result](chess-attainment-prior-positive-studies-contrast.md) — related
 - [One year of chess lessons had no positive impact on Key Stage 2 maths, reading or science attainment in a large English clustered RCT](chess-primary-schools-null-ks2-attainment.md) — possibly the same claim (merge candidate)
+- [End-of-treatment impacts of skill-targeted interventions fade substantially within months to years, according to multiple meta-analyses](skill-targeted-interventions-show-widespread-fadeout.md) — related

@@ -66,3 +66,4 @@ Methodological argument, not a tested result: the authors identify criterion-tra
 - [First key press latencies confirm that retrieval is more difficult after longer ISIs and becomes less difficult as the number of correct retrievals increases](latency-confirms-isi-and-criterion-difficulty-assumptions.md) — related
 - [Relearning measured in percent savings yields a differently shaped retention function that falls much less rapidly than recall and other standard testing procedures](savings-retention-function-differs-from-recall.md) — related
 - [Spacing study sessions supports long-term retention whereas massing supports only short-term performance (the spacing effect)](spacing-effect-spacing-versus-massing.md) — related
+- [Distributing 10 mathematics practice problems across two sessions sharply outperforms massing the same 10 problems at a four-week retention interval](spacing-effect-non-rote-math-four-week-retention.md) — related

@@ -60,3 +60,4 @@ Three-way ANOVA (Table 5) in the same experiment. The joint effect on posttest (
 - [Engagement in data practices is associated with both cognitive and non-cognitive learning outcomes](data-practices-associated-cognitive-noncognitive-outcomes.md) — related
 - Pretest and posttest scores correlated significantly (r=0.21, p<0.05), justifying the pretest covariate — related
 - [Acquisition of non-cognitive skills showed only a weak, statistically insignificant correlation with GPA (r = 0.064)](gpa-correlation-weak-insignificant-0-064.md) — related
+- [Marginal time × condition and time × condition × pretest interactions indicate schedule effects vary by test timing and prior knowledge](time-condition-pretest-interactions.md) — related

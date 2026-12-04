@@ -54,3 +54,4 @@ Per-kind repeated measures comparisons in the same counterbalanced crossover exp
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — related
 - [A pilot study with 83 seventh graders found a large interleaving benefit (d = 0.97) preceding the main trial](interleaving-pilot-study-large-effect.md) — related
 - [The interleaving benefit appears in three of four problem-type-by-delay comparisons; the slope-problem effect at 1 day was not statistically significant](interleaving-benefit-by-problem-type-and-delay.md) — related
+- [Teachers in an interleaving trial largely endorsed interleaved practice, though most reported that problems are easier within blocks](teachers-endorse-interleaved-practice-feasibility.md) — related

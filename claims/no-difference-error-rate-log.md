@@ -69,3 +69,5 @@ Exploratory log-data analysis from all 252 participating students found error ra
 - [Year 3 children studying worked examples made significantly fewer incorrect attempts than children solving equivalent conventional problems](worked-examples-fewer-incorrect-attempts-young-children.md) — related
 - [Incorrect answers show a positive association with momentary learning in both systems, and past errors predict more current learning than past help requests in the Cognitive Tutor.](errors-positively-associated-with-momentary-learning.md) — related
 - [Worked example groups made fewer mathematical errors on similar test problems than conventional problem groups](worked-examples-fewer-errors-similar-problems.md) — related
+- [Students in a collaborative ITS complete significantly fewer problems than individual students within the same time, yet match their learning gains](collaborative-its-fewer-problems-same-gains.md) — related
+- [Students with performance goals answer tutor steps more slowly and make fewer errors, completing the same number of steps](performance-goals-slow-fewer-errors.md) — related

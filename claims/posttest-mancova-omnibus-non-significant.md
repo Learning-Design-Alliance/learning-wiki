@@ -53,3 +53,4 @@ Omnibus MANCOVA on the nine study variables in the randomized trial "did not rev
 - [A significant multivariate group-by-time effect across the three outcome instruments](rmanova-omnibus-group-time-effect.md) — related
 - [The SEM-based intervention produced no significant improvements over direct instruction in cognitive reappraisal or normative adjustment](sem-no-gains-cognitive-reappraisal-normative-adjustment.md) — possibly the same claim (merge candidate)
 - [The SEM-based intervention produced no significant differences in the kind, stalker, and leader peer-nomination indicators of social acceptance](sem-no-gains-kind-stalker-leader-acceptance.md) — related
+- [The intervention produces a significant multivariate group x time interaction effect on classroom engagement overall](srl-intervention-multivariate-engagement-interaction.md) — related

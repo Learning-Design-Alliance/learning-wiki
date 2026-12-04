@@ -48,3 +48,4 @@ Main-effects model on the Number Sets Test with Huber-White corrected standard e
 - [First-grade arithmetic intervention outperforms at-risk control on arithmetic with ES = 0.69](first-grade-arithmetic-intervention-effect-es-069.md) — related
 - [Variation-theory-based teaching significantly improves students' alternation of points of view on novel, untaught societal issues (transfer), with smaller effects than on the taught task](variation-theory-transfer-novel-issues.md) — a broader claim this one bears on
 - [Speeded strategic practice outperforms nonspeeded practice on arithmetic (ES = 0.44) but not on transfer outcomes](speeded-practice-arithmetic-advantage-es-044.md) — related
+- [Both intervention variants significantly outperformed control on first-grade mathematics outcomes at spring of first grade](significant-first-grade-math-intervention-immediate-effects.md) — a broader claim this one bears on

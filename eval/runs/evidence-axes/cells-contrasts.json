@@ -139394,5 +139394,385 @@
  "media-design\tphysical and pictorial balance model\tpictorial balance model only": {
   "label": "physical and pictorial representations vs pictorial representations only",
   "treatment_is_a": true
+ },
+ "active-learning\tInteractive-engagement methods\tTraditional passive lectures, recipe labs, and algorithmic exams": {
+  "label": "interactive-engagement methods vs traditional passive methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tInteractive-engagement methods emphasizing concepts\tTraditional methods": {
+  "label": "interactive-engagement methods vs traditional passive methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative ITS instruction\tindividual ITS instruction": {
+  "label": "collaborative ITS vs individual ITS",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative ITS learning\tindividual ITS learning": {
+  "label": "collaborative ITS vs individual ITS",
+  "treatment_is_a": true
+ },
+ "active-learning\tindividual clicker response after peer discussion\tinitial individual clicker response before discussion": {
+  "label": "post-discussion individual response vs pre-discussion individual response",
+  "treatment_is_a": true
+ },
+ "active-learning\tindividual matched-pair clicker question after peer discussion\tinitial individual clicker question": {
+  "label": "post-discussion individual response vs pre-discussion individual response",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive-engagement methods\ttraditional methods": {
+  "label": "interactive-engagement methods vs traditional passive methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive-engagement methods\ttraditional passive-student methods": {
+  "label": "interactive-engagement methods vs traditional passive methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tone student states an answer and explanation while peers do not engage\tnot stated": {
+  "label": "one-student answer and explanation vs no peer engagement",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tfamiliar problems presented before the abstract problem\tabstract problem presented before the familiar problems": {
+  "label": "familiar problems before abstract problems vs abstract problems before familiar problems",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tproblems corresponding to the immediately preceding lesson\tother assignment problems": {
+  "label": "problems from the immediately preceding lesson vs other assignment problems",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\twater problem presented before ball problem\tball problem presented before water problem": {
+  "label": "water problem before ball problem vs ball problem before water problem",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tnon-speeded first-grade mathematics intervention\tcontrol group receiving the school’s program": {
+  "label": "non-speeded mathematics intervention vs school-program control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tnon-speeded first-grade mathematics intervention\tschool program control": {
+  "label": "non-speeded mathematics intervention vs school-program control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\trefutation text\texpository text": {
+  "label": "refutation text vs expository text",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\trefutation text on fraction magnitude\texpository text on fraction magnitude": {
+  "label": "refutation text vs expository text",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tspeeded first-grade mathematics intervention\tcontrol group receiving the school’s program": {
+  "label": "speeded mathematics intervention vs school-program control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tspeeded first-grade mathematics intervention\tschool program control": {
+  "label": "speeded mathematics intervention vs school-program control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tspeeded mathematics intervention\tschool program control": {
+  "label": "speeded mathematics intervention vs school-program control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tspeeded-practice mathematics intervention\tschool program control": {
+  "label": "speeded mathematics intervention vs school-program control",
+  "treatment_is_a": true
+ },
+ "feedback-presence\thybrid ACT-R model without direct feedback\texisting models using complicated feedback schemes": {
+  "label": "direct feedback vs no direct feedback",
+  "treatment_is_a": false
+ },
+ "feedback-presence\thybrid ACT-R model without direct feedback\tmodels relying on feedback": {
+  "label": "direct feedback vs no direct feedback",
+  "treatment_is_a": false
+ },
+ "feedback-presence\tno direct feedback\tdirect-feedback schemes required by prior models": {
+  "label": "direct feedback vs no direct feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tfalse feedback after an initially correct answer\ttrue feedback after an initially incorrect answer": {
+  "label": "misleading feedback after a correct response vs corrective feedback after an incorrect response",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfalse feedback after an initially correct response\ttrue feedback after an initially correct response": {
+  "label": "false vs true feedback after a correct response",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfeedback explicitly labeled as true or false\tfeedback truth value not explicitly labeled": {
+  "label": "explicitly labeled true/false feedback vs unlabeled feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\ttrue feedback after an initial error\tfalse feedback after an initially correct response": {
+  "label": "misleading feedback after a correct response vs corrective feedback after an incorrect response",
+  "treatment_is_a": false
+ },
+ "gamification\tDecimal Point digital learning game\tnon-game computer-based instructional system": {
+  "label": "game-based learning vs non-game-based learning",
+  "treatment_is_a": true
+ },
+ "gamification\tDecimal Point game\tnon-game computer-based instructional system": {
+  "label": "game-based learning vs non-game-based learning",
+  "treatment_is_a": true
+ },
+ "interleaving\tInterleaved subtraction-strategy practice\tBlocked subtraction-strategy practice": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tSaxon seventh-grade textbook\tsix mainstream seventh-grade mathematics textbooks": {
+  "label": "interleaved vs blocked mathematics practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tblocked practice\tincreasing practice": {
+  "label": "increasing vs blocked practice",
+  "treatment_is_a": false
+ },
+ "interleaving\tblocked practice\tincreasing practice (blocking followed by interleaving)": {
+  "label": "increasing vs blocked practice",
+  "treatment_is_a": false
+ },
+ "interleaving\tblocked presentation\tinterleaved presentation": {
+  "label": "interleaved vs blocked presentation",
+  "treatment_is_a": false
+ },
+ "interleaving\tblocked presentation of pronunciation-rule examples\tinterleaved presentation of pronunciation-rule examples": {
+  "label": "interleaved vs blocked presentation",
+  "treatment_is_a": false
+ },
+ "interleaving\tblocked pronunciation practice\tinterleaved pronunciation practice": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": false
+ },
+ "interleaving\tincreasing practice\tinterleaved practice": {
+  "label": "increasing vs interleaved practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tincreasing practice: blocking followed by interleaving\tblocked grammar practice": {
+  "label": "increasing vs blocked practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tincreasing practice: blocking followed by interleaving\tinterleaved grammar practice": {
+  "label": "increasing vs interleaved practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleave task types while blocking graphical representations\tinterleave graphical representations while blocking task types": {
+  "label": "interleaved task types vs interleaved graphical representations",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved grammar practice\tblocked grammar practice": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved graphical representations with moderately interleaved task types\tblocked graphical representations with moderately interleaved task types": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice problems\tblocked practice problems": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice with between-strategy comparison prompts\tblocked practice with within-strategy reflection prompts": {
+  "label": "interleaved comparison prompts vs blocked reflection prompts",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved presentation\tmassed presentation": {
+  "label": "interleaved vs massed presentation",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved presentation of artist exemplars\tmassed presentation of artist exemplars": {
+  "label": "interleaved vs massed presentation",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved review problems\tblocked review problems": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved strategy practice\tblocked strategy practice": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved subtraction-strategy teaching\tblocked subtraction-strategy teaching": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved teaching approach\tblocked teaching approach": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaving effect in standard groups\tinterleaving effect in remote groups": {
+  "label": "standard vs remote interleaved practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tmassed judged more helpful\tinterleaved judged more helpful": {
+  "label": "interleaved vs massed presentation",
+  "treatment_is_a": false
+ },
+ "interleaving\tmassed presentation\tinterleaved presentation": {
+  "label": "interleaved vs massed presentation",
+  "treatment_is_a": false
+ },
+ "interleaving\tmixed study across both topics and sessions\tunmixed plus massed study": {
+  "label": "mixed vs unmixed plus massed study",
+  "treatment_is_a": true
+ },
+ "interleaving\tmixed topics\tunmixed + spaced topics": {
+  "label": "mixed vs unmixed plus spaced study",
+  "treatment_is_a": true
+ },
+ "interleaving\tmixed topics\tunmixed topics": {
+  "label": "mixed vs unmixed study",
+  "treatment_is_a": true
+ },
+ "interleaving\tmixed topics\tunmixed topics massed by session": {
+  "label": "mixed vs unmixed study",
+  "treatment_is_a": true
+ },
+ "interleaving\tmixed topics across both study sessions\ttopics studied separately, one topic per session": {
+  "label": "mixed vs unmixed study",
+  "treatment_is_a": true
+ },
+ "interleaving\tmixed topics across two study sessions\tunmixed topics, one topic per session": {
+  "label": "mixed vs unmixed study",
+  "treatment_is_a": true
+ },
+ "interleaving\tmixed topics, alternating anatomy and Indonesian pairs\tunmixed topics, studying one topic before the other": {
+  "label": "mixed vs unmixed study",
+  "treatment_is_a": true
+ },
+ "interleaving\tmixing anatomy and Indonesian flashcards\tstudying the two topics separately": {
+  "label": "mixed vs unmixed study",
+  "treatment_is_a": true
+ },
+ "interleaving\tmostly interleaved practice\tmostly blocked practice": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tremote-interleaved practice\tremote-blocked practice": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tremote-interleaved practice\tstandard-interleaved practice": {
+  "label": "standard vs remote interleaved practice",
+  "treatment_is_a": false
+ },
+ "interleaving\tstandard interleaved practice\tblocked practice": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tstandard interleaved practice\tremote-interleaved practice": {
+  "label": "standard vs remote interleaved practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tstandard interleaving effect versus blocked practice\tremote interleaving effect versus remote-blocked practice": {
+  "label": "standard vs remote interleaved practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tstandard-interleaved practice\tblocked practice": {
+  "label": "interleaved vs blocked practice",
+  "treatment_is_a": true
+ },
+ "interleaving\tunmixed plus spaced study\tmixed study": {
+  "label": "mixed vs unmixed plus spaced study",
+  "treatment_is_a": false
+ },
+ "learner-difference\t10-week extracurricular science intervention\tspeech training course": {
+  "label": "10-week extracurricular science intervention vs speech training course",
+  "treatment_is_a": true
+ },
+ "learner-difference\t10-week intergenerational service learning with older-adult partners\t10-week self-directed online learning about aging": {
+  "label": "10-week intergenerational service learning with older-adult partners vs self-directed online learning about aging",
+  "treatment_is_a": true
+ },
+ "learner-difference\t12-week Kindness Curriculum\twait-list control": {
+  "label": "12-week Kindness Curriculum vs wait-list control",
+  "treatment_is_a": true
+ },
+ "learner-difference\t2004 student cohort\t2003 student cohort": {
+  "label": "2004 student cohort vs 2003 student cohort",
+  "treatment_is_a": true
+ },
+ "learner-difference\t2009 student cohort\t2008 student cohort": {
+  "label": "2009 student cohort vs 2008 student cohort",
+  "treatment_is_a": true
+ },
+ "learner-difference\t2020 MAP Growth norms\t2015 MAP Growth norms": {
+  "label": "2020 MAP Growth norms vs 2015 MAP Growth norms",
+  "treatment_is_a": true
+ },
+ "learner-difference\t24-session multi-component supplemental reading intervention\ttypical classroom instruction": {
+  "label": "multi-component supplemental reading intervention vs typical classroom instruction",
+  "treatment_is_a": true
+ },
+ "learner-difference\t2nd-year students\t1st-year students": {
+  "label": "2nd-year students vs 1st-year students",
+  "treatment_is_a": true
+ },
+ "learner-difference\t3-year-olds\t2-year-olds": {
+  "label": "3-year-olds vs 2-year-olds",
+  "treatment_is_a": true
+ },
+ "learner-difference\t3D-printed haptic burette with physical stopcock\tkeyboard arrows": {
+  "label": "3D-printed haptic burette with physical stopcock vs keyboard arrows",
+  "treatment_is_a": true
+ },
+ "learner-difference\t4-year-olds\t3-year-olds": {
+  "label": "4-year-olds vs 3-year-olds",
+  "treatment_is_a": true
+ },
+ "learner-difference\t4-year-olds in the no-feedback condition\t3-year-olds in the no-feedback condition": {
+  "label": "4-year-olds in the no-feedback condition vs 3-year-olds in the no-feedback condition",
+  "treatment_is_a": true
+ },
+ "learner-difference\t400–500-word texts\t300–400-word texts": {
+  "label": "400–500-word texts vs 300–400-word texts",
+  "treatment_is_a": true
+ },
+ "learner-difference\t400–500-word texts\t500–600-word texts": {
+  "label": "500–600-word texts vs 400–500-word texts",
+  "treatment_is_a": false
+ },
+ "learner-difference\t4th–5th graders\t6th–8th graders": {
+  "label": "6th–8th graders vs 4th–5th graders",
+  "treatment_is_a": false
+ },
+ "learner-difference\t4th–5th graders\t9th–12th graders": {
+  "label": "9th–12th graders vs 4th–5th graders",
+  "treatment_is_a": false
+ },
+ "learner-difference\t6-year-olds\t4-year-olds": {
+  "label": "6-year-olds vs 4-year-olds",
+  "treatment_is_a": true
+ },
+ "learner-difference\t6th–8th graders\t9th–12th graders": {
+  "label": "9th–12th graders vs 6th–8th graders",
+  "treatment_is_a": false
+ },
+ "learner-difference\t6–10 CME course days last year\tno CME course days last year": {
+  "label": "6–10 CME course days last year vs no CME course days last year",
+  "treatment_is_a": true
+ },
+ "learner-difference\t700-hour osteopathic expert group\tpost-training osteopathic course group": {
+  "label": "700-hour osteopathic expert group vs post-training osteopathic course group",
+  "treatment_is_a": true
+ },
+ "learner-difference\t?\t?": {
+  "label": "? vs ?",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tmastery-learning strategy\tconventional fixed-pacing instruction": {
+  "label": "mastery learning vs conventional fixed-pacing instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tmultiple graphical representation conditions\tsingle graphical representation condition": {
+  "label": "multiple graphical representations vs single graphical representation",
+  "treatment_is_a": true
+ },
+ "media-design\tmultiple graphical representations\tsingle graphical representation": {
+  "label": "multiple graphical representations vs single graphical representation",
+  "treatment_is_a": true
+ },
+ "media-design\tmultiple graphical representations among moderate, interactive, and confident students\tsingle graphical representation among moderate, interactive, and confident students": {
+  "label": "multiple graphical representations vs single graphical representation",
+  "treatment_is_a": true
+ },
+ "media-design\tmultiple graphical representations among stubborn students\tsingle graphical representation among stubborn students": {
+  "label": "multiple graphical representations vs single graphical representation",
+  "treatment_is_a": true
  }
 }

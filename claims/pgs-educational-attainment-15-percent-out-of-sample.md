@@ -58,3 +58,4 @@ The commentary reports the latest GWAS of educational attainment, from a sample 
 - [Polygenic score predictive power for educational attainment increases with discovery sample size and is projected to approach the SNP heritability bound](pgs-predictive-power-increases-with-discovery-sample-size.md) — a broader claim this one bears on
 - [Genome-wide association studies and polygenic scores link genetic variants to individual differences in educational attainment, with small per-SNP but increasing aggregate effects](gwas-polygenic-scores-educational-attainment.md) — related
 - [A genome-wide polygenic index for educational attainment explains 12–16% of EduYears variance in European-ancestry holdout samples](ea-pgi-explains-12-16-percent-variance.md) — related
+- [Aptitude is predictive of the rate of learning rather than the level of learning attainable for approximately 90 percent of students](aptitude-rate-not-level-mastery.md) — related

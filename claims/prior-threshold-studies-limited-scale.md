@@ -51,3 +51,4 @@ The abstract characterizes the research gap: prior comparisons "typically do so 
 - [Detecting noneffortful responses requires setting response time thresholds that separate effortful from noneffortful responses](rt-thresholds-separate-noneffortful-responses.md) — related
 - [Information-based rapid-guessing threshold methods set thresholds more reliably than methods based on response accuracy or visual inspection](information-based-thresholds-more-reliable-than-accuracy-visual-methods.md) — related
 - [The general effort-measurement process is illustrated with data from a large-scale assessment program](effort-process-illustrated-large-scale-assessment-data.md)
+- [RTRA thresholds identified the largest proportion of RG responses among threshold types, though based on few studies](rtra-largest-rg-identification.md) — related

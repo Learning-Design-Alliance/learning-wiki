@@ -77,3 +77,4 @@ Manual content analysis of 115 question papers from University of Agriculture Fa
 - [Exam cognitive level, question type, and content coverage were similar across control and reading-quiz terms, ruling out reduced exam rigor](exam-rigor-similar-across-quiz-and-control-terms.md) — related
 - [After controlling for Bloom’s level, question familiarity had no effect on MLab exam performance, while Bloom’s level was a significant predictor](bloom-level-predicts-familiarity-does-not.md) — related
 - [Apps were used mainly for low levels of Bloom's taxonomy (knowledge and comprehension), with evaluation activities rare](mlw-apps-low-bloom-levels.md) — related
+- [Curriculum and test analyses using the original taxonomy repeatedly showed heavy emphasis on Knowledge-category objectives](original-taxonomy-analyses-knowledge-emphasis.md) — a broader claim this one bears on

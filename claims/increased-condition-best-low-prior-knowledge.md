@@ -49,3 +49,5 @@ In the in vivo experiment, low prior knowledge students in the increased conditi
 - [Interleaving multiple graphical representations of fractions gave a qualified advantage over blocked practice, mainly on delayed conceptual transfer and for low-prior-knowledge students](interleaved-representations-better-learning.md) — related
 - [Prior knowledge moderates the benefit of blocked versus interleaved representation sequencing](prior-knowledge-moderates-sequencing-benefit.md) — related
 - [The effect of practice schedules depends on the type of target knowledge, with increasingly interleaved practice most effective for area models.](schedule-effect-depends-target-knowledge.md) — related
+- [Interleaving task types while blocking graphical representations promotes learning with multiple graphical representations more than interleaving representations while blocking task types](interleave-task-types-block-representations.md) — related
+- [Students in multiple graphical representation conditions show greater adjusted delayed post-test gains than students in the single representation condition.](mgr-condition-delayed-posttest-association.md) — related

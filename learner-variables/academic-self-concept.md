@@ -13,7 +13,7 @@ generated:
 # Academic Self-Concept
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 235 claims (161 show a difference, 53 mixed, 21 no difference) · 124 studies (64 associational, 33 causal, 13 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 33 of 124 report an effect size · 232 claims rest on one study
+> **Evidence** · 246 claims (166 show a difference, 56 mixed, 24 no difference) · 127 studies (67 associational, 33 causal, 13 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 33 of 127 report an effect size · 243 claims rest on one study
 
 ## Description
 Academic self-concept is a learner's self-perception of ability in a domain ("I am good at maths"). It is domain-specific: mathematics self-concept and verbal self-concept are only weakly related, because learners compare their own subjects with one another as well as with other learners (the internal/external frame of reference model). It is formed partly by comparison with classmates, so the same learner may report a lower self-concept in a high-achieving class (the big-fish-little-pond effect). Self-concept and achievement affect each other over time. It is related to but distinct from [self-efficacy](self-efficacy.md), which is confidence about succeeding at specific tasks.
@@ -273,6 +273,17 @@ Academic self-concept is a learner's self-perception of ability in a domain ("I 
 - [Care-as-usual control participants showed no significant change in academic self-concept across time](../claims/care-as-usual-no-academic-self-concept-change.md) [-M] — measured as an outcome of the instruction studied
 - [No significant treatment effects on school motivation, hours spent on homework, or self-concept of school tasks of underperforming students](../claims/no-effects-engagement-school-task-self-concept.md) [-M] — measured as an outcome of the instruction studied
 - [Treatment group academic self-concept rose markedly from baseline to posttreatment while control scores stayed nearly flat](../claims/treatment-descriptive-gain-baseline-posttreatment.md) [+M] — measured as an outcome of the instruction studied
+- [Early transition to high-ability secondary schools elicits simultaneous contrast and assimilation effects, with the assimilation effect stronger than the contrast effect immediately after transition](../claims/early-transition-assimilation-stronger-at-t1.md) [~W] — measured as an outcome of the instruction studied
+- [Early-transition students show higher academic self-concept at both measurement points but a more substantial decline than regular-transition students](../claims/early-transition-higher-level-larger-decline.md) [~W] — measured as an outcome of the instruction studied
+- [No significant latent quadratic effect of individual achievement on academic self-concept](../claims/no-latent-quadratic-achievement-self-concept-effect.md) [-W] — measured as an outcome of the instruction studied
+- [No significant school-to-school variation in the effect of individual achievement on academic self-concept](../claims/random-slopes-no-school-variation-ach-asc.md) [-W] — measured as an outcome of the instruction studied
+- [School mean achievement is negatively correlated with student self-concept of learning mathematics and science in Taiwan (BFLPE)](../claims/school-mean-achievement-negative-self-concept-bflpe-taiwan.md) [+W] — measured as an outcome of the instruction studied
+- [School-average achievement has a negative contextual effect (BFLPE) on academic self-concept, while individual achievement has a positive effect](../claims/bflpe-negative-school-average-achievement-effect.md) [+W] — measured as an outcome of the instruction studied
+- [Students with and without an early transition do not differ in the normative stability of academic self-concept](../claims/no-normative-stability-difference.md) [-W] — measured as an outcome of the instruction studied
+- [Taiwanese students' self-concept of learning mathematics and science is positively associated with their individual achievement at both fourth and eighth grade](../claims/individual-achievement-positively-associated-self-concept-taiwan-timss-2011.md) [+W] — measured as an outcome of the instruction studied
+- [The negative BFLPE varies somewhat with individual achievement via a small but significant latent cross-level interaction](../claims/cross-level-interaction-bflpe-varies-with-individual-achievement.md) [~W] — measured as an outcome of the instruction studied
+- [The negative school-mean-achievement effect on self-concept is stronger for eighth grade than for fourth grade students in Taiwan](../claims/bflpe-stronger-eighth-than-fourth-grade-taiwan.md) [+W] — measured as an outcome of the instruction studied
+- [The negative school-mean-achievement effect on self-concept is stronger for mathematics than for science in Taiwan](../claims/bflpe-stronger-mathematics-than-science-taiwan.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

@@ -56,3 +56,4 @@ The article asserts these benefits of high-quality early care without citing spe
 - [ECE participation reduces special education placement by 0.33 SD (8.09 percentage points) on average](ece-reduces-special-education-placement.md) — related
 - [ECE participation has a positive and statistically significant average effect across special education placement, grade retention, and high school graduation combined](ece-significant-average-effect-all-educational-outcomes.md) — related
 - [ECE participation reduces grade retention by 0.26 SD (8.29 percentage points) on average](ece-reduces-grade-retention.md) — related
+- [Abecedarian reduced special education placement and grade retention relative to controls, consistent with foot-in-the-door advantages in school structures](abecedarian-special-education-grade-retention-effects.md) — a narrower finding that bears on this claim

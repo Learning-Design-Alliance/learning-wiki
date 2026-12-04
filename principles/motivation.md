@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 158 claims (100 for, 56 mixed, 2 against) · 141 studies (41 causal, 31 review, 27 associational, 13 theoretical, 12 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 23 of 141 report an effect size · 143 claims rest on one study
+> **Evidence** · 161 claims (100 for, 59 mixed, 2 against) · 142 studies (41 causal, 31 review, 28 associational, 13 theoretical, 12 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 24 of 142 report an effect size · 146 claims rest on one study
 
 ## Conditional relationship
 
@@ -239,6 +239,9 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [Among students with severe reading difficulties, higher attainment value is related to fewer negative emotions before a reading task, while attainment value is unrelated to anticipatory negative emotions for students with No or Mild RD](../claims/severe-rd-attainment-value-negative-emotions-before-task.md) [+W] — attached 2026-12-02 from Maria Päivinen et al. (2019), which proposed "When rehabilitating students with reading difficulties, support the attainment value students attribute to reading".
 - [False positive normative feedback after a mental arithmetic task increases specific self-efficacy for mental arithmetic](../claims/positive-feedback-increases-specific-self-efficacy.md) [+M] — attached 2026-12-02 from Peifer C et al. (2020), which proposed "Use positive feedback as an intervention to enhance self-efficacy, which in turn supports flow and performance".
 - [Specific self-efficacy mediates a positive indirect effect of positive feedback on flow experience in a subsequent task](../claims/self-efficacy-mediation-flow.md) [+W] — attached 2026-12-02 from Peifer C et al. (2020), which proposed "Use positive feedback as an intervention to enhance self-efficacy, which in turn supports flow and performance".
+- [Intrinsic value shows the most consistent associations with engagement, predicting behavioral, emotional, social, and agentic engagement but not cognitive engagement](../claims/intrinsic-value-predicts-four-engagement-dimensions.md) [~M] — attached 2026-12-04 from Gladstone et al. (2026), which proposed "Tailor motivational support to the specific engagement dimension targeted in introductory STEM courses".
+- [Competence-related beliefs prospectively predict cognitive and emotional engagement, but not behavioral, social, or agentic engagement, in undergraduate introductory math and science courses](../claims/competence-beliefs-cognitive-emotional-engagement-stem.md) [~W] — attached 2026-12-04 from Gladstone et al. (2026), which proposed "Tailor motivational support to the specific engagement dimension targeted in introductory STEM courses".
+- [Utility value is associated with cognitive engagement only among the five engagement dimensions](../claims/utility-value-cognitive-engagement-only.md) [~W] — attached 2026-12-04 from Gladstone et al. (2026), which proposed "Tailor motivational support to the specific engagement dimension targeted in introductory STEM courses".
 
 ## Objective and learner-valued goal
 

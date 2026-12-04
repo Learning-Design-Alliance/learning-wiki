@@ -58,3 +58,4 @@ Opinion survey of n = 73 high-school juniors after playing the game; Table I pri
 - [Students rated Particle Builder more enjoyable and more effective for learning than regular classroom lessons](particle-builder-higher-enjoyment-than-lessons.md) — related
 - [A QTris-based stand-alone educational activity with about 150 high-school students provided encouraging preliminary indications that the game promotes immediate understanding of key Quantum Mechanics concepts](qtris-activity-150-students-preliminary-indications.md) — related
 - [Anecdotal trial: a few children who played Quantum Focus became motivated to learn quantum mechanics](children-playing-quantum-focus-want-to-learn-quantum-mechanics.md) — related
+- [Students reported the game as enjoyable and replayable, with boys rating it more favorably than girls](game-affective-response-gender-gap.md) — related

@@ -78,3 +78,4 @@ The same CCSR study reports gains for higher-skill students in single-period cla
 - [Double-dose algebra substantially increased interactive pedagogy for low-skill students (.55 SD, p<.001), unexplained by classroom compositional changes](double-dose-increased-interactive-pedagogy-low-skill.md) — related
 - [Tracking intensified concentration of behavioral and absentee problems in double-dose algebra classes, explained by declines in peer ability](double-dose-concentrated-behavioral-problems.md) — related
 - [Sorting by ability affects grades and pass rates differently from test scores: high-skilled students' grades and pass rates decline while low-skilled students' grades improve](sorting-opposite-effects-grades-vs-test-scores.md) — related
+- [Double-dose algebra assignment in Chicago raised high school graduation and college enrollment, with larger effects on 11th-grade ACT verbal than ACT math scores](double-dose-algebra-foot-in-the-door.md) — related

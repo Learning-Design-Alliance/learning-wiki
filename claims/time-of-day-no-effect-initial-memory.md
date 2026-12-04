@@ -47,3 +47,4 @@ Null result from the 30 min retest condition (N = 60): performance was not influ
 ## Related Claims
 - [At 12 hr retest, word pair recall is superior after a night of sleep than after a day of wakefulness, driven by a sleep-wake difference for unrelated but not related pairs](sleep-vs-wake-12hr-word-pair-recall.md) — related
 - [Adolescents trained on word pairs in the afternoon show higher word-pair retention after 24 hours than evening-trained adolescents, but the difference is not sustained at 7 days](afternoon-encoding-higher-word-pair-retention-24h.md) — related
+- [The sleep benefit cannot be explained by time of day: groups learned equally well and second-list recall did not differ between morning and evening testing](time-of-day-no-confound.md) — related

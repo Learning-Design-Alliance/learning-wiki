@@ -56,3 +56,4 @@ Narrative review attributing this finding to Kang and Pashler (2012) and Zulkipl
 - [When exemplars are already interleaved, larger temporal spacing between same-category exemplars yields better inductive learning than smaller spacing](larger-spacing-better-interleaved-induction.md) — related
 - [Interleaving—presenting different concepts in alternation rather than repeating the same concept—improves students' discrimination among similar concepts, terms, and principles](interleaving-improves-discrimination-similar-concepts.md) — related
 - [The interleaving effect persists when spacing is controlled, indicating it is not merely a spacing effect](interleaving-effect-persists-when-spacing-controlled.md) — related
+- [The effectiveness of interleaving depends on the processing requirements of the task: it benefits discriminative-contrast tasks but impairs shared-feature analysis](interleaving-effectiveness-depends-task-processing-requirements.md) — related

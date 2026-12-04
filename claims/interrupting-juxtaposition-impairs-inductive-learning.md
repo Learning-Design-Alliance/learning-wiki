@@ -62,3 +62,7 @@ Online experiment with 102 Mechanical Turk participants studying photos of eight
 - [The intervention lengthens students' interleaved sequences, and longer interleaved runs correlate with better classification accuracy](longer-interleaved-runs-after-intervention.md) — related
 - [The spacing advantage in perceptual induction learning persists when the memory load is low (only three similar artists to learn)](interleaving-benefit-persists-low-memory-load.md) — related
 - [The interleaving effect persists when spacing is controlled, indicating it is not merely a spacing effect](interleaving-effect-persists-when-spacing-controlled.md) — related
+- [The effect of presentation style on inductive learning interacted with category discriminability in Experiment 2](discriminability-presentation-style-interaction-induction.md) — related
+- [The effectiveness of interleaving depends on the processing requirements of the task: it benefits discriminative-contrast tasks but impairs shared-feature analysis](interleaving-effectiveness-depends-task-processing-requirements.md) — related
+- [Low-discriminability materials produced lower overall inductive-learning accuracy than high-discriminability materials](low-discriminability-lower-overall-accuracy.md) — related
+- [Temporal spacing between exemplars did not significantly affect inductive category learning in Experiment 1](temporal-spacing-no-effect-inductive-learning.md) — related

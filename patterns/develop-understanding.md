@@ -15,7 +15,7 @@ grain_size: lesson
 # Develop Understanding
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 46 claims (25 for, 18 mixed, 3 against) · 59 studies (28 causal, 10 review, 9 quant-synthesis, 4 qualitative, 4 theoretical, 2 associational, 2 design), `q1`–`q4` · 11 of 59 report an effect size · 38 claims rest on one study
+> **Evidence** · 48 claims (25 for, 20 mixed, 3 against) · 60 studies (29 causal, 10 review, 9 quant-synthesis, 4 qualitative, 4 theoretical, 2 associational, 2 design), `q1`–`q4` · 11 of 60 report an effect size · 40 claims rest on one study
 
 ## Description and scope
 
@@ -126,6 +126,8 @@ Claims this page cited before the 2026-10-05 rewrite and not used as core eviden
 - [Particle Dobble's arbitrary, non-literal symbols are designed to dispel the Newtonian misconception that elementary particles are solid spheres](../claims/symbolic-icons-refute-solid-sphere-misconception.md) [+W] — attached 2026-11-21 from Mientus et al. (2026), which proposed "Replace literal visual representations of quantum particles with symbolic, non-literal ones to counter the billiard-ball misconception".
 - [Refutation text produces a moderate positive effect on learning compared to non-refutation text conditions](../claims/refutation-text-moderate-overall-effect.md) [+M] — attached 2026-11-24 from Noah L. Schroeder et al. (2022), which proposed "Use refutation text as a simple, low-cost instructional tool for correcting misconceptions across print and electronic media".
 - [Refutation text effectiveness is robust across text design features: domain, additional materials, media format, text length, and reading level did not significantly moderate the effect](../claims/refutation-text-design-features-no-moderation.md) [+M] — attached 2026-11-24 from Noah L. Schroeder et al. (2022), which proposed "Use refutation text as a simple, low-cost instructional tool for correcting misconceptions across print and electronic media".
+- [Both refutation and expository texts produce significant short-term learning gains in fraction comparison accuracy, with no significant condition difference](../claims/refutation-expository-short-term-fraction-gains.md) [~W] — attached 2026-12-04 from Jo Van Hoof et al. (2020), which proposed "Use refutation texts to address fraction magnitude misconceptions, but anticipate overgeneralization and do not expect superiority over expository text"; tests this page's relationship.
+- [Learning effects differ strongly across individual learners, with a subgroup overgeneralizing refutation information to congruent items, and prior knowledge does not moderate the text effect](../claims/individual-differences-refutation-overgeneralization.md) [~W] — attached 2026-12-04 from Jo Van Hoof et al. (2020), which proposed "Use refutation texts to address fraction magnitude misconceptions, but anticipate overgeneralization and do not expect superiority over expository text".
 
 ## Illustrative design instance and observation record
 

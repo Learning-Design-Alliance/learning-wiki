@@ -51,3 +51,4 @@ Expectancy difference scores (Original High minus Original Low) computed for eac
 - [Cue effects on pain reverse as contingencies change in both groups, with reversals larger in the Instructed Group but group differences not practically meaningful](cue-pain-effects-reverse-both-groups.md) — related
 - [Stress-exposed adolescents show impaired cognitive flexibility in reversal learning](early-stress-impaired-reversal-flexibility.md) — a broader claim this one bears on
 - [Instructions alone and experience-based learning both shape cue-based expectations about pain, with instructed differences present at baseline and experiential differences emerging after conditioning](instructions-and-learning-shape-pain-expectancy.md) — related
+- [Uncontrollability produces a negative cognitive set that retards perception of response-outcome contingency](cognitive-deficit-negative-set-uncontrollability.md) — related

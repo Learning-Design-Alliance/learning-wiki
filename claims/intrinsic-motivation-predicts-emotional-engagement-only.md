@@ -53,3 +53,4 @@ SEM analysis in the same 363-student path model; Table 3 reports β = .30, p < .
 - [Identified regulation for interpersonal relationships positively predicts behavioral, emotional, and cognitive engagement in university collaborative learning](identified-regulation-predicts-engagement-collaborative-learning.md) — related
 - [Student online engagement (cognitive, emotional, behavioral) positively predicts learning performance and satisfaction](online-engagement-predicts-performance-satisfaction.md) — related
 - [ESL didactics significantly increase students' behavioral, emotional, and cognitive engagement](esl-increases-student-engagement-all-components.md) — related
+- [Intrinsic value shows the most consistent associations with engagement, predicting behavioral, emotional, social, and agentic engagement but not cognitive engagement](intrinsic-value-predicts-four-engagement-dimensions.md) — related

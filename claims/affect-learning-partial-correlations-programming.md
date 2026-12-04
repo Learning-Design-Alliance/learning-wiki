@@ -77,3 +77,5 @@ Partial correlations between significant scaffolded-phase affect transitions and
 - [GPT hint availability did not significantly change the frequency of students' self-reported affective states during programming practice](gpt-hints-no-affect-impact.md) — related
 - [Boredom during problem solving is negatively correlated with performance, but boredom during scaffolded tutoring is positively correlated with performance](boredom-performance-context-dependent-assistments.md) — related
 - [Confusion shows a context-dependent pattern unexpectedly similar to boredom during problem solving and scaffolded tutoring](confusion-context-dependent-pattern-assistments.md) — related
+- [Frustration and boredom sequences show unexpectedly similar relationships with student activity, contradicting the claim that frustration is better for learning than boredom](frustration-boredom-similar-implications.md) — related
+- [Skipping confusion when transitioning from engaged concentration (to frustration or boredom) is associated with lower positive activity, while sustained engaged concentration is positively correlated](skipping-confusion-lower-positive-behavior.md) — related

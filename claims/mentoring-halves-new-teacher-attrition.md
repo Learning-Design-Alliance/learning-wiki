@@ -55,3 +55,4 @@ Research synthesis quoted in the report's fourth Marshall Plan recommendation ar
 - [High school novices receiving strong levels of broader induction supports were 50 percentage points more likely to plan to remain in their school than those with weak support](strong-supports-50-point-retention-plan-high-school.md) — related
 - [Combining intensive mentoring with other supports is associated with the largest retention-plan gaps: 48 percentage points for elementary and 55 for high school novices](combined-mentoring-supports-largest-retention-gain.md) — related
 - [Mentors of color were especially valuable to apprentices of color, who wanted more intentional mentor matching](rtap-mentors-of-color-especially-valuable.md) — a narrower finding that bears on this claim
+- [Most new teachers in Massachusetts received little or no operational curriculum, and at least one-fifth received none at all](new-teachers-little-operational-curriculum.md) — related

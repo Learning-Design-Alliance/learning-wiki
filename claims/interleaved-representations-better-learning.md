@@ -61,3 +61,8 @@ A classroom experiment with the Fractions Tutor randomly assigned 230 analysed 4
 - [Increased condition (gradually shrinking blocks) yields best learning results for low prior knowledge students](increased-condition-best-low-prior-knowledge.md) — related
 - [Prior knowledge moderates the benefit of blocked versus interleaved representation sequencing](prior-knowledge-moderates-sequencing-benefit.md) — related
 - [Blocking yields better study-phase categorization performance than interleaving regardless of category structure](blocking-better-study-phase-performance.md) — related
+- [Increasing practice (blocked followed by interleaved) did not significantly outperform blocking or interleaving alone on delayed posttest](increasing-practice-no-advantage.md) — related
+- [Interleaving task types while blocking graphical representations promotes learning with multiple graphical representations more than interleaving representations while blocking task types](interleave-task-types-block-representations.md) — reports the opposite
+- [Interleaving graphical representations (while moderately interleaving task types) enhances students' benefit from multiple graphical representations](interleaving-graphical-representations-enhances-benefit.md) — related
+- [Students in multiple graphical representation conditions show greater adjusted delayed post-test gains than students in the single representation condition.](mgr-condition-delayed-posttest-association.md) — related
+- [Prior knowledge moderates the benefit of interleaved practice: learners with lower pretest scores gained more from interleaving](prior-knowledge-moderates-interleaving.md) — related

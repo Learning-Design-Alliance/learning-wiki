@@ -58,3 +58,4 @@ Experiment 1 accuracy and response-time analysis. Correct congruent responses av
 - [Verbal working memory positively and inhibitory control negatively relate to accuracy in the contrasting multiple-choice task](working-memory-and-inhibitory-control-contrasting-task.md) — related
 - [Both text incongruency and knowledge inaccuracy produce increased reading times on target sentences](incongruency-accuracy-reading-time-effects.md) — related
 - [The correlation between ANS-task performance and mathematical performance appears significant only when incongruent trials requiring inhibition are considered](ans-math-link-incongruent-trials-inhibition.md) — related
+- [Fourth graders show a natural number bias in reaction times but not significantly in accuracy when comparing fractions](natural-number-bias-reaction-time-fraction-comparison.md) — related

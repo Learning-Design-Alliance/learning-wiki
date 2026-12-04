@@ -88,3 +88,4 @@ The effect is dependent on receiving immediate, non-punitive, and clear correcti
 - [Without feedback, participants are most wrong precisely when most confident; feedback restores confidence calibration](feedback-calibrates-confidence-ai-detection.md) — related
 - [N-coding groups were more confident of their wrong answers after instruction than the control group (p=0.016)](increased-wrong-answer-confidence-interactive-engagement.md) — related
 - [Higher-confidence errors are more likely to reappear among retest responses, consistent with confidence reflecting memory strength](high-confidence-errors-stronger-in-memory.md) — related
+- [Participants hypercorrect high-confidence errors: feedback following high-confidence errors is remembered better than feedback following low-confidence errors across all five experiments](hypercorrection-effect-high-confidence-errors-true-feedback.md) — related

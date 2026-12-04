@@ -49,3 +49,4 @@ The commentary's Limitations section, citing Weiner (2003), reports a tension be
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — reports the opposite
 - [Nearly all reviewed serious games include game mechanics providing freedom of gameplay, most commonly choice options, interactive elements, and free exploration](freedom-of-gameplay-mechanics-common.md) — related
 - [The observation-focused lab is teacher-determined at its ends but gives students considerable intermediate freedom with no theoretical comparison, indicating that sequencing-based characterisations of inquiry are insufficient](inquiry-rubric-sequencing-insufficient.md) — related
+- [Nearly all new teachers appreciated whatever curricular guidance they had and wished for more specification](new-teachers-want-more-curricular-guidance.md) — reports the opposite

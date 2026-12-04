@@ -52,3 +52,4 @@ ANCOVA on meta-comprehension accuracy (bias) after the learning activity, contro
 - [Self-explaining does not improve retrospective monitoring accuracy, while problem complexity reduces it](self-explanation-null-complexity-hurts-monitoring.md) — related
 - [Explaining was not more effective than oral retrieval practice overall in Experiment 1](explaining-no-better-than-oral-retrieval-practice-exp1.md) — related
 - [Explaining was more enjoyable and more interesting than retrieving the material](explaining-more-enjoyable-and-interesting-than-retrieval.md) — related
+- [Learning benefits of providing instructional explanations appear for oral but not written explanations, challenging the retrieval practice hypothesis](modality-challenge-oral-written-explanations.md) — related

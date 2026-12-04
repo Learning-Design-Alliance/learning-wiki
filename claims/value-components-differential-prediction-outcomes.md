@@ -59,3 +59,4 @@ SEM Models C2–C4 with the second-order bi-factor value structure. Attainment v
 - [Students perceiving high task value exert greater effort and achieve more than students perceiving low value](high-task-value-effort-achievement.md) — related
 - [No motivational measure significantly predicted math test scores, though teacher-rated effort showed a near-significant positive trend](motivation-no-effect-math-test-scores.md) — reports the opposite
 - [Exerted physical effort adds value to outcomes](exerted-effort-adds-value-to-outcomes.md) — related
+- [Attainment value predicts behavioral and cognitive engagement in undergraduate introductory math and science courses](attainment-value-behavioral-cognitive-engagement.md) — related

@@ -58,3 +58,5 @@ Randomized parallel-group experiment: 19 sleep and 18 no-sleep adolescents (outl
 - [The sleep advantage in paired-associate recall remains significant when outliers are included, with a 32.7% increase for the sleep group](sleep-memory-advantage-with-outliers-included.md) — related
 - [Sleep following learning within a few hours enhances hippocampus-dependent declarative vocabulary memory in high school students](sleep-after-learning-enhances-declarative-vocabulary-memory.md) — related
 - [Sleep deprivation after learning detrimentally affects memory even after a night of recovery sleep](sleep-deprivation-detrimental-after-recovery-sleep.md) — related
+- [Intrinsic motivation correlates with word-pair performance at training and retest but not with memory change over the retention interval and does not favor sleep over wake](intrinsic-motivation-correlates-performance-not-consolidation.md) — related
+- [Recall of verbal paired associates is greater after a 12-hour retention interval containing sleep than one containing wakefulness](sleep-better-recall-than-wake-12h.md) — related

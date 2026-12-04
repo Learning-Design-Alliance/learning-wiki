@@ -72,3 +72,4 @@ Post hoc multiple comparisons test following the chi-square analysis: "the Deval
 - [Being female is associated with higher odds of membership in the positively oriented profiles](female-gender-associated-with-positive-profiles.md) — related
 - [Magnet schools show significantly lower cultural and critical mathematics instruction and higher racial stereotyping than neighborhood schools](magnet-schools-lower-ccmi-higher-stereotyping.md) — related
 - [Course type is statistically associated with PLIC profile membership at both timepoints, but the effect is small (Cramér's V ≈ 0.10)](course-type-small-effect-plic-profiles.md) — related
+- [Learning strategy (cluster membership) is independent of experimental representation condition, suggesting pre-existing learner profiles.](strategy-independent-of-condition.md) — related

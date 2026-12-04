@@ -57,3 +57,5 @@ Process-data analysis of hints and errors over time in the fractions ITS study; 
 - [Hints in multiple-try feedback reduce the likelihood of making errors during the learning phase](hints-in-multiple-try-feedback-reduce-learning-phase-errors.md) — related
 - [Students in the mixed condition had higher learning gains than those in the collaborative-only or individual-only conditions](mixed-condition-higher-learning-gains-than-either-alone.md) — related
 - [Guided hints achieve the largest learning gains over baseline in problem solving, with a frustration reversal as engagement increases](guided-hints-largest-learning-gains.md) — related
+- [Elementary students using a collaborative ITS and those using it individually show equivalent learning gains on conceptual fraction test items](collaborative-its-equal-conceptual-gains-elementary.md) — related
+- [Students in a collaborative ITS complete significantly fewer problems than individual students within the same time, yet match their learning gains](collaborative-its-fewer-problems-same-gains.md) — related

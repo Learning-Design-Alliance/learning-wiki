@@ -48,3 +48,4 @@ Descriptive statement about the report's coverage, taken from its own contents s
 ## Related Claims
 - [TIMSS 2019 reported achievement trends by gender for mathematics and science at both grade levels](timss-2019-achievement-gender-trends.md) — a narrower finding that bears on this claim
 - [Class-average achievement negatively predicts mathematics self-concept after controlling individual achievement (BFLPE replication in TIMSS 2019)](bflpe-replication-timss-2019-contextual-mean-effect.md) — related
+- [Human scoring of TIMSS trend items was highly consistent over time between 2015 and 2019, with exact agreement averaging 91 percent in science to 97 percent in fourth-grade mathematics.](timss-2019-trend-scoring-consistency-over-time-high.md) — a narrower finding that bears on this claim

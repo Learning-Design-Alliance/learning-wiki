@@ -53,3 +53,4 @@ Mixed-effects regression on exam scores across 33 courses at seven institutions 
 - [Student characteristics such as race and gender identity were not strong predictors of resource-use profile membership; only two pairwise comparisons were significant.](few-demographic-predictors-resource-profiles.md) — related
 - [Ethnicity stigma consciousness did not significantly mediate URM performance gaps at any institution type, though URM students at selective institutions reported higher ESC](esc-not-mediator-urm-gap.md) — related
 - [Course scores showed no differences across gender or culture/ethnicity in the inclusivity-driven astronomy course](no-score-differences-gender-ethnicity-inclusive-astronomy.md) — related
+- [Required-course status predicts behavioral and cognitive engagement and science course type predicts social engagement, while gender and URM status show no significant associations](covariate-effects-engagement-required-science.md) — related

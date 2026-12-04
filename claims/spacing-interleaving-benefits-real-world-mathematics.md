@@ -72,3 +72,4 @@ The commentary reports that Rohrer and Hartwig (2020) summarize evidence that in
 - [The interleaving effect on delayed test scores remained significant in a multilevel model controlling for teacher effects, with no teacher-by-condition interaction](interleaving-significant-hlm-teacher-controlled.md) — related
 - [The test benefit of interleaved practice does not diminish over time and perhaps grows larger (d = 0.79 at 30 days)](interleaving-benefit-persists-thirty-days.md) — a narrower finding that bears on this claim
 - [The interleaving benefit appears in three of four problem-type-by-delay comparisons; the slope-problem effect at 1 day was not statistically significant](interleaving-benefit-by-problem-type-and-delay.md) — related
+- [Teachers in an interleaving trial largely endorsed interleaved practice, though most reported that problems are easier within blocks](teachers-endorse-interleaved-practice-feasibility.md) — related

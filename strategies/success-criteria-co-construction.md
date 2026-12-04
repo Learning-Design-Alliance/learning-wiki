@@ -59,9 +59,11 @@ Co-constructing criteria converts assessment from something done *to* learners i
 6. Revisit and refine the criteria after the first round of work, treating them as living documents.
 
 ## Related Strategies
+
 - [Exemplar Analysis](../strategies/exemplar-analysis.md) — the exemplar-comparison activity that typically anchors co-construction
 - [Peer Feedback](../elements/peer-feedback.md) — co-constructed criteria give peer reviewers a shared, legitimate standard
 - [Self-Assessment](../elements/self-assessment.md) — the criteria become the instrument learners apply to their own drafts
+- [Teachers can scaffold knowledge co-construction by focusing on conversation quality, timing, and cross-pollination of ideas](teacher-scaffolding-of-clicker-co-construction.md)
 
 ## Examples
 **Writing workshops (elementary/secondary)** — Teachers display three anonymous student essays, learners name what the strongest does that the others don't, and the resulting criteria chart ("hook in the first sentence," "evidence for every claim") hangs beside the drafting area and drives revision conferences.

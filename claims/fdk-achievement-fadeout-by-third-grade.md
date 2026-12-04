@@ -54,3 +54,4 @@ The meta-analysis reports that the kindergarten-year achievement advantage of "a
 - [Full-day kindergarten attendance has no effect on the likelihood that a student is retained by third grade](full-day-kindergarten-no-effect-grade-retention.md) — related
 - [Out-of-school contexts — home cognitive stimulation and household poverty — partly explain both the kindergarten-year advantage of full-day kindergarten and its later fade-out](home-contexts-explain-part-of-full-day-advantage.md) — related
 - [Teacher-induced learning has low persistence, with three-quarters or more fading out within one year](teacher-induced-learning-low-persistence.md) — related
+- [The rescaling artifact cannot by itself explain the majority of fadeout of early interventions or of teacher effects](rescaling-artifact-cannot-explain-majority-of-fadeout.md) — related

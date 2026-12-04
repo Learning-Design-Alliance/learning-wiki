@@ -47,3 +47,4 @@ Meta-regression restricted to the 45% of long-term outcomes with available postt
 ## Related Claims
 - [Long-term intervention effects are larger for prelinguistic outcomes (g = .36) than for linguistic outcomes (g = .14, nonsignificant)](prelinguistic-outcomes-larger-long-term-effects-than-linguistic.md) — related
 - [Time between intervention and follow-up did not significantly predict long-term effect sizes](time-to-follow-up-not-significant-predictor.md) — related
+- [Regression-projected long-term intervention effects exceeded observed effects in every comparison](regression-projected-effects-overestimate-observed.md) — related

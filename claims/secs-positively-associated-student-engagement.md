@@ -58,3 +58,4 @@ The review's own synthesis of 91 included studies (92879 youth students, ages 10
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [Personal resources have a reciprocal relationship with study resources and relate to engagement and achievement](personal-resources-reciprocal-study-resources.md) — related
 - [At domain level, teachers' responsible decision-making shows the largest observed relationship with students' SEC, and students' relationship skills the strongest with teachers' SEC](sec-domain-specific-associations-casel.md) — related
+- [Generalized mathematics self-efficacy shows consistent positive associations with all dimensions of student engagement in collaborative problem-solving](gms-consistent-associations-all-engagement-dimensions.md) — a narrower finding that bears on this claim

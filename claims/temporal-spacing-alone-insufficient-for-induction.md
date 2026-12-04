@@ -50,3 +50,7 @@ In the same 88-subject Experiment 1, the Temporal Spaced condition matched the I
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — related
 - [When trivia questions space out exemplars, spacing and interleaving are subadditive: interleaving beats blocking only with contiguous presentation, and spacing helps blocked but not interleaved study](spacing-interleaving-subadditive-interaction.md) — related
 - [The interleaving effect persists when spacing is controlled, indicating it is not merely a spacing effect](interleaving-effect-persists-when-spacing-controlled.md) — related
+- [The effect of presentation style on inductive learning interacted with category discriminability in Experiment 2](discriminability-presentation-style-interaction-induction.md) — related
+- [Interleaving, not temporal spacing, drove the spacing effect in inductive category learning under high memory load](interleaving-not-temporal-spacing-critical-induction.md) — possibly the same claim (merge candidate)
+- [Low-discriminability materials produced lower overall inductive-learning accuracy than high-discriminability materials](low-discriminability-lower-overall-accuracy.md) — related
+- [Temporal spacing between exemplars did not significantly affect inductive category learning in Experiment 1](temporal-spacing-no-effect-inductive-learning.md) — related

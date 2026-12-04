@@ -50,3 +50,5 @@ The review reports, citing Kornell and Bjork (2008), a category induction experi
 - [Learners often fail to recognize that interleaving helped them even after benefiting from it](learners-fail-to-recognize-interleaving-benefit.md) — related
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — a broader claim this one bears on
 - [Interleaving lowers practice-session performance while boosting final test performance](interleaving-lowers-practice-boosts-test.md) — a narrower finding that bears on this claim
+- [A greater dose of interleaved mathematics practice produces higher final-test scores than blocked practice across more than a dozen randomized controlled studies](interleaved-practice-higher-delayed-test-scores-rcts.md) — related
+- [Interleaving, not temporal spacing, drove the spacing effect in inductive category learning under high memory load](interleaving-not-temporal-spacing-critical-induction.md) — related

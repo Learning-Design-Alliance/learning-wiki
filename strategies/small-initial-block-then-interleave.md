@@ -48,6 +48,9 @@ The authors state the findings "do not suggest that blocked practice be avoided 
 - [Cumulative Review](cumulative-review.md)
 - [Teachers can create interleaved assignments from existing blocked textbook materials by pulling one problem from each of many assignments](build-interleaved-assignments-from-textbook-problems.md)
 - [Rearrange existing practice problems into interleaved assignments rather than writing new materials](rearrange-problems-for-interleaved-practice.md)
+- [Consider starting with a blocked schedule and transitioning to interleaving when sequencing practice for multi-rule materials](blocked-then-interleaved-transition-schedule.md)
+- [Rearrange mathematics practice sets into a distributed-practice format: few problems on the current lesson, with remaining problems of that type reappearing across many later assignments](distributed-practice-textbook-format.md)
+- [Teachers should avoid assigning long blocks of practice problems and can create interleaved assignments by drawing one problem from each of a dozen or so blocked assignments](teachers-create-interleaved-assignments-from-blocked-sets.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Inductive thematic analysis of two open-ended survey questions on feedback utili
 - [AI scaffolding differs from human scaffolding in availability, feedback timing, and dynamic adjustment, making its developmental impact conditional](ai-scaffolding-developmental-impact-conditional.md) — related
 - [Post-error behavioural adjustments can occur automatically, dissociated from explicit error detection](implicit-post-error-adjustment-typists.md) — related
 - [Real-time in-session feedback remains rare among presentation-coaching systems](real-time-feedback-rare-in-coaching-systems.md) — related
+- [Bayesian Evaluation and Assessment finds help promotes long-term learning and scaffolds the current problem](bea-help-promotes-learning-and-scaffolding.md) — related

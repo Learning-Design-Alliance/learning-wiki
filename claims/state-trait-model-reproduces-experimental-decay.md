@@ -50,3 +50,6 @@ Structural equation modeling applied to three correlational datasets (Table 1) c
 - [The estimated direct effect of CTA1 assignment holding hint usage at control levels is 0.18 standard deviations when covariate-adjusted, with confidence intervals crossing zero](mediation-direct-effect-cta1.md) — related
 - [Teachers' estimated effects decay in the year after contact, and short-run value added is at best weakly related to long-run effects](teacher-effects-decay-short-run-long-run.md) — related
 - [Conventional teacher value-added measures are at best weakly related to long-run effects](value-added-weakly-related-to-long-run-effects.md) — related
+- [Estimated persistence of long-term knowledge innovations implies 6 to 7 percent decay per year but is statistically indistinguishable from full persistence](knowledge-decay-6-7-percent-per-year-indistinguishable-from-full-persistence.md) — related
+- [Regression-projected long-term intervention effects exceeded observed effects in every comparison](regression-projected-effects-overestimate-observed.md) — related
+- [Because achievement effects fade rapidly and at different rates, short-run effects—even when experimentally estimated—are poor proxies for long-run effects, and assuming no decay can vastly overstate a program's internal rate of return.](short-run-effects-poor-proxies-long-run.md) — related

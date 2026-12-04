@@ -47,6 +47,7 @@ From their cross-country experience the authors draw implementable lessons: "mod
 - [Provide job-embedded professional learning with coaching, and keep coaches nonevaluative](job-embedded-coaching-nonevaluative.md)
 - [Sustained teacher professional development with coaching and professional learning communities](sustained-pd-coaching-plc-teacher-training.md)
 - [Provide job-embedded coaching to school leaders to translate learning into sustainable practice](job-embedded-coaching-school-leaders.md)
+- [Use cross-cultural comparison of teaching to reveal taken-for-granted practices and discover alternatives](cross-cultural-comparison-reveals-own-practices.md)
 
 ## Examples
 -

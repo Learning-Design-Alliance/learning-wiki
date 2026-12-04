@@ -71,7 +71,7 @@ sources:
 # Spaced Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 114 claims (68 for, 43 mixed, 3 against) · 78 studies (46 causal, 15 review, 9 quant-synthesis, 3 associational, 3 theoretical, 2 design), `q1`–`q4` · 17 of 78 report an effect size · 106 claims rest on one study
+> **Evidence** · 117 claims (71 for, 43 mixed, 3 against) · 80 studies (48 causal, 15 review, 9 quant-synthesis, 3 associational, 3 theoretical, 2 design), `q1`–`q4` · 18 of 80 report an effect size · 109 claims rest on one study
 
 ## Description
 
@@ -207,6 +207,9 @@ Claims this page cited before it was rewritten as a conditional model, or that w
 - [The lag effect is non-monotonic: beyond an optimal ISI, further increases in ISI reduce final-test accuracy for a given retention interval](../claims/non-monotonic-lag-effect-optimal-isi.md) [+W] — attached 2026-11-28 from Cepeda et al. (2006), which proposed "Select study intervals jointly with the intended retention interval, since no single ISI optimizes retention across retention intervals"; tests this page's relationship.
 - [Items initially studied at a long ITI were relearned more quickly than massed items once they were forgotten, and this relearning advantage was present after every retention interval tested](../claims/spacing-accelerated-relearning-forgotten-items.md) [+W] — attached 2026-11-29 from Walsh et al. (2018), which proposed "Judge the educational value of a spacing intervention by ease of relearning as well as durable retention, and use spaced initial study to accelerate later relearning"; tests this page's relationship.
 - [The benefit of spacing shifted from a retention advantage at short retention intervals to a relearning advantage at long retention intervals across the trials of the retention tests (significant ITI × RI × trial interaction)](../claims/iti-ri-trial-interaction-retention-to-relearning-shift.md) [+W] — attached 2026-11-29 from Walsh et al. (2018), which proposed "Judge the educational value of a spacing intervention by ease of relearning as well as durable retention, and use spaced initial study to accelerate later relearning"; tests this page's relationship.
+- [Spaced lessons produce greater gains in complex generalization than both clumped and massed lessons](../claims/spaced-beats-clumped-and-massed-complex-generalization.md) [+W] — attached 2026-12-04 from Vlach et al. (2012), which proposed "Distribute science lessons over time rather than presenting them in immediate succession"; tests this page's relationship.
+- [Spaced lessons produce greater gains in simple generalization of science concepts than massed lessons in 5–7-year-old children](../claims/spaced-beats-massed-simple-generalization-children.md) [+W] — attached 2026-12-04 from Vlach et al. (2012), which proposed "Distribute science lessons over time rather than presenting them in immediate succession"; tests this page's relationship.
+- [One-week spaced learning produces superior 5-week vocabulary recall compared with massed learning in fifth-grade classrooms](../claims/one-week-spacing-improves-classroom-vocabulary-recall.md) [+M] — attached 2026-12-04 from Sobel et al. (2011), which proposed "Reorganize lessons to space learning episodes without increasing total teaching time"; tests this page's relationship.
 
 ## Source verification and open tests
 

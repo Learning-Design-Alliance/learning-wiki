@@ -72,3 +72,6 @@ Same observational study. Inactivity and off-task solitary behavior showed no si
 - [High-gaming students scored substantially lower on the post-test than never-gaming students with equally low pre-test scores (44% vs 68%).](high-gaming-lower-posttest-than-matched-low-pretest.md) — related
 - [An automated agent responding to detected gaming-the-system reduced gaming by half and improved gaming students' learning](gaming-agent-reduced-gaming-improved-learning.md) — related
 - [Students' propensity to game the system is negatively associated with algebraic learning outcomes](gaming-propensity-negative-outcome-association.md) — related
+- [The 2004 cohort gamed 88% more frequently than the 2003 cohort, but a lower proportion of its gaming students had poor learning](cohort-gaming-frequency-difference.md) — related
+- [Harmful gaming the system is correlated with disliking computers and disliking the tutor](harmful-gaming-linked-disliking-computers-tutor.md) — related
+- [Harmful gaming the system is negatively correlated with post-test score controlling for pre-test, replicating poorer learning](harmful-gaming-negatively-correlated-learning-replication.md) — possibly the same claim (merge candidate)

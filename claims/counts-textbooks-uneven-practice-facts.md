@@ -47,3 +47,4 @@ Frequency counts of arithmetical bonds in recent textbooks A and B, Books I and 
 ## Related Claims
 - [Even experienced teachers over-estimate the amount of practice an average arithmetic textbook provides on elementary arithmetical facts](teachers-overestimate-practice-arithmetic-textbooks.md) — possibly the same claim (merge candidate)
 - [Provisional practice requirements vary with bond difficulty and pupil ability, from twelve practices for easy bonds to hundreds for difficult ones](provisional-practice-amounts-by-difficulty.md) — related
+- [U.S. eighth-grade mathematics textbooks cover far more topics than Japanese textbooks](us-math-textbooks-more-topics-than-japan.md) — related

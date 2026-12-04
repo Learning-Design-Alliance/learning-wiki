@@ -54,3 +54,4 @@ Within-student comparison of observed spring RIT to scores predicted by the MAP 
 - [Person and item fit statistics were similar across pilot and comparison groups, with items showing overfitting in both](pilot-person-item-fit-similar.md) — related
 - [Eighth graders in the Breakthrough Collaborative math tutoring pilot showed math score growth from beginning to end of year at both affiliates, similar to a national pre-pandemic sample](breakthrough-tutoring-math-gains-similar-national-sample.md) — related
 - [Content Proximity math scores were consistently higher than traditional MAP Growth math scores, with effects ranging from negligible to small by grade](content-proximity-math-scores-higher.md) — related
+- [Content Proximity reading scores were comparable to traditional MAP Growth reading scores, with significant differences in only four of nine grades and a largest effect size of 0.07](content-proximity-reading-score-comparability.md) — related

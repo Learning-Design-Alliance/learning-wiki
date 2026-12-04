@@ -149,3 +149,5 @@ This review addresses the "representation dilemma": students often must learn un
 - [Simultaneous multiple representations in educational technologies are associated with improved conceptual understanding](multiple-representations-improve-conceptual-understanding.md) — a broader claim this one bears on
 - [Higher explanatory quality remained rare across conditions, and representational integration was not consistently accompanied by higher explanatory quality](ar-integration-not-higher-quality.md) — related
 - [Presenting material in multiple sensory modalities remains useful even though learning styles lack support](multimodal-presentation-still-useful.md) — related
+- [Students in multiple graphical representation conditions show greater adjusted delayed post-test gains than students in the single representation condition.](mgr-condition-delayed-posttest-association.md) — a narrower finding that bears on this claim
+- [Multiple graphical representations lead to better learning than a single graphical representation, provided that students receive self-explanation prompts](multiple-graphical-representations-benefit-with-self-explanation-prompts.md) — related

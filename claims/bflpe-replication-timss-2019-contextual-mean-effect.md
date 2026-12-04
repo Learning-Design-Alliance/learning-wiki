@@ -71,3 +71,8 @@ Multilevel Model 2 (Table 1) predicting mathematics self-concept from student ac
 - [Class/school average achievement has a significant negative effect on student academic self-concept (BFLPE), pooled β = −0.28](bflpe-pooled-negative-effect-asc.md) — a broader claim this one bears on
 - [The BFLPE is stronger in countries whose educational systems are more stratified by achievement, especially for mathematics](bflpe-stronger-ability-stratified-systems-primary.md) — related
 - [TIMSS 2019 assessed and reported international mathematics and science achievement at grades 4 and 8, including trends across assessment years](timss-2019-international-achievement-grades-4-and-8.md) — related
+- [School-average achievement has a negative contextual effect (BFLPE) on academic self-concept, while individual achievement has a positive effect](bflpe-negative-school-average-achievement-effect.md) — related
+- [The negative BFLPE varies somewhat with individual achievement via a small but significant latent cross-level interaction](cross-level-interaction-bflpe-varies-with-individual-achievement.md) — related
+- [No significant latent interaction between gender and individual achievement on academic self-concept](no-gender-by-achievement-interaction-self-concept.md) — related
+- [No significant school-to-school variation in the effect of individual achievement on academic self-concept](random-slopes-no-school-variation-ach-asc.md) — related
+- [School mean achievement is negatively correlated with student self-concept of learning mathematics and science in Taiwan (BFLPE)](school-mean-achievement-negative-self-concept-bflpe-taiwan.md) — related

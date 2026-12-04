@@ -53,3 +53,5 @@ The report's foreword asserts scale stability and measurement validity across th
 - [Under the 2025 MAP Growth norms, the same reading RIT score can rank higher in achievement percentile due to national declines in achievement](2025-norms-raise-reading-achievement-percentiles.md) — related
 - [Norm shifts can change teacher evaluation CGP outcomes independently of instructional quality](cgp-norm-shifts-change-teacher-evaluation-outcomes.md) — related
 - [Under the 2025 norms, higher math growth expectations lower conditional growth percentiles for higher-growth students](2025-norms-lower-math-cgp-higher-growth-students.md) — related
+- [The 2020 MAP Growth norms show student achievement declined relative to the 2015 norms across subject areas, grades, and terms, with grade 4 and 8 drops consistent with NAEP declines](2020-map-norms-achievement-declines-naep-consistent.md) — related
+- [Academic growth rate is related to starting achievement status: lower-starting students tend to show greater raw growth, so 2020 growth norms treat starting score as a factor](map-growth-related-to-starting-status.md) — related

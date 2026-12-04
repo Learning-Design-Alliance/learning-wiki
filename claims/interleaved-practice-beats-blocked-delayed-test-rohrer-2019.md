@@ -81,3 +81,8 @@ The trial ran in 2017–2018 in five middle schools of one Florida district, in 
 - [Interleaved mathematics practice nearly doubled delayed test scores compared with blocked practice in a grade 7 classroom experiment using superficially dissimilar problems](interleaved-practice-doubled-delayed-test-scores-grade7.md) — related
 - [The interleaving benefit appeared for each of the four problem kinds, with larger effect sizes for kinds introduced later in the practice phase](interleaving-benefit-all-four-problem-kinds-later-larger.md) — related
 - [The interleaving effect persists when spacing is controlled, indicating it is not merely a spacing effect](interleaving-effect-persists-when-spacing-controlled.md) — related
+- [Membership in highly adaptive clusters was positively related to prior arithmetical achievement and, more so, to the interleaved teaching approach](cluster-membership-predicted-by-approach-and-achievement.md) — related
+- [Interleaved students used the standard written algorithm more adaptively than blocked students](interleaved-improves-standard-algorithm-adaptivity.md) — related
+- [A greater dose of interleaved mathematics practice produces higher final-test scores than blocked practice across more than a dozen randomized controlled studies](interleaved-practice-higher-delayed-test-scores-rcts.md) — related
+- [Recent studies have each found a spacing effect in mathematics classrooms, extending an effect established mostly with laboratory verbal materials](spacing-effect-mathematics-classrooms.md) — related
+- [Teachers in an interleaving trial largely endorsed interleaved practice, though most reported that problems are easier within blocks](teachers-endorse-interleaved-practice-feasibility.md) — related

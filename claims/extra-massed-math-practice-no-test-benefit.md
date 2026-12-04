@@ -54,3 +54,7 @@ The comparison doubled practice from two problems to four, so it says nothing ab
 - [Spaced quizzing reduces overall performance on calculus practice quizzes relative to massed quizzing](spacing-reduces-quiz-practice-performance.md) — related
 - [A second interim assessment taken within the same session adds no measurable benefit over a single interim assessment](second-interim-assessment-no-added-value.md) — related
 - [Spacing learning sessions more than a week apart significantly reduced normalized learning gains](spacing-over-week-reduces-normalized-learning-gains.md) — related
+- [Spacers and Massers show no reliable difference on a mathematics test one week after learning](no-spacing-effect-one-week-retention-math.md) — reports the opposite
+- [Increasing single-session practice from 3 to 9 problems (overlearning) has virtually no effect on one- or four-week retention of a mathematics procedure](overlearning-null-effect-math-retention.md) — possibly the same claim (merge candidate)
+- [Distributing 10 mathematics practice problems across two sessions sharply outperforms massing the same 10 problems at a four-week retention interval](spacing-effect-non-rote-math-four-week-retention.md) — related
+- [Popular US mathematics textbooks devote 75%–92% of each assignment's problems to the immediately preceding lesson, fostering overlearning and massed practice](textbooks-foster-overlearning-and-massed-practice.md) — related

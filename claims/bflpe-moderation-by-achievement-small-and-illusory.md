@@ -74,3 +74,5 @@ Model 4 (without L1²) in the same sample produced "an apparently moderate posit
 - [The contextual-mean effect remains negative across every achievement decile and across MSC quantiles, with no systematic attenuation at the top](bflpe-robust-across-deciles-and-quantiles.md) — related
 - Measurement error bias inflates peer spillover effects while attenuating the BFLPE; controls strengthen the BFLPE and weaken the spillover effect — related
 - [Positive class-level peer spillover effects on mathematics achievement fail to replicate once measurement error is controlled with doubly latent models](peer-spillover-disappears-doubly-latent-models.md) — related
+- [The negative BFLPE varies somewhat with individual achievement via a small but significant latent cross-level interaction](cross-level-interaction-bflpe-varies-with-individual-achievement.md) — reports the opposite
+- [No significant latent quadratic effect of individual achievement on academic self-concept](no-latent-quadratic-achievement-self-concept-effect.md) — related

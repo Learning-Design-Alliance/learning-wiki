@@ -63,3 +63,7 @@ Doubly-latent multilevel SEM analysis of ELS:2002 data (N = 16,197 students, 751
 - [School-average achievement negatively affects academic self-concept (the BFLPE) in all 26 countries studied](bflpe-negative-school-average-achievement-26-countries.md) — related
 - [Class/school average achievement has a significant negative effect on student academic self-concept (BFLPE), pooled β = −0.28](bflpe-pooled-negative-effect-asc.md) — a broader claim this one bears on
 - [The BFLPE is stronger in countries whose educational systems are more stratified by achievement, especially for mathematics](bflpe-stronger-ability-stratified-systems-primary.md) — related
+- [School-average achievement has a negative contextual effect (BFLPE) on academic self-concept, while individual achievement has a positive effect](bflpe-negative-school-average-achievement-effect.md) — possibly the same claim (merge candidate)
+- [The negative BFLPE varies somewhat with individual achievement via a small but significant latent cross-level interaction](cross-level-interaction-bflpe-varies-with-individual-achievement.md) — related
+- [No significant latent interaction between gender and individual achievement on academic self-concept](no-gender-by-achievement-interaction-self-concept.md) — related
+- [No significant school-to-school variation in the effect of individual achievement on academic self-concept](random-slopes-no-school-variation-ach-asc.md) — related

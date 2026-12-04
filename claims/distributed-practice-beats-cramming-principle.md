@@ -3,6 +3,7 @@ type: claim
 title: Distributed (spaced) learning is reported to work best compared with massed study in one long session
 description: Distributed (spaced) learning is reported to work best compared with massed study in one long session
 id: distributed-practice-beats-cramming-principle
+aliases: [spacing-effect-distributed-practice-evidence]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -18,16 +19,27 @@ sources:
     i: "?"
     kind: theoretical
     rigour: 3
+  - id: schmidt-et-al-2002
+    resource: "https://www.aft.org/africa_aids"
+    title: "William Schmidt, Richard Houang, and Leland Cogan; David Kauffman, Susan Moore Johnson, Susan M. Kardos, Edward Liu, and Heather G. Peske; Daniel T. Willingham. (2002). A Common, Coherent Curriculum: And the Cascading Benefits. American Educator, Vol. 26, No. 2, Summer 2002. https://www.aft.org/africa_aids"
+    author: William Schmidt, Richard Houang, and Leland Cogan; David Kauffman, Susan Moore Johnson, Susan M. Kardos, Edward Liu, and Heather G. Peske; Daniel T. Willingham
+    q: 1
+    i: "?"
+    kind: theoretical
+    rigour: "?"
 ---
 
 # Distributed (spaced) learning is reported to work best compared with massed study in one long session
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q3`
+> **Evidence** · 2 studies · 2 theoretical `r3` · `q1`–`q3`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
+
 `q3 i?` Learning works best when it is distributed over time rather than crammed into one long session; some specifics of optimal spacing, especially at longer retention intervals, remain an area of active research. [→ T. P. Reber and N. Rothen 2018](#t-p-reber-and-n-rothen-2018)
+
+`q1 i?` The article's column presents cognitive-science evidence for the spacing effect and classroom applications for allocating student study time. [→ Schmidt et al. 2002](#schmidt-et-al-2002)
 
 ## Evidence
 
@@ -41,13 +53,26 @@ The comment states this as an established laboratory principle, citing Carpenter
 
 > "A second principle holds that learning works best when it is distributed over time, rather than crammed all up into one long session. Some of the speciﬁcs of how to optimally space learning episodes over time, especially also at longer retention intervals, have already been identiﬁed but the topic still remains an area of active research."
 
+### Schmidt et al. 2002
+
+William Schmidt, Richard Houang, and Leland Cogan; David Kauffman, Susan Moore Johnson, Susan M. Kardos, Edward Liu, and Heather G. Peske; Daniel T. Willingham. (2002). A Common, Coherent Curriculum: And the Cascading Benefits. American Educator, Vol. 26, No. 2, Summer 2002. https://www.aft.org/africa_aids
+
+`q1 · i?` · `theoretical · r?`
+
+A cognitive-science column by Daniel T. Willingham introducing the question of whether students should "study the same topic once or twice— or to stretch the same amount of study time over several sessions." Only the column's announcement is available in the supplied text; no study details are printed.
+
+> "This issues topic: the evidence for the "spacing effect," plus ideas for applying these findings in your classroom."
+
 ## Discussion
 
 
+
 ## Learner Variables
+
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
+
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a narrower finding that bears on this claim
 - [Spacing out retrieval practice produces better long-term retention than massing it](spaced-retrieval-outperforms-restudy.md) — related
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — related
@@ -65,3 +90,6 @@ The comment states this as an established laboratory principle, citing Carpenter
 - [Spacing material at regular separated intervals beats cramming, and multitasking harms learning, according to cognitive psychology research cited by the article](spacing-beats-cramming-multitasking-harms-learning.md) — possibly the same claim (merge candidate)
 - [Massed practice supports quicker acquisition but distributed practice yields better long-term retention of motor skills](distributed-practice-motor-learning-performance-dissociation.md) — a narrower finding that bears on this claim
 - [Spaced retrieval practice shows promise as a low-cost method for improving performance in at least some STEM courses, but optimal application conditions remain undetermined](spaced-retrieval-promise-low-cost-some-stem-courses.md) — related
+- [Distributing 10 mathematics practice problems across two sessions sharply outperforms massing the same 10 problems at a four-week retention interval](spacing-effect-non-rote-math-four-week-retention.md) — a narrower finding that bears on this claim
+- [Spacing mathematics practice across weeks raised Year 7 students' test scores a month later and made their score predictions more accurate than massed practice](spaced-math-practice-raises-scores-and-calibration.md) — a narrower finding that bears on this claim
+- [With incidental orienting tasks that focus processing on individual words and give no incentive to form associations, distributed presentations produce better free recall than massed presentations](contextual-spacing-effect-survives-orienting-tasks.md) — a narrower finding that bears on this claim

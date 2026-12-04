@@ -46,3 +46,4 @@ SEM analysis of the community college subsample; the article states "the ESC val
 
 ## Related Claims
 - [Ethnicity stigma consciousness did not significantly mediate URM performance gaps at any institution type, though URM students at selective institutions reported higher ESC](esc-not-mediator-urm-gap.md) — related
+- [Required-course status predicts behavioral and cognitive engagement and science course type predicts social engagement, while gender and URM status show no significant associations](covariate-effects-engagement-required-science.md) — related

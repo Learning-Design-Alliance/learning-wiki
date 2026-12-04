@@ -52,3 +52,4 @@ Main-effects multilevel model comparing the two practice variants within the RCT
 - [Intervention transfers to double-digit calculations with ES = 0.53 despite limited instructional focus](intervention-transfer-double-digit-calculations-es-053.md) — related
 - [Intervention transfers to an integrative number knowledge task with ES = 0.27](intervention-transfer-number-knowledge-es-027.md) — related
 - [Pre-intervention math skill does not moderate first-grade arithmetic intervention effects on any outcome for either contrast](pre-intervention-math-skill-no-moderation-first-grade-intervention.md) — related
+- [Speeded practice produced larger immediate effects than non-speeded practice on proximal arithmetic outcomes](speeded-practice-larger-immediate-effects-than-nonspeeded.md) — related

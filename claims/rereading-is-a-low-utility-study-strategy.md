@@ -122,3 +122,4 @@ Undergraduates read educational texts (textbook chapters or a Scientific America
 - [Students completing more review quizzes than the graded goal continue to improve in accuracy while normal-studiers plateau beyond the 50-question mark](geas-super-studiers-continue-improving.md) — related
 - [Class slides (both types), old exams, and homework problems rate above the overall helpfulness rating of 3.44 while rereading the textbook and reading quizzes rate below it](study-method-helpfulness-groups-ohr-344.md) — related
 - [Free-recall retrieval practice outperformed rereading and note-taking after one week in the single reviewed classroom study](free-recall-benefits-classroom-single-study.md) — related
+- [Explaining to a fictitious student outperformed restudying for conceptual knowledge acquisition, with evidence limited to video and oral explanation modes](explaining-fictitious-student-beats-restudying.md) — related

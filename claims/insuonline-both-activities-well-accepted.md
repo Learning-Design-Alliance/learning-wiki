@@ -54,3 +54,4 @@ Post-intervention evaluation subscales in the RCT. 68% of game subjects strongly
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [Both the InsuOnline game and a traditional onsite CME session significantly improved primary care physicians' insulin-prescribing competence immediately after and 3 months after the interventions](insuonline-cme-both-improve-competence.md) — related
+- [Students reported the game as enjoyable and replayable, with boys rating it more favorably than girls](game-affective-response-gender-gap.md) — related

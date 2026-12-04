@@ -81,3 +81,8 @@ Off-task behavior detection (Baker 2007, as reported here) relied solely on sema
 - [Overall off-task frequency correlated negatively with post-test score (r = -0.33), but the type of off-task behavior mattered more than its quantity.](offtask-quantity-versus-type-learning.md) — related
 - [The multi-context educational data mining method finds a much stronger state-behavior relationship (r2 = 0.55) than traditional questionnaire methods (r2 under 0.07)](multi-context-eddm-more-powerful-than-questionnaires.md) — related
 - [Lesson-level (state) models predict gaming frequency substantially better than student-level (trait) models across 35 Cognitive Tutor lessons](state-explanations-predict-gaming-better-than-trait.md) — related
+- [Gaming behavior is qualitatively similar across lessons, but lesson-specific top features correlate weakly with gaming in the other lesson](cross-lesson-feature-correlation-weak.md) — related
+- [Training the detector to target only GAMED-HURT students and adding asymptotic-skill features significantly improved detection within the original cohort](gamed-hurt-training-improves-detector.md) — related
+- [A machine-learned gaming detector transfers across student cohorts, performing significantly better than chance when applied as-is to a new cohort](gaming-detector-transfers-across-cohorts.md) — a narrower finding that bears on this claim
+- [Off-task behavior shows the strongest negative correlation with standardized state test scores among all measured detectors in Reasoning Mind](off-task-strong-negative-correlation-staar.md) — related
+- [Students using Reasoning Mind were on-task 82% of observed time and in engaged concentration 71% of the time](reasoning-mind-high-engagement-qfo.md) — related

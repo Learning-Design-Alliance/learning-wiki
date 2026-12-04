@@ -57,3 +57,4 @@ The report's induction section reviews research on induction program components 
 - [The article documents the typical induction support provided to first-year elementary school teachers in urban districts around the country.](portrait-first-year-urban-teacher-induction-support.md) — related
 - [Comprehensive teacher induction generated no significant improvements in novice teachers' classroom practices in the first year](comprehensive-induction-no-classroom-practice-gains-first-year.md) — related
 - [Fully prepared novice teachers are less than half as likely to leave teaching after their first year than those lacking key training elements](full-preparation-retention-first-year.md) — related
+- [Most new teachers in Massachusetts received little or no operational curriculum, and at least one-fifth received none at all](new-teachers-little-operational-curriculum.md) — related

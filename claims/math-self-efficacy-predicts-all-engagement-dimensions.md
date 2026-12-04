@@ -51,3 +51,5 @@ SEM analysis of the cross-sectional survey of 794 Macau primary students positio
 - [All three dimensions of math anxiety negatively predict cognitive-behavioral and emotional engagement in math class, but not social engagement, in 4th–6th graders](math-anxiety-predicts-lower-cognitive-behavioral-emotional-engagement.md) — related
 - [Learning engagement dimensions correlate negatively with learning anxiety and positively with academic self-efficacy](engagement-anxiety-negative-correlations.md) — related
 - [Dual Empowerment positively predicts affective, motivational, and cognitive mediating processes](dual-empowerment-predicts-psychological-mediators.md) — related
+- [Competence-related beliefs prospectively predict cognitive and emotional engagement, but not behavioral, social, or agentic engagement, in undergraduate introductory math and science courses](competence-beliefs-cognitive-emotional-engagement-stem.md) — reports the opposite
+- [Generalized mathematics self-efficacy shows consistent positive associations with all dimensions of student engagement in collaborative problem-solving](gms-consistent-associations-all-engagement-dimensions.md) — related

@@ -67,3 +67,4 @@ Correlation measure on the same 171,989 first actions: the contextual model reac
 - [The contextual guess and slip model shows substantially less empirical degeneracy than baseline, Dirichlet Priors, and bounded models](contextual-guess-slip-less-degenerate.md) — related
 - [The contextual guess and slip method is as identifiable as the Dirichlet Priors method](contextual-method-identifiability.md) — related
 - [The Dirichlet Priors and baseline BKT models fail the second empirical degeneracy test for 23% of skills, versus 5% for the bounded approach](dirichlet-baseline-fail-empirical-degeneracy-test2.md) — related
+- [Dirichlet priors biasing student-model search improve predictive accuracy (AUC 0.620 vs 0.614)](dirichlet-priors-improve-student-model-auc.md) — related

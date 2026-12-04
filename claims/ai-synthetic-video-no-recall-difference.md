@@ -50,3 +50,4 @@ ANCOVA of recall (fill-in-the-blank) post-test scores with pre-test covariate in
 - [Objective learning gains did not differ significantly by condition in the primary ANCOVA, but KBD showed a significant positive effect on learning gains in exploratory regressions accounting for learner covariates](kbd-objective-learning-gains-ancova-null-exploratory-positive.md) — related
 - [Individual recall items show statistically significant condition differences even though the overall recall test does not](recall-item-level-condition-differences.md) — related
 - [Post-hoc item contrasts show mixed per-item advantages: human video leads on some items, AI synthetic video on another, and text conditions beat AI video on others](recall-item-posthoc-contrasts-mixed.md) — related
+- [Existing evidence is mixed on whether explaining to others outperforms recalling in learning performance](mixed-evidence-explaining-versus-recalling.md) — related

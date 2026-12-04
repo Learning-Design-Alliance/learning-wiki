@@ -77,3 +77,4 @@ The chapter reports Blunt and Karpicke (2014): on a 1-week short-answer assessme
 - [Formative assessment done often and kept low-stakes focuses on the distribution of answers and reasoning rather than the right answer](formative-assessment-informs-low-stakes-a2l.md) — related
 - The Open-Book Paradox: removing documentation during parameter updates (Closed-SFT) yields robust internalization, while Open-SFT fails completely without documentation at test time — related
 - [Reminders and pushed quizzes via chatbot improved pre-class preparation, and mind map guidance increased chatbot interaction](chatbot-reminders-improve-class-preparation.md) — related
+- [The retrieval practice hypothesis predicts closed-book explaining outperforms open-book explaining, but no data on retrieval effort exist yet](closed-book-explaining-predicted-to-outperform-open-book.md) — related

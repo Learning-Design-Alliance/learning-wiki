@@ -58,8 +58,10 @@ Negative self-talk consumes working memory and attention that would otherwise su
 5. **Rehearse.** Practice the replacement before and during the actual task (exams, presentations), since self-talk interventions show strongest effects when delivered at the point of performance [~S].
 
 ## Related Strategies
+
 - Growth mindset interventions — complementary attribution retraining; both shift learners from fixed-ability to controllable-cause interpretations
 - Stress inoculation and pre-performance routines — embed replacement self-talk into preparation for high-stakes tasks
+- [Use cognitive-behavioral and mindfulness-based interventions to reduce the frequency and intensity of students' cognitive distortions](cbt-mindfulness-reduce-distortions-strategy.md)
 
 ## Examples
 - **Exam anxiety protocol.** A student who thinks "I'm going to fail" before tests logs the thought, identifies catastrophizing, and replaces it with "I've completed three practice exams; I'll start with the questions I know." Replacement is rehearsed during timed practice, not just on test day.

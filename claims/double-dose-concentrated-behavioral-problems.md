@@ -55,3 +55,4 @@ Cross-cohort discontinuity analysis of classroom disciplinary and absentee measu
 - [Below-norm students' algebra test scores improved despite having lower-skill peers post-policy, consistent with additional supports offsetting compositional decline](below-norm-scores-improved-despite-lower-peers.md) — related
 - [Double-dose algebra policy increased academic demand for both high- and low-skill students, with below-norm students' gains not attributable to peer ability changes](double-dose-algebra-increased-academic-demand-both-groups.md) — related
 - [Chicago's double-dose algebra policy raised algebra test scores for both low-skill and high-skill students](double-dose-algebra-raised-test-scores-both-skill-groups.md) — related
+- [Teachers were more likely to be in class and teaching in tracking schools, particularly in high-achievement sections, consistent with tracking changing teacher behavior](tracking-increases-teacher-presence.md) — related

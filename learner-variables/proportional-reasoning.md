@@ -13,7 +13,7 @@ generated:
 # Proportional Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 81 claims (54 show a difference, 21 mixed, 6 no difference) · 39 studies (18 causal, 9 associational, 4 design, 3 qualitative, 2 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 13 of 39 report an effect size · 81 claims rest on one study
+> **Evidence** · 82 claims (54 show a difference, 21 mixed, 7 no difference) · 40 studies (19 causal, 9 associational, 4 design, 3 qualitative, 2 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 13 of 40 report an effect size · 82 claims rest on one study
 
 ## Description
 Proportional reasoning is understanding ratio and how ratios relate to one another. The Learner Variability Navigator describes a ratio as a relationship between parts and wholes that can be written as a fraction, a percentage or a rate. It is assessed with tasks that ask learners to rank fractions shown in different forms (shaded shapes, numerals, decimals) by size, and with missing-value problems in which one quantity in a pair of equivalent ratios must be found.
@@ -122,6 +122,7 @@ LVN treats it as an essential part of arithmetic proficiency in primary school a
 - [Circle models lead students to focus on the number of segments rather than their equality, so square models and number lines are more accurate fraction depictions](../claims/circle-models-fraction-equality-errors.md) [+M] — measured as an outcome of the instruction studied
 - [Qualitatively, CPA-taught students showed deeper understanding of fractions and gradually increasing mathematical representation across meetings](../claims/cpa-qualitative-deeper-understanding-mr-growth.md) [+M] — measured as an outcome of the instruction studied
 - [The CPA strategy significantly improves third-grade students' mathematical conceptual understanding and mathematical representation on fractions compared with conventional instruction](../claims/cpa-improves-mcu-mr-fractions-grade3.md) [+M] — measured as an outcome of the instruction studied
+- [On incongruent items targeting the magnitude misconception, both text conditions show comparable short- and long-term gains](../claims/incongruent-items-comparable-gains-both-texts.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Ranking Proportions Task** (e.g., Mazzocco & Devlin, 2008): Magnitude comparison for fractions and rational numbers where students rank order different representations of fractions including shaded circles, numerical fractions, and decimals.

@@ -47,3 +47,4 @@ The review reports, citing Karumbaiah et al. [2021], a re-analysis of affect-dyn
 ## Related Claims
 - [Five of six predicted affect transitions were significant and aligned with the affect dynamics model, but boredom transitioned to engagement rather than to frustration](affect-transitions-model-test-programming.md) — related
 - [Theoretical ranges differ sharply: L with self-transitions removed is bounded below by −1 (individual base rates) or −2 (averaged), while L* is bounded by −k+1 (individual) or has no finite lower bound (averaged)](l-and-l-star-theoretical-value-ranges.md) — related
+- [D'Mello and Graesser's facilitative sequence (Eng-Con-Con-Eng) shows no significant relationship with any Reasoning Mind activity](facilitative-sequence-no-significant-relationship.md) — related

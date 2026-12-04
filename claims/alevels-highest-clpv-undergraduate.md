@@ -59,3 +59,4 @@ Meta-regression comparing CLPVs of A-levels, GCSEs/O-levels and aptitude tests a
 - [The AH5 aptitude test showed inconsistent and largely non-significant correlations with medical education outcomes, unlike attainment measures](ah5-aptitude-inconsistent-prediction.md) — related
 - [GCSE results predict later clinical performance incrementally over A-levels, whereas BMS performance is predicted only by A-levels](gcse-incremental-validity-clinical-performance.md) — related
 - [SQA (Scottish) qualifications predict first-year medical school outcome more strongly than GCE qualifications](sqa-qualifications-predict-better-than-gce.md) — related
+- [Aptitude is predictive of the rate of learning rather than the level of learning attainable for approximately 90 percent of students](aptitude-rate-not-level-mastery.md) — related
