@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 303 claims (180 show a difference, 75 mixed, 48 no difference) · 201 studies (110 causal, 41 review, 18 quant-synthesis, 13 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 62 of 201 report an effect size · 293 claims rest on one study
+> **Evidence** · 305 claims (180 show a difference, 76 mixed, 49 no difference) · 204 studies (112 causal, 41 review, 18 quant-synthesis, 14 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 63 of 204 report an effect size · 294 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.
@@ -353,6 +353,8 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [Conventional-instruction students showed retention losses, with L2 students dropping from 11 at post-test to 6 at retention (a 15.7% decrease), while VH-GSU students held their L2 level](../claims/conventional-group-retention-loss-l2.md) [+M] — measured as an outcome of the instruction studied
 - [Failure in the Point task cannot be attributed to forgetting the hiding location, as memory-test retrieval was high across groups.](../claims/point-task-failure-not-memory-failure.md) [-W] — learners who differ on it differ in outcomes
 - [The three-cueing approach to early word recognition conflicts with the evidence on orthographic mapping and impedes automatic word recognition](../claims/three-cueing-lacks-support.md) [+M] — measured as an outcome of the instruction studied
+- [Intrinsic motivation correlates with word-pair performance at training and retest but not with memory change over the retention interval and does not favor sleep over wake](../claims/intrinsic-motivation-correlates-performance-not-consolidation.md) [~M] — learners who differ on it differ in outcomes
+- [Mixing topics in a single study session does not significantly enhance final cued recall at a 48-hour delay (Experiment 1)](../claims/exp1-mixing-topics-no-significant-benefit-48h.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

@@ -158,3 +158,5 @@ An open question is how much of the benefit comes from the discussion itself ver
 - [Students pair with neighbors who share their level of understanding more than expected by chance](students-self-pair-by-similar-understanding.md) — related
 - [Project-based learning is widely used in SynBio course designs and is associated with improved achievement, motivation, conceptual understanding, and collaboration skills](pbl-synbio-course-effectiveness.md) — related
 - [Allowing students to talk to one another before random call is a hypothesized critical component that instructors use to relieve anxiety](random-call-peer-discussion-before-call.md) — related
+- [Performance increases were not simply due to one student telling peers the correct answer](answer-telling-concern-not-supported.md) — a narrower finding that bears on this claim
+- [Middle school students' clicker scores improve from individual answer to post-discussion answer and to a matched-pair question](middle-school-clicker-scores-improve-after-peer-discussion.md) — related

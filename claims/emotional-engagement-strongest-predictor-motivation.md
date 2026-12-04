@@ -89,3 +89,4 @@ The cognition-based motivations sub-analysis included 116 effect sizes from 16 s
 - [Emotional engagement is the strongest predictor of student well-being](emotional-engagement-strongest-predictor-well-being.md) — related
 - [Student online engagement (cognitive, emotional, behavioral) positively predicts learning performance and satisfaction](online-engagement-predicts-performance-satisfaction.md) — related
 - [Positive academic emotions strongly predict agentic engagement](pae-predict-agentic-engagement.md) — related
+- [Intrinsic value shows the most consistent associations with engagement, predicting behavioral, emotional, social, and agentic engagement but not cognitive engagement](intrinsic-value-predicts-four-engagement-dimensions.md) — related

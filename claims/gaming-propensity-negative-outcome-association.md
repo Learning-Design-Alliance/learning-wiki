@@ -49,3 +49,5 @@ FLPS outcomes submodel from the randomized trial (Section 5.2.2). The article re
 - [Lower-performing students gamed more: lower state test scores predicted gaming, and math anxiety showed a nonlinear negative association](predictors-of-gaming-propensity.md) — related
 - [The frequency of gaming the system is the only off-task behavior significantly negatively correlated with post-test score in cognitive tutor classrooms (r = -0.38).](gaming-system-frequency-negative-posttest-correlation.md) — related
 - [Students receiving personalized problems gamed the tutoring system less during the personalized unit, with no difference in a later unit](personalization-reduces-gaming-behavior.md) — related
+- [Gaming the system on problem-solving questions significantly predicted lower posttest and delayed posttest scores](gaming-problem-solving-predicts-lower-outcomes.md) — related
+- [Harmful gaming the system is correlated with disliking computers and disliking the tutor](harmful-gaming-linked-disliking-computers-tutor.md) — related

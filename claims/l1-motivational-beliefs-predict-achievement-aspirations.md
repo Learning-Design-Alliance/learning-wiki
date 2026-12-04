@@ -49,3 +49,4 @@ ML-SEM analyses at the student level (L1) with autoregressive controls on prior 
 - [Class-average utility value predicts class achievement, and class-average expectancy, utility value, and lower effort cost predict class aspirations](l2-motivational-climate-predicts-achievement-aspirations.md) — related
 - [Perceived teacher value messages indirectly predict achievement via utility value and aspirations via expectancy and utility value](value-messages-indirect-effects-achievement-aspirations.md) — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Emotional cost negatively predicts emotional engagement while task effort and outside effort costs show no significant associations with any engagement dimension](emotional-cost-lowers-emotional-engagement-effort-costs-null.md) — related

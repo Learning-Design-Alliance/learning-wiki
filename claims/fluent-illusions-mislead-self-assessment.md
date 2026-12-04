@@ -205,3 +205,4 @@ Participants studied words printed in different font sizes for a free-recall tes
 - [Psychophysiological signals such as pupillometry and skin conductance reveal cognitive overload that self-report misses](psychophysiological-signals-reveal-hidden-overload.md) — related
 - [Text-only conversational AI can create a fluency effect: reduced extraneous load without added germane load inflates perceived understanding without improving learning outcomes](fluency-effect-illusion-of-learning-text-only-ai.md) — related
 - [ChatGPT use can inflate subjective mastery without stronger retention (borrowed competence)](borrowed-competence-chatgpt-mastery-retention.md) — related
+- [Difficulty during studying is a misleading sign that one is not learning](study-difficulty-misleading-sign-of-learning.md) — related

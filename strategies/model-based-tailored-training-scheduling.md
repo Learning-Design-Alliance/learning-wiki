@@ -51,6 +51,7 @@ The article recommends computational modeling as a bridge between laboratory spa
 ## Related Strategies
 
 - [Deploy knowledge-tracing models that expose per-concept mastery levels so platforms can tailor practice and students can target their own gaps](concept-level-mastery-visibility-for-practice-personalization.md)
+- [Use computational models of memory-related biochemical cascades to simulate and select optimized, possibly irregular, training protocols](model-guided-spaced-protocol-design.md)
 
 ## Examples
 -

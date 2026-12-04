@@ -50,3 +50,4 @@ Theoretical review of SRL frameworks synthesized in Table 1 (Zimmerman; Winne & 
 - [Ethnographically-oriented methods surface five dimensions of classroom context that text-only transcripts omit, including multimodal communication and relationships](ethnographic-methods-surface-context-transcripts-omit.md) — related
 - [Adding think-aloud data to theory prompts improves GPT-4o codebook completeness and alignment with the data](theory-plus-data-prompting-improves-codebook.md) — related
 - [Included studies rarely articulated learning theories explicitly, yet their CAI activities aligned with contemporary theories of learning](learning-theories-rarely-explicit-cai.md) — related
+- [Mastery learning's formulation carries an implicit assumption that students are capable of mastering the skill](mastery-learning-implicit-capability-assumption.md) — related

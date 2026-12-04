@@ -53,3 +53,4 @@ The review's synthesis of the approach-avoidance distinction reports that "the t
 - [Mastery-avoidance goals are not significantly related to anxiety or depression](mastery-avoidance-goals-null-internalizing.md) — reports the opposite
 - [Negative emotions are not uniformly detrimental; differentiation by valence, arousal, and object focus is needed](negative-emotions-not-uniformly-detrimental.md) — reports the opposite
 - [Achievement goals show small consistent correlations with academic achievement, positive for approach goals and negative for avoidance goals](achievement-goals-small-correlations-achievement.md) — a narrower finding that bears on this claim
+- [Mathematics anxiety is primarily associated with cognitive disengagement, with assignment anxiety positively linked to disorganized learning strategies](math-anxiety-cognitive-disengagement-association.md) — related

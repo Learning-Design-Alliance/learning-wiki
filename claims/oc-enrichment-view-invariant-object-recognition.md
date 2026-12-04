@@ -53,3 +53,4 @@ View-invariant object recognition experiment (sample 10 min, 5-min delay) 3 mont
 - [Obstacle Course enrichment enhances object category recognition memory, allowing category discrimination at a 1-h delay without exemplar preexposure](oc-enrichment-enhances-object-category-recognition.md) — related
 - [Obstacle Course enrichment enhances spatial object location memory in mice, outperforming enriched housing with a shortened sample phase](oc-enrichment-enhances-object-location-memory.md) — related
 - [Obstacle Course enrichment enhances cross-modal (tactile-to-visual) object recognition, with only the OC group discriminating at a 1-h delay](oc-enrichment-cross-modal-object-recognition.md) — related
+- [A 60-minute training interval, but not 20 or 120 minutes, enhances object recognition learning in wild-type and fragile X model mice](mice-60-minute-interval-object-recognition.md) — related

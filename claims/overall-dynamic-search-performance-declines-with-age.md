@@ -50,3 +50,4 @@ GLMM on hit rate in the dynamic search task (N = 300, ages 20-80) printed "Age (
 - [Age correlates with detection performance: hits and d′ increase and false alarms decrease with age](age-correlates-detection-performance.md) — reports the opposite
 - [Predictable targets are detected at higher hit rates than unpredictable targets in dynamic visual search across adulthood](spatiotemporal-predictability-raises-hit-rate-dynamic-search.md) — related
 - [Reaction times are faster for predictable targets, but the RT benefit of prediction diminishes with progressing age](rt-prediction-benefit-reduced-with-older-age.md) — related
+- [Response format dissociation: accuracy is worse on typing levels but hit rate is worse on clicking levels](typing-clicking-dissociation.md) — related

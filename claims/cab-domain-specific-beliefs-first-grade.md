@@ -52,3 +52,5 @@ The Childhood and Beyond cohort-sequential study measured children yearly from f
 - [Task, performance-approach, and performance-avoid goal scales factor as three distinct factors among sixth-grade math students](three-achievement-goal-scales-factor-separately-middle-school.md) — related
 - [Self-concept and intrinsic value form separate but highly correlated factors within domains, with self-concepts more strongly achievement-related](self-concept-intrinsic-value-separate-factors.md) — related
 - [Math self-concept and math self-efficacy are distinct constructs with different measurement and predictive profiles](self-concept-versus-self-efficacy-distinct-constructs.md) — related
+- [High school students' academic motivation is more differentiated across subjects than middle school students'](motivation-differentiation-increases-with-age.md) — related
+- [Self-efficacy, task-value, and achievement goal orientations are subject-specific among middle and high school students](subject-specificity-academic-motivation-bong-2000.md) — a narrower finding that bears on this claim

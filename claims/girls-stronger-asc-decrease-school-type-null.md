@@ -60,3 +60,5 @@ Control-variable results from the final three-level model, with male as the refe
 - [Over the three years, academic performance significantly declined while cognitive control measures generally improved, with no gender difference in cognitive control change](grades-decline-cognitive-control-improves.md) — related
 - [Gender-specific patterns: the high-duration achievement advantage appears only in girls, while the high-duration self-concept advantage appears only in boys](gender-specific-duration-effects-achievement-self-concept.md) — related
 - [Girls' mathematics self-concept was significantly lower than boys' and the gap persisted throughout the intervention](girls-math-self-concept-lower-persisted.md) — related
+- [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related
+- [Early-transition students show higher academic self-concept at both measurement points but a more substantial decline than regular-transition students](early-transition-higher-level-larger-decline.md) — related

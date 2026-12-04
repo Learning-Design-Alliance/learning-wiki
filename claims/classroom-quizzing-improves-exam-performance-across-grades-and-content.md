@@ -181,3 +181,4 @@ The chapter reports Lindsey et al. (2014), whose personalized review system impl
 - [Students under cumulative assessment scored slightly higher on questions concerning the content of the last part of the course](cumulative-assessment-slightly-higher-last-part-scores.md) — related
 - [Use of frequent low-stakes quizzes in real classes is moderately associated with students' academic performance in those classes (d = .42)](low-stakes-quizzes-associated-with-class-performance.md) — related
 - [Performance on quizzes is strongly correlated with later academic performance (r = .57)](quiz-performance-predicts-exam-performance.md) — related
+- [Middle school students' clicker scores improve from individual answer to post-discussion answer and to a matched-pair question](middle-school-clicker-scores-improve-after-peer-discussion.md) — related

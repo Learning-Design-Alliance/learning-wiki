@@ -47,3 +47,4 @@ The review attributes to Baker et al. (2011) a log-data analysis predicting tran
 ## Related Claims
 - [Not requesting any hints in at least one problem is related to greater wheel-spinning, consistent with help avoidance](hint-avoidance-related-greater-wheel-spinning.md) — related
 - [Hints benefit local within-tutor learning only when students have a medium level of skill](hints-beneficial-at-medium-skill-level.md) — possibly the same claim (merge candidate)
+- [Learning decomposition analysis finds a negative benefit for help in the Reading Tutor](learning-decomposition-negative-benefit-help.md) — related

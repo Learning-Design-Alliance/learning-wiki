@@ -54,3 +54,4 @@ Paired t-test on the Stroop Task in the experimental group of the pilot RCT; the
 - [Repeated-measures ANOVA shows significant group-by-time interactions for all key physiological, stress, cognitive, well-being, and academic outcomes](anova-group-time-interaction-all-outcomes.md) — related
 - [The escape room-based physical activity intervention significantly increases adolescent well-being](escape-room-pa-increases-well-being.md) — related
 - [The HIIT-style VPA intervention did not significantly improve executive function, relational memory or processing speed in young adolescents](fit-to-study-null-cognition.md) — related
+- [Inhibition is the ability to block dominant but inappropriate responses that are automatically activated](inhibition-blocks-dominant-inappropriate-responses.md) — related

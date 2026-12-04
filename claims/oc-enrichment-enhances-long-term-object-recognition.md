@@ -75,3 +75,4 @@ One-month post-enrichment replication of the SOR task (7-min sample, 24-h delay)
 - [Obstacle Course enrichment supports view-invariant object recognition, with OC mice treating rotated objects as familiar while enriched-housing mice treated them as novel](oc-enrichment-view-invariant-object-recognition.md) — related
 - [Obstacle Course enrichment enhances object category recognition memory, allowing category discrimination at a 1-h delay without exemplar preexposure](oc-enrichment-enhances-object-category-recognition.md) — related
 - [Non-learners place objects significantly farther from original locations in a spatial memory task than learners do](non-learners-poorer-spatial-memory-object-placement.md) — related
+- [A 60-minute training interval, but not 20 or 120 minutes, enhances object recognition learning in wild-type and fragile X model mice](mice-60-minute-interval-object-recognition.md) — related

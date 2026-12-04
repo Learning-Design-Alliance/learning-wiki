@@ -48,3 +48,4 @@ Cumulative learning-curve analysis plotting aggregate checklist scores against p
 - [Operative time in laparoscopic radical prostatectomy reaches a proficiency plateau after the 61st case in this series](lrp-operative-time-plateau-case-61.md) — related
 - [Case complexity handled during the robotic liver resection learning curve increases significantly, with the Iwate difficulty score rising across the series](iwate-difficulty-score-rises-across-learning-curve.md) — related
 - [The OSATS learning curve for robotic gastroenterostomy shows a turning point after 34 procedures, with lower grade B/C DGE after the turning point](osats-rge-learning-curve-turning-point-34.md) — related
+- [Learning curves from tutor logs show in-tutor learning in both conditions, with steeper AFM slopes in conceptual than procedural conditions](tutor-log-learning-curves-fractions.md) — related

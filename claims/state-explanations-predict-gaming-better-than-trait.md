@@ -49,3 +49,4 @@ Regression analysis of 3292 student/lesson gaming-frequency predictions from 240
 - [The BiC difference between the state and trait models (3,752) constitutes very strong evidence favoring the state model](bic-difference-favors-state-model.md) — possibly the same claim (merge candidate)
 - [Automated detectors of disengaged behaviors inferred from interaction-log data alone reached AUC over 0.8 for gaming and correlated 0.55 with observed off-task behavior](sensor-free-disengagement-detectors-accuracy.md) — related
 - [In combined regressions, non-gaming steps predict better learning in each lesson while gaming steps directly predict learning only in the Percents lesson](non-gaming-steps-predict-posttest.md) — related
+- [Gaming behavior is qualitatively similar across lessons, but lesson-specific top features correlate weakly with gaming in the other lesson](cross-lesson-feature-correlation-weak.md) — related

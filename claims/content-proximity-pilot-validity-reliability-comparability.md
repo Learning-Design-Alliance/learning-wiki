@@ -60,3 +60,6 @@ The article is an executive summary page for a technical report on the Content P
 - [A 200-student pilot showed strong content validity across relevance, comprehensiveness, comprehensibility, and face validity](glat-content-validity-pilot.md) — related
 - [Adaptive testing yields better measurement precision than a fixed-form test of the same length](adaptive-testing-beats-fixed-form-precision-same-length.md) — related
 - [The Enhanced Item Selection Algorithm prioritizes on-grade items while adapting off-grade to student ability](eisa-off-grade-adaptation.md) — related
+- [The enhanced algorithm met updated reading-passage blueprint goals, delivering two passages on 90-97% of 2-5 test events and three passages on 95-97% of 6+ test events](arlis-reading-passage-blueprint-fulfillment.md) — related
+- [Pilot test events spanned fewer grade levels of item content than comparison test events, especially for typical (middle 80%) students](content-proximity-narrower-grade-span.md) — a narrower finding that bears on this claim
+- [Content Proximity pilot test events contained significantly more on-grade items than traditional MAP Growth tests, increasing by at least 20% in math grades 3-8 and in reading in all grades](content-proximity-on-grade-items-increase.md) — a narrower finding that bears on this claim

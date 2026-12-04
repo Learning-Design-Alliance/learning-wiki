@@ -50,3 +50,4 @@ Review report of Chetty, Friedman and Rockoff (2014a) sensitivity analyses varyi
 - [Omitting same-subject pre-tests affects value-added estimates more than excluding other student background characteristics](same-subject-pretest-omission-dominates-background-omission.md) — related
 - [Teacher value-added estimates are highly correlated across model specifications that differ in student and peer control variables](vam-estimates-highly-correlated-across-specifications.md) — reports the opposite
 - [Alternative value-added specifications produce substantially different teacher estimates but small changes in distribution tails](specification-differences-small-tail-changes.md) — reports the opposite
+- [The restricted (gain-score) value-added model yields negative or statistically insignificant private school effects, while the article's other value-added estimators yield positive and significant estimates.](restricted-value-added-private-school-bias.md) — related

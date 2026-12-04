@@ -52,3 +52,4 @@ The article's synthesis across three longitudinal datasets (BSS, ECLS-K, GRD) co
 - [The seasonal analysis of racial/ethnic disparities spans kindergarten through eighth grade](seasonal-disparities-analysis-span-kindergarten-eighth-grade.md) — related
 - [Number-right scores distorted apparent gap growth in the ECLS-K](number-right-scores-distorted-ecls-k-gap-growth.md) — related
 - [Seasonal patterns of gap growth did not consistently replicate across datasets, subjects, grade levels, or measures of advantage](seasonal-gap-growth-patterns-not-replicable.md) — related
+- [The ECLS-K longitudinal science scale spans only third through eighth grade because the science assessment is not comparable to the K-1 general knowledge assessment](ecls-k-science-scale-spans-grades-3-8.md) — related

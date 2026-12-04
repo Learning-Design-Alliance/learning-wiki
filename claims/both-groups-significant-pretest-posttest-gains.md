@@ -78,3 +78,4 @@ Paired-samples t-test for related samples (Table 3): experimental pretest-postes
 - [Within-group knowledge, confidence, and skills improve significantly after the blended training in each group when it receives the intervention](within-group-pivc-gains-after-training.md) — related
 - [Control-group students showed no improvement in emotional competence over the seven-week period](control-group-no-ei-improvement.md) — related
 - [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — reports the opposite
+- [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related

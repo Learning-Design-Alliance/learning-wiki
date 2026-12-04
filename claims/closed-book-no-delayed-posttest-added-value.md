@@ -73,3 +73,4 @@ ANCOVA on delayed posttest performance in Experiment 1 found no format × active
 - [Adding self-explanation prompts to heuristic worked examples yields no additional benefit and impedes seventh graders' modeling competency](self-explanation-prompts-no-added-benefit.md) — related
 - [Closed-book generative tasks can outperform open-book ones when learners can later reinspect the material](closed-book-advantage-with-reinspection.md) — related
 - [Learning-outcome effects of open- versus closed-book generative tasks are mixed](open-closed-book-outcome-effects-mixed.md) — related
+- [The retrieval practice hypothesis predicts closed-book explaining outperforms open-book explaining, but no data on retrieval effort exist yet](closed-book-explaining-predicted-to-outperform-open-book.md) — related

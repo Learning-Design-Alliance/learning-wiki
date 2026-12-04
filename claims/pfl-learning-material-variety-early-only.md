@@ -69,3 +69,4 @@ Latent growth modeling of HOME Variety in the randomized PFL trial (N = 177). Th
 - [The PFL intervention improved home organization at 36 months and slowed the decline in organization between 6 and 36 months](pfl-improved-home-organization.md) — related
 - [The stimulation intervention raised the quality of the home environment during treatment, but the effect on maternal stimulation activities faded after the intervention ended](jamaica-stimulation-home-inventory-fading.md) — related
 - [The PFL intervention showed no significant effects on home responsiveness or involvement, despite nominally moderate differences at 36 months](pfl-no-effect-responsiveness-involvement.md) — related
+- [End-of-treatment impacts of skill-targeted interventions fade substantially within months to years, according to multiple meta-analyses](skill-targeted-interventions-show-widespread-fadeout.md) — related

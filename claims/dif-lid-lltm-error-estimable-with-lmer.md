@@ -47,3 +47,4 @@ Expository claim from the abstract listing exemplar models. The article states t
 ## Related Claims
 - [lmer cannot estimate two-parameter, three-parameter, or polytomous IRT models because lme4 handles only univariate generalized linear mixed models](lmer-scope-excludes-2pl-3pl-polytomous.md) — related
 - [The lmer-based framework yields three broad categories of IRT models: item covariate, person covariate, and person-by-item covariate models](three-irt-model-categories-lmer-framework.md) — a broader claim this one bears on
+- [Models with item properties are linear logistic test models with an error term in the prediction of item difficulty](item-property-models-lltm-with-error-term.md) — related

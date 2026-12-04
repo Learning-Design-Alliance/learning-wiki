@@ -63,3 +63,6 @@ In the integrated doubly latent path model with all covariates, the BFLPE on pos
 - [School-average achievement negatively affects academic self-concept (the BFLPE) in all 26 countries studied](bflpe-negative-school-average-achievement-26-countries.md) — a broader claim this one bears on
 - [Class/school average achievement has a significant negative effect on student academic self-concept (BFLPE), pooled β = −0.28](bflpe-pooled-negative-effect-asc.md) — a broader claim this one bears on
 - [The BFLPE is stronger in countries whose educational systems are more stratified by achievement, especially for mathematics](bflpe-stronger-ability-stratified-systems-primary.md) — related
+- [School-average achievement has a negative contextual effect (BFLPE) on academic self-concept, while individual achievement has a positive effect](bflpe-negative-school-average-achievement-effect.md) — related
+- [The negative BFLPE varies somewhat with individual achievement via a small but significant latent cross-level interaction](cross-level-interaction-bflpe-varies-with-individual-achievement.md) — related
+- [School mean achievement is negatively correlated with student self-concept of learning mathematics and science in Taiwan (BFLPE)](school-mean-achievement-negative-self-concept-bflpe-taiwan.md) — related

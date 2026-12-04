@@ -13,7 +13,7 @@ generated:
 # Addressing Student Misconceptions
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 40 claims (27 for, 11 mixed, 2 against) · 30 studies (15 causal, 6 associational, 4 quant-synthesis, 2 review, 2 qualitative, 1 design), `q1`–`q4` · 9 of 30 report an effect size · 36 claims rest on one study
+> **Evidence** · 41 claims (27 for, 12 mixed, 2 against) · 31 studies (16 causal, 6 associational, 4 quant-synthesis, 2 review, 2 qualitative, 1 design), `q1`–`q4` · 9 of 31 report an effect size · 37 claims rest on one study
 
 ## Description
 Activating students' prior knowledge is usually beneficial, but it is a mixed blessing when that prior knowledge is itself misleading or wrong — a common situation at any grade level, not just among young children. A kindergartner may think the sun literally "rises" (echoing adult speech) or that the earth is flat because it looks flat from the ground; a high school student may believe a boulder falls faster than a pebble, or that an object dropped from a moving car falls straight down rather than continuing to travel alongside the car as it falls.
@@ -85,6 +85,7 @@ Second, and just as important: **treat students' existing beliefs with respect**
 - [Most student teachers misidentify the poles of a temporary magnet formed by frictional magnetization, with the misconception more frequent in the control group](../claims/frictional-magnetization-pole-misconception.md) [+W]
 - [Prospective science teachers in both groups held conceptual misunderstandings about sound, electricity, magnetism, light and optics](../claims/prospective-teachers-physics-misconceptions-five-topics.md) [+W]
 - [Participants commonly view a magnetic pole as located at the ends, a view associated with upper-lower or internal-external surfaces for a ring magnet.](../claims/poles-viewed-as-located-at-ends.md) [+W]
+- [Fourth and fifth graders gained conceptual knowledge about energy from pre-test to post-test and maintained it at delayed post-test regardless of whether they read a refutation or standard expository text](../claims/energy-knowledge-gains-maintained-regardless-of-text-type.md) [~W] — attached 2026-12-04 from Mason et al. (2019), which proposed "Refutation versus standard expository text conditions for energy learning"; tests this page's relationship.
 
 ## The evidence by question
 - *Does instruction that names and confronts a science misconception change learners' conceptions more than standard exposition?* [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](../claims/misconceptions-interfere-with-new-learning.md) [+S]

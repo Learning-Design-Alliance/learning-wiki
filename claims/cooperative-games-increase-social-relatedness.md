@@ -51,3 +51,4 @@ Repeated-measures ANOVA in the same N = 285 quasi-experimental study showed a sm
 - [The effect of cooperative games on enjoyment is partly mediated by social relatedness and by perceived competence](relatedness-competence-mediate-enjoyment.md) — related
 - [Cooperative games show no specific effect on autonomy, flow, or recovery in physical education](cooperative-games-no-autonomy-flow-recovery-effect.md) — related
 - [Cooperative learning reduced emotional problems and increased peer relatedness for all students, not only marginalized students](cooperative-learning-main-effects-emotional-problems-relatedness.md) — related
+- [The SRL narrative intervention did not produce group differences in perceived autonomy or perceived relatedness](srl-intervention-no-autonomy-relatedness-gains.md) — related

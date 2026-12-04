@@ -60,3 +60,4 @@ Theoretical argument in a comment article, citing research on desirable difficul
 - [A difficulty is desirable only if the learner has the prior knowledge or skills to respond to it successfully; optimal difficulty varies with prior learning](desirable-difficulties-depend-on-prior-learning.md) — related
 - [Conditions that make performance improve rapidly often fail to support long-term retention and transfer, while conditions that slow apparent learning often optimize it](rapid-performance-gains-fail-long-term-retention.md) — possibly the same claim (merge candidate)
 - [Students in constructivist classrooms tend to show deeper understanding through connecting new information to prior knowledge](constructivist-classrooms-deeper-understanding-prior-knowledge.md) — related
+- [Difficulty during studying is a misleading sign that one is not learning](study-difficulty-misleading-sign-of-learning.md) — related

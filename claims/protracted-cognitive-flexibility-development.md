@@ -56,3 +56,4 @@ Narrative review of behavioral developmental studies. Skills continue improving 
 - [CGT delay aversion shows a bell-shaped age pattern but no statistically significant age difference in adolescence](cgt-delay-aversion-no-age-effect.md) — related
 - [ASD shows a distinct executive dysfunction profile of impaired cognitive flexibility and planning with intact inhibitory control](asd-flexibility-deficit-intact-inhibition.md)
 - [Executive-function brain circuitry takes more than twenty years to fully mature, leaving school-age youth with underdeveloped long-run decision systems](executive-function-maturation-over-twenty-years.md) — related
+- [Working memory tasks peak around age 30 — significantly later than processing speed and earlier than vocabulary — and this ordering replicates on a separate Web site](working-memory-peaks-around-30-between-speed-vocabulary.md) — related

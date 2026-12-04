@@ -66,3 +66,4 @@ PLS-SEM structural model with the three psychological needs, measured after the 
 - [Basic psychological needs positively predict college students' academic self-efficacy](bpn-predict-academic-self-efficacy.md) — related
 - [Self-determination theory needs of competence, relatedness, and autonomy drive participants' motivation to engage in DBER](sdt-needs-drive-dber-motivation.md) — related
 - [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](need-supports-relate-to-need-satisfaction-and-frustration.md) — related
+- [The SRL narrative intervention did not produce group differences in perceived autonomy or perceived relatedness](srl-intervention-no-autonomy-relatedness-gains.md) — related

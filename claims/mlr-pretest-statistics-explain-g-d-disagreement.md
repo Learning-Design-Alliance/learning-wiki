@@ -1,0 +1,48 @@
+---
+type: claim
+title: "Multiple linear regression shows pretest mean and standard deviation explain most of the difference between g and d, with the full model explaining 92% of the variance in g"
+description: "Multiple linear regression shows pretest mean and standard deviation explain most of the difference between g and d, with the full model explaining 92% of the variance in g"
+id: mlr-pretest-statistics-explain-g-d-disagreement
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-04
+evidence_strength: moderate
+newest_evidence: 2018
+sources:
+  - id: nissen-et-al-2018
+    resource: "https://arxiv.org/abs/1612.09180"
+    title: "Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2018). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. https://arxiv.org/abs/1612.09180"
+    author: Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen
+    q: 2
+    i: "?"
+    kind: associational
+    rigour: 2
+---
+
+# Multiple linear regression shows pretest mean and standard deviation explain most of the difference between g and d, with the full model explaining 92% of the variance in g
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · associational `r2` · `q2`
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` In MLR models with g as the dependent variable, adding pretest mean or pretest standard deviation to d raised explained variance from about 55% to 82% or 89%, and the three-variable model explained 92% of the variance in g (Model 4, p=0.02). [→ Nissen et al. 2018](#nissen-et-al-2018)
+
+## Evidence
+
+### Nissen et al. 2018
+
+Jayson M. Nissen, Robert M. Talbot, Amreen Nasim Thompson, and Ben Van Dusen. (2018). A comparison of normalized gain and Cohen's d for analyzing gains on concept inventories. https://arxiv.org/abs/1612.09180
+
+`q2 · i?` · `associational · r2`
+
+Multiple linear regression analysis of course-level data from the LASSO dataset. The article reports the final model "explained 92% of the variance in g" and that adding pretest statistics markedly increased explained variance over d alone; variance figures are R-squared values with no standardized effect size printed.
+
+> "Including all three variables in Model 4 explained 92% of the variance in g. We interpreted this as indicating that the disagreements between d and g were largely explained by the pretest means and standard deviations."
+
+## Discussion
+
+
+## Related Claims
+- [Normalized gain g is positively biased in favor of populations with higher pretest scores](normalized-gain-biased-favoring-high-pretest-populations.md) — related

@@ -48,3 +48,4 @@ Observational finding from the same classroom study: on-task conversation correl
 - [Students who gamed the system more frequently also talked on-task with the teacher or other students more frequently (r = 0.37).](gaming-frequency-on-task-conversation-correlation.md) — related
 - [The frequency of gaming the system is the only off-task behavior significantly negatively correlated with post-test score in cognitive tutor classrooms (r = -0.38).](gaming-system-frequency-negative-posttest-correlation.md) — reports the opposite
 - [Overall off-task frequency correlated negatively with post-test score (r = -0.33), but the type of off-task behavior mattered more than its quantity.](offtask-quantity-versus-type-learning.md) — related
+- [Harmful gaming the system is negatively correlated with post-test score controlling for pre-test, replicating poorer learning](harmful-gaming-negatively-correlated-learning-replication.md) — related

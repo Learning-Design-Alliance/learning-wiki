@@ -67,3 +67,4 @@ Mann-Whitney U comparison of the control group's attitude pretest and posttest s
 - [Both the manipulatives group and the traditional-instruction group improved significantly in mathematics achievement from pretest to posttest](within-group-achievement-gains-both-groups-manipulatives-study.md) — related
 - [Posttest attitudes towards mathematics differed significantly in favor of the manipulatives group over the traditional-instruction group](manipulatives-posttest-attitude-advantage-grade7.md) — related
 - [Manipulatives-based instruction produced significantly higher posttest mathematics achievement than traditional instruction in seventh-grade circle and sphere topics](manipulatives-posttest-achievement-advantage-grade7-circles.md) — related
+- [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related

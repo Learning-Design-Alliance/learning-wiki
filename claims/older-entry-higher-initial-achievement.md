@@ -74,3 +74,4 @@ Multi-state regression discontinuity analysis of assessment data from three stat
 - [The entrance-age achievement association is especially pronounced among children from upper-income families](entrance-age-gap-largest-upper-income-families.md) — related
 - [Kindergarten redshirting rates have remained around 5% of kindergarteners for roughly two decades](redshirting-rate-stable-about-5-percent.md) — related
 - [At the end of first grade, children who repeated kindergarten had lower reading and math knowledge and skills than children who started on time](repeaters-lower-reading-math-end-first-grade.md) — related
+- [Variance in accumulated knowledge rises between 37 and 56 percent from kindergarten to the end of high school, with most accumulation in the earliest grades](knowledge-variance-rises-37-56-percent-kindergarten-to-high-school.md) — related

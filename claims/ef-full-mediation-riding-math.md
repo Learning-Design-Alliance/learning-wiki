@@ -51,3 +51,4 @@ Model 3 of the SEM analysis, where the nonsignificant direct paths were excluded
 - [Horseback-riding hours and age significantly predict executive functions](riding-hours-predict-ef.md) — related
 - [Monthly horseback-riding hours positively predict mathematics achievement in children aged 7–9 in the direct-effects model](horseback-riding-hours-predict-math-achievement.md) — related
 - [EF strongly predicts mathematics achievement with an unusually large standardized path (β ≈ 0.96–0.97)](ef-strongly-predicts-math-latent-path.md) — related
+- [Gaming the system fully mediated the relation between learning condition and learning outcomes](gaming-the-system-fully-mediates-condition-learning.md) — related

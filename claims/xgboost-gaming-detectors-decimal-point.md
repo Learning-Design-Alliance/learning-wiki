@@ -55,3 +55,4 @@ Detectors were built by hand-labeling log data via text replay coding (800 probl
 - [GIFT supports the full affect-sensitivity research workflow from detector development data collection through embedding models and running intervention experiments](gift-testbed-affect-sensitivity-workflow.md) — related
 - [Self-efficacy interventions triggered by interaction-based detectors enhanced outcomes in one of two intervention experiments, with mixed overall results](detector-triggered-interventions-mixed-results.md) — related
 - [Lower-performing students gamed more: lower state test scores predicted gaming, and math anxiety showed a nonlinear negative association](predictors-of-gaming-propensity.md) — related
+- [Students in the non-game condition gamed the system at nearly twice the level of students in the game condition during problem solving](non-game-condition-double-gaming-the-system.md) — related

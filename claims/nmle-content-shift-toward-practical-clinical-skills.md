@@ -67,3 +67,4 @@ Same content classification analysis, reporting significant upward trends for al
 - [NMLE items requiring simple recall declined while context-sensitive Type IIIb problem-solving items increased from 2001 to 2024](nmle-taxonomy-shift-toward-type-iiib-problem-solving.md) — related
 - [The proportion of NMLE specialized clinical items testing common diseases (level A) increased significantly from 2001 to 2024](nmle-level-a-common-disease-items-increased.md) — related
 - [BERTopic topic modeling of 24 NMLE sessions identified 25 topics, of which 10 increased in prominence, including non-organ-specific topics such as accountability and community health care](nmle-topic-modeling-ten-increasing-topics.md) — related
+- [Curriculum and test analyses using the original taxonomy repeatedly showed heavy emphasis on Knowledge-category objectives](original-taxonomy-analyses-knowledge-emphasis.md) — related

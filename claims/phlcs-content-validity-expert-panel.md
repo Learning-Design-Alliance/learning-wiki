@@ -59,3 +59,4 @@ Content validity index assessment by six experts in healthcare decision-making, 
 - [AS-NTS dimensions achieve excellent content validity indexes (0.9, 0.95, 0.8)](as-nts-content-validity-indexes-excellent.md) — related
 - [Eleven theses on the future of healthcare were generated from expert interviews and assessed by 738 registered physician experts](eleven-future-healthcare-theses-assessed-738-experts.md) — related
 - [Expert panels rated the questionnaire's content validity as good, with S-CVI of 0.98 (knowledge) and 0.93 (attitude)](content-validity-s-cvi-knowledge-attitude.md) — related
+- [Expert review panels for judging alignment need at least five members with content expertise, and substantial training to produce valid findings](expert-review-panel-minimum-five-members.md) — a broader claim this one bears on

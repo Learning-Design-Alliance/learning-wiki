@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 286 claims (175 show a difference, 61 mixed, 50 no difference) · 214 studies (121 associational, 52 causal, 17 review, 14 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 28 of 214 report an effect size · 284 claims rest on one study
+> **Evidence** · 288 claims (176 show a difference, 62 mixed, 50 no difference) · 215 studies (121 associational, 53 causal, 17 review, 14 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 29 of 215 report an effect size · 286 claims rest on one study
 
 ## How to read this page
 
@@ -415,6 +415,8 @@ A learner's economic and social position: family income or poverty (often measur
 - [Free school meal status strongly affects performance but not improvement or response to intervention](../claims/ses-affects-performance-not-improvement.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [The delayed effect of READS was descriptively larger in high poverty schools (d = .05) than moderate poverty schools (d = .01), though the poverty interaction was not statistically reliable.](../claims/reads-effect-larger-high-poverty-schools.md) [~W] — an instructional effect differs by group
 - [The MOOC treatment showed positive and significant effects across student subgroups defined by ethnicity, gender, economic disadvantage, ELL status, special education status, and grade](../claims/mooc-effects-across-student-subgroups.md) [+M] — an instructional effect differs by group
+- [A $1,000 increase in family income raises children's combined math-reading test scores by 6% of a standard deviation in the short run (EITC instrumental variables estimate)](../claims/eitc-income-1000-raises-achievement-6-percent-sd.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Effects of family income on achievement are greater for more disadvantaged children, but the subgroup difference is statistically significant only by maternal education](../claims/income-effects-larger-for-disadvantaged-children.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

@@ -48,3 +48,4 @@ The authors report that "learning by digital explaining was superior (Experiment
 - [Learners' level of extraversion significantly moderates the benefits of learning by digital explaining regarding deep-level knowledge](extraversion-moderates-digital-explaining-benefits.md) — related
 - [Restudy fostered surface-level knowledge compared to learning by digital explaining](restudy-fosters-surface-level-knowledge.md) — related
 - [The modality of oral explaining (audio + video vs. audio only) does not substantially affect learning outcomes in learning by digital explaining](modality-of-oral-explaining-no-substantial-difference.md) — related
+- [Explaining to a fictitious student outperformed restudying for conceptual knowledge acquisition, with evidence limited to video and oral explanation modes](explaining-fictitious-student-beats-restudying.md) — related

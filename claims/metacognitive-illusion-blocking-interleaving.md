@@ -62,3 +62,6 @@ Post-test judgment among the 114 Experiment 2 participants: 65% (37/57) favored 
 - [Learners systematically misjudge which practice conditions benefit them, judging blocking more effective than interleaving and being overconfident after blocked practice](metacognitive-illusion-blocked-practice-overconfidence.md) — related
 - [Learners often fail to recognize that interleaving helped them even after benefiting from it](learners-fail-to-recognize-interleaving-benefit.md) — related
 - [Interleaved practice shows no statistically significant benefit for metacognitive monitoring accuracy compared with blocked practice](no-interleaving-benefit-metacognitive-accuracy.md) — related
+- [Blocked practice yields better performance than interleaved and increasing practice during training itself](blocking-better-during-training.md) — related
+- [Participants judged massing more effective than spacing even when their performance favored interleaving](massing-judged-more-effective-despite-performance.md) — related
+- [Learners overwhelmingly believe blocking helps pronunciation learning more than interleaving](metacognitive-belief-blocking-better-pronunciation.md) — possibly the same claim (merge candidate)

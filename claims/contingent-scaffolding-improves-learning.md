@@ -203,3 +203,4 @@ Finally, van de Pol et al. treat contingency as definitionally necessary for sca
 - [Adaptive SE-Coach scaffolding improved problem-solving performance for students in the early stage of learning Newton's Laws, at p<0.05](se-coach-adaptive-scaffolding-early-stage-learning-gains.md) — a narrower finding that bears on this claim
 - [Self-adaptive game design with multiple difficulty levels is positively associated with intervention effectiveness](self-adaptation-supports-effectiveness.md) — related
 - [Scaffolded hints were followed by greater confusion decrease in high-cognitive-load and low-confusion conceptual contexts](scaffolded-hints-confusion-decrease-contexts.md) — a narrower finding that bears on this claim
+- [Bayesian Evaluation and Assessment finds help promotes long-term learning and scaffolds the current problem](bea-help-promotes-learning-and-scaffolding.md) — related

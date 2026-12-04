@@ -51,3 +51,4 @@ Descriptive age-group comparison from the museum survey, shown per question in F
 - [Younger and male postgraduate students reported more negative academic effects of blended learning, with females studying longer](age-gender-study-time-performance-differences.md) — related
 - [Older learners outperform under passive instruction while younger learners outperform under active instruction (learner age × learning approach interaction)](older-adults-passive-beats-active-concept-learning.md) — related
 - [When relevant knowledge can be drawn upon, age trends in performance can reverse, with older adults outperforming younger adults on crossword puzzles](knowledge-relevance-reverses-age-trends.md) — related
+- [Adults aged 42–55 performed statistically indistinguishably from 8–9-year-olds, and adults aged 56 and over performed statistically poorer](older-adults-poorer-vwm-than-young-children.md) — reports the opposite

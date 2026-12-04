@@ -49,3 +49,4 @@ Two experiments with university students randomly assigned to explain via video 
 - [Social presence from social cues can improve task performance (social facilitation) but may impair performance on complex tasks (social inhibition)](social-facilitation-social-presence-performance.md) — related
 - [Media-rich videos combining text, pictures and voiceovers are rated more engaging than text-only videos](media-rich-videos-more-engaging-than-text-only.md) — related
 - [Restudy fostered surface-level knowledge compared to learning by digital explaining](restudy-fosters-surface-level-knowledge.md) — related
+- [Explaining to a fictitious student outperformed restudying for conceptual knowledge acquisition, with evidence limited to video and oral explanation modes](explaining-fictitious-student-beats-restudying.md) — related

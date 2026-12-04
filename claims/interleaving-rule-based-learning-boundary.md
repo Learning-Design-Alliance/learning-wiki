@@ -54,3 +54,5 @@ Narrative synthesis of rule-based learning studies: Noh et al. (2016) found bloc
 - [Classifying provided examples is more effective for learning relational categories than reading or generating examples](classifying-examples-beats-reading-generating-relational-categories.md) — a narrower finding that bears on this claim
 - [Interleaving is more effective for materials with a low degree of discriminability](interleaving-effectiveness-low-discriminability.md) — related
 - [Blocked versus interleaved GPC practice showed no clear difference in first-grade test performance](blocked-interleaved-gpc-null.md) — a narrower finding that bears on this claim
+- [Blocking benefits French pronunciation learning more than interleaving on a multiple-choice test when participants are not told rules exist](blocking-beats-interleaving-pronunciation-mc-uninformed.md) — related
+- [Interleaving produces more rule-correct errors than blocking, suggesting partial rule knowledge without whole-word learning](interleaving-rule-correct-errors-partial-rule-knowledge.md) — a narrower finding that bears on this claim

@@ -75,3 +75,5 @@ Forgetting across sleep-filled 12 hr intervals was similar regardless of timing 
 - [Time spent awake between encoding and sleep significantly reduces the beneficial effect of sleep on retention](wake-delay-reduces-sleep-benefit.md) — related
 - [In the Sleep-Wake condition, children's recall increased significantly after the post-learning sleep interval but showed no further increase after the subsequent wake interval](sleep-wake-condition-recall-gain-after-sleep-only.md) — related
 - [The sleep effect on declarative vocabulary memory is independent of time of day and of interference during retention](sleep-effect-independent-of-time-of-day-and-interference.md) — reports the opposite
+- [Intrinsic motivation correlates with word-pair performance at training and retest but not with memory change over the retention interval and does not favor sleep over wake](intrinsic-motivation-correlates-performance-not-consolidation.md) — related
+- [Recall of verbal paired associates is greater after a 12-hour retention interval containing sleep than one containing wakefulness](sleep-better-recall-than-wake-12h.md) — related

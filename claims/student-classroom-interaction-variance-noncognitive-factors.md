@@ -58,3 +58,4 @@ Variance partitioning from empty multilevel models (Table 2) of BEL-S data from 
 - [Between-classroom variation in individual achievement goals is small, explaining only 3–4% of variance at T2](small-between-class-variance-achievement-goals.md) — related
 - [Within‐classroom variation in teacher and student perceptions of need support is considerably larger than between‐classroom variation, indicating teachers differentiate between students](within-class-variation-need-support-larger-than-between-class.md) — a narrower finding that bears on this claim
 - [Rater status accounts for 11.1% of variance in TEAM global rating scores, while the case-by-team interaction accounts for 43.2%, the largest share](rater-status-and-case-team-variance-components.md) — a narrower finding that bears on this claim
+- [Variation in school sense of community is largest at the individual student level, then class, then school](variance-partitioning-school-sense-of-community.md) — related

@@ -46,4 +46,4 @@ Prior validation study (reference [6]) in which the gaming detector was trained 
 
 
 ## Related Claims
--
+- [The gaming detector does not transfer across tutor lessons without re-training](gaming-detector-fails-across-lessons.md) — reports the opposite

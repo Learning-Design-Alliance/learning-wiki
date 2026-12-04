@@ -118,3 +118,4 @@ A systematic review evaluating ten learning techniques against generalisability,
 - [Educational booklets may affect knowledge but are limited for changing practice because learners are passive and reading is uncontrolled](booklet-limits-for-practice-change.md) — related
 - [Free-recall retrieval practice outperformed rereading and note-taking after one week in the single reviewed classroom study](free-recall-benefits-classroom-single-study.md) — a narrower finding that bears on this claim
 - [Retrieval practice's advantage over alternative learning strategies in classrooms is unresolved, with studies using stronger controls less conclusive](retrieval-practice-vs-alternative-strategies-unresolved.md) — related
+- [In Koh et al.'s experiment, instructional video and free-recall groups outperformed teaching-script and filler-task groups in comprehension, but did not differ from each other](koh-2018-video-recall-outperform-script-filler.md) — related

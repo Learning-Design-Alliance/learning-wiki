@@ -26,6 +26,9 @@ MAP Growth norms are NWEA's nationally normed assessment benchmarks that report 
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **2020 MAP Growth norms study dataset of K–12 test records**: The 2020 MAP Growth norms Study provides achievement status and growth norms for individual students and grade levels within schools in reading, language usage, mathematics, and general science. Records are sampled from between 3.6 and 5.5 million test scores from 500,000 to 700,000 students attending over 24,500 public schools in 5,800 districts across all 50 states, with sampling and weighting procedures consistent with the 2015 norms to ensure representativeness of the U.S. public school student population. (NWEA (2020))
+- **2020 norms additions: Spring–Fall growth term and test-taking effort filter**: Relative to the 2015 norms, the 2020 norms add a Spring–Fall comparison term pair, which the document says lets analysts better understand the phenomenon of summer loss and describe student performance over a full year. The 2020 norms also use effortful scores only, defined as scores with 10% or fewer rapid guesses, removing construct-irrelevant variance due to student test-taking effort, whereas the 2015 norms used effortful and non-effortful scores. (NWEA (2020))
+- **2020 MAP Growth time-continuous norms calibrated to instructional weeks**: The 2020 MAP Growth norms are time-continuous: because schools test on flexible schedules, "normative comparisons will be unfair" if students with different amounts of instruction are compared. The norms define achievement and growth for varying numbers of instructional weeks, using district calendars and testing dates to estimate fall, winter, and spring norms, with default weeks of 4, 20, and 32. Conditional growth percentiles situate a student's growth relative to similar students with the same initial RIT score and the same amount of instruction. (NWEA (2020))
 
 ### Claims
 
@@ -41,8 +44,8 @@ MAP Growth norms are NWEA's nationally normed assessment benchmarks that report 
 
 ## Key Sources
 - Meyer, J. P., & Dahlin, M. (2022). MAP Growth theory of action. NWEA. https://www.nwea.org/research/publication/map-growth-theory-of-action/
-
 <!-- merged 2026-10-10 from theories/map-growth-multilevel-norms-model ("MAP Growth norms: multilevel growth model with student-level and school-level norms (CGI and CGP)"), misfiled as a theorie and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
+- NWEA. (2020). 2020 NWEA MAP Growth normative data overview. https://www.nwea.org
 
 # MAP Growth norms: multilevel growth model with student-level and school-level norms (CGI and CGP)
 

@@ -280,6 +280,7 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [Combine autonomy-supportive teaching environments with school-based mindfulness training to support students' need satisfaction](../strategies/combine-autonomy-support-teaching-with-mindfulness-training.md)
 - [Use autonomy-supportive intervention behaviors in physical education to foster a self-determined motivational climate](../strategies/autonomy-supportive-pe-intervention-behaviors.md)
 - [Precede non-obligatory e-learning with face-to-face education that explains the subject's importance to enhance autonomous motivation and participation](../strategies/face-to-face-rationale-before-elearning.md)
+- [Design an embodied pedagogical agent students can form personal attachment to, and game-like autonomy rewards, to support engagement](../strategies/genie-agent-attachment-and-autonomy-rewards-strategy.md)
 
 ## Key Sources
 - Deci, E. L., & Ryan, R. M. (2000). The "what" and "why" of goal pursuits: Human needs and the self-determination of behavior. *Psychological Inquiry, 11*(4), 227-268. [https://doi.org/10.1207/S15327965PLI1104_01](https://doi.org/10.1207/S15327965PLI1104_01)

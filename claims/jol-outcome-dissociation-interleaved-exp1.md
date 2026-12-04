@@ -72,3 +72,4 @@ Experiment 1 test scores (20 unseen paintings) showed "actual learning outcomes 
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — related
 - [Students perform worse on interleaved homework than blocked homework and misjudge its learning value](interleaved-homework-worse-performance-metacognitive-judgments.md) — related
 - [Learners systematically misjudge which practice conditions benefit them, judging blocking more effective than interleaving and being overconfident after blocked practice](metacognitive-illusion-blocked-practice-overconfidence.md) — related
+- [Interleaved practice produced lower practice-phase performance than blocked practice, replicating prior findings](interleaved-practice-lower-practice-performance.md) — related

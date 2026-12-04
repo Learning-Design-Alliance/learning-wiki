@@ -75,3 +75,4 @@ SEM analysis (Full Mediation model, best fitting for NO) in 330 children; this s
 - [Prior academic performance directly affects both OSCE performance and clerkship performance](academic-performance-predicts-osce-and-clerkship.md) — related
 - [Verbal and visuospatial working memory are indirectly associated with mathematics achievement via number fact knowledge, calculation skills, algebra and geometry](wm-indirect-effects-via-four-math-components.md) — related
 - [Working memory factor relationships are similar across mathematical subdomains at age 9–10, with one exception: the verbal working memory link to operations is higher](wm-betas-similar-across-math-domains.md) — related
+- [Gaming the system fully mediated the relation between learning condition and learning outcomes](gaming-the-system-fully-mediates-condition-learning.md) — related

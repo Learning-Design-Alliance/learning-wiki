@@ -82,3 +82,4 @@ Same mixed-model confirmatory test applied to Paas difficulty ratings. The inter
 - [Perceived cognitive load did not differ significantly across instructional conditions and did not moderate the fading effect](cognitive-load-no-condition-differences.md) — related
 - [ChatGPT-assisted skill learning produces lower cognitive load than video-only learning, measured by change in pupil diameter](chatgpt-assisted-learning-lowers-cognitive-load-pupil-diameter.md) — related
 - [Tasks developed with ChatGPT 3.5 and with a textbook show no significant difference in specificity, correctness, misleadingness, or adequate difficulty, but both groups produced tasks with low specificity](chatgpt-vs-textbook-task-quality-comparable.md) — related
+- [In Experiment 2, perceived difficulty of the working memory test showed a significant condition × test-phase interaction, with massed-after-spaced felt harder than spaced-after-massed](exp2-difficulty-ratings-interaction.md) — related

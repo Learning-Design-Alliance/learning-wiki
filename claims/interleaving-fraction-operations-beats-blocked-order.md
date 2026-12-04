@@ -67,3 +67,5 @@ Experiment 2: 118 sixth-grade students in interleaved and blocked conditions wit
 - [Blocked practice on one fraction operation improves that operation but produces interference-based decline on the other operation](interference-between-fraction-operations-blocked-practice.md) — related
 - [Interleaved practice improves transfer to fraction division, an advantage the authors attribute to interference in the blocked addition-to-multiplication condition](interleaving-transfer-fraction-division.md) — possibly the same claim (merge candidate)
 - [Blocked practice in the reversed order (fraction multiplication before fraction addition) outperforms the standard blocked addition-to-multiplication order and matches interleaving](reversed-blocked-order-multiplication-before-addition.md) — related
+- [Blocked practice yields better performance than interleaved and increasing practice during training itself](blocking-better-during-training.md) — reports the opposite
+- [Increasing practice (blocked followed by interleaved) did not significantly outperform blocking or interleaving alone on delayed posttest](increasing-practice-no-advantage.md) — related

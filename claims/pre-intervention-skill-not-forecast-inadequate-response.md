@@ -46,3 +46,4 @@ Conclusion drawn from the null moderation analyses in this first-grade study and
 
 ## Related Claims
 - [Different responsiveness-determination approaches (status vs. slope, criteria, domains, cut points) identify different students as adequate and inadequate responders, with little or no overlap](rti-responsiveness-criteria-disagree.md) — related
+- [Posttest arithmetic skill and pretest word reading forecast adequate third-grade mathematics response](word-reading-posttest-arithmetic-forecast-grade3-response.md) — related

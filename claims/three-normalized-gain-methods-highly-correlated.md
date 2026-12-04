@@ -52,3 +52,4 @@ Comparison of the three normalized gain calculation methods across courses in th
 - [Pretest-posttest correlation coefficients for state assessment data vary by student achievement level (low-performing, average-performing, proficient).](pretest-posttest-correlations-vary-by-achievement-level.md) — related
 - [Normalized gain (g) and Cohen's d lead to different inferences about student learning on concept inventories](normalized-gain-and-cohens-d-lead-to-different-inferences.md) — related
 - [The tied-score group mean individual normalized gain equals the Hake normalized gain computed from the group's mean pretest and posttest scores](tied-group-gain-equivalence.md) — related
+- [The three common methods for calculating normalized gain (g, gI, and c) are highly correlated at r of at least 0.93, so choice of method made little difference in this dataset](nissen-lasso-three-g-methods-correlated-r93.md) — possibly the same claim (merge candidate)

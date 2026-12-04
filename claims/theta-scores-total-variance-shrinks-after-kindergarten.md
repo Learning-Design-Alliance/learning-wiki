@@ -49,3 +49,4 @@ Descriptive analysis of theta-scaled ECLS-K test scores in two nationally repres
 - [SES gaps in reading and math are present at the start of kindergarten and shrink during the school years rather than growing](ses-gaps-shrink-during-school-years.md) — related
 - [Racial/ethnic score gaps are present at the start of kindergarten and mostly shrink over the next two to three years, with inconsistent seasonality](racial-ethnic-gaps-shrink-mostly-after-kindergarten.md) — related
 - [Learning rates are about twice as variable during summers as during school years, and initial achievement correlates positively with summer learning but negatively with school-year learning](summer-learning-rates-twice-as-variable.md) — related
+- [Identical interventions would show normalized test-score effects 6 to 8 percent smaller in eighth grade than third grade due to rescaling alone](normalization-shrinks-later-grade-effects-6-8-percent-grade-three-to-eight.md) — related

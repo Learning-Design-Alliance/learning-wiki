@@ -56,3 +56,4 @@ Randomized control trial (n=41 undergraduate and postgraduate students) on the M
 - [Variable practice shifts instructor feedback to the beginning of training, with less feedback needed during transfer](variable-practice-feedback-timing-massed-at-start.md) — related
 - [The distributed practice effect appears to depend on task type and task complexity as well as the interval between sessions](distributed-practice-effect-depends-on-task-type-complexity.md) — a broader claim this one bears on
 - [One-day distributed and weekly distributed practice schedules produce no difference in bronchoscopy skills acquisition on a simulator](bjerrum-no-difference-one-day-vs-weekly-spaced-bronoscopy.md) — related
+- [Clumped schedules do not differ from massed schedules on complex generalization gains](clumped-massed-no-difference-complex.md) — related

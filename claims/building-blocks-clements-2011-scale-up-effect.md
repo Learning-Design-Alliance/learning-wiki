@@ -78,3 +78,4 @@ Cluster randomized trial rated Meets WWC Group Design Standards With Reservation
 - Supplemental Building Blocks Software CAI improves proximal numeracy outcomes in kindergarten children from Title 1 schools — related
 - Effects of the Math Supplement on the standardized REMA assessment were marginally significant against both comparison conditions — related
 - [The TRIAD preschool math intervention produced a large end-of-pre-K impact (.63 SD) and significant impacts on all four REMA subdomains](triad-large-initial-impacts-four-subdomains.md) — related
+- [A pre-K mathematics curriculum's large end-of-treatment impact faded to about 40% of its initial value by the end of first grade and almost completely by fourth grade](building-blocks-prek-math-fadeout-control-catch-up.md) — related

@@ -50,3 +50,4 @@ Null result from the 27-child counterbalanced design: words recalled at criterio
 - [Significant forgetting occurs in wake-first groups but not in sleep-first groups, and no circadian effect on encoding or immediate retrieval is found](no-forgetting-sleep-first-no-circadian-effect.md) — a broader claim this one bears on
 - A condition-by-timing interaction suggests students who received arts-integrated science first retained more when later taught conventionally — related
 - [Working-memory performance on the letter-number control task was not affected by time of day or relation to sleep in adolescents](working-memory-unaffected-by-sleep-or-time-of-day.md) — related
+- [The sleep benefit cannot be explained by time of day: groups learned equally well and second-list recall did not differ between morning and evening testing](time-of-day-no-confound.md) — related

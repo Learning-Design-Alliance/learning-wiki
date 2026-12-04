@@ -87,3 +87,7 @@ Twenty-four fourth-graders (aged 10–11) were randomly assigned to interleaved 
 - [Interleaved mathematics practice nearly doubled delayed test scores compared with blocked practice in a grade 7 classroom experiment using superficially dissimilar problems](interleaved-practice-doubled-delayed-test-scores-grade7.md) — related
 - [The interleaving benefit appeared for each of the four problem kinds, with larger effect sizes for kinds introduced later in the practice phase](interleaving-benefit-all-four-problem-kinds-later-larger.md) — related
 - [The interleaving effect persists when spacing is controlled, indicating it is not merely a spacing effect](interleaving-effect-persists-when-spacing-controlled.md) — a narrower finding that bears on this claim
+- [The effect of presentation style on inductive learning interacted with category discriminability in Experiment 2](discriminability-presentation-style-interaction-induction.md) — related
+- [Increasing practice (blocked followed by interleaved) did not significantly outperform blocking or interleaving alone on delayed posttest](increasing-practice-no-advantage.md) — related
+- [Interleaved students used the standard written algorithm more adaptively than blocked students](interleaved-improves-standard-algorithm-adaptivity.md) — related
+- [Standard interleaving of similar volume problems produced no greater final test performance than remote interleaving with dissimilar filler problems](no-advantage-standard-over-remote-interleaving.md) — related

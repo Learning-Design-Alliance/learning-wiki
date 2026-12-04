@@ -74,3 +74,6 @@ Pretest with one problem of each kind administered before the experiment: 'just 
 - [Blocked versus interleaved GPC practice showed no clear difference in first-grade test performance](blocked-interleaved-gpc-null.md) — related
 - [Interleaved practice outperformed blocked practice across eight STEM classrooms](interleaving-beats-blocking-across-stem-classes.md) — related
 - [The interleaving benefit appeared for each of the four problem kinds, with larger effect sizes for kinds introduced later in the practice phase](interleaving-benefit-all-four-problem-kinds-later-larger.md) — related
+- [Interleaved students used the standard written algorithm more adaptively than blocked students](interleaved-improves-standard-algorithm-adaptivity.md) — related
+- [A greater dose of interleaved mathematics practice produces higher final-test scores than blocked practice across more than a dozen randomized controlled studies](interleaved-practice-higher-delayed-test-scores-rcts.md) — related
+- [Teachers in an interleaving trial largely endorsed interleaved practice, though most reported that problems are easier within blocks](teachers-endorse-interleaved-practice-feasibility.md) — related

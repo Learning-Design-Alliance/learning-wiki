@@ -73,3 +73,4 @@ The authors’ synthesis of the Virginia, Iowa, and NAEP LTT data: computation s
 - [US states whose standards re-emphasized arithmetic automaticity scored highest among TIMSS-reporting states on the 2011 8th-grade number subtest](timss-automaticity-standards-states-number-subtest.md) — related
 - [NAEP Long-Term Trend fraction scores for 17-year-olds declined from 76% correct in 1990 to 56% in 1999 while main NAEP gains were ten times larger](naep-ltt-fraction-computation-declined-1990-1999.md) — possibly the same claim (merge candidate)
 - [On nationally normed state tests through 2002, computation scores declined while reasoning scores rose or held steady](state-test-computation-declined-reasoning-rose.md) — a narrower finding that bears on this claim
+- [What a nation's curriculum asks teachers to teach predicts what students learn, even controlling for socioeconomic status](curriculum-content-predicts-achievement-timss.md) — related

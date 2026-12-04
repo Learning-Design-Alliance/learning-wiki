@@ -72,3 +72,5 @@ Narrative review of Balota, Duchek, and Paullin (1989), a continuous cued-recall
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related
 - [Spacing study sessions supports long-term retention whereas massing supports only short-term performance (the spacing effect)](spacing-effect-spacing-versus-massing.md) — a broader claim this one bears on
 - [Spacing practice enhanced retention: accuracy was higher for items initially studied at a long ITI than at a short ITI on the intermediate retention tests of Experiment 1](spacing-enhanced-retention-long-iti-advantage.md) — a narrower finding that bears on this claim
+- [Clumped schedules do not differ from massed schedules on complex generalization gains](clumped-massed-no-difference-complex.md) — related
+- [Recent studies have each found a spacing effect in mathematics classrooms, extending an effect established mostly with laboratory verbal materials](spacing-effect-mathematics-classrooms.md) — related

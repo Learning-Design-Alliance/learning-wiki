@@ -53,3 +53,4 @@ Bivariate Spearman correlation in a cross-sectional survey of 291 medical studen
 - [Self-assessed knowledge does not significantly predict correct decision-making in fracture scenarios](self-assessed-knowledge-not-predictive-fracture-decisions.md) — related
 - [General avulsion knowledge is the only significant predictor of clinical decision accuracy in regression analysis](general-avulsion-knowledge-predicts-decision-accuracy.md) — related
 - [First aid training participation alone was not associated with better dental trauma awareness among these students](first-aid-training-no-dental-trauma-awareness-difference.md) — reports the opposite
+- [Formal physics training was associated with correct predictions on the abstract problem but unrelated to performance on the familiar problems](physics-training-helps-abstract-not-familiar.md) — related

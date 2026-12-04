@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-04
 sources:
   - id: dietrichson-2021
     resource: "https://doi.org/10.1002/cl2.1152"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q4`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` The pooled follow-up effect size is ES = 0.27 (95% CI [0.17, 0.36]), positive and statistically significant, but follow-up evidence pertains almost exclusively to small-group instruction and reading. [→ Dietrichson 2021](#dietrichson-2021)

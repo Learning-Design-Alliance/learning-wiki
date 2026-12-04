@@ -53,3 +53,4 @@ Consensus ratings of the 20 activities from the Delphi panel, reported in the Re
 - [A three-round Delphi process with 36 Hong Kong school teachers reached consensus on 20 ChatGPT-based learning activities that satisfy SDT needs and foster SRL phases.](delphi-consensus-20-chatgpt-learning-activities.md) — related
 - [School-side support (teacher, instructional, and institutional provision) is associated with learners' motivation, engagement, and need satisfaction](school-side-support-genai-engagement.md) — related
 - [Among the 20 ChatGPT learning activities, performance and self-reflection are each better supported by eight activities, and forethought by four.](chatgpt-activities-srl-phase-distribution.md) — related
+- [The SRL narrative intervention did not produce group differences in perceived autonomy or perceived relatedness](srl-intervention-no-autonomy-relatedness-gains.md) — related

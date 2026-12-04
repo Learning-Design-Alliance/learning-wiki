@@ -8,6 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-11
 evidence_strength: moderate
+source_checked: 2026-12-04
 sources:
   - id: relational-1
     resource: "https://doi.org/10.48550/arxiv.2608.07503"
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants considered AI intervention valuable when disagreement required someone to reconsider or concede a position, but did not expect relational buffering to eliminate disagreement or resolve conflict. [→ relational-1](#relational-1)

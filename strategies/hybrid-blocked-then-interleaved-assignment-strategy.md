@@ -37,7 +37,9 @@ For complex learning materials such as mathematics, the review proposes combinin
 - learning to choose the appropriate strategy for different kinds of problems while still practicing new procedures
 
 ## Related Strategies
-- 
+
+- [Rearrange mathematics practice sets into a distributed-practice format: few problems on the current lesson, with remaining problems of that type reappearing across many later assignments](distributed-practice-textbook-format.md)
+- [Teachers should avoid assigning long blocks of practice problems and can create interleaved assignments by drawing one problem from each of a dozen or so blocked assignments](teachers-create-interleaved-assignments-from-blocked-sets.md)
 
 ## Examples
 -

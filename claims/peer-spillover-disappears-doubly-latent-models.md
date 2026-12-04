@@ -9,7 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-10-21
+source_checked: 2026-12-04
 sources:
   - id: televantou-2023
     resource: "https://doi.org/10.1007/s10648-023-09816-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-10-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a doubly latent multilevel model, the positive class-level compositional effect of average mathematics achievement on subsequent achievement was eliminated and became non-statistically significant for the USA and New Zealand. [→ Televantou 2023](#televantou-2023)
@@ -59,3 +59,4 @@ Re-analysis of SIMS80 longitudinal data (13,656 students in the USA, Canada, New
 - [Class mean mathematics achievement composition effects were smaller and less often statistically significant than in the original Flemish study, underscoring the value of conceptual replications](math-composition-effects-smaller-in-german-replication.md) — related
 - [No significant spillover effects to reading, and no significant effects on personality or school well-being measures](no-spillover-reading-no-wellbeing-effects.md) — related
 - K1 bilingualism was mostly produced in European universities while K1 age was produced across Korea, New Zealand, Spain, the UK, and the USA — related
+- [School-average achievement has a negative contextual effect (BFLPE) on academic self-concept, while individual achievement has a positive effect](bflpe-negative-school-average-achievement-effect.md) — related

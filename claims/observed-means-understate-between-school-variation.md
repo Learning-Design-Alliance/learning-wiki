@@ -47,3 +47,4 @@ The authors' implication drawn from the Illinois-based selection estimates: obse
 
 ## Related Claims
 - [School-level averages of observed admissions test scores are extremely highly correlated with average latent scores](observed-school-mean-scores-track-latent-means.md) — related
+- [Student-level norms are inappropriate for evaluating groups of students; school-level norms are provided because group variation is much smaller](school-norms-needed-group-evaluation.md) — related

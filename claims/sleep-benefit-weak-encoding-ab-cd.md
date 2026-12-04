@@ -74,3 +74,4 @@ Experiment 2 intense-encoding condition (90% criterion): retention was high in b
 - [Sleep does not substantially reduce forgetting during the subsequent waking day, providing no evidence that sleep protects traces against interference](sleep-no-next-day-protection.md) — related
 - [Retention of word pairs across sleep correlates positively with the percentage of NonREM sleep and negatively with the percentage of REM sleep](nonrem-positive-rem-negative-retention-correlations.md) — related
 - [Children retain significantly more learned word pairs after a retention interval containing sleep than after one containing wakefulness](sleep-interval-enhances-word-pair-retention-children.md) — related
+- [Retroactive interference learning harms memory for original word pairs regardless of sleep or wake condition](interference-harms-memory-both-groups.md) — related

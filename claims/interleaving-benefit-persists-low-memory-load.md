@@ -53,3 +53,4 @@ Experiment 1 used paintings by three artists (versus 12 in Kornell & Bjork, 2008
 - [Interleaving exposures to similar concepts produces higher final test scores than blocking for category identification tasks](interleaving-beats-blocking-similar-concepts.md) — related
 - [The interleaving effect persists when spacing is controlled, indicating it is not merely a spacing effect](interleaving-effect-persists-when-spacing-controlled.md) — related
 - [Learners often fail to recognize that interleaving helped them even after benefiting from it](learners-fail-to-recognize-interleaving-benefit.md) — related
+- [Interleaving, not temporal spacing, drove the spacing effect in inductive category learning under high memory load](interleaving-not-temporal-spacing-critical-induction.md) — related

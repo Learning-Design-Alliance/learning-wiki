@@ -47,3 +47,4 @@ Ordered logit mixed models (CLMM) on survey responses and pre-/post-test scores 
 ## Related Claims
 - [Students are 67% less likely to report a dominator during jigsaw activities than during single-group activities](jigsaw-reduces-dominator-reporting.md) — related
 - [Students who more strongly agree they are comfortable in their group perform better on post-tests, controlling for pre-score and topic](group-comfort-predicts-higher-post-test-performance.md) — related
+- [Students with performance goals show no significant difference in post-test learning compared with other students](performance-goals-no-learning-difference.md) — related

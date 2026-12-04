@@ -52,3 +52,5 @@ In the observational study, combined off-task frequency correlated with post-tes
 - [Automated detectors of disengaged behaviors inferred from interaction-log data alone reached AUC over 0.8 for gaming and correlated 0.55 with observed off-task behavior](sensor-free-disengagement-detectors-accuracy.md) — related
 - [Gaming behavior is associated with fewer non-gaming steps (r(386) = -.133), consistent with a negative aggregate impact on learning](gaming-fewer-non-gaming-steps.md) — related
 - [Off-task behavior is negatively correlated with the number of practice steps (overall r = -0.347), indicating fewer opportunities to practice](off-task-fewer-practice-opportunities.md) — related
+- [The 2004 cohort gamed 88% more frequently than the 2003 cohort, but a lower proportion of its gaming students had poor learning](cohort-gaming-frequency-difference.md) — related
+- [Harmful gaming the system is negatively correlated with post-test score controlling for pre-test, replicating poorer learning](harmful-gaming-negatively-correlated-learning-replication.md) — related

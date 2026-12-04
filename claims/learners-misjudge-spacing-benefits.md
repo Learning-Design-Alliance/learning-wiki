@@ -141,3 +141,6 @@ Participants used a web-based programme to learn GRE-type vocabulary word pairs,
 - [Interpreting current performance as a valid measure of learning leads learners and teachers to misjudge learning and prefer poorer conditions of learning](current-performance-misjudged-as-learning.md) — a broader claim this one bears on
 - [Learners systematically misjudge which practice conditions benefit them, judging blocking more effective than interleaving and being overconfident after blocked practice](metacognitive-illusion-blocked-practice-overconfidence.md) — related
 - [Learners often fail to recognize that interleaving helped them even after benefiting from it](learners-fail-to-recognize-interleaving-benefit.md) — a narrower finding that bears on this claim
+- [Learners judged blocked, increasing, and interleaved practice schedules as equally effective despite different delayed outcomes](judgments-of-learning-no-differences.md) — related
+- [Participants judged massing more effective than spacing even when their performance favored interleaving](massing-judged-more-effective-despite-performance.md) — a narrower finding that bears on this claim
+- [No discernible test-score benefit has been found from working long blocks of similar practice problems in immediate succession](no-discernible-benefit-long-blocks-similar-problems.md) — related

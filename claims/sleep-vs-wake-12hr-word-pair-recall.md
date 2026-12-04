@@ -75,3 +75,6 @@ Follow-up t-tests decomposing the significant Condition x Word-pair type interac
 - [In the Wake-Sleep condition, recall did not increase significantly over the wake interval but rose significantly after the subsequent sleep interval](wake-sleep-condition-recall-gain-after-delayed-sleep.md) — related
 - [In the Sleep-Wake condition, children's recall increased significantly after the post-learning sleep interval but showed no further increase after the subsequent wake interval](sleep-wake-condition-recall-gain-after-sleep-only.md) — related
 - [Time of day of encoding (9am vs 9pm) has no effect on training performance or initial memory for either word pair type](time-of-day-no-effect-initial-memory.md) — related
+- [Intrinsic motivation correlates with word-pair performance at training and retest but not with memory change over the retention interval and does not favor sleep over wake](intrinsic-motivation-correlates-performance-not-consolidation.md) — related
+- [Sleep benefits retention of word pairs prior to interference: sleep participants recalled more B words at the pre-interference retest](sleep-benefit-pre-interference-retention.md) — related
+- [Recall of verbal paired associates is greater after a 12-hour retention interval containing sleep than one containing wakefulness](sleep-better-recall-than-wake-12h.md) — related

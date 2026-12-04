@@ -50,3 +50,4 @@ Experiment 1 supplementary control: sleep–single list and wake–single list g
 - [A Sleep versus Wake × Learning Intensity interaction confirms sleep-associated retention improvement is confined to weakly encoded associations](sleep-by-encoding-intensity-interaction.md) — related
 - [Sleep after learning enhances retention of 2D object locations in both children and adults](sleep-enhances-object-location-retention-children-adults.md) — related
 - [Retention of word pairs across sleep correlates positively with the percentage of NonREM sleep and negatively with the percentage of REM sleep](nonrem-positive-rem-negative-retention-correlations.md) — related
+- [Retroactive interference learning harms memory for original word pairs regardless of sleep or wake condition](interference-harms-memory-both-groups.md) — related

@@ -67,3 +67,4 @@ The guidelines report that academically weaker students and those suffering burn
 - [The teacher was the principal provider of oral corrective feedback, with peer and self-correction rarely proactively promoted](teacher-is-principal-ocf-provider.md) — related
 - [Within their jurisdiction, teachers describe a four-step escalation ladder: teach the whole class, watch and take note, talk one-on-one, and refer](teacher-intervention-escalation-ladder.md) — related
 - [Only about 7% of students self-refer to remediation programs](seven-percent-self-refer-remediation.md) — possibly the same claim (merge candidate)
+- [Proactive remediation is significantly but mildly negatively correlated with STAAR scores, an unexpected result the authors attribute to targeting of struggling students](proactive-remediation-negative-correlation-staar.md) — related

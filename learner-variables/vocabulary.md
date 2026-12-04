@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 222 claims (160 show a difference, 32 mixed, 30 no difference) · 153 studies (88 causal, 32 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 35 of 153 report an effect size · 217 claims rest on one study
+> **Evidence** · 223 claims (161 show a difference, 32 mixed, 30 no difference) · 154 studies (89 causal, 32 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 35 of 154 report an effect size · 218 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -293,6 +293,7 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [The writing task's delayed receptive vocabulary advantage holds against the combining and control groups but not against all groups](../claims/writing-delayed-receptive-advantage-partial.md) [~M] — measured as an outcome of the instruction studied
 - [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](../claims/vocabulary-instruction-limited-transfer.md) [~M] — measured as an outcome of the instruction studied
 - [Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' receptive vocabulary more than repeated read-aloud alone](../claims/embedded-read-aloud-improves-receptive-vocabulary.md) [+M] — measured as an outcome of the instruction studied
+- [Interleaving produces more rule-correct errors than blocking, suggesting partial rule knowledge without whole-word learning](../claims/interleaving-rule-correct-errors-partial-rule-knowledge.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

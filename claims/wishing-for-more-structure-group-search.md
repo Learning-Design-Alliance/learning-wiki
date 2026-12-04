@@ -48,3 +48,4 @@ Thematic analysis (Wishing for more structure sub-theme) of the 20 interviews; s
 - [Students were split between early entry into a program of study and exploring options, and most wished for more structured exploration opportunities](students-split-on-program-of-study-timing.md) — related
 - [42% of students with research experience wished they had started their URE earlier, and only 38% began conducting research within their first year](ure-early-start-preference-and-first-year-participation.md) — related
 - [First-year coursework is perceived as being in conflict with searching for a research group, limiting time to explore research options](coursework-research-in-tension.md) — related
+- [Nearly all new teachers appreciated whatever curricular guidance they had and wished for more specification](new-teachers-want-more-curricular-guidance.md) — related

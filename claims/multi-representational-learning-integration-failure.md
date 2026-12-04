@@ -49,3 +49,4 @@ The article's motivating statement, offered without cited data in the available 
 - [Typical verbal achievement tests may underestimate students' subject-matter knowledge because of a mismatch between the test's symbolic form and students' symbolic encoding](verbal-achievement-tests-may-underestimate-via-symbolic-mismatch.md) — related
 - [Placing heavier cognitive demands on learners can be counterproductive in mapping tasks](heavy-cognitive-demands-of-mapping-can-be-counterproductive.md) — related
 - [ChatGPT can engage EFL students in the writing classroom but its use can impose heavy cognitive demands](chatgpt-engagement-cognitive-load-tradeoff.md) — related
+- [Multiple graphical representations lead to better learning than a single graphical representation, provided that students receive self-explanation prompts](multiple-graphical-representations-benefit-with-self-explanation-prompts.md) — related

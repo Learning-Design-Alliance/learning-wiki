@@ -51,3 +51,4 @@ Results section reports median change per decade across all linked surveys, comp
 - [Achievement progress is steeper for students tested at younger ages, especially in math](younger-students-steeper-achievement-gains.md) — related
 - [For cohorts born since 1990, reading progress increased while math progress slowed](post-1990-reading-up-math-slowed.md) — related
 - [Average scores on intelligence tests have risen substantially across generations worldwide](flynn-effect-rising-iq-scores-over-generations.md) — related
+- [The age of peak vocabulary performance increased across cohorts, by an estimated 0.96 years annually when datasets are combined](vocabulary-peak-age-increasing-across-cohorts.md) — related
