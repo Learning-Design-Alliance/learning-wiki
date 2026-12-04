@@ -22,3 +22,6 @@ Ingested from syn-kapur-2016-examining-productive-failure-productive-success (Ex
 
 ### 2026-10-10 · ingest · process:wiki-ingest
 Ingested from arxiv-2606.26181 (The Effortless Trap: Productive Struggle, AI, and the Illusion of Learning) via eval_harness.py + ingest_extractions.py
+
+### 2026-12-04 · source · process:article-ingest
+Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107: evidence entry re-read from the full text (n, d values, procedural F, i3, r2)

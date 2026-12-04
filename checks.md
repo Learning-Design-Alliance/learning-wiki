@@ -8,10 +8,10 @@ This wiki is written by language models, from published research, and checked by
 
 | | |
 |---|---|
-| Claims | 91,417, from 22,144 sources |
+| Claims | 91,418, from 22,144 sources |
 | Reviewed by a person | 0 |
 | Every evidence entry compared with its source by the faithfulness judge | 8,695 claims (10%) |
-| Claims citing at least one DOI | 84,099 claims (92%) |
+| Claims citing at least one DOI | 84,100 claims (92%) |
 | Sources whose citations went through the Crossref identity gate | 21,313 of 22,144 |
 | Sources read for impossible statistics and invented references | 6,251 of 7,135 (2026-10-25) |
 | Cited DOIs checked for retraction | 6,793 of 6,793 (2026-10-25) |
@@ -51,7 +51,7 @@ A claim whose evidence has no DOI after a Crossref and DataCite search is remove
 
 **Cannot catch.** Whether the DOI'd source is any good.
 
-**Coverage.** 84,099 of 91,417 claims (92%) cite a DOI; 7,434 claims removed for having none.
+**Coverage.** 84,100 of 91,418 claims (92%) cite a DOI; 7,434 claims removed for having none.
 
 ### 5. Faithfulness to the source
 
@@ -83,7 +83,7 @@ Each evidence entry carries a design tier (`q1`–`q4`), an impact code (`i0`–
 
 **Cannot catch.** Whether a study's conclusion is true. The codes describe how a study was done, not whether it was right.
 
-**Coverage.** 108,760 evidence entries; 13,479 rest on a printed effect size and 95,313 report none (`i?`); 102,162 carry a rigour rating.
+**Coverage.** 108,762 evidence entries; 13,481 rest on a printed effect size and 95,313 report none (`i?`); 102,165 carry a rigour rating.
 
 ### 9. Duplicates and merges
 

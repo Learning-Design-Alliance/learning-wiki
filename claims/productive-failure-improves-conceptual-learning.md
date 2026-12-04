@@ -3,8 +3,8 @@ type: claim
 title: Productive Failure Improves Conceptual Learning
 status: review
 generated:
-  by: claude/unspecified
-  at: 2026-09-25
+  by: "process:article-ingest"
+  at: 2026-12-04
 id: productive-failure-improves-conceptual-learning
 aliases: [productive-failure-improves-learning, productive-failure-problem-solving-before-instruction-effect, problem-solving-before-instruction-boosts-conceptual-transfer]
 evidence_strength: unrated
@@ -24,10 +24,10 @@ sources:
     title: "Kapur, M. (2014). Productive failure in learning math. *Cognitive Science, 38*(5), 1008–1022. [doi:10.1111/cogs.12107](https://doi.org/10.1111/cogs.12107)"
     author: Kapur, M.
     q: 3
-    i: "?"
-    n: 2 studies (participant count not established from the abstract)
+    i: 3
+    n: 186 ninth-graders in two studies (75 and 111)
     kind: causal
-    rigour: "?"
+    rigour: 2
   - id: mario-brcic-2026
     resource: "https://arxiv.org/abs/2606.26181"
     title: "Mario Brcic, Stjepan Frljic. (2026). The Effortless Trap: Productive Struggle, AI, and the Illusion of Learning. Preprint. https://arxiv.org/abs/2606.26181"
@@ -49,7 +49,7 @@ sources:
 # Productive Failure Improves Conceptual Learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 4 studies · 2 theoretical `r2`–`r3`, 1 causal `r?`, 1 quant-synthesis `r?` · `q2`–`q4` · `i1` small
+> **Evidence** · 4 studies · 2 theoretical `r2`–`r3`, 1 causal `r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i1`–`i3`
 > **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 When learners attempt to solve novel problems *before* receiving canonical instruction, they often perform worse on those attempts but learn more from the subsequent instruction than learners who receive instruction first.
@@ -60,7 +60,7 @@ The claim is scoped to *conceptual* outcomes (understanding of underlying princi
 
 `q4 i1` Across 53 studies and 166 comparisons, problem solving followed by instruction beat instruction followed by problem solving on conceptual knowledge and transfer (g = 0.36), with no difference on procedural knowledge (g = −0.03). The advantage was larger when designs followed productive-failure principles, and it reversed for second to fifth graders and for domain-general skills. [→ Sinha & Kapur 2021](#sinha-kapur-2021)
 
-`q3 i?` In two randomized studies of a new math concept, both sequences produced high procedural knowledge, but students who solved problems before instruction showed greater conceptual understanding and transfer. The number of solutions students generated predicted what they learned. [→ Kapur 2014](#kapur-2014)
+`q3 i3` In two randomized studies of standard deviation with ninth-graders (n = 75 and 111), solving a problem before instruction beat instruction first on conceptual understanding (d = 2.00 and 2.25) and transfer (d = 1.52 and 1.29) on an immediate post-test, with no difference on procedural knowledge, which sat near ceiling. [→ Kapur 2014](#kapur-2014)
 
 `q2 i1` Problem-solving before instruction (productive failure) yields a measured learning benefit of about d = 0.36, rising to about 0.58 at high design fidelity, as the article reports citing Kapur (2008) and Sinha and Kapur (2021). [→ Mario Brcic 2026](#mario-brcic-2026)
 
@@ -80,9 +80,9 @@ This meta-analysis pooled 166 comparisons from 53 studies. Each set a problem-so
 
 Kapur, M. (2014). Productive failure in learning math. *Cognitive Science, 38*(5), 1008–1022. [doi:10.1111/cogs.12107](https://doi.org/10.1111/cogs.12107)
 
-`q3 · two randomized controlled experiments` · `i? · no effect size in the abstract` · `n=2 studies (participant count not established from the abstract)` · `causal · r?`
+`q3 · two randomized controlled experiments, not pre-registered` · `i3 · large effect, d=2.00 and 2.25 conceptual, 1.52 and 1.29 transfer` · `n=186 ninth-graders in two studies (75 and 111)` · `causal · r2`
 
-Two randomized controlled studies compared teaching a new math concept first with having students solve problems first, even if they failed, and then teaching it. Both orders produced high procedural knowledge. The problem-solving-first students showed significantly greater conceptual understanding and transfer to novel problems. In the second study, students who studied their peers' failed attempts before instruction beat the instruction-first group, but not the students who had solved the problems themselves. How many solutions students generated predicted their learning outcomes. Only the abstract was read, so this entry gives no effect sizes or sample sizes.
+Two randomized experiments in one private school in India taught ninth-graders (14–15 years old) standard deviation, a topic they had not met. Each condition had one hour of individual problem solving and one hour of teacher-led instruction, in either order, with the same teacher, materials and time; the [productive failure](../principles/productive-failure.md) students worked on a data problem with no help before being taught. No productive-failure student reached the canonical solution, while every instruction-first student did. On a post-test taken immediately after the second hour, the problem-first students scored higher on conceptual understanding (Study 1: 6.33 against 3.84 out of 10, d = 2.00; Study 2: 6.57 against 3.57, d = 2.25) and on transfer to normalization, which was not taught (d = 1.52 and 1.29). Procedural knowledge did not differ (Study 1, F[1, 69] = 0.02, p = .896, p. 1013; Study 2, F[2, 104] = 0.25, p = .783, p. 1017), but the author notes it was generally at ceiling. Problem-first students reported more mental effort (Study 1: d = 1.70 in the problem-solving hour, 1.66 in the instruction hour) and no difference in engagement. The post-test analyses control for math ability, pretest score, engagement and mental effort; the author argues against the recency of instruction as the explanation, since the instruction-first group's last hour was spent solving problems on the same concept.
 
 ### Mario Brcic 2026
 
@@ -107,12 +107,12 @@ The article reports a randomized-controlled experiment comparing problem solving
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should learners attempt a problem before the idea is taught, and what must the teaching afterwards do?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 theoretical, 1 quant-synthesis, 1 review), `q2`–`q4`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should learners attempt a problem before the idea is taught, and what must the teaching afterwards do?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 theoretical, 1 quant-synthesis, 1 review), `q2`–`q4`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Sinha & Kapur 2021](https://doi.org/10.3102/00346543211019105) | q4 · quant-synthesis · r? | i1 · small effect, g=0.36; i0; i3; i? | this claim; [For domain-general skills, one meta-analysis finds a negligible effect (g = −0.17) in favo](domain-general-skills-favor-ips.md) (qualifies); [After accounting for publication bias, the estimated true effect favoring PS-I is strong (](publication-bias-corrected-psi-effect-strong.md) (supports); [PS-I shows no pooled benefit for procedural knowledge (g = −0.03, nonsignificant)](psi-procedural-knowledge-null-pooled-effect.md) (qualifies); [PS-I effects vary by grade level: negative for 2nd–5th graders and increasing with age](psi-effect-increases-with-grade-level.md) (qualifies); [PF design fidelity predicts larger PS-I effects, with four fidelity criteria showing signi](pf-fidelity-predicts-psi-effect-size.md) (qualifies); [In one meta-regression, the PS-I fidelity benefit tended to shrink for interventions spann](psi-fidelity-time-span-interaction.md) (qualifies) |
-| [Kapur 2014](https://doi.org/10.1111/cogs.12107) | q3 · causal · r? | i? | this claim |
+| [Kapur 2014](https://doi.org/10.1111/cogs.12107) | q3 · causal · r2 | i3 · large effect, d=2.00 and 2.25 conceptual, 1.52 and 1.29 transfer; i3 · large effect, d=1.35 conceptual and 1.23 transfer (PF over VF); d=0.80 conceptual (VF over DI) | this claim; [Generating solutions before instruction beat studying peers' failed solutions on conceptua](generating-solutions-beats-studying-peer-failures.md) (qualifies) |
 | Mario Brcic 2026 | q2 · theoretical · r2 | i1 | this claim |
 | [Manu Kapur 2016](https://doi.org/10.1080/00461520.2016.1155457) | q3 · theoretical · r3 | i? | this claim; [Guidance during initial problem solving does not translate into better learning from subse](initial-guidance-does-not-improve-learning-from-instruction.md) (supports) |
 | [Schwartz & Martin 2004](https://doi.org/10.1207/s1532690xci2202_1) | q3 · causal · r2 | i? | [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) (supports) |
@@ -131,6 +131,8 @@ The article reports a randomized-controlled experiment comparing problem solving
 
 **Relation to worked examples.** Productive failure inverts the [example–problem sequence](worked-example-problem-sequences.md) logic: instead of studying a worked example first, learners problem-solve first and study the solution after. This tension with the worked-example literature for novices is unresolved and is the most important open question for this claim. One possible reconciliation is that the two literatures measure different outcomes — worked-example studies typically assess near-transfer procedure execution, while productive-failure studies assess conceptual understanding — but this has not been established by a direct head-to-head comparison.
 
+**What Kapur (2014) does not settle.** Its effects are very large, but they come from one school, one teacher and one topic, with every post-test taken the same day as the lesson; the article reports no delayed test. Its process data also qualify the account above: problem-first students reported more mental effort, not less, and no more engagement, so the advantage did not come from an easier or more engaging lesson. In its second study, studying peers' failed solutions before instruction recovered part of the conceptual advantage but none of the transfer advantage ([Generating solutions before instruction beat studying peers' failed solutions](generating-solutions-beats-studying-peer-failures.md)).
+
 **Open questions.** Two studies are recorded: Kapur (2014), an experiment, and Sinha & Kapur (2021), a meta-analysis coded here with a small effect. Still needed: randomized comparisons of problem-first versus instruction-first sequencing with delayed conceptual and transfer measures, and replications beyond mathematics and physics.
 <!-- deprecated (2026-09-30, stale once evidence was recorded): **Open questions.** No Evidence entries have yet been added to this page, so the strength of the claim cannot currently be rated. Key studies needed: randomized comparisons of problem-first versus instruction-first sequencing with delayed conceptual and transfer measures, and replications beyond mathematics and physics. Until such entries are added, designers should treat this claim as a promising but unrated hypothesis rather than an established effect. -->
 
@@ -142,6 +144,7 @@ The article reports a randomized-controlled experiment comparing problem solving
 
 ## Related Claims
 
+- [Generating solutions before instruction beat studying peers' failed solutions on conceptual understanding and transfer, while studying them beat instruction first on conceptual understanding only](generating-solutions-beats-studying-peer-failures.md) — a narrower claim bearing on this one
 - [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](worked-example-problem-sequences.md) — the opposing sequencing recommendation for novices; productive failure claims the reverse order
