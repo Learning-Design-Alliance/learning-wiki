@@ -12,6 +12,8 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ## 2026-12-04
 
+* **Claim**: [principles/productive-failure](principles/productive-failure.md) — Kapur (2008) Productive failure, Cognition and Instruction, doi:10.1080/07370000802212669 (conference version: Kapur 2006, ICLS): group-failure claim listed under further evidence
+* **Source**: [claims/productive-failure-group-failure-beats-structured-success](claims/productive-failure-group-failure-beats-structured-success.md) — Kapur (2008) Productive failure, Cognition and Instruction, doi:10.1080/07370000802212669 (conference version: Kapur 2006, ICLS): primary evidence entry, two subclaims, discussion
 * **Ingest**: [strategies/textbook-embedded-activities-facilitate-5e-phases](strategies/textbook-embedded-activities-facilitate-5e-phases.md) — Ingested from oa-w3151023714 (The Effects of 5E Learning Cycle Assisted with Spatial Based Population Geography Textbook on Students’ Achievement) via eval_harness.py + ingest_extractions.py
 * **Ingest**: claims/pretest-homogeneity-5e-geography-study (removed 2026-12-04) — Ingested from oa-w3151023714 (The Effects of 5E Learning Cycle Assisted with Spatial Based Population Geography Textbook on Students’ Achievement) via eval_harness.py + ingest_extractions.py
 * **Ingest**: [claims/5e-cycle-spatial-textbook-higher-gain-score](claims/5e-cycle-spatial-textbook-higher-gain-score.md) — Ingested from oa-w3151023714 (The Effects of 5E Learning Cycle Assisted with Spatial Based Population Geography Textbook on Students’ Achievement) via eval_harness.py + ingest_extractions.py
