@@ -52,3 +52,4 @@ Mean-difference comparison (Table 3, Study 2, two-tailed Cohen's d) of students 
 - [In Study 1, students who first worked with Intus 3 reported less significance of their professional goal to aim for positive teacher-student relationships at the last measurement point](intus3-study1-lower-relationship-goal-intention.md) — related
 - [In Study 2, working with the Intus 3 modules first produced a significant increase in empathic concern after 7 weeks compared with first completing the writing task](intus3-study2-empathic-concern-increase.md) — related
 - [Students rate their amount of invested mental effort higher for the expository writing task than for the Intus 3 video program](intus3-text-task-higher-mental-effort.md) — related
+- [Situational interest is related to information processing and affective engagement](situational-interest-information-processing-affective-engagement.md) — related

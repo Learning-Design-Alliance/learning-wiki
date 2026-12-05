@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: genitsarios-ioannis-2025
     resource: "https://doi.org/10.1186/s12909-025-06695-w"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Focus group participants expressed favourability towards the end-to-end case study method in simulation-based learning for radiotherapy planning. [→ Genitsarios Ioannis 2025](#genitsarios-ioannis-2025)

@@ -55,3 +55,4 @@ The authors' interpretation of Experiment 1 led to a hypothesis that "specificse
 - [Learners learned most about those principles that were faded](learners-learn-most-about-faded-principles.md) — related
 - [The position of faded worked solution steps did not influence learning outcomes in Experiment 1](faded-step-position-no-learning-outcome-effect.md) — related
 - [The understand-solve-check cognitive model accounted for 71% of protocol subjects' verbalizations](cognitive-model-captures-71-percent-verbalizations.md) — related
+- [Forcing mastery of each hierarchy step before proceeding slowed learning in Merrill's 1965 study but sped learning when specific explanations replaced principle restatements](merrill-mastery-step-specific-explanations.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: vajsbaher-tina-2018
     resource: "https://doi.org/10.1186/s12893-018-0416-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In one study (Sodergren et al., 2011) of 30 final-year medical students, which the review summarises as about "novice surgeons", teaching orientation strategies significantly increased performance and reduced cognitive burden in laparoscopic cholecystectomy. [→ Vajsbaher Tina 2018](#vajsbaher-tina-2018)

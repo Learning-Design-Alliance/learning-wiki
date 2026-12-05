@@ -77,3 +77,4 @@ Forgetting across sleep-filled 12 hr intervals was similar regardless of timing 
 - [The sleep effect on declarative vocabulary memory is independent of time of day and of interference during retention](sleep-effect-independent-of-time-of-day-and-interference.md) — reports the opposite
 - [Intrinsic motivation correlates with word-pair performance at training and retest but not with memory change over the retention interval and does not favor sleep over wake](intrinsic-motivation-correlates-performance-not-consolidation.md) — related
 - [Recall of verbal paired associates is greater after a 12-hour retention interval containing sleep than one containing wakefulness](sleep-better-recall-than-wake-12h.md) — related
+- [No evidence of forgetting was found over the 10-day retention interval compared with the 10-min interval](ci-no-forgetting-ten-day-interval.md) — related

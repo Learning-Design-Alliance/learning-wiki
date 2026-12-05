@@ -71,3 +71,4 @@ Floor-effect check in Experiment 3 comparing twice-presented to once-presented w
 - [Recall of words repeated across lists spaced up to 1 week follows a proportionality rule: recall is better after short spacing at short retention intervals but better after long spacing at long retention intervals](proportionality-rule-long-spacing-weeks.md) — related
 - [With constant judgment standards, the same-different orienting task at repetitions did not affect the within-list lag effect, arguing against inattention and encoding-variability explanations](same-different-task-no-lag-interaction.md) — related
 - Unintentional learning of word associations occurs when items co-occur in the focus of attention — related
+- [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](distributed-beats-clustered-and-massed.md) — related

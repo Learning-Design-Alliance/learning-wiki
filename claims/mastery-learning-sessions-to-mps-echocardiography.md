@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: talan-jordan-2024
     resource: "https://doi.org/10.34197/ats-scholar.2024-0030OC"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Seven of 11 recruited fellows (64%) met the minimum passing standard, requiring an average of 4.5 ± 1.4 training sessions; fellows obtained an LVOT VTI measurement in over 90% of patients afterward. [→ Talan Jordan 2024](#talan-jordan-2024)

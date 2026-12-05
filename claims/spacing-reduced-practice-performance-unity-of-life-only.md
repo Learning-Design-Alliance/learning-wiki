@@ -50,3 +50,4 @@ Paired-samples t tests on practice-quiz percent correct (massed vs. spaced) in e
 - [After filtering, spacing significantly improved practice-quiz performance in Diversity of Life (g = -0.33)](spacing-improved-practice-performance-diversity-of-life-filtered.md) — related
 - [The spacing-induced practice decrement is confined to the first two quiz questions, with no significant difference on the third](spacing-decrement-limited-to-first-two-questions.md) — related
 - [Spaced quizzing reduces overall performance on calculus practice quizzes relative to massed quizzing](spacing-reduces-quiz-practice-performance.md) — related
+- [Increasing the spacing of retrieval practice significantly reduces quiz performance during the course](increased-spacing-lowers-quiz-performance-precalc.md) — a broader claim this one bears on

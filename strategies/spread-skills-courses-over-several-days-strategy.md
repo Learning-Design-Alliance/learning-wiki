@@ -54,6 +54,7 @@ For time-limited skills courses that typically use massed practice, the authors 
 - [Design competitive learning strategies to distribute knowledge sessions uniformly over time](competitive-strategies-uniform-knowledge-sessions.md)
 - [Extend short-course duration to five or six sessions to spread material and allow more interaction](extend-short-course-to-five-or-six-sessions.md)
 - [Schedule independent retrieval of target information at intervals as long as one month over several years, rather than typical 1-2 day intervals over 10-15 weeks](spaced-retrieval-up-to-one-month-strategy.md)
+- [Break concentrated literacy teaching blocks into several short sessions distributed throughout the day](break-literacy-blocks-into-short-distributed-sessions.md)
 
 ## Examples
 -

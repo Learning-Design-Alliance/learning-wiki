@@ -49,3 +49,4 @@ Behavioral results from the emotional go-no-go task in the same sample; post-sca
 - [Ventral striatum activation shows an inhibition × emotion interaction: it is lower for happy no-go than happy go trials, with the reverse pattern for neutral trials](vs-inhibition-emotion-interaction.md) — related
 - [Reward does not alter the speed or variability of response execution in either stop signal task](reward-does-not-alter-response-execution.md) — related
 - [Adolescents show disproportionately greater false alarms on happy no-go trials with heightened ventral striatum activity](adolescent-happy-nogo-false-alarm-ventral-striatum.md) — related
+- [Participants respond faster on trials where they report using a rule rather than an example, and reported strategy shifts over days](strategy-reports-rule-faster-than-example.md) — related

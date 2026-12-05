@@ -54,3 +54,4 @@ In the same 88-subject Experiment 1, the Temporal Spaced condition matched the I
 - [Interleaving, not temporal spacing, drove the spacing effect in inductive category learning under high memory load](interleaving-not-temporal-spacing-critical-induction.md) — possibly the same claim (merge candidate)
 - [Low-discriminability materials produced lower overall inductive-learning accuracy than high-discriminability materials](low-discriminability-lower-overall-accuracy.md) — related
 - [Temporal spacing between exemplars did not significantly affect inductive category learning in Experiment 1](temporal-spacing-no-effect-inductive-learning.md) — related
+- [Adding temporal spacing to blocked schedules improved classification performance (Experiment 2)](spacing-improves-blocked-classification.md) — reports the opposite

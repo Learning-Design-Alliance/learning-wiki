@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 188 claims (109 show a difference, 51 mixed, 28 no difference) · 155 studies (61 causal, 36 associational, 27 review, 16 quant-synthesis, 9 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 32 of 155 report an effect size · 179 claims rest on one study
+> **Evidence** · 190 claims (109 show a difference, 53 mixed, 28 no difference) · 156 studies (62 causal, 36 associational, 27 review, 16 quant-synthesis, 9 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 32 of 156 report an effect size · 181 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -234,6 +234,8 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [An 8-week maths app intervention produces no significant group differences in short-term memory or manual processing speed gains](../claims/no-gains-stm-processing-speed.md) [-M] — measured as an outcome of the instruction studied
 - [After musical training, DD children self-reported higher memory capacity than TD children](../claims/mt-selfreport-memory-dd.md) [+M] — measured as an outcome of the instruction studied
 - [Children with lower pretest working memory benefited more from non-speeded practice relative to control on third-grade number sets](../claims/lower-working-memory-nonspeeded-benefit-grade-3.md) [+M] — an instructional effect differs with it
+- [Schedule, spacing, and working memory capacity showed a marginally significant three-way interaction (Experiment 2)](../claims/schedule-spacing-wmc-three-way-interaction.md) [~M] — an instructional effect differs with it
+- [Working memory capacity predicted classification performance in blocked but not interleaved schedules (Experiment 1)](../claims/wmc-predicts-blocked-not-interleaved-performance.md) [~M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

@@ -250,6 +250,7 @@ Motivation during a task, free-choice engagement afterwards, immediate learning,
 - [Target teachers first in autonomy-support interventions to foster student autonomous motivation](../strategies/autonomy-support-interventions-target-teachers-first.md)
 - [Let learners select the words and texts they want to learn from Wikipedia](../strategies/learner-word-selection-from-wikipedia.md)
 - [Offer a wide variety of optional form-focussed activities learners choose from according to individual needs, pre- or post-task](../strategies/optional-choice-based-fonf-activities.md)
+- [Students can recruit greater autonomy support by proactively communicating needs, preferences, and suggestions to teachers](../strategies/agentic-engagement-recruits-autonomy-support.md)
 
 ### Illustrative
 

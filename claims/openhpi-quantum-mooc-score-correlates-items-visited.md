@@ -50,3 +50,4 @@ Regression analysis of course-learner log data (Sect. 4.3, Fig. 11) with 3299 pa
 - [Full completion of preclass reading guides before class is significantly positively correlated with exam performance in a large-enrollment introductory biology course, controlling for demographic and aptitude factors](reading-guide-completion-exam-performance-correlation.md) — related
 - [Students' participation in preparatory exercises positively predicted their final exam grade in every intervention year (β = 0.16–0.31; R² = 0.03–0.16)](participation-preparatory-exercises-predicts-exam-grade.md) — related
 - [Homework and reading completion predicted final exam performance more strongly under the formative format](homework-reading-predictors-formative-format.md) — related
+- [Quiz participation late in the course and Quiz 1 score predict final exam participation among MOOC students](quiz-participation-and-score-predict-final-participation.md) — related

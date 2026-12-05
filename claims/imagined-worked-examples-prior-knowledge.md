@@ -57,3 +57,4 @@ The review reports this from studies outside its consulted reviews (Cooper et al
 - [Combining drawing with mentally imagining produces a negative effect of drawing, qualified by a significant interaction](drawing-mental-imagery-negative-interaction.md) — related
 - [Feedback benefits are stronger for children with low prior knowledge, resembling an expertise-reversal effect](feedback-stronger-for-low-prior-knowledge-children.md) — related
 - [Experienced educators ranked experience-drawing and imagination questions highest and factual and technique questions lowest among eighteen literature study questions](expert-rankings-literature-study-questions.md) — related
+- [For novices learning to read a bus timetable, study instructions were superior in Phase 1 but imagination instructions were superior in Phase 2, reversing the effect as expertise increased.](imagination-study-reversal-exp1-bus-timetable.md) — a narrower finding that bears on this claim

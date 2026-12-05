@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-05
 sources:
   - id: jeffrey-a-phillips-2016
     resource: "https://doi.org/10.1119/perc.2016.pr.055"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The specificity or quality of report responses did not correlate with grades or problem-solving proficiency. [→ Jeffrey A. Phillips 2016](#jeffrey-a-phillips-2016)

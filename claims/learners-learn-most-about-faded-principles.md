@@ -55,3 +55,4 @@ Experiment 1's second finding: rather than position mattering, "individuals lear
 - [A conference paper reports that, in McNeil and Fyfe (2012), undergraduates taught with concreteness fading outperformed those taught in generic or concrete conditions](fading-condition-outperformed-generic-and-concrete.md) — related
 - [No effect of fading on productive learning events including self-explanations was found in Experiment 2's think-aloud analysis](fading-no-effect-productive-learning-events.md) — related
 - [Backward fading and principle prompts supported transfer in probability learning](fading-and-principle-prompts-improve-probability-transfer.md) — related
+- [Forcing mastery of each hierarchy step before proceeding slowed learning in Merrill's 1965 study but sped learning when specific explanations replaced principle restatements](merrill-mastery-step-specific-explanations.md) — related

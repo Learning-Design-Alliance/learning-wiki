@@ -53,6 +53,7 @@ The article recommends a blended format for continuing medical education: online
 - [Embed expert and family videos and self-paced flexible delivery in online professional education to widen reach and consistency](elearning-expert-family-videos-self-paced-strategy.md)
 - [Blend asynchronous and synchronous sessions with technical support and virtual simulations when delivering flipped classrooms remotely](blend-async-sync-tech-support-virtual-simulations-remote-flipped.md)
 - [Design mobile CME content around participant feedback and consider combining online learning with direct training](mobile-cme-feedback-responsive-design-strategy.md)
+- [Automate human-delivered strategy training as an animated, adaptive, self-paced Web trainer](automate-strategy-training-web-animated-trainer.md)
 
 ## Examples
 -

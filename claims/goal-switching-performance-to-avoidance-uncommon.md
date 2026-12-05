@@ -67,3 +67,4 @@ The review reports Muis and Edwards' (2009) student-centered analyses: "only 4% 
 ## Related Claims
 - [Approach goals (mastery or performance) correlate positively and avoidance goals (performance or mastery) correlate negatively with nonself-report performance](approach-goals-positive-avoidance-negative-performance.md) — related
 - [Achievement goal pursuit is largely stable across a semester, yet poor early exam performance predicts decreased mastery and performance-approach goal pursuit and increased performance-avoidance goal pursuit](exam-feedback-regulates-achievement-goals.md) — related
+- [Study 3 replicates the stability-and-change pattern in the 2x2 framework, adding mastery-avoidance goals](study3-replicates-pattern-2x2-framework.md) — related

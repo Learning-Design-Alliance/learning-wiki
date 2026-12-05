@@ -50,3 +50,4 @@ Descriptive synthesis across the 36 included studies' 183 pooled outcomes: "Δ i
 - [High CI practice shows a statistically significant but small advantage in Δ post-retention change favoring high CI](ci-small-post-retention-advantage.md) — related
 - [Age moderates both CI effects and female proportion moderates the acute CI effect, while other tested variables do not](ci-moderators-age-and-female-proportion.md) — related
 - [Random practice versus blocked practice shows no statistically significant difference on procedural performance tests](random-vs-blocked-practice-no-significant-difference.md) — related
+- [Random (high contextual interference) practice impairs acquisition performance relative to blocked practice, with the interference present from the first trial](ci-random-practice-slows-acquisition.md) — related

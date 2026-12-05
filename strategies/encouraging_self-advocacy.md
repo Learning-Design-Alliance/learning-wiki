@@ -66,6 +66,7 @@ Self advocacy instruction works because it converts help-seeking from an admissi
 - [Researchers partner with individual school communities through intervention and action research to build local problem-solving capacity](researcher-school-action-research-partnerships.md)
 - [Guide young students through investigating interests, making choices, and setting and attaining learning goals](guide-interests-choices-goal-setting-young-children.md)
 - [Encourage students to express preferences, ask questions, and communicate needs and interests to their teacher](encourage-student-agentic-contributions-to-instruction.md)
+- [Students can recruit greater autonomy support by proactively communicating needs, preferences, and suggestions to teachers](agentic-engagement-recruits-autonomy-support.md)
 
 ## Examples
 - **The Self-Advocacy Strategy** (Van Reusen, Bos, Schumaker, & Deshler, University of Kansas) — a scripted mnemonic-based program in which students with disabilities learn to lead their own IEP meetings; widely replicated in special education research.

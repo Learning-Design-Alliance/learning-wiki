@@ -55,3 +55,4 @@ Quasi-experimental study of three first-year classrooms (n = 16 per group) with 
 - [A 4-week embodied learning intervention with movement-phonemes improves grade 1 children's letter-sound knowledge more than regular classroom teaching](movement-phonemes-improve-letter-sound-knowledge-grade-1.md) — related
 - [Whole-body movement teaching improves 5–6-year-olds' letter-sound naming more than non-motor teaching, immediately and at 17–22-week retention](whole-body-movement-improves-letter-sound-naming.md) — related
 - [The three classrooms entered the trial with no statistically significant differences in letter-sound knowledge](pretest-letter-sound-equivalence-three-groups.md) — related
+- [Distributing everyday reading lessons into three 2-minute daily sessions produces larger phonics gains than one 6-minute clustered session in Year 1 classrooms](distributed-classroom-reading-lessons-improve-phonics.md) — related

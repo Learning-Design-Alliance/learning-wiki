@@ -49,3 +49,4 @@ Retest observations on March 19 in which words with imperfect responses on March
 - [Cued combination yields much better vocabulary performance than definition in an aphasic patient](cued-combination-beats-definition-aphasia.md) — related
 - [Definition is quicker overall on the Terman list, but combination disposes of easier words faster](definition-faster-overall-combination-faster-easy-words.md) — related
 - [In an aphasic patient, vocabulary-test failures scatter evenly across difficulty levels rather than heaping at the hard end](aphasic-vocabulary-failures-evenly-scattered.md)
+- [Participants respond faster on trials where they report using a rule rather than an example, and reported strategy shifts over days](strategy-reports-rule-faster-than-example.md) — related

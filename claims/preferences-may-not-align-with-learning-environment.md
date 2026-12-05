@@ -52,3 +52,4 @@ Authors' interpretive explanation for the absent correlation, offered without ne
 - [Lsp Social Preference No Grade Correlation](lsp-social-preference-no-grade-correlation.md)
 - [Case study: a student with strongly expressed preferences against group learning appeared to succeed in the SCALE-UP environment](case-study-mismatched-preferences-scaleup-success.md) — a narrower finding that bears on this claim
 - [Students performed best with essay/subjective questions yet most favored multiple-choice questions, a preference–performance mismatch](essay-questions-outperform-mcq-preference-mismatch.md) — related
+- [Students tend to adopt personal achievement goals that are aligned with the prevailing goal structures in their learning environment](goal-structures-align-personal-achievement-goals.md) — related

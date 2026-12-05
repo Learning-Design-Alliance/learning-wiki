@@ -52,3 +52,4 @@ Breakdown of knowledge tracing accuracy by actual correctness (Table 7), reporte
 - [Stealth assessment in AI-GBL achieves accurate prediction of learner states, with bias auditing demonstrated without accuracy loss](stealth-assessment-accuracy-and-bias-audits.md) — related
 - ConcepTests with roughly 35% to 70% of students answering correctly before discussion appear to produce the highest engagement and most effective discussions — related
 - [LLMs systematically underestimate fraction items whose difficulty is driven by misconceptions (the \"Easy Trap\")](easy-trap-fraction-items-underestimated-by-llms.md) — related
+- [Knowledge tracing in the ACT Programming Tutor predicts student posttest performance quite accurately but with a small systematic tendency to overestimate test performance](kt-overestimates-posttest-performance.md) — related

@@ -49,3 +49,4 @@ The novel correction method applied to the regression results showed "about 25% 
 - Observer, student, and teacher perspectives on teacher agency overlap largely, but observed and teacher-self-reported communion are not significantly associated — related
 - [Teacher communion is a stronger predictor of student emotions than teacher agency](communion-stronger-predictor-student-emotions.md) — related
 - [Perspectives on teacher behavior are not interchangeable: combining observer and student perspectives on agency approximates the teacher perspective for teacher emotions, while students' own perspective is irreplaceable for student emotions](perspectives-not-interchangeable.md) — related
+- [Student-rated goal structure–achievement goal relations may be inflated because students anchor their structure ratings in their own achievement goals](common-method-bias-inflated-goal-structure-relations.md) — related

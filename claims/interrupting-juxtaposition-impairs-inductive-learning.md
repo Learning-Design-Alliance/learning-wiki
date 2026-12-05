@@ -66,3 +66,6 @@ Online experiment with 102 Mechanical Turk participants studying photos of eight
 - [The effectiveness of interleaving depends on the processing requirements of the task: it benefits discriminative-contrast tasks but impairs shared-feature analysis](interleaving-effectiveness-depends-task-processing-requirements.md) — related
 - [Low-discriminability materials produced lower overall inductive-learning accuracy than high-discriminability materials](low-discriminability-lower-overall-accuracy.md) — related
 - [Temporal spacing between exemplars did not significantly affect inductive category learning in Experiment 1](temporal-spacing-no-effect-inductive-learning.md) — related
+- [Study schedule and temporal spacing interact in determining classification performance (Experiment 2)](schedule-spacing-interaction-classification.md) — related
+- [Adding temporal spacing to interleaved schedules marginally decreased classification performance (Experiment 2)](spacing-harms-interleaved-classification.md) — related
+- [Adding temporal spacing to blocked schedules improved classification performance (Experiment 2)](spacing-improves-blocked-classification.md) — related

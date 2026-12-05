@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: pérez-chicharro-maría-2025
     resource: "https://doi.org/10.1186/s12909-025-08015-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` All twelve two-point discrimination measures (five fingers, both hands) improved significantly from before to after the programme in a single group with no control, so practice with the test, maturation or regression to the mean could explain the change; with effect sizes ranging from small (r >.29) to large at the middle finger of the dominant hand (r = 0.55). [→ Pérez-Chicharro María 2025](#perez-chicharro-maria-2025)

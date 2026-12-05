@@ -89,3 +89,4 @@ On problems for which retrieval was used at all three presentations, controlling
 - [Use of advanced addition strategies more than doubles from pretest to posttest among children practicing with linear-spatial materials, but does not change with irregular materials](linear-spatial-materials-double-advanced-strategy-use.md) — related
 - [Retrieval is faster and procedural execution more efficient on addition than on multiplication problems, and these operation effects persist across the primary school years](addition-more-efficient-than-multiplication-children.md) — related
 - [The correlation between conceptual understanding and procedural execution weakened over time, becoming largely independent after one year](conceptual-procedural-correlation-weakens-over-time.md) — related
+- [Participants respond faster on trials where they report using a rule rather than an example, and reported strategy shifts over days](strategy-reports-rule-faster-than-example.md) — related

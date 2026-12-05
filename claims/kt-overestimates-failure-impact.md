@@ -50,3 +50,4 @@ Subsidiary learning-curve analysis of predicted performance probability conditio
 - [The survey reports, citing Pavlik et al., that no single knowledge tracing model was always the best, and that a better model must consider multiple student features and the learning context.](no-single-knowledge-tracing-model-is-always-best.md) — a broader claim this one bears on
 - [BKT's interpretable latent estimates may not be as useful as thought, though BKT retains uses where model structure must be explained](bkt-latent-estimates-less-useful-than-thought.md) — related
 - [Full LFA is marginally superior to PFA on LL and BIC in 3 of 4 datasets, but PFA ties or beats LFA on the Fractions dataset](pfa-approaches-lfa-accuracy.md) — related
+- [Knowledge tracing in the ACT Programming Tutor predicts student posttest performance quite accurately but with a small systematic tendency to overestimate test performance](kt-overestimates-posttest-performance.md) — related

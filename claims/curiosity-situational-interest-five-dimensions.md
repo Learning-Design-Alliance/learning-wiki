@@ -50,3 +50,4 @@ Narrative review synthesis. The authors propose that situational interest follow
 - [Backward curiosity may be an optimal starting point for promoting student learning](backward-curiosity-promotes-learning.md) — related
 - [The consensus distinction characterises curiosity as active seeking of specific unknown information and interest as pleasurable, in-depth seeking in already-known domains](consensus-distinction-curiosity-active-interest-pleasurable.md) — related
 - [Evidence for curiosity as an aversive state is inconclusive; an incentive-salience (liking/wanting) account offers a more parsimonious explanation](curiosity-aversive-state-inconclusive-wanting-liking.md) — reports the opposite
+- [Situational interest is related to information processing and affective engagement](situational-interest-information-processing-affective-engagement.md) — related

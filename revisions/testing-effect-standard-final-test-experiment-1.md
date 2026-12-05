@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/testing-effect-standard-final-test-experiment-1.md
+---
+
+# Revision history: [claims/testing-effect-standard-final-test-experiment-1](../claims/testing-effect-standard-final-test-experiment-1.md)
+
+### 2026-12-05 · ingest · process:wiki-ingest
+Ingested from regd-rohrer-2010 (Tests enhance the transfer of learning) via eval_harness.py + ingest_extractions.py

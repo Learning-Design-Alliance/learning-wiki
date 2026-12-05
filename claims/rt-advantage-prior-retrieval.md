@@ -66,3 +66,4 @@ Phase 4 RT analysis in the same experiment. The article reports "a significant e
 ## Related Claims
 - [Conditionalized on initial retrieval success, testing beats restudy at 24 hours, but a second test adds no reliable benefit](testing-effect-conditional-on-retrieval-success.md) — related
 - [Repeated test-restudy trials produced higher final cued recall than study-only or single test-restudy controls across both experiments](test-restudy-beats-controls.md) — related
+- [Repeated test examples are answered faster and more accurately than unique examples, supporting retrieval of specific examples](repeated-example-advantage-skill-acquisition.md) — related

@@ -50,3 +50,4 @@ The editors report, citing Kleemans et al. (2025), a study of children with deve
 - [Verbal achievement, reading and language abilities correlate strongly with mathematics achievement (r = .42 to .67)](verbal-and-reading-skills-correlate-strongly-with-math-achievement.md) — related
 - [Moderated mediation shows direct and indirect effects of linguistic precursors are equally strong for children with and without DLD](equal-effect-strength-dld-td-moderated-mediation.md) — related
 - [A strength in verbal reasoning partly compensates for geometry and fraction delays in children with DLD at the individual level](verbal-reasoning-strength-compensates-dld-math.md) — possibly the same claim (merge candidate)
+- [Performance-approach goals show substantial person-level change that cancels out at the sample level](performance-approach-change-cancels-at-sample-level.md) — related

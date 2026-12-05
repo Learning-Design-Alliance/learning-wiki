@@ -51,3 +51,4 @@ Correlational validity check comparing cumulative IF-AT exam scores against five
 - [IRAT scores correlate low-to-moderately and significantly with pharmacy calculations lecture assessment scores](irat-low-moderate-correlation-lecture-assessments.md) — related
 - [Student quiz performance appears correlated with final examination scores in the upgraded dental programme](quiz-performance-correlates-final-exams-dental.md) — related
 - [Integrated testlet and constructed-response scores correlate more closely with each other than ITs correlate among themselves, suggesting the formats measure the same construct](it-cr-measure-same-construct.md) — related
+- [High doing without high watching suffices for excellent quiz performance, but excellent final-exam performance appears to require combining high doing with high watching or reading](doing-alone-quizzes-doing-plus-declarative-final.md) — related

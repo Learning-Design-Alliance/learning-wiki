@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 sources:
   - id: henderson-2014
     resource: "https://doi.org/10.1119/perc.2014.pr.024"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Average grades assigned to the elaborated solution (SSD) and the brief solution (SSE) by the 18-TA subgroup do not change significantly over the semester, and SSE continues to receive the higher average grade. [→ Henderson 2014](#henderson-2014)

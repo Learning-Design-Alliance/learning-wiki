@@ -53,3 +53,4 @@ Multiple regression on the district PERTS survey data with belonging, task relev
 - [Belonging may be more predictive of students' classroom participation and learning behavior than self-efficacy](belonging-more-predictive-than-self-efficacy.md) — related
 - [Regression analysis in iteration 1 identifies which skill sets significantly predict student assessment scores](regression-iteration1-skill-predictors.md) — related
 - [Time 1 competence expectancy and sense of belonging to math predicted algebra post-test scores](motivation-predicts-algebra-posttest.md) — related
+- [Prior general academic motivation and engagement significantly predicts real-time motivation and engagement in every factor and truncates between-student variance by about half](prior-general-me-predicts-real-time-me.md) — related

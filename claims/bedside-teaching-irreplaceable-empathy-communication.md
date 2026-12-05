@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: sohail-fadieleh-a-2025
     resource: "https://doi.org/10.1136/bmjopen-2025-103139"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Faculty stated that empathy and professional interaction are learned only on real patients, calling bedside teaching the true essence of clinical education; students said mannequins, textbooks and simulation cannot fully replicate patients' variability, emotions and communication. [→ Sohail Fadieleh A 2025](#sohail-fadieleh-a-2025)

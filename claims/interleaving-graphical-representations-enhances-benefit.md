@@ -74,3 +74,4 @@ sentations lead to better learning than a single one."
 - [The effect of practice schedules depends on the type of target knowledge, with increasingly interleaved practice most effective for area models.](schedule-effect-depends-target-knowledge.md) — related
 - [Blocked and increased sequencing of representations outperform interleaved sequencing for representational knowledge in a fractions ITS](blocked-interleaved-representations-fractions-its.md) — reports the opposite
 - [Multiple graphical representations lead to better learning than a single graphical representation, provided that students receive self-explanation prompts](multiple-graphical-representations-benefit-with-self-explanation-prompts.md) — related
+- [Interleaving task types while blocking representations outperforms interleaving representations on representational knowledge effectiveness](int-types-beats-int-reps-representational-effectiveness.md) — reports the opposite

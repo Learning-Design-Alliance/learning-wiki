@@ -91,3 +91,4 @@ Twenty-four fourth-graders (aged 10–11) were randomly assigned to interleaved 
 - [Increasing practice (blocked followed by interleaved) did not significantly outperform blocking or interleaving alone on delayed posttest](increasing-practice-no-advantage.md) — related
 - [Interleaved students used the standard written algorithm more adaptively than blocked students](interleaved-improves-standard-algorithm-adaptivity.md) — related
 - [Standard interleaving of similar volume problems produced no greater final test performance than remote interleaving with dissimilar filler problems](no-advantage-standard-over-remote-interleaving.md) — related
+- [Adding temporal spacing to interleaved schedules marginally decreased classification performance (Experiment 2)](spacing-harms-interleaved-classification.md) — related

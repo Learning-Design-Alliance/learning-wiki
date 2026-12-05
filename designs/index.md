@@ -2,7 +2,7 @@
 
 Designs for a particular setting, course, population or product: what a design uses the general patterns for. A pattern is general across contexts; a design is not.
 
-**6213 entries** · 0 stable · 6213 in review · 0 drafts
+**6214 entries** · 0 stable · 6214 in review · 0 drafts
 
 ---
 
@@ -5250,6 +5250,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [The Knowledge, Skills, Simulation (KSS) model: a staged 28-day emergency training framework combining preliminary knowledge training, scenario simulation, and face-to-face skill practice](kss-knowledge-skills-simulation-model.md) - The KSS model is a three-component emergency training framework for pediatric clinical workers comprising knowledge, skills, and simulation.
 * [The LDHF/m-mentoring training approach: onsite, simulation-based, competency-focused low-dose high-frequency learning plus mobile mentoring](ldhf-mobile-mentoring-approach.md) - The LDHF/m-mentoring approach is a training model in which, per the article, \"This approach primarily involves simulation education, onsite, more interactive, and team-oriented training\".
 * [The LEARN framework: five components for neuroscience-informed, PBL-based GAI assessment design](learn-framework-gai-assessment.md) - The LEARN framework is a conceptual, neuroscience-informed model comprising five interrelated components: Lifelong Learning, Engagement, Active Processing, Reflection, and Neuro-based Design.
+* [The learn-by-doing model of online course design contrasted with the lecture model](learn-by-doing-versus-lecture-model-mooc.md) - The article contrasts two hypotheses about what makes an online course effective.
 * [The learning persona: a three-assumption analytical framework tracing student movement from a traditional single-ground-truth mindset to a subjectivity-aware mindset](learning-persona-subjectivity-trajectory.md) - The learning persona is a theoretical construct derived from user-centred design principles representing what students should ideally understand after the annotation task.
 * [The lightning-formation multimedia lesson used in Mayer and Moreno's 1998 split-attention study](lightning-formation-multimedia-lesson.md) - This is the multimedia lesson on lightning formation that Moreno developed for her first major study on multimedia learning with Mayer, published in the Journal of Educational Psychology in 1998.
 * [The living network of schools owned by teachers and students as a self-organizing educational system](living-network-schools-owned-by-teachers-and-students.md) - The article names and substantively describes a model educational system in which \"Schools are owned and governed by the teachers and students\" and members form teams, classes, schools, districts, regions and academies.

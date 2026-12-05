@@ -49,3 +49,4 @@ A planned two-tailed t-test on the fourth exam question, which required writing 
 - [System use produced a reliable increase in scores on the predicate-definition exam question, suggesting transfer from simple-translation practice](definition-question-reliable-increase-transfer.md) — related
 - [System use did not reliably influence performance on the uniqueness-representation exam question](uniqueness-question-no-reliable-effect.md) — related
 - [System use produced a marginally significant benefit on the simple English-to-first-order-logic translation exam question](system-use-benefit-simple-translation-question.md) — related
+- [Union-closure may add empirically unencountered states, motivating a weakened join-semilattice axiom](union-closure-useless-states-join-semilattice.md) — related

@@ -64,3 +64,4 @@ The study analyzed whether academic disengagement indicators (chronic absenteeis
 - [Rapid guessing can be examined over three years using six test administrations to distinguish trait-like from situational disengagement](six-administrations-three-years-rapid-guessing-design.md) — related
 - [Disengaged test-taking rates varied greatly by subgroup, grade, and term in this sample](disengagement-rates-vary-subgroup-grade-term.md) — related
 - [Disengagement was consistently and significantly associated with low achievement in all courses of the program](disengagement-associated-low-achievement-all-courses.md) — related
+- [Ability and non-English speaking background are associated with real-time motivation and engagement: ability with planning, task management and disengagement; NESB with anxiety and failure avoidance](ability-nesb-real-time-me-associations.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2013
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 sources:
   - id: benjamin-w-dreyfus-2013
     resource: "https://doi.org/10.1119/perc.2013.pr.020"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2013 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Because most energy relevant in biological systems is chemical energy, and bound atoms have negative energy relative to unbound atoms with a non-arbitrary zero point, negative energy must be accessible from the beginning of the energy unit. [→ Benjamin W. Dreyfus 2013](#benjamin-w-dreyfus-2013)

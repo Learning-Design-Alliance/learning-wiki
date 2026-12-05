@@ -66,3 +66,4 @@ Longitudinal mixed-effects modeling of the PSID-CDS accelerated longitudinal sam
 - [Growth models show substantial variability in the shape and rate of learning, but no statistically significant EAPGS associations with that variation](growth-models-pgs-null-shape-rate.md) — related
 - [Power-function models fit the developmental trajectory better than linear models, with significant developmental change for high and moderate consistency only](power-function-developmental-trajectory-statistical-learning.md) — a narrower finding that bears on this claim
 - [TRAP appears to hamper the developmental trajectory of working memory, with the relation becoming stronger over longer assessment periods](trap-hampers-working-memory-trajectory.md) — related
+- [A quadratic model provides the best characterization of age-related change in processing speed between 5 and 18 years of age](quadratic-model-best-describes-processing-speed-development.md) — related

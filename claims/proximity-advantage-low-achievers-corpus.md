@@ -52,3 +52,4 @@ Same GLMM analysis of the 2014–2017 AAT corpus (N = 41,209). The printed inter
 - [In a high-stakes field exam, proximity improved performance of low-achieving examinees only on questions containing irrelevant details](proximity-helps-low-achievers-irrelevant-details-field.md) — related
 - [With logical structure held constant, proximity improves accuracy of low-achieving participants by 28%](proximity-low-aat-lab-logical-structure-constant.md) — related
 - [In the lab study, distance and relevance of question content did not significantly affect accuracy overall, while AAT score and working-memory capacity each improved it and intensified each other](study2-main-effects-and-aat-kmax-interaction.md) — related
+- [Correlations of close and proximal assessments with distal scores were similar and moderate, dropping when adjusted for general ability](proximal-distal-correlations-ability-adjusted.md) — related

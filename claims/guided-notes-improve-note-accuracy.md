@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r?`, 1 quant-synthesis `r?` · `q2`–`q4`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 Guided notes are instructor-prepared lecture outlines that cue students to record key information, leaving gaps for learners to complete. The claim is that this scaffolding produces more complete and more accurate notes than unstructured note-taking.
 

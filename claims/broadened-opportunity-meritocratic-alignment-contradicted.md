@@ -46,4 +46,4 @@ Authors' interpretation in the Discussion, contrasting the observed secular decl
 
 
 ## Related Claims
--
+- [Basic ability factors at the bottom of a knowledge hierarchy should correlate increasingly with achievement scores but decreasingly with rate of attainment as one moves up the hierarchy](hierarchy-factor-correlation-predictions.md) — related

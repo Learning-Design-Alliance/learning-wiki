@@ -87,3 +87,5 @@ Same ANCOVA model: Exam 1 score "emerged as a strong predictor of end-of-semeste
 - [In logistic regression, high aiPlato engagement showed a large but statistically non-significant odds ratio for earning a high course grade](logistic-regression-high-engagement-grade-nonsignificant.md) — related
 - [Students who adopted GPT-4 showed an estimated positive exam-score benefit (LATE ∆=6.86pp, ES=0.40), not significant after correction](gpt4-adopters-exam-score-late.md) — related
 - [Students rated aiPlato favorably, with stepwise feedback the most agreed-with item and AI Tutor Chat helpfulness the most disagreed-with item](survey-positive-reception-aiplato.md) — related
+- [MOOC students who registered for OLI materials scored higher on the final exam than MOOC-only students, and the difference remains after adjusting for student characteristics](oli-use-higher-final-exam-scores.md) — related
+- [Quiz participation late in the course and Quiz 1 score predict final exam participation among MOOC students](quiz-participation-and-score-predict-final-participation.md) — related

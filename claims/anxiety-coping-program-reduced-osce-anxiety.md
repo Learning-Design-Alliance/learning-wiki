@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: sadaf-mojarrab-2020
     resource: "https://doi.org/10.1186/s12909-020-02228-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` First-year nursing students who received the anxiety coping program showed a substantial reduction in anxiety score (by 11.61 units) from pre- to post-OSCE, significant at P < 0.001. [→ Sadaf Mojarrab 2020](#sadaf-mojarrab-2020)

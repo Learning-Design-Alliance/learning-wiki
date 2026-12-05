@@ -108,3 +108,4 @@ The chapter reports Rohrer et al. (2010), where "this retrieval practice activit
 - [Practising retrieval in any question format enhances 1-week retention on both verbatim and inference questions relative to a no-retrieval study-only control](retrieval-practice-all-formats-enhance-retention.md) — related
 - [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — reports the opposite
 - [Students performed significantly better on test questions containing a patient-vignette context than on context-free questions, in both pretest and posttest, regardless of learning condition](framing-effect-context-test-questions.md) — related
+- [In Experiment 2, retrieval practice nearly doubled performance on a route-based transfer final test (47% vs. 25%)](testing-effect-transfer-final-test-experiment-2.md) — a narrower finding that bears on this claim

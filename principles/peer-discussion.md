@@ -22,7 +22,7 @@ sources:
 # Peer Discussion
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (11 for, 16 mixed, 1 against) · 37 studies (14 causal, 9 review, 8 quant-synthesis, 3 associational, 2 theoretical, 1 qualitative), `q1`–`q4` · 10 of 37 report an effect size · 19 claims rest on one study
+> **Evidence** · 30 claims (13 for, 16 mixed, 1 against) · 38 studies (15 causal, 9 review, 8 quant-synthesis, 3 associational, 2 theoretical, 1 qualitative), `q1`–`q4` · 10 of 38 report an effect size · 21 claims rest on one study
 
 ## Conditional relationship
 
@@ -91,6 +91,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Excessive epistemic distancing led one tutorial group to avoid discussing its ideas in its first tutorial discussion](../claims/excessive-distancing-avoids-discussion.md) [~W] — attached 2026-11-17 from Luke D. Conlin (2012), which proposed "Epistemic distancing helps groups evaluate ideas rather than persons, but too much distancing suppresses contribution".
 - [Co-construction rates varied from 0% to 71% and peaked for questions about half of students answered correctly individually](../claims/qm-co-construction-peaks-half-correct.md) [+W] — attached 2026-11-20 from Mary Jane Brundage et al. (2024), which proposed "Use unguided, instructor-free peer collaboration on individually attempted questions, with incentives for out-of-class use".
+- [First- and second-grade nonconservers paired to discuss and agree on conflicting conservation items scored significantly higher on conservation posttests than children given the same conflicting information by modeling, pretense, physical demonstration, or no treatment](../claims/peer-social-conflict-promotes-conservation.md) [+W] — attached 2026-12-05 from Ames et al. (1982), which proposed "Pair learners who hold conflicting judgments to discuss and agree on one answer, because peer social conflict can stimulate cognitive growth"; tests this page's relationship.
+- [Among social interaction children, exposure to at least one spontaneously generated conservation assertion during peer discussion predicted significantly higher conservation posttest scores](../claims/spontaneous-conservation-assertions-predict-gains.md) [+W] — attached 2026-12-05 from Ames et al. (1982), which proposed "Pair learners who hold conflicting judgments to discuss and agree on one answer, because peer social conflict can stimulate cognitive growth"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

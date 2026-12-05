@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 330 claims (197 show a difference, 88 mixed, 45 no difference) · 262 studies (86 causal, 55 associational, 41 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 42 of 262 report an effect size · 312 claims rest on one study
+> **Evidence** · 332 claims (198 show a difference, 89 mixed, 45 no difference) · 264 studies (88 causal, 55 associational, 41 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 43 of 264 report an effect size · 314 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -400,6 +400,8 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [Absolute learning gains in guided-inquiry laboratory courses were negatively related to pretest score](../claims/gains-negatively-related-to-pretest-score.md) [+M] — learners who differ on it differ in outcomes
 - [Prior mathematics achievement is associated with cognitive engagement primarily through its relation to generalized mathematics self-efficacy](../claims/prior-achievement-cognitive-engagement-via-gms.md) [+M] — learners who differ on it differ in outcomes
 - [Authors hypothesize the null VP-construction effect reflects the expertise reversal effect in novice learners](../claims/expertise-reversal-vp-construction-hypothesis.md) [~W] — an instructional effect differs with it
+- [Experiment 2 replicated the expertise reversal pattern with the Light topic: Year 6 students were disadvantaged by the dual-mode presentation on transfer questions](../claims/exp2-light-year6-auditory-advantage-replication.md) [+M] — an instructional effect differs with it
+- [For novices learning to read a bus timetable, study instructions were superior in Phase 1 but imagination instructions were superior in Phase 2, reversing the effect as expertise increased.](../claims/imagination-study-reversal-exp1-bus-timetable.md) [~M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

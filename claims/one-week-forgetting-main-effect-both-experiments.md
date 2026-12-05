@@ -73,3 +73,4 @@ Experiment 2 main effect of retention interval: 54% versus 45% recall, "F(1, 60)
 - [Final test scores were significantly lower than practice test scores over retention intervals of three to six weeks in a single-group pre-test/post-test study with no comparison group](final-test-lower-than-practice-scores.md) — related
 - [Spacers and Massers show no reliable difference on a mathematics test one week after learning](no-spacing-effect-one-week-retention-math.md) — related
 - [Test scores decline between one and four weeks regardless of practice amount in Experiment 2](retention-interval-decline-exp2.md) — related
+- [No evidence of forgetting was found over the 10-day retention interval compared with the 10-min interval](ci-no-forgetting-ten-day-interval.md) — reports the opposite

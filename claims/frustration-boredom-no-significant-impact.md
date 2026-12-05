@@ -68,3 +68,4 @@ Exploratory affect modeling in the PFA-based regression: six affects were rated 
 - [Boredom is the most persistent cognitive-affective state across all three learning environments](boredom-most-persistent-cognitive-affective-state.md) — related
 - [Boredom is negatively correlated with standardized state test scores in the Reasoning Mind platform](boredom-negative-correlation-staar.md) — related
 - [Frustration and boredom sequences show unexpectedly similar relationships with student activity, contradicting the claim that frustration is better for learning than boredom](frustration-boredom-similar-implications.md) — related
+- [No significant effect of response rate on any of the 11 real-time motivation and engagement dependent variables](response-rate-no-effect-real-time-me.md) — related

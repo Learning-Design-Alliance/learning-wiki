@@ -20,6 +20,7 @@ An eight-item Likert self-report instrument, originally developed by Dweck and c
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **Implicit-theories and perceived-competence questionnaires with school grades as the achievement measure**: The study used a three-item questionnaire developed by Henderson, Dweck, and Chiu (1992) assessing intelligence as a fixed entity, rated on a 6-point Likert scale where higher scores indicate more malleable beliefs (α = .67 and .72 across phases). Perceived competence was measured with the Greek version of the Scholastic Competence Scale of Harter's Self-Perception Profile for Children, five items on a 4-point scale (α = .66 and .77). School achievement was taken "directly from the official school files" as the mean of math and language grades. All scales loaded on a single factor in each phase. (Gonida et al. (2006))
 
 ### Claims
 
@@ -28,3 +29,4 @@ An eight-item Likert self-report instrument, originally developed by Dweck and c
 
 ## Key Sources
 - Limeri Lisa B., Choe Jun, Harper Hannah G., Martin Hannah R., Benton Annaleigh, Dolan Erin L. (2020). Knowledge or Abilities? How Undergraduates Define Intelligence. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.19-09-0169
+- Gonida, E., Kiosseoglou, G., & Leondari, A. (2006). Implicit theories of intelligence, perceived academic competence, and school achievement: Testing alternative models. American Journal of Psychology, 119(2), 223-238. https://www.jstor.org
