@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: xu-bingjie-2024
     resource: "https://doi.org/10.1038/s41598-024-75768-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The indirect path Teacher Support → Academic Emotions → Academic Achievement was significant (standardized effect 0.069, CI [0.030, 0.115]). [→ Xu Bingjie 2024](#xu-bingjie-2024)

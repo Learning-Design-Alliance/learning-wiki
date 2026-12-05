@@ -9,7 +9,7 @@ generated:
   at: 2026-11-25
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-11-25
+source_checked: 2026-12-05
 sources:
   - id: potkin-kt-2012
     title: Potkin KT 2012
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2012 · checked against its sources 2026-11-25 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Adolescents tested 12 hours after learning following a night of sleep recalled more paired associates than those tested after the same interval without sleep (p<0.029). [→ Potkin KT 2012](#potkin-kt-2012)

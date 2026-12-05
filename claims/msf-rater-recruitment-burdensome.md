@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: bartman-i-2025
     resource: "https://doi.org/10.36834/cmej.79283"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students reported moderate feasibility: the self-assessment was not burdensome, but requesting feedback from others, especially supervisors, was onerous and most stressful. [→ Bartman I 2025](#bartman-i-2025)

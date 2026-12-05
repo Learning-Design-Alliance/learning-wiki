@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-04
+source_checked: 2026-12-05
 sources:
   - id: nuha-abdullah-alsmari-2019
     resource: "https://doi.org/10.5539/elt.v12n10p44"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group (M = 70.15) scored significantly higher than the control group (M = 61.17) on the post-test paragraph writing test (p = .007). [→ Nuha Abdullah Alsmari 2019](#nuha-abdullah-alsmari-2019)

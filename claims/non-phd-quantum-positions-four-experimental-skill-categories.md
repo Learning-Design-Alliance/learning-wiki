@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-21
+source_checked: 2026-12-05
 recheck_by: 2030
 sources:
   - id: shams-el-adawy-2025
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Analysis of interviews with quantum industry employers identifies experimental skills needed for non-PhD positions, organized into four categories: instrumentation, computation and data analysis, experimental and project design, and communication and collaboration. [→ Shams El-Adawy 2025](#shams-el-adawy-2025)

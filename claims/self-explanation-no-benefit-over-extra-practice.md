@@ -54,3 +54,4 @@ Order × Explanation Condition interaction (Fs < 1), indicating that self-explan
 - [Self-explanation substantially increases time on task, raising questions about its efficiency](self-explanation-time-on-task-cost.md) — related
 - [Contrasting cases instruction without self-explanation prompts did not improve conceptual or procedural learning of fraction division](contrasting-cases-alone-no-fraction-division-benefit.md) — related
 - [Neither self-explanation prompts nor instructional condition improved children's conceptual knowledge of mathematical equivalence, though all groups gained over the delay](neither-manipulation-improved-conceptual-knowledge.md) — related
+- [In Experiment 2, with time on task controlled by a 7-hour limit, the Explanation condition showed a marginally significant learning-gain advantage, concentrated on Reason and Not Enough Info items](self-explanation-cognitive-tutor-experiment2-time-controlled.md) — reports the opposite

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-27
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: hart-2021
     resource: "https://doi.org/10.1038/s41539-020-00079-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The correlation between the rearing environment and children's traits can be partly or fully due to genetic confounding, so causal conclusions between rearing environment and children's traits are not possible without controlling for genetic transmission. [→ Hart 2021](#hart-2021)

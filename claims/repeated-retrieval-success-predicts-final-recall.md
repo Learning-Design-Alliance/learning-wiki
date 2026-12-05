@@ -10,7 +10,6 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-09
 sources:
   - id: ariel-2018
     resource: "https://doi.org/10.1037/xap0000133"
@@ -42,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q3` · `i1`–`i2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-09 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2018 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 

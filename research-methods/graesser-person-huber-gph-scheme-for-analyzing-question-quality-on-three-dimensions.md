@@ -28,4 +28,4 @@ The GPH scheme is an analytical framework for classifying questions in naturalis
 -
 
 ## Key Sources
-- Graesser, A. C., and Person, N. K. (1994). Question Asking During Tutoring. American Educational Research Journal, 31(1), 104-137. https://eric.ed.gov/?q=Question+Asking+During+Tutoring
+- Graesser, A. C., and Person, N. K. (1994). Question Asking During Tutoring. American Educational Research Journal, 31(1), 104-137. https://eric.ed.gov/?q=Question+Asking+During+Tutoring. [doi:10.3102/00028312031001104](https://doi.org/10.3102/00028312031001104)

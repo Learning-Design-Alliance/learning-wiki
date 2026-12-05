@@ -219,6 +219,7 @@ Performance during practice, unaided performance at the end of the unit, delayed
 - [The introduction reports that in a simulation study the CFLS planner, relying only on inferred learner behaviour, worked highly effectively even compared to a planner using external prerequisite metadata](../claims/cfls-planner-effective-without-external-metadata.md) [~W]
 
 ## Related Principles
+
 - [Holistic Learning](holistic-learning.md)
 - [Mastery Learning](mastery-learning.md)
 - [Elaboration Theory](../patterns/elaboration-theory.md) — the reusable content sequence that instantiates this principle: an epitome elaborated level by level
@@ -227,6 +228,7 @@ Performance during practice, unaided performance at the end of the unit, delayed
 - [Knowledge Organization](knowledge-organization.md) — which organisation the learner should end up holding
 - [Worked Examples](worked-examples.md) — what comes before the first problem
 - [Scaffolding and Fading](scaffolding-and-fading.md) — how support changes across the stages
+- [Example-Rule Coordination](example-rule-coordination.md)
 
 ## Examples
 

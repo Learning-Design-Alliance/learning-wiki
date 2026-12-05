@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 sources:
   - id: yerushalmi-2014
     resource: "https://doi.org/10.1119/perc.2014.pr.068"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Over 70% of all TAs graded on physics knowledge in SSD, while fewer graded on domain knowledge in SSE. [→ Yerushalmi 2014](#yerushalmi-2014)

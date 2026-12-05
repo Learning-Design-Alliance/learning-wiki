@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: zhan-h-q-2023
     resource: "https://doi.org/10.1097/MD.0000000000034792"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In post-course questionnaires, about 75% of students thought the integrated PBL course was worth promoting, and more than 80% agreed it improved independent learning, understanding of knowledge, and raising, analyzing and solving problems. [→ Zhan H-Q 2023](#zhan-h-q-2023)

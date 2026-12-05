@@ -9,7 +9,6 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-02
 sources:
   - id: vaughn-2012
     resource: "https://doi.org/10.1177/0022219411402692"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Differences were not statistically significant on WJ-III Word Attack, TOSREC, TOWRE sight words, WJ-III passage comprehension, and AIMSweb Mazes, and the TOWRE Phonemic Decoding result was not significant after Benjamini-Hochberg correction, though effect sizes except AIMSweb Mazes favored treatment and were described as practically significant. [→ Vaughn 2012](#vaughn-2012)

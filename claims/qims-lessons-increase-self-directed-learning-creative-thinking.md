@@ -9,7 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: wen-2023
     resource: "https://doi.org/10.1007/s11423-023-10235-y"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On a survey given only after the intervention, both QIMS classes (with and without AR) rated their self-directed learning and creative thinking significantly higher than the non-QIMS control class, and did not differ from each other; no pre-intervention measure of these skills was taken. [→ Wen 2023](#wen-2023)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-22
+source_checked: 2026-12-05
 sources:
   - id: asfaw-2022
     resource: "https://doi.org/10.1109/te.2022.3144943"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The discrete-variable or spin-first approach to quantum mechanics provides more opportunities for students to understand underlying concepts independently from complex mathematical calculations. [→ Asfaw 2022](#asfaw-2022)

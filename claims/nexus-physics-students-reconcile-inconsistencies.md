@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 sources:
   - id: e-f-redish-2014
     resource: "https://doi.org/10.1119/1.4870386"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Connecting course material to biology and chemistry through content, placement, and discussion leads students to identify and reconcile inconsistencies in their knowledge, per the authors' observations of small test classes (N~50). [→ E. F. Redish 2014](#e-f-redish-2014)
