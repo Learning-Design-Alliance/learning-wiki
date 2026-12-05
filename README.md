@@ -16,7 +16,7 @@ Page counts are regenerated with every index rebuild.
 
 | Type | Pages | Description |
 |------|-------|-------------|
-| [Principles](principles/) | 170 | Research-backed design commitments: what to do and why. |
+| [Principles](principles/) | 171 | Research-backed design commitments: what to do and why. |
 | [Elements](elements/) | 1,057 | Instructional building blocks — the components you compose into patterns. |
 | [Patterns](patterns/) | 54 | Reusable instructional designs at the lesson or unit level. |
 | [Designs](designs/) | 6,214 | Designs for a particular setting, course, population or product: what a design uses the general patterns for. A pattern is general across contexts; a design is not. |

@@ -2,7 +2,7 @@
 
 Research-backed design commitments: what to do and why.
 
-**170 entries** · 0 stable · 170 in review · 0 drafts
+**171 entries** · 0 stable · 171 in review · 0 drafts
 
 ---
 
@@ -182,6 +182,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Process-based Writing](process-based-writing.md) - Teaching writing as a staged process (plan, draft, respond, revise, edit) with feedback on drafts gives developing writers a modest gain in writing quality over product-focused teaching, tested by one meta-analysis in grades 1–12 that found no gain for struggling writers, who gain more from explicit strategy instruction.
 * [Productive Failure](productive-failure.md) - When the goal is conceptual understanding and transfer of a new concept, having learners first attempt problems that the concept solves, before they are taught it, and then teaching it by building on their attempts, is expected to improve conceptual knowledge and transfer over teaching first, with no pooled gain on procedural skill.
 * [Professional development should guide teachers on integrating digital content and tools, not just offer technical know-how](pd-integration-not-just-technical.md) - When a school introduces a digital tool, professional development that starts from a lesson goal in the teacher's subject, shows the tool doing that job, and has teachers plan and teach a lesson with follow-up support and time is expected to produce more purposeful classroom use than training on how the tool works alone; no claim in this wiki tests that comparison, the nearest evidence is survey associations and implementation reports, and one coach's report limits it by finding narrow step-by-step technical training necessary for uptake.
+* [Prompted Self-Explanation](prompted-self-explanation.md) - Prompting learners to explain the reasoning behind worked steps or text they study, rather than leaving them to study it alone, tends to improve understanding and transfer; the gain shrinks when time is equated and depends on the prompt's form, its timing and the learner's prior knowledge.
 * [Provide positive comments alongside constructive criticism when responding to student writing](provide-positive-comments-on-student-writing.md) - For a student writer who will revise a draft, a response that names specific strengths of the text alongside a few prioritised critical comments is expected to keep the writer acting on the critique and to improve the revision, more than critique alone or generic or ability praise; no claim in the wiki tests this, and the nearest evidence (feedback meta-analyses, praise experiments with children, AI feedback audits) bounds it.
 
 #### Q {: #letter-q }

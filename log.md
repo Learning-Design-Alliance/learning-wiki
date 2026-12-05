@@ -12,6 +12,7 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ## 2026-12-05
 
+* **Ingest**: [principles/prompted-self-explanation](principles/prompted-self-explanation.md) — New principle page, from the LearnLab principles list (Koedinger feedback): prompted self-explanation in the conditional-model format, built on 71 existing claims
 * **Ingest**: [claims/self-explanation-structure-encoding-mental-model-revision](claims/self-explanation-structure-encoding-mental-model-revision.md) — Ingested from llf-sidney-2015 (How do contrasting cases and self-explanation promote learning? Evidence from fraction division) via eval_harness.py + ingest_extractions.py
 * **Ingest**: [claims/self-explanation-increases-monitoring-not-knowledge-access](claims/self-explanation-increases-monitoring-not-knowledge-access.md) — Ingested from llf-sidney-2015 (How do contrasting cases and self-explanation promote learning? Evidence from fraction division) via eval_harness.py + ingest_extractions.py
 * **Ingest**: [claims/self-explanation-improves-comparison-noticing](claims/self-explanation-improves-comparison-noticing.md) — Ingested from llf-sidney-2015 (How do contrasting cases and self-explanation promote learning? Evidence from fraction division) via eval_harness.py + ingest_extractions.py
