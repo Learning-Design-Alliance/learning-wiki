@@ -72,3 +72,4 @@ The article reviews Glenberg's (1976) continuous recognition memory experiment, 
 - [Even with relaxed monotonic response assumptions, generalized SST cannot produce nonmonotonic lag functions](sst-cannot-produce-nonmonotonic-lag-functions.md) — reports the opposite
 - [Meta-analysis of 829 conditions from 72 articles shows spaced repetitions increasingly exceed the independence baseline as lag grows](superadditivity-ubiquitous-meta-analysis.md) — related
 - [The SAM spacing model can generate non-monotonic spacing effects, as shown by its fit to Young's 1971 data](sam-model-generates-nonmonotonic-spacing-young-1971.md) — related
+- [The lag effect is similar in magnitude across ages from 5-year-olds to adults, with recall increasing with lag between repetitions](lag-effect-similar-across-ages.md) — related

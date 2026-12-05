@@ -94,3 +94,5 @@ The chapter reports, citing Kornell and Bjork (2008), that participants learned 
 - [Interleaving lowers practice-session performance while boosting final test performance](interleaving-lowers-practice-boosts-test.md) — a narrower finding that bears on this claim
 - [Interleaved practice yields better auscultation performance than blocked practice in nursing students' diagnostic training](interleaved-practice-better-auscultation-than-blocked.md) — related
 - [Interleaved practice improves formula retrieval and final test performance for math volume problems compared with blocked practice](interleaving-benefits-volume-formula-learning.md) — related
+- [The random-acquisition group made significantly fewer retention errors than the blocked group, localized in the random retention sequence](ci-fewer-retention-errors-random-group.md) — possibly the same claim (merge candidate)
+- [Random-acquisition groups transfer better than blocked-acquisition groups, with the advantage most distinct for the more complex transfer task](ci-random-acquisition-better-transfer.md) — possibly the same claim (merge candidate)

@@ -64,3 +64,5 @@ The review reports that Maskarinec and Thompson (1976, Experiment 2) and Shaughn
 - [Meta-analysis of 829 conditions from 72 articles shows spaced repetitions increasingly exceed the independence baseline as lag grows](superadditivity-ubiquitous-meta-analysis.md) — related
 - [One-week spaced learning produces superior 5-week vocabulary recall compared with massed learning in fifth-grade classrooms](one-week-spacing-improves-classroom-vocabulary-recall.md) — related
 - [Cognitive science provides evidence for the spacing effect: distributing the same study time over several sessions beats massing it](distributed-practice-beats-cramming-principle.md) — a broader claim this one bears on
+- [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](distributed-beats-clustered-and-massed.md) — related
+- [The lag effect is similar in magnitude across ages from 5-year-olds to adults, with recall increasing with lag between repetitions](lag-effect-similar-across-ages.md) — related

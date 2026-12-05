@@ -10,7 +10,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: fahl-jan-torge-2023
     resource: "https://doi.org/10.1186/s12909-023-04046-1"
@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 review `r2`–`r3`, 1 causal `r2` · `q2`–`q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-09 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 

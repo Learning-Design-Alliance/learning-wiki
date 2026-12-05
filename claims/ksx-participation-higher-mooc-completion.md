@@ -56,3 +56,4 @@ Field study of a Coursera management MOOC with 61,893 registered students; 992 a
 - [MOOC∩KSX students interact far more in forums than MOOC-only students on both platforms](ksx-students-more-forum-interaction.md) — related
 - [MOOC dropout rates are very high, with reported rates of 80-95% at Stanford, MIT and UC Berkeley and only 7% of 50,000 students completing a Coursera-UC Berkeley software engineering course](mooc-dropout-rates-80-95-percent.md) — reports the opposite
 - [38% of course learners successfully completed their quantum MOOC, and over 80% of exam participants passed the final exam.](openhpi-quantum-mooc-completion-and-exam-pass-rates.md) — related
+- [MOOC students who registered for OLI materials scored higher on the final exam than MOOC-only students, and the difference remains after adjusting for student characteristics](oli-use-higher-final-exam-scores.md) — related

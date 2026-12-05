@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-05
 recheck_by: 2028
 sources:
   - id: tunde-kushimo-2023
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2028: baselines and conditions change
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Interviewed students confidently explained that measurement collapses qubit states into zeros and ones with probability values, and were confident with matrix operations, the Bloch sphere, Pauli X and Z, Hadamard, and CNOT gates, and step-by-step interpretation of quantum circuit diagrams. [→ Tunde Kushimo 2023](#tunde-kushimo-2023)

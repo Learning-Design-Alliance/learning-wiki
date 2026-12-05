@@ -48,7 +48,8 @@ To stimulate question formation during tutored problem solving, the article pres
 - [Process-related questioning predicts better problem-solving performance only for students given learning goals](../claims/process-questions-performance-moderated-by-goal.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Add a self-questioning step to the help-seeking process: question oneself before deciding to ask others](self-questioning-before-asking-help.md)
 
 ## Examples
 -

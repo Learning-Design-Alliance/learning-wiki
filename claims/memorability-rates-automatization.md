@@ -48,3 +48,4 @@ Theoretical analysis (type e) of why automatization appears slower in search stu
 - [Automatization is item-based: learning is specific to trained stimuli and transfers poorly to different stimuli](automatization-item-based-poor-transfer.md) — related
 - [The repetition effect is specific to individual stimuli: repeated items speed up relative to new-item controls](repetition-effect-item-specific.md) — related
 - [In the alphabet arithmetic task, participants with detected latency shifts show item-general learning, contrary to the instance-model prediction](aat-latency-shifts-item-general-learning.md) — related
+- [Repeated test examples are answered faster and more accurately than unique examples, supporting retrieval of specific examples](repeated-example-advantage-skill-acquisition.md) — related

@@ -13,7 +13,7 @@ generated:
 # Achievement Goal Orientation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 211 claims (116 show a difference, 62 mixed, 33 no difference) · 92 studies (39 associational, 29 causal, 11 review, 9 quant-synthesis, 4 theoretical), `q1`–`q4` · 34 of 92 report an effect size · 207 claims rest on one study
+> **Evidence** · 219 claims (119 show a difference, 66 mixed, 34 no difference) · 95 studies (41 associational, 29 causal, 11 review, 10 quant-synthesis, 4 theoretical), `q1`–`q4` · 34 of 95 report an effect size · 215 claims rest on one study
 
 ## Description
 Achievement goal theory distinguishes mastery goals (developing competence and understanding) from performance goals (showing competence relative to others), each with an approach form (seeking success) and an avoidance form (avoiding failure or looking incompetent). Goals are measured by self-report and are shaped by classroom goal structures: how tasks, evaluation and recognition are organised. Mastery-approach goals generally go with persistence and deeper processing, performance-avoidance goals with anxiety and lower achievement. It is one part of [motivation](motivation.md).
@@ -250,6 +250,14 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [Performance-avoidance goals relate positively to adaptive motivation in middle school but are largely unrelated in high school](../claims/performance-avoidance-goal-age-difference.md) [~M] — learners who differ on it differ in outcomes
 - [Students with strong learning or performance goal orientations show about twice the carelessness of students low in both goal orientations](../claims/goal-clusters-double-carelessness.md) [+M] — learners who differ on it differ in outcomes
 - [Gender and the interaction between gender and approach were not significant for basic science performance under home related science activities](../claims/gender-and-gender-approach-interaction-not-significant-basic-science.md) [-M] — an instructional effect differs with it
+- [Achievement goal endorsement shows high rank-order stability (differential continuity) across a sequence of course exams](../claims/achievement-goals-high-differential-continuity.md) [+M] — measured as an outcome of the instruction studied
+- [Educational level and world region moderated some of the relations between goal structures and achievement goals](../claims/educational-level-world-region-moderators.md) [~M] — measured as an outcome of the instruction studied
+- [Mastery goals show no significant relationship with the amount or type of help used in an ILE](../claims/mastery-goals-no-relation-help-use-ile.md) [-M] — learners who differ on it differ in outcomes
+- [Mastery-approach goals decrease and performance-avoidance goals increase over an exam sequence, while performance-approach goals show mean-level stability](../claims/mean-level-change-mastery-down-avoidance-up.md) [~M] — measured as an outcome of the instruction studied
+- [Performance-approach goals show substantial person-level change that cancels out at the sample level](../claims/performance-approach-change-cancels-at-sample-level.md) [~M] — measured as an outcome of the instruction studied
+- [Students tend to adopt personal achievement goals that are aligned with the prevailing goal structures in their learning environment](../claims/goal-structures-align-personal-achievement-goals.md) [+M] — measured as an outcome of the instruction studied
+- [Study 3 replicates the stability-and-change pattern in the 2x2 framework, adding mastery-avoidance goals](../claims/study3-replicates-pattern-2x2-framework.md) [~M] — measured as an outcome of the instruction studied
+- [The performance-avoidance goal structure showed the largest relation with personal performance-avoidance goals, the achievement goal type the article calls most detrimental](../claims/pav-goal-structure-largest-relation.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

@@ -71,7 +71,7 @@ sources:
 # Spaced Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 117 claims (71 for, 43 mixed, 3 against) · 80 studies (48 causal, 15 review, 9 quant-synthesis, 3 associational, 3 theoretical, 2 design), `q1`–`q4` · 18 of 80 report an effect size · 109 claims rest on one study
+> **Evidence** · 120 claims (74 for, 43 mixed, 3 against) · 82 studies (50 causal, 15 review, 9 quant-synthesis, 3 associational, 3 theoretical, 2 design), `q1`–`q4` · 19 of 82 report an effect size · 112 claims rest on one study
 
 ## Description
 
@@ -210,6 +210,9 @@ Claims this page cited before it was rewritten as a conditional model, or that w
 - [Spaced lessons produce greater gains in complex generalization than both clumped and massed lessons](../claims/spaced-beats-clumped-and-massed-complex-generalization.md) [+W] — attached 2026-12-04 from Vlach et al. (2012), which proposed "Distribute science lessons over time rather than presenting them in immediate succession"; tests this page's relationship.
 - [Spaced lessons produce greater gains in simple generalization of science concepts than massed lessons in 5–7-year-old children](../claims/spaced-beats-massed-simple-generalization-children.md) [+W] — attached 2026-12-04 from Vlach et al. (2012), which proposed "Distribute science lessons over time rather than presenting them in immediate succession"; tests this page's relationship.
 - [One-week spaced learning produces superior 5-week vocabulary recall compared with massed learning in fifth-grade classrooms](../claims/one-week-spacing-improves-classroom-vocabulary-recall.md) [+M] — attached 2026-12-04 from Sobel et al. (2011), which proposed "Reorganize lessons to space learning episodes without increasing total teaching time"; tests this page's relationship.
+- [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](../claims/distributed-beats-clustered-and-massed.md) [+W] — attached 2026-12-05 from Rachel Seabrook et al. (2005), which proposed "Compare different degrees of distribution rather than massed versus distributed, since concentrated teaching is the educationally relevant baseline"; tests this page's relationship.
+- [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](../claims/spacing-retrieval-practice-within-semester-precalc.md) [+M] — attached 2026-12-05 from Keith B. Lyle et al. (2020), which proposed "Increase the spacing of required retrievals in mathematics courses, distributing them across several weeks"; tests this page's relationship.
+- [Increasing the spacing of retrieval practice improves across-semester retention of precalculus knowledge measured at the start of a subsequent calculus course](../claims/spacing-retrieval-practice-across-semester-precalc.md) [+M] — attached 2026-12-05 from Keith B. Lyle et al. (2020), which proposed "Increase the spacing of required retrievals in mathematics courses, distributing them across several weeks"; tests this page's relationship.
 
 ## Source verification and open tests
 

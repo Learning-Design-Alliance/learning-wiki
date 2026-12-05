@@ -72,3 +72,4 @@ Same factorial ANOVA on final test performance for critical problems (wedges and
 - [The discriminative-contrast hypothesis treats spacing and interleaving as distinct effects, with interleaving benefits more likely for similar than dissimilar interleaved tasks](discriminative-contrast-distinct-effects.md) — related
 - [Interleaved practice outperformed blocked practice across eight STEM classrooms](interleaving-beats-blocking-across-stem-classes.md) — related
 - [Interleaved practice produced lower practice-phase performance than blocked practice, replicating prior findings](interleaved-practice-lower-practice-performance.md) — related
+- [Adding temporal spacing to interleaved schedules marginally decreased classification performance (Experiment 2)](spacing-harms-interleaved-classification.md) — related

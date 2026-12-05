@@ -56,3 +56,4 @@ The review reports, citing Kang and Pashler (2012), an artist-identification exp
 - [The effect of presentation style on inductive learning interacted with category discriminability in Experiment 2](discriminability-presentation-style-interaction-induction.md) — related
 - [The effectiveness of interleaving depends on the processing requirements of the task: it benefits discriminative-contrast tasks but impairs shared-feature analysis](interleaving-effectiveness-depends-task-processing-requirements.md) — related
 - [Interleaving, not temporal spacing, drove the spacing effect in inductive category learning under high memory load](interleaving-not-temporal-spacing-critical-induction.md) — a narrower finding that bears on this claim
+- [Adding temporal spacing to interleaved schedules marginally decreased classification performance (Experiment 2)](spacing-harms-interleaved-classification.md) — related

@@ -61,3 +61,4 @@ Among the motivational constructs examined in the Flemish seventh-grade sample, 
 - [Student engagement and motivation factors, especially test-taking effort, rank among the strongest predictors of math scores](student-effort-engagement-top-predictors.md) — related
 - [No motivational measure significantly predicted math test scores, though teacher-rated effort showed a near-significant positive trend](motivation-no-effect-math-test-scores.md) — reports the opposite
 - [Motivational constructs predict school achievement with importance at least comparable to intelligence, per the review's report of Steinmayr and Spinath](motivation-predicts-achievement-comparable-to-intelligence.md) — related
+- [Prior general academic motivation and engagement significantly predicts real-time motivation and engagement in every factor and truncates between-student variance by about half](prior-general-me-predicts-real-time-me.md) — related

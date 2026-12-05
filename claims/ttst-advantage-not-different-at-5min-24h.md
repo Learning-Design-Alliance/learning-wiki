@@ -70,3 +70,4 @@ Omnibus interaction test from the ANOVAs in Experiments 1 and 2, in which cued r
 - [The test-type by learning-condition interaction on delayed performance was significant in Experiment 1 but not in Experiment 2](test-condition-interaction-mixed-across-experiments.md) — related
 - [Overall forgetting rates are similar for item and associative recognition over retention intervals up to 7 days](item-associative-similar-long-term-forgetting.md) — related
 - [Classroom retrieval practice benefits are larger at shorter delays (1-3 days) than end-of-semester delays, opposite to laboratory findings](classroom-delay-shorter-larger-benefit.md) — related
+- [No evidence of forgetting was found over the 10-day retention interval compared with the 10-min interval](ci-no-forgetting-ten-day-interval.md) — related

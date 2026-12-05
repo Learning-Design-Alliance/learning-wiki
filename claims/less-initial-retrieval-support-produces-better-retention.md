@@ -136,3 +136,4 @@ The chapter reports Carpenter (2009), in which weak associates were assumed to o
 - [Recognition tasks are retained at higher levels than recall tasks](recognition-retained-better-than-recall.md) — reports the opposite
 - [Naturalistic retention shows no statistically significant difference in decline between recall and recognition test formats](recall-recognition-equal-decline-naturalistic.md) — reports the opposite
 - [Bolding keywords directs attention and modestly benefits retention in extended study, but testing provides a larger benefit](bolding-directs-attention-modest-benefit.md) — a narrower finding that bears on this claim
+- [Prior studies tentatively suggested the testing effect diminishes as required transfer increases, but this rested on comparisons of means rather than effect sizes](prior-studies-transfer-diminishes-testing-effect-tentative.md) — related

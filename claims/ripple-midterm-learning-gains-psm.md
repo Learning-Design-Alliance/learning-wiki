@@ -66,3 +66,4 @@ Comparison of all 215 RiPPLE-group versus 238 non-RiPPLE-group students on the w
 
 ## Related Claims
 - [Students who used LLMs on assignments scored significantly lower than non-users on the first midterm (large effect size), but this gap narrowed and was non-significant on the later midterms](llm-users-lower-midterm1-score-gap-narrowed.md) — related
+- [MOOC students who registered for OLI materials scored higher on the final exam than MOOC-only students, and the difference remains after adjusting for student characteristics](oli-use-higher-final-exam-scores.md) — related

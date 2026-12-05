@@ -51,3 +51,4 @@ Hierarchical multiple regression analyses (N = 203) testing Baron and Kenny's fo
 - [Perceived threats and benefits both influence avoidance of help seeking, whereas only perceived benefits predict adaptive help seeking in early adolescents' math class](threats-benefits-influence-avoidance-benefits-predict-adaptive-help-seeking.md) — related
 - [Math achievement is negatively related to avoidance of help seeking, suggesting students who need help most are least likely to ask for it](math-achievement-negatively-related-avoidance-help-seeking.md) — related
 - [Relative ability goals are unrelated to adaptive help seeking once task-focused goals are considered](relative-ability-goals-unrelated-adaptive-help-seeking.md) — related
+- [Perceived benefits of help-seeking correlate significantly only with instrumental help use after feedback, with other perceptions unrelated to actual help use](help-perceptions-little-relation-actual-use.md) — related

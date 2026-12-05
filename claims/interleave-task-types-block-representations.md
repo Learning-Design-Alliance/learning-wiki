@@ -55,3 +55,5 @@ presentations while block ing task types ."
 - [Blocked and increased sequencing of representations outperform interleaved sequencing for representational knowledge in a fractions ITS](blocked-interleaved-representations-fractions-its.md) — related
 - [Prior knowledge moderates the benefit of blocked versus interleaved representation sequencing](prior-knowledge-moderates-sequencing-benefit.md) — related
 - [Increased condition (gradually shrinking blocks) yields best learning results for low prior knowledge students](increased-condition-best-low-prior-knowledge.md) — related
+- [Interleaving task types while blocking representations outperforms interleaving representations on representational knowledge effectiveness](int-types-beats-int-reps-representational-effectiveness.md) — possibly the same claim (merge candidate)
+- [Interleaving task types yields more efficient representational knowledge than interleaving representations](int-types-representational-efficiency-advantage.md) — possibly the same claim (merge candidate)

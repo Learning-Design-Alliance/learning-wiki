@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: chiu-po-wei-2025
     resource: "https://doi.org/10.1080/10872981.2025.2497333"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Pre- to post-course PGY-CPE scores improved significantly in all four domains, e.g. confidence rose from 1.38 (SD 0.78) to 4.72 (SD 0.75), p < 0.001. [→ Chiu Po-Wei 2025](#chiu-po-wei-2025)

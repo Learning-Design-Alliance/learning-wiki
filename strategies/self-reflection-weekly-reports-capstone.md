@@ -40,6 +40,7 @@ Because the CT-inspired systematic iterative marking procedure is designed only 
 ## Related Strategies
 
 - [Written Feedback](written-feedback.md)
+- [Add a self-questioning step to the help-seeking process: question oneself before deciding to ask others](self-questioning-before-asking-help.md)
 
 ## Examples
 -

@@ -58,3 +58,4 @@ This is the authors' characterizing statement, not an empirical result: despite 
 - [Incorporating individualized learning and performance parameter weights makes knowledge tracing sensitive to residual individual differences after nominal mastery](kt-individualized-parameter-weights.md) — related
 - [Allowing knowledge-tracing learning and performance parameters to vary across rules substantially improves fit to tutor performance data](kt-per-rule-parameter-fit.md) — related
 - [After nominal mastery, variability in knowledge-tracing test predictions reflects persistent differences in the slip parameter rather than knowledge state](kt-slip-parameter-dominates-test-predictions.md) — related
+- [A three-state knowledge-tracing model with non-ideal, non-transferable programming rules eliminates over-prediction of posttest performance and more accurately predicts individual differences among students](three-state-model-eliminates-overprediction.md) — related

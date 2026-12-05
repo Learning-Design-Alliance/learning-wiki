@@ -52,3 +52,5 @@ Pearson correlation analysis of 40 high school students' Hurst exponents against
 - [Surrogate analysis validates that observed Hurst exponents reflect genuine persistence rather than short-series artifacts](surrogate-analysis-validates-hurst-exponents.md) — related
 - [Hurst exponents do not significantly predict retention self-explanation quality over and above pretest scores](hurst-not-predict-retention-above-pretest.md) — related
 - [Spendency is negatively related to daily self-explanation quality during training but not to posttest or retention self-explanation quality](spendency-daily-self-explanation-negative.md) — related
+- [iSTART training is as effective as human-delivered SERT in improving self-explanation quality and delayed comprehension](istart-as-effective-as-sert.md) — related
+- [iSTART training takes about 1.5-2 hours and participants report liking the system](istart-duration-and-acceptability.md) — related

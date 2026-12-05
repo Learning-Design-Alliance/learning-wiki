@@ -48,3 +48,4 @@ Hierarchical regression analysis (N = 203) for adaptive help seeking. The .20 re
 - [Perceived benefits and threats partially mediate the effects of achievement goals and perceived cognitive competence on avoidance of help seeking](attitudes-partially-mediate-avoidance-help-seeking.md) — related
 - [Relative ability goals are unrelated to adaptive help seeking once task-focused goals are considered](relative-ability-goals-unrelated-adaptive-help-seeking.md) — related
 - [Perceived threats and benefits both influence avoidance of help seeking, whereas only perceived benefits predict adaptive help seeking in early adolescents' math class](threats-benefits-influence-avoidance-benefits-predict-adaptive-help-seeking.md) — related
+- [Perceived benefits of help-seeking correlate significantly only with instrumental help use after feedback, with other perceptions unrelated to actual help use](help-perceptions-little-relation-actual-use.md) — related

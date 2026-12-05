@@ -67,3 +67,4 @@ Repeated measures ANOVA on the first four S1 trials aggregated by practice condi
 - [Retention declined from 1 to 7 days and was significantly better after wider spacing of practice on delayed tests](retention-interval-and-spacing-main-effects.md) — related
 - [Performance during initial learning was significantly worse with wider spacing, and no serial-position or baseline practice-condition differences were found](wider-spacing-lowers-in-session-performance-no-serial-position.md) — related
 - [Wider spacing of practice results in less forgetting (crossover interaction between spacing and retention interval)](spacing-crossover-interaction-less-forgetting.md) — related
+- [No evidence of forgetting was found over the 10-day retention interval compared with the 10-min interval](ci-no-forgetting-ten-day-interval.md) — reports the opposite

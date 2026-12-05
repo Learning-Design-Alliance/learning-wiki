@@ -64,6 +64,7 @@ Early success builds efficacy beliefs that sustain motivation through later diff
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the feedback style that converts attempts into earned successes
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — ensures the first task builds on what learners can already do
 - [Reframe failure as part of success, break long-term goals into short-term controllable action goals, and use randomized intermittent external rewards](reframe-failure-short-term-goals-intermittent-rewards.md)
+- [Begin an adaptive learning program at each learner's lowest successful learning-set level and proceed level by level to the final task](adaptive-program-from-lowest-successful-level.md)
 
 ## Examples
 - **Mastery learning programs** (e.g., Bloom's "Learning for Mastery" implementations): learners continue with corrective instruction and parallel [Practice](../elements/practice.md) until they meet the criterion, guaranteeing a success experience before progression [Kulik, C.-L. C., Kulik, J. A., & Bangert-Drowns, R. L. (1990). Effectiveness of mastery learning programs: A meta-analysis. *Review of Educational Research, 60*(2), 265–299](https://doi.org/10.1207/s15326985ep2603&4_2).

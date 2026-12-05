@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-19
+source_checked: 2026-12-05
 sources:
   - id: a-adıgüzel-2021
     resource: "https://doi.org/10.1088/1361-6404/abdf67"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-19 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Oral evaluations of students at their final presentations provided encouraging evidence regarding the accessibility of HEP data analysis by junior and senior-level university students. [→ A. Adıgüzel 2021](#a-adguzel-2021)

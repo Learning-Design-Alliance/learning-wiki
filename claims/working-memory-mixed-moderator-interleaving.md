@@ -58,3 +58,5 @@ Narrative synthesis of working memory span studies. Sana et al. (2017) found the
 - [Interleaved practice outperformed blocked practice across eight STEM classrooms](interleaving-beats-blocking-across-stem-classes.md) — related
 - [Only low-working-memory-capacity students benefited from making pointing gestures when explaining number equations (review attributes this to Marstaller & Burianová, 2013)](low-wmc-students-benefit-from-pointing-gestures.md) — related
 - [Working memory capacity does not moderate the effect of integrated presentation on knowledge application](working-memory-no-moderation-integration.md) — related
+- [Schedule, spacing, and working memory capacity showed a marginally significant three-way interaction (Experiment 2)](schedule-spacing-wmc-three-way-interaction.md) — a narrower finding that bears on this claim
+- [Working memory capacity predicted classification performance in blocked but not interleaved schedules (Experiment 1)](wmc-predicts-blocked-not-interleaved-performance.md) — related

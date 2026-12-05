@@ -73,5 +73,5 @@ Varied examples support schema formation by helping learners abstract the genera
 ## Key Sources
 - Tennyson, R. D., & Park, O.-C. (1980). The teaching of concepts: A review of instructional design research literature. *Review of Educational Research, 50*(1), 55–70. [doi:10.3102/00346543050001055](https://doi.org/10.3102/00346543050001055)
 - Paas, F., & van Merriënboer, J. J. G. (1994). Variability of worked examples and transfer of geometrical problem-solving skills: A cognitive-load approach. *Journal of Educational Psychology, 86*(1), 122–133. [doi:10.1037/0022-0663.86.1.122](https://doi.org/10.1037/0022-0663.86.1.122)
-- Shea, J. B., & Morgan, R. L. (1979). Contextual interference effects on the acquisition, retention, and transfer of a motor skill. *Journal of Experimental Psychology: Human Learning and Memory, 5*(3), 179–187.
+- Shea, J. B., & Morgan, R. L. (1979). Contextual interference effects on the acquisition, retention, and transfer of a motor skill. *Journal of Experimental Psychology: Human Learning and Memory, 5*(3), 179–187. [doi:10.1037/0278-7393.5.2.179](https://doi.org/10.1037/0278-7393.5.2.179)
 - Merrill, M. D., & Tennyson, R. D. (1977). *Teaching concepts: An instructional design guide.* Educational Technology Publications.

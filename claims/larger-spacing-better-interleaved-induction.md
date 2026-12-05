@@ -67,3 +67,4 @@ Experiment with 53 UCLA undergraduates studying 16 butterfly species, all interl
 - [The spacing advantage in perceptual induction learning persists when the memory load is low (only three similar artists to learn)](interleaving-benefit-persists-low-memory-load.md) — related
 - [Increasing temporal spacing between paintings while keeping a blocked-by-artist sequence produces test performance no better than massed presentation (Experiment 1)](temporal-spacing-alone-insufficient-for-induction.md) — related
 - [Interleaving, not temporal spacing, drove the spacing effect in inductive category learning under high memory load](interleaving-not-temporal-spacing-critical-induction.md) — related
+- [Adding temporal spacing to blocked schedules improved classification performance (Experiment 2)](spacing-improves-blocked-classification.md) — related

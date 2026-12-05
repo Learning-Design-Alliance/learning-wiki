@@ -47,3 +47,4 @@ The review's methodological synthesis: 29 of 42 samples used self-report; only n
 ## Related Claims
 - Research on teachers' SRL knowledge is methodologically dominated by cross-sectional quantitative designs with non-standardized measures — related
 - [Empathy's association with student outcomes, especially cognitive achievement, is weakest and largely non-significant](teacher-empathy-student-outcomes-weakest.md) — related
+- [Student-rated goal structure–achievement goal relations may be inflated because students anchor their structure ratings in their own achievement goals](common-method-bias-inflated-goal-structure-relations.md) — related

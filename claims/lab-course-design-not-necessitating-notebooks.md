@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-18
+source_checked: 2026-12-05
 sources:
   - id: jacob-t-stanley-and-h-j-lewandowski-2016
     resource: "https://doi.org/10.1103/physrevphyseducres.12.020129"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Seven interviewees criticized lab curriculum design because short, one-session activities created no pressing need to record information. [→ Jacob T. Stanley and H. J. Lewandowski 2016](#jacob-t-stanley-and-h-j-lewandowski-2016)

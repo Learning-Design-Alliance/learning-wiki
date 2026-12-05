@@ -53,3 +53,5 @@ A theoretical analysis in the general discussion estimated the independent-encod
 - [Repeated exposure to the same question shows clear evidence of learning, while many attempts predict lower grades consistent with guessing](repeated-exposure-learning-guessing-at-high-attempts.md) — related
 - [Students perform better on repeated questions than unique ones, yet frequent repetition correlates with lower quiz scores](repetition-boosts-performance-but-correlates-lower-scores.md) — related
 - [Meta-analysis of 829 conditions from 72 articles shows spaced repetitions increasingly exceed the independence baseline as lag grows](superadditivity-ubiquitous-meta-analysis.md) — related
+- [Spacing benefits are attributed to encoding variability accounts, but the data rule out developmental explanations of the lag effect](lag-effect-rules-out-developmental-accounts.md) — related
+- [The benefit of example repetition depends on the repetition condition, with intrusions indicating repeated items are processed by retrieval](repetition-condition-modulates-retrieval-intrusions.md) — related

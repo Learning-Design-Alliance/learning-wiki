@@ -82,3 +82,4 @@ The paper's 'Need for a Data Base' section argues, as a theoretical position, th
 - [Standard errors of measurement show precision insufficient for most decisions: SEM Δ for SCI is about 0.35 (95% CI ±0.70), making criterion-referenced SCI decisions very difficult to defend](sem-shows-insufficient-precision-fasci.md) — a narrower finding that bears on this claim
 - [More-ambitious score interpretations require more and different kinds of validation evidence](ambitious-claims-require-more-evidence.md) — a broader claim this one bears on
 - [Aptitude is defined as the time a learner needs to reach criterion under optimal instruction](aptitude-as-time-needed-optimal-instruction.md) — related
+- [Selecting items via PPDI and modified Brennan Index produced tests with higher validity indices than other selection methods](ppdi-item-selection-higher-validity.md) — a narrower finding that bears on this claim

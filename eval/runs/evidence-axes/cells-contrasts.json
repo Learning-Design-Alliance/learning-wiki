@@ -139870,5 +139870,121 @@
  "learner-difference\tAI-generated text more static than the human-written continuation\tAI-generated text not more static than the human-written continuation": {
   "label": "AI-generated text more static than the human-written continuation vs AI-generated text not more static than the human-written continuation",
   "treatment_is_a": true
+ },
+ "active-learning\tdoing activities\twatching videos": {
+  "label": "doing activities vs watching videos",
+  "treatment_is_a": true
+ },
+ "active-learning\tdoing activities\twatching videos or reading pages": {
+  "label": "doing activities vs watching videos or reading pages",
+  "treatment_is_a": true
+ },
+ "active-learning\thigh activity engagement\tlow activity engagement": {
+  "label": "higher activity engagement vs lower activity engagement",
+  "treatment_is_a": true
+ },
+ "active-learning\thigh activity use\tlow activity use": {
+  "label": "higher activity use vs lower activity use",
+  "treatment_is_a": true
+ },
+ "active-learning\thigh activity use, without high reading or watching\tlow use of activities, reading, and watching": {
+  "label": "high activity use vs low use of activities, reading, and watching",
+  "treatment_is_a": true
+ },
+ "active-learning\thigh doing plus high watching\thigh doing alone": {
+  "label": "doing activities plus watching videos vs doing activities alone",
+  "treatment_is_a": true
+ },
+ "active-learning\thigh watching plus high doing\thigh watching alone": {
+  "label": "doing activities plus watching videos vs watching videos alone",
+  "treatment_is_a": true
+ },
+ "active-learning\thigher activity engagement\tlower activity engagement": {
+  "label": "higher activity engagement vs lower activity engagement",
+  "treatment_is_a": true
+ },
+ "active-learning\thigher use of interactive activities\thigher use of reading pages": {
+  "label": "doing activities vs reading pages",
+  "treatment_is_a": true
+ },
+ "active-learning\thigher use of interactive activities\thigher use of video watching": {
+  "label": "doing activities vs watching videos",
+  "treatment_is_a": true
+ },
+ "active-learning\tmore doing activities\tmore watching videos or reading pages": {
+  "label": "doing activities vs watching videos or reading pages",
+  "treatment_is_a": true
+ },
+ "active-learning\tsocial interaction\tmodel, nonpeer-conflict, and control conditions": {
+  "label": "social interaction vs model, nonpeer-conflict, and control conditions",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tPrerequisite knowledge followed by criterion material\tCriterion material followed by prerequisite knowledge": {
+  "label": "Prerequisite knowledge first vs criterion material first",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tinferring skill taught first\topposite teaching order": {
+  "label": "Inferring skill first vs inferring skill second",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tadaptive learning program with instructional frames\tperformance before program administration": {
+  "label": "explicit instruction vs no explicit instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tadaptive learning program with instructional frames\tperformance before the learning program": {
+  "label": "explicit instruction vs no explicit instruction",
+  "treatment_is_a": true
+ },
+ "interleaving\tInterleave task types while blocking representations\tInterleave representations while blocking task types": {
+  "label": "Interleaved task types with blocked representations vs interleaved representations with blocked task types",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleave task types while blocking representations\tinterleave representations while blocking task types": {
+  "label": "Interleaved task types with blocked representations vs interleaved representations with blocked task types",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved schedule\tblocked schedule": {
+  "label": "Interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved task types with blocked representations\tinterleaved representations with blocked task types": {
+  "label": "Interleaved task types with blocked representations vs interleaved representations with blocked task types",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved task types, blocked representations\tinterleaved representations, blocked task types": {
+  "label": "Interleaved task types with blocked representations vs interleaved representations with blocked task types",
+  "treatment_is_a": true
+ },
+ "interleaving\trandom high-interference acquisition\tblocked low-interference acquisition": {
+  "label": "Random high-interference vs blocked low-interference",
+  "treatment_is_a": true
+ },
+ "interleaving\trandom high-interference acquisition sequence\tblocked low-interference acquisition sequence": {
+  "label": "Random high-interference vs blocked low-interference",
+  "treatment_is_a": true
+ },
+ "interleaving\trandom high-interference practice\tblocked low-interference practice": {
+  "label": "Random high-interference vs blocked low-interference",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tZPD-based adaptive instruction\tcommon mastery learning criteria": {
+  "label": "adaptive mastery criteria vs common mastery criteria",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tforced mastery of each element before proceeding\tallowed to proceed without acquiring an element": {
+  "label": "mastery before progression vs progression without mastery",
+  "treatment_is_a": true
+ },
+ "media-design\tauditory plus visual presentation\tauditory-only presentation": {
+  "label": "auditory plus visual vs auditory-only presentation",
+  "treatment_is_a": true
+ },
+ "media-design\tauditory-only presentation\tauditory plus visual presentation": {
+  "label": "auditory plus visual vs auditory-only presentation",
+  "treatment_is_a": false
+ },
+ "media-design\tauditory-only presentation\tauditory-plus-visual presentation": {
+  "label": "auditory plus visual vs auditory-only presentation",
+  "treatment_is_a": false
  }
 }

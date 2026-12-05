@@ -49,3 +49,4 @@ The review's synthesis of cognitive psychology studies of the testing effect (Th
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — a broader claim this one bears on
 - [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — related
+- [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related

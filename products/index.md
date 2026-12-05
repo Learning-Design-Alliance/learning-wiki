@@ -2,7 +2,7 @@
 
 Named products and programmes others adopt: software and platforms, curricula, assessments and instruments, datasets, and branded programmes and initiatives, each with its own frameworks and the evidence about it. A design is one setting's.
 
-**6164 entries** · 0 stable · 6164 in review · 0 drafts
+**6166 entries** · 0 stable · 6166 in review · 0 drafts
 
 ---
 
@@ -94,6 +94,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [ACoRD reusable learning objects (RLOs)](acord-reusable-learning-objects-rlos.md) - An open-access collection of 23 bite-sized, multimedia interactive learning resources for health-care education, developed by the ACoRD project for undergraduate medical, pharmacy, and biomedical science learners.
 * [ACRA framework](acra-framework.md) - A Samuels-developed framework used to organize Amount, Change, Rate, and Accumulation relationships in calculus and calculus-based physics instruction.
 * [ACT (Accreditation Tool)](act-accreditation-tool.md) - ACT is a Microsoft Access database application developed by Adeel Sabir et al.
+* [ACT Programming Tutor (APT)](act-programming-tutor-apt.md) - ACT Programming Tutor is an intelligent tutoring system for teaching computer programming through cognitive-model-based student modeling and knowledge tracing.
 * [Act, Sing, Play (ASP)](act-sing-play-asp.md) - A school-based arts workshop programme developed by Creative Futures for Year 2 pupils, offering weekly beginner strings, singing, or drama sessions delivered by trained freelance tutors.
 * [ACTFL Performance Descriptors and NCSSFL-ACTFL Can-Do Statements](actfl-performance-descriptors-and-ncssfl-actfl-can-do-statements.md) - A proficiency-assessment and performance-alignment framework developed by the American Council on the Teaching of Foreign Languages (ACTFL) and the National Council of State Supervisors for Languages (NCSSFL) for describing language competence and matching tasks to proficiency levels.
 * [Action Concept Inventory (ACI)](action-concept-inventory-aci.md) - A 19-item multiple-choice concept inventory developed by McGinness et al.
@@ -5964,6 +5965,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Wolfram Computable Document Format (CDF)](wolfram-computable-document-format-cdf.md) - Wolfram Research's software document format renders interactive Mathematica code as graphical, customizable documents in a standalone player or browser environment.
 * [Wong and Law Emotional Intelligence Scale (WLEIS)](wong-and-law-emotional-intelligence-scale-wleis.md) - The WLEIS is a 16-item self-report assessment developed by Wong and Law for measuring four dimensions of emotional intelligence: self-emotional appraisal, others' emotional appraisal, regulation of emotion, and use of emotion.
 * [Wooclap](wooclap.md) - Wooclap is an interactive classroom-response platform made by Wooclap that enables synchronous learner responses, live result visualization, and assessment activities including Script Concordance Tests.
+* [Woodcock-Johnson Psychoeducational Battery-Revised (WJ-R) Visual Matching and Cross Out tasks](woodcock-johnson-psychoeducational-battery-revised-wj-r-visual-matching-and-cross-out-task.md) - Two individually administered, timed visual-search subtests used to assess processing speed in children and adolescents, developed as components of the Woodcock-Johnson Psychoeducational Battery-Revised.
 * [Woodcock-Johnson Tests of Achievement—Applied Problems subtest](woodcock-johnson-tests-of-achievementapplied-problems-subtest.md) - A standardized achievement subtest measuring applied mathematical problem-solving and early numeracy, developed and published as part of the Woodcock-Johnson assessment system by Riverside Insights.
 * [Woodworth-Wells substitution test](woodworth-wells-substitution-test.md) - A speeded perceptual-substitution assessment in which examinees classify labeled forms or symbols into corresponding categories, developed by Woodworth and Wells and adapted here for children.
 * [Woolley composite adolescent measurement scale](woolley-composite-adolescent-measurement-scale.md) - A historical composite assessment scale that combines percentile-ranked mental and physical test results into age- and sex-normed scores for educational and vocational guidance.

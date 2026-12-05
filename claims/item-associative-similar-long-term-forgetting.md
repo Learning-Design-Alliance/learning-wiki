@@ -53,3 +53,4 @@ ANOVA on A' for overall recognition across immediate, delayed and final tests in
 - [Know responses are more frequent for item recognition than associative recognition and increase with retention interval](know-responses-item-recognition-increase-delay.md) — related
 - [Source information is not forgotten faster than item information in an external source-monitoring task](no-differential-forgetting-item-source-external.md) — related
 - [Measuring item and source memory with the same recognition test can underestimate item forgetting](same-test-index-underestimates-item-forgetting.md) — related
+- [No evidence of forgetting was found over the 10-day retention interval compared with the 10-min interval](ci-no-forgetting-ten-day-interval.md) — related

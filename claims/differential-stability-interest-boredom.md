@@ -52,3 +52,4 @@ Stability paths from the 2-variable latent cross-lagged models. In the combined 
 - [Mathematics enjoyment decreases and boredom increases from first to third grade, while mean enjoyment stays fairly high and boredom low](enjoyment-decreases-boredom-increases-grades-1-3.md) — related
 - [TSE and burnout levels are autoregressively stable: current levels predict future levels of the same construct](tse-burnout-autoregressive-stability.md) — related
 - Negative emotions, particularly anxiety and boredom, show greater day-to-day stability than positive emotions and anger during exam preparation — related
+- [Achievement goal endorsement shows high rank-order stability (differential continuity) across a sequence of course exams](achievement-goals-high-differential-continuity.md) — related

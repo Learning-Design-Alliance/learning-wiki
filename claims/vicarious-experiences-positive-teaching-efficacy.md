@@ -9,7 +9,6 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-06
 sources:
   - id: mckim-2016
     resource: "https://doi.org/10.5032/jae.2016.01073"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Multiple vicarious experiences were positively correlated with student teachers' general teaching efficacy, and observing a first year agriculture teacher explained 11% of the variance in general teacher efficacy. [→ McKim 2016](#mckim-2016)

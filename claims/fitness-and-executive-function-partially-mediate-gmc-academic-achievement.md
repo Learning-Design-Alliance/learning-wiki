@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: fernández-sánchez-antonio-ruiz-hermosa-abel-redondo-tébar-andrés-díez-fernández-ana-martínez-vizcaíno-vicente-visier-alfonso-maría-eugenia-sánchez-lópez-mairena-2025
     resource: "https://doi.org/10.1371/journal.pone.0314948"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Both fitness and executive function partially mediated the relationship between gross motor competence and academic achievement in the total sample. [→ Fernández-Sánchez Antonio; Ruiz-Hermosa Abel; Redondo-Tébar Andrés; Díez-Fernández Ana; Martínez-Vizcaíno Vicente; Visier-Alfonso María Eugenia; Sánchez-López Mairena 2025](#fernandez-sanchez-antonio-ruiz-hermosa-abel-redondo-tebar-andres-diez-fernandez-ana-martinez-vizcaino-vicente-visier-alfonso-maria-eugenia-sanchez-lopez-mairena-2025)

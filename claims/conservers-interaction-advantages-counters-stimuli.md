@@ -70,3 +70,4 @@ A further significant category difference on length trials. The article attribut
 - [On weight trials, the eventual winner of the dyadic argument was more likely to utter the first task-relevant statement and first explanation](winner-speaks-first-weight-trials.md) — related
 - [Conservers' answers prevail significantly more often than nonconservers' in dyadic discussion of conservation of weight.](conservers-prevail-dyadic-conservation-arguments.md) — related
 - [Conservation of weight is significantly easier than conservation of length for second graders.](weight-conservation-easier-than-length.md) — related
+- [First- and second-grade nonconservers paired to discuss and agree on conflicting conservation items scored significantly higher on conservation posttests than children given the same conflicting information by modeling, pretense, physical demonstration, or no treatment](peer-social-conflict-promotes-conservation.md) — related
