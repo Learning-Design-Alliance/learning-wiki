@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 497 claims (318 show a difference, 125 mixed, 54 no difference) · 357 studies (144 associational, 105 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 95 of 357 report an effect size · 485 claims rest on one study
+> **Evidence** · 498 claims (318 show a difference, 125 mixed, 55 no difference) · 358 studies (144 associational, 106 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 95 of 358 report an effect size · 486 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -573,6 +573,7 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [Mathematics self-concept shows more limited and selective associations with engagement than generalized mathematics self-efficacy, including a negative association with agentic engagement](../claims/msc-limited-selective-engagement-associations.md) [~M] — learners who differ on it differ in outcomes
 - [Utility value is associated with cognitive engagement only among the five engagement dimensions](../claims/utility-value-cognitive-engagement-only.md) [~W] — learners who differ on it differ in outcomes
 - [Early-semester emotional engagement does not predict increases in perceived autonomy-supportive teaching when entered as the sole engagement predictor](../claims/emotional-engagement-null-predictor-autonomy-support.md) [-M] — learners who differ on it differ in outcomes
+- [The STEAM approach showed no statistically significant effect on internal motivation, grade motivation, career motivation, self-efficacy, or teacher obedience](../claims/steam-no-effect-five-motivation-constructs.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

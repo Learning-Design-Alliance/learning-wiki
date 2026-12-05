@@ -46,3 +46,4 @@ Authors' interpretation of the per-aspect post-test results shown in Figure 4, d
 
 ## Related Claims
 - [A science learning video integrated with a local MHP plant improves junior high students' concept mastery more than PowerPoint images-narration](mhp-video-improves-concept-mastery-gain.md) — a broader claim this one bears on
+- [Concept mastery of ecosystems and interdependence rose from level 4 to level 3 after process-skills-based learning, with application highest (72%) and evaluation lowest (49%)](concept-mastery-gains-cognitive-domains.md) — related

@@ -57,3 +57,4 @@ Two-way ANCOVA on creative thinking scores printed in Table 2: Model F=115.503, 
 - [High academic ability students show higher critical thinking skills than low academic ability students](academic-ability-critical-thinking-gap.md) — related
 - [Ethnicity (Dayak vs Malay) does not significantly affect students' science process skills](ethnicity-no-effect-science-process-skills.md) — related
 - [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — related
+- [The CITP learning model affects class X students' creative thinking skills on Ecosystem material compared with conventional learning](citp-affects-creative-thinking-skills.md) — related

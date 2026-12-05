@@ -52,3 +52,4 @@ Sensitivity analysis over scenarios of 1 to 500 trainees, reported with Table 4,
 - [Total intervention costs per participant were an estimated €53, comprising tailored feedback software costs of €28 and participant time valued at €25.](alcoholic-alert-intervention-costs.md) — related
 - [Rheumates@Work was developed and run at low cost, with total direct costs under €1,500 and about 30 minutes of staff time per week](raw-low-development-costs.md) — related
 - [Transparent simulator materials cost about the same as common opaque plastics](transparent-materials-cost-comparable-to-opaque.md) — related
+- [The PBP rollout was estimated to save £116,000–£2,175,000 in strike-related costs over the 12 months studied](pbp-rollout-cost-savings-estimate.md) — related

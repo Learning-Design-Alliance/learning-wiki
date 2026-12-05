@@ -48,3 +48,5 @@ Quasi-experimental non-equivalent control group pre–post-test study with 39 ex
 - [The performance advantage of role-playing KTAS education is significant only for KTAS Level 2 'emergency' classification, not other levels](role-playing-advantage-limited-to-ktas-level-2.md) — related
 - [KTAS education using role-playing improves nursing students' triage performance ability more than lecture-based education](role-playing-improves-triage-performance-ability.md) — related
 - [Role-playing KTAS education does not improve overall triage competency more than lectures, but improves its expert assessment and communication sub-factors](role-playing-no-overall-triage-competency-gain.md) — reports the opposite
+- [Role playing produced significantly larger pre‐hospital triage performance gains than lecture in nursing students](role-playing-larger-triage-performance-gains-than-lecture.md) — related
+- [Role playing outperformed lecture on START triage priority, positioning and consciousness level components](role-playing-start-component-gains-significant.md) — related

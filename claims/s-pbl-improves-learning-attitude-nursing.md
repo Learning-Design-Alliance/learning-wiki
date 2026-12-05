@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: hae-kyoung-son-2020
     resource: "https://doi.org/10.3390/ijerph17217866"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Nursing students in the S-PBL group showed a significant pre-post increase in learning attitude, while the control group showed no significant change. [→ Hae Kyoung Son 2020](#hae-kyoung-son-2020)

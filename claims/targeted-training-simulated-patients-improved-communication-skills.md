@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: bock-anna-2024
     resource: "https://doi.org/10.1186/s12909-024-05818-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Comparing the first and third surveys, students rated their communication skills slightly better after the targeted training, but the difference was not significant (p > 0.05); they did report paying significantly more attention to asking open-ended questions (p = 0.0245) and that the course contributed to their skills (p = 0.0127). The abstract's "significant improvement (p < 0.001)" matches only their ratings of the earlier traditional internship. [→ Bock Anna 2024](#bock-anna-2024)

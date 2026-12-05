@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: alshareef-n-2024
     resource: "https://doi.org/10.1186/s12909-024-05894-1"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2` · `i1`–`i2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Test anxiety was moderately negatively correlated with USMLE Step 1 scores (r = -0.24). [→ Alshareef N 2024](#alshareef-n-2024)

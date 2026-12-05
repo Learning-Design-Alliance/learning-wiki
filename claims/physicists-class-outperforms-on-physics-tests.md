@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2009
+source_checked: 2026-12-05
 sources:
   - id: g-s-djordjevica-and-d-pavlovic-babic-2009
     resource: "https://doi.org/10.1063/1.3322362"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a ministry-nominated independent test in spring 2007, 4th-grade 'physicists' scored 85.68% total while 'mathematicians' scored 74.26% and the standard class 34.47%, with the gap largest at complexity level 4. [→ G. S. Djordjevica and D. Pavlovic-Babic 2009](#g-s-djordjevica-and-d-pavlovic-babic-2009)

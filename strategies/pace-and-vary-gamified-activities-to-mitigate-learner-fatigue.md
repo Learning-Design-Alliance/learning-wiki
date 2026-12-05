@@ -45,6 +45,7 @@ The review recommends that "educators can carefully pace gamified activities and
 - [Gamify prescribed rehabilitation movements in VR to sustain patient engagement and adherence](vr-gamified-rehabilitation-engagement-strategy.md)
 - [Prioritise progression, interactive visualisations, optional formative quizzes, and concise level design in gamified QC resources](prioritise-progression-visualisations-quizzes-concise-levels.md)
 - [Plan gamified intervention length and reward timing around short-term motivational affordances](short-term-gamified-reward-design-strategy.md)
+- [Vary short daily training games across sessions to keep young children interested and motivated](vary-short-daily-training-games-for-kindergarteners.md)
 
 ## Examples
 -

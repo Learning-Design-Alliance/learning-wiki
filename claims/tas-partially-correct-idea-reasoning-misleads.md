@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-22
+source_checked: 2026-12-05
 sources:
   - id: nafis-i-karim-2017
     resource: "https://doi.org/10.1119/perc.2017.pr.047"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` On Q14, 53% of TAs selected answer choices B, C, and E which combined were selected by only 26% of students; choice E alone was selected by only 13% of students. [→ Nafis I. Karim 2017](#nafis-i-karim-2017)

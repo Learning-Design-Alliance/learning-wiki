@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-11-23
+source_checked: 2026-12-05
 sources:
   - id: ugwa-emmanuel-2018
     resource: "https://doi.org/10.1186/s12913-018-3405-2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q1`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The study protocol specifies a prospective cluster randomized controlled trial with 60 health facilities randomly assigned to LDHF/m-Mentoring or TRAD arms, with knowledge and skill outcomes assessed at baseline, immediate post-training, 3 and 12 months. [→ Ugwa Emmanuel 2018](#ugwa-emmanuel-2018)

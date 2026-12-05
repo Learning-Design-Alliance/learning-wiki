@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: lertsakulbunlue-sethapong-kantiwong-anupong-2025
     resource: "https://doi.org/10.1186/s12909-025-06772-0"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` CFA based on three latent variables from the course learning objectives showed good fit (χ2/df = 0.45, CFI = 1.00, TLI = 1.06, RMSEA = 0.01, SRMR = 0.02), with factor loadings 0.46–0.66. [→ Lertsakulbunlue Sethapong; Kantiwong Anupong 2025](#lertsakulbunlue-sethapong-kantiwong-anupong-2025)

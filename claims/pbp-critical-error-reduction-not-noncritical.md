@@ -70,3 +70,5 @@ Not used for this subclaim; see the separate duration and knowledge claims for t
 - [The PBP group made the fewest critical errors post-intervention, significantly fewer than both comparison groups](pbp-elearning-fewer-critical-errors.md) — related
 - [Post-intervention, PBP e-learning produced the highest simulation proficiency (81.1%) among the three training groups, significantly above both comparison groups](pbp-elearning-highest-post-simulation-proficiency.md) — related
 - [E+PBP training produced more completed steps and fewer combined errors and critical errors than E or E+S training](pbp-more-steps-fewer-errors-secondary-outcomes.md) — related
+- [PBP training did not significantly change the number of procedure steps completed compared with standard training](pbp-procedure-steps-not-significant.md) — related
+- [PBP simulation training reduced objectively assessed critical errors by 33% compared with standard training in a randomized trial of utility workers](pbp-simulation-reduces-critical-errors-33-percent.md) — related

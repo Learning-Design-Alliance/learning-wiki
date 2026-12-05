@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: lima-leonardo-mateus-de-2026
     resource: "https://doi.org/10.1371/journal.pone.0340407"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Students randomized to a peer-led mock OSCE had significantly lower state anxiety (STAI) than controls, with a moderate effect size (Cohen's d = 0.692). [→ Lima Leonardo Mateus de 2026](#lima-leonardo-mateus-de-2026)

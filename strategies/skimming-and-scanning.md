@@ -64,6 +64,7 @@ Skimming and scanning depend on efficient eye-movement control and on text featu
 - [Question Generation](question-generation.md) — self-questions give skimming a concrete target
 - [Systematic drill in skimming for children who have mastered the mechanics of reading](skimming-drill-after-mechanics-mastered.md)
 - [Use a set of critical-reading questions to skim and evaluate literature efficiently](critical-reading-questions-astronomy.md)
+- [Teach rate-buildup reading, skimming, and scanning strategies within a hybrid learning delivery mode to boost reading speed and comprehension](rate-buildup-skimming-scanning-in-hybrid-learning-strategy.md)
 
 ## Examples
 - **IELTS/TOEFL preparation** — timed scanning tasks (locating names, dates, figures in passages) are a core tested skill; official practice materials from [IELTS](https://ielts.org) train it directly.

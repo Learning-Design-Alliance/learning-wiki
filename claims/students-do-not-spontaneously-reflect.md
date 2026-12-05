@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 recheck_by: 2017
 sources:
   - id: bethany-r-wilcox-2012
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2017**: baselines and conditions change
+> **Currency** · newest study 2012 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2017**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Only 8% of exam students made explicit attempts to check their solutions, only by checking limiting behavior; most interview participants made no attempt to reflect or only superficial familiarity statements. [→ Bethany R. Wilcox 2012](#bethany-r-wilcox-2012)

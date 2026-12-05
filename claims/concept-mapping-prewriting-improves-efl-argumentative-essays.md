@@ -61,3 +61,4 @@ Paired t-test on pre-test versus post-test mean scores of the 19-student experim
 - Online-based writing instruction produces equivalent overall essay performance gains compared to classroom-based instruction for ESL students — related
 - [Students reported positive perceptions of VISAR, particularly for visual reasoning and argument-structure features](visar-positive-perceived-utility.md) — related
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
+- [Flipped writing instruction produced significantly higher overall quality of argumentative essays than traditional instruction among Iranian EFL learners](flipped-classroom-better-argumentative-essay-quality.md) — related

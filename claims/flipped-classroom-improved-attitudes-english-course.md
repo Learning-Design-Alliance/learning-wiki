@@ -47,3 +47,4 @@ Independent-groups t-test on posttest Attitudes towards the English Course Scale
 
 ## Related Claims
 - [Flipped classroom instruction had a medium effect on higher-education students' attitudes towards the English course compared with traditional instruction](flipped-classroom-medium-effect-attitudes-english-course.md) — possibly the same claim (merge candidate)
+- [The flipped classroom approach showed a large effect size (2.27) on English achievement compared with traditional teaching](flipped-classroom-large-effect-size-english.md) — related

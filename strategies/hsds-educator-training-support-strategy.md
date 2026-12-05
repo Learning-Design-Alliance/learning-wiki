@@ -55,6 +55,7 @@ The HSDS delivery model combined an initial training with sustained supports: th
 - [Sustained professional development model combining training days, site visits, observations, and ongoing coaching](reading-go-professional-development-model.md)
 - [Support facilitator uptake of co-regulation through in-person training plus biweekly coaching calls and classroom site visits](training-plus-biweekly-coaching-and-site-visits-for-co-regulation.md)
 - [Pair initial newborn-care coaching with complementary quality-improvement and refresher strategies to sustain resuscitation skills](complementary-strategies-sustain-resuscitation-skills.md)
+- [Train ECEC teachers via two group training sessions with an intervening coaching-on-the-job visit](playtod-teacher-training-coaching-strategy.md)
 
 ## Examples
 -

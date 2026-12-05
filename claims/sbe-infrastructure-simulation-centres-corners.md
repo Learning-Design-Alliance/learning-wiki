@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: mwalabu-gertrude-2024
     resource: "https://doi.org/10.1155/2024/1776533"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-09 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Lecturers reported skills laboratories cannot accommodate student demand and recommended purposefully built, well-equipped simulation centres accessible at any time. [→ Mwalabu Gertrude 2024](#mwalabu-gertrude-2024)

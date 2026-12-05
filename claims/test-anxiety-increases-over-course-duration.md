@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-21
+source_checked: 2026-12-05
 recheck_by: 2029
 sources:
   - id: alysa-malespina-2024
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-21 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2029: baselines and conditions change
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2029: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Both men and women showed increasing test anxiety across Physics 1 and Physics 2, with women reporting higher anxiety overall. [→ Alysa Malespina 2024](#alysa-malespina-2024)

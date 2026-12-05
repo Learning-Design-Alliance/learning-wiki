@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-04
+source_checked: 2026-12-05
 sources:
   - id: tess-miller-2018
     resource: "https://doi.org/10.1186/s40594-018-0135-2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a small experimental study (n = 13), the experimental group increased slightly (+0.02) and the control group decreased slightly (−0.04) after the intervention, with differences too small to suggest the intervention affected mathematics ability. [→ Tess Miller 2018](#tess-miller-2018)

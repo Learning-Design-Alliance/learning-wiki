@@ -140138,5 +140138,153 @@
  "learner-difference\tANU physicists with advanced training\tfirst-year students": {
   "label": "advanced-training vs first-year students",
   "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom instruction\ttraditional classroom instruction": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\trole-playing START triage training\tlecture START triage training": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tV-pref participants choosing the circle in front of the hole\tV-pref participants choosing the circle around the hole": {
+  "label": "front-of-hole placement vs around-the-hole placement",
+  "treatment_is_a": true
+ },
+ "autonomy-support\timposed visual aid in front of hole\tpreferred front placement": {
+  "label": "participant-preferred placement vs imposed placement",
+  "treatment_is_a": false
+ },
+ "feedback-type\tnegative feedback\tno feedback": {
+  "label": "negative feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tnegative feedback\tpositive or no feedback": {
+  "label": "negative feedback vs positive or no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tpositive feedback\tno feedback": {
+  "label": "positive feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "learner-difference\tANZ, UK and Ireland programs\tother programs with published selection policies": {
+  "label": "ANZ, UK and Ireland programs vs other programs with published selection policies",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAOA membership\tno AOA membership": {
+  "label": "AOA membership vs no AOA membership",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAP Biology group\tnon-AP group": {
+  "label": "AP Biology group vs non-AP group",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAPS Bridge Program participants\tstudents in all U.S. physics graduate departments": {
+  "label": "APS Bridge Program participants vs students in all U.S. physics graduate departments",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAPS Bridge Program participants\tstudents in national physics graduate programs": {
+  "label": "APS Bridge Program participants vs students in national physics graduate programs",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAPS Bridge Program participants placed in bridge or graduate programs\tURM representation in all U.S. physics graduate departments": {
+  "label": "APS Bridge Program participants placed in bridge or graduate programs vs URM representation in all U.S. physics graduate departments",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAPS Bridge Program participants placed in bridge or graduate programs\tfemale representation in all U.S. physics graduate departments": {
+  "label": "APS Bridge Program participants placed in bridge or graduate programs vs female representation in all U.S. physics graduate departments",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAQA A-Level Physics\tother A-Level Physics exam boards": {
+  "label": "AQA A-Level Physics vs other A-Level Physics exam boards",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAQA candidates choosing Astrophysics\tAQA candidates choosing another option": {
+  "label": "AQA candidates choosing Astrophysics vs AQA candidates choosing another option",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAQA students choosing Astrophysics\tAQA students choosing another optional module": {
+  "label": "AQA students choosing Astrophysics vs AQA students choosing another optional module",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAQA students choosing Astrophysics\tAQA students choosing other optional modules": {
+  "label": "AQA students choosing Astrophysics vs AQA students choosing other optional modules",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAQA students choosing Engineering Physics\tstudents not choosing Engineering Physics": {
+  "label": "AQA students choosing Engineering Physics vs students not choosing Engineering Physics",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAQA students selecting the Astrophysics option\tAQA students selecting other optional modules": {
+  "label": "AQA students selecting the Astrophysics option vs AQA students selecting other optional modules",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAQA students taking Engineering Physics\tother A-level Physics students": {
+  "label": "AQA students taking Engineering Physics vs other A-level Physics students",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAQA students taking Engineering Physics\tstudents not taking Engineering Physics": {
+  "label": "AQA students taking Engineering Physics vs students not taking Engineering Physics",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAR preconception prompt\tCF preconception prompt": {
+  "label": "AR preconception prompt vs CF preconception prompt",
+  "treatment_is_a": true
+ },
+ "learner-difference\tASC at T2, 1.5 years later\tASC at T1": {
+  "label": "ASC at T2, 1.5 years later vs ASC at T1",
+  "treatment_is_a": true
+ },
+ "learner-difference\tASD girls\tASD boys": {
+  "label": "ASD girls vs ASD boys",
+  "treatment_is_a": true
+ },
+ "learner-difference\tASD/ADHD comorbidity\tno ASD/ADHD comorbidity": {
+  "label": "ASD/ADHD comorbidity vs no ASD/ADHD comorbidity",
+  "treatment_is_a": true
+ },
+ "learner-difference\tASVT pretest score\tASVT posttest score": {
+  "label": "ASVT posttest score vs ASVT pretest score",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAWE feedback for L1 writers\tAWE feedback for L2 writers": {
+  "label": "AWE feedback for L1 writers vs AWE feedback for L2 writers",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAWE feedback in secondary education\tAWE feedback in tertiary education": {
+  "label": "AWE feedback in secondary education vs AWE feedback in tertiary education",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAbbey, with lower relative on-task expertise after missing the first lab meeting\tCharlie and Will, with greater on-task expertise": {
+  "label": "Greater on-task expertise vs lower on-task expertise",
+  "treatment_is_a": false
+ },
+ "learner-difference\tAbility attributions\tEffort and external-cause attributions": {
+  "label": "Ability attributions vs effort and external-cause attributions",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAbsence of nomophobia\tMild, moderate, or severe nomophobia": {
+  "label": "Absence of nomophobia vs mild, moderate, or severe nomophobia",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tPBP simulation training\tstandard training": {
+  "label": "mastery learning vs standard training",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tPBP training rollout in 2018\t2016 pre-rollout period": {
+  "label": "mastery learning vs pre-rollout period",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tPBP training rollout in 2018\t2017 standard-training period": {
+  "label": "mastery learning vs standard-training period",
+  "treatment_is_a": true
+ },
+ "media-design\t40-cm visual circle during acquisition\tno circle in pre-test": {
+  "label": "visual circle cue vs no visual circle cue",
+  "treatment_is_a": true
+ },
+ "media-design\twordless picture books\tnot stated": {
+  "label": "wordless picture books vs unspecified comparison",
+  "treatment_is_a": true
  }
 }

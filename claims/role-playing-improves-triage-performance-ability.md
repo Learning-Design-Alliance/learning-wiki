@@ -50,3 +50,5 @@ In the same 78-student quasi-experiment, triage performance ability was measured
 - [Role-playing KTAS education does not improve overall triage competency more than lectures, but improves its expert assessment and communication sub-factors](role-playing-no-overall-triage-competency-gain.md) — related
 - [VR-based disaster simulation education improves nursing students' disaster triage accuracy more than written case simulation](vr-disaster-simulation-triage-accuracy.md) — related
 - [Within the role-playing group, triage record accuracy improves over repeated role-play sessions](role-playing-improves-triage-record-over-time.md) — a narrower finding that bears on this claim
+- [Role playing produced significantly larger pre‐hospital triage performance gains than lecture in nursing students](role-playing-larger-triage-performance-gains-than-lecture.md) — possibly the same claim (merge candidate)
+- [Role playing outperformed lecture on START triage priority, positioning and consciousness level components](role-playing-start-component-gains-significant.md) — a narrower finding that bears on this claim

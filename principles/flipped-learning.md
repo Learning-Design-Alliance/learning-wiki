@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 221 claims (138 for, 78 mixed, 5 against) · 144 studies (87 causal, 22 quant-synthesis, 13 review, 12 design, 5 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 41 of 144 report an effect size · 211 claims rest on one study
+> **Evidence** · 222 claims (139 for, 78 mixed, 5 against) · 145 studies (88 causal, 22 quant-synthesis, 13 review, 12 design, 5 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 41 of 145 report an effect size · 212 claims rest on one study
 
 ## Conditional relationship
 
@@ -262,6 +262,7 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](../claims/flipped-vs-nonflipped-grammar-posttest.md) [+W] — attached 2026-12-04 from Valizadeh et al. (2020), which proposed "Adopt flipped pedagogy in grammar and writing classes for basic EFL learners because it improves outcomes more than lecture-based instruction"; tests this page's relationship.
 - [Simulation practicum using flipped learning produced higher nursing competency, subcutaneous injection skill performance, self-efficacy, and learning satisfaction than simulation alone or lecture-based practicum immediately after intervention](../claims/flipped-simulation-highest-immediate-outcomes-nursing.md) [+W] — attached 2026-12-04 from Minkyung Gu et al. (2020), which proposed "Implement simulation practicum using flipped learning to improve nursing performance ability of nursing students"; tests this page's relationship.
 - [The flipped-learning simulation group's advantage on all four outcomes persisted two weeks after the intervention](../claims/flipped-simulation-advantage-persists-two-weeks.md) [+W] — attached 2026-12-04 from Minkyung Gu et al. (2020), which proposed "Implement simulation practicum using flipped learning to improve nursing performance ability of nursing students"; tests this page's relationship.
+- [Fifth-grade students taught with a flipped classroom approach achieved significantly higher English post-test scores than peers taught traditionally in a Saudi multi-shift border school](../claims/flipped-classroom-higher-english-achievement-border-schools.md) [+W] — attached 2026-12-05 from Ali H. Najmi (2020), which proposed "Flipped classroom design pattern: pre-class video delivery via messaging apps plus in-class collaborative activities"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

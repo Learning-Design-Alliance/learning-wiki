@@ -9,7 +9,6 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-18
 sources:
   - id: dimitri-r-dounas-frazer-2018
     resource: "https://doi.org/10.1103/physrevphyseducres.14.020118"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Each of the five modeling subtasks (making measurements, constructing models, making comparisons, proposing causes, enacting revisions) was identified as important by multiple optics and electronics instructors. [→ Dimitri R. Dounas-Frazer 2018](#dimitri-r-dounas-frazer-2018)

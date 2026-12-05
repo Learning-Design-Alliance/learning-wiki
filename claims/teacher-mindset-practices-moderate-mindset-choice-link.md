@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: hecht-2022
     resource: "https://doi.org/10.1073/pnas.2216315120"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the growth mindset teacher condition, adolescents with stronger growth mindset frameworks were more likely to choose a challenging hypothetical assignment (β = 0.11), whereas this association was eliminated in the fixed mindset teacher condition (β = −0.02). [→ Hecht 2022](#hecht-2022)

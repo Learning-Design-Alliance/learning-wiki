@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: michiel-dam-koen-ottenhof-carla-van-boxtel-fred-janssen-2019
     resource: "https://doi.org/10.3390/educsci9020072"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Situational interest-value scores were high in both groups and did not differ significantly, suggesting the context itself, not the activity design, stimulated feelings of real-life meaningfulness. [→ Michiel Dam; Koen Ottenhof; Carla Van Boxtel; Fred Janssen 2019](#michiel-dam-koen-ottenhof-carla-van-boxtel-fred-janssen-2019)

@@ -9,7 +9,6 @@ generated:
   at: 2026-11-23
 evidence_strength: moderate
 newest_evidence: 2004
-source_checked: 2026-11-23
 sources:
   - id: kalyuga-2004
     resource: "https://doi.org/10.1037/0022-0663.96.3.558"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2004 · checked against its sources 2026-11-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2004 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In Experiment 3, a 2 × 2 ANOVA on postinstruction rapid-test scores showed a significant knowledge–instructional format disordinal interaction, F(1, 38) = 9.04, MSE = 15.17, p < .01, Cohen's f = 0.96. [→ Kalyuga 2004](#kalyuga-2004)
