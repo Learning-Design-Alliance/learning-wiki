@@ -12,6 +12,12 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ## 2026-12-05
 
+* **Ingest**: [principles/co-presence-of-text](principles/co-presence-of-text.md) — New canonical principle from the LearnLab principle list, written from Wiley (2001)
+* **Ingest**: [claims/science-materials-more-difficult-than-history](claims/science-materials-more-difficult-than-history.md) — Ingested from llh-wiley-2001 (Supporting Understanding through Task and Browser Design) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/argument-second-phase-selective-rereading](claims/argument-second-phase-selective-rereading.md) — Ingested from llh-wiley-2001 (Supporting Understanding through Task and Browser Design) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/student-reluctance-two-window-browsers](claims/student-reluctance-two-window-browsers.md) — Ingested from llh-wiley-2001 (Supporting Understanding through Task and Browser Design) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/two-window-browser-instructions-history-not-science](claims/two-window-browser-instructions-history-not-science.md) — Ingested from llh-wiley-2001 (Supporting Understanding through Task and Browser Design) via eval_harness.py + ingest_extractions.py
+* **Ingest**: [claims/argument-writing-task-better-understanding-electronic-text](claims/argument-writing-task-better-understanding-electronic-text.md) — Ingested from llh-wiley-2001 (Supporting Understanding through Task and Browser Design) via eval_harness.py + ingest_extractions.py
 * **Ingest**: [claims/mock-exam-response-processes-unaffected-by-order](claims/mock-exam-response-processes-unaffected-by-order.md) — Ingested from oa-w3109071118 (Test-Taking Motivation in Education Students: Task Battery Order Affected Within-Test-Taker Effort and Importance) via eval_harness.py + ingest_extractions.py
 * **Ingest**: [claims/response-caution-cognitive-tasks-higher-eg1](claims/response-caution-cognitive-tasks-higher-eg1.md) — Ingested from oa-w3109071118 (Test-Taking Motivation in Education Students: Task Battery Order Affected Within-Test-Taker Effort and Importance) via eval_harness.py + ingest_extractions.py
 * **Ingest**: [claims/importance-declines-both-orders-eg2-stronger](claims/importance-declines-both-orders-eg2-stronger.md) — Ingested from oa-w3109071118 (Test-Taking Motivation in Education Students: Task Battery Order Affected Within-Test-Taker Effort and Importance) via eval_harness.py + ingest_extractions.py

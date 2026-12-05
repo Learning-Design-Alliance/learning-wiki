@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-19
+source_checked: 2026-12-05
 sources:
   - id: nathan-wang-2022
     resource: "http://dx.doi.org/10.21300/23.1.2023.2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-19 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The authors argue that working with AI has unique potential to motivate students in STEM subjects by providing clear, immediate real-world applications of class topics. [→ Nathan Wang 2022](#nathan-wang-2022)

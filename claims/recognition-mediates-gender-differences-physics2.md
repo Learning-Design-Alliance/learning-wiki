@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-19
+source_checked: 2026-12-05
 sources:
   - id: yangqiuting-li-2020
     resource: "https://doi.org/10.1119/10.0002067"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-19 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the SEM with gender mediation, gender did not directly predict physics 2 grade or post self-efficacy; the gender differences at the end of physics 2 were mediated by perceived recognition in physics 2 plus physics 1 grade and self-efficacy. [→ Yangqiuting Li 2020](#yangqiuting-li-2020)

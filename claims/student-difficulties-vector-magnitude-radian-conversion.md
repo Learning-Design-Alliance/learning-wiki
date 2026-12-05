@@ -9,7 +9,7 @@ generated:
   at: 2026-11-16
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 sources:
   - id: rui-gomes-neves-2010
     resource: "https://doi.org/10.1007/978-94-007-0910-2_33"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2010 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students had difficulty distinguishing a vector, like velocity or acceleration, from its magnitude, and were initially unable to create vectors with the right magnitude and direction or to place the degree-to-radian conversion factor correctly. [→ Rui Gomes Neves 2010](#rui-gomes-neves-2010)

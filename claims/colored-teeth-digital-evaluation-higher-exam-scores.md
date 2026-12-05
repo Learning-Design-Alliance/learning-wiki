@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: zeng-yanglin-2025
     resource: "https://doi.org/10.1186/s12909-025-07963-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students trained with colored teeth and digital evaluation scored significantly higher on the standard-tooth preparation exam than students trained traditionally. [→ Zeng Yanglin 2025](#zeng-yanglin-2025)

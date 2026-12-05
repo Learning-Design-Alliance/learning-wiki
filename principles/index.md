@@ -2,7 +2,7 @@
 
 Research-backed design commitments: what to do and why.
 
-**174 entries** · 0 stable · 174 in review · 0 drafts
+**175 entries** · 0 stable · 175 in review · 0 drafts
 
 ---
 
@@ -38,6 +38,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Chunking](chunking.md) - For a learner who cannot yet treat a task's elements as familiar units, presenting the material in meaningful units with boundaries at conceptual breaks, then recombining them, is expected to ease processing and may improve immediate performance; what counts as a unit depends on that learner's prior knowledge.
 * [Classroom Space and Procedural Design](classroom-space-and-procedural-design.md) - For a group sharing a classroom, a room arranged for visibility with moderate displays, taught procedures kept separate from a few positively stated rules, tasks pitched at moderate difficulty with structure that fades, and prepared transitions are expected to reduce disruption and lost time compared with improvising them; no claim tests these moves directly, and the nearest test is a meta-analysis of universal classroom management programmes against usual practice.
 * [Clear Structure](clear-structure.md) - For learners without an organization of their own for unfamiliar material, making its organization explicit (signals, lean organizers, graphics that match the content and task) may improve what they select and recall on immediate tests, an effect qualified by prior knowledge, structural match and outcome.
+* [Co-presence of Text](co-presence-of-text.md) - When learners must integrate several related texts, showing them at the same time (side by side) rather than one at a time is meant to help them link the sources; in the wiki's evidence the layout helped only with a task that demanded integration and explicit direction to use both windows, and the writing task did more than the layout.
 * [Cognitive Activation](cognitive-activation.md) - For learners working toward a concept or principle, tasks that require them to explain, compare, predict or justify beyond what was presented, with enough guidance to produce something correct, are expected to improve immediate understanding and near transfer more than tasks completed by recall or copying, with weak evidence for classroom and delayed outcomes and no claim testing cognitive activation as a dimension of teaching quality.
 * [Cognitive Disequilibrium](cognitive-disequilibrium.md) - For a learner who holds a confident but inaccurate explanation, meeting evidence it cannot account for and then being helped to resolve the mismatch is expected to improve conceptual understanding more than the correct account alone, with weak evidence that the revision lasts or that conflict without support helps.
 * [Cognitive Flexibility](cognitive-flexibility.md) - Revisiting the same concepts across several cases, perspectives or representations that differ in how the concept applies, with explicit prompts to compare them, is expected to help learners with some but rigid knowledge of an ill-structured domain transfer it to a new case at a short horizon; it may cost factual recall, novices may need a simpler start, and delayed effects are untested here.

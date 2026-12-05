@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: el-menabawey-tareq-2024
     resource: "https://doi.org/10.1136/gutjnl-2023-329800"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Formative EUS DOPS assessments should be performed at least every 10 training procedures to track progression and provide targeted feedback. [→ El Menabawey Tareq 2024](#el-menabawey-tareq-2024)

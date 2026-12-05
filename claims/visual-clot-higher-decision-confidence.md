@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: castellucci-c-2023
     resource: "https://doi.org/10.2196/43895"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The mixed logistic regression model revealed more than three and a half times higher odds of being confident with Visual Clot than with ROTEM temograms (odds ratio 3.60, 95% CI 1.49-8.71; P=.005). [→ Castellucci C 2023](#castellucci-c-2023)

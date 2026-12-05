@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: fan-j-2025
     resource: "https://doi.org/10.1186/s12909-025-06939-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The article's text says BOPPPS-CBL residents reported significantly higher satisfaction and greater self-adjustment than LBL residents (all P < 0.05), but its Table 4 states a scale of 1 (best) to 5 (worst), on which BOPPPS-CBL scored better only on study time (3.78 vs 4.12) and worse on every other satisfaction and self-adjustment item; the direction cannot be settled from the paper. [→ Fan J 2025](#fan-j-2025)

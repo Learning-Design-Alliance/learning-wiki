@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-04
+source_checked: 2026-12-05
 sources:
   - id: neslihan-arikan-2020
     resource: "https://doi.org/10.5539/jel.v9n2p148"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` After pre-test scores were checked, the experimental group's final-test SEI-S total scores were significantly higher than the control group's, with η² = .144 for the group effect. [→ Neslihan Arikan 2020](#neslihan-arikan-2020)

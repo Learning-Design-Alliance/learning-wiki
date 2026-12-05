@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: sjarif-dr-2016
     resource: "https://doi.org/10.1186/s12909-016-0705-2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Six months after the module, the intervention group outperformed the control group on the OSCE total score, which assessed clinical competence and counseling skills (68.6 vs 59.3, p = 0.001). [→ Sjarif DR 2016](#sjarif-dr-2016)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: nilforoushan-2012
     resource: "https://doi.org/10.5539/elt.v5n10p164"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The experimental group significantly outperformed the control group on the vocabulary achievement posttest (Mann-Whitney U=254, p=0.004). [→ Nilforoushan 2012](#nilforoushan-2012)

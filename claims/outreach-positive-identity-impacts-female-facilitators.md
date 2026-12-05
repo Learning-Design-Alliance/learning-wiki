@@ -9,7 +9,6 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-21
 sources:
   - id: jessi-randolph-2022
     resource: "https://doi.org/10.1103/physrevphyseducres.18.020123"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All interviewed female students reported increases in interest and motivation, and the majority reported positive impacts on confidence and self-efficacy, internal and external recognition, and performance and competency beliefs. [→ Jessi Randolph 2022](#jessi-randolph-2022)

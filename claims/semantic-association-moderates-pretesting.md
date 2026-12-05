@@ -9,7 +9,7 @@ generated:
   at: 2026-10-13
 evidence_strength: mixed
 newest_evidence: 2023
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: steven-c-pan-2023
     resource: "https://doi.org/10.1007/s10648-023-09814-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` When paired associates lack a semantic association, a pretesting advantage "may" not occur on cued-recall posttests and has typically not been observed there, with noted exceptions; in studies of semantically unrelated pairs or unfamiliar foreign-language translations that gave both test types, benefits have been observed only on recognition tests. [→ Steven C. Pan 2023](#steven-c-pan-2023)

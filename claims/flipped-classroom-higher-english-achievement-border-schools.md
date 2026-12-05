@@ -9,6 +9,7 @@ generated:
   at: 2026-12-05
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-05
 sources:
   - id: ali-h-najmi-2020
     resource: "https://doi.org/10.5539/ies.v13n9p66"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental (flipped) group's post-test mean of 12.95 significantly exceeded the control group's 9.30, t = 8.34, p = 0.00. [→ Ali H. Najmi 2020](#ali-h-najmi-2020)

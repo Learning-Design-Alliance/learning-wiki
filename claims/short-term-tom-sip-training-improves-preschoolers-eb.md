@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-02
 sources:
   - id: marine-houssa-2017
     resource: "https://doi.org/10.11114/jets.v5i1.2081"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Preschoolers with EB who received ToM or SIP training showed improvement in ToM and SIP measures at post-test. [→ Marine Houssa 2017](#marine-houssa-2017)

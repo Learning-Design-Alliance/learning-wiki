@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: pattinson-2025
     resource: "https://doi.org/10.5334/pme.1802"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Among 15 first-year interns in the obstetrics and gynaecology and paediatrics departments of one regional public hospital in Johannesburg, knower-code attributes (ER–, SR+), that is personal and social attributes rather than specialised knowledge (ER+), were the greatest determinants of legitimacy within the clinical team; the authors note the single site may limit generalisability. [→ Pattinson 2025](#pattinson-2025)

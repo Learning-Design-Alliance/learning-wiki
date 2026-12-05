@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: ilechukwu-lc-2021
     resource: "https://doi.org/10.1097/MD.0000000000026177"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` At Time 3 follow-up, the treatment group's mean perceived stress score remained significantly lower than the control group's, indicating sustenance of the decrease. [→ Ilechukwu LC 2021](#ilechukwu-lc-2021)

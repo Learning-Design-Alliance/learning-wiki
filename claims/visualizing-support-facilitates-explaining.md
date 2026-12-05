@@ -102,3 +102,4 @@ Narrative review attributing this to Fiorella and Kuhlmann (2020): college stude
 - [Students given a partial diagram (empty tube) scored significantly worse on the standing-wave quiz than students prompted to draw a diagram or given no support](partial-diagram-intervention-worse-quiz-performance.md) — reports the opposite
 - [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](scaffolded-prompts-error-based-self-explanation-study2.md) — related
 - [In Study 1, self-explanation alone did not improve critical reading comprehension relative to reading-only control](self-explanation-alone-no-comprehension-gain.md) — related
+- [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — related

@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-02
 sources:
   - id: surur-2020
     resource: "https://doi.org/10.29333/iji.2020.1343a"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a 2x2 nonequivalent control group quasi-experiment (n=120), students learning with PBL scored significantly higher on problem-solving posttests than students learning with Direct Instruction. [→ Surur 2020](#surur-2020)

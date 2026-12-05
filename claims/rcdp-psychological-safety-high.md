@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-05
 sources:
   - id: manetti-previero-bruno-2026
     resource: "https://doi.org/10.1093/atsscholar/aapaf003"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across 71 anonymous post-session psychological safety surveys (Edmondson's questionnaire), participants almost universally perceived RCDP sessions as psychologically safe, and this was not significantly affected by the number of facilitators (P = 1.00). [→ Manetti Previero Bruno 2026](#manetti-previero-bruno-2026)

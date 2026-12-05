@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2009
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: domitrovich-2009
     resource: "https://doi.org/10.3102/0002831208328089"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2009 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The TSRS Positive Emotional Climate scale showed a significant positive intervention impact (p = .05). [→ Domitrovich 2009](#domitrovich-2009)
