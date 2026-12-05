@@ -50,3 +50,4 @@ Randomized controlled trial of 57 dental students (VP = 32, SGT = 25) in a curri
 - [VP and SGT groups show no significant baseline difference in theoretical knowledge before the intervention](vp-sgt-equivalent-baseline-theoretical-knowledge.md) — related
 - [Normalized learning gain is comparable immediately after the exercise (51.46% SP vs 49.1% VP) and at one month (38.01% SP vs 40.12% VP)](vp-sp-learning-gain-percentages.md) — related
 - [Both VP and SGT interventions produce significant growth in self-assessed competence with no between-group difference after the intervention](vp-sgt-equal-self-assessed-competence-growth.md) — related
+- [VP practice improves multiple-response questionnaire knowledge scores regardless of construction or solving condition](vp-practice-mrq-gains-no-group-effect.md) — related

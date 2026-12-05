@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: jiang-juming-2026
     resource: "https://doi.org/10.2196/82756"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Medical students using the LLM-based digital patient scored significantly higher on history-taking than controls (mean difference 10.50 points, P<.001). [→ Jiang Juming 2026](#jiang-juming-2026)

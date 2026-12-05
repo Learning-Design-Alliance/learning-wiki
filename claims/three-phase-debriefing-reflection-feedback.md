@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: toumi-dhekra-2025
     resource: "https://doi.org/10.62438/tunismed.v103i3.5342"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All six participants involved in the scenario stated they had the opportunity to reflect on and discuss their performance during the debriefing, and all agreed the instructor offered constructive feedback. [→ Toumi Dhekra 2025](#toumi-dhekra-2025)

@@ -56,3 +56,4 @@ The article reports, citing Shen et al. (2009), a survey of 3000 participants fr
 - [Students split evenly on optimal podcast length: 49% found 3 minutes optimal while an equal proportion preferred 5 minutes](podcast-length-split-three-versus-five-minutes.md) — related
 - [Students preferentially accessed lecture slides and practical videos over other repository resource types, with video uptake rising and slide uptake falling between 2009 and 2010](lecture-slides-videos-most-accessed.md) — related
 - [Adult learners prefer learning from video formats over text materials](adult-learners-prefer-video-over-text.md) — related
+- [The authors report that a 7.32-minute refresher video conforms with the literature recommendation that videos last no longer than 15 minutes](video-duration-under-15-minutes-recommendation.md) — related

@@ -37,6 +37,7 @@ DocSimulator is a GPT-powered online virtual OSCE platform developed for undergr
 
 - [MeduAI-SP](meduai-sp.md)
 - [NephrOdio](nephrodio.md)
+- [Web-SP](web-sp.md)
 
 ## Key Sources
 - Dupont V, Guerrot D, Bouazzi L, Figueres L, Pers Y-M, Guenou E, Barbe C, Yauy K. (2025). Evaluating podcasts as a tool for OSCE training: a randomized trial using generative AI-powered simulation. BMC Medical Education. https://doi.org/10.1186/s12909-025-06675-0

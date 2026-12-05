@@ -139774,5 +139774,101 @@
  "media-design\tmultiple graphical representations among stubborn students\tsingle graphical representation among stubborn students": {
   "label": "multiple graphical representations vs single graphical representation",
   "treatment_is_a": true
+ },
+ "active-learning\tcrossword-puzzle self-learning module\tself-learning module without crossword puzzles": {
+  "label": "crossword-puzzle self-learning vs self-learning without crossword puzzles",
+  "treatment_is_a": true
+ },
+ "active-learning\tresearch-intensive constructivist course\tno comparison group": {
+  "label": "research-intensive constructivist course vs no comparison reported",
+  "treatment_is_a": true
+ },
+ "active-learning\tresearch-intensive constructivist course\tno control group or baseline comparison": {
+  "label": "research-intensive constructivist course vs no comparison reported",
+  "treatment_is_a": true
+ },
+ "active-learning\tresearch-intensive constructivist course\tnot reported": {
+  "label": "research-intensive constructivist course vs comparison not reported",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudents conducting authentic research\tnot reported": {
+  "label": "authentic research in the course vs comparison not reported",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudents conducting authentic research in the course\tno publication-output comparison reported": {
+  "label": "authentic research in the course vs comparison not reported",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tcurriculum-embedded formative assessment\tcontrol group taught the same scripted unit": {
+  "label": "curriculum-embedded formative assessment vs control instruction",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tcurriculum-embedded formative assessment\tcontrol group using the standardized unit without a specific teaching practice": {
+  "label": "curriculum-embedded formative assessment vs control instruction",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tcurriculum-embedded formative assessment\tcontrol instruction": {
+  "label": "curriculum-embedded formative assessment vs control instruction",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tcurriculum-embedded formative assessment with high cognitive activation\tcontrol group at the same level of cognitive activation": {
+  "label": "curriculum-embedded formative assessment vs control instruction",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tcurriculum-embedded formative assessment with high supportive climate\tcontrol group at the same level of supportive climate": {
+  "label": "curriculum-embedded formative assessment vs control instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tcrossword self-learning module\tpre-test before the crossword module": {
+  "label": "Pre-test before crossword module vs crossword module",
+  "treatment_is_a": false
+ },
+ "gamification\tcrossword self-learning module\tself-learning module without crossword puzzles": {
+  "label": "Crossword puzzles vs no crossword puzzles",
+  "treatment_is_a": true
+ },
+ "gamification\tcrossword-puzzle self-learning modules\tself-learning modules without crossword puzzles": {
+  "label": "Crossword puzzles vs no crossword puzzles",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAHCP perspectives on MSF\tresident perspectives on MSF": {
+  "label": "AHCP perspectives on MSF vs resident perspectives on MSF",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAHCPs\tresidents": {
+  "label": "AHCPs vs residents",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAI negative perception\tAI positive perception": {
+  "label": "AI negative perception vs AI positive perception",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAI negative perception\tAI use": {
+  "label": "AI negative perception vs AI use",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAI use during online exams among students using all resources\tless AI use during online exams among students using all resources": {
+  "label": "greater AI use during online exams among students using all resources vs less AI use during online exams among students using all resources",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAI-assisted cephalometric analysis across clinical-training grades\tstudents in different training grades": {
+  "label": "AI-assisted cephalometric analysis across clinical-training grades vs students in different training grades",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAI-assisted cephalometric analysis among students in different training grades\tstudents in other training-grade groups": {
+  "label": "AI-assisted cephalometric analysis among students in different training grades vs students in other training-grade groups",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAI-assisted interaction\tlow-quality peer-peer interaction": {
+  "label": "AI-assisted interaction vs low-quality peer-peer interaction",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAI-generated essays\thuman-written essays": {
+  "label": "AI-generated essays vs human-written essays",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAI-generated text more static than the human-written continuation\tAI-generated text not more static than the human-written continuation": {
+  "label": "AI-generated text more static than the human-written continuation vs AI-generated text not more static than the human-written continuation",
+  "treatment_is_a": true
  }
 }

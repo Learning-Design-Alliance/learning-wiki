@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-11-23
+source_checked: 2026-12-04
 sources:
   - id: lai-michelle-mei-yee-2014
     resource: "https://doi.org/10.1186/1745-6215-15-361"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q1`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The trial's stated hypothesis is that additional written feedback from patients, in the form of completed MISS-21 questionnaires, would improve student performance in patient satisfaction scores (primary outcome) and clinical consultation skills as reported by tutors (secondary outcome). [→ Lai Michelle Mei Yee 2014](#lai-michelle-mei-yee-2014)

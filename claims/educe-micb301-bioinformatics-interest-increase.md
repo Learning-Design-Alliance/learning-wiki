@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-04
 sources:
   - id: dill-mcfarland-ka-2021
     resource: "https://doi.org/10.1371/journal.pcbi.1008661"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Between matched surveys before and after the first EDUCE course (MICB 301, 2017–2018), student self-reported interest in bioinformatics shifted significantly from medium to high (FDR P = 1.82E-2); there was no comparison group, and the authors say further analysis is needed to tell whether EDUCE caused the change. [→ Dill-McFarland KA 2021](#dill-mcfarland-ka-2021)

@@ -48,6 +48,7 @@ A concrete teaching strategy the article employed: instructors provide "essentia
 - Casp Four Stage Rct Evaluation Sequence
 - [Rubric Based Assessment](rubric-based-assessment.md)
 - [Checklists & Rubrics](checklists-rubrics.md)
+- [Distributed critical appraisal of real trials from drug advertisements as an early authentic research activity](distributed-rct-appraisal-advertisements-strategy.md)
 
 ## Examples
 -

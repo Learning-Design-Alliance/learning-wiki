@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-04
 evidence_strength: moderate
-newest_evidence: 2018
+newest_evidence: 2020
 sources:
   - id: bailey-2018
     resource: "https://doi.org/10.1111/cdev.13175"
@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Between posttest and grade 2 the speeded practice group grew significantly less than the control group on facts correctly retrieved. [→ Bailey 2018](#bailey-2018)

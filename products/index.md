@@ -2,7 +2,7 @@
 
 Named products and programmes others adopt: software and platforms, curricula, assessments and instruments, datasets, and branded programmes and initiatives, each with its own frameworks and the evidence about it. A design is one setting's.
 
-**6162 entries** · 0 stable · 6162 in review · 0 drafts
+**6164 entries** · 0 stable · 6164 in review · 0 drafts
 
 ---
 
@@ -5914,6 +5914,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Web-based GAI chatbot with instructor-facing learning analytics dashboard](web-based-gai-chatbot-with-instructor-facing-learning-analytics-dashboard.md) - A login-based web application built with OpenAI's Assistants API that provides course-specific Socratic tutoring and instructors with dashboards for analyzing student conversations and engagement.
 * [Web-based multiplication practice program dataset of 469 multidigit problems](web-based-multiplication-practice-program-dataset-of-469-multidigit-problems.md) - A large-scale corpus of primary-school children's logged solutions to 469 multidigit multiplication problems collected through a web-based practice program and used for item-difficulty analysis.
 * [Web-based nurse-to-physician non-clinical performance survey instrument](web-based-nurse-to-physician-non-clinical-performance-survey-instrument.md) - A web-based five-point Likert survey developed by Alameddine et al.
+* [Web-SP](web-sp.md) - Web-SP is an online exploratory linear-interactive virtual-patient platform used by Stockholm University for practicing patient interviewing, examination, diagnosis, and management planning.
 * [WebOPAC Self Training Tool with Guided Exploration (WSTTG)](webopac-self-training-tool-with-guided-exploration-wsttg.md) - A web-based self-training tool accompanied by a self-guided manual, developed for first-year university students to learn library-catalogue use and information-literacy skills.
 * [WebQuest](webquest.md) - A technology-supported inquiry-oriented teaching framework introduced by Bernie Dodge that structures learning activities through introduction, task, process, resources, evaluation, and conclusion.
 * [Weekly self-report survey instrument for building time-dependent student interaction networks](weekly-self-report-survey-instrument-for-building-time-dependent-student-interaction-netwo.md) - A weekly roster-based self-report survey instrument developed by Jesper Bruun to measure students' remembered academic and social interactions for constructing time-dependent classroom communication networks.
@@ -6178,6 +6179,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [32-item global citizenship perspectives questionnaire](32-item-global-citizenship-perspectives-questionnaire.md) - A 32-item, five-point Likert questionnaire adapted by Nguyen (2021) from the Morais and Ogden and Roberts and Wilson global-citizenship scales to measure social responsibility, global competence, and global civic engagement.
 * [32-item validated AKI knowledge questionnaire with scoring bands](32-item-validated-aki-knowledge-questionnaire-with-scoring-bands.md) - Adejumo Oluseyi et al.'s 32-item self-administered questionnaire assesses non-nephrology doctors' knowledge of acute kidney injury prevention, diagnosis, and management using fixed scoring bands.
 * [33-item Arabic multi-informant SEL questionnaire based on the CASEL five-skill model](33-item-arabic-multi-informant-sel-questionnaire-based-on-the-casel-five-skill-model.md) - An Arabic online questionnaire with parallel student, parent, and teacher forms that measures five CASEL social-emotional learning competencies in students in grades 3, 5, 7, and 9.
+* [33-item weighted observational grid for assessing nursing technique performance](33-item-weighted-observational-grid-for-assessing-nursing-technique-performance.md) - A 33-item weighted observational form developed by Salina et al.
 * [34-item Community of Inquiry Survey](34-item-community-of-inquiry-survey.md) - A validated survey developed by Swan et al.
 * [35-item TPACK-based ICT knowledge scale with five-point awareness ratings](35-item-tpack-based-ict-knowledge-scale-with-five-point-awareness-ratings.md) - A 35-item Likert-scale instrument developed to measure in-service teachers' awareness and knowledge of ICT components across four technology-related TPACK dimensions for e-course design.
 * [36-question online questionnaire assessing endodontic preclinical training model experiences and perceptions](36-question-online-questionnaire-assessing-endodontic-preclinical-training-model-experienc.md) - A Turkish Google Forms self-report questionnaire developed by Özdemir et al.

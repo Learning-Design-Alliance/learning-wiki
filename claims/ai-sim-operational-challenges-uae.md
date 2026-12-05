@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-04
 recheck_by: 2029
 sources:
   - id: amina-ahmad-2026
@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r1`–`r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 3 of 3 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 3 of 3 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` Unreliable Wi-Fi connections disrupted simulation sessions, causing delays or AI misinterpretations, particularly in hospital settings. [→ Amina Ahmad 2026](#amina-ahmad-2026)

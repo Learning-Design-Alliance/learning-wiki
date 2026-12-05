@@ -71,7 +71,7 @@ sources:
 # Cultural & Life Experiences Connections
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 63 claims (52 for, 11 mixed) · 59 studies (16 causal, 15 qualitative, 11 design, 6 review, 5 theoretical, 4 quant-synthesis, 2 associational), `q1`–`q4` · 3 of 59 report an effect size · 57 claims rest on one study
+> **Evidence** · 64 claims (53 for, 11 mixed) · 60 studies (17 causal, 15 qualitative, 11 design, 6 review, 5 theoretical, 4 quant-synthesis, 2 associational), `q1`–`q4` · 3 of 60 report an effect size · 58 claims rest on one study
 
 ## Conditional relationship
 
@@ -206,6 +206,7 @@ Read 2026-10-19 and moved into the model above: the gateway-mathematics, story-p
 - [Participants made connections to the learning material quicker because the basketball scenario was familiar and relevant](../claims/sport-c-relevancy-quicker-connections.md) [+W] — attached 2026-11-19 from Jeffrey Basoah et al. (2022), which proposed "Use sports as a bridge to increase URG students' participation and interest in STEM".
 - [Musical culture shapes whether an educational sonification feels relatable and understandable to its audience](../claims/musical-culture-shapes-sonification-relatability.md) [+W] — attached 2026-11-21 from Chris M. Harrison et al. (2025), which proposed "Design educational sonifications with the target audience's musical culture in mind to increase reach, accessibility, and relatability".
 - [Eleventh-grade chemistry students taught with a local culture-based 7E learning cycle model show higher critical thinking skills than students taught with discovery learning (overall sample).](../claims/culture-based-7e-higher-critical-thinking-overall.md) [+W] — attached 2026-12-02 from Suardana et al. (2018), which proposed "Integrate learning cycles with relevant local cultural phenomena as media and learning stimuli"; tests this page's relationship.
+- [Home related science activities enhanced junior secondary students' basic science performance better than utilizing only school science or classroom activities](../claims/home-related-science-activities-improve-basic-science-performance.md) [+W] — attached 2026-12-04 from B.J. Obomanu (2012), which proposed "Domesticate science teaching by citing relevant examples from students' home background"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

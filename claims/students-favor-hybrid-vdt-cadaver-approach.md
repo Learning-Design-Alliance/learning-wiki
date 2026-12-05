@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: telecan-teodora-2025
     resource: "https://doi.org/10.1186/s12909-025-07946-6"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A strong consensus emerged that VDTs are best suited as complementary resources: e.g., 87.9% of students opposed complete replacement of cadaveric dissection and 85.6% preferred a hybrid approach. [→ Telecan Teodora 2025](#telecan-teodora-2025)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-17
+source_checked: 2026-12-04
 recheck_by: 2016
 sources:
   - id: bethany-r-wilcox-and-steven-j-pollock-2013
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2016**: tool and model accuracy changes quickly
+> **Currency** · newest study 2013 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2016**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Using the R2 rubric, the average MC CUE score (58.9 ± 3.6%) was not significantly different from the average FR score (60.5 ± 2.8%; t-test p = 0.7) in matched groups of 25 students each. [→ Bethany R. Wilcox and Steven J. Pollock 2013](#bethany-r-wilcox-and-steven-j-pollock-2013)

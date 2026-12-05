@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2013 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Higher total participation in Football United is significantly associated with more positive other-group orientation for all participants (r 2 = −0.18, p = 0.03) and for boys (r 2 = −0.21, p = 0.03). [→ Nathan S 2013](#nathan-s-2013)

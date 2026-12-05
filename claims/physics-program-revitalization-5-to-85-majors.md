@@ -9,6 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: weak
 newest_evidence: 2000
+source_checked: 2026-12-04
 sources:
   - id: john-w-norbury-2000
     resource: "https://doi.org/10.48550/arXiv.physics/0004028"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2000 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2000 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Over five years the department grew from 5 physics majors to about 85 majors and from 5 to 7 faculty, alongside an improved program review. [→ John W. Norbury 2000](#john-w-norbury-2000)

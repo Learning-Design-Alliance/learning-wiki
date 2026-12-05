@@ -53,6 +53,7 @@ The article recommends implementing an online discussion as a framework to suppo
 ## Related Strategies
 
 - [Collaborative Writing with Online Platforms](collaborative_writing_with_online_platforms.md)
+- [Distributed critical appraisal of real trials from drug advertisements as an early authentic research activity](distributed-rct-appraisal-advertisements-strategy.md)
 
 ## Examples
 -
