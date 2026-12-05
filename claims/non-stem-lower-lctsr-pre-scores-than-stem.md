@@ -10,7 +10,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-11-18
+source_checked: 2026-12-05
 recheck_by: 2016
 sources:
   - id: moore-2011
@@ -35,7 +35,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 associational `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2011 · checked against its sources 2026-11-18 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2016**: baselines and conditions change
+> **Currency** · newest study 2011 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2016**: baselines and conditions change
 
 ## Subclaims
 

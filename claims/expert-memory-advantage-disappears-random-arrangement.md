@@ -53,3 +53,4 @@ The review reports, citing Chase and Simon (1973), that chess experts' superior 
 - [Chunk size is larger for more skilled players and the number of chunks is within the memory span, but the number of chunks is not invariant over skill levels](chunk-size-larger-for-skilled-players-chunk-count-not-invariant.md) — related
 - [Over 75% of the master's chunks belong to three familiar, stereotyped configuration types: pawn chains, castled-King positions, and clusters of pieces of the same color](masters-chunks-familiar-stereotyped-configurations.md) — related
 - [First-trial recall on nine new positions taken from master games replicated de Groot's skill ordering](puzzle-positions-replicate-de-groot-recall.md) — related
+- [Chess masters reproduce real game positions from brief exposure with high accuracy, but their advantage disappears with random board arrangements](chess-expert-memory-disappears-random-boards.md) — related

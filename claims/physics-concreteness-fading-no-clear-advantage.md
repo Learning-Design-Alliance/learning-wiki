@@ -51,3 +51,5 @@ Narrative review of Johnson et al.'s study of students' procedural learning of e
 - [The multi-view approach proceeds from concrete images to abstract rays and may help students adapt their preconceptions toward scientific concepts](concrete-images-to-abstract-rays-bridges-preconceptions.md) — reports the opposite
 - [Education experts judged Physics Playground not usable on its own and recommended teacher-led introduction and richer visual representation of abstract concepts](experts-vr-needs-teacher-integration.md) — related
 - [Students reported the concrete, visual nature of the simulation as helpful for learning relativity](rtr-visual-nature-helpful.md) — related
+- [A concreteness fading progression that becomes more idealized produced more correct transfer problems than the reverse order in Fyfe et al. (2015), per the review](fading-order-more-idealized-better-transfer.md) — related
+- [Multi-stage concreteness fading progressions produce better transfer than instruction with a single representation, per studies the review reports](fading-progression-beats-single-representation.md) — related

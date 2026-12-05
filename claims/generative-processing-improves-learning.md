@@ -207,3 +207,5 @@ A systematic search of bibliographic databases identified 69 effect sizes from 6
 - [GAI-generated customized prompts in an ITS, supplemented with Wikipedia-based explanations, empirically boosted student performance significantly](korbit-customized-prompts-performance.md) — related
 - [Feynman Bot learners elaborated open-ended answers with scenario or case-study evidence, while every passive learner gave short answers without explanations](feynman-bot-open-ended-elaboration.md) — a narrower finding that bears on this claim
 - [Students who include more elaborations in their instructional explanations learn better](elaborations-in-explanations-predict-learning.md) — related
+- [Self-explanation prompts increased monitoring statements but did not affect access of prior knowledge during study](self-explanation-increases-monitoring-not-knowledge-access.md) — related
+- [Self-explanation prompts were associated with more accurate encoding of problem structure and possible mental model revision, with caution advised](self-explanation-structure-encoding-mental-model-revision.md) — a narrower finding that bears on this claim

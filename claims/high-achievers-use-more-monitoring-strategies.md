@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: zheng-2020
     resource: "https://doi.org/10.1080/10872981.2019.1686949"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` High-achieving students (N = 4; 57%) used monitoring strategies more often than both low-achieving (N = 1; 12.5%) and middle-achieving (N = 1; 9%) students, although all groups used planning and reflection strategies more than monitoring strategies. [→ Zheng 2020](#zheng-2020)

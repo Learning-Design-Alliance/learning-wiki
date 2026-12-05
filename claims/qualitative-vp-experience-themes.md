@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-21
+source_checked: 2026-12-05
 sources:
   - id: cecil-julia-2026
     resource: "https://doi.org/10.1186/s12909-026-09917-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Inductive content analysis of open-ended responses identified positive experiences (conversational coherence, safe practice setting, immediate structured feedback) and negative ones (short responses, technical issues, lacking avatar expressivity). [→ Cecil Julia 2026](#cecil-julia-2026)

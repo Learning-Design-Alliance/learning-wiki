@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 quant-synthesis `r2`–`r3` · `q3` · `i2` medium
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 

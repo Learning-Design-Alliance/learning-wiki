@@ -95,3 +95,4 @@ The chapter describes Hanawalt's (1937) experiment with geometric line drawings 
 - [Spaced and interleaved homework practice improves learning and retention](spaced-interleaved-homework-practice.md) — related
 - [The pretesting effect on text memory grows with retention interval, being largest at one week](pretesting-effect-grows-with-retention-interval.md) — related
 - [Free-recall retrieval practice outperformed rereading and note-taking after one week in the single reviewed classroom study](free-recall-benefits-classroom-single-study.md) — a narrower finding that bears on this claim
+- [Retrieval practice during learning produces substantially better long-term retention than repeated studying](retrieval-practice-beats-repeated-study-long-term-retention.md) — related

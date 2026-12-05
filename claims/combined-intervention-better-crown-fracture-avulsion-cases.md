@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: cvijic-andjelka-2025
     resource: "https://doi.org/10.1111/edt.13061"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In individual-case GLMM analyses, the IC2 group had a statistically significantly higher proportion of correct answers than the CC group on complicated crown fracture of the immature tooth (p = 0.02) and on best phone advice for an avulsed tooth (p = 0.02). [→ Cvijic Andjelka 2025](#cvijic-andjelka-2025)

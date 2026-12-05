@@ -54,3 +54,4 @@ Between-subjects comparison with 45 participants (25 spaced, 20 intensive); mean
 - [Prior research indicates expanding-interval spaced schedules yield better retention than contracting or fixed intervals, and any spaced repetition outperforms massed learning](expanding-schedules-better-retention-than-fixed.md) — related
 - [Expanding inter-study intervals tend to produce better retention than fixed intervals, but conclusions are tentative due to large between-study variability](expanding-versus-fixed-isi-tentative-benefit.md) — related
 - [Clumped schedules do not differ from massed schedules on complex generalization gains](clumped-massed-no-difference-complex.md) — related
+- [Expanding retrieval schedules benefit short-delay retention, whereas equal-interval schedules benefit long-delay retention](expanding-vs-equal-interval-retrieval-schedules.md) — related

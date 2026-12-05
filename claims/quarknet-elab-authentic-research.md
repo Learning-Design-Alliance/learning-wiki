@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: weak
 newest_evidence: 2005
-source_checked: 2026-11-22
+source_checked: 2026-12-05
 sources:
   - id: marjorie-bardeen-2005
     resource: "https://doi.org/10.1109/ccgrid.2005.1558530"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r1`–`r2` · `q1`
-> **Currency** · newest study 2005 · checked against its sources 2026-11-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2005 · checked against its sources 2026-12-05 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Students gather and upload science data to the e-Lab portal and explore those data using GriPhyN grid techniques. [→ Marjorie Bardeen 2005](#marjorie-bardeen-2005)

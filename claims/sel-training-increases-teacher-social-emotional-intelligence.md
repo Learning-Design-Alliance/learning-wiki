@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: mansoureh-karimzadeh-2014
     resource: "https://doi.org/10.5539/elt.v7n8p106"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After training, the experimental group showed a significant increase in total social-emotional skills and its components relative to the control group. [→ Mansoureh Karimzadeh 2014](#mansoureh-karimzadeh-2014)

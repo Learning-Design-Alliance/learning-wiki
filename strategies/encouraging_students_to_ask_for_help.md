@@ -78,6 +78,7 @@ Help-seeking is a core self-regulatory behavior: students who seek help adaptive
 - [Teachers should explicitly teach students how and when to seek help from peers, and monitor high-achieving peers who may reinforce expedient requests](teach-how-and-when-to-seek-peer-help.md)
 - [Target 'stubborn'-profile students with multiple representations, spontaneous hints, and metacognitive support](target-stubborn-profile-with-mgr-and-metacognitive-support.md)
 - [Add a self-questioning step to the help-seeking process: question oneself before deciding to ask others](self-questioning-before-asking-help.md)
+- [Train students and tutors in question-asking skills to support self-regulated learning during tutoring](train-question-asking-skills-tutoring.md)
 
 ## Examples
 - **Khan Academy (https://www.khanacademy.org)** — hint sequences in exercises are deliberately ordered from general to specific, an attempt to keep help instrumental; research on such systems shows learners often under-use or abuse hints, motivating explicit help-seeking training.

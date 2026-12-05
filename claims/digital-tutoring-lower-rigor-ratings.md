@@ -47,3 +47,4 @@ Observational ratings from a standardized instrument across 185 full tutoring se
 ## Related Claims
 - [Technology in digital tutoring was reliable and accessible but rarely used for higher-order thinking](digital-tutoring-reliable-but-low-higher-order-use.md) — a narrower finding that bears on this claim
 - [Digital providers charged more per hour and delivered fewer hours than nondigital providers](digital-providers-higher-cost-fewer-hours.md) — related
+- [Students ask a higher proportion of deep-reasoning questions (why, why not, how, what if) than tutors in both tutoring samples](students-ask-more-deep-reasoning-questions-than-tutors.md) — related

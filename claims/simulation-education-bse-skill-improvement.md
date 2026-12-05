@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: mixed
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: kuru-alici-nilgün-2025
     resource: "https://doi.org/10.1186/s12889-025-23313-y"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After training, a significant difference in BSE skills was found between the intervention and control groups (p < 0.001), with no improvement in the control group. [→ Kuru Alici Nilgün 2025](#kuru-alici-nilgun-2025)

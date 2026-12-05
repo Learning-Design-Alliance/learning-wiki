@@ -76,6 +76,7 @@ Help seeking depends on learners first accurately judging their own comprehensio
 - [Teachers should explicitly teach students how and when to seek help from peers, and monitor high-achieving peers who may reinforce expedient requests](teach-how-and-when-to-seek-peer-help.md)
 - [Target 'stubborn'-profile students with multiple representations, spontaneous hints, and metacognitive support](target-stubborn-profile-with-mgr-and-metacognitive-support.md)
 - [Add a self-questioning step to the help-seeking process: question oneself before deciding to ask others](self-questioning-before-asking-help.md)
+- [Train students and tutors in question-asking skills to support self-regulated learning during tutoring](train-question-asking-skills-tutoring.md)
 
 ## Examples
 - **Intelligent tutoring systems** (e.g., Carnegie Learning's MATHia, ASSISTments) implement on-demand hint sequences; research on the Geometry Tutor showed that hint quality and learner persistence in using them, not mere availability, determine learning gains.

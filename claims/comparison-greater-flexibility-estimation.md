@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-28
 evidence_strength: moderate
-source_checked: 2026-11-29
+source_checked: 2026-12-05
 sources:
   - id: star-2009
     title: Star 2009
@@ -22,7 +22,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · no dated study recorded · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Star 2009: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-29)
 
 ## Subclaims

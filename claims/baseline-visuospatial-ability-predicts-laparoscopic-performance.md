@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: lepka-piotr-2026
     resource: "https://doi.org/10.1007/s00464-026-12992-2"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Baseline 3D spatial test scores were an independent predictor of final performance in camera navigation (b = 1.35, p = 0.003) and hand–eye coordination (b = 1.23, p = 0.009). [→ Lepka Piotr 2026](#lepka-piotr-2026)

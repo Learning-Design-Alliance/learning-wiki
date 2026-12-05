@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: choi-young-rim-2022
     resource: "https://doi.org/10.3390/ijerph192013371"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` NH staff who completed the e-PBL program showed significantly greater improvement in total critical thinking disposition than controls receiving e-learning without PBL. [→ Choi Young-Rim 2022](#choi-young-rim-2022)

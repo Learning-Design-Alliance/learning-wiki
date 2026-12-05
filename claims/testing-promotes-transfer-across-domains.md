@@ -49,3 +49,4 @@ The review reports, citing Butler (2010), experiments in which undergraduates st
 - [The forward testing effect transfers across domains, from verbal text learning to visual concept classification, and across test format changes](forward-testing-transfers-across-domains.md) — related
 - [In inductive learning, interim testing of studied category exemplars enhances learning and retention of new categories](forward-testing-inductive-learning.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — related
+- [Repeated testing produces better transfer of learning than repeated studying, including far transfer to new knowledge domains](retrieval-practice-enhances-transfer-butler.md) — possibly the same claim (merge candidate)

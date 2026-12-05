@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: gilar-corbí-r-2018
     title: Gilar-Corbí R 2018
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Within the experimental group, significant differences favored the coaching methodology (Group 3) over the other modalities. [→ Gilar-Corbí R 2018](#gilar-corbi-r-2018)

@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 307 claims (181 show a difference, 77 mixed, 49 no difference) · 206 studies (114 causal, 41 review, 18 quant-synthesis, 14 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 64 of 206 report an effect size · 296 claims rest on one study
+> **Evidence** · 309 claims (182 show a difference, 78 mixed, 49 no difference) · 207 studies (114 causal, 42 review, 18 quant-synthesis, 14 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 64 of 207 report an effect size · 298 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.
@@ -357,6 +357,8 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [Mixing topics in a single study session does not significantly enhance final cued recall at a 48-hour delay (Experiment 1)](../claims/exp1-mixing-topics-no-significant-benefit-48h.md) [-M] — measured as an outcome of the instruction studied
 - [Teaching unaided from memory outperformed teaching from a script without retrieval on a delayed comprehension test](../claims/teaching-with-retrieval-outperformed-scripted-teaching.md) [+M] — measured as an outcome of the instruction studied
 - [The random-acquisition group made significantly fewer retention errors than the blocked group, localized in the random retention sequence](../claims/ci-fewer-retention-errors-random-group.md) [~M] — measured as an outcome of the instruction studied
+- [Expanding retrieval schedules benefit short-delay retention, whereas equal-interval schedules benefit long-delay retention](../claims/expanding-vs-equal-interval-retrieval-schedules.md) [~M] — measured as an outcome of the instruction studied
+- [Retrieval practice during learning produces substantially better long-term retention than repeated studying](../claims/retrieval-practice-beats-repeated-study-long-term-retention.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

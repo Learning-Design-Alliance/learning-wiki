@@ -50,3 +50,4 @@ Comparison of TIMSS 1995 grade 8 mathematics average scores, reported in Chapter
 - [Czech Republic average grade 8 mathematics achievement declined significantly between 1995 and 1999 and was not measurably different from the United States in 1999](czech-republic-significant-decline-1995-1999.md) — related
 - [U.S. eighth graders averaged below the 23-country average on the 1999 TIMSS-R mathematics and science assessment](1999-timss-r-us-below-23-country-average.md) — related
 - [U.S. eighth-grade mathematics textbooks cover far more topics than Japanese textbooks](us-math-textbooks-more-topics-than-japan.md) — related
+- [U.S. eighth-grade mathematics teachers provide fewer cognitive supports for analogies than teachers in Hong Kong and Japan](us-teachers-fewer-cognitive-supports-for-analogies.md) — related

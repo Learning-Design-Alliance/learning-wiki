@@ -2,7 +2,7 @@
 
 Methods for studying learning and evaluating education that are specific to it or especially useful in it. General social-science methods are not listed.
 
-**1651 entries** · 0 stable · 1651 in review · 0 drafts
+**1652 entries** · 0 stable · 1652 in review · 0 drafts
 
 ---
 
@@ -665,6 +665,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Grading validity](grading-validity.md) - The article proposes \"another lens to psychometrics: grading validity,\" extending psychometric evaluation from test items to the grading process itself when AI assigns the scores.
 * [Graduated assessment rubric separating answer correctness from method validity](graduated-assessment-rubric-separating-answer-correctness-from-method-validity.md) - The rubric adapts the mathematical assessment distinction between the answer mark (correct output) and the method mark (valid reasoning) to automated diagnosis.
 * [Graesser et al. question taxonomy adapted to student-AI programming interactions](graesser-et-al-question-taxonomy-adapted-to-student-ai-programming-interactions.md) - The article adapts the Graesser et al.
+* [Graesser-Person-Huber (GPH) scheme for analyzing question quality on three dimensions](graesser-person-huber-gph-scheme-for-analyzing-question-quality-on-three-dimensions.md) - The GPH scheme is an analytical framework for classifying questions in naturalistic conversation, including tutorial dialogue.
 * [Graph-theory-based passage equating for WCPM scores](graph-theory-based-passage-equating-for-wcpm-scores.md) - The report introduces a method that models passages as nodes and same-student passage pairs as edges, then uses graph theory to choose a reference passage with the most edges, adequate sample sizes, and medium difficulty, and to define the \"shortest path\" from each passage to the reference passage s
 * [Graphical Jogthrough](graphical-jogthrough.md) - Graphical Jogthrough is a modification of the typical Jogthrough method for evaluating user interface design, itself related to Walkthrough techniques.
 * [Graphical model framework for MML estimation of multidimensional IRT models](graphical-model-framework-for-mml-estimation-of-multidimensional-irt-models.md) - The article presents a framework in which a multidimensional IRT model is represented as a directed acyclic graph whose nodes are random variables and whose edges encode conditional (in)dependence relations.

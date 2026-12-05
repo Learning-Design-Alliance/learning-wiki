@@ -50,7 +50,7 @@ sources:
 # Concreteness Fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (13 for, 13 mixed, 2 against) · 33 studies (17 causal, 5 theoretical, 4 quant-synthesis, 4 review, 2 qualitative, 1 associational), `q1`–`q4` · 8 of 33 report an effect size · 23 claims rest on one study
+> **Evidence** · 29 claims (14 for, 13 mixed, 2 against) · 34 studies (17 causal, 6 theoretical, 4 quant-synthesis, 4 review, 2 qualitative, 1 associational), `q1`–`q4` · 8 of 34 report an effect size · 24 claims rest on one study
 
 ## Conditional relationship
 
@@ -151,6 +151,7 @@ Taken together: in the claims read here, the case for the full concrete–iconic
 - [After an early algebra intervention, kindergarteners giving a relational definition of the equal sign went from one to nine](../claims/kindergarten-early-algebra-intervention-shifts-equal-sign-understanding.md) [~W]: a single-group intervention that used balances and cubes for equations; it does not isolate the order.
 - [Learners learned most about those principles that were faded](../claims/learners-learn-most-about-faded-principles.md) [~W]: fading of worked solution steps, a different relationship; listed so it is not mistaken for evidence on fading representations.
 - [The CPA strategy significantly improves third-grade students' mathematical conceptual understanding and mathematical representation on fractions compared with conventional instruction](../claims/cpa-improves-mcu-mr-fractions-grade3.md) [+W] — attached 2026-12-02 from Purwadi et al. (2019), which proposed "Mathematics teachers should use the CPA strategy with young children in elementary and middle school to give students opportunities to explore mathematical concepts"; tests this page's relationship.
+- [Multi-stage concreteness fading progressions produce better transfer than instruction with a single representation, per studies the review reports](../claims/fading-progression-beats-single-representation.md) [+W] — attached 2026-12-05 from Fyfe et al. (2018), which proposed "Use concreteness fading to address both the concreteness dilemma (inert manipulative knowledge) and the abstractness dilemma (ungrounded symbolic procedures)"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -194,6 +195,7 @@ The expectation should weaken if direct comparisons with comparable learners and
 - [Mathematica programming assignments to build mental representations of mathematical objects](../strategies/mathematica-assignments-mental-representations.md)
 - [Improve CVD prevention decision aids by explaining CVD risk basics, including medication and lifestyle options, balancing icon-array risk presentation, and adding action support](../strategies/four-improvements-cvd-decision-aids-low-health-literacy.md)
 - [Teach fractions through the three-stage CPA sequence: concrete objects, then pictorial representation, then abstract writing](../strategies/cpa-three-stage-fraction-sequence.md)
+- [Present fading stages sequentially with each stage explicitly referencing the previous one](../strategies/sequential-explicit-referencing-implementation.md)
 
 ## Key Sources
 - Fyfe, E. R., McNeil, N. M., Son, J. Y., & Goldstone, R. L. (2014). Concreteness fading in mathematics and science instruction: A systematic review. *Educational Psychology Review, 26*(1), 9–25. [doi:10.1007/s10648-014-9249-3](https://doi.org/10.1007/s10648-014-9249-3)

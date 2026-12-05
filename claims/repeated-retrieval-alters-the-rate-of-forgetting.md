@@ -89,3 +89,4 @@ The chapter reports, citing Carpenter et al. (2008), three experiments with fina
 - [The power law of forgetting has stated scope limits: it may not hold above 90% correct, at very short intervals, or over months to years](power-law-forgetting-scope-limits.md) — related
 - [Initial learning criterion effects do not reemerge after a one-month retention interval, and forgetting rates seem equivalent regardless of prior learning level](no-criterion-effect-reemergence-one-month-delay.md) — related
 - [The slepemapy.cz answer logs capture varied prior knowledge, forgetting and short-term memory effects, and response time–correctness relations, per the authors' description](slepemapy-data-captures-prior-knowledge-forgetting-response-times.md) — related
+- [Retrieval practice with longer intervals between retrievals yields better retention, and five to seven successful retrievals seem optimal in that paradigm](retrieval-interval-and-count-conditions-pyc-rawson.md) — related

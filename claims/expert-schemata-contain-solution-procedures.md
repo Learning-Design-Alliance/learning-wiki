@@ -73,3 +73,5 @@ Production-rule conversion of the same Study Three protocols: novice rules' acti
 - [Expert categorization of upper-level quantum mechanics problems is based primarily on the process involved (measurement or time evolution) rather than on fundamental principles](qm-categorization-based-on-process.md) — related
 - [Good novice problem solvers have knowledge structures more similar to problem schemata than poor solvers](good-solvers-knowledge-structure-problem-schemata.md) — related
 - [During problem reading, experts hypothesize physics principles early and confirm or reject them via derived features, while novices' representation is guided by surface-oriented schemata tied to equations](representation-process-hypothesis-vs-surface-schemata.md) — related
+- [In textbook kinematics problems, experts solve in less than one-quarter the time novices require and with fewer errors](expert-faster-fewer-errors-kinematics.md) — related
+- [Explicit instruction about the occasions for using problem-solving procedures is distinctly advantageous for learning](eylon-explicit-conditions-advantageous.md) — related
