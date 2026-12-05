@@ -19,7 +19,7 @@ A persistent, LLM-maintained knowledge base for learning design. Read [CLAUDE.md
 
 ## Knowledge Types
 
-### [Principles](principles/index.md) (170)
+### [Principles](principles/index.md) (171)
 Research-backed design commitments: what to do and why.
 
 ### [Elements](elements/index.md) (1057)
