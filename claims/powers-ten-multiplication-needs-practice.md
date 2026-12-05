@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-20
+source_checked: 2026-12-05
 sources:
   - id: lonshakova-2023
     resource: "https://doi.org/10.48550/arXiv.2311.18192"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In trial 1, where multiplication of powers was not explicitly taught, only 44% used addition of powers post-test; in trials 2 and 3, which added the Lazy Maths activity, post-test scores were 74% and 90% (sequential trials that also differed in instruction and student groups, not a controlled comparison). [→ Lonshakova 2023](#lonshakova-2023)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: zhang-d-2025
     resource: "https://doi.org/10.2196/63131"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3` · `i3` large
-> **Currency** · newest study 2025 · checked against its sources 2026-11-07 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` The NIVR group's total completion time for the six target tasks was significantly shorter than the control group's (t88=5.10, P<.001, Cohen d=1.08), an average reduction of about 3 minutes. [→ Zhang D 2025](#zhang-d-2025)

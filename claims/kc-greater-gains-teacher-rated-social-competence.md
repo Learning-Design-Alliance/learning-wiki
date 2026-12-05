@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: flook-lisa-2015
     resource: "https://doi.org/10.1037/a0038256"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2015 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` The KC group showed a significant group-by-time interaction advantage on teacher-rated social competence total score, with a small between-group effect (d = 0.26). [→ Flook Lisa 2015](#flook-lisa-2015)

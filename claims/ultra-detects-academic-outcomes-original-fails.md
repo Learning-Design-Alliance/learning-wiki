@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 recheck_by: 2028
 sources:
   - id: limeri-2025
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-07 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` The original mindset measure did not predict intent to persist (β = −0.02, p = 0.62), while the ULTrA fixed factor did (β = −0.20, p < 0.001). [→ Limeri 2025](#limeri-2025)

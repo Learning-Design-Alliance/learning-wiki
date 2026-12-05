@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: maria-nicholas-2017
     resource: "https://doi.org/10.5539/jel.v6n1p267"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After a 10-week trial, the teacher-led group identified on average 4 more letter-sound associations than the integrated-cue application group, a statistically significant difference. [→ Maria Nicholas 2017](#maria-nicholas-2017)

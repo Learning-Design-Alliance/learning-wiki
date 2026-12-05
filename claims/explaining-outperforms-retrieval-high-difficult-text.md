@@ -55,3 +55,4 @@ Planned contrast within the ANCOVA on inference-based questions in the high-diff
 - [Explaining did not outperform retrieval on comprehension, failing to replicate prior explaining effects](explaining-did-not-outperform-retrieval-null-replication.md) — reports the opposite
 - [Explaining was more enjoyable and more interesting than retrieving the material](explaining-more-enjoyable-and-interesting-than-retrieval.md) — related
 - [Learning benefits of providing instructional explanations appear for oral but not written explanations, challenging the retrieval practice hypothesis](modality-challenge-oral-written-explanations.md) — related
+- [Scientific web site materials were more difficult than history materials](science-materials-more-difficult-than-history.md) — related

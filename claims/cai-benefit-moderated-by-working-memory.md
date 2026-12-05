@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: chevalère-johann-2021
     resource: "https://doi.org/10.1371/journal.pone.0259664"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A significant Instruction Method × WM capacity interaction (β = .57, p = .03) showed that a one-standard-deviation gain in WM capacity yielded a supplementary CAI benefit of 0.57 points out of 20. [→ Chevalère Johann 2021](#chevalere-johann-2021)

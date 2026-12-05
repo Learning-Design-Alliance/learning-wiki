@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: pires-mm-2019
     title: Pires MM 2019
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Children in the experimental group showed statistically significant pre-to-post improvement on the Pitch Pattern Sequence Test (p = 0,001), while the placebo group did not. [→ Pires MM 2019](#pires-mm-2019)

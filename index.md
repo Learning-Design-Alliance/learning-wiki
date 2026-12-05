@@ -19,7 +19,7 @@ A persistent, LLM-maintained knowledge base for learning design. Read [CLAUDE.md
 
 ## Knowledge Types
 
-### [Principles](principles/index.md) (174)
+### [Principles](principles/index.md) (175)
 Research-backed design commitments: what to do and why.
 
 ### [Elements](elements/index.md) (1057)
@@ -52,7 +52,7 @@ Explanatory frameworks that ground principles and claims.
 ### [Learner Variables](learner-variables/index.md) (75)
 Canonical learner characteristics claims report findings about — one page per variable, so the same concept does not fragment across differently-worded tags.
 
-### [Claims](claims/index.md) (92053)
+### [Claims](claims/index.md) (92058)
 Empirical claims with evidence ratings, sources, and competing views.
 
 ---

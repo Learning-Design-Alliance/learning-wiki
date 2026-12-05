@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: jiménez-rodríguez-d-2020
     resource: "https://doi.org/10.3390/ijerph17228654"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students reported learning non-technical skills such as listening, communication, empathy and trust during the simulation. [→ Jiménez-Rodríguez D. 2020](#jimenez-rodriguez-d-2020)

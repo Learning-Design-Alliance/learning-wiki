@@ -9,7 +9,7 @@ generated:
   at: 2026-11-16
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 sources:
   - id: michael-courtney-2011
     resource: "https://doi.org/10.48550/arXiv.1102.1893"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2011 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Cadets who visited the tutoring center to prepare for the first Fundamental Skills Exam improved their average score by 24.4%±3.6% between placement and FSE, compared with 18.3%±0.6% for the complete Calculus 1 cohort. [→ Michael Courtney 2011](#michael-courtney-2011)

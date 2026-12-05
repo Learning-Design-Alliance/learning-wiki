@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-05
 sources:
   - id: wang-l-c-2017
     resource: "https://doi.org/10.3389/fpsyg.2017.01904"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Experimental group children improved significantly in onset awareness after training (Cohen's d = −1.29). [→ Wang L-C 2017](#wang-l-c-2017)

@@ -10,7 +10,7 @@ Open in a browser (an open copy exists, but the host's robots.txt refuses automa
 - Metcalfe, J., & Kornell, N. (2005). A region of proximal learning model of study time allocation. https://doi.org/10.1016/j.jml.2004.12.001 \[Goldilocks\] https://psychology.columbia.edu/sites/psychology.columbia.edu/files/2016-11/Metcalfe.Kornell.2005_0.pdf
 
 Most needed: the principles the wiki has no page for yet (13):
-- Aleven, V., & Koedinger, K. R. (2002). An effective metacognitive strategy: Learning by doing and explaining with a computer-based Cognitive Tutor. https://doi.org/10.1016/s0364-0213(02)00061-7 \[Prompted self-explanation\] (Ken Koedinger named it; the author host pact.cs.cmu.edu was unreachable)
+- Aleven, V., & Koedinger, K. R. (2002). An effective metacognitive strategy: Learning by doing and explaining with a computer-based Cognitive Tutor. https://doi.org/10.1016/s0364-0213(02)00061-7 \[Prompted self-explanation\] (Ken Koedinger named it; the author host pact.cs.cmu.edu was unreachable) RECEIVED 2026-12-05, ingested in batch j-ll-3 (Crossref DOI 10.1207/s15516709cog2602_1).
 - Bielaczyc, K., Pirolli, P., & Brown, A. L. (1995). Training in self-explanation and self-regulation strategies: Investigating the effects of knowledge acquisition activities on problem solving. https://doi.org/10.1207/s1532690xci1302_3 \[Prompted self-explanation\]
 - Hausmann, R. G. M., & Chi, M. T. H. (2002). Can a computer interface support self-explaining?. \[Prompted self-explanation\]
 - Hausmann, R. G. M., & VanLehn, K. (2007). Explaining self-explaining: A contrast between content and generation. \[Prompted self-explanation; proceedings\]
@@ -22,7 +22,8 @@ Most needed: the principles the wiki has no page for yet (13):
 - Rittle-Johnson, B., & Koedinger, K. R. (2002). Comparing instructional strategies for integrating conceptual and procedural knowledge. \[Example-rule coordination; proceedings\]
 - Blum, A., & Mitchell, T. (1998). Combining labeled and unlabeled data with co-training. https://doi.org/10.1145/279943.279962 \[Example-rule coordination; proceedings\] (the open copy found was a different document)
 - Holland, J. H., Holyoak, K. J., Nisbett, R. E., & Thagard, P. R. (1986). Induction: Processes of inference, learning, and discovery. https://doi.org/10.7551/mitpress/3729.001.0001 \[Example-rule coordination; BOOK\]
-- Wiley, J. (2001). Supporting understanding through task and browser design. \[Co-presence of text; proceedings\]
+- Wiley, J. (2001). Supporting understanding through task and browser design. \[Co-presence of text; proceedings\] RECEIVED 2026-12-05, ingested in batch j-ll-4; page principles/co-presence-of-text.md.
+- Wiley, J., & Voss, J. F. (1999). Constructing arguments from multiple sources: Tasks that promote understanding and not just memory for text. https://doi.org/10.1037/0022-0663.91.2.301 \[Co-presence of text; added 2026-12-05: the predecessor study, no open copy\]
 
 Studies for the other principles (52):
 - Cen, H., Koedinger, K. R., & Junker, B. (2007). Is over practice necessary? Improving learning efficiency with the Cognitive Tutor through educational data mining. \[Accurate knowledge estimates; proceedings\]

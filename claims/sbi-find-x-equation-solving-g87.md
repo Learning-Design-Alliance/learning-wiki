@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2010
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: fuchs-lynn-s-2010
     resource: "https://doi.org/10.1086/651191"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2010 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` On the find X measure of solving simple equations, SBI students reliably outperformed controls (g = .87). [→ Fuchs Lynn S. 2010](#fuchs-lynn-s-2010)

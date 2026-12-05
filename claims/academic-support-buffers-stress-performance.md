@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: ma-chenwei-2025
     resource: "https://doi.org/10.1186/s12909-025-07204-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The perceived stress × perceived academic support interaction is significant (B = 0.196, p < .001); the stress–performance link is negative at both levels, and Table 5's slopes are more negative at high support (B = -0.820) than at low support (B = -0.368; difference B = -0.451, CI [-0.762, -0.187]), which is a stronger link at high support, not a buffer. The positive interaction term and the authors' buffering reading do not agree with their own slopes. [→ Ma Chenwei 2025](#ma-chenwei-2025)

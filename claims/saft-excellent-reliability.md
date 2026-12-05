@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 recheck_by: 2018
 sources:
   - id: buchanan-h-2015
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
+> **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` In a reliability study with 21 occupational therapists completing the SAFT twice one week apart, test-retest reliability for total scores was excellent (ICC = 0.95) and inter-rater reliability was excellent at both time points (ICC = 0.995 and 0.99). [→ Buchanan H 2015](#buchanan-h-2015)

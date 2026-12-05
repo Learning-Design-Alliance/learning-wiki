@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-05
 sources:
   - id: alysa-malespina-2024
     resource: "https://doi.org/10.3390/educsci14101092"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Low-stakes homework scores were not predicted by pre- or average self-efficacy or test anxiety in either course. [→ Alysa Malespina 2024](#alysa-malespina-2024)

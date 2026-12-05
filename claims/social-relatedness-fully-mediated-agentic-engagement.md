@@ -9,7 +9,7 @@ generated:
   at: 2026-11-25
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-25
+source_checked: 2026-12-05
 sources:
   - id: jiang-al-and-zhang-lj-2021
     title: Jiang AL and Zhang LJ 2021
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-25 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Perceived social relatedness positively predicted mastery-approach goals (β = 0.68, p < 0.001) and performance-approach goals (β = 0.22, p < 0.001) but was non-significant for agentic engagement directly; both goals fully mediated the relationship. [→ Jiang AL and Zhang LJ 2021](#jiang-al-and-zhang-lj-2021)

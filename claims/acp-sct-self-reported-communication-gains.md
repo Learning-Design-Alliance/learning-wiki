@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: chen-jui-o-chang-shu-chen-lin-chiu-chu-2021
     resource: "https://doi.org/10.1371/journal.pone.0254982"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Qualitative analysis of open-ended responses indicated participants perceived significant improvement in their communication skills, moving from avoidance toward welcoming end-of-life topics. [→ Chen Jui-O; Chang Shu-Chen; Lin Chiu-Chu 2021](#chen-jui-o-chang-shu-chen-lin-chiu-chu-2021)

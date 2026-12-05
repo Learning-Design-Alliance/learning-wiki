@@ -16,7 +16,7 @@ Page counts are regenerated with every index rebuild.
 
 | Type | Pages | Description |
 |------|-------|-------------|
-| [Principles](principles/) | 174 | Research-backed design commitments: what to do and why. |
+| [Principles](principles/) | 175 | Research-backed design commitments: what to do and why. |
 | [Elements](elements/) | 1,057 | Instructional building blocks — the components you compose into patterns. |
 | [Patterns](patterns/) | 54 | Reusable instructional designs at the lesson or unit level. |
 | [Designs](designs/) | 6,221 | Designs for a particular setting, course, population or product: what a design uses the general patterns for. A pattern is general across contexts; a design is not. |
@@ -27,7 +27,7 @@ Page counts are regenerated with every index rebuild.
 | [Research Methods](research-methods/) | 1,653 | Methods for studying learning and evaluating education that are specific to it or especially useful in it. General social-science methods are not listed. |
 | [Theories](theories/) | 1,368 | Explanatory frameworks that ground principles and claims. |
 | [Learner Variables](learner-variables/) | 75 | Canonical learner characteristics claims report findings about — one page per variable, so the same concept does not fragment across differently-worded tags. |
-| [Claims](claims/) | 92,053 | Empirical claims with evidence ratings, sources, and competing views. |
+| [Claims](claims/) | 92,058 | Empirical claims with evidence ratings, sources, and competing views. |
 
 <!-- page-counts:end -->
 
