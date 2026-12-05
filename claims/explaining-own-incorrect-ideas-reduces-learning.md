@@ -101,3 +101,4 @@ The review reports a set of studies (e.g., Siegler & Chen 2008 on water displace
 - [Authoritative science teaching fosters the mistaken idea that truth is easy to arrive at and self-evident](authoritative-teaching-hinders-enquiry.md) — related
 - [Recording predictions before observation is reported to improve conceptual engagement and reduce uncritical acceptance of confirming outcomes](prediction-before-observation-engagement.md) — related
 - [Requiring self-explanations did not significantly improve problem-solving performance, and did not interact with example format](self-explanation-no-effect-procedural-word-problems.md) — related
+- [Self-explanation prompts improve undergraduates' conceptual learning of fraction division from worked examples](self-explanation-prompts-improve-conceptual-fraction-division-learning.md) — related

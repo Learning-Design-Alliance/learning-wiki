@@ -35,7 +35,7 @@ sources:
 # Analogical Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (15 for, 15 mixed) · 36 studies (19 causal, 5 review, 4 qualitative, 3 quant-synthesis, 3 associational, 2 design), `q1`–`q4` · 6 of 36 report an effect size · 23 claims rest on one study
+> **Evidence** · 32 claims (17 for, 15 mixed) · 37 studies (19 causal, 5 review, 4 associational, 4 qualitative, 3 quant-synthesis, 2 design), `q1`–`q4` · 6 of 37 report an effect size · 25 claims rest on one study
 
 ## Conditional relationship
 
@@ -133,6 +133,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Scaffolding with a solved analogical problem raises quiz scores over no scaffolding in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course](../claims/analogical-scaffolding-raises-quiz-scores-most-groups.md) [~W] — attached 2026-11-17 from Lin et al. (2008), which proposed "When teaching analogical transfer, require students to first attempt the quiz problem before studying the solved analog, and ask them to reproduce and explain the solved problem"; tests this page's relationship.
 - [In intervention 2, average normalized gains from pre-test to post-test were 79% (calculus-based) and 52% (algebra-based) among students who re-solved the quiz problem after studying the solved analog, in a single-group pre-post comparison](../claims/intervention2-normalized-gains-79-52.md) [+W] — attached 2026-11-17 from Lin et al. (2008), which proposed "When teaching analogical transfer, require students to first attempt the quiz problem before studying the solved analog, and ask them to reproduce and explain the solved problem"; tests this page's relationship.
 - [Classical analogies can hinder learning of quantum topics such as wave–particle duality and tunnelling](../claims/classical-analogies-hinder-quantum-topics.md) [~W] — attached 2026-11-21 from James Day et al. (2026), which proposed "Explicitly constrain and deliberately break analogies rather than avoiding them".
+- [U.S. eighth-grade mathematics teachers provide fewer cognitive supports for analogies than teachers in Hong Kong and Japan](../claims/us-teachers-fewer-cognitive-supports-for-analogies.md) [+W] — attached 2026-12-05 from Lindsey E. Richland et al. (2007), which proposed "When teaching with analogies, provide cognitive supports that reduce processing demands and highlight relational alignment".
+- [Children and novices often fail to notice or benefit from instructional comparisons presented without supportive cues](../claims/novices-fail-to-benefit-from-uncued-comparisons.md) [+W] — attached 2026-12-05 from Lindsey E. Richland et al. (2007), which proposed "When teaching with analogies, provide cognitive supports that reduce processing demands and highlight relational alignment".
 
 ## Objective and learner-valued goal
 

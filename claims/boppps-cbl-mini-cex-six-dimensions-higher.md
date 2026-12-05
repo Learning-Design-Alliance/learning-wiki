@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: mixed
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: fan-j-2025
     resource: "https://doi.org/10.1186/s12909-025-06939-9"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The BOPPPS-CBL group showed higher Mini-CEX scores than the LBL group in medical interviewing skills, humanistic qualities/professionalism, clinical judgment, counseling skills, organization efficiency and overall clinical competence (all P < 0.05). [→ Fan J 2025](#fan-j-2025)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: mascheroni-j-2024
     resource: "https://doi.org/10.1093/europace/euae229"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q4`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-08 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` Novice implanters trained with PBP completed 11.0% more procedural Steps and made 61.2% fewer Critical Errors and 60.7% fewer All Errors Combined than SIM-trained peers in blinded video assessment. [→ Mascheroni J 2024](#mascheroni-j-2024)

@@ -49,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 3 associational `r1` · `q2`–`q3`
-> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2007 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
@@ -156,3 +156,4 @@ Qualitative analysis of Study One, in which eight physics PhD students and eight
 - [Think-aloud interviews show students sometimes deliberately chose surface or moderate categories like friction despite knowing the relevant physics principle](students-deliberate-moderate-categories.md) — related
 - [No child ever used an illegitimate addition strategy, suggesting a goal sketch constrains strategy generation](goal-sketch-constrains-strategy-discovery.md) — related
 - [Students tend to focus on a problem's surface structure, blocking transfer of a known solution to a new scenario](surface-structure-blocks-analogical-transfer.md) — related
+- [In textbook kinematics problems, experts solve in less than one-quarter the time novices require and with fewer errors](expert-faster-fewer-errors-kinematics.md) — related

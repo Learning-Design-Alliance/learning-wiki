@@ -9,7 +9,6 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-11-19
 sources:
   - id: javier-peralta-2023
     resource: "https://doi.org/10.3847/2515-5172/acc39e"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-19 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` During the 11 March 2022 run, one student performed with success four named operations: fast image acquisition with filters, hyperspectral data acquisition with slit corrections during drift scan, acquisition of sky images/spectra, and IR guiding with the SpeX guider/slit viewer. [→ Javier Peralta 2023](#javier-peralta-2023)

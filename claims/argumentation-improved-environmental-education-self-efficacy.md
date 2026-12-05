@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-05
 sources:
   - id: pınar-fettahlıoğlu-2018
     resource: "https://doi.org/10.11114/jets.v6i4.2925"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Science teacher candidates' environmental education self-efficacy beliefs statistically differed in favor of the post-test after a 7-week argumentation implementation. [→ Pınar Fettahlıoğlu 2018](#pnar-fettahloglu-2018)

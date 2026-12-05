@@ -81,3 +81,5 @@ Learners studied and retrieved pairs to one correct recall, then items were assi
 - [Expanding spaced schedule not significantly more effective than intensive schedule for collocation learning](spacing-no-advantage-collocations.md) — related
 - [Prior research indicates expanding-interval spaced schedules yield better retention than contracting or fixed intervals, and any spaced repetition outperforms massed learning](expanding-schedules-better-retention-than-fixed.md) — a broader claim this one bears on
 - [One-week spaced learning produces superior 5-week vocabulary recall compared with massed learning in fifth-grade classrooms](one-week-spacing-improves-classroom-vocabulary-recall.md) — related
+- [Expanding retrieval schedules benefit short-delay retention, whereas equal-interval schedules benefit long-delay retention](expanding-vs-equal-interval-retrieval-schedules.md) — related
+- [Retrieval practice with longer intervals between retrievals yields better retention, and five to seven successful retrievals seem optimal in that paradigm](retrieval-interval-and-count-conditions-pyc-rawson.md) — related

@@ -67,3 +67,4 @@ Methodological argument, not a tested result: the authors identify criterion-tra
 - [Relearning measured in percent savings yields a differently shaped retention function that falls much less rapidly than recall and other standard testing procedures](savings-retention-function-differs-from-recall.md) — related
 - [Spacing study sessions supports long-term retention whereas massing supports only short-term performance (the spacing effect)](spacing-effect-spacing-versus-massing.md) — related
 - [Distributing 10 mathematics practice problems across two sessions sharply outperforms massing the same 10 problems at a four-week retention interval](spacing-effect-non-rote-math-four-week-retention.md) — related
+- [Retrieval practice with longer intervals between retrievals yields better retention, and five to seven successful retrievals seem optimal in that paradigm](retrieval-interval-and-count-conditions-pyc-rawson.md) — related

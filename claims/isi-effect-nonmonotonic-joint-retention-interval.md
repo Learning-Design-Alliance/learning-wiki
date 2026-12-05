@@ -74,3 +74,4 @@ Accuracy difference lag analysis (Table 3): at 1-day retention interval, longer 
 - [Large Internet-based study (Cepeda et al., 2008) showed nonmonotonic lag functions with the optimal study interval increasing with retention interval](nonmonotonic-lag-functions-cepeda-2008.md) — related
 - [Spaced presentations produce better final-test recall than massed presentations, and this spacing benefit is not modulated by retention interval](spacing-beats-massed-recall-regardless-of-retention-interval.md) — related
 - [Even with relaxed monotonic response assumptions, generalized SST cannot produce nonmonotonic lag functions](sst-cannot-produce-nonmonotonic-lag-functions.md) — reports the opposite
+- [Retrieval practice with longer intervals between retrievals yields better retention, and five to seven successful retrievals seem optimal in that paradigm](retrieval-interval-and-count-conditions-pyc-rawson.md) — related

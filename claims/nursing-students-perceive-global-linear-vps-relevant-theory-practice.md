@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-11-10
+source_checked: 2026-12-05
 sources:
   - id: georg-c-2014
     resource: "https://doi.org/10.2196/jmir.2556"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Nursing students who completed two global linear VPs perceived them as a relevant learning activity for the integration of theory and practice. [→ Georg C 2014](#georg-c-2014)

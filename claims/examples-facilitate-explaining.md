@@ -73,3 +73,4 @@ Narrative review attributing this to Gentner et al. (2003): college students lea
 - [Adding a self-explanation feature to a base game improved transfer performance](self-explanation-feature-improved-game-transfer.md) — related
 - [Comparing two cases yields a marked advantage over studying the same two cases separately for schema abstraction and transfer](comparison-beats-separate-case-study.md) — related
 - [Better schema abstraction is associated with greater transfer of the principle to a novel problem](schema-quality-predicts-transfer.md) — related
+- [Self-explanation prompts were associated with more accurate encoding of problem structure and possible mental model revision, with caution advised](self-explanation-structure-encoding-mental-model-revision.md) — related

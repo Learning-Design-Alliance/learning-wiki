@@ -9,7 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: angela-johnson-2020
     resource: "https://doi.org/10.1080/19345747.2021.1894519"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Older kindergarten entrants show higher initial achievement than younger entrants, per regression discontinuity estimates. [→ Angela Johnson 2020](#angela-johnson-2020)

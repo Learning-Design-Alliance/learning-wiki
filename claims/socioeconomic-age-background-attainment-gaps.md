@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-09
 sources:
   - id: jones-rebecca-l-2024
     resource: "https://doi.org/10.1186/s12909-024-05580-2"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-09 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Trainees from the two most deprived deprivation quintiles received significantly more non-satisfactory ARCP outcomes (24.4%) than those from DQ4 and DQ5 (14.2%). [→ Jones Rebecca L. 2024](#jones-rebecca-l-2024)

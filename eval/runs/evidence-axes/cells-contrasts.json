@@ -139986,5 +139986,157 @@
  "media-design\tauditory-only presentation\tauditory-plus-visual presentation": {
   "label": "auditory plus visual vs auditory-only presentation",
   "treatment_is_a": false
+ },
+ "case-comparison\tcomparison across the four orienting-task conditions\tomnibus comparison of conditions": {
+  "label": "specific comparisons across orienting-task conditions vs omnibus comparison",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting cases\tsequential cases": {
+  "label": "contrasting cases vs sequential cases",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting cases instruction\tsequential cases": {
+  "label": "contrasting cases vs sequential cases",
+  "treatment_is_a": true
+ },
+ "case-comparison\tjoint interpretation conditions\tnoncomparing conditions": {
+  "label": "joint interpretation vs noncomparing conditions",
+  "treatment_is_a": true
+ },
+ "case-comparison\tjoint interpretation plus correspondence task\tcontrol with no orienting task": {
+  "label": "joint interpretation plus correspondence task vs no orienting task",
+  "treatment_is_a": true
+ },
+ "case-comparison\tjoint interpretation plus correspondences\tcontrol with no orienting task": {
+  "label": "joint interpretation plus correspondence task vs no orienting task",
+  "treatment_is_a": true
+ },
+ "case-comparison\tjoint interpretation plus correspondences\tcorrespondence-only": {
+  "label": "joint interpretation plus correspondence task vs correspondence-only",
+  "treatment_is_a": true
+ },
+ "case-comparison\tjoint interpretation plus correspondences\tother orienting-task conditions": {
+  "label": "joint interpretation plus correspondence task vs other orienting-task conditions",
+  "treatment_is_a": true
+ },
+ "case-comparison\tjoint interpretation plus correspondences\tseparate interpretation": {
+  "label": "joint interpretation plus correspondence task vs separate interpretation",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect instruction\tinvention": {
+  "label": "explicit instruction vs invention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect instruction\tinvention/discovery": {
+  "label": "explicit instruction vs invention/discovery",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect instruction on a correct procedure\tinvention of a procedure": {
+  "label": "explicit instruction vs invention of a procedure",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit instruction about when to use procedures\tunspecified comparison instruction": {
+  "label": "explicit instruction about when to use procedures vs unspecified instruction",
+  "treatment_is_a": true
+ },
+ "fading\ttwo-stage perceptually rich-to-generic progression\tgeneric representations only": {
+  "label": "fading from perceptually rich to generic representations vs generic representations only",
+  "treatment_is_a": true
+ },
+ "fading\ttwo-stage perceptually rich-to-generic progression\tperceptually rich representations only": {
+  "label": "fading from perceptually rich to generic representations vs perceptually rich representations only",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tHelp Tutor metacognitive feedback\tstandard Geometry Cognitive Tutor": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tHelp Tutor metacognitive feedback\tunmodified Geometry Cognitive Tutor": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tHelp Tutor with immediate metacognitive feedback\tunmodified Geometry Cognitive Tutor": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tcorrect-answer feedback after retrieval\tretrieval practice without feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback after multiple-choice test\tmultiple-choice test without feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tinitial test with immediate correct-answer feedback\tinitial test without feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-timing\tdelayed correct-answer feedback\timmediate correct-answer feedback": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": false
+ },
+ "feedback-timing\tdelayed correct-answer feedback after the entire test\timmediate correct-answer feedback after each question": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tHelp Tutor metacognitive feedback\tstandard Geometry Cognitive Tutor": {
+  "label": "metacognitive feedback vs standard tutoring",
+  "treatment_is_a": true
+ },
+ "feedback-type\tHelp Tutor metacognitive feedback\tunmodified Geometry Cognitive Tutor": {
+  "label": "metacognitive feedback vs standard tutoring",
+  "treatment_is_a": true
+ },
+ "feedback-type\tHelp Tutor plus help-seeking instruction and self-assessment support\tstandard tutoring support": {
+  "label": "help-seeking and self-assessment support vs standard tutoring support",
+  "treatment_is_a": true
+ },
+ "feedback-type\tHelp Tutor with metacognitive feedback\tunmodified Geometry Cognitive Tutor": {
+  "label": "metacognitive feedback vs standard tutoring",
+  "treatment_is_a": true
+ },
+ "feedback-type\timmediate metacognitive feedback on help-seeking errors\tunmodified Geometry Cognitive Tutor": {
+  "label": "metacognitive feedback vs standard tutoring",
+  "treatment_is_a": true
+ },
+ "learner-difference\t4th-graders\t2nd-graders": {
+  "label": "older vs younger learners",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAI-generated words used by high-banding students\tAI-generated words used by low-banding students": {
+  "label": "high-banding vs low-banding students",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAI-generated words used by students from high-banding schools\tAI-generated words used by students from low-banding schools": {
+  "label": "high-banding schools vs low-banding schools",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAI-personalized tasks and feedback\tstandardized educational systems": {
+  "label": "AI-personalized vs standardized educational systems",
+  "treatment_is_a": true
+ },
+ "learner-difference\tALL survivors\tstate normative data": {
+  "label": "survivors vs normative data",
+  "treatment_is_a": true
+ },
+ "learner-difference\tALL survivors\tstatewide norms": {
+  "label": "survivors vs statewide norms",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAMSJ authors\tmatched control students": {
+  "label": "AMSJ authors vs matched control students",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAMU, ZSMU and KSMU learners\tBSMU, HMU and HUMP learners": {
+  "label": "AMU/ZSMU/KSMU learners vs BSMU/HMU/HUMP learners",
+  "treatment_is_a": true
+ },
+ "learner-difference\tANU physicists\tpost-instruction Physics 2 students": {
+  "label": "experts vs post-instruction Physics 2 students",
+  "treatment_is_a": true
+ },
+ "learner-difference\tANU physicists with advanced training\tfirst-year students": {
+  "label": "advanced-training vs first-year students",
+  "treatment_is_a": true
  }
 }

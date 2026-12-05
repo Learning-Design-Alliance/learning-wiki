@@ -67,3 +67,4 @@ Same memory task, end-game positions from actual games: M placed "about 8 pieces
 - [Random Positions Eliminate Chess Skill Recall Advantage](random-positions-eliminate-chess-skill-recall-advantage.md)
 - [Over 75% of the master's chunks belong to three familiar, stereotyped configuration types: pawn chains, castled-King positions, and clusters of pieces of the same color](masters-chunks-familiar-stereotyped-configurations.md) — related
 - [First-trial recall on nine new positions taken from master games replicated de Groot's skill ordering](puzzle-positions-replicate-de-groot-recall.md) — possibly the same claim (merge candidate)
+- [Chess masters reproduce real game positions from brief exposure with high accuracy, but their advantage disappears with random board arrangements](chess-expert-memory-disappears-random-boards.md) — a broader claim this one bears on

@@ -69,3 +69,4 @@ Report of TIMSS 1999 grade 8 mathematics assessment results for the participatin
 - [Japanese and Hong Kong SAR eighth-graders were among the highest achieving on the TIMSS 1995 mathematics assessment and not significantly different from each other](japan-hong-kong-highest-1995-not-different.md) — related
 - [U.S. eighth graders averaged below the 23-country average on the 1999 TIMSS-R mathematics and science assessment](1999-timss-r-us-below-23-country-average.md) — related
 - [U.S. students at the 75th percentile in eighth-grade mathematics scored below the 25th percentile in Singapore](us-75th-percentile-below-singapore-25th.md) — related
+- [U.S. eighth-grade mathematics teachers provide fewer cognitive supports for analogies than teachers in Hong Kong and Japan](us-teachers-fewer-cognitive-supports-for-analogies.md) — related

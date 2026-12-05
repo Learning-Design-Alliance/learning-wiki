@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: weak
 newest_evidence: 2007
-source_checked: 2026-11-22
+source_checked: 2026-12-05
 recheck_by: 2012
 sources:
   - id: roman-ya-kezerashvili-2007
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q2`
-> **Currency** · newest study 2007 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2012**: baselines and conditions change
+> **Currency** · newest study 2007 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2012**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` In the author's physics course exams, most students performed very poorly on conceptual questions considered almost too easy, while sometimes solving difficult multiple-step quantitative problems better. [→ Roman Ya. Kezerashvili 2007](#roman-ya-kezerashvili-2007)

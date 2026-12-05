@@ -76,3 +76,4 @@ The review reports the cited control experiment (Chase & Simon, 1973) as ruling 
 - [Within-glance piece pairs show structured chess relations while between-glance pairs are near chance, similarly across skill levels](chess-relation-structure-within-glance-chunks.md) — related
 - [Over 75% of the master's chunks belong to three familiar, stereotyped configuration types: pawn chains, castled-King positions, and clusters of pieces of the same color](masters-chunks-familiar-stereotyped-configurations.md) — related
 - [Long pauses between successively placed pieces mark perceptual chunk boundaries in both tasks](two-second-pause-marks-chunk-boundary.md) — related
+- [Chess masters reproduce real game positions from brief exposure with high accuracy, but their advantage disappears with random board arrangements](chess-expert-memory-disappears-random-boards.md) — related

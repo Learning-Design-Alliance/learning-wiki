@@ -29,4 +29,4 @@ An eight-item Likert self-report instrument, originally developed by Dweck and c
 
 ## Key Sources
 - Limeri Lisa B., Choe Jun, Harper Hannah G., Martin Hannah R., Benton Annaleigh, Dolan Erin L. (2020). Knowledge or Abilities? How Undergraduates Define Intelligence. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.19-09-0169
-- Gonida, E., Kiosseoglou, G., & Leondari, A. (2006). Implicit theories of intelligence, perceived academic competence, and school achievement: Testing alternative models. American Journal of Psychology, 119(2), 223-238. https://www.jstor.org
+- Gonida, E., Kiosseoglou, G., & Leondari, A. (2006). Implicit theories of intelligence, perceived academic competence, and school achievement: Testing alternative models. American Journal of Psychology, 119(2), 223-238. https://www.jstor.org. [doi:10.2307/20445336](https://doi.org/10.2307/20445336)

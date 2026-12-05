@@ -48,3 +48,6 @@ Randomized experiment with 333 students (165 5th graders, 168 7th graders) assig
 - [The change-of-state phenomenon proved more challenging than heat flow, with no condition differences on several measures even in the most conducive condition](change-of-state-more-challenging-phenomenon.md) — related
 - [For change-of-state scenarios, only joint presentation with explicit comparison instructions yielded more alignable differences than sequential presentation](change-of-state-only-instructed-joint-presentation.md) — related
 - [Joint presentation alone, without explicit comparison instructions, still showed some potential for analogical encoding but was not consistently effective](joint-presentation-alone-partial-effect.md) — a narrower finding that bears on this claim
+- [Causal relevance ratings of scenario descriptions showed a predicted but non-significant trend across conditions](description-rating-trend-nonsignificant.md) — related
+- [Joint interpretation plus correspondence listing leads participants to list differences more causally relevant to the common heat-flow structure than a no-task control](joint-corr-deeper-differences.md) — related
+- [Joint interpretation plus correspondence participants rate the two scenarios as more similar than noncomparing participants](joint-corr-higher-similarity.md) — related

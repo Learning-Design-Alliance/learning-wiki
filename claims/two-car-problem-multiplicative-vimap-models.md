@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-18
+source_checked: 2026-12-05
 sources:
   - id: dickes-2016
     resource: "https://doi.org/10.58459/icce.2016.1152"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All students produced ViMAP models using appropriate, non-redundant variables for the two-car problem, with multiplicative reasoning visible in repeat x step-size structures (Car 1: 3 x 45; Car 2: 4 x 35). [→ Dickes 2016](#dickes-2016)

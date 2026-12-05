@@ -182,3 +182,4 @@ Meta-analysis (subset 1) aggregating 39 effect sizes from studies comparing spac
 - [In Experiment 2, spaced practice produced more correctly classified equations and higher post-test scores than massed practice, but no significant difference in memorized digits](exp2-spacing-effect-equations-posttest-null-digits.md) — related
 - [No discernible test-score benefit has been found from working long blocks of similar practice problems in immediate succession](no-discernible-benefit-long-blocks-similar-problems.md) — related
 - [One-week spaced learning produces superior 5-week vocabulary recall compared with massed learning in fifth-grade classrooms](one-week-spacing-improves-classroom-vocabulary-recall.md) — a narrower finding that bears on this claim
+- [Expanding retrieval schedules benefit short-delay retention, whereas equal-interval schedules benefit long-delay retention](expanding-vs-equal-interval-retrieval-schedules.md) — reports the opposite

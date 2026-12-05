@@ -52,3 +52,5 @@ Order × Explanation Condition interaction (Fs < 1), indicating that self-explan
 - [Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time](self-explanation-prompts-improve-transfer.md) — reports the opposite
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — related
 - [Self-explanation substantially increases time on task, raising questions about its efficiency](self-explanation-time-on-task-cost.md) — related
+- [Contrasting cases instruction without self-explanation prompts did not improve conceptual or procedural learning of fraction division](contrasting-cases-alone-no-fraction-division-benefit.md) — related
+- [Neither self-explanation prompts nor instructional condition improved children's conceptual knowledge of mathematical equivalence, though all groups gained over the delay](neither-manipulation-improved-conceptual-knowledge.md) — related

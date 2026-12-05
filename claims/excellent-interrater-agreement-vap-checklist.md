@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: topbaş-eylem-2026
     resource: "https://doi.org/10.1111/nicc.70558"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Interrater agreement for the skill performance assessment was excellent (ICC = 0.982, p < 0.001). [→ Topbaş Eylem 2026](#topbas-eylem-2026)

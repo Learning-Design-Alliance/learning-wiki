@@ -15,7 +15,7 @@ grain_size: lesson
 # Develop Understanding
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 48 claims (25 for, 20 mixed, 3 against) · 60 studies (29 causal, 10 review, 9 quant-synthesis, 4 qualitative, 4 theoretical, 2 associational, 2 design), `q1`–`q4` · 11 of 60 report an effect size · 40 claims rest on one study
+> **Evidence** · 50 claims (27 for, 20 mixed, 3 against) · 61 studies (30 causal, 10 review, 9 quant-synthesis, 4 qualitative, 4 theoretical, 2 associational, 2 design), `q1`–`q4` · 12 of 61 report an effect size · 42 claims rest on one study
 
 ## Description and scope
 
@@ -128,6 +128,8 @@ Claims this page cited before the 2026-10-05 rewrite and not used as core eviden
 - [Refutation text effectiveness is robust across text design features: domain, additional materials, media format, text length, and reading level did not significantly moderate the effect](../claims/refutation-text-design-features-no-moderation.md) [+M] — attached 2026-11-24 from Noah L. Schroeder et al. (2022), which proposed "Use refutation text as a simple, low-cost instructional tool for correcting misconceptions across print and electronic media".
 - [Both refutation and expository texts produce significant short-term learning gains in fraction comparison accuracy, with no significant condition difference](../claims/refutation-expository-short-term-fraction-gains.md) [~W] — attached 2026-12-04 from Jo Van Hoof et al. (2020), which proposed "Use refutation texts to address fraction magnitude misconceptions, but anticipate overgeneralization and do not expect superiority over expository text"; tests this page's relationship.
 - [Learning effects differ strongly across individual learners, with a subgroup overgeneralizing refutation information to congruent items, and prior knowledge does not moderate the text effect](../claims/individual-differences-refutation-overgeneralization.md) [~W] — attached 2026-12-04 from Jo Van Hoof et al. (2020), which proposed "Use refutation texts to address fraction magnitude misconceptions, but anticipate overgeneralization and do not expect superiority over expository text".
+- [Both self-explanation and direct instruction improve procedural learning of mathematical equivalence, with additive effects that persist over a 2-week delay](../claims/self-explanation-and-instruction-improve-procedural-learning.md) [+M] — attached 2026-12-05 from Rittle-Johnson (2006), which proposed "Pair direct instruction on a correct procedure with prompts to self-explain: the combination yields the best procedural learning without sacrificing transfer".
+- [Prompted self-explanation improves children's procedural transfer on mathematical equivalence problems regardless of instructional condition, and the benefit persists over a 2-week delay](../claims/self-explanation-promotes-transfer-regardless-of-condition.md) [+W] — attached 2026-12-05 from Rittle-Johnson (2006), which proposed "Pair direct instruction on a correct procedure with prompts to self-explain: the combination yields the best procedural learning without sacrificing transfer"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

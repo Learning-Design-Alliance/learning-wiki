@@ -49,3 +49,4 @@ In the diagrams-only condition (n = 15), only 7% produced the convergence soluti
 - [Verbal statements and diagrams that failed with one analog proved highly beneficial when paired with two analogs](schema-aids-beneficial-with-two-analogs.md) — related
 - [Adding an explicit verbal principle to a single story analog does not increase analogical transfer, though the principle alone supports solution generation](verbal-principle-added-to-analog-no-transfer-benefit.md) — related
 - [Reading an analogous story analog substantially increases production of the analogous solution to a transfer problem](story-analog-facilitates-analogous-solution.md) — related
+- [Children and novices often fail to notice or benefit from instructional comparisons presented without supportive cues](novices-fail-to-benefit-from-uncued-comparisons.md) — a broader claim this one bears on

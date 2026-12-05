@@ -68,3 +68,6 @@ In the same classroom studies, domain-level learning was assessed with a pre/pos
 - [Help Tutor metacognitive instruction produced no domain-level geometry learning gains and no lasting help-seeking procedural knowledge](help-tutor-no-domain-learning-gains.md) — reports the opposite
 - [Students rarely request on-demand hints in this tutor, with no significant differences between conditions or proficiency groups](on-demand-hint-requests-rare-and-equivalent.md) — related
 - [Pilot students were unaware of the scoring system and hint point-deductions, and requested transparent scoring and immediate feedback](escape-room-scoring-opacity-frustration.md) — related
+- [Metacognitive help-seeking feedback did not improve domain-level learning gains in either study](help-seeking-feedback-no-domain-gain.md) — related
+- [Improved help-seeking skills transfer to new domain content after the metacognitive support is no longer in effect, but only after extended support across two units](help-seeking-transfer-after-extended-support.md) — a narrower finding that bears on this claim
+- [Comprehensive help-seeking support in Study 2 reduced faulty hint requests and hint levels while in effect](study2-comprehensive-support-reduces-hint-errors.md) — related
