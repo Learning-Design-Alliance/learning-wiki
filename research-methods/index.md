@@ -2,7 +2,7 @@
 
 Methods for studying learning and evaluating education that are specific to it or especially useful in it. General social-science methods are not listed.
 
-**1652 entries** · 0 stable · 1652 in review · 0 drafts
+**1653 entries** · 0 stable · 1653 in review · 0 drafts
 
 ---
 
@@ -867,6 +867,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Marginal structural models with inverse probability of treatment weighting](marginal-structural-models-with-inverse-probability-of-treatment-weighting.md) - The article adapts a counterfactual framework for time-varying treatments in which \"Inverse probability of treatment (IPT) weighting is an alternative approach specifically developed to adjust for confounding by time-varying covariates.\" A marginal structural model specifies the logit of graduation 
 * [MAR–MNAR missing-data sensitivity analysis for longitudinal educational research](marmnar-missing-data-sensitivity-analysis-for-longitudinal-educational-research.md) - The article recommends that researchers gauge the stability of longitudinal growth estimates by comparing techniques assuming MAR against those assuming MNAR.
 * [MASK label input-embedding method for preventing intra-question label leakage](mask-label-input-embedding-method-for-preventing-intra-question-label-leakage.md) - The MASK label method adds a special mask label alongside binary response labels in the expanded KC interaction sequence.
+* [Matched active-control design for precursor-skill training trials](matched-active-control-design-for-precursor-skill-training-trials.md) - The article argues that claims of causal benefit for precursor trainings require comparison against an active control group, not only no-intervention controls.
 * [Matched human–LLM null-model comparison for simulated-learner validation](matched-humanllm-null-model-comparison-for-simulated-learner-validation.md) - The article proposes that LLM-based BFMNs \"provide a scalable and interpretable benchmark for assessing the cognitive realism of artificial agents and isolating uniquely human features of academic anxiety.\" Because the same network-construction pipeline is applied to both humans and LLMs, observed d
 * [Matrix factorization model of peer assessment with ordinal preference learning](matrix-factorization-model-of-peer-assessment-with-ordinal-preference-learning.md) - The article proposes representing peer assessment as a sparse three-dimensional matrix (graders × answers × labels) and completing it via matrix factorization.
 * [Matrix sampling with planned missingness in large-scale assessments](matrix-sampling-with-planned-missingness-in-large-scale-assessments.md) - Large-scale assessments organize items into testlets counterbalanced across students within a sampling frame, so that 'no student ever takes the entire battery of assessments, or even all the items on any one test'.

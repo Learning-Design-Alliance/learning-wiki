@@ -55,3 +55,5 @@ Multi-arm randomised double-blind controlled trial; primary analysis of 114 fina
 - [E+PBP training produced more completed steps and fewer combined errors and critical errors than E or E+S training](pbp-more-steps-fewer-errors-secondary-outcomes.md) — related
 - [Adding proficiency-based progression simulation to e-learning produces higher proficiency rates in ISBAR communication than e-learning alone or e-learning plus standard simulation](pbp-simulation-higher-isbar-proficiency-than-e-learning-or-standard-simulation.md) — related
 - [Adding standard simulation to e-learning did not significantly improve proficiency rates over e-learning alone](standard-simulation-no-significant-gain-over-e-learning-alone.md) — related
+- [PBP training did not significantly change the number of procedure steps completed compared with standard training](pbp-procedure-steps-not-significant.md) — related
+- [PBP simulation training reduced objectively assessed critical errors by 33% compared with standard training in a randomized trial of utility workers](pbp-simulation-reduces-critical-errors-33-percent.md) — related

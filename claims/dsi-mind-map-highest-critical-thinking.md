@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-02
 sources:
   - id: fuad-2017
     resource: "https://doi.org/10.12973/iji.2017.1017a"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
-> **Currency** · newest study 2017 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Critical thinking skills differ significantly across the three learning models, with the DSI-mind-map group scoring highest (adjusted posttest means 77,54-78,61 vs 66,17-67,92 conventional; learning-model eta squared = 0,78, high effect). [→ Fuad 2017](#fuad-2017)

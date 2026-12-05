@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: jewer-j-2019
     resource: "https://doi.org/10.2196/14587"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Medical students trained remotely in the MTU did not differ significantly from face-to-face-trained students on modified OSATS checklist and GRS procedural performance gains. [→ Jewer J 2019](#jewer-j-2019)

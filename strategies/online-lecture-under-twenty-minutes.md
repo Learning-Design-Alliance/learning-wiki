@@ -62,6 +62,7 @@ The article synthesizes FL literature recommendations that online lectures shoul
 - [Keep guideline e-learning concise and integrate text with images and videos](concise-multimedia-guideline-e-learning-strategy.md)
 - [Use short screencasts plus flipped-classroom homework to deliver computational tool instruction without lecture time](screencasts-flipped-homework-computation-strategy.md)
 - [Keep instructional videos within 6 minutes and total pre-class activities within about 20 minutes per lesson](six-minute-videos-20-minute-preclass-workload.md)
+- [Combine flipped instruction with video screencasting, collaborative writing, and in-class teacher-learner interaction and negotiation](flipped-writing-active-engagement-techniques.md)
 
 ## Examples
 -

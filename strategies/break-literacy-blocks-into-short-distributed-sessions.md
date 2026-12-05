@@ -49,6 +49,7 @@ The article recommends replacing a single concentrated daily literacy block with
 - [Daily Class Schedules](daily_class_schedules.md)
 - [Spread time-limited skills courses over several days in shorter sessions rather than massing practice on one day](spread-skills-courses-over-several-days-strategy.md)
 - [Extend short-course duration to five or six sessions to spread material and allow more interaction](extend-short-course-to-five-or-six-sessions.md)
+- [Vary short daily training games across sessions to keep young children interested and motivated](vary-short-daily-training-games-for-kindergarteners.md)
 
 ## Examples
 -

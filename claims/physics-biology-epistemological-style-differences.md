@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 recheck_by: 2019
 sources:
   - id: e-f-redish-2014
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2019**: baselines and conditions change
+> **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2019**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Disciplinary differences in how biology and physics faculty structure introductory knowledge (realistic detail vs. mathematical toy models) create conflicts when designing a physics class for biologists. [→ E. F. Redish 2014](#e-f-redish-2014)

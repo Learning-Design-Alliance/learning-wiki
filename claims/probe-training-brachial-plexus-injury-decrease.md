@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: dahlberg-johanna-2018
     resource: "https://doi.org/10.1186/s12884-018-2001-0"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In deliveries complicated with shoulder dystocia, the rate of brachial plexus injury at birth fell from 73% pre-intervention to 17% after eight years of recurring training, a significant reduction reported by the time series study. [→ Dahlberg Johanna 2018](#dahlberg-johanna-2018)

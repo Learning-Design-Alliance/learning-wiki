@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 149 claims (93 show a difference, 29 mixed, 27 no difference) · 93 studies (46 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 24 of 93 report an effect size · 148 claims rest on one study
+> **Evidence** · 151 claims (95 show a difference, 29 mixed, 27 no difference) · 94 studies (47 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 24 of 94 report an effect size · 150 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -201,6 +201,8 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Listening-while-reading interventions showed mixed effects on oral reading fluency, and neither study measured comprehension](../claims/listening-while-reading-mixed-orf-effects.md) [~M] — measured as an outcome of the instruction studied
 - [One-on-one delivery with a trained adult appeared more effective than small-group formats for oral reading fluency outcomes](../claims/one-on-one-adult-fluency-delivery-more-effective.md) [+M] — measured as an outcome of the instruction studied
 - [Repeated reading interventions with multiple features improve oral reading fluency of elementary students with reading difficulties, with widely varying effect sizes](../claims/repeated-reading-improves-orf-reading-difficulties.md) [+M] — measured as an outcome of the instruction studied
+- [Reading speed and comprehension are possible to enhance in both a web-based reading portal and face-to-face delivery](../claims/reading-speed-comprehension-enhanced-both-modalities.md) [+W] — measured as an outcome of the instruction studied
+- [Students in both the experimental and control groups successfully boosted their reading speed and comprehension](../claims/experimental-and-control-groups-boosted-reading-speed-and-comprehension.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

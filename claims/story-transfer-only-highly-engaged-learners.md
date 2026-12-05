@@ -47,3 +47,4 @@ Secondary observational finding from the post-test sentence-creation task in the
 ## Related Claims
 - [The RPG group reported more positive engagement and perceived effectiveness than the control group across all survey measures](rpg-higher-engagement-survey-ratings.md) — related
 - [Qualitative feedback attributed the game's perceived effectiveness to narrative autonomy and active language production over passive reception](rpg-narrative-autonomy-active-production-themes.md) — related
+- [Children's sentences and texts produced from wordless picture books draw on references and experience from daily life, both explicitly and implicitly](wordless-book-texts-draw-on-daily-life-experience.md) — related

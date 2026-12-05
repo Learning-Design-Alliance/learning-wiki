@@ -60,3 +60,4 @@ Omnibus ANCOVA interaction term (Learnings * AA) in the 3x3 factorial quasi-expe
 - [Learning model and academic ability each significantly affect creative thinking, but their interaction does not](sscs-ms-ancova-main-effects-no-interaction.md) — related
 - [Among the four model-by-ability groups, open inquiry with high academic ability scored highest and conventional with low ability lowest](open-inquiry-high-group-highest-metacognitive.md) — a narrower finding that bears on this claim
 - [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — possibly the same claim (merge candidate)
+- [The CITP learning model affects class X students' critical thinking skills on Ecosystem material compared with conventional learning](citp-affects-critical-thinking-skills.md) — related

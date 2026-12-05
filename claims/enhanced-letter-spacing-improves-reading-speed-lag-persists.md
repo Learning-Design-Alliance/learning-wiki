@@ -48,3 +48,4 @@ Study of Italian and French children with dyslexia (34 to 40 per language group,
 ## Related Claims
 - [Action video game training improved reading in dyslexic children while non-action training did not, with generalization limited](action-video-game-training-improved-reading-dyslexia.md) — related
 - [Trained dyslexic children improved in word reading at a faster rate than typical readers, while untrained dyslexics did not](trained-dyslexics-faster-rate-than-typical-readers.md) — related
+- [Reading speed and comprehension are possible to enhance in both a web-based reading portal and face-to-face delivery](reading-speed-comprehension-enhanced-both-modalities.md) — related

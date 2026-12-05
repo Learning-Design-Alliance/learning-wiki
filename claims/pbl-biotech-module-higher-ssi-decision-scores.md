@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: luthfiana-nurtamara-2020
     resource: "https://doi.org/10.5539/ies.v13n1p11"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2020 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Twelfth-grade students taught with the PBL-based biotechnology module scored significantly higher on socioscientific decision-making skills than students taught with school biology books (partial eta squared = 0.384). [→ Luthfiana Nurtamara 2020](#luthfiana-nurtamara-2020)

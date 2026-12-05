@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: heitz-c-2015
     resource: "https://doi.org/10.5811/westjem.2015.9.27256"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-02 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Across 56 randomized students, exam scores on flipped topics did not differ significantly from scores on standard topics. [→ Heitz C 2015](#heitz-c-2015)

@@ -42,6 +42,7 @@ The authors report that "Different sequences have been co-constructed by teacher
 ## Related Strategies
 
 - [Involve preservice teachers in constructing and analyzing their own low-cost experiments as simultaneous physics learning and teacher training](preservice-constructed-low-cost-experiments-strategy.md)
+- [Provide teachers with training opportunities on activating the STEAM approach](steam-teacher-training-recommendation.md)
 
 ## Examples
 -

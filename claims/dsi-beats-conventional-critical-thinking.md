@@ -54,3 +54,4 @@ LSD post-hoc comparison following ANCOVA in the quasi-experimental study (n=96).
 - [Normalized gain in mathematical critical thinking was 0.83 in the e-book class versus 0.76 in the conventional-textbook class](n-gain-083-ebook-vs-076-control.md) — related
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — related
 - [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
+- [The CITP learning model affects class X students' critical thinking skills on Ecosystem material compared with conventional learning](citp-affects-critical-thinking-skills.md) — related

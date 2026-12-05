@@ -51,6 +51,7 @@ The authors recorded screencasts of an instructor working through problems to te
 - [Pre-recorded Instructional Video](pre-recorded_instructional_video.md)
 - [Standard Inverted Classroom](standard_inverted_classroom.md)
 - [Flipped Learning](flipped-learning.md)
+- [Combine flipped instruction with video screencasting, collaborative writing, and in-class teacher-learner interaction and negotiation](flipped-writing-active-engagement-techniques.md)
 
 ## Examples
 -

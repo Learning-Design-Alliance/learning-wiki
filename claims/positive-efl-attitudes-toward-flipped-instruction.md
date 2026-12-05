@@ -51,3 +51,4 @@ Frequency analysis of a 22-item Likert questionnaire (adapted from Elfatah and A
 - [Pre-service English language teachers report generally positive perceptions of a flipped statistics classroom](flipped-classroom-positive-perceptions-pre-service-english-teachers.md) — related
 - [Experimental-group students held positive attitudes toward the flipped classroom and agreed it enhanced communication with teacher and classmates](positive-attitudes-flipped-classroom-efl-communication.md) — related
 - [Flipped classroom instruction increases Iranian eleventh-grade EFL students' willingness to communicate compared with traditional instruction](flipped-classroom-increases-efl-willingness-to-communicate.md) — related
+- [Experimental-group students held positive attitudes toward the flipped model across peers, teacher, ICT tools and motivation, with ICT tools rated highest](positive-attitudes-flipped-adt-four-dimensions.md) — related

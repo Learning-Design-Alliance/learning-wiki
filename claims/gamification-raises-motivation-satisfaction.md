@@ -79,3 +79,4 @@ The review reports, citing Yu (2023), a mixed-methods study of university studen
 - [The review reports contradictory evidence on whether gamification-driven motivation translates into academic achievement compared with traditional strategies](gamification-motivation-achievement-contradictory.md) — a broader claim this one bears on
 - [Teachers perceive significantly higher student motivation in gamified examinations than in traditional examinations](gamified-exams-higher-perceived-motivation.md) — related
 - [The study cannot confirm or rule out higher teacher professional satisfaction with gamified examinations](gamified-exams-teacher-satisfaction-inconclusive.md) — related
+- [The researcher observed greater interaction, motivation and satisfaction among role playing students](role-playing-student-motivation-satisfaction-observation.md) — related

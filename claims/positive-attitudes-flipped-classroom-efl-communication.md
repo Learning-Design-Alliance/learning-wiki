@@ -67,3 +67,4 @@ Descriptive Likert-scale analysis of the 20 experimental students' questionnaire
 - [Students were neutral about whether the flipped classroom increased their autonomy and did not feel they explored suitable self-learning strategies](flipped-classroom-autonomy-ratings-neutral-saudi-efl.md) — reports the opposite
 - [Kuwaiti pre-service teachers held favourable perceptions of flipped learning, with over 90% agreement on six questionnaire items](positive-student-perceptions-flipped-learning.md) — related
 - [Iranian EFL learners in the flipped group held mostly positive attitudes toward flipped instruction](positive-efl-attitudes-toward-flipped-instruction.md) — related
+- [Experimental-group students held positive attitudes toward the flipped model across peers, teacher, ICT tools and motivation, with ICT tools rated highest](positive-attitudes-flipped-adt-four-dimensions.md) — related

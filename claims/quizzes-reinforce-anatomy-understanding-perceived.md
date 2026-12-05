@@ -9,7 +9,6 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-06
 sources:
   - id: serhan-olivia-2025
     resource: "https://doi.org/10.36834/cmej.80274"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 97.8% of surveyed attendees agreed or strongly agreed that the quizzes during the anatomy club sessions reinforced their understanding of anatomy concepts. [→ Serhan Olivia 2025](#serhan-olivia-2025)

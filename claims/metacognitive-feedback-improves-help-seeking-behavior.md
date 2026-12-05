@@ -9,6 +9,7 @@ generated:
   at: 2026-12-05
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-05
 sources:
   - id: roll-2011
     resource: "https://doi.org/10.1016/j.learninstruc.2010.07.004"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i2`–`i3`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-05 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Students receiving metacognitive feedback on help-seeking errors showed lower help-seeking error rates than controls while the feedback was in effect. [→ Roll 2011](#roll-2011)

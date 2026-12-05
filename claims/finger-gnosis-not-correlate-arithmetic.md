@@ -48,3 +48,7 @@ In the longitudinal study of 569 children, all assessed predictors except finger
 - [Fine motor skills training improves children's arithmetic skills in some trials but not others](fine-motor-training-arithmetic-mixed.md) — related
 - [Early fine motor skills predict later arithmetic skills in most longitudinal studies, but not when executive functions are controlled](fms-predict-later-arithmetic.md) — related
 - [Finger gnosia is associated with arithmetic skills in some studies but not others, with age and cognitive profile moderating the relation](finger-gnosia-arithmetic-mixed-evidence.md) — related
+- [Correlations between arithmetic tasks were consistently higher than correlations between finger gnosis and arithmetic tasks](arithmetic-correlations-exceed-finger-gnosis-correlations.md) — related
+- [Congruence of trained finger-counting pattern with children's pre-intervention counting habits did not affect post-test performance](finger-counting-congruence-no-effect.md) — related
+- [Finger gnosis at pre-test did not significantly predict any arithmetic measure at post-test when other variables were included](finger-gnosis-not-predictor-of-arithmetic.md) — related
+- [Finger-number training in kindergarteners did not improve finger gnosis or arithmetic skills beyond an active phonological control training](finger-number-training-no-benefit-beyond-active-control.md) — related

@@ -45,6 +45,7 @@ The article states it is "crucial to consider accessibility and provide captions
 
 - [Produce screencasts with clear audio, a planned roadmap with objectives and summary, low production polish, and text-light slides](screencast-production-audio-planning-low-polish.md)
 - [Redundancy Avoidance](redundancy-avoidance.md)
+- [Combine flipped instruction with video screencasting, collaborative writing, and in-class teacher-learner interaction and negotiation](flipped-writing-active-engagement-techniques.md)
 
 ## Examples
 -

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: waechter-jason-2026
     resource: "https://doi.org/10.1186/s12909-026-08647-4"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a non-randomised observational study, over 20 cases DxJ improved from 27% to 46.5% (+72%), test ordering from 46% to 64.5% (+40%), cognitive errors halved from 0.87 to 0.43 per student per case, and misdiagnoses fell threefold from 27% to 9.0%, with no plateau at 20 cases. [→ Waechter Jason 2026](#waechter-jason-2026)

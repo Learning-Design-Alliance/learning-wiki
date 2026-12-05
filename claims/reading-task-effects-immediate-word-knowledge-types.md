@@ -89,3 +89,4 @@ ANOVA on the select-definition (meaning) part of the immediate posttest showed n
 - [One week later, the sentence-making task retained significantly more vocabulary overall, and more spellings and collocations, than the multiple-choice task](sentence-making-task-delayed-retention-advantage.md) — related
 - [Task with highest involvement load produced lower collocation learning gains than lower-load tasks, contradicting the ILH](ilh-fails-verb-noun-collocations.md) — related
 - [Task type has a statistically significant main effect on both receptive and productive vocabulary test scores](task-type-main-effect-receptive-productive.md) — related
+- [Repetition strategy type significantly affects form recall (spelling), with the oral+written group showing less attrition than the written group](form-recall-spelling-strategy-differences.md) — related

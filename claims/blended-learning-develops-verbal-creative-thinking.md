@@ -54,3 +54,4 @@ ANCOVA on post verbal creative thinking scores (Torrance test, empirically teste
 - [Blended learning raises fifth graders' achievement in My Beautiful Language Textbook more than traditional instruction](blended-learning-improves-arabic-textbook-achievement-grade5.md) — related
 - [Gamification of web-based learning improves creative thinking among primary school students learning English](gamification-web-learning-improves-creative-thinking.md) — related
 - [Saudi EFL preparatory students taught through a blended e-learning approach for 8 weeks outperformed a traditionally taught control group on an achievement test](blended-elearning-outperforms-traditional-efl-preparatory.md) — related
+- [Fifth-grade students taught with a flipped classroom approach achieved significantly higher English post-test scores than peers taught traditionally in a Saudi multi-shift border school](flipped-classroom-higher-english-achievement-border-schools.md) — related

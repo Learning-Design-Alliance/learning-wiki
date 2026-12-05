@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: teymouri-r-2024
     title: Teymouri R 2024
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review reports, citing Rahmani et al. (2022), that learners using digital flashcards on mobile devices showed significantly greater improvements in receptive vocabulary knowledge than those using paper-based word lists. [→ Teymouri R 2024](#teymouri-r-2024)
