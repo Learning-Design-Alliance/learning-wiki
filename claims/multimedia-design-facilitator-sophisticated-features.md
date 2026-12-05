@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: bower-k-2026
     resource: "https://doi.org/10.1186/s12909-026-08709-7"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r?` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-08 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Multimedia design, especially videos, was frequently stated as a facilitator of learning across included studies. [→ Bower K 2026](#bower-k-2026)

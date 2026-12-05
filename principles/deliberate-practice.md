@@ -138,12 +138,14 @@ The expectation should weaken if comparisons of targeted component practice agai
 Drill performance, whole-task performance at the end of a session, retained performance, transfer to new tasks, and use where the learner wants it are separate claims. The present evidence establishes no session length, no number of attempts, no success rate during practice and no criterion for moving on.
 
 ## Related Principles
+
 - [Immediate Feedback](immediate-feedback.md) — needed so learners can adjust performance quickly
 - [Mastery Learning](mastery-learning.md) — often supplies the progression logic around deliberate practice
 - [Scaffolding](scaffolding.md) — supports can help learners practice just beyond current ability without losing task integrity
 - [Guided Practice](guided-practice.md) — the supported practice that comes before targeted refinement, for a learner who cannot yet perform unaided
 - [Goal Setting and Monitoring](goal-setting-monitoring.md) — what the component goal should be and how progress against it is shown
 - [Retrieval Practice](retrieval-practice.md) — recall practice for facts and prose, a different kind of practice from refining a performance
+- [Intermediate Difficulty (Goldilocks)](intermediate-difficulty.md)
 
 ## Examples
 

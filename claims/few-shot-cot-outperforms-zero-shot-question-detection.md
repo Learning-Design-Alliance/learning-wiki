@@ -9,7 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 recheck_by: 2029
 sources:
   - id: lehesvuori-2026
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` GPT-3.5-turbo five-shot CoT prompting achieved higher recall, balanced accuracy and F1 than every zero-shot variant for detecting teacher questions, and higher precision than basic zero-shot CoT (0.33 vs 0.2818), though zero-shot CoT with preceding and following context had higher precision (0.4239). [→ Lehesvuori 2026](#lehesvuori-2026)

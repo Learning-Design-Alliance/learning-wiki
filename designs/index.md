@@ -2,7 +2,7 @@
 
 Designs for a particular setting, course, population or product: what a design uses the general patterns for. A pattern is general across contexts; a design is not.
 
-**6214 entries** · 0 stable · 6214 in review · 0 drafts
+**6215 entries** · 0 stable · 6215 in review · 0 drafts
 
 ---
 
@@ -1597,6 +1597,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Epistemologically Enriched Toulmin Argumentation Model (EETAM)](eetam-model.md) - EETAM is a modified version of Toulmin's argumentation model in which, after students build a first argument (A0) about subject knowledge through TAM, the teacher opens a second argumentation round (A1) on a dimension...
 * [EPO olympiad problem design: tiered tasks, alternative solution paths, and a take-home experimental set-up](epo-tiered-olympiad-problem-design.md) - The EPO10 problem is structured as tasks of increasing difficulty grouped by age category (S, M, L, XL), with the full experimental set-up given to every participant.
 * [Equipment set for the K–12 galaxy-classification implementation](galaxy-classification-equipment-set.md) - The K–12 implementation uses a defined equipment set: color images one per learner, starter images such as a big book of galaxies, a final handout with the Hubble tuning fork and official classifications, physical mod...
+* [Equivalency Theory: online and classroom-based learners attain equivalent outcomes only when afforded equivalent learning experiences](equivalency-theory-simonson.md) - Equivalency Theory holds that instructional experiences are essential to learning, so online units should provide experiences of equivalent value to face-to-face units.
 * [Equivalent online unit design: modular content on the face-to-face schedule, short lecture segments, and interaction activities](equivalent-online-unit-design.md) - This pattern describes how the online unit was designed for equivalence to its face-to-face counterpart: the same six modules released fortnightly, short recorded lecture segments covering identical content, blogs and...
 * [Erasmus+ two-year high school AI curriculum combining AI with Python programming](erasmus-plus-two-year-high-school-ai-curriculum.md) - Bellas et al.
 * [Eriksen and Eriksen nonsearch flanker paradigm (six-condition tachistoscopic letter task)](eriksen-1974-nonsearch-flanker-paradigm-element.md) - A tachistoscopic task in which the subject responds with a right or left leverpress to a single target letter (H or K vs S or C) that always appears at a fixed location above fixation during a 1-sec exposure.

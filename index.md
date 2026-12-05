@@ -19,7 +19,7 @@ A persistent, LLM-maintained knowledge base for learning design. Read [CLAUDE.md
 
 ## Knowledge Types
 
-### [Principles](principles/index.md) (171)
+### [Principles](principles/index.md) (174)
 Research-backed design commitments: what to do and why.
 
 ### [Elements](elements/index.md) (1057)
@@ -28,7 +28,7 @@ Instructional building blocks — the components you compose into patterns.
 ### [Patterns](patterns/index.md) (54)
 Reusable instructional designs at the lesson or unit level.
 
-### [Designs](designs/index.md) (6214)
+### [Designs](designs/index.md) (6215)
 Designs for a particular setting, course, population or product: what a design uses the general patterns for. A pattern is general across contexts; a design is not.
 
 ### [Products & Programmes](products/index.md) (6166)
@@ -52,7 +52,7 @@ Explanatory frameworks that ground principles and claims.
 ### [Learner Variables](learner-variables/index.md) (75)
 Canonical learner characteristics claims report findings about — one page per variable, so the same concept does not fragment across differently-worded tags.
 
-### [Claims](claims/index.md) (91976)
+### [Claims](claims/index.md) (91981)
 Empirical claims with evidence ratings, sources, and competing views.
 
 ---

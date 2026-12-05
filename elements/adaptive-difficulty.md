@@ -47,6 +47,7 @@ Adaptive difficulty adjusts task challenge in response to learner performance so
 - Reducing disengagement from overwhelming tasks
 
 ### Affordances
+- [Intermediate Difficulty (Goldilocks)](../principles/intermediate-difficulty.md): the principle this element puts into practice
 - Keeps learners closer to a productive difficulty range
 - Supports persistence by making progress visible
 - Can help systems respond to readiness without forcing a uniform pace

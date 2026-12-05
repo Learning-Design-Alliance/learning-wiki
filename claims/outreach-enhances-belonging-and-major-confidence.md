@@ -9,7 +9,6 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-21
 sources:
   - id: jonathan-d-perry-2025
     resource: "https://doi.org/10.1103/mj85-87vk"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In open-ended survey responses, students described outreach as giving them opportunities to reflect on their abilities, learning, and social connectedness, and attributed shifts in how they saw themselves within the departmental community to it; there was no comparison group or pre/post measure. [→ Jonathan D. Perry 2025](#jonathan-d-perry-2025)

@@ -9,7 +9,6 @@ generated:
   at: 2026-11-16
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-11-23
 sources:
   - id: sergio-rojas-2010
     resource: "https://doi.org/10.48550/arXiv.1011.0687"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2010 · checked against its sources 2026-11-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The author argues that introducing SHM as solving a second order non-homogeneous ordinary differential equation is a topic unfamiliar to most students in their first calculus-based physics course and causes difficulties for both students and instructors. [→ Sergio Rojas 2010](#sergio-rojas-2010)

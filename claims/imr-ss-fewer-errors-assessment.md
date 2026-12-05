@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: qian-he-2025
     resource: "https://doi.org/10.1186/s12909-025-07978-y"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the assessment session, median procedural errors per participant were 0 in the IMR group versus 2 in the control group (p < 0.01), with fewer errors in all three error categories; safety breaches in the exercise session were 0/16 versus 4/16 (p = 0.051). [→ Qian He 2025](#qian-he-2025)

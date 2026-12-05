@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: strong
 newest_evidence: 2026
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: omari-adam-2026
     resource: "https://doi.org/10.1007/s00405-026-10099-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q4`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` In a randomized controlled trial, the case-specific model group scored 13.2 points versus 14.4 points for the generic-anatomy group on cadaveric dissection, a statistically significant difference favoring generic training. [→ Omari Adam 2026](#omari-adam-2026)

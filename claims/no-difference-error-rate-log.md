@@ -71,3 +71,4 @@ Exploratory log-data analysis from all 252 participating students found error ra
 - [Worked example groups made fewer mathematical errors on similar test problems than conventional problem groups](worked-examples-fewer-errors-similar-problems.md) — related
 - [Students in a collaborative ITS complete significantly fewer problems than individual students within the same time, yet match their learning gains](collaborative-its-fewer-problems-same-gains.md) — related
 - [Students with performance goals answer tutor steps more slowly and make fewer errors, completing the same number of steps](performance-goals-slow-fewer-errors.md) — related
+- [Tutor log data show no difference in learning rate between the Explanation and Problem-Solving conditions over the first 237 problem-solving steps](self-explanation-no-faster-learning-rate.md) — related

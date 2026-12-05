@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-22
+source_checked: 2026-12-05
 sources:
   - id: sarah-e-jones-2021
     resource: "https://doi.org/10.2196/25872"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The self-paced nature of the e-learning modules was highly regarded, enabling physiotherapists to fit training into busy daily lives, though some found the modules slow, tedious, or fatiguing. [→ Sarah E Jones 2021](#sarah-e-jones-2021)

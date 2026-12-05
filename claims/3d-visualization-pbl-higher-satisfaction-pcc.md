@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: wang-dong-2025
     resource: "https://doi.org/10.2174/0115734056327236250101052226"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Satisfaction was higher in the experimental group on items such as stimulating learning initiative (96% vs 56%, p = 0.002) and explaining surgical plans to patients (96% vs 48%, p < 0.001); satisfaction with teaching content did not differ significantly (p = 0.247). [→ Wang Dong 2025](#wang-dong-2025)

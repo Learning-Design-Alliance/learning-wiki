@@ -9,7 +9,6 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-19
 sources:
   - id: chandralekha-singh-2021
     resource: "https://doi.org/10.48550/arXiv.2112.01227"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-19 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Mentors should recognize and praise students' progress even when the steps seem small, since lack of positive recognition negatively impacts the entry and retention of underrepresented students such as women and racial and ethnic minority students in physics. [→ Chandralekha Singh 2021](#chandralekha-singh-2021)

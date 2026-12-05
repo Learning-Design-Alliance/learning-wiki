@@ -9,7 +9,6 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2009
-source_checked: 2026-12-04
 sources:
   - id: marsh-et-al-2009
     resource: "https://doi.org/10.1080/00273170903333665"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
-> **Currency** · newest study 2009 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Individual student achievement is positively associated with academic self-concept, but school-average achievement is negatively associated with it, with a BFLPE of −.313 in the doubly manifest single-level model and similar negative estimates across multilevel models. [→ Marsh et al. 2009](#marsh-et-al-2009)

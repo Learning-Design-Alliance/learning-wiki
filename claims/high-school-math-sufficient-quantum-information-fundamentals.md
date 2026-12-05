@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-21
+source_checked: 2026-12-05
 sources:
   - id: sophia-e-economou-and-edwin-barnes-2022
     resource: "https://doi.org/10.48550/arXiv.2210.02868"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Using a pictorial representation of qubits, gates, and circuits plus the IBM Quantum Composer, students without prior quantum mechanics or advanced math learn the fundamentals of quantum information and computation in a rigorous way. [→ Sophia E. Economou and Edwin Barnes 2022](#sophia-e-economou-and-edwin-barnes-2022)

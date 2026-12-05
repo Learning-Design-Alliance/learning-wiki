@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-22
+source_checked: 2026-12-05
 sources:
   - id: lin-qinyun-2025
     resource: "https://doi.org/10.1186/s12889-025-23578-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Three indicators are significantly associated with high language achievement in girls but not boys: lower BMI z-score (OR 0.78), higher healthy diet score (OR 1.03), and better sleep quality (bad-sleep OR 0.57 versus good). [→ Lin Qinyun 2025](#lin-qinyun-2025)
