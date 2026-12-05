@@ -71,3 +71,5 @@ Narrative synthesis of 4 design-comparison studies for skills outcomes; single s
 - [Interactivity level in virtual patients is related to the navigation model, with branching allowing the highest level](vp-authenticity-interactivity-feedback.md) — related
 - [Branched decision-making VPs produced no significant difference in undergraduate medical students' motivation or learning strategies compared with linear VPs](branched-vp-decision-making-no-motivation-difference.md) — a narrower finding that bears on this claim
 - [Several design properties produce mixed positive and negative effects, and branched designs are predicted to raise complexity, e-inertia and errors](vp-design-properties-mixed-effects.md) — related
+- [Constructing virtual patient cases yields no better skills transfer than solving VP cases in novice medical students](vp-construction-no-superior-transfer-rime.md) — a narrower finding that bears on this claim
+- [Constructing VP cases takes substantially more practice time than solving them for novice students](vp-construction-more-time-consuming.md) — related

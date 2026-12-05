@@ -9,7 +9,6 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-05
 sources:
   - id: mustafa-metin-2022
     resource: "https://doi.org/10.17509/jsl.v5i1.33190"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 <!-- title before 2026-10-15: Formative assessment embedded with explicit-reflective instruction yields higher post-test NOS and SK scores than explicit-reflective instruction alone among pre-school prospective teachers -->
 
 ## Subclaims
@@ -80,3 +79,4 @@ Independent samples t-test on post-test SKS scores in the same quasi-experimenta
 - Model-estimated mixture weights show no detectable difference between control and experimental groups in Study 2 — related
 - Groups were equivalent at pre-test but differed significantly at post-test — related
 - [The two test forms used as pre- and post-tests were statistically equivalent, with mean pre-test scores of 44% ±9.2% and 43% ±12%](equivalent-test-forms-pretest-scores.md) — related
+- [Curriculum-embedded formative assessment raises third-grade students' science understanding of floating and sinking compared with teaching the same unit alone](efa-raises-third-grade-science-understanding.md) — related

@@ -58,7 +58,7 @@ newest_evidence: 2021
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 5 studies · 3 review `r2`, 1 causal `r?`, 1 theoretical `r2` · `q1`–`q3`
-> **Currency** · newest study 2021 · 3 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · 2 of 5 entries checked against their sources (automated) · not reviewed by a person
 
 The expertise reversal effect describes a recurring pattern in instructional research: scaffolds, explanations, and worked examples that reduce cognitive load for novices lose value once learners have already internalized the underlying schema.
 
@@ -317,3 +317,4 @@ Open questions include how finely expertise must be measured (domain-specific vs
 - [Physical integration of text and diagrams yields no benefit when the sources of information are independently intelligible (redundant)](integration-no-benefit-redundant-sources-exp2.md) — a narrower finding that bears on this claim
 - [The same simulation game that improved residents' skills showed no benefit for novice students, illustrating the expertise reversal effect](expertise-reversal-simulation-game-novices-residents.md) — a narrower finding that bears on this claim
 - [Experienced professional users wanted less guidance and scaffolding and more advanced options in the VETM game, seeing it as suited to novices](vetm-experts-want-less-scaffolding.md) — a narrower finding that bears on this claim
+- [Authors hypothesize the null VP-construction effect reflects the expertise reversal effect in novice learners](expertise-reversal-vp-construction-hypothesis.md) — a narrower finding that bears on this claim

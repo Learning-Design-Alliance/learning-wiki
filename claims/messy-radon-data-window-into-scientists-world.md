@@ -77,3 +77,4 @@ The commentary reports, citing Aridor et al. (this issue), a case study of two m
 - [Students associated authentic research with meaningful scientific contribution, engagement in authentic scientific practices, and navigating uncertainty and setbacks, though fewer explicitly identified themselves as researchers or scientists](pv-cure-authenticity-perceptions.md) — related
 - [A three-lesson project using Einstein's notes in twelfth grade reported that the authenticity of his calculations added to student motivation](einstein-notes-classroom-project-motivation.md) — related
 - Serving multiple types of player at once is a great challenge for citizen science games — related
+- [A research-intensive constructivist course can be implemented early in the curriculum with a large cohort of 300 students per year](large-cohort-early-research-course-feasibility.md) — related

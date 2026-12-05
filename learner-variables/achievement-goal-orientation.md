@@ -13,7 +13,7 @@ generated:
 # Achievement Goal Orientation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 210 claims (116 show a difference, 62 mixed, 32 no difference) · 91 studies (39 associational, 28 causal, 11 review, 9 quant-synthesis, 4 theoretical), `q1`–`q4` · 34 of 91 report an effect size · 206 claims rest on one study
+> **Evidence** · 211 claims (116 show a difference, 62 mixed, 33 no difference) · 92 studies (39 associational, 29 causal, 11 review, 9 quant-synthesis, 4 theoretical), `q1`–`q4` · 34 of 92 report an effect size · 207 claims rest on one study
 
 ## Description
 Achievement goal theory distinguishes mastery goals (developing competence and understanding) from performance goals (showing competence relative to others), each with an approach form (seeking success) and an avoidance form (avoiding failure or looking incompetent). Goals are measured by self-report and are shaped by classroom goal structures: how tasks, evaluation and recognition are organised. Mastery-approach goals generally go with persistence and deeper processing, performance-avoidance goals with anxiety and lower achievement. It is one part of [motivation](motivation.md).
@@ -249,6 +249,7 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [No statistically significant linear correlation exists between the three PALS goal orientations and carelessness in middle school science inquiry](../claims/no-linear-goal-orientation-carelessness-correlation.md) [-M] — learners who differ on it differ in outcomes
 - [Performance-avoidance goals relate positively to adaptive motivation in middle school but are largely unrelated in high school](../claims/performance-avoidance-goal-age-difference.md) [~M] — learners who differ on it differ in outcomes
 - [Students with strong learning or performance goal orientations show about twice the carelessness of students low in both goal orientations](../claims/goal-clusters-double-carelessness.md) [+M] — learners who differ on it differ in outcomes
+- [Gender and the interaction between gender and approach were not significant for basic science performance under home related science activities](../claims/gender-and-gender-approach-interaction-not-significant-basic-science.md) [-M] — an instructional effect differs with it
 
 ## Related Learner Variables
 

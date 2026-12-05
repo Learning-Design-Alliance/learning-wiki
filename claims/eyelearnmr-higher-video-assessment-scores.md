@@ -56,3 +56,4 @@ Prospective quasi-randomized cluster study of 54 fourth-year medical students (3
 - [Blended learning is as effective as face-to-face lecture and e-learning alone for acquiring practical local anaesthesia skills](blended-equal-practical-skills-local-anaesthesia.md) — related
 - [Medical students using the e-learning module scored significantly higher on the reproductive health knowledge questionnaire than students receiving traditional lectures only](e-learning-group-higher-knowledge-scores.md) — related
 - [The intervention group accessed fewer learning modules than the control group while achieving a similar level of knowledge improvement](dnat-fewer-modules-similar-knowledge-gain.md) — related
+- [Nursing students who watched a refresher video performed better on a technique assessment than students who received written information](video-refresher-beats-written-refresher-nursing-technique.md) — related

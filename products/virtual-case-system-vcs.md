@@ -25,7 +25,8 @@ Virtual Case System (VCS) is a Stockholm University-developed web-based platform
 - [In-service nurses' clinical reasoning case-management scores rose significantly from pre-test to post-test for all four illness areas after completing virtual patient cases, in one single-group pre-post study (p < 0.001)](../claims/vp-cases-increase-nurse-clinical-reasoning-scores.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Web-SP](web-sp.md)
 
 ## Key Sources
 - Nyiringango Gerard, Fors Uno, Forsberg Elenita, Tumusiime David K. (2024). Enhancing clinical reasoning for management of non-communicable diseases: virtual patient cases as a learning strategy for nurses in primary healthcare centers: a pre-post study design. BMC Medical Education. https://doi.org/10.1186/s12909-024-05440-z

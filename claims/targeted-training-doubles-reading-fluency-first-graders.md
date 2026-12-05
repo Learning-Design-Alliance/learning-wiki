@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-04
 sources:
   - id: pegado-f-2021
     resource: "https://doi.org/10.1016/j.xpro.2021.100712"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The combined training-plus-sleep intervention produced improvements in visual perception of letters, writing, and reading fluency in first graders, including a two-fold increase in reading speed. [→ Pegado F. 2021](#pegado-f-2021)

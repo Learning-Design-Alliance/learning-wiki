@@ -76,3 +76,4 @@ Same survey's engagement category: the prize-focus item was the lowest-rated, at
 - [Preliminary survey preferences shaped QubitQuest's design: visualisations and feedback ranked most helpful, narrative and leaderboards least valued](qubitquest-survey-informed-design.md) — related
 - [Competition-widget users report significantly higher motivation and stronger competitive drive, with equal enjoyment and relevance ratings](competition-widgets-higher-motivation-ratings.md) — related
 - [CRUSH participants reported positive perceptions of gamification and unanimously found the hands-on ultrasound games enjoyable](crush-participants-positive-gamification-perceptions.md) — related
+- [Students rated crossword puzzles highly: 82.86% strongly agreed they were enjoyable and 85.71% strongly felt they enhanced learning through recreation](students-rate-crosswords-useful-enjoyable.md) — related

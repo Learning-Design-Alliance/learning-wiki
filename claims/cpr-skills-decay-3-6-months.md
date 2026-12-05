@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: garcía-suárez-2019
     resource: "https://doi.org/10.3390/ijerph16050768"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Trained individuals' CPR skills deteriorate over a period of between 3 and 6 months if not frequently performed, motivating retraining measures. [→ García-Suárez 2019](#garcia-suarez-2019)
@@ -74,3 +74,4 @@ The review's introduction states, citing prior studies, that "their skills deter
 - [Adding a practical test with feedback after standard CPR training improves seventh grade students' practical CPR skills at 6-month follow-up compared with CPR training only](cpr-test-feedback-improves-six-month-skills.md) — related
 - [Lung isolation insertion time increased from post-test to 2-month follow-up in one group with no comparison group](lung-isolation-insertion-time-decay-two-months.md) — a narrower finding that bears on this claim
 - [Training gains were not maintained at three-month follow-up, with no significant carry-forward differences between groups and deterioration in many outcome scores](no-carry-forward-effect-three-months.md) — a narrower finding that bears on this claim
+- [Nursing students who watched a refresher video performed better on a technique assessment than students who received written information](video-refresher-beats-written-refresher-nursing-technique.md) — related

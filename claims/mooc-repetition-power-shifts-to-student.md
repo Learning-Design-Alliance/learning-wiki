@@ -50,3 +50,4 @@ The author's qualitative observation about MOOC viewing modes: students "routine
 - [Multimedia learning materials supported self-paced review of difficult concepts, with auscultation skills highlighted as especially challenging](multimedia-materials-self-paced-review.md) — related
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
 - [Learner control over video playback (pause and rewind) allows students to manage the intrinsic cognitive load of a task](video-playback-control-manages-intrinsic-load.md) — a broader claim this one bears on
+- [Students reported that video was a more effective learning tool because they could remember what they saw and could stop, start and rewind it](video-stop-rewind-perceived-effectiveness.md) — related

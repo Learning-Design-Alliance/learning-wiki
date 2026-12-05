@@ -80,6 +80,7 @@ Guided inquiry outperforms unguided discovery because learners lack the prior kn
 - [Use an open problem with discrepant data to scaffold student knowledge construction in the laboratory](open-problem-discrepancy-knowledge-construction.md)
 - [Phase-specific adaptivity: strong AI guidance during critical procedural phases and lighter guidance during open-ended exploration](phase-specific-adaptivity-strategy.md)
 - [Adapt open inquiry for low-ability students with advance instructions, general procedures and example observation before class](adapt-open-inquiry-low-ability-students.md)
+- [Reserve self-guided VP case construction for advanced learners; give novices structured VP solving](novice-structured-vp-solving-strategy.md)
 
 ## Examples
 - **[IQWST (Investigating and Questioning our World through Science and Technology)](https://iqwst.org)** — a middle-school science curriculum in which lessons are organized around guided investigations of canonical phenomena, with embedded question prompts and reading scaffolds.

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: pilnick-alison-2018
     resource: "https://doi.org/10.1186/s12909-018-1381-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Studies of role play in medical and nursing student training report increased empathy, safe practice opportunities, peer feedback value, and reservations about scenario artificiality and role players' acting skills. [→ Pilnick Alison 2018](#pilnick-alison-2018)

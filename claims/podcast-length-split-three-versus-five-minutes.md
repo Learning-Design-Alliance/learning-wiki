@@ -56,3 +56,4 @@ Closed-ended questionnaire item (Part B) administered to students who used 3MTLs
 - [First-year medical students perceived 3-minute podcasts mainly as a supplementary revision and assessment-preparation tool](short-podcasts-perceived-revision-tool.md) — related
 - [Video duration and questionnaire time limits had no significant influence on quiz scores](video-duration-quiz-time-no-influence.md) — related
 - [Reported video durations ranged from 0.08 to 30 minutes with no consistently applied threshold, and indexed descriptions most often foregrounded intended users, educational uses, learning content and interactivity](duration-no-stable-threshold.md) — related
+- [The authors report that a 7.32-minute refresher video conforms with the literature recommendation that videos last no longer than 15 minutes](video-duration-under-15-minutes-recommendation.md) — related

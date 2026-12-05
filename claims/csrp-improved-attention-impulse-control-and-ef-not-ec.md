@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2011 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Children in CSRP treatment classrooms scored significantly higher in executive function and were rated as showing better attention and lower impulsivity than control children in spring, after controlling for baseline scores, with effect sizes ranging from .37 to .43. [→ Raver C. Cybele 2011](#raver-c-cybele-2011)

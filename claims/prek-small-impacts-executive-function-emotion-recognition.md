@@ -9,7 +9,6 @@ generated:
   at: 2026-11-28
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-28
 sources:
   - id: weiland-2013
     resource: "https://doi.org/10.1111/cdev.12099"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-11-28 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The program had small impacts on children's executive functioning and on an emotion recognition measure. [→ Weiland 2013](#weiland-2013)

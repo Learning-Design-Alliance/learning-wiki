@@ -26,7 +26,8 @@ DxR-Clinician is an online virtual-patient simulation platform used in medical e
 - [Virtual patient platform plus mind mapping improves reported comprehensive clinical ability versus conventional teaching](../claims/dxr-mindmap-comprehensive-ability.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Web-SP](web-sp.md)
 
 ## Key Sources
 - Huang L, Zhu Y, Zhang Y, Zhu W, Fang L, Chen L. Enhancing clinical reasoning in medical students: A novel pedagogical approach integrating a virtual patient platform with mind mapping. Medicine 2026;105:4(e47273). https://doi.org/10.1097/MD.0000000000047273

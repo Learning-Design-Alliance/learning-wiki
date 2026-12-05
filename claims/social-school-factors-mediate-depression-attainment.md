@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-22
+source_checked: 2026-12-04
 sources:
   - id: wickersham-a-2021
     resource: "https://doi.org/10.1016/j.jaac.2020.10.008"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Three included studies provided evidence that the association between depression and attainment may be partly mediated by peer victimization, school connectedness, social competence, and social support. [→ Wickersham A. 2021](#wickersham-a-2021)

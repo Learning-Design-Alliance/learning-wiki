@@ -2,7 +2,7 @@
 
 Designs for a particular setting, course, population or product: what a design uses the general patterns for. A pattern is general across contexts; a design is not.
 
-**6212 entries** · 0 stable · 6212 in review · 0 drafts
+**6213 entries** · 0 stable · 6213 in review · 0 drafts
 
 ---
 
@@ -5977,6 +5977,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Values Education Programme for 5.5-6 year old pre-school children](values-education-programme-preschool-dereli-iman.md) - A researcher-developed values education curriculum delivered to pre-school children through programmed activities.
 * [Values-teaching activity sequence for health education](values-teaching-activity-sequence-health.md) - A 9-week instructional pattern in which activities developed according to values teaching methods were applied to teach the value of paying attention to being healthy within the 4th-grade Social Sciences course.
 * [Van Hiele phase-based tangram activity sequence for geometry lessons](van-hiele-tangram-activity-sequence.md) - A lesson-level sequence in which \"Van Hiele (1986)'s five phases of learning was applied throughout the Year Three geometry lessons using tangrams\".
+* [Van Hiele's five sequential phases of learning: inquiry, guided orientation, explication, free orientation, and integration](van-hiele-five-phases-learning.md) - Van Hiele's account of geometry lessons as five sequential phases, named in the article as \"Inquiry, Guided orientation, Explication, Free orientation, and Integration\".
 * [Variable learning path with beginner-advanced game pairs and a star-based reward system](beginner-advanced-pair-star-reward-path.md) - The eight games are organized into four modules of two games each, with a Beginner game that must be completed before its optional Advanced counterpart, forming \"This variable path through the eight games\".
 * [Variable-coupling coupled pendulum apparatus with sliding twisted-wire connector](variable-coupling-pendulum-apparatus.md) - A coupled pendulum apparatus with two bobs on a common rail, coupled by \"a short twisted piece of wire that can be slid up or down to quickly alter the coupling strength.\" When b=0 the pendula are uncoupled; increasin...
 * [VCL lesson pattern pairing student-centered experiment design with process evaluation](vcl-student-centered-process-evaluation-pattern.md) - Table 2 enumerates the design characteristics the authors built into the VCL: configuration information that inquires into prior knowledge and adapts lab experiences to daily life; student-centered learning through in...

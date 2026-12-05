@@ -52,6 +52,7 @@ The article recommends that "Educators should consider incorporating puzzle-base
 - [Staged, vertically integrated EBM curriculum mapped to the five EBM steps, with low-cost case-triggered activities for resource-constrained settings](staged-vertically-integrated-ebm-curriculum-strategy.md)
 - [Integrate puzzle-based techniques regularly into applied nursing curricula and train instructors in their use](regular-puzzle-integration-nursing-curricula-strategy.md)
 - [Use blended learning for hands-on fields such as sports, medicine, and nursing where fully distance education is not viable](blended-learning-hands-on-fields-strategy.md)
+- [Incorporate crossword puzzles into the pharmacology curriculum as a self-learning and recreational tool](incorporate-crosswords-pharmacology-curriculum.md)
 
 ## Examples
 -

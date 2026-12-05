@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3` · `i1` small
-> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Instrumental variables analyses revealed a statistically significant mediating effect of students' behavioral engagement on word recognition (d = .35), efficiency of basic reading comprehension (d = .35), and morphological awareness (d = .32). [→ Kim 2017](#kim-2017)

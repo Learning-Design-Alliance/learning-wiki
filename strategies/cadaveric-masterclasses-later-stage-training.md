@@ -48,6 +48,7 @@ The article recommends that cadaveric simulation, though highly rated by partici
 - [Use cadaveric workshops to compensate for missed prior ultrasound course attendance when allocating educational resources](cadaveric-course-compensation-resource-allocation-strategy.md)
 - [Integrate high-fidelity body donor models with low-fidelity simulators across the training progression](integrate-high-and-low-fidelity-simulation.md)
 - [Staged supervised introduction for surgeons learning LASPME: experienced-center observation, cadaver course, then supervised performance with periodic video review](staged-supervised-laspme-adoption-pathway.md)
+- [Reserve self-guided VP case construction for advanced learners; give novices structured VP solving](novice-structured-vp-solving-strategy.md)
 
 ## Examples
 -
