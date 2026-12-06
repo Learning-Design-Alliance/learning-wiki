@@ -51,3 +51,4 @@ Descriptive synthesis in the article's English abstract and Table 1, compiled fr
 - [Students integrating QR-code AR into their learning reported no technical issues, attributed to alpha-generation technology familiarity](qr-code-ar-no-technical-issues-alpha-generation.md) — related
 - [Students working in a Bidirectional QR-code SLE receive significantly higher teacher-assigned correctness scores than students in a Traditional SLE](bidirectional-sle-higher-correctness.md) — related
 - [Students in the Bidirectional QR-code SLE receive significantly higher completeness scores than students in the Traditional SLE](bidirectional-sle-higher-completeness.md) — related
+- [The authors identify open questions about VRBSG's educational applications, integration into teaching, and advantages and disadvantages in clinical education](vrbsg-further-research-needed-applications.md) — related

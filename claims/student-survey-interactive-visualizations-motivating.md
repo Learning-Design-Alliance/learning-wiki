@@ -50,3 +50,4 @@ Anonymous surveys conducted at the end of one of the EPFL courses using OSSCAR n
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Students strongly endorse online anatomical image repositories and quizzes as learning aids](student-satisfaction-anatomical-image-repository.md) — related
 - [Students perceived that producing visual material outputs helped them understand and explain abstract anatomical course content](sglm-perceived-visual-learning.md) — related
+- [The authors attribute the CBL advantage partly to repetition, feedback, and higher student motivation](cbl-advantage-attributed-to-repetition-feedback-motivation.md) — related

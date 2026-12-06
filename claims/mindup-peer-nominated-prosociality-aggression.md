@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Peer-nominated sharing (d = .42), trustworthiness (d = .76), helpfulness (d = .72), and taking others' views (d = .87) improved significantly for MindUP children; peer-rated kind was not significant but in the expected direction (d = .36). [→ Schonert-Reichl 2015](#schonert-reichl-2015)
@@ -92,3 +92,4 @@ ANCOVA of the peer-acceptance sociometric item ("would like to be in school acti
 - [MindUP children improved in self-reported empathy, perspective-taking, optimism, emotional control, school self-concept, and mindfulness, and decreased depressive symptoms, while BAU children declined (omnibus F(7, 88) = 2.14, p = .04)](mindup-self-reported-wellbeing-gains.md) — related
 - [Parents of programme participants reported that children’s appropriate behaviours increased and undesired behaviours decreased after the Values Education Programme](parents-report-behaviour-changes-after-values-education.md) — related
 - [A term of CLIL Physical Education produces no statistically significant change in students' sociometric peer-nomination scores](clil-pe-no-significant-sociometric-change.md) — related
+- [Multisport enriched PE improves peer-rated prosocial behavior (cooperation and empathy) relative to traditional PE in fifth graders](multisport-enriched-pe-improves-peer-rated-prosocial-behavior.md) — related

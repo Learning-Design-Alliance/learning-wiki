@@ -53,3 +53,4 @@ Quasi-experiment with non-equivalent pretest-posttest control group design; expe
 - [Problem solving strategy is more effective than the scientific approach for students' mathematical creativity](problem-solving-strategy-more-effective-creativity.md) — related
 - Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction — related
 - [Experiential learning produces higher problem-solving ability than direct instruction in accounting vocational college students](experiential-learning-beats-direct-instruction-problem-solving.md) — related
+- [Regression analysis indicates a significant positive effect of the scientific approach on problem-solving ability](regression-positive-effect-scientific-approach-problem-solving.md) — related

@@ -47,3 +47,4 @@ Quasi-experimental pilot with 65 first-year students (intervention n=26, control
 ## Related Claims
 - [Physical literacy scores showed a significant time-by-condition interaction favouring the intervention, though post-hoc within-group changes did not reach significance](plus-physical-literacy-interaction.md) — related
 - [The PLUS intervention produced significant improvements in aerobic fitness (laps completed, final stage, and estimated CRF) relative to controls during first semester](plus-intervention-improves-aerobic-fitness.md) — related
+- [Second Grade children showed higher average MET physical activity than First Grade children in the experimental group at pre-test and post-test](second-graders-higher-average-met.md) — related

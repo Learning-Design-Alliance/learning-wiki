@@ -56,6 +56,7 @@ From the evidence that critical thinking must be nested in content, the article 
 - [Promoting Self-Directed Learning Strategies](promoting_self-directed_learning_strategies.md)
 - [Teach Metacognitive Strategies](teach-metacognitive-strategies.md)
 - [Teach critical thinking explicitly through sequenced problem-solving stages with reading, questioning, and solution review](explicit-critical-thinking-via-pbl-stages.md)
+- [Provide broad play opportunities through scientific approach-based learning to improve problem-solving abilities](broad-play-opportunities-scientific-approach-strategy.md)
 
 ## Examples
 -

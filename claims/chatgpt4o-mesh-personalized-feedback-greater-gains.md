@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-06
 sources:
   - id: gokkurt-yilmaz-busra-nur-2025
     resource: "https://doi.org/10.1186/s12909-025-07875-4"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The pre- to post-test improvement was significantly higher in the experimental group (3.6 ± 1.0) than the control group (1.3 ± 1.2; p < 0.001). [→ Gokkurt Yilmaz Busra Nur 2025](#gokkurt-yilmaz-busra-nur-2025)

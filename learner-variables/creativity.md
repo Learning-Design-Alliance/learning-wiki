@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 200 claims (152 show a difference, 34 mixed, 14 no difference) · 108 studies (45 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 24 of 108 report an effect size · 198 claims rest on one study
+> **Evidence** · 206 claims (158 show a difference, 34 mixed, 14 no difference) · 111 studies (48 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 26 of 111 report an effect size · 204 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -239,6 +239,12 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [The control group showed only small significant gains in abstract and convergent thinking and non-significant changes in total EPoC and divergent thinking](../claims/control-group-small-or-null-time-effects.md) [~M] — measured as an outcome of the instruction studied
 - [MF + CBL students surpassed LBL students on five self-assessed capacities: fundamental knowledge, clinical thinking, situation coping, critical thinking and learning creativity](../claims/mf-cbl-self-assessment-five-dimensions.md) [+M] — measured as an outcome of the instruction studied
 - [The CITP learning model affects class X students' creative thinking skills on Ecosystem material compared with conventional learning](../claims/citp-affects-creative-thinking-skills.md) [+M] — measured as an outcome of the instruction studied
+- [ADDIE-designed e-learning improves originality in EFL creative writing more than traditional instruction](../claims/addie-elearning-originality-efl.md) [+M] — measured as an outcome of the instruction studied
+- [Experimental-group students scored higher on creative thinking skill posttest than control-group students (mean 67.84 vs 58.8)](../claims/treffinger-rme-higher-creative-thinking-posttest.md) [+M] — measured as an outcome of the instruction studied
+- [PBL combined with computer simulation significantly improves students’ creative thinking skills compared with PBL only and conventional instruction](../claims/pbl-simulation-improves-creative-thinking-physics.md) [+M] — measured as an outcome of the instruction studied
+- [Students’ problem-solving skills and creative thinking skills are strongly positively correlated](../claims/problem-solving-creative-thinking-strong-correlation.md) [+M] — learners who differ on it differ in outcomes
+- [The basic tools stage with reality and activity principles led students to the fluency aspect of creative thinking](../claims/basic-tools-stage-fluency-finding.md) [+M] — measured as an outcome of the instruction studied
+- [The practice-with-process stage with interaction, reality, and activity principles led students to the originality aspect of creative thinking](../claims/practice-process-stage-originality-finding.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

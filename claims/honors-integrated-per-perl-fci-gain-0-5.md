@@ -59,3 +59,4 @@ Pre/post FCI assessment of small honors/majors sections of the calculus-based co
 - [Physics majors in blended interactive-engagement sections showed large, statistically significant FCI gains for both men and women](large-fci-gains-blended-physics-major-sections.md) — related
 - [Students in RealTime Physics inquiry-based labs were predicted to have higher post FCI scores than students in traditional labs](rtp-lab-higher-post-fci-scores.md) — related
 - [ILS&T instruction with inquiry- or design-based pedagogy yields higher student learning achievement than non-integrated instruction (mean ES d = 0.43)](ilst-instruction-mean-effect-0-43.md) — related
+- [Freshmen's physics test scores showed statistically significant gains from pre-test to post-test after an integrated teaching methodology combining peer learning, technology and lectures in large size classes, in a within-group pre-post analysis](itm-effective-physics-large-size-classes.md) — related

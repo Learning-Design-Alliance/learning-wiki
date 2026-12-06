@@ -55,3 +55,5 @@ Satisfaction questionnaire administered to all 48 students before scores were re
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related
 - [PBL-CBL teaching increases residents' learning interest, initiative, and critical thinking compared with traditional teaching](pbl-cbl-increases-interest-initiative-thinking.md) — related
 - [A higher proportion of SPOC+PBL students scored 91–100 points on the neurology unit test than LBL students](spoc-pbl-more-top-band-unit-test-scores.md) — related
+- [No between-group difference in satisfaction with teachers or in demand for more SPOC&TBL training](no-satisfaction-difference-teachers-training-demand.md) — related
+- [Satisfaction differed significantly between SPOC&TBL and conventionally taught students on five of seven survey dimensions](spoc-tbl-higher-satisfaction-five-dimensions.md) — related

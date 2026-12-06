@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 404 claims (308 show a difference, 56 mixed, 40 no difference) · 318 studies (104 causal, 103 associational, 37 review, 29 qualitative, 23 design, 12 quant-synthesis, 9 theoretical), `q1`–`q4` · 65 of 318 report an effect size · 399 claims rest on one study
+> **Evidence** · 405 claims (309 show a difference, 56 mixed, 40 no difference) · 319 studies (105 causal, 103 associational, 37 review, 29 qualitative, 23 design, 12 quant-synthesis, 9 theoretical), `q1`–`q4` · 65 of 319 report an effect size · 400 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -453,6 +453,7 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [VSP and academic study conditions show no differences in self-reported MI knowledge, skills, confidence, or self-efficacy despite skill differences](../claims/no-self-report-perception-differences-vsp.md) [-M] — learners who differ on it differ in outcomes
 - [A teacher-implemented SRL narrative intervention increases elementary students' perceived competence relative to a comparison group, with a small effect size](../claims/srl-narrative-intervention-increases-perceived-competence.md) [+W] — measured as an outcome of the instruction studied
 - [Low-achieving 2nd-graders overestimated their abilities and did not seek help even when they objectively needed it](../claims/low-achievers-illusory-confidence-no-help-seeking.md) [+M] — learners who differ on it differ in outcomes
+- [Students at all IMA levels report that GeoGebra based teaching fosters independence and confidence through visualization and retrying tasks](../claims/geogebra-interview-student-responses-ima.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

@@ -93,3 +93,4 @@ Meta-analysis of 16 RCTs (1,267 students, interns and residents) in neurology ed
 - [TBL promoted classroom engagement but did not seem associated with better learning outcomes](tbl-engagement-not-better-outcomes.md) — reports the opposite
 - [Evidence is not sufficiently strong to warrant that TBL is more effective than other teaching methods in undergraduate nursing education](tbl-not-proven-superior-other-methods-nursing.md) — related
 - [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](tbl-problem-solving-critical-thinking-divergent.md) — reports the opposite
+- [Majority of SPOC&TBL students reported the model improved motivation, self-directed learning, teamwork, communication and clinical thinking](spoc-tbl-students-report-eight-ability-gains.md) — related

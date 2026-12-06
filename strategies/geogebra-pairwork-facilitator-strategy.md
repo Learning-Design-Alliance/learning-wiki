@@ -46,6 +46,7 @@ The article recommends that "teachers be encouraged to use GeoGebra software in 
 
 - [Use online tessellation creator software (drawio, GeoGebra) in the technology stage](online-tessellation-software-strategy.md)
 - [Use GeoGebra in three-dimensional geometry lessons to support mathematical communication](geogebra-three-dimensional-geometry-lessons-strategy.md)
+- [Adopt GeoGebra software for classroom mathematics teaching to develop student abilities](geogebra-classroom-adoption-strategy.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ UNIANCOVA on problem-solving gain scores in the quasi-experiment after teaching 
 - [Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education](rme-culture-based-better-critical-thinking-posttest.md) — related
 - [Innovative learning models produce a large pooled effect on mathematical and statistical critical thinking compared with conventional instruction](innovative-models-large-effect-critical-thinking-math-stat.md) — related
 - [Implementing RME has a large positive overall effect on students' mathematical abilities compared to conventional approaches (g = 0.97)](rme-overall-positive-effect-mathematical-ability.md) — a broader claim this one bears on
+- [High school students taught with the SSCS model show higher mathematical problem-solving ability than students taught conventionally](sscs-improves-problem-solving-ability.md) — related

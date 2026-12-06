@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 328 claims (158 for, 155 mixed, 15 against) · 244 studies (74 associational, 71 causal, 32 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 59 of 244 report an effect size · 309 claims rest on one study
+> **Evidence** · 331 claims (159 for, 157 mixed, 15 against) · 247 studies (75 associational, 73 causal, 32 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 59 of 247 report an effect size · 312 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -376,6 +376,9 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Participation in a self-regulated learning course (either format) produced significantly higher self-efficacy for self-regulated learning gains than no course among Brazilian preservice teachers](../claims/srl-course-raises-self-efficacy-preservice-teachers.md) [+W] — attached 2026-12-02 from Ganda DR et al. (2018), which proposed "Zimmerman's cyclical three-phase model of self-regulated learning as the intervention's theoretical framework".
 - [The five-level combination of self-regulation and regulatory teaching significantly predicts coping strategies, with higher combinations favoring problem-focused coping](../claims/five-level-combination-predicts-coping.md) [+M] — attached 2026-12-02 from de la Fuente J et al. (2020), which proposed "SRL vs. ERL Theory: combined levels of student self-regulation and external (teaching) regulation determine emotional and coping outcomes".
 - [Self-regulation and regulatory teaching show two independent main effects on coping strategies, with no significant SR × RT interaction](../claims/no-sr-rt-interaction-coping.md) [~M] — attached 2026-12-02 from de la Fuente J et al. (2020), which proposed "SRL vs. ERL Theory: combined levels of student self-regulation and external (teaching) regulation determine emotional and coping outcomes".
+- [Under a flipped learning strategy, university students with internal locus of control scored significantly higher on self-regulated learning skills than students with external locus of control](../claims/flipped-srl-internal-outperforms-external.md) [~W] — attached 2026-12-06 from Al Mulhim (2021), which proposed "Magno's seven self-regulation strategies as the framework for measuring self-regulated learning skills".
+- [GeoGebra based teaching produces greater increases in students' self-regulated learning than conventional learning](../claims/geogebra-teaching-increases-self-regulated.md) [+W] — attached 2026-12-06 from Zetriuslita et al. (2021), which proposed "Self-efficacy and self-regulated learning as measurable constructs with dimensions and indicators".
+- [The increase in self-regulation after online learning is not statistically significant](../claims/online-learning-self-regulation-non-significant-increase.md) [~W] — attached 2026-12-06 from Kim Sook-Young et al. (2021), which proposed "Self-regulation and learning flow as critical success factors for effective online learning".
 
 ## The evidence by question
 

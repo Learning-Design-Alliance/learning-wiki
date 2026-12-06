@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-06
 sources:
   - id: kuru-alici-nilgün-2025
     resource: "https://doi.org/10.1186/s12889-025-23313-y"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After simulation training, awareness of breast cancer warning signs increased significantly in the intervention group compared to the control group (p < 0.001), with 100% of intervention participants correctly identifying the warning signs. [→ Kuru Alici Nilgün 2025](#kuru-alici-nilgun-2025)

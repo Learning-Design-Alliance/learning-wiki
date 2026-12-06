@@ -48,3 +48,4 @@ Informal feedback and formal evaluations collected via email, in person, and in 
 - [A case-based learning module on pediatric bacterial meningitis produced statistically significant pre/post knowledge gains in postgraduate learners](cbl-pediatric-meningitis-knowledge-gains.md) — related
 - [Undergraduate medical student education combining didactic sessions, role-play and experiential learning increased confidence in medication history and reconciliation](student-confidence-increased-medication-reconciliation.md) — related
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related
+- [All intervention-group posttest completers reported they would recommend the ECG email curriculum and reported learning from it](ecg-email-curriculum-high-satisfaction.md) — related

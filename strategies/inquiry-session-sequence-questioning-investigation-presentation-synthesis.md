@@ -59,6 +59,7 @@ The activity runs as timed segments: a 25-minute introduction with slideshow, a 
 - [Implement simulations as one-hour in-class activities with pre-test, guided group exploration, and immediate post-test](pre-test-simulation-post-test-activity-strategy.md)
 - [Use landmark occultations of bright stars and planets, filmed with ordinary cameras, as an adaptable classroom introduction to occultation astronomy and astrometry](landmark-occultation-classroom-strategy.md)
 - [Implement inquiry lessons through the stages of problem orientation, formulation, exploration, investigation, and conclusion](inquiry-syntax-five-stages-strategy.md)
+- [Sequence blended-learning stages of problem organization, field investigation, and development to build learning-media design innovation](blended-stages-problem-investigation-development-media-design.md)
 
 ## Examples
 -

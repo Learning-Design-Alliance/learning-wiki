@@ -53,6 +53,7 @@ A concrete implementation recipe drawn from the article's test phase: administer
 - [Iteratively add complex clinical content and refine difficulty level before a full trial](add-complex-clinical-content-next-iteration-strategy.md)
 - [Use first-course evaluation feedback to improve the structure of the next course iteration](feedback-driven-course-iteration-strategy.md)
 - [Adjust lab logistics responsively to student feedback: provide a submission window after lab sessions and form gender-balanced groups with freedom of choice](responsive-lab-logistics-strategy.md)
+- [Use post-experiment surveys each round to identify problems and revise the flipped design in the next iteration](post-experiment-survey-driven-flipped-redesign-strategy.md)
 
 ## Examples
 -

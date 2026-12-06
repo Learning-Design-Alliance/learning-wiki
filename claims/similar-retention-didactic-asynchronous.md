@@ -48,3 +48,4 @@ Ten-week retention test in the same quasi-experimental study of 44 students; att
 - [Knowledge retention at 1 month was higher after the interactive e-learning module than after the didactic video](elearning-nihss-retention-one-month.md) — related
 - [Medical students and residents show no significant difference in long-term knowledge retention (Test 2, after at least two months) between Virtual Patient training and a video-recorded lecture](vp-vs-lecture-similar-long-term-retention.md) — related
 - [Didactic lectures produced greater knowledge gain than asynchronous computer-based modules for novice learners in an acute care course](didactic-beats-asynchronous-knowledge-gain-novices.md) — related
+- [PB-ARS shows no statistically significant effect on long-term (10-week) retention of orthodontic knowledge](pb-ars-no-significant-long-term-retention.md) — related

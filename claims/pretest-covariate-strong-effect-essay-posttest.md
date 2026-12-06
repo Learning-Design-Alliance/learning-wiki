@@ -55,3 +55,4 @@ Secondary analysis within the robust ANCOVA of the five-group experiment: the co
 - Pretest computation score was a large predictor of posttest computation competence, indicating high continuity in performance — related
 - [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related
 - [Pretest (initial achievement) covariate significantly predicted posttest physics achievement](pretest-covariate-physics-achievement.md) — related
+- [Pretest argumentation competence significantly predicts posttest argumentation competence after the intervention (Matthew effect).](prior-argumentation-competence-predicts-posttest.md) — a narrower finding that bears on this claim

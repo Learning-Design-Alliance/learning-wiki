@@ -51,3 +51,4 @@ Structured lesson observations in intervention schools assessed dosage relative 
 - [Program activities were delivered as intended 80% of the time, but key messages were omitted in 40% of observed sessions](hl-fidelity-key-messages-suboptimal.md) — related
 - [PATHS was implemented with high fidelity, quality, responsiveness and reach but roughly half the recommended lesson dosage](paths-implementation-high-fidelity-low-dosage.md) — possibly the same claim (merge candidate)
 - [Most reviewed SEM interventions fell short of recommended large-unit teaching hours and used low weekly frequency](sem-interventions-insufficient-frequency.md) — related
+- [Monitoring frequency in reviewed RtI studies deviates from the theoretical model's recommendations](rti-monitoring-frequency-deviates.md) — related

@@ -53,3 +53,4 @@ Delayed posttest 3 weeks after Treatment 3 (N = 45): 3INC M = 6.89, 2INC+INT M =
 - [Task with highest involvement load produced lower collocation learning gains than lower-load tasks, contradicting the ILH](ilh-fails-verb-noun-collocations.md) — related
 - [Delayed vocabulary retention did not differ significantly between incidental and intentional groups, with the incidental group slightly ahead](delayed-retention-no-significant-difference-incidental-ahead.md) — reports the opposite
 - [Combining intentional and incidental vocabulary learning produces greater gains and better retention than either mode alone](combined-intentional-incidental-greater-gains.md) — related
+- [Mode of reading has a significant effect on incidental collocation learning from meaningful input](reading-mode-affects-incidental-collocation-learning.md) — related

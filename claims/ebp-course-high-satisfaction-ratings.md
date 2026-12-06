@@ -92,3 +92,4 @@ Course evaluation survey using a researcher-designed five-point Likert scale adm
 - [Participants rated all three training programs favorably on feasibility, acceptability, and adoption, with appropriateness ranked lowest](satisfaction-ratings-favorable-appropriateness-lowest.md) — related
 - [Participants reported high satisfaction with the training program, with duration the main point of dissent](high-satisfaction-with-teacher-training-program.md) — related
 - [Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale](workshop-high-satisfaction-kirkpatrick-level-1.md) — related
+- [Senior nursing students report above-average satisfaction with the online learning method](high-satisfaction-online-learning-method-nursing.md) — related

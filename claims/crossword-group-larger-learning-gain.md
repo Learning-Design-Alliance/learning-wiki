@@ -52,3 +52,5 @@ Pre-test/post-test comparison using Student's paired t-test in both groups of th
 - [Both groups improved vocabulary retention from pre-test to post-test, with a larger gain in the PowerPoint group](within-group-vocabulary-gains-both-conditions.md) — related
 - [Both instructional methods produced statistically significant pre-to-post SCT gains, with a larger effect size for the e-LbC theme](elbc-lecture-both-improved-sct-gains.md) — related
 - [Both technology groups improved significantly on the 15-point kinematics graph assessment, with the LiDAR Motion group gaining 1.32 points and the ultrasonic group 0.53 points after matched pretest scores](both-technologies-significant-gains-lidar-larger.md) — related
+- [Both lecture and VRBSG instruction produced significant pretest-to-posttest knowledge gains about the approach to coma](both-methods-significant-prepost-gains-coma.md) — related
+- [Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)](disney-nlp-gain-difference.md) — related

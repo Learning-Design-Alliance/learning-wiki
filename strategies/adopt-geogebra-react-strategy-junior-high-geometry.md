@@ -52,6 +52,7 @@ The article recommends that mathematics teachers consider using the GeoGebra-aid
 
 - [Use dynamic mathematics software with guided discovery for math topics students find difficult](dynamic-software-guided-discovery-difficult-topics.md)
 - [Use GeoGebra in three-dimensional geometry lessons to support mathematical communication](geogebra-three-dimensional-geometry-lessons-strategy.md)
+- [Adopt GeoGebra software for classroom mathematics teaching to develop student abilities](geogebra-classroom-adoption-strategy.md)
 
 ## Examples
 -

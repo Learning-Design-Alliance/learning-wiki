@@ -67,6 +67,7 @@ Cooperative activities outperform purely competitive or individualistic structur
 - [Combine monetary inducements with group-based competition for cash rewards to motivate lower-class adolescents](group-based-cash-reward-structure.md)
 - [Structured pair-based cooperative learning procedure with four explicit cooperation steps for young children](pair-based-cooperative-learning-four-steps-kindergarten.md)
 - [Implement cooperative learning through four named practices and a balance of group and individual grades](bioled-cooperative-learning-practices.md)
+- [Use group competition for performance-focused students to balance group performance and prevent hitchhiking in mixed-ability groups](group-competition-balance-performance-strategy.md)
 
 ## Examples
 - **[Jigsaw classroom](jigsaw-classroom.md)** — Aronson's original desegregation design: students become "experts" on one segment of material in expert groups, then teach it to their home teams.

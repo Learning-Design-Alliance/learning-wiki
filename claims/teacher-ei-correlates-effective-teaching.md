@@ -50,3 +50,4 @@ Pearson correlation analysis at pre-test in the experimental study; total EI sho
 ## Related Claims
 - [Ten-session social-emotional skills training significantly increased elementary teachers' total social-emotional intelligence and its components compared to control](sel-training-increases-teacher-social-emotional-intelligence.md) — related
 - [Social-emotional intelligence predicts only part of effective teaching, with the interpersonal component the sole stepwise predictor](ei-predicts-effective-teaching-partially.md) — related
+- [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related

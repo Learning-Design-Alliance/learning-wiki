@@ -9,7 +9,6 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-21
 sources:
   - id: karl-henrik-fredly-2026
     resource: "https://doi.org/10.1103/6fny-yzyb"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students differentiated their competence before and after advanced project-based computational courses, and cited the social elements of these courses — working with and learning from peers — as crucial to the transition. [→ Karl Henrik Fredly 2026](#karl-henrik-fredly-2026)

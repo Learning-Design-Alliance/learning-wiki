@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 222 claims (139 for, 78 mixed, 5 against) · 145 studies (88 causal, 22 quant-synthesis, 13 review, 12 design, 5 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 41 of 145 report an effect size · 212 claims rest on one study
+> **Evidence** · 226 claims (142 for, 79 mixed, 5 against) · 148 studies (90 causal, 22 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 41 of 148 report an effect size · 216 claims rest on one study
 
 ## Conditional relationship
 
@@ -263,6 +263,10 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Simulation practicum using flipped learning produced higher nursing competency, subcutaneous injection skill performance, self-efficacy, and learning satisfaction than simulation alone or lecture-based practicum immediately after intervention](../claims/flipped-simulation-highest-immediate-outcomes-nursing.md) [+W] — attached 2026-12-04 from Minkyung Gu et al. (2020), which proposed "Implement simulation practicum using flipped learning to improve nursing performance ability of nursing students"; tests this page's relationship.
 - [The flipped-learning simulation group's advantage on all four outcomes persisted two weeks after the intervention](../claims/flipped-simulation-advantage-persists-two-weeks.md) [+W] — attached 2026-12-04 from Minkyung Gu et al. (2020), which proposed "Implement simulation practicum using flipped learning to improve nursing performance ability of nursing students"; tests this page's relationship.
 - [Fifth-grade students taught with a flipped classroom approach achieved significantly higher English post-test scores than peers taught traditionally in a Saudi multi-shift border school](../claims/flipped-classroom-higher-english-achievement-border-schools.md) [+W] — attached 2026-12-05 from Ali H. Najmi (2020), which proposed "Flipped classroom design pattern: pre-class video delivery via messaging apps plus in-class collaborative activities"; tests this page's relationship.
+- [Under a flipped learning strategy, university students with internal locus of control achieved significantly higher learning retention than students with external locus of control](../claims/flipped-retention-internal-outperforms-external.md) [~W] — attached 2026-12-06 from Al Mulhim (2021), which proposed "Five-step flipped learning framework: Planning, Producing, Sharing, Assignment, Assessment".
+- [Flipped learning increases both intrinsic and extrinsic learning motivation compared with traditional teaching in high school language learning](../claims/flipped-learning-increases-intrinsic-extrinsic-motivation-language.md) [+W] — attached 2026-12-06 from Chou C-P et al. (2021), which proposed "Flipped learning pattern: pre-recorded lessons at home, interactive in-class activities replacing lecture"; tests this page's relationship.
+- [Flipped learning increases all three components of learning attitude (cognition, affection, behavioral tendency) compared with traditional teaching](../claims/flipped-learning-increases-learning-attitude-components.md) [+W] — attached 2026-12-06 from Chou C-P et al. (2021), which proposed "Flipped learning pattern: pre-recorded lessons at home, interactive in-class activities replacing lecture"; tests this page's relationship.
+- [After the intervention, academic motivation and its intrinsic and extrinsic dimensions were significantly higher in the flipped-jigsaw group than in the synchronous online group (ANCOVA p = 0.007, 0.038, 0.010)](../claims/ancova-flipped-jigsaw-higher-than-synchronous-online.md) [+W] — attached 2026-12-06 from Alireza Mortezaei Haftador et al. (2021), which proposed "Use a flipped-jigsaw combination rather than teacher-centered synchronous lecturing to support academic motivation in fully online courses".
 
 ## Objective and learner-valued goal
 

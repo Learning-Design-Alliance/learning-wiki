@@ -63,3 +63,4 @@ The review's synthesis of cross-phase advantages, mentioned in 104 instances acr
 - [Students rate GenAI's creativity enhancement in programming significantly above neutral](genai-creativity-enhancement-perceptions.md) — related
 - [Using the IBL Educator GPT improved science educators' perspectives on adopting AI-based tools for personalizing teaching](ibl-gpt-improves-ai-adoption-perspectives.md) — related
 - [The review reports that constructivist approaches such as problem-based, inquiry-based, and collaborative learning enhance critical thinking and engagement](constructivist-strategies-enhance-critical-thinking-engagement.md) — related
+- [Integrated STEAM inquiries engaging students in empathetic problem solving provided the most transformative learning experiences](empathetic-problem-solving-most-transformative.md) — related

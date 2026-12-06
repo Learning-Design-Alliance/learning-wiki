@@ -69,3 +69,4 @@ The review reports, citing Rahmat and Chanunan (2018), that open inquiry was "pa
 - [Antecedent-focused emotion regulation strategies are linked to higher-quality teacher-student interactions and better classroom management](antecedent-emotion-regulation-better-interactions.md) — related
 - [Teachers' limited skills in facilitating conversations and managing classrooms was the second most salient implementation barrier](skill-barriers-conversation-facilitation-classroom-management.md) — related
 - [Dialogic inquiry teaching requires a high facilitator-to-student ratio, limiting scalability in large universities](facilitator-ratio-limits-dialogic-inquiry.md) — related
+- [In Experiment 1, the teacher who best applied constructivist principles (teacher 3) had students with the highest mathematics scores](constructivist-practice-level-relates-to-student-performance.md) — related

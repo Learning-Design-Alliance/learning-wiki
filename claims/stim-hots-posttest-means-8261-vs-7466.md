@@ -72,3 +72,4 @@ Descriptive statistics from the same study: pre-test means were "almost the same
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
 - [The CEL-BaDiS model showed a large effect size on creative-thinking N-gain in the experimental class (Cohen's d 1.450, Hedges's 1.432, Glass's 1.600)](cel-badis-large-effect-size-on-creative-thinking.md) — related
 - [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related
+- [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — related

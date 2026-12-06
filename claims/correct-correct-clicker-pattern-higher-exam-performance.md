@@ -73,3 +73,4 @@ Post hoc contrast from the same vote-pattern model on isomorphic exam questions;
 - During clicker implementation, students' average answering time decreased for both correct and incorrect answers while accuracy stayed nearly stable — related
 - [Perceived deepening of knowledge and confidence in answers did not significantly predict exam scores](participation-perceptions-not-predicting-exam-scores.md) — related
 - [Answer accuracy rose from pre-discussion to post-discussion across classes and question difficulty levels in one uncontrolled pre-post study](peer-discussion-improves-accuracy-pre-to-post.md) — related
+- [Correct-vote switching after peer discussion depends strongly on whether the peer answered correctly, but subsequent isomorphic-question success is similar across peer-correctness subgroups](peer-answer-correctness-moderates-vote-switching.md) — related

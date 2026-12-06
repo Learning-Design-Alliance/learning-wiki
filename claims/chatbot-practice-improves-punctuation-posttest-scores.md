@@ -1,0 +1,51 @@
+---
+type: claim
+title: Chatbot-based punctuation practice produced significantly higher posttest scores than traditional paper exercises in a quasi-experimental pretest-posttest study
+description: Chatbot-based punctuation practice produced significantly higher posttest scores than traditional paper exercises in a quasi-experimental pretest-posttest study
+id: chatbot-practice-improves-punctuation-posttest-scores
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-06
+evidence_strength: moderate
+newest_evidence: 2021
+sources:
+  - id: vázquez-cano-2021
+    resource: "https://doi.org/10.1186/s41239-021-00269-8"
+    title: "Vázquez-Cano, E., Mengual-Andrés, S., & López-Meneses, E. (2021). Chatbot to improve learning punctuation in Spanish and to enhance open and flexible learning environments. International Journal of Educational Technology in Higher Education 18. https://doi.org/10.1186/s41239-021-00269-8"
+    author: "Vázquez-Cano, E., Mengual-Andrés, S., & López-Meneses, E."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# Chatbot-based punctuation practice produced significantly higher posttest scores than traditional paper exercises in a quasi-experimental pretest-posttest study
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q3`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` After the intervention, the experimental group significantly outperformed the control group on the punctuation posttest (sig. 0.00 < 0.05), with no significant pretest difference between groups. [→ Vázquez-Cano 2021](#vazquez-cano-2021)
+
+## Evidence
+
+### Vázquez-Cano 2021
+
+Vázquez-Cano, E., Mengual-Andrés, S., & López-Meneses, E. (2021). Chatbot to improve learning punctuation in Spanish and to enhance open and flexible learning environments. International Journal of Educational Technology in Higher Education 18. https://doi.org/10.1186/s41239-021-00269-8
+
+`q3 · i?` · `causal · r1`
+
+Quasi-experimental pretest-posttest study of 103 UNED access-course students assigned to control (n=51) and experimental (n=52) groups. The chatbot group scored 32.1346 versus 28.4706 in the control, a "significant difference of more than four points"; pretest means showed "no significant differences" between groups.
+
+> "the experimental group in the posttest results shows that there are significant differences compared to the control group (sig. 0.00 < 0.05 with a mean of the experimental group of 32.1346 and a mean of the control group of 28.4706)"
+
+## Discussion
+
+
+## Related Claims
+- [Intermediate EFL learners taught vocabulary through online Wikipedia texts outperformed learners taught with printed Wikipedia handouts on a researcher-made vocabulary posttest](wikipedia-online-texts-improve-efl-vocabulary.md) — a broader claim this one bears on
+- [Before the intervention, the AWT experimental group and the traditional-instruction control group showed no significant difference on any of the five writing-skill criteria](awt-pretest-groups-equivalent-writing-skills.md) — related
+- [Task-based language assessment quizzes produced significantly higher posttest vocabulary scores than traditional assessment quizzes in a quasi-experimental Iranian EFL study](tbla-washback-higher-vocabulary-posttest.md) — a broader claim this one bears on
+- [Learning physics with the interactive Motion and Vector Analysis software produced higher conceptual understanding than traditional instruction in a quasi-experiment with XI-grade students](interactive-motion-vector-software-improves-conceptual-understanding.md) — a broader claim this one bears on

@@ -49,3 +49,4 @@ The article's concluding synthesis, drawn from summarizing existing research and
 - [Augmented reality and QR-code mobile systems enable context-aware language learning in designated physical zones](ar-qr-codes-context-aware-language-learning.md) — related
 - [Students integrating QR-code AR into their learning reported no technical issues, attributed to alpha-generation technology familiarity](qr-code-ar-no-technical-issues-alpha-generation.md) — related
 - [Augmented reality can be implemented in education via three methods: marker position, geolocation, and QR-code](ar-three-implementation-methods-marker-geolocation-qr.md) — related
+- [The authors identify open questions about VRBSG's educational applications, integration into teaching, and advantages and disadvantages in clinical education](vrbsg-further-research-needed-applications.md) — related

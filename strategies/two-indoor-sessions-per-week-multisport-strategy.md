@@ -50,6 +50,7 @@ The authors recommend adding structured multisport exercise to everyday childcar
 - [Implement a structured playful activity program during kindergarten break time in the schoolyard to develop preschoolers' social skills](structured-playful-breaktime-program-strategy.md)
 - [Add regular yoga classes at Kindergarten as a complement to social, emotional, and artisanal learning activities](kindergarten-yoga-classes-complement-strategy.md)
 - [Integrate 20-minute physical activity breaks into twice-weekly 60-minute science lessons alongside nutritional education](active-breaks-in-science-lessons-strategy.md)
+- [Run an additional twice-weekly, 60-minute vigorous-intensity exercise program for obese children only, separate from mandatory PE classes](twice-weekly-vigorous-obese-only-exercise-program.md)
 
 ## Examples
 -

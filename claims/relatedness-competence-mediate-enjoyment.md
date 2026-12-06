@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-02
+source_checked: 2026-12-06
 sources:
   - id: engels-es-2020
     title: Engels ES 2020
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Bootstrapped mediation showed significant indirect effects of cooperative games on enjoyment through social relatedness (35.96% of the total effect) and through perceived competence (23.82% of the total effect). [→ Engels ES 2020](#engels-es-2020)

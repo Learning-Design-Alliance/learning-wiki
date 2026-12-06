@@ -49,6 +49,7 @@ Because introjected regulation dominated the AI motivational system but is not t
 ## Related Strategies
 
 - [Build students' competence in AI-enriched environments by choosing appropriate tools, giving clear guidance, establishing role models, and offering frequent encouragement](build-competence-ai-learning-strategies.md)
+- [Identify curriculum contents whose translation into a conversational narrative has the greatest learning effect](identify-chatbot-narrative-contents-strategy.md)
 
 ## Examples
 -

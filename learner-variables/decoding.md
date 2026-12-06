@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 182 claims (123 show a difference, 31 mixed, 28 no difference) · 122 studies (47 causal, 30 associational, 26 quant-synthesis, 13 review, 4 design, 2 theoretical), `q1`–`q4` · 47 of 122 report an effect size · 174 claims rest on one study
+> **Evidence** · 183 claims (124 show a difference, 31 mixed, 28 no difference) · 123 studies (48 causal, 30 associational, 26 quant-synthesis, 13 review, 4 design, 2 theoretical), `q1`–`q4` · 47 of 123 report an effect size · 175 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -236,6 +236,7 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [The three-cueing approach to early word recognition conflicts with the evidence on orthographic mapping and impedes automatic word recognition](../claims/three-cueing-lacks-support.md) [+M] — measured as an outcome of the instruction studied
 - [For children in schools rated as requiring improvement by OFSTED, GG Rime led to significantly greater gains in both real word reading and phonic decoding, with decoding gains maintained over the summer holidays](../claims/gg-rime-requiring-improvement-schools-gains.md) [+M] — measured as an outcome of the instruction studied
 - [For Spring and Summer-born children in the top half of players, GG Rime significantly enhanced phonic decoding, and these gains were maintained over the school summer holidays](../claims/gg-rime-younger-children-decoding-maintained.md) [+W] — measured as an outcome of the instruction studied
+- [Long-lasting improvements in word-reading fluency transferred to reading fluency for pseudowords, English words, texts, and to spelling](../claims/long-term-reading-fluency-gains-grade-6.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

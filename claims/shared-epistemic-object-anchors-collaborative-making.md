@@ -53,3 +53,4 @@ Cross-case comparison of the five teams at the intermediate analysis level, whic
 - [Embodied hands-on practices remain important learning activities in AI-era design education](embodied-hands-on-remains-present.md) — related
 - [Sensorimotor action supports learning when it makes concept-relevant relations easier to process](action-helps-when-concept-relevant-relations-easier.md) — related
 - [A substantial share of physics teachers are skeptical of science education research and perceive research–practice collaboration as largely unsuccessful](physics-teacher-skepticism-toward-research.md) — related
+- [Anchor sheets helped students access each thinking mode in the strategy, distinguishing this study from prior work that used rooms as anchors](anchor-sheets-access-thinking-modes.md) — related

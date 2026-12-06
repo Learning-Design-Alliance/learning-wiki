@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-11-10
+source_checked: 2026-12-06
 recheck_by: 2014
 sources:
   - id: yates-janet-2011
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2011 · checked against its sources 2026-11-10 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2014**: tool and model accuracy changes quickly
+> **Currency** · newest study 2011 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2014**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` None of the 8 students in the clinical problems group acquired two or more flags in Year 1, Year 2, or the combined Years 1 and 2 analysis. [→ Yates Janet 2011](#yates-janet-2011)

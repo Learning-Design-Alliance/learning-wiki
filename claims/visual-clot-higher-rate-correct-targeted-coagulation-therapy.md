@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-06
 sources:
   - id: castellucci-c-2023
     resource: "https://doi.org/10.2196/43895"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Teams using Visual Clot had about a 56% higher rate of correctly performed targeted therapeutic measures than teams using ROTEM temograms (rate ratio 1.56, 95% CI 1.00-2.47; P=.05, weak evidence). [→ Castellucci C 2023](#castellucci-c-2023)

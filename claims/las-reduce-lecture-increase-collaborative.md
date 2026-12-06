@@ -49,3 +49,4 @@ An online survey with open-ended questions completed by five of the nine LA-usin
 - [Posttest gains vary by LA classroom context, with the largest gains when LAs are used in labs and the smallest in lecture](la-impact-varies-by-classroom-context.md) — related
 - [Mean course effect size varies significantly with the primary LA-supported activity relative to courses without LA support (ANOVA F4,64=3.132, p=0.02)](anova-la-activity-effect-size-variation.md) — related
 - [No statistically significant differences in effect size were found among the primary uses of LA support (laboratory, recitation, lecture, unknown)](no-significant-differences-among-la-uses.md) — related
+- [Instructor experience teaching with LAs is associated with higher student learning gains, and LA support remediates declining gains among faculty without LAs](instructor-la-experience-higher-student-gains.md) — related

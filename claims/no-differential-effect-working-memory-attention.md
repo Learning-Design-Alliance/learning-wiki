@@ -50,3 +50,4 @@ Discussion summary of the group-randomized trial's outcome pattern across Table 
 - [Enriched PE centered on deliberate play produces larger improvements than traditional PE in manual dexterity, ball skills, and static/dynamic balance in children aged 5–10](enriched-pe-improves-all-motor-coordination.md) — related
 - [Enriched and traditional PE lessons did not differ in exercise intensity, supporting that effects reflect PE quality rather than quantity](pe-intensity-did-not-differ-between-conditions.md) — related
 - [Type of PA may moderate acute effects: coordinative exercises outperformed a normal PE lesson of the same intensity](coordinative-exercises-attention-advantage.md) — related
+- [Multisport enriched PE does not differentially improve cool executive functions (inhibition of routine thoughts, working memory) in fifth graders](multisport-enriched-pe-no-cool-executive-function-effects.md) — a broader claim this one bears on

@@ -53,3 +53,4 @@ Overall post-intervention test (multiple-choice plus open-ended, max 18) in the 
 - [PSBLW with open problems yields the highest posttest scores](psblw-open-problems-highest-posttest.md) — related
 - [No significant overall difference in Learner+AI task performance across guidance types or LLM prompting, though examples and metacognitive questioning paired with an unprompted LLM showed exploratory gains](no-overall-performance-difference-guidance-llm-type.md) — reports the opposite
 - [Open-ended LLM-feedback self-explanation shows no significant advantage over control or menu-based conditions on ordinary post-test problem-solving accuracy in calculus.](no-condition-difference-post-test-problem-solving-accuracy.md) — related
+- [In Experiment 1, the three PEIM experimental groups exceeded the two control groups significantly in verbal problem-solving means at end-of-course evaluation](peim-experiment1-experimental-groups-exceed-control.md) — related

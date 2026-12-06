@@ -52,3 +52,4 @@ Paired-samples t-test (N = 45) comparing within-participant ratios: 3INC M = 71.
 - [Task with highest involvement load produced lower collocation learning gains than lower-load tasks, contradicting the ILH](ilh-fails-verb-noun-collocations.md) — related
 - [Intentional vocabulary learning yields higher, faster gains and better retention than incidental learning through reading](intentional-beats-incidental-vocabulary-gains.md) — a broader claim this one bears on
 - [The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group](intentional-group-greater-loss-delayed-retention.md) — reports the opposite
+- [Mode of reading has a significant effect on incidental collocation learning from meaningful input](reading-mode-affects-incidental-collocation-learning.md) — related

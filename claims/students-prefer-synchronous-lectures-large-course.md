@@ -92,3 +92,4 @@ Anonymous learning-management-system survey on preferred lecture format for spri
 - [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — related
 - [Interviewed students rated micro-lectures highly but online exercises poorly, and most preferred traditional face-to-face teaching](mbfl-interviews-lectures-vs-exercises.md) — related
 - [Students who met via videoconference were more likely to prefer online meetings than students who met in person](mcf-online-meeters-prefer-online-meetings.md) — related
+- [About half of students preferred a combination of synchronous and asynchronous delivery for fully online courses](half-preferred-blended-synchronous-asynchronous-delivery.md) — reports the opposite

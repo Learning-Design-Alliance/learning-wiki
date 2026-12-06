@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-06
 sources:
   - id: kageyama-masako-2023
     resource: "https://doi.org/10.1186/s12889-023-15426-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` At T3, the intervention group's total Sense of Coping Difficulty subscale score was significantly lower than the control group's (p = 0.007), with Cohen's d = -0.90 (FAS). [→ Kageyama Masako 2023](#kageyama-masako-2023)

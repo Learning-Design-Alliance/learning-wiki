@@ -56,3 +56,4 @@ Single-group pretest–posttest pilot with all 60 newly recruited nurses analyse
 - [After the PBL improvement intervention, student post-PBL formative assessment scores improved significantly, with an overall Cohen's d of -0.54](pbl-intervention-formative-assessment-gains.md) — related
 - [Undergraduate MSUS course participants' self-rated ultrasound competency rose significantly from course start to end within the course group during a blended-learning course](msus-course-self-perceived-competency-gain.md) — related
 - [Students' preference for collaborative learning increased significantly after the tool-assisted course, while preference for general learning did not change significantly](collaborative-learning-preference-increased-kbdex-course.md) — related
+- [Learning flow increases significantly after online learning among senior nursing students](online-learning-significant-learning-flow-increase.md) — related

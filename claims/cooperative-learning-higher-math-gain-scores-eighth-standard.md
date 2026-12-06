@@ -71,3 +71,4 @@ Two equivalent-group quasi-experiment with 20 students per group matched on pre-
 - [Manipulatives-based instruction produced significantly higher posttest mathematics achievement than traditional instruction in seventh-grade circle and sphere topics](manipulatives-posttest-achievement-advantage-grade7-circles.md) — related
 - [Cooperative learning produced significantly higher biology post-test scores than lecture teaching among tenth-grade Bhutanese students](cl-raised-grade10-biology-achievement-bhutan.md) — related
 - [Tenth graders' interest, understanding and satisfaction rose and perceived difficulty of biology fell from pre-test to post-test after cooperative learning, in one uncontrolled pre-post study](cl-improved-attitude-toward-biology-eg.md) — related
+- [Cooperative learning signiﬁcantly improves overall learning motivation under both grouping methods](cooperative-learning-improves-motivation-both-groupings.md) — related

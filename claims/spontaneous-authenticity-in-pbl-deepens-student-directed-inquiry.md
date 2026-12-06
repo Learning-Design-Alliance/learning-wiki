@@ -84,3 +84,4 @@ This is a single, deeply documented case study (Portraiture methodology, which p
 - [Students spontaneously applied problem-solving strategies to new scenarios or in new ways after being introduced to them](spontaneous-strategy-transfer-new-scenarios.md) — related
 - [Testimonials collected from teachers and students indicate Lab2Go supported teachers in deepening curriculum topics and introducing others not planned by the school programme](lab2go-testimonials-teacher-support.md) — related
 - [Students' science fair topic choices are responsive to their context, as shown by time- and region-linked topics such as dengue disease and Covid-19](student-topic-choice-responsive-to-context.md) — a narrower finding that bears on this claim
+- [Integrated STEAM inquiries engaging students in empathetic problem solving provided the most transformative learning experiences](empathetic-problem-solving-most-transformative.md) — related

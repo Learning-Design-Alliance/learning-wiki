@@ -53,3 +53,4 @@ Hypothesis testing in the PLS-SEM survey analysis found teachers' emotional supp
 - [Teachers' academic support significantly increases well-being, mathematics achievement, and interest, and significantly reduces students' stress](teacher-academic-support-path-effects.md) — related
 - [Mindfulness and meditation interventions supported teacher well-being in 10 of 12 studies, with two studies showing non-significant changes](mindfulness-interventions-support-teacher-wellbeing.md) — related
 - [Students' well-being significantly and positively affects both interest in learning mathematics and mathematics achievement](wellbeing-boosts-interest-and-achievement.md) — related
+- [Emotional state does not significantly affect social support, and social support does not significantly affect learning performance, in the overall model](social-support-null-paths-dgbl.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-11-06
+source_checked: 2026-12-06
 sources:
   - id: ana-costa-2023
     resource: "https://doi.org/10.1177/00332941231183327"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` EI dimensions carried small indirect effects of entity ITEIs: entity ITEIs related to lower Portuguese grades partly through ability EI (indirect β = −.05) and to more negative emotions towards school (total β = .40) partly through emotional expression (indirect β = .03). [→ Ana Costa 2023](#ana-costa-2023)

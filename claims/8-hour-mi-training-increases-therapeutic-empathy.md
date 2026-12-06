@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-06
 sources:
   - id: simper-trevor-2020
     resource: "https://doi.org/10.1186/s12909-020-1956-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Across all students, a mixed ANOVA found a significant main effect of the MI training program on HRQ empathy (F1,51 = 110.83, p < .001), with partial η² = .685, a large increase in mean therapeutic empathy. [→ Simper Trevor 2020](#simper-trevor-2020)

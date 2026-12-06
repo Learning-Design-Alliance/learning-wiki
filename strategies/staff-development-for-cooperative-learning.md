@@ -40,6 +40,7 @@ The bulletin's staff development section advises that although cooperative learn
 ## Related Strategies
 
 - [Identifying and Supporting Learners with Relationship Skills](identifying_and_supporting_learners_with_relationship_skills.md)
+- [Establish good teacher-student relationships, intervene timely, and choose grouping methods to ﬁt teaching goals](grouping-choice-and-teacher-intervention-strategy.md)
 
 ## Examples
 -

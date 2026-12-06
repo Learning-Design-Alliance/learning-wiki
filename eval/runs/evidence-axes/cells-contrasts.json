@@ -140286,5 +140286,329 @@
  "media-design\twordless picture books\tnot stated": {
   "label": "wordless picture books vs unspecified comparison",
   "treatment_is_a": true
+ },
+ "active-learning\tSSCS teaching model\tconventional methods": {
+  "label": "SSCS teaching model vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tabout 110 minutes of peer learning across three sessions\tlower peer-learning exposure": {
+  "label": "higher vs lower peer-learning exposure",
+  "treatment_is_a": true
+ },
+ "active-learning\tabout 150 minutes of peer learning across four sessions\tlower peer-learning exposure": {
+  "label": "higher vs lower peer-learning exposure",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative learning\ttraditional lecture-based instruction": {
+  "label": "collaborative/cooperative learning vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning with problem-solving instruction\tusual instruction with problem-solving instruction": {
+  "label": "collaborative/cooperative learning vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning\ttraditional teaching": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped task-driven instruction in a playful learning environment\tlecture-centered classroom instruction": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped task-driven instruction with discussion and hands-on activities\tlecture-centered instruction": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped teaching\ttraditional teaching": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped-jigsaw learning\tsynchronous online class": {
+  "label": "flipped-jigsaw learning vs synchronous online class",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped-jigsaw learning after nine online sessions\tflipped-jigsaw learning before the intervention": {
+  "label": "flipped-jigsaw learning after intervention vs before intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tfour peer-learning sessions attended\tzero peer-learning sessions attended": {
+  "label": "peer-learning sessions vs no peer-learning sessions",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated peer learning, technology and lectures\tinitial test before exposure to the integrated method": {
+  "label": "integrated peer learning, technology, and lectures vs pre-intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated peer learning, technology, and lectures\ttraditional academic lectures": {
+  "label": "integrated peer learning, technology, and lectures vs traditional lectures",
+  "treatment_is_a": true
+ },
+ "active-learning\tintroductory physics courses with LAs\tintroductory physics courses before LAs": {
+  "label": "courses with learning assistants vs courses before learning assistants",
+  "treatment_is_a": true
+ },
+ "active-learning\tintroductory physics courses with LAs, controlling for instructor of record\tintroductory physics courses before LAs, controlling for instructor of record": {
+  "label": "courses with learning assistants vs courses before learning assistants",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer discussion followed by explanatory teacher feedback using polling\tpolling with only the correct answer and no peer or teacher feedback": {
+  "label": "peer discussion plus explanatory teacher feedback vs answer-only polling",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer discussion followed by teacher feedback\tteacher feedback alone": {
+  "label": "peer discussion followed by teacher feedback vs teacher feedback alone",
+  "treatment_is_a": true
+ },
+ "active-learning\ttask-driven flipped instruction\tlecture-centered instruction": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\ttask-driven flipped-classroom instruction\tlecture-centered instruction": {
+  "label": "flipped learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tthree peer-learning sessions attended\tzero peer-learning sessions attended": {
+  "label": "peer-learning sessions vs no peer-learning sessions",
+  "treatment_is_a": true
+ },
+ "case-comparison\tstory-based learning intervention with erroneous arguments and corrections\tno learning intervention": {
+  "label": "refutation-based learning vs no intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tExtra-Text self-generated linking questions\tbaseline performance": {
+  "label": "Extra-text self-generated linking questions vs baseline performance",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tMMSTC training course\tcontrol group": {
+  "label": "MMSTC training course vs control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tTier 2 instruction by teaching assistants, 40 min/day for 20 weeks\tpre-intervention assessment (t1)": {
+  "label": "Tier 2 instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tWithin-Text self-generated linking questions\tExtra-Text self-generated linking questions": {
+  "label": "Within-text self-generated linking questions vs extra-text self-generated linking questions",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tWithin-Text self-generated linking questions\tuntrained control": {
+  "label": "Within-text self-generated linking questions vs untrained control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttime-management skills workshop\tno time-management workshop": {
+  "label": "Time-management skills workshop vs no time-management workshop",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttime-management skills workshop\tno time-management workshops": {
+  "label": "Time-management skills workshop vs no time-management workshop",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttime-management workshop\tno time-management workshops": {
+  "label": "Time-management skills workshop vs no time-management workshop",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttimed repeated reading of words and phrases\tpre-intervention performance": {
+  "label": "Timed repeated reading vs pre-intervention performance",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttraditional tennis teaching after instruction\tpre-teaching baseline": {
+  "label": "Traditional tennis instruction vs pre-teaching baseline",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tindividual polling with histogram and explanatory teacher feedback\tpolling with only the correct answer and no feedback": {
+  "label": "Explanatory feedback vs answer-only feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tindividual teacher feedback on Q1\tno feedback on Q1": {
+  "label": "Feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tpeer discussion followed by teacher feedback\tno feedback": {
+  "label": "Feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tpeer discussion followed by teacher feedback\tno feedback on Q1": {
+  "label": "Feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tpeer discussion followed by teacher feedback on Q1\tno feedback on Q1": {
+  "label": "Feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tteacher feedback on Q1\tno feedback on Q1": {
+  "label": "Feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tautomated manikin feedback\tinstructor feedback": {
+  "label": "instructor feedback vs automated manikin feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tdirect expert feedback\tindividualized video feedback": {
+  "label": "direct expert feedback vs individualized video feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tdirect expert feedback\tpre-test baseline before feedback": {
+  "label": "direct expert feedback vs pre-test/no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tdirect expert feedback\tpre-test before feedback": {
+  "label": "direct expert feedback vs pre-test/no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tdirect expert feedback\tunsupervised video feedback": {
+  "label": "direct expert feedback vs unsupervised video feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tdirect expert feedback (DEF)\tpre-test before feedback": {
+  "label": "direct expert feedback vs pre-test/no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tindividualized and unsupervised video feedback\tdirect expert feedback": {
+  "label": "direct expert feedback vs individualized and unsupervised video feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tindividualized video feedback\tdirect expert feedback": {
+  "label": "direct expert feedback vs individualized video feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tindividualized video feedback\tpre-test baseline before feedback": {
+  "label": "individualized video feedback vs pre-test/no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tindividualized video feedback (IVF)\tpre-test before feedback": {
+  "label": "individualized video feedback vs pre-test/no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tunsupervised video feedback\tUVF pre-test": {
+  "label": "unsupervised video feedback vs pre-test/no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tunsupervised video feedback\tdirect expert feedback": {
+  "label": "direct expert feedback vs unsupervised video feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tunsupervised video feedback\tindividualized video feedback": {
+  "label": "individualized video feedback vs unsupervised video feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tunsupervised video feedback\tpre-test baseline before feedback": {
+  "label": "unsupervised video feedback vs pre-test/no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tunsupervised video feedback\tpre-test before feedback": {
+  "label": "unsupervised video feedback vs pre-test/no feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative mini-CEX assessments\ttraditional ad-hoc feedback": {
+  "label": "formative mini-CEX assessments vs traditional ad-hoc feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmini-CEX assessments\tad-hoc feedback": {
+  "label": "formative mini-CEX assessments vs ad-hoc feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tminimum eight formative mini-CEX assessments\ttraditional ad-hoc feedback": {
+  "label": "formative mini-CEX assessments vs traditional ad-hoc feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tone-day professional development training on using student errors for instruction\tno teacher training during the study": {
+  "label": "professional development training on using student errors for instruction vs no training",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tshort-term professional development teacher training\tno training": {
+  "label": "professional development teacher training vs no training",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tthree assessments at Tier 1: beginning, middle, and end\tbeginning and end assessments only": {
+  "label": "more frequent formative assessments vs less frequent formative assessments",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tweekly Tier 3 evaluations\tmostly pre- and post-instruction evaluations": {
+  "label": "more frequent formative evaluations vs less frequent formative evaluations",
+  "treatment_is_a": true
+ },
+ "gamification\tGem Heroes board game\tZingo control game": {
+  "label": "Gem Heroes board game vs control game",
+  "treatment_is_a": true
+ },
+ "gamification\tGem Heroes board game\tZingo! control game": {
+  "label": "Gem Heroes board game vs control game",
+  "treatment_is_a": true
+ },
+ "gamification\tGem Heroes board game\tcontrol game": {
+  "label": "Gem Heroes board game vs control game",
+  "treatment_is_a": true
+ },
+ "gamification\tGem Heroes board game, later game-play session\tGem Heroes board game, earlier game-play session": {
+  "label": "Later gameplay session vs earlier gameplay session",
+  "treatment_is_a": true
+ },
+ "gamification\tGem Heroes in Session 2\tGem Heroes in Session 1": {
+  "label": "Later gameplay session vs earlier gameplay session",
+  "treatment_is_a": true
+ },
+ "gamification\tGem Heroes in Session 4\tGem Heroes in Session 1": {
+  "label": "Later gameplay session vs earlier gameplay session",
+  "treatment_is_a": true
+ },
+ "gamification\tOne Shot serious game\tpregame baseline": {
+  "label": "Serious game vs pregame baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital game with competition and entrepreneurship (EG2)\tdigital game alone (EG1)": {
+  "label": "Game with competition and entrepreneurship vs game alone",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital game with peer competition (EG2)\tdigital game without competition (EG1)": {
+  "label": "Game with peer competition vs game without competition",
+  "treatment_is_a": true
+ },
+ "gamification\temoTIC game-based social-emotional programme\tusual tutorial classes": {
+  "label": "Game-based social-emotional programme vs usual tutorial classes",
+  "treatment_is_a": true
+ },
+ "gamification\temoTIC game-based social-emotional programme\tusual tutorial classes waiting-list control": {
+  "label": "Game-based social-emotional programme vs usual tutorial classes waiting-list control",
+  "treatment_is_a": true
+ },
+ "gamification\temoTIC game-based social-emotional programme\twaiting-list usual tutorial classes": {
+  "label": "Game-based social-emotional programme vs waiting-list usual tutorial classes",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification techniques\tnot stated": {
+  "label": "Gamification techniques vs no stated gamification",
+  "treatment_is_a": true
+ },
+ "gamification\toral sentence-generation and reformulation team games\tbusiness-as-usual writing instruction": {
+  "label": "Oral sentence-generation and reformulation team games vs business-as-usual writing instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tsports games during tennis teaching\tEG before sports-game intervention": {
+  "label": "Sports games during tennis teaching vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tsports games during tennis teaching\ttraditional tennis teaching": {
+  "label": "Sports games integrated into tennis teaching vs traditional tennis teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tsports games in tennis teaching\tEG pre-intervention motivation": {
+  "label": "Sports games during tennis teaching vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tsports games integrated into tennis teaching\ttraditional tennis teaching": {
+  "label": "Sports games integrated into tennis teaching vs traditional tennis teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tsports-gamification group\ttraditional-teaching group": {
+  "label": "Sports gamification vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "media-design\tvideo-based representation\tcomic-based representation": {
+  "label": "video-based representation vs comic-based representation",
+  "treatment_is_a": true
+ },
+ "media-design\tvideo-based representation\tpop-up text": {
+  "label": "video-based representation vs pop-up text",
+  "treatment_is_a": true
  }
 }

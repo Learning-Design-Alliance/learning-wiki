@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-06
 sources:
   - id: bi-yingchen-2023
     resource: "https://doi.org/10.3390/ijerph20010181"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` At high physical activity (+1 SD), the indirect effect PD(T1) → PPR(T2) → AP(T2) was significant for male students (−0.0015, 95% CI excluding 0) but non-significant for female students (0.0006, 95% CI including 0). [→ Bi Yingchen 2023](#bi-yingchen-2023)

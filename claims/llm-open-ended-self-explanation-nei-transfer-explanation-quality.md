@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-06
 sources:
   - id: eason-chen-2026
     resource: "https://doi.org/10.1007/978-3-032-29763-1_42"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In a fixed-time between-subjects experiment, the open-ended LLM-feedback condition scored 11.9 percentage points higher than control on NEI transfer open-ended explanations (d=0.44), while menu-based did not differ from control. [→ Eason Chen 2026](#eason-chen-2026)

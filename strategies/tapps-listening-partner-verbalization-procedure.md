@@ -54,6 +54,7 @@ TAPPS pairs one student solving a problem aloud with a listener who prompts verb
 - [Think-Alouds](think-alouds.md)
 - [Model Assignment or Skill](model_assignment_or_skill.md)
 - [Discussions to Guide Reflection](discussions_to_guide_reflection.md)
+- [Use metacognitive think-aloud Think-Pair-Share (MTPS) in mathematics lessons to improve students' Adversity Quotient](mtps-think-aloud-pair-share-aq-strategy.md)
 
 ## Examples
 -

@@ -56,3 +56,4 @@ Repeated-measures hierarchical linear models of NICHD Study of Early Child Care 
 - [Quality of the kindergarten teacher–child relationship moderates the preschool-to-kindergarten development of math ability on the ECLS-K Math battery but not the Applied Problems subtest](teacher-relationship-moderates-ecls-k-math-growth.md) — related
 - [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](ef-predicts-preschool-math-growth.md) — related
 - [Low early skill children received more basic skills instruction and experienced more teacher conflict than their more skilled peers](low-skill-children-more-basic-skills-more-conflict.md) — related
+- [In a mega-analysis of four studies, math-own gender beliefs, child gender, and task condition interacted to predict 3–6-year-olds' ANS accuracy](math-gender-beliefs-gender-condition-three-way-ans.md) — related

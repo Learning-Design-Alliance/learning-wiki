@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-07
+source_checked: 2026-12-06
 sources:
   - id: hecht-2022
     resource: "https://doi.org/10.1073/pnas.2216315120"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-07 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a 2 (messages) × 2 (opportunities) crossed experiment, the mindset–choice association was stronger in the growth messages/growth opportunities condition than the fixed/fixed condition (probability of difference in βs = 0.98). [→ Hecht 2022](#hecht-2022)

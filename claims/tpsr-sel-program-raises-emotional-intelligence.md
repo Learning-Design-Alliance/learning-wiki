@@ -56,3 +56,4 @@ Quasi-experimental pre-test/post-test control-group study of 162 9th-graders in 
 - [The joint effect of TPSR-SEL participation and school type on emotional intelligence scores is significant](tpsr-sel-school-type-interaction.md) — related
 - [SEI-S sub-dimension scores moved differently: optimism/mood regulation rose in both groups, utilization of emotions fell, and appraisal of emotions rose only in the experimental group](tpsr-sel-subdimension-patterns.md) — related
 - [Descriptive gains in emotional intelligence are largest in Sports High School, medium in VTAS, and lowest in Anatolian High School](tpsr-sel-gains-largest-sports-high-school.md) — related
+- [A 15-session socio-emotional competencies program significantly reduced school violence among third-grade primary students relative to a regular-curriculum control group](socio-emotional-program-reduced-school-violence-third-grade.md) — related

@@ -74,3 +74,4 @@ Descriptive posttest results in the same study: the experimental-class mean of 8
 - [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [Gain score was higher in the experimental class (0.66) than the existing class (0.51), both in the medium category, with gains in every critical-thinking aspect](stim-hots-gain-score-066-vs-051-medium.md) — related
 - [The gamified class achieved a higher average final grade (61% vs 53%), with correlation to gamification unconfirmed](gamification-higher-final-grades-python-course.md) — related
+- [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — related

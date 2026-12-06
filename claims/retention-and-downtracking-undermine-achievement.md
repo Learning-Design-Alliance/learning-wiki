@@ -57,3 +57,4 @@ In the Priority 3 section on assessment, the report cites research showing that 
 - [Requiring all students to take college-prep ninth-grade courses did not increase dropout or reduce graduation, including for low-ability students](college-prep-all-no-dropout-increase.md) — related
 - [Differentiated instruction and tracking are studied as both remedy and catalyst for unequal achievement depending on discipline](differentiation-remedy-or-catalyst-by-discipline.md) — related
 - [Bridge programs targeting academically underprepared students reported success remediating students into higher course placement](bridge-remediation-programs-report-success.md) — reports the opposite
+- [The intervention substantially reduced the need for remedial teaching and grade retention](reduced-remedial-teaching-grade-retention.md) — related

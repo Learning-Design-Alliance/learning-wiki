@@ -50,6 +50,7 @@ The article recommends that instruction of mathematics subjects known to be diff
 - [Implement DGE activities within collaborative group learning with instructor facilitation](dge-collaborative-group-implementation-strategy.md)
 - [Use the GeoGebra-aided REACT strategy in junior high school mathematics, especially geometry](adopt-geogebra-react-strategy-junior-high-geometry.md)
 - [Use GeoGebra in three-dimensional geometry lessons to support mathematical communication](geogebra-three-dimensional-geometry-lessons-strategy.md)
+- [Adopt GeoGebra software for classroom mathematics teaching to develop student abilities](geogebra-classroom-adoption-strategy.md)
 
 ## Examples
 -

@@ -55,3 +55,4 @@ Randomized pre-test/post-test experiment with 68 experienced elementary teachers
 - [Teachers' social-emotional intelligence correlates significantly with effective teaching, most strongly with the interpersonal component](teacher-ei-correlates-effective-teaching.md) — related
 - [Social-emotional intelligence predicts only part of effective teaching, with the interpersonal component the sole stepwise predictor](ei-predicts-effective-teaching-partially.md) — related
 - [The training program increases teachers' emotional intelligence on the EQ-i](teacher-training-increases-emotional-intelligence-eqi.md) — possibly the same claim (merge candidate)
+- [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related

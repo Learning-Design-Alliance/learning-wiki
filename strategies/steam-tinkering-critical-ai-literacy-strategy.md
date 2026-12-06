@@ -45,6 +45,7 @@ The article recommends pedagogical strategies against outsourced thinking: "We b
 - [Strategies for integrating GenAI in STEAM teaching: outcome-anchored lesson planning, differentiation, inquiry and project variants, assessment redesign, and integrity as pedagogy](genai-steam-integration-strategies.md)
 - [Connor et al.'s guidelines for integrating arts-based pedagogies in undergraduate engineering courses](connor-2015-steam-undergraduate-guidelines.md)
 - [Run cycles of experimentation, discussion, argumentation and re-experimentation to cultivate critical thinking](experimentation-discussion-re-experimentation-cycles.md)
+- [Teachers and examiners should understand scientific creativity and STEAM and actively build student motivation and interest](teacher-understanding-and-motivation-for-steam-creativity.md)
 
 ## Examples
 -

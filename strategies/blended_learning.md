@@ -107,6 +107,7 @@ Blended designs outperform either mode alone when the two components are deliber
 - [Implement LMS, Moodle teaching, instructor personal webpages and virtual labs to improve blended learning quality in Ghanaian universities](lms-moodle-webpages-virtual-labs-improvement-strategy.md)
 - [Combine theoretical explanation with Kahoot quizzes and practical exercises, as students overwhelmingly prefer](combine-explanation-kahoot-practical-exercises.md)
 - [Pair asynchronous online modules with synchronous recitations and monitored discussion forums to support interaction in blended training](recitations-and-discussion-forums-blended-support.md)
+- [Blend synchronous and asynchronous delivery and shift some face-to-face content online post-pandemic](blend-synchronous-asynchronous-delivery-strategy.md)
 
 ## Related Elements
 - [Lectures](../elements/lectures.md) — typically relocated to the online strand as recorded video

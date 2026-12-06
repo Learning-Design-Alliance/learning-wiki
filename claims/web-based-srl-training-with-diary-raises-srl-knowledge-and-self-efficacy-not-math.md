@@ -134,3 +134,4 @@ Planned gain contrasts on the seven SRL questionnaire subscales. "Group TD showe
 - [Pre-course motivation to learn predicts post-course SEPCQ scores, supporting self-regulated learning theory](motivation-predicts-sepcq-gains.md) — related
 - [A theory-driven SRL learning analytics dashboard improves academic writing knowledge gains in human-AI collaborative writing](srl-lad-improves-writing-knowledge-gains.md) — related
 - [Goal setting did not affect self-efficacy in mathematics for elementary students over eight weeks](goal-setting-no-effect-elementary-math-self-efficacy.md) — related
+- [The increase in self-regulation after online learning is not statistically significant](online-learning-self-regulation-non-significant-increase.md) — related

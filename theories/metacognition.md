@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 533 claims (258 for, 245 mixed, 30 against) · 290 studies (142 causal, 63 associational, 34 review, 16 theoretical, 14 quant-synthesis, 13 qualitative, 8 design), `q1`–`q4` · 95 of 290 report an effect size · 526 claims rest on one study
+> **Evidence** · 534 claims (259 for, 245 mixed, 30 against) · 291 studies (143 causal, 63 associational, 34 review, 16 theoretical, 14 quant-synthesis, 13 qualitative, 8 design), `q1`–`q4` · 96 of 291 report an effect size · 527 claims rest on one study
 
 ## Description
 Metacognition is knowledge about, and the ability to regulate, one's own cognitive processes — realistically judging how difficult a task will be, monitoring whether a strategy is working, and adjusting accordingly. It is closely related to, but distinct from, [Executive Function Development](executive-function-development.md): executive function is the underlying capacity to control and coordinate cognition, while metacognition is specifically the learner's own knowledge *about* that cognition and the strategies available to direct it.
@@ -578,6 +578,7 @@ A rough age-8 inflection point has been observed in some longitudinal work: stra
 - [Infants strategically ask for help to avoid making mistakes in a nonverbal memory-monitoring paradigm](../claims/infants-strategically-ask-for-help-to-avoid-mistakes.md) [+W] — attached 2026-12-02 from Louise Goupil et al. (2016), which proposed "Explicit metacognition develops earlier than previously thought, before language"; tests this page's relationship.
 - [MS-PDCA metacognitive learning produces significantly higher improvement in the technical aspect of prospective chemistry teachers' scientific explanations than expository learning](../claims/ms-pdca-higher-technical-aspect-gain.md) [+M] — attached 2026-12-02 from Parlan et al. (2018), which proposed "Metacognitive facilitation account of scientific explanation quality".
 - [Open inquiry instruction produces significantly higher metacognitive skills than conventional teaching in high school biology](../claims/open-inquiry-higher-metacognitive-skills.md) [+W] — attached 2026-12-02 from Rahmat et al. (2018), which proposed "Open inquiry activities map onto the planning, monitoring and evaluation aspects of metacognitive skills".
+- [A 12-hour MMS training course has a statistically significant positive impact on postgraduate students' overall metacognitive competencies](../claims/mms-training-improves-metacognitive-competencies.md) [+W] — attached 2026-12-06 from Fariba Dezhbankhan et al. (2021), which proposed "Metacognition Management System (MMS): a conceptual framework integrating metacognition components, processes and functions via the PDCA cycle".
 
 ## The evidence by question
 

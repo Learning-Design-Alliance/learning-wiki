@@ -35,7 +35,7 @@ sources:
 # Universal Design For Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 26 claims (18 for, 8 mixed) · 39 studies (15 review, 8 causal, 5 quant-synthesis, 4 theoretical, 3 qualitative, 3 design, 1 associational), `q1`–`q4` · 6 of 39 report an effect size · 18 claims rest on one study
+> **Evidence** · 27 claims (18 for, 9 mixed) · 40 studies (15 review, 9 causal, 5 quant-synthesis, 4 theoretical, 3 qualitative, 3 design, 1 associational), `q1`–`q4` · 6 of 40 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 
@@ -141,6 +141,7 @@ Learners, tasks and outcomes differ across these claims (memory experiments, phy
 - [UDL-transformed CS1 lecture slides raised simulated average scores for dyslexia, ADHD and neurotypical personas relative to control groups](../claims/udl-slides-higher-simulated-scores-dyslexia-adhd-neurotypical.md) [+W] — attached 2026-11-21 from DiverseClaire: Simulating Students to Improve Introductory Programming Course Materials fo, which proposed "UDL and WCAG 2.2 slide-transformation pattern for accessible course materials"; tests this page's relationship.
 - [UDL interventions to lecture slides offered no benefit to simulated ASD learners, with each intervention rated lower on average than the original slides](../claims/udl-interventions-no-benefit-asd-learners.md) [~W] — attached 2026-11-21 from DiverseClaire: Simulating Students to Improve Introductory Programming Course Materials fo, which proposed "UDL and WCAG 2.2 slide-transformation pattern for accessible course materials"; tests this page's relationship.
 - [A pilot BVI-accessible planetarium show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children](../claims/dark-tour-of-universe-pilot-success.md) [+W] — attached 2026-11-23 from Chris Harrison et al. (2022), which proposed "Distribute accessible shows as online audio-visual files with tactile models as an optional addition, because mandatory tactile models limit reach and dissemination".
+- [In the preliminary study, the video-based representation had advantages over the pop-up text but not over the comic-based representation](../claims/video-representation-advantage-over-popup-text.md) [~W] — attached 2026-12-06 from Roski et al. (2021), which proposed "Apply UDL principles with care: applying more UDL principles did not yield better epistemic-belief outcomes".
 
 ## Objective and learner-valued goal
 

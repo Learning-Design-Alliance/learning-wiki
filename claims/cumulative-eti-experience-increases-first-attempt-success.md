@@ -56,3 +56,4 @@ Multivariable generalized linear mixed model with random intercept on 2077 ETI c
 - [GVL first pass success improved with each calendar year of continued device use in the ED while DL first pass success did not](gvl-improved-over-calendar-years-dl-did-not.md) — related
 - [Cumulative success probability rises sharply from first to second attempt (≈0.60 to ≈0.73) and then plateaus near 0.80 by the fourth attempt](learning-curve-sharp-early-gains-then-plateau.md) — related
 - [Specific airway management training was absent in 77% of Italian HEMS bases and 44% did not require a minimum number of prior endotracheal intubations for new personnel](italian-hems-77-percent-no-airway-training-44-percent-no-minimum-eti.md) — related
+- [GoPro-led feedback did not significantly improve successful first-pass intubation at 3-month summative assessment versus non-GoPro-led feedback](gopro-first-pass-intubation-no-significant-difference.md) — related

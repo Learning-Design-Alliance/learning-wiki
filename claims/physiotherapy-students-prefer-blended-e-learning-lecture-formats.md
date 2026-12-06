@@ -56,3 +56,4 @@ Inductive grounded-theory analysis of three focus groups with 23 physiotherapy s
 - [80% of University of Ghana distance education is delivered in blended mode, with about 5600 students learning via a flipped format](ug-distance-education-80-percent-blended.md) — related
 - [83% of students in the blended semester preferred the blended format over a traditional lecture format when given the option](students-prefer-blended-format-83-percent.md) — related
 - [Interactive, student-centered online methods are suggested to be preferred over simple provision of online material for asynchronous fruition](interactive-methods-preferred-over-static-material.md) — related
+- [About half of students preferred a combination of synchronous and asynchronous delivery for fully online courses](half-preferred-blended-synchronous-asynchronous-delivery.md) — related

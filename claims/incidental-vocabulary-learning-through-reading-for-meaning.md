@@ -105,3 +105,4 @@ Webb et al. (2023) support the first half of this claim and qualify the second: 
 - [Extensive reading has a very large positive effect on English vocabulary learning in between-group comparisons (d = 1.32)](extensive-reading-large-effect-vocabulary-group-contrasts.md) — a narrower finding that bears on this claim
 - Vocabulary improvement occurred incidentally regardless of subtitles, attributed to target words being contextualized in the cartoons — a narrower finding that bears on this claim
 - [Early social media use shows no detectable effect on English competence, possibly due to incidental exposure to English-language content](no-english-competence-effect-early-social-media.md) — related
+- [Viewing an unmodified academic lecture led to incidental learning of single words at the meaning recall level](lecture-viewing-single-word-meaning-recall-gains.md) — a narrower finding that bears on this claim

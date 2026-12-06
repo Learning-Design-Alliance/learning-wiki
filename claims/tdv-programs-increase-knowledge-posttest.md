@@ -52,3 +52,4 @@ Three-level random-effects meta-analysis of 13 studies contributing 15 effect si
 - [Victimization effects are non-significant at posttest and null at follow-up](tdv-programs-victimization-effects-weak.md) — related
 - [Programs reduce rape myth acceptance relative to control (g = −0.47)](tdv-programs-reduce-rape-myth-acceptance.md) — related
 - Random versus nonrandom assignment moderates posttest effects for only one of five outcomes — related
+- [A 15-session socio-emotional competencies program significantly reduced school violence among third-grade primary students relative to a regular-curriculum control group](socio-emotional-program-reduced-school-violence-third-grade.md) — related

@@ -1,0 +1,55 @@
+---
+type: claim
+title: Fifth graders taught mathematics through the Treffinger learning model with RME principles showed simultaneously better creative thinking skill and mathematics learning outcome than peers taught through the conventional learning model
+description: Fifth graders taught mathematics through the Treffinger learning model with RME principles showed simultaneously better creative thinking skill and mathematics learning outcome than peers taught through the convention...
+id: treffinger-rme-better-creative-thinking-and-math-outcome-simultaneously
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-06
+evidence_strength: moderate
+newest_evidence: 2021
+sources:
+  - id: ndiung-2021
+    resource: "https://doi.org/10.29333/iji.2021.14249a"
+    title: "Ndiung, S., Sariyasa., Jehadus, E., & Apsari, R. A. (2021). The Effect of Treffinger Creative Learning Model with the Use RME Principles on Creative Thinking Skill and Mathematics Learning Outcome. International Journal of Instruction, 14(2), 873-888. https://doi.org/10.29333/iji.2021.14249a"
+    author: "Ndiung, S., Sariyasa., Jehadus, E., & Apsari, R. A."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# Fifth graders taught mathematics through the Treffinger learning model with RME principles showed simultaneously better creative thinking skill and mathematics learning outcome than peers taught through the conventional learning model
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q3`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Students who learned mathematics through the Treffinger model with RME principles scored better simultaneously on creative thinking skill and mathematics learning outcome than students taught through the conventional model. [→ Ndiung 2021](#ndiung-2021)
+
+## Evidence
+
+### Ndiung 2021
+
+Ndiung, S., Sariyasa., Jehadus, E., & Apsari, R. A. (2021). The Effect of Treffinger Creative Learning Model with the Use RME Principles on Creative Thinking Skill and Mathematics Learning Outcome. International Journal of Instruction, 14(2), 873-888. https://doi.org/10.29333/iji.2021.14249a
+
+`q3 · i?` · `causal · r1`
+
+Quasi-experimental posttest-only control group study of 101 fifth graders in Lelak, Manggarai-Indonesia, analyzed by MANOVA at a 5% significance level. The omnibus multivariate effect of learning model on the two dependent variables was significant: "F Wilks' Lambda = 17, 195, and sig. < 0.001". No effect size is printed, so impact is coded i? (no magnitude reported; not a null effect).
+
+> "The result of the statistical analysis shows that F Wilks' Lambda = 17, 195, and sig. < 0.001."
+
+## Discussion
+
+
+## Related Claims
+- [Experimental-group students scored higher on creative thinking skill posttest than control-group students (mean 67.84 vs 58.8)](treffinger-rme-higher-creative-thinking-posttest.md) — a narrower finding that bears on this claim
+- [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — a narrower finding that bears on this claim
+- [Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education](rme-culture-based-better-critical-thinking-posttest.md) — related
+- [The gain (enhancement) in critical mathematical thinking skills is larger under culture-based RME than under conventional education](rme-culture-based-larger-critical-thinking-gain.md) — related
+- [Students taught with culture-based RME show better character than students taught with conventional mathematics education](rme-culture-based-better-character.md) — related
+- [Culture-based RME outperforms school level: low-school RME students outperformed medium-school conventional students in achievement and gain](rme-effect-exceeds-school-level-effect.md) — related
+- [The practice-with-process stage with interaction, reality, and activity principles led students to the originality aspect of creative thinking](practice-process-stage-originality-finding.md) — related
+- [The basic tools stage with reality and activity principles led students to the fluency aspect of creative thinking](basic-tools-stage-fluency-finding.md) — related

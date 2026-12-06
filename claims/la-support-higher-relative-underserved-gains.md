@@ -48,3 +48,4 @@ Secondary analysis of gains (rather than posttest levels) from the same HLM stud
 - [In a multiple linear regression of LA-supported courses, non-dominant status predicts effect sizes 0.262 higher than dominant peers, and the FMCE predicts effect sizes 0.2 lower than the FCI](regression-non-dominant-fmce-coefficients.md) — related
 - [In introductory physics courses, the learning gap favors dominant students without LAs but is significantly reversed in courses with LAs (pooled across concept inventories)](las-reverse-physics-learning-gaps.md) — related
 - [On the Force Concept Inventory, the learning gap is significantly negative without LAs and significantly positive with LAs](fci-learning-gap-reversal-las.md) — related
+- [Evidence on whether LA support closes traditional learning gaps between dominant and non-dominant student demographics is mixed](la-support-learning-gaps-dominant-non-dominant.md) — related

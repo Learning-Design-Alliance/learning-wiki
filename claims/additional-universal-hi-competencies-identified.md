@@ -48,3 +48,4 @@ Expert consultation with seven UK HI experts on outputs of the scoping review an
 - [Three competencies missing from the IMIA framework were added iteratively from review documents: international developments, medical physics, and teaching](three-domains-added-to-imia-framework.md) — related
 - [Experts unanimously agree HI is grossly under-represented in UK postgraduate medical training and should be universal and integrated, not stand-alone](experts-hi-underrepresented-universal-integrated.md) — related
 - [UK postgraduate medical curricula map to only 29 of 50 health informatics competency domains, leaving 21 unrepresented](uk-postgraduate-curricula-map-29-of-50-hi-domains.md) — related
+- [Three emerging competencies—intrapersonal, implementation, and integration—are proposed as additions to the five established ones](three-emerging-competencies-sustainability.md) — related

@@ -52,3 +52,4 @@ The group × phase interaction for catch success "was not significant,F(2,32) = 
 - [Quiet eye training lengthened QE2 tracking durations at retention, but the group difference at delayed retention fell short of the adjusted significance threshold](qet-longer-qe2-duration-retention-not-delayed-dcd.md) — related
 - [Parents of children in both training groups reported improvements in confidence, social benefits and predilection for sport after the group-based intervention](parents-report-psychosocial-gains-group-training-dcd.md) — related
 - [QE2 tracking onset mediated the effect of QE1 aiming duration on catch success in children with DCD](qe2-onset-mediates-qe1-catch-success-dcd.md) — related
+- [Coordinative ability training improves adolescent hand-eye coordination more than general wellness training (Throwing and Catching Test, large effect)](coordinative-training-improves-hand-eye-coordination.md) — related

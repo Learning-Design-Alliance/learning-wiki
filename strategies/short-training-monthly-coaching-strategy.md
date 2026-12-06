@@ -49,6 +49,7 @@ Across the country programs, the authors report that teacher support ranged from
 - [Pair program adoption with two days of initial training and weekly coaching meetings](readable-english-training-and-weekly-coaching.md)
 - [Implement Curiosity Corner with two initial training workshop days plus ongoing onsite coaching and support](curiosity-corner-training-coaching-strategy.md)
 - [Brief initial training with extensive follow-up coaching and on-site facilitation for whole-school program implementation](brief-initial-training-extensive-coaching-facilitation.md)
+- [Monthly textbook-and-notes cycle linking theory, practice and review in primary physical education](monthly-textbook-notes-pe-cycle.md)
 
 ## Examples
 -

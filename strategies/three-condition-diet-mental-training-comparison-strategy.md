@@ -46,7 +46,8 @@ The article's design can be used as a training-comparison strategy: split beginn
 - [The authors conclude that mental rehearsal combined with a balanced diet significantly improves learning and performance of athletes](../claims/mental-rehearsal-balanced-diet-improves-learning-performance.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use group competition for performance-focused students to balance group performance and prevent hitchhiking in mixed-ability groups](group-competition-balance-performance-strategy.md)
 
 ## Examples
 -

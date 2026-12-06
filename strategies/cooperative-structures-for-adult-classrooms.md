@@ -54,6 +54,7 @@ The handbook catalogs the most commonly used cooperative learning structures and
 - [Use structured Cooperative Learning activities — Think-Pair-Share, Numbered Heads Together, Jigsaw, and Circle the Sage — to maximize learner interaction](cl-activity-structures-strategy.md)
 - [Implement cooperative learning through four named practices and a balance of group and individual grades](bioled-cooperative-learning-practices.md)
 - [Use named cooperative learning structures (learning teams, co-op play, pairs-check-perform, think-share-perform, collective score, learning groups) in physical education sessions](six-cooperative-structures-pe-sessions.md)
+- [Use group competition for performance-focused students to balance group performance and prevent hitchhiking in mixed-ability groups](group-competition-balance-performance-strategy.md)
 
 ## Examples
 -

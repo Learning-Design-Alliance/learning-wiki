@@ -49,3 +49,4 @@ Survey of 115 pediatric clerkship students randomized to task trainer (n=39), vi
 - [Hands-on training (task trainer or peer practice) left students feeling more prepared to perform pneumatic otoscopy than video instruction](hands-on-otoscopy-training-preparedness-over-video.md) — related
 - [Training in pneumatic otoscopy increased student comfort and likelihood of performing the skill, but barriers exist to using it in clinical practice](otoscopy-training-increases-comfort-not-clinical-use.md) — related
 - [Despite improved comfort after training, most students used pneumatic otoscopy in less than 10% of their ear exams](pneumatic-otoscopy-used-under-ten-percent-of-exams.md) — related
+- [There is a threshold of exposure to peer learning (about three to four sessions) below which it is not effective in large size classes](peer-learning-exposure-threshold-lsc.md) — related

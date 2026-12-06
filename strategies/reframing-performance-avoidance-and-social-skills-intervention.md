@@ -45,6 +45,7 @@ The authors recommend that teachers design interventions addressing both motivat
 ## Related Strategies
 
 - [Design intervention programs that reduce the links between achievement goals and internalizing problems](interventions-reducing-goal-internalizing-links.md)
+- [Establish good teacher-student relationships, intervene timely, and choose grouping methods to ﬁt teaching goals](grouping-choice-and-teacher-intervention-strategy.md)
 
 ## Examples
 -

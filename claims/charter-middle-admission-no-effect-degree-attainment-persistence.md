@@ -54,3 +54,4 @@ The same lottery-based study comparing 1,723 lottery winners offered admission w
 - [Receiving an offer of admission to a KIPP middle school increases enrollment in 4-year college programs by 6.9 percentage points](kipp-middle-offer-increases-four-year-college-enrollment.md) — related
 - [KIPP middle schools' positive effects extend to enrollment in 4-year college programs, not only middle school achievement](kipp-middle-schools-extend-effects-to-four-year-enrollment.md) — related
 - [KIPP middle school admission offers had a positive but statistically non-significant effect on enrollment in four-year college programs](kipp-middle-offer-nonsignificant-four-year-enrollment.md) — related
+- [Students offered admission to high-performing charter schools reported more school order, more teacher support for college and more structured disciplinary style than control students](charter-admission-higher-school-order-and-structure-perceptions.md) — related

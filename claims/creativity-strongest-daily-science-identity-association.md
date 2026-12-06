@@ -48,3 +48,4 @@ Proportional odds logistic regression on students' daily wrap-up surveys found t
 - [Asking questions, doing experiments, and making observations were positively associated with feeling like a scientist, while asking questions and having fun were positively associated with interest in the day's topic](dsbk-activity-associations-scientist-feelings-topic-interest.md) — related
 - [Changing one's mind was negatively associated with students' interest in the day's topic, with students half as likely to be interested on days they changed their minds](dsbk-changing-mind-negative-interest-association.md) — related
 - [Students most strongly felt like data scientists during the open-ended final project, supporting disciplinary authenticity](final-project-felt-like-data-scientist.md) — related
+- [Minoritized students are less likely to see themselves as scientists and mathematicians and feel they do not belong in STEM](minoritized-students-lack-stem-belonging.md) — related

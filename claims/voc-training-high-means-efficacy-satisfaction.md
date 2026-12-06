@@ -88,3 +88,4 @@ Reaction data from the posttraining survey showed very high satisfaction and wil
 - [Participants rate real-time objective feedback as highly useful and easy to use during CPR manikin training](participants-rate-real-time-feedback-highly-useful.md) — related
 - [Midwives rated the compact training highly, with 81% rating it excellent and all stating they would recommend it](high-satisfaction-compact-training.md) — related
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
+- [Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150](vrbsg-usability-high-rating.md) — related

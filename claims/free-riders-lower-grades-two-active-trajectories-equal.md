@@ -68,3 +68,4 @@ Post hoc Dunn's tests with Holm correction on the same trajectory–grade compar
 - [Students' roles showed strong temporal stability: each trajectory returned to its initial roles across the 13 weeks, which the authors interpret as stable collaborative dispositions.](role-trajectories-return-to-initial-roles.md) — related
 - [Constructively engaged students earn higher post-test and final grades than active, passive, or interactive profiles (adjusted p ≤ 0.01), with no differences on pre-tests or teamwork](constructive-engagement-higher-posttest-final-grades.md) — related
 - [Running PD PL over several sessions lets students counter free riders by negotiating or changing teammates](pd-pl-free-rider-prevention-via-session-iteration.md) — related
+- [There is a threshold of exposure to peer learning (about three to four sessions) below which it is not effective in large size classes](peer-learning-exposure-threshold-lsc.md) — related

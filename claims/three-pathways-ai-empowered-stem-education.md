@@ -97,3 +97,4 @@ Bibliometric keyword-evolution analysis (Path 3). Early research centered on kno
 - [The gold standard for advanced cyberlearning technology shifted from one-on-one tutoring parity to empowering individuals and teams in dynamic configurations (authors' historical account)](new-gold-standard-beyond-its-parity.md) — related
 - [AWE technology has evolved through four distinct generations from traditional NLP-based systems to AI-driven LLM-integrated tools (2000–2024)](awe-four-generations-evolution.md) — a narrower finding that bears on this claim
 - [The authors recommend longer-term use of integrated STEM education and process-oriented assessment to clarify its effects on achievement](longer-term-integrated-stem-process-oriented-assessment-recommendation.md) — related
+- [The literature converges on key competencies in sustainability despite apparent terminological disagreement](convergence-on-key-competencies-sustainability.md) — related

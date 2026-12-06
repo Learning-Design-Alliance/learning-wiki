@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 174 claims (121 show a difference, 31 mixed, 22 no difference) · 103 studies (39 causal, 29 associational, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 36 of 103 report an effect size · 171 claims rest on one study
+> **Evidence** · 179 claims (124 show a difference, 31 mixed, 24 no difference) · 107 studies (43 causal, 29 associational, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 38 of 107 report an effect size · 175 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -218,6 +218,11 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [The SEM-SEL program's effect on emotional intelligence did not differ significantly by school type (main effect and interaction both non-significant)](../claims/sem-sel-effect-no-school-type-difference.md) [-M] — an instructional effect differs with it
 - [The TPSR-SEL program effect on emotional intelligence does not differ significantly by school type as a main effect](../claims/tpsr-sel-no-school-type-main-effect.md) [-W] — an instructional effect differs with it
 - [The training program increases teachers' emotional intelligence on the EQ-i](../claims/teacher-training-increases-emotional-intelligence-eqi.md) [+M] — measured as an outcome of the instruction studied
+- [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](../claims/eqi-yv-ei-gains-interpersonal-adaptability-total.md) [+W] — measured as an outcome of the instruction studied
+- [Following the intervention, experimental-group students scored higher than controls on all four emotional skills and total emotional skills, with effects from small to medium](../claims/sel-training-pe-emotional-skills-outcomes.md) [+M] — measured as an outcome of the instruction studied
+- [The emoTIC programme did not significantly improve adolescents' emotional intelligence (attention, clarity, repair).](../claims/emotic-no-significant-emotional-intelligence-change.md) [-W] — measured as an outcome of the instruction studied
+- [The programme was not effective for the intrapersonal and stress management scales](../claims/intrapersonal-stress-scales-not-improved.md) [-W] — measured as an outcome of the instruction studied
+- [The socio-emotional program significantly improved emotional intelligence (EQ-i total, partial η² = 0.57) in third-grade students](../claims/socio-emotional-program-improved-eq-i-emotional-intelligence.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

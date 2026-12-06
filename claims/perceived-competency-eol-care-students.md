@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-09
 evidence_strength: moderate
-source_checked: 2026-11-09
+source_checked: 2026-12-06
 sources:
   - id: van-der-wath-2015
     title: Van der Wath 2015
@@ -22,7 +22,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · no dated study recorded · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Most participants related the learning to their clinical practice and verbalised feeling more competent to deal with challenging clinical situations such as breaking bad news. [→ Van der Wath 2015](#van-der-wath-2015)

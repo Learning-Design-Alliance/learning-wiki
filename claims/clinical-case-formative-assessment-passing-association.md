@@ -49,3 +49,4 @@ Observational analysis of 96 students who sat the exam, of whom 65 passed. A mul
 - [Previous academic performance in General Pathology is independently associated with passing the pathophysiology end-of-semester exam](previous-gp-performance-predicts-pathophysiology-passing.md) — related
 - [Students who passed the pathophysiology exam had both higher previous academic performance and higher formative assessment participation in univariate analysis](univariate-passing-factors-cases-and-gp.md) — related
 - [Among students with intermediate previous academic performance, those who passed the pathophysiology exam completed more formative assessment cases than those who failed](intermediate-performers-more-cases-passed.md) — a narrower finding that bears on this claim
+- [Self-reported participation in the curriculum was not associated with improved ECG test scores](self-reported-participation-not-associated-with-score-improvement.md) — related

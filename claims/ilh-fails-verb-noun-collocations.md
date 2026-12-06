@@ -54,3 +54,4 @@ Repeated-measures ANOVA with LSD post-hoc comparisons of four tasks (N = 59) in 
 - [Tasks carrying the same involvement load index nonetheless differed significantly in immediate vocabulary retention](equal-involvement-load-tasks-differ-immediate-retention.md) — related
 - [Immediate task effects differed by word-knowledge type: spelling and collocation benefited from output tasks, receptive meaning did not](reading-task-effects-immediate-word-knowledge-types.md) — related
 - [The writing task, with the highest involvement load, yields the best immediate and delayed productive vocabulary learning among the compared tasks](writing-task-highest-involvement-best-productive.md) — related
+- [A modified ILH component model with four-level evaluation predicts incidental vocabulary learning gains better than the original ILH](modified-ilh-component-model-best-predicts-gains.md) — reports the opposite

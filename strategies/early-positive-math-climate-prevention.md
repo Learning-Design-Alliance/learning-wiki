@@ -44,6 +44,7 @@ For the direct/distal pathway, the authors argue intervention must "start early 
 - [Support parents in providing a rich home literacy environment during the early years to foster emergent reading skills](support-parents-rich-home-literacy-environment.md)
 - [Integrate family and school contexts in interventions and promote adolescent academic self-regulation to support the high school transition](cross-context-family-school-asr-interventions.md)
 - [Target distal and proximal environmental pathways of genetic nurture in compensatory educational interventions](compensatory-interventions-genetic-nurture-pathways.md)
+- [Start interventions to increase girls' math engagement very early in development, before stereotypes impair foundational number sense](early-intervention-before-math-gender-stereotypes.md)
 
 ## Examples
 -

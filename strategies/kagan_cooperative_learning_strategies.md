@@ -69,6 +69,7 @@ Kagan structures operationalize [Active Learning](../principles/active-learning.
 - [Enlarge lab groups and add structured communication tasks to foster peer communication](enlarged-group-work-communication-tasks.md)
 - [Use named cooperative learning structures (learning teams, co-op play, pairs-check-perform, think-share-perform, collective score, learning groups) in physical education sessions](six-cooperative-structures-pe-sessions.md)
 - [Gallery walk with keeper and visitor roles for product-plan critique within CEL-BaDiS](gallery-walk-in-cel-badis-stages.md)
+- [Group cooperative think-aloud teams by both academic ability and communication activeness, and use a reminder code to keep students talking](think-aloud-grouping-and-reminder-code-strategy.md)
 
 ## Examples
 - **Kagan Publishing & Professional Development** (https://www.kaganonline.com) — the source catalog of structures with training materials.

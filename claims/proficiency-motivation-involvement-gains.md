@@ -83,3 +83,5 @@ The review reports a meta-analysis of twelve studies (six published, six unpubli
 - [Tasks carrying the same involvement load index nonetheless differed significantly in immediate vocabulary retention](equal-involvement-load-tasks-differ-immediate-retention.md) — related
 - [English proficiency moderated only the immediate task effects: for high-proficiency students Task B beat Task S immediately, but the two tasks did not differ for low-proficiency students](proficiency-moderates-immediate-task-effects.md) — related
 - [Reading plus composition, the task with the highest involvement load, promoted the best vocabulary acquisition in both immediate and delayed tests](reading-composition-task-highest-vocabulary-retention.md) — related
+- [Learners' prior vocabulary knowledge significantly predicts incidental collocation learning gains](prior-vocabulary-knowledge-predicts-collocation-gains.md) — related
+- [The resulting models explain substantially more variance in learning gains than the original ILH, especially at the within-study level](resulting-models-explain-more-variance-than-original-ilh.md) — related

@@ -51,3 +51,4 @@ Null result from the 27-child counterbalanced design: words recalled at criterio
 - A condition-by-timing interaction suggests students who received arts-integrated science first retained more when later taught conventionally — related
 - [Working-memory performance on the letter-number control task was not affected by time of day or relation to sleep in adolescents](working-memory-unaffected-by-sleep-or-time-of-day.md) — related
 - [The sleep benefit cannot be explained by time of day: groups learned equally well and second-list recall did not differ between morning and evening testing](time-of-day-no-confound.md) — related
+- [Order of feedback condition and instructor identity did not affect performance scores in the trial](order-and-instructor-no-performance-impact.md) — related

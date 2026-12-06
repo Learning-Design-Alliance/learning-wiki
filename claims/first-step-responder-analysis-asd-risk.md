@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-11-29
+source_checked: 2026-12-06
 sources:
   - id: frey-2015
     resource: "https://doi.org/10.1177/215416471505000404"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-29 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Based on parent report, five intervention children (38%) recovered or improved versus one control child (7%); the difference was not statistically significant. [→ Frey 2015](#frey-2015)

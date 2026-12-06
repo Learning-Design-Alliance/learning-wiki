@@ -48,3 +48,4 @@ Main analysis of the randomized trial's primary outcome (performance score at fo
 - [Cognitive load and positive/negative activating emotions did not differ among feedback conditions, but instructor-led debriefing produced stronger positive deactivating emotions (relief/relaxation)](affective-cognitive-load-equivalence-instructor-relief.md) — related
 - [No significant differences between debriefing-timing groups on subjective learning experience or perceived stress](debriefing-timing-no-secondary-outcome-differences.md) — related
 - [Stop-and-go debriefing shows no significant difference from post-scenario debriefing in skill acquisition at four weeks in medical simulation training](stop-and-go-debriefing-no-skill-acquisition-difference.md) — a broader claim this one bears on
+- [Order of feedback condition and instructor identity did not affect performance scores in the trial](order-and-instructor-no-performance-impact.md) — related

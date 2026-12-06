@@ -46,6 +46,7 @@ Building on the identified dilemmas, the authors propose recommendations for des
 
 - [SEL Discussions on Ethical Dilemmas](sel_discussions_on_ethical_dilemmas.md)
 - [Practice Responsible Decision-Making](practice_responsible_decision-making.md)
+- [Select sports games based on students' actual situation, with reasonable grouping and attention to risk factors](game-selection-based-on-students-and-grouping.md)
 
 ## Examples
 -

@@ -93,3 +93,4 @@ The interaction is described as disordinal and strongest for females who receive
 - [No significant Time × Group interactions for any of the four components of mathematical proficiency](no-component-specific-interaction-four-math-components.md) — reports the opposite
 - [Learning strategy shows a significant multivariate effect on problem-solving ability measures](learning-strategy-significant-multivariate-effect-problem-solving.md) — related
 - [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — related
+- [In Experiment 2, the PEIM and control groups differed significantly on the TEDI-MATH test for both measurement time and group](peim-experiment2-tedimath-main-effects.md) — related

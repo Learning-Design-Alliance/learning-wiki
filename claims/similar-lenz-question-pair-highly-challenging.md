@@ -48,3 +48,4 @@ Descriptive result from the five-semester administration of the question pair vi
 ## Related Claims
 - [Teacher's instruction yields about twice the normalized gain of peer instruction for a highly challenging pair of similar Lenz's law questions in the authors' protocol](ti-higher-normalized-gain-than-pi-similar-lenz-questions.md) — related
 - [Post-test percentage correct ranged from 63% to 89% on every item, up from widely varying pre-test scores of 8% to 60%](interferometry-test-item-difficulty-63-89-post.md) — related
+- [Treatment effects on learning gains are robust to restricting analysis to question pairs asked in all conditions and to sufficiently challenging question pairs](learning-gain-effects-robust-to-question-restriction.md) — related

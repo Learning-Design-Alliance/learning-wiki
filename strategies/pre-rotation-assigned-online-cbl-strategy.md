@@ -45,7 +45,8 @@ The authors directed residents by email "to complete five self-directed online C
 - [Kruskal-Wallis testing showed statistically significant differences between the three module categories for most survey items, driven by more strongly positive responses in the pediatric endocrinology module, but not for perceived improvement in performance](../claims/espe-cme-module-differences-kruskal-wallis.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Deploy email-based case curricula early in training to prime learners before relevant rotations](email-case-curriculum-early-in-training-priming.md)
 
 ## Examples
 -

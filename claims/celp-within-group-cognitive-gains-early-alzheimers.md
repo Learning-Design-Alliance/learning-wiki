@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: weak
 newest_evidence: 2013
-source_checked: 2026-11-10
+source_checked: 2026-12-06
 sources:
   - id: lee-grace-y-2013
     resource: "https://doi.org/10.2147/CIA.S45726"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-11-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the CELP group, within-group pretest-to-post-test changes were significant for MMSE (mean change 2.67, P = 0.04), DRS (mean change 4.67, P = 0.03), and BAPM (mean change −0.26, P = 0.03), with a marginal change in HKLLT (mean change 4.17, P = 0.06). [→ Lee Grace Y 2013](#lee-grace-y-2013)

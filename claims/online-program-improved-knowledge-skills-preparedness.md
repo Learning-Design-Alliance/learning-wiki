@@ -55,3 +55,4 @@ Quasi-experimental one-group pretest–posttest study (Al‐Qbelat et al. 2022, 
 - [Structured digital-based education improved nursing students' disaster literacy and disaster preparedness beliefs](structured-digital-education-improved-disaster-literacy.md) — related
 - [Virtual reality simulation training improved reserve nurses' theoretical knowledge, emergency care capability, and total disaster preparedness, but not post-disaster management](vr-simulation-training-improved-response-capability.md) — related
 - [Both PTEBL and traditional Stop the Bleed courses significantly increase self-reported willingness to help in a trauma emergency, with no between-group difference](stb-courses-increase-willingness-to-help.md) — related
+- [A five-hour online course significantly increases senior nursing students' knowledge of motivation from pre-test to post-test](online-course-significant-knowledge-increase-nursing.md) — a narrower finding that bears on this claim

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-11-10
+source_checked: 2026-12-06
 sources:
   - id: hansen-m-2011
     resource: "https://doi.org/10.2196/jmir.1596"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2011 · checked against its sources 2026-11-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Skill competency declined over 3 months in the control group for both male and female catheterizations, whereas competency remained stable in the intervention group that received the videos via video iPod. [→ Hansen M 2011](#hansen-m-2011)

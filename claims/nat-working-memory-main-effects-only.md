@@ -52,3 +52,4 @@ Working memory task (hidden-figure search, distinct from training tasks) in the 
 - [Working memory performance increases from baseline to the first post-induction trial across all age groups and conditions, consistent with practice effects](nback-practice-effect-all-groups.md) — related
 - [In linear mixed-effects models, the GROUP × TIME interaction was not significant for most outcomes, indicating similar temporal patterns of change](lmm-group-time-interaction-not-significant.md) — possibly the same claim (merge candidate)
 - [No consistent GROUP × TIME interactions emerged, indicating all learner groups improved or stabilized at similar rates](no-consistent-group-time-interaction.md) — related
+- [No significant group by time interaction was found for single-word learning, with both groups improving over time](no-group-by-time-interaction-single-words.md) — related

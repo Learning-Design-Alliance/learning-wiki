@@ -63,3 +63,4 @@ Product-trials effectiveness test using a static group comparison design with fo
 - [No significant difference between scaffolding and control classes on the teacher-made geometry unit test](no-unit-test-difference-scaffolding.md) — reports the opposite
 - [Students taught by WRD-trained teachers achieve significantly higher learning outcomes than students in control classes](wrd-trained-teachers-boost-student-achievement.md) — related
 - [Physics teachers at the surveyed schools rely on static, non-interactive media and have not widely adopted interactive multimedia](static-media-dominance-teacher-barriers.md) — related
+- [Computer-based learning groups' conceptual understanding significantly exceeds both hands-on activity and control groups on plane geometry](cbl-conceptual-understanding-exceeds-hands-on-and-control.md) — related

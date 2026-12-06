@@ -67,3 +67,4 @@ In the first course offering (30 students, 18 post-tests), blind-graded pre/post
 ## Related Claims
 - [Post-reform students scored significantly higher than pre-reform students on research topic proposal ratings across significance, thoughtfulness, project basis and progress-overview domains](research-topic-proposal-scores-significantly-higher-post-reform.md) — related
 - [Master's students' basic immunology knowledge test scores improved significantly after the research topic–driven reform, while PhD students' gains did not reach significance](research-topic-driven-reform-masters-knowledge-score-gain.md) — related
+- [Adding an analytical assessment rubric to problem-based learning does not significantly improve critical thinking learning outcomes compared with PBL alone in intermediate financial accounting](pbl-analytical-rubric-no-significant-difference-financial-accounting.md) — related

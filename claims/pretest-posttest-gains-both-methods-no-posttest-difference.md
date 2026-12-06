@@ -70,3 +70,5 @@ Unpaired comparison of posttest knowledge scores between the two arms found no s
 - [Undergraduate students taught spinal injury skills on a standardized patient scored significantly higher on overall OSCE than students taught by video demonstration](sp-group-higher-overall-osce-than-video-demonstration.md) — related
 - [Both standardized-patient simulation and peer role-play education significantly increased knowledge of standard precautions within groups, with no statistically significant difference between the two methods.](both-methods-increase-standard-precaution-knowledge.md) — related
 - [Scores in all three experimental groups rose significantly from pretest to posttest, with gains between 25% and 35%](proof-blocks-within-group-induction-gains.md) — related
+- [Both lecture and VRBSG instruction produced significant pretest-to-posttest knowledge gains about the approach to coma](both-methods-significant-prepost-gains-coma.md) — related
+- [Both groups improved significantly from pretest to posttest, with no significant baseline difference between groups](grs-pretest-no-difference-both-improved.md) — related

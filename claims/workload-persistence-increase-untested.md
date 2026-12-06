@@ -52,3 +52,4 @@ Authors' observational interpretation across the three workshops, offered withou
 - [In the classical mechanics workshop, the female participants' persistence index was 42.6% higher than the male participants'](wcm1-female-persistence-index-higher.md) — related
 - [In the classical electromagnetism workshop, the female participants' persistence index was 26.9% higher than the male participants'](wem1-female-persistence-index-higher.md) — related
 - [In the vector calculus workshop, the female participants' persistence index was 100.6% higher than the male participants'](wvc1-female-persistence-index-higher.md) — related
+- [Time-management training reduces subject failings, offering institutional savings from fewer lost students](time-management-training-reduces-subject-failings.md) — related

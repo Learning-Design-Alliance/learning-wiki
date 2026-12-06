@@ -49,3 +49,4 @@ Descriptive per-aspect post-test means reported in the Discussion for the three 
 - [A PBL-based biotechnology module with socioscientific cases produced significantly higher socioscientific decision-making skill scores than school biology textbooks in a quasi-experiment](pbl-biotech-module-higher-ssi-decision-scores.md) — a broader claim this one bears on
 - [Experimental-class students produced higher-quality decisions, mostly at Grace levels 3-4 with justified arguments, while control students clustered at level 2](pbl-module-decision-quality-levels.md) — related
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
+- [Students' argumentation quality toward SSIs varied by topic: acid rain scored highest (mean 1.687 of 2) and glass cleaner lowest (mean 1.218)](argumentation-quality-varies-by-ssi-topic.md) — related

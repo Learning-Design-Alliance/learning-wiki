@@ -67,3 +67,4 @@ Qualitative analysis of anonymized free-text evaluation comments from the same c
 ## Related Claims
 - [Trainees reported high course satisfaction, with a total average score of 45.08 (SD ± 5.41) on a 10–50 scale](high-satisfaction-critical-care-course.md) — related
 - [A hybrid online/in-person redesign of genomics electives broadened specialty representation among enrolled APN students from 20% to 53% of offered specialty areas](hybrid-genomics-courses-broader-specialty-representation.md) — related
+- [Senior nursing students report above-average satisfaction with the online learning method](high-satisfaction-online-learning-method-nursing.md) — related

@@ -44,6 +44,7 @@ The review's forward-looking recommendation is that, because the included techni
 ## Related Strategies
 
 - [Design VR anatomy studies and implementations to reduce cognitive burden: longitudinal exposure, sufficient familiarization, and mixed-reality devices for drawing tasks](reduce-vr-cognitive-burden-recommendations.md)
+- [Extend research on e-learning strategies and learning styles for self-regulated learning skills and learning retention](future-elearning-strategies-srl-retention-research.md)
 
 ## Examples
 -

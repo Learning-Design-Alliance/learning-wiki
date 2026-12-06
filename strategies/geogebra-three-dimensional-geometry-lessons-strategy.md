@@ -46,6 +46,7 @@ The article recommends that mathematics teachers integrate GeoGebra into geometr
 - [Use dynamic mathematics software with guided discovery for math topics students find difficult](dynamic-software-guided-discovery-difficult-topics.md)
 - [Use GeoGebra-supported pair work with teacher-as-facilitator scaffolding in circle lessons](geogebra-pairwork-facilitator-strategy.md)
 - [Use the GeoGebra-aided REACT strategy in junior high school mathematics, especially geometry](adopt-geogebra-react-strategy-junior-high-geometry.md)
+- [Adopt GeoGebra software for classroom mathematics teaching to develop student abilities](geogebra-classroom-adoption-strategy.md)
 
 ## Examples
 -

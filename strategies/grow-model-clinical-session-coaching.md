@@ -45,6 +45,7 @@ The GROW model structures coaching conversations in four phases: Goal establishe
 
 - [Use coaching over time to review assessment portfolios away from the clinic and set personal action-oriented goals](coaching-over-time-portfolio-review.md)
 - [Don’t Jump Into "Fix It" Mode](dont_jump_into_fix_it_mode.md)
+- [GROW-model structured questioning (goal, reality, options, will/way forward) during game play](grow-questioning-four-steps.md)
 
 ## Examples
 -

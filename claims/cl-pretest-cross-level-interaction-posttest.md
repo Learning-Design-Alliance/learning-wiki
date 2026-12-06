@@ -56,3 +56,4 @@ Cross-level interaction in Model 2 of the multilevel regression for posttest sco
 - [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related
 - [Students' posttest knowledge differed between groups despite equivalent pretests](students-posttest-difference-equivalent-pretest.md) — related
 - [Students with low metacognitive skills benefit significantly more from the cooperative polling feedback treatment than students with high metacognitive skills](low-metacognition-students-benefit-more-cooperative-treatment.md) — related
+- [Pretest argumentation competence significantly predicts posttest argumentation competence after the intervention (Matthew effect).](prior-argumentation-competence-predicts-posttest.md) — related

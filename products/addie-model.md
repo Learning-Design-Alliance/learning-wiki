@@ -13,7 +13,7 @@ generated:
 # ADDIE model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
 
 ## Description
 A widely used Analyze–Design–Develop–Implement–Evaluate instructional design framework for planning, producing, delivering, and evaluating courses and other learning interventions; it is not owned or operated by a single maker.
@@ -21,11 +21,19 @@ A widely used Analyze–Design–Develop–Implement–Evaluate instructional de
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **The ADDIE model provides a macro-level instructional system design framework for developing flipped classrooms in nursing education**: The review identifies the ADDIE model (Analyze, Design, Develop, Implement, Evaluate) as a macro-level, curriculum-level framework for designing flipped classrooms, illustrated by Oh et al.'s development of a flipped nursing informatics course. The Analyze step assesses feasibility of adoption, Design frames instructional strategies and assessment instruments, Develop produces teaching-learning material, Implementation delivers the flipped classroom, and Evaluation gathers feedback and quantifies effectiveness. The review states that "the ADDIE model created a framework for designing the flipped classroom for undergraduate nursing students" and that it "has been recognized as effective, systematic and efficient in designing the flipped classroom in nursing education". (Punithalingam Youhasan et al. (2021))
+- **The ADDIE model as a five-phase instructional design framework for e-learning course development**: The article describes ADDIE as an instructional design model comprising "analysis, design, development, implementation, and evaluation", first put forward by the Center for Educational Technology, Florida State University in the mid-1970s. In this study each phase structured students' blog-based creative writing work: analysis of online sources, design of the writing process, development of personal weblogs, implementation with diagnostic pretesting and cooperative publishing, and evaluation through systematic peer and self-assessment. The author notes the model "is flexible enough to be adapted to different instructional environments" and links theory and practice with instructional technology. (Almelhi (2021))
 
 ### Claims
+- [An ADDIE-designed Blackboard e-learning environment improves EFL freshmen's overall creative writing performance more than traditional face-to-face instruction](../claims/addie-blackboard-improves-efl-creative-writing.md) [+M]
+- [ADDIE-designed e-learning improves originality in EFL creative writing more than traditional instruction](../claims/addie-elearning-originality-efl.md) [+M]
+- [ADDIE-designed e-learning improves accuracy in EFL creative writing more than traditional instruction](../claims/addie-elearning-accuracy-efl.md) [+M]
+- [ADDIE-designed e-learning improves self-expression in EFL creative writing more than traditional instruction](../claims/addie-elearning-self-expression-efl.md) [+M]
+- [ADDIE-designed e-learning improves fluency in EFL creative writing more than traditional instruction](../claims/addie-elearning-fluency-efl.md) [+M]
+- [ADDIE-designed e-learning improves flexibility in EFL creative writing more than traditional instruction](../claims/addie-elearning-flexibility-efl.md) [+M]
 
 ## Related Products and Programmes
 -
 
 ## Key Sources
 - Punithalingam Youhasan, Yan Chen, Mataroria Lyndon and Marcus A. Henning. (2021). Exploring the pedagogical design features of the flipped classroom in undergraduate nursing education: a systematic review. BMC Nursing. https://doi.org/10.1186/s12912-021-00555-w
+- Almelhi, A. M. (2021). Effectiveness of the ADDIE Model within an E-Learning Environment in Developing Creative Writing in EFL Students. English Language Teaching, 14(2). https://doi.org/10.5539/elt.v14n2p20

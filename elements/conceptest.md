@@ -13,7 +13,7 @@ generated:
 # ConcepTest
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (12 for, 2 mixed, 1 against) · 17 studies (6 causal, 4 quant-synthesis, 2 associational, 2 design, 2 theoretical, 1 qualitative), `q2`–`q4` · 6 of 17 report an effect size · 12 claims rest on one study
+> **Evidence** · 16 claims (13 for, 2 mixed, 1 against) · 18 studies (7 causal, 4 quant-synthesis, 2 associational, 2 design, 2 theoretical, 1 qualitative), `q2`–`q4` · 6 of 18 report an effect size · 13 claims rest on one study
 
 ## Description
 A ConcepTest is a short multiple-choice (or short-answer) question focused on a single concept — typically one where learners hold predictable misconceptions — posed to the whole class. Learners commit to an answer individually (often via clicker or show of hands), discuss with neighbors, revote, and then the instructor resolves the result. Developed by Eric Mazur in Harvard's physics course, it is the question engine of [Peer Instruction](../patterns/peer-instruction.md).
@@ -66,6 +66,7 @@ ConcepTests convert lecture time into [active learning](../principles/active-lea
 - [Students show major difficulties with expectation values after lecture alone, and expectation-value scores rose from pre-test to post-test after the CQS during its single-year administration, in one uncontrolled pre-post study](../claims/expectation-value-difficulties-cqs-improvement.md) [+W] — attached 2026-11-20 from Peter Hu et al. (2023), which proposed "Clicker Question Sequence (CQS) on quantum measurement of two-state quantum systems".
 - [A revised CQS implemented by a second instructor yielded poorer posttest performance than in the first class, attributed to students' low prior knowledge](../claims/cqs-class-b-worse-posttest-low-prior-knowledge.md) [~W] — attached 2026-11-21 from Paul Justice et al. (2026), which proposed "Addition of angular momentum clicker question sequence (CQS) for upper-level quantum mechanics".
 - [Middle school students' clicker scores improve from individual answer to post-discussion answer and to a matched-pair question](../claims/middle-school-clicker-scores-improve-after-peer-discussion.md) [+W] — attached 2026-12-04 from Barth-Cohen et al. (2016), which proposed "Matched-pair clicker question design (Q1, peer discussion, Q1AD, Q2)"; tests this page's relationship.
+- [Peer discussion followed by teacher feedback yields larger learning gains than teacher feedback alone in polling-based formative assessment](../claims/peer-discussion-plus-teacher-feedback-largest-gains.md) [+W] — attached 2026-12-06 from François Molin et al. (2021), which proposed "Socrative-based paired isomorphic question protocol for formative assessment in secondary physics".
 
 ## Related Elements
 

@@ -62,3 +62,4 @@ Independent-samples t-tests in the quantitative phase (N = 302) compared percept
 - [Students' perceptions of university lectures are significantly below neutral, with female students rating lectures more positively than males](ul-perceptions-below-neutral-females-higher.md) — related
 - [Nursing students score higher on SOC meaningfulness than medical students; male students score higher on meaningfulness than female students](meaningfulness-subscale-group-differences.md) — related
 - [Males reported a significantly higher post-session belief than females that chatbots can improve learning, with a large effect size.](gender-difference-improve-learning-perception.md) — related
+- [At baseline, female nursing students scored higher than male students on attitudes towards communication and the informative communication dimension](baseline-gender-differences-communication-attitudes.md) — related

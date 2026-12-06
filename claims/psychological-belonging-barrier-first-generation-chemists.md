@@ -59,3 +59,4 @@ Reflective editorial section identifying psychological factors as an "often unde
 - [A reported 93% of NAC students indicated they struggle with imposter syndrome, which the authors argue is rarely discussed openly](nac-students-imposter-syndrome-prevalence.md) — related
 - [Relationships with peers and mentors in academia reduce the prevalence of imposter phenomenon, including among students from HMGs](academic-relationships-reduce-imposter-phenomenon.md) — related
 - [Participation in a welcoming research community of practice built astronomy identity, belonging, and competence, and mitigated imposter syndrome](research-community-astronomy-identity.md) — related
+- [Minoritized students are less likely to see themselves as scientists and mathematicians and feel they do not belong in STEM](minoritized-students-lack-stem-belonging.md) — related
