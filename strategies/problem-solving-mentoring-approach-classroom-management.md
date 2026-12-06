@@ -41,7 +41,8 @@ In this case, the mentor guided the mentee through a problem-solving approach to
 - [Five Factor Mentoring Model Hudson](../theories/five-factor-mentoring-model-hudson.md)
 
 ## Related Strategies
-- 
+
+- [Provide broad play opportunities through scientific approach-based learning to improve problem-solving abilities](broad-play-opportunities-scientific-approach-strategy.md)
 
 ## Examples
 -

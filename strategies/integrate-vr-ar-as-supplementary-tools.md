@@ -85,6 +85,7 @@ The review recommends that immersive technologies like VR and AR be used as supp
 - [Offer VR-modified 3D instructional video as a viable supplementary learning tool while retaining traditional 2D lecture for knowledge acquisition](vr-video-supplementary-training-strategy.md)
 - [Introduce new learning technologies to practicing physicians through blended learning combining lectures with matching e-learning sessions](blended-learning-introduction-for-practicing-gps.md)
 - [Use VS as a supplement to, not a replacement for, hands-on clinical practice, and keep VS learning voluntary](vs-supplement-not-replacement-voluntary.md)
+- [Use digital learning material within a blended learning approach in social studies learning](blended-learning-approach-for-digital-social-studies.md)
 
 ## Examples
 -

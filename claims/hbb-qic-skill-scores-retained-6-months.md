@@ -60,3 +60,4 @@ In the same 137-worker time-series evaluation, mean scores on checklists and two
 - [Fourteen days after teacher training, students of trained teachers scored significantly worse in the SCE domains 'alarm call' and 'bag-mask ventilation' than students of untrained teachers](trained-teachers-students-worse-alarm-call-ventilation.md) — related
 - [Simulated AMTSL skills remained high 7 to 8 months after training in all three study groups](amtsl-osce-skills-maintained-all-groups.md) — related
 - [Simulated newborn bag-and-mask ventilation skills were maintained 3 to 4 months after training only in the full intervention group](hbb-osce-skills-maintained-only-full-group.md) — related
+- [BMV skills declined significantly at 3 months in all groups, but at 6 months the decline remained significant only in the video and control groups, not the VR group](ehbb-bmv-retention-vr-no-significant-decline.md) — reports the opposite

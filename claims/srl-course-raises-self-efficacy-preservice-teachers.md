@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-06
 sources:
   - id: ganda-dr-and-boruchovitch-e-2018
     title: Ganda DR and Boruchovitch E 2018
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i1` The groups × phases interaction for the self-efficacy scale favored the course participants over the non-participating control groups, with a small effect size of Δ = 0.24. [→ Ganda DR and Boruchovitch E 2018](#ganda-dr-and-boruchovitch-e-2018)

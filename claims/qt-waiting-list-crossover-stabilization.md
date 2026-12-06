@@ -51,3 +51,4 @@ Repeated-measures GLM with post-hoc contrasts on the 38 waiting-list students ac
 - [SDQ total difficulties and external symptoms showed the largest between-group improvements after Quiet Time, while prosocial behavior and internal symptoms did not differ significantly](sdq-subscales-qt-between-group-pattern.md) — related
 - [The karate intervention produced no significant benefits on total psychosocial difficulties or most SDQ subscales](karate-intervention-no-psychosocial-benefits.md) — related
 - [B2S was associated with significant improvements in emotional, behavioral symptoms and in youth and parent self-efficacy, with mixed results across SDQ subscales](b2s-symptom-and-self-efficacy-improvements.md) — related
+- [Experimental condition predicted change from T1 to T2 in self-esteem, affect balance, emotional problems, and hyperactivity after controlling for baseline levels.](emotic-regression-condition-predicts-change.md) — related

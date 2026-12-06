@@ -56,3 +56,4 @@ Post-session on-site questionnaires (51 items, four domains) from the experiment
 - [Average CLEE scores after case teaching exceeded 80 points, and professional interest increased significantly as case teaching proceeded, in a single-group pre-post study](clee-positive-cbl-effectiveness-professional-interest.md) — related
 - [Resident satisfaction with TEE training did not differ significantly among the three teaching methods](no-satisfaction-difference-among-tee-teaching-methods.md) — related
 - [Students evaluated the CPS experience positively, most appreciating group discussion and knowledge sharing](students-evaluate-cps-positively.md) — related
+- [Senior nursing students report above-average satisfaction with the online learning method](high-satisfaction-online-learning-method-nursing.md) — related

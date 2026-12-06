@@ -57,3 +57,4 @@ Lottery-based study of students who entered admission lotteries at 31 charter mi
 - [Oversubscription is prevalent among charter middle schools, enabling lottery-based evaluation](oversubscribed-charter-middle-schools-prevalence.md) — related
 - [A lottery-based randomized experimental analysis confirms KIPP middle schools' positive impacts](kipp-lottery-experimental-analysis-confirms-impacts.md) — related
 - [KIPP middle school admission offers had a positive but statistically non-significant effect on enrollment in four-year college programs](kipp-middle-offer-nonsignificant-four-year-enrollment.md) — related
+- [Students offered admission to high-performing charter schools reported more school order, more teacher support for college and more structured disciplinary style than control students](charter-admission-higher-school-order-and-structure-perceptions.md) — related

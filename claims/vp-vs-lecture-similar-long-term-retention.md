@@ -58,3 +58,4 @@ In the same randomized trial, 81% of participants (n=138) completed both tests, 
 - [Key feature-based instruction on multiple short virtual patient cases shows no statistically significant advantage over systematic instruction on few long cases for clinical reasoning skills](kf-vs-systematic-vp-instruction-no-significant-difference.md) — related
 - [At 6 months, the full video and short answer questions groups retained knowledge significantly while the logic puzzles group did not, with no significant between-group difference in retention](six-month-retention-full-video-and-short-answer-but-not-logic-puzzles.md) — related
 - [Knowledge retention over 10 weeks did not differ significantly between didactic and asynchronous instruction](similar-retention-didactic-asynchronous.md) — related
+- [PB-ARS shows no statistically significant effect on long-term (10-week) retention of orthodontic knowledge](pb-ars-no-significant-long-term-retention.md) — related

@@ -15,7 +15,7 @@ grain_size: course
 # Online Course Design (Community of Inquiry)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 62 claims (31 for, 30 mixed, 1 against) · 46 studies (12 causal, 12 associational, 6 quant-synthesis, 6 qualitative, 5 design, 3 review, 2 theoretical), `q1`–`q4` · 10 of 46 report an effect size · 59 claims rest on one study
+> **Evidence** · 63 claims (32 for, 30 mixed, 1 against) · 47 studies (13 causal, 12 associational, 6 quant-synthesis, 6 qualitative, 5 design, 3 review, 2 theoretical), `q1`–`q4` · 10 of 47 report an effect size · 60 claims rest on one study
 
 ## Description and scope
 
@@ -140,6 +140,7 @@ Claims this page cites that do not change the model above, each read against it 
 - [CoI-based online instruction produced significantly higher teaching presence perceptions than direct instruction](../claims/coi-instruction-higher-teaching-presence.md) [+M] — attached 2026-11-02 from Aktı-Aslan et al. (2021), which proposed "Presence-stratified teaching strategy set for CoI-based online courses"; tests this page's relationship.
 - [CoI-based online instruction did not significantly change social presence perceptions compared with direct instruction](../claims/coi-instruction-no-social-presence-difference.md) [~M] — attached 2026-11-02 from Aktı-Aslan et al. (2021), which proposed "Presence-stratified teaching strategy set for CoI-based online courses"; tests this page's relationship.
 - [Two-thirds of students (65.5%) reported being unable to interact with colleagues and teachers during online sessions](../claims/online-sessions-lack-interaction-65-percent.md) [+W] — attached 2026-11-07 from Abbas Uzair et al. (2024), which proposed "Design online learning in low-resource settings around the barriers students actually face: connectivity, electricity, interaction and course structure".
+- [Perceived engagement with faculty and classmates positively predicted perceived effectiveness of online courses](../claims/engagement-predicts-online-effectiveness.md) [+W] — attached 2026-12-06 from Meixun Zheng et al. (2021), which proposed "Design online courses around active student-instructor and student-student interaction rather than one-way content delivery"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

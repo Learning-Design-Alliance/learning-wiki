@@ -56,3 +56,4 @@ Measurement invariance testing via configural, metric, and scalar multi-group CF
 - [SSE scale shows partial measurement invariance across Slovak- and English-program students, with Items 9 and 12 non-invariant](sse-partial-measurement-invariance-items-9-12.md) — related
 - [The factor structure of the Spanish ARS is invariant with respect to gender at the measurement-weight level](spanish-ars-gender-invariance.md) — related
 - [Measurement invariance holds by gender and no gender differences appear in any predictive paths; differences occur only in high school GPA and introductory physics intercepts](no-gender-differences-in-predictive-paths-sem.md) — related
+- [The UDA-adapted justification scale was minimally more accessible, showing measurement invariance across gender, reading literacy, socioeconomic status and intelligence groups](uda-assessment-more-accessible-justification-scale.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-06
 sources:
   - id: zhou-fen-2026
     resource: "https://doi.org/10.3389/fpubh.2026.1837667"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Zhou Fen 2026: the intervention came bundled with another change (read from the study by two models, 2026-11-04)
 
 ## Subclaims

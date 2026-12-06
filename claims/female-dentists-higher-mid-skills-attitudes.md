@@ -51,3 +51,4 @@ Adjusted multiple linear regression from the cross-sectional survey; the results
 - [Dentists involved in teaching or research report significantly fewer barriers to MID adoption](teaching-research-fewer-mid-barriers.md) — related
 - [Graduates from public universities show higher MID skills and attitudes scores and fewer barriers than private-university graduates](public-university-graduates-mid-advantage.md) — related
 - [Information-seeking behavior is positively associated with greater MID knowledge and improved skills and attitudes](information-seeking-mid-knowledge-skills.md) — related
+- [At baseline, female nursing students scored higher than male students on attitudes towards communication and the informative communication dimension](baseline-gender-differences-communication-attitudes.md) — related

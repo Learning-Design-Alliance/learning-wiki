@@ -65,3 +65,4 @@ Meta-analysis using random effects model (RevMan 5.2) of eight CCTDI datasets fr
 - [PBL significantly improves nursing students' critical thinking compared with traditional lectures, with a small pooled effect size (ES=0.29).](pbl-improves-nursing-critical-thinking-small-effect.md) — related
 - [PBL shows no statistically significant effect on nursing students' problem solving compared with traditional lectures (ES=0.39, p=.11).](pbl-no-significant-effect-problem-solving.md) — related
 - [Teaching philosophy for children increased critical thinking disposition scores among female first-grade junior high students](p4c-increased-critical-thinking-khash-girls.md) — a narrower finding that bears on this claim
+- [The 4C learning model produces higher critical thinking skill scores than lecture-and-presentation teaching in a philosophy of science course](4c-model-higher-critical-thinking-philosophy-of-science.md) — a narrower finding that bears on this claim

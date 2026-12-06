@@ -50,3 +50,4 @@ Averaged linear model of mean RTOP scores for 64 faculty (35 FIRST IV, 29 compar
 - Participating teachers' classroom practice became significantly more reformed and inquiry-based over the PD year, as measured by RTOP — related
 - [Stronger intentions toward knowledge transmission are associated with lower learner-centered teaching practices](knowledge-transmission-intentions-negative-rtop.md) — related
 - [Greater percent teaching time allocation is associated with lower learner-centered teaching practices](teaching-time-allocation-negative-rtop.md) — related
+- [Former LAs who become K-12 teachers show more reform-aligned teaching practice than non-LA teachers](former-las-reform-aligned-teaching-practice.md) — related

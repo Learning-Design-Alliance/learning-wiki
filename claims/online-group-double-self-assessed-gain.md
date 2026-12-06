@@ -52,3 +52,4 @@ Repeated-measures ANOVA of 10-cm visual analog scale self-ratings (16 items) pre
 - [Pre-post self-assessments showed increases across all assessed competence domains, with larger gains for managing digital innovations than narrative communication](prepost-gains-larger-digital-than-narrative.md) — related
 - [University students in a blended learning German course showed significantly greater achievement gains than students in a traditional face-to-face course over 10 weeks](blended-learning-greater-german-achievement-gains.md) — related
 - [Repeated testing added to a blended learning course significantly improves risk estimation and communication achievement in medical students (d = .94)](repeated-testing-improves-re-c-achievement-blended.md) — related
+- [VR BLS training produced a significantly greater subjective learning gain than classic training in 6 out of 11 comparative self-assessment items](vr-bls-higher-csa-learning-gain.md) — related

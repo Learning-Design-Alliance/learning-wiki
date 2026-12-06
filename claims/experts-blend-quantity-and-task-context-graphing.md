@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-20
+source_checked: 2026-12-06
 recheck_by: 2028
 sources:
   - id: charlotte-zimmerman-2023
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-20 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: baselines and conditions change
+> **Currency** · newest study 2023 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
 `q2 i?` In think-aloud graphing interviews, about 3/4 of the time Quantity codes were assigned to the same utterances as Task Context codes, indicating experts' symbolic reasoning is grounded in the physical context of the task. [→ Charlotte Zimmerman 2023](#charlotte-zimmerman-2023)

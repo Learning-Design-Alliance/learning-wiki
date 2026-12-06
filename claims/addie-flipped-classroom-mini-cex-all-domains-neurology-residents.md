@@ -54,3 +54,4 @@ Mini-CEX assessed at end of week four (seven aspects rated 1–9, alpha 0.780). 
 - [BOPPPS-CBL raises Mini-CEX clinical competence scores in six of seven dimensions but not physical examination skills](boppps-cbl-mini-cex-six-dimensions-higher.md) — related
 - [The PBL-ChatGPT group scored significantly higher than the traditional teaching group on the Mini-CEX medical interviewing skills domain](pbl-chatgpt-higher-mini-cex-medical-interviewing-skills.md) — related
 - [ADDIE-based flipped classroom training improved neurology residents' self-directed learning ability scores significantly more than traditional teaching](addie-flipped-classroom-self-directed-learning-neurology-residents.md) — related
+- [Flipped learning students rated significantly higher than lecture-centered peers on all six learning-performance sub-dimensions across Bloom's three domains](flipped-learning-significant-all-six-subdimensions.md) — related

@@ -48,3 +48,4 @@ Pretest–posttest ANCOVA of the EIS questionnaire in the 148-adolescent sample 
 - [Program effects were maintained one year later, and aggressive conflict-resolution strategies decreased significantly at follow-up](ei-program-effects-maintained-follow-up.md) — related
 - [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](ei-program-increases-adolescent-ei.md) — a broader claim this one bears on
 - [The program affected both genders similarly, except boys improved significantly more in emotional attention, clarity, and assertive strategies](ei-program-gender-differential-effect.md) — related
+- [EI training improved social skills on the MESSY aggressiveness/antisocial behaviour, social skills/assertiveness, and full scale](messy-social-skills-gains.md) — related

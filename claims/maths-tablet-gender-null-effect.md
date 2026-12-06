@@ -68,3 +68,4 @@ The same ANOVA found "signiﬁcant main eﬀects of Time" (F(1,200) = 348.81, p 
 - [Boys and girls show no gender difference in overall early math achievement on the TEMA-3](no-gender-difference-tema3-overall-math-achievement.md) — related
 - [Secondary school girls and boys show no significant difference in mathematics performance on timed mental mathematics tests](no-gender-difference-secondary-maths-performance.md) — related
 - [Math ability predicts neural maturity in the same brain regions for boys and girls, with no gender-by-ability interaction](math-ability-predicts-neural-maturity-no-gender-interaction.md) — related
+- [Boys aged 3–6 showed no significant interaction between condition and math-gender beliefs predicting ANS performance](boys-unaffected-by-math-gender-stereotype-framing.md) — related

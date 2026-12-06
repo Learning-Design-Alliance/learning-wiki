@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2010
-source_checked: 2026-12-01
+source_checked: 2026-12-06
 sources:
   - id: case-2010
     resource: "https://doi.org/10.1177/0022219409355475"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2010 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Parents' ratings of children's home reading behavior significantly predicted Decodable Word Fluency growth beyond group membership (F(1, 89) = 7.97, p = .006); intervention children rated 3 or 4 responded significantly better than lower-rated intervention children or control children regardless of rating. [→ Case 2010](#case-2010)

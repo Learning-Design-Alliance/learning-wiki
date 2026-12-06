@@ -47,6 +47,7 @@ A forward-looking recommendation from the authors for strengthening mindfulness-
 
 - [Apply emotional skills training consistently across the curriculum with teacher involvement](consistent-curriculum-wide-emotional-skills-training.md)
 - [Implement SEL systemically as a public health approach with shared vision, adult SEL, aligned programs, and continuous improvement](systemic-sel-public-health-implementation.md)
+- [Whole-school generalization of socio-emotional learning through the full teaching team, teacher training, and family involvement](whole-school-generalization-socio-emotional-program.md)
 
 ## Examples
 -

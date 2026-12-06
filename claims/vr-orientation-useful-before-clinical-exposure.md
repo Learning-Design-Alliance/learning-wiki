@@ -51,3 +51,4 @@ Focus-group finding from the theme of familiarity with the clinical environment:
 - [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
 - [Clinical students perceived VR-based training as a complementary method that enhances proficiency, confidence, and access](vtracs-perceived-complementary-proficiency-enhancement.md) — related
 - [Dental students' views on the pre-clinical to clinical transition cluster into three themes: familiarity with the clinical environment, preparation prior to clinical sessions, and the benefit of practical experience.](three-themes-dental-transition-focus-groups.md) — related
+- [Watching the 360° VR video did not reduce students' anxiety at their first in-person attendance of a caesarean section](vr-video-no-anxiety-reduction-first-cs.md) — related

@@ -13,7 +13,7 @@ generated:
 # Learning Management Systems
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (4 for, 7 mixed, 4 against) · 12 studies (5 associational, 2 design, 2 theoretical, 1 causal, 1 qualitative), `q1`–`q3` · 2 of 12 report an effect size · 15 claims rest on one study
+> **Evidence** · 16 claims (5 for, 7 mixed, 4 against) · 13 studies (5 associational, 2 causal, 2 design, 2 theoretical, 1 qualitative), `q1`–`q3` · 3 of 13 report an effect size · 16 claims rest on one study
 
 ## Description
 Learning management systems are the element in which course organization, materials, communication, and tracking are coordinated through an LMS.
@@ -38,6 +38,7 @@ Learning management systems are the element in which course organization, materi
 - [The experimental group showed statistically significant pre-to-post achievement gains in the EFL teaching methods course after Blackboard-based instruction](../claims/blackboard-instruction-significant-prepost-gains-efl-methods.md) [~W]
 - [Blackboard-based instruction was more effective than traditional instruction in improving post-test achievement, with the experimental group outperforming the control group](../claims/blackboard-outperformed-traditional-instruction-posttest.md) [+W]
 - [A completion-rate proxy indicated 80.4% of students were highly or fully engaged during the bootcamp](../claims/completion-rate-80-4-percent-highly-fully-engaged.md) [~W] — attached 2026-11-20 from Macar et al. (2023), which proposed "In-house online learning platform for informal AI education with live chat and engagement tracking".
+- [An ADDIE-designed Blackboard e-learning environment improves EFL freshmen's overall creative writing performance more than traditional face-to-face instruction](../claims/addie-blackboard-improves-efl-creative-writing.md) [+W] — attached 2026-12-06 from Almelhi (2021), which proposed "Blackboard LMS e-learning environment with blogs and discussion boards for EFL creative writing"; tests this page's relationship.
 
 ## Examples
 

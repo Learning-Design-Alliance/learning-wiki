@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 151 claims (95 show a difference, 29 mixed, 27 no difference) · 94 studies (47 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 24 of 94 report an effect size · 150 claims rest on one study
+> **Evidence** · 152 claims (96 show a difference, 29 mixed, 27 no difference) · 95 studies (48 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 24 of 95 report an effect size · 151 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -203,6 +203,7 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Repeated reading interventions with multiple features improve oral reading fluency of elementary students with reading difficulties, with widely varying effect sizes](../claims/repeated-reading-improves-orf-reading-difficulties.md) [+M] — measured as an outcome of the instruction studied
 - [Reading speed and comprehension are possible to enhance in both a web-based reading portal and face-to-face delivery](../claims/reading-speed-comprehension-enhanced-both-modalities.md) [+W] — measured as an outcome of the instruction studied
 - [Students in both the experimental and control groups successfully boosted their reading speed and comprehension](../claims/experimental-and-control-groups-boosted-reading-speed-and-comprehension.md) [+M] — measured as an outcome of the instruction studied
+- [Long-lasting improvements in word-reading fluency transferred to reading fluency for pseudowords, English words, texts, and to spelling](../claims/long-term-reading-fluency-gains-grade-6.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

@@ -66,3 +66,4 @@ Content analysis of open-ended questionnaire responses from the experimental gro
 - [Students valued the teacher's lecture on key points and question-and-answer sessions above peer discussion in the flipped classroom](teacher-lecture-qa-rated-above-peer-discussion.md) — related
 - [In secondary education, flipped learning significantly improves use of session time and interaction with didactic content, but with little association](flipped-pe-secondary-class-time-content-small.md) — related
 - [Students and teachers hold positive views on flipped learning](flipped-learning-positive-views.md) — a broader claim this one bears on
+- [The authors attribute the CBL advantage partly to repetition, feedback, and higher student motivation](cbl-advantage-attributed-to-repetition-feedback-motivation.md) — related

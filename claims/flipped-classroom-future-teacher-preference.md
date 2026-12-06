@@ -48,3 +48,4 @@ Questionnaire item asking whether students would find the method effective and p
 - [Students most frequently cited inability to receive immediate feedback as the disadvantage of the flipped classroom, and judged it unsuitable for field courses](flipped-classroom-immediate-feedback-disadvantage.md) — related
 - Students strongly prefer flipped courses, with high approval ratios on preference items including technology ease and in-class activity effectiveness. — related
 - [Most students endorse the service learning model and would recommend it for future students](service-learning-student-endorsement-recommendation.md) — related
+- [Majority of students prefer PB-ARS and report greater willingness to prepare for future lectures using it](pb-ars-preferred-adjunct-tool.md) — related

@@ -74,3 +74,4 @@ Questionnaire study with 30 participants, all with prior STEM teaching experienc
 - [Prospective teachers rated ChatGPT 3.5 as highly usable but rated its output quality below neutral when creating physics tasks](chatgpt-high-usability-low-output-quality-ratings.md) — related
 - [Beta testers and deployed pilot users gave generally positive recommendation scores, with MR educators rating the games highest](virtual-scanner-games-feedback-scores.md) — related
 - [High learning experience and engagement scores from WBLT questionnaire](gamedevdojo-high-wblt-scores.md) — related
+- [Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150](vrbsg-usability-high-rating.md) — related

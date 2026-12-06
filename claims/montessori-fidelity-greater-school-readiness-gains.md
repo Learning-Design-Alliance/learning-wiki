@@ -75,3 +75,4 @@ Within-Montessori analysis in the same longitudinal study: classroom-level perce
 - Montessori classroom conversion improved personal-social development in displaced refugee children — a narrower finding that bears on this claim
 - [Montessori preschool children show steeper academic achievement growth than lottery-loser controls, with significant differences emerging by ages 4 and 5](montessori-preschool-academic-achievement-growth.md) — related
 - [Montessori preschool halves the income–achievement correlation and closes the income achievement gap by the end of preschool](montessori-preschool-income-achievement-gap.md) — related
+- [Adapted public Montessori education showed no advantage over conventional education on math, executive functions, or social skills in disadvantaged kindergarteners](montessori-public-null-academic-cognitive-social.md) — reports the opposite

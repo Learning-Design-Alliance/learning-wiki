@@ -147,3 +147,4 @@ Open questions for future enrichment: effect sizes relative to other learning te
 - [An AP Chemistry learnersourcing crossover design comparing student-written explanations with answer-only practice produced no substantiated results because the posttest was never assigned](learnersourcing-crossover-posttest-unsubstantiated.md) — related
 - [Building Understanding towards an Answer Mode: consonant, elaborative discussion of abstract physics concepts prior to answering](building-understanding-mode-elaborative-abstract.md) — related
 - [Students who include more elaborations in their instructional explanations learn better](elaborations-in-explanations-predict-learning.md) — related
+- [Quality of prompt elaboration has a positive, large effect on argumentation competence after the intervention (Study 1, experimental condition).](prompt-elaboration-quality-large-effect-posttest.md) — related

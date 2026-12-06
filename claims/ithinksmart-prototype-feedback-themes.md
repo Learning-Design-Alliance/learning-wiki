@@ -79,3 +79,4 @@ The authors' interpretation of the same feedback themes, stating the prototype "
 - [Visual objective markers significantly improved navigation of the virtual environment for students less familiar with virtual games](objective-markers-aid-novice-game-navigation.md) — related
 - [Informal exhibition surveys showed strong public engagement, with appreciation for guides' pedagogical skills and interactive elements](exhibition-surveys-show-strong-engagement.md) — related
 - [In free-text feedback, the most frequent participant comment on the VR simulator was that the control scheme was not intuitive](vr-simulator-controls-not-intuitive-feedback.md) — related
+- [Most medical students were eager to be instructed through VRBSG despite low prior familiarity with e-learning and virtual reality serious games](student-willingness-vrbsg-despite-low-familiarity.md) — related

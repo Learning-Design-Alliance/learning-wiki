@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 534 claims (291 for, 214 mixed, 29 against) · 401 studies (127 associational, 101 design, 73 causal, 49 review, 31 theoretical, 14 quant-synthesis, 6 qualitative), `q1`–`q3` · 39 of 401 report an effect size · 523 claims rest on one study
+> **Evidence** · 535 claims (292 for, 214 mixed, 29 against) · 402 studies (127 associational, 101 design, 74 causal, 49 review, 31 theoretical, 14 quant-synthesis, 6 qualitative), `q1`–`q3` · 39 of 402 report an effect size · 524 claims rest on one study
 
 ## Conditional relationship
 
@@ -378,6 +378,7 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [Case/Caucasian race was associated with students' ratings, negatively for appropriateness of actions and professionalism but positively for competence](../claims/case-race-associated-with-physician-ratings.md) [+W] — attached 2026-12-02 from Ladha M et al. (2017), which proposed "Medical schools should monitor for bias in evaluations of faculty and act accordingly".
 - [Test length under combined word- and sentence-level scaffolding reduced reliability of the global understanding scale, capping subtests at six texts](../claims/test-length-reduced-global-understanding-reliability.md) [+W] — attached 2026-12-02 from den Ouden M et al. (2019), which proposed "Design principles for computer-based dynamic assessment of text comprehension: inform children of test structure, keep subtests short, ensure pre-post comparability, and reduce task-switching workload"; tests this page's relationship.
 - [The local cohesion inferences scale was unreliable in the computer-based dynamic assessment despite being reliable in paper-based preliminary testing](../claims/local-cohesion-inferences-scale-unreliable-computer-based.md) [+W] — attached 2026-12-02 from den Ouden M et al. (2019), which proposed "Design principles for computer-based dynamic assessment of text comprehension: inform children of test structure, keep subtests short, ensure pre-post comparability, and reduce task-switching workload"; tests this page's relationship.
+- [The UDA-adapted justification scale was minimally more accessible, showing measurement invariance across gender, reading literacy, socioeconomic status and intelligence groups](../claims/uda-assessment-more-accessible-justification-scale.md) [+W] — attached 2026-12-06 from Roski et al. (2021), which proposed "Use Universal Design for Assessment to minimize test barriers in inclusive quantitative research without changing the target construct"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

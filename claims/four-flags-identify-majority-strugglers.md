@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-11-10
+source_checked: 2026-12-06
 recheck_by: 2014
 sources:
   - id: yates-janet-2011
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2011 · checked against its sources 2026-11-10 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2014**: tool and model accuracy changes quickly
+> **Currency** · newest study 2011 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2014**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Among 87 students who completed the course despite difficulty, a total of four or more flags in Years 1 and 2 selected 14/25 (56%) of strugglers, versus 22% of the preclinical group, 11% of borderlines, 23% of the health-related group, and none of the clinical problems group. [→ Yates Janet 2011](#yates-janet-2011)

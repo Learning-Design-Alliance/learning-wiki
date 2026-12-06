@@ -49,3 +49,4 @@ Post hoc Tukey comparisons in the randomized trial (n = 20 per group). Table 3 p
 - [Digital feedback improves accuracy across multiple tooth preparation dimensions, particularly taper angle and finish line standardization](digital-feedback-multi-dimension-accuracy-taper-finish-line.md) — a broader claim this one bears on
 - [Simulation training produces a large pre-to-post gain in tooth preparation scores, larger than the conventional group's gain](simulation-prepost-gain-large.md) — related
 - [Training method and test stage show significant main effects and a significant method-by-stage interaction on tooth preparation scores, while evaluation criteria do not differ](vr-simulation-anova-method-stage-interaction-tooth-preparation.md) — a broader claim this one bears on
+- [Post-hoc comparisons show the PBL-with-simulation group outperformed both the PBL-only and conventional groups on posttest scores](pbl-simulation-posthoc-outperformed-both-groups.md) — related

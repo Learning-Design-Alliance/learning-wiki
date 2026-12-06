@@ -48,3 +48,4 @@ Paired t-test results on SHOM Survey subscales; suspension of belief and open-mi
 - [Medium positive correlation between SHOM and argumentation skill levels](medium-positive-correlation-shom-argumentation.md) — related
 - [VA strategy does not enhance teacher candidates' SHOM; scores slightly and non-significantly decrease](va-strategy-fails-to-enhance-shom.md) — related
 - Teachers' context beliefs increased after a year in the program, though this increase was not statistically significant. — related
+- [Within the experimental class, SHOM scores rose significantly from pre- to post-test (d = 2.94, effect size 0.662, moderate), with open-mindedness showing the largest gain (0.312) and objectivity decreasing](shom-prepost-gain-experimental-class.md) — related

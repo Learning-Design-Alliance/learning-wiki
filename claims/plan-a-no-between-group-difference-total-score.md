@@ -51,3 +51,4 @@ Randomized pilot trial at Centro Médico ABC with 34 medical interns and first-y
 - [Novice trainees rate PLAN A as engaging and helpful for understanding escalation rationale, though feedback was informal and not formally measured](plan-a-learner-engagement-feedback.md) — related
 - [Serious game training showed no difference in overall performance compared with high-fidelity manikin-based training in an obstetric scenario](serious-game-equivalent-to-manikin-training.md) — related
 - [Experimental and control groups showed no significant difference in total self-concept at post-test after the tablet-game intervention](no-group-difference-total-self-concept-posttest.md) — related
+- [Adding an analytical assessment rubric to problem-based learning does not significantly improve critical thinking learning outcomes compared with PBL alone in intermediate financial accounting](pbl-analytical-rubric-no-significant-difference-financial-accounting.md) — related

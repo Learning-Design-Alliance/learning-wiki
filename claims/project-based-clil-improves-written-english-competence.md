@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-06
+source_checked: 2026-12-06
 sources:
   - id: yufrizal-2017
     resource: "https://doi.org/10.5539/elt.v10n9p131"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students' mean written English competence score rose from 70.37 at pretest to 73.55 at posttest after project-based CLIL implementation; the significance the authors report comes from one-sample tests of each mean against zero, not a paired pretest-posttest test. [→ Yufrizal 2017](#yufrizal-2017)

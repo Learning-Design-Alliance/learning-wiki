@@ -51,3 +51,4 @@ Baseline comparison in the same study of 187 rescuers: Table 1 reports pretest m
 - [Post-test repetition rates did not differ significantly between professionals (19.6%) and volunteers (12.5%; p = 0.218).](posttest-repetition-rates-do-not-differ-by-group.md) — related
 - [At 12-month follow-up, professional rescuers' knowledge scores rose from 69% at initial pretest to 77% at follow-up pretest (p = 0.023), while volunteers' scores remained unchanged at 69% (p = 0.106), in one uncontrolled pre-post study.](one-year-retention-professionals-partial-volunteers-none.md) — related
 - [Students' posttest knowledge differed between groups despite equivalent pretests](students-posttest-difference-equivalent-pretest.md) — related
+- [Both groups improved significantly from pretest to posttest, with no significant baseline difference between groups](grs-pretest-no-difference-both-improved.md) — related

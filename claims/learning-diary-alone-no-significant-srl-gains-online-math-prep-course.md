@@ -104,3 +104,4 @@ Planned pre-to-post gain contrasts in the randomized four-group trial: "Groups C
 - [Three bridge programs measuring content knowledge with pre–post math assessments reported significant or substantial score gains](bridge-content-knowledge-pre-post-gains.md) — related
 - [Goal setting did not affect self-efficacy in mathematics for elementary students over eight weeks](goal-setting-no-effect-elementary-math-self-efficacy.md) — related
 - [Undergraduate students receiving an SRL strategies intervention achieve greater academic performance than control students](srl-intervention-greater-academic-performance.md) — related
+- [The increase in self-regulation after online learning is not statistically significant](online-learning-self-regulation-non-significant-increase.md) — related

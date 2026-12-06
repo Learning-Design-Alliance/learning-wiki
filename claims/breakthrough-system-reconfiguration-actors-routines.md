@@ -59,3 +59,4 @@ Conceptual definition of the system-reconfiguration factor. The article gives co
 - [Change is a specialized instance of the general communication model](change-as-specialized-communication-instance.md) — related
 - [OPRA systems enable new forms of instructor leverage and distributed cognition beyond paper-and-pencil peer assessment](opra-new-capabilities-beyond-paper-peer-assessment.md) — a narrower finding that bears on this claim
 - [A shared-resource consortium with three partner institutions reduced per-student simulation costs by approximately 28% while expanding access to rural teaching sites](shared-resource-consortium-cost-reduction.md) — related
+- [The literature converges on key competencies in sustainability despite apparent terminological disagreement](convergence-on-key-competencies-sustainability.md) — related

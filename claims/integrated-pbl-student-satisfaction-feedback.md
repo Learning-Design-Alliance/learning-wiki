@@ -58,3 +58,4 @@ Self-report online Likert questionnaires (5-point, Cronbach alpha 0.856 and 0.85
 - [Students across three CBR-related courses perceive PBL as an effective teaching and learning method that enhances CBR competence](pbl-perceived-effective-cbr-competence-133-students.md) — related
 - [A majority of students reported better learning, a better learning climate, and preferred PBL 2.0 over the old format](pbl2-0-majority-preferred-new-format.md) — related
 - [Students credited CST with improving information synthesis, logical thinking and independent problem-solving](cst-thinking-abilities-survey.md) — related
+- [Majority of SPOC&TBL students reported the model improved motivation, self-directed learning, teamwork, communication and clinical thinking](spoc-tbl-students-report-eight-ability-gains.md) — related

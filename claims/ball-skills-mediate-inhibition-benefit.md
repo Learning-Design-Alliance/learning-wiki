@@ -50,3 +50,5 @@ Parallel multiple mediation analysis (PROCESS macro) on post-intervention data w
 - [The mediation of the inhibition benefit by ball skills occurs only when enriched PE is paralleled by a relatively high level of weekend outdoor play](moderated-mediation-outdoor-play-condition.md) — related
 - [Enriched PE showed no differential effect on working memory updating or attention outcomes relative to traditional PE](no-differential-effect-working-memory-attention.md) — related
 - [Among executive function and attention outcomes, only inhibition showed a differential effect of enriched vs traditional PE, favoring the enriched intervention](enriched-pe-differential-inhibition-effect.md) — related
+- [Gains in motor competence mediate the enriched PE effect on peer-rated cooperation but not on decision making or empathy](motor-gains-mediate-cooperation-benefit-only.md) — related
+- [Multisport enriched PE does not differentially improve cool executive functions (inhibition of routine thoughts, working memory) in fifth graders](multisport-enriched-pe-no-cool-executive-function-effects.md) — related

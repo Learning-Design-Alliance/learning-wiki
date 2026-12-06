@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-06
 sources:
   - id: yılmaz-hülya-2025
     resource: "https://doi.org/10.1186/s12909-025-07350-0"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Within-group comparisons showed significant pre-to-post knowledge improvements in all three groups (NIR: Z = -4.191, P =.001; isometric: Z = -2.166, P =.03; control: Z = -2.932, P =.003), but post-test scores did not differ between groups. [→ Yılmaz Hülya 2025](#ylmaz-hulya-2025)

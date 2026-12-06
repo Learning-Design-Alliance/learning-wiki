@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 316 claims (208 show a difference, 66 mixed, 42 no difference) · 220 studies (77 causal, 49 associational, 45 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 60 of 220 report an effect size · 306 claims rest on one study
+> **Evidence** · 323 claims (213 show a difference, 67 mixed, 43 no difference) · 224 studies (81 causal, 49 associational, 45 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 61 of 224 report an effect size · 313 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -371,6 +371,13 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [No significant post-test differences between intervention and control groups on total social skills or most problem-behavior measures](../claims/no-posttest-group-difference-social-skills.md) [-M] — measured as an outcome of the instruction studied
 - [Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach](../claims/ruler-sel-improved-sec-quasi-experiment.md) [+M] — measured as an outcome of the instruction studied
 - [Control-group students showed a significant increase in antisocial behaviours over the intervention while TPSR students did not](../claims/control-group-antisocial-behaviour-increase.md) [+M] — measured as an outcome of the instruction studied
+- [A Social-Emotional Skills Training Program delivered in physical education classes significantly improved the social-emotional skills of youth school students (significant Group × Time interaction, η2 p = 0.33)](../claims/sel-training-pe-youth-schools-significant-interaction.md) [+M] — measured as an outcome of the instruction studied
+- [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](../claims/eqi-yv-ei-gains-interpersonal-adaptability-total.md) [+M] — measured as an outcome of the instruction studied
+- [EI training improved social skills on the MESSY aggressiveness/antisocial behaviour, social skills/assertiveness, and full scale](../claims/messy-social-skills-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Emotional state does not significantly affect social support, and social support does not significantly affect learning performance, in the overall model](../claims/social-support-null-paths-dgbl.md) [-M] — learners who differ on it differ in outcomes
+- [Following the intervention, experimental-group students scored higher than controls on all four social skills and total social skills, with effects from small to medium](../claims/sel-training-pe-social-skills-outcomes.md) [+M] — measured as an outcome of the instruction studied
+- [Students using digital learning material scored significantly higher on social skills than students using printed-out textbooks in social studies learning](../claims/digital-learning-material-higher-social-skills-sig-028.md) [+M] — measured as an outcome of the instruction studied
+- [The structural model differs by group: in the game-only group (EG1) the emotional state–social support path is supported while social support–self-efficacy is not, unlike the other groups](../claims/group-differences-sct-paths-eg1.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

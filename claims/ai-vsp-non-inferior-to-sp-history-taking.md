@@ -69,3 +69,4 @@ Randomized controlled trial of 67 third-year medical students in Vietnam, random
 - [Blended GC-plus-traditional teaching produced non-inferior learning satisfaction and academic achievement compared with traditional teaching, with no significant between-group differences in progress](blended-gc-non-inferior-outcomes.md) — related
 - [Clustered communication and therapy checklist scores increased in both groups between examinations but without a significant group difference](communication-therapy-scores-no-group-difference.md) — related
 - [Students trained with virtual patients outperformed a control group that had seen patients in the surgery clinic, with significant differences only in the history-taking area (Vash 2007)](virtual-patients-better-history-taking-area.md) — related
+- [Students rated realness and satisfaction of the VRNET-supported SP scenario similar to the conventional SP scenario](vrnet-realness-satisfaction-no-difference.md) — related

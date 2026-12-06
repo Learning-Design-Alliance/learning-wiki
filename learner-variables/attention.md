@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 260 claims (166 show a difference, 57 mixed, 37 no difference) · 192 studies (70 causal, 44 associational, 34 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 40 of 192 report an effect size · 252 claims rest on one study
+> **Evidence** · 260 claims (166 show a difference, 57 mixed, 37 no difference) · 193 studies (71 causal, 44 associational, 34 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 40 of 193 report an effect size · 251 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].

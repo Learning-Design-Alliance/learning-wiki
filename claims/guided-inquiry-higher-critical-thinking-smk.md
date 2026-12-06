@@ -52,3 +52,4 @@ Independent sample t-tests on posttest critical thinking scores (Table 5) in the
 - [POGIL instruction produces significantly higher posttest critical thinking skills than traditional lecture among preservice elementary teachers](pogil-raises-posttest-critical-thinking-preservice-elementary-teachers.md) — related
 - [Open inquiry-based worksheets in plant physiology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](open-inquiry-worksheets-critical-creative-thinking.md) — related
 - [Guided inquiry-based worksheets in plant ecology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — related
+- [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](4c-critical-thinking-aspect-pattern.md) — related

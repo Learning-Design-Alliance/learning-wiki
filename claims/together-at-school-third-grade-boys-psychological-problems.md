@@ -47,3 +47,4 @@ Grade-stratified multilevel models from the cluster RCT, with separate models pe
 ## Related Claims
 - [The Together at School intervention showed no significant main effects on children's socio-emotional skills or psychological problems at 6-month follow-up](together-at-school-no-main-effects-6-months.md) — a broader claim this one bears on
 - [Among third-grade boys, the intervention showed a marginally significant positive effect on cooperation skills](together-at-school-third-grade-boys-cooperation.md) — related
+- [A 15-session socio-emotional competencies program significantly reduced school violence among third-grade primary students relative to a regular-curriculum control group](socio-emotional-program-reduced-school-violence-third-grade.md) — related

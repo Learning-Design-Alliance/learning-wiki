@@ -50,3 +50,4 @@ Kruskal-Wallis test on ordinal MAKE survey data for affective and cognitive atti
 - [GBL and gamification produced significantly higher sexual health post-test scores than traditional teaching in a Tanzanian secondary school RCT](gbl-gamification-higher-sexual-health-posttest-than-traditional.md) — related
 - [Attitudes toward TDM courses differed significantly across majors, with clinical pharmacy students valuing them more](tdm-course-attitudes-differ-by-major.md) — related
 - [Focus group interviews indicated higher engagement in GBL and gamification conditions than in traditional teaching](fgi-higher-engagement-gbl-gamification.md) — related
+- [Flipped learning increases all three components of learning attitude (cognition, affection, behavioral tendency) compared with traditional teaching](flipped-learning-increases-learning-attitude-components.md) — related

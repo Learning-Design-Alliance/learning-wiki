@@ -48,3 +48,4 @@ Retention test in the same cross-over study of 93 students, analysed per the pre
 - [Repeated video-based key feature testing yields higher short-term clinical reasoning performance than text-based testing in medical students](video-key-feature-testing-superior-short-term.md) — related
 - [The immediate advantage of deep-processing prompts does not persist at a 5-month follow-up, with a Bayesian test confirming the null](deep-prompt-advantage-fades-at-follow-up.md) — related
 - [Video-assisted reflection after simulation produces similar airway skill gains to recall-assisted reflection but better retention at 1 month](var-better-retention-than-rar.md) — related
+- [In the preliminary study, the video-based representation had advantages over the pop-up text but not over the comic-based representation](video-representation-advantage-over-popup-text.md) — related

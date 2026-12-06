@@ -48,3 +48,4 @@ In the same randomized parallel-arm trial (70 analyzed), compression fraction �
 - [High-fidelity simulation training produced greater chest compression depth than standard low-fidelity manikin training in fourth-year medical students](sim-training-greater-compression-depth.md) — related
 - [Nursing students trained with a high-fidelity simulator achieved significantly higher post-test cardiac auscultation knowledge scores than students taught by traditional lecture and static manikin methods](hfs-higher-knowledge-cardiac-auscultation.md) — related
 - [An augmented-reality CPR training application did not improve CPR quality compared with a standard audio-visual feedback manikin](ar-cpr-training-no-improvement-over-manikin.md) — related
+- [Junior doctors achieve significantly higher cardiac compression performance scores under automated manikin feedback than under instructor feedback](automated-feedback-compressions-outperform-instructor.md) — related

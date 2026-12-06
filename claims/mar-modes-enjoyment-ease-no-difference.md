@@ -69,3 +69,4 @@ Wilcoxon test on questionnaire item C1Q2 (ease of use) in the same questionnaire
 - [The game sessions showed high attendance, engagement, and enjoyment, with no differences among conditions](board-game-high-engagement-enjoyment-attendance.md) — related
 - [Experimental-group students rated the Every Circuit system highly enjoyable, with all nine responses between 7 and 9 on a 1-10 scale](every-circuit-enjoyment-ratings.md) — related
 - [Teachers evaluated the e-learning resource's utility very positively, with 97% reporting they would recommend it to others](elearning-resource-utility-rated-positively.md) — related
+- [The board game was feasible and acceptable: most preschool children rated Gem Heroes as very fun and easy to understand across both studies](gem-heroes-feasibility-ratings.md) — related

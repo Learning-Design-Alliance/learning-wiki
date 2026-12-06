@@ -53,3 +53,4 @@ Quasi-experimental pre-post study of eight primary schools in Sonora, Mexico (18
 - [In the control group receiving traditional PE, muscular endurance measured by the 30-s abdominal test showed no statistically significant pre-post change, while speed actually decreased significantly](cg-abdominals-null-speed-decline.md) — related
 - [Within the experimental group, all six fitness components showed significant changes from pre- to post-test, with Cohen's d values of 0.63 or higher (medium to large)](tgfu-eg-within-group-gains.md) — related
 - [Boys and girls in both groups developed fitness similarly, showing no significant gender differences in pre-to-post developmental slopes on any component](tgfu-fitness-gender-similar-slopes.md) — related
+- [An eight-month physical education program produced a statistically significant physical activity difference between experimental and control groups of primary school children](pe-program-increased-primary-pa.md) — related

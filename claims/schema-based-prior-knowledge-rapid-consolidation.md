@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-11-10
+source_checked: 2026-12-06
 sources:
   - id: ruiter-d-j-2010
     resource: "https://doi.org/10.1007/s10459-010-9244-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2010 · checked against its sources 2026-11-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Prior knowledge organized as a schema plays a causal role in systems consolidation, allowing rapid within-48-hours consolidation of new information in the cited rat study. [→ Ruiter D. J. 2010](#ruiter-d-j-2010)

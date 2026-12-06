@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
+source_checked: 2026-12-06
 sources:
   - id: kloos-h-2019
     title: Kloos H 2019
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Second-graders assigned to MVRC improved in reading fluency significantly more than those in the alternative technology and instruction-as-usual conditions over 9 weeks. [→ Kloos H 2019](#kloos-h-2019)

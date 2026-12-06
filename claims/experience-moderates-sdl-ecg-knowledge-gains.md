@@ -55,3 +55,5 @@ Subgroup analysis in the results section: the ANOVA found "a statistically signi
 - [Year 4 students with low pre-knowledge improved substantially while high pre-knowledge students showed negligible improvement](year-4-forces-module-preknowledge-gradient.md) — related
 - [ONN competency scores differ significantly by nurse experience, training frequency, age, and education, with the largest difference for experience (d = 1.73)](onn-competency-differs-by-experience-training-age-education.md) — related
 - [First-year residents scored higher on the belief subscale than residents with four or more years of training, while knowledge scores rose with 6–10 years of practice](training-stage-differences-belief-knowledge-subcales.md) — related
+- [The effect of the ECG email curriculum on test performance varied significantly by number of cardiology rotations, benefiting cardiology-naive learners most](ecg-curriculum-benefit-varies-by-cardiology-rotations.md) — related
+- [Baseline interest in cardiology and self-reported ECG confidence did not correlate with ECG test improvement](interest-and-confidence-not-correlated-with-improvement.md) — related

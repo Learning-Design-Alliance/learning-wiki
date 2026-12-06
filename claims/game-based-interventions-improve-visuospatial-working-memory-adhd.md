@@ -57,3 +57,4 @@ Meta-analysis of two RCTs (Dovis 2015; Medina 2021) found "CBTT Backward (MD = 1
 - [In a placebo-controlled multiple-EF game training for children with ADHD, visuospatial STM and WM (CBTT forward and backward) improved more in the full-active condition than in the placebo condition](bgb-full-active-visuospatial-stm-wm-gains.md) — a narrower finding that bears on this claim
 - [Visuospatial n-back working memory training improved orthographic awareness in Chinese children with dyslexia relative to a placebo game](visuospatial-wm-training-improved-orthographic-awareness.md) — related
 - [ER-Lab training showed no significant effects on Forward/Backward Corsi Block Tapping or Pippo Says](er-lab-no-effect-corsi-pippo-says.md) — related
+- [A 12-week coordinative ability training program improves adolescent visuospatial working memory more than general wellness training (Corsi span, large effect)](coordinative-training-improves-corsi-span-adolescents.md) — related

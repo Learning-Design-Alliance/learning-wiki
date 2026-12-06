@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 223 claims (161 show a difference, 32 mixed, 30 no difference) · 154 studies (89 causal, 32 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 35 of 154 report an effect size · 218 claims rest on one study
+> **Evidence** · 226 claims (163 show a difference, 32 mixed, 31 no difference) · 156 studies (91 causal, 32 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 35 of 156 report an effect size · 221 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -294,6 +294,9 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](../claims/vocabulary-instruction-limited-transfer.md) [~M] — measured as an outcome of the instruction studied
 - [Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' receptive vocabulary more than repeated read-aloud alone](../claims/embedded-read-aloud-improves-receptive-vocabulary.md) [+M] — measured as an outcome of the instruction studied
 - [Interleaving produces more rule-correct errors than blocking, suggesting partial rule knowledge without whole-word learning](../claims/interleaving-rule-correct-errors-partial-rule-knowledge.md) [+M] — measured as an outcome of the instruction studied
+- [Learners' prior vocabulary knowledge significantly predicts incidental collocation learning gains](../claims/prior-vocabulary-knowledge-predicts-collocation-gains.md) [+M] — learners who differ on it differ in outcomes
+- [Prior knowledge of general vocabulary made no significant contribution to learning single words or collocations through lecture viewing](../claims/prior-vocabulary-knowledge-no-significant-contribution.md) [-M] — learners who differ on it differ in outcomes
+- [Viewing an unmodified academic lecture led to incidental learning of single words at the meaning recall level](../claims/lecture-viewing-single-word-meaning-recall-gains.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

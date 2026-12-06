@@ -69,3 +69,5 @@ The conclusion reports the gain increase "occurs in every aspect of students' cr
 - [The learning model had a large effect on empowering critical-thinking skills (Cohen's d = 0.876, Hedges's g = 0.866, Glass's = 0.740)](stim-hots-large-effect-size-critical-thinking.md) — related
 - [The CEL-BaDiS model showed a large effect size on creative-thinking N-gain in the experimental class (Cohen's d 1.450, Hedges's 1.432, Glass's 1.600)](cel-badis-large-effect-size-on-creative-thinking.md) — related
 - [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related
+- [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](4c-critical-thinking-aspect-pattern.md) — related
+- [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — related

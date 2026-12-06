@@ -62,3 +62,4 @@ Cross-sectional administration of the TEMA-3 to 275 children (133 boys, 142 girl
 - [No intervention group showed significant effects on mathematics performance](kazifya-no-mathematics-intervention-effect.md) — reports the opposite
 - [Boys showed higher mean intrinsic motivation and early-grade achievement than girls, with small effect sizes, and girls' motivation declined from grade 1 to 2](sex-differences-math-motivation-achievement-small-effects.md) — reports the opposite
 - [Girls and boys responded similarly to the maths tablet intervention, with no significant gender effects](maths-tablet-gender-null-effect.md) — related
+- [Boys aged 3–6 showed no significant interaction between condition and math-gender beliefs predicting ANS performance](boys-unaffected-by-math-gender-stereotype-framing.md) — related

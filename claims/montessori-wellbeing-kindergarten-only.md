@@ -65,3 +65,4 @@ Elementary well-being measured with the Buss and Plomin sociability questionnair
 
 ## Related Claims
 - [Montessori and traditional schoolchildren show no global executive-function differences except working memory, which favors Montessori](montessori-ef-only-working-memory-difference.md) — related
+- [Montessori-public kindergarteners reported higher subjective reading competence than conventional-public peers (d = 0.93), with no difference from the private Montessori benchmark](montessori-public-reading-self-competence.md) — related

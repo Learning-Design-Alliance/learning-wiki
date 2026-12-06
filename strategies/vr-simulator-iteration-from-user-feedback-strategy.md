@@ -46,6 +46,7 @@ The authors used structured free-text feedback after simulator sessions to ident
 - [Iterate digital simulation platforms using trainee suggestions: add haptic feedback modules, case-discussion content, scoring and login tracking, and a streamlined interface](trainee-driven-platform-improvement-strategy.md)
 - [Iteratively improve a VR course through continuous evaluation and informal feedback](iterative-evaluation-driven-vr-course-improvement.md)
 - [Provide preparatory VR tutorials and video podcasts before the VR course session](preparatory-tutorials-podcasts-before-vr-course.md)
+- [Use post-experiment surveys each round to identify problems and revise the flipped design in the next iteration](post-experiment-survey-driven-flipped-redesign-strategy.md)
 
 ## Examples
 -

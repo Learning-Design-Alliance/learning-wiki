@@ -48,3 +48,4 @@ Scheffe pairwise comparison in the same quasi-experiment (n = 39 experimental vs
 - [Problem-solving ability differs among students taught with online problem posing, problem posing, and conventional learning](anova-difference-three-problem-posing-conditions.md) — a broader claim this one bears on
 - [Students taught with problem posing achieved better problem-solving ability than students taught conventionally](problem-posing-better-than-conventional.md) — a broader claim this one bears on
 - [Students taught with online problem posing achieved better problem-solving ability than students taught with problem posing alone](online-problem-posing-better-than-problem-posing.md) — related
+- [High school students taught with the SSCS model show higher mathematical problem-solving ability than students taught conventionally](sscs-improves-problem-solving-ability.md) — related

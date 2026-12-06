@@ -63,7 +63,7 @@ sources:
 # Active Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 110 claims (67 for, 39 mixed, 4 against) · 87 studies (46 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 17 of 87 report an effect size · 102 claims rest on one study
+> **Evidence** · 112 claims (69 for, 39 mixed, 4 against) · 88 studies (47 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 17 of 88 report an effect size · 104 claims rest on one study
 
 ## Conditional relationship
 
@@ -191,6 +191,8 @@ Claims read against the model on 2026-10-19 that do not change it. Each says why
 - [Interactive engagement narrowed the gender gap in quantum physics learning outcomes among senior secondary students](../claims/interactive-engagement-narrows-gender-gap.md) [+W] — attached 2026-12-01 from Benson Adesina Adegoke (2012), which proposed "Physics teachers should adopt an interactive engagement approach in physics classes".
 - [A hands-on Gram stain workshop yields significantly higher overall quiz scores than discussion or lecture in first-year medical students](../claims/gram-stain-workshop-higher-quiz-score.md) [+W] — attached 2026-12-02 from Delfiner MS et al. (2016), which proposed "Incorporate hands-on practical experience with laboratory techniques into pre-clinical medical training"; tests this page's relationship.
 - [Hands-on workshop significantly improves memorization-category performance relative to lecture, with a non-significant trend over discussion](../claims/gram-stain-workshop-memorization-gain.md) [~W] — attached 2026-12-02 from Delfiner MS et al. (2016), which proposed "Incorporate hands-on practical experience with laboratory techniques into pre-clinical medical training"; tests this page's relationship.
+- [The 4C learning model produces higher critical thinking skill scores than lecture-and-presentation teaching in a philosophy of science course](../claims/4c-model-higher-critical-thinking-philosophy-of-science.md) [+W] — attached 2026-12-06 from Supena et al. (2021), which proposed "Use collaborative-constructivist learning models to develop students' critical thinking rather than lecture-dominated teaching"; tests this page's relationship.
+- [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](../claims/4c-critical-thinking-aspect-pattern.md) [+W] — attached 2026-12-06 from Supena et al. (2021), which proposed "Use collaborative-constructivist learning models to develop students' critical thinking rather than lecture-dominated teaching"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

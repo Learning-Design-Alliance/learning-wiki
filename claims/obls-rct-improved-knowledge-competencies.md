@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-22
+source_checked: 2026-12-06
 sources:
   - id: cunningham-shayna-d-2026
     resource: "https://doi.org/10.1186/s12884-026-08715-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` OBLS has been validated through a randomized controlled trial demonstrating significant improvement in HCWs' knowledge and clinical competencies for maternal medical emergencies. [→ Cunningham Shayna D. 2026](#cunningham-shayna-d-2026)

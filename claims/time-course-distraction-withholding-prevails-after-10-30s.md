@@ -50,3 +50,4 @@ Multilevel multinomial regression (HLM, penalized quasi-likelihood) with linear 
 - [Successful two- and three-year-olds initiate distraction and withholding behaviours very early, within the first 10 seconds of delay on average](rapid-initiation-delay-behaviours-successful-toddlers.md)
 - [Percentage of time distracting visual attention away from the reward predicts success on delay-of-gratification tasks in two- and three-year-olds](visual-attention-distraction-predicts-toddler-delay-success.md)
 - [Self-distraction and avoidance behaviours occur in nearly all successful toddlers but in a minority of unsuccessful ones](delay-behaviours-occur-in-successful-but-not-unsuccessful-toddlers.md) — related
+- [Intervention-group children's likelihood of delaying gratification within Gem Heroes game play increased across sessions in both studies](gem-heroes-in-game-dg-increase.md) — related

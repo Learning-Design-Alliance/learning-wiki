@@ -48,3 +48,4 @@ Cross-sectional survey of 270 nurses in four Hamadan university hospitals using 
 - [Nurses in intensive care units scored higher in clinical competence than internal-medicine-ward nurses, who scored higher than emergency-department nurses](ward-gradient-icu-msw-ed-clinical-competence.md) — related
 - [Nurses' clinic communication competency differs significantly by age, gender, nursing years, professional title, and department](ncccs-demographic-differences-tertiary-nurses.md) — related
 - [Nurses' age correlates positively with total clinical competence and its situation management, diagnostic functions, and work role dimensions](age-positive-correlation-clinical-competence-dimensions.md) — related
+- [Immediate postcourse pass rates differed by experience, profession and ward, but no demographic factor predicted 6-month pass rates](ehbb-demographic-moderators-immediate-not-6-month.md) — related

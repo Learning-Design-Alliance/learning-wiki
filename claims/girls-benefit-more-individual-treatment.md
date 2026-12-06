@@ -52,3 +52,4 @@ Gender interaction analysis in the RCT. For metacognition, the printed standardi
 - [GenAI function, intervention duration, publication year, and gender were not significant moderators of GenAI's motivational effect](genai-motivation-null-moderators-function-duration-year-gender.md) — related
 - [Girls outperformed boys on knowledge tests in the teacher-assisted conditions, and this gender advantage persisted at retention.](girls-outperform-boys-teacher-assisted-conditions.md) — related
 - [Teacher feedback alone during Socrative polling shows no significant effect on metacognition or motivation](individual-teacher-feedback-no-significant-effect.md) — related
+- [Girls show lower learning gains than boys in polling-based formative assessment, and prior physics achievement negatively predicts gains](gender-gap-learning-gains-polling-physics.md) — related

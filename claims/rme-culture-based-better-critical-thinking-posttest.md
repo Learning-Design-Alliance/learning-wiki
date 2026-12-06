@@ -54,3 +54,4 @@ Quasi-experimental pretest-posttest study with control class of 106 grade 7 stud
 - [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
 - [The RME approach produced significantly better arithmetic problem-solving gains than traditional teaching (Cohen's d = 0.25)](rme-improves-problem-solving-gain.md) — related
 - [RICOSRE produces higher critical thinking skills than conventional learning in eleventh-grade biology](ricosre-beats-conventional-critical-thinking.md) — related
+- [Fifth graders taught mathematics through the Treffinger learning model with RME principles showed simultaneously better creative thinking skill and mathematics learning outcome than peers taught through the conventional learning model](treffinger-rme-better-creative-thinking-and-math-outcome-simultaneously.md) — related

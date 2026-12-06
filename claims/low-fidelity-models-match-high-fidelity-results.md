@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-11-09
+source_checked: 2026-12-06
 sources:
   - id: yang-dong-2016
     resource: "https://doi.org/10.4103/0366-6999.176073"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Several cited studies consistently show low-fidelity models achieve the same airway management training results as high-fidelity models while being less expensive. [→ Yang Dong 2016](#yang-dong-2016)

@@ -68,3 +68,4 @@ Same quasi-experiment, dominance subscale: "there was no significant difference"
 - The 7-month exercise intervention significantly increased adolescent evaluation-by-others scores from pre-test to post-test — related
 - [The 7-month exercise intervention significantly increased adolescent self-esteem scores from pre-test to post-test](exercise-intervention-increased-adolescent-self-esteem.md) — related
 - The 7-month exercise intervention significantly decreased somatic, personality and social anxiety among experimental-group adolescents — related
+- [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related

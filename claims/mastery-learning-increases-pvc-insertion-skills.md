@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-09
+source_checked: 2026-12-06
 sources:
   - id: friederichs-hendrik-2016
     resource: "https://doi.org/10.3205/zma001055"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
-> **Currency** · newest study 2016 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` After the mastery learning intervention, 97.2% of students passed the PVC insertion test, with mean scores rising from 15.56 to 20.50 (P<0.001, Cohen's d 2.79). [→ Friederichs Hendrik 2016](#friederichs-hendrik-2016)
@@ -50,3 +50,4 @@ Pre-post skills assessment of 109 third-year students (after excluding 16 who pa
 - [Students' PVC insertion performance declines significantly in the week after mastery learning, with only 74.5% passing an unannounced retest](pvc-skill-decline-eight-days-after-mastery-learning.md) — related
 - [Voluntary free practice of peripheral venous catheter placement yields a significant positive treatment effect of almost ten percentage points on OSCE performance](pvc-free-practice-att-ten-points.md) — related
 - [Skill gains after mastery learning hold across all four PVC insertion subunits, but the post-to-follow-up decline is significant only for fixation of the PVC](pvc-subunit-decline-limited-to-fixation.md) — a narrower finding that bears on this claim
+- [All three feedback groups significantly improve venous catheter performance from pre-test to post-test, with DEF showing the largest effect size (dDEF = 2.75)](feedback-modalities-improve-venous-catheter-performance.md) — related

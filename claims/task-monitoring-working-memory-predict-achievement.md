@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-06
 sources:
   - id: quílez-robres-a-2021
     resource: "https://doi.org/10.3390/ijerph18136681"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Only task supervision and working memory were significant predictors, explaining 32.5% of global achievement and 25.5% (Language Arts) and 27.1% (Mathematics) of specific achievement. [→ Quílez-Robres A. 2021](#quilez-robres-a-2021)

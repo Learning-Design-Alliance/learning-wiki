@@ -54,3 +54,4 @@ Quasi-experiment with control class without pre-test; 60 Grade 8 students in Bor
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](geogebra-guided-discovery-quadratic-achievement-gain.md) — related
 - [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — a broader claim this one bears on
 - [Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching](tps-android-mlearning-trigonometry-understanding.md) — related
+- [GeoGebra based teaching produces greater increases in students' self-efficacy than conventional learning](geogebra-teaching-increases-self-efficacy.md) — related

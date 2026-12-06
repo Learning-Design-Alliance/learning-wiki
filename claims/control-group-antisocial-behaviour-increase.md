@@ -52,3 +52,4 @@ Estimated marginal means from the repeated-measures MANOVA of the TISS antisocia
 ## Related Claims
 - [TPSR students started with significantly lower personal responsibility than controls but the gap disappeared by post-test](tpsr-personal-responsibility-gap-closed.md) — related
 - [Observed-violence perceptions differed in favour of the TPSR experimental group at post-test](tpsr-observed-violence-posttest-advantage.md) — related
+- [EI training improved social skills on the MESSY aggressiveness/antisocial behaviour, social skills/assertiveness, and full scale](messy-social-skills-gains.md) — related

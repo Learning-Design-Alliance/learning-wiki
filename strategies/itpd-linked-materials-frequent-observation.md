@@ -50,6 +50,7 @@ The article recommends an in-service professional development model in which tra
 - [Layered implementation support: initial on-site training plus follow-up modeling, observations, coaching, and monthly virtual sessions](bridge-to-reading-layered-implementation-support.md)
 - [Provide comprehensive professional development and ongoing coaching when implementing a structured literacy program](spellread-professional-development-support.md)
 - [Provide pre-service training courses and well-equipped listening rooms to support listening instruction](listening-training-and-equipped-rooms-strategy.md)
+- [Monthly textbook-and-notes cycle linking theory, practice and review in primary physical education](monthly-textbook-notes-pe-cycle.md)
 
 ## Examples
 -

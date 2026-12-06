@@ -1,0 +1,54 @@
+---
+type: claim
+title: Junior high school students’ scientific creativity scores rose significantly from pre-test to post-test after the whole two-stage STEAM-based curriculum, in within-group pre-post comparisons regardless of stage sequence
+description: Junior high school students’ scientific creativity scores rose significantly from pre-test to post-test after the whole two-stage STEAM-based curriculum, in within-group pre-post comparisons regardless of stage sequence
+id: steam-curriculum-improves-scientific-creativity
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-06
+evidence_strength: moderate
+newest_evidence: 2021
+sources:
+  - id: tran-n-h-2021
+    resource: "https://doi.org/10.3389/feduc.2021.666792"
+    title: "Tran N-H, Huang C-F and Hung J-F. (2021). Exploring the Effectiveness of STEAM-Based Courses on Junior High School Students' Scientific Creativity. Frontiers in Education. https://doi.org/10.3389/feduc.2021.666792"
+    author: Tran N-H, Huang C-F and Hung J-F.
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# Junior high school students’ scientific creativity scores rose significantly from pre-test to post-test after the whole two-stage STEAM-based curriculum, in within-group pre-post comparisons regardless of stage sequence
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q3`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` All participants scored significantly higher on scientific creativity after the whole STEAM-based curriculum than before (paired t = −8.29, p < 0.001 for the total sample). [→ Tran N-H 2021](#tran-n-h-2021)
+
+## Evidence
+
+### Tran N-H 2021
+
+Tran N-H, Huang C-F and Hung J-F. (2021). Exploring the Effectiveness of STEAM-Based Courses on Junior High School Students' Scientific Creativity. Frontiers in Education. https://doi.org/10.3389/feduc.2021.666792
+
+`q3 · i?` · `causal · r1`
+
+Paired t-test analysis of pre-test and post-test Scientific Creativity Test scores for 62 junior high school students in a counterbalance design; the total sample rose from 57.00 ± 18.30 to 71.48 ± 16.76, with t = −8.29 and p < 0.001. The article reports "significantly higher scores of scientific creativity after the whole STEAM-based curriculum".
+
+> "the results from Table 2 show that not only all participants, but also the control group and the experimental group got significantly higher scores of scientific creativity after the whole STEAM-based curriculum than before."
+
+## Discussion
+
+
+## Related Claims
+- [The sequence of course stages did not significantly affect final scientific creativity performance](course-sequence-no-final-difference.md) — related
+- [The sequence of the two curriculum stages (Lock Science first vs STEAM-based first) shows no significant difference in final scientific creativity](course-sequence-no-significant-difference-scientific-creativity.md) — related
+- [Gear wheel science courses alone did not improve scientific creativity, but students who took STEAM courses first improved in both stages](gear-wheel-stage-no-gain-steam-first-persists.md) — related
+- [STEAM-based courses significantly improved scientific creativity whether taken as the first or the second stage](steam-stage-improves-creativity-either-sequence.md) — possibly the same claim (merge candidate)
+- [A two-stage project-based STEAM-based curriculum significantly improves elementary students' overall scientific creativity scores from pretest to posttest](steam-curriculum-improves-scientific-creativity-elementary.md) — related
+- [STEAM-based curriculum effects on scientific creativity are similar across genders, though control-group females showed no significant pretest-posttest gain](steam-gender-similar-scientific-creativity-gains.md) — related
+- [STEAM-based curriculum significantly improves the fluency and flexibility components of scientific creativity but not the originality component](steam-improves-fluency-flexibility-not-originality.md) — related

@@ -172,3 +172,4 @@ gamified vocabulary practice.
 - [The laboratory pilot experiment showed no significant differences between the gamified and nongamified conditions, likely a power issue](pilot-experiment-no-gamification-differences.md) — reports the opposite
 - [Teachers perceive significantly higher student motivation in gamified examinations than in traditional examinations](gamified-exams-higher-perceived-motivation.md) — a narrower finding that bears on this claim
 - [Teachers find little difference in student performance between gamified and traditional examinations](gamified-exams-performance-little-difference.md) — related
+- [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — a narrower finding that bears on this claim

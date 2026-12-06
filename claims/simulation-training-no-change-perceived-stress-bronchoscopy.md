@@ -52,3 +52,4 @@ Kirkpatrick level 2 questionnaire rating stress on a ten-point scale before and 
 - [A mannequin-based dysphagia simulation lab significantly improves third-year speech-language therapy students' overall pre-post ratings of attitudes and perceived confidence](simulation-improves-dysphagia-confidence-ratings.md) — related
 - [Psychological stress response is negatively correlated with confidence levels, with no association between stress response and performance score](psychological-stress-negatively-correlated-with-confidence-no-performance-association.md) — related
 - [No significant differences between debriefing-timing groups on subjective learning experience or perceived stress](debriefing-timing-no-secondary-outcome-differences.md) — related
+- [Students' anxiety in error situations was not reduced by the training, and experimental-group students reported higher anxiety at post-test](pd-training-anxiety-not-reduced.md) — related

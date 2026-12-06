@@ -51,3 +51,4 @@ Domain-level ANCOVA results from the randomized trial (Table 3) show adjusted me
 - [AI-Mentor pilot yields the largest gains in reasoning-aligned Mini-CEX domains, notably clinical judgment](ai-mentor-largest-gains-reasoning-domains.md) — reports the opposite
 - [WBLP students show the largest performance gap in procedural skills (bone marrow aspiration and thoracentesis), with gains also in history taking, clinical reasoning, and physical examination](wblp-largest-gap-procedural-skills-station.md) — related
 - [The largest posttest gain occurred in the regularity-and-equivalence dimension and the smallest relative advance in shape-and-movement](dimension-gains-regularity-largest.md) — related
+- [Mini-CEX intervention students report significantly more feedback on history taking than control students](mini-cex-more-history-taking-feedback.md) — related

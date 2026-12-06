@@ -85,3 +85,4 @@ The review reports this randomized first-grade scheduling study comparing three 
 - [Tier 2 intervention effects on foundational skills are similar to those of more extensive Tier 3 interventions in K-3](tier2-effects-comparable-to-tier3.md) — related
 - [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — related
 - [Control group students were significantly more likely to receive small-group intervention support than the program group (32% compared with 23%).](control-group-more-small-group-support.md) — related
+- [Tier 2 RtI reading interventions produce statistically significant gains in word reading and related skills](tier2-reading-interventions-effective.md) — related

@@ -75,3 +75,4 @@ Post hoc Tukey HSD multiple comparisons at posttest showed "a significant differ
 - [Blended PbL students report course satisfaction, CbL attitudes and ILIAS familiarity comparable to conventional PbL students](bpbl-comparable-course-evaluation.md) — related
 - [Blended PBL produces greater knowledge gain between pre-test and post-test than original PBL in Japanese medical students](bpbl-greater-knowledge-gain.md) — related
 - [Blended PBL raises medical students' self-efficacy and motivation triggered by group discussions more than original PBL](bpbl-higher-self-efficacy-motivation.md) — related
+- [Post-hoc comparisons show the PBL-with-simulation group outperformed both the PBL-only and conventional groups on posttest scores](pbl-simulation-posthoc-outperformed-both-groups.md) — related

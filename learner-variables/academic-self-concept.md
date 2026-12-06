@@ -13,7 +13,7 @@ generated:
 # Academic Self-Concept
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 246 claims (166 show a difference, 56 mixed, 24 no difference) · 127 studies (67 associational, 33 causal, 13 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 33 of 127 report an effect size · 243 claims rest on one study
+> **Evidence** · 247 claims (167 show a difference, 56 mixed, 24 no difference) · 128 studies (67 associational, 34 causal, 13 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 33 of 128 report an effect size · 244 claims rest on one study
 
 ## Description
 Academic self-concept is a learner's self-perception of ability in a domain ("I am good at maths"). It is domain-specific: mathematics self-concept and verbal self-concept are only weakly related, because learners compare their own subjects with one another as well as with other learners (the internal/external frame of reference model). It is formed partly by comparison with classmates, so the same learner may report a lower self-concept in a high-achieving class (the big-fish-little-pond effect). Self-concept and achievement affect each other over time. It is related to but distinct from [self-efficacy](self-efficacy.md), which is confidence about succeeding at specific tasks.
@@ -284,6 +284,7 @@ Academic self-concept is a learner's self-perception of ability in a domain ("I 
 - [The negative BFLPE varies somewhat with individual achievement via a small but significant latent cross-level interaction](../claims/cross-level-interaction-bflpe-varies-with-individual-achievement.md) [~W] — measured as an outcome of the instruction studied
 - [The negative school-mean-achievement effect on self-concept is stronger for eighth grade than for fourth grade students in Taiwan](../claims/bflpe-stronger-eighth-than-fourth-grade-taiwan.md) [+W] — measured as an outcome of the instruction studied
 - [The negative school-mean-achievement effect on self-concept is stronger for mathematics than for science in Taiwan](../claims/bflpe-stronger-mathematics-than-science-taiwan.md) [+W] — measured as an outcome of the instruction studied
+- [Mini-CEX intervention students perceive their ability to identify normal and abnormal findings higher than control students](../claims/mini-cex-higher-perceived-identification-findings.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

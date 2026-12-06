@@ -91,3 +91,4 @@ Comparison reported in the Results section across the same four-course module-le
 - [Elastic net logistic regression performs comparably to random forest and gradient boosting in predicting first-round Physics Olympiad success and is selected as the final model](elastic-net-comparable-performance-olympiad-success.md) — related
 - [The random forest classifier exhibited poor performance for abstract classification (recall 0.60, precision 0.13, F score 0.21)](random-forest-poor-abstract-classification.md) — related
 - [The support vector machine classifier achieved the highest recall (84%) on the test set, improving on regularized logistic regression](svm-highest-recall-test-set.md) — related
+- [Logistic regression predicted a 77.78% chance that PRT participants would reach their best competition records, indicating a positive effect of PRT on sports performance](prt-positive-effect-sports-performance-logistic-regression.md) — related

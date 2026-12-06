@@ -48,3 +48,4 @@ Pre/post Likert survey of negatively worded attitude items; "A substantial decre
 - [Agreement increased on two negative relevance items (\"I find nothing interesting in Physics classes\"; \"For me, studying Physics is a waste of time\"), contrary to the overall pattern](negative-relevance-items-increased-comics-physics.md) — related
 - [Positively worded motivation items increased after the comic-based workshops, largest for \"I learn Physics easily\" (1.53 to 2.38)](positive-motivation-items-increased-comics-physics.md) — related
 - [Perceived difficulty of physics showed the greatest pre-post shift in the interactive multimedia group](perceived-difficulty-greatest-shift-esa.md) — related
+- [After the vigorous training, girls in the experimental group perceived PE as more difficult (d = 0.61) and showed decreased preference for PE and sport (d = 0.73)](ge-girls-difficulty-preference-changes-vigorous-training.md) — related

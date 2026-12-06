@@ -59,3 +59,4 @@ Report abstract describing the study scope: a long-term tracking study of 1,177 
 - [Oversubscription is prevalent among charter middle schools, enabling lottery-based evaluation](oversubscribed-charter-middle-schools-prevalence.md) — related
 - [Attending both a KIPP middle school and a KIPP high school had large positive impacts on college enrollment and persistence](kipp-middle-plus-high-large-enrollment-persistence-impacts.md) — related
 - [A lottery-based randomized experimental analysis confirms KIPP middle schools' positive impacts](kipp-lottery-experimental-analysis-confirms-impacts.md) — related
+- [Students offered admission to high-performing charter schools reported more school order, more teacher support for college and more structured disciplinary style than control students](charter-admission-higher-school-order-and-structure-perceptions.md) — related

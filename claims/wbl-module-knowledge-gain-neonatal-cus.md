@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-06
 sources:
   - id: ben-fadel-nadya-mcaleer-sean-2020
     resource: "https://doi.org/10.1186/s12909-020-02400-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Trainees' mean knowledge test score rose from 6.23/15 (42%) pre-test to 11.34/15 (76%) post-test, a statistically significant change (p < 0.001). [→ Ben Fadel Nadya; McAleer Sean 2020](#ben-fadel-nadya-mcaleer-sean-2020)

@@ -66,3 +66,6 @@ Direct-path coefficients (Table 4, paths c1–c3) from the path analysis of 261 
 - [Extrinsic motivation is negatively correlated with both GPA and standardized test scores](extrinsic-motivation-negatively-correlated-achievement.md) — reports the opposite
 - [Intrinsic motivation is positively correlated with both GPA and standardized test scores](intrinsic-motivation-positively-correlated-achievement.md) — related
 - [Extrinsic motivation was not significantly correlated with online learning outcomes in two of six studies](extrinsic-motivation-null-online.md) — reports the opposite
+- [Both intrinsic and extrinsic dimensions of academic motivation increased significantly in the flipped-jigsaw group (p = 0.003 and p = 0.031)](flipped-jigsaw-intrinsic-extrinsic-dimensions-increased.md) — related
+- [Learning motivation significantly and positively predicts the affection component of learning attitude](motivation-predicts-affection-component.md) — related
+- [Learning motivation significantly and positively predicts the cognition component of learning attitude](motivation-predicts-cognition-component.md) — related

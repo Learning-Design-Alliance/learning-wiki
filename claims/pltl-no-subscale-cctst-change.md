@@ -69,3 +69,4 @@ Nonparametric between-group tests (used because sub-scale distributions were non
 - [Among peer leaders, questionnaire responses indicated critical thinking improvement for 62%, while 43% of peer leaders had higher CCTST scores at post-test than pre-test](peer-leader-perceived-versus-measured-critical-thinking.md) — related
 - [Overall critical thinking scores did not significantly change from pre-test to post-test in either group](integrated-training-no-critical-thinking-gain.md) — related
 - [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related
+- [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](4c-critical-thinking-aspect-pattern.md) — related

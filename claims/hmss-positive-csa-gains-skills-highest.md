@@ -48,3 +48,4 @@ Descriptive analysis of 265 anonymously completed CSA questionnaires (141 pre-si
 ## Related Claims
 - [The knowledge item on identifying common health risk factors showed no change in subjective learning gain](hmss-knowledge-item-no-gain.md) — related
 - [All five questionnaire domains improved significantly after training, with large effect sizes (r = 0.67–0.81)](us-training-all-questionnaire-domains-improved.md) — related
+- [VR BLS training produced a significantly greater subjective learning gain than classic training in 6 out of 11 comparative self-assessment items](vr-bls-higher-csa-learning-gain.md) — related

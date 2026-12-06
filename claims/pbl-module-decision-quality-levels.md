@@ -51,3 +51,4 @@ Frequency analysis of post-test decision transcripts using the Grace (2009) five
 - [High-quality socioscientific decisions in this study contained at least two socioscientific aspects supported by justified arguments](high-quality-decisions-two-ssi-aspects.md) — related
 - [A PBL-based biotechnology module with socioscientific cases produced significantly higher socioscientific decision-making skill scores than school biology textbooks in a quasi-experiment](pbl-biotech-module-higher-ssi-decision-scores.md) — a broader claim this one bears on
 - [Experimental-group post-test scores were higher on each socioscientific decision-making aspect (describing, developing, evaluating) than the control group](pbl-module-per-aspect-posttest-higher.md) — related
+- [Students' argumentation quality toward SSIs varied by topic: acid rain scored highest (mean 1.687 of 2) and glass cleaner lowest (mean 1.218)](argumentation-quality-varies-by-ssi-topic.md) — related

@@ -48,3 +48,4 @@ ANCOVAs in the 4-year-old group of the same experiment found no significant cue 
 - [In 5-year-olds the transparent-cue benefit appears only with finger tracking, producing a significant Cue × Tracking interaction](cue-tracking-interaction-5yo-recall.md) — related
 - [Five-year-olds recall more words in a Brown-Peterson task when they finger-track a transparent goal cue during the retention interval](finger-tracking-transparent-goal-cue-improves-5yo-recall.md) — related
 - [Cue type, tracking mode, and age produced a significant three-way interaction on preschoolers' recall performance](three-way-interaction-age-cue-tracking-recall.md) — a broader claim this one bears on
+- [In a mega-analysis of four studies, math-own gender beliefs, child gender, and task condition interacted to predict 3–6-year-olds' ANS accuracy](math-gender-beliefs-gender-condition-three-way-ans.md) — related

@@ -99,3 +99,4 @@ Same blinded simulated interview assessment; Table 3 reports empathy 4.02 ± 0.6
 - [Training improves self-rated empathy alongside other communication skills items](cst-empathy-item-improvement.md) — related
 - [First-year participants in a blinded prospective case-based course self-assessed significantly greater improvement than controls in step-by-step clinical reasoning, longitudinal case work-through, and sharing information with patients](cl-first-year-blinded-cbl-reasoning-gains.md) — related
 - [Participation in the simulation based Difficult Conversations Workshop increases neonatal NPs' empathy score in a simulated clinical encounter](dc-workshop-increases-empathy-score-nicu-nps.md) — related
+- [In one uncontrolled pre-post study, empathy, respect and assertiveness scores rose from pre-test to post-test after SP simulation, but informative communication scores did not change](sp-simulation-dimension-specific-communication-gains.md) — related

@@ -74,3 +74,4 @@ The same quasi-experimental study's 126 control students, who worked in traditio
 - [Team size affects social-skill development: students working in groups of four improved self-assertion skills the most](team-size-four-favors-self-assertion.md) — related
 - [BOPPPS/FC-CBL residents self-rated their teamwork and clinical thinking higher than LBL residents on a five-point questionnaire](boppps-fc-cbl-higher-teamwork-clinical-thinking.md) — related
 - [Working in stable formal groups versus changing informal groups shows no significant difference in social-skill development](formal-informal-grouping-no-effect.md) — related
+- [Cooperative learning signiﬁcantly improves overall learning motivation under both grouping methods](cooperative-learning-improves-motivation-both-groupings.md) — related

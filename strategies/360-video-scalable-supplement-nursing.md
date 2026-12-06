@@ -60,6 +60,7 @@ The authors recommend that "screen-based 360° contextual simulation videos may 
 - [Use accessible and scalable desktop VR as an alternative to face-to-face simulation for interprofessional team training when face-to-face training is not feasible](desktop-vr-scalable-alternative-team-training-strategy.md)
 - [Sequence 360-degree NRP video first as a refresher, then the VR simulation, and offer both as adjuncts to in-person NRP training](sequence-360-video-then-vr-simulation-nrp.md)
 - [Deliver training as self-paced, mobile-accessible modules at learners' convenience](self-paced-mobile-accessible-modules.md)
+- [Use a 360° VR video of a surgical procedure as a low-cost alternative or preparation when in-person attendance opportunities are limited or unpredictable](360-vr-video-alternative-limited-procedure-attendance.md)
 
 ## Examples
 -

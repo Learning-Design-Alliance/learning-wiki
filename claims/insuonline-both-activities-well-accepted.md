@@ -55,3 +55,7 @@ Post-intervention evaluation subscales in the RCT. 68% of game subjects strongly
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [Both the InsuOnline game and a traditional onsite CME session significantly improved primary care physicians' insulin-prescribing competence immediately after and 3 months after the interventions](insuonline-cme-both-improve-competence.md) — related
 - [Students reported the game as enjoyable and replayable, with boys rating it more favorably than girls](game-affective-response-gender-gap.md) — related
+- [Mobile VR and video refresher training were highly acceptable, with about 95–98% of respondents willing to use their assigned intervention again](ehbb-high-acceptability-vr-video.md) — related
+- [Parents in both groups found the intervention acceptable, valuing the activity booklets, QR-code videos, adapted equipment, and text messages](fit-families-parent-acceptability-qualitative.md) — related
+- [The board game was feasible and acceptable: most preschool children rated Gem Heroes as very fun and easy to understand across both studies](gem-heroes-feasibility-ratings.md) — related
+- [Most students in the game-based groups reported the digital game approach was fun, effective, interesting, and confidence-building, with EG2 students citing peer interaction and competition](student-perceptions-dgbl-interviews.md) — related

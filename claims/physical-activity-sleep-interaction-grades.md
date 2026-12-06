@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-07
+source_checked: 2026-12-06
 sources:
   - id: brown-denver-m-y-2022
     resource: "https://doi.org/10.3390/ijerph192315604"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A smoothing spline ANOVA of YRBSS data revealed a significant sleep by physical activity interaction on academic achievement, indicating the association between sleep duration and grades varies across levels of physical activity engagement. [→ Brown Denver M. Y. 2022](#brown-denver-m-y-2022)

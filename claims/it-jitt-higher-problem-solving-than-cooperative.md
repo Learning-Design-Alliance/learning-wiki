@@ -56,3 +56,4 @@ Quasi-experiment with two-group pretest-posttest design; experimental class used
 - Students taught with the scientific approach based learning program (P2BPS) achieve better generic science skills than students taught conventionally in general physics II — related
 - [Student-centred approaches (problem-based learning, guided inquiry, cooperative learning) outperformed teacher-centred methods in the reviewed studies](student-centred-methods-outperform-teacher-centred.md) — related
 - [Inquiry learning combined with an advance organizer improves high-school students' physics problem-solving skills more than inquiry alone](inquiry-advance-organizer-improves-problem-solving.md) — related
+- [High school students taught with the SSCS model show higher mathematical problem-solving ability than students taught conventionally](sscs-improves-problem-solving-ability.md) — related

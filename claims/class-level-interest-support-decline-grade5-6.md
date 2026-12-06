@@ -53,3 +53,4 @@ Unconditional multilevel latent change models on 1000 students in 47 classrooms 
 - [Grade 5 class-level perceived teacher support buffers the decline in class-level mathematics interest, unidirectionally](class-teacher-support-predicts-interest-change.md) — related
 - [Declines in class-level mathematics interest and perceived teacher support occur independently of each other](independent-declines-interest-support.md) — related
 - [Teacher-reported enthusiasm in Grade 5 buffers the decline in class-level mathematics interest but is unrelated to change in perceived teacher support](teacher-enthusiasm-buffers-interest-decline.md) — related
+- [A short-term professional development training improved students' perceptions of teacher support in error situations in secondary mathematics classes](pd-training-improved-perceived-teacher-error-support.md) — related

@@ -50,3 +50,4 @@ Quasi-experimental post-test-only control group study of 119 11th-grade students
 - [Students taught with online problem posing achieved better problem-solving ability than students taught with problem posing alone](online-problem-posing-better-than-problem-posing.md) — a narrower finding that bears on this claim
 - [Learning model and students' early mathematical ability (KAM) interact in increasing mathematical problem-solving ability](interaction-learning-kam-problem-solving.md) — related
 - [Online problem posing students scored highest on the understand-the-problem and devise-a-plan steps of Polya's framework](step-scores-favor-online-problem-posing.md) — a narrower finding that bears on this claim
+- [High school students taught with the SSCS model show higher mathematical problem-solving ability than students taught conventionally](sscs-improves-problem-solving-ability.md) — related

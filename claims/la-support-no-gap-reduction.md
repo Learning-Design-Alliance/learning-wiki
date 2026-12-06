@@ -53,3 +53,4 @@ HLM interaction analysis of 4,365 students in 93 courses from the LASSO platform
 - [Interactive engagement teaching methods show both increases and decreases in the gender gap from pre- to posttest, so they do not reliably reduce it](interactive-engagement-not-reliably-reduce-gap.md) — related
 - [First-generation students had smaller predicted DFW-rate decreases from LA support than continuing-generation peers](fg-students-smaller-dfw-decreases.md) — related
 - [LA-supported courses reduced but did not eliminate demographic inequities in DFW rates, so equality of outcomes was not achieved](la-courses-no-equality-of-outcomes.md) — reports the opposite
+- [Evidence on whether LA support closes traditional learning gaps between dominant and non-dominant student demographics is mixed](la-support-learning-gaps-dominant-non-dominant.md) — reports the opposite

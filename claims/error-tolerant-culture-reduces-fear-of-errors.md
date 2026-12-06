@@ -49,3 +49,4 @@ ANCOVA on the no-fear-of-errors scale in the same quasi-experimental pre-post st
 - [Error-tolerant culture training with additional error-analysis strategy instruction does not change students' individual use of errors or perceived cognitive teacher support](no-effect-individual-use-of-errors-cognitive-support.md) — related
 - Homework solutions showed experimental students using multiple strategies correctly while control students made additive errors — related
 - Strategy teaching increased students' use of problem-solving strategies and reduced error types in ratio problems — related
+- [Trained teachers appeared more error friendly and used more error handling strategies in plenary feedback discussions after the training](trained-teachers-more-error-friendly.md) — related

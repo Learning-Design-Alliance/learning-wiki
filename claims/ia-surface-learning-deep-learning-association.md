@@ -53,3 +53,4 @@ The review reports, citing Loredo Silva (2018), a cross-sectional study of 710 B
 - [Frequent and longer screen-based media use, including Internet-related addictive behaviors, is related to a less efficient cognitive control system in adolescence](screen-time-less-efficient-cognitive-control-adolescence.md) — related
 - [Social networking use relates to GPA differently by user profile: engaged users show higher GPA, addicted users lower](sns-user-profile-gpa-moderation-qatar.md) — related
 - [The review attributes harm to academic achievement via academic procrastination, academic stress, and lower classroom concentration among heavy social network users](academic-procrastination-stress-mechanism-addiction-achievement.md) — related
+- [The study found no evidence of Problematic Internet Use during digital learning material utilization](no-problematic-internet-use-digital-material-study.md) — related

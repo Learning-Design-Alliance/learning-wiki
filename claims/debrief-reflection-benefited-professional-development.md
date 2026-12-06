@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-06
 sources:
   - id: colthup-rebecca-a-2025
     resource: "https://doi.org/10.1136/bmjopen-2025-101052"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the reflective learning theme, students saw the post-simulation debrief and structured reflection as beneficial for professional development, despite time constraints. [→ Colthup Rebecca A 2025](#colthup-rebecca-a-2025)

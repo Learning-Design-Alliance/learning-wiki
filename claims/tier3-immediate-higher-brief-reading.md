@@ -48,3 +48,5 @@ Subgroup contrast reported in the Findings section and illustrated in Figure 1 (
 ## Related Claims
 - [First graders assigned to Dynamic RTI scored significantly higher on spring reading outcomes than students assigned to Typical RTI, with a moderate effect size of .36](dynamic-rti-beats-typical-rti-spring-reading.md) — a broader claim this one bears on
 - [Students initially eligible for Tier 2 in Dynamic RTI had significantly higher reading outcomes than Tier 2-eligible students in Typical RTI who had to wait](tier2-eligible-dynamic-outperform-waiting-tier2.md) — related
+- [Dynamic RTI produced higher posttest reading scores than Typical RTI with a moderate effect size](dynamic-rti-beats-typical-rti.md) — related
+- [Tier 3 intensive RtI reading interventions show significant effects in some studies, including an advantage for upside-down RTI over regular RTI](tier3-intensive-reading-intervention-effects.md) — related

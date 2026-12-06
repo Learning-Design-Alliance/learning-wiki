@@ -124,3 +124,4 @@ Course-level comparison of FCI results across years of the Harvard calculus-base
 - [In a multi-institution survey, 90% of Peer Instruction courses fell in Hake's medium-g normalized-gain range with a class-average gain of 0.39, and over 80% of instructors planned to continue using PI](pi-survey-multi-institution-gains-and-adoption.md) — related
 - [Students taught with Peer Instruction scored significantly higher on a repeated traditional all-quantitative final examination (63% to 69%, effect size 0.34)](pi-traditional-final-exam-gain-effect-size-0-34.md) — related
 - [Peer instruction outperforms self-explanation in improving comprehension of physiological concepts in first-year medical students](pi-outperforms-se-physiology-comprehension.md) — related
+- [The integrated teaching methodology outperforms traditional academic lectures in large size classes, though the effect was negligible in the more difficult year](itm-beats-traditional-lectures-lsc.md) — related

@@ -9,7 +9,6 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-02
 sources:
   - id: nader-assadi-aidinlou-hakimeh-shahrokhi-mehr-2012
     resource: "http://dx.doi.org/10.5430/wje.v2n2p10"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Experimental-group learners who received DM instruction outperformed control-group learners on the post-test discourse cloze, significant at the .001 level. [→ Nader Assadi Aidinlou & Hakimeh Shahrokhi mehr 2012](#nader-assadi-aidinlou-hakimeh-shahrokhi-mehr-2012)

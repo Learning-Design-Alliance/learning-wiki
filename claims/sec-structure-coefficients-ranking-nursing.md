@@ -54,3 +54,4 @@ Structure coefficients from the same canonical correlation analysis of 195 nursi
 - [Creativity is the lowest-scoring SEC skill among nursing students, while collaboration is the highest](creativity-lowest-sec-skill-nursing-students.md) — related
 - [Social–emotional competence and academic achievement are strongly canonically correlated among Korean nursing students](sec-aa-canonical-correlation-nursing-students.md) — a broader claim this one bears on
 - [SEC sub-skills correlate moderately with academic achievement except creativity, which is not significantly correlated with subjective academic achievement](sec-subskill-correlations-aa-nursing.md) — related
+- [Students’ problem-solving skills and creative thinking skills are strongly positively correlated](problem-solving-creative-thinking-strong-correlation.md) — related

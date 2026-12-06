@@ -48,3 +48,4 @@ Self-report feedback survey of the intervention groups: 61 of 76 students (80.3%
 - [Nearly one-third of Mini-CEX students cited limited faculty availability and insufficient training as implementation barriers](mini-cex-faculty-availability-barriers.md) — related
 - [Modified Mini-CEX combined with SBAR teaching improves clinical skills scores but not theoretical exam scores](mini-cex-sbar-improves-clinical-skills-not-theory.md) — related
 - [Within the observation group, clinical communication, clinical thinking and mini-CEX ratings rose from pre-test to post-test in a pre-post comparison](sbar-minicex-within-group-prepost-gains.md) — related
+- [Most undergraduate medical students are positive about and find useful the mini-CEX as a formative assessment tool](mini-cex-positive-student-perceptions.md) — related

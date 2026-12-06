@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 354 claims (226 show a difference, 64 mixed, 64 no difference) · 249 studies (98 causal, 61 associational, 38 quant-synthesis, 33 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 56 of 249 report an effect size · 343 claims rest on one study
+> **Evidence** · 357 claims (228 show a difference, 64 mixed, 65 no difference) · 252 studies (101 causal, 61 associational, 38 quant-synthesis, 33 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 56 of 252 report an effect size · 346 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -432,6 +432,9 @@ What a learner can read without effort, and whether the language of instruction 
 - [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](../claims/vocabulary-instruction-limited-transfer.md) [~M] — measured as an outcome of the instruction studied
 - [Reading speed and comprehension are possible to enhance in both a web-based reading portal and face-to-face delivery](../claims/reading-speed-comprehension-enhanced-both-modalities.md) [+W] — measured as an outcome of the instruction studied
 - [Students in both the experimental and control groups successfully boosted their reading speed and comprehension](../claims/experimental-and-control-groups-boosted-reading-speed-and-comprehension.md) [+M] — measured as an outcome of the instruction studied
+- [Learners' prior vocabulary knowledge significantly predicts incidental collocation learning gains](../claims/prior-vocabulary-knowledge-predicts-collocation-gains.md) [+W] — learners who differ on it differ in outcomes
+- [Long-lasting improvements in word-reading fluency transferred to reading fluency for pseudowords, English words, texts, and to spelling](../claims/long-term-reading-fluency-gains-grade-6.md) [+W] — measured as an outcome of the instruction studied
+- [Prior knowledge of general vocabulary made no significant contribution to learning single words or collocations through lecture viewing](../claims/prior-vocabulary-knowledge-no-significant-contribution.md) [-W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

@@ -52,3 +52,4 @@ Qualitative online focus group with six native German speakers who discussed eig
 - [The authors interpret that ceaseless interactive actions caused cognitive overload that disrupted student learning](ceaseless-interactive-actions-cognitive-overload.md) — related
 - [Higher perceived cognitive load during IVR teaching is associated with worse visual attention performance on disruptions](cognitive-load-lower-visual-attention.md) — related
 - [No difference in cognitive load during experiments between groups with and without MDETs, and no evidence of distraction or overload](no-cognitive-load-difference-mdets.md) — related
+- [The authors attribute the null knowledge effect to split-attention between two simultaneous information sources and to the immersive format increasing cognitive workload](split-attention-explanation-vr-null-effect.md) — related

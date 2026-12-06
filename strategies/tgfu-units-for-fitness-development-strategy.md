@@ -51,7 +51,8 @@ The article recommends expanding the use of the TGfU model in PE: rather than re
 - [In the under-18 primary network, Hybrid TGfU-SE, Nonlinear, and Functional games are the only nodes whose estimates versus Control exclude zero, led by Hybrid TGfU-SE (SMD 1.35)](../claims/tgfu-se-nonlinear-functional-games-beat-control-under18.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Select sports games based on students' actual situation, with reasonable grouping and attention to risk factors](game-selection-based-on-students-and-grouping.md)
 
 ## Examples
 -

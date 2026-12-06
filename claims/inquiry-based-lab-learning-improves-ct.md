@@ -60,3 +60,4 @@ Narrative review section on biological sciences and CT, reporting (citing [36]) 
 - [The article attributes the recycle-materials advantage to problem-solving challenge, motivation, and creativity, and notes control-class students without worksheets scored lower](recycle-practicum-attributed-mechanisms.md) — related
 - [Using the IBL Educator GPT improved science educators' perspectives on adopting AI-based tools for personalizing teaching](ibl-gpt-improves-ai-adoption-perspectives.md) — related
 - [The review reports that constructivist approaches such as problem-based, inquiry-based, and collaborative learning enhance critical thinking and engagement](constructivist-strategies-enhance-critical-thinking-engagement.md) — a broader claim this one bears on
+- [Integrated STEAM inquiries engaging students in empathetic problem solving provided the most transformative learning experiences](empathetic-problem-solving-most-transformative.md) — related

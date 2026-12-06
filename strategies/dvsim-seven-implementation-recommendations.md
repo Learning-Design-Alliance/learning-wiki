@@ -55,6 +55,7 @@ Based on the study's findings, the authors give educators seven recommendations:
 - [Use MVW-CPR team training as pre-training before, or repetitive training after, conventional CPR courses](mvw-cpr-pretraining-before-conventional-courses-strategy.md)
 - [Adoption can begin with one class meeting: tiered classroom-use patterns from prediction demo to independent project](gravitas-tiered-classroom-adoption.md)
 - [Four implications for designing and deploying simulations of complex science topics](simulation-design-implications-for-practice.md)
+- [Deploy VR scenarios for clinical skills that are uncommon, unavailable, or unrepeatable with real patients](vr-scenarios-for-unavailable-clinical-skills.md)
 
 ## Examples
 -

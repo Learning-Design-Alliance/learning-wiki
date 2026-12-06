@@ -54,3 +54,4 @@ Same quasi-experiment; Table 4 reports normalized gains for critical thinking, e
 - [The writing domain influenced the level of increased conceptual understanding](writing-domain-influences-conceptual-gains.md) — related
 - [In the same RCT, the experimental group showed greater score gains than the control group in both written examination (22.24 ± 5.20 vs. 10.64 ± 5.96) and practical operation (21.80 ± 4.71 vs. 12.12 ± 4.79) outcomes](pbl-virtual-simulation-greater-score-gains-trauma-orthopedics.md) — related
 - [Experimental class writing quality exceeded control class writing quality across both assignments](writing-quality-experimental-exceeds-control.md) — related
+- [A larger share of experimental-class students improved (73%) than control-class students (53%), while fewer experimental students declined (27% vs 42%)](student-change-proportions-rubric-pbl.md) — related

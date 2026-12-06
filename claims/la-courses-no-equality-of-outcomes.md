@@ -50,3 +50,4 @@ The equity model's predicted DFW probabilities by demographic group (Table III) 
 - [LA support is associated with larger predicted DFW-rate decreases for BIPOC students than for their White peers, achieving equity of individuality](la-support-larger-dfw-decreases-bipoc.md) — related
 - [LA-supported introductory physics courses are associated with lower overall DFW rates than traditional courses taught by the same instructors](la-support-lower-overall-dfw-rates.md) — related
 - [LA support is not associated with smaller performance gaps between demographic groups (p > 0.8, d ~ 0.01)](la-support-no-gap-reduction.md) — reports the opposite
+- [LA support is associated with lower DFW rates in introductory STEM gateway courses, with some of the largest changes among students of color](la-support-lower-dfw-gateway-stem-courses.md) — related

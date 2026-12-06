@@ -70,3 +70,4 @@ Descriptive survey results for the student-student interactions subscale. The ar
 - Quality of Facebook-mediated interactions and relationships is positively correlated with student grades — related
 - [Peer-to-peer meetings between hybrid and on-campus students and twice-monthly on-campus days fostered students' sense of integration and inclusion](peer-to-peer-meetings-foster-integration.md) — related
 - [Students in emergency remote physics courses rarely felt connected or engaged with classmates, and over half reported far fewer social connections than in face-to-face classes](remote-physics-reduced-social-connection.md) — reports the opposite
+- [Perceived engagement with faculty and classmates positively predicted perceived effectiveness of online courses](engagement-predicts-online-effectiveness.md) — related

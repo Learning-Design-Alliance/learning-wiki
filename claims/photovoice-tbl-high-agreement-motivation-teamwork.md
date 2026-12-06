@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-06
 sources:
   - id: ebrahimpour-f-2025
     resource: "https://doi.org/10.1186/s12909-025-08347-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a single-group study of 36 pediatric nursing students, over 90% agreed the Photovoice plus team-based learning approach enhanced motivation, active participation, teamwork, and overall learning experience. [→ Ebrahimpour F 2025](#ebrahimpour-f-2025)

@@ -49,3 +49,4 @@ The article's stated educational implication and recommendation, offered as the 
 - The multicultural education programme significantly improved students' cultural literacy — related
 - The multicultural education programme showed no significant effect on students' attitude towards cultural diversity — related
 - [Multiple non-academic competencies (leadership, sports-related skills, work habits, prosocial behavior, locus of control) appear to predict students' later success in higher education and the labor market](non-academic-competencies-predict-later-success.md) — related
+- [Under a flipped learning strategy, university students with internal locus of control achieved significantly higher learning retention than students with external locus of control](flipped-retention-internal-outperforms-external.md) — related

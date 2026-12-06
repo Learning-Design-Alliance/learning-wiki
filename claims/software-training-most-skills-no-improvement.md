@@ -71,3 +71,4 @@ Results-table row of the same trial: the 'Avoid inducing questions' item fell fr
 - [AI-VSP training yields higher post-intervention SEGUE total and Content scores than traditional SP training](ai-vsp-higher-total-content-segue-scores.md) — related
 - [SEGUE-based simulation training with either AI-VSPs or traditional SPs: medical students' communication scores rose significantly from pre-test to post-test in within-group comparisons](segue-simulation-training-improves-communication-scores.md) — related
 - [Students training with AI-VSPs complete more practice cycles than students training with traditional SPs](ai-vsp-more-training-cycles.md) — related
+- [In one uncontrolled pre-post study, empathy, respect and assertiveness scores rose from pre-test to post-test after SP simulation, but informative communication scores did not change](sp-simulation-dimension-specific-communication-gains.md) — related

@@ -43,7 +43,8 @@ The authors' forward-looking recommendation: because the skills-oriented CST imp
 - [Only the resource distribution subscale of the UCLA-GAS improved significantly after geriatric clinical skills training (median difference 1, P = 0.005)](../claims/resource-distribution-subscale-significant-gain.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Analyse gender and attitudes as variables in communication skills learning and add exercises targeting attitudes and informative communication](future-work-gender-attitudes-communication-exercises.md)
 
 ## Examples
 -

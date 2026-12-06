@@ -51,3 +51,5 @@ Group-randomized 6-month intervention in 460 children aged 5–10 comparing enri
 - [A 1-year school-based karate intervention improved balance in children aged 7–8 years compared with traditional PE lessons](karate-intervention-improves-balance.md) — related
 - [Among executive function and attention outcomes, only inhibition showed a differential effect of enriched vs traditional PE, favoring the enriched intervention](enriched-pe-differential-inhibition-effect.md) — related
 - [Enriched PE showed no differential effect on working memory updating or attention outcomes relative to traditional PE](no-differential-effect-working-memory-attention.md) — related
+- [A multisport enriched PE intervention improves fundamental motor skill competence in fifth graders while traditional PE shows deterioration](multisport-enriched-pe-improves-motor-competence-grade5.md) — related
+- [Multisport enriched PE produces no differential improvement in sport-specific basketball and soccer skills beyond a time effect in both groups](multisport-enriched-pe-no-sport-specific-skill-effects.md) — related

@@ -53,3 +53,4 @@ Authors' interpretation of the quasi-experiment results; Table 1 shows the 600 m
 - [Specialist PE teachers delivered more lessons per week and were more actively engaged in teaching than generalist classroom teachers](specialist-teachers-more-engaged-lessons-look.md) — related
 - [Specialist PE teaching is associated with significantly greater improvement in explosive strength (standing long jump) and running speed (60 m run)](specialist-pe-explosive-strength-running-speed.md) — related
 - [Specialist PE teaching shows no significant effect on children's physical development (BMI, body weight, height, triceps skinfold)](specialist-pe-no-physical-development-effect.md) — related
+- [The experimental group showed greater pre-post improvements than the control group in 400-m run time, abdominal and lumbar force, and skinfold decrease](experimental-group-greater-fitness-gains.md) — related

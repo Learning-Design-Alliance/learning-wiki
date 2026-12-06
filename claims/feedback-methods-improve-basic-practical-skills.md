@@ -90,3 +90,4 @@ Review-reported controlled study (ref 35) using simulated tissue interface with 
 - [Multimodal feedback systems produced greater simulator score improvements than conventional feedback in basic robotic skills training](multimodal-feedback-outperforms-conventional.md) — related
 - [Self-guided and voluntary practice improve basic practical skills, with self-directed suturing schedules sometimes matching or exceeding expert-directed training](self-directed-learning-basic-practical-skills.md) — reports the opposite
 - [Any form of structured skills training leads to better basic practical skills learning than unstructured clerkships or bedside teaching alone](structured-skills-training-beats-unstructured-clerkships.md) — related
+- [Media-supported feedback methods are curricularly feasible: implementation within a practical skills training week was possible without complication](media-supported-feedback-curricularly-feasible.md) — related

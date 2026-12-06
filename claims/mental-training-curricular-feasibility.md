@@ -46,3 +46,4 @@ Feasibility observation from the curricular 'in vivo' implementation during the 
 
 ## Related Claims
 - [The Quiet Time protocol was feasible and acceptable in the primary school setting, with participants enjoying the meditation practice](qt-feasibility-acceptability-primary-school.md) — related
+- [Media-supported feedback methods are curricularly feasible: implementation within a practical skills training week was possible without complication](media-supported-feedback-curricularly-feasible.md) — related

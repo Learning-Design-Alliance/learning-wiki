@@ -70,3 +70,7 @@ Review synthesis of seven studies evaluating motivational variables among medica
 - [An education-themed movie significantly improves teacher candidates' extrinsic motivation external regulation dimension of academic motivation](edu-themed-movie-extrinsic-external-regulation-significant.md) — reports the opposite
 - [Extrinsic motivation was not significantly correlated with online learning outcomes in two of six studies](extrinsic-motivation-null-online.md) — related
 - [Task value, mastery-approach goal, and intrinsic motivation correlate with online learning outcomes in subsets of the reviewed studies](task-value-mastery-goal-correlate-online.md) — related
+- [After the intervention, academic motivation and its intrinsic and extrinsic dimensions were significantly higher in the flipped-jigsaw group than in the synchronous online group (ANCOVA p = 0.007, 0.038, 0.010)](ancova-flipped-jigsaw-higher-than-synchronous-online.md) — related
+- [Learning motivation significantly and positively predicts the affection component of learning attitude](motivation-predicts-affection-component.md) — related
+- [Learning motivation significantly and positively predicts behavioral tendency, the attitude component it most strongly predicts in this study](motivation-predicts-behavioral-tendency.md) — related
+- [Learning motivation significantly and positively predicts the cognition component of learning attitude](motivation-predicts-cognition-component.md) — related

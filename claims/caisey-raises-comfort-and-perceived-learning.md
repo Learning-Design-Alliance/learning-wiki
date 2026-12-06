@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-22
+source_checked: 2026-12-06
 sources:
   - id: wang-2026
     resource: "https://doi.org/10.2139/ssrn.7585318"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q4`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` Use between the midterm and end of term was associated with greater comfort speaking up (λ = 0.131, SE = 0.063, p < 0.05 by qualifying use) and greater perceived learning (λ = 0.124, SE = 0.055, p < 0.05). [→ Wang 2026](#wang-2026)

@@ -51,6 +51,7 @@ The article concludes that online resources "can be effectively integrated with 
 - [Use virtual simulations to enhance cognitive learning while prioritizing in-person laboratory sessions for psychomotor and technical skills](virtual-simulations-cognitive-in-person-psychomotor.md)
 - [Integrate simulation technologies with traditional teaching through blended approaches tailored to specific clinical tasks](blended-simulation-integration-orthodontic-curricula.md)
 - [Adapt the blended online-PBL-CBL framework to other surgical disciplines and incorporate AI-assisted learning](adapt-blended-framework-other-disciplines-ai-future.md)
+- [Use digital learning material within a blended learning approach in social studies learning](blended-learning-approach-for-digital-social-studies.md)
 
 ## Examples
 -

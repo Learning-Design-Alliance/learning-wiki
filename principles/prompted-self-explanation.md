@@ -42,7 +42,7 @@ sources:
 # Prompted Self-Explanation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 76 claims (41 for, 28 mixed, 7 against) · 45 studies (30 causal, 8 review, 3 theoretical, 2 quant-synthesis, 2 associational), `q2`–`q4` · 16 of 45 report an effect size · 73 claims rest on one study
+> **Evidence** · 77 claims (42 for, 28 mixed, 7 against) · 46 studies (31 causal, 8 review, 3 theoretical, 2 quant-synthesis, 2 associational), `q2`–`q4` · 17 of 46 report an effect size · 74 claims rest on one study
 
 ## Conditional relationship
 
@@ -164,6 +164,7 @@ Claims in the wiki that bear on prompted self-explanation and have not yet been 
 - [iSTART was as effective as human-delivered self-explanation training](../claims/istart-as-effective-as-sert.md) [+M]
 - [Future-self explanations gave the closest calibration, with underconfidence](../claims/future-self-explanations-calibrated-underconfidence.md) [~M]
 - [SE-Coach interventions stimulated self-explanation](../claims/se-coach-interventions-stimulate-self-explanation.md) [+M]
+- [Quality of prompt elaboration has a positive, large effect on argumentation competence after the intervention (Study 1, experimental condition).](../claims/prompt-elaboration-quality-large-effect-posttest.md) [+M] — attached 2026-12-06 from Klopp et al. (2020), which proposed "Provide instructional support (prompts referring to the error and avoidance strategy, plus elaborated feedback) when learning from advocatory errors or erroneous examples"; tests this page's relationship.
 
 ## Key Sources
 

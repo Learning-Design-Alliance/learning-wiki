@@ -70,3 +70,4 @@ Questionnaire survey of all 109 students (100% response rate, Cronbach's alpha 0
 - [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](tbl-problem-solving-critical-thinking-divergent.md) — reports the opposite
 - [TBL promoted classroom engagement but did not seem associated with better learning outcomes](tbl-engagement-not-better-outcomes.md) — related
 - [Flipped learning did not significantly improve critical thinking, problem resolution, class time (primary), content interaction (primary), or evaluation-test ratings in physical education](flipped-pe-null-critical-thinking-ratings.md) — related
+- [Majority of SPOC&TBL students reported the model improved motivation, self-directed learning, teamwork, communication and clinical thinking](spoc-tbl-students-report-eight-ability-gains.md) — related

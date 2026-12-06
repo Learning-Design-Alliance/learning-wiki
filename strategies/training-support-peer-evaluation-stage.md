@@ -52,6 +52,7 @@ From the study's findings the authors recommend that "training, tutoring and sup
 - [Provide continuous tutor training in PBL case facilitation, assessment, and evaluation](continuous-pbl-tutor-training-strategy.md)
 - [Engage medical students as peer assessors in high-fidelity-simulation-based clinical performance evaluation](students-as-peer-assessors-simulation-evaluation.md)
 - [Four practical suggestions for designing and implementing technology-enhanced pre-instructional peer assessment](pre-instructional-peer-assessment-design-suggestions.md)
+- [Provide learners additional self-directed and peer-review time with the manikin and GoPro, and disseminate GoPro videos for revision](gopro-self-directed-peer-review-video-revision.md)
 
 ## Examples
 -

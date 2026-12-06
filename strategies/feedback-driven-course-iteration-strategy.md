@@ -43,6 +43,7 @@ The authors state that "the primary goal of the evaluation procedures of this fi
 - [Drafting And Feedback Cycles](drafting-and-feedback-cycles.md)
 - [Mitigate authoring tool investment risk with early-and-often user feedback and a theoretical understanding of users and tasks](early-often-usability-risk-mitigation.md)
 - [Student-led curriculum design with faculty revision for a simulation course](student-led-simulation-course-design-strategy.md)
+- [Use post-experiment surveys each round to identify problems and revise the flipped design in the next iteration](post-experiment-survey-driven-flipped-redesign-strategy.md)
 
 ## Examples
 -

@@ -79,3 +79,4 @@ Calibration analysis comparing assigned probabilities to observed pass rates in 
 - Reporting of the validity source consequences is largely absent from identified assessment studies — related
 - [A logistic regression exercise affinity model predicted exercise outcomes with 66% cross-validated accuracy, above a 60% majority-class baseline, and was used to simulate unattempted exercises for bandit pre-training](exercise-affinity-model-66-percent-accuracy.md) — related
 - [Logistic regression over question-specific video segments finds peer attention and valid focus positively predict accuracy while course following negatively predicts it](course-following-negatively-predicts-accuracy.md) — related
+- [Logistic regression predicted a 77.78% chance that PRT participants would reach their best competition records, indicating a positive effect of PRT on sports performance](prt-positive-effect-sports-performance-logistic-regression.md) — related

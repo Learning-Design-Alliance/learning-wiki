@@ -47,3 +47,4 @@ Authors' analysis of three example course problems (Fig. 1) from mechanical engi
 ## Related Claims
 - [Most problems undergraduate biology students are asked to solve are simple exercises, creating a coursework-practice gap](biology-coursework-practice-gap-exercises-not-authentic-problems.md) — related
 - [Most physics concept inventories do not directly measure problem solving, and the Mechanics Baseline Test cannot evaluate authentic scientific practice skills because of its multiple-choice format](concept-inventories-do-not-directly-measure-problem-solving.md) — related
+- [The working-with-real-problems stage with guidance, networking, and gradation principles supported multiple correct solution paths](working-problems-stage-flexibility-finding.md) — related
