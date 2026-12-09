@@ -5,8 +5,8 @@ description: Birth month is a significant predictor of retention at all grades, 
 id: birth-month-predicts-retention-all-grades
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-08
+  by: "process:article-ingest"
+  at: 2026-12-09
 evidence_strength: weak
 newest_evidence: 1995
 sources:
@@ -48,3 +48,4 @@ Authors' discussion of the grade-specific retention regressions and an accompany
 
 - [Predictors of retention vary across grades: reading achievement is strongest in lower grades while math increases in importance later, and young-for-grade is the only predictor associated with greater retention probability](retention-predictors-vary-by-grade.md) — related
 - [The propensity-for-retention measure discriminates retained from not-retained students, with first-grade log-odds of retention more than three times greater for actually retained students](propensity-measure-discriminates-retained-students.md)
+- [Children who are among the youngest in their school grade score lower in mathematics and science at grades 4 and 8 across OECD countries, and the gap shrinks but persists](relative-age-lowers-maths-science-scores-grades-4-8.md) — related

@@ -10,6 +10,14 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ---
 
+## 2026-12-09
+
+* **Content**: [claims/birth-month-predicts-retention-all-grades](claims/birth-month-predicts-retention-all-grades.md) — Linked claims from Bedard & Dhuey (2006), doi:10.1162/qjec.121.4.1437
+* **Content**: [claims/rae-small-significant-effect-eighth-grade](claims/rae-small-significant-effect-eighth-grade.md) — Linked claims from Bedard & Dhuey (2006), doi:10.1162/qjec.121.4.1437
+* **Content**: [learner-variables/age-and-developmental-stage](learner-variables/age-and-developmental-stage.md) — Linked claims from Bedard & Dhuey (2006), doi:10.1162/qjec.121.4.1437
+* **Ingest**: [claims/relative-age-lowers-university-track-and-college-entry](claims/relative-age-lowers-university-track-and-college-entry.md) — Bedard & Dhuey (2006), The persistence of early childhood maturity, QJE, doi:10.1162/qjec.121.4.1437
+* **Ingest**: [claims/relative-age-lowers-maths-science-scores-grades-4-8](claims/relative-age-lowers-maths-science-scores-grades-4-8.md) — Bedard & Dhuey (2006), The persistence of early childhood maturity, QJE, doi:10.1162/qjec.121.4.1437
+
 ## 2026-12-06
 
 * **Ingest**: [claims/subjective-learning-success-manipulation-check-study1](claims/subjective-learning-success-manipulation-check-study1.md) — Ingested from oa-w4246897870 (Learning to Argue From Others’ Erroneous Arguments – Fostering Argumentation Competence Through Learning From Advocatory Errors) via eval_harness.py + ingest_extractions.py
