@@ -9,7 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: miller-amanda-c-2014
     resource: "https://doi.org/10.1080/19345747.2014.906691"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` There was no significant direct effect of pre-treatment attention on grade 3 reading comprehension; the only significant indirect path ran through grade 1 sight word reading growth and grade 3 sight word reading. [→ Miller Amanda C. 2014](#miller-amanda-c-2014)
@@ -57,3 +57,4 @@ Bias-corrected bootstrap tests (5,000 samples) of indirect effects from grade 1 
 - [Attention is more strongly associated with reading and cognitive measures than hyperactivity, which correlates mainly with phonemic decoding and memory](attention-more-associated-reading-than-hyperactivity.md) — related
 - [The treatment effect on domain-specific reading comprehension was indirect-only: the direct path from treatment to comprehension was not significant](indirect-only-mediation-null-direct-effect.md) — related
 - [VR did not directly improve L2 listening comprehension but contributed indirectly by enhancing listening experiences](vr-indirect-effect-on-listening-comprehension.md) — related
+- [Pretest word reading significantly predicted end-of-year reading comprehension among third- and fourth-grade students with reading difficulties, controlling for condition](pretest-word-reading-predicts-posttest-comprehension.md) — related

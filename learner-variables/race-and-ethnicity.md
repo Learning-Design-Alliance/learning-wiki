@@ -13,7 +13,7 @@ generated:
 # Race and Ethnicity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 302 claims (228 show a difference, 51 mixed, 23 no difference) · 230 studies (122 associational, 44 causal, 32 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 15 of 230 report an effect size · 300 claims rest on one study
+> **Evidence** · 305 claims (231 show a difference, 51 mixed, 23 no difference) · 233 studies (123 associational, 45 causal, 33 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 15 of 233 report an effect size · 303 claims rest on one study
 
 ## How to read this page
 
@@ -353,6 +353,9 @@ Race and ethnicity are social categories, recorded in most education research fr
 - [The utility-value intervention reduced the racial achievement gap in biology course grades by 40% for URM students (treatment effect d = 0.23)](../claims/uv-intervention-reduces-urm-racial-gap-40-percent.md) [+M] — an instructional effect differs by group
 - [Exploratory subgroup analysis found no differences in treatment effects for underrepresented minority, nonmale, and non-PI respondents compared with white male PIs](../claims/ireds-subgroup-effects-null.md) [-W] — an instructional effect differs by group
 - [Hispanic children scored significantly lower than non-Hispanic children on post-intervention 12-skills, while boys and girls were not differentially impacted](../claims/all4kids-ethnicity-gap-no-sex-difference.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Typical cortisol is higher in African American than White children and partially mediates the association of African American ethnicity with lower executive function](../claims/cortisol-higher-african-american-children.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Racial and ethnic minority students report more positive academic and social experiences in BASE classrooms](../claims/base-classrooms-minority-student-outcomes.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [TN-VPK achievement effects were moderated by ethnicity in 3rd grade: Hispanic nonparticipants outperformed Hispanic participants](../claims/tn-vpk-hispanic-ethnicity-moderation-third-grade.md) [+W] — an instructional effect differs by group
 
 ## The evidence by question
 - *For whom: does it narrow gaps for underrepresented and low-income students?* [Active learning narrows achievement gaps for disadvantaged and underrepresented students](../claims/active-learning-narrows-achievement-gaps.md) [+S]

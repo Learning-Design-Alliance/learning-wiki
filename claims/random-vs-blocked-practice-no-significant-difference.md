@@ -49,3 +49,4 @@ Meta-analysis of two RCTs comparing random and blocked practice on orthopaedic s
 - [High and low CI practice do not differ significantly in overall relatively permanent gains (Δ pre-retention)](ci-no-long-term-gain-difference.md) — related
 - [Only 20% of pooled performance outcomes agree with the paradoxical contextual interference effects](ci-paradox-supported-in-20-percent-outcomes.md) — related
 - [Whole practice versus part practice shows no statistically significant difference on procedural performance tests](whole-vs-part-practice-no-significant-difference.md) — related
+- [Random (high contextual interference) practice impairs acquisition performance relative to blocked practice, with the interference present from the first trial](ci-random-practice-slows-acquisition.md) — related

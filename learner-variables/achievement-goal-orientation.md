@@ -13,7 +13,7 @@ generated:
 # Achievement Goal Orientation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 205 claims (115 show a difference, 59 mixed, 31 no difference) · 88 studies (36 associational, 28 causal, 11 review, 9 quant-synthesis, 4 theoretical), `q1`–`q4` · 33 of 88 report an effect size · 201 claims rest on one study
+> **Evidence** · 222 claims (121 show a difference, 66 mixed, 35 no difference) · 96 studies (41 associational, 30 causal, 11 review, 10 quant-synthesis, 4 theoretical), `q1`–`q4` · 34 of 96 report an effect size · 218 claims rest on one study
 
 ## Description
 Achievement goal theory distinguishes mastery goals (developing competence and understanding) from performance goals (showing competence relative to others), each with an approach form (seeking success) and an avoidance form (avoiding failure or looking incompetent). Goals are measured by self-report and are shaped by classroom goal structures: how tasks, evaluation and recognition are organised. Mastery-approach goals generally go with persistence and deeper processing, performance-avoidance goals with anxiety and lower achievement. It is one part of [motivation](motivation.md).
@@ -244,6 +244,23 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [The interaction of academic self-efficacy and condition did not increase mastery goal orientation](../claims/self-efficacy-condition-interaction-no-mastery-effect.md) [-W] — measured as an outcome of the instruction studied
 - [Equivalence across goal orientations holds except for a mastery-orientation-by-setting interaction on self-efficacy](../claims/mastery-orientation-self-efficacy-interaction-setting.md) [~M] — an instructional effect differs with it
 - [Montessori preschool children show greater mastery orientation by the latter half of preschool](../claims/montessori-preschool-mastery-orientation.md) [+M] — measured as an outcome of the instruction studied
+- [Carelessness increases over consecutive activities for students in the learning-goal and performance-goal clusters but does not increase for students low in both goal orientations](../claims/carelessness-increases-over-time-goal-clusters.md) [~M] — learners who differ on it differ in outcomes
+- [Mastery approach and performance avoidance goals, but not performance approach goals, correlate with random-effects gaming estimates](../claims/achievement-goals-mixed-gaming-link.md) [~M] — learners who differ on it differ in outcomes
+- [No statistically significant linear correlation exists between the three PALS goal orientations and carelessness in middle school science inquiry](../claims/no-linear-goal-orientation-carelessness-correlation.md) [-M] — learners who differ on it differ in outcomes
+- [Performance-avoidance goals relate positively to adaptive motivation in middle school but are largely unrelated in high school](../claims/performance-avoidance-goal-age-difference.md) [~M] — learners who differ on it differ in outcomes
+- [Students with strong learning or performance goal orientations show about twice the carelessness of students low in both goal orientations](../claims/goal-clusters-double-carelessness.md) [+M] — learners who differ on it differ in outcomes
+- [Gender and the interaction between gender and approach were not significant for basic science performance under home related science activities](../claims/gender-and-gender-approach-interaction-not-significant-basic-science.md) [-M] — an instructional effect differs with it
+- [Achievement goal endorsement shows high rank-order stability (differential continuity) across a sequence of course exams](../claims/achievement-goals-high-differential-continuity.md) [+M] — measured as an outcome of the instruction studied
+- [Educational level and world region moderated some of the relations between goal structures and achievement goals](../claims/educational-level-world-region-moderators.md) [~M] — measured as an outcome of the instruction studied
+- [Mastery goals show no significant relationship with the amount or type of help used in an ILE](../claims/mastery-goals-no-relation-help-use-ile.md) [-M] — learners who differ on it differ in outcomes
+- [Mastery-approach goals decrease and performance-avoidance goals increase over an exam sequence, while performance-approach goals show mean-level stability](../claims/mean-level-change-mastery-down-avoidance-up.md) [~M] — measured as an outcome of the instruction studied
+- [Performance-approach goals show substantial person-level change that cancels out at the sample level](../claims/performance-approach-change-cancels-at-sample-level.md) [~M] — measured as an outcome of the instruction studied
+- [Students tend to adopt personal achievement goals that are aligned with the prevailing goal structures in their learning environment](../claims/goal-structures-align-personal-achievement-goals.md) [+M] — measured as an outcome of the instruction studied
+- [Study 3 replicates the stability-and-change pattern in the 2x2 framework, adding mastery-avoidance goals](../claims/study3-replicates-pattern-2x2-framework.md) [~M] — measured as an outcome of the instruction studied
+- [The performance-avoidance goal structure showed the largest relation with personal performance-avoidance goals, the achievement goal type the article calls most detrimental](../claims/pav-goal-structure-largest-relation.md) [+M] — measured as an outcome of the instruction studied
+- [MPOWER decreased adolescents’ performance-approach goal orientation compared to control](../claims/mpower-decreases-performance-approach-orientation.md) [+W] — measured as an outcome of the instruction studied
+- [MPOWER decreased adolescents’ performance-avoidance goal orientation compared to control](../claims/mpower-decreases-performance-avoidance-orientation.md) [+W] — measured as an outcome of the instruction studied
+- [MPOWER did not significantly change mastery goal orientation](../claims/mpower-no-effect-mastery-orientation.md) [-W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

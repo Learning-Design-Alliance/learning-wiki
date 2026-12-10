@@ -62,3 +62,4 @@ Tukey post-hoc comparisons from the same ANOVA: B1 performance (122 s, SD = 32 s
 ## Related Claims
 - [Accuracy in the matrix task improved modestly across practice and dropped when new stimuli were introduced](accuracy-changes-across-matrix-practice.md) — related
 - [In the alphabet arithmetic task, participants with detected latency shifts show item-general learning, contrary to the instance-model prediction](aat-latency-shifts-item-general-learning.md) — related
+- [Failure to report implicitly learned rules often reflects knowledge of instances or fragments of training stimuli rather than unconscious rules](unreportable-knowledge-instances-fragments.md) — related

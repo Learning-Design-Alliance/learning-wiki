@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-22
+source_checked: 2026-12-05
 sources:
   - id: saeed-sana-2024
     resource: "https://doi.org/10.1186/s12909-024-05459-2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Overall teamwork scores increased from 3.16 ± 1.20 to 7.61 ± 1.09 and overall team communication from 3.16 ± 1.24 to 7.61 ± 1.28 (p < 0.001). [→ Saeed Sana 2024](#saeed-sana-2024)
@@ -57,3 +57,4 @@ Two independent intensivist evaluators rated all team performances in real time 
 - [Team training programs in hospitals produce sustained improvements in teamwork knowledge, skills, attitudes, and behaviors on the job, up to 12 months after training](team-training-sustained-ksa-transfer-hospitals.md) — a broader claim this one bears on
 - [Self-assessed team performance reached a TEAM score of 39 ± 5.3 and a global rating of 8.2 ± 2.0, indicating good bilingual teamwork](team-score-good-bilingual-teamwork.md) — related
 - [A simulation-based CRM course improved teams' overall and category CRM skills from pretest to posttest, with large effect sizes (|r| = 0.581–0.601) that did not reach statistical significance after Bonferroni correction](crm-course-large-effect-sizes-nonsignificant.md) — related
+- [No differences in Clinical Teamwork Scale (CTS) scores between the first and last simulation sessions](no-teamwork-change-clinical-teamwork-scale.md) — reports the opposite

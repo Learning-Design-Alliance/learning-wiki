@@ -49,6 +49,7 @@ The article's recommendation for district leaders rolling out new tools: "pair n
 - [Design AIED deployments to meet school operational criteria such as support, stability, and availability](aied-deployments-meet-school-criteria.md)
 - [Use pragmatic implementation and dissemination strategies to boost e-learning usage and sustainability](pragmatic-rlo-implementation-strategies.md)
 - [Use in-class demonstrations and targeted guides to support adoption of new tools](in-class-demos-targeted-guides-tool-adoption.md)
+- [Roll out PBP training and skill verification organization-wide and evaluate impact on real-world safety events](pbp-organization-wide-rollout-strategy.md)
 
 ## Examples
 -

@@ -40,6 +40,7 @@ The paper recommends creating a Personalized Learning Plan (PLP) for each studen
 
 - [Policy strategies to personalize learning: competency-based progressions, phased implementation, networks, and interoperability](policy-strategies-competency-networks-interoperability.md)
 - [Reflecting on Student Strengths and Challenges](reflecting_on_student_strengths_and_challenges.md)
+- [Plan social and emotional learning courses for at least two academic years, embedded in regular subjects](sel-two-years-embedded-regular-subjects.md)
 
 ## Examples
 -

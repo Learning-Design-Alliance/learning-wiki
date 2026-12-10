@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-06
 recheck_by: 2024
 sources:
   - id: pavlidis-nicholas-2021
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2024**: local conditions change quickly
+> **Currency** · newest study 2021 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2024**: local conditions change quickly
 
 ## Subclaims
 `q2 i?` Of 245 applicants, 179 were accepted and 166 participants attended the ESO CCASPs between inception and 2021, and all participants who took the final exam passed it. [→ Pavlidis Nicholas 2021](#pavlidis-nicholas-2021)

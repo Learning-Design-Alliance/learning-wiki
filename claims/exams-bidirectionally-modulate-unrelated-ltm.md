@@ -48,3 +48,4 @@ Classroom study of 631 students aged 12-17 in six Buenos Aires schools; students
 - [An exam taken 1 h after copying improves long-term retention of weakly learned graphical material](exam-1h-after-improves-weak-retrieval-ltm.md) — possibly the same claim (merge candidate)
 - [An exam within 1 h before or after copying impairs long-term retention of strongly learned graphical material](exam-within-1h-impairs-strong-retrieval-ltm.md) — a narrower finding that bears on this claim
 - [Exam effects on unrelated graphical memory show no gender differences](exam-ltm-effects-no-gender-differences.md) — related
+- [A novel science lesson 1 hour after copying a complex figure enhances graphical memory, including both configural elements and details](novel-lesson-enhances-graphical-memory.md) — related

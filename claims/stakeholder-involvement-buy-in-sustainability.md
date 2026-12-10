@@ -53,3 +53,4 @@ Authors' interpretation in the discussion, not a tested result: the programme "w
 - [Demonstrated clinician performance and client outcomes from the pilot and subsequent cohorts led to recurring state legislative funding for statewide dissemination of evidence-based treatments](outcomes-evidence-led-legislative-funding.md) — related
 - [An experienced bottom-up manager with communication and structuring skills improved acceptance and early successes in curriculum mapping](bottom-up-manager-acceptance.md) — related
 - [Lack of teacher involvement in the initial design negatively affected the learning process, in the authors' interpretation](teacher-codesign-absence-hindered-path.md) — related
+- [Individual stakeholder attitudes and trust among staff influence sustainability of educational innovations](teacher-attitudes-trust-sustainability.md) — related

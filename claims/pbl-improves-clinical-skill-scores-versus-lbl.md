@@ -120,3 +120,4 @@ Umbrella review reports the Li et al. meta-analysis of 76 RCTs in Chinese standa
 - [Situational simulation with CBL produces higher hands-on CPR skill scores than traditional teaching in pediatric interns](simulation-cbl-higher-hands-on-cpr-scores-pediatric-interns.md) — related
 - [CBL interventions significantly improve operational skills scores (pooled MD = 5.97)](cbl-improves-operational-skills.md) — related
 - [PBL significantly improves nursing students' critical thinking compared with traditional lectures, with a small pooled effect size (ES=0.29).](pbl-improves-nursing-critical-thinking-small-effect.md) — related
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — a broader claim this one bears on

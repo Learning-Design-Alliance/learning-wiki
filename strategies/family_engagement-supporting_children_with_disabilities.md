@@ -69,6 +69,8 @@ Family involvement improves developmental and educational outcomes for children 
 - [Involve school staff and students in planning, and use workshops, parental meetings, researcher support and materials to optimise adherence](staff-student-codesign-implementation-strategies.md)
 - [Parent-implemented at-home active motor training with sticky mittens](parent-implemented-sticky-mittens-home-training.md)
 - [Teach-model-coach-review parent training cycle delivered via weekly telepractice](teach-model-coach-review-telepractice-parent-training.md)
+- [Physical educators can share lesson plans with videos and equipment ideas so parents of children with ASD can practice FMS at home](physical-educators-share-lesson-plans-videos-home-practice.md)
+- [Whole-school generalization of socio-emotional learning through the full teaching team, teacher training, and family involvement](whole-school-generalization-socio-emotional-program.md)
 
 ## Examples
 - **[Project ImPACT](http://www.project-impact.org)** — a parent-mediated intervention for young children with autism; caregivers are coached to embed naturalistic teaching strategies (imitation, language expansion, play routines) into daily life, with strong randomized-trial support.

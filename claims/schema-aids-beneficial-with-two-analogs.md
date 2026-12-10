@@ -47,3 +47,4 @@ Abstract-level summary of the Part II experiments, in which verbal principle sta
 ## Related Claims
 - [Diagrams paired with a story analog do not aid spontaneous transfer, and diagram information presented alone is applied only after a hint](diagrams-alone-never-spontaneously-noticed.md) — related
 - [Two prior analogs lead subjects to derive a problem schema as an incidental product of comparing them, and induced-schema quality predicts transfer](two-analogs-induce-schema-predicting-transfer.md) — a broader claim this one bears on
+- [Comparing multiple remote analogs under questions highlighting abstract structural commonalities enables spontaneous analogical transfer after a one-week delay](schema-induction-facilitates-remote-transfer.md) — related

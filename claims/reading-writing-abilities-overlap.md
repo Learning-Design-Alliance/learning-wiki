@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-11-05
+source_checked: 2026-12-10
 sources:
   - id: junhong-ren-2017
     resource: "https://doi.org/10.5539/elt.v10n7p150"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Reading and writing abilities share various constructs, with an estimated 25% to 50% overlap between the two abilities. [→ Junhong Ren 2017](#junhong-ren-2017)
@@ -52,3 +52,4 @@ The article cites Tierney and Shanahan (1991) as background support, reporting t
 
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — related
 - [About 25–40% of patients with ADHD have major reading and writing difficulties, many show co-existing language disorders, and there is considerable overlap with arithmetical skills disorders](adhd-reading-writing-difficulties-comorbidity.md)
+- [A known-group study revealed strong alignment between student performance on the SAT-9 and the citywide assessments](known-group-alignment-sat9-citywide.md) — related

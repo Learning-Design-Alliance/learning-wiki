@@ -51,3 +51,4 @@ The article's distributional interpretability analysis, described as in-depth vi
 - [Unsupervised hierarchical clustering of knowledge vectors recovers expert bundle structure without bundle labels](clustering-recovers-expert-bundles.md) — related
 - DKT influence graphs recover latent concept structure from unlabeled interaction data — a narrower finding that bears on this claim
 - [Current AI tutoring systems misinterpret complex STEM engineering diagrams, omitting edges, misclassifying component connections, and flattening hierarchical topologies](ai-systems-misinterpret-stem-diagrams.md) — related
+- [DKT conditional-influence graphs recovered latent concept structure: perfect clustering of five synthetic concepts and a graph of eighth-grade Common Core concept relationships](dkt-influence-graphs-recover-concept-structure.md) — a narrower finding that bears on this claim

@@ -52,3 +52,4 @@ Categorization of technologies across the 23 included studies identifies LMS pla
 - Assessment and metrics (82.61%) is the most proposed future research line, including evaluating digital pedagogical strategies in multicultural contexts (21.74%) — related
 - [Adaptation and management (47.83%) is the most addressed intercultural competence dimension, with cultural adaptability the most frequent competence (n=7)](adaptation-management-dominant-competence-dimension.md) — related
 - [Infrastructure, connectivity or limited access is the most frequent barrier (45.2%) to digitally supported teacher education](infrastructure-access-main-barrier-digitally-supported-teacher-education.md) — related
+- [Mastery of technology is the most frequently referenced skill for the working future in the reviewed literature](mastery-of-technology-most-in-demand-future-skill.md) — related

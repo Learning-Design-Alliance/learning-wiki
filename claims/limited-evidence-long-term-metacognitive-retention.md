@@ -57,3 +57,4 @@ A commentary by the author on an earlier paper she co-authored, not a systematic
 - [Isolated EF interventions show robust near-term EF gains but poor transfer, including to early mathematics](isolated-ef-interventions-poor-transfer.md) — related
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — related
+- [Bayesian Evaluation and Assessment finds help promotes long-term learning and scaffolds the current problem](bea-help-promotes-learning-and-scaffolding.md) — reports the opposite

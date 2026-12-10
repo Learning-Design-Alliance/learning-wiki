@@ -51,3 +51,4 @@ Focus group data from the Round 1 pilot revealed scoring opacity: one participan
 - [Most students (87.6%) prefer attempting to solve problems independently before seeking support, managing uncertainty privately before engaging formal support](students-prefer-independent-problem-solving-first.md) — related
 - [Medical students found curriculum-aligned digital escape rooms exciting, engaging, and motivating in a pilot implementation](escape-rooms-exciting-medical-students.md) — related
 - [Some medical students experienced the digital escape rooms as overwhelming, with cognitive overload and a few quitting within 20–25 minutes](escape-rooms-overwhelming-cognitive-overload.md) — related
+- [Almost all students used help at least once, and more help was used before feedback than after wrong-answer feedback](help-use-descriptive-before-after-feedback.md) — related

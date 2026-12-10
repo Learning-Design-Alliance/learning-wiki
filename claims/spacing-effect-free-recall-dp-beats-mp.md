@@ -9,7 +9,6 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 1980
-source_checked: 2026-11-05
 sources:
   - id: zechmeister-1980
     resource: "https://doi.org/10.3758/bf03329756"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 1980 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1980 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In free recall, twice-presented distributed items are recalled better than twice-presented massed items. [→ Zechmeister 1980](#zechmeister-1980)
@@ -57,3 +56,4 @@ A free recall experiment with 24 Loyola University students; items presented onc
 - [Preschool children do not exhibit a spacing effect in free recall, although they benefit from repetition](preschoolers-no-spacing-effect-free-recall.md) — reports the opposite
 - [Distributing drill repetitions in time gives better learning results than making many repetitions in succession](distributed-drill-repetitions-better-than-succession.md) — a narrower finding that bears on this claim
 - [The SAM spacing model is presented as predicting the Ross–Landauer finding of no spacing effect for recall of at least one of two different items each presented once](sam-model-predicts-ross-landauer-or-finding.md) — related
+- [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](distributed-beats-clustered-and-massed.md) — a narrower finding that bears on this claim

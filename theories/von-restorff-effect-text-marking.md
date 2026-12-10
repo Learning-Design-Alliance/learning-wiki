@@ -13,7 +13,7 @@ generated:
 # The von Restorff effect in text marking
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 5 claims (3 for, 2 against) · 8 studies (5 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q4` · 2 of 8 report an effect size · 4 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 against) · 9 studies (6 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q4` · 2 of 9 report an effect size · 5 claims rest on one study
 
 ## Description
 The von Restorff effect (also called the isolation effect) is the finding that an item that stands out from its surroundings — through distinctiveness in color, size, or form — is remembered better than items that blend in. Hedwig von Restorff first demonstrated the effect in 1933: when one item in a homogeneous list was made distinctive, recall for that item improved substantially. Applied to text marking, the effect explains how underlining and highlighting function: marked text is isolated against an unmarked background, and readers "tend to study and remember that information better than nonunderlined information."
@@ -45,6 +45,7 @@ The mechanism is attentional and encoding-based. Marking increases the probabili
 - [Highlighting and underlining are low-utility study strategies](../claims/highlighting-low-utility.md) [-M] — Dunlosky et al.'s review rated highlighting as low utility: it reliably improves performance on marked content but shows little benefit or even costs for unmarked content and for transfer
 - [Descriptive vocabulary means ranked bolding highest (17.95), followed by underlining (15.75), capitalizing (14.30), and control (13.35)](../claims/vocabulary-means-ranking-four-groups.md) [+W]
 - [Color coding does not improve learning about posterior probability from a simple table, and adds no benefit when combined with labeling](../claims/color-coding-no-learning-benefit-simple-table.md) [-W]
+- [Difference alone is insufficient to account for the isolation effect: the isolate is remembered better in an isolation list than in an unrelated control list where it is equally different](../claims/difference-alone-insufficient-isolation-effect.md) [+W] — attached 2026-12-10 from Hunt (1995), which proposed "The effects of difference are relative to the effects of similarity"; tests this page's relationship.
 
 ## Related Theories
 

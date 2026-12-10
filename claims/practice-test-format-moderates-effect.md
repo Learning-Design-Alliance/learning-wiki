@@ -62,3 +62,4 @@ Moderator analysis of practice test format (Table 2): free-recall g = 0.62, cued
 - [Naturalistic retention shows no statistically significant difference in decline between recall and recognition test formats](recall-recognition-equal-decline-naturalistic.md) — related
 - [Test format moderates the gender difference: multiple-choice items predict relatively better male performance, short-answer and open-ended items relatively better female performance](problem-type-moderates-gender-difference.md) — related
 - [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — related
+- [Grouping test formats as receptive recall, productive recall, recognition, and other best predicts learning gains](test-format-grouping-receptive-productive-recognition-other.md) — related

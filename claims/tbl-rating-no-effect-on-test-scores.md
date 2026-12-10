@@ -50,3 +50,4 @@ Whole-cohort comparison of test scores grouped by overall TBL rating (1–2 vs 4
 - [TBL sessions improved knowledge acquisition: tRAT and end-of-session test scores were significantly higher than iRAT scores (p < 0.0001).](tbl-improved-knowledge-acquisition-irat-comparison.md) — related
 - [Dental students in a revised low-stress TBL format rated its effectiveness for learning more positively than medical students rated the original format, in a non-randomised comparison of two cohorts](low-stress-tbl-higher-perceived-effectiveness.md) — related
 - [No significant gender-based differences in iRAT, end-of-session test scores, or TBL ratings.](tbl-no-gender-differences.md) — related
+- [Number of online accesses, not instructional style, predicted individual knowledge acquisition (IRAT) scores](online-accesses-predict-irat-not-instructional-style.md) — related

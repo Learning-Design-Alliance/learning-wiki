@@ -56,3 +56,4 @@ Comparison of value-added estimates across model specifications using urban scho
 - [Allowing achievement data to be missing not at random has little impact on estimated teacher effects in value-added modeling, with MNAR and MAR estimates correlating at 0.98 or better](mnar-little-impact-teacher-effect-estimates.md) — related
 - [Lagged-score value-added models outperform gain-score models across a broad range of estimation conditions](lagged-score-outperforms-gain-score-vam.md) — related
 - [Controls for prior achievement are the most important covariates in value-added models, and omitting them raises estimated bias substantially](prior-achievement-controls-most-important-vam.md) — reports the opposite
+- [Simulations calibrated to Boston data indicate policy decisions based on conventional lagged-achievement VAMs are likely to generate substantial achievement gains](conventional-vam-policy-decisions-yield-achievement-gains-simulation.md) — related

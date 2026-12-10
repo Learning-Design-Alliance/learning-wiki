@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-04
+source_checked: 2026-12-05
 sources:
   - id: suwito-2020
     resource: "https://doi.org/10.29333/iji.2020.13121a"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group's mean gain score (40.00 ± 10.80) was significantly higher than the control group's (27.14 ± 10.40), t = 4.53, p = .00. [→ Suwito 2020](#suwito-2020)

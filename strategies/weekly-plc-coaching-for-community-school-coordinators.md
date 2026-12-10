@@ -45,6 +45,7 @@ This strategy organizes new coordinators' professional learning around a weekly 
 - [Provide structured multi-phase professional development with ongoing support for intervention teachers](wilson-structured-professional-development-strategy.md)
 - [Implement Classtime with a kick-off training day plus ongoing grade-specific follow-up sessions](classtime-kickoff-plus-ongoing-pd-strategy.md)
 - [Weekly grade-level communities of instructional practice built around formative assessment evidence](weekly-cip-meetings-formative-evidence.md)
+- [Support implementation with a coordinator network and substantial staff competency training](mips-coordinator-network-competency-implementation.md)
 
 ## Examples
 -

@@ -50,6 +50,7 @@ During in-class operation practice, postgraduates provide immediate, individuali
 
 - [Use error-based learning and standardized error classification to accelerate microsurgical skill acquisition](error-based-learning-microsurgery-training-strategy.md)
 - [Provide remote real-time guidance during student practice, allowing the teacher to observe operations and correct technique from a distance](remote-real-time-practice-guidance-strategy.md)
+- [Send students photographs of their own practice errors after class as visual feedback on operative technique](post-class-error-photo-visual-feedback-strategy.md)
 
 ## Examples
 -

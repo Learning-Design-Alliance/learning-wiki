@@ -53,3 +53,5 @@ Independent groups t-test on immediate post-test scores of the 14-week quasi-exp
 - [The flipped classroom alone showed no significant advantage over traditional teaching on class performance, practical assessment, or theoretical examination in this course](fcm-alone-no-advantage-over-traditional.md) — related
 - [Flipped classroom teaching produces significantly higher immediate post-course EBN knowledge scores than traditional lecture-based instruction](flipped-classroom-immediate-ebn-knowledge-gains.md) — reports the opposite
 - [Flipped classroom instruction had a medium effect on higher-education students' academic achievement in English grammar compared with traditional instruction](flipped-classroom-medium-effect-english-grammar-achievement.md) — reports the opposite
+- [The flipped classroom's advantage in argumentative essay quality was maintained over time through the delayed posttest](flipped-advantage-maintained-delayed-posttest.md) — reports the opposite
+- [The flipped classroom approach showed a large effect size (2.27) on English achievement compared with traditional teaching](flipped-classroom-large-effect-size-english.md) — related

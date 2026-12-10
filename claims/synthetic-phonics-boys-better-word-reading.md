@@ -59,3 +59,4 @@ The article's comparison of 10-year-olds taught by analytic or synthetic phonics
 - [The group taught by synthetic phonics showed better word reading, spelling, and reading comprehension overall than the analytic phonics group](synthetic-phonics-group-better-overall-outcomes.md) — related
 - [Early synthetic phonics teaching that emphasises blending letter sounds showed no evidence of impairing reading of irregular words](synthetic-phonics-no-irregular-word-impairment.md) — related
 - [Instruction that includes systematic phonics leads to better spelling and reading outcomes than instruction that does not](systematic-phonics-benefits-spelling-and-reading.md) — related
+- [In SPELL+HOME, boys benefited more than girls on second-grade text comprehension](spell-gender-moderation-spell-home-text-comprehension.md) — related

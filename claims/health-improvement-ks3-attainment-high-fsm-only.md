@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: long-sj-2020
     resource: "https://doi.org/10.1111/josh.12889"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Significant interactions between FSM entitlement and several health improvement variables predict KS3 attainment, reflecting positive main effects among high FSM schools only. [→ Long SJ 2020](#long-sj-2020)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: kridipaka-s-2026
     resource: "https://doi.org/10.1186/s12909-026-09511-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Mean CRI-HT scores increased from 28.2 to 37.0 after the AISP intervention (d = 1.81, p < 0.001). [→ Kridipaka S 2026](#kridipaka-s-2026)

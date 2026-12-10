@@ -71,3 +71,6 @@ The review attributes to Vidal and colleagues a secondary-school history lesson 
 - [TMR enhances declarative memory after one night of sleep across paradigms, though some recent studies did not replicate the effect](tmr-enhances-declarative-memory.md) — a broader claim this one bears on
 - [Sleep following learning within a few hours enhances hippocampus-dependent declarative vocabulary memory in high school students](sleep-after-learning-enhances-declarative-vocabulary-memory.md) — related
 - [TMR influences declarative memory, skill learning, and other learning types, but not conditioning](tmr-learning-type-moderator.md) — a broader claim this one bears on
+- [Odor cues presented during vocabulary learning at home and continuously during seven nights of sleep improve school vocabulary test performance](odor-cue-learning-sleep-school-vocabulary.md) — a narrower finding that bears on this claim
+- [Adding odor cueing during the vocabulary test itself (learning + sleep + test) produced the largest effect, d = 1.22, in Class 1 data](odor-cue-learning-sleep-test-largest-effect.md) — a narrower finding that bears on this claim
+- [Odor cueing during learning and test alone, without cueing during sleep, did not improve performance — the cue effect required night-time cueing](odor-cue-without-sleep-cueing-no-effect.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: uemura-kazuki-2021
     resource: "https://doi.org/10.5551/jat.58354"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Over 24 weeks, the active learning group showed significantly greater CAVI improvement than the didactic control group (between-groups difference -0.78, Cohen's d = 0.82). [→ Uemura Kazuki 2021](#uemura-kazuki-2021)

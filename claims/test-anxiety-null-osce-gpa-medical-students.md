@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-06
 sources:
   - id: alshareef-n-2024
     resource: "https://doi.org/10.1186/s12909-024-05894-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2` · `i0` negligible
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i0` Test anxiety showed no significant correlation with OSCE scores (r = 0.09, p = 0.40) or GPAs (r = 0.09, p = 0.41). [→ Alshareef N 2024](#alshareef-n-2024)

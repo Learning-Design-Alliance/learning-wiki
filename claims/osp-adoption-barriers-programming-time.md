@@ -49,3 +49,4 @@ Case-study observation of OSP@SG users. The authors report that "many of them en
 - [The OSP approach helps users overcome barriers in creating, using and scaling up meaningful ICT use in education](osp-overcomes-ict-barriers.md) — related
 - [Technical difficulties were the most frequently reported implementation limitation, mentioned in ten of the thirteen studies](pepper-technical-difficulties-most-reported-limitation.md) — related
 - [ITS adoption is limited by instructors' lack of programming skills and high outsourcing costs](its-barriers-programming-skills-and-cost.md) — related
+- [Barriers to web-based distance education in higher education cluster into personal, institutional, and pedagogical factors, with teachers' lack of computer skills the most frequently encountered barrier](ict-barriers-personal-institutional-pedagogical.md) — a broader claim this one bears on

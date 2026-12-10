@@ -43,7 +43,8 @@ The authors recommend that folk songs belonging to a region be analysed, adjuste
 
 
 ## Related Strategies
-- 
+
+- [Traditional folk song music therapy sessions with lyrics encoding attentive behaviors](folk-song-music-therapy-attention-sessions.md)
 
 ## Examples
 -

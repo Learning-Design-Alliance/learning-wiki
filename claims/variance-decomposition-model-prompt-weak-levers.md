@@ -67,3 +67,5 @@ Fully crossed random-effects variance decomposition (Table 1) of squared misalig
 - [Higher GAI temperature setting (0.9) was associated with higher student ratings of virtual simulated patients, with a small effect](gai-temperature-0-9-higher-ratings.md) — related
 - [A small set of latent factors (3–4) predicts individual error patterns far better than graph-type or question-type decompositions](latent-factors-outperform-design-categories.md) — related
 - [In the generalizability study, students (16.47%) and residual error (55.38%) dominate score variance, with items at 9.98% and occasions at 2.10%](gtheory-variance-components-pio-vsaq.md) — related
+- [High LLM performance often impedes accurate item difficulty estimation, as models struggle to simulate student capability limitations even when explicitly prompted to adopt specific proficiency levels](high-performance-impedes-difficulty-estimation.md) — related
+- [LLM difficulty estimates are systematically misaligned with human judgments, and instead of aligning with humans, models converge toward a shared machine consensus](llm-difficulty-misalignment-machine-consensus.md) — related

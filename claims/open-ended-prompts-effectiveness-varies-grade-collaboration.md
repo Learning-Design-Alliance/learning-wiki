@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r3` · `q2`
-> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Upper elementary and middle school students responding to open-ended prompts via whole class, group, or paired discussions experienced positive comprehension outcomes, per the review's synthesis. [→ Courtney Hattan 2023](#courtney-hattan-2023)

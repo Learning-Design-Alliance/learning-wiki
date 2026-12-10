@@ -49,3 +49,4 @@ Repeated measures ANOVA on the Inappropriately Assertive/Overconfident factor of
 - [An eight-week Greek traditional dance program taught with the team-cooperative method significantly reduced hostile social skills in elementary pupils compared with order-style teaching](traditional-dance-cooperative-reduces-hostile-skills.md) — related
 - [At pretest the experimental and control groups did not differ significantly on any of the three social-skills factors](pretest-equivalence-experimental-control-groups.md) — related
 - [The dance intervention's effect on social skills was similar for boys and girls in the experimental group](dance-intervention-effect-similar-boys-girls.md) — related
+- [EI training improved social skills on the MESSY aggressiveness/antisocial behaviour, social skills/assertiveness, and full scale](messy-social-skills-gains.md) — related

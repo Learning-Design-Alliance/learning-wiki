@@ -50,3 +50,4 @@ Experiment 1 of the PLoS ONE artificial-grammar study: a 2 × 2 ANOVA compared a
 - [Simple-before-complex training order yields better grammar learning than complex-before-simple order, driven by the simple rule](simple-first-training-order-better-grammar-learning.md) — related
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](explicit-teaching-complex-rules-only-advantage.md) — related
 - [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction, as reported in the reviewed synthesis literature](explicit-l2-grammar-instruction-superior-to-implicit.md) — related
+- [Unconscious learning has not been satisfactorily established in subliminal learning, conditioning, artificial grammar learning, instrumental learning, or sequence learning](unconscious-learning-not-established-five-paradigms.md) — reports the opposite

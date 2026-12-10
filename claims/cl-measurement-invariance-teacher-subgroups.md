@@ -60,3 +60,4 @@ Multi-group invariance testing on the N = 600 sample across subgroups by teachin
 - [Technological adaptability mediates over half of the negative relationship between cognitive load and innovative teaching behavior](cl-mediation-tech-adaptability.md) — related
 - [The AGS shows scalar measurement invariance across gender among Chinese early adolescents](ags-scalar-invariance-gender.md) — related
 - [Teenagers’ gender moderates the links between parental socialization and adjustment and academic performance: the model structure is equivalent across gender but the structural relationships are not invariant](gender-moderates-parenting-academic-performance-links.md) — related
+- [The NAEP-scale linking recovers district means similarly across gender and racial/ethnic subgroups](linking-population-invariance-subgroups.md) — related

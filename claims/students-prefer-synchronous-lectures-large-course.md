@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-19
+source_checked: 2026-12-04
 sources:
   - id: schwarz-g-2022
     resource: "https://doi.org/10.1007/s00216-022-03983-y"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-19 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In an end-of-semester survey, a large majority (80%) of survey participants preferred synchronous lectures, valuing live interaction despite the flexibility of recordings. [→ Schwarz G 2022](#schwarz-g-2022)
@@ -92,3 +92,4 @@ Anonymous learning-management-system survey on preferred lecture format for spri
 - [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — related
 - [Interviewed students rated micro-lectures highly but online exercises poorly, and most preferred traditional face-to-face teaching](mbfl-interviews-lectures-vs-exercises.md) — related
 - [Students who met via videoconference were more likely to prefer online meetings than students who met in person](mcf-online-meeters-prefer-online-meetings.md) — related
+- [About half of students preferred a combination of synchronous and asynchronous delivery for fully online courses](half-preferred-blended-synchronous-asynchronous-delivery.md) — reports the opposite

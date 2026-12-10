@@ -9,7 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2013
-source_checked: 2026-11-20
+source_checked: 2026-12-05
 sources:
   - id: irving-2013
     resource: "https://doi.org/10.48550/arxiv.1312.1953"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-11-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Student interviewees described AdLab as having less hand-holding, more freedom, and work resembling a professional setting compared with previous laboratory courses. [→ Irving 2013](#irving-2013)

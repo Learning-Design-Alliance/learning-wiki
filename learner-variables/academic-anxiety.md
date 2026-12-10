@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 351 claims (233 show a difference, 62 mixed, 56 no difference) · 224 studies (84 associational, 72 causal, 29 review, 14 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 57 of 224 report an effect size · 341 claims rest on one study
+> **Evidence** · 356 claims (235 show a difference, 64 mixed, 57 no difference) · 229 studies (85 associational, 76 causal, 29 review, 14 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 58 of 229 report an effect size · 346 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -406,6 +406,11 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [No statistically significant differences in anxiety reduction across 7th, 8th, and 9th grade students](../claims/peer-tutoring-anxiety-no-grade-differences.md) [-M] — an instructional effect differs with it
 - [Reciprocal peer tutoring reduces mathematics evaluation anxiety with a moderate effect (Hedges' g = 0.42)](../claims/peer-tutoring-evaluation-anxiety-moderate-effect.md) [+M] — measured as an outcome of the instruction studied
 - [Reciprocal peer tutoring reduces middle school students' mathematics learning anxiety with a large effect (Hedges' g = 0.84)](../claims/peer-tutoring-learning-anxiety-large-effect.md) [+M] — measured as an outcome of the instruction studied
+- [Mathematics anxiety is primarily associated with cognitive disengagement, with assignment anxiety positively linked to disorganized learning strategies](../claims/math-anxiety-cognitive-disengagement-association.md) [+W] — learners who differ on it differ in outcomes
+- [The STEAM approach significantly lowered class anxiety towards learning geography in favor of the experimental group](../claims/steam-significantly-lowered-class-anxiety.md) [+M] — measured as an outcome of the instruction studied
+- [Students' anxiety in error situations was not reduced by the training, and experimental-group students reported higher anxiety at post-test](../claims/pd-training-anxiety-not-reduced.md) [~M] — measured as an outcome of the instruction studied
+- [Reading anxiety moderated the RANX intervention effect on TOWRE word reading versus BAU, with the effect favoring RANX significant only for students scoring 11 points or fewer on the reading anxiety measure](../claims/reading-anxiety-moderates-ranx-towre-effect.md) [~M] — an instructional effect differs with it
+- [No statistically significant difference between the CALL group and the MALL group on motivation, anxiety, or self-efficacy](../claims/no-call-mall-difference-psychological-gains.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]

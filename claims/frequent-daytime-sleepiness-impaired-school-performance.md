@@ -9,7 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: li-shenghui-2013
     resource: "https://doi.org/10.1371/journal.pone.0067928"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q3` · `i1` small
-> **Currency** · newest study 2013 · checked against its sources 2026-11-08 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` At follow-up, children with frequent daytime sleepiness had greater odds of impaired attention (OR = 1.14, p = 0.030), learning motivation (OR = 1.11, p = 0.015), and academic achievement (OR = 1.18, p = 0.005). [→ Li Shenghui 2013](#li-shenghui-2013)
@@ -93,3 +93,4 @@ Same prospective cohort, baseline sleepiness predicting follow-up school perform
 - [Students with more than five courses per semester more frequently had daytime sleepiness](five-plus-courses-daytime-sleepiness.md) — related
 - [No significant association was found between sleep quality and academic achievement (GPA)](no-association-sleep-quality-gpa.md) — related
 - [Snoring and daytime sleepiness subscales show no significant association with academic performance or brain volumes](snoring-sleepiness-subscale-null-academic-brain.md) — reports the opposite
+- [Later school start times were associated with lower daytime sleepiness in students](later-start-lower-daytime-sleepiness.md) — related

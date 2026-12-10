@@ -9,7 +9,7 @@ generated:
   at: 2026-10-20
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: bureau-2022
     resource: "https://doi.org/10.3102/00346543211042426"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · quant-synthesis `r3` · `q3` · `i2` medium
-> **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In meta-analytic structural equation modeling, competence was the strongest predictor of amotivation (β = −.23 to −.30), identified regulation (β = .31 to .34), and intrinsic motivation (β = .33). [→ Bureau 2022](#bureau-2022)
@@ -97,3 +97,4 @@ Relative weight analysis of need satisfaction predicting intrinsic motivation fr
 - [In a one-group pretest–posttest study of physiotherapy students, self-reported intrinsic motivation, identified regulation, perceived competence, and perceived autonomy support rose from the lecture period to the TBL period](tbl-increases-autonomous-motivation-competence.md) — related
 - [Competence- and relatedness-supportive behaviors explain incremental variance in basic need satisfaction beyond autonomy support](competence-relatedness-support-incremental-over-autonomy.md) — related
 - [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](need-supports-relate-to-need-satisfaction-and-frustration.md) — related
+- [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](p4c-no-effect-competence-relatedness-need-satisfaction.md) — related

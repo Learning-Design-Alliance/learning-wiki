@@ -85,3 +85,4 @@ The same statistical modeling of classroom instruction showed challenge alone is
 - [Learning pitched at the edge of students' current abilities — the ZPD — is more effective than learning that is too easy or too frustrating](zpd-edge-learning-english-learners.md) — related
 - [Introducing more challenging work without sufficient supports or attention to students' emotions and learning strategies can lead to frustration, withdrawal, disruption, and less learning](unsupported-challenge-backfires.md) — possibly the same claim (merge candidate)
 - [Teachers treat resilience under challenge as a teachable skill that current routines and dashboards do little to support](resilience-teachable-skill-unsupported.md) — related
+- [A ZPD-based definition leads to a more complete model of efficient and effective instruction than common mastery learning criteria](zpd-more-complete-than-mastery-criteria.md) — a narrower finding that bears on this claim

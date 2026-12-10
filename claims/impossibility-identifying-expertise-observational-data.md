@@ -46,3 +46,4 @@ Analytical proof (Appendix A.2.1) constructing a counterexample pair of observat
 
 ## Related Claims
 - [Conditional dependence of advisor actions and student outcomes given algorithmically available features is a necessary condition for expertly targeted action and sufficient for weakened criteria (impactful or non-algorithmic action)](conditional-dependence-necessary-condition-expertise.md) — related
+- [Large quantities of performance data alone are insufficient to properly estimate student models](performance-data-insufficient-student-modeling.md) — a narrower finding that bears on this claim

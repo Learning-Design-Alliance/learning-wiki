@@ -58,7 +58,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (5 entries) · 1 causal `r?`, 1 quant-synthesis `r?`, 1 review `r3` · `q2`–`q3`
-> **Currency** · newest study 2022 · 3 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports that Karpicke and Bauernschmidt (2011) found no discernable difference among expanding, equally spaced, and contracting relative spacing conditions. [→ Karpicke 2017](#karpicke-2017)
@@ -142,3 +142,4 @@ Nakata, T. (2015). Effects of expanding and equal spacing on second language voc
 - [The simulation group's knowledge advantage over self-study was no longer significant at the 12–15 day 2nd post-test](simulator-knowledge-advantage-gone-at-12-15-days.md) — related
 - [Spaced repetition via mobile platforms improves both immediate recall and delayed retention (review citing Lei and Reynolds, 2022)](spaced-repetition-mobile-immediate-delayed-retention.md) — related
 - [Spaced online education shows no statistically significant knowledge advantage over no intervention](spaced-online-education-no-significant-knowledge-gain-versus-no-intervention.md) — related
+- [Expanding retrieval schedules benefit short-delay retention, whereas equal-interval schedules benefit long-delay retention](expanding-vs-equal-interval-retrieval-schedules.md) — reports the opposite

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-10-20
+source_checked: 2026-12-05
 sources:
   - id: sara-hiller-stefan-rumann-kirsten-berthold-julian-roelle-2020
     resource: "https://doi.org/10.1007/s11251-020-09523-4"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Contrary to hypothesis 3b, Experiment 2 did not find closed-book prompts superior on a delayed posttest when learners had received active processing prompts beforehand. [→ Sara Hiller · Stefan Rumann · Kirsten Berthold · Julian Roelle 2020](#sara-hiller-stefan-rumann-kirsten-berthold-julian-roelle-2020)
@@ -73,3 +73,4 @@ ANCOVA on delayed posttest performance in Experiment 1 found no format × active
 - [Adding self-explanation prompts to heuristic worked examples yields no additional benefit and impedes seventh graders' modeling competency](self-explanation-prompts-no-added-benefit.md) — related
 - [Closed-book generative tasks can outperform open-book ones when learners can later reinspect the material](closed-book-advantage-with-reinspection.md) — related
 - [Learning-outcome effects of open- versus closed-book generative tasks are mixed](open-closed-book-outcome-effects-mixed.md) — related
+- [The retrieval practice hypothesis predicts closed-book explaining outperforms open-book explaining, but no data on retrieval effort exist yet](closed-book-explaining-predicted-to-outperform-open-book.md) — related

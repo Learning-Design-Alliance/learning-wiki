@@ -52,3 +52,4 @@ This is the second factor the study identifies for the stability of school means
 - [One measurement article argues that low test-taking motivation biases an individual student's achievement test score downward](test-taking-motivation-negative-score-bias.md) — reports the opposite
 - [School-level aggregated scores on the computer-based PISA-Based Test for Schools were highly stable despite considerable differential engagement among schools](school-means-stable-despite-differential-engagement.md) — related
 - [Disengaged test taking materially impacts individual state summative test scores but may have relatively minor impact on score aggregations](disengagement-material-individual-summative-scores-minor-aggregations.md) — related
+- [Performance-approach goals show substantial person-level change that cancels out at the sample level](performance-approach-change-cancels-at-sample-level.md) — related

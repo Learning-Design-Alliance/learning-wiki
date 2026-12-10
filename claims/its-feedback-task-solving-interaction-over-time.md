@@ -68,3 +68,4 @@ From the final regression equation of the multilevel model: the positive interac
 - [Students receiving intelligent ITS feedback spent significantly more time and made significantly more steps on the hypothesis-testing tasks than controls](its-feedback-more-time-and-steps.md) — related
 - [In the 12-week quasi-experiment the experimental group's learning trajectory was significantly steeper than the control group's (group × time β = 0.52, 95% CI 0.31–0.73), with comparable baseline D-scores](experimental-group-steeper-learning-trajectory.md) — related
 - [Effects of intelligent ITS feedback did not transfer to follow-up hypothesis-testing tasks without intelligent feedback](no-transfer-its-feedback-follow-up-tasks.md) — related
+- [In Experiment 1, the three PEIM experimental groups exceeded the two control groups significantly in verbal problem-solving means at end-of-course evaluation](peim-experiment1-experimental-groups-exceed-control.md) — related

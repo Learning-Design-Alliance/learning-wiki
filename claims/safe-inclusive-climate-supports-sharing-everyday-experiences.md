@@ -54,3 +54,4 @@ Results section overview of the initial examination of interactions during the l
 - [Teachers promoted inclusive classroom environments by organizing time and space and fostering peer inclusion](inclusive-environment-time-space-peer-inclusion.md) — related
 - [Fully inclusive classrooms scored higher than less inclusive classrooms on observed peer membership and classroom climate](inclusive-classrooms-higher-membership-and-climate.md) — related
 - [Invitations to challenge, add, rephrase, or clarify the physics agreement elicited multiple student-proposed modifications in an undergraduate spacetime physics class](physics-agreement-student-modifications.md) — related
+- [School psychologists who delivered the Emotional Literacy program reported that children responded well to the activities and willingly participated](el-program-positive-psychologist-feedback.md) — related

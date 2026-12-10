@@ -1,0 +1,51 @@
+---
+type: claim
+title: "Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)"
+description: "Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)"
+id: disney-nlp-gain-difference
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-06
+evidence_strength: moderate
+newest_evidence: 2020
+sources:
+  - id: amirnudin-2020
+    resource: "https://doi.org/10.29333/iji.2020.13320a"
+    title: "Amirnudin, M. T. M., & Saleh, S. (2020). Effectiveness of Disney's NLP-based Strategy to Improve Student's Higher Order Thinking Skills. International Journal of Instruction, 13(3), 293-306. https://doi.org/10.29333/iji.2020.13320a"
+    author: "Amirnudin, M. T. M., & Saleh, S."
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` The treatment group's mean HOTS gain of 32.95 was larger than the control group's gain of 14.09; both groups' pre-to-post improvements were statistically significant on paired t-tests. [→ Amirnudin 2020](#amirnudin-2020)
+
+## Evidence
+
+### Amirnudin 2020
+
+Amirnudin, M. T. M., & Saleh, S. (2020). Effectiveness of Disney's NLP-based Strategy to Improve Student's Higher Order Thinking Skills. International Journal of Instruction, 13(3), 293-306. https://doi.org/10.29333/iji.2020.13320a
+
+`q2 · i?` · `causal · r1`
+
+Paired-sample t-tests on pre/post HOTS scores in the quasi-experiment: treatment improved from M=37.70 to M=70.65 (t(19)=-10.21, p<.05) and control from M=41.10 to M=56.00. The article reports the descriptive gain difference of "32.95" versus "14.09" with no effect size.
+
+> "the average increase in the mean scores of 32.95 in the treatment group was found to be higher than the average increase in the control group's mean scores of 14.09."
+
+## Discussion
+
+
+## Related Claims
+- [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
+- [Scores rose significantly from pre-test to post-test in both groups, with a larger mean gain in the flipped classroom group](within-group-pre-post-gains-both-methods.md) — related
+- [Both intervention and control groups improved significantly from pre-test to post-test, with larger absolute and relative gains in the crossword group](crossword-group-larger-learning-gain.md) — related
+- [Within-group pre-to-post gains were larger in the blended learning group (MD = 14.327, d = 1.016) than in the comparison group (MD = 8.231, d = .408)](blended-learning-within-group-gain-math-conceptual-understanding.md) — related

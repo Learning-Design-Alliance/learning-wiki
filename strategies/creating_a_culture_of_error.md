@@ -12,7 +12,7 @@ generated:
 # Creating a Culture of Error
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 12 studies (5 causal, 5 quant-synthesis, 2 theoretical), `q2`–`q4` · 5 of 12 report an effect size
+> **Evidence** · 5 claims (4 for, 1 mixed) · 12 studies (5 causal, 5 quant-synthesis, 2 theoretical), `q2`–`q4` · 6 of 12 report an effect size
 
 ## Description
 Creating a culture of error means deliberately establishing norms — through instructor modeling, feedback practices, and task design — in which errors are expected, surfaced, and analyzed rather than hidden or punished. Learners are asked to attempt work publicly, share incorrect reasoning, and examine why errors occur. The strategy draws on research showing that errors, when engaged with productively, deepen conceptual understanding and that fear of failure suppresses the very behaviors (questioning, risk-taking, help-seeking) that drive learning.
@@ -75,6 +75,7 @@ A culture of error changes what learners do with mistakes: instead of concealing
 - [Focus computational-modeling instruction on debugging practice, including qualitative analysis, not only correcting procedural mistakes](teach-debugging-and-qualitative-habits-of-mind.md)
 - [Immediate computer-graded feedback with multiple attempts at full credit to promote growth mindset](immediate-feedback-multiple-attempts-growth-mindset.md)
 - [Implement assessment retakes as mastery-oriented remediation to build a growth-mindset culture and spread equitable grading school-wide](retakes-as-mastery-remediation-strategy.md)
+- [Teachers should create an error-tolerant classroom environment with an agreed motto and balance conceptual with procedural knowledge](error-analysis-classroom-environment-strategy.md)
 
 ## Examples
 - **My Favorite Mistake routine** (widely used in math classrooms, popularized by Teach Like a Champion practice): the teacher selects an anonymous student error and leads the class in analyzing what the error reveals and how to fix it, positioning the error-maker as having contributed something valuable.

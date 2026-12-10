@@ -9,7 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: richard-e-mayer-2024
     resource: "https://doi.org/10.1007/s10648-023-09842-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q3` · `i0` negligible
-> **Currency** · newest study 2024 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i0` Across 9 experimental tests, adding 3D immersive virtual reality did not improve learning over corresponding 2D desktop presentations, with a mean effect size of -0.10. [→ Richard E. Mayer 2024](#richard-e-mayer-2024)
@@ -138,3 +138,4 @@ Table 6 summary of the author's lab's experimental tests reports the immersion p
 - [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — reports the opposite
 - [Technology-based interventions generally improve math self-efficacy but show limited transfer to math outcomes](technology-interventions-raise-self-efficacy-limited-outcome-transfer.md) — related
 - [University students learn equally well from a desktop virtual reality science simulation completed at home as from the same simulation completed in a supervised classroom](simulation-learning-equivalent-home-classroom.md) — related
+- [Live 3D demonstration outperformed 2D learning with parental joint media engagement in 2-year-olds](live-3d-beats-2d-jme-toddler-recall.md) — a narrower finding that bears on this claim

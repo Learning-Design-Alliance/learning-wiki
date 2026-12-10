@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: de-la-fuente-j-2019
     title: de la Fuente J 2019
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Self-regulation level (low-medium-high) had a statistically significant main effect on positive and negative emotions across class, learning and test situations, with post-hoc ordering 3>2>1 for positive and reversed for negative emotions. [→ de la Fuente J 2019](#de-la-fuente-j-2019)

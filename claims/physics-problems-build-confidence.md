@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-19
+source_checked: 2026-12-05
 sources:
   - id: noa-perlmutter-and-zosia-krusberg-2022
     resource: "https://doi.org/10.48550/arXiv.2211.00694"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-19 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` After working through many problems that initially seemed overwhelming, learners develop confidence in their ability to find a way forward, both within and beyond the physics classroom. [→ Noa Perlmutter and Zosia Krusberg 2022](#noa-perlmutter-and-zosia-krusberg-2022)

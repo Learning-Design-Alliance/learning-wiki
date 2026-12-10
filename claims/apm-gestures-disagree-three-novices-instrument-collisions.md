@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-06
 recheck_by: 2027
 sources:
   - id: olsen-rg-2024
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
+> **Currency** · newest study 2024 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` For 3 out of 10 novice surgeons, the APM score was lower than the surgical gesture score, while the two methods agreed for all experienced surgeons. [→ Olsen RG 2024](#olsen-rg-2024)

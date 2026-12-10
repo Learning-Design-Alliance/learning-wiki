@@ -48,3 +48,4 @@ SEM results from the cross-sectional survey of 794 grade 4–5 students in Macau
 - [Math self-efficacy positively predicted behavioral, cognitive, emotional, and social engagement in math](math-self-efficacy-predicts-all-engagement-dimensions.md) — related
 - [Fluid reasoning significantly predicted enjoyment but not self-efficacy after accounting for adaptability and covariates](fluid-reasoning-predicts-enjoyment-not-self-efficacy.md) — related
 - [Only perseverance of effort significantly predicted math self-efficacy among Chinese primary school students in Macau](perseverance-predicts-math-self-efficacy-macau.md) — related
+- [Competence-related beliefs prospectively predict cognitive and emotional engagement, but not behavioral, social, or agentic engagement, in undergraduate introductory math and science courses](competence-beliefs-cognitive-emotional-engagement-stem.md) — related

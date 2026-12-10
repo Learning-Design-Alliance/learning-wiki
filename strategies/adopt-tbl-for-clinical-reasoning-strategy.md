@@ -49,6 +49,7 @@ The authors recommend changing pedagogical strategies in nursing and midwifery e
 
 - [Scaffold method choice by student progression: CBL early, transitioning to PBL and TBL](scaffold-cbl-early-transition-pbl-tbl.md)
 - [Adopt a hybrid TBL-PBL approach that extends TBL duration and adds clinical reasoning prompts](hybrid-tbl-pbl-implementation-strategy.md)
+- [Verify S-PBL effectiveness across health profession courses using ARCS motivational strategies and lecture comparisons](verify-spbl-effects-arcs-motivational-strategies.md)
 
 ## Examples
 -

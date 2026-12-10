@@ -52,3 +52,4 @@ Experiment 2 (N = 299, study strategy between-subjects, five painters) replicate
 - [Perceived learning is higher for blocked than interleaved practice at onset but increases over time for interleaved practice only](perceived-learning-increases-over-time-interleaved.md) — related
 - [Perceived effort is higher and perceived learning lower for interleaving than blocking, and experience-mediated increases in perceived learning raise interleaving choices](interleaving-effort-learning-ratings-onan.md) — related
 - [Many students are unaware of interleaved practice's learning benefits and perceive it as more effortful than blocking](students-unaware-interleaving-benefits-effortful.md) — related
+- [Interleaved practice produced lower practice-phase performance than blocked practice, replicating prior findings](interleaved-practice-lower-practice-performance.md) — related

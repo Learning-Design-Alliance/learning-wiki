@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: mixed
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: schaller-michael-d-2023
     resource: "https://doi.org/10.1186/s12909-023-04569-7"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2`–`r3` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the 2021 course offering, post-test experimental design scores were significantly higher than pre-test scores (p = 0.0329, one-tailed Mann Whitney U test). [→ Schaller Michael D. 2023](#schaller-michael-d-2023)
@@ -67,3 +67,4 @@ In the first course offering (30 students, 18 post-tests), blind-graded pre/post
 ## Related Claims
 - [Post-reform students scored significantly higher than pre-reform students on research topic proposal ratings across significance, thoughtfulness, project basis and progress-overview domains](research-topic-proposal-scores-significantly-higher-post-reform.md) — related
 - [Master's students' basic immunology knowledge test scores improved significantly after the research topic–driven reform, while PhD students' gains did not reach significance](research-topic-driven-reform-masters-knowledge-score-gain.md) — related
+- [Adding an analytical assessment rubric to problem-based learning does not significantly improve critical thinking learning outcomes compared with PBL alone in intermediate financial accounting](pbl-analytical-rubric-no-significant-difference-financial-accounting.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-20
+source_checked: 2026-12-10
 sources:
   - id: ying-cao-2021
     resource: "https://doi.org/10.1119/perc.2021.pr.cao"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Groups of 2-3 upper-level E&M students working together successfully answered conceptual problems that previous students had found difficult to solve individually. [→ Ying Cao 2021](#ying-cao-2021)
@@ -53,3 +53,4 @@ Explorative analysis of three small-group think-aloud interviews in which seven 
 - [A common three-part collaboration mechanism appeared in all three group interviews: one student activates and expresses a resource, another takes it up, and the whole group uses it](three-part-shared-resource-mechanism.md) — a broader claim this one bears on
 - [Collaborative group failure on ill-structured physics problems confers later individual problem-solving advantages over success on well-structured problems (productive failure)](productive-failure-group-failure-beats-structured-success.md) — related
 - [In cooperative conceptual problem solving in GR, groups outperformed individual students](groups-outperformed-individuals-gr-problem-solving.md) — possibly the same claim (merge candidate)
+- [Scaffolds such as prompts, thinking aloud, checklists, and expert models helped students learn difficult tasks](rosenshine-scaffolds-difficult-tasks.md) — related

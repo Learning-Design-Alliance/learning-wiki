@@ -66,3 +66,4 @@ First-differenced North Carolina models (table 7, column 8) that remove the stud
 ## Related Claims
 - [The negative absence-achievement relationship is robust to first differencing that removes unobserved time-invariant student heterogeneity in both datasets](absence-effects-robust-to-student-heterogeneity.md) — related
 - [Student absences are associated with modest but statistically significant reductions in primary-school math and reading achievement in both the ECLS-K and North Carolina data](absences-modest-significant-achievement-reductions.md) — related
+- [Morning-class estimates are statistically indistinguishable from baseline among students with few absences, giving weak evidence against an attendance mechanism](low-absence-subsample-attendance-robustness.md) — related

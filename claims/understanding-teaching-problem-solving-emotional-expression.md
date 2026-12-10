@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: feng-wanyun-2026
     resource: "https://doi.org/10.3389/fpubh.2026.1829856"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The understanding teaching group scored significantly higher than the traditional group on problem solving and emotional expression (P < 0.05). [→ Feng Wanyun 2026](#feng-wanyun-2026)
@@ -56,3 +56,4 @@ Between-group comparison in the 16-week RCT (n = 120). Problem solving rose from
 - [Expressively oriented literary programs improved ToM, emotion understanding, and self-reported insight in children and adolescents](expressive-literary-programs-improve-tom-empathy.md) — related
 - [Problem solving performance of Grade 10 learners rose significantly from pre-test to post-test after CBPSI, in one uncontrolled pre-post study](cbpsi-improves-problem-solving-performance-grade-10.md) — related
 - [Communities coded with Communities of Inquiry social presence indicators differed dramatically in expressive behavior, e.g., emotion expressions ranged from 39.7% (Creative problem solving) to 2.3% (C++).](social-presence-indicators-vary-across-communities.md) — related
+- [The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving](ac1-trained-skills-improvement.md) — related

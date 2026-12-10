@@ -66,3 +66,4 @@ Hake's survey of mechanics diagnostic test/Force Concept Inventory data from 654
 - [Some IE courses achieved normalized gains close to Traditional courses, with case histories suggesting implementation problems](low-g-ie-courses-implementation-problems.md) — related
 - [Mechanics Baseline problem-solving scores correlate strongly with FCI conceptual scores, supporting that IE methods enhance problem-solving ability](mb-fci-correlation-ie-problem-solving.md) — related
 - [Passive high-school study habits such as cramming and attending class without active engagement are inadequate for learning college Physics](passive-learning-extension-of-high-school-fantasy.md) — related
+- [IE courses show higher Mechanics Baseline problem-solving scores than traditional courses, and MB and FCI posttest scores correlate strongly (r = + 0.91)](ie-enhances-problem-solving-mb-fci-r91.md) — related

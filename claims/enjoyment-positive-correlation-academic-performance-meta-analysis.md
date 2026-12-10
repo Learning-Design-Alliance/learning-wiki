@@ -49,3 +49,4 @@ A Schmidt-Hunter random-effects meta-analysis of 57 independent samples correcte
 - [Boredom shows a moderate negative meta-analytic correlation with academic performance (ρ = -.25)](boredom-negative-correlation-academic-performance-meta-analysis.md) — related
 - [Math anxiety correlates negatively with math achievement, grades, enjoyment, motivation, and amount of math taken](math-anxiety-negative-correlations-achievement.md) — related
 - [Interest correlates moderately with academic achievement (mean correlation r = .31, meta-analytic)](interest-achievement-correlation-31.md) — related
+- [Boredom is negatively correlated with standardized state test scores in the Reasoning Mind platform](boredom-negative-correlation-staar.md) — related

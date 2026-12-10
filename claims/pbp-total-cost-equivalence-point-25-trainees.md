@@ -70,3 +70,4 @@ Modelled total-cost comparison at the largest cohort size, showing total PBP cos
 - [The riAniMO approach was cost-saving, training 322 more HCPs and saving €61.7 per participant versus standard BLSD retraining](rianimo-cost-savings-per-participant.md) — related
 - [Cost per trainee depends strongly on trainee volume: development and validation costs fall below about 10% of total costs with more than 50 trainees](cost-per-trainee-volume-sensitivity-analysis.md) — related
 - [The Hybrid course cost roughly 40% less to deliver than the In-person course in both countries](hybrid-course-cost-savings-40-percent.md) — related
+- [The PBP rollout was estimated to save £116,000–£2,175,000 in strike-related costs over the 12 months studied](pbp-rollout-cost-savings-estimate.md) — related

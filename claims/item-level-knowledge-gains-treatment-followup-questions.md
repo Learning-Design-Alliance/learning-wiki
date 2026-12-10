@@ -50,3 +50,4 @@ Item-level analysis of the 10-question knowledge questionnaire (McNemar and betw
 - [The simulation group outperformed controls on all seven knowledge questions, with the largest gap on welcoming the child (87% vs 39%)](per-question-knowledge-differences-erietta.md) — related
 - [After the personalized quiz strategy, the experimental group's correctly answered questions shifted toward higher difficulty levels, most notably levels two and six](personalized-quizzes-shift-correct-answers-to-higher-difficulty.md) — related
 - [Students improved on every content-test question, with the largest gains in experimental-logic questions 7, 8, and 10](phage-discovery-question-level-gains.md) — related
+- [Post-intervention, more experimental than control participants answered the hepatitis B needlestick transmission knowledge item correctly (97.2% vs 85%)](hepatitis-b-needlestick-knowledge-gap.md) — related

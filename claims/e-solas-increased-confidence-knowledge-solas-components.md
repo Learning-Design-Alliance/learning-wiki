@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: hurley-da-2019
     resource: "https://doi.org/10.2196/11123"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a single-group pre-post study, physiotherapists' self-rated confidence in delivering all SOLAS intervention components increased significantly after e-learning training; knowledge rose significantly for some components but not others (physical-activity promotion P = .07, cycle of change P = .52, advice to patients P = .12). [→ Hurley DA 2019](#hurley-da-2019)

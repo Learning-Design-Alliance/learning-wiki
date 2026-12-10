@@ -54,3 +54,4 @@ Chi-square analysis of the interaction between problem difficulty (easy, medium,
 - [Close multiple spikes suggest students unable to regulate accuracy on their own learned better once the ALT took over part of the regulation.](close-spikes-system-support-regulation.md)
 - Arithmetic problem difficulty may increase as the square of the number of steps rather than directly with step count — related
 - [Single spike and separated multi-spike visual forms are not significantly associated with any of the four learning measures](spike-forms-null-learning-associations.md) — related
+- [GAMED-HURT students' predicted gaming concentrates on difficult skills while GAMED-NOT-HURT students' does not differ by difficulty](gamed-hurt-game-on-difficult-skills.md) — related

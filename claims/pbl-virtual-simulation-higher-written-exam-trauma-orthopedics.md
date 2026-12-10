@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: xue-gang-2026
     resource: "https://doi.org/10.1186/s12909-026-09558-0"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After the intervention, the experimental group achieved significantly higher written examination scores than the control group (mean difference 11.44, 95% CI 8.76 to 14.12, P < 0.01). [→ Xue Gang 2026](#xue-gang-2026)
@@ -80,3 +80,4 @@ Assessor-blinded RCT of 50 clinical medical students interning at the First Affi
 - [Final examination performance did not differ between conditions, placing a boundary at the pathway from prompting skill to achievement](final-exam-null-difference.md) — reports the opposite
 - [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](blended-semester-higher-exam-performance.md) — related
 - [The MF + CBL group outperformed the LBL group on both final-examination components, fundamental knowledge and case study](mf-cbl-exam-subcomponent-scores.md) — related
+- [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related

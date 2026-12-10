@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: gao-lingling-2026
     resource: "https://doi.org/10.1186/s12909-026-09219-2"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` AI-group students scored higher on medical interviewing skills (7.70 vs 7.25, d = 0.69) and organization/efficiency (7.60 vs 7.10, d = 0.88). [→ Gao Lingling 2026](#gao-lingling-2026)

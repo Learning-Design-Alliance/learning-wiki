@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: rominger-c-2022
     resource: "https://doi.org/10.1186/s40798-022-00444-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2022 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Higher habitual physical activity is associated with higher creative ideation performance (r = 0.22), a medium-sized correlation. [→ Rominger C 2022](#rominger-c-2022)

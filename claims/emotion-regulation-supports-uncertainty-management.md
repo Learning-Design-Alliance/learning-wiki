@@ -57,3 +57,4 @@ Narrative synthesis of the review's uncertainty-management studies (23 of 98 art
 - [Fear and clinical uncertainty were associated with more cautious clinical decisions, including more admissions, more diagnostic tests, and more antibiotic prescriptions](fear-and-uncertainty-lead-to-cautious-decisions.md) — related
 - CALM improved positive affect and distress tolerance — related
 - [Increased exposure to unsupervised difficult conversations is associated with greater emotional confidence, while rare exposure is associated with higher distress](exposure-frequency-emotional-reaction-association.md) — related
+- [Different components of intolerance of uncertainty are linked to burnout in different physician populations](pru-components-burnout-vary.md) — related

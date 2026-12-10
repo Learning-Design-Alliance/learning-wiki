@@ -92,3 +92,5 @@ The author-designed PAESIS, treated as a temporary unvalidated questionnaire, sh
 - [Students rated the HoloLens 2 above average on the System Usability Scale (mean 79.4)](hololens-sus-79-above-average-usability.md) — related
 - [Students perceived KLM-FA as good to excellent in usability, with a mean SUS score of 82.0](klm-fa-perceived-usability-sus.md) — related
 - [Game acceptance was high among intervention children, who reported feeling good, strong, and relaxed during play](kop-game-acceptance-children.md) — related
+- [Affective flow dimensions of challenge and immersion did not reach significance in the trivia-format game-based learning study](affective-flow-dimensions-not-significant-trivia-gbl.md) — related
+- [System Usability Scale scores were similar for group practice in VR and with physical equipment](sus-similar-vr-tp-group-practice.md) — related

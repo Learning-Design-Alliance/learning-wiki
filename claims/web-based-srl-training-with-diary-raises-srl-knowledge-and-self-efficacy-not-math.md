@@ -9,7 +9,7 @@ generated:
   at: 2026-09-24
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: bellhäuser-2022
     resource: "https://doi.org/10.3389/fpsyg.2022.813381"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Group TD showed statistically significant increases in SRL knowledge (β = 3.95; p < 0.001), the SRL overall score (β = 0.31; p < 0.001) and self-efficacy (β = 0.20; p = 0.04) but not in mathematics scores. [→ Bellhäuser 2022](#bellhauser-2022)
@@ -134,3 +134,4 @@ Planned gain contrasts on the seven SRL questionnaire subscales. "Group TD showe
 - [Pre-course motivation to learn predicts post-course SEPCQ scores, supporting self-regulated learning theory](motivation-predicts-sepcq-gains.md) — related
 - [A theory-driven SRL learning analytics dashboard improves academic writing knowledge gains in human-AI collaborative writing](srl-lad-improves-writing-knowledge-gains.md) — related
 - [Goal setting did not affect self-efficacy in mathematics for elementary students over eight weeks](goal-setting-no-effect-elementary-math-self-efficacy.md) — related
+- [The increase in self-regulation after online learning is not statistically significant](online-learning-self-regulation-non-significant-increase.md) — related

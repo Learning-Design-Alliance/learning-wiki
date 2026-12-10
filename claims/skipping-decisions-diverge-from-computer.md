@@ -52,3 +52,4 @@ Skipping-behavior analysis across the first four cycles of the skipping-permitte
 - [When total learning time is fixed, permitting learners to skip feedback after retrieval improves delayed final recall compared with mandatory feedback](skipping-feedback-fixed-time-improves-recall.md) — related
 - [The opt-out and curiosity–accuracy findings replicate in a larger UK sample (Experiment 3A)](opt-out-curiosity-findings-replicate-uk-sample.md) — related
 - [Heuristic cues — response time, familiarity, problem complexity, and context reinstating — guide opting-out decisions](heuristic-cues-guide-opting-out.md) — related
+- [Computer-assisted personal interviewing introduced in 1994 prevented incorrect skips and removed basal/ceiling decisions from interviewers](capi-1994-reduced-piat-scoring-errors.md) — related

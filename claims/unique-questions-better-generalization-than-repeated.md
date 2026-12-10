@@ -45,3 +45,4 @@ GLMM analysis of 30,198 opportunities from 32 students in a hybrid graduate-leve
 - [Students perform better on repeated questions than unique ones, yet frequent repetition correlates with lower quiz scores](repetition-boosts-performance-but-correlates-lower-scores.md) — related
 - [Same-day repeated questions show only a marginal positive trend while different-day repeats show a non-significant negative trend for learning](same-day-repeats-marginal-different-day-null.md) — related
 - [Without initial instruction, repeated worked examples produce better generalization than repeated retrieval practice](repeated-worked-examples-beat-repeated-retrieval-without-instruction.md) — related
+- [The benefit of example repetition depends on the repetition condition, with intrusions indicating repeated items are processed by retrieval](repetition-condition-modulates-retrieval-intrusions.md) — related

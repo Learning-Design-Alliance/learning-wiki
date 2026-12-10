@@ -50,3 +50,4 @@ Bonferroni-adjusted pairwise comparisons across baseline, week 4, and week 8 (Ta
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related
 - Science concept gains from keyword strategy instruction are retained six weeks after instruction ends — related
 - [Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
+- [Self-efficacy rose from pre to post in the experimental group but not in the control group, and post-intervention self-efficacy differed between groups](microlearning-raises-nursing-self-efficacy.md) — related

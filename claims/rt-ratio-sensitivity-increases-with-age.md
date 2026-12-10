@@ -53,3 +53,4 @@ Behavioral results section: linear regression of RT BRE on log age in the full s
 - [Ratio-effect scores correlated with mathematics achievement in Experiment 1 but not in Experiment 2 with easier ratios](ratio-effect-math-correlation-mixed.md) — related
 - [Misconception-task accuracy increases with age between 12 and 15 years, with no age effect on reaction time](misconception-accuracy-increases-with-age.md) — related
 - [Neural ratio sensitivity in parietal cortex, including bilateral IPS, increases with development from childhood into adulthood](parietal-nre-increases-with-development.md) — related
+- [ANS task accuracy increased with age among children aged 3–6](ans-accuracy-increases-with-age-preschool.md) — related

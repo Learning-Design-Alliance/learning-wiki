@@ -76,3 +76,4 @@ Cross-experiment pattern in the same two within-subject experiments: the article
 - [Extraneous cognitive load is significantly lower in collaborative VPs sessions than in lecture and independent VPs sessions](collaborative-vps-lower-extraneous-load.md) — related
 - [No significant difference in total or intrinsic cognitive load across lecture, independent VPs, and collaborative VPs sessions](no-intrinsic-load-difference-vp-sessions.md) — related
 - [In the mechanics experiment, self-rated situational interest differed across instructional modalities in one group with no comparison group, with game-based labs highest and inquiry-based labs lowest](mechanics-modality-si-difference.md) — related
+- [Situational interest is related to information processing and affective engagement](situational-interest-information-processing-affective-engagement.md) — related

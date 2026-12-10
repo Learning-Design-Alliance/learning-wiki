@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-05
+source_checked: 2026-12-06
 sources:
   - id: mansyur-2016
     resource: "https://doi.org/10.5539/ies.v9n6p32"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group's MMA normalized gain was higher than the control group's, which the authors describe as EDI qualitatively outperforming DI, while both gains remained in the low category. [→ Mansyur 2016](#mansyur-2016)
@@ -51,3 +51,4 @@ MMA rubric scoring of pretest and posttest answers (Table 8) for the EDI group (
 - [Ninth-grade students in a Productive Failure design scored significantly higher than Direct Instruction students on complex systems explanatory knowledge about climate](pf-beats-di-complex-systems-explanatory-knowledge.md) — related
 - [PBLCCS shows no significant advantage over EDI for mathematical curiosity attitude gains](pblccs-no-mca-advantage-over-edi.md) — related
 - [PjBL groups moved from very low to low qualification while DI groups remained very poor](pjbl-groups-gained-di-groups-stagnated-descriptives.md) — related
+- [Normalized gain was low in both the e-learning and face-to-face groups, with <g> = .116 for the experimental group and .043 for the control group](el-sociolinguistic-normalized-gain-low.md) — related

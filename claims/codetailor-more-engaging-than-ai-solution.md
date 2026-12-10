@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-19
 evidence_strength: moderate
-source_checked: 2026-11-20
+source_checked: 2026-12-05
 sources:
   - id: xinying-hou-2024
     title: Xinying Hou 2024
@@ -22,7 +22,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · no dated study recorded · checked against its sources 2026-11-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students reported feeling significantly more engaged when using CodeTailor than when receiving the baseline AI-generated solution. [→ Xinying Hou 2024](#xinying-hou-2024)

@@ -70,3 +70,5 @@ Per-course ANOVA (Table 3) for item writing flaws: respiratory F=25.711, p=0.000
 - [Faculty development workshops significantly improved the difficulty index of MCQ examinations, shifting items toward moderate difficulty](fdp-improves-mcq-difficulty-index.md) — related
 - [Faculty-generated SBMCQs met all three ideal item-analysis criteria more often than ChatGPT-generated SBMCQs (19 vs. 9 of 40)](faculty-sbmcqs-outperform-chatgpt-ideal-criteria.md) — related
 - [A structured faculty development programme significantly increased teacher self-efficacy scores among Bhutanese medical faculty, from 31 to 34 out of 40.](fdp-increased-teacher-self-efficacy-bhutan.md) — related
+- [Scenario-based K2 questions rose from 30% to 45.5% of SAQs, while K1 questions fell from 70% to 54.5% from pre-workshop to post-workshop in one group with no comparison group](fdp-workshop-shifts-saqs-toward-k2-scenario-questions.md) — related
+- [Flawed questions in SAQ exams fell from 12.5% to 3.0% after the faculty development workshop](flawed-saq-questions-fell-after-fdp-workshop.md) — related

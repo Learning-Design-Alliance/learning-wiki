@@ -53,3 +53,4 @@ Quasi-experiment with 20 web-based and 20 traditional-group elementary learners 
 - [Elementary EFL learners taught through web-based instruction significantly outperform traditionally taught learners in writing](web-based-instruction-outperforms-traditional-writing.md) — related
 - [DR-TA through tales of virtue produced significantly higher English reading comprehension than a traditional approach in Thai seventh-grade students](dr-ta-higher-english-reading-comprehension-than-traditional.md) — related
 - [Flipped model of instruction has a significant positive effect on Iranian EFL learners' reading comprehension](flipped-instruction-improves-efl-reading-comprehension.md) — related
+- [Fifth-grade students taught with a flipped classroom approach achieved significantly higher English post-test scores than peers taught traditionally in a Saudi multi-shift border school](flipped-classroom-higher-english-achievement-border-schools.md) — related

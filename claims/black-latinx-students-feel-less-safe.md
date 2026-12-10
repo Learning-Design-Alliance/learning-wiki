@@ -66,3 +66,4 @@ The guide reports, citing Lacoe (2015) and Nakamoto et al. (2019), that "Black a
 - [National racial violence significantly reduced belonging and confidence among Black and Latinx STEM students relative to white peers](national-racial-violence-racialized-belonging-declines.md) — related
 - [Minoritized students reported lower belonging where peers endorsed more fixed mindset beliefs, with an asymmetric pattern](minoritized-students-belonging-peer-fixed-mindset.md) — related
 - [E-EMR effects differed by race/ethnicity: seven significant race × condition interactions relative to White students, for Asian, Latinx, Black and Multiracial students, mostly favouring them](e-emr-race-ethnicity-moderated-benefits.md) — related
+- [Racial and ethnic minority students report more positive academic and social experiences in BASE classrooms](base-classrooms-minority-student-outcomes.md) — related

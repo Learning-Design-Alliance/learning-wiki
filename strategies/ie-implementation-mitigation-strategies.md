@@ -17,7 +17,7 @@ sources:
 # Mitigate low-gain IE courses through instructor apprenticeship, grade incentives, conceptual exams, and full-course integration of IE methods
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (2 associational, 1 theoretical), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 4 studies (3 associational, 1 theoretical), `q2` · 0 of 4 report an effect size · 3 claims rest on one study
 
 ## Description
 Drawing on case histories of seven low-gain IE courses, the article lists six implementation practices that might mitigate low gains: apprenticeship education of instructors new to IE methods, emphasis on the nature of science and learning, attention to motivation and "grade incentives for taking IE-activities seriously", intervention for potential low-gain students, exams probing conceptual understanding, and use of IE methods in all course components with tight integration. It is offered as practical advice grounded in the survey's failure cases.
@@ -46,6 +46,7 @@ Drawing on case histories of seven low-gain IE courses, the article lists six im
 ## Related Strategies
 
 - [Offer extra-credit incentives to encourage full effort on ungraded pre- and post-tests](extra-credit-incentive-concept-tests.md)
+- [Improve IE course effectiveness through full integration, grade incentives, concept-probing exams, staff augmentation, and instructor apprenticeship](hake-ie-implementation-improvement-suggestions.md)
 
 ## Examples
 -

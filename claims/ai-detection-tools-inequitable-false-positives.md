@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 recheck_by: 2029
 sources:
   - id: ahangama-2026
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Over-reliance on AI-detection tools has led to inequitable outcomes, with non-native English speakers particularly disadvantaged by misclassification, prompting some students to use paraphrasing tools to avoid false positives. [→ Ahangama 2026](#ahangama-2026)
@@ -73,3 +73,4 @@ Finding from the thematic analysis of institutional and scholarly documents, rep
 - [AI-detection tools can detect raw ChatGPT output but provide a weak standard of evidence, raising false-allegation concerns](ai-detection-tools-weak-evidence-standard.md) — a narrower finding that bears on this claim
 - [Remote assessment of low-stake skills was viewed as comparable to in-person assessment and able to standardise competency assessment](remote-assessment-standardises-low-stake-competency.md) — related
 - [NAPLAN's design bias favouring standard Australian English exacerbates inequity for LBOTE students, especially in remote Indigenous communities](naplan-lbote-inequity.md) — related
+- [TOEFL essay GPT detector misclassification fell from pre-test to post-test after ChatGPT vocabulary enhancement, while US eighth-grade essay GPT detector misclassification rose from pre-test to post-test after vocabulary simplification, in single-group pre-post studies](vocabulary-enhancement-reduces-detector-misclassification.md) — related

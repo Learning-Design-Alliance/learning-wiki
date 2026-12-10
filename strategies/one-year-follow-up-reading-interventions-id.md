@@ -44,7 +44,8 @@ The included studies reported no long-term effects on reading, and the only stud
 - [Evidence on long-term persistence of self-regulation intervention effects is mixed: no fadeout for metacognitive strategy interventions versus substantial fadeout in higher-quality RCT syntheses](../claims/srl-persistence-fadeout-mixed-evidence.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Include long-term follow-up assessments of outcomes and mechanisms in intervention studies to enable a model-based theory of persistence and fadeout](long-term-followup-and-mechanism-assessments.md)
 
 ## Examples
 -

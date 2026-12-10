@@ -57,3 +57,4 @@ Delphi expert-consultation study conducted in Aotearoa New Zealand with three su
 - [The ICO-OCEX achieved strong content validity through a modified Delphi technique with expert consensus on all 33 items](ico-ocex-content-validity-delphi-consensus.md) — related
 - [Expert panel consensus (seven experts, ≥80% agreement rule) endorsed the refined EA framework structure](expert-consensus-ea-framework.md) — related
 - [In Round 1 at least 80% of experts fundamentally agreed with the preliminary competencies, but suggested amendments that led to revisions, additions, and renaming of the Soft Skills area](round1-high-agreement-with-amendments.md) — related
+- [Expert review panels for judging alignment need at least five members with content expertise, and substantial training to produce valid findings](expert-review-panel-minimum-five-members.md) — a broader claim this one bears on

@@ -40,6 +40,7 @@ The RA models require long-duration professional development rather than one-off
 
 - [Sustained teacher professional development with coaching and professional learning communities](sustained-pd-coaching-plc-teacher-training.md)
 - [Train educators through a Summer Institute plus PLC and coaching cycles on data use and instructional routines](summer-institute-plc-coaching-data-routines.md)
+- [Repeat generic-skill training at every meeting and practice it over an extended period so skills internalize](repeated-generic-skill-training-each-meeting.md)
 
 ## Examples
 -

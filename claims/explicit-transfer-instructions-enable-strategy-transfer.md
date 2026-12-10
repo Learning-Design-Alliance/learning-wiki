@@ -58,3 +58,4 @@ The review reports a study (Cavallini et al., 2010) in which older adults traine
 - [Strategy training enables transfer of strategies to other curriculum subjects](strategy-training-transfers-across-subjects.md) — a narrower finding that bears on this claim
 - Experimental-group participants who practiced with BlindAid were more successful in 73% of real-space orientation tasks, especially perspective-taking and reverse tasks — related
 - [Psychological skill training is suggested by preliminary evidence as a possible way to improve academic performance in young athletes, but more evidence is needed](psychological-skill-training-young-athletes-preliminary.md) — related
+- [Oral sentence generation training leads to significant gains in written sentence generation, sentence reformulation, and text macrostructural quality](oral-sentence-generation-training-improves-writing.md) — related

@@ -54,3 +54,4 @@ Narrative review of psychometric properties reported in the identified instrumen
 - [The survey instrument's nine constructs show convergent and discriminant validity in this sample](genai-motivation-survey-measurement-validity.md) — related
 - [An 18-item, four-domain questionnaire shows good internal consistency and satisfactory construct validity for assessing student perception of MyDispense virtual simulation](validated-18-item-mydispense-perception-questionnaire.md) — related
 - [A standardized self-report questionnaire of the same competencies did not significantly correlate with any criterion measure, unlike the assessment center](questionnaire-failed-to-predict-criteria.md) — related
+- [Knowledge-space assessments draw problems from a pool covering the entire curriculum, unlike homogeneity-constrained psychometric tests](curriculum-wide-problem-pool-assessment.md) — related

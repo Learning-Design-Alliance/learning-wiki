@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-11-18
+source_checked: 2026-12-04
 sources:
   - id: hartman-2016
     resource: "https://doi.org/10.48550/arXiv.1608.05006"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r1`–`r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-18 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-04 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Cognitive science findings reported by the National Mathematics Advisory Panel identify automaticity as the most central way to improve working memory’s functional capacity and recommend arithmetic facts and fundamental algorithms be over-learned rather than merely learned to moderate proficiency. [→ Hartman 2016](#hartman-2016)
@@ -99,3 +99,4 @@ The article reports, citing Wagner, Sasser, and DiBiase (2002), that “the most
 - [Numerical cognition assessed at end of first grade statistically mediates associations between early processing speed, working memory, calculation skill, word-problem solving, and attentive behavior and later calculations, word-problem solving, and reading](numerical-cognition-mediation-academic-outcomes.md) — related
 - [Students cannot reliably solve complex well-structured problems by reasoning without applying memorized algorithms](algorithms-required-complex-problems.md) — related
 - [Pirate Math word-problem tutoring enhances word-problem skill along with number-combination fluency, procedural computation, and algebra](pirate-math-improves-word-problems-and-foundational-skills.md) — a narrower finding that bears on this claim
+- [Popular US mathematics textbooks devote 75%–92% of each assignment's problems to the immediately preceding lesson, fostering overlearning and massed practice](textbooks-foster-overlearning-and-massed-practice.md) — related

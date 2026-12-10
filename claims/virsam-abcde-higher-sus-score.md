@@ -50,3 +50,4 @@ Usability secondary outcome from the randomized controlled trial questionnaire. 
 - [Students practicing the ABCDE approach in VR liked the way they practiced and rated it a better way to learn more often than students practicing with traditional equipment](vr-abcde-practice-satisfaction-superior.md) — related
 - [VR students more often correctly observed respiratory frequency than traditional-practice students, while other individual ABCDE observations were similar](vr-respiratory-frequency-observation-advantage.md) — related
 - [The slideshow condition received higher usability (SUS) ratings than the VR application despite both scoring above the usability benchmark](slideshow-higher-sus-than-vr.md) — related
+- [System Usability Scale scores were similar for group practice in VR and with physical equipment](sus-similar-vr-tp-group-practice.md) — reports the opposite

@@ -47,3 +47,4 @@ In the waitlist RCT, mixed-effects models found no significant training effect f
 - [Game-based digital interventions significantly improve visuospatial short-term memory in children and adolescents with ADHD](game-based-interventions-improve-visuospatial-short-term-memory-adhd.md) — related
 - [Alpha neurofeedback training improves visual working memory capacity measured by the Corsi-block tapping task, with an effect lasting seven days after training ends](alpha-nf-improves-corsi-capacity.md) — related
 - [Visuospatial working memory (Corsi total score) improved more in the control group than the intervention group over 16 weeks](corsi-total-score-interaction-favors-control.md) — reports the opposite
+- [A 12-week coordinative ability training program improves adolescent visuospatial working memory more than general wellness training (Corsi span, large effect)](coordinative-training-improves-corsi-span-adolescents.md) — related

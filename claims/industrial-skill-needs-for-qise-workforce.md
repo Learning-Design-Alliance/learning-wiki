@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-21
+source_checked: 2026-12-04
 recheck_by: 2026
 sources:
   - id: aiello-cd-2021
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-21 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2026: baselines and conditions change
+> **Currency** · newest study 2021 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2026: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Industry leaders highlighted linear algebra, programming and software engineering fundamentals, lab-related skills such as electronics and cryogenic techniques, statistics, and an introductory college-level understanding of quantum information and physics as important ingredients for industry quantum projects. [→ Aiello CD 2021](#aiello-cd-2021)

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-25
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: spencer-mercedes-2022
     resource: "https://doi.org/10.1037/edu0000670"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In an observational path model, intermediary numerical cognition statistically mediated associations between early calculation skill, WPS, reading, processing speed, working memory, and attentive behavior and all three later outcomes; this shows associations, not causal effects. [→ Spencer Mercedes 2022](#spencer-mercedes-2022)

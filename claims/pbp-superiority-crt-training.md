@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: ernst-s-2026
     resource: "https://doi.org/10.1093/europace/euag081"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In CRT training, PBP outperformed traditional simulation where proficiency benchmarks were optional, which resulted in incomplete skill development despite expert supervision. [→ Ernst S 2026](#ernst-s-2026)

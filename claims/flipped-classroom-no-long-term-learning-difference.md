@@ -49,3 +49,5 @@ Eight-month delayed retention test (ten questions, two per topic area) in the cl
 - [Learning cycle approach-based teaching produced higher retention test scores eight months after implementation](learning-cycle-higher-retention-8-months.md) — reports the opposite
 - [No statistically significant difference in retention of course content among flipped classroom, jigsaw, and lecture groups six weeks after the intervention](no-retention-difference-three-methods.md) — related
 - [No significant differences between curricula on long-term retention of backup knowledge](no-curriculum-differences-backup-knowledge.md) — related
+- [Under a flipped learning strategy, university students with internal locus of control achieved significantly higher learning retention than students with external locus of control](flipped-retention-internal-outperforms-external.md) — related
+- [PB-ARS shows no statistically significant effect on long-term (10-week) retention of orthodontic knowledge](pb-ars-no-significant-long-term-retention.md) — related

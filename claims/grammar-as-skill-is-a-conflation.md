@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: bill-vanpatten-2010
     resource: "https://doi.org/10.6018/ijes/2010/1/113951"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2010 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Grammar as the formal properties of language is abstract implicit knowledge, not a skill to be acquired; skill-theory research uses artificial rules never derived from linguistic theory. [→ Bill VanPatten 2010](#bill-vanpatten-2010)
@@ -56,3 +56,5 @@ Theoretical argument in section III. The author critiques the declarative-to-pro
 - [Mental representation is not amenable to direct explicit instruction because UG and parsers operate only on input data](mental-representation-not-directly-instructable.md) — related
 - No single rule was professed to be known by half the university students despite all having been taught the rules the previous winter — related
 - [Some ideal student-model rules are too general for some students and fail to transfer to more complex contexts, prompting a finer-grained 55-rule revision](kt-overgeneral-rule-partitioning.md) — related
+- [The assumption that artificial grammar learning is predominantly based on abstract rule induction is questionable](artificial-grammar-rule-abstraction-questionable.md) — related
+- [Unconscious learning has not been satisfactorily established in subliminal learning, conditioning, artificial grammar learning, instrumental learning, or sequence learning](unconscious-learning-not-established-five-paradigms.md) — related

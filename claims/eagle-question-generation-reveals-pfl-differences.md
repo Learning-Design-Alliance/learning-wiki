@@ -47,3 +47,4 @@ Question-generation study by Burgess, Brophy and the authors: fifth graders and 
 ## Related Claims
 - [Over-assimilating new problems to everyday intuitions produces wrong decisions, whereas formulating learning goals from contrasting cases supports adaptive expertise](assimilation-impedes-adaptive-learning-goals-support.md) — related
 - [Fifth-grade history textbook excerpts largely fail to answer the frame slot questions, presenting detailed action but missing main ideas](history-textbooks-lack-explanatory-structure.md) — related
+- [On a question-generation transfer measure, college students framed eagle recovery issues around interdependence more than fifth graders, though neither group produced an adequate plan](eagle-recovery-question-generation-pfl.md) — related

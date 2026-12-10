@@ -76,3 +76,4 @@ Local neighborhood analysis identifying, for every program, its single nearest n
 - [In simulation, the MFM prior recovered the true number of latent learner clusters without pre-specification in 90% of replications](mfm-prior-cluster-enumeration-recovery.md) — related
 - [Hierarchical clustering of effect equivalence coefficients was reported to identify two meta-groups: a Symbolic Reasoning group and a Commonsense Memorization group](instruction-meta-groups-symbolic-commonsense.md) — related
 - Cosine similarity on Wasserstein task embeddings reconstructs task group structure, and policy reuse weights align with task similarity after fine-tuning — related
+- [Iterative KC ontology induction grouped same-KC question pairs without labels, reaching 65% pair accuracy for Chemistry but only 17.5% for E-Learning](kc-ontology-induction-grouping-accuracy.md) — related

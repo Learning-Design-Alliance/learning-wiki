@@ -48,3 +48,5 @@ In the same two-way ANCOVA, the procrastination source yielded F = 6.4 with sign
 - [Learning model interacted with academic procrastination on physics achievement, strongest for PjBL with LAP students](model-procrastination-interaction-physics-achievement.md) — related
 - [Self-regulation level (low/medium/high) differentially predicts self-efficacy, procrastination and achievement, with family socio-educational level also affecting achievement](sr-level-by-family-level-anova-achievement.md) — related
 - [Self-regulation is negatively associated with academic procrastination in adolescents](self-regulation-negatively-associated-adolescent-procrastination.md) — related
+- [Students with low academic procrastination achieve higher chemistry learning achievement than students with high academic procrastination](low-procrastination-higher-achievement.md) — related
+- [No interactive effect between learning model (PjBeL vs DeL) and academic procrastination (LAP vs HAP) on achievement or critical thinking](no-interaction-model-procrastination.md) — related

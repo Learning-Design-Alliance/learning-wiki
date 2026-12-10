@@ -80,3 +80,4 @@ Same randomized two-group experiment, second retention interval. The Day 1 to Da
 - [Time of day of encoding (9am vs 9pm) has no effect on training performance or initial memory for either word pair type](time-of-day-no-effect-initial-memory.md) — related
 - [With 24-hour or 7-day delays, no long-lasting benefits of sleep directly after encoding were observed on either restudied or retrieval-practiced items](no-long-lasting-sleep-benefit-prolonged-delays.md) — related
 - [Sleep deprivation after learning detrimentally affects memory even after a night of recovery sleep](sleep-deprivation-detrimental-after-recovery-sleep.md) — related
+- [The sleep benefit cannot be explained by time of day: groups learned equally well and second-list recall did not differ between morning and evening testing](time-of-day-no-confound.md) — related

@@ -54,3 +54,4 @@ Lab experiment in which 11-month-olds saw an expected or surprising solidity or 
 - [Infants' exploratory behavior after a core knowledge violation is tailored to the type of violation seen](violation-specific-hypothesis-testing-exploration.md) — related
 - [Infant look-away follows a U-shaped pattern of information content, consistent with maintaining intermediate rates of information absorption (Goldilocks effect)](infant-goldilocks-look-away-u-shaped.md) — related
 - [Children learned novel verb meanings better when words were experienced in episodes built around a common scenario](scenario-contexts-improve-verb-meaning-learning.md) — related
+- [Violating trained valence expectations improves one-shot scene–word associative memory (Experiment 1: High PE better than Low PE, d = .57)](high-pe-inconsistent-pairing-better-3afc-exp1.md) — a narrower finding that bears on this claim

@@ -49,3 +49,5 @@ Completely within-participants 2 (timing) × 3 (question order) ANOVA on quiz sc
 - [Spaced quizzing increases end-of-semester retention of calculus learning objectives relative to massed quizzing](spacing-increases-calculus-retention.md) — related
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related
 - [Spacing significantly reduced practice-quiz performance in only one of eight courses (Unity of Life), with a small effect size](spacing-reduced-practice-performance-unity-of-life-only.md) — related
+- [Increasing the spacing of retrieval practice significantly reduces quiz performance during the course](increased-spacing-lowers-quiz-performance-precalc.md) — possibly the same claim (merge candidate)
+- [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related

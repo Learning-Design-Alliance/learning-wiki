@@ -53,6 +53,7 @@ Based on the finding that self-regulation and time management relate strongly to
 - [Advising strategies for students on academic probation: validation, just-in-time resources, goal setting, and mindset dialogues](star-lite-advising-strategies-probation.md)
 - [Design educational strategies that foster self-regulation and self-efficacy to support academic success](foster-self-regulation-and-self-efficacy-strategies.md)
 - [Universities should evaluate psychological support, academic advising, time-management resources, mentoring and realistic information about medical training demands](evaluate-student-support-against-career-regret.md)
+- [Use a workshop-based intervention to teach time-management skills to first-year students](time-management-workshop-intervention-first-year.md)
 
 ## Examples
 -

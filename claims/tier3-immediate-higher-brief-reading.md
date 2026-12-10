@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-29
 sources:
   - id: al-otaiba-2015
     resource: "https://doi.org/10.1177/0014402914532234"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Among students initially eligible for Tier 3, immediate Tier 3 placement in Dynamic RTI yielded higher Brief Reading scores than waiting until the beginning of Session 3 in Typical RTI. [→ Al Otaiba 2015](#al-otaiba-2015)
@@ -48,3 +47,5 @@ Subgroup contrast reported in the Findings section and illustrated in Figure 1 (
 ## Related Claims
 - [First graders assigned to Dynamic RTI scored significantly higher on spring reading outcomes than students assigned to Typical RTI, with a moderate effect size of .36](dynamic-rti-beats-typical-rti-spring-reading.md) — a broader claim this one bears on
 - [Students initially eligible for Tier 2 in Dynamic RTI had significantly higher reading outcomes than Tier 2-eligible students in Typical RTI who had to wait](tier2-eligible-dynamic-outperform-waiting-tier2.md) — related
+- [Dynamic RTI produced higher posttest reading scores than Typical RTI with a moderate effect size](dynamic-rti-beats-typical-rti.md) — related
+- [Tier 3 intensive RtI reading interventions show significant effects in some studies, including an advantage for upside-down RTI over regular RTI](tier3-intensive-reading-intervention-effects.md) — related

@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-21
 evidence_strength: weak
-source_checked: 2026-11-21
+source_checked: 2026-12-10
 sources:
   - id: shi-liu-2026
     title: Shi Liu 2026
@@ -22,7 +22,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · no dated study recorded · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Among participants with week-1 ADI at or below the 25th percentile, the attentive group's average ADI increase (+0.086) exceeded the non-attentive group's (+0.026), but the difference was not statistically significant. [→ Shi Liu 2026](#shi-liu-2026)

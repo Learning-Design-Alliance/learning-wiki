@@ -54,3 +54,4 @@ Focus group content analysis at two Tanzanian hospitals; informants across cadre
 - [Simulator features that realistically simulate basic PPH management steps may have supported learning of those skills](realistic-simulator-features-support-basic-skill-learning.md) — related
 - [Students found the real-patient ward setting highly realistic, with filming itself only a minor behavioural confounder](ward-setting-realism-video-supervision.md) — related
 - [Participants perceive mannequins as poor at mimicking reality, with a minority reporting the training built basic technique or confidence](mannequin-low-fidelity-participant-feedback-lma.md) — related
+- [Students reported that repetitive verbalization of professionalism values heightened responsibility perceptions and made PBL tasks feel realistic](pif-verbalization-responsibility-realism.md) — related

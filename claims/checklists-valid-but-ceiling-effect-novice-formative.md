@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 recheck_by: 2023
 sources:
   - id: james-hk-2020
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Checklists demonstrate reasonable construct validity, concurrent validity, and reliability, but do not capture quality of performance and show an early ceiling effect, making them most appropriate for novice learners in formative settings. [→ James H.K. 2020](#james-hk-2020)
@@ -57,3 +57,4 @@ The review's narrative synthesis of checklist studies (20 studies used task-spec
 - [In its current form the four-item scale may not adequately differentiate students with poor communication skills from those who perform better](cs-scale-poor-differentiation-low-performers.md) — related
 - [A conventional checklist is more accurate than an error-focused checklist at identifying procedural competence](conventional-checklist-identifies-competence-lp.md) — related
 - [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](hfps-concurrent-validity-predictive-low.md) — related
+- [Limitations of OSCE scoring instruments — dichotomous checklists and global scores reserved for standard setting — motivate the MNSP safety net](osce-checklist-scoring-limitations.md) — a narrower finding that bears on this claim

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-11-19
+source_checked: 2026-12-04
 sources:
   - id: danny-doucette-and-chandralekha-singh-2020
     resource: "https://doi.org/10.1119/1.5145518"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-19 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Paulette reported that condescending responses from male physics professors made her fear they judged her ability because she was a woman, which made her not want to ask questions and lowered her sense of belonging. [→ Danny Doucette and Chandralekha Singh 2020](#danny-doucette-and-chandralekha-singh-2020)
@@ -76,3 +76,4 @@ Case-study interview evidence: Paulette's account of male professors' condescens
 - At the unit level, out-group requests for change are experienced by the privileged in-group as status threats, producing defensiveness that deepens group separation — related
 - [Perceived fixed-ability and stereotyping messages interacted to lower women's sense of belonging, an effect not found for men](entity-stereotyping-erode-women-belonging.md) — related
 - [Perceived malleable-ability environments buffered women's sense of belonging against perceived stereotyping](malleable-environment-buffers-women-belonging.md) — related
+- [When instructors avoid discussing religious beliefs, religious students assume instructors do not accept their beliefs and feel left out](unacknowledged-beliefs-alienate-religious-students.md) — related

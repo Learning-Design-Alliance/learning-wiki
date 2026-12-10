@@ -68,3 +68,4 @@ Second implementation at the 2-year institution: randomized sections with pre–
 - [Students at the 4-year institution enjoyed the SUR research experience significantly more than traditional labs](four-year-students-enjoyed-cure-more.md) — related
 - [Under the original implementation strategy, students at the 2-year institution enjoyed the traditional labs significantly more than the SUR research experience](two-year-students-preferred-traditional-labs-first-implementation.md) — related
 - [CURE participation improved students' course-specific experimental design skills, with posttest scores significantly higher than pretest for five of six questions but not for BIOCHEM question 2](cure-prepost-experimental-design-gains.md) — related
+- [CURE students reported greater Pre-to-Post gains in research confidence across 14 skills than matched traditional students](cure-research-confidence-gains.md) — related

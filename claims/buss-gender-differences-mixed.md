@@ -66,3 +66,4 @@ One-way ANOVA in Study 2 (n=340) comparing male and female BUSS scores on both f
 ## Related Claims
 - [The self-composure factor of the BUSS showed low internal consistency in Study 1 (.595), below the sought threshold of > .80](buss-self-composure-low-internal-consistency.md) — related
 - [Female students show significantly higher critical thinking skills than male students, with a small effect size](gender-difference-critical-thinking-female-higher.md) — related
+- [No statistically significant interaction between gender and self-esteem or between gender and total socio-emotional competence](no-gender-interaction-self-esteem-sec.md) — related

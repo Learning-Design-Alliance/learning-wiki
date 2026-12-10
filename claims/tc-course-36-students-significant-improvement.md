@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-19
+source_checked: 2026-12-10
 sources:
   - id: qingyong-meng-2021
     resource: "https://doi.org/10.48550/arXiv.2109.12552"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-19 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students taught the TC course performed significantly improved, per the author's report of teaching 36 students. [→ Qingyong Meng 2021](#qingyong-meng-2021)

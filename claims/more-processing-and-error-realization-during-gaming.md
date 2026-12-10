@@ -49,3 +49,4 @@ Logistic regression with random student intercept on 117 clips (39 gaming, 78 no
 - [Students are less likely to engage in Planning during gaming clips than during non-gaming clips](less-planning-during-gaming-clips.md) — related
 - [Students produce significantly longer think-aloud utterances during gaming-the-system periods than during non-gaming periods](longer-utterances-during-gaming-clips.md) — related
 - [In-tutor correctness is lower after processing and error-realization utterances and higher after enacting utterances in stoichiometry ITS](srl-codes-moment-correctness-its.md) — related
+- [Harmful gaming the system is correlated with disliking computers and disliking the tutor](harmful-gaming-linked-disliking-computers-tutor.md) — related

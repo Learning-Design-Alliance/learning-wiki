@@ -52,3 +52,4 @@ Theoretical expectation (Expectation 4), consistent with cited research linking 
 - [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — a broader claim this one bears on
 - [Self-monitoring of work quality requires three student capacities: appreciation of high quality, evaluative skill, and a store of modification tactics](three-capacities-for-evaluative-self-monitoring.md) — a broader claim this one bears on
 - [Trainers value learning from making mistakes as an SBL mechanism but give less attention to giving feedback](mistake-learning-valued-feedback-underemphasized.md) — related
+- [Students who perceive high utility value in giving peer feedback may give better feedback (authors' expectancy-value interpretation)](utility-value-better-peer-feedback.md) — related

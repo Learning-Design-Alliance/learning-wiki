@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-05
 sources:
   - id: kumins-norman-h-2021
     resource: "https://doi.org/10.1016/j.amjsurg.2020.08.011"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Every completing student showed a significant pre-to-post increase in Product Quality Score, Global Rating Scale technique, and speed for each of the six practical skills (P < 0.01). [→ Kumins Norman H. 2021](#kumins-norman-h-2021)

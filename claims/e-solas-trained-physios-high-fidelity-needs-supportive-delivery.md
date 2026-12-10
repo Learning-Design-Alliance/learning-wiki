@@ -9,7 +9,6 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-09
 sources:
   - id: hurley-da-2019
     resource: "https://doi.org/10.2196/11123"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` During implementation, physiotherapists delivered SOLAS content with high fidelity (total mean 93.5%, SD 4.9%) and in a needs-supportive communication style. [→ Hurley DA 2019](#hurley-da-2019)

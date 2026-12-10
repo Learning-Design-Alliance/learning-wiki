@@ -52,3 +52,4 @@ Pearson correlations within the treatment group (N=39). The article reports a pr
 - [Practice frequency, not cumulative usage time, was strongly associated with posttest presentation performance after controlling for baseline and demographics](practice-frequency-predicts-posttest-performance.md) — related
 - [There was no statistically significant difference in frequency or time spent on practice tests between students who passed and students who failed their assessments first time](p-scribe-practice-tests-no-significant-difference.md) — related
 - [The review reports case study evidence that Summit Learning and Khan Academy implementations improved engagement and performance](summit-khan-case-study-outcomes-review.md) — related
+- [More effective mathematics teachers spent more time presenting new material than less effective teachers](rosenshine-small-steps-more-presentation-time.md) — related

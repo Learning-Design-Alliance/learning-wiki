@@ -13,7 +13,7 @@ generated:
 # Physical Well-Being
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 272 claims (169 show a difference, 59 mixed, 44 no difference) · 146 studies (58 associational, 41 causal, 19 review, 18 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 40 of 146 report an effect size · 268 claims rest on one study
+> **Evidence** · 274 claims (171 show a difference, 59 mixed, 44 no difference) · 148 studies (58 associational, 43 causal, 19 review, 18 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 40 of 148 report an effect size · 270 claims rest on one study
 
 ## Description
 Physical well-being covers a learner's overall physical health: nutrition, regular physical activity and fitness, and good sleep. The LVN's case for it is that the benefits reach beyond the body: learners in good health benefit in cognitive skills, focus and mood, which can support academic performance, and in the early years it frames the same idea as physical fitness, with regular exercise strengthening cognitive skills. Exercise is described as particularly helpful for learners with ADHD. Physical activity tends to fall during adolescence, and for adults, education can itself improve health as health literacy grows and learners become better able to advocate for their needs. Body mass index is the one measure the LVN lists. It overlaps with [sleep](sleep.md), which is one of its components, and with [attention](attention.md) and [executive function](executive-function.md), which are among the outcomes exercise is linked to.
@@ -318,6 +318,8 @@ Physical well-being covers a learner's overall physical health: nutrition, regul
 - [Physical activity is not a longitudinal determinant of motor competence in preschoolers, nor motor competence of physical activity (negligible cross-lagged effects)](../claims/null-cross-lagged-mc-pa-preschoolers.md) [-W] — learners who differ on it differ in outcomes
 - [The SSV group showed better physical fitness results (medicine ball throw, YYIRT1) than the control group](../claims/ssv-improves-adolescent-fitness.md) [+M] — measured as an outcome of the instruction studied
 - [The PLUS intervention produced significant improvements in aerobic fitness (laps completed, final stage, and estimated CRF) relative to controls during first semester](../claims/plus-intervention-improves-aerobic-fitness.md) [+M] — measured as an outcome of the instruction studied
+- [From pre-test to post-test, the experimental group improved significantly in all physical fitness variables, afterschool physical activity and sedentary time](../claims/eg-prepost-gains-fitness-pa-sedentary.md) [+M] — measured as an outcome of the instruction studied
+- [Both sports groups increased physical activity and aerobic fitness, with sport-specific gains in 10 × 5 m sprint and HGS (handball) and SLJ (athletics)](../claims/sport-specific-fitness-gains-handball-athletics.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Body Mass Index (BMI)**: a measure of body fat calculated from height and weight.

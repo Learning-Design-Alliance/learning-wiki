@@ -9,6 +9,7 @@ generated:
   at: 2026-10-08
 evidence_strength: mixed
 newest_evidence: 2024
+source_checked: 2026-12-10
 sources:
   - id: rebecka-rundquist-2024
     resource: "https://doi.org/10.18608/jla.2024.8299"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r3` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Using a DLS is more effective for learning if teachers use LA for data-based decision-making. [→ Rebecka Rundquist 2024](#rebecka-rundquist-2024)

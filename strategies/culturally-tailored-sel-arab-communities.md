@@ -49,6 +49,7 @@ The article recommends that SEL work in Arabic-speaking communities account for 
 - [Tailor m-learning programmes to the cultural and economic realities of the local context](tailor-ml-programmes-cultural-economic-realities.md)
 - [Tailor SEL programming to developmental level, from preschool skill practice through adolescent status-and-respect opportunities](developmentally-tailored-sel-programs.md)
 - [Bridging Individualism and Collectivism](bridging_individualism_and_collectivism.md)
+- [Support SEL formative-assessment toolkits with teacher training beyond 20 hours and 360-degree evaluation](sel-toolkit-extended-teacher-training-360-evaluation.md)
 
 ## Examples
 -

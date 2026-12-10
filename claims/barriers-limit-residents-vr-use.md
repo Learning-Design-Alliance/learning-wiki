@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: mosling-marte-2026
     resource: "https://doi.org/10.1186/s12909-026-08729-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Physical discomfort (cybersickness), headset-glasses incompatibility, technical and logistical issues, unsuitable rooms, unpredictable workload and lack of dedicated time prevented residents from using VR simulation regularly. [→ Mosling Marte 2026](#mosling-marte-2026)

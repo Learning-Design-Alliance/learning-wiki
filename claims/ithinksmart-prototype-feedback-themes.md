@@ -9,7 +9,6 @@ generated:
   at: 2026-10-29
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-11-05
 sources:
   - id: friday-joseph-agbo-2023
     resource: "https://doi.org/10.1007/s11423-022-10161-5"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Analysis of free-form responses showed major feedback centered on interaction and response to the game, with students finding it difficult to move freely in the virtual world. [→ Friday Joseph Agbo 2023](#friday-joseph-agbo-2023)
@@ -80,3 +79,4 @@ The authors' interpretation of the same feedback themes, stating the prototype "
 - [Visual objective markers significantly improved navigation of the virtual environment for students less familiar with virtual games](objective-markers-aid-novice-game-navigation.md) — related
 - [Informal exhibition surveys showed strong public engagement, with appreciation for guides' pedagogical skills and interactive elements](exhibition-surveys-show-strong-engagement.md) — related
 - [In free-text feedback, the most frequent participant comment on the VR simulator was that the control scheme was not intuitive](vr-simulator-controls-not-intuitive-feedback.md) — related
+- [Most medical students were eager to be instructed through VRBSG despite low prior familiarity with e-learning and virtual reality serious games](student-willingness-vrbsg-despite-low-familiarity.md) — related

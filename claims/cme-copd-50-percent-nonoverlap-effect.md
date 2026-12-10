@@ -9,7 +9,6 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-11-22
 sources:
   - id: drexel-carole-2011
     resource: "https://doi.org/10.2147/COPD.S18257"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2011 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` CME participants showed a 50% nonoverlapping difference in evidence-based clinical choices compared with demographically matched nonparticipants. [→ Drexel Carole 2011](#drexel-carole-2011)
@@ -51,3 +50,4 @@ Matched-group comparison of 50 randomly selected CME participants with 50 demogr
 - [CME participants rated patient nonadherence to smoking cessation recommendations as a more severe barrier to optimal COPD care than nonparticipants did](cme-copd-smoking-cessation-barrier-rating.md) — related
 - [CME participants reported lower spirometry familiarity and rated spirometry barriers as more severe than nonparticipants, which the authors interpret as a training-induced reality check rather than a failure](cme-copd-spirometry-familiarity-paradox.md) — related
 - [Higher CME course attendance, more weekly medical reading and higher job satisfaction were associated with doctors' self-reported ability to obtain sufficient information](cme-reading-job-satisfaction-associated-coping.md) — related
+- [CME availability did not affect recruitment or case performance but increased completion among enrolled physicians](cme-credit-no-recruitment-or-performance-effect.md) — related

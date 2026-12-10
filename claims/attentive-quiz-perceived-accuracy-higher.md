@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-21
 evidence_strength: moderate
-source_checked: 2026-11-21
+source_checked: 2026-12-05
 sources:
   - id: shi-liu-2026
     title: Shi Liu 2026
@@ -28,7 +28,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2` · `i3` large
-> **Currency** · no dated study recorded · checked against its sources 2026-11-21 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` The attentive group rated quiz accuracy higher than the non-attentive group (Hedges' g = 1.157). [→ Shi Liu 2026](#shi-liu-2026)

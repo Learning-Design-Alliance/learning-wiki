@@ -49,3 +49,4 @@ Phase 3 used ANCOVA for comparing post-rotation AI scores between groups, contro
 - [Subgroup analysis revealed a significant effect in low-complexity cases (p = 0.007) but not in medium–high complexity cases (p = 0.798)](subgroup-significant-low-complexity-only.md) — related
 - [AI-powered PBL/CBL shows favourable but heterogeneous effects on clinical reasoning capability that could not be statistically pooled](ai-pbl-cbl-clinical-reasoning.md) — related
 - [The iHEC cohort showed higher post-rotation self-directed learning readiness than the conventional cohort (Cohen's d = 0.78)](ihec-higher-sdl-readiness.md) — related
+- [Post-intervention learning scores in the experimental micro-learning group were significantly higher than the control group's (p = 0.041)](microlearning-videos-raise-clinical-learning-nursing.md) — related

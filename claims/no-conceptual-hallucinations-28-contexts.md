@@ -74,3 +74,4 @@ Technical fidelity evaluation within the same one-year validation: constrained b
 - [Successful transcriptions of videos using Dirac notation, eigenstate derivations, and vector calculus indicate generalized capability beyond introductory physics](transcription-capability-beyond-introductory-physics.md) — related
 - [Abandoning preamble coding macros in favor of amsmath, unicode-math, and siunitx enabled successive error-free transcriptions](minimalist-preamble-enabled-error-free-transcription.md) — related
 - [Three recurring AI failure modes arose in this project-based learning context: plausible-but-incorrect code, missing specialized knowledge, and limited long-term context](three-ai-failure-modes-project-based-learning.md) — related
+- [Early prompt versions produced diagnostically unusable outputs through severe hallucinations (V0) and keyword-driven over-tagging (V1)](early-prompt-versions-hallucination-overtagging.md) — reports the opposite

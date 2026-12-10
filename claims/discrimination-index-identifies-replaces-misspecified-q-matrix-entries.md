@@ -53,3 +53,4 @@ The article's abstract states the central methodological contribution: a discrim
 - [Q-matrix misspecification, if left unchecked, can have important practical implications](q-matrix-misspecification-practical-implications.md) — related
 - [Item-level visualizations of discrimination index and discrimination efficiency led instructors to identify troublesome items and replace or modify them](tea-item-level-troublesome-items-replaced.md) — related
 - [The Multiple Strategy DINA model and the CBLIM are formally equivalent](ms-dina-cblim-equivalence.md) — related
+- [With a provisional Q-matrix, the stepwise estimation method outperforms the GMDI method across all simulated conditions](stepwise-estimation-outperforms-gmdi-provisional-q.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: santos-s-2017
     resource: "https://doi.org/10.1371/journal.pone.0172520"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2017 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Pre-test correlations between thinking and in-game creativity scores were very strong (control r = 0.91; ±0.08; experimental r = 0.94; ±0.05). [→ Santos S 2017](#santos-s-2017)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: farokhzadian-jamileh-2025
     resource: "https://doi.org/10.1186/s12913-025-12613-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Forward multiple regression identified type of hospital (β = −12.49, p = 0.001), work experience (β = 1.18, p = 0.01), and involvement of professionals in providing religious/spiritual care (β = −12.62, p = 0.008) as significant predictors, with R² = 0.20. [→ Farokhzadian Jamileh 2025](#farokhzadian-jamileh-2025)

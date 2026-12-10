@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-06
+source_checked: 2026-12-04
 sources:
   - id: varman-sumantla-d-2021
     resource: "https://doi.org/10.3390/ijerph182010824"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Key features of successful interventions were combining multiple strategies, involving parents, being grounded on a theoretical model, and delivering shorter but more intense interventions. [→ Varman Sumantla D. 2021](#varman-sumantla-d-2021)

@@ -48,3 +48,4 @@ Pre-test ANOVA across groups in the quasi-experimental study of 113 secondary st
 ## Related Claims
 - [A sport education model physical education programme significantly improved adolescents' trait emotional intelligence, with a medium effect size](sport-education-programme-improved-trait-emotional-intelligence.md) — related
 - [A two-year school-based EI intervention significantly increases trait emotional intelligence in pre-adolescent elementary students](edi-intervention-increases-trait-ei.md) — related
+- [The emoTIC programme did not significantly improve adolescents' emotional intelligence (attention, clarity, repair).](emotic-no-significant-emotional-intelligence-change.md) — related

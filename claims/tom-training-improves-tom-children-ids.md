@@ -49,3 +49,4 @@ Pre-test/post-test study in which 30 children with mild or moderate IDs were all
 - [Children with IDs who received ToM training are perceived as more socially adjusted by teachers at post-test](tom-training-social-adjustment-teacher-rated.md) — related
 - [Short-term ToM and SIP trainings produced differential improvements in pre-schoolers' social cognition, with gains in social problem-solving for both experimental groups](differential-effects-short-term-tom-sip-training-preschoolers.md) — related
 - [The classroom training improves Theory of Mind performance](classroom-training-improves-theory-of-mind.md) — related
+- [After a 12-week teacher mental state talk intervention, the experimental group significantly outperformed the control group on posttest theory of mind](teacher-mental-state-talk-posttest-tom-advantage.md) — related

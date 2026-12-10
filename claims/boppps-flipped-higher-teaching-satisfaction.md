@@ -98,3 +98,4 @@ Table 4 proportions for three dimensions: 97.14% vs 54.29% for practical operati
 - [Students rated all questionnaire items higher in the combined flipped classroom + PBL group, with significant advantages in motivation, interaction and multiple self-perceived abilities](flipped-pbl-higher-perceptions-and-competence-ratings.md) — related
 - [Student satisfaction slightly favours online eLearning: 4 of 29 studies showed higher satisfaction online, 20 showed no difference](online-elearning-satisfaction-mixed.md) — related
 - [MF + CBL students were more satisfied than LBL students with lecture content, teaching method and student self-efficacy](mf-cbl-satisfaction-three-dimensions.md) — related
+- [Satisfaction differed significantly between SPOC&TBL and conventionally taught students on five of seven survey dimensions](spoc-tbl-higher-satisfaction-five-dimensions.md) — related

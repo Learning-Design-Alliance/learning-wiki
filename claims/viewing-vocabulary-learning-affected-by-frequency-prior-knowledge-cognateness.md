@@ -9,7 +9,7 @@ generated:
   at: 2026-10-15
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: elke-peters-and-stuart-webb-2018
     resource: "https://doi.org/10.1017/S0272263117000407"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Learning from viewing TV was affected by frequency of occurrence, prior vocabulary knowledge, and cognateness. [→ Elke Peters and Stuart Webb 2018](#elke-peters-and-stuart-webb-2018)
@@ -62,3 +62,4 @@ Across the two experiments with Dutch-speaking EFL learners, the article states 
 - [Reading a single authentic novel yields incidental vocabulary gains, with more gains for words occurring more than five times](single-novel-reading-incidental-vocabulary-gains.md) — related
 - Repeated encounters with novel words in the cartoons familiarized learners with words they had reported never seeing at pre-test — related
 - [The vocabulary advantage of increased input holds for both cognates and non-cognates](input-advantage-cognates-and-non-cognates.md) — related
+- [Prior knowledge of general vocabulary made no significant contribution to learning single words or collocations through lecture viewing](prior-vocabulary-knowledge-no-significant-contribution.md) — related

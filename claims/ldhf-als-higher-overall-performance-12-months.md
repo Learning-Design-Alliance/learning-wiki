@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: moll-lisa-2026
     resource: "https://doi.org/10.1186/s12909-026-09717-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` After 12 months, the intervention group achieved a significantly higher overall mean performance score than the control group (4.7 ± 0.2 vs. 4.2 ± 0.3; p < 0.001), with Hedges' g = -2.13. [→ Moll Lisa 2026](#moll-lisa-2026)
@@ -55,3 +55,4 @@ Randomized controlled simulation-based trial with 35 EMS professionals (interven
 - [77% of healthcare providers retained simulated neonatal resuscitation skills one year after in situ low-dose high-frequency simulation training](ldhf-simulation-one-year-skills-retention-77-percent.md) — related
 - [Mean simulated resuscitation skills scores dropped 10.2 percentage points from baseline to one year despite frequent in situ simulation training](mean-skills-score-drop-10-points-one-year.md) — reports the opposite
 - [No significant performance differences between students trained every 3 months and every 6 months](no-difference-3-versus-6-month-cpr-training.md) — related
+- [Nursing students taught neonatal resuscitation through the 6-step LSPPDM pedagogy achieved significantly higher technical skill score gains than students taught through the traditional 2-step method](lsppdm-higher-technical-skill-gain.md) — related

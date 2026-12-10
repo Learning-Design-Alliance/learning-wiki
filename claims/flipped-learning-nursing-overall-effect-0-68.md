@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: park-inhee-2021
     resource: "https://doi.org/10.3390/ijerph182312814"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium
-> **Currency** · newest study 2021 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Across 18 controlled studies, flipped learning applied to nursing education had an overall effect size of Hedges' g = 0.68 (95% CI = 0.43~0.92), a statistically significant medium effect versus traditional lecture-style classes. [→ Park Inhee 2021](#park-inhee-2021)

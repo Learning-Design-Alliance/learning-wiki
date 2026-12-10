@@ -48,6 +48,7 @@ The article's recommendations state that geometry material "should be presented 
 
 - [Compose discovery groups mixing high, medium, and low ability so peers support lower-ability students](mixed-ability-discovery-grouping-strategy.md)
 - [Use dynamic mathematics software with guided discovery for math topics students find difficult](dynamic-software-guided-discovery-difficult-topics.md)
+- [Design hyperbola lessons as analogy transfer from ellipse properties via video models and guided inquiries](ellipse-to-hyperbola-analogy-transfer-strategy.md)
 
 ## Examples
 -

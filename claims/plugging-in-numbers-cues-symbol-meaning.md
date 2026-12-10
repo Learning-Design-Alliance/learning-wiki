@@ -10,6 +10,7 @@ generated:
   at: 2026-11-16
 evidence_strength: weak
 newest_evidence: 2015
+source_checked: 2026-12-04
 sources:
   - id: eugene-t-torigoe-2011
     resource: "https://doi.org/10.48550/arXiv.1112.3229"
@@ -41,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 qualitative `r2` · `q2`
-> **Currency** · newest study 2015 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-04 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 

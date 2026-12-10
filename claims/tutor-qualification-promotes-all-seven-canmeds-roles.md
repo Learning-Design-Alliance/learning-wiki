@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 sources:
   - id: homberg-angelika-2019
     resource: "https://doi.org/10.1186/s12909-019-1636-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across both rater groups the programme's modules were mapped to all seven CanMEDS roles, but the health-advocate role was assigned only by the tutors, not by the training coordinators. [→ Homberg Angelika 2019](#homberg-angelika-2019)

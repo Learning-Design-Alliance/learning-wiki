@@ -55,6 +55,7 @@ Based on their findings, the authors recommend that teachers diversify geometry 
 - [Use a teacher's guide structured on the van Hiele model to plan school geometry lessons](van-hiele-teacher-guide-for-lesson-planning.md)
 - [Instructor recommendations for running a module-development course project](module-development-course-recommendations.md)
 - [Use concrete objects, cutting-and-folding tasks, and open-ended problems across the Van Hiele phases to exercise spatial ability](van-hiele-phase-activities-spatial-practice.md)
+- [Integrate metacognition, geometry thinking levels, and van Hiele learning phases into the geometry learning strategy](integrate-metacognition-van-hiele-geometry-strategy.md)
 
 ## Examples
 -

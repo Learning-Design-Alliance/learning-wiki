@@ -9,7 +9,6 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-06
 sources:
   - id: shapiro-and-weiland-2019
     resource: "https://doi.org/10.3102/0162373718820307"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The IEP definition produced consistently larger and positive ITT effects (SD = 0.31–0.92) on cognitive outcomes, except third-grade receptive vocabulary (SD = −0.09), than the doctor report and all-of-the-above definitions, though the IEP estimates are the least precise and in most cases not statistically significantly different from the other two. [→ Shapiro and Weiland 2019](#shapiro-and-weiland-2019)
@@ -56,3 +55,4 @@ ITT regression analysis of Head Start assignment on PPVT, Woodcock–Johnson III
 - [The effect of the offer of Head Start differs by the alternative child care type a child would otherwise receive](head-start-effect-varies-by-alternative-care-type.md) — related
 - [Head Start shows larger effects on cognitive outcomes relative to non-center care than relative to center care, with non-zero effects only for Non-Center Compliers](head-start-larger-effect-noncenter-compliers.md) — related
 - Head Start had small but statistically significant average impacts on children's receptive vocabulary, early reading, early numeracy, and externalizing skills, with no average impact on oral comprehension or self-regulation — related
+- [Younger children and children with special educational needs reported greater feelings of loneliness in the trial](younger-children-send-greater-loneliness.md) — related

@@ -60,7 +60,7 @@ newest_evidence: 2010
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 5 studies · 2 causal `r1`, 1 quant-synthesis `r?`, 1 review `r2`, 1 qualitative `r?` · `q2`–`q4`
-> **Currency** · newest study 2010 · 1 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
 
 Contingent scaffolding adjusts the type and level of support in real time based on the learner's demonstrated understanding, rather than providing a fixed or predetermined sequence of help. Evidence supports this approach over non-contingent or no support, though the evidence base is small and the mechanism is contested.
 
@@ -203,3 +203,5 @@ Finally, van de Pol et al. treat contingency as definitionally necessary for sca
 - [Adaptive SE-Coach scaffolding improved problem-solving performance for students in the early stage of learning Newton's Laws, at p<0.05](se-coach-adaptive-scaffolding-early-stage-learning-gains.md) — a narrower finding that bears on this claim
 - [Self-adaptive game design with multiple difficulty levels is positively associated with intervention effectiveness](self-adaptation-supports-effectiveness.md) — related
 - [Scaffolded hints were followed by greater confusion decrease in high-cognitive-load and low-confusion conceptual contexts](scaffolded-hints-confusion-decrease-contexts.md) — a narrower finding that bears on this claim
+- [Bayesian Evaluation and Assessment finds help promotes long-term learning and scaffolds the current problem](bea-help-promotes-learning-and-scaffolding.md) — related
+- [Students given scaffolding questions performed better than students given hints that told the same information on a set of 4 items, though the results were not always statistically significant](scaffolds-outperform-tell-hints-assistment.md) — a narrower finding that bears on this claim

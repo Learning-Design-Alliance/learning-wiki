@@ -57,3 +57,4 @@ HLM analysis of the early intervention high-risk sample with gender as a Level 1
 - [The SEM-based intervention's effects did not differ between boys and girls on any study variable](sem-effects-similar-boys-girls.md) — related
 - [The intervention had no effect on prosocial behaviors for girls or boys](minipally-no-effect-prosocial.md) — related
 - [A social skills training program reduced post-intervention disruptive behaviors for girls but not boys in child care centers](minipally-reduced-disruptive-behaviors-girls-only.md) — reports the opposite
+- [The intervention did not improve caregiver-reported aggression, prosocial behavior, or observed defiance, but intervention children used fewer dysregulative strategies in the barrier task at follow-up](bebs-child-behavior-nulls-dysregulation-exception.md) — related

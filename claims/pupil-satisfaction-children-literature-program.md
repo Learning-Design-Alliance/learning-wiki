@@ -54,3 +54,4 @@ Students' feedback questionnaire administered to both experimental groups after 
 - [Songs and practice opportunities may support skill retention and peer bonding](whs-songs-practice-retention-bonding.md) — related
 - [Teachers of the involved classes reported student enjoyment and stated they would reuse the course materials and Kahoot! with their pupils](teachers-reuse-intent-kahoot-materials.md) — related
 - [Student feedback on extra-credit creative physics projects was overwhelmingly positive, with students reporting enjoyment and deeper physics thinking](positive-feedback-extra-credit-physics-humanities-projects.md) — related
+- [Most experimental-group third graders found the IBL temperature project interesting and half wanted more experiments](third-graders-positive-perceptions-ibl-temperature.md) — related

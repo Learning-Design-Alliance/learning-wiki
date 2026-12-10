@@ -70,3 +70,4 @@ Prose summary of the Attitude to Care results in the pretest post-test study of 
 - [The proportion of registrars who self-rated as confident to diagnose dementia rose from 13.8% before to 60.4% after a dementia workshop, in one uncontrolled pre-post study](registrar-diagnostic-confidence-percentages-rise.md) — related
 - [Single-session and multi-session experiential learning programs show comparable attitude improvements](short-and-long-term-dementia-programs-comparable.md) — a broader claim this one bears on
 - [IMPETUS-D training did not improve staff palliative care knowledge and attitudes (qPAD) at 6 months](impetus-d-no-staff-knowledge-attitude-gain-qpad.md) — reports the opposite
+- [Self-rated Hope subscale scores on the ADQ rose significantly from pretest to posttest after playing the digital dementia game, in one uncontrolled pre-post study](dementia-game-hope-subscale-improvement.md) — related

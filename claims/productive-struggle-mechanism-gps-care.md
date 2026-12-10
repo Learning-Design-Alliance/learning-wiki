@@ -50,3 +50,4 @@ Authors' interpretation of the thematic analysis across the four themes, in the 
 - [Struggling participants in the rule-based game initiated emergent facilitation — self-organized peer facilitation — which was fuelled by cognitive load, scope disturbances and high distance and supported first- and second-order learning](emergent-facilitation-by-participants-in-rule-based-sg.md) — related
 - [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) — related
 - [Gateway math students benefit from a balance of social, active learning and independent practice, but faculty constraints limit active learning](balance-active-learning-independent-practice-gateway-math.md) — related
+- [Connectional sense-making support must precede connectional fluency-building support for students to benefit from the fluency support](sense-making-support-first-prerequisite.md) — related

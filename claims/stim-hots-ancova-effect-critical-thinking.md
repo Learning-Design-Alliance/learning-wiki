@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
 sources:
   - id: saputri-2019
     resource: "https://doi.org/10.29333/iji.2019.12122a"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a quasi-experiment with 65 Indonesian 12th-grade students, ANCOVA on posttest critical-thinking scores showed a significant effect of class (Stim-HOTs experimental vs existing discovery-learning class), with F count of 13.445 and significance of 0.001. [→ Saputri 2019](#saputri-2019)
@@ -54,3 +53,5 @@ Quasi-experimental pretest-posttest control-group study in one Surakarta high sc
 - [The learning model had a large effect on empowering critical-thinking skills (Cohen's d = 0.876, Hedges's g = 0.866, Glass's = 0.740)](stim-hots-large-effect-size-critical-thinking.md) — related
 - [The CEL-BaDiS model showed a large effect size on creative-thinking N-gain in the experimental class (Cohen's d 1.450, Hedges's 1.432, Glass's 1.600)](cel-badis-large-effect-size-on-creative-thinking.md) — related
 - [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related
+- [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — related
+- [Learning model type had a significant effect on both critical thinking and creative thinking skills of Indonesian biology students](learning-model-effect-critical-creative-thinking-ancova.md) — a broader claim this one bears on

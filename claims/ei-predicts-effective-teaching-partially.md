@@ -53,3 +53,4 @@ Simple and stepwise regression analyses reported in the Findings section; simple
 - [Study-related stress predicts higher fatigue; study satisfaction and emotional-intelligence components predict lower fatigue](fatigue-predictors-cross-sectional.md) — related
 - [Ten-session social-emotional skills training significantly increased elementary teachers' total social-emotional intelligence and its components compared to control](sel-training-increases-teacher-social-emotional-intelligence.md) — related
 - [Teachers' social-emotional intelligence correlates significantly with effective teaching, most strongly with the interpersonal component](teacher-ei-correlates-effective-teaching.md) — related
+- [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related

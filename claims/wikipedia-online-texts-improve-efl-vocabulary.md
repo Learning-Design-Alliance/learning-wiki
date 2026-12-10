@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: khany-khosravian-2014
     resource: "https://doi.org/10.5539/elt.v7n7p57"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · n=36
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After twelve instruction sessions, the randomly assigned Wikipedia group's posttest mean (17.00) was significantly higher than the Traditional group's (13.38), t with Sig. .000. [→ Khany & Khosravian 2014](#khany-khosravian-2014)
@@ -60,3 +60,4 @@ Randomised experiment: 36 intermediate female EFL learners aged 16 to 22 at a la
 - [Instructional video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](instructional-video-improves-efl-vocabulary.md) — related
 - [Evidence for vocabulary instruction effects in the upper elementary grades is limited to a single study](vocabulary-instruction-limited-evidence-one-study.md) — related
 - [Ten sessions of compensation and determination strategy instruction improved Iranian upper-intermediate EFL learners' vocabulary scores in both experimental groups](strategy-instruction-improves-efl-vocabulary-gains.md) — related
+- [Chatbot-based punctuation practice produced significantly higher posttest scores than traditional paper exercises in a quasi-experimental pretest-posttest study](chatbot-practice-improves-punctuation-posttest-scores.md) — a narrower finding that bears on this claim

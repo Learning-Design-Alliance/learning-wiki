@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Hinze et al. (2013), that instructing students to construct explanations during initial retrieval produced additional benefit beyond free recall on a final inference test. [→ Karpicke 2017](#karpicke-2017)
@@ -74,3 +74,6 @@ The chapter reports Smith et al. (2016), in which "prompting students to describ
 - [The benefits of retrieval practice do not depend on an exact match between initial retrieval practice conditions and the final test format](retrieval-practice-benefits-do-not-require-matching-initial-and-final-test-formats.md) — related
 - [Retrieval practice improved literal premise recall but did not improve deductive inference transfer compared to restudy](retrieval-practice-premise-recall-not-inference-transfer.md) — related
 - [No intervention benefits on source references in students' written conclusions (far transfer question)](sourcing-intervention-no-far-transfer-benefit.md) — related
+- [Students who include more elaborations in their instructional explanations learn better](elaborations-in-explanations-predict-learning.md) — related
+- [Existing evidence is mixed on whether explaining to others outperforms recalling in learning performance](mixed-evidence-explaining-versus-recalling.md) — related
+- [Self-explanation during practice improves transfer to novel problems, with one experiment showing threefold better final test performance](self-explanation-improves-transfer-performance.md) — related

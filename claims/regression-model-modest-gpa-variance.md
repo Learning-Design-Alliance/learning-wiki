@@ -51,3 +51,4 @@ Omnibus test of the six-predictor multiple linear regression on continuous GPA i
 - [Regression models combining demographics, lifestyle, and fitness explain 23.7% to 58.0% of variance in academic performance](regression-models-variance-academic-performance.md) — a broader claim this one bears on
 - [Physical activity, anxiety, and depression scores are not independent predictors of GPA category after demographic adjustment](pars3-gad7-phq9-not-independent-gpa-predictors.md) — related
 - [Saudi university students who comply with WHO physical activity guidelines are over twice as likely to achieve a high GPA (≥3.75) than those who do not](pa-guideline-compliance-high-gpa-saudi-students.md) — related
+- [Age and teaching course predict resistance to change only trivially, with an insignificant regression model fit](age-course-regression-insignificant-fit.md) — related

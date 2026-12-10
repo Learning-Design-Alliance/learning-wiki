@@ -9,7 +9,7 @@ generated:
   at: 2026-10-23
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: annique-smeding-2013
     resource: "https://doi.org/10.1037/a0032094"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i1` small
-> **Currency** · newest study 2013 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` In two studies, girls who took the verbal test before the math test performed as well as boys and better than girls who took the math test first (d = .19 and .28), while girls taking the math test first underperformed boys (d = .20 and .26). [→ Annique Smeding 2013](#annique-smeding-2013)

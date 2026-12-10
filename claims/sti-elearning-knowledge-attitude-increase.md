@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-23
+source_checked: 2026-12-05
 sources:
   - id: bos-bonnie-linda-h-a-2017
     resource: "https://doi.org/10.1186/s12875-017-0625-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants showed a statistically significant increase on 5 of the 11 quickscan questions after completing the e-learning program, including items on sexual history taking, feeling competent, chlamydia testing policy, and considering HIV in flu-like symptoms. [→ Bos-Bonnie Linda H. A. 2017](#bos-bonnie-linda-h-a-2017)

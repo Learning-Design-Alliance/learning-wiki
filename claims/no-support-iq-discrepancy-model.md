@@ -62,3 +62,4 @@ Pearson correlations between the KBIT-2 Matrices measure and Year 1 measures in 
 - [Students' pre-test performance and verbal and non-verbal cognitive abilities significantly predict post-test performance](pretest-cognitive-abilities-predict-posttest.md) — related
 - [Alternative operational definitions of dyslexia show poor agreement and poor one-year longitudinal stability](poor-agreement-stability-dyslexia-definitions.md) — related
 - [Pretreatment domain-general skills (working memory, non-verbal reasoning) did not significantly predict membership in the four response profiles](domain-general-skills-not-predict-response-profiles.md) — related
+- [Reading-speed improvement after ICT was not associated with IQ in children with dyslexia](ict-exp1-iq-speed-increase-null.md) — related

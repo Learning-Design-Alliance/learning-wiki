@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: ouyang-linxia-2025
     resource: "https://doi.org/10.1186/s40359-025-03910-7"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The GM × PGI interaction was significant (0.05, SE 0.02, p = .003; Cohen's f² = 0.04), and Figure 2 shows a steeper slope for high PGI, supporting H4. [→ Ouyang Linxia 2025](#ouyang-linxia-2025)

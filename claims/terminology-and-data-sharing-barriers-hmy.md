@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Vague statutory terminology (e.g., out-of-home placement) and cautious data environments impede coordinated service delivery and outcome interpretation in Colorado. [→ Harrington 2026](#harrington-2026)
@@ -81,3 +81,4 @@ Washington interviews. A child welfare agency administrator reports that formal 
 - State confidentiality laws and varying FERPA interpretation restrict researcher access to SLDS records — related
 - No single term is universally used to describe formalized boundary-spanning roles in PDSs — related
 - [Lack of central service coordination and timely local supports is a key barrier, and the UK IRIS programme significantly increased IPV/FV identification and referral rates](service-coordination-barrier-iris-increased-identification.md) — related
+- [The literature converges on key competencies in sustainability despite apparent terminological disagreement](convergence-on-key-competencies-sustainability.md) — related

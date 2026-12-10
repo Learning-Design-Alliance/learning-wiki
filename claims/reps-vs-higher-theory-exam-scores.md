@@ -79,3 +79,4 @@ Baseline check on the same randomized sample: after both groups attended the sam
 - [A virtual-world pediatric dentistry simulation used as a supplement to lectures produced significantly higher knowledge scores than lectures alone](vp-simulation-knowledge-gain-pediatric-dentistry.md) — related
 - [Students taught with the interactive P&E method achieved higher didactic test scores than students taught traditionally](2010-posttest-means-experimental-vs-control.md) — related
 - [Virtual learning produced higher post-test knowledge scores than traditional lecture-based learning among fifth-year dental students (effect size 0.66 immediate, 0.59 at two months)](virtual-learning-outperforms-lecture-dental-posttest.md) — related
+- [Vocational high school students taught with flipped teaching scored higher on the electronics post-test than traditionally taught controls (49.14 vs 29.67)](flipped-electronics-posttest-effectiveness.md) — related

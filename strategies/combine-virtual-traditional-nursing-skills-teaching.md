@@ -64,6 +64,8 @@ The article recommends using both delivery modes together rather than choosing o
 - [Use virtual distance-based writing instruction so teachers can handle multiple classes and shy students can participate without attending](virtual-writing-instruction-flexibility-strategy.md)
 - [Adopt a blended model combining online modules with in-class learning rather than online modules alone](blended-model-over-modules-alone-pharmacy.md)
 - [Deliver discipline-specific writing instruction in both online and classroom formats, as both are feasible for introducing discipline-specific writing](online-and-classroom-writing-instruction-strategy.md)
+- [Provide micro-learning videos through a virtual network as an addition to routine internship training in nursing units](microlearning-supplement-nursing-internships.md)
+- [Combine a web-based theory seminar with a VR BLS training when hands-on training is not possible](web-seminar-plus-vr-bls-training-strategy.md)
 
 ## Examples
 -

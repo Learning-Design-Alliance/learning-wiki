@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-01
+source_checked: 2026-12-06
 sources:
   - id: ajideh-2012
     resource: "https://doi.org/10.5539/elt.v5n12p141"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-01 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-06 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Before the intervention, the experimental and control groups showed no significant difference in reading comprehension scores (t=.101, p<.05). [→ Ajideh 2012](#ajideh-2012)

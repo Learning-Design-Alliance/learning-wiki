@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-18
+source_checked: 2026-12-05
 sources:
   - id: tor-ole-b-odden-and-john-burk-2020
     resource: "https://doi.org/10.1119/1.5145471"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All students in a 17-student pilot group successfully completed computational essays, working individually or in pairs over roughly 4-6 weeks. [→ Tor Ole B. Odden and John Burk 2020](#tor-ole-b-odden-and-john-burk-2020)

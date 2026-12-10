@@ -48,3 +48,4 @@ Repeated-measures ANOVAs with Huynh–Feldt correction showed intrinsic motivati
 ## Related Claims
 - [Boys showed higher mean intrinsic motivation and early-grade achievement than girls, with small effect sizes, and girls' motivation declined from grade 1 to 2](sex-differences-math-motivation-achievement-small-effects.md) — related
 - [RI-CLPMs show little to no evidence for reciprocal relations between math competence beliefs and intrinsic motivation in elementary students](ri-clpm-little-no-reciprocal-competence-beliefs-intrinsic-motivation.md) — related
+- [During early adolescence implicit theories shifted toward incremental beliefs while perceived academic competence declined](incremental-shift-competence-decline-early-adolescence.md) — related

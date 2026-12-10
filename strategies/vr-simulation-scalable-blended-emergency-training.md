@@ -55,6 +55,7 @@ The authors recommend 360-degree VR simulation as a scalable, cost-effective way
 - [Virtual Reality Immersive Training](virtual-reality-immersive-training.md)
 - [Use accessible and scalable desktop VR as an alternative to face-to-face simulation for interprofessional team training when face-to-face training is not feasible](desktop-vr-scalable-alternative-team-training-strategy.md)
 - [Use simulation and technology-based teaching to relieve clinical space demand in large cohorts](simulation-relieve-clinical-space-demand-large-cohorts.md)
+- [Use a 360° VR video of a surgical procedure as a low-cost alternative or preparation when in-person attendance opportunities are limited or unpredictable](360-vr-video-alternative-limited-procedure-attendance.md)
 
 ## Examples
 -

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: chiu-po-wei-2025
     resource: "https://doi.org/10.1080/10872981.2025.2497333"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Pre- to post-course PGY-CPE scores improved significantly in all four domains, e.g. confidence rose from 1.38 (SD 0.78) to 4.72 (SD 0.75), p < 0.001. [→ Chiu Po-Wei 2025](#chiu-po-wei-2025)
@@ -64,3 +64,4 @@ Follow-up PGY-CPE questionnaire completed by 18 of 29 trainees three months afte
 - [Confidence in using a defibrillator rose significantly from 38.8% to 67.9% from pre-test to post-test in one group with no comparison group](defibrillator-confidence-increase.md) — related
 - [Participants' self-reported self-efficacy in managing clinical scenarios rose from pre-test to post-test after one-day simulation training, in one single-group pre-post study](simulation-training-improves-self-efficacy.md) — related
 - [Meta-analysis of 11 pre-post studies shows PAL significantly improves learning outcomes versus control, with a pooled standardised mean difference of 1.26](pal-meta-analysis-smd-1-26.md) — related
+- [A game-based simulation workshop significantly increased radiology residents' self-efficacy for knowledge assessment and hands-on skills](se-gains-after-game-based-simulation-radiology.md) — a narrower finding that bears on this claim

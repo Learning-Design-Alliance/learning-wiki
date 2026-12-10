@@ -56,3 +56,4 @@ Post-intervention survey of comments and suggestions from both intervention grou
 - [Both periodontal endoscopy-assisted groups rated the teaching method significantly higher than the traditional group in stimulating interest and confidence in future learning and practice](endoscopy-assisted-teaching-raises-interest-confidence.md) — related
 - [Midwifery students reported significantly greater satisfaction with the gamified training method than with the traditional lecture method](gamification-greater-satisfaction-midwifery-students.md) — related
 - [Students gave feedback negative about time demands but positive about collaborative learning](student-feedback-time-collaboration.md) — related
+- [Personalized learning guidance based on interest direction showed a better trend in students' learning needs, and customized content enhanced learning experience and performance](personalized-guidance-learning-needs-better-trend.md) — related

@@ -47,3 +47,4 @@ Gender-stratified t-test comparison of score changes in the same randomized cont
 - [Among male students the leadership programme produced no significant differences in self-esteem or self-efficacy changes, and both scores decreased](leadership-programme-male-students-no-gains.md) — related
 - [A substance-specific life skills program was associated with a middle-term increase in adolescent self-esteem, while an untreated control group showed no change](life-skills-intervention-increased-adolescent-self-esteem.md) — related
 - [Self-esteem, measured by the BASE scale, improved significantly more in the intervention group than controls](steps-for-life-self-esteem-improvement.md) — related
+- [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related

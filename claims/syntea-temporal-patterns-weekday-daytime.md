@@ -51,3 +51,4 @@ Descriptive analysis of hourly activity counts (one count per unique student-hou
 - [Syntea usage is slightly higher among Bachelor's (58.17%) than Master's students (54.25%), possibly reflecting program structure rather than acceptance](syntea-usage-bachelor-master-difference.md) — related
 - [Class rhythm heatmaps revealed evening-peaked, deadline-driven temporal engagement patterns in the cohort](class-rhythm-heatmap-temporal-patterns.md) — reports the opposite
 - [Students' working-time patterns are similar on weekdays and weekends, suggesting diurnal preference rather than external constraints governs when they work](weekday-weekend-diurnal-preference.md) — related
+- [Part-time work incidence and occupational type shift across grades 8, 10 and 12, and individual work patterns show no clear continuity between grades 10 and 12](grade-gradients-parttime-work-incidence-occupation.md) — related

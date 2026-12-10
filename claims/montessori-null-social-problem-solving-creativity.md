@@ -67,3 +67,4 @@ Alternate Uses task (non-standard uses, range 0–5) administered yearly in the 
 - [Both experimental and control groups improved significantly on social problem-solving over the school period](both-groups-improved-social-problem-solving.md) — related
 - [Montessori preschool children show greater mastery orientation by the latter half of preschool](montessori-preschool-mastery-orientation.md) — related
 - [Montessori preschool children are relatively more positive about academic tasks than controls](montessori-preschool-school-enjoyment.md) — related
+- [Conventional-public children showed more flexible social problem-solving responses than Montessori children, but only in Bayesian analyses and unpredicted](conventional-flexibility-social-competence.md) — reports the opposite

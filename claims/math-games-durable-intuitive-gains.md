@@ -51,3 +51,4 @@ Randomized field experiment across 214 Indian preschools with 1540 children aver
 - [Guided play outperforms direct instruction or free play on a few early-childhood outcomes, with no reliable difference on most others, in one meta-analysis](play-based-learning-improves-outcomes.md) — a broader claim this one bears on
 - [A 2-week iPad mathematical-apps intervention produced small, non-significant differences in kindergarten number-sense scores compared with traditional play-based activities](ipad-apps-small-nonsignificant-numeracy-gains-kindergarten.md) — related
 - [Playing mathematical board games at school significantly improved 3rd-grade students' ability to solve additive-change (transformation) problems](board-games-improve-additive-change-problem-solving.md) — related
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — related

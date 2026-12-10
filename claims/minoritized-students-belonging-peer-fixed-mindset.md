@@ -9,7 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: eunjin-seo-2025
     resource: "https://doi.org/10.1007/s10648-025-10082-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Black and Latinx students reported lower belonging in classrooms where their Asian and White peers endorsed more fixed mindset beliefs, whereas the reverse was not true. [→ Eunjin Seo 2025](#eunjin-seo-2025)
@@ -61,3 +61,4 @@ Narrative review attributing this empirical finding to Lee et al. (2025); the re
 - [Students who perceive their teacher as supporting a growth mindset report greater belonging and reduced evaluative concerns, impostor feelings, and negative affect](perceived-growth-teacher-belonging-reduced-vulnerability.md) — related
 - [Peer assessment is vulnerable to implicit bias influenced by status perceptions, with women and minoritized students receiving lower evaluations despite substantive contributions.](peer-assessment-implicit-bias-status-perceptions.md) — related
 - [The pet-to-threat dilemma: minoritized women welcomed for wrong reasons face tokenism and mistreatment, then hostility when they outgrow the pet role](pet-to-threat-dilemma.md) — related
+- [Racial and ethnic minority students report more positive academic and social experiences in BASE classrooms](base-classrooms-minority-student-outcomes.md) — related

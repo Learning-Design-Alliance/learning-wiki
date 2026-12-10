@@ -51,3 +51,5 @@ Simulation study generating 10 forgetting curves from exponential and power mode
 - [The exponential function fits individual learners' practice data better than the power function in unaveraged data sets](exponential-beats-power-unaveraged-practice-series.md) — related
 - [Overlaying averaged item-level model fits on averaged data provides a sensitive test of model sufficiency](overlaying-averaged-fits-model-sufficiency.md) — related
 - [Across 210 retention data sets, the best-fitting two-parameter functions are the logarithmic, power, exponential-in-square-root-of-time, and hyperbola-in-square-root-of-time functions](four-best-fitting-retention-functions.md) — related
+- [The Memory Chain Model fits a normal forgetting curve with 1800 observations per data point, and the power-law fit was rejected by the chi-square test](memory-chain-model-fits-normal-forgetting-curve.md) — related
+- [In simulated experiments, power functions fit averaged exponential learning curves better than exponential functions whenever there are more than a few participants](simulated-small-samples-power-fits-beat-exponential.md) — possibly the same claim (merge candidate)

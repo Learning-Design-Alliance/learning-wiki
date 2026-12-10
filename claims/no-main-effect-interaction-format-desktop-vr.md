@@ -53,3 +53,4 @@ Study 1 ANCOVAs (N=160, three between-subject conditions: object movement n=53, 
 - [VR improved movement-based transfer test performance versus reading in security training, while learning in VR without the possibility to act was detrimental](vr-transfer-benefit-but-actionless-vr-detrimental.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - Desktop VR and still-image presentations produced no significant differences on overall scenic orientation, timed detail recall, or time on learning presentation — related
+- [Coordinative ability training shows no significant benefit for motion spatial planning (Slalom Bask Test) relative to control](coordinative-training-null-slalom-spatial-planning.md) — related

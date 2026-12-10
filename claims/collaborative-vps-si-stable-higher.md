@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: fuoad-sura-ali-2022
     resource: "https://doi.org/10.1186/s12909-022-03831-8"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-07 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Fuoad Sura Ali 2022: groups were assigned but students were analysed as independent · Fuoad Sura Ali 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-07)
 
 ## Subclaims
@@ -73,3 +73,4 @@ Intersession Kruskal Wallis comparison across the three sessions among the two d
 - [Repeated measures of invested mental effort, perceived task difficulty, interest, and self-assessed understanding differ significantly across measurement points within complex learning tasks and are not adequately represented by their mean](repeated-load-interest-measures-vary-within-complex-tasks.md) — related
 - [Prior knowledge and intervention condition predict repeated cognitive load and interest measures: prior knowledge lowers effort and difficulty and raises interest and understanding, and prompting groups perceive tasks as more difficult](prior-knowledge-and-prompting-moderate-load-and-interest.md) — related
 - [The lecture showed the highest total cognitive load and lowest situational interest descriptively, but total-load differences were not significant](lecture-total-load-highest-not-significant.md) — related
+- [Exploratory measures showed low stable chemistry interest, moderate anxiety without significant change, and positive micro-lecture ratings](affective-measures-unchanged-online-chemistry-micro-lecture.md) — related

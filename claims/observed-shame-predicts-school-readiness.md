@@ -74,3 +74,4 @@ Regression on teacher-rated academic competence; the article notes emotion expre
 - [Observed anxiety expressions during challenging tasks predict lower teacher-rated work-related and self-regulation skills](observed-anxiety-predicts-lower-work-self-regulation.md) — related
 - [Observed help-seeking during the challenge task is unrelated to teacher-rated learning-related behaviors and academic skills](observed-help-seeking-unrelated-to-school-readiness.md) — related
 - [The researcher observed social-skill gains (communication, responsibility, motivation) in the jigsaw group](observed-social-skill-gains-jigsaw-preschool.md) — related
+- [Teachers' perceptions of students' social skills and behavior problems predicted their ratings of academic competence, and social skills perceptions predicted mathematics but not reading gains](teacher-perceptions-social-skills-behavior-ratings-and-math-gains.md) — related

@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-29
 sources:
   - id: douglas-h-clements-2013
     resource: "https://doi.org/10.3102/0002831212469270"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2013 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` The Building Blocks pre-K implementation showed a positive effect on pre-K mathematics achievement of ES=.72. [→ Douglas H. Clements 2013](#douglas-h-clements-2013)
@@ -55,3 +54,5 @@ Legacy results from the authors' earlier evaluations of the same intervention (c
 - UBC produced no significant effects on children's language, literacy, or socioemotional skills after two years — related
 - [The TRIAD preschool math intervention produced a large end-of-pre-K impact (.63 SD) and significant impacts on all four REMA subdomains](triad-large-initial-impacts-four-subdomains.md) — related
 - [In the project's earlier reported years, TRIAD students learned more mathematics than controls in pre-K (g = .72) and follow-through students outperformed controls in kindergarten (ITT g = .33)](triad-prek-kindergarten-effects-prior-years.md) — related
+- [Building Blocks pre-K math impacts faded as control-group children caught up: treatment gains ran about .50 sd faster than controls during the pre-K year but not afterward](building-blocks-counterfactual-catch-up-fadeout.md) — related
+- [A pre-K mathematics curriculum's large end-of-treatment impact faded to about 40% of its initial value by the end of first grade and almost completely by fourth grade](building-blocks-prek-math-fadeout-control-catch-up.md) — related

@@ -46,3 +46,4 @@ Dependent-samples t test on pre/post content knowledge test scores aggregated ov
 
 ## Related Claims
 - [Content knowledge increased significantly across the semester in both classroom types, with the Traditional section showing greater gains](content-knowledge-gains-both-sections.md) — related
+- [CURE students showed significantly greater Pre-to-Post gains in statistical reasoning on the SRBCI than matched traditional students](cure-srbci-statistical-reasoning-gains.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: lea-waters-2015
     resource: "https://doi.org/10.1007/s10648-014-9258-2"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q3` · `i3` large
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Meditation programmes show small improvements in student well-being, with benefits more consistent for reducing negative states (anxiety, stress, negative affect) than for promoting positive states. [→ Lea Waters 2015](#lea-waters-2015)
@@ -92,3 +92,4 @@ This systematic review summarises one of its included studies, Mendelson et al. 
 - [Higher stress significantly lowers students' well-being, interest in learning, and mathematics achievement](stress-negative-effects-wellbeing-interest-achievement.md) — related
 - [Releasing unnecessary muscle tension while performing everyday actions can foster a more relaxed, open mind that supports learning](releasing-muscle-tension-relaxed-mind-learning.md) — related
 - [Both meditation groups reported higher post-intervention connectedness with others in the room than the control group](meditation-groups-higher-in-room-connectedness.md) — a narrower finding that bears on this claim
+- [The emoTIC programme produced its largest effects on self-esteem and emotional symptoms (partial η² between .12 and .15) relative to other outcomes.](emotic-largest-effects-self-esteem-emotional-symptoms.md) — related

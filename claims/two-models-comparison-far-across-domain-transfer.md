@@ -67,3 +67,4 @@ Follow-up pairwise analyses of the far transfer item showed the Two Models condi
 - [Both treatment groups improved near within domain transfer, but the One Model Group's benefit depended on having a content-expert teacher while the Two Models Group's did not](near-transfer-teacher-expertise-interaction-one-model.md) — related
 - [PF students scored significantly higher than DI students on far transfer (robot mining problem), with an independent teacher experience effect](pf-beats-di-far-transfer-robot-mining.md) — related
 - [The elaboration intervention is necessary for far transfer: only the group with instructional support outperformed control on the complex transfer task](elaboration-intervention-necessary-far-transfer.md) — related
+- [Source analogs from the same domain as the cue are retrieved far more readily than remote-domain analogs, and access difficulty is dissociable from post-access transfer](domain-similar-analogs-retrieved-more-readily.md) — related

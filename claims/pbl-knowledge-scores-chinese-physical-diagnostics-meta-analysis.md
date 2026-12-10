@@ -53,3 +53,4 @@ Random-effects meta-analysis pooling all 13 included studies (2086 medical stude
 - [PBL significantly increases clinical practice scores compared with traditional teaching in Chinese gynecology and obstetrics education (SMD 2.17)](pbl-increases-clinical-practice-scores-china-obgyn.md) — related
 - [PBL improves theoretical knowledge scores in Chinese radiology education compared with traditional teaching (pooled SMD = 1.20)](pbl-higher-theoretical-scores-chinese-radiology.md) — related
 - [PBL significantly increases clinical operation scores compared with traditional teaching in Chinese gynecology and obstetrics education (SMD 1.15)](pbl-increases-clinical-operation-scores-china-obgyn.md) — related
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — a broader claim this one bears on

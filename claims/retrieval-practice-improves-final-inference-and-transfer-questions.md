@@ -48,7 +48,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Butler (2010, Experiment 1), that practicing retrieval enhanced performance on new final inference questions relative to restudying, and variable tests were no better than same tests. [→ Karpicke 2017](#karpicke-2017)
@@ -120,3 +120,5 @@ The chapter reports Eglington and Kang (2016), who reused Tran et al.'s material
 - [The numerical problem format correlated more weakly with final exam score (r = 0.430) than the fill-in-the-blank format (r = 0.830)](numerical-problem-weakest-final-exam-correlation.md) — related
 - [In Experiment 3, restudy plus a second retrieval attempt increased short-answer retrieval success, and final performance showed a format × question type interaction in which multiple-choice outperformed short-answer on inference questions](exp3-restudy-interaction-inference.md) — related
 - [Practising retrieval in any question format enhances 1-week retention on both verbatim and inference questions relative to a no-retrieval study-only control](retrieval-practice-all-formats-enhance-retention.md) — related
+- [In Koh et al.'s experiment, instructional video and free-recall groups outperformed teaching-script and filler-task groups in comprehension, but did not differ from each other](koh-2018-video-recall-outperform-script-filler.md) — related
+- [In Experiment 1, retrieval practice enhanced children's performance on a transfer final test more than study alone (26% vs. 11%)](testing-effect-transfer-final-test-experiment-1.md) — possibly the same claim (merge candidate)

@@ -45,6 +45,7 @@ Based on the finding that students' interactions were request-dominated with nea
 - [Use the special issue's design-process questions to shape new SRL scaffolds](srl-scaffold-design-process-questions.md)
 - [Teachers should introduce learning strategies, find out what learners already use, and help them monitor and evaluate strategy use across tasks](teacher-guided-strategy-introduction-monitoring-evaluation.md)
 - [Use proactive GenAI agents that guide students through visualisations with pre-defined scaffolding questions and feedback on responses](proactive-genai-scaffolding-questions-strategy.md)
+- [Train students and tutors in question-asking skills to support self-regulated learning during tutoring](train-question-asking-skills-tutoring.md)
 
 ## Examples
 -

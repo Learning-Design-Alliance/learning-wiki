@@ -62,3 +62,6 @@ Pre-test equivalence check on the same 94-student quasi-experiment. Pre-test mea
 - [Experimental and control groups of pre-school children did not differ in pattern recognition skills at pre-test](preschool-pattern-groups-equivalent-at-pretest.md) — related
 - [Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment](baseline-gpa-homogeneous-groups.md) — related
 - [AR and non-AR groups had equivalent spatial visualization skills before the workshops (PVRT pre-test, p = 0.8)](pvrt-pretest-groups-equivalent-baseline.md) — related
+- [Experimental and control groups were statistically equivalent on the pre-test before the flipped classroom treatment](pretest-equivalence-flipped-groups.md) — related
+- [Internal and external locus of control groups were statistically equivalent on the achievement pretest before the flipped learning treatment](flipped-pretest-homogeneity-internal-external.md) — related
+- [Before treatment, the three groups did not differ significantly in receptive knowledge of the 361 target academic words](pretest-equivalence-three-vocabulary-groups.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-23
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-23
+source_checked: 2026-12-05
 sources:
   - id: mendelson-2020
     resource: "https://doi.org/10.1016/j.cct.2019.105895"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2020 · checked against its sources 2026-11-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` The pilot randomized study of RAP Club reported an effect size of d=0.69 for improvements in classroom behavior. [→ Mendelson 2020](#mendelson-2020)

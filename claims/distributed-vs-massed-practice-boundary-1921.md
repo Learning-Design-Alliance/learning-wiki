@@ -9,7 +9,7 @@ generated:
   at: 2026-10-25
 evidence_strength: mixed
 newest_evidence: 1921
-source_checked: 2026-11-29
+source_checked: 2026-12-05
 sources:
   - id: gates-1921
     resource: "https://doi.org/10.1037/h0068729"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r1`–`r2` · `q2`
-> **Currency** · newest study 1921 · checked against its sources 2026-11-29 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 1921 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Edward S. Robinson's experiments found distributed practice in memorizing digits more fruitful, as a rule, than concentrated learning. [→ Gates 1921](#gates-1921)
@@ -71,3 +71,5 @@ Conference report of maze-learning experiments with human and animal learners: m
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — related
 - Animal neuroscience studies show spaced stimulation produces greater long-term potentiation than massed stimulation — related
 - [Learning can occur while acquisition performance shows no gains, as demonstrated by latent-learning experiments in rats and humans](latent-learning-without-performance.md) — related
+- [In Experiment 1, spaced practice led to higher working memory test scores and higher fraction-addition post-test scores than massed practice](exp1-spaced-beats-massed-wm-and-posttest.md) — related
+- [In Experiment 2, spaced practice produced more correctly classified equations and higher post-test scores than massed practice, but no significant difference in memorized digits](exp2-spacing-effect-equations-posttest-null-digits.md) — related

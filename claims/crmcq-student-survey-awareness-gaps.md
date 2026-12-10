@@ -50,3 +50,4 @@ Anonymous online survey of 24 of 29 participants using a five-point Likert scale
 - [After training, 85%–92% of nurses self-reported agreeing or strongly agreeing that the VR materials achieved their purpose and that they would recommend them](nurses-positive-responses-vr-materials-85-92-percent.md) — related
 - [Students evaluated the Learning Assistant role positively, with 88% agreeing LAs were valuable team members and 92% understanding and appreciating the role](positive-student-evaluations-of-las.md) — related
 - [92% of students agreed or strongly agreed they learned something from the course](physics-in-films-learned-something-92-percent.md) — related
+- [Student ratings of constructivist aspects were lower for relating assignments to future practice and for knowing end-of-course expectations than for other items](constructivist-aspects-lower-ratings-practice-relevance.md) — related

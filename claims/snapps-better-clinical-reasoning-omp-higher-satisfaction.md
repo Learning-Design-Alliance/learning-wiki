@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: taylor-margaret-c-2026
     resource: "https://doi.org/10.1111/jmwh.70075"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Comparative research found SNAPPS performed better for clinical reasoning scores, but OMP had a higher user satisfaction rating. [→ Taylor Margaret C. 2026](#taylor-margaret-c-2026)

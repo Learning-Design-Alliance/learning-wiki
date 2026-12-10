@@ -99,3 +99,4 @@ The review reports, citing Renkl, a study of qualitative differences in college 
 - [Learning from examples depends on the explaining mode: prompting principle-based self-explanations and guided comparison of examples improves transfer](examples-facilitate-explaining.md) — a narrower finding that bears on this claim
 - [A new form of self-explanation was observed in which students compare their own solution to the expert's example solution](comparative-self-explanation-new-form.md) — related
 - [Requiring self-explanations did not significantly improve problem-solving performance, and did not interact with example format](self-explanation-no-effect-procedural-word-problems.md) — reports the opposite
+- [Self-explanation prompts led students to notice more similarities and differences between contrasting cases](self-explanation-improves-comparison-noticing.md) — a narrower finding that bears on this claim

@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 196 claims (86 for, 99 mixed, 11 against) · 134 studies (50 causal, 25 review, 23 associational, 17 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 34 of 134 report an effect size · 185 claims rest on one study
+> **Evidence** · 199 claims (87 for, 101 mixed, 11 against) · 136 studies (52 causal, 25 review, 23 associational, 17 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 34 of 136 report an effect size · 188 claims rest on one study
 
 ## Conditional relationship
 
@@ -159,6 +159,9 @@ Claims read against the model above that do not bear on its relationship, steps 
 - [Experimental-group students who received metacognitive strategy training outperformed control-group students on the post-training vocabulary test](../claims/metacognitive-training-vocabulary-posttest-gain.md) [+W] — attached 2026-12-01 from Zhao (2009), which proposed "Explicitly describe and discuss metacognitive strategies in class, and explain why they work, because this can directly pay off in learning outcomes"; tests this page's relationship.
 - [Metacognitive prompts increase metacognitive learning events during a computer-based learning task](../claims/metacognitive-prompts-increase-metacognitive-learning-events.md) [+W] — attached 2026-12-01 from Sonnenberg et al. (2015), which proposed "Embed metacognitive prompts in computer-based learning tasks to induce regulatory activities"; tests this page's relationship.
 - [Regulatory activities correspond positively with learning outcomes](../claims/regulatory-activities-correspond-positively-learning-outcomes.md) [+W] — attached 2026-12-01 from Sonnenberg et al. (2015), which proposed "Embed metacognitive prompts in computer-based learning tasks to induce regulatory activities"; tests this page's relationship.
+- [Training with SRL-supports without a supervisor was non-inferior to supervised training on near transfer and PFL outcomes of simulated intubation](../claims/srl-supports-non-inferior-to-supervision.md) [~W] — attached 2026-12-10 from Julian C. Manzone et al. (2021), which proposed "Integrate SRL-supports into formally scheduled self-directed learning time rather than leaving learners unsupervised and unsupported".
+- [Training without supervision or SRL-supports was non-inferior on near transfer, but its PFL disadvantage versus both supported groups was inconclusive](../claims/unsupported-training-pfl-inconclusive.md) [~W] — attached 2026-12-10 from Julian C. Manzone et al. (2021), which proposed "Integrate SRL-supports into formally scheduled self-directed learning time rather than leaving learners unsupervised and unsupported"; tests this page's relationship.
+- [A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning](../claims/srl-problem-solving-metacognitive-effect.md) [+W] — attached 2026-12-10 from Winarti. et al. (2022), which proposed "Learning strategies providing independent problem-solving activities focused on students hone metacognitive abilities"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

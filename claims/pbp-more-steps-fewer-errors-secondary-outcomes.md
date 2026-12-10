@@ -51,3 +51,5 @@ Secondary outcome analysis of the RCT comparing the number of successfully compl
 - [Post-intervention, PBP e-learning produced the highest simulation proficiency (81.1%) among the three training groups, significantly above both comparison groups](pbp-elearning-highest-post-simulation-proficiency.md) — related
 - [The PBP group made the fewest critical errors post-intervention, significantly fewer than both comparison groups](pbp-elearning-fewer-critical-errors.md) — related
 - [Prospective randomised blinded trials in other interventional disciplines show PBP training yields 40%–60% better intraoperative performance than traditional training](pbp-simulation-better-intraoperative-performance.md) — a broader claim this one bears on
+- [PBP training did not significantly change the number of procedure steps completed compared with standard training](pbp-procedure-steps-not-significant.md) — related
+- [PBP simulation training reduced objectively assessed critical errors by 33% compared with standard training in a randomized trial of utility workers](pbp-simulation-reduces-critical-errors-33-percent.md) — related

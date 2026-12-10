@@ -57,7 +57,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies (5 entries) · 3 causal `r2`–`r3`, 1 review `r2` · `q2`–`q4`
-> **Currency** · newest study 2026 · 2 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Rose E. Wang 2025 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -140,3 +140,4 @@ The chapter reports, citing Wang et al., a randomised controlled trial of a huma
 - [The red/green sticky-note system for in-class support requests and exit-ticket feedback was popular and coincided with a rise in the Feedback criterion score from 0.47 to 1.32](sticky-note-formative-feedback-system.md) — related
 - [Students given weekly access to the Rori AI math tutor showed substantially higher math growth scores than control students (d = 0.36, p < 0.001)](rori-ai-tutor-math-growth-gains.md) — related
 - [Tutor CoPilot access increased tutors' use of high-quality teaching strategies and produced significant student mastery gains, especially for lower-rated tutors' students](tutor-copilot-close-the-loop-learning-gains.md) — a broader claim this one bears on
+- [Students who do not master a skill quickly in ASSISTments or the Cognitive Tutor are likely to struggle and will probably never master the skill](slow-mastery-predicts-never-mastering.md) — related

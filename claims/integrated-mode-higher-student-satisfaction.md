@@ -49,3 +49,4 @@ Questionnaire survey ('Feedback Opinion Form for Teaching and Learning of Clinic
 - [Across the review's randomised controlled trials, e-learning showed no significant differences in knowledge mastery versus controls, but greater short-term learner satisfaction](rcts-no-knowledge-difference-higher-satisfaction.md) — related
 - [Working time and satisfaction do not differ between interactive and passive e-learning groups](e-learning-working-time-satisfaction-no-difference.md) — reports the opposite
 - [AI-empowered scenario-based simulation teaching produced higher theoretical exam scores than traditional teaching in cardiovascular disease education](ai-scenario-simulation-higher-theoretical-exam-scores-cardiology.md) — related
+- [Experimental-group students' multiple-choice accuracy was higher than the control group's after DL-based integrated trial-error + STREAM teaching](dl-trial-error-stream-higher-mcq-accuracy.md) — related

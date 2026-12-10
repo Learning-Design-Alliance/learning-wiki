@@ -47,3 +47,5 @@ Intent-to-treat analysis using hierarchical linear modeling in a randomized expe
 ## Related Claims
 - [Students initially eligible for Tier 2 in Dynamic RTI had significantly higher reading outcomes than Tier 2-eligible students in Typical RTI who had to wait](tier2-eligible-dynamic-outperform-waiting-tier2.md) — a narrower finding that bears on this claim
 - [Students initially eligible for Tier 3 who received Tier 3 intervention immediately achieved higher Brief Reading scores than Tier 3-eligible students who waited until Session 3](tier3-immediate-higher-brief-reading.md) — a narrower finding that bears on this claim
+- [Dynamic RTI produced higher posttest reading scores than Typical RTI with a moderate effect size](dynamic-rti-beats-typical-rti.md) — possibly the same claim (merge candidate)
+- [Tier 2 RtI reading interventions produce statistically significant gains in word reading and related skills](tier2-reading-interventions-effective.md) — related

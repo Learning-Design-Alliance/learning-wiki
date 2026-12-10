@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-08
+source_checked: 2026-12-06
 sources:
   - id: mello-luciane-v-2022
     resource: "https://doi.org/10.1042/EBC20210055"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Flipped learning, in which video-delivered material precedes problem-solving face-to-face sessions, is reported effective and preferred by students, but many students report the volume of pre-session video is overwhelming due to cognitive overloading. [→ Mello Luciane V 2022](#mello-luciane-v-2022)

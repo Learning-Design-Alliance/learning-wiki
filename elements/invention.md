@@ -13,7 +13,7 @@ generated:
 # Invention
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 9 claims (2 for, 6 mixed, 1 against) · 12 studies (6 causal, 3 theoretical, 1 quant-synthesis, 1 review, 1 design), `q2`–`q4` · 5 of 12 report an effect size · 8 claims rest on one study
+> **Evidence** · 9 claims (2 for, 6 mixed, 1 against) · 12 studies (6 causal, 3 theoretical, 1 quant-synthesis, 1 review, 1 design), `q2`–`q4` · 6 of 12 report an effect size · 8 claims rest on one study
 
 ## Description
 An invention task presents learners with a novel problem and asks them to create their own solution procedure, formula, or representation — typically before any direct instruction on the canonical method. The goal is not to produce the correct answer but to surface gaps in prior knowledge and build readiness for the instruction that follows. This is the core move of "inventing to prepare for future learning" [Invention tasks before instruction improve later learning from that instruction.](../claims/invention-tasks-prepare-future-learning.md) [+M].

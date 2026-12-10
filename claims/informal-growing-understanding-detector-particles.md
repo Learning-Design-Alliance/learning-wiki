@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-11-18
+source_checked: 2026-12-04
 sources:
   - id: i-andrews-2018
     resource: "https://doi.org/10.1088/1361-6552/aad276"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` During the workshops, students showed growing understanding regarding detector operation, the families of particles, and the properties of the force carriers, with the term quark appearing prominently in responses to what they learnt. [→ I. Andrews 2018](#i-andrews-2018)

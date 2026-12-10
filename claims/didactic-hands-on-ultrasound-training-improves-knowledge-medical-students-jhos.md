@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: ahmadzia-homa-2018
     resource: "https://doi.org/10.4314/ahs.v18i1.21"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-09 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Medical students and junior house officers showed a statistically significant increase in pre-post test scores after the didactic and hands-on teaching session (p<0.0001). [→ Ahmadzia Homa 2018](#ahmadzia-homa-2018)
@@ -74,3 +74,4 @@ Secondary stratified analysis of the same pre-post survey, splitting scores into
 - [Total mOSAUS scores of prehospital physicians rose from pre-test to post-test after a four-hour hands-on ultrasound training course preceded by e-learning, in a single-group pre-post study](four-hour-hands-on-us-training-improves-mosaus-total-score.md) — related
 - [Pre/post survey shows significant knowledge gain after the bilayer lab session](bilayer-lab-significant-knowledge-gain.md) — related
 - [Both computer-based and paper-based instruction produced statistically significant pre-to-post gains in newly acquired prenatal ultrasound knowledge](both-cbl-and-pbm-significant-prepost-gains.md) — related
+- [Knowledge test scores increased from the beginning to the end of the one-day simulation-based obstetric training, for each study year](knowledge-gain-one-day-obstetric-simulation-uganda.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: burnette-2018
     resource: "https://doi.org/10.1111/bjep.12192"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Girls assigned to the mindset intervention reported stronger growth mindsets at posttest than girls in the control condition (r = .26). [→ Burnette 2018](#burnette-2018)

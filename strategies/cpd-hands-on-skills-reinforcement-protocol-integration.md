@@ -78,6 +78,7 @@ The review recommends that clinical practice should design CPD programs with "ha
 - [Incorporate endolymphatic hydrops imaging into radiology curricula with standardized assessment protocols and hands-on case review](eh-imaging-curricula-standardized-protocols-hands-on-review.md)
 - [Promote standardized training pathways and ongoing professional development for APNs to support skill standardization](standardize-apn-training-pathways-strategy.md)
 - [Provide sufficient workplace time to address national guidelines and develop competences, treating this as a supervisor's task](supervisor-time-to-address-guidelines-strategy.md)
+- [Embed interprofessional simulation scenarios on infection control in health professionals' continuous professional development](ipsshaic-cpd-training-recommendation.md)
 
 ## Examples
 -

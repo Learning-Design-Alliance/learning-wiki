@@ -9,7 +9,7 @@ generated:
   at: 2026-10-13
 evidence_strength: mixed
 newest_evidence: 2023
-source_checked: 2026-11-06
+source_checked: 2026-12-04
 sources:
   - id: steven-c-pan-2023
     resource: "https://doi.org/10.1007/s10648-023-09814-5"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 <!-- title before 2026-10-14: Immediate correct answer feedback is necessary for pretesting benefits with paired associates, but delayed feedback suffices for more semantically detailed materials -->
 
@@ -107,3 +107,4 @@ The review reports that across three Kornell (2014) experiments with trivia fact
 - [Feedback enhances the testing benefit, with delayed feedback outperforming immediate feedback and low-confidence answers benefiting most (review-reported)](feedback-enhances-testing-benefit.md) — related
 - [Students reported low confidence and knowledge when answering prequestions, and rated prequestioning less comfortable than retrieval practice (p = .00042)](prequestioning-metacognitive-ratings.md) — related
 - [Pretesting before study enhances posttest recall of tested content compared to extended study time, even when pretest answers are unsuccessful](pretesting-enhances-retention-over-extended-study.md) — related
+- [Correct-answer feedback enhances the benefits of testing, and delayed feedback produces better retention than immediate feedback](feedback-enhances-testing-effect-delayed-better.md) — reports the opposite

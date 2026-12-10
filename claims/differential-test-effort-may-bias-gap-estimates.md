@@ -52,3 +52,4 @@ This is the brief's framing of its research question, given as the title of the 
 - [Student test effort differs substantially across student gender and racial subgroups](test-effort-differs-across-gender-racial-subgroups.md) — a narrower finding that bears on this claim
 - [The article investigates whether achievement gap estimates are sensitive to test motivation, framing the question as achievement gap versus engagement gap](gap-estimates-sensitive-to-test-motivation-investigation.md) — a narrower finding that bears on this claim
 - [One measurement article argues that low test-taking motivation biases an individual student's achievement test score downward](test-taking-motivation-negative-score-bias.md) — related
+- [Early tests differed markedly in sensitivity to instruction, biasing research that ignored sensitivity](tests-differ-markedly-instructional-sensitivity.md) — related

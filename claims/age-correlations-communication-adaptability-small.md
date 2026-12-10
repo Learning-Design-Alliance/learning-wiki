@@ -55,3 +55,4 @@ Age-correlation analysis of the survey (Table 2). The article reports a highly s
 - [Practice frequency and perceived competence were positively but weakly correlated (Spearman's r = 0.303, p = 0.019)](practice-frequency-perceived-competence-correlation.md) — related
 - [Older student age is positively correlated with e-learning satisfaction](age-positive-e-learning-satisfaction.md) — related
 - [Older medical students report higher perceived Medical School stress, with weak positive correlations between age and PMSS scores at both time points](age-correlates-with-pmss-stress.md) — related
+- [Resistance correlates positively but only very moderately with teacher age and years of experience](age-experience-correlations-resistance.md) — related

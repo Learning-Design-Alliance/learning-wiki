@@ -72,3 +72,4 @@ Review-reported finding cited from Brod, Hasselhorn and Bunge on prediction gene
 - [Illusion demonstrations were the most interesting and best-remembered parts of the lecture, and none of the test-question demonstrations were listed as best remembered](illusions-most-interesting-remembered.md) — related
 - [Stroop and Flanker conflict at study enhances subsequent target memory, but only under low cognitive load](conflict-enhances-memory-low-load.md) — reports the opposite
 - [Schema-congruent information is better remembered than incongruent information, with the benefit emerging after consolidation, and memory follows a U-shape with congruence stronger than novelty](schema-congruence-u-shape-memory.md) — a narrower finding that bears on this claim
+- [Congruency advantage: the authors argue the PE memory benefit depends on excluding trained items from the response options](congruency-advantage-test-format-moderator.md) — a narrower finding that bears on this claim

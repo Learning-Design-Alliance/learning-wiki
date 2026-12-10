@@ -141,3 +141,4 @@ Uncontrolled before-after study (RT-SIM) with 32 psychiatry residents completing
 - [Virtual simulation improves applied knowledge (clinical reasoning know-how) compared with control groups](virtual-simulation-improves-applied-knowledge-clinical-reasoning.md) — related
 - [First-year participants in a blinded prospective case-based course self-assessed significantly greater improvement than controls in step-by-step clinical reasoning, longitudinal case work-through, and sharing information with patients](cl-first-year-blinded-cbl-reasoning-gains.md) — related
 - [Interactive video cases in preparatory lectures significantly increased medical students' self-efficacy in patient-centredness during a psychiatry clerkship](video-cases-increase-patient-centredness-self-efficacy.md) — related
+- [Constructing virtual patient cases yields no better skills transfer than solving VP cases in novice medical students](vp-construction-no-superior-transfer-rime.md) — related

@@ -52,3 +52,4 @@ Benchmark comparison in Table 2 reports few-shot chain-of-thought scores showing
 - [CDPK performance scales with model size, with a sharp Pareto-frontier drop-off below around 8B parameters](cdpk-scales-with-model-size-dropoff-below-8b.md) — related
 - [In the fine-tuning experiments, increasing base model size up to 32B parameters improved performance, and larger LLMs consistently outperformed smaller MLMs](model-size-and-llm-vs-mlm-performance-vocabulary-difficulty.md) — related
 - Curriculum learning on SLR-BENCH yields substantial in-domain and downstream reasoning gains for SLR-tuned Llama-3.1-8B — related
+- [Locally deployed Qwen3-8B (V3, High-Only) surpassed the expert baseline AUC (0.752 vs 0.717) despite far fewer parameters](qwen3-8b-v3-high-only-surpasses-expert-baseline-auc.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: chan-alice-mei-ling-2026
     resource: "https://doi.org/10.1186/s12909-026-09255-y"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Common challenges in IPE contexts were limited availability of expertise and lack of willingness to contribute, and poorly planned IPE could exacerbate negative relationships between disciplines. [→ Chan Alice Mei Ling 2026](#chan-alice-mei-ling-2026)

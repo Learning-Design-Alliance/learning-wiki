@@ -66,3 +66,7 @@ Exploratory affect modeling in the PFA-based regression: six affects were rated 
 - [D'Mello's meta-analysis of 24 studies found negative correlations between learning outcomes and negative basic emotions and a positive correlation with flow](dmello-meta-analysis-basic-emotions-learning.md) — related
 - [Learner disengagement is widespread in developed countries' school systems](learner-disengagement-developed-countries-survey-data.md) — related
 - [Boredom is the most persistent cognitive-affective state across all three learning environments](boredom-most-persistent-cognitive-affective-state.md) — related
+- [Boredom is negatively correlated with standardized state test scores in the Reasoning Mind platform](boredom-negative-correlation-staar.md) — related
+- [Frustration and boredom sequences show unexpectedly similar relationships with student activity, contradicting the claim that frustration is better for learning than boredom](frustration-boredom-similar-implications.md) — related
+- [No significant effect of response rate on any of the 11 real-time motivation and engagement dependent variables](response-rate-no-effect-real-time-me.md) — related
+- [In a digital game-based learning setting, self-efficacy and learning motivation positively affect learning performance, and emotional state negatively affects learning motivation and self-efficacy](sct-paths-dgbl-motivation-performance.md) — reports the opposite

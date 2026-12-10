@@ -51,3 +51,4 @@ A planned two-tailed t-test on the third exam question, which asked students to 
 - [System use produced a marginally significant benefit on the simple English-to-first-order-logic translation exam question](system-use-benefit-simple-translation-question.md) — related
 - [System use did not reliably influence performance on the uniqueness-representation exam question](uniqueness-question-no-reliable-effect.md) — related
 - [System use had no detectable impact on scores on the successor-state axiom exam question](successor-state-axiom-no-detectable-impact.md) — related
+- [Union-closure may add empirically unencountered states, motivating a weakened join-semilattice axiom](union-closure-useless-states-join-semilattice.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: a-pradheepa-2025
     resource: "https://doi.org/10.29140/ajal.v8n1.2073"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A meta-analysis by Tsai and Liu (2018), as reported by this review, found digital games effective for SLV acquisition with positive long-term retention effects. [→ A. Pradheepa 2025](#a-pradheepa-2025)
@@ -66,3 +66,4 @@ The review attributes this to Tsai and Liu (2018), reporting that learners using
 - Word analysis of 103 educational digital game studies reveals diverse terminology for the same concept — related
 - [Among the vocabulary-teaching methods used, students most often named computer games as the most enjoyable (57%), most beneficial (40%) and preferred (61%) option](students-prefer-computer-games-percentages.md) — a narrower finding that bears on this claim
 - [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — a narrower finding that bears on this claim
+- [Design thinking cultivation, interest-based goals, and knowledge integration capabilities showed good improvement and long-term learning effects](design-thinking-knowledge-integration-improvement.md) — related

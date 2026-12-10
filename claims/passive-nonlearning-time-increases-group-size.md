@@ -46,3 +46,4 @@ Minute-by-minute ICAP coding of recorded training sessions. Category 0 + 1 time 
 
 ## Related Claims
 - [Time spent on constructive and interactive learning activities was constant across dyads, triads and tetrads and far higher than for solo trainees](constructive-interactive-time-constant-collaborative-groups.md) — related
+- [Students discussing in four-member groups improved their learning more than students in dyads or working alone, but did not diﬀer signiﬁcantly from triads](four-member-outperformed-dyads-alone-not-triads.md) — related

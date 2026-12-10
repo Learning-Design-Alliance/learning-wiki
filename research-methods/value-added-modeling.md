@@ -47,7 +47,7 @@ sources:
 # Value-added modeling
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 46 claims (37 for, 7 mixed, 2 against) · 26 studies (21 associational, 3 review, 2 design), `q1`–`q3` · 0 of 26 report an effect size · 45 claims rest on one study
+> **Evidence** · 47 claims (38 for, 7 mixed, 2 against) · 27 studies (21 associational, 3 review, 2 design, 1 causal), `q1`–`q3` · 0 of 27 report an effect size · 46 claims rest on one study
 
 ## Description
 Value-added measures quantify a teacher's contribution to students' learning gains. The brief defines the approach: "'Value added' is a teacher's contribution to students' learning gains." It reports that newly emerging research uses these measures to shed light on disadvantaged students' access to effective teaching, and that variation in how researchers present such evidence complicates practitioner use.
@@ -70,6 +70,7 @@ Value-added measures quantify a teacher's contribution to students' learning gai
 - **Education production function with a value-added specification as the framework linking absence types to achievement**: The article frames achievement as the output of an education production function, writing that "the theory of education produc tion is employed, as developed by education economists." Achievement is modeled as a function of absence data plus student, family, neighborhood, school, teacher, and classroom inputs. Because historical inputs cannot all be observed, the model is estimated in value-added form, where prior achievement captures all historical, noncurrent inputs and current inputs explain the change. (Gottfried (2009))
 - **Value-added modeling framework: cumulative achievement function, lagged-score and two-step specifications, and empirical-Bayes shrinkage**: Value-added modeling is an economics-rooted framework for estimating the marginal contribution of inputs, including teachers, to student achievement growth. It rests on the idea that "prior achievement can be used as a sufficient statistic for the history of prior inputs", enabling estimation of contemporaneous input effects with prior achievement as a key conditioning variable. The review describes lagged-score and gain-score linear specifications, a two-step average-residuals variant, and empirical-Bayes shrinkage of estimates toward average teacher value-added. (Koedel et al. (2015))
 - **Value-added modeling (VAM) as a method for assessing teacher quality**: Value-added modeling (VAM) is described as the leading method for assessing teacher quality, decomposing students' test scores into components attributed to student heterogeneity and to teacher quality. The article stresses that "implicit in the VAM approach are strong assumptions about the nature of the educational production function and the assignment of students to classrooms," and uses falsification tests to probe those assumptions. It serves as the object of critique rather than endorsement in this article. (Jesse Rothstein et al. (2008))
+- **Hierarchical model of the joint distribution of school value-added, bias, and lottery compliance**: The article develops a hierarchical model that, in its own words, describes "the joint distribution of school valueadded, bias, and lottery compliance". The model jointly represents true school effects on achievement, the bias in conventional VAM estimates, and students' lottery compliance behavior. The authors use it "to assess the substantive importance of bias in conventional VAM estimates" and to construct hybrid value-added estimates that combine ordinary least squares and lottery-based estimates of VAM parameters. (Angrist et al. (2017))
 
 ### Claims
 - [Disparities in access to effective teaching between disadvantaged and non-disadvantaged students varied widely across the 29 districts studied](../claims/access-effective-teaching-varies-across-districts.md) [+W]
@@ -118,6 +119,7 @@ Value-added measures quantify a teacher's contribution to students' learning gai
 - [Studies using the strongest research designs find that standard teacher value-added estimates are not meaningfully biased by student-teacher sorting](../claims/vam-strong-designs-little-bias.md) [+M]
 - [Lagged-score value-added models outperform gain-score models across a broad range of estimation conditions](../claims/lagged-score-outperforms-gain-score-vam.md) [+M]
 - [In North Carolina data, the exclusion restrictions of each tested VAM specification are dramatically violated](../claims/vam-exclusion-restrictions-violated-north-carolina.md) [-M]
+- [Lottery-based tests of Boston admissions lotteries suggest that conventional VAM estimates of school effectiveness are biased](../claims/boston-lotteries-reveal-conventional-vam-bias.md) [+M]
 
 ## Related Research Methods
 -
@@ -146,6 +148,7 @@ Value-added measures quantify a teacher's contribution to students' learning gai
 - Gottfried, M. A. (2009). Excused Versus Unexcused: How Student Absences in Elementary School Affect Academic Achievement. Educational Evaluation and Policy Analysis, 31(4), 392-415. https://doi.org/10.3102/0162373709342467
 - Koedel, C., Mihaly, K., & Rockoff, J. E. (2015). Value-Added Modeling: A Review. Preprint, forthcoming at Economics of Education Review. https://eric.ed.gov/?q=Value-Added+Modeling+A+Review+Koedel. [doi:10.1016/j.econedurev.2015.01.006](https://doi.org/10.1016/j.econedurev.2015.01.006)
 - Jesse Rothstein, "Teacher Quality in Educational Production: Tracking, Decay, and Student Achievement," NBER Working Paper 14442 (2008), https://doi.org/10.3386/w14442.
+- Angrist, Joshua; Hull, Peter Davenport; Pathak, Parag; Walters, Christopher Ross. (2017). Leveraging Lotteries for School Value-Added: Testing and Estimation. The Quarterly Journal of Economics 132, 2, 871–919. https://doi.org/10.1093/QJE/QJX001
 
 # Value-added measures of teacher effectiveness
 

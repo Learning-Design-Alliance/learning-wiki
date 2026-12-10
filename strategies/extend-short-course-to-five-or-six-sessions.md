@@ -43,6 +43,7 @@ Based on pilot feedback that students had a harder time concentrating by the fin
 - [Spread time-limited skills courses over several days in shorter sessions rather than massing practice on one day](spread-skills-courses-over-several-days-strategy.md)
 - [Structure surgical skills courses as short weekly spaced sessions instead of a single massed day](spaced-weekly-sessions-surgical-skills-courses.md)
 - [Run eight one-hour professional learning community sessions spread across the school year](eight-one-hour-plc-sessions-writing-instruction.md)
+- [Break concentrated literacy teaching blocks into several short sessions distributed throughout the day](break-literacy-blocks-into-short-distributed-sessions.md)
 
 ## Examples
 -

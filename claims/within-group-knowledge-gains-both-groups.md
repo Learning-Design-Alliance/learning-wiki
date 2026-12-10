@@ -53,3 +53,4 @@ Wilcoxon signed-rank within-group comparisons. Control improved from 75.66 to 84
 - [Simulation-based training improves immediate knowledge-test scores of primary care professionals in critical patient care](simulation-training-improves-pc-knowledge-critical-care.md) — related
 - [Moulage shows minimal improvement in knowledge, with varied results across pre-post-test studies](moulage-minimal-knowledge-improvement.md) — related
 - [Both groups improved from pre-test to post-test, but the experimental group's gain was much larger](blended-learning-larger-prepost-gain.md) — related
+- [Both the control and experimental groups showed statistically significant pre-to-post gains in clinical learning scores](both-groups-pre-post-learning-gains.md) — related

@@ -70,3 +70,4 @@ WAIC model comparison: replacing the informed reasoning structure with random gu
 - [Students reach the MC correct answer through three distinct approaches, while MTF fully correct answers arise mainly through mastery](mc-correct-answer-three-approaches.md) — related
 - [A partial mastery structure, in which students answer TTFF by holding a misconception about the most attractive distractor, best fits a subset of questions](partial-mastery-most-attractive-distractor.md) — related
 - [MTF responses alone accurately predict MC selection rates, but MC responses alone are biased in predicting MTF endorsement rates](mtf-predicts-mc-not-vice-versa.md) — related
+- [Joint inference about knowledge and intent fits children's behavior (r = 0.82), and neither knowledge nor intent alone accounts for the results](joint-inference-knowledge-intent-fits-children.md) — related

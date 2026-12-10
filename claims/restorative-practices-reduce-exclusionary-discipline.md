@@ -9,7 +9,6 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-05
 sources:
   - id: hernández-2022
     resource: "https://doi.org/10.54300/165.102"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r1` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Accumulating evidence indicates restorative practices, with robust supports for adults, reduce exclusionary discipline, yielding fewer and less racially disparate suspensions and expulsions and improving school climate, relationships, and achievement. [→ Hernández 2022](#hernandez-2022)
@@ -98,3 +97,4 @@ A district-level example described in the report's restorative practices section
 - [California's shift to restorative and social-emotional approaches coincided with a 33.6% decline in suspensions and 40.4% decline in expulsions (2011-2016) while schools became safer](california-suspension-decline-safer-schools.md) — a narrower finding that bears on this claim
 - [Denver Public Schools' restorative justice reforms coincided with falling suspension rates and a narrowed Black-White suspension gap](denver-restorative-justice-suspension-gap-narrowed.md) — a narrower finding that bears on this claim
 - [Programs offering the highest levels of active student participation are those aimed at generally improving the school environment (Restorative Justice and SEHER), suggesting broad, systemic scope favors student decision-making roles](broad-systemic-scope-yields-highest-asp.md) — related
+- [Teacher training in restorative practices did not significantly change student-reported school and classroom climate across two studies](rp-training-no-significant-climate-effects.md) — reports the opposite

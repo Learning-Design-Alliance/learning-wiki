@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: huang-yinxue-2025
     resource: "https://doi.org/10.1186/s12909-025-08214-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After 12 weeks, the experimental group scored significantly higher than the control group on nine DOPS dimensions including preoperative preparation, correct and standardized procedural steps, and postoperative management. [→ Huang Yinxue 2025](#huang-yinxue-2025)

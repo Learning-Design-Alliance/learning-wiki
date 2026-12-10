@@ -51,3 +51,4 @@ Crossvalidation analysis in the LFA/PFA model comparison section: BIC suggested 
 - [The two-fold training process suffers from overfitting due to the small labeled training set relative to feature dimensionality.](overfitting-from-small-labeled-set-and-high-dimensionality.md) — related
 - [The single-head base model (Model 1) outperformed the more complex Model 2, suggesting overfitting in the larger architecture](model1-outperforms-complex-model2.md) — related
 - [Across four tutor datasets, the PFA model achieves better LL, BIC, r and A' than two knowledge tracing variants, though the differences are not large](pfa-outperforms-kt-fit-four-datasets.md) — related
+- [Cross-validation indicates the epistemic trust model's parameters generalize across datasets and are not overfitted](cross-validation-epistemic-trust-model.md) — related

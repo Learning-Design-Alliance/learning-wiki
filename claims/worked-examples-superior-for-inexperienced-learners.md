@@ -9,7 +9,6 @@ generated:
   at: 2026-11-23
 evidence_strength: moderate
 newest_evidence: 2001
-source_checked: 2026-11-23
 sources:
   - id: kalyuga-2001
     resource: "https://doi.org/10.1037/0022-0663.93.3.579"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2001 · checked against its sources 2026-11-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2001 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Less-experienced trainees performed significantly better after studying worked examples than after problem solving at Stage 2 (F(1, 22) = 5.85, p < .05); at Stage 1 the means favoured worked examples but the difference was not significant. [→ Kalyuga 2001](#kalyuga-2001)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-19
+source_checked: 2026-12-04
 sources:
   - id: arce-larreta-2022
     resource: "https://doi.org/10.48550/arXiv.2203.09336"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-19 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` IMC, the largest of the three international programs the paper lists for U.S. students, reaches over 10,000 high school students annually with authentic collider and neutrino data and proton therapy simulations. [→ Arce-Larreta 2022](#arce-larreta-2022)

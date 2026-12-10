@@ -14,7 +14,7 @@ grain_size: lesson
 # Collaborative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 74 claims (30 for, 39 mixed, 5 against) · 61 studies (23 causal, 9 review, 7 theoretical, 6 quant-synthesis, 6 associational, 6 qualitative, 4 design), `q1`–`q4` · 13 of 61 report an effect size · 72 claims rest on one study
+> **Evidence** · 76 claims (30 for, 41 mixed, 5 against) · 62 studies (24 causal, 9 review, 7 theoretical, 6 quant-synthesis, 6 associational, 6 qualitative, 4 design), `q1`–`q4` · 13 of 62 report an effect size · 74 claims rest on one study
 
 ## Description and scope
 
@@ -119,6 +119,8 @@ Read 2026-10-19 (wave 2): the claims linked since the conversion were read from 
 - [Evidence exists for AI agents as collaborative partners, but more work is needed on how computing agents can best support learning of AI itself](../claims/ai-partners-evidence-but-more-work-needed.md) [~W] — read 2026-10-19: a review's research-implications sentence, with no effect sizes; the AI rows above rest on the studies themselves.
 - [Students taught reading comprehension with Joint Productive Activity scored higher on post-tests than students taught by the traditional method](../claims/jpa-group-outperformed-traditional-group-post-test.md) [+W] — attached 2026-11-01 from Hanna Onyi Yusuf (2013), which proposed "Joint Productive Activity lesson design: teacher and students co-construct meaning through collaborative joint tasks"; tests this page's relationship.
 - [Group work with concept-based activities produced no statistically significant reduction in 9th graders' Newton's-law misconceptions compared with traditional instruction](../claims/group-work-no-significant-misconception-difference-newton-laws.md) [~W] — attached 2026-12-02 from Serap Ergin (2016), which proposed "Group-work activity package combining concept maps, worksheets, concept cartoons, experiments, project homework and case studies"; tests this page's relationship.
+- [Elementary students using a collaborative ITS and those using it individually show equivalent learning gains on conceptual fraction test items](../claims/collaborative-its-equal-conceptual-gains-elementary.md) [~W] — attached 2026-12-04 from Olsen et al. (2014), which proposed "Embed collaboration scripts in ITSs to make collaborative learning effective even with young children"; tests this page's relationship.
+- [Students in a collaborative ITS complete significantly fewer problems than individual students within the same time, yet match their learning gains](../claims/collaborative-its-fewer-problems-same-gains.md) [~W] — attached 2026-12-04 from Olsen et al. (2014), which proposed "Embed collaboration scripts in ITSs to make collaborative learning effective even with young children"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

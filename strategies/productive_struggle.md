@@ -12,7 +12,7 @@ generated:
 # Productive Struggle
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 16 studies (8 causal, 5 quant-synthesis, 2 theoretical, 1 review), `q2`–`q4` · 7 of 16 report an effect size · 1 claim rests on one study
+> **Evidence** · 6 claims (6 for) · 16 studies (8 causal, 5 quant-synthesis, 2 theoretical, 1 review), `q2`–`q4` · 8 of 16 report an effect size · 1 claim rests on one study
 
 ## Description
 Productive struggle is the deliberate design of a phase in which learners attempt problems that are beyond their current independent competence, generating methods, errors, and questions before canonical instruction is provided. The struggle is "productive" when it activates relevant prior knowledge, surfaces misconceptions, and creates a need for the explanation that follows — not when it degenerates into unguided floundering.
@@ -64,6 +64,7 @@ The core evidence comes from productive failure studies: learners who explore co
 - [When implementing PS-I, include contrasting cases or build the instruction phase on student solutions](include-contrasting-cases-or-build-instruction-on-student-solutions.md)
 - [Use group-based generation and exploration followed by teacher-led consolidation and comparison of student-generated and canonical solutions](group-generation-then-consolidation-strategy.md)
 - [Design in-class activities so students struggle with a problem before the mini-lecture that shows how an expert organizes it](struggle-before-mini-lecture-strategy.md)
+- [Use contrasting cases before instruction to prepare learners for future learning](contrasting-cases-before-instruction-strategy.md)
 
 ## Examples
 - **Kapur's productive failure units (Singapore mathematics classrooms)** — students explore novel problems on topics like variance or average speed in small groups before teacher-led canonical instruction; exploration-first classes outperformed instruct-first classes on conceptual and transfer items.

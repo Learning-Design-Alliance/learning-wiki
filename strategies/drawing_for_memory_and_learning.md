@@ -58,9 +58,11 @@ Drawing combines verbal and visual codes and forces generative processing, produ
 5. Follow with retrieval practice: learners redraw from memory or explain their drawing without looking.
 
 ## Related Strategies
+
 - [Annotating](../principles/annotating.md) — a lighter-weight generative encoding strategy; drawing is the pictorial extension
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — drawing from memory of prior experience combines both strategies
 - [Self-Explanation](../elements/self-explanation.md) — pairing drawn representations with verbal explanation compounds the generative benefit
+- [Hand-drawn pictorial illustration sessions in which learners draw their ideas](hand-drawn-pictorial-illustration-attention-sessions.md)
 
 ## Examples
 - **Wammes et al.'s drawing paradigm** — participants studied word lists by drawing each item versus writing it; drawing produced consistently higher free recall and recognition across dozens of experiments ([Wammes, Meade & Fernandes, 2016](https://link.springer.com/article/10.3758/s13423-016-1113-3)).

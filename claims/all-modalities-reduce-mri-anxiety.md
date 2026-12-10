@@ -47,3 +47,4 @@ Within-subjects study (N=11) using a pre-study anxiety survey (average 3.5 on a 
 ## Related Claims
 - [Simulation significantly reduces self-perceived anxiety in infant feeding, with comparable reductions across telesimulation and in-person modalities](simulation-anxiety-reduction-modality-comparable.md) — related
 - [Repeated brief VR exposures reduced state anxiety during the first two practice sessions.](vr-practice-sessions-reduce-state-anxiety.md) — related
+- [Watching the 360° VR video did not reduce students' anxiety at their first in-person attendance of a caesarean section](vr-video-no-anxiety-reduction-first-cs.md) — related

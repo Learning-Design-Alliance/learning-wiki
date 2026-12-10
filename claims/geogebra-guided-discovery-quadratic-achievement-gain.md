@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: övez-2018
     resource: "https://doi.org/10.5539/ies.v11n7p1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Tenth-grade students taught quadratic functions with GeoGebra software and guided discovery worksheets achieved significantly higher achievement scores than control students taught with textbook and paper-pencil methods. [→ Övez 2018](#ovez-2018)
@@ -56,3 +56,4 @@ Pretest-posttest control group experiment with 62 tenth-grade students randomly 
 - [Deliberate practice produces better overall competency grades than conventional lecture, with no clear failures and seven good passes versus five clear failures and none](deliberate-practice-better-overall-grades-trauma.md) — related
 - [A single Sage worksheet resource can combine theoretical information with interactive examples of its practical application](sage-worksheet-theory-plus-interactive-examples.md) — related
 - [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](geogebra-react-higher-geometry-concept-understanding.md) — related
+- [GeoGebra based teaching produces greater increases in students' self-efficacy than conventional learning](geogebra-teaching-increases-self-efficacy.md) — related

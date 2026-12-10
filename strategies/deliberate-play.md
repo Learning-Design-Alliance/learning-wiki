@@ -64,6 +64,7 @@ Deliberate play supports long-term skill development and sustained engagement by
 - [Acting-Role-Play](acting-role-play.md) — play-based enactment used for social and procedural learning
 - [Relaxed, improvisation-rich rehearsals with teacher checking conceptual consistency](relaxed-improvisation-rehearsals-strategy.md)
 - [Pair game-based learning with educator-guided gameplay and scaffolding to maximize learning gains](educator-guided-gameplay-scaffolding-gbl.md)
+- [Combine implicit and explicit life skills coaching with autonomy-supportive team game facilitation in PE](implicit-explicit-life-skills-pe-strategy.md)
 
 ## Examples
 - **Canadian Sport for Life / Long-Term Athlete Development model** — prescribes high deliberate play in the FUNdamentals and sampling stages before structured training increases (https://sportforlife.ca).

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 sources:
   - id: chandralekha-singh-2016
     resource: "https://doi.org/10.48550/arXiv.1602.07746"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All eight students who worked through the sub-problems and videos correctly drew free body diagrams and wrote Newton's second law equations for a three-box near-transfer problem, and several correctly set up a farther-transfer rope-tension problem. [→ Chandralekha Singh 2016](#chandralekha-singh-2016)

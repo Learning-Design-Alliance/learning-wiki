@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: li-congqing-2026
     resource: "https://doi.org/10.1038/s41598-026-46957-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` PGY-1 and PGY-2 residents had shorter task completion times in later weekly assessments than in Week 1 (each assessment followed that week's training session; no pre-training baseline was taken), while PGY-3 residents maintained stable, proficient performance. [→ Li Congqing 2026](#li-congqing-2026)

@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: watts-tw-2018
     title: Watts TW 2018
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Adolescents assigned to CSRP treatment scored higher on Hearts and Flowers mixed-trial accuracy (ß = 0.18, marginally significant) in fully controlled models, an effect dependent on covariate inclusion. [→ Watts TW 2018](#watts-tw-2018)

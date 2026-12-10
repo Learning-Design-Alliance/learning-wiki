@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: karakoç-hediye-2026
     resource: "https://doi.org/10.1186/s12909-025-08441-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Regardless of group, mean empathic tendency scores differed over time (p = 0.011), with differences between the post-simulation and pre- and post-counseling follow-ups. [→ Karakoç Hediye 2026](#karakoc-hediye-2026)
@@ -53,3 +53,4 @@ Mixed-model repeated-measures analysis of the Empathic Tendency Scale across fou
 - [In situ simulation improved teamwork behaviours in 12 of 14 domains during the simulation phase, but benefits returned to baseline when the program was discontinued](in-situ-simulation-teamwork-gains-lost-without-continuation.md) — related
 - [Empathy showed no significant post-test group difference but a significant group-by-time interaction, with the experimental group catching up from a lower baseline](empathy-group-by-time-interaction-catch-up.md) — related
 - [Lower-empathy students' gains appeared in fantasy, empathic concern and personal distress sub-scales but not perspective-taking](pbl-empathy-subscale-pattern.md) — related
+- [Perspective taking, empathic concern, and personal distress did not change significantly after simulation problem-based learning](no-significant-empathy-subscale-change-after-spbl.md) — related

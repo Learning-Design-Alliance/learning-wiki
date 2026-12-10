@@ -54,3 +54,4 @@ Mixed-effects multivariable regression controlling for courses nested within ins
 - [Reported computational teaching experience varies by institution type, driven by lower reporting at two-year colleges](computation-experience-varies-by-institution-degree-type.md) — related
 - [URM students leave a larger fraction of exam answers blank than non-URM and white students in introductory physics courses](urm-students-leave-more-blank-answers.md) — related
 - [Course scores showed no differences across gender or culture/ethnicity in the inclusivity-driven astronomy course](no-score-differences-gender-ethnicity-inclusive-astronomy.md) — related
+- [Required-course status predicts behavioral and cognitive engagement and science course type predicts social engagement, while gender and URM status show no significant associations](covariate-effects-engagement-required-science.md) — related

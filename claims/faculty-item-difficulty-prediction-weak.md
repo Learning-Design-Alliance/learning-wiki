@@ -49,3 +49,4 @@ Analysis of 272 examination items from six multiple-choice exams in an undergrad
 - [Faculty members differ significantly in their individual ability to predict item difficulty, with success rates ranging from 27% to 75%](individual-variation-difficulty-prediction.md) — related
 - [Angoff estimates correlated with observed item difficulty more strongly for LLMs than for faculty judges](llm-angoff-item-difficulty-correlation.md) — related
 - [Faculty members cannot reliably assign a cognitive level to multiple-choice items, agreeing with consensus ratings on only 57% of items (κ = 0.33)](low-agreement-cognitive-level-classification.md) — related
+- [Publisher difficulty ratings are only weakly correlated with Deep-IRT difficulty estimates](publisher-difficulty-weakly-correlated-deep-irt.md) — a narrower finding that bears on this claim

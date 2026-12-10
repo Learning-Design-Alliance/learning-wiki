@@ -51,3 +51,4 @@ CACE mixture-model analyses of the cluster RCT, classifying compliers by a binar
 - [ITT sensitivity analysis shows effect persists and enlarges (d=0.70)](llm-vsp-itt-sensitivity-effect.md) — related
 - [Complier-average causal effect estimates were in line with the intention-to-treat null results](fit-to-study-cace-null.md) — related
 - [Instrumental-variable (ITT-AT) analysis corrected for non-compliance shows an even larger effect of the game than standard ITT](itt-at-analysis-larger-gbel-effect.md) — related
+- [The teacher-implemented SRL narrative intervention increases all four dimensions of classroom engagement (behavioral, emotional, cognitive, agentic) with small-to-medium effects](srl-intervention-increases-four-engagement-dimensions.md) — related

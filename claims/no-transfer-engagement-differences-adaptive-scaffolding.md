@@ -70,3 +70,4 @@ Paired t-test on a 9-item engagement questionnaire completed after the sixth gam
 - [Serious-game preparation shows no effect on communication competencies or global performance before training](no-game-effect-communication-global-performance.md) — related
 - [Tailored supportive information significantly lowered cognitive load in exploratory analyses within the nonadaptive group](tailored-supportive-information-lowered-cognitive-load.md) — related
 - [Exploratory analyses suggest tailored scaffolding shortened scenario completion time and time to vital interventions, with mixed effects by scaffolding type](tailored-scaffolding-speed-exploratory.md) — related
+- [Dynamic tailoring produced no differences on subjective game engagement, competence, or narrative involvement measures](no-geq-engagement-differences-tailoring.md) — related

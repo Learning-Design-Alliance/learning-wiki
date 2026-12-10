@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: onishi-yasuhiro-2026
     resource: "https://doi.org/10.1186/s12909-026-09805-4"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Onishi Yasuhiro 2026: the intervention came bundled with another change (a short lecture and peer ultrasound practice, in addition to hands-on simulator training) (read from the study by two models, 2026-11-04)
 
 ## Subclaims
@@ -71,3 +71,4 @@ Prospective single-center pre-post educational intervention with 113 fifth-year 
 - [Pre-clerkship medical students' self-confidence and self-perceived competency rose from pre-test to post-test after simulation-based venipuncture training in one single-group pre-post study with no comparison group, and rose further at a one-year delayed assessment](sbpt-venipuncture-raises-student-confidence-competency.md) — related
 - [LP simulation training significantly improves fifth-year medical students' self-assessed theoretical knowledge and confidence in performing LP](lp-simulation-improves-knowledge-confidence.md) — a narrower finding that bears on this claim
 - [Perceived ability to conduct life skills workshops without assistance increased only modestly after training, reaching 29.8–36.8% across domains](ylsecs-modest-increase-independent-workshop-ability.md) — related
+- [A game-based simulation workshop significantly increased radiology residents' self-efficacy for knowledge assessment and hands-on skills](se-gains-after-game-based-simulation-radiology.md) — a narrower finding that bears on this claim

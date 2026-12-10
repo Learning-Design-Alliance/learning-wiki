@@ -51,3 +51,4 @@ Frequency-based co-occurrence analysis of the ten AILEs across the 39 reviewed s
 - [Ethical reflection is often addressed separately from technical and creative AI activities, showing weak co-occurrence with Social Reasoning (42%), Using AI (41%) and Creating with AI (55%)](ethics-weakly-integrated-with-technical-creative-ai-activities.md) — related
 - [Creativity comprises six elements: originality, building on existing ideas, usefulness, positive thinking, man-made imagination, and uniqueness](six-elements-of-creativity-expert-consensus.md) — related
 - [Concept-frequency ranking surfaces the most significant knowledge concepts across the discipline](knowledge-concept-frequency-ranking.md) — related
+- [Mastery of technology is the most frequently referenced skill for the working future in the reviewed literature](mastery-of-technology-most-in-demand-future-skill.md) — related

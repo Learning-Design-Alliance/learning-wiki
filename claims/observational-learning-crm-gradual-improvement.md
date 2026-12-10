@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 sources:
   - id: parsons-jessica-r-md-2018
     resource: "https://doi.org/10.5811/westjem.2017.10.35284"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Parsons Jessica R. MD 2018: the intervention came bundled with another change (read from the study by two models, 2026-11-09)
 
 ## Subclaims

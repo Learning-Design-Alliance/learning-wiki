@@ -49,3 +49,5 @@ Grid search over 36 configurations (three frozen encoders, transformer layers L 
 - [Reducing BERT to a single encoder layer (BERT (1)) decreases classification performance by .05 points in weighted F1 average compared to the full 12-layer model](bert-encoder-layer-count-affects-classification-performance.md) — reports the opposite
 - [T-tests show no significant shallow-vs-transformer difference in accuracy, weighted F1 or macro-F1, but a significant ROC-AUC advantage for the shallow model](ttest-roc-auc-advantage-shallow.md) — related
 - [The optimal number of frozen layers depends on data complexity and target-domain data volume: more frozen layers suit complex, small datasets; fewer suit simpler, larger ones](frozen-layer-count-depends-on-data-complexity-and-volume.md) — related
+- [SINKT performs best with two graph encoder layers and a 256-dimensional representation](sinkt-hyperparameter-layer-two-dimension-256.md) — related
+- [TransKT performance depends on the regularization factor λ and graph convolution depth, with shallow GCNs preferred](transkt-hyperparameter-sensitivity-lambda-gcn-depth.md) — related

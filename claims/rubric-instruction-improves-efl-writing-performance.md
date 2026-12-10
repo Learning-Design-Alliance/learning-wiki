@@ -65,3 +65,4 @@ Quasi-experiment with 38 intermediate-level university EFL students: treatment g
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
 - [PBSL based on gugur gunung produced significantly higher ability to write scientific papers than conventional learning](pbsl-gugur-gunung-scientific-writing-effect.md) — related
 - [Scientific writing gains varied across rubric indicators: the PBSL group was higher on six indicators and the control group higher on two](pbsl-writing-indicator-differences.md) — related
+- [Thai EFL learners' essay writing scores were higher at post-test than at pre-test after the 15-week e-Writing instructional design program, in one single-group pre-post study with no comparison group; statistical significance at the 0.001 level](ewriting-program-improved-essay-writing-scores.md) — related

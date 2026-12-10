@@ -47,3 +47,4 @@ Two studies during development of the KinderTEK iPad kindergarten mathematics in
 ## Related Claims
 - [Second-order technology barriers may be most influential on technology-based intervention implementation, and the quantity of barriers reported was associated with the percentage of students meeting target durations of use](second-order-technology-barriers-influence-implementation.md) — related
 - [Instructors who reported moderate iPad experience and/or no barriers to technology integration demonstrated the least desirable student use patterns](moderate-experience-no-barriers-least-desirable-use.md) — related
+- [Effect-size magnitude for pre-test to post-test changes was larger for the Mixtures unit than the Variables unit, while implementation measured from student notebooks was higher for Mixtures than Variables](effect-size-varies-with-unit-implementation.md) — related

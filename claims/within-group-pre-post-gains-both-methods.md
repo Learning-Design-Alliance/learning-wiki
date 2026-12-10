@@ -50,3 +50,4 @@ Paired t-tests within each of the two 50-student groups in the quasi-experiment.
 - [Within-group knowledge gains from pre-test to post-test are statistically significant in both the intervention and control groups](within-group-knowledge-gains-both-groups-immunohematology.md) — possibly the same claim (merge candidate)
 - [Both flipped and traditional patient safety training significantly improved self-reported competency within groups](both-groups-prepost-competency-improvement.md) — related
 - [Both SWH treatment and comparison groups showed significant pre-to-post growth in ITBS science scores, with larger mean gains in the treatment group](swh-within-group-prepost-gains-swd.md) — related
+- [Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)](disney-nlp-gain-difference.md) — related

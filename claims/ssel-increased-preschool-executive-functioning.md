@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: wenz-gross-m-2018
     title: Wenz-Gross M 2018
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Children in SSEL intervention classrooms showed higher preschool spring EF than control children (β = 0.23 and β = 0.21 across models). [→ Wenz-Gross M 2018](#wenz-gross-m-2018)
@@ -55,3 +55,4 @@ Structural equation modeling in the pre-literacy/language model of the cluster r
 - [The CSRP intervention improved low-income preschoolers' attention/impulse control and executive function from fall to spring of the Head Start year, but not effortful control](csrp-improved-attention-impulse-control-and-ef-not-ec.md) — related
 - [CSRP improved low-income children's executive function and pre-academic skills from fall to spring of the Head Start year, with effect sizes ranging from .34 to .63](csrp-improved-executive-function-and-preacademic-skills.md) — related
 - [SSEL had no direct effects on pre-academic skills, on-task behavior, or kindergarten readiness](ssel-no-direct-effects-readiness.md) — reports the opposite
+- [The RLPL games did not improve executive function skills in preprimary classrooms in Kenya relative to a wait-list control condition](rlpl-no-ef-gains-kenya-preprimary.md) — related

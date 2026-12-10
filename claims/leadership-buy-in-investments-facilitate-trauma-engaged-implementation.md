@@ -115,3 +115,5 @@ Qualitative analysis of fall 2023 interviews with 36 district leaders, school le
 - Approximately 18% of organizations ever recognized by the CDC had voluntarily discontinued participation in the DPRP, citing changed priorities, staffing turnover, and lack of funding — related
 - [The Thrive protocol hypothesises the intervention will build the capacity of the family day care organisation, assessed by an audit of organisational structure, workforce development, resource allocation and leadership.](thrive-hypothesised-build-organisational-capacity.md) — related
 - [Senior leaders' understanding of and commitment to mentoring enhances potential MTED effects, while lack of commitment impedes them](senior-leader-support-enhances-mted-effects.md) — related
+- [Leaders providing individualized support and facilitation (time, money, resources) enhances sustainability of educational innovations](leader-individualized-support-facilitation-sustainability.md) — related
+- [Individual stakeholder attitudes and trust among staff influence sustainability of educational innovations](teacher-attitudes-trust-sustainability.md) — related

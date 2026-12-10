@@ -74,3 +74,4 @@ School-level matched-pair randomized effectiveness trial in 76 schools across 4 
 - [Number Rockets shows no differential impact by baseline mathematics proficiency](no-differential-impact-baseline-proficiency.md) — related
 - [Number Rockets effects under real-world effectiveness conditions are smaller than in the original efficacy trial, with lower implementation fidelity](effectiveness-smaller-than-efficacy-fidelity.md) — related
 - [Number of intervention sessions delivered is not associated with school-pair level impacts on TEMA-3](no-dosage-impact-relationship.md) — related
+- [Home tutoring matched to the individual learner eliminated the aptitude-achievement relationship in one algebra course](home-tutoring-zero-aptitude-achievement-link.md) — related

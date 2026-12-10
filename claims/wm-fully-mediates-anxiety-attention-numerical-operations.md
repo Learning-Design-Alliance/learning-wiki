@@ -9,7 +9,6 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-05
 sources:
   - id: wu-2017
     resource: "https://doi.org/10.1016/j.cognition.2017.05.016"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` For non-verbal NO, only WM had significant direct paths; math anxiety and attention affected NO only indirectly through WM. [→ Wu 2017](#wu-2017)
@@ -75,3 +74,4 @@ SEM analysis (Full Mediation model, best fitting for NO) in 330 children; this s
 - [Prior academic performance directly affects both OSCE performance and clerkship performance](academic-performance-predicts-osce-and-clerkship.md) — related
 - [Verbal and visuospatial working memory are indirectly associated with mathematics achievement via number fact knowledge, calculation skills, algebra and geometry](wm-indirect-effects-via-four-math-components.md) — related
 - [Working memory factor relationships are similar across mathematical subdomains at age 9–10, with one exception: the verbal working memory link to operations is higher](wm-betas-similar-across-math-domains.md) — related
+- [Gaming the system fully mediated the relation between learning condition and learning outcomes](gaming-the-system-fully-mediates-condition-learning.md) — related

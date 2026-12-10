@@ -48,3 +48,4 @@ Mixed between-within subjects ANOVA of BRIEF-teacher GEC raw scores in a randomi
 - [The intervention group showed significantly greater improvement in behavioral regulation (BRI) than controls, contrary to the authors' hypothesis](aol-greater-bri-improvement.md) — related
 - [No gender differences were found in executive function development across the study period](aol-no-gender-differences-ef.md) — related
 - [The intervention group did not show greater improvement than controls on the metacognition index](aol-no-mi-differential-improvement.md) — related
+- [Teacher-rated executive functioning improved significantly more over four weeks for the Student Strengths Safari intervention group than for waitlist control peers](ef-interaction-strengths-safari-nd-young-children.md) — related

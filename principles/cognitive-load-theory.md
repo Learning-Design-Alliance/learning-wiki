@@ -32,7 +32,7 @@ sources:
 # Cognitive Load Theory
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 77 claims (36 for, 39 mixed, 2 against) · 73 studies (34 causal, 17 review, 14 theoretical, 6 quant-synthesis, 2 qualitative), `q1`–`q4` · 16 of 73 report an effect size · 65 claims rest on one study
+> **Evidence** · 79 claims (38 for, 39 mixed, 2 against) · 74 studies (35 causal, 17 review, 14 theoretical, 6 quant-synthesis, 2 qualitative), `q1`–`q4` · 16 of 74 report an effect size · 67 claims rest on one study
 
 ## Conditional relationship
 
@@ -127,6 +127,8 @@ Re-read 2026-10-19: thirteen of the sixteen claims listed here were moved into t
 - [The expertise reversal for the redundancy principle also appears on transfer: additional text raises novices' transfer scores but lowers experts'](../claims/expertise-reversal-redundancy-transfer.md) [+M] — attached 2026-11-23 from Günter Daniel Rey (2011), which proposed "Match instructional design principles to the learner's level of expertise and cognitive load"; tests this page's relationship.
 - [Inexperienced trainees benefit more from studying worked examples than from solving equivalent problems, performing better with lower mental load](../claims/worked-examples-superior-for-inexperienced-learners.md) [+W] — attached 2026-11-23 from Kalyuga et al. (2001), which proposed "Decide between worked examples and problem solving only after establishing learner experience in the domain"; tests this page's relationship.
 - [For more experienced learners, problem solving proved superior to studying worked examples (a redundancy effect) in Experiment 2](../claims/redundancy-effect-problem-solving-superior-experienced-learners.md) [+W] — attached 2026-11-23 from Kalyuga et al. (2001), which proposed "Decide between worked examples and problem solving only after establishing learner experience in the domain"; tests this page's relationship.
+- [Year 6 students with prior knowledge of the topic produced higher transfer scores from auditory-only than from audiovisual presentation in Experiment 1](../claims/year6-auditory-only-transfer-advantage-magnetism.md) [+W] — attached 2026-12-05 from Leslie et al. (2012), which proposed "Match audiovisual redundancy to learner expertise: omit redundant visual information for more knowledgeable learners"; tests this page's relationship.
+- [Experiment 2 replicated the expertise reversal pattern with the Light topic: Year 6 students were disadvantaged by the dual-mode presentation on transfer questions](../claims/exp2-light-year6-auditory-advantage-replication.md) [+W] — attached 2026-12-05 from Leslie et al. (2012), which proposed "Match audiovisual redundancy to learner expertise: omit redundant visual information for more knowledgeable learners"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

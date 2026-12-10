@@ -51,3 +51,4 @@ Survey of 708 responses from summer 2020 remote introductory physics and astrono
 - [More than 75% of remote-learning students wanted continued access to recorded lectures, review sessions, and online course materials after classes return to face-to-face format](students-want-recorded-lectures-kept.md) — related
 - [Asynchronous and synchronous online formats produce equal post-training knowledge in a two-hour psychiatric emergency course](equal-knowledge-async-sync-online-formats.md) — related
 - [Students in emergency remote physics courses rarely felt connected or engaged with classmates, and over half reported far fewer social connections than in face-to-face classes](remote-physics-reduced-social-connection.md) — related
+- [About half of students preferred a combination of synchronous and asynchronous delivery for fully online courses](half-preferred-blended-synchronous-asynchronous-delivery.md) — reports the opposite

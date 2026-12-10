@@ -51,3 +51,4 @@ Descriptive statistics analysis (SPSS 16) of post-test reading scores in the sam
 - [Experimental-group mean prosodic scores rose from 58.2 to 70.6 while control-group means rose only from 59.85 to 61.1](descriptive-gain-videos-vs-traditional.md) — related
 - [The effect size of local culture-based storybook instruction on reading competence is medium (Cohen's d = 0.72)](storybook-medium-effect-size-d-072.md) — related
 - [Local culture-based storybook instruction produced a statistically significant effect on sixth graders' reading competence compared with text-based story instruction](storybook-significant-effect-reading-competence.md) — related
+- [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — related

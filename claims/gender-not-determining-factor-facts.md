@@ -78,3 +78,4 @@ Paired t-tests within the experimental group by gender: males' mean paired diffe
 - [Two-way ANOVA found no statistically significant interaction between gender and undergraduate/science educator status](no-gender-status-interaction-effect.md) — related
 - [In one uncontrolled pre-post study, learning gains in photosynthesis did not differ between male and female students after the Go-LAB inquiry intervention](golab-photosynthesis-gains-gender-independent.md) — related
 - [In the e-textbook control group, neither gender showed a significant pre-to-post improvement and post-test scores did not differ by gender](etextbook-gender-differences-non-significant.md) — related
+- [Male residents reported larger self-efficacy gains than female residents for professionalism and general knowledge](gender-difference-se-gains-knowledge-assessment.md) — related

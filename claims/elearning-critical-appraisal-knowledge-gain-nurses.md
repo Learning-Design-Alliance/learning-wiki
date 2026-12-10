@@ -48,3 +48,5 @@ A prospective pre-post study of the Spanish InfoCritique course administered a 2
 - [A three-session EBM and critical appraisal course produced a highly statistically significant overall pre-post score difference (Z-score=-3.398, P=0.001) among medical students](three-session-course-significant-pre-post-difference.md) — related
 - [An online EBM course integrated with clinical clerkships significantly improved question development, sources of evidence, and search strategies scores among medical students](online-ebm-course-domain-gains.md) — related
 - [Students showed uneven critical-appraisal skills on ARS questions, with only 2% correctly identifying the EBM article's main purpose](ars-appraisal-question-performance-gaps.md) — related
+- [A five-hour online course significantly increases senior nursing students' knowledge of motivation from pre-test to post-test](online-course-significant-knowledge-increase-nursing.md) — a narrower finding that bears on this claim
+- [Learning flow increases significantly after online learning among senior nursing students](online-learning-significant-learning-flow-increase.md) — related

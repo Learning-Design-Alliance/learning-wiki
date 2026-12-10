@@ -46,6 +46,7 @@ Drawing on the systematic review, the authors distill best practices for impleme
 
 - [Future improvements: real-world user studies, advanced student modeling, and spaced repetition](future-work-user-studies-student-modeling-spaced-repetition.md)
 - [Recommendations for STEM research and implementation practice](stem-meta-analysis-recommendations.md)
+- [Draw on systematic review of international PE establishments to adapt future PE improvements to globalization](international-pe-review-globalization-adaptation.md)
 
 ## Examples
 -

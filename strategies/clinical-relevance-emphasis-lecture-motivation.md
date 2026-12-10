@@ -48,6 +48,7 @@ The article proposes that connecting lecture content to future professional prac
 - [Utility Value Connections](utility-value-connections.md)
 - [Teaching practices for bridging identity gaps in lecture courses serving URM students](identity-bridging-lecture-teaching-practices.md)
 - [Extend workshop duration and emphasize practical, enterprise-relevant applications in future iterations](extend-duration-enterprise-applications-strategy.md)
+- [Motivate peer feedback effort with incentives: clinically relevant tasks, utility value for future teaching, and altruism and professional accountability](incentives-utility-value-peer-feedback.md)
 
 ## Examples
 -

@@ -58,7 +58,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 5 studies · 2 quant-synthesis `r3`, 2 review `r2`–`r3`, 1 causal `r?` · `q3`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2018 · 2 of 5 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 Actively recalling information from memory (rather than rereading or reviewing it) strengthens long-term retention of that information. This is one of the most consistently replicated effects in cognitive psychology of learning, often called the "testing effect."
 
@@ -362,3 +362,6 @@ Open questions that evidence entries should address include: how retrieval pract
 - [Free-recall retrieval practice outperformed rereading and note-taking after one week in the single reviewed classroom study](free-recall-benefits-classroom-single-study.md) — a narrower finding that bears on this claim
 - [Retrieval practice's advantage over alternative learning strategies in classrooms is unresolved, with studies using stronger controls less conclusive](retrieval-practice-vs-alternative-strategies-unresolved.md) — related
 - [The testing effect replicates in actual classroom settings, with results generally favorable to retrieval practice regardless of feedback](testing-effect-replicates-classroom-settings.md) — a narrower finding that bears on this claim
+- [Restudied information benefits more from sleep than retrieved information](restudy-benefits-more-from-sleep-than-retrieval.md) — related
+- [Testing effects are strongest at long retention delays of several days to weeks](testing-effects-strongest-long-delays.md) — a narrower finding that bears on this claim
+- [Practice testing substantially boosts student learning compared with rereading, especially when tests require recall from memory](practice-testing-boosts-retention-versus-rereading.md) — possibly the same claim (merge candidate)

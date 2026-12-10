@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-22
+source_checked: 2026-12-10
 sources:
   - id: schram-a-2024
     resource: "https://doi.org/10.1186/s12909-024-05602-z"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r?` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The protocol hypothesizes the intervention may result in decreased sick leave rates, enhanced patient safety culture, improvement in Apgar scores between one and 10 minutes after birth, and cost-related benefits. [→ Schram A. 2024](#schram-a-2024)

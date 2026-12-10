@@ -111,3 +111,6 @@ Early exam performance added 9% variance to Time 2 performance-avoidance goal pu
 - [The apparent benefit of late-measured mastery goals for exam performance is illusory, an artifact of goal regulation in response to earlier exam performance](illusory-late-measured-mastery-goal-effect.md) — related
 - [In Study 2, the SES gap on a final exam was reduced among students who strongly endorsed self-set mastery goals](ses-gap-reduced-self-set-mastery-goals-study2.md) — related
 - [Positive teacher feedback increases mastery and performance-approach goals and reduces performance-avoidance goals, while negative feedback does the reverse](positive-negative-feedback-goal-orientations.md) — related
+- [Achievement goal endorsement shows high rank-order stability (differential continuity) across a sequence of course exams](achievement-goals-high-differential-continuity.md) — related
+- [Mastery-approach goals decrease and performance-avoidance goals increase over an exam sequence, while performance-approach goals show mean-level stability](mean-level-change-mastery-down-avoidance-up.md) — related
+- [Study 3 replicates the stability-and-change pattern in the 2x2 framework, adding mastery-avoidance goals](study3-replicates-pattern-2x2-framework.md) — related

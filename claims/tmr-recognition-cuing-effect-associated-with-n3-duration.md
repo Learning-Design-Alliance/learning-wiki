@@ -9,7 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: whitmore-2022
     resource: "https://doi.org/10.1038/s41539-021-00119-2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Recognition accuracy (d′) increased after sleep overall (mean increase 0.43, t(22)=4.37, p<0.001), but the change did not differ between the cued and uncued classes; nevertheless the cuing effect on Δrecognition was associated with N3 duration (χ²(1,N=23)=5.56, p=0.02). [→ Whitmore 2022](#whitmore-2022)
@@ -55,3 +55,5 @@ Same within-subjects nap experiment (N=23 with recognition data after a technica
 - [Sleep-stage durations, sleep fragmentation, and pre- and post-cue EEG band power were not significantly correlated with forgetting of cued items or the TMR-SD effect](sleep-measures-uncorrelated-with-tmr-sd-outcomes.md) — related
 - [TMR effects depend on outcome measure: significant for recall and behavioral performance, not for recognition, SCR, or subjective ratings](tmr-outcome-measure-moderator.md) — a broader claim this one bears on
 - [Sleep TMR produces a small-to-moderate overall improvement in memory (Hedges' g=0.29)](tmr-overall-sleep-effect-g-029.md) — related
+- [Nap onset time was not associated with overall post-nap spatial recall accuracy or with the size of the cued-object memory advantage](nap-onset-time-unrelated-spatial-recall.md) — related
+- [Participants were unaware of which sounds were presented during their sleep, performing near chance in a forced recognition test](participants-unaware-sleep-sound-cues.md) — related

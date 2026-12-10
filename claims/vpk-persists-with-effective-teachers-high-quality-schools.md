@@ -50,3 +50,6 @@ IPTW-adjusted moderated multiple regressions on 806 complete-case TN-VPK cohort-
 - [The moderating timing of highly effective teachers differed by subject: immediately after PreK for ELA, in the two years before testing for math](teacher-timing-moderation-subject-specific-vpk.md) — related
 - [Non-participants outperformed VPK participants in 3rd grade math and ELA in low-quality schools with at least two highly effective teachers](vpk-negative-effect-low-quality-schools-effective-teachers.md) — related
 - [VPK participants scored higher than non-participants when they attended higher quality schools, but these two-way estimates were imprecise](vpk-school-quality-two-way-interaction-imprecise.md) — related
+- [TN-VPK achievement effects were moderated by ethnicity in 3rd grade: Hispanic nonparticipants outperformed Hispanic participants](tn-vpk-hispanic-ethnicity-moderation-third-grade.md) — related
+- [TN-VPK participants were more likely than nonparticipants to have an IEP in 6th grade](tn-vpk-more-iep-sixth-grade.md) — related
+- [Control children outperformed TN-VPK participants on 3rd-grade state achievement tests](tn-vpk-third-grade-achievement-lower.md) — related

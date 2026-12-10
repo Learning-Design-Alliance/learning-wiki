@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-02
 sources:
   - id: jelatu-2018
     resource: "https://doi.org/10.12973/iji.2018.11421a"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Understanding of geometry concepts was higher for students with high spatial ability than low spatial ability in both the experiment and control groups. [→ Jelatu 2018](#jelatu-2018)

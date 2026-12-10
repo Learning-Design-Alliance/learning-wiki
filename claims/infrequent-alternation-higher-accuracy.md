@@ -51,3 +51,4 @@ Overall accuracy comparison in Experiment 2's categorization task with 26 underg
 - [Whether a prototype or caricature is categorized more easily is predicted to depend on concept interrelatedness: prototype advantage for isolated, caricature advantage for interrelated concepts](prototype-caricature-interrelatedness-prediction.md) — related
 - [Imagery instructions yield more isolated concepts than discriminating-feature instructions, as shown by greater influence of nondiagnostic features on categorization accuracy](image-instructions-isolated-concepts-nondiagnostic-features.md) — related
 - [The alternation strategy yields higher accuracy than force tracing in gear-system prediction](alternation-more-accurate-than-force-tracing.md) — related
+- [Low-discriminability materials produced lower overall inductive-learning accuracy than high-discriminability materials](low-discriminability-lower-overall-accuracy.md) — related

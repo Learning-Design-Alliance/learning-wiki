@@ -9,7 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: hayes-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1747702"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Language group showed no significant effect on SS, SC, IST, comprehension, or the aggregate score. [→ Hayes 2026](#hayes-2026)

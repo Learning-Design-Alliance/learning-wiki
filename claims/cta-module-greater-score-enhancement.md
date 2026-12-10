@@ -74,3 +74,4 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [Post-test critical-thinking means differed (82.61 vs 74.66) after near-identical pretest means (50.18 vs 49.57)](stim-hots-posttest-means-8261-vs-7466.md) — related
 - [Experimental-group post-test scores were higher on each socioscientific decision-making aspect (describing, developing, evaluating) than the control group](pbl-module-per-aspect-posttest-higher.md) — related
 - [GIL students' posttest explanatory writing mean (71.14) exceeded the PBL group's (64.31)](gil-posttest-mean-exceeds-pbl-explanatory-writing.md) — related
+- [Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)](disney-nlp-gain-difference.md) — related

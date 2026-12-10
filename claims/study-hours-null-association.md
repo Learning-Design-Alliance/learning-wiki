@@ -51,3 +51,4 @@ Survey #2 secondary analysis (n = 252), study-hours question added in this surve
 - [Sleep duration the night before the test increases as test start time is delayed across shifts](later-test-shift-longer-sleep.md) — related
 - [Sleep duration the night before a test positively predicts test scores in both samples](test-eve-sleep-predicts-performance.md) — related
 - [Students reduce sleep duration the night before a test, delaying bedtime by about 1 hour and cutting sleep by roughly 2 hours, with more than 10% sleeping not at all](test-eve-sleep-reduction-undergraduates.md) — related
+- [Time spent on homework is a poor predictor of achievement, and effective instruction can cut the slow-to-fast learner time ratio from about 6 to 1 to perhaps 3 to 1](homework-time-weak-predictor-ratio-reducible.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-11-18
+source_checked: 2026-12-04
 sources:
   - id: danny-doucette-and-chandralekha-singh-2020
     resource: "https://doi.org/10.1119/1.5145518"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Leia reported that support from a female undergraduate teaching assistant and later recognition from students she taught as a UTU in physical chemistry were empowering and improved her sense of belonging and self-efficacy. [→ Danny Doucette and Chandralekha Singh 2020](#danny-doucette-and-chandralekha-singh-2020)

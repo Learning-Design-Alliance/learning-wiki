@@ -31,7 +31,7 @@ sources:
 # Explicit Instruction: Math Strategies
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 27 claims (20 for, 5 mixed, 2 against) · 36 studies (21 causal, 5 review, 4 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 8 of 36 report an effect size · 19 claims rest on one study
+> **Evidence** · 28 claims (21 for, 5 mixed, 2 against) · 37 studies (22 causal, 5 review, 4 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 9 of 37 report an effect size · 20 claims rest on one study
 
 ## Conditional relationship
 
@@ -136,6 +136,7 @@ Learners, tasks and outcomes differ across these claims (seventh-grade algebra, 
 - [Problem solving strategy is more effective than the scientific approach for students' mathematical creativity](../claims/problem-solving-strategy-more-effective-creativity.md) [+W] — attached 2026-11-02 from Hardi Tambunan (2019), which proposed "Prefer problem solving strategy over the scientific approach when the goal is students' higher order thinking skills in mathematics".
 - [Comparing alternative solution strategies yields greater procedural flexibility than sequential study of the same strategies for fifth- and sixth-graders learning computational estimation](../claims/comparison-greater-flexibility-estimation.md) [+M] — attached 2026-11-29 from It pays to compare: An experimental study on computational estimation, which proposed "Support comparison of solution strategies with aligned written records, explicit similarity/difference prompts, efficiency prompts, common labels, and supplementary direct instruction"; tests this page's relationship.
 - [The comparison manipulation changed intervention activity: compare students' explanations referenced multiple strategies and made more explicit comparisons, and comparison frequency predicted flexibility gains](../claims/comparison-manipulation-check-explanations.md) [+M] — attached 2026-11-29 from It pays to compare: An experimental study on computational estimation, which proposed "Support comparison of solution strategies with aligned written records, explicit similarity/difference prompts, efficiency prompts, common labels, and supplementary direct instruction".
+- [Explicit instruction about the occasions for using problem-solving procedures is distinctly advantageous for learning](../claims/eylon-explicit-conditions-advantageous.md) [+W] — attached 2026-12-05 from Jill Larkin et al. (1980), which proposed "Instruction should explicitly teach the conditions under which a procedure applies, not just the procedure's steps"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

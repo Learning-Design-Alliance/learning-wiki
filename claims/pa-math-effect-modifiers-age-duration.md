@@ -63,3 +63,5 @@ Meta-regression of study-level variables across the 11 studies in the meta-analy
 - [Intervention effects on academic achievement are not associated with children's age or intervention length](pa-effect-not-associated-age-length.md) — reports the opposite
 - [Flipped learning effects are moderated by education level, country development, and intervention length](flipped-learning-effect-moderators-level-country-length.md) — related
 - [PBL effect sizes do not differ significantly by grade, intervention duration, session length, or weekly frequency.](pbl-moderators-no-significant-differences.md) — reports the opposite
+- [Grade level, instrument type, intervention length, and country did not significantly moderate mathematics game-based learning effects](gbl-math-null-moderators-grade-instrument-length-country.md) — reports the opposite
+- [Effects of flipped learning were moderated by country and education level: effects were more than doubled in developing countries, and school-age samples showed almost twice the effect of university samples](flipped-moderators-country-education-level.md) — related

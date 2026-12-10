@@ -53,3 +53,9 @@ Omnibus MANCOVA on the nine study variables in the randomized trial "did not rev
 - [A significant multivariate group-by-time effect across the three outcome instruments](rmanova-omnibus-group-time-effect.md) — related
 - [The SEM-based intervention produced no significant improvements over direct instruction in cognitive reappraisal or normative adjustment](sem-no-gains-cognitive-reappraisal-normative-adjustment.md) — possibly the same claim (merge candidate)
 - [The SEM-based intervention produced no significant differences in the kind, stalker, and leader peer-nomination indicators of social acceptance](sem-no-gains-kind-stalker-leader-acceptance.md) — related
+- [The intervention produces a significant multivariate group x time interaction effect on classroom engagement overall](srl-intervention-multivariate-engagement-interaction.md) — related
+- [At pre-test the TM-DI control group scored significantly higher on interpersonal competence (d = 0.35), with no other baseline differences between groups](pretest-interpersonal-advantage-control-group.md) — related
+- [An SEM-based physical education program (MooN) improves interpersonal competence in preadolescents more than a TM-DI active control (d = 0.63)](sem-moon-interpersonal-competence-gain.md) — related
+- [An SEM-based physical education program (MooN) improves intrapersonal competence in preadolescents more than a TM-DI active control (d = 0.44)](sem-moon-intrapersonal-competence-gain.md) — related
+- [Post-test self-demand perfectionist efforts differed significantly between SEM-based MooN and TM-DI groups (d = 0.39), though the authors state Hypothesis 3 was not confirmed](sem-moon-self-demand-perfectionist-efforts-difference.md) — related
+- [Math performance improved from pretest to posttest in all conditions, with no condition differences in progression](math-gains-all-conditions-no-condition-differences.md) — related

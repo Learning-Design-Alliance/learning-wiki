@@ -9,7 +9,7 @@ id: dialogic-reading-improves-language-outcomes
 aliases: [dialogic-reading-improves-expressive-language]
 evidence_strength:
 newest_evidence: 2009
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: mol-et-al-2008
     resource: "https://doi.org/10.1080/10409280701838603"
@@ -35,7 +35,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r?` · `q3` · `i2` medium
-> **Currency** · newest study 2009 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 Dialogic reading — an adult reading interactively with a child using prompts, questions, feedback, and expansion of the child's utterances — produces larger gains in expressive vocabulary and oral language than simple read-alouds.
 
@@ -137,3 +137,4 @@ A meta-analysis of 31 experiments and quasi-experiments (2,049 children) in whic
 - [Using everyday activities as sources of child learning opportunities yields child and parent benefits superior to embedding traditional intervention practices in everyday activities](everyday-activities-superior-to-embedded-traditional-practices.md) — related
 - [Dialogic teaching interventions show positive but variable effects on mathematics attainment, from minimal to substantial](dialogic-teaching-variable-math-effects.md) — related
 - [A 6-week shared book-reading intervention produces a significant effect on infants' TADI language scores compared to controls](shared-reading-intervention-tadi-language-effect.md) — related
+- [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](bebs-child-language-gains.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: gaspar-et-al-2018
     resource: "https://doi.org/10.5539/jel.v7n6p57"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`–`q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Boys from the intervention group presented higher post-intervention than pre-intervention results in Emotional Regulation (F = 5.34), Interpersonal Relationships (F = 7.42) and Goals Definition (F = 9.85). [→ Gaspar et al. 2018](#gaspar-et-al-2018)
@@ -72,3 +72,5 @@ Authors' reported teacher perception in the discussion, attributed to the progra
 ## Related Claims
 - [A school-based social-emotional skills program produced significant pre-post gains in interpersonal relationships and defining goals, while a waiting-list group showed no significant change](isc-program-improves-interpersonal-relationships-and-goal-definition.md) — related
 - [The program affected both genders similarly, except boys improved significantly more in emotional attention, clarity, and assertive strategies](ei-program-gender-differential-effect.md) — related
+- [Moral-emotion gains from the intervention appeared in girls but not in boys](cpbl-moral-emotion-gains-girls-not-boys.md) — related
+- [Boys in the Emotional Literacy program improved self-perceived emotional competence at both post-tests, an effect not found for girls (significant group × gender × time interaction on the ESCQ-C)](el-boys-escq-c-posttest-improvement.md) — related

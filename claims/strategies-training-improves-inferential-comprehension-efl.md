@@ -9,7 +9,6 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-05
 sources:
   - id: mistar-et-al-2016
     resource: "https://doi.org/10.5539/elt.v9n2p49"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group significantly outperformed the control group on inferential comprehension (ANCOVA F = 11.37, p = .001). [→ Mistar et al. 2016](#mistar-et-al-2016)
@@ -55,3 +54,4 @@ Same quasi-experiment (N=71, ANCOVA with mid-semester covariate). Inferential co
 - [Question-generation strategy significantly improves Iranian female EFL learners' reading comprehension](question-generation-improves-female-efl-reading-comprehension.md) — related
 - [NLP instruction significantly improves ESP reading comprehension of Iranian undergraduate EFL learners](nlp-instruction-improves-esp-reading-comprehension.md) — related
 - [Question-generation strategy significantly improves Iranian male EFL learners' reading comprehension](question-generation-improves-male-efl-reading-comprehension.md) — related
+- [Intervention-group students also performed better than control-group students on a learning test after the intervention](ig-better-learning-test-postintervention.md) — related

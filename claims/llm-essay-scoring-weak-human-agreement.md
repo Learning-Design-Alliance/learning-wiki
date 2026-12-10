@@ -9,7 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 recheck_by: 2029
 sources:
   - id: jerin-george-mathew-2026
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Across ASAP and DREsS datasets, LLM-human score agreement (QWK below 0.30 on ASAP; at most 0.34 on DREsS) is substantially weaker than human inter-rater agreement (QWK 0.72). [→ Jerin George Mathew 2026](#jerin-george-mathew-2026)
@@ -85,3 +85,4 @@ Evaluation of six GPT and Llama models prompted out-of-the-box to score essays o
 - [AI-generated scores show weak agreement with instructor grading of physics lab reports (ρ = 0.38, MAE = 1.01), with the AI assigning lower scores on average](ai-batch-grading-weak-agreement-instructor-scores.md) — related
 - [Both LLMs correlate only weakly with human ground-truth scores overall, with agreement strongest for Programming and near-zero for Mathematics](weak-human-llm-grading-agreement.md) — related
 - [ChatGPT-based automated scoring correlates strongly with human ratings of L2 writing accuracy, surpassing Grammarly in one comparison](chatgpt-writing-accuracy-assessment-human-correlation.md) — related
+- [Expert adjudication of discrepant q-entries split between the two sources, overriding ChatGPT-4o on attribute G4 and endorsing its coding on attribute D7](chatgpt4o-qmatrix-discrepancy-expert-adjudication.md) — related

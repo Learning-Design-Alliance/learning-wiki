@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: s-y-math-2026
     title: S. Y. Math 2026
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · S. Y. Math 2026: the intervention came bundled with another change (read from the study by two models, 2026-11-05)
 
 ## Subclaims

@@ -8,7 +8,7 @@ generated:
 id: belonging-interventions-improve-outcomes
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-11-06
+source_checked: 2026-12-04
 sources:
   - id: walton-cohen-2011
     resource: "https://doi.org/10.1126/science.1198364"
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r3` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 Brief, targeted interventions that address students' doubts about whether they belong in school can improve academic outcomes, particularly during transitions and for students from groups subject to negative stereotypes about their ability.
 
@@ -128,3 +128,4 @@ Open questions include durability (whether effects persist beyond the transition
 - [Self-affirmation improves school belonging (all eight assessing studies) and reduces disciplinary incidents, with effects stronger for belonging than psychological distress](affirmation-belonging-discipline-effects.md) — related
 - [Brief social-belonging interventions can produce long-lasting benefits for minority students](brief-social-belonging-interventions-long-lasting.md) — related
 - [A brief belonging reappraisal intervention raises sixth-grade GPAs and reduces failing grades during the middle school transition](belonging-reappraisal-improves-gpa-middle-school.md) — related
+- [Belonging uncertainty before college predicted lower first-year persistence among urban charter graduates](belonging-uncertainty-predicted-charter-persistence.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: courteille-olivier-2018
     resource: "https://doi.org/10.5116/ijme.5aa3.ccf2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On the retention test taken after a minimum of two months, the VP and lecture groups did not differ significantly. [→ Courteille Olivier 2018](#courteille-olivier-2018)
@@ -58,3 +58,4 @@ In the same randomized trial, 81% of participants (n=138) completed both tests, 
 - [Key feature-based instruction on multiple short virtual patient cases shows no statistically significant advantage over systematic instruction on few long cases for clinical reasoning skills](kf-vs-systematic-vp-instruction-no-significant-difference.md) — related
 - [At 6 months, the full video and short answer questions groups retained knowledge significantly while the logic puzzles group did not, with no significant between-group difference in retention](six-month-retention-full-video-and-short-answer-but-not-logic-puzzles.md) — related
 - [Knowledge retention over 10 weeks did not differ significantly between didactic and asynchronous instruction](similar-retention-didactic-asynchronous.md) — related
+- [PB-ARS shows no statistically significant effect on long-term (10-week) retention of orthodontic knowledge](pb-ars-no-significant-long-term-retention.md) — related

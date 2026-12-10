@@ -50,3 +50,4 @@ ANCOVA of the randomized trial (484 students randomized 2:1; researcher treatmen
 - [The intervention produced no statistically significant effects on standardized measures of reading comprehension](no-transfer-to-standardized-reading-comprehension.md) — related
 - [Despite intervention gains, roughly half of students in both conditions remained below a standard score of 85 in reading at posttest](students-remain-below-grade-level-posttest.md) — related
 - [The intervention produced no statistically significant effects on standardized reading comprehension measures, with mixed effects (ES = −0.02, 0.14)](no-significant-comprehension-effects-standardized-measures.md) — a narrower finding that bears on this claim
+- [The interventions produced no significant mean differences in reading comprehension, with an intent-to-treat effect of g = .01 on the GMRT](null-mean-effect-reading-comprehension-g01.md) — related

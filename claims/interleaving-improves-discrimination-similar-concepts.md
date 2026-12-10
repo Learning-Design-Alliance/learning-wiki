@@ -53,3 +53,4 @@ The special issue introduction previews Rohrer's review article on interleaving,
 - [The discriminative-contrast hypothesis treats spacing and interleaving as distinct effects, with interleaving benefits more likely for similar than dissimilar interleaved tasks](discriminative-contrast-distinct-effects.md) — a broader claim this one bears on
 - [Interleaving is more effective for materials with a low degree of discriminability](interleaving-effectiveness-low-discriminability.md) — related
 - [All 67 reviewed interleaving studies demonstrated the interleaving effect using very similar interleaved concepts](interleaving-effect-requires-similar-discriminable-materials.md) — a broader claim this one bears on
+- [The effectiveness of interleaving depends on the processing requirements of the task: it benefits discriminative-contrast tasks but impairs shared-feature analysis](interleaving-effectiveness-depends-task-processing-requirements.md) — related

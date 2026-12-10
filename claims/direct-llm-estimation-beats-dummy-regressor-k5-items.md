@@ -9,7 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-10-28
+source_checked: 2026-12-10
 recheck_by: 2029
 sources:
   - id: pooya-razavi-2026
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-10-28 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i3` On the holdout sample, difficulty estimates predicted from rescaled GPT-4o ratings (via per-grade regressions fit on training items) showed lower error than the dummy regressor and correlated strongly with true difficulties for math (r = .83) and reading (r = .81). [→ Pooya Razavi 2026](#pooya-razavi-2026)
@@ -78,3 +78,6 @@ Reading holdout results for the direct approach (GPT-4o 1-100 ratings, standardi
 - [Angoff estimates correlated with observed item difficulty more strongly for LLMs than for faculty judges](llm-angoff-item-difficulty-correlation.md) — related
 - [Zero-shot comparative prompting of instruction-tuned LLMs ranks MC question difficulty more effectively than absolute prompting, with a Spearman's correlation of 40.4%](zero-shot-comparative-difficulty-ranking-outperforms-absolute.md) — related
 - [Zero-shot difficulty-ranking performance plateaus with decreasing variance as the number of samples/comparisons K increases](zero-shot-performance-plateaus-with-k.md) — related
+- [High LLM performance often impedes accurate item difficulty estimation, as models struggle to simulate student capability limitations even when explicitly prompted to adopt specific proficiency levels](high-performance-impedes-difficulty-estimation.md) — reports the opposite
+- [Zero-shot LLaSA difficulty estimates show a high correlation with the regressed IRT curve derived from student question-solving records](zeroshot-llasa-correlates-irt-difficulty.md) — related
+- [Zero-shot LLaSA estimates question difficulty without student question-solving records, with performance comparable to strong baseline models](zeroshot-llasa-difficulty-estimation-without-records.md) — related

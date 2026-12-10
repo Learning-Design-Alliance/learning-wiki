@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: fu-jie-2026
     resource: "https://doi.org/10.1186/s12909-026-09468-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In RCTs of neurology education in mainland China, TBL alone or combined with other teaching methods was associated with higher self-study ability (SMD = 1.15, 3 studies), communication skills (SMD = 2.36, 4 studies), and teamwork ability (SMD = 0.97, 3 studies) than LBL. [→ Fu Jie 2026](#fu-jie-2026)
@@ -93,3 +93,4 @@ Meta-analysis of 16 RCTs (1,267 students, interns and residents) in neurology ed
 - [TBL promoted classroom engagement but did not seem associated with better learning outcomes](tbl-engagement-not-better-outcomes.md) — reports the opposite
 - [Evidence is not sufficiently strong to warrant that TBL is more effective than other teaching methods in undergraduate nursing education](tbl-not-proven-superior-other-methods-nursing.md) — related
 - [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](tbl-problem-solving-critical-thinking-divergent.md) — reports the opposite
+- [Majority of SPOC&TBL students reported the model improved motivation, self-directed learning, teamwork, communication and clinical thinking](spoc-tbl-students-report-eight-ability-gains.md) — related

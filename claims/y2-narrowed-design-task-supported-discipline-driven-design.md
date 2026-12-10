@@ -9,7 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: debra-bernstein-2022
     resource: "https://doi.org/10.1007/s11423-021-10061-0"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` During Y2, each focal group completed an animal structure–function analysis and designed a robot based on one of the four digging animals presented in the curriculum. [→ Debra Bernstein 2022](#debra-bernstein-2022)
@@ -52,3 +52,4 @@ Case study of a Y2 focal group (pangolin) in a rural enrichment block: the narro
 - [Y2 students did not always extend their animal structure–function understanding to the choice or use of building materials](y2-materials-choice-gap.md) — related
 - [With the revised Y3 curriculum, students conducted more in-depth structure–function analyses that guided their robot designs, mimicking both structure and function](y3-deeper-analysis-guided-design.md) — related
 - [The Y1 curriculum's engineering design goals were too extensive for an integrated project](y1-ed-goals-too-extensive-for-integration.md) — related
+- [Implementation checks confirmed that students in both conditions worked with the resource prompts and perceived resource separateness as intended](implementation-manipulation-check.md) — related

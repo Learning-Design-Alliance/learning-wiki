@@ -9,7 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: tan-2024
     resource: "https://doi.org/10.1007/s10648-024-09929-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Meta-regressions found no significant difference in SES effect sizes by SES indicator (parental education, occupational status, family income, home resources; k = 39) or by outcome type (languages versus STEM; k = 23), and none for secondary or high school compared with kindergarten-elementary students; effects were larger for university students (two effect sizes) and in 1950–1959 than before 1950 (one effect size per decade before 1990), both read with caution by the author. [→ Tan 2024](#tan-2024)
@@ -62,3 +62,4 @@ The second-order meta-analysis included four moderator variables: types of SES i
 - [Students with high educational goals gain more achievement from both higher individual SES and attending higher-SES schools (interaction B = 0.02 mathematics; 0.02 and 0.01 science)](education-goal-moderates-ses-effects.md) — related
 - [Socioeconomic level significantly predicts academic achievement in all models, with higher level predicting better achievement](socioeconomic-level-predicts-all-achievement-models.md) — a narrower finding that bears on this claim
 - [Grade level moderates the SES-achievement correlation, which increases from kindergarten to middle school but drops at high school to near elementary levels](grade-level-moderates-ses-achievement-correlation.md) — reports the opposite
+- [School leadership effects did not differ significantly across school SES, grade levels, school performance levels, leadership positions, leadership data sources, study types, or publication year](contextual-methodological-moderators-nonsignificant-leadership-effects.md) — related

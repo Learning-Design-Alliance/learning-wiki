@@ -75,3 +75,4 @@ A process analysis of the scholarship program's operation, reported by Mathemati
 - [Participation in NIH loan repayment programs is associated with longer stays at the NIH and in research careers](loan-repayment-participation-longer-research-stays.md) — related
 - [Service scholarship and loan forgiveness programs effectively recruit and retain high-quality professionals when they cover a significant portion of tuition or living costs](service-scholarships-recruit-retain-when-generous.md) — a broader claim this one bears on
 - [Eligibility for NIH loan repayment is associated with higher recruitment success of biomedical researchers](loan-repayment-eligibility-higher-recruitment-success.md) — related
+- [Cohort 1 scholars who elected mock NIH-like review were awarded funding at higher percentages than those who did not (20% vs. 16.7%; 60% vs. 16.7% among applicants)](mock-review-participation-associated-funding-awards.md) — related

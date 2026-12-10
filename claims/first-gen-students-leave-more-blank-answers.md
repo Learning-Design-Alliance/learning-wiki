@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-21
+source_checked: 2026-12-05
 recheck_by: 2023
 sources:
   - id: cassandra-paul-2018
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` The average fraction of blank answers left by first-generation students is about 1.3 times the average over non-first-generation students. [→ Cassandra Paul 2018](#cassandra-paul-2018)

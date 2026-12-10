@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 87 claims (50 for, 34 mixed, 3 against) · 74 studies (34 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 19 of 74 report an effect size · 79 claims rest on one study
+> **Evidence** · 89 claims (51 for, 35 mixed, 3 against) · 76 studies (36 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 19 of 76 report an effect size · 81 claims rest on one study
 
 ## Conditional relationship
 
@@ -148,6 +148,8 @@ Claims read against this model that do not change it. Each says what it is and w
 - [Competition-widget users show better overall learning efficiency (improvement per hour and per test across total study time)](../claims/competition-better-total-learning-efficiency.md) [+W] — attached 2026-12-01 from Worm BS (2014), which proposed "Add score-comparison competition widgets to e-learning quiz modules to motivate activity and improve learning efficiency"; tests this page's relationship.
 - [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](../claims/gamification-all-elements-learning-performance-gain.md) [+W] — attached 2026-12-01 from Coelho et al. (2025), which proposed "Adopt a holistic approach integrating complementary game elements strategically rather than applying elements in isolation"; tests this page's relationship.
 - [Badges alone significantly raised cognitive load compared to the challenges group and the all-elements group, contrary to the hypothesis that gamification reduces load](../claims/badges-alone-increase-cognitive-load.md) [~W] — attached 2026-12-01 from Coelho et al. (2025), which proposed "Adopt a holistic approach integrating complementary game elements strategically rather than applying elements in isolation".
+- [The effect of gamification decreased after four weeks for all behavioral measures, with the decline ending sooner for attempts than for system access and IDE usage, supporting the novelty effect](../claims/gamification-novelty-effect-decrease-after-four-weeks.md) [~W] — attached 2026-12-10 from Rodrigues et al. (2022), which proposed "Educators can use gamification within a safe period of at least four weeks before its effect starts to decrease".
+- [Students rated Quizizz favorably for vocabulary training and autonomy, with all means above 3.5](../claims/quizizz-favorable-perception-means-above-3-5.md) [+W] — attached 2026-12-10 from Benjamin Panmei et al. (2023), which proposed "Integrate gamification apps into outside-classroom vocabulary learning to facilitate training and foster autonomy, with app-specific caveats".
 
 ## Objective and learner-valued goal
 

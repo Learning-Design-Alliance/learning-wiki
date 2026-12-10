@@ -89,3 +89,4 @@ Same questionnaire's lower-agreement items: adequate time to view videos (Q2, 78
 - [Students valued the teacher's lecture on key points and question-and-answer sessions above peer discussion in the flipped classroom](teacher-lecture-qa-rated-above-peer-discussion.md) — related
 - [Students responded positively to MS-PDCA learning, with 93% reporting the learning phases helped them understand the topic](ms-pdca-positive-student-responses.md) — related
 - [FC students held significantly more positive attitudes toward and satisfaction with the teaching model than LBL students on most measured attributes](fc-positive-attitudes-satisfaction.md) — related
+- [Sixth-grade students expressed positive attitudes towards the flipped classroom's effect on their science performance, with maximum agreement that it made learning easier and more motivating](grade6-students-positive-attitudes-flipped-classroom.md) — related

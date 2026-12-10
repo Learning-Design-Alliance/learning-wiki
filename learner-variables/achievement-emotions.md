@@ -13,7 +13,7 @@ generated:
 # Achievement Emotions
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 307 claims (212 show a difference, 65 mixed, 30 no difference) · 196 studies (72 associational, 61 causal, 18 review, 17 qualitative, 15 design, 10 theoretical, 3 quant-synthesis), `q1`–`q4` · 44 of 196 report an effect size · 304 claims rest on one study
+> **Evidence** · 315 claims (215 show a difference, 68 mixed, 32 no difference) · 200 studies (74 associational, 63 causal, 18 review, 17 qualitative, 15 design, 10 theoretical, 3 quant-synthesis), `q1`–`q4` · 45 of 200 report an effect size · 312 claims rest on one study
 
 ## Description
 Achievement emotions are the emotions learners feel about learning activities (enjoyment, boredom, frustration) and about their outcomes (pride, shame, hope, hopelessness). In control-value theory they arise from how much control a learner feels over an activity and how much they value it. Positive activating emotions such as enjoyment go with engagement and achievement, deactivating ones such as boredom with disengagement, and the relationship runs both ways. Anxiety is an achievement emotion with its own page, [academic anxiety](academic-anxiety.md); enjoyment overlaps with [interest](interest.md).
@@ -352,6 +352,14 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [Higher regulatory teaching levels are associated with more positive and fewer negative achievement emotions](../claims/regulatory-teaching-level-achievement-emotions.md) [+M] — measured as an outcome of the instruction studied
 - [Negative feedback elicits stronger negative emotional responses than positive feedback.](../claims/negative-feedback-stronger-negative-emotions.md) [+W] — measured as an outcome of the instruction studied
 - [Direct instruction increases boredom toward ELA essay content, while authentic 5E instruction produces no change in boredom](../claims/direct-instruction-increases-boredom-ela.md) [~W] — measured as an outcome of the instruction studied
+- [Confusion is negatively correlated with standardized state test scores in the Reasoning Mind platform](../claims/confusion-negative-correlation-staar.md) [-W] — learners who differ on it differ in outcomes
+- [Confusion sequences are generally negatively correlated with learning activities but not significantly for sequences returning to engaged concentration](../claims/confusion-sequences-activity-correlations.md) [~M] — learners who differ on it differ in outcomes
+- [Frustration and boredom sequences show unexpectedly similar relationships with student activity, contradicting the claim that frustration is better for learning than boredom](../claims/frustration-boredom-similar-implications.md) [~M] — learners who differ on it differ in outcomes
+- [Frustration shows no statistically significant correlation with standardized state test scores in Reasoning Mind](../claims/frustration-null-correlation-staar.md) [-M] — learners who differ on it differ in outcomes
+- [Students shifting from engaged concentration to frustration make fewer actions in Reasoning Mind, with the strongest negative correlations of the study](../claims/eng-to-frustration-fewer-actions.md) [+M] — learners who differ on it differ in outcomes
+- [Game enjoyment predicts increases from pregame to postgame in intention to drink less and drinking refusal self-efficacy](../claims/enjoyment-predicts-postgame-alcohol-outcomes.md) [+M] — learners who differ on it differ in outcomes
+- [In a serious game, longer game time was associated with greater self-reported enjoyment while risky alcohol decisions were associated with lower self-reported enjoyment in a one-group pre-post study](../claims/game-time-and-risky-decisions-predict-enjoyment.md) [+M] — measured as an outcome of the instruction studied
+- [Some students found being forced to do scaffolding in the Assistment system sometimes frustrating](../claims/forced-scaffolding-sometimes-frustrating.md) [~M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

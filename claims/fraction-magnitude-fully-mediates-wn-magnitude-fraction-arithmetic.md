@@ -55,3 +55,4 @@ Mediation analysis (Table 3, first row) with alpha .05: indirect effect β = .13
 - [Contrary to hypothesis, first graders' whole number arithmetic knowledge predicted eighth graders' fraction magnitude knowledge](wn-arithmetic-unexpectedly-predicts-fraction-magnitude.md) — related
 - [Spatial ability does not account for the predictive relation between early whole number magnitude knowledge and later fraction magnitude knowledge](spatial-ability-does-not-explain-magnitude-continuity.md) — related
 - [Improvement in the measurement interpretation of fractions fully mediated the effect of intervention versus control on NAEP fraction performance](measurement-interpretation-improvement-mediates-naep-fraction-effects.md) — related
+- [Gaming the system fully mediated the relation between learning condition and learning outcomes](gaming-the-system-fully-mediates-condition-learning.md) — related

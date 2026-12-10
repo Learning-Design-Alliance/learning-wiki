@@ -49,3 +49,4 @@ The review reports, citing Lane and Robertson (1979), that "chess players' memor
 - [Skilled activities can be interrupted and later resumed without major performance effects because LT-WM storage persists in LTM and is reinstated by reactivating retrieval cues](lt-wm-supports-interruption-and-resumption.md) — related
 - [Experts' superior memory for domain materials disappears when the materials are randomly rearranged](expert-memory-advantage-disappears-random-arrangement.md) — related
 - [Expert performance rests on a large base of domain-specific patterns accessed by recognition, not on general reasoning alone](expertise-depends-on-domain-specific-pattern-base.md) — related
+- [Chess masters reproduce real game positions from brief exposure with high accuracy, but their advantage disappears with random board arrangements](chess-expert-memory-disappears-random-boards.md) — related

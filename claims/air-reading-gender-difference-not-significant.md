@@ -64,3 +64,4 @@ Subgroup analysis by gender within the main RCT model with interaction terms; th
 - [The dance intervention's effect on social skills was similar for boys and girls in the experimental group](dance-intervention-effect-similar-boys-girls.md) — related
 - [No gender difference in social skill development except a marginal one in hyperactivity favoring girls](no-gender-difference-social-skill-development-except-hyperactivity.md) — related
 - [Male students scored on average 2.6 points higher than female students on the SEPA-math post-test, a difference that was not statistically significant](sex-difference-posttest-not-significant.md) — related
+- [Gender moderated the effect of discussion group size on learning gain: the benefit of four-member groups appeared among female students only](gender-moderates-group-size-learning-gain.md) — related

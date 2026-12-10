@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-05
 sources:
   - id: kenan-baş-2019
     resource: "https://doi.org/10.7575/aiac.ijels.v.7n.2p.107"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the experimental group there was no statistically significant difference between posttest and permanence-test scores, indicating retained knowledge. [→ Kenan BAŞ 2019](#kenan-bas-2019)
@@ -87,3 +86,4 @@ Between-group comparison of permanence-test means (experimental 74.74, control 6
 - [Performance declined from final post-test to 4-week retention test, but the deterioration was not statistically significant](retention-deterioration-not-significant-bronchoscopy.md) — related
 - [Significant assessment-by-retention interaction on Task 1: ChatGPT and Google groups' scores declined at three-week retention while control and e-textbook groups stayed stable](task1-retention-interaction-chatgpt-google-decline.md) — related
 - [The program's effects were permanent: experimental-group scores continued to improve significantly between posttest and the three-week monitoring test](mcep-effects-permanent-monitoring-test.md) — related
+- [Delayed posttests 10 weeks after the interventions showed participants maintained their listening and vocabulary ability](delayed-posttests-retention-10-weeks.md) — related

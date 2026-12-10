@@ -8,7 +8,6 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-19
 evidence_strength: moderate
-source_checked: 2026-11-20
 sources:
   - id: ilya-musabirov-2024
     title: Ilya Musabirov 2024
@@ -28,7 +27,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
-> **Currency** · no dated study recorded · checked against its sources 2026-11-20 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the adaptive arm, the algorithm served 262 (82.6%) students the self-explanation prompt condition, which the authors describe as more than a 30% reallocation toward a better outcome. [→ Ilya Musabirov 2024](#ilya-musabirov-2024)

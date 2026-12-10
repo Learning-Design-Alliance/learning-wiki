@@ -50,3 +50,4 @@ The authors' interpretation linking the measured accuracy shifts to equity conce
 - [AI companions are frictionless and sycophantic, lacking the corrective feedback that real relationships provide](sycophantic-ai-companions-lack-corrective-feedback.md) — related
 - [LLM student simulators exhibit near-zero Selective Flip Score, flipping at similarly high rates under targeted, misaligned, and generic feedback](llm-simulators-near-zero-sfs-indiscriminate-flipping.md) — related
 - [Stronger problem-solving capability predicts lower misconception faithfulness: flip rate under generic feedback correlates negatively with SFS (Pearson r = -0.94, p = 0.002)](model-capability-negatively-correlates-sfs.md) — related
+- [Unsuccessful analogies may produce misunderstandings that lead to harmful misconceptions](unsuccessful-analogies-harmful-misconceptions.md) — related

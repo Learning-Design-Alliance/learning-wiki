@@ -67,3 +67,4 @@ The interaction profile (Figure 2) is described in text: the models "tended to i
 - [Low academic procrastination students achieved higher physics achievement than high procrastination students](lap-higher-physics-achievement-than-hap.md) — related
 - [Pretest (initial achievement) covariate significantly predicted posttest physics achievement](pretest-covariate-physics-achievement.md) — related
 - [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related
+- [No interactive effect between learning model (PjBeL vs DeL) and academic procrastination (LAP vs HAP) on achievement or critical thinking](no-interaction-model-procrastination.md) — reports the opposite

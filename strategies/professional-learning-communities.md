@@ -82,6 +82,7 @@ PLCs work when they shift professional learning from transmission (expert delive
 - [Lesson-sharing with structured reflection prompts as a professional development activity for refining conceptions of inquiry](lesson-sharing-reflection-prompts-strategy.md)
 - [Structured preparation and coaching of teaching assistants before delivering inquiry laboratories](teaching-assistant-preparation-for-inquiry-labs.md)
 - [Implement school PLCs through action research cycles with training workshops and regular data-focused collaborative meetings](plc-action-research-implementation-strategy.md)
+- [Support teachers in DBDM through coaching, data teams, and training on working with data and evidence-based reading methods](dbdm-teacher-support-coaching-data-teams.md)
 
 ## Examples
 - **Solution Tree / DuFour model** ([solutiontree.com](https://www.solutiontree.com)) — the most widely adopted PLC framework; schools organize into course-alike or grade-level teams running assessment-analysis cycles.

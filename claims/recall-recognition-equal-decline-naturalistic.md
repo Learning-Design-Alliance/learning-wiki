@@ -51,3 +51,4 @@ Item-level hierarchical regression of Algebra 1 items; adding item format and co
 - [Initial retrieval conditions that provide less cue support, such as free recall rather than recognition or fewer letter cues, tend to produce better retention despite lower initial success](less-initial-retrieval-support-produces-better-retention.md) — reports the opposite
 - [Practice test format moderates the testing effect: mixed-format (g = 0.80) and multiple-choice (g = 0.70) practice tests produced larger effects than short-answer tests (g = 0.48)](practice-test-format-moderates-effect.md) — related
 - [Recall versus recognition response format changes difficulty estimates for vocabulary items](recall-recognition-difficulty-differ.md) — related
+- [Grouping test formats as receptive recall, productive recall, recognition, and other best predicts learning gains](test-format-grouping-receptive-productive-recognition-other.md) — related

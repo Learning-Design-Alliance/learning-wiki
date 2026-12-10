@@ -71,3 +71,4 @@ The review's synthesis of two included studies (Agrawal et al.; Colenda et al.) 
 - [Facebook-based digital storytelling helped cross-national students overcome stereotypes and share opinions](facebook-digital-storytelling-overcame-stereotypes.md) — related
 - Comedic and authoritative scientific videos produced no significant difference in students' climate change knowledge or attitudes — a narrower finding that bears on this claim
 - [A substantial share of participating students reported changed values and opinions about other cultures and the situation of migrants after the course](sis-changed-values-migrants-cultures.md) — a narrower finding that bears on this claim
+- [What students were taught in high school shapes their views on what should be taught in high school](high-school-experience-shapes-should-be-taught-views.md) — related

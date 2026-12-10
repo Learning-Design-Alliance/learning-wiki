@@ -53,3 +53,4 @@ Mediation analyses (Table 4) showed a significant indirect path through effort c
 - [Interest value mediates the relationship between math anxiety and math achievement in both grades](interest-value-mediation-math-anxiety-achievement.md) — related
 - [Pre-actional metacognitive, motivational, and positive-emotional components are positively associated with regulatory behavior in the actional phase, while anger and anxiety are negatively associated](pre-actional-components-predict-actional-regulation.md) — related
 - [Math anxiety is negatively related to math achievement in both grade five and grade eight students](math-anxiety-negatively-related-math-achievement-grades-5-8.md) — related
+- [Emotional cost negatively predicts emotional engagement while task effort and outside effort costs show no significant associations with any engagement dimension](emotional-cost-lowers-emotional-engagement-effort-costs-null.md) — related

@@ -57,3 +57,4 @@ The review reports, citing Jenifer et al. (2023) and Muradoglu et al. (2025), th
 - [Beliefs that physics requires innate brilliance help explain the lack of women in physics](brilliance-beliefs-explain-women-underrepresentation.md) — a narrower finding that bears on this claim
 - [Theorists report perseverance and endurance matter more for success in theoretical physics than innate brilliance](perseverance-over-brilliance-theory-careers.md) — related
 - [Educators view the inequitable culture of physics, including brilliance attribution and overconfident self-presentation, as a major barrier that could seep into QIST](physics-culture-barrier-qist-diversity.md) — related
+- [Children aged 3–6 on average associated math with their own gender, indicating in-group favoritism rather than stereotype endorsement](young-children-math-own-gender-in-group-preference.md) — related

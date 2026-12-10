@@ -61,3 +61,4 @@ K-means clustering on Phase 0 LMS trace data from 94 students, using the Ye and 
 - [Log data identify two flipped-classroom clusters, an assessment-oriented approach (higher post-lecture quiz proportion) and a preparation-oriented approach (higher pre-lecture activity proportions)](log-data-preparation-assessment-clusters.md) — related
 - [Physicians could not be grouped into distinct learner clusters by motivation, self-assessment, and risk perception in the POCUS context](pocus-no-learner-clusters.md) — related
 - [Clustering 292 students' logs yields five SRL profiles differing in proactivity and performance](five-srl-profiles-292-students.md) — related
+- [The EM classification stabilizes early: about 63% of the log data (roughly 60 problems, about two days of instruction) suffices to classify three quarters of students into their final profile.](em-profile-stabilizes-early.md) — related

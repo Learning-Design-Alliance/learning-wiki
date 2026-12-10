@@ -52,3 +52,5 @@ Narrative literature review attributing this pattern to cited studies; the revie
 - [A four-predictor model of L2 proficiency, anxiety, strategy mastery and motivation explains 18% of variance in incidental vocabulary acquisition](learner-factors-model-18-percent-variance.md) — related
 - [Higher L2 reading proficiency, motivation, and involvement load are associated with larger incidental vocabulary gains](proficiency-motivation-involvement-gains.md) — related
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — related
+- [Working memory capacity shows a small pooled correlation with L2 reading (r = .300)](wm-l2-reading-pooled-correlation-small.md) — related
+- [The WM–L2 reading correlation is larger when WM span task reliability is not reported than when it is](wm-span-reliability-nonreporting-larger-correlation.md) — related

@@ -55,3 +55,4 @@ The review argues, citing prior work, that scarcity captures mental resources, t
 - [Parenting quality and life stress fully mediate the relationship between SES and children's hippocampal volume](stress-parenting-mediate-ses-hippocampal-volume.md) — related
 - [The direct and indirect costs of schooling are often too high for hunter-gatherer families, constituting an economic barrier to attendance](economic-barriers-hunter-gatherer-schooling.md) — related
 - [Parental education and family financial support show no direct association with medical school performance; maternal German nativity is an exception](parental-background-no-direct-performance-effect.md) — related
+- [Mothers of low SES children report higher depression and more unhealthy behaviors, while mothers of high SES children report higher work- and family-transition stress](maternal-depression-unhealthy-behaviors-low-ses.md) — related

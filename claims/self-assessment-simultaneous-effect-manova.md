@@ -51,3 +51,4 @@ One-way MANOVA testing the joint effect on independence and writing competence; 
 - [The CEA learning model has a significant simultaneous effect on EFL students' speaking performance and feedback literacy](cea-simultaneous-effect-speaking-feedback-literacy.md) — related
 - [MANOVA shows a significant multivariate class effect favoring the video group on SPS and concept mastery combined](manova-significant-class-effect-sps-cm.md) — related
 - Learning method has a significant multivariate effect on the combined personal intelligence outcomes (interpersonal and intrapersonal) — related
+- [Problem-based learning together with problem-solving skills significantly influences students' scientific writing skills](pbl-and-problem-solving-influence-scientific-writing.md) — related

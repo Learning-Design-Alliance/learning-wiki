@@ -51,3 +51,4 @@ Quasi-experiment comparing an experiment class (35 students, open-ended VBA for 
 - [The article reports that PBL raised average creative thinking ability above a class taught with the ATI model, which it calls the control class](pbl-above-control-creative-thinking.md) — related
 - Tenth-grade mathematics students taught with a problem-solving approach significantly outperformed students taught by expository strategy on a post-test — related
 - [Students show fear of solving problems outside taught methods, limiting creative thinking performance](student-fear-of-untaught-methods-limits-creativity.md) — related
+- [Experimental-group students more often produced complete learning-media packages (basic competencies, teaching materials, media, and evaluation) than control-group students](complete-learning-media-packages-experimental-higher.md) — related

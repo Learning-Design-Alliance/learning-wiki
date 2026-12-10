@@ -43,6 +43,7 @@ The report recommends that districts or schools considering an intensive data-ba
 
 - [Layered implementation support for teachers adopting a new science curriculum: preservice training, follow-up training, and a science coach](layered-teacher-implementation-support-science-curriculum.md)
 - [Provide formal training, ongoing supervisory support, and colleague collaboration when introducing new child assessments](supports-for-acting-on-child-assessment-information.md)
+- [Support teachers in DBDM through coaching, data teams, and training on working with data and evidence-based reading methods](dbdm-teacher-support-coaching-data-teams.md)
 
 ## Examples
 -

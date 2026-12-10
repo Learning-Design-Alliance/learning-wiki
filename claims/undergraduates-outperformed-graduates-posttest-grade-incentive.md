@@ -68,3 +68,4 @@ The authors' stated interpretation of the performance difference, offered as one
 - [First-year physics graduate students improved less than undergraduates (pre 44% to post 73%, normalized gain 0.52), possibly due to lack of grade incentives](quilt-dse-graduate-lower-gain-0-52.md) — related
 - [Upper-level undergraduates improved dramatically from pre- to post-test after working through the double-slit QuILT, with a normalized gain of 0.94](quilt-dse-undergraduate-normalized-gain-0-94.md) — related
 - [Graduate students significantly outperform undergraduates overall on the test but show similar misconceptions on Problems 13 and 17](graduate-students-75-percent-similar-misconceptions.md) — reports the opposite
+- [Posttest grade incentives do not appear to be a significant factor in determining normalized gain in IE courses](posttest-grade-incentives-not-significant-factor.md) — related

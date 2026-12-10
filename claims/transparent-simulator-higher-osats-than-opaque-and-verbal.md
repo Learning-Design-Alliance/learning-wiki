@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: hu-wen-gang-2015
     resource: "https://doi.org/10.1186/s12909-015-0380-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` First-year medical students trained on the transparent simulator scored significantly higher on the OSATS global rating scale than students trained on the non-transparent simulator and students receiving verbal instruction only. [→ Hu Wen-Gang 2015](#hu-wen-gang-2015)

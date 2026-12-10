@@ -86,3 +86,4 @@ T-tests by gender on the eight study variables showed female students scored sta
 - [Perceived teacher support is directly and positively associated with learning engagement among Chinese junior high school students](teacher-support-direct-positive-learning-engagement.md) — related
 - [Future orientation moderates the first-stage paths from perceived teacher support to mastery approach and performance approach goals, but not to avoidance goals](future-orientation-moderates-approach-goal-paths.md) — related
 - [The relationships among perceived parental involvement in homework, student homework behaviors, and academic achievement differ among elementary, junior high, and high school students.](parental-homework-involvement-homework-behaviors-achievement-grade-differences.md) — related
+- [MPOWER decreased adolescents’ performance-approach goal orientation compared to control](mpower-decreases-performance-approach-orientation.md) — related

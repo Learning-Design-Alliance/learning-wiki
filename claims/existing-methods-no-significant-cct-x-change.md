@@ -52,3 +52,4 @@ Dependent-groups t-test on CCT-X scores of the 30-student control group taught w
 - [No significant overall change in CCT-X scores from pre-test to post-test regardless of group](measurement-main-effect-not-significant.md) — related
 - [The group-by-measurement interaction in CCT-X scores significantly favoured the concept cartoon group](group-measurement-interaction-favours-cartoons.md) — reports the opposite
 - Within the experimental group, the modeling based science education program was followed by a statistically significant increase in critical thinking scores from pre-test to post-test — related
+- [Within-class pre-post change was statistically significant in both cooperative learning classes but not in the lecture class](within-class-cct-change-t-tests.md) — related

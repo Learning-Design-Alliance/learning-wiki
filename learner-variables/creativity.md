@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 199 claims (151 show a difference, 34 mixed, 14 no difference) · 107 studies (44 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 24 of 107 report an effect size · 197 claims rest on one study
+> **Evidence** · 210 claims (161 show a difference, 35 mixed, 14 no difference) · 113 studies (50 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 27 of 113 report an effect size · 208 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -238,6 +238,17 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Mediation in dynamic assessment significantly improved the DA group's creative potential on all EPoC subscores compared to the control group](../claims/da-mediation-improves-epoc-creative-potential.md) [+M] — measured as an outcome of the instruction studied
 - [The control group showed only small significant gains in abstract and convergent thinking and non-significant changes in total EPoC and divergent thinking](../claims/control-group-small-or-null-time-effects.md) [~M] — measured as an outcome of the instruction studied
 - [MF + CBL students surpassed LBL students on five self-assessed capacities: fundamental knowledge, clinical thinking, situation coping, critical thinking and learning creativity](../claims/mf-cbl-self-assessment-five-dimensions.md) [+M] — measured as an outcome of the instruction studied
+- [The CITP learning model affects class X students' creative thinking skills on Ecosystem material compared with conventional learning](../claims/citp-affects-creative-thinking-skills.md) [+M] — measured as an outcome of the instruction studied
+- [ADDIE-designed e-learning improves originality in EFL creative writing more than traditional instruction](../claims/addie-elearning-originality-efl.md) [+M] — measured as an outcome of the instruction studied
+- [Experimental-group students scored higher on creative thinking skill posttest than control-group students (mean 67.84 vs 58.8)](../claims/treffinger-rme-higher-creative-thinking-posttest.md) [+M] — measured as an outcome of the instruction studied
+- [PBL combined with computer simulation significantly improves students’ creative thinking skills compared with PBL only and conventional instruction](../claims/pbl-simulation-improves-creative-thinking-physics.md) [+M] — measured as an outcome of the instruction studied
+- [Students’ problem-solving skills and creative thinking skills are strongly positively correlated](../claims/problem-solving-creative-thinking-strong-correlation.md) [+M] — learners who differ on it differ in outcomes
+- [The basic tools stage with reality and activity principles led students to the fluency aspect of creative thinking](../claims/basic-tools-stage-fluency-finding.md) [+M] — measured as an outcome of the instruction studied
+- [The practice-with-process stage with interaction, reality, and activity principles led students to the originality aspect of creative thinking](../claims/practice-process-stage-originality-finding.md) [+M] — measured as an outcome of the instruction studied
+- [Dimension-level change diverged by condition: both cooperative learning classes improved significantly in analysis, synthesis and creativity dimensions, while the lecture class improved only in analysis-a and declined significantly in creativity dimensions](../claims/dimension-level-cct-change-patterns.md) [~M] — measured as an outcome of the instruction studied
+- [Learning model type had a significant effect on both critical thinking and creative thinking skills of Indonesian biology students](../claims/learning-model-effect-critical-creative-thinking-ancova.md) [+M] — measured as an outcome of the instruction studied
+- [POPBLSTAD integration produced higher creative thinking scores than STAD, POPBL, and conventional learning](../claims/popblstad-higher-creative-thinking-lsd.md) [+M] — measured as an outcome of the instruction studied
+- [POPBLSTAD showed high effect sizes for creative thinking versus STAD (0.66), POPBL (0.55), and conventional learning (0.83)](../claims/popblstad-creative-thinking-effect-sizes-high.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

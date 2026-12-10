@@ -8,7 +8,7 @@ generated:
 id: questioning-strategies-improve-learning
 evidence_strength: 
 newest_evidence: 1996
-source_checked: 2026-11-06
+source_checked: 2026-12-04
 sources:
   - id: redfield-rousseau-1981
     resource: "https://doi.org/10.3102/00346543051002237"
@@ -43,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 quant-synthesis `r?`, 1 review `r?` · `q3` · `i1` small
-> **Currency** · newest study 1996 · checked against its sources 2026-11-06 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 1996 · checked against its sources 2026-12-04 (automated, 3 of 3 entries) · not reviewed by a person
 
 Deliberate use of questions — posed before, during, or after instruction — improves learning by prompting retrieval, focusing attention, and stimulating elaboration. The scope of this claim covers teacher-posed and text-embedded questions across age groups and subject domains.
 
@@ -165,3 +165,4 @@ Reviewed studies of "wait time" — the duration of pauses separating utterances
 - [The evidence type produced by formative assessment prompts shapes what can be diagnosed: closed-ended prompts reveal pervasiveness of ideas, while open-ended prompts reveal diversity of student thinking](prompt-evidence-type-shapes-diagnosis.md) — related
 - [Phenomenographic analysis revealed qualitatively different levels of student understanding, from descriptive recall to causal interpretation to abstract inference](phenomenographic-levels-analogical-reasoning.md) — related
 - [A proactive Proberbot (VoiceViz) that intervenes with open-ended questions when teams appear stuck engendered more collaborative interactions, deeper discussions and more hypotheses](proberbot-probing-engenders-deeper-discussion.md) — a narrower finding that bears on this claim
+- [Training teachers to ask many factual and process questions raised student test scores](rosenshine-question-training-higher-scores.md) — related

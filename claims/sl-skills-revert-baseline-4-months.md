@@ -68,3 +68,4 @@ The article states the reversion to baseline was apparent for all 9 TOSLS skill 
 - [SL skill retention 4 months later is positively correlated with deep learning approach (r = 0.298) and negatively correlated with surface learning approach (r = −0.314)](learning-approach-predicts-sl-retention.md) — related
 - [Individual TOSLS skill categories improve significantly during a flipped classroom semester, with gains from 12.1% to 22.0%, while creating graphs and quantitative problem-solving gains do not reach significance](flipped-classroom-tosls-category-gains.md) — related
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
+- [The automatic reassessment and relearning intervention previously raised student learning](arrs-intervention-raised-student-learning.md) — related

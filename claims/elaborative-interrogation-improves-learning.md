@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 review `r?` · `q3`
-> **Currency** · newest study 2019 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 Elaborative interrogation — prompting learners to answer "why is this true?" or "why does this make sense?" about factual statements — supports learning by connecting new material to prior knowledge.
 
@@ -146,3 +146,5 @@ Open questions for future enrichment: effect sizes relative to other learning te
 - [Question-asking practice does not increase prompted question generation on a novel-animal task, nor the content categories of those questions](no-transfer-to-prompted-question-generation.md) — related
 - [An AP Chemistry learnersourcing crossover design comparing student-written explanations with answer-only practice produced no substantiated results because the posttest was never assigned](learnersourcing-crossover-posttest-unsubstantiated.md) — related
 - [Building Understanding towards an Answer Mode: consonant, elaborative discussion of abstract physics concepts prior to answering](building-understanding-mode-elaborative-abstract.md) — related
+- [Students who include more elaborations in their instructional explanations learn better](elaborations-in-explanations-predict-learning.md) — related
+- [Quality of prompt elaboration has a positive, large effect on argumentation competence after the intervention (Study 1, experimental condition).](prompt-elaboration-quality-large-effect-posttest.md) — related

@@ -49,6 +49,7 @@ A classroom messaging strategy in which mathematics teachers frame learning thro
 - [Emphasize the Value of Learning](emphasize_the_value_of_learning.md)
 - [Teachers explicitly communicate the relevance, importance, and utility of science alongside curriculum content](communicate-science-value-messages-in-lessons.md)
 - [Build students' intrinsic motivation and share learning sciences principles with students to support buy-in and ownership](intrinsic-motivation-share-science-with-students.md)
+- [Investigate how school reward structures and the hidden curriculum align with students' religious commitments](investigate-religion-schooling-interplay-hidden-curriculum.md)
 
 ## Examples
 -

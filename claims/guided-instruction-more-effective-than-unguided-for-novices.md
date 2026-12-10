@@ -58,3 +58,4 @@ The review cites Kirschner, Sweller and Clark (2006), reporting "a clear body of
 - [Guided discovery outperformed both unguided discovery and direct instruction in classic studies](guided-discovery-outperformed-both-extremes.md) — related
 - [Prior studies reviewed show exploratory learning outperformed proceduralized instruction for training performance and transfer](prior-evidence-exploratory-beats-proceduralized.md) — reports the opposite
 - [Guidance during inquiry learning produces a medium-to-large improvement in learners' use of inquiry skills during the inquiry](guidance-improves-inquiry-learning-activities.md) — a narrower finding that bears on this claim
+- [A cognitive load effect is demonstrated when a new instructional procedure outperforms a commonly used procedure in a randomised controlled experiment](cognitive-load-effect-demonstration-criteria.md) — a broader claim this one bears on

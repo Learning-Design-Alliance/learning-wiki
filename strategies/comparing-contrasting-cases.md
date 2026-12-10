@@ -88,6 +88,7 @@ Comparison is one of the most consistently supported learning strategies: contra
 - [Use Worked Examples](worked-examples-first.md) — comparing two worked examples is the natural extension of single-example study
 - [Erroneous Examples](../elements/erroneous-examples.md) — a correct–incorrect comparison is a special case of case comparison
 - [Analogical Encoding](../strategies/analogical-encoding.md) — comparison as the mechanism of analogical transfer
+- [Use contrasting cases before instruction to prepare learners for future learning](contrasting-cases-before-instruction-strategy.md)
 
 ## Examples
 - **Rittle-Johnson & Star's algebra studies** — students compared two worked solutions to the same equation (e.g., substitution vs. elimination), improving procedural flexibility and conceptual knowledge relative to studying solutions sequentially.

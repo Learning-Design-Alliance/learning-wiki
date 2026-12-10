@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Karpicke and Roediger (2007a, Experiment 3), that a small spacing cut initial recall by about 25% but enhanced retention on final tests 10 min or 2 days later. [→ Karpicke 2017](#karpicke-2017)
@@ -118,3 +118,4 @@ In the same Karpicke and Bauernschmidt (2011) experiment, as the chapter reports
 - [Consistent success at recalling physics solutions did not occur until after at least one unsuccessful spaced recall session, with improvement that was not monotonic](spaced-recall-success-after-unsuccessful-session.md) — related
 - [Spacing practice enhanced retention: accuracy was higher for items initially studied at a long ITI than at a short ITI on the intermediate retention tests of Experiment 1](spacing-enhanced-retention-long-iti-advantage.md) — related
 - [The testing effect replicates in actual classroom settings, with results generally favorable to retrieval practice regardless of feedback](testing-effect-replicates-classroom-settings.md) — related
+- [One-week spaced learning produces superior 5-week vocabulary recall compared with massed learning in fifth-grade classrooms](one-week-spacing-improves-classroom-vocabulary-recall.md) — a narrower finding that bears on this claim

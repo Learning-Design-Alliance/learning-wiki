@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
 sources:
   - id: mahanal-2019
     resource: "https://doi.org/10.29333/iji.2019.12227a"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students taught with RICOSRE scored significantly higher on a critical thinking essay test than students taught conventionally (F = 23.448, sig. 0.00 < 0.05). [→ Mahanal 2019](#mahanal-2019)
@@ -55,3 +54,5 @@ Quasi-experimental pretest-posttest nonequivalent control group study of 136 ele
 - [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
 - [RICOSRE yields larger pretest-to-posttest critical thinking gains than conventional learning in both ability groups](ricosre-larger-gains-both-ability-groups.md) — a narrower finding that bears on this claim
 - [A Generative Learning-based biology module improves students' analytical thinking skills more than a conventional module](generative-learning-module-improves-analytical-thinking.md) — related
+- [The RANDAI learning model has a statistically significant effect on pre-service biology teachers' critical thinking skills.](randai-ancova-effect-critical-thinking.md) — related
+- [Learning model type had a significant effect on both critical thinking and creative thinking skills of Indonesian biology students](learning-model-effect-critical-creative-thinking-ancova.md) — a broader claim this one bears on

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-22
+source_checked: 2026-12-06
 recheck_by: 2031
 sources:
   - id: chow-cj-2026
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Nine supportive participants described movement from abstract liberalism/ethnocentric nationalism to systemic transformation thinking, and none described change in the reverse direction. [→ Chow CJ 2026](#chow-cj-2026)

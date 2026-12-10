@@ -46,3 +46,4 @@ Authors' interpretation of the regression estimates from the ECLS-K content-cove
 
 ## Related Claims
 - [Greater mathematics content in a practice test improves subsequent mathematics performance by a small amount (~2% of a standard deviation per hour of practice)](math-practice-test-improves-math-performance-small-effect.md) — related
+- [Time on advanced mathematics content (Place Value and Currency; Addition and Subtraction) is positively associated with kindergarten mathematics achievement gains in both cohorts](advanced-content-time-positive-association-kindergarten-math.md) — possibly the same claim (merge candidate)

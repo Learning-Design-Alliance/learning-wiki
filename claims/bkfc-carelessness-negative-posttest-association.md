@@ -49,3 +49,4 @@ Regression analysis predicting post-test scores from average carelessness and fi
 - [BKFC carelessness correlates positively with gaming the system and confrustion, the opposite of the negative correlations found for contextual slip carelessness](bkfc-carelessness-gaming-confrustion-correlations.md) — related
 - [BKFC-detected carelessness is negatively correlated with carelessness detected by the contextual slip approaches](bkfc-contextual-slip-estimate-divergence.md) — related
 - [Carelessness estimates from the contextual slip models are bimodally distributed while BKFC estimates are normally distributed](carelessness-estimate-distribution-differences.md) — related
+- [Carelessness among middle school students in a science inquiry microworld is detected in roughly 8% of clip-level errors and 12% of student-level errors, lower than previously reported levels in mathematics contexts](carelessness-science-inquiry-lower-than-math.md) — related

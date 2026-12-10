@@ -56,3 +56,4 @@ The essay cites Brewer and Nakamura (1984) for this basic finding, noting that "
 - [Readers given a perspective or schema recall more text information than readers instructed to carefully read the story](schema-perspective-improves-text-recall.md) — a narrower finding that bears on this claim
 - [Prior biology knowledge tentatively moderates material effectiveness: non-STEM students favor narratives, STEM students favor expository texts for recall and understanding](prior-knowledge-moderates-narrative-effectiveness.md) — related
 - [New information fitting an existing schema is consolidated into neocortex more rapidly](schema-based-prior-knowledge-rapid-consolidation.md) — related
+- [Rapid hippocampus-independent neocortical learning without intervening sleep occurs via schema-based learning and fast mapping](rapid-neocortical-learning-schema-fast-mapping.md) — related

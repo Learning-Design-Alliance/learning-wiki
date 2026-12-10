@@ -9,7 +9,7 @@ generated:
   at: 2026-10-15
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-10-20
+source_checked: 2026-12-06
 sources:
   - id: monica-s-birnbaum-2013
     resource: "https://doi.org/10.3758/s13421-012-0272-7"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2013 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Accuracy was significantly lower in the alternating-trivia condition than in the contiguous and grouped-trivia conditions, supporting the discriminative-contrast hypothesis. [→ Monica S. Birnbaum 2013](#monica-s-birnbaum-2013)
@@ -62,3 +62,10 @@ Online experiment with 102 Mechanical Turk participants studying photos of eight
 - [The intervention lengthens students' interleaved sequences, and longer interleaved runs correlate with better classification accuracy](longer-interleaved-runs-after-intervention.md) — related
 - [The spacing advantage in perceptual induction learning persists when the memory load is low (only three similar artists to learn)](interleaving-benefit-persists-low-memory-load.md) — related
 - [The interleaving effect persists when spacing is controlled, indicating it is not merely a spacing effect](interleaving-effect-persists-when-spacing-controlled.md) — related
+- [The effect of presentation style on inductive learning interacted with category discriminability in Experiment 2](discriminability-presentation-style-interaction-induction.md) — related
+- [The effectiveness of interleaving depends on the processing requirements of the task: it benefits discriminative-contrast tasks but impairs shared-feature analysis](interleaving-effectiveness-depends-task-processing-requirements.md) — related
+- [Low-discriminability materials produced lower overall inductive-learning accuracy than high-discriminability materials](low-discriminability-lower-overall-accuracy.md) — related
+- [Temporal spacing between exemplars did not significantly affect inductive category learning in Experiment 1](temporal-spacing-no-effect-inductive-learning.md) — related
+- [Study schedule and temporal spacing interact in determining classification performance (Experiment 2)](schedule-spacing-interaction-classification.md) — related
+- [Adding temporal spacing to interleaved schedules marginally decreased classification performance (Experiment 2)](spacing-harms-interleaved-classification.md) — related
+- [Adding temporal spacing to blocked schedules improved classification performance (Experiment 2)](spacing-improves-blocked-classification.md) — related

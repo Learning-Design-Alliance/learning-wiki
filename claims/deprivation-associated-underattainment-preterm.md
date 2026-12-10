@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: strong
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: haider-s-2026
     resource: "https://doi.org/10.1001/jamanetworkopen.2026.23068"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Children in the most deprived IMD quintile had higher odds of underachievement than those in the least deprived quintile (EYFSP AOR, 1.27), and free school meal eligibility nearly doubled risk (AOR, 1.89), comparable to grade III-IV intraventricular hemorrhage (AOR, 1.94). [→ Haider S 2026](#haider-s-2026)

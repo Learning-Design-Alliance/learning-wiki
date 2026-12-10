@@ -53,6 +53,7 @@ The article describes a pipeline in which human codebook rubrics are converted i
 - [Use few-shot prompting with chain-of-thought and annotated rubric examples for LLM-based scoring of learner-generated clinical text](few-shot-cot-annotated-rubric-prompting-strategy.md)
 - [Query each LLM once per question in a new conversation thread with a standardized prompt template](standardized-single-query-llm-evaluation-protocol.md)
 - [Decomposed coding with a GPT-polished few-shot prompt for reliable LLM text classification](polished-few-shot-decomposed-coding-strategy.md)
+- [Standardized four-component zero-shot prompting protocol for eliciting comparable prerequisite lists across LLMs](standardized-zero-shot-prereq-prompt-protocol.md)
 
 ## Examples
 -

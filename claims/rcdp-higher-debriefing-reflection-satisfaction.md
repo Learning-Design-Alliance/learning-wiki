@@ -68,3 +68,4 @@ Visual Assessment Simulation (VAS) 0–100 self-rated confidence measure collect
 - [SSE subscales show excellent internal consistency in both language groups (omega and alpha 0.89–0.95)](sse-subscales-excellent-reliability-medical-students.md) — related
 - [A pilot of the Slovak SSE translation in 168 first-year students showed satisfactory internal consistency (α = 0.911 overall)](slovak-sse-pilot-internal-consistency.md) — related
 - [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
+- [Students report higher concentration during PB-ARS lectures, but overall satisfaction does not differ significantly between PB-ARS and control groups](pb-ars-perception-concentration-satisfaction.md) — related

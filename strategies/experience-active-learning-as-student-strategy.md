@@ -41,7 +41,8 @@ Because instructors with prior exposure to active learning as students or studen
 - [Instructors with prior experience of active learning as students or student instructors report lecturing less than those without such experience](../claims/prior-active-learning-experience-less-lecture.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Provide teachers with training opportunities on activating the STEAM approach](steam-teacher-training-recommendation.md)
 
 ## Examples
 -

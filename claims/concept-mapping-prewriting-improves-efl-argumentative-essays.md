@@ -9,7 +9,6 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-05
 sources:
   - id: al-shaer-2014
     resource: "https://doi.org/10.20429/ijsotl.2014.080210"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The experimental group showed statistically significant pre-to-post gains in point of view (p .005), unity and coherence (p .008), development (p .004), organization (p .004), and thinking (p .010), with an overall p-value of .008. [→ Al-Shaer 2014](#al-shaer-2014)
@@ -62,3 +61,4 @@ Paired t-test on pre-test versus post-test mean scores of the 19-student experim
 - Online-based writing instruction produces equivalent overall essay performance gains compared to classroom-based instruction for ESL students — related
 - [Students reported positive perceptions of VISAR, particularly for visual reasoning and argument-structure features](visar-positive-perceived-utility.md) — related
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
+- [Flipped writing instruction produced significantly higher overall quality of argumentative essays than traditional instruction among Iranian EFL learners](flipped-classroom-better-argumentative-essay-quality.md) — related

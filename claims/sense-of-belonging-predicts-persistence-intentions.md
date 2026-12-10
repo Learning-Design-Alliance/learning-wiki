@@ -58,3 +58,4 @@ Individual growth curve modeling of three survey waves across the first academic
 - [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
 - [Sense of belonging significantly predicts intent to persist among physics and astronomy graduate students](sb-significantly-predicts-ip-physics-grad.md) — related
 - [Sense of belonging to math predicts intent to pursue math beyond other predictors](sense-of-belonging-predicts-math-intent.md) — a narrower finding that bears on this claim
+- [Belonging uncertainty before college predicted lower first-year persistence among urban charter graduates](belonging-uncertainty-predicted-charter-persistence.md) — related

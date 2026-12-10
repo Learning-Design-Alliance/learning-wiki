@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: kim-sun-hee-2021
     resource: "https://doi.org/10.3390/ijerph18041752"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Within the canonical structure, critical thinking disposition (Rs = 0.89), problem-solving (Rs = 0.86), and collaboration (Rs = 0.80) had the highest correlations with SEC, and clinical performance had the highest correlation with AA (Rs = 0.95). [→ Kim Sun-Hee 2021](#kim-sun-hee-2021)
@@ -54,3 +54,4 @@ Structure coefficients from the same canonical correlation analysis of 195 nursi
 - [Creativity is the lowest-scoring SEC skill among nursing students, while collaboration is the highest](creativity-lowest-sec-skill-nursing-students.md) — related
 - [Social–emotional competence and academic achievement are strongly canonically correlated among Korean nursing students](sec-aa-canonical-correlation-nursing-students.md) — a broader claim this one bears on
 - [SEC sub-skills correlate moderately with academic achievement except creativity, which is not significantly correlated with subjective academic achievement](sec-subskill-correlations-aa-nursing.md) — related
+- [Students’ problem-solving skills and creative thinking skills are strongly positively correlated](problem-solving-creative-thinking-strong-correlation.md) — related

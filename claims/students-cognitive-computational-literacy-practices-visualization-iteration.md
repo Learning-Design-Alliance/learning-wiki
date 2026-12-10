@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: odden-2019
     resource: "https://doi.org/10.1103/physrevphyseducres.15.020152"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All students in the study included at least one code-produced visual in their essay, and groups used repeated simulation runs and model refinement to gain physics insight. [→ Odden 2019](#odden-2019)

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: farrokhnia-2026
     resource: "https://doi.org/10.1186/s41239-026-00579-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` A repeated-measures ANOVA revealed a significant large main effect of time on essay quality across all three feedback conditions. [→ Farrokhnia 2026](#farrokhnia-2026)
@@ -81,3 +81,4 @@ Repeated-measures ANOVA across the three conditions (total N = 70) showed a sign
 - The no-feedback control group also significantly improved grammatical accuracy from drafts to revisions — related
 - [Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning](pre-task-planning-improves-essay-organization.md) — related
 - [Students did not show evidence of self-revising when asked to write short first drafts without a forced paired revision assignment](no-self-revision-without-forced-paired-assignment.md) — reports the opposite
+- [Competence valuation decreases from before to after the task regardless of feedback type](competence-valuation-decreases-over-task.md) — related

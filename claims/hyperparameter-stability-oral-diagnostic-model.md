@@ -58,3 +58,4 @@ Hyperparameter sensitivity analysis of the diagnostic model, presented in Fig. 5
 - [TASA performance is stable for retrieval weight λ in the range 0.3–0.7, with optimal results at λ = 0.5](retrieval-weight-lambda-stable-range.md) — a narrower finding that bears on this claim
 - [SurgGraph's accuracy is stable over wide ranges around its two calibrated depth thresholds and degrades only at physically implausible settings](surggraph-threshold-sensitivity-stability.md) — a narrower finding that bears on this claim
 - Systematic grid-search hyperparameter tuning improved the Siamese network's text-similarity accuracy — related
+- [LECDPR hyperparameters on MOOC show inverted-U sensitivity, with performance peaking at wtarget 0.88, mask ratio 0.22, and learning rate 2.8e-5](lecdpr-hyperparameter-inverted-u-mooc.md) — related

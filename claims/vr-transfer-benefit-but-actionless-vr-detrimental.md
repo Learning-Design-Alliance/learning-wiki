@@ -9,7 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: mixed
 newest_evidence: 2024
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: alexander-skulmowski-2024
     resource: "https://doi.org/10.1007/s10648-024-09869-y"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Makransky et al. (2019) found VR improved performance on movement-based transfer tests in security training compared to reading about security procedures, with positive effects on more tests than desktop VR. [→ Alexander Skulmowski 2024](#alexander-skulmowski-2024)
@@ -73,3 +73,4 @@ The review reports a VR learning study by Johnson-Glenberg et al. (2021) showing
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — related
 - [Immersive procedural training in VR shows a significant medium positive effect on learning outcomes compared to less immersive environments (Hedges' g = 0.58)](ivr-procedural-training-medium-positive-effect.md) — related
 - [Mobile VR-based music genre learning improves genre characterization learning compared to traditional lessons with printed materials and passive listening](mobile-vr-improves-music-genre-characterization-learning.md) — related
+- [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — related

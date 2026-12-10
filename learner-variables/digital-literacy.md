@@ -13,7 +13,7 @@ generated:
 # Digital Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 109 claims (81 show a difference, 14 mixed, 14 no difference) · 83 studies (24 associational, 15 causal, 15 qualitative, 10 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 12 of 83 report an effect size · 107 claims rest on one study
+> **Evidence** · 111 claims (83 show a difference, 14 mixed, 14 no difference) · 84 studies (25 associational, 15 causal, 15 qualitative, 10 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 13 of 84 report an effect size · 109 claims rest on one study
 
 ## Description
 Whether a learner can *operate* the interface — distinct from [access](access.md), which is whether they can load it at all. It covers navigation, file handling, knowing what is clickable, and the confidence to explore without fear of breaking something. Every course here is delivered digitally, so this is never out of scope, and it is the dimension most often assumed away: a designer fluent in the interface cannot see it.
@@ -144,6 +144,8 @@ Whether a learner can *operate* the interface — distinct from [access](access.
 - [Among university physics instructors in engineering programs, technical mastery, methodological/digital integration, communication and innovation competences (C1, C2, C6, C9) show stronger development than information literacy and digital ethics/safety (C7, C8)](../claims/physics-instructor-competence-strengths-c1-c2-c6-c9.md) [+M] — measured as an outcome of the instruction studied
 - [Pairing kinesiology undergraduates with little programming background alongside experienced UE4 developers let students rapidly build HoloLens demonstrations of multisensory-integration experiments](../claims/hololens-kinesiology-developer-pairing.md) [~M] — an instructional effect differs with it
 - [In German lower secondary education, female students outperformed male students in verbal skills (ESGender = 0.32), spelling in German (0.46), and ICT skills (0.20)](../claims/german-gender-gaps-verbal-ict-lower-secondary.md) [+M] — measured as an outcome of the instruction studied
+- [Digital literacy skills correlate with learning outcomes (r = .505) and predict 25.5% of their variance](../claims/digital-literacy-predicts-learning-outcomes-regression.md) [+M] — learners who differ on it differ in outcomes
+- [Students' learning outcomes differ across digital literacy levels, with higher literacy categories showing better outcomes](../claims/learning-outcomes-differ-by-digital-literacy-level.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do learners who differ in digital literacy differ in learning, engagement and later outcomes?* [Digital skills gaps span demographic groups and shape e-learning, job performance, and earnings](../claims/digital-literacy-gaps-span-demographics.md) [+M]

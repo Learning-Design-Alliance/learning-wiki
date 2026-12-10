@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 associational `r2` · `q2`–`q4` · `i1` small
-> **Currency** · newest study 2020 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Peer Assessment Benefits Assessor -->
 
 The act of assessing peers' work is proposed to produce learning gains for the assessor, not only for the assessee; the evidence recorded here is a correlational study of the assessor side and a meta-analysis that pools both roles. This page concerns the assessor-side benefit: reviewing, judging, and giving feedback on another learner's work as a learning activity in its own right.
@@ -131,3 +131,5 @@ The claim also sits within the wider evidence base on [collaborative learning im
 - [Students rated the fairness of their own marking and the benefit of peer assessment highly while reporting difficulty and moderate pressure in assessing peers' works](peer-assessment-perception-ratings-statistical-methods-course.md) — related
 - [A gallery feedback activity significantly improved participants' course projects](gallery-poster-feedback-improved-projects.md) — a narrower finding that bears on this claim
 - [Peer reviewers inflate grades when they recognize the grade they are giving as final, so rubric-based training is needed for peer review to serve as assessment](peer-grade-inflation-final-assessment-video-project.md) — a narrower finding that bears on this claim
+- [Peer assessment procedure factors: group assessees and non-random matching lower agreement, while voluntary participation, non-anonymity, and scores-plus-comments raise it](peer-assessment-procedure-factors-agreement.md) — related
+- [Students who perceive high utility value in giving peer feedback may give better feedback (authors' expectancy-value interpretation)](utility-value-better-peer-feedback.md) — related

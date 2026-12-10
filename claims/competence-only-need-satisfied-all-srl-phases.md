@@ -52,3 +52,4 @@ Authors' interpretation, in the Discussion, of the consensus mappings in Table 2
 - [Among the 20 ChatGPT learning activities, performance and self-reflection are each better supported by eight activities, and forethought by four.](chatgpt-activities-srl-phase-distribution.md) — related
 - [A three-round Delphi process with 36 Hong Kong school teachers reached consensus on 20 ChatGPT-based learning activities that satisfy SDT needs and foster SRL phases.](delphi-consensus-20-chatgpt-learning-activities.md) — related
 - [Competence is the strongest independent psychological predictor of AI literacy performance, followed by autonomy; relatedness has no significant independent effect](competence-strongest-predictor-relatedness-null.md) — related
+- [The SRL narrative intervention did not produce group differences in perceived autonomy or perceived relatedness](srl-intervention-no-autonomy-relatedness-gains.md) — related

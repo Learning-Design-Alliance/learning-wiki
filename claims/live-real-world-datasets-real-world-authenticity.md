@@ -9,7 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: rotem-israel-fishelson-2026
     resource: "https://doi.org/10.1007/s11423-026-10622-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Using live and updated datasets from various domains helped students see the broader relevance of data science beyond the classroom and connect skills to future careers. [→ Rotem Israel-Fishelson 2026](#rotem-israel-fishelson-2026)
@@ -54,3 +54,4 @@ Thematic analysis of interview segments coded under the real-world authenticity 
 - [Authentic research experiences through the Global Telescope Network increased high school interns' interest in science and science careers](gtn-interns-interest-grew.md) — related
 - [End-of-semester interviews show P3 students experienced the classroom as a community of learners, valued group work for future careers, and some began seeing computation as a tool for science, though several did not understand why computation was used.](p3-student-reflections-community-group-skills.md) — related
 - [Designing UDIP-4 and analyzing its data gave students real-life experience across all essential areas of an undergraduate physics curriculum plus collaboration and management skills](udip4-curriculum-experience-outcomes.md) — related
+- [Hands-on, real-world, active learning STEM activities appeared to promote positive STEM dispositions and greater interest in STEM careers](hands-on-real-world-stem-promotes-dispositions.md) — related

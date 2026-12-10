@@ -50,3 +50,4 @@ Multi-step ahead prediction experiments following [17], varying observed percent
 - [TRACE outperforms LSTM, GNN and XGBoost baselines on grade prediction](trace-outperforms-lstm-gnn-xgboost.md) — related
 - [Reasoning with ground-truth auxiliary diagrams consistently outperforms reasoning from the original diagram alone on GeoVAD-Bench](gt-aux-consistently-outperforms-no-aux-geometry.md) — related
 - [Course prediction achieves modest classification metrics (F1 0.4432) yet the auxiliary task regularizes representations and improves grade prediction](course-prediction-metrics-auxiliary-task.md) — related
+- [KCQRL improves multi-step-ahead prediction in both accumulative and non-accumulative settings, with one reported exception](kcqrl-improves-multi-step-ahead-prediction.md) — a narrower finding that bears on this claim

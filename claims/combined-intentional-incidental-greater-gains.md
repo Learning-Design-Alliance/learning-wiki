@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: zou-2019
     resource: "https://doi.org/10.5539/elt.v12n12p39"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Guo's (2010) study of 93 Chinese university ESL students, both incidental and intentional learning produced significant vocabulary gains, but the combined instruction achieved greater gains and better retention. [→ Zou 2019](#zou-2019)
@@ -71,3 +71,4 @@ The design is known here only through the review's one-paragraph account, and th
 - [Intentional learning produced lasting retention of collocations at delayed posttest with moderate effect size 0.7](intentional-learning-retention-collocations.md) — related
 - [Adding sentence context to explicit teaching of formulaic sequences does not improve learning gains compared to explicit teaching without context for low-proficiency learners.](no-context-benefit-explicit-fs-low-proficiency.md) — related
 - [Small-group discussion combined with a subsequent mini-lecture is reported to be substantially more effective than either alone, with group work benefiting weaker and stronger students alike](group-discussion-plus-mini-lecture-more-effective.md) — a narrower finding that bears on this claim
+- [Mode of reading has a significant effect on incidental collocation learning from meaningful input](reading-mode-affects-incidental-collocation-learning.md) — related

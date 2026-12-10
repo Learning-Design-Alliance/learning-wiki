@@ -45,4 +45,4 @@ Analytical illustration in the warning on compound decision rules: with an avera
 
 
 ## Related Claims
--
+- [Measurement error can compound under conjunctive rules, so more information does not always increase decision accuracy](measurement-error-compounds-conjunctive-rules.md) — a narrower finding that bears on this claim

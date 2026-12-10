@@ -49,3 +49,4 @@ Quasi-experimental Non-equivalent Control-Group study with 59 students per group
 - [Seventh-grade students taught social studies with the ABSL approach scored significantly higher on post-test academic achievement than students in two traditionally taught control groups, with a large effect size](absl-social-studies-posttest-achievement-higher.md) — related
 - [Active learning-based education shows a more permanent effect on achievement than traditional methods four weeks after instruction](active-learning-permanence-effect-my-town-unit.md) — related
 - [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
+- [Students using digital learning material scored significantly higher on social skills than students using printed-out textbooks in social studies learning](digital-learning-material-higher-social-skills-sig-028.md) — related

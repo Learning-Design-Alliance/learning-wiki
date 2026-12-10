@@ -55,3 +55,6 @@ A quantitative literature synthesis assembling 210 published retention data sets
 - [Averaging practice data produces a bias in favor of the power function over the exponential function](averaging-biases-toward-power-function.md) — related
 - [Fitting retention functions to untransformed versus transformed data changes the r2 values but not the rank ordering of the four common functions](untransformed-fits-preserve-function-ranking.md) — related
 - [Empirical forgetting functions are accurately described by power and logarithmic forms but poorly by the exponential, implying an ever-decreasing proportional rate of decay](forgetting-functions-power-law-not-exponential.md) — related
+- [Averaging exponential forgetting curves with gamma-distributed forgetting rates yields a power forgetting function, corroborated by over 200 published forgetting studies](averaged-forgetting-curves-power-function-lee.md) — related
+- [MCM/summed-exponential function fits the four savings curves better on average than Ebbinghaus' own equations, which fit his own data best](mcm-summed-exponential-best-average-aic-fit.md) — related
+- [The Memory Chain Model fits a normal forgetting curve with 1800 observations per data point, and the power-law fit was rejected by the chi-square test](memory-chain-model-fits-normal-forgetting-curve.md) — related

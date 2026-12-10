@@ -77,6 +77,7 @@ Scenario based training works because it forces retrieval and application under 
 - [Teach critical thinking through varied interactive activities — role plays, case scenarios, essays, and discussions — within a short foundation workshop](interactive-varied-activities-ct-workshop-strategy.md)
 - [Use scenario-based case-based learning with small-group discussion to teach patient safety to ICU and emergency nurses](cbl-scenario-strategy-patient-safety-nurses.md)
 - [Supervised small-group seminars with simulated patients for communicative-skill training with patient-view feedback](simulated-patient-seminar-feedback-strategy.md)
+- [Use role-playing and simulation practice as teaching strategies for musculoskeletal disorders in physiotherapy training](combine-lbp-reasoning-training-with-simulation-scenarios.md)
 
 ## Examples
 - **Harvard Business School case method** ([Case-Based Learning (Harvard Method)](../patterns/case-based-learning.md)) — written business scenarios discussed under instructor facilitation; a scalable, low-fidelity form of scenario training.

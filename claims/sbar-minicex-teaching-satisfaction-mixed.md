@@ -49,3 +49,4 @@ Self-made teaching satisfaction questionnaire (eight dimensions, Cronbach's α =
 - [Modified Mini-CEX combined with SBAR teaching improves clinical skills scores but not theoretical exam scores](mini-cex-sbar-improves-clinical-skills-not-theory.md) — related
 - [SBAR combined with mini-CEX significantly improves clinical thinking ability, including critical, systematic and evidence-based thinking dimensions](sbar-minicex-clinical-thinking-improved.md) — related
 - [SBAR combined with mini-CEX improves mini-CEX-rated comprehensive clinical ability across all seven core competencies](sbar-minicex-comprehensive-ability-minicex.md) — related
+- [Mandated mini-CEX assessments do not statistically significantly increase reported quantity or quality of direct observation and feedback compared with ad-hoc feedback](mini-cex-no-overall-observation-feedback-increase.md) — related

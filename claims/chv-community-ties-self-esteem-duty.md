@@ -9,7 +9,6 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-09
 sources:
   - id: vareilles-gaëlle-2017
     resource: "https://doi.org/10.1186/s13012-017-0554-3"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-09 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In contexts where community members value volunteering as a morally good behaviour, interventions creating close, trusting ties and clear positioning of CHVs within the community can produce positive outcomes. [→ Vareilles Gaëlle 2017](#vareilles-gaelle-2017)

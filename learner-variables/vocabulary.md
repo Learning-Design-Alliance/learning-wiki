@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 222 claims (160 show a difference, 32 mixed, 30 no difference) · 153 studies (88 causal, 32 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 35 of 153 report an effect size · 217 claims rest on one study
+> **Evidence** · 232 claims (168 show a difference, 32 mixed, 32 no difference) · 160 studies (95 causal, 32 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 38 of 160 report an effect size · 227 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -293,6 +293,16 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [The writing task's delayed receptive vocabulary advantage holds against the combining and control groups but not against all groups](../claims/writing-delayed-receptive-advantage-partial.md) [~M] — measured as an outcome of the instruction studied
 - [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](../claims/vocabulary-instruction-limited-transfer.md) [~M] — measured as an outcome of the instruction studied
 - [Repeated read-aloud with embedded Q&A teaching or EF activities improves preschoolers' receptive vocabulary more than repeated read-aloud alone](../claims/embedded-read-aloud-improves-receptive-vocabulary.md) [+M] — measured as an outcome of the instruction studied
+- [Interleaving produces more rule-correct errors than blocking, suggesting partial rule knowledge without whole-word learning](../claims/interleaving-rule-correct-errors-partial-rule-knowledge.md) [+M] — measured as an outcome of the instruction studied
+- [Learners' prior vocabulary knowledge significantly predicts incidental collocation learning gains](../claims/prior-vocabulary-knowledge-predicts-collocation-gains.md) [+M] — learners who differ on it differ in outcomes
+- [Prior knowledge of general vocabulary made no significant contribution to learning single words or collocations through lecture viewing](../claims/prior-vocabulary-knowledge-no-significant-contribution.md) [-M] — learners who differ on it differ in outcomes
+- [Viewing an unmodified academic lecture led to incidental learning of single words at the meaning recall level](../claims/lecture-viewing-single-word-meaning-recall-gains.md) [+M] — measured as an outcome of the instruction studied
+- [At posttest, indirect effects of background knowledge and vocabulary on comprehension via strategies were significant](../claims/posttest-indirect-effects-via-strategies.md) [+W] — learners who differ on it differ in outcomes
+- [Better decoding and reading comprehension are associated with greater use of morphological cues in lexical inferencing](../claims/decoding-and-comprehension-moderate-morphological-cue-use.md) [+M] — learners who differ on it differ in outcomes
+- [L2 readers use contextual information less in their inferences than L1 readers, driven by L2 readers with weak vocabulary](../claims/l2-readers-weak-vocabulary-less-contextual-inferencing.md) [+M] — an instructional effect differs with it
+- [After a semester of treatment, the three learning conditions differed significantly in receptive academic vocabulary knowledge, with very large effects on both measures](../claims/df-posttest-anova-large-effects.md) [+M] — measured as an outcome of the instruction studied
+- [Quizizz-supported outside-classroom vocabulary practice produced no significant overall vocabulary test advantage over paper-based study](../claims/quizizz-overall-vocabulary-no-significant-difference.md) [-W] — measured as an outcome of the instruction studied
+- [The digital flashcard group outperformed the paper flashcard and word-list groups, and paper flashcards outperformed the word list, on post-test academic vocabulary](../claims/df-outperform-paper-flashcards-word-lists.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

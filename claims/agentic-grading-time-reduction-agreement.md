@@ -52,3 +52,4 @@ The review's synthesis of the automated assessment literature (12 studies) repor
 - [Benchmarking shows NLP-based automated essay scoring achieves grading times up to 80% faster than human graders while maintaining comparable accuracy](nlp-grading-80-percent-faster-benchmark.md) — related
 - [Transformer-based NLP models achieve automated essay scoring with correlations to human grading exceeding 0.85](bert-essay-scoring-correlation-085.md) — related
 - [ChatGPT's exam scores were within 10% of human grades 70% of the time in a study of AI-based grading](chatgpt-grading-within-10-percent-human.md) — related
+- [Automated essay scoring reaches 89 to 97 percent exact or adjacent agreement with expert human scores in preliminary research](automated-essay-scoring-agreement-preliminary.md) — related

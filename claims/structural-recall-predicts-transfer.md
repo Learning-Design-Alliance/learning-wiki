@@ -65,3 +65,4 @@ Experiment 2's three-step regression replicated the pattern: adding condition im
 
 ## Related Claims
 - [Students told concepts and formulas before practicing contrasting cases recall the ratio deep structure of those cases less well than students who invent first](telling-first-reduces-deep-structure-recall.md) — related
+- [Analyzing contrasting cases before a lecture improved later transfer on a memory prediction task, but contrasting cases without the lecture did not](contrasting-cases-prepare-lecture-learning.md) — related

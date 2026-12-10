@@ -51,3 +51,4 @@ Correlational analysis within the home experiment relating baseline recall befor
 - [Sleep-stage durations, sleep fragmentation, and pre- and post-cue EEG band power were not significantly correlated with forgetting of cued items or the TMR-SD effect](sleep-measures-uncorrelated-with-tmr-sd-outcomes.md) — related
 - [Unsupervised TMR of Dutch vocabulary during three nights of sleep at home does not generally improve memory for cued over uncued words](unsupervised-home-tmr-no-general-benefit.md) — related
 - [Sleep TMR produces a small-to-moderate overall improvement in memory (Hedges' g=0.29)](tmr-overall-sleep-effect-g-029.md) — related
+- [Odor cues presented during vocabulary learning at home and continuously during seven nights of sleep improve school vocabulary test performance](odor-cue-learning-sleep-school-vocabulary.md) — related

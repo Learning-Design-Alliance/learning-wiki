@@ -48,3 +48,4 @@ Secondary ANOVA analysis of cumulative-question scores split by whether group sc
 - [Collaborative testing did not improve retention of course material measured by cumulative questions on subsequent exams](collaborative-testing-no-retention-gain.md) — related
 - [Students whose Quizzical engagement increased from one exam period to the next earned significantly higher scores on the subsequent exam](increased-engagement-subsequent-exam.md) — related
 - [Reviewing early-term Quizzical questions in the weeks before the final is associated with higher scores on the cumulative portion of the final exam](early-topic-review-cumulative-final.md) — related
+- [Groups whose scores increased and decreased from Q1 to Q1AD started with similar Q1 scores but differed significantly on the matched-pair question Q2](increase-decrease-groups-differ-on-matched-pair-q2.md) — related

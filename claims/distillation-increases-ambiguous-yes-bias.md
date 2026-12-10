@@ -50,3 +50,4 @@ Confusion-matrix analysis of the Mistake Identification task before (Figure 2) a
 - [Accuracy-cost value frontier: at $0.10 per million tokens, CDPK performance rose from 50% (April 2024) to 82% (June 2025)](cdpk-value-frontier-rapid-cost-performance-improvement.md) — related
 - [Limited output accuracy and over-reliance are the most pressing challenges Chinese HSS students report in GenAI use, alongside strong ethical concern](genai-accuracy-overreliance-challenges-hss.md) — related
 - [Knowledge distillation from a frontier LLM substantially improves lightweight AI-tutor evaluation across all four pedagogical dimensions](distillation-improves-ai-tutor-evaluation.md) — reports the opposite
+- [Yes-no OTL responses show limited utility for evaluating sensitivity](yes-no-otl-limited-utility.md) — related

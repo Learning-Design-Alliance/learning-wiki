@@ -50,3 +50,4 @@ Pre-post effect sizes estimated across the whole sample of N = 1809 first- to si
 - [CVS understanding predicts pretest-to-posttest profile transitions, with patterns differing by starting profile](cvs-predicts-knowledge-profile-transitions.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [PAIR-C scaffolding shows mixed evidence for deep understanding and reduced misconceptions in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
+- [Curriculum-embedded formative assessment raises third-grade students' science understanding of floating and sinking compared with teaching the same unit alone](efa-raises-third-grade-science-understanding.md) — related

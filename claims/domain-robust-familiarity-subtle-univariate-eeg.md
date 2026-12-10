@@ -57,3 +57,4 @@ Trial-level aggregation (N=37 independent trials) with two-sample Welch's t-test
 - [VR-trained group shows higher beta and low-gamma EEG power than controls during simulator tasks](dvss-vr-training-higher-beta-low-gamma-psd.md) — reports the opposite
 - [The authors treat the alpha signal as the attention signal and other signals as noise](alpha-signal-as-attention-signal.md) — related
 - [The overall pattern of associations between interaction patterns and AI knowledge outcomes was unlikely to have occurred by chance](correlation-pattern-nonrandom-monte-carlo.md) — related
+- [The mediated-learning advantage persists after equating name familiarity through association training (Experiment 2)](mediated-learning-advantage-persists-after-name-familiarity-control.md) — related

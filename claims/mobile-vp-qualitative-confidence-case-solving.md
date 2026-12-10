@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: çetinkaya-levent-2024
     resource: "https://doi.org/10.1080/10872981.2024.2322223"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Çetinkaya Levent 2024: no comparison group (read from the study by two models, 2026-11-07)
 
 ## Subclaims

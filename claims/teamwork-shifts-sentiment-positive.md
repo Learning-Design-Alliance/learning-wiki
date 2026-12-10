@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-19
+source_checked: 2026-12-10
 sources:
   - id: n-kozhevnikova-2022
     resource: "https://doi.org/10.48550/arXiv.2204.04244"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-19 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The positive-to-negative message ratio was 0.4 in the MOOCs and 4 in the collaborative blended course. [→ N. Kozhevnikova 2022 (2)](#n-kozhevnikova-2022-2)

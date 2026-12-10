@@ -63,6 +63,7 @@ Drawing externalizes ideas in a modality that does not compete with limited tran
 - [Think-Aloud Modeling](../strategies/think-aloud-modeling.md) — teachers can model planning by sketching and narrating their own picture-writing process
 - [Provide explicit process prompting (including picture-to-text transcription guidance) when visual storytelling precedes writing](explicit-prompting-for-visual-storytelling.md)
 - [Use guided invented spelling with developmentally appropriate feedback to support entry into reading](guided-invented-spelling-entry-to-reading-strategy.md)
+- [Use a see-say-write sequence with wordless picture books to support young nonreaders' literacy](see-say-write-wordless-picture-book-strategy.md)
 
 ## Examples
 - A kindergartner draws a beach scene, tells the teacher about building a sandcastle, then writes "I bild a sand casl." The teacher writes the standard spelling beneath, and the child reads both versions aloud.

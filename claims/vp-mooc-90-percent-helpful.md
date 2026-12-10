@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: berman-ah-2017
     resource: "https://doi.org/10.1007/s40596-017-0706-4"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Among 442 survey respondents answering the helpfulness question, 90.0% gave positive responses (280 strongly agreeing, 118 agreeing). [→ Berman A.H. 2017](#berman-ah-2017)

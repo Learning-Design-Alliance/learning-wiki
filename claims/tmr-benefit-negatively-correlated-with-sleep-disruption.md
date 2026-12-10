@@ -9,7 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: whitmore-2022
     resource: "https://doi.org/10.1038/s41539-021-00119-2"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Cue-related sleep disruption (Sleep Disruption Index) was negatively correlated with the cuing effect on Δrecall (χ²(1,N=24)=3.98, p=0.046), with only a trend for the Sleep Fragmentation Index (p=0.109). [→ Whitmore 2022](#whitmore-2022)
@@ -80,3 +80,4 @@ Secondary frequency-band analysis dividing the 0.38–20.35 Hz spectrum into six
 - [TMR effectiveness depends on cueing stage: significant for N2 and SWS, not for REM, unsupervised cueing, or wakefulness](tmr-cueing-stage-nrem-effective-rem-wake-not.md) — related
 - [Sleep TMR produces a small-to-moderate overall improvement in memory (Hedges' g=0.29)](tmr-overall-sleep-effect-g-029.md) — related
 - [TMR effects depend on outcome measure: significant for recall and behavioral performance, not for recognition, SCR, or subjective ratings](tmr-outcome-measure-moderator.md) — related
+- [Nap onset time was not associated with overall post-nap spatial recall accuracy or with the size of the cued-object memory advantage](nap-onset-time-unrelated-spatial-recall.md) — related

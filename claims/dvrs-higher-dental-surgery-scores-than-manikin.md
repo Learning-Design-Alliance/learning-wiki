@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: ren-jian-gang-2025
     resource: "https://doi.org/10.1186/s12909-025-07747-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The average dental surgery course score of the DVRS group (88.41 ± 4.75) was significantly higher than that of the traditional manikin group (86.10 ± 6.21), P = 0.014. [→ Ren Jian-gang 2025](#ren-jian-gang-2025)

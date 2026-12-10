@@ -9,7 +9,6 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-02
 sources:
   - id: vaughn-2012
     resource: "https://doi.org/10.1177/0022219411402692"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Differences were not statistically significant on WJ-III Word Attack, TOSREC, TOWRE sight words, WJ-III passage comprehension, and AIMSweb Mazes, and the TOWRE Phonemic Decoding result was not significant after Benjamini-Hochberg correction, though effect sizes except AIMSweb Mazes favored treatment and were described as practically significant. [→ Vaughn 2012](#vaughn-2012)
@@ -63,3 +62,5 @@ ANCOVA results in the randomized Year 3 trial across five additional standardize
 - [Morpho-phonemic and whole word instruction groups did not differ significantly on standardized vocabulary, spelling, or comprehension measures](no-group-differences-vocab-spelling-comprehension.md) — related
 - [The intervention produced no statistically significant effects on standardized reading comprehension measures, with mixed effects (ES = −0.02, 0.14)](no-significant-comprehension-effects-standardized-measures.md) — related
 - [The intervention produced no statistically significant effects on standardized decoding, sight-word reading, or spelling measures (ES = 0.06–0.10)](no-significant-effects-standardized-decoding-spelling.md) — related
+- [Reading anxiety moderated the RANX intervention effect on TOWRE word reading versus BAU, with the effect favoring RANX significant only for students scoring 11 points or fewer on the reading anxiety measure](reading-anxiety-moderates-ranx-towre-effect.md) — related
+- [RtI students showed more favorable reading development than TAU students with moderate-to-high effect sizes, but no between-group test was significant after Bonferroni correction](rti-group-favorable-reading-development-nonsignificant.md) — related

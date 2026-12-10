@@ -9,7 +9,6 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-08
 recheck_by: 2025
 sources:
   - id: bloodhart-2020
@@ -26,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2025**: baselines and conditions change
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: baselines and conditions change
 
 ## Subclaims
 `q3 i?` Participants in life science courses selected higher proportions of women than physical science participants for study partners (60.4% vs. 31.9%), help (55.6% vs. 31.1%), knowledgeable (56.3% vs. 27.2%), and best students (54.7% vs. 27.3%); in physical sciences both genders disproportionately selected men. [→ Bloodhart 2020](#bloodhart-2020)

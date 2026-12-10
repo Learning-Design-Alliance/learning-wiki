@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-06
 sources:
   - id: farahmandnia-iman-2025
     resource: "https://doi.org/10.1186/s12913-025-13376-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` After the educational intervention, the intervention group's mean crisis management score (43.45±6.00) was significantly higher than the control group's (37.91±4.31), p<0.001, d=1.2. [→ Farahmandnia Iman 2025](#farahmandnia-iman-2025)

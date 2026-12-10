@@ -96,6 +96,7 @@ Retrieval practice produces substantially stronger long-term retention than rest
 - [Structure online practice as distributed, interleaved problem solving with retrieval practice rather than massed, blocked review](geas-distributed-interleaved-retrieval-design.md)
 - [Mix new and previously solved questions in short mobile quizzes using weighted selection favoring less-recent, previously incorrect, and marked items](weighted-quiz-mixing-new-and-revisit-items.md)
 - [Distribute lecture summaries between class meetings as spaced retrieval cues](lecture-summaries-spaced-retrieval-cues.md)
+- [Embed effective strategies in classroom routines: low-stakes review quizzes, cumulative exams, study planners, and mixed math problem sets](classroom-routines-embed-effective-strategies.md)
 
 ## Examples
 - **[Team-Based Learning](https://www.teambasedlearning.org)** — Readiness Assurance Tests given at the start of each unit include items from all prior units, so earlier content is re-retrieved throughout the course.

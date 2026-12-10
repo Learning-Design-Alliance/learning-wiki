@@ -50,3 +50,4 @@ Second-hand research finding reported in the review's innovation-versus-developm
 - [Behavioral accuracy improved strongly over blocks but did not significantly differ among the 2D, 3D, and 2D/3D learning groups despite neural differences](behavioral-accuracy-no-group-differences-stereopsis.md) — related
 - [After crossover to the non-familiar viewing mode, 3D-trained and 2D-4 K-trained novices do not differ significantly in time or success rate on a precision transfer task](crossover-nonfamiliar-system-no-performance-difference.md) — related
 - [Immersive HMD viewing of a 360° video improves incidental cued recall compared to non-immersive touchscreen viewing](ivr-360-video-hmd-incidental-recall-advantage.md) — related
+- [JME groups recalled more target actions than children passively viewing the identical 2D videos with a silent parent](jme-outperforms-passive-2d-viewing-toddlers.md) — a narrower finding that bears on this claim

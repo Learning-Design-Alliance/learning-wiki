@@ -113,3 +113,6 @@ Longitudinal multilevel analysis (HLM) of weekly self-reports from 194 universit
 - [Task value, mastery-approach goal, and intrinsic motivation correlate with online learning outcomes in subsets of the reviewed studies](task-value-mastery-goal-correlate-online.md) — related
 - [Students report significantly higher positive emotions during ESL lessons, with no significant change in negative emotions or anxiety](esl-increases-student-positive-emotions.md) — related
 - [Brazilian pre-service teacher students report moderate use of learning and study strategies, with the lowest scores in anxiety, using academic resources, self-testing and time management, and a moderate sense of self-efficacy for learning](brazilian-preteachers-moderate-strategy-use-lassi.md) — related
+- [In a digital game-based learning setting, self-efficacy and learning motivation positively affect learning performance, and emotional state negatively affects learning motivation and self-efficacy](sct-paths-dgbl-motivation-performance.md) — related
+- [Choice condition did not significantly affect college students' real-time joy or anxiety during online tasks](choice-no-effect-online-emotions-joy-anxiety.md) — related
+- [Students with higher self-perceived persistence experience more intense joy during online problem-solving](self-perceived-persistence-predicts-joy-intensity.md) — related

@@ -61,3 +61,4 @@ Counterfactual analysis by SES group (parental education combined with household
 - [Income-related differences in COVID-19 learning losses were estimated net of parental education via additional interaction controls](covid-income-effects-net-of-parental-education.md) — related
 - [Learning losses varied by parental education and parental income, on top of already existing inequalities](covid-learning-loss-inequality-parental-education-income.md) — possibly the same claim (merge candidate)
 - [Four of eight studies observed increased inequality, with disadvantaged demographics experiencing larger Covid-19 learning losses](covid-learning-loss-inequality-increase.md) — a broader claim this one bears on
+- [Effects of family income on achievement are greater for more disadvantaged children, but the subgroup difference is statistically significant only by maternal education](income-effects-larger-for-disadvantaged-children.md) — related

@@ -76,3 +76,7 @@ The review reports the Gruber et al. (2014) fMRI study in which subjects answere
 - [Memory for incidental scholastic facts is worse when the facts are paired with pre-determined high- versus low-curiosity trivia questions across three task versions](high-curiosity-trivia-pairs-worse-scholastic-memory.md) — reports the opposite
 - [Participants rated pre-determined high-curiosity trivia questions as more curious than pre-determined low-curiosity questions, equally across task versions](manipulation-check-curiosity-ratings.md) — related
 - [Higher curiosity is associated with better memory for the correct answer](curiosity-associated-with-better-memory.md) — a narrower finding that bears on this claim
+- [Curiosity-driven recall benefits for trivia answers persist over a one-day retention interval](curiosity-memory-benefits-persist-one-day.md) — a narrower finding that bears on this claim
+- [Faces encoded during states of high curiosity are recognized better than faces encoded during low-curiosity states](curiosity-state-improves-incidental-face-recognition.md) — a narrower finding that bears on this claim
+- [Answers to high-curiosity trivia questions are recalled better than answers to low-curiosity questions](curiosity-state-improves-trivia-answer-recall.md) — a narrower finding that bears on this claim
+- [Individual differences in incidental memory benefits during curiosity track SN/VTA and hippocampal activity and connectivity](snvta-hippocampal-activity-predicts-incidental-benefit.md) — a narrower finding that bears on this claim

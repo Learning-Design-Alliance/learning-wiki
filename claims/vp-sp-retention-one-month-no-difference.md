@@ -55,3 +55,4 @@ One-month follow-up posttest in the same randomized trial (one resident missed t
 - [Newly acquired ECG interpretation skills decline significantly between post-test and retention-test at every follow-up interval](ecg-skills-decline-after-tutorial.md) — related
 - [ViPS simulation-with-tutoring improved virtual-only learners from pretest to posttest, with no significant final-gain difference between virtual–physical sequences](vips-virtual-tutoring-prepost-gains.md) — related
 - [Knowledge retention after virtual versus traditional learning remained similar between the immediate and two-month post-tests](virtual-learning-knowledge-retention-two-months.md) — related
+- [Both VR and lecture groups improved clinical reasoning capacity pre-to-post, with no significant difference between groups](vr-covid19-clinical-reasoning-gains-no-group-difference.md) — related

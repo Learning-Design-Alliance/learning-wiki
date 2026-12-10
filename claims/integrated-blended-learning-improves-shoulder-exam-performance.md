@@ -62,3 +62,4 @@ Randomized, observer-blinded controlled trial of 31 analyzable first-year medica
 - [Students report high satisfaction with all three course formats, particularly the blended learning approach](high-satisfaction-blended-local-anaesthesia-course.md) — related
 - [Post-test blended-learning students scored significantly higher than face-to-face students on intrinsic motivation, attitudes towards English, and satisfaction with the learning climate](blended-learning-higher-motivation-attitudes-satisfaction.md) — related
 - [E-learning students achieved the highest post-test scores, significantly higher than seminar and lecture groups](elearning-outperformed-instructed-groups-pharmacology-posttest.md) — related
+- [Face-to-face seminar teaching outperformed both the video tutorial and the textbook for shoulder examination scores](seminar-beats-video-and-textbook-shoulder-examination.md) — related

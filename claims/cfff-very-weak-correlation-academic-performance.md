@@ -46,3 +46,4 @@ In the same 618-student cross-sectional Pearson correlation analysis, CFFF's ass
 
 ## Related Claims
 - [Reaction times and gender are the only independent predictors of academic performance, explaining 11% of variance](rt-and-gender-independent-predictors-academic-performance.md) — related
+- [Greater improvement in low-contrast magnocellular temporal processing after training predicts greater reading accuracy improvement in dyslexic children](low-contrast-flicker-improvement-predicts-reading-accuracy-gain.md) — related

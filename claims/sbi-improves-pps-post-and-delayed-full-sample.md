@@ -9,7 +9,6 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-06
 sources:
   - id: jitendra-2017
     resource: "https://doi.org/10.1177/0014402917691017"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1`–`i2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` At immediate posttest, SBI students scored significantly higher than control students on proportional problem solving (g = 0.63 SD). [→ Jitendra 2017](#jitendra-2017)
@@ -77,3 +76,4 @@ Multilevel analysis of the PPS delayed posttest administered 11 weeks after trea
 - [SBI produces significantly more growth in proportional problem solving over time than business-as-usual instruction](sbi-greater-growth-proportional-problem-solving.md) — related
 - [For students with mathematics difficulties, SBI significantly improves proportional problem solving at immediate and 11-week delayed posttests but not general mathematical problem solving](sbi-md-pps-post-and-delayed.md) — a narrower finding that bears on this claim
 - [Cohort (teacher experience with SBI) was not a significant predictor of proportional problem-solving posttest or delayed posttest scores](sbi-cohort-no-pps-effect.md) — related
+- [Error analysis-based learning produced a statistically significant improvement in seventh-grade students' proportional reasoning post-test scores, with a large effect](error-analysis-proportional-reasoning-gain.md) — related

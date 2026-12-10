@@ -52,3 +52,6 @@ The classroom experiment found the increasingly interleaved condition was "most 
 - [Blocked and increased sequencing of representations outperform interleaved sequencing for representational knowledge in a fractions ITS](blocked-interleaved-representations-fractions-its.md) — related
 - [Increased condition (gradually shrinking blocks) yields best learning results for low prior knowledge students](increased-condition-best-low-prior-knowledge.md) — related
 - [Prior knowledge moderates the benefit of blocked versus interleaved representation sequencing](prior-knowledge-moderates-sequencing-benefit.md) — related
+- [Interleaving task types while blocking graphical representations promotes learning with multiple graphical representations more than interleaving representations while blocking task types](interleave-task-types-block-representations.md) — related
+- [Interleaving graphical representations (while moderately interleaving task types) enhances students' benefit from multiple graphical representations](interleaving-graphical-representations-enhances-benefit.md) — related
+- [Interleaving task types yields more efficient representational knowledge than interleaving representations](int-types-representational-efficiency-advantage.md) — related

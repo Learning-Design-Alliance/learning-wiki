@@ -55,3 +55,4 @@ Within-group pre-post paired t tests across the randomized trial's 166 participa
 - [Students taught with gamification (in a flipped learning environment or alone) were more satisfied than students taught by flipped class or lecture](gamification-methods-higher-satisfaction.md) — related
 - [Student ratings of self-efficacy, attitudes, and behaviors show a significant preference for the blended learning model](bl-significant-preference-self-efficacy-attitudes-behavior.md) — related
 - [Students improved knowledge and reasoning over the surgical attachment, with significant pre- to post-test gains in every group regardless of intervention](pre-post-gains-all-groups-clerkship.md) — related
+- [Both role playing and lecture significantly increased nursing students' knowledge and attitude within their own groups](both-methods-increase-triage-knowledge-attitude-within-group.md) — related

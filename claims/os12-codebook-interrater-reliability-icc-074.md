@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 recheck_by: 2023
 sources:
   - id: iversen-else-dalsgaard-2020
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` When two raters coded 83 audio recordings of consultations using the OS-12 with the codebook, the overall score showed an interrater ICC of 0.74 (95% CI 0.52–0.85), which the authors judged good reliability against published guidelines. [→ Iversen Else Dalsgaard 2020](#iversen-else-dalsgaard-2020)

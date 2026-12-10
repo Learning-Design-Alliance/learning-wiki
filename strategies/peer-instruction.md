@@ -72,6 +72,7 @@ Peer Instruction operationalizes the finding that interactive engagement outperf
 - [Use anonymous electronic response polling with discuss-and-repoll cycles and before-and-after topic polls](anonymous-response-polling-discuss-repoll.md)
 - [Peer instruction with Concept Questions to surface and resolve conceptual confusions](peer-instruction-concept-questions.md)
 - [Archive clicker ConcepTest data across semesters to refine and build a core set of effective questions](clicker-data-archiving-refine-conceptests.md)
+- [Instructors and LAs should ask students questions to promote discussion rather than provide explanations](las-ask-questions-promote-discussion.md)
 
 ## Examples
 - **[Peer Instruction Network / Mazur Group resources](https://blog.peerinstruction.net)** — Eric Mazur's original implementation in Harvard Physics 1, replacing most lecture with ConcepTests; documented in *Peer Instruction: A User's Manual* (1997).

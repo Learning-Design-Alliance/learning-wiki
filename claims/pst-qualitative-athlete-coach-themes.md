@@ -53,3 +53,4 @@ Qualitative follow-up interviews with six purposively selected athletes and the 
 - After-school basketball program improved student behavior and teacher perceptions of students — related
 - [PST increased athletes' use of mental techniques compared with wait-list control](pst-increased-use-of-mental-techniques.md) — related
 - [Both MT and PST equally improved athletes' emotional control in training and competition](shared-emotional-control-improvement.md) — related
+- [PRT increased precompetition state self-confidence among collegiate track and field athletes at one and two weeks after intervention initiation](prt-increases-precompetition-self-confidence-early-weeks.md) — related

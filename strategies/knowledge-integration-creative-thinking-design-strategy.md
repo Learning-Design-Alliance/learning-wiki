@@ -43,6 +43,7 @@ The article's recommendations specify how to implement the knowledge integration
 ## Related Strategies
 
 - [Experiment with dialogic instructional moves that connect students' everyday experiences to conceptual knowledge to move beyond experience-based reasoning.](dialogic-moves-connect-experiences-to-conceptual-knowledge.md)
+- [Design science instruction to integrate knowledge across multiple levels of representation](integrate-knowledge-across-representation-levels.md)
 
 ## Examples
 -

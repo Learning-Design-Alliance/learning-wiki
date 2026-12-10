@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2012
-source_checked: 2026-11-17
+source_checked: 2026-12-06
 sources:
   - id: michael-hilke-2012
     resource: "https://doi.org/10.22329/celt.v6i0.3732"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2012 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` A course with a publishable article as its end goal produced a published article and significantly improved students' writing, discussion and presentation skills. [→ Michael Hilke 2012](#michael-hilke-2012)
@@ -50,3 +50,4 @@ Instructor's reflective analysis of a one-semester 2011 graduate physics course 
 - [Peer review in the course served a dual role: improving writing and acting as a method for learning and understanding the material](peer-review-dual-role-writing-and-understanding.md) — related
 - [Placing a mandatory data-processing practicum early in the physics bachelor's curriculum led the authors to observe students acting as driving forces toward modern research data management in their working groups.](early-data-competence-drives-modern-rdm.md) — related
 - [The Workbook served as a gateway to published peer-reviewed research on singlet oxygen performed with only limited local computational resources in Cameroon](workbook-gateway-cameroon-research.md) — a narrower finding that bears on this claim
+- [Student research in the course led to publications in journals, with participating medical students as first authors](student-research-course-publication-output.md) — related

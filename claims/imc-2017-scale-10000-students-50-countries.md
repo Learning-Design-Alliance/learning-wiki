@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-19
+source_checked: 2026-12-05
 recheck_by: 2020
 sources:
   - id: k-cecire-2017
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-19 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2020**: local conditions change quickly
+> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2020**: local conditions change quickly
 
 ## Subclaims
 `q2 i?` In the 2017 IMC season (March 1 through April 11) there were 314 masterclasses at 116 institutions for over 10,000 students in 50 countries. [→ K. Cecire 2017](#k-cecire-2017)

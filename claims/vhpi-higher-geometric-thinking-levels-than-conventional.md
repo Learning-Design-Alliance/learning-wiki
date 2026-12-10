@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-02
 sources:
   - id: armah-2018
     resource: "https://doi.org/10.21890/ijres.383201"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After instruction, 80.5% of the experimental group versus 19.5% of the control group attained van Hiele Levels 3 and 4, a statistically significant difference (χ² = 58.949; df = 1; p < 0.05). [→ Armah 2018](#armah-2018)
@@ -78,3 +77,5 @@ Post-test bar-chart analysis (Figure 4) of van Hiele levels in the experimental 
 - [Van Hiele model instruction improves third-grade students' learning transfer in geometry more than conventional teaching](van-hiele-improves-learning-transfer-geometry.md) — related
 - [The Van Hiele learning model indirectly improved students' geometrical thinking levels alongside spatial ability](van-hiele-indirect-geometric-thinking-gain.md) — related
 - [Eighth-grade students taught with the Van Hiele learning model showed higher spatial ability scores than students taught with conventional learning in the platonic solid topic](van-hiele-model-higher-spatial-ability.md) — related
+- [After the intervention, more than half of the GLS-MvH students improved their van Hiele geometry thinking level by between levels (56.7%) or by jump phenomena (16.7%), while 20.0% showed no improvement and 6.7% declined.](gls-mvh-improvement-categories-vhgt.md) — related
+- [Among Indonesian senior high school students learning Distance in Solids, the geometry learning strategy infusing metacognition into the van Hiele model (GLS-MvH) produced significantly higher final geometry thinking levels than the strategy based on van Hiele learning phases alone (GLS-vH).](gls-mvh-more-effective-than-gls-vh-geometry-thinking.md) — related

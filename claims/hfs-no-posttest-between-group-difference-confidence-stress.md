@@ -52,3 +52,5 @@ Between-group independent-samples t-tests at posttest (two weeks after intervent
 - [High-fidelity simulation improves ECT procedural skills substantially but does not reliably improve theoretical knowledge or confidence](hfs-ect-procedural-skills.md) — related
 - [Simulation training does not significantly reduce anxiety or stress relative to theoretical instruction alone, though both improved within the simulation group](simulation-no-between-group-anxiety-stress-reduction.md) — possibly the same claim (merge candidate)
 - [Both high-fidelity simulation and case-based discussion increased medical students' self-confidence, with no significant difference between groups](hfs-cbd-equal-self-confidence-gains.md) — related
+- [The Tanner-CJM-based UGIB simulation scenario did not significantly increase nursing students' self-confidence](cjm-ugib-simulation-no-confidence-increase.md) — related
+- [No statistically significant difference emerged between emergency knowledge and performance levels at posttest in either group](no-knowledge-performance-difference-posttest.md) — related

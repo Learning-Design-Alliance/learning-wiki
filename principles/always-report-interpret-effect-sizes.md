@@ -23,7 +23,7 @@ sources:
 # Always report and interpret effect sizes alongside p values for primary outcomes
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 37 claims (22 for, 15 mixed) · 37 studies (14 quant-synthesis, 11 causal, 6 theoretical, 5 review, 1 associational), `q1`–`q4` · 11 of 37 report an effect size · 36 claims rest on one study
+> **Evidence** · 37 claims (22 for, 15 mixed) · 38 studies (14 quant-synthesis, 11 causal, 6 theoretical, 5 review, 2 associational), `q1`–`q4` · 12 of 38 report an effect size · 34 claims rest on one study
 
 ## Conditional relationship
 

@@ -45,6 +45,7 @@ The article's discussion recommends exploring human-in-the-loop support when mul
 - [Human-in-the-loop instructor control as a design direction for adaptive learning systems](human-in-loop-instructor-realtime-adaptive-control.md)
 - [Use iterative prompt engineering mirroring human coders' labeling processes to refine LLM classification prompts](iterative-prompt-engineering-mirroring-human-coder-refinement.md)
 - [Report HIL data extraction use explicitly, naming software, LLM, and extent of human validation](report-hil-data-extraction-software-llm-and-validation-extent.md)
+- [Refine KC extraction prompts and use the refined KC model to inspect expert-designed KCs that show no learning](refine-kc-prompts-inspect-no-learning-kcs.md)
 
 ## Examples
 -

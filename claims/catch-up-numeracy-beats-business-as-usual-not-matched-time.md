@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: dowker-a-2016
     title: Dowker A 2016
@@ -35,7 +35,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q3`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-02 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Children receiving Catch Up Numeracy made significantly greater numeracy standard score gains than the Business as Usual group, but neither differed significantly from the Matched Time group. [→ Dowker A 2016](#dowker-a-2016)
@@ -82,3 +82,4 @@ Ratio gain (number age gain divided by chronological age gain) analysis in the s
 
 ## Related Claims
 - [Initial scores negatively predict gains in the same domain across numeracy, reading, and comprehension](initial-score-negative-predictor-of-same-domain-gain.md) — related
+- [Number Race training produced more substantial gains in overall basic numeracy (BIN) in the experimental group than in the active control group](number-race-bin-numeracy-gain-ds.md) — related

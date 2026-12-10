@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: lee-haesun-2025
     resource: "https://doi.org/10.1007/s00787-025-02788-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Game-based digital interventions significantly improve visuospatial short-term memory as measured by the Corsi Block Tapping Task Forward (MD = 1.67; 95% CI [0.66, 2.67]). [→ Lee Haesun 2025](#lee-haesun-2025)
@@ -58,3 +58,4 @@ Systematic review and meta-analysis; the Corsi Block Tapping Task result pools t
 - [Visuospatial working memory (Corsi total score) improved more in the control group than the intervention group over 16 weeks](corsi-total-score-interaction-favors-control.md) — related
 - [In a placebo-controlled multiple-EF game training for children with ADHD, visuospatial STM and WM (CBTT forward and backward) improved more in the full-active condition than in the placebo condition](bgb-full-active-visuospatial-stm-wm-gains.md) — a narrower finding that bears on this claim
 - [ER-Lab training showed no significant effects on Forward/Backward Corsi Block Tapping or Pippo Says](er-lab-no-effect-corsi-pippo-says.md) — related
+- [A 12-week coordinative ability training program improves adolescent visuospatial working memory more than general wellness training (Corsi span, large effect)](coordinative-training-improves-corsi-span-adolescents.md) — related

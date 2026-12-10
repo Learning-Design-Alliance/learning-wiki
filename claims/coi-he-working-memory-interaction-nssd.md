@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-22
+source_checked: 2026-12-05
 sources:
   - id: pardej-s-k-2026
     resource: "https://doi.org/10.1017/S1355617726101969"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A significant diagnosis x COI H/E Z-score interaction on the Wechsler Working Memory Index (p=.042, partial η2=.04) reflected a positive H/E slope in the NSSD group and a nearly flat slope in the unaffected group. [→ Pardej S. K. 2026](#pardej-s-k-2026)

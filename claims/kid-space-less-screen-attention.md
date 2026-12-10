@@ -9,7 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: aslan-2022
     resource: "https://doi.org/10.1007/s11423-021-10072-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In this single exploratory case study with no baseline or comparison condition, students who were on task attended to the projected wall 74.2% of the time and to other physical elements (flowerpots, the instructional assistant, peers) 25.8% of the time, varying by game. [→ Aslan 2022](#aslan-2022)

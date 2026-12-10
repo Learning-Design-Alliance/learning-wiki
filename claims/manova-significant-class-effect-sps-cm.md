@@ -54,3 +54,4 @@ MANOVA in SPSS version 22 on gain scores of both dependent variables, after Box'
 - [A science learning video integrated with a local MHP plant improves junior high students' science process skills more than PowerPoint images-narration](mhp-video-improves-sps-gain.md) — possibly the same claim (merge candidate)
 - Learning method has a significant multivariate effect on the combined personal intelligence outcomes (interpersonal and intrapersonal) — related
 - [A video-feedback and questioning programme increases total and regulatory concepts in intermediate tennis players' problem representation](video-feedback-questioning-increases-problem-representation-concepts.md) — related
+- [The six measured inquiry-skill scores rose from pre-test to post-test in one group with no comparison group (Hotelling T2 = 605.24)](ibse-omnibus-improvement-all-inquiry-skills.md) — related

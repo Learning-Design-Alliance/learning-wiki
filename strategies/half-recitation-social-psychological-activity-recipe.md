@@ -51,6 +51,7 @@ The article describes a concrete classroom activity implemented by two trained f
 
 - [Assign end-of-unit letter-writing tasks summarizing science concepts for a chosen audience](end-of-unit-letter-writing-task.md)
 - [Run recitations as a timed peer-reflection tournament in which teams select and defend the best homework solution](peer-reflection-tournament-recitation-strategy.md)
+- [Use a saying-is-believing writing exercise in which students advise a future student who doubts their belonging](saying-is-believing-exercise.md)
 
 ## Examples
 -

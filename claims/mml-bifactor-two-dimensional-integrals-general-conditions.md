@@ -53,3 +53,4 @@ Analytical derivation in the paper, using the graphical model framework applied 
 - [The method applies to any educational test because it assumes neither normality of score distributions nor error independence, and generalizes to fractional item scores via normalization](method-assumption-free-generalization.md) — related
 - [The EM-based MML procedure covers item-response models with more than one latent dimension](em-mml-covers-multidimensional-models.md) — related
 - [Graphical models offer a more general expression of probability-based evidence accumulation than traditional psychometric models such as IRT and latent class models](graphical-models-generalize-psychometric-evidence-accumulation.md) — related
+- [The bi-factor restriction permits conditional dependence within identified subsets of items under marginal maximum likelihood estimation](bifactor-permits-conditional-dependence-item-subsets.md) — possibly the same claim (merge candidate)

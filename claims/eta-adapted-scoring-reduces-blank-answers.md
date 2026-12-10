@@ -52,3 +52,4 @@ Multiway ANOVA on blank-answer counts for 683 students, with GPA binned into thr
 - [Students prefer elimination testing with adapted scoring over negative marking](eta-adapted-scoring-student-preference.md) — related
 - [First-generation college students leave more blank answers than non-first-generation students](first-gen-students-leave-more-blank-answers.md) — related
 - [Fraction of answers left blank is a poor predictor of general understanding (R2 = 0.13), and high-achieving students still show group differences in blank-leaving](blank-leaving-weakly-related-to-understanding.md) — related
+- [A high course grade average is associated with more correct and fewer blank answers in both examinations](course-grade-average-correct-blank-answers.md) — related

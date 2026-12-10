@@ -59,3 +59,4 @@ Cognitive walkthroughs with 12 undergraduates in Education and Society at U1, an
 - [There is a considerable drop in course participation during the second week of the language-learning MOOC, indicating content diversity alone is insufficient to ensure user engagement.](second-week-participation-drop-in-language-mooc.md) — related
 - [Use of the voluntary e-learning cases tended to decline over the course of the semester](casetrain-usage-declines-over-semester.md) — related
 - [Student interest in a language-learning chatbot significantly declined over an 8-week longitudinal study](chatbot-interest-declined-eight-weeks.md) — related
+- [The effect of gamification decreased after four weeks for all behavioral measures, with the decline ending sooner for attempts than for system access and IDE usage, supporting the novelty effect](gamification-novelty-effect-decrease-after-four-weeks.md) — related

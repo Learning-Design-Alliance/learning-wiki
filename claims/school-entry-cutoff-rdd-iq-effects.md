@@ -50,3 +50,4 @@ Regression-discontinuity studies on "school-entry age cutoffs" were the third de
 - [Individual RD impact estimates show substantial variation in bias, warranting caution when interpreting single RD estimates](rd-individual-estimates-substantial-bias-variation.md) — related
 - [An additional year of education raises intelligence by approximately 1 to 5 IQ points, per a meta-analysis of quasi-experimental studies](education-raises-iq-1-to-5-points-per-year.md) — a broader claim this one bears on
 - [The school-entry-age findings were produced with a multi-state regression discontinuity analysis covering academic growth through second grade](school-entry-age-multistate-regression-discontinuity-analysis.md) — related
+- [Age of school entry effects are heterogeneous across the pupil population](school-entry-age-effects-heterogeneous-compliers.md) — related

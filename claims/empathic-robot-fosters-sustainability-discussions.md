@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-18
 evidence_strength: weak
-source_checked: 2026-11-18
+source_checked: 2026-12-05
 sources:
   - id: patrícia-alves-oliveira-2019
     title: Patrícia Alves-Oliveira 2019
@@ -22,7 +22,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · no dated study recorded · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The empathic robot condition fostered meaningful discussions about sustainability compared to other conditions, supporting collaborative learning. [→ Patrícia Alves-Oliveira 2019](#patricia-alves-oliveira-2019)

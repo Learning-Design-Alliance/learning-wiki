@@ -9,7 +9,6 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-05
 sources:
   - id: ariel-2018
     resource: "https://doi.org/10.1037/xap0000133"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Purdue undergraduates who received retrieval practice instructions recalled more translations on a delayed criterial test than a neutral-instruction control group. [→ Ariel 2018](#ariel-2018)
@@ -60,3 +59,4 @@ Randomized experiment with 60 undergraduates assigned to retrieval practice inst
 - [VeriForge's integrated workflow is associated with higher one-week delayed recall of domain terms and a higher retention rate (exploratory)](veriforge-delayed-recall-retention-rate.md) — related
 - [Effects of instructions on some measures were inconsistent across experiments, and instructed students did not recall all items to criterion](mixed-effects-across-experiments-criterion-failures.md) — related
 - [Mental effort did not explain the testing effect: retrieval practice effort did not predict delayed test scores](mental-effort-does-not-explain-testing-effect.md) — related
+- [Anatomical definitions are recalled more accurately than Indonesian translations across experiments](anatomy-recalled-better-than-indonesian.md) — related

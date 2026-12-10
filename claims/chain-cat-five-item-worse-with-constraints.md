@@ -49,3 +49,4 @@ Numerical simulation with the constrained content balancing method and an item e
 - [The 30-item FCI bank is insufficient for Chain-CAT: high-discrimination items dominate administration while many low-discrimination items are never used](fci-item-bank-insufficient-chain-cat.md) — related
 - [Collateral information significantly improves the accuracy of short CAT administrations across progression models](collateral-information-improves-cat-accuracy.md) — related
 - [Exposure control spread item use across the bank (7% unused vs. 77% under the fixed sequence) but the predefined exposure threshold was exceeded for 35% of items](aimas8-exposure-control-threshold-exceeded.md) — related
+- [Item security problems in high-stakes CAT exceeded expectations, creating a need for methods to control item exposure and detect compromised items](item-security-exposure-control-cat.md) — related

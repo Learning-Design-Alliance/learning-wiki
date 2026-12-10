@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 sources:
   - id: bhattacharyya-r-2018
     resource: "https://doi.org/10.1080/17453674.2018.1517442"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Post-test scores were statistically significantly better in the intervention group compared with the control group for all 4 modules (p < 0.001 for three modules, p = 0.001 for femoral canal preparation). [→ Bhattacharyya R 2018](#bhattacharyya-r-2018)

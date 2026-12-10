@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: tosuncuoğlu-2018
     resource: "https://doi.org/10.11114/jets.v6i6.3111"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After the experiment period, students in the experimental group, who had previously lacked the ability to produce well-organized and coherent speech, showed development in writing to some extent. [→ Tosuncuoğlu 2018](#tosuncuoglu-2018)
@@ -61,3 +61,4 @@ Controlled pre/post-test pedagogical experiment in English classes in Bishkek, K
 - [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
 - [Discussion-based instruction improves theme-related essay performance over basal instruction](discussion-based-instruction-improves-theme-essays-efl.md) — related
 - [Strategy-focused planning instruction improves first-graders' narrative structure, coherence, and holistic quality immediately after intervention](planning-strategy-instruction-first-grade-holistic-gains.md) — related
+- [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — related

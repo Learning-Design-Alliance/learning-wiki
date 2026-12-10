@@ -95,6 +95,8 @@ ARCS is explicitly integrative: Keller built it by synthesizing constructs from 
 - [General principles for selecting learning activities](../patterns/constructive-alignment.md)
 - [Use a systematic instructional design process (ADDIE) with a motivational model to diagnose and address motivational problems](../processes/addie-arcs-systematic-motivational-intervention-process.md)
 - [Embedding ARCS motivational strategies at each BOPPPS phase in clinical course design](../strategies/embedding-arcs-strategies-at-each-boppps-phase.md)
+- [Verify S-PBL effectiveness across health profession courses using ARCS motivational strategies and lecture comparisons](../strategies/verify-spbl-effects-arcs-motivational-strategies.md)
+- [Adopt learning models reported to raise self-efficacy: realistic mathematics education, Problem-Based Learning, or the ARCS model](../strategies/rme-pbl-arcs-increase-math-self-efficacy.md)
 
 ## Key Sources
 - Keller, J. M. (1987). Development and use of the ARCS model of instructional design. *Journal of Instructional Development, 10*(3), 2–10. [doi:10.1007/bf02905780](https://doi.org/10.1007/bf02905780)

@@ -73,3 +73,6 @@ Outcome results from the Vaughn et al. (2019) RCT on which this sample was based
 - [The intervention significantly improved oral reading fluency on AIMSweb progress-monitoring probes (ES = 0.46)](word-text-intervention-oral-reading-fluency-gain.md) — a narrower finding that bears on this claim
 - [Explicit and systematic instruction in phonological awareness, letter knowledge, and phonics improves children's word-decoding skills](explicit-systematic-phonics-improves-decoding.md) — related
 - [Listening-while-reading interventions showed mixed effects on oral reading fluency, and neither study measured comprehension](listening-while-reading-mixed-orf-effects.md) — related
+- [The three conditions did not differ on reading outcomes other than reading comprehension](no-condition-differences-other-reading-outcomes.md) — related
+- [In the original SPELL trial, all three intervention conditions significantly improved children's literacy skills on a three-task composite, with ds of 0.22, 0.27, and 0.21](spell-short-term-literacy-effects.md) — related
+- [Writing and spelling instruction improve reading outcomes, including for students with reading difficulties](writing-spelling-instruction-reading-outcomes.md) — related

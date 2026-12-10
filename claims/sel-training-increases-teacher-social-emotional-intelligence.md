@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: mansoureh-karimzadeh-2014
     resource: "https://doi.org/10.5539/elt.v7n8p106"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After training, the experimental group showed a significant increase in total social-emotional skills and its components relative to the control group. [→ Mansoureh Karimzadeh 2014](#mansoureh-karimzadeh-2014)
@@ -55,3 +55,4 @@ Randomized pre-test/post-test experiment with 68 experienced elementary teachers
 - [Teachers' social-emotional intelligence correlates significantly with effective teaching, most strongly with the interpersonal component](teacher-ei-correlates-effective-teaching.md) — related
 - [Social-emotional intelligence predicts only part of effective teaching, with the interpersonal component the sole stepwise predictor](ei-predicts-effective-teaching-partially.md) — related
 - [The training program increases teachers' emotional intelligence on the EQ-i](teacher-training-increases-emotional-intelligence-eqi.md) — possibly the same claim (merge candidate)
+- [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-21
+source_checked: 2026-12-10
 sources:
   - id: yu-yuan-2025
     resource: "https://doi.org/10.48550/arXiv.2508.05622"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across 12 simulated months, all learners show upward monthly-test trends with volatility, but only Deep Learner shows sustained deep cognitive growth; Surface and General Learners have poor accuracy on trap questions, although Surface Learner performs best on review questions (General Learner moderately). [→ Yu Yuan 2025](#yu-yuan-2025)

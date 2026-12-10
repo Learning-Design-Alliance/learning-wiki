@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: dhanya-pramod-and-kanchan-pranay-patil-2026
     resource: "https://doi.org/10.1007/s44217-026-02168-4"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Perceived autonomy (β = 0.504), perceived competence (β = 0.425), and perceived relatedness (β = 0.189) each had a positive relationship with learning motivation in the PLS-SEM model. [→ Dhanya Pramod and Kanchan Pranay Patil 2026](#dhanya-pramod-and-kanchan-pranay-patil-2026)
@@ -72,3 +72,4 @@ Cross-sectional perception-based survey of 398 business-school students in India
 - [Participants reported moderate satisfaction of basic psychological needs and moderate successful academic identity](moderate-needs-identity-descriptives.md) — related
 - [Internalization of an activity occurs when it fulfills competence, autonomy, and relatedness needs](sdt-basic-needs-internalization.md) — related
 - [The relationship of perceived social relatedness to agentic engagement is fully mediated by both mastery-approach and performance-approach goals](social-relatedness-fully-mediated-agentic-engagement.md) — related
+- [Players' perceived justice, collective efficacy and satisfaction with the coach showed no significant group-by-time change, while perceived autonomy and competence need-support rose over time in both groups](player-justice-collective-efficacy-no-change.md) — related

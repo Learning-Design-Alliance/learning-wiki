@@ -63,3 +63,5 @@ Baseline demographic comparisons in the 65-student cohort tested five demographi
 - [The three study groups showed no significant baseline differences in clinical competence or socio-demographic and job characteristics](baseline-equivalence-three-groups.md) — related
 - [Randomization checks in the STAR experiment found no significant differences on measured student and teacher characteristics](star-randomization-checks-no-significant-differences.md) — related
 - [None of the moderator subgroup comparisons (sample, intervention, outcome characteristics) reached statistical significance](awe-moderator-comparisons-non-significant.md) — related
+- [No measured demographic variable predicted change in evolution acceptance](no-demographic-predictors-of-acceptance-change.md) — related
+- [None of the studied background variables (age group, sex, sexual orientation, marital status, IPV survivor status) significantly relate to changes in IPV self-efficacy](no-background-variable-effect-on-ipv-se-change.md) — related

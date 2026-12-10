@@ -70,7 +70,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 6 studies · 3 causal `r2`, 3 quant-synthesis `r?` · `q3`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2022 · 2 of 6 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 Practicing or reviewing material across multiple sessions separated in time produces stronger long-term retention than concentrating the same amount of practice into a single session (massed practice).
 
@@ -406,3 +406,7 @@ Experiment 1 of the article. Undergraduates at a US university learned to count 
 - [Spacing study sessions supports long-term retention whereas massing supports only short-term performance (the spacing effect)](spacing-effect-spacing-versus-massing.md) — a broader claim this one bears on
 - [MAVL with spaced repetition supports long-term retention over 3- and 6-month periods (review citing Xodabande and Atai, 2022; Boroughani et al., 2023)](mavl-long-term-retention-three-six-months.md) — a narrower finding that bears on this claim
 - [Spaced repetition via mobile platforms improves both immediate recall and delayed retention (review citing Lei and Reynolds, 2022)](spaced-repetition-mobile-immediate-delayed-retention.md) — a narrower finding that bears on this claim
+- [Clumped schedules do not differ from massed schedules on complex generalization gains](clumped-massed-no-difference-complex.md) — related
+- [In Experiment 1, spaced practice led to higher working memory test scores and higher fraction-addition post-test scores than massed practice](exp1-spaced-beats-massed-wm-and-posttest.md) — a narrower finding that bears on this claim
+- [One-week spaced learning produces superior 5-week vocabulary recall compared with massed learning in fifth-grade classrooms](one-week-spacing-improves-classroom-vocabulary-recall.md) — a narrower finding that bears on this claim
+- [Distributing 10 mathematics practice problems across two sessions sharply outperforms massing the same 10 problems at a four-week retention interval](spacing-effect-non-rote-math-four-week-retention.md) — a narrower finding that bears on this claim

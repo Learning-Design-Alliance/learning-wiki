@@ -56,3 +56,4 @@ Known-groups comparison of students who could be clearly identified as CURE (n =
 - [Some CURE students experience the discovery nature of CUREs as a struggle that undermines their sense of scientific capability](some-cure-students-struggle-with-discovery-uncertainty.md) — related
 - [Skills-focused courses differed observationally from concepts-focused courses: fewer verification labs, more student agency, more uncertainty quantification and lab notebooks](skills-focused-courses-activity-profile.md) — related
 - [Students perceived that they conducted genuine scientific research in the online CURE](online-cure-perceived-real-research.md) — related
+- [In end-of-semester reflections, CURE students reported increased understanding of the process of science, named statistics, lab reports, and designing experiments as difficult, and expressed more positive views of labs than traditional students](cure-reflections-engagement-difficulty.md) — related

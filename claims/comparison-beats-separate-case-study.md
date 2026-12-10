@@ -73,3 +73,6 @@ Blind judges rated participants' written statements about the training cases on 
 - [Deep understanding is characterized by coherent, interconnected mental schemas that make knowledge transferable](understanding-as-connected-coherent-schemas.md) — a broader claim this one bears on
 - [Presenting multiple cases from different perspectives supports transfer in ill-structured domains](cognitive-flexibility-theory-multiple-cases.md) — related
 - [Two prior analogs lead subjects to derive a problem schema as an incidental product of comparing them, and induced-schema quality predicts transfer](two-analogs-induce-schema-predicting-transfer.md) — related
+- [Comparison-condition participants use more heat-transfer schema terms in scenario descriptions, with 48% versus 23% using all three key terms](comparison-schema-term-use.md) — related
+- [Children transfer principles most successfully when they understand events at a deep causal level rather than as surface behaviors](deep-causal-understanding-promotes-transfer.md) — related
+- [Comparing multiple remote analogs under questions highlighting abstract structural commonalities enables spontaneous analogical transfer after a one-week delay](schema-induction-facilitates-remote-transfer.md) — related

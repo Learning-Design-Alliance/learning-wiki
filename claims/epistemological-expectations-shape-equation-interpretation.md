@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-22
+source_checked: 2026-12-05
 sources:
   - id: edward-f-redish-2021
     resource: "https://doi.org/10.1119/5.0021129"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` When asked the most important equation learned in Newtonian mechanics, students most often named a kinematic formula, revealing equations seen as calculational tools rather than conceptual organizers. [→ Edward F. Redish 2021](#edward-f-redish-2021)

@@ -68,3 +68,4 @@ Independent sample t-test on the 18-point retention test in the same experiment;
 - [After learning, the experimental group's happiness decreased and frustration and boredom increased significantly, while the control group's emotions did not change significantly.](post-learning-emotion-declines-after-funny-video-induction.md) — related
 - [No significant differences were found between the funny-video and control groups in learning motivation or learning satisfaction.](no-motivation-satisfaction-difference-funny-videos.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — a broader claim this one bears on
+- [The emotional video version triggered significantly higher reported emotion levels than the neutral version](emotional-video-priming-manipulation-check.md) — related

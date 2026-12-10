@@ -3,14 +3,14 @@ type: claim
 title: Interactive Engagement introductory mechanics courses achieve average normalized gains about twice those of Traditional courses
 description: Interactive Engagement introductory mechanics courses achieve average normalized gains about twice those of Traditional courses
 id: ie-courses-double-normalized-gain-of-traditional
-aliases: [hake-fci-interactive-engagement-twice-traditional-gains]
+aliases: [hake-fci-interactive-engagement-twice-traditional-gains, hake-ie-courses-double-traditional-gain]
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2005
-source_checked: 2026-11-22
+source_checked: 2026-12-04
 sources:
   - id: richard-r-hake-2002
     resource: "https://doi.org/10.5751/es-00286-050228"
@@ -36,13 +36,29 @@ sources:
     i: "?"
     kind: theoretical
     rigour: 2
+  - id: hake-1998
+    resource: "https://eric.ed.gov/?id=ED441679"
+    title: "Hake, Richard R. (1998). Interactive-Engagement vs. Traditional Methods: A Six-Thousand-Student Survey of Mechanics Test Data for Introductory Physics Courses. https://eric.ed.gov/?id=ED441679"
+    author: Hake, Richard R.
+    q: 2
+    i: "?"
+    kind: associational
+    rigour: 1
+  - id: hake-1998-2
+    resource: "https://eric.ed.gov/?id=ED441679"
+    title: "Hake, Richard R. (1998). Interactive-Engagement vs. Traditional Methods: A Six-Thousand-Student Survey of Mechanics Test Data for Introductory Physics Courses. https://eric.ed.gov/?id=ED441679"
+    author: Hake, Richard R.
+    q: 2
+    i: "?"
+    kind: associational
+    rigour: 1
 ---
 
 # Interactive Engagement introductory mechanics courses achieve average normalized gains about twice those of Traditional courses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies (3 entries) · 1 associational `r2`, 1 theoretical `r2` · `q2`
-> **Currency** · newest study 2005 · checked against its sources 2026-11-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Evidence** · 3 studies (5 entries) · 2 associational `r1`–`r2`, 1 theoretical `r2` · `q2`
+> **Currency** · newest study 2005 · checked against its sources 2026-12-04 (automated, 5 of 5 entries) · not reviewed by a person
 
 ## Subclaims
 
@@ -50,6 +66,10 @@ sources:
 `q2 i?` An analysis restricted to matched pre/post data replicates the IE-over-T difference. [→ Richard R. Hake 2002 (2)](#richard-r-hake-2002-2)
 
 `q2 i?` Traditional lecture-and-homework instruction yields relatively small average FCI improvement, while interactive-engagement methods typically produce an average improvement twice as large. [→ William J. Gerace & Ian D. Beatty 2005](#william-j-gerace-ian-d-beatty-2005)
+
+`q2 i?` Traditional courses (little or no IE use) averaged <g> = 0.23 ± 0.04 while IE courses averaged <g> = 0.48 ± 0.14, a difference of 0.25. [→ Hake 1998](#hake-1998)
+
+`q2 i?` Most IE courses fell in the Medium-g region (0.3 < <g> < 0.7) while all traditional courses fell in the Low-g region (<g> < 0.3). [→ Hake 1998 (2)](#hake-1998-2)
 
 ## Evidence
 
@@ -83,6 +103,26 @@ The article reports Hake's survey of FCI pre/post data from 62 courses with 6542
 
 > "A study by Richard Hake of FCI data from 62 courses with 6542 students has yielded convincing evidence that traditional lecture-and-homework instruction produces a relatively small average improvement. On the other hand, instruction employing “interactive engagement” methods based on PER and other learning research typically produces an average improvement twice as large"
 
+### Hake 1998
+
+Hake, Richard R. (1998). Interactive-Engagement vs. Traditional Methods: A Six-Thousand-Student Survey of Mechanics Test Data for Introductory Physics Courses. https://eric.ed.gov/?id=ED441679
+
+`q2 · i?` · `associational · r1`
+
+Survey analysis of pre/post MD or FCI data from 14 traditional courses enrolling 2084 students; all points fall in the Low-g region and the data yield "«g»14T = 0.23 ± 0.04sd". No effect size is printed for the T-IE contrast.
+
+> "All points for the 14 T courses (N = 2084) fall in the Lowg region. The data17a yield «g»14T = 0.23 ± 0.04sd"
+
+### Hake 1998 (2)
+
+Hake, Richard R. (1998). Interactive-Engagement vs. Traditional Methods: A Six-Thousand-Student Survey of Mechanics Test Data for Introductory Physics Courses. https://eric.ed.gov/?id=ED441679
+
+`q2 · i?` · `associational · r1`
+
+Survey analysis of 48 IE courses (N = 4458): "Eighty-five percent (41 courses, N = 3741)" reached the Medium-g region; overall «g»48IE = 0.48 ± 0.14sd. The article reports the T-IE difference as 0.25, nearly two standard deviations of the IE average.
+
+> "Eighty-five percent (41 courses, N = 3741) of the 48 IE courses fall in the Medium-g region and 15% (7 courses, N = 717) in the Low-g region. Overall, the datal7a yield «g»48rE = 0.48 ± 0.14sd."
+
 ## Discussion
 
 
@@ -97,3 +137,8 @@ The article reports Hake's survey of FCI pre/post data from 62 courses with 6542
 - [Traditional teaching produced normalized gains of only 7–14% while the P&E method with new study materials reached 45%](traditional-low-gain-versus-pe-45-percent.md) — a narrower finding that bears on this claim
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — related
 - [An interactive-engagement mechanics course using MasteringPhysics yields a normalised FCI gain of about 0.18 with a statistically significant pre-to-post improvement](cbcmp-fci-normalised-gain-018.md) — related
+- [The IE-versus-traditional gain difference is not sensitive to the fraction of course time spent on mechanics](gain-advantage-insensitive-to-mechanics-time-fraction.md) — related
+- [High-gain IE courses are disproportionately taught by instructors active in physics-education research](high-gain-ie-courses-linked-to-per-active-instructors.md) — a narrower finding that bears on this claim
+- [IE courses show higher Mechanics Baseline problem-solving scores than traditional courses, and MB and FCI posttest scores correlate strongly (r = + 0.91)](ie-enhances-problem-solving-mb-fci-r91.md) — related
+- [The GPT-3.5-to-GPT-4 score jump corresponds to a hypothetical normalized learning gain of g = 86.7%, more than twice the average effect of an interactive physics course](gpt4-hypothetical-normalized-gain-86-7.md) — related
+- [Posttest grade incentives do not appear to be a significant factor in determining normalized gain in IE courses](posttest-grade-incentives-not-significant-factor.md) — related

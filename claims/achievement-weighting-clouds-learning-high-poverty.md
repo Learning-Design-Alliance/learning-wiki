@@ -56,3 +56,4 @@ The NWEA report states its central investigative aim: that achievement-heavy sch
 - [The webinar examines relationships between poverty and school performance](nwea-webinar-poverty-school-performance-relationships.md) — related
 - [Promotion power measures substantially reduce or eliminate the relationship between student poverty and a school's measure of performance](promotion-power-reduces-poverty-performance-link.md) — related
 - [The SES achievement gap produced by evaluators occurs even in the absence of actual performance differences](gap-created-absent-performance-differences.md) — related
+- [Student-level norms are inappropriate for evaluating groups of students; school-level norms are provided because group variation is much smaller](school-norms-needed-group-evaluation.md) — related

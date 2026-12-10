@@ -54,3 +54,4 @@ Multiple regression with cohort as treatment variable, all pretest measures as c
 - [Family SES moderated the pandemic effect on reading self-concept, with stronger negative effects for below-average SES students](ses-moderates-reading-selfconcept-pandemic.md) — related
 - [Schooling during the COVID-19 pandemic produced no significant negative effects on first-grade students' reading or math achievement compared with regular schooling](covid-grade1-no-achievement-decline.md) — related
 - [Students' initial math motivation moderated the pandemic effect on math interest, with below-average motivation students benefiting under pandemic schooling](initial-math-motivation-moderates-math-interest.md) — related
+- [Self-determined reading motivation (intrinsic motivation and identified regulation) did not differ between the pandemic cohort and the pre-pandemic cohort at the end of grade two](no-reading-motivation-difference-covid-cohort.md) — related

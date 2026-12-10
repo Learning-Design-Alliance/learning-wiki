@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 sources:
   - id: kim-kyong-jee-2023
     resource: "https://doi.org/10.3946/kjme.2023.270"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In thematic analysis of open-ended responses, faculty suggested mapping repository contents to national standards for learning outcomes and called for a faculty development program aimed at constructing multimedia assessment items and better promotion of the portal. [→ Kim Kyong-Jee 2023](#kim-kyong-jee-2023)

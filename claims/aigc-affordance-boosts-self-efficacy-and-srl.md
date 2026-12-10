@@ -55,3 +55,4 @@ PLS-SEM structural model on survey data from 689 undergraduates in IEI-linked pr
 - [Feedback quality influences SRL only indirectly through learning motivation, not through self-efficacy or satisfaction](feedback-quality-motivation-mediated-srl-path.md) — related
 - [Interviews identify IEI implementation gaps — curriculum-industry misalignment, limited project diversity, and weak enterprise engagement — as boundary conditions on the psychological pathways](iei-implementation-gaps-boundary-conditions.md) — related
 - [In the structural equation model, both supports directly predict innovative competence and strongly predict the mediators](sem-direct-paths-dual-supports-innovative-competence.md) — related
+- [Educator self-efficacy at baseline significantly predicted perceived self-regulation program effectiveness and perceived competence to implement the PRSIST program](educator-self-efficacy-predicts-program-perceptions.md) — related

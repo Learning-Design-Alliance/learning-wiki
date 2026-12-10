@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: chance-revels-2026
     resource: "https://doi.org/10.1007/s10900-025-01543-w"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` CHW trainees consistently highlighted the value of realistic SP encounters and real-world scenarios in building confidence and making the simulation feel applicable to their roles. [→ Chance-Revels 2026](#chance-revels-2026)
@@ -83,3 +83,4 @@ Inductive grounded-theory coding of open-ended survey responses from CHW trainee
 - [Clinicians valued brief self-management training that balanced theory with opportunities to practise skills, receive feedback, and work through case studies](theory-practice-balance-valued-in-brief-skills-training.md) — related
 - [Students report a learning–realism trade-off: branching cases feel more realistic but the linear case was judged the better learning experience](vp-learning-realism-tradeoff.md) — related
 - [Interviews identified AR's real-time guidance as improving accessibility and confidence, while noting visual overload and game-like distance as trade-offs](ar-interview-accessibility-confidence-tradeoffs.md) — related
+- [Students perceive video cases as more realistic and more informative about non-verbal communication, context and empathy than paper reports](video-case-perceived-nonverbal-context-advantages.md) — related

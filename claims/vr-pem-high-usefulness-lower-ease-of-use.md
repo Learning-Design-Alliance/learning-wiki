@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: savino-sandro-2023
     resource: "https://doi.org/10.1007/s00431-023-05254-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` On a Technology Assessment Questionnaire, median perceived usefulness was 91.7/100 (IQR 80.6–100) while median perceived ease-of-use was 77.8/100 (IQR 63.9–88.9). [→ Savino Sandro 2023](#savino-sandro-2023)

@@ -90,3 +90,4 @@ Qualitative thematic analysis of open-ended responses independently coded by two
 - [Network analysis of open-ended survey responses from outreach-facilitating physics students reveals six distinct experience clusters with Q=0.476](six-clusters-outreach-experience-network-analysis.md) — related
 - [Students cite prior knowledge, peer support, instructor support, and clear instructions as the main factors contributing to lab comfort](lab-comfort-factors-themes.md) — related
 - [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
+- [Meta-thematic analysis identified general features of immersive VR environments: perception of reality, safe learning environment, removal of time-space limitation, interactivity, and learning by doing](immersive-vr-meta-thematic-general-features.md) — related

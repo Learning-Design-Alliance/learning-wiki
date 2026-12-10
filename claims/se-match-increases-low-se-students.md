@@ -9,7 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-06
+source_checked: 2026-12-06
 sources:
   - id: betty-tärning-2019
     resource: "https://doi.org/10.1007/s40593-018-0167-2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the matched agent-student SE group there was a significant positive SE increase, while the mismatched group's increase was not significant; the matched-versus-mismatched comparison itself was not significant (W = 1848, p = .14). Among low-SE students, the matched group improved significantly (M = 2.3, t(26) = 3.05, p = .011) and the mismatched group improved less, only marginally (M = 1.4, t(27) = 1.85, p = .075), with no significant difference between them (t(53) = 0.832, p = .82). [→ Betty Tärning 2019](#betty-tarning-2019)

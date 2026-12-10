@@ -9,7 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: weak
 newest_evidence: 2007
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 sources:
   - id: lei-bao-2007
     resource: "https://doi.org/10.48550/arxiv.0710.1375"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2` · `i2` medium
-> **Currency** · newest study 2007 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2007 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Across 62 courses and N = 6542 students, interactive engagement courses' average normalized gains were about two standard deviations greater than traditional courses', and the correlation of average gains with pretest scores was +0.02. [→ Lei Bao 2007](#lei-bao-2007)
@@ -124,3 +124,7 @@ The article reports (Introduction) Hake's large multi-course survey as backgroun
 - [TTU students in the inquiry-based algebra-based course showed FCI gains of about 30% absolute and normalized gain about 0.4, significantly better than traditionally taught TTU classes](fci-gains-inquiry-algebra-based-ttu.md) — a narrower finding that bears on this claim
 - [In a multi-institution survey, 90% of Peer Instruction courses fell in Hake's medium-g normalized-gain range with a class-average gain of 0.39, and over 80% of instructors planned to continue using PI](pi-survey-multi-institution-gains-and-adoption.md) — related
 - [Relative dispersion of scores fell sharply (coefficient of variation from 21.7% to 10.2%) and pre-post score correlation was practically null](dispersion-reduction-null-prepost-correlation.md) — related
+- [High-gain IE courses are disproportionately taught by instructors active in physics-education research](high-gain-ie-courses-linked-to-per-active-instructors.md) — a narrower finding that bears on this claim
+- [IE courses show higher Mechanics Baseline problem-solving scores than traditional courses, and MB and FCI posttest scores correlate strongly (r = + 0.91)](ie-enhances-problem-solving-mb-fci-r91.md) — related
+- [The IE gain advantage holds across high schools, colleges, and universities, with IE courses about equally effective at each level](ie-gains-across-school-levels.md) — a narrower finding that bears on this claim
+- [Pretest scores contributed little to posttest scores under narrative feedback (r about 0.11) but were highly correlated under the e-learning module (r = 0.56)](pretest-contribution-varies-by-treatment.md) — related

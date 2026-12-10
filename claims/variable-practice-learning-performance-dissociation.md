@@ -70,3 +70,5 @@ Narrative review of Smith, Glenberg, and Bjork (1978), in which participants stu
 - [Repetitive practice yields faster online acquisition than interleaved practice for motor sequence learning](rp-better-acquisition-than-ip.md) — related
 - [Interleaved practice produces superior long-term retention and transfer compared with blocked practice, despite blocked practice yielding faster gains during training](interleaving-beats-blocking-long-term.md) — a narrower finding that bears on this claim
 - [Varying conditions of practice, including study setting and practice distance, enhances later recall and transfer compared with constant practice](varied-practice-enhances-retention-transfer.md) — a broader claim this one bears on
+- [The random-acquisition group made significantly fewer retention errors than the blocked group, localized in the random retention sequence](ci-fewer-retention-errors-random-group.md) — related
+- [Random-acquisition groups transfer better than blocked-acquisition groups, with the advantage most distinct for the more complex transfer task](ci-random-acquisition-better-transfer.md) — related

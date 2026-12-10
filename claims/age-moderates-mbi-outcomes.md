@@ -9,7 +9,7 @@ generated:
   at: 2026-10-15
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: dunning-2019
     resource: "https://doi.org/10.1111/jcpp.12980"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Across all 33 RCTs, age significantly moderated improvements in Executive Functions (Q = 5.60, p = .018), with larger effect sizes associated with older age. [→ Dunning 2019](#dunning-2019)
@@ -91,3 +91,4 @@ Meta-regression within the 17 active-control RCTs. The review reports that "age 
 - [Large-scale RCTs show school mindfulness training does not benefit overall well-being or social-emotional functioning and can harm those most at risk](mindfulness-rcts-no-benefit-possible-harm.md) — related
 - [In the MIND model group, younger learners (18–24) achieved significantly higher learning outcomes than older age groups](mind-younger-learners-higher-outcomes-age.md) — reports the opposite
 - [Mindfulness-based SEL effects on preschool mental health are larger for boys, older children, and children with low baseline mental health](mindfulness-sel-heterogeneous-mental-health-effects.md) — related
+- [Child age and comprehension pretest scores moderated SPELL effects on second-grade language comprehension, with older children and children with higher comprehension pretest scores benefiting more in the SPELL condition](spell-age-pretest-moderation-language-comprehension.md) — related

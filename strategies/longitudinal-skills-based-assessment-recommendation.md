@@ -54,6 +54,7 @@ Based on their pilot's limitations, the authors recommend more comprehensive and
 - [Structure MDT-CBL as three modules: preparatory self-study, traditional CBL application, and consolidation by a specialist team](three-module-mdt-cbl-structure.md)
 - [Evaluate simulation training with pre- and post-simulation objective tests and delayed retention assessment](pre-post-osats-retention-evaluation-strategy.md)
 - [Adopt delayed post-tests and longitudinal designs as standard practice when evaluating LLM writing interventions](delayed-post-tests-standard-evaluation-strategy.md)
+- [Choose study strategies based on long-term learning, not performance while studying](choose-strategies-based-on-long-term-learning.md)
 
 ## Examples
 -

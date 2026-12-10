@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: ursache-2020
     resource: "https://doi.org/10.1111/cdev.13432"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2`–`r3` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-02 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A 1-point increase in pre-K EK was associated with a 7.1-point increase in kindergarten math and a 9.7-point increase in kindergarten reading achievement. [→ Ursache 2020](#ursache-2020)

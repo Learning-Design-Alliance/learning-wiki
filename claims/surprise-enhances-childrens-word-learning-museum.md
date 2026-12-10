@@ -76,3 +76,4 @@ Replication within the same museum study using a featural continuity violation a
 - [Learning enhancements from core knowledge violations are entity-specific: no benefit for unrelated bystander objects](surprise-learning-effect-is-entity-specific.md) — related
 - [Students' surprise at measurement values was overwhelmingly expressed by identifying an outlier or extreme/unusual value](surprise-responses-identify-outliers.md) — related
 - [Children learned novel verb meanings better when words were experienced in episodes built around a common scenario](scenario-contexts-improve-verb-meaning-learning.md) — related
+- [Violating trained valence expectations improves one-shot scene–word associative memory (Experiment 1: High PE better than Low PE, d = .57)](high-pe-inconsistent-pairing-better-3afc-exp1.md) — a narrower finding that bears on this claim

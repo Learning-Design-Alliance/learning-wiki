@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-04
+source_checked: 2026-12-10
 sources:
   - id: juana-garcía-garcía-david-manzano-sánchez-noelia-belando-pedreño-alfonso-valero-valenzuela-2020
     resource: "https://doi.org/10.3390/ijerph17093184"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a quasi-experimental PE study, the experimental group began with significantly lower personal responsibility than the control group (medium effect size), and this initial difference disappeared by the end of the treatment. [→ Juana García-García; David Manzano-Sánchez; Noelia Belando-Pedreño; Alfonso Valero-Valenzuela 2020](#juana-garcia-garcia-david-manzano-sanchez-noelia-belando-pedreno-alfonso-valero-valenzuela-2020)
@@ -53,3 +53,4 @@ Repeated-measures MANOVA estimates of the group × time contrast in a quasi-expe
 - [Observed-violence perceptions differed in favour of the TPSR experimental group at post-test](tpsr-observed-violence-posttest-advantage.md) — related
 - [A 16-lesson TPSR leadership program significantly improved personal and social responsibility scores of sports high school students compared with a control group](tpsr-program-improves-responsibility-scores.md) — related
 - [Students in the TPSR leadership program reported gains in self-confidence, taking responsibility, cooperation, and leading behaviors in post-program interviews](student-interviews-report-leadership-gains.md) — related
+- [In the EG-PE group, pre-to-post differences were observed in motivation regulations, climate, prosocial behaviour, and the self-determination index, but not in all variables under study](tpsr-pe-only-limited-improvements.md) — related

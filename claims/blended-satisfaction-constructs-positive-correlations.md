@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-06
 sources:
   - id: chen-tianjiao-2023
     resource: "https://doi.org/10.3390/ijerph20054442"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` All four perceptual constructs showed significant positive bivariate correlations with learning satisfaction. [→ Chen Tianjiao 2023](#chen-tianjiao-2023)
@@ -54,3 +54,4 @@ Descriptive and correlational analysis (Table 3) of the 110-student questionnair
 - [Emotional experience, social belonging, and higher-order thinking serially mediate technology acceptance and blended learning satisfaction](serial-mediation-emotion-belonging-higher-order-thinking.md) — related
 - [Technology acceptance of the LMS is directly and positively related to blended learning satisfaction among university students](tech-acceptance-direct-positive-learning-satisfaction.md) — a narrower finding that bears on this claim
 - [Higher-order thinking independently mediates the relationship between technology acceptance and blended learning satisfaction](higher-order-thinking-mediates-tech-acceptance-satisfaction.md) — related
+- [Self-confidence, learner satisfaction, and critical thinking were positively intercorrelated, with the strongest association between learner satisfaction and critical thinking](pap-smear-outcome-correlations.md) — related

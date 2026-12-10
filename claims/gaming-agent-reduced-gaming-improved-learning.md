@@ -49,3 +49,4 @@ Classroom study of an automated intervention built on a gaming-the-system detect
 - [Students receiving the most Scooter supplementary exercises showed significantly better learning and caught up by post-test, though there was no overall between-condition learning effect](scooter-supplementary-exercises-learning-gains.md) — related
 - [Automated detectors of disengaged behaviors inferred from interaction-log data alone reached AUC over 0.8 for gaming and correlated 0.55 with observed off-task behavior](sensor-free-disengagement-detectors-accuracy.md) — related
 - [The frequency of gaming the system is the only off-task behavior significantly negatively correlated with post-test score in cognitive tutor classrooms (r = -0.38).](gaming-system-frequency-negative-posttest-correlation.md) — related
+- [Performance-based gaming is a major off-task behavior issue in intelligent tutoring systems](performance-based-gaming-major-its-issue.md) — related

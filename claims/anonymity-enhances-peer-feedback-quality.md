@@ -51,3 +51,4 @@ The review's synthesis of intervention studies reports that anonymous peer feedb
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — a broader claim this one bears on
 - [Anonymous peer assessment via CRT reduces pupils' fear of disapproval when evaluating peers](crt-anonymity-reduces-fear-of-disapproval.md) — related
 - [Receiving anonymous visual feedback via CRT does not increase assessees' discomfort compared with card raising](crt-feedback-no-extra-discomfort-assessees.md) — related
+- [Peer assessment procedure factors: group assessees and non-random matching lower agreement, while voluntary participation, non-anonymity, and scores-plus-comments raise it](peer-assessment-procedure-factors-agreement.md) — related

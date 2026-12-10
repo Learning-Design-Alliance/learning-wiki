@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-06
 sources:
   - id: barrio-eva-2026
     resource: "https://doi.org/10.1186/s12909-026-09168-w"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Zaragoza, 91.87% of students reported feeling able to identify chromosomal abnormalities after the intervention (p < 0.0001); in Huesca, 95.24% (p < 0.001). [→ Barrio Eva 2026](#barrio-eva-2026)
@@ -54,3 +54,4 @@ Pre–post survey of the same 252 students. Before the session only 17.62% in Za
 - [Including normal and abnormal karyotypes together, with explanations after incorrect answers, was rated highly helpful for learning](contrasting-normal-abnormal-karyotypes-rated-helpful.md) — related
 - [Most students perceived the tool as useful and would recommend it to other students or universities](high-perceived-utility-and-recommendation-of-karyotyping-tool.md) — related
 - [The tool functioned comparably across small and large class sizes, with similar gains in both cohorts](digital-tool-comparable-across-class-sizes.md) — related
+- [Mini-CEX intervention students perceive their ability to identify normal and abnormal findings higher than control students](mini-cex-higher-perceived-identification-findings.md) — related

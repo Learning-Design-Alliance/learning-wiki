@@ -73,3 +73,5 @@ Quasi-experimental before-after study of 62 nursing students who completed a 20 
 - [Knowledge test performance rose significantly from pre- to post-VR training (46.7% to 86.7%) in one uncontrolled pre-post study](vr-chest-tube-knowledge-gains-significant.md) — related
 - [A 2-hour BLS and AED course with an interactive lecture and practical workshop significantly improved schoolchildren's knowledge, with the largest gain on how basic life support is correctly performed (r = 0,71 in Study 1)](bls-aed-course-improves-schoolchildren-knowledge.md) — related
 - [After the online course, most students correctly performed individual BLS steps in a simulated cardiac arrest, though some steps were performed by fewer than 80%](bls-checklist-simulation-performance-rates.md) — related
+- [A five-hour online course significantly increases senior nursing students' knowledge of motivation from pre-test to post-test](online-course-significant-knowledge-increase-nursing.md) — a narrower finding that bears on this claim
+- [Learning flow increases significantly after online learning among senior nursing students](online-learning-significant-learning-flow-increase.md) — related

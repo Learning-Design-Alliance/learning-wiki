@@ -80,3 +80,5 @@ Theoretical hypothesis advanced from the authors' data on students and physicist
 - [Building the mass-spring Fortran code produces cyclic meaningful learning in which the code itself becomes a new subsumer](fortran-code-as-new-subsumer-cyclic-learning.md) — related
 - [Students risk acquiring the misconception that all multidimensional wave functions are separable when taught only separable solutions](multidimensional-wavefunctions-separable-misconception.md) — a narrower finding that bears on this claim
 - [Incompatible concepts show an opposing misconception pattern: robust, consistent, persistent, homogeneous and recapitulated](incompatible-concepts-opposing-misconception-pattern.md) — related
+- [Unsuccessful analogies may produce misunderstandings that lead to harmful misconceptions](unsuccessful-analogies-harmful-misconceptions.md) — related
+- [Faulty ontological beliefs lead students to make theory-preserving responses to anomalous data](ontological-beliefs-theory-preserving-responses.md) — related

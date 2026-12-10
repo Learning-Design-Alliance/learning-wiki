@@ -50,3 +50,4 @@ Pre-post comparison in a controlled quasi-experimental study of 1448 hospital me
 - [Team communication scores rose significantly from pre-test to post-test after KSS training, in one uncontrolled pre-post study, with the median rising from 5.00 to 10.00](kss-training-improves-team-communication-scores.md) — related
 - [Pediatric medical workers hold positive attitudes toward KSS training, with 98.59% accepting the approach and most willing to attend further training](positive-attitudes-toward-kss-training.md) — related
 - [Both groups improved significantly from pretest to posttest, with the overall median rising from 75 to 86](pretest-posttest-gain-both-groups-ultrasound-training.md) — related
+- [Case-based small-group emergency education increased care workers' emergency knowledge more than lecture-based education](cbl-program-increased-emergency-knowledge.md) — related

@@ -57,3 +57,4 @@ Behavioral results of a randomized, single-blind, sham-controlled experiment wit
 - Using the graspable multimedia system GraspLearn did not improve preschoolers' working memory capacity significantly more than the conventional multimedia system CLearn — related
 - [Visuospatial working memory (Corsi total score) improved more in the control group than the intervention group over 16 weeks](corsi-total-score-interaction-favors-control.md) — related
 - [ER-Lab training showed no significant effects on Forward/Backward Corsi Block Tapping or Pippo Says](er-lab-no-effect-corsi-pippo-says.md) — related
+- [A 12-week coordinative ability training program improves adolescent visuospatial working memory more than general wellness training (Corsi span, large effect)](coordinative-training-improves-corsi-span-adolescents.md) — related

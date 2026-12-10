@@ -43,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 causal `r?`, 1 quant-synthesis `r?`, 1 review `r?` · `q2`–`q4` · `i1` small
-> **Currency** · newest study 2011 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 For learners who lack relevant prior knowledge, discovery- or inquiry-style approaches with minimal instructional support produce weaker learning than approaches that provide explicit structure, modeling, and worked examples.
 
@@ -345,3 +345,5 @@ This claim does not imply that pure discovery is useless or that direct telling 
 - [Criticism that minimally guided instruction yields poorer outcomes than direct instruction applies only if those strategies are taken as the sole constructivist arrangements](minimally-guided-criticism-limited-scope.md) — a broader claim this one bears on
 - [Inquiry-based learning shows the largest course-based learning method effects, and active learning methods outperform visually based and explanation based learning on student performance](inquiry-based-learning-largest-course-method-effect.md) — related
 - [Learners recognized that teachers still need to guide and monitor them during simulated inquiry, citing off-task device use as a risk](learners-see-teacher-guidance-needed-in-simulated-inquiry.md) — a narrower finding that bears on this claim
+- [Authors hypothesize the null VP-construction effect reflects the expertise reversal effect in novice learners](expertise-reversal-vp-construction-hypothesis.md) — related
+- [A cognitive load effect is demonstrated when a new instructional procedure outperforms a commonly used procedure in a randomised controlled experiment](cognitive-load-effect-demonstration-criteria.md) — a broader claim this one bears on

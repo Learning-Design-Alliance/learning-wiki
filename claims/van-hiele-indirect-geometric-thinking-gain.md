@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-12-02
 sources:
   - id: pujawan-2020
     resource: "https://doi.org/10.29333/iji.2020.13332a"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Higher experimental-class means on orientation/visualisation, relation/perception, and mental rotation were interpreted as higher Van Hiele levels (Analysis, Informal Deduction, Deduction) than the control class. [→ Pujawan 2020](#pujawan-2020)

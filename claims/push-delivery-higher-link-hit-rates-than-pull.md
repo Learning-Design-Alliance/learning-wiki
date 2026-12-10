@@ -46,3 +46,4 @@ Observational analysis of 38,713 hits to 335 links in the randomized trial; push
 
 ## Related Claims
 - [Four e-curriculum delivery strategies (drip-push, drip-pull, bolus-push, bolus-pull) produced statistically equivalent improvements in clinicians' knowledge, confidence and communication scores](e-curriculum-delivery-strategy-no-outcome-difference.md) — related
+- [Push-communication recruitment through targeted emails and outreach was judged more effective than pull-communication via the NRMN website and broad announcements](push-communication-outperformed-pull-recruitment.md) — related

@@ -53,6 +53,7 @@ The article recommends low-cost VR simulation as a scalable approach to surgical
 - [Prioritise simulation and gamification over flipped classroom models, and implement low-cost physical games before investing in expensive simulation equipment](prioritise-simulation-gamification-low-cost-first.md)
 - [Use VR to support interdisciplinary communication in research and education](vr-for-interdisciplinary-communication-strategy.md)
 - [Provide low-cost VR hardware and software accessible via personal computers and mobiles, and use educational video games more widely](low-cost-accessible-vr-dental-strategy.md)
+- [Use a 360° VR video of a surgical procedure as a low-cost alternative or preparation when in-person attendance opportunities are limited or unpredictable](360-vr-video-alternative-limited-procedure-attendance.md)
 
 ## Examples
 -

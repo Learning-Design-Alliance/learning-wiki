@@ -41,6 +41,7 @@ Simulated learners are software systems or agents designed to reflect the popula
 
 - [Use crowdsourcing to gather formative evaluation data from a wide base of users before investing in controlled studies](crowdsourcing-formative-evaluation-strategy.md)
 - [Use synthetic LLM-generated error datasets for AI tutors, teachable agents, and teacher professional development](synthetic-error-datasets-for-tutors-teachable-agents-teacher-pd.md)
+- [When validating a large hierarchy with Gagne's design, define elements precisely, use a purpose-written program, embed tests in it, sample at least one hundred Ss, and replace summative indexes with a statistical test allowing for measurement error](modified-gagne-validation-design.md)
 
 ## Examples
 -

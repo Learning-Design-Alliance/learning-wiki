@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: pilnick-alison-2018
     resource: "https://doi.org/10.1186/s12909-018-1381-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Studies of role play in medical and nursing student training report increased empathy, safe practice opportunities, peer feedback value, and reservations about scenario artificiality and role players' acting skills. [→ Pilnick Alison 2018](#pilnick-alison-2018)
@@ -84,3 +84,4 @@ The review's narrative synthesis of role play studies with medical and nursing s
 - [Simulation-based medical education is an experiential-learning method that builds pediatric trainees' technical and non-technical skills through realistic, well-controlled scenarios with corrective feedback](sbme-experiential-learning-pediatrics.md) — related
 - [Active strategies with role-play practice and structured feedback, and small-group interactive discussion over lectures, are effective for teaching physicians communication skills](active-strategies-role-play-teach-communication-skills.md) — related
 - [Providing constructive feedback and role-playing opportunities is reported to have a significant and positive impact on students' confidence and self-esteem](feedback-role-playing-confidence-self-esteem.md) — related
+- [Students perceive video cases as more realistic and more informative about non-verbal communication, context and empathy than paper reports](video-case-perceived-nonverbal-context-advantages.md) — related

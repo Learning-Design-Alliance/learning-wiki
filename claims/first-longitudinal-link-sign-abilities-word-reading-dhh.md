@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 sources:
   - id: holmer-emil-2017
     resource: "https://doi.org/10.1093/deafed/enx023"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A longitudinal association between sign-based abilities and developing word reading was demonstrated in DHH signing children who are learning to read. [→ Holmer Emil 2017](#holmer-emil-2017)

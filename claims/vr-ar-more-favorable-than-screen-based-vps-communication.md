@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: kalmring-m-2026
     resource: "https://doi.org/10.1186/s12909-026-09374-6"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Across the included reviews, VR/AR- and metaverse-based approaches were more frequently associated with favorable findings than screen-based VP approaches; screen-based VP interventions yielded mixed findings and no clear advantage over non-technology-based simulation methods. [→ Kalmring M 2026](#kalmring-m-2026)
@@ -56,3 +56,4 @@ Narrative synthesis of the nine included reviews in the Strength of evidence sec
 - [The metaverse environment enables delivery of consistent and reproducible scenarios supporting objective assessment of communication and diagnostic reasoning skills](metaverse-consistent-reproducible-scenarios.md) — a narrower finding that bears on this claim
 - [VRNET virtual reality-based neurological examination training yields higher neurological physical examination scores than standardized patients](vrnet-higher-npe-scores-than-standardized-patients.md) — related
 - [Students engaging with an AI-supported virtual patient tool showed better diagnostic accuracy, reasoning, and engagement than conventional instruction](ai-virtual-patients-better-diagnostic-accuracy.md) — related
+- [The VRNET study did not evaluate whether students recognized abnormal neurological findings, and its results may not transfer to actual clinical situations](vrnet-study-limitations-recognition-and-transfer.md) — a narrower finding that bears on this claim

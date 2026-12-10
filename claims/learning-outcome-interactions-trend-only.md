@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: fumie-watanabe-2026
     resource: "https://doi.org/10.48550/arxiv.2608.20822"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` For self-reported learning outcomes, none of the format × learner characteristic interactions was significant after correction (minimum adjusted p = .237); the uncorrected coefficients nearest .05 were RCE×SS and RCE×TT (b = −0.195, p = .063 and .064) and CE×SS (b = 0.121, p = .057). [→ Fumie Watanabe 2026](#fumie-watanabe-2026)

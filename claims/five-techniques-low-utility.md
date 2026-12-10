@@ -9,7 +9,7 @@ generated:
   at: 2026-10-13
 evidence_strength: weak
 newest_evidence: 2013
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: dunlosky-2013
     resource: "https://doi.org/10.1177/1529100612453266"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The monograph rates summarization, highlighting, the keyword mnemonic, imagery use for text learning, and rereading as low utility because their benefits are limited in generality or evidence. [→ Dunlosky 2013](#dunlosky-2013)
@@ -70,3 +70,6 @@ The monograph's overall assessment section lists the five low-utility techniques
 - [Practice testing and distributed practice are the learning techniques with strong effect sizes; learner-initiated summarization, highlighting, mnemonics, imagery, and rereading have not been shown to enhance learning](practice-testing-distributed-practice-strong-effects.md) — possibly the same claim (merge candidate)
 - [Concept maps enhance comprehension and recall of class material compared with strategies such as listening to lectures or rereading, though evidence is mixed](concept-maps-enhance-comprehension-recall.md) — related
 - [Musical mnemonic instruction significantly improves vocabulary comprehension of new words compared with non-musical instruction](musical-mnemonic-improves-vocabulary-comprehension.md) — related
+- [Students with LD and EBD remembered more new vocabulary definitions under an imposed (teacher-provided) keyword mnemonic, and creating their own keywords was challenging](keyword-mnemonic-imposed-vs-induced.md) — related
+- [Mnemonic instruction improves recall of science facts in students with learning disabilities compared with questioning, free-study, and non-mnemonic instruction](mnemonic-instruction-science-facts-recall-ld.md) — related
+- [Rereading shows inconsistent and possibly short-lived benefits, and highlighting has failed to help students across populations](rereading-and-highlighting-weak-effects.md) — a narrower finding that bears on this claim

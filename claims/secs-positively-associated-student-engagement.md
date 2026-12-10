@@ -9,7 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: anabela-caetano-santos-2023
     resource: "https://doi.org/10.1016/j.edurev.2023.100535"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Across the 91 reviewed studies, higher SECs were mostly associated with higher student engagement and lower disengagement, with similar results for middle, high school and university students from different backgrounds. [→ Anabela Caetano Santos 2023](#anabela-caetano-santos-2023)
@@ -58,3 +58,4 @@ The review's own synthesis of 91 included studies (92879 youth students, ages 10
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [Personal resources have a reciprocal relationship with study resources and relate to engagement and achievement](personal-resources-reciprocal-study-resources.md) — related
 - [At domain level, teachers' responsible decision-making shows the largest observed relationship with students' SEC, and students' relationship skills the strongest with teachers' SEC](sec-domain-specific-associations-casel.md) — related
+- [Generalized mathematics self-efficacy shows consistent positive associations with all dimensions of student engagement in collaborative problem-solving](gms-consistent-associations-all-engagement-dimensions.md) — a narrower finding that bears on this claim

@@ -84,6 +84,7 @@ Co-construction converts classroom management from external control to internali
 - [Restorative Circles](restorative-circles.md) — a protocol for repairing community when norms are broken
 - [Team Contracts](team_contracts.md) — norm co construction scoped to small-group project work
 - [Co-develop classroom mental health activities with both teachers and young people before embedding them in routine lessons](co-develop-with-teachers-and-young-people.md)
+- [Teachers can scaffold knowledge co-construction by focusing on conversation quality, timing, and cross-pollination of ideas](teacher-scaffolding-of-clicker-co-construction.md)
 
 ## Examples
 - **Responsive Classroom (Center for Responsive Schools)** — its "Hopes and Dreams → classroom rules" routine has students state personal goals, then derive shared rules that serve those goals ([responsivereads.com](https://www.responsivereads.com)).

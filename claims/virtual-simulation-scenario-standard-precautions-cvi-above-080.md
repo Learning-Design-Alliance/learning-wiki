@@ -9,7 +9,6 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
 recheck_by: 2029
 sources:
   - id: gusmão-cristine-maria-pereira-2026
@@ -26,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Most scenario items achieved a content validity index above 0.80 in a panel of 11 expert nurses; four item-level ratings were 0.73 (setting appropriateness and relevance, expected-outcomes clarity, materials appropriateness), and of those items only "Materials to be selected" was revised, the other two being kept unchanged. [→ Gusmão Cristine Maria Pereira 2026](#gusmao-cristine-maria-pereira-2026)
@@ -79,3 +78,4 @@ Expert validation study using a researcher-developed Likert-type questionnaire o
 - [All items in the final version of the ABC competency frameworks reached a Content Validation Index of at least 85% after revision of below-threshold items.](cvi-at-least-85-percent-final-items.md) — related
 - [Iterative revision produced a 20-item PIQL whose final version meets reliability and item-quality thresholds (Cronbach's α = 0.80 on v2.2)](piql-final-version-reliable-alpha-080.md) — related
 - [The developed competency profiles and referral pathway tool had good face validity and were seen as potentially useful by subject matter experts](diabetes-pa-tools-face-validity-usefulness.md) — related
+- [Expert review panels for judging alignment need at least five members with content expertise, and substantial training to produce valid findings](expert-review-panel-minimum-five-members.md) — a broader claim this one bears on

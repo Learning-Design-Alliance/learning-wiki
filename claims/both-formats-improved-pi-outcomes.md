@@ -54,3 +54,4 @@ Within-group paired t tests on KPIS change from pretest to posttest in the rando
 - [No significant Group × Time interaction in theoretical knowledge: knowledge gains occurred similarly in high- and medium-fidelity groups](no-group-time-interaction-knowledge-fidelity.md) — related
 - [Experimental-group students' mean knowledge scores rose from 54.78 to 81.69 after using the interactive e-book](ebook-within-group-gain-26-91.md) — related
 - [Both study arms showed large learning gains of about 30% above pretest scores from using the LIFE app](large-learning-gain-both-arms-life-app.md) — related
+- [Both role playing and lecture significantly increased nursing students' knowledge and attitude within their own groups](both-methods-increase-triage-knowledge-attitude-within-group.md) — related

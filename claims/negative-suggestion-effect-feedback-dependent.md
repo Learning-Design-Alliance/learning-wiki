@@ -52,3 +52,4 @@ Experiment 3 lure analysis: multiple-choice subjects produced lures 22% of the t
 - [Feedback on a multiple-choice test sharply reduces lure intrusions on a later cued recall test, with immediate and delayed schedules equally effective](feedback-reduces-lure-intrusions.md) — related
 - [Retrieval practice mostly increases susceptibility to misinformation (retrieval-enhanced suggestibility)](retrieval-practice-increases-misinformation-susceptibility.md) — a broader claim this one bears on
 - [Practice testing outperforms no-activity controls and restudy, with format and feedback moderators](practice-testing-superior-to-restudy.md) — related
+- [Multiple-choice tests can lead students to learn incorrect information, and feedback completely nullifies this negative effect](multiple-choice-lures-negative-suggestion-effect.md) — related

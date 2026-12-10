@@ -49,3 +49,4 @@ Exploratory factor analysis (principal component analysis with varimax rotation)
 - [CTDI-M subscales correlate with CTDI-CV subscales, but the two instruments' total scores show no significant correlation](ctdi-m-ctdi-cv-criterion-validity-mixed.md) — related
 - [Medical students score higher than nursing students on open-mindedness and systematicity/analyticity](medical-higher-than-nursing-open-mindedness-systematicity.md) — related
 - [Factor analysis of GLBCC implementation identified four factors from ten retained variables](glbcc-four-implementation-factors.md) — related
+- [Factor analysis identified three distinct change patterns due to P.A.C.E. training, together explaining 79.8% of the variation](three-change-patterns-factor-analysis-pace.md) — related

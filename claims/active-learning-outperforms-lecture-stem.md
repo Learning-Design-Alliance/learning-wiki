@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: dolan-erin-l-collins-james-p-2015
     resource: "https://doi.org/10.1091/mbc.E13-11-0675"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In contrast to traditional lecture courses, teachers using active-learning techniques improve student performance in STEM subjects, with increased exam and conceptual assessment scores and reduced failure and withdrawal, especially among students from groups traditionally underrepresented in STEM. [→ Dolan Erin L.; Collins James P 2015](#dolan-erin-l-collins-james-p-2015)

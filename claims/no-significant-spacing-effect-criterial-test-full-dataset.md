@@ -52,3 +52,4 @@ Paired-samples t tests on criterial-test proportion correct (12 spaced vs. 12 ma
 - [Spacing significantly reduced practice-quiz performance in only one of eight courses (Unity of Life), with a small effect size](spacing-reduced-practice-performance-unity-of-life-only.md) — related
 - [Spaced quizzing increases end-of-semester retention of calculus learning objectives relative to massed quizzing](spacing-increases-calculus-retention.md) — related
 - [After filtering, spacing significantly improved practice-quiz performance in Diversity of Life (g = -0.33)](spacing-improved-practice-performance-diversity-of-life-filtered.md) — related
+- [Increasing the spacing of retrieval practice improves across-semester retention of precalculus knowledge measured at the start of a subsequent calculus course](spacing-retrieval-practice-across-semester-precalc.md) — related

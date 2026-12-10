@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 sources:
   - id: hung-chia-hui-2015
     resource: "https://doi.org/10.1186/s12909-015-0496-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2015 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Hung Chia-Hui 2015: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-09)
 
 ## Subclaims

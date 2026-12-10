@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: mixed
 newest_evidence: 2021
-source_checked: 2026-11-20
+source_checked: 2026-12-05
 sources:
   - id: postiglione-a-and-de-angelis-i-2021
     resource: "https://doi.org/10.1088/1361-6552/abd1c4"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-20 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Only 3% of the sample chose the distractor 'a force that points downward' after the activity, and this answer disappeared at four months. [→ Postiglione A and De Angelis I 2021](#postiglione-a-and-de-angelis-i-2021)

@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-05
 sources:
   - id: abdulkadir-kırbas-2018
     resource: "https://doi.org/10.13189/ujer.2018.061120"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The experimental group's persistence test score four weeks later (75.08) differed significantly but only slightly from its post-test score (76.94). [→ Abdulkadir Kırbas 2018](#abdulkadir-krbas-2018)
@@ -69,3 +68,4 @@ Paired-samples t test comparing the experimental group's (n=36) post-test and pe
 - [Knowledge persists 4 weeks after a single presentation, but the visual causal model advantage does not and memory drops substantially](retention-decays-visual-advantage-does-not-persist.md) — related
 - [Learning gains from the transformed course persisted when taught four years later by a different instructor using the same materials](deliberate-practice-gains-sustain-second-instructor.md) — related
 - [Reading comprehension improved in both groups, with a between-group difference only at follow-up](comprehension-gains-limited-follow-up-only.md) — related
+- [Delayed posttests 10 weeks after the interventions showed participants maintained their listening and vocabulary ability](delayed-posttests-retention-10-weeks.md) — related

@@ -74,3 +74,4 @@ Factor correlation matrix (Table 2) of the exploratory factor analysis: the tran
 - [Drawing vector representations and interpreting vector representations are distinct, weakly correlated skills at the end of secondary education](drawing-and-interpreting-vectors-distinct-skills.md) — related
 - [Both exercises significantly improved transverse-density interpretation, but only the unirepresentational exercise significantly improved arrow-length interpretation](td-improved-both-al-only-unirepresentational.md) — related
 - [Perceptual–spatial embodied mechanisms show strongest support in physics and spatial reasoning domains](perceptual-spatial-mechanisms-physics-strongest.md) — reports the opposite
+- [Despite the large effect of error analysis-based learning, major conceptual errors in proportional reasoning persisted in students' test responses](conceptual-errors-persist-error-analysis.md) — a narrower finding that bears on this claim

@@ -80,3 +80,4 @@ Independent-samples t-test on pre-test essay scores of both groups (N = 25 each)
 - [Experimental and control groups did not differ significantly at pretest, but the experimental group scored 1.08 points (out of 10) higher at posttest](kahoot-posttest-1-point-higher.md) — related
 - [Creativity level (high vs low) showed no significant effect on writing skill among learners taught with process writing combined with video-based mobile learning](creativity-level-no-effect-video-mobile-writing.md) — related
 - [Scientific writing gains varied across rubric indicators: the PBSL group was higher on six indicators and the control group higher on two](pbsl-writing-indicator-differences.md) — related
+- [An ADDIE-designed Blackboard e-learning environment improves EFL freshmen's overall creative writing performance more than traditional face-to-face instruction](addie-blackboard-improves-efl-creative-writing.md) — related

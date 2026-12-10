@@ -74,3 +74,5 @@ Skills-domain design comparisons: human empathic feedback and narrative structur
 - [Evidence comparing virtual patient design variants is too sparse to give clear recommendations, with only isolated significant design effects](vp-design-variants-insufficient-evidence.md) — possibly the same claim (merge candidate)
 - [Interactivity level in virtual patients is related to the navigation model, with branching allowing the highest level](vp-authenticity-interactivity-feedback.md) — related
 - [Several design properties produce mixed positive and negative effects, and branched designs are predicted to raise complexity, e-inertia and errors](vp-design-properties-mixed-effects.md) — related
+- [Constructing virtual patient cases yields no better skills transfer than solving VP cases in novice medical students](vp-construction-no-superior-transfer-rime.md) — a narrower finding that bears on this claim
+- [Constructing VP cases takes substantially more practice time than solving them for novice students](vp-construction-more-time-consuming.md) — related

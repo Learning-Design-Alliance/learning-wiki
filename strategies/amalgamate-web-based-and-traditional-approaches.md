@@ -55,6 +55,7 @@ The article concludes that web-based language teaching is not necessarily the be
 - [Integrate simulation technologies with traditional teaching through blended approaches tailored to specific clinical tasks](blended-simulation-integration-orthodontic-curricula.md)
 - [Use web-assisted activities and simulations in an integrated way with real experiments rather than as a replacement](integrated-web-activities-with-real-experiments.md)
 - [Position immersive technologies and virtual patients as supplementary components within blended learning rather than stand-alone replacements for established clinical communication training](immersive-tech-adjunctive-blended-not-replacement.md)
+- [Use PB-ARS as an adjunctive interactive tool in orthodontic lectures while awaiting stronger effectiveness evidence](pb-ars-adjunct-orthodontic-lectures-strategy.md)
 
 ## Examples
 -

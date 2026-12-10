@@ -10,7 +10,6 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-17
 sources:
   - id: yerushalmi-2014
     resource: "https://doi.org/10.1119/perc.2014.pr.068"
@@ -42,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 associational `r1`, 1 qualitative `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-17 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 

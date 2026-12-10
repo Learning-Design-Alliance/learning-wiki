@@ -9,7 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: rau-2014
     resource: "https://doi.org/10.1007/s40593-013-0011-7"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i1` small · n=230
-> **Currency** · newest study 2014 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Across four practice schedules there was no significant main effect of schedule; the fully interleaved schedule significantly outperformed the other three on delayed conceptual transfer (d=0.33), the increasingly interleaved schedule had a marginal advantage on reproduction with area models (p<0.10, d=0.30), and the fully interleaved schedule beat the blocked one for students with low prior knowledge. [→ Rau 2014](#rau-2014)
@@ -61,3 +61,10 @@ A classroom experiment with the Fractions Tutor randomly assigned 230 analysed 4
 - [Increased condition (gradually shrinking blocks) yields best learning results for low prior knowledge students](increased-condition-best-low-prior-knowledge.md) — related
 - [Prior knowledge moderates the benefit of blocked versus interleaved representation sequencing](prior-knowledge-moderates-sequencing-benefit.md) — related
 - [Blocking yields better study-phase categorization performance than interleaving regardless of category structure](blocking-better-study-phase-performance.md) — related
+- [Increasing practice (blocked followed by interleaved) did not significantly outperform blocking or interleaving alone on delayed posttest](increasing-practice-no-advantage.md) — related
+- [Interleaving task types while blocking graphical representations promotes learning with multiple graphical representations more than interleaving representations while blocking task types](interleave-task-types-block-representations.md) — reports the opposite
+- [Interleaving graphical representations (while moderately interleaving task types) enhances students' benefit from multiple graphical representations](interleaving-graphical-representations-enhances-benefit.md) — related
+- [Students in multiple graphical representation conditions show greater adjusted delayed post-test gains than students in the single representation condition.](mgr-condition-delayed-posttest-association.md) — related
+- [Prior knowledge moderates the benefit of interleaved practice: learners with lower pretest scores gained more from interleaving](prior-knowledge-moderates-interleaving.md) — related
+- [Interleaving task types while blocking representations outperforms interleaving representations on representational knowledge effectiveness](int-types-beats-int-reps-representational-effectiveness.md) — related
+- [Interleaving task types yields more efficient representational knowledge than interleaving representations](int-types-representational-efficiency-advantage.md) — related

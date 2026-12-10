@@ -9,7 +9,7 @@ generated:
   at: 2026-10-23
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: lavrijsen-2022
     resource: "https://doi.org/10.1037/edu0000666"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Academic self-concept related most strongly to achievement, while achievement goals, achievement motivation, autonomous motivation, and effort beliefs additionally explained a unique portion of the variance in academic achievement. [→ Lavrijsen 2022](#lavrijsen-2022)
@@ -61,3 +61,4 @@ Among the motivational constructs examined in the Flemish seventh-grade sample, 
 - [Student engagement and motivation factors, especially test-taking effort, rank among the strongest predictors of math scores](student-effort-engagement-top-predictors.md) — related
 - [No motivational measure significantly predicted math test scores, though teacher-rated effort showed a near-significant positive trend](motivation-no-effect-math-test-scores.md) — reports the opposite
 - [Motivational constructs predict school achievement with importance at least comparable to intelligence, per the review's report of Steinmayr and Spinath](motivation-predicts-achievement-comparable-to-intelligence.md) — related
+- [Prior general academic motivation and engagement significantly predicts real-time motivation and engagement in every factor and truncates between-student variance by about half](prior-general-me-predicts-real-time-me.md) — related

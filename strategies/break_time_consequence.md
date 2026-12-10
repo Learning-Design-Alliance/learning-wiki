@@ -57,9 +57,11 @@ The strategy works through clear expectations and predictable consequences rathe
 5. Fade the practice as the routine becomes habitual, and reinforce quiet starts with acknowledgment rather than only penalizing violations
 
 ## Related Strategies
+
 - [Good Behavior Game](../products/good-behavior-game.md) — a group-contingent alternative that frames the same contingency as a team challenge rather than a punishment
 - [Proximity Control](../strategies/proximity-control.md) — a less punitive way to suppress off-task talking
 - [Positive Reinforcement](../strategies/positive-reinforcement.md) — the complementary approach; consequences work best when on-task behavior is also reinforced
+- [Use self-monitoring, added challenge, or rewards for quick non-gamed completion as constructive responses to off-task behavior](self-monitoring-offtask-response-strategy.md)
 
 ## Related Elements
 - [Provide Guidance](../elements/provide-guidance.md) — the written rule is a form of behavioral guidance made visible

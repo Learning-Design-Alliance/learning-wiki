@@ -1,0 +1,50 @@
+---
+type: claim
+title: Generalisability coefficients for OSCEs average lower than alpha coefficients
+description: Generalisability coefficients for OSCEs average lower than alpha coefficients
+id: osce-generalisability-lower-than-alpha
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-10
+evidence_strength: moderate
+newest_evidence: 2011
+recheck_by: 2014
+sources:
+  - id: brannick-et-al-2011
+    resource: "https://doi.org/10.1111/j.1365-2923.2011.04075.x"
+    title: "Michael T Brannick, H Tugba Erol-Korkmaz & Matthew Prewett. (2011). A systematic review of the reliability of objective structured clinical examination scores. Medical Education 2011; 45: 1181–1189. https://doi.org/10.1111/j.1365-2923.2011.04075.x"
+    author: "Michael T Brannick, H Tugba Erol-Korkmaz & Matthew Prewett"
+    q: 3
+    i: "?"
+    kind: quant-synthesis
+    rigour: 2
+---
+
+# Generalisability coefficients for OSCEs average lower than alpha coefficients
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3`
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2014**: tool and model accuracy changes quickly
+
+## Subclaims
+`q3 i?` The unweighted mean generalisability coefficient (0.49) was lower than the unweighted mean alpha coefficient (0.62). [→ Brannick et al. 2011](#brannick-et-al-2011)
+
+## Evidence
+
+### Brannick et al. 2011
+
+Michael T Brannick, H Tugba Erol-Korkmaz & Matthew Prewett. (2011). A systematic review of the reliability of objective structured clinical examination scores. Medical Education 2011; 45: 1181–1189. https://doi.org/10.1111/j.1365-2923.2011.04075.x
+
+`q3 · i?` · `quant-synthesis · r2`
+
+Descriptive comparison of the two coefficient distributions in the meta-analysis: "The unweighted average of the alpha coefficients was 0.62; the unweighted average of the generalisability coefficients was 0.49."
+
+> "The unweighted average of the alpha coefficients was 0.62; the unweighted average of the generalisability coefficients was 0.49."
+
+## Discussion
+
+
+## Related Claims
+- [OSCE reliability tends to increase as the number of stations increases](osce-reliability-increases-with-station-count.md) — related
+- [Mean reliability of overall OSCE scores is modest: alpha 0.66 across stations and 0.78 within stations](osce-mean-alpha-across-stations-0-66.md) — related

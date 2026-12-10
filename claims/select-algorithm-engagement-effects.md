@@ -51,3 +51,4 @@ Engagement analysis from the randomized controlled trial, reported in the main t
 - [Select-optimized learners are about 50% more likely to return to the app within 4–7 days than random-group learners](select-increases-app-engagement-50-percent.md) — possibly the same claim (merge candidate)
 - [Select reduces median empirical forgetting rate 48% below random selection and 40% below difficulty-based selection, with significant differences in 75% of comparisons](select-lower-forgetting-rate-than-difficulty-and-random.md) — related
 - [ML-optimized item selection helps learners retain content 67% longer than a difficulty-based selection heuristic after controlling for study length and frequency](select-ml-item-selection-67-percent-longer-retention.md) — related
+- [People generally minimize effort by selecting easier options and reduce effortful engagement over time](people-minimize-effort-selecting-easier-options.md) — related

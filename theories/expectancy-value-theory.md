@@ -13,7 +13,7 @@ generated:
 # Expectancy-Value Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 69 claims (43 for, 25 mixed, 1 against) · 52 studies (22 causal, 15 associational, 6 review, 3 quant-synthesis, 3 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 16 of 52 report an effect size · 68 claims rest on one study
+> **Evidence** · 74 claims (46 for, 27 mixed, 1 against) · 56 studies (24 causal, 16 associational, 6 review, 4 qualitative, 3 quant-synthesis, 2 theoretical, 1 design), `q1`–`q4` · 17 of 56 report an effect size · 73 claims rest on one study
 
 ## Description
 Expectancy-Value Theory (Wigfield & Eccles, 2000) proposes that achievement behavior is most immediately predicted by two beliefs: **expectancy for success** (whether the learner believes they will do well on an upcoming task) and **task value** (why the learner believes the task is worth doing). Expectancy for success is conceptually distinct from present-tense **ability beliefs** — expectancy is about future potential, ability belief is about current competence — though the two are closely related in practice.
@@ -129,6 +129,11 @@ The theory is explicitly integrative — it is often used as the organizing fram
 - [Attainment value and utility value do not mediate the relationship between math anxiety and math achievement in either grade](../claims/attainment-utility-value-no-mediation.md) [~W] — attached 2026-11-25 from Triinu Kilp-Kabel (2025), which proposed "Expectancy-value theory of achievement motivation as a framework for math anxiety effects"; tests this page's relationship.
 - [Enjoyment of learning shows a moderate positive meta-analytic correlation with academic performance (ρ = .27)](../claims/enjoyment-positive-correlation-academic-performance-meta-analysis.md) [+M] — attached 2026-12-02 from Camacho-Morles et al. (2021), which proposed "Control-Value Theory of Achievement Emotions as the framework for activity-emotion effects".
 - [A utility-value writing intervention reduced the FG-URM achievement gap in biology course grades by 61% via a significant three-way UV × URM × FG interaction](../claims/uv-intervention-cuts-fg-urm-grade-gap-61-percent.md) [+W] — attached 2026-12-02 from Harackiewicz et al. (2016), which proposed "Expectancy-Value Theory and the four types of subjective task values, with utility value as the value most responsive to intervention".
+- [Intrinsic value shows the most consistent associations with engagement, predicting behavioral, emotional, social, and agentic engagement but not cognitive engagement](../claims/intrinsic-value-predicts-four-engagement-dimensions.md) [~M] — attached 2026-12-04 from Gladstone et al. (2026), which proposed "Situated Expectancy-Value Theory (SEVT): context-specific motivational beliefs as antecedents of engagement"; tests this page's relationship.
+- [Loss of valued alternatives and emotional cost positively predict agentic engagement, challenging the assumption that cost is uniformly negative](../claims/cost-facets-positive-agentic-engagement.md) [~M] — attached 2026-12-04 from Gladstone et al. (2026), which proposed "Situated Expectancy-Value Theory (SEVT): context-specific motivational beliefs as antecedents of engagement"; tests this page's relationship.
+- [Medical students perceive elearning as intrinsically lower value than face-to-face teaching, generating a sense of injustice that obstructs engagement](../claims/elearning-injustice-theme-medical-students.md) [+W] — attached 2026-12-05 from Reid Helen J. et al. (2016), which proposed "Pekrun's control-value theory of achievement emotions as a lens for interpreting elearning engagement obstacles".
+- [Test-taking importance decreased in both task orders, more strongly when the mock exam came first than when the cognitive ability test came first](../claims/importance-declines-both-orders-eg2-stronger.md) [+W] — attached 2026-12-05 from Wolgast A et al. (2020), which proposed "Expectancy-value account of test-taking motivation with effort and importance as within-test changing components".
+- [Utility-value reflection prompts elicited themes spanning utility, intrinsic, and attainment value](../claims/uvr-prompts-elicited-multiple-task-value-components.md) [+W] — attached 2026-12-10 from Erickson et al. (2021), which proposed "Expectancy-value theory task-value framework: attainment, intrinsic, utility, and cost components".
 
 ## Related Theories
 
@@ -147,6 +152,7 @@ The theory is explicitly integrative — it is often used as the organizing fram
 - [Align reward with focus support and with SEVT value facets when designing instruction](../strategies/align-reward-with-focus-support-and-value-facets.md)
 - [Evaluate interventions by whether they increase resources or lower extraneous demands while holding rigor constant](../strategies/increase-resources-lower-extraneous-demands-hold-rigor.md)
 - [Raise attainment value for low-expectancy students and foster expectancy for low-value students, using task-value activities and messages with caution](../strategies/task-value-activities-messages-buffer-low-expectancy.md)
+- [Motivate peer feedback effort with incentives: clinically relevant tasks, utility value for future teaching, and altruism and professional accountability](../strategies/incentives-utility-value-peer-feedback.md)
 
 ## Key Sources
 - Wigfield, A., & Eccles, J. S. (2000). Expectancy-value theory of achievement motivation. *Contemporary Educational Psychology, 25*, 68–81.

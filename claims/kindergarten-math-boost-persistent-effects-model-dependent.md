@@ -48,3 +48,4 @@ Table 2 total-effect estimates of a hypothetical 1 SD kindergarten boost on grad
 - [Simulation evidence shows RI-CLPM estimates are biased when the true model is a CLPM with lag-2 effects, and fit statistics cannot decide between the two](rudtke-robitzsch-simulation-ri-clpm-bias-lag2.md) — related
 - [RI-CLPMs control unmeasured time-invariant covariates better than CLPMs, but neither controls unmeasured time-varying covariates well](ri-clpm-unmeasured-covariate-control.md) — related
 - [With young primary-school readers, REM support appeared in CLPMs but not RI-CLPMs, motivating tests with older students](ehm-reading-rem-clpm-not-ri-clpm.md) — related
+- [Test-score normalization makes a kindergarten intervention's normalized test-score effect appear 12 to 17 percent smaller by eighth grade even if its effect on knowledge persists in full](normalization-shrinks-kindergarten-effects-12-17-percent-by-eighth-grade.md) — related

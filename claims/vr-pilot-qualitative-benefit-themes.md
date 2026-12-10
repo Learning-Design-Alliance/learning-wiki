@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: dávidovics-a-2025
     resource: "https://doi.org/10.1186/s12909-025-08507-7"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Qualitative thematic analysis of open-ended questionnaire responses and two focus group interviews found students valued immersion, communication practice and risk-free decision-making. [→ Dávidovics A 2025](#davidovics-a-2025)
@@ -103,3 +103,6 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
 - [Attendance in clinical simulations is associated with improved self-confidence in communicating with patients and team members](simulation-confidence-communication.md) — related
+- [Meta-thematic analysis identified general features of immersive VR environments: perception of reality, safe learning environment, removal of time-space limitation, interactivity, and learning by doing](immersive-vr-meta-thematic-general-features.md) — related
+- [Game jam participation was not superior to a lecture plus interactive workshop in changing medical students' intended culturally safe behaviour, the trial's primary outcome](game-jam-not-superior-cultural-safety-intentions.md) — related
+- [Students perceived the clinical simulation training as a safe environment to focus on and accept feelings](simulation-safe-environment-perception-ipv.md) — related

@@ -79,3 +79,4 @@ The review reports, citing included studies, that W-Pal lesson activity "decreas
 - [The process-focused simulation instruction and assessments frustrated students and decreased their motivation to learn](simulation-process-focus-frustrated-students.md) — related
 - [Three challenges recur in chatbot-supported flipped learning: limited technical functionality, lacking authenticity, and insufficient student motivation](chatbot-flipped-learning-challenges-three.md) — related
 - [Pupils' negative attitudes towards physics were attributed mainly to the lack of practical examples during traditional learning and boredom during classes](negative-physics-attitudes-lack-practical-examples.md) — related
+- [Lack of learning (wheel-spinning) is connected to negative student behaviors such as gaming and disengagement](wheel-spinning-linked-gaming-disengagement.md) — related

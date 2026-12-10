@@ -9,7 +9,7 @@ generated:
   at: 2026-11-26
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-10-20
+source_checked: 2026-12-05
 sources:
   - id: kai-2018
     resource: "https://doi.org/10.5281/zenodo.3344810"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -73,3 +73,6 @@ Finding from the J48 decision tree analysis of ASSISTments Skill Builder log dat
 - [Solving more problems predicts higher outcomes while requesting more hints predicts lower outcomes](problem-count-positive-hints-negative-covariates.md) — related
 - [Sixth graders request more process-related hints and fewer answers or vague expressions of non-understanding than third graders during tutored problem solving](grade-differences-adaptive-help-seeking.md) — related
 - [Math achievement is negatively related to avoidance of help seeking, suggesting students who need help most are least likely to ask for it](math-achievement-negatively-related-avoidance-help-seeking.md) — related
+- [Highly gamed sections are more difficult, showing higher assistance scores than non-highly gamed sections](highly-gamed-sections-more-difficult.md) — related
+- [Lack of learning (wheel-spinning) is connected to negative student behaviors such as gaming and disengagement](wheel-spinning-linked-gaming-disengagement.md) — related
+- [Almost all students used help at least once, and more help was used before feedback than after wrong-answer feedback](help-use-descriptive-before-after-feedback.md) — related

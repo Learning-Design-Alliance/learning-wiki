@@ -56,3 +56,5 @@ Paired samples T test of the control group receiving conventional classroom teac
 - [PBL teaching significantly improves the critical thinking skills of analysis and interpretation in English-major sophomores](pbl-improves-analysis-interpretation-skills.md) — related
 - [Control-group students taught with conventional coursebook vocabulary tasks showed a 2.8% decrease in scores over the same period](control-group-2-8-percent-decrease.md) — related
 - [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — related
+- [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related
+- [Traditional teaching did not improve vocational students' learning strategies over the same period (all four p-values over 0.05)](traditional-teaching-no-strategy-gain.md) — related

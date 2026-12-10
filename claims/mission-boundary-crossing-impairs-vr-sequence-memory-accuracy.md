@@ -9,7 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-06
 sources:
   - id: yue-li-2025
     resource: "https://doi.org/10.1038/s41539-025-00321-6"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Recency discrimination accuracy was significantly better when participants stayed within a mission boundary than when they crossed it (p = 0.04). [→ Yue Li 2025](#yue-li-2025)
@@ -54,3 +54,4 @@ GLMM analysis (binomial logistic) of recency discrimination accuracy after a VR 
 - [With inter-object intervals held comparable, memory accuracy is significantly higher for the within-Mission/across-Spatial level than for the across-Mission/within-Spatial level](mission-beats-spatial-boundary-comparable-intervals.md) — possibly the same claim (merge candidate)
 - [Crossing a spatial boundary shows no significant effect on temporal order memory accuracy, and no significant mission-by-spatial interaction, in the VR salesperson task](spatial-boundary-null-effect-vr-accuracy.md) — related
 - [States of high arousal impair implicit acquisition of the spatial and sequential context of an event](high-arousal-impairs-implicit-context-acquisition.md) — related
+- [Sequence memory is better for item pairs from the high-risk context, controlling for temporal distance](high-risk-context-sequence-memory.md) — related

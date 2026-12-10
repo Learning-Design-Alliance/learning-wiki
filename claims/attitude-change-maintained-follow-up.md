@@ -55,3 +55,4 @@ The review's synthesis across studies addressing training and therapist variable
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [Therapist knowledge improves after training in an evidence-based practice](knowledge-improves-after-ebp-training.md) — related
 - [Trainees rarely reach proficiency in adherence or skill after EBP training, even with gold-standard training](proficiency-adherence-skill-rarely-reached.md) — related
+- [Improvements in attitudes towards confidentiality guidance and subjective norms towards reflection persisted three months after the intervention](doad-tpb-changes-persisted-three-months.md) — a narrower finding that bears on this claim

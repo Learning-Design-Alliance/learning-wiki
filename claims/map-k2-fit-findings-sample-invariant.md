@@ -54,3 +54,4 @@ Comparison of results across the two samples defined in the study (AllYr and Lat
 - [New and old fit statistics are moderately correlated, with Pearson coefficients mostly between 0.50 and 0.79](new-old-fit-statistics-moderately-correlated.md) — related
 - [Adjusting MAP Growth K–2 item difficulties in the 2020 scale alignment study improved item fit, with the largest gains in outfit statistics for difficult Mathematics items](map-k2-2020-difficulty-adjustment-improved-item-fit.md) — related
 - [Multifaceted Rasch analysis flagged seven items for misfit, with items 5, 6, 14 and 23 misfitting in a sensitivity analysis](mfrma-item-misfit-flagged.md) — related
+- [Person and item fit statistics were similar between pilot and comparison groups, with both groups showing item overfitting](pilot-person-item-fit-similar.md) — related

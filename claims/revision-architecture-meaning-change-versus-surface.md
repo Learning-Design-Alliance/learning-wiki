@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: yao-x-c-and-fan-l-2026
     title: Yao X-C and Fan L 2026
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The Control group's surface-level revisions accounted for 36.5%, 42.4%, and 40.6% of coded revisions across the three cycles, while Diagnostic Review surface revisions stayed near one-third with larger combined shares of meaning-change, organization, and content/argument revisions. [→ Yao X-C and Fan L 2026](#yao-x-c-and-fan-l-2026)
@@ -74,3 +74,4 @@ Revision coding across the three cycles in the two-class quasi-experiment, shown
 - [High-acceptance groups made more effective use of AI feedback during revision, resulting in higher accuracy scores](high-acceptance-groups-effective-ai-feedback-use-higher-accuracy.md) — related
 - [Teacher review workload was higher in the Diagnostic Review class in review minutes, added instruction, and review intensity](teacher-review-workload-higher-diagnostic-review.md) — related
 - [FRAC and the combined intervention shifted revision toward deeper levels, with deep revision (L3+L4) rising from 25% in the regular AI group to 55% in the combined group](frac-shifts-revision-toward-deep-levels.md) — related
+- [Students' peer feedback predominantly addressed style issues and text clarification, with three feedback types containing more than half of all comments](style-clarification-dominate-peer-feedback.md) — related

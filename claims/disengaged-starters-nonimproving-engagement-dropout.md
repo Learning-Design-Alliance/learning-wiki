@@ -50,3 +50,4 @@ MHMM analysis of the Disengaged starters cluster (n = 35, 33.02%), whose State 1
 - [Exploratory heat maps reveal three student groups, including disengaged-but-successful students more prevalent in the Python courses, showing low content completion can link to both positive and negative outcomes](interaction-patterns-three-student-groups-heatmaps.md) — related
 - [Students show signs of dropout risk early in high school, and schools that reach out in the ninth-grade year can keep them on track to graduate](ninth-grade-early-outreach-keeps-students-on-track.md) — related
 - [Disengagement was consistently and significantly associated with low achievement in all courses of the program](disengagement-associated-low-achievement-all-courses.md) — related
+- [Reflective goal-setting reduced first-year drop-out: 33% in the treatment group versus 39% in the control group](reflective-goal-setting-reduces-first-year-drop-out.md) — related

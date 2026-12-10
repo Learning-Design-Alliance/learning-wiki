@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: daniell-difrancesca-2025
     resource: "https://doi.org/10.1007/s11251-025-09741-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Enjoyment ratings showed no significant time, group, or interaction effects, and remained high (totals around 4 on a 5-point scale) across all eight Kahoots. [→ Daniell DiFrancesca 2025](#daniell-difrancesca-2025)
@@ -62,3 +62,4 @@ A 2x8 mixed ANOVA on post-Kahoot enjoyment ratings (LC n = 18, HC n = 27) found 
 - [83% of students preferred simulation-driven classroom teaching over non-simulation-driven teaching](students-prefer-simulation-driven-teaching.md) — related
 - [Weekly leaderboard competitions in week 3 produced a clear peak in engagement, suggesting competitive elements can reignite student interest](weekly-leaderboard-competition-engagement-peak.md) — related
 - [Students prefer Kahoot questionnaires at the end of sessions, of 5–15 minutes' length, and combined with theoretical explanation and practical exercises](kahoot-format-preferences-end-of-session.md) — related
+- [Individual interest remained stable from pretest to posttest across the semester](individual-interest-stable-pre-to-post.md) — related

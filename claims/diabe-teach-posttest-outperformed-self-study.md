@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-07
+source_checked: 2026-12-06
 sources:
   - id: mariam-s-2025
     resource: "https://doi.org/10.1186/s12909-024-06602-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In an RCT of 56 preclinical medical students, the game-based learning group achieved a significantly higher post-test correct-answer rate (M=81.8, SD=9.8) than the self-study control group (M=68.9, SD=14.2). [→ Mariam S 2025](#mariam-s-2025)

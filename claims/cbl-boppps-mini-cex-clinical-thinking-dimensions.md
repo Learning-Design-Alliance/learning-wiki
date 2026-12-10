@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: gao-ning-2024
     resource: "https://doi.org/10.1038/s41598-024-77432-4"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On the modified Mini-CEX, the experimental group scored higher than the control group on clinical decision-making, communication and coordination, adaptive ability, treatment operation level, and total score. For medical history writing the text reports no statistically significant difference, but Table 2 prints t = 2.3335, p = 0.002 for that dimension, so the article contradicts itself. [→ Gao Ning 2024](#gao-ning-2024)

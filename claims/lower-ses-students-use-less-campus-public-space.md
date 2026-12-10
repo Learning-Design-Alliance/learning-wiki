@@ -70,3 +70,4 @@ In a space-listing study (Trawalter et al., 2021, Study 2), students listed favo
 - [Students perceived as lower-SES take up less space in campus public spaces](lower-ses-students-take-up-less-space-on-campus.md) — possibly the same claim (merge candidate)
 - [Campus symbols such as antebellum architecture signal belonging to White and high-SES students and unwelcomeness to marginalized students](campus-symbols-signal-unwelcomeness-to-marginalized-students.md) — related
 - [Daily diary evidence links lower daily self-concept fit to stronger same-day mental burnout and concerns about academic abilities](daily-self-concept-fit-burnout-diary.md) — related
+- [Minoritized students are less likely to see themselves as scientists and mathematicians and feel they do not belong in STEM](minoritized-students-lack-stem-belonging.md) — related

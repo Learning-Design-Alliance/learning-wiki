@@ -78,3 +78,4 @@ Same OpenMic lab study, evaluated on 180 held-out submissions: autorater overall
 - [Kappa agreement with human experts shows a system is neither much worse nor much better than experts, but not that experts are a desirable comparison basis](kappa-expert-agreement-limits.md) — related
 - [LLM marking of code-based scientific plots achieves exceptionally strong rank-order agreement with human markers](llm-plot-marking-strong-rank-agreement.md) — related
 - [With individualised grading contexts, Generation 5 models aligned strongly with human grading, Gemini 3.0 Pro reaching r = 0.9191 and MAE of 7.62%](gen5-individualised-grading-alignment.md) — related
+- [Generative students' per-question scores correlate highly with real students' (Pearson's r=0.72), while random students' scores do not (r=-0.16)](generative-students-real-response-correlation.md) — related

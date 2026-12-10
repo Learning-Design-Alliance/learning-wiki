@@ -88,3 +88,4 @@ Appendix C sensitivity analysis replacing mean scaffolding with counts of L4 (So
 - [Additional scaffolding (SL2) significantly reduces representational consistency compared to SL1, erasing the benefit of the medium level](sl2-additional-scaffolding-detrimental.md) — related
 - [Motivation and prior knowledge moderate how learning behaviors translate into achievement in an ITS field trial](motivation-moderates-behavior-achievement-relation-its.md) — related
 - [Performance on word-meaning scaffolding strongly predicts global understanding, providing diagnostic information on instructional needs](word-meaning-scaffolding-predicts-global-understanding.md) — related
+- [Prior knowledge did not predict delayed comprehension performance and did not moderate the learning-strategy effect](prior-knowledge-did-not-predict-comprehension.md) — related

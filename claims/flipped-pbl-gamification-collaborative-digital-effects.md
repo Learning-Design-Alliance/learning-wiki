@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: casimiro-urcos-cn-2026
     resource: "https://doi.org/10.12688/f1000research.176682.1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Strategies such as flipped classroom, problem-based learning, gamification, experiential learning, and collaborative learning, adapted to digital environments, generated positive effects on motivation, participation, and transversal competences. [→ Casimiro Urcos CN 2026](#casimiro-urcos-cn-2026)
@@ -83,3 +83,4 @@ Narrative synthesis of the included innovation studies: the named active-learnin
 - [Both connected (digital) and disconnected (analog) gamification have been shown effective in enhancing school engagement factors like motivation, participation and academic performance](connected-and-disconnected-gamification-both-effective.md) — a narrower finding that bears on this claim
 - [Only 3% of the reviewed articles focused on training teachers in gamification strategies, which the review identifies as fundamental to positively impacting school engagement](only-3-percent-teacher-training-gamification.md) — a narrower finding that bears on this claim
 - [Flipped learning has a positive effect on academic achievement, motivation, metacognitive awareness and related outcomes](flipped-learning-positive-outcomes.md) — related
+- [The flipped classroom methodology had a significant impact on the competence levels of the students, particularly competences linked to formal aspects, research and organisation](flipped-classroom-competence-development-gains-seville.md) — a narrower finding that bears on this claim

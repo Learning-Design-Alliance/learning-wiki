@@ -9,7 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-06
+source_checked: 2026-12-06
 sources:
   - id: miller-amanda-c-2014
     resource: "https://doi.org/10.1080/19345747.2014.906691"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Grade 3 reading comprehension was significantly predicted by grade 3 sight word reading and grade 3 listening comprehension, with no significant direct effect of pre-treatment attention. [→ Miller Amanda C. 2014](#miller-amanda-c-2014)
@@ -56,3 +56,4 @@ Path analysis results for grade 3 outcomes among at-risk first graders (the mode
 - [Teacher-rated behavioral attention significantly predicts first-grade word reading growth among at-risk readers receiving intensive one-on-one intervention, controlling for literacy, language, cognitive, and behavioral covariates](attention-predicts-word-reading-growth-at-risk-first-graders.md) — related
 - [Attention is more strongly associated with reading and cognitive measures than hyperactivity, which correlates mainly with phonemic decoding and memory](attention-more-associated-reading-than-hyperactivity.md) — related
 - [Reading comprehension variance is fully shared with listening comprehension and word reading](reading-comprehension-variance-fully-shared.md) — related
+- [Pretest word reading significantly predicted end-of-year reading comprehension among third- and fourth-grade students with reading difficulties, controlling for condition](pretest-word-reading-predicts-posttest-comprehension.md) — related

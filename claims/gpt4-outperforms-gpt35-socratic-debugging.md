@@ -52,3 +52,4 @@ Manual evaluation of 149 instructor utterances across 43 turns in 11 benchmark d
 - [Chain-of-thought prompting increases recall at the expense of precision for GPT-4 but lowers GPT-3.5 performance](cot-recall-precision-tradeoff-socratic.md) — related
 - [Human inter-annotator agreement and dataset recall of 75.5 validate the benchmark's coverage of high-quality Socratic utterances](human-ita-dataset-recall-validation.md) — related
 - [LLM ratings of classroom transcripts are more correlated with each other than with expert human ratings, across the same and different tasks](llm-llm-agreement-exceeds-llm-human-classroom-ratings.md) — related
+- [Human evaluation finds LLaMa consistently generates irrelevant project proposals while GPT4 and the proposed model show strong performance, with a slight advantage for the proposed model.](human-eval-task5-cgllm-slight-advantage.md) — related

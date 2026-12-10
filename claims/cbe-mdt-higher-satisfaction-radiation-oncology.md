@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: liu-min-2025
     resource: "https://doi.org/10.1007/s13187-025-02686-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Experimental-group trainees reported significantly higher satisfaction on a 25-item Likert-scale survey (95.92 ± 2.80 vs. 87.73 ± 3.35, p < 0.001). [→ Liu Min 2025](#liu-min-2025)
@@ -58,3 +58,4 @@ Satisfaction survey of the same 128-trainee cohort comparison using a 25-item Li
 - [Simulation-platform trainees reported higher teaching satisfaction, enjoyment of learning, and proactive learning behavior than controls](simulation-platform-higher-engagement-subjective-assessments.md) — related
 - [Satisfaction with practical teaching was significantly higher in the combined CBL and clinical pathway group (4.80 ± 0.61) than in the traditional teaching group (3.69 ± 0.82)](cbl-clinical-pathway-higher-satisfaction.md) — related
 - [Trainees who assessed peer performance during simulation training were more satisfied with the training format than those who did not](peer-assessment-raises-training-satisfaction.md) — related
+- [Students report higher concentration during PB-ARS lectures, but overall satisfaction does not differ significantly between PB-ARS and control groups](pb-ars-perception-concentration-satisfaction.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-10
+source_checked: 2026-12-10
 sources:
   - id: burr-steven-a-2013
     resource: "https://doi.org/10.1186/1472-6920-13-63"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-11-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 39% of responders utilised the blueprinted feedback report to direct further learning and correction; 61% did not use it for its intended purpose, and perceived usefulness declined with progression through the course. [→ Burr Steven A 2013](#burr-steven-a-2013)
@@ -48,3 +48,4 @@ Two surveys of medical students: an online behaviour-based survey of years 1 and
 ## Related Claims
 - [Medical students highly view blueprinted feedback reports, rating feedback as valuable](high-viewing-rates-blueprinted-feedback.md) — reports the opposite
 - [Learners perceived instructor corrective feedback delivered through Voice Thread as helpful for improving grammar accuracy](online-instructor-feedback-perceived-helpful.md) — related
+- [OSCE blueprinting is usually undertaken only at the planning stage and not revisited after content is written, leaving doubt about whether the test assesses what was intended](osce-blueprinting-not-revisited.md) — related

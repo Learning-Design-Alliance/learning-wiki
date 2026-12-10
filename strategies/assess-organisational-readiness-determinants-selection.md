@@ -49,6 +49,7 @@ The article recommends that project leaders and researchers use the framework at
 - [Assess team readiness across leadership, facilitation, communication, shared understanding, and capacity before starting](readiness-assessment-before-alignment-work.md)
 - [Staged readiness strategy: establish policy clarity and faculty capacity-building before ambitious AI-enabled or online scale-up](staged-readiness-policy-clarity-before-scale-up.md)
 - [Getting-started sequence: build authentic partnerships, assess intervention-context fit, then budget for continuous revision](stakeholder-partnership-first-implementation-strategy.md)
+- [Design service-learning projects tailored to the disciplinary structure of each field of knowledge and monitor project quality on-site](sl-discipline-tailored-design-monitoring.md)
 
 ## Examples
 -

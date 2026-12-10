@@ -51,6 +51,7 @@ The PFL program delivered parenting support through a curriculum of 210 Tip Shee
 
 - [Home Visits](home-visits.md)
 - [Teach-model-coach-review parent training cycle delivered via weekly telepractice](teach-model-coach-review-telepractice-parent-training.md)
+- [Whole-school generalization of socio-emotional learning through the full teaching team, teacher training, and family involvement](whole-school-generalization-socio-emotional-program.md)
 
 ## Examples
 -

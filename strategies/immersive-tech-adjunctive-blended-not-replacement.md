@@ -97,6 +97,7 @@ The review recommends a measured adoption strategy: immersive technologies and v
 - [Blend simulation with traditional training rather than separating them into discrete components](blend-simulation-with-traditional-procedural-training.md)
 - [Adopt AR-based activities as a supplementary tool within a blended learning approach when transitioning schools toward a SMART campus](ar-supplementary-blended-learning-strategy.md)
 - [Use virtual patient tools to complement face-to-face teaching, especially when face-to-face opportunities are limited](vp-complement-face-to-face-teaching-strategy.md)
+- [Deploy VR scenarios for clinical skills that are uncommon, unavailable, or unrepeatable with real patients](vr-scenarios-for-unavailable-clinical-skills.md)
 
 ## Examples
 -

@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: a-pradheepa-2025
     resource: "https://doi.org/10.29140/ajal.v8n1.2073"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- deprecated title (2026-09-30, generalised one review-reported study to vocabulary learning at large): Gamification raises motivation, satisfaction, and test performance in vocabulary learning -->
 
 ## Subclaims
@@ -79,3 +79,5 @@ The review reports, citing Yu (2023), a mixed-methods study of university studen
 - [The review reports contradictory evidence on whether gamification-driven motivation translates into academic achievement compared with traditional strategies](gamification-motivation-achievement-contradictory.md) — a broader claim this one bears on
 - [Teachers perceive significantly higher student motivation in gamified examinations than in traditional examinations](gamified-exams-higher-perceived-motivation.md) — related
 - [The study cannot confirm or rule out higher teacher professional satisfaction with gamified examinations](gamified-exams-teacher-satisfaction-inconclusive.md) — related
+- [The researcher observed greater interaction, motivation and satisfaction among role playing students](role-playing-student-motivation-satisfaction-observation.md) — related
+- [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — a broader claim this one bears on

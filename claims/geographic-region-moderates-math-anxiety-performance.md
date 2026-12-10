@@ -51,3 +51,4 @@ Moderator analysis grouping the 84 samples by geographical region (US, Europe, A
 - [Age group significantly but weakly moderates the math anxiety–performance link (children r = −.31 vs adults r = −.25)](age-group-moderates-ma-link.md) — related
 - [Geographical region moderated several engagement-correlate relations, with Eastern students showing higher relations than Western students](region-moderates-engagement-correlate-relations.md) — related
 - [The magnitude of sex differences in mathematics varies across geographical regions, with larger estimated effects in Central Europe (d = 0.164) and Central and South America (d = 0.153) than in North America (d = 0.047)](geographic-region-moderation-sex-differences-mathematics.md) — related
+- [Empirical results on student work and educational outcomes are more negative for studies based on European than North American data](european-studies-more-negative-than-north-american.md) — related

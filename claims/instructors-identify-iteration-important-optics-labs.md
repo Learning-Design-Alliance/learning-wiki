@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-18
+source_checked: 2026-12-05
 sources:
   - id: dimitri-r-dounas-frazer-2017
     resource: "https://doi.org/10.1119/perc.2017.pr.024"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` When asked which aspects of the Modeling Framework were important for students to learn, 8 of the 19 interviewed instructors identified the iterative nature of modeling as important. [→ Dimitri R. Dounas-Frazer 2017](#dimitri-r-dounas-frazer-2017)

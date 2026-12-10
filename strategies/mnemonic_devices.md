@@ -63,6 +63,7 @@ Mnemonic techniques reliably improve immediate and delayed recall of arbitrary a
 - [Spaced Repetition](spaced-repetition-scheduling.md) — distributes practice of the mnemonic-to-content link over time
 - [Chunking](../principles/chunking.md) — the underlying mechanism: recoding many items into one retrievable unit
 - [Use familiar songs as mnemonic devices for practicing and memorizing vocabulary](familiar-song-mnemonic-vocabulary-practice-strategy.md)
+- [Teach the method of loci as a four-step procedure: select a space with distinct locations, create vivid images, link them to locations, and retrieve by mental navigation](method-of-loci-four-step-procedure.md)
 
 ## Examples
 - "My Very Excellent Mother Just Served Us Noodles" for planetary order; "Roy G. Biv" for the visible spectrum; "Never Eat Soggy Waffles" for compass directions

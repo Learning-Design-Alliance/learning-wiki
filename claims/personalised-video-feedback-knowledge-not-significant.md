@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: gökduman-keleş-mine-göçmez-sema-2026
     resource: "https://doi.org/10.1111/nicc.70603"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Post-intervention knowledge scores were higher in the intervention group but the difference was not statistically significant (75.6 ± 7.6 vs 71.7 ± 11.1, t = 1.588, p = 0.118). [→ Gökduman Keleş Mine; Göçmez Sema 2026](#gokduman-keles-mine-gocmez-sema-2026)

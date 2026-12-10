@@ -55,6 +55,7 @@ A classroom strategy in which a small portion of weekly class time is used for s
 - [Cumulative Quizzing](cumulative-quizzing.md)
 - [Timed Retrieval Practice](timed-retrieval-practice.md)
 - [Educator experiments: pre-lecture fundamentals quizzes, mental math, and prerequisite mathematics assessment](educator-experiments-lecture-preparation.md)
+- [Embed effective strategies in classroom routines: low-stakes review quizzes, cumulative exams, study planners, and mixed math problem sets](classroom-routines-embed-effective-strategies.md)
 
 ## Examples
 -

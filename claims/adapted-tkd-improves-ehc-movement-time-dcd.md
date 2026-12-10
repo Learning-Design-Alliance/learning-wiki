@@ -46,3 +46,4 @@ In the RCT's secondary outcomes, the computerized eye–hand coordination test s
 
 ## Related Claims
 - [Adapted Taekwondo training does not improve static standing balance, EHC reaction time, or finger-pointing accuracy in children with DCD](adapted-tkd-no-balance-reaction-time-accuracy-gains.md) — related
+- [Both coordinative and cardiovascular exercise training improved hand–eye coordination in adolescents relative to the control condition](ce-cve-improve-hand-eye-coordination.md) — related

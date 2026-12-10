@@ -50,3 +50,4 @@ When asked about teaching remotely again, "Approximately 50% of the instructors 
 - [Asynchronous lessons were rated higher than synchronous lessons on the POET-O](poet-o-asynchronous-rated-higher-than-synchronous.md) — related
 - [Students experience interaction differently across formats: synchronous immediate feedback versus asynchronous delayed, more reflective questioning](sync-immediate-feedback-async-reflection-theme.md) — related
 - [Asynchronous and synchronous online formats produce equal post-training knowledge in a two-hour psychiatric emergency course](equal-knowledge-async-sync-online-formats.md) — related
+- [About half of students preferred a combination of synchronous and asynchronous delivery for fully online courses](half-preferred-blended-synchronous-asynchronous-delivery.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: fernándezsánchez-2022
     resource: "https://doi.org/10.1111/sjop.12827"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Among EF indicators in the SEM, working memory was the most important predictor (β = 0.52, p < 0.001), followed by inhibitory control (β = 0.42, p < 0.001). [→ Fernández‐Sánchez 2022](#fernandezsanchez-2022)

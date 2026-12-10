@@ -47,3 +47,4 @@ Descriptive synthesis of intervention durations across the eight included trials
 ## Related Claims
 - [Short-term, non-longitudinal training programmes pose challenges for estimating long-term skill retention](short-term-training-challenges-long-term-skill-retention.md) — reports the opposite
 - [Barriers to nurses' diabetes knowledge acquisition include lack of guidelines, inadequate staffing, salary and training resources](barriers-nurse-diabetes-knowledge-ssa.md) — related
+- [The video refresher's effect may be short-term and intervention students may have sought extra information, per the authors' stated limitations](video-refresher-limitations-short-term-effect.md) — related

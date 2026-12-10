@@ -53,3 +53,4 @@ Secondary null analysis in the randomized experiment relating cortisol change to
 - [Acute psychosocial stress differentially affects cognitive flexibility by sex (significant Sex × Condition interaction on perseverative errors)](acute-stress-sex-specific-cognitive-flexibility.md) — related
 - [Menstrual cycle phase did not significantly moderate stress effects on cognitive flexibility](menstrual-phase-no-moderation-flexibility.md) — related
 - [The TSST-G stress induction increased negative affect and cortisol relative to control](tsst-g-manipulation-check-affect-cortisol.md) — related
+- [The Trier Social Stress Test produced a larger cortisol increase than the Cold-Pressor Task and marginally larger than the SECPT, while the SECPT and CPT did not differ.](tsst-larger-cortisol-response-than-cpt-secpt.md) — related

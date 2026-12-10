@@ -61,6 +61,7 @@ The article recommends that institutions embed physical movement in academic lif
 - [Universities should implement goal-oriented programs promoting the six dimensions of healthy lifestyle behavior](goal-oriented-programs-promote-healthy-lifestyle-dimensions.md)
 - [Incorporate modifiable lifestyle strategies (NEAT, regular breaks, sleep-protective shift scheduling) into residents' work routines](neat-shift-scheduling-resident-lifestyle-strategy.md)
 - [Establish university counseling centers and campus health clubs promoting regular exercise, weight control and healthy lifestyle behaviors.](university-counseling-centers-health-clubs.md)
+- [Introduce active and emerging programs in physical education to generate a motivational state and healthier lifestyles](introduce-active-emerging-pe-programs.md)
 
 ## Examples
 -

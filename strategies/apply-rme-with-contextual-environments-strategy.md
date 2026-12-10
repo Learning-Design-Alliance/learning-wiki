@@ -50,6 +50,7 @@ From the study's findings the authors recommend that mathematics teachers apply 
 
 - [Real World Math Applications](real-world_math_applications.md)
 - [Connect Math to Student Strengths](connect_math_to_student_strengths.md)
+- [Adopt learning models reported to raise self-efficacy: realistic mathematics education, Problem-Based Learning, or the ARCS model](rme-pbl-arcs-increase-math-self-efficacy.md)
 
 ## Examples
 -

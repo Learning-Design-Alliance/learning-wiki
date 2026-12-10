@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: vender-m-2019
     resource: "https://doi.org/10.3389/fpsyg.2019.01647"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` A significant Bilingualism × Dyslexia interaction on accuracy (η2p = 0.074) showed bilingual dyslexics outperformed monolingual dyslexics and matched the controls. [→ Vender M 2019](#vender-m-2019)

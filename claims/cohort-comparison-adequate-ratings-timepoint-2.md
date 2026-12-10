@@ -49,3 +49,4 @@ Cohort comparison of mean DCVT scores (Table 5) for 3 first-year and 16 second-y
 - [SLT students' self-perceived competency on General Skills rose significantly after clinical exposure (survey timepoint p < 0.001)](dysphagia-course-timepoint-effect-general-skills.md) — related
 - [General Skills self-rated competency ratings showed a significant pre-test-to-post-test difference, while Direct Patient Care self-rated competency ratings did not, in one single-group pre-post study](timepoint-effect-absent-direct-patient-care.md) — related
 - [Prior SLT background and prior dysphagia patient exposure were significantly associated with higher self-perceived competency in both DCVT domains](slt-background-and-exposure-predict-self-competency.md) — related
+- [Clinical reasoning exercise grades differ by academic year, with second-year students scoring significantly higher than first-year students](academic-year-effect-clinical-reasoning-grades.md) — related

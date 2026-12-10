@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: mello-luciane-v-2022
     resource: "https://doi.org/10.1042/EBC20210055"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Unlike live sessions, the ability to pause and rewind videos lets students manage their cognitive load, specifically the intrinsic load inherent to the task. [→ Mello Luciane V 2022](#mello-luciane-v-2022)

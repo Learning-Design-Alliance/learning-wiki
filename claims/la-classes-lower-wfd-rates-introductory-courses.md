@@ -71,3 +71,4 @@ Significance testing of the course-by-course WFD comparison reports "significant
 - The redesigned course showed a non-significant 8.55% improvement in retention (drop/fail/withdraw) compared with the existing course. — related
 - [LA-supported introductory physics courses are associated with lower overall DFW rates than traditional courses taught by the same instructors](la-support-lower-overall-dfw-rates.md) — a narrower finding that bears on this claim
 - [Active-learning techniques improve STEM student performance relative to traditional lecture, including reduced failure and withdrawal among underrepresented groups](active-learning-outperforms-lecture-stem.md) — related
+- [LA support is associated with lower DFW rates in introductory STEM gateway courses, with some of the largest changes among students of color](la-support-lower-dfw-gateway-stem-courses.md) — related

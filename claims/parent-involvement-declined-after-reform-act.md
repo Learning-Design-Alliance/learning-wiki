@@ -55,3 +55,4 @@ Stakeholder testimony gathered through the Consortium's consultation interviews 
 - [In selected Chicago schools, external partners sparked documented improvements in instruction, parent involvement, or school climate](partners-sparked-positive-changes-despite-limited-influence.md) — related
 - [Parental involvement declines as students move from eighth to tenth grade in Chicago and nationally](parental-involvement-declines-high-school-transition.md) — related
 - [Principals credit LSCs with helping initiate new school-community partnerships, supporting the claim that LSCs build social capital in urban neighborhoods](lsc-community-partnerships-social-capital.md) — related
+- [Interviewed students did not regard academic honesty as a main concern, and many reported little parental guidance at home](students-low-priority-academic-honesty-interviews.md) — related

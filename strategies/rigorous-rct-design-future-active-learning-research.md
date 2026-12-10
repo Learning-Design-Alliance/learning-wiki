@@ -73,6 +73,7 @@ The review recommends that future research adopt more rigorous methodologies, in
 - [Design future Serious Game versus traditional teaching trials as randomised studies with pre-tests and learning-time data](randomised-pretest-design-for-serious-game-trials.md)
 - [Report control-condition context fully and adapt comparative methods to information completeness](report-control-context-recommendations.md)
 - [Design critical procedure simulation studies with larger samples, evidence-based benchmarks, and translational outcomes](design-recommendations-procedure-retention-research.md)
+- [Future cultural safety training initiatives should include patient-related outcomes and use designs less prone to contamination, such as cluster RCTs](patient-related-outcomes-cluster-rcts-future-cultural-safety.md)
 
 ## Examples
 -

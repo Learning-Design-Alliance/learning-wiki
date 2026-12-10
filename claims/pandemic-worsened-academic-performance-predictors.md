@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-22
+source_checked: 2026-12-05
 recheck_by: 2028
 sources:
   - id: buizza-chiara-2023
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: baselines and conditions change
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
 `q2 i?` UCS, USS, introjected regulation, and boredom scores were directly associated with perceiving a negative impact on academic performance (OR = 1.01, 1.05, 1.02, 1.37 respectively). [→ Buizza Chiara 2023](#buizza-chiara-2023)

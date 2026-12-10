@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: zhang-simin-2026
     resource: "https://doi.org/10.1186/s12909-026-09212-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Experimental group students endorsed all four perception dimensions at significantly higher rates than controls, with overall satisfaction of 94.6% versus 76.8%. [→ Zhang Simin 2026](#zhang-simin-2026)
@@ -65,3 +65,4 @@ Anonymous dichotomous-response questionnaire developed for this study, pilot-tes
 - [Students in the combined PBL-CBL group showed higher team collaboration ability in group discussions than the traditional teaching group](pbl-cbl-higher-team-collaboration-rating.md) — related
 - [More students in the combined CBL and clinical pathway group reported improved learning interests, clinical skills, case analysis, communication, theoretical understanding, and clinical thinking (P < 0.05)](cbl-clinical-pathway-perceived-skill-improvements.md) — related
 - [M-learning group rates learning process items more positively than control group](m-learning-group-higher-process-ratings.md) — related
+- [Experimental-group students overwhelmingly endorsed the case-based social media–assisted cariology teaching method in an anonymous end-of-term survey](students-endorse-wechat-cbl-cariology-survey.md) — related

@@ -47,3 +47,4 @@ Narrative review synthesis (Table 2) of 13 articles on guided inquiry in chemist
 ## Related Claims
 - [Guided inquiry implementation in chemistry is hindered by required time and students unfamiliar with the approach](guided-inquiry-weaknesses-time-familiarity.md) — related
 - [Guided inquiry in chemistry actively involves students, increases learning independence, and is associated with higher learning achievement](guided-inquiry-advantages-achievement.md) — related
+- [Green chemistry practicums produced significantly higher learning outcomes on chemical equilibrium shifts than traditional chemistry practicums](green-chemistry-practicum-higher-learning-outcomes.md) — related

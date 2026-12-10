@@ -68,3 +68,4 @@ Daily-survey regression results for the topic-interest outcome: "being creative,
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Informal student feedback was positive, with pupils reporting increased interest in astronomy and feeling like real astronomers](positive-informal-student-feedback-pilot.md) — related
 - [Changing one's mind was negatively associated with students' interest in the day's topic, with students half as likely to be interested on days they changed their minds](dsbk-changing-mind-negative-interest-association.md) — related
+- [Minoritized students are less likely to see themselves as scientists and mathematicians and feel they do not belong in STEM](minoritized-students-lack-stem-belonging.md) — related

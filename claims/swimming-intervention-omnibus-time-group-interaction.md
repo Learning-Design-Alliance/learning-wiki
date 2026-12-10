@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: feng-wanyun-2026
     resource: "https://doi.org/10.3389/fpubh.2026.1829856"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` All questionnaire dimensions and total scores rose significantly within each of the three groups (P < 0.001 for most; Table 3 gives P < 0.01 for movement collaboration in all groups and for social-rule adaptation in the traditional group), with significant time × group interaction effects for both outcome families. The study had no non-swimming control, so the within-group gains alone do not show what any one model added. [→ Feng Wanyun 2026](#feng-wanyun-2026)
@@ -58,3 +58,4 @@ Repeated measures ANOVA across T0, T1, and T2 in the RCT (n = 120). Emotion regu
 - [Swimming skill mastery did not differ significantly across the three pedagogical models](swimming-skill-mastery-no-group-difference.md) — related
 - [Understanding (problem-oriented) teaching outperformed traditional teaching on problem solving and emotional expression](understanding-teaching-problem-solving-emotional-expression.md) — related
 - [Cooperative learning in physical education increased students' emotional control and regulation (d = 0.38) and emotional empathy (d = 0.60), but not emotional recognition](cooperative-learning-increases-emotional-control-empathy.md) — related
+- [Group×time interactions were significant in emotion regulation, communication skills, sharing personal belongings, and solving problems, with emotion regulation and sharing personal belongings improving only in the experimental group](ac1-group-time-interaction-program-outcomes.md) — related

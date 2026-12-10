@@ -58,3 +58,5 @@ Regression predicting sleep duration (Table 6): homework time −0.335, device u
 - [Commuting time reduces rural students' sleep duration, decreasing it by 0.588 h for every additional hour of commuting.](commuting-time-reduces-sleep-duration.md) — related
 - [Screen time, sleep duration, and ethnicity are not associated with grades once psychopathology and other confounders are jointly adjusted](lifestyle-associations-attenuate-full-adjustment.md) — related
 - [Sleep duration the night before a test positively predicts test scores in both samples](test-eve-sleep-predicts-performance.md) — related
+- [Time spent on homework is a poor predictor of achievement, and effective instruction can cut the slow-to-fast learner time ratio from about 6 to 1 to perhaps 3 to 1](homework-time-weak-predictor-ratio-reducible.md) — related
+- [Junior high achievement plateaued once homework exceeded 1–2 hours a night, and the homework–performance line was flat for young children (earlier synthesis)](cooper-1989-junior-high-homework-plateau-1-2-hours.md) — related

@@ -53,3 +53,4 @@ Character was measured with a perception scale in the same quasi-experiment (Tab
 - [RME is more effective in Indonesia, Malaysia, Turkey, and Thailand than in Greece and the United States](rme-effect-varies-by-country.md) — related
 - [RME learning has a large positive overall effect on Indonesian students' mathematical literacy (g = 1.031)](rme-large-positive-effect-mathematical-literacy-indonesia.md) — related
 - [Observed student character-education development rose from before to after simulation implementation in learning economics, in one uncontrolled pre-post study](simulation-improves-character-education-economics.md) — related
+- [Fifth graders taught mathematics through the Treffinger learning model with RME principles showed simultaneously better creative thinking skill and mathematics learning outcome than peers taught through the conventional learning model](treffinger-rme-better-creative-thinking-and-math-outcome-simultaneously.md) — related

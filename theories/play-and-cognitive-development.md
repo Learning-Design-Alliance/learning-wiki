@@ -13,7 +13,7 @@ generated:
 # Play and Cognitive Development
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 20 claims (14 for, 6 mixed) · 17 studies (6 causal, 4 associational, 2 quant-synthesis, 2 review, 1 qualitative, 1 design, 1 theoretical), `q1`–`q3` · 4 of 17 report an effect size · 20 claims rest on one study
+> **Evidence** · 22 claims (15 for, 6 mixed, 1 against) · 19 studies (8 causal, 4 associational, 2 quant-synthesis, 2 review, 1 qualitative, 1 design, 1 theoretical), `q1`–`q3` · 5 of 19 report an effect size · 21 claims rest on one study
 
 ## Description
 Play is self-directed, individually constructed, imaginative activity, distinct from product-focused work, that serves cognitive skill development, social-emotional learning, and identity exploration. Piaget identified types of play that track a child's cognitive maturation; Smilansky added an intermediate category; Vygotsky offered a complementary account of *why* pretend play matters developmentally, independent of Piaget's stage framework.
@@ -67,6 +67,8 @@ Vygotsky treated pretend play as central to development in its own right: it let
 - [Building products change qualitatively with age: young children build static, skeleton structures supplemented by imagination, while adolescents build structures that work](../claims/static-to-functional-structures-with-age.md) [+W]
 - [Preschoolers gradually learn to cooperate more with high-competitive than low-competitive opponents in the Chicken game](../claims/preschoolers-cooperate-more-with-competitive-opponents.md) [+W]
 - [First graders in the game group nearly all learned to identify negative integers after playing the board game, far exceeding control gains](../claims/negative-integer-identification-gains.md) [~W]
+- [Child-led sociodramatic play improved children's inhibitory control more than Adult-led play, Free play, and a story-listening control group](../claims/child-led-play-inhibitory-control-gains.md) [+W] — attached 2026-12-10 from Veresov N et al. (2021), which proposed "Cultural-historical account of sociodramatic play as the leading preschool activity for executive function development"; tests this page's relationship.
+- [No significant effects of play condition on children's gains in cognitive flexibility or working memory were registered](../claims/no-condition-effect-cognitive-flexibility-working-memory.md) [-W] — attached 2026-12-10 from Veresov N et al. (2021), which proposed "Cultural-historical account of sociodramatic play as the leading preschool activity for executive function development"; tests this page's relationship.
 
 ## Related Theories
 

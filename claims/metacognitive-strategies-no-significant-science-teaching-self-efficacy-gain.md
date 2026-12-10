@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-05
 sources:
   - id: hatice-yıldız-2017
     resource: "https://doi.org/10.11114/jets.v5i12.2662"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The intervention did not increase science teaching self efficacy belief (STEBI-B) enough to constitute a significant difference from the pre-test. [→ Hatice Yıldız 2017](#hatice-yldz-2017)

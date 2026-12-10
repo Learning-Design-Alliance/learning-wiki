@@ -58,3 +58,4 @@ Systematic review of eleven Indian studies (3,711 participants, grades 8–10) i
 - [Hands-on science workshops with underprivileged school children were generally successful, with students keen to participate and motivated to learn more afterwards](science-is-fun-workshops-successful-engagement.md) — related
 - [Student well-being and self-worth are linked to academic achievement and engagement](well-being-linked-achievement.md) — possibly the same claim (merge candidate)
 - [The depression–attainment association may be partly mediated by peer victimization, school connectedness, social competence, and social support](social-school-factors-mediate-depression-attainment.md) — related
+- [Adolescents who perceive an authoritative school disciplinary style in 10th grade show better social-emotional health across six outcomes in 11th grade](authoritative-school-climate-better-adolescent-social-emotional-health.md) — related

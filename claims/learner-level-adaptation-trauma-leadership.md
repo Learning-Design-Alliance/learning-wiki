@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-08
+source_checked: 2026-12-06
 sources:
   - id: quon-s-2022
     resource: "https://doi.org/10.5811/westjem.2021.5.51428"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants distinguished ideal methods for novice versus senior learners, with novices preferring supervision and guidance and senior learners preferring autonomy. [→ Quon S 2022](#quon-s-2022)

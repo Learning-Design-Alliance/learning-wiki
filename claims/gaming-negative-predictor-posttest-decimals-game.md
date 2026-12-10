@@ -52,3 +52,4 @@ Log-based analysis of 191 students in the Decimal Point game, with gaming detect
 - [Gaming the system in the self-explanation step predicts delayed posttest scores beyond pretest, adding 3 percent of variance](se-gaming-predicts-delayed-posttest.md) — a broader claim this one bears on
 - [BKFC carelessness correlates positively with gaming the system and confrustion, the opposite of the negative correlations found for contextual slip carelessness](bkfc-carelessness-gaming-confrustion-correlations.md) — related
 - [Scores rose significantly from pretest to posttest across all four conditions in the decimals game, in a study with no comparison group](pretest-posttest-improvement-all-conditions.md) — related
+- [Gaming the system on problem-solving questions significantly predicted lower posttest and delayed posttest scores](gaming-problem-solving-predicts-lower-outcomes.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: maes-m-2026
     resource: "https://doi.org/10.1186/s12909-025-08561-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Software-based platform interventions generally improved examination scores, diagnostic accuracy, or decision-making performance compared with conventional teaching methods. [→ Maes M 2026](#maes-m-2026)
@@ -64,3 +64,4 @@ Descriptive synthesis of software-based platform RCTs (desktop VR, web-based sim
 - [Training with standardized patients improves diagnostic accuracy, patient interaction skills, and overall clinical performance](standardized-patients-improve-diagnostic-accuracy.md) — related
 - [Computer-assisted learning (virtual patients, digital lectures, video demonstration) is well received and may improve understanding, while eVoting shows no significant exam impact](computer-assisted-learning-dental-materials.md) — a narrower finding that bears on this claim
 - [Students engaging with an AI-supported virtual patient tool showed better diagnostic accuracy, reasoning, and engagement than conventional instruction](ai-virtual-patients-better-diagnostic-accuracy.md) — a narrower finding that bears on this claim
+- [Medical students taught neurological examination with VRNET alongside a standardized patient achieved higher Neurologic Physical Exam scores than students taught with conventional SP methods](vrnet-higher-npe-score-vs-conventional-sp.md) — a narrower finding that bears on this claim

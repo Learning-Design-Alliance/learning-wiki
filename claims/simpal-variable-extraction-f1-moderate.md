@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-20
 evidence_strength: moderate
-source_checked: 2026-11-20
+source_checked: 2026-12-10
 sources:
   - id: effat-farhana-2024
     title: Effat Farhana 2024
@@ -22,7 +22,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · no dated study recorded · checked against its sources 2026-11-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Evaluated on 63 PhET and Golabz physics simulations with ChatGPT-3.5 and PaLM 2, SimPal's variable generation reached micro-averaged F1 scores around 0.52-0.60, which the authors characterize as a high degree of accuracy with a well-defined prompt. [→ Effat Farhana 2024](#effat-farhana-2024)

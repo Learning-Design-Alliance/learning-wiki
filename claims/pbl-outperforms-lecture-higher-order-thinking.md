@@ -9,7 +9,6 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-04
 sources:
   - id: bambang-sugeng-and-ani-wilujeng-suryani-2018
     resource: "https://doi.org/10.53761/1.17.1.5"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the same quasi-experimental comparison, problem-based learning outperformed lecture-based learning in enhancing students' higher-order thinking skills. [→ Bambang Sugeng and Ani Wilujeng Suryani 2018](#bambang-sugeng-and-ani-wilujeng-suryani-2018)

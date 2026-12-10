@@ -47,3 +47,4 @@ HLM latent growth curve modeling of classroom-level (whole-class) instruction am
 ## Related Claims
 - [Teachers in the ISI condition had significantly smaller distances from A2i recommendations (DFR) for both TCM code-focused and CM meaning-focused instruction than control teachers, with increasing precision over time for CM meaning-focused instruction.](isi-greater-instructional-precision-dfr.md) — related
 - [Third-grade classrooms provided far more whole-class teacher-managed instruction than small-group code-focused instruction, with wide variation across classrooms](third-grade-literacy-instruction-amounts-descriptive.md) — related
+- [More effective mathematics teachers spent more time presenting new material than less effective teachers](rosenshine-small-steps-more-presentation-time.md) — related

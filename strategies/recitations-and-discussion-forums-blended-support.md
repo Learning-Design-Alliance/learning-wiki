@@ -48,6 +48,7 @@ In the Hybrid Course, each online phase ended with a synchronous recitation in w
 - [Use blended bookend learning combining self-paced online modules with synchronous interactive discussion and case supervision](blended-bookend-learning-psychiatric-education.md)
 - [Blended Learning](blended_learning.md)
 - [Blend asynchronous and synchronous sessions with technical support and virtual simulations when delivering flipped classrooms remotely](blend-async-sync-tech-support-virtual-simulations-remote-flipped.md)
+- [Combine asynchronous and synchronous forums, social media, brainstorming, collaborative idealization, selfies and problem solving to develop self-regulation in feminist distance courses](feminist-methodological-strategies-distance-courses.md)
 
 ## Examples
 -

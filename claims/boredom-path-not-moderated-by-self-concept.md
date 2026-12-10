@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: chen-shengdong-2025
     resource: "https://doi.org/10.1186/s40359-025-03617-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The social support × self-concept interaction did not significantly predict foreign language boredom (B = −0.023, t = −1.437); this is no evidence of moderation in a cross-sectional survey, not a demonstration that the association is the same at every self-concept level. [→ Chen Shengdong 2025](#chen-shengdong-2025)

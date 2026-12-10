@@ -53,3 +53,4 @@ Same classroom regression analysis of problem-solving log data: "The groups did 
 - [Students rarely request on-demand hints in this tutor, with no significant differences between conditions or proficiency groups](on-demand-hint-requests-rare-and-equivalent.md) — related
 - [Announcing an upcoming test did not significantly change learning from the participation film](test-announcement-no-learning-effect.md) — related
 - [No significant difference in quiz completion time between versions](no-difference-quiz-completion-time.md) — related
+- [Students with performance goals answer tutor steps more slowly and make fewer errors, completing the same number of steps](performance-goals-slow-fewer-errors.md) — related

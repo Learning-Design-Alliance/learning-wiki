@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2008
+source_checked: 2026-12-06
 sources:
   - id: robert-gm-hausmann-2008
     resource: "https://doi.org/10.48550/arXiv.0806.0599"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2008 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Individuals in the self-explanation condition requested nearly twice as many on-demand hints (M = 94.09, SD = 51.92) as dyads in the joint-explanation condition (M = 48.57, SD = 39.59), d = 1.05. [→ Robert G.M. Hausmann 2008](#robert-gm-hausmann-2008)

@@ -48,3 +48,4 @@ Dimension-level regression analyses in the same survey (Table 3 baseline model).
 - [Academic stress negatively predicts academic achievement among medical master's students](academic-stress-negative-predictor-medical-postgraduates.md) — related
 - [Openness significantly moderates the relationship between each academic stress dimension and academic achievement](openness-moderates-each-stress-dimension.md) — related
 - [Self-efficacy positively and test anxiety negatively predicted classroom grades, while test anxiety positively predicted cognitive strategy use but negatively predicted regulatory strategy use](self-efficacy-and-test-anxiety-predict-performance.md) — related
+- [Prior research shows a positive link between time management and academic results in civilian environments, but evidence is lacking in dual-military or employment-and-academic settings](time-management-research-gap-dual-military-settings.md) — related

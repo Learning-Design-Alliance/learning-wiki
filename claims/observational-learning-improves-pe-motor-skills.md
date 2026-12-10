@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: strong
 newest_evidence: 2022
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: han-yankun-2022
     resource: "https://doi.org/10.3390/ijerph191610109"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Eleven of fourteen included studies reported that observational learning improved students' motor skills compared to absence of observational learning in PE. [→ Han Yankun 2022](#han-yankun-2022)

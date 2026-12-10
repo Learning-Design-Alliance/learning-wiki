@@ -51,3 +51,4 @@ Results section, RQ3: comparison of observed consecutive-loss counts against an 
 ## Related Claims
 - [Students with 5 consecutive summer losses ultimately lose nearly 40% of their total school-year gains during the intervening summers](consecutive-losers-lose-nearly-40-percent-of-school-year-gains.md) — related
 - [Even if all inequality in school-year learning rates were eliminated, students would still end up with very different achievement levels due to summer learning loss alone](sll-alone-produces-end-of-school-disparities.md) — related
+- [Variance in accumulated knowledge rises between 37 and 56 percent from kindergarten to the end of high school, with most accumulation in the earliest grades](knowledge-variance-rises-37-56-percent-kindergarten-to-high-school.md) — related

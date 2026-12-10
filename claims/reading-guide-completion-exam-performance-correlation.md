@@ -9,7 +9,6 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-09
 sources:
   - id: lieu-2017
     resource: "https://doi.org/10.1187/cbe.16-11-0320"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Multiple linear regression estimates for fully completing a single reading guide before class on exam score ranged from 1.35 ± 0.26 (exam 3) to 1.71 ± 0.26 (exam 2) percentage points, statistically significant for all four exams. [→ Lieu 2017](#lieu-2017)
@@ -54,3 +53,4 @@ Observational regression analysis of 790-student Fall 2015 introductory biology 
 - [Implementing the full high-structure format with reading-based preparation (experiment 2) produced no change in exam performance or DFW rates relative to lecturing](exp2-full-high-structure-no-change.md) — reports the opposite
 - [Course learners' final-exam scores correlated positively with the percentage of course items visited (R² = 0.27 in a linear regression).](openhpi-quantum-mooc-score-correlates-items-visited.md) — related
 - [Learn-before-lecture assignments combined with in-class active learning significantly increase performance on matched exam questions in large introductory biology](lbl-increases-matched-exam-performance.md) — related
+- [Per-protocol case completion correlated positively with exam scores in the intervention group but negatively in the control group, with a significant difference in slope](per-protocol-case-completion-exam-score-correlation-differs-by-group.md) — related

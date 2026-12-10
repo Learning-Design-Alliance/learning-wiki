@@ -50,3 +50,6 @@ The abstract reports an analytical demonstration that the EM-based marginal maxi
 - [Computational complexity of the graph-based MML procedure scales with the number of latent variables within a conditionally independent subset, and brute-force integration scales exponentially with dimensionality](mml-complexity-scales-with-clique-state-spaces.md) — related
 - [Empirically characterizing the ability distribution avoids arbitrary assumptions about its form](empirical-ability-distribution-avoids-assumptions.md) — related
 - [Graphical models offer a more general expression of probability-based evidence accumulation than traditional psychometric models such as IRT and latent class models](graphical-models-generalize-psychometric-evidence-accumulation.md) — related
+- [In Rasch's item-response model, item parameters can be estimated independently of person parameters, and person parameters independently of item parameters](rasch-separable-parameter-estimation.md) — related
+- [Marginal maximum likelihood estimation algorithms were developed for the nested logit models, and the models were examined in simulation and real data analyses](mml-estimation-nested-logit-simulation-real-data.md) — related
+- [An unconditional maximum likelihood procedure is developed for estimating Partial Credit model parameters](partial-credit-unconditional-mle-estimation.md) — related

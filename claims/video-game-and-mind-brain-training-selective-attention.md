@@ -53,3 +53,4 @@ The review's fourth section draws on recent literatures on video-game play and m
 - [Attention and self-regulation skills are trainable in children, with reported behavioral and neural changes across curricula and intervention programs](attention-training-interventions-evidence-note.md) — a broader claim this one bears on
 - [Action-video-game training improves only the cognitive abilities targeted by the specific game played, supporting common-elements theory](video-game-training-domain-specific-gains.md) — related
 - [Action video game play robustly enhances top-down attention and spatial cognition, with encouraging signs for perception](avgp-robust-domains-attention-spatial.md) — related
+- [Increasing attentional demands via eye-movement control during action video game training does not enhance efficacy over regular mouse-based training](eye-tracking-avg-training-no-greater-efficacy.md) — related

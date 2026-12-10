@@ -9,7 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: wen-2023
     resource: "https://doi.org/10.1007/s11423-023-10235-y"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On a survey given only after the intervention, both QIMS classes (with and without AR) rated their self-directed learning and creative thinking significantly higher than the non-QIMS control class, and did not differ from each other; no pre-intervention measure of these skills was taken. [→ Wen 2023](#wen-2023)
@@ -59,3 +59,4 @@ Quantitative results from the quasi-experiment with 117 primary 5 students compa
 - [Intervention cohort scored significantly higher on creativity thinking, design skills, and problem solving, but not on presentation or attendance](rubric-dimension-gains-creativity-design-problem-solving.md) — related
 - [Students performed better on knowledge tests after creative project interventions, per studies included in the review](knowledge-test-gains-after-creative-projects.md) — related
 - [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
+- [After the 1.5-year intervention, the experimental group's perceived self-efficacy was significantly higher than the non-experimental group's in cognitive and problem-solving skills, critical thinking and mindset for scientific research](experimental-group-higher-self-efficacy-than-non-experimental-three-factors.md) — related

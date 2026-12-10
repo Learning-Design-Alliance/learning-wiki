@@ -56,3 +56,7 @@ Multilevel Model 3 in the same TIMSS 2019 sample added a quadratic achievement t
 - [School-average achievement negatively predicts academic self-concept (BFLPE) and GPA in the comprehensive doubly-latent model](school-average-achievement-negative-compositional-effect-asc-gpa.md) — related
 - [Nonlinear relations in elementary school are heterogeneous: positive on average in mathematics but significant in only about half the countries, and reversed (negative quadratic) in the verbal domain](elementary-nonlinear-heterogeneous-verbal-reversed.md) — related
 - [Exercise-level indicators are robust to the session-gap threshold: exercise ordering is essentially unchanged across 10, 15, 20, and 30 minute caps with a fixed 15-minute closure tail.](session-gap-threshold-sensitivity-robust-ordering.md) — related
+- [School-average achievement has a negative contextual effect (BFLPE) on academic self-concept, while individual achievement has a positive effect](bflpe-negative-school-average-achievement-effect.md) — related
+- [The negative BFLPE varies somewhat with individual achievement via a small but significant latent cross-level interaction](cross-level-interaction-bflpe-varies-with-individual-achievement.md) — related
+- [No significant latent interaction between gender and individual achievement on academic self-concept](no-gender-by-achievement-interaction-self-concept.md) — related
+- [No significant latent quadratic effect of individual achievement on academic self-concept](no-latent-quadratic-achievement-self-concept-effect.md) — related

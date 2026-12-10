@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 associational `r2`, 1 theoretical `r3` · `q2`
-> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 Learning outcomes improve as learners move from passive to active to constructive engagement — generating ideas and outputs beyond what was presented — with constructive modes generally outperforming merely active ones.
 
@@ -161,3 +161,4 @@ Open questions include how much scaffolding converts a failing constructive atte
 - [Recording predictions before observation is reported to improve conceptual engagement and reduce uncritical acceptance of confirming outcomes](prediction-before-observation-engagement.md) — a narrower finding that bears on this claim
 - [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations require active prediction to be effective](passive-observation-demonstrations-no-learning-gain.md) — a narrower finding that bears on this claim
 - [The review concludes that effects of technology-enhanced learning are mediated by the learning activity facilitated by technology, via two mechanisms: enhancing the ICAP level and providing cognitive support](tel-effects-mediated-by-learning-activity.md) — related
+- [Students who include more elaborations in their instructional explanations learn better](elaborations-in-explanations-predict-learning.md) — a narrower finding that bears on this claim

@@ -9,7 +9,7 @@ id: process-writing-improves-writing-quality
 aliases: [process-writing-instruction-improves-writing-quality]
 evidence_strength: low
 newest_evidence: 2011
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: graham-and-sandmel-2011
     resource: "https://doi.org/10.1080/00220671.2010.488703"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i1` small · n=29 studies (grades 1-12)
-> **Currency** · newest study 2011 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 Teaching writing as a recursive process — planning, drafting, revising, and editing with explicit strategy instruction and peer/teacher feedback — produces stronger written compositions than traditional focus on grammar and product alone.
 
@@ -121,3 +121,4 @@ The authors meta-analyzed 29 experimental and quasi-experimental studies of stud
 - [Participants reported movement from fragmented prior understanding toward more organized understanding of essay writing processes](fragmented-to-organized-understanding-shift.md) — a narrower finding that bears on this claim
 - [Essay quality (AP rubric) did not significantly differ across conditions despite Script&Shift having the highest mean](no-essay-quality-difference-across-conditions.md) — related
 - [Students did not show evidence of self-revising when asked to write short first drafts without a forced paired revision assignment](no-self-revision-without-forced-paired-assignment.md) — a narrower finding that bears on this claim
+- [NAEP 1992: planning-page use was rare and linked to significantly higher writing performance, and frequent revisers outperformed infrequent revisers](naep-planning-revision-writing-performance.md) — related

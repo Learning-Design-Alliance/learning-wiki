@@ -59,3 +59,5 @@ when the tool became optional for midterm 2."
 - [Students reported strongly positive perceptions of the supplemental materials: over 88% reported positive exam impact and about 98% would recommend them](student-survey-positive-perceptions-supplemental.md) — related
 - [A majority of participants in both groups said they would play the game again and would be open to using such a game in their own future classrooms](majority-willing-reuse-game-future-classrooms.md) — related
 - [Most simulator-access students reported the program improved their code management ability and said they would use it again](simulator-users-positive-subjective-satisfaction.md) — related
+- [Mobile VR and video refresher training were highly acceptable, with about 95–98% of respondents willing to use their assigned intervention again](ehbb-high-acceptability-vr-video.md) — related
+- [Physicians reported satisfaction and self-anticipated practice change after the gamified case series](physicians-self-report-practice-change-and-satisfaction.md) — related

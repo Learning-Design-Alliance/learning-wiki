@@ -49,3 +49,4 @@ Likelihood ratio test comparing Model 2 (fixed slope) to Model 3 (random slopes)
 - [The magnitude of graduate grade inflation differs between master's and doctoral programs, with slightly higher cumulative inflation for master's programs](inflation-magnitude-masters-vs-doctoral.md) — related
 - [Best-fit slope and intercept of the academic main sequence are inversely correlated, so the sequence is effectively characterized by a single degree of freedom](slope-intercept-inverse-correlation-main-sequence.md) — related
 - [The strength of goal–centrality associations varies significantly across classrooms, indicating contextual moderation](classroom-context-moderates-goal-centrality-links.md) — a broader claim this one bears on
+- [Academic year was significantly correlated with all learning outcomes as a random effect](academic-year-random-effect-learning-outcomes.md) — related

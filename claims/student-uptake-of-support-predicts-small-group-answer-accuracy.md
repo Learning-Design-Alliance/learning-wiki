@@ -61,3 +61,4 @@ This study's honest null result (contingency did not predict uptake) is as impor
 - McKenney et al.'s ecological framework emphasizes knowing but not applying design knowledge — related
 - [Coached peer review improves the specificity of reviewer comments and receivers' uptake of feedback](coached-peer-review-improves-comment-quality-and-uptake.md) — related
 - [Regular and explicit teacher addressing of metacognitive strategies is linked to students applying more metacognitive strategies over time](explicit-metacognitive-addressing-increases-student-strategy-use.md) — related
+- [In Experiment 1, the teacher who best applied constructivist principles (teacher 3) had students with the highest mathematics scores](constructivist-practice-level-relates-to-student-performance.md) — related

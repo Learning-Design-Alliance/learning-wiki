@@ -52,3 +52,4 @@ Correlational analysis of opinion-survey topics (Experience, PPI, PLO) against I
 - [Prior VR experience had no statistically significant impact on survey scores except a sense of virtual presence (IPQ, p < 0.05)](prior-vr-experience-null-except-presence.md) — related
 - [Students' use of LPQs to understand learning material positively correlated with their confidence in succeeding and their sense of connection with others](lpq-comprehension-use-correlated-confidence-connection.md) — related
 - [In Physics Playground's classroom study, IVR raised motivation and presence, and presence correlated positively with sense of positive agency](motivation-presence-agency-physics-classroom.md) — related
+- [Meta-thematic analysis identified affective effects of immersive VR: sense of presence, motivation, excitement, satisfaction, interest, and increased self-confidence](immersive-vr-meta-thematic-affective-effects.md) — related

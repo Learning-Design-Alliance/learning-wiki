@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-21
+source_checked: 2026-12-10
 sources:
   - id: fei-qin-2025
     resource: "https://doi.org/10.48550/arXiv.2505.22526"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students in the AI instructional agent group reported significantly higher perceived learner control than the human teacher group (M difference = 0.732, p < .001) and the MOOC group (M difference = 0.416, p < .05). [→ Fei Qin 2025](#fei-qin-2025)

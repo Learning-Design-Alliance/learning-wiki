@@ -53,3 +53,4 @@ Same quasi-experimental study; univariate contrast from the MANOVA on undesirabl
 - [Receiving anonymous visual feedback via CRT does not increase assessees' discomfort compared with card raising](crt-feedback-no-extra-discomfort-assessees.md) — related
 - [Anonymous CRT peer assessment shows lower criterion-related validity but acceptable face validity compared with card raising](crt-validity-mixed-criterion-face.md) — related
 - [Anonymous online peer feedback can enhance writing performance and feedback quality, though evidence is mixed](anonymity-enhances-peer-feedback-quality.md) — related
+- [Peer assessment procedure factors: group assessees and non-random matching lower agreement, while voluntary participation, non-anonymity, and scores-plus-comments raise it](peer-assessment-procedure-factors-agreement.md) — related

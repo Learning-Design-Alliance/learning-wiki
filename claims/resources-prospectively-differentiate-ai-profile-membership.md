@@ -76,3 +76,4 @@ R3STEP results (Table 5) show a scope limit: digital literacy failed to separate
 - [Episodic prospection develops over an extended period and may support academic behaviors aimed at envisioned future selves](episodic-prospection-development-academic-behavior.md) — related
 - [Community and Questions codes most strongly separated the four groups, especially Group A from the others](community-questions-codes-separate-groups.md) — related
 - [Only-child status, living situation and work experience were associated with caring perception profile membership](only-child-living-situation-work-experience-associated-with-caring-profile-membership.md)
+- [The instrument differentiates students' digital literacy skills between low and high academic ability levels](instrument-discriminates-academic-ability.md) — related

@@ -59,8 +59,10 @@ The strategy applies operant conditioning principles to classroom routines: a cl
 5. Deliver the reward promptly when the final square is reached, then reset — and gradually lengthen the required streak or fade the board as the routine becomes automatic.
 
 ## Related Strategies
+
 - [Classroom Physical Activity Breaks](classroom-physical-activity-breaks.md) — the transitions this strategy manages often follow movement breaks; the two pair naturally
 - [Positive Narration](positive-narration.md) — narrating students who meet the criterion reinforces the behavior without waiting for the board
+- [Use self-monitoring, added challenge, or rewards for quick non-gamed completion as constructive responses to off-task behavior](self-monitoring-offtask-response-strategy.md)
 
 ## Examples
 - **"Silent 20" with a *Game of Life* board** — the canonical version: a poster-sized board on the wall, one square earned per successful 20-second transition, popcorn party at the finish.

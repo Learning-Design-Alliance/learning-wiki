@@ -71,3 +71,4 @@ Same ANOVA analysis for the Satisfaction dimension. The article reports no stati
 - [Achievement groups differ significantly in Computational Concepts and Perspectives but not in Computational Practices](anova-pcts-achievement-groups.md) — related
 - [Attitude toward programming shows the strongest correlation with Code.org achievement, followed by motivation and then computational thinking](attitude-strongest-achievement-correlation.md) — related
 - [Participants rated a case-based antibiotic-prescribing e-learning module highly on the IMMS, with a median overall score of 71%](elearning-antibiotics-imms-ratings.md) — related
+- [Satisfaction is the one IMMS dimension without a statistically significant difference between video and paper case formats](satisfaction-not-significantly-different-case-format.md) — related

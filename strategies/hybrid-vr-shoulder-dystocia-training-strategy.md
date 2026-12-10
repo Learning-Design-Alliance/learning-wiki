@@ -51,6 +51,7 @@ The authors recommend combining modalities rather than replacing high-fidelity t
 - [Integrate simulation technologies with traditional teaching through blended approaches tailored to specific clinical tasks](blended-simulation-integration-orthodontic-curricula.md)
 - [Use simulation-based training with obstetric mannequins to build provider confidence and skill in vaginal twin birth](simulation-mannequin-training-vaginal-twin-birth-confidence.md)
 - [Include patient communication and situation awareness alongside technical skills in shoulder dystocia simulation training](add-patient-communication-situation-awareness-shoulder-dystocia-training.md)
+- [Combine VR training with hands-on haptic skills training in hybrid BLS lessons](hybrid-vr-haptic-bls-lesson-strategy.md)
 
 ## Examples
 -

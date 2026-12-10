@@ -53,3 +53,4 @@ RM-ANOVA on behavioral accuracy in the RCT ERP subsample. Children also "perform
 - [Cognitive performance improved significantly within all four intervention groups over the 12-week intervention](cognitive-improvement-all-groups-flanker.md) — related
 - [Three-year-olds in a public Montessori preschool had significantly higher Flanker inhibitory control task scores at post-test than at pre-test over one school year in a one-group pre-post study with no comparison group, with a large effect size](montessori-3yo-flanker-improvement.md) — related
 - [Four-year-olds show no reliable performance differences across feedback conditions in the flanker task](feedback-no-effect-4-year-old-flanker-performance.md) — related
+- [Competence valuation decreases from before to after the task regardless of feedback type](competence-valuation-decreases-over-task.md) — related

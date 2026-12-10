@@ -185,3 +185,7 @@ Multilevel random-effects meta-analysis of 59 studies (238 effect sizes, 158 sam
 - [Increasing temporal spacing between paintings while keeping a blocked-by-artist sequence produces test performance no better than massed presentation (Experiment 1)](temporal-spacing-alone-insufficient-for-induction.md) — related
 - [Blocking yields better study-phase categorization performance than interleaving regardless of category structure](blocking-better-study-phase-performance.md) — related
 - [Interleaving exposures to similar concepts produces higher final test scores than blocking for category identification tasks](interleaving-beats-blocking-similar-concepts.md) — a narrower finding that bears on this claim
+- [The interleaving benefit for math volume problems is the same size with or without discriminative contrast, supporting the distributed-practice hypothesis](distributed-practice-drives-interleaving-effect.md) — related
+- [The effectiveness of interleaving depends on the processing requirements of the task: it benefits discriminative-contrast tasks but impairs shared-feature analysis](interleaving-effectiveness-depends-task-processing-requirements.md) — related
+- [Low-discriminability materials produced lower overall inductive-learning accuracy than high-discriminability materials](low-discriminability-lower-overall-accuracy.md) — related
+- [No discernible test-score benefit has been found from working long blocks of similar practice problems in immediate succession](no-discernible-benefit-long-blocks-similar-problems.md) — related

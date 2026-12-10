@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: pablo-luna-2019
     resource: "https://doi.org/10.3390/ijerph16101821"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Adolescents in the sport education experimental group showed significant improvements in trait emotional intelligence after the programme, with a medium effect size (µ2 = 0.241). [→ Pablo Luna 2019](#pablo-luna-2019)

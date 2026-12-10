@@ -59,6 +59,7 @@ The article describes and recommends a professional development activity in whic
 - [Incorporate individual and group activities about introductory student difficulties using conceptual assessments like the TUG-K into TA training and professional development](pck-tugk-activities-ta-training-strategy.md)
 - [Use TUG-K style PCK tasks in TA and new-faculty professional development, followed by discussion of common student difficulties](pck-task-ta-professional-development-strategy.md)
 - [Explicitly ask TAs to first identify alternate conceptions for each incorrect answer choice before deciding which is most common](ta-pck-task-identify-alternate-conceptions-first.md)
+- [Incorporate FCI-based identification of student alternate conceptions, with group discussion, into TA training](ta-training-fci-pck-task-group-discussion.md)
 
 ## Examples
 -

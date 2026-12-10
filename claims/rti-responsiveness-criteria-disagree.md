@@ -56,3 +56,6 @@ The review states the four dimensions on which responsiveness methods differ (st
 - [Inadequate response rates are far higher when indexed by final performance level than by normalized growth](inadequate-response-rates-growth-versus-final-status.md) — a narrower finding that bears on this claim
 - [Pre-intervention math performance does not forecast which at-risk students will respond inadequately to intervention](pre-intervention-skill-not-forecast-inadequate-response.md) — related
 - [In a school sample of 325 fifth graders, reading deficits occurred at 3.69% and numerical deficits at 7.08%, with high overlap (58.3% of readers, 30.4% of children with numerical deficits also failing the other domain)](dyslexia-dyscalculia-prevalence-overlap-school-sample.md) — related
+- [Posttest arithmetic skill and pretest word reading forecast adequate third-grade mathematics response](word-reading-posttest-arithmetic-forecast-grade3-response.md) — related
+- [RtI studies use three identification methods for struggling readers with no consensus on criteria](rti-identification-methods-no-consensus.md) — related
+- [At follow-up, more comparison-group students remained below reading cutoffs than RtI-group students on individual trajectories](fewer-rti-students-below-cutoff-followup.md) — related

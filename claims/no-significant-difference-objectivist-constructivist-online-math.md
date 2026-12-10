@@ -53,3 +53,4 @@ ANCOVA with pretest as covariate compared adjusted posttest means of the two int
 - [Both groups were equal on the pre-test before the teaching intervention](equal-pretest-combined-vs-control.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — reports the opposite
 - [The four groups were equivalent in prior science knowledge before the intervention](gpa-study-pretest-equivalence.md) — related
+- [Mathematical communication skills of 7th-grade algebra students taught with the PINTER model are better than those of students taught with traditional learning](pinter-communication-better-than-traditional.md) — related

@@ -47,3 +47,4 @@ Experiment 4 comparison of twenty-five knowledge-tracing students against twenty
 ## Related Claims
 - [Knowledge tracing predicts test performance well at intermediate learning levels but is insensitive to individual differences among students who have nominally reached mastery](kt-external-validity-test-prediction.md) — related
 - [After up-front instruction, students start practice at about 65% correct and need about seven opportunities per knowledge component to reach 80%](practice-opportunities-needed-after-verbal-instruction.md) — related
+- [Mastery learning strategy raised the proportion of students earning A from 20 percent to 80 then 90 percent in a test theory course](mastery-strategy-cognitive-outcomes-test-theory.md) — related

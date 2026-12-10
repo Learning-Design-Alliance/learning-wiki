@@ -46,3 +46,4 @@ Expert-judgment specification for one Biomass evidence model, operationalized wi
 
 ## Related Claims
 - [In the Biomass project, expert judgment produced initial conditional probability tables for all evidence models by eliciting structure, difficulty, dependence, and skill importance](biomass-expert-elicitation-initial-cpts.md) — related
+- [Biomass was a ground-up demonstration of ECD design with web-delivered interactive science assessment and automated scoring of inquiry investigations](biomass-ground-up-ecd-bayes-net-assessment.md) — a broader claim this one bears on

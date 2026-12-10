@@ -54,6 +54,9 @@ The article recommends that PE programs attend to emotions, not only motor conte
 - [Design skill-training programs following the SAFE practices: sequenced, active, focused and explicit](safe-sequenced-active-focused-explicit-practices.md)
 - [Integrate social-emotional learning into school programs alongside academic content](integrate-sel-curricula-academic-content.md)
 - [Use models like SEM within sports to develop students' emotional areas, and embed emotional-intelligence development across all education levels](use-sem-models-to-develop-emotional-areas.md)
+- [Implement social-emotional skills training inside regular physical education classes rather than as a separate program](embed-sel-training-in-pe-classes-strategy.md)
+- [Introduce active and emerging programs in physical education to generate a motivational state and healthier lifestyles](introduce-active-emerging-pe-programs.md)
+- [Develop SEM-based physical education programs in school settings as effective socio-emotional learning and emotional education](sem-pe-emotional-education-pathway.md)
 
 ## Examples
 -

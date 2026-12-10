@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: sacks-2025
     resource: "https://doi.org/10.1002/jclp.23786"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Following changes the therapist incorporated after DP supervision, the client's depression severity decreased from severe (BDI 31, later 39) to mild (BDI 15), and Valuing Questionnaire scores indicated more value-driven living. [→ Sacks 2025](#sacks-2025)

@@ -54,3 +54,4 @@ Longitudinal usage evaluation (secondary hypothesis 1) in the randomized pilot, 
 - [Self-reported exam preparation time did not differ between groups and did not positively correlate with examination scores](prep-time-null-correlation.md) — related
 - [Adding detailed feedback to the app does not alter study behaviour](detailed-feedback-no-study-behaviour-change.md) — related
 - [Students receiving detailed feedback review information in the app more frequently, while overall app use is similar between groups](feedback-group-reviews-information-more.md) — related
+- [Flipped group accessed preparation materials more often while session attendance was similar between groups](flipped-group-more-online-accesses-similar-attendance.md) — reports the opposite

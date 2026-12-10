@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-06
 sources:
   - id: ben-fadel-nadya-mcaleer-sean-2020
     resource: "https://doi.org/10.1186/s12909-020-02400-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Trainees' mean knowledge test score rose from 6.23/15 (42%) pre-test to 11.34/15 (76%) post-test, a statistically significant change (p < 0.001). [→ Ben Fadel Nadya; McAleer Sean 2020](#ben-fadel-nadya-mcaleer-sean-2020)
@@ -51,3 +51,4 @@ One-group pre/post knowledge assessment of 22 trainees completing both 12-item t
 - [One year after implementation, 78% of surveyed trainees reported still using their neonatal CUS interpretation skills and sharing them with junior trainees](wbl-module-one-year-behaviour-change.md) — related
 - [Trainees reported high satisfaction with the module, with all respondents agreeing the training was excellent and 91% finding the content relevant to practice](wbl-module-satisfaction-neonatal-cus.md) — related
 - [E-learning test performance rose significantly from pre-test to post-test after the online ultrasound modules, in one uncontrolled pre-post study](e-learning-post-test-score-improvement-us-modules.md) — a narrower finding that bears on this claim
+- [The largest hands-on self-efficacy gain was performing hip ultrasound on a neonate, while making a final diagnosis showed the least](largest-se-gain-hip-ultrasound-neonate.md) — related

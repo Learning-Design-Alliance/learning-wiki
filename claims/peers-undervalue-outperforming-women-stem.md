@@ -9,7 +9,6 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-08
 sources:
   - id: bloodhart-2020
     resource: "https://doi.org/10.1371/journal.pone.0234685"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`–`q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Women participants selected higher proportions of women than men participants did in all four nomination categories: study partners (59.4% vs. 32.9%), help sources (52.4% vs. 34.3%), most knowledgeable (49.7% vs. 33.7%), and best students (49.5% vs. 32.4%), all p < .001. [→ Bloodhart 2020](#bloodhart-2020)

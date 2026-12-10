@@ -9,7 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-06
+source_checked: 2026-12-04
 sources:
   - id: jacqueline-żammit-2024
     resource: "https://doi.org/10.1007/s11423-024-10375-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The theme "VR needs further development" drew 11 codes in the focus-group analysis; Teacher 6 cited the lack of a consistent Wi-Fi connection and voice-recognition audio issues, and six educators said VR could create challenges during lessons requiring balance with traditional techniques. [→ Jacqueline Żammit 2024](#jacqueline-zammit-2024)
@@ -88,3 +88,4 @@ Focus-group findings (Further development theme, 11 codes). Teachers cited Wi-Fi
 - [Implementation challenges of K-12 flipped classrooms fall into three themes: student-related, faculty, and operational challenges](k12-flipped-challenges-three-themes.md) — related
 - [Technical issues and reduced teacher-student interaction are the factors the review identifies behind lower satisfaction with online anatomy teaching](technical-issues-interaction-drive-online-satisfaction.md) — related
 - [Students reported mostly positive experiences with video-based assignments, but technical issues posed a barrier to embracing this approach](vba-positive-experience-technical-barriers.md) — related
+- [Participants experienced technical problems, limited time, and health problems during immersive virtual reality environments](immersive-vr-problems-technical-time-health.md) — related

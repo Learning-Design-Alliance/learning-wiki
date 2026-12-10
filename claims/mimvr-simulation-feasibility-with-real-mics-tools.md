@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 recheck_by: 2020
 sources:
   - id: yamada-toshiyuki-2017
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2020**: tool and model accuracy changes quickly
+> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2020**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` The authors simulated minimally invasive mitral valve repair — ring annuloplasty, artificial chordal reconstruction, resection and suture, and edge-to-edge repair — with actual MICS tools and a da Vinci robot, and judged the feel remarkably similar to a patient heart. [→ Yamada Toshiyuki 2017](#yamada-toshiyuki-2017)

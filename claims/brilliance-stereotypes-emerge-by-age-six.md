@@ -52,3 +52,4 @@ The review reports, citing Bian et al. (2017) and Jaxon et al. (2019), that gend
 - [Field-specific ability beliefs are consensual cultural beliefs, acquired by early elementary school, that associate brilliance with fields like math more than language fields](fabs-consensual-early-acquired.md) — related
 - [Intersectional brilliance stereotypes show mixed patterns, supporting both intersectional invisibility and double jeopardy accounts](intersectional-brilliance-stereotypes-mixed.md) — related
 - [Perceived biased treatment linked to brilliance-oriented FABs explains a substantial portion of the gender gap in entry into brilliance-oriented fields](biased-treatment-explains-gender-gap-entry.md) — related
+- [Children aged 3–6 on average associated math with their own gender, indicating in-group favoritism rather than stereotype endorsement](young-children-math-own-gender-in-group-preference.md) — related

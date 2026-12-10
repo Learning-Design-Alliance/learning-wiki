@@ -50,3 +50,5 @@ The article explains that the nonlinear S-shaped relationship between ability an
 - [In a prospective longitudinal sample (ECLS-K:2011), numbers reversed performance follows a logarithmic growth pattern, decelerating over ages 6–11](wm-logarithmic-growth-ecls.md) — related
 - [Test score gaps are already substantial when children enter school and grow relatively little afterward](gaps-form-mainly-early-childhood-before-school.md) — related
 - [Scale scores in the ECLS-K are not interval measures and their use exaggerated estimates of growing inequality relative to ability scores](scale-score-measurement-artifact-exaggerates-inequality-growth.md) — related
+- [The ECLS-K longitudinal science scale spans only third through eighth grade because the science assessment is not comparable to the K-1 general knowledge assessment](ecls-k-science-scale-spans-grades-3-8.md) — related
+- [Poor students' third-grade scores average 1.5 grade levels below nonpoor peers in the same district, while within-district growth differences average 0.04 grade levels per year](reardon-2019-poverty-gap-early-large-growth-small.md) — related

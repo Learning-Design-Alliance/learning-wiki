@@ -48,3 +48,4 @@ The review's ventilation synthesis (11 articles total) reports printed figures f
 ## Related Claims
 - [After BLS training, students fail to meet AHA ventilation guidelines: fewer than half of ventilations deliver adequate tidal volume and missed ventilations average 2.2 per cycle](bls-training-ventilation-inadequate.md) — related
 - [The percentage of inflations with pressures above 35 cm H2O among inexperienced caregivers fell from pre-test to post-test after a two-minute key-point training using a self-inflating bag](two-minute-training-reduces-excessive-pressures-inexperienced.md) — related
+- [Automated manikin feedback shows no significant advantage over instructor feedback for bag-valve-mask ventilation performance](automated-feedback-bvm-ventilation-no-significant-difference.md) — related

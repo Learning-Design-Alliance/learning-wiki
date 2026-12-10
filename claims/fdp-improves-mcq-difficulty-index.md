@@ -66,3 +66,5 @@ ANOVA of item analysis per course block, reported in Table 3. Each of the three 
 ## Related Claims
 - [MCQ discrimination index values rose from pre-training to post-training after faculty development training in one single-group pre-post study, but the change was not statistically significant](fdp-discrimination-index-not-significant.md) — related
 - [Item writing flaws in MCQ examinations dropped roughly tenfold after faculty development training](fdp-reduces-item-writing-flaws.md) — related
+- [Scenario-based K2 questions rose from 30% to 45.5% of SAQs, while K1 questions fell from 70% to 54.5% from pre-workshop to post-workshop in one group with no comparison group](fdp-workshop-shifts-saqs-toward-k2-scenario-questions.md) — related
+- [Hard or difficult SAQs reduced and moderated questions rose from 50% to 54.5% after the workshop](saq-difficulty-profile-shifted-after-fdp-workshop.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-11-19
+source_checked: 2026-12-10
 sources:
   - id: hui-zheng-2020
     resource: "https://doi.org/10.1021/acs.jchemed.9b00551"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-19 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a questionnaire of 98 pharmaceutical engineering students, at least 92% answered positively to five questions about CST, and nearly 96% found their interest aroused in a more facilitated studying process. [→ Hui Zheng 2020](#hui-zheng-2020)

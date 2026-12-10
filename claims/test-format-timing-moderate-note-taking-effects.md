@@ -69,3 +69,4 @@ Narrative review of Bui et al. (2013, study 2, n = 76), a 2x2 design with organi
 - [Transcribed versus organised note-taking effects depend on lecture format: transcription won with audio lectures, summarising won with text](note-structure-transcribe-organise-format-dependent.md) — related
 - [Taking and reviewing handwritten notes yields slightly higher achievement than typing notes among college students, by one meta-analysis reported second-hand](handwritten-notes-higher-achievement-than-typing.md) — related
 - [Typically developing children benefit from both handwriting and typing when learning novel words](td-children-benefit-from-both-writing-modalities.md) — related
+- [Readers tend to give higher scores to handwritten than to word-processed essays, even after targeted training](handwritten-essays-receive-higher-scores.md) — related

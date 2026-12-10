@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
+source_checked: 2026-12-06
 sources:
   - id: borman-geoffrey-d-2019
     resource: "https://doi.org/10.1073/pnas.1820317116"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Intervention students reported higher school trust (β = 0.11, P < 0.001), social belonging (β = 0.10, P = 0.001), and identification with school (β = 0.06, P = 0.006), and lower evaluation anxiety (β = −0.07, P = 0.005). [→ Borman Geoffrey D. 2019](#borman-geoffrey-d-2019)

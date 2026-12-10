@@ -49,3 +49,4 @@ Baseline comparison in the Results participation section of the randomized study
 - [Students who wrote good-quality MCQ on Respiratory pathophysiology scored significantly better on that section than students who wrote good MCQ on Blood](good-mcq-quality-respiratory-exam-gain.md) — related
 - [Second-year medical students who wrote MCQ on Immunopathology scored significantly better on that exam section than students who wrote MCQ on the other section](mcq-writing-immunopathology-exam-gain.md) — related
 - [Students who passed the pathophysiology exam had both higher previous academic performance and higher formative assessment participation in univariate analysis](univariate-passing-factors-cases-and-gp.md) — related
+- [In-depth study of a topic produced better grades on that topic only when results were related to students' academic performances](chosen-topic-grade-advantage-only-with-performance-covariate.md) — related

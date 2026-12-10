@@ -52,6 +52,7 @@ The article attributes the observed gains to specific blended-coaching moves: on
 
 - [Brief initial training with extensive follow-up coaching and on-site facilitation for whole-school program implementation](brief-initial-training-extensive-coaching-facilitation.md)
 - [Peer Coaching](peer_coaching.md)
+- [Provide sufficient pre-briefing time and question-and-answer feedback sessions to maximize learning transfer in simulation and demonstration](sufficient-prebriefing-qa-feedback-learning-transfer.md)
 
 ## Examples
 -

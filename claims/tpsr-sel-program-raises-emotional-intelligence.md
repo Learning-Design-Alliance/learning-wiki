@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-04
+source_checked: 2026-12-05
 sources:
   - id: neslihan-arikan-2020
     resource: "https://doi.org/10.5539/jel.v9n2p148"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` After pre-test scores were checked, the experimental group's final-test SEI-S total scores were significantly higher than the control group's, with η² = .144 for the group effect. [→ Neslihan Arikan 2020](#neslihan-arikan-2020)
@@ -56,3 +56,4 @@ Quasi-experimental pre-test/post-test control-group study of 162 9th-graders in 
 - [The joint effect of TPSR-SEL participation and school type on emotional intelligence scores is significant](tpsr-sel-school-type-interaction.md) — related
 - [SEI-S sub-dimension scores moved differently: optimism/mood regulation rose in both groups, utilization of emotions fell, and appraisal of emotions rose only in the experimental group](tpsr-sel-subdimension-patterns.md) — related
 - [Descriptive gains in emotional intelligence are largest in Sports High School, medium in VTAS, and lowest in Anatolian High School](tpsr-sel-gains-largest-sports-high-school.md) — related
+- [A 15-session socio-emotional competencies program significantly reduced school violence among third-grade primary students relative to a regular-curriculum control group](socio-emotional-program-reduced-school-violence-third-grade.md) — related

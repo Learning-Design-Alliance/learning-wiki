@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: weak
 newest_evidence: 2011
-source_checked: 2026-12-01
+source_checked: 2026-12-06
 sources:
   - id: raver-c-cybele-2011
     resource: "https://doi.org/10.1111/j.1467-8624.2010.01561.x"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-01 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Mediated effects of treatment on all three preacademic outcomes via globally rated attention/impulse control and via EF were significant or marginally significant. [→ Raver C. Cybele 2011](#raver-c-cybele-2011)
@@ -74,3 +74,4 @@ Same post hoc mediation analysis of the CSRP trial: the effortful control pathwa
 - [The socioemotionally oriented CSRP intervention significantly improved low-income preschoolers' vocabulary, letter-naming, and math skills without any academic instruction](csrp-improved-preacademic-skills.md) — related
 - [Curriculum add-ons PATHS and CSRP improve children's EFs and related outcomes in regular classrooms, with CSRP's academic gains mediated largely via EF improvement](paths-csrp-addon-ef-improvement.md) — related
 - [Cross-lagged analyses support the direction of effects from EF to pre-math rather than the reverse](ef-premath-direction-crosslagged.md) — related
+- [With both child and classroom covariates, Brain Games showed positive impacts on global EFs, prosocial behavior, and attention control and impulsivity](bg-model4-positive-impacts.md) — related

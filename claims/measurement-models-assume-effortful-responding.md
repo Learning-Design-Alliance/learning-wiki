@@ -9,7 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 recheck_by: 2018
 sources:
   - id: steven-wise-2015
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r?` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
+> **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Standard measurement models for achievement testing rest on the assumption that students respond effortfully, so non-effortful responding violates the models' basis for score interpretation. [→ Steven Wise 2015](#steven-wise-2015)
@@ -55,3 +55,4 @@ The abstract states the assumption directly: "current measurement models underly
 - [Rapid guessing can be identified from item-level response time, and its proper interpretation depends on contextual requirements](rapid-guessing-identification-and-context.md) — related
 - [Rapid guessing is a validated indicator of disengaged item responding](rapid-guessing-validated-disengagement-indicator.md) — related
 - Manipulation trials were excluded from performance scoring to preserve WAIS-III validity — related
+- [Current psychometric approaches assume within-subject speed and ability are constant, so within-subject departures remain undetected in the model residual](irt-within-subject-constancy-assumption.md) — related

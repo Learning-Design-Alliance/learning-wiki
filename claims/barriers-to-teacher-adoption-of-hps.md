@@ -54,3 +54,4 @@ The report cites Höttecke and Silva (2011), an international study focused on p
 - Missing facilities, infrastructure, and large class sizes impede PBL delivery — related
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) — related
 - [Adoption of modeling instruction at the university level is impeded by lack of familiarity, resources, and suitable textbooks](modeling-adoption-impediments-university.md) — related
+- [Teachers' subject-matter beliefs may constrain them from adopting instructional practices that conflict with those beliefs.](subject-matter-beliefs-constrain-reform-practices.md) — a narrower finding that bears on this claim

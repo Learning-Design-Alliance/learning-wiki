@@ -61,3 +61,4 @@ Subgroup summary effects by outcome type from the RVE meta-analysis, compared us
 - [Computer-assisted word reading interventions yield an average effect size of 0.36 on word reading outcomes across program types and languages in primary grades](computer-word-reading-interventions-average-effect-036.md) — a broader claim this one bears on
 - [The grade-3 intervention produced significant immediate post-test effects on spelling, reading comprehension, reading speed and word decoding](immediate-posttest-effects-grade3.md) — a narrower finding that bears on this claim
 - [Reading interventions improve comprehension with a mean effect of 0.45 on all comprehension measures and 0.24 on standardized comprehension measures](comprehension-outcomes-mean-effects.md) — a broader claim this one bears on
+- [Effects of K-3 reading interventions are smaller for meaning-focused skills than for code-focused skills](meaning-focused-outcomes-smaller-effects.md) — related

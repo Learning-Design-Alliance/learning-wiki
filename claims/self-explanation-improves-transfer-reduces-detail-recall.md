@@ -77,3 +77,5 @@ The review reports Williams et al. (2013) college-student experiments on learnin
 - Mental set acquired for one task persists and impairs performance in spelling recall and in geography problem-solving — related
 - [Later introduction of exceptions improves category learning, suggesting delayed teaching of exception words may aid decoding](late-exception-introduction-benefits.md) — related
 - [Neither overgeneralization nor increased cognitive load explanations account for the observed U-shaped declines in Newtonian reasoning](overgeneralization-load-explanations-rejected.md) — related
+- [Prompted self-explanation improves children's procedural transfer on mathematical equivalence problems regardless of instructional condition, and the benefit persists over a 2-week delay](self-explanation-promotes-transfer-regardless-of-condition.md) — a narrower finding that bears on this claim
+- [Self-explanation during practice improves transfer to novel problems, with one experiment showing threefold better final test performance](self-explanation-improves-transfer-performance.md) — related

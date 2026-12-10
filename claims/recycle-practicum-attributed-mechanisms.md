@@ -71,3 +71,4 @@ Authors' observational statement in the Discussion about worksheet use during le
 - [Students responded positively to using recycle materials in science practicum (questionnaire mean 2.82 of 3)](recycle-materials-practicum-positive-student-feedback.md) — related
 - [Inquiry-based learning strategies in laboratory courses are reported to significantly improve critical thinking skills](inquiry-based-lab-learning-improves-ct.md) — related
 - [Using recyclable materials in some prototypes called community attention to the advantages of recycling and reinforced sustainability teaching](cl-recyclable-materials-sustainability-attention.md) — related
+- [The authors attribute the control class's lower planning gains to the absence of problem-formulation and hypothesis components in its learning design](conventional-planning-gap-missing-problem-hypothesis-components.md) — related

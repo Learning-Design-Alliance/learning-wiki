@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: roces-matthew-md-2025
     resource: "https://doi.org/10.5811/westjem.39671"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Median door-to-CT, door-to-needle, and door-to-groin puncture times showed no statistically significant difference between the pre- and post-intervention periods after NIHSS certification was implemented for EM residents. [→ Roces Matthew MD 2025](#roces-matthew-md-2025)

@@ -52,6 +52,7 @@ The article describes a systematic faculty development program with four key ele
 - [Scale regional in-service PBL training by field-testing the curriculum with future tutors, then certifying them as regional tutors](field-test-then-regional-tutor-scaling-strategy.md)
 - [Facilitation lessons for sustaining faculty engagement in course transformation](faculty-engagement-facilitation-lessons.md)
 - [Mentor-apprentice co-teaching with weekly full-team studio preparation to sustain active-learning implementation](mentor-apprentice-coteaching-ipls.md)
+- [Co-plan Eduball PE lessons weekly with the classroom teacher so activities match current classroom topics](coplan-eduball-pe-lessons-classroom-teacher.md)
 
 ## Examples
 -

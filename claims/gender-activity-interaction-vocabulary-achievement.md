@@ -49,3 +49,4 @@ From the two-way ANOVA on the 111-participant sample: "only gender and activity 
 - [Role-play leads elementary EFL learners to the highest vocabulary gain among four post-teaching activity types (M=19.27, SD=3.70)](role-play-highest-vocabulary-gain-elementary-efl.md) — related
 - [Post-teaching activity performance exceeds pre-teaching performance, with a significant main effect of time (F(1,168)=4.21, p=.042)](post-teaching-beats-pre-teaching-vocabulary-performance.md) — related
 - [Gender moderates the retention benefit of text production: significant for female learners at 24 hours only, not for male learners](gender-moderates-text-production-retention-benefit.md) — related
+- [Gender moderated the effect of discussion group size on learning gain: the benefit of four-member groups appeared among female students only](gender-moderates-group-size-learning-gain.md) — related

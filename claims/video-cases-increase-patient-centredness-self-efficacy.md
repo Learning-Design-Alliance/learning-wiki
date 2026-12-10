@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
 sources:
   - id: pedersen-kamilla-2019
     resource: "https://doi.org/10.5116/ijme.5d9b.1e88"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Fourth-year medical students who received a preparatory lecture including interactive video cases showed a statistically significant increase in SEPCQ-27 patient-centredness scores from before the lecture to after at least three weeks of clerkship. [→ Pedersen Kamilla 2019](#pedersen-kamilla-2019)

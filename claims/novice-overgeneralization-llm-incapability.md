@@ -69,3 +69,4 @@ Qualitative content analysis of the eight end-of-term reflections (Dataset 2, ap
 - [Participants' prompting was often limited, with poorly formulated prompts leading to vague or unhelpful outputs](poorly-formulated-prompts-vague-outputs.md) — related
 - [Self-explanation promotes transfer of general patterns but can reduce recall of details and cause overgeneralization](self-explanation-improves-transfer-reduces-detail-recall.md) — related
 - [The report attributes stagnant learning results to program implementation rather than to the ed-tech tools themselves](implementation-not-tools-stagnant-results.md) — related
+- [LLMs show a critical lack of introspection, failing to predict their own limitations](llm-lack-of-introspection-own-limitations.md) — related

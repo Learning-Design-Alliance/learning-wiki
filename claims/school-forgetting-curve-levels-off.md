@@ -73,3 +73,4 @@ Narrative review of interval-event studies: Landauer and Ainslie's practice-exam
 - [Performance of student and adult control groups on individual items are the best predictors of that item's loss over the retention interval](item-loss-predicted-control-group-performance.md) — related
 - [Naturalistic retention shows no statistically significant difference in decline between recall and recognition test formats](recall-recognition-equal-decline-naturalistic.md) — related
 - [Adjusted retention functions for Spanish decline exponentially for the first 3–6 years, then remain stable for decades before a final decline](spanish-retention-curve-exponential-then-stable.md) — a narrower finding that bears on this claim
+- [Forgetting over the retention interval concentrated in positions 3-8 and 9-10, with nearly horizontal regression lines for positions 11-13 and 1-2](serial-position-forgetting-middle-syllables.md) — related

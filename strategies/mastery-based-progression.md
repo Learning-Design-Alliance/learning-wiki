@@ -76,6 +76,7 @@ Mastery learning rests on the assumption that most learners can reach high stand
 - [Use the validated VR TTE test as the final checkpoint of a mastery learning training program](vr-tte-test-mastery-learning-program-strategy.md)
 - [Allow learners self-paced, unlimited practice repetitions until they judge themselves competent](self-paced-practice-until-self-judged-competency.md)
 - [Sequence the quizzes so prerequisite mastery gates access to later course work](quiz-sequencing-mastery-gating-strategy.md)
+- [Begin an adaptive learning program at each learner's lowest successful learning-set level and proceed level by level to the final task](adaptive-program-from-lowest-successful-level.md)
 
 ## Patterns That Use This Strategy
 - [Competency-Based Learning](../patterns/competency-based-learning.md) — mastery progression is the advancement mechanism

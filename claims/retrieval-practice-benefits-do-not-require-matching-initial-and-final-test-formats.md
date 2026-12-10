@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter concludes from studies of cue direction, question rewording, maps, and free recall to short answer that benefits do not depend on exact format matching. [→ Karpicke 2017](#karpicke-2017)
@@ -108,3 +108,5 @@ The chapter reports Rohrer et al. (2010), where "this retrieval practice activit
 - [Practising retrieval in any question format enhances 1-week retention on both verbatim and inference questions relative to a no-retrieval study-only control](retrieval-practice-all-formats-enhance-retention.md) — related
 - [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — reports the opposite
 - [Students performed significantly better on test questions containing a patient-vignette context than on context-free questions, in both pretest and posttest, regardless of learning condition](framing-effect-context-test-questions.md) — related
+- [In Experiment 2, retrieval practice nearly doubled performance on a route-based transfer final test (47% vs. 25%)](testing-effect-transfer-final-test-experiment-2.md) — a narrower finding that bears on this claim
+- [The chapter's review identifies learning conditions that promote transfer: sufficient original learning, presentation in multiple contexts, and an emphasis on metacognition](learning-conditions-that-promote-transfer.md) — related

@@ -60,3 +60,5 @@ The authors read the modest starting accuracy as evidence that verbal instructio
 - [Practice on repeat survey attempts significantly improves sensitivity for Reference, Best Fit, and Lower n plots, with overall accuracy gains for Reference and Best Fit but not Lower n](practice-improves-significance-detection-sensitivity.md) — related
 - [Students in the knowledge-tracing mastery condition were more likely to reach 90% test accuracy than students completing only the required exercises](kt-mastery-condition-test-success.md) — related
 - [In Study 1, correct responses increased after training in every case, with most children reaching the 80% criterion within 8 to 20 sessions](bst-study1-all-cases-improved-8-20-sessions.md) — related
+- [Mastery learning strategy raised the proportion of students earning A from 20 percent to 80 then 90 percent in a test theory course](mastery-strategy-cognitive-outcomes-test-theory.md) — related
+- [Classrooms of more successful teachers had higher student success rates, with about 80 percent cited as optimal for achievement](rosenshine-high-success-rate-guided-practice.md) — related

@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2012
-source_checked: 2026-11-29
 sources:
   - id: still-2012
     resource: "https://doi.org/10.64546/jaasep.172"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Still 2012: the intervention came bundled with another change (read from the study by two models, 2026-11-01)
 
 ## Subclaims

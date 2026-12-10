@@ -51,3 +51,4 @@ Independent-samples t-test comparing Task 2 and Task 3, which the article states
 - [Tasks with higher involvement load, involving search and evaluation, are conducive to better word retention, with marginal glosses efficient for incidental learning](involvement-load-tasks-improve-word-retention.md) — related
 - [Task with highest involvement load produced lower collocation learning gains than lower-load tasks, contradicting the ILH](ilh-fails-verb-noun-collocations.md) — related
 - [The writing task, with the highest involvement load, yields the best immediate and delayed productive vocabulary learning among the compared tasks](writing-task-highest-involvement-best-productive.md) — related
+- [A modified ILH component model with four-level evaluation predicts incidental vocabulary learning gains better than the original ILH](modified-ilh-component-model-best-predicts-gains.md) — related

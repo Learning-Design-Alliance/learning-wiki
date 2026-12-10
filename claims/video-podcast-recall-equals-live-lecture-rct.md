@@ -50,3 +50,4 @@ Crossover randomised controlled trial of 100 first-year clinical medical student
 - [Students rate the presentation and content of live lectures higher than matched video podcasts](students-rate-lecture-presentation-above-podcast.md) — related
 - [Virtual flipped learning produced no significant difference in short-term recall learning performance compared with virtual traditional live-video lectures in a dental orthodontics pilot crossover trial](vfl-vtl-no-learning-performance-difference-dental-pilot.md) — related
 - [A substantial minority of students report podcasts are less engaging and reduce motivation to complete teaching](podcasts-less-engaging-than-lectures.md) — related
+- [PB-ARS as a lecture adjunct shows no statistically significant effect on short-term retention of orthodontic knowledge in male undergraduate dental students](pb-ars-no-significant-short-term-retention.md) — a narrower finding that bears on this claim

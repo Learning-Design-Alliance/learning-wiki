@@ -51,3 +51,4 @@ ROC analysis (consequences evidence) using the Youden index to define a pass/fai
 - [The contrasting groups method yields a 91% pass/fail cutoff, which the authors judged too low and raised to the expert average of 96%](contrasting-groups-cutoff-91-raised-to-expert-average-96.md) — related
 - [A composite BESE cutoff score of 11 or below predicts first-attempt ABP CE failure with 54% sensitivity and 80% specificity](bese-cutoff-11-predicts-ce-failure.md) — related
 - [Used as a sole screening test at the cohort-mean cut-off, the UKCAT discriminates failing applicants only modestly (AUC 0.61) with a high number needed to reject of 1.18](ukcat-screening-auc-nnr.md) — related
+- [ROC analysis establishes an ALMAS cutoff of 33.50 for better motivation, with 91.3% sensitivity, 76.9% specificity and an AUC of 0.878](almas-roc-cutoff-diagnostic-accuracy.md) — related

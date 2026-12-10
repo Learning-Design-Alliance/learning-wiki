@@ -72,3 +72,4 @@ Non-randomized trials of FMS training (piano lessons for TD children; training f
 - [Training children to explicitly use finger strategies improves calculation performance in most studies, though results are not uniform](finger-strategy-training-improves-calculation.md) — related
 - [Children with congenital or neurodevelopmental motor disorders show arithmetic difficulties in some comparisons but perform similarly to peers in others](motor-disorders-arithmetic-mixed.md) — related
 - [Finger gnosis is not a meaningful correlate of early arithmetic in this sample](finger-gnosis-not-correlate-arithmetic.md) — related
+- [Finger-number training in kindergarteners did not improve finger gnosis or arithmetic skills beyond an active phonological control training](finger-number-training-no-benefit-beyond-active-control.md) — related

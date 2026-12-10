@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: hammami-aya-2024
     resource: "https://doi.org/10.1186/s12909-024-05063-4"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` At a 3-month assessment on the same manikin with the same ten-step grid, technical skill scores were significantly higher than at the initial session. [→ Hammami Aya 2024](#hammami-aya-2024)
@@ -54,3 +54,4 @@ Wilcoxon comparison of ten-step checklist scores for the same learners at the in
 - [Self-reported procedural confidence rises immediately after SBML then declines without returning fully to baseline](procedural-confidence-rise-then-decline.md) — related
 - [LP simulation training significantly improves fifth-year medical students' self-assessed theoretical knowledge and confidence in performing LP](lp-simulation-improves-knowledge-confidence.md) — related
 - [Procedural skill performance declines significantly from immediately after simulation to 3 months after training](skill-decay-3-months-after-simulation.md) — reports the opposite
+- [Medical technical skills did not improve significantly overall; only the provision of drugs improved statistically significantly](technical-skills-only-drug-provision-improved.md) — reports the opposite

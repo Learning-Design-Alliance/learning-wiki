@@ -9,7 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-21
+source_checked: 2026-12-05
 sources:
   - id: zhongzhou-chen-and-tong-wan-2025
     resource: "https://doi.org/10.1103/physrevphyseducres.21.010126"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A revised Detailed Compare 2 rubric explaining two ambiguous student answer patterns significantly improved every metric, dropping diff-both from 21.7% to 9.6%. [→ Zhongzhou Chen and Tong Wan 2025](#zhongzhou-chen-and-tong-wan-2025)

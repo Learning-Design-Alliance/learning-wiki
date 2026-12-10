@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-11-18
+source_checked: 2026-12-05
 sources:
   - id: nandana-weliweriya-2018
     resource: "https://doi.org/10.1119/perc.2017.pr.103"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` A student used gestures and words (evanescent representations) to improve and build meaning onto his diagram, then recorded the developed meaning on the durable diagram. [→ Nandana Weliweriya 2018](#nandana-weliweriya-2018)

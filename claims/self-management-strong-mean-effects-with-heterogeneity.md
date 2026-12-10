@@ -77,3 +77,4 @@ Same systematic review of 56 single-case studies: alongside the strong mean effe
 - [The review found evidence supporting generalization and maintenance of self-management intervention effects for students with emotional and behavioral disorders](self-management-ebd-generalization-maintenance.md) — related
 - [Substantial unexplained heterogeneity characterises short-term effects of targeted K-6 interventions](substantial-heterogeneity-short-term-effects.md) — related
 - [Self-monitoring interventions produce strong effects for students with ASD across behavioral targets and school settings (overall Tau-U = .83)](self-monitoring-strong-effects-asd-tau-u-083.md) — a narrower finding that bears on this claim
+- [Prior research shows a positive link between time management and academic results in civilian environments, but evidence is lacking in dual-military or employment-and-academic settings](time-management-research-gap-dual-military-settings.md) — related

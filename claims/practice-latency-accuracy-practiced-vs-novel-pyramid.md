@@ -73,3 +73,4 @@ Repeated-measures ANOVA on accuracy data from the same training task showed "a s
 - Simpler knowledge components are executed faster: correct application times rise from about 3-6 seconds for constant-constant KCs to 10-14 seconds for variable-variable KCs — related
 - [Kindergartners practicing addition with linear-spatial materials show greater reduction in absolute error on unpracticed problems than those practicing with irregular arrays](linear-spatial-materials-reduce-addition-absolute-error.md) — related
 - [Training group and trial block interacted in producing linear estimation patterns, indicating different rates of learning across feedback conditions](group-by-block-interaction-linear-fit.md) — related
+- [Repeated test examples are answered faster and more accurately than unique examples, supporting retrieval of specific examples](repeated-example-advantage-skill-acquisition.md) — related

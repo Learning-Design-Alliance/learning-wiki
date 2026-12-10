@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-06
 sources:
   - id: bohlmeijer-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1850611"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Cognitive-motivational hope theories implicitly presuppose a temporal structure of predictability and control, which fails in contexts where future outcomes cannot be meaningfully anticipated. [→ Bohlmeijer 2026](#bohlmeijer-2026)
@@ -51,3 +51,4 @@ Theoretical argument from the narrative review's introduction: the article argue
 - [Distress tolerance and intolerance of uncertainty are consistently associated with mental health problems](distress-tolerance-uncertainty-intolerance-associations.md) — related
 - [Agentic AI invalidates the three assumptions (evaluation, reversibility, control) on which existing AI literacy frameworks rest](agentic-ai-invalidates-three-ai-literacy-assumptions.md) — related
 - [CTT-developed uncertainty tolerance scales are unfit for evaluating HPE learners despite adequacy in experienced doctors, because CTT does not account for contextual differences](ctt-uncertainty-scales-unfit-for-hpe-learners.md) — related
+- [Existing models of belief change are characterized as overly cognitive and are supplemented in this article with motivational and affective factors from social psychology.](overly-cognitive-belief-change-models-insufficient.md) — related

@@ -8,7 +8,6 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-21
 evidence_strength: weak
-source_checked: 2026-11-21
 sources:
   - id: wendy-wong-2026
     title: Wendy Wong 2026
@@ -22,7 +21,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · no dated study recorded · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Every UDL intervention condition scored lower on average for ASD personas than the original lecture slides condition (M = 2.50). [→ Wendy Wong 2026](#wendy-wong-2026)

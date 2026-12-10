@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-18
+source_checked: 2026-12-10
 sources:
   - id: sebastian-becker-2020
     resource: "https://doi.org/10.1016/j.learninstruc.2020.101350"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2020 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Sebastian Becker 2019: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-18)
 
 ## Subclaims

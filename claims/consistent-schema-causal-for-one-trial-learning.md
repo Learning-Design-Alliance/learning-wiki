@@ -49,3 +49,5 @@ Experiment 4 trained normal rats (n = 9) concurrently on a consistent schema (fl
 - [New information fitting an existing schema is consolidated into neocortex more rapidly](schema-based-prior-knowledge-rapid-consolidation.md) — a broader claim this one bears on
 - [Learning a new set of paired associates in a novel arena is gradual even for experienced animals, arguing against a context-independent learning-set strategy](new-context-learning-remains-gradual.md) — related
 - [Hippocampal lesions made before training prevent cued recall of flavor-place paired associates in rats](hippocampal-lesions-block-paired-associate-learning.md) — related
+- [Rapid hippocampus-independent neocortical learning without intervening sleep occurs via schema-based learning and fast mapping](rapid-neocortical-learning-schema-fast-mapping.md) — related
+- [An acquired schema speeds systems consolidation of new paired associates in rats](schema-prior-knowledge-rapid-consolidation-tse.md) — related

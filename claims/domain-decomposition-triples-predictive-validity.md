@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-22
+source_checked: 2026-12-10
 recheck_by: 2029
 sources:
   - id: gabriel-machado-santos-2026
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` The single-LLM BKT baseline yields a small positive trend with learning gain (r = 0.095, p = 0.19) and post-test (r = 0.112, p = 0.12) that does not reach statistical significance, while the full Agentic pipeline reaches significance; the baseline lacks both the four domain agents and the expert-judge synthesis, so the comparison does not separate the effect of domain decomposition from that of the synthesis. [→ Gabriel Machado Santos 2026](#gabriel-machado-santos-2026)

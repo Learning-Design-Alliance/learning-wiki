@@ -52,3 +52,4 @@ Precision, Recall and F1 were computed against LA-based standardised scores as g
 - [Human-LLM agreement remains low across constructs (κ = 0.000 to 0.419), with self-efficacy showing the best alignment and Prior KSAs none](human-llm-agreement-low-construct-varying.md) — related
 - [The GenAI feedback group showed a statistically significant post-intervention improvement in the Task Strategies dimension of SRL compared with the tutor group](genai-feedback-improved-task-strategies-srl.md) — related
 - [Low-SRL students receiving GenAI feedback showed significantly higher post-intervention overall SRLs scores than tutor-feedback peers](genai-feedback-improves-low-srl-composite.md) — related
+- [The accuracy of the regression models against survey ground truth was not influenced by the transformation method used](regression-accuracy-invariant-to-transformation-method.md) — related

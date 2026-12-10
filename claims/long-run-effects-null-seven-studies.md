@@ -54,3 +54,5 @@ Separate meta-analysis of follow-up outcomes from seven studies with longer foll
 - [The cross-level interaction favoring cooperative learning for higher-pretest students was not found at follow-up, indicating no long-term impact](cl-interaction-not-persistent-follow-up.md) — a narrower finding that bears on this claim
 - [Student ratings collected at the end of a term or course have small to null impact on professors' instructional skills](end-of-term-ratings-low-impact.md) — a narrower finding that bears on this claim
 - [Communication practice improvements were statistically significant but small](hds-communication-improvements-significant-but-small.md) — related
+- [Intervention effects on mathematics were no longer statistically significant at grade 2 and grade 3 follow-ups](no-significant-followup-impacts-grades-2-3.md) — a narrower finding that bears on this claim
+- [Some intensive environmental and clinical interventions produce persistent effects, in contrast to the ubiquity of fadeout in skill-targeted interventions](persistence-in-intensive-environmental-and-clinical-interventions.md) — related

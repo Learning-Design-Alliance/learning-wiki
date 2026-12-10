@@ -54,3 +54,4 @@ Pre/post comparison for the oral communication comparison group (n = 17), which 
 - [The control group's pre-test to post-test fluency decrease was not statistically significant but represented a medium effect (r=0.5)](spaceteam-control-pre-post-decline-medium-effect.md) — related
 - [Both treatment and control groups showed significant pre-post declines in grades and declines in discipline referrals over the transition year](time-effect-grades-discipline-decline-after-transition.md) — related
 - [The small immediate effect on reading comprehension versus treated controls (g = 0.15) appears artefactual, driven by control-group declines](wm-training-reading-comprehension-artefactual.md) — related
+- [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related

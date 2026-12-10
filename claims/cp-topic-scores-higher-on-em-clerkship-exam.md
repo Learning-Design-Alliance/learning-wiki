@@ -47,3 +47,4 @@ Mixed-model secondary analysis of the same 56-student examination data comparing
 ## Related Claims
 - [No chief-complaint topic benefited from being flipped; the flipped-status-by-topic interaction was not significant](no-topic-benefit-from-flipping-interaction-null.md) — related
 - [Pre-shift web modules with chief-complaint-themed shifts did not improve multiple-choice exam scores compared with standard learning in the EM clerkship](flipped-em-clerkship-no-exam-improvement.md) — related
+- [Post-test performance fell within the equivalence margin for each of the four course subjects (shortness of breath, chest pain, abdominal pain, cardiovascular shock)](subject-subgroup-post-test-cis-within-equivalence-margin.md) — related

@@ -47,3 +47,5 @@ Figure 1 and accompanying text in the ALSPAC cohort results describe the proport
 ## Related Claims
 - [Pupils born later in the school year slightly underperform their teachers' expectations at ages 11 and 14](month-of-birth-expectation-accuracy.md) — related
 - [Year of school entry modifies the association between gestational age and poor outcomes at KS1, KS2 and for SEN, but not at KS3 or KS4](school-entry-year-modifies-gestational-age-association.md) — related
+- [Age at testing accounts for the vast majority of month-of-birth differences in children's cognitive skills](age-at-test-dominates-month-of-birth-cognitive-gap.md) — related
+- [WISC and key stage 1 scores contain similar information about pupils' cognitive development](wisc-ks1-measure-similar-cognition.md) — related

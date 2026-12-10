@@ -62,3 +62,8 @@ The review reports that Maskarinec and Thompson (1976, Experiment 2) and Shaughn
 - [Game accuracy increases across sessions only in the encoding phase of the word-object task, and encoding accuracy exceeds recognition accuracy](encoding-accuracy-exceeds-recognition-across-sessions.md) — related
 - Differing presentations varying verbalization from low to high may be somewhat superior to repeating the same presentation — related
 - [Meta-analysis of 829 conditions from 72 articles shows spaced repetitions increasingly exceed the independence baseline as lag grows](superadditivity-ubiquitous-meta-analysis.md) — related
+- [One-week spaced learning produces superior 5-week vocabulary recall compared with massed learning in fifth-grade classrooms](one-week-spacing-improves-classroom-vocabulary-recall.md) — related
+- [Cognitive science provides evidence for the spacing effect: distributing the same study time over several sessions beats massing it](distributed-practice-beats-cramming-principle.md) — a broader claim this one bears on
+- [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](distributed-beats-clustered-and-massed.md) — related
+- [The lag effect is similar in magnitude across ages from 5-year-olds to adults, with recall increasing with lag between repetitions](lag-effect-similar-across-ages.md) — related
+- [Nonassociative encoding at input yields larger environmental context effects than associative interitem processing](nonassociative-encoding-larger-context-effects.md) — related

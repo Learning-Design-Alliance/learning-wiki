@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 recheck_by: 2029
 sources:
   - id: hoppe-t-2026
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` Because teachers bear responsibility for pedagogical decisions made with AI support, and AI systems can produce biased or factually incorrect results, teachers must critically assess AI-generated diagnostic outputs before integrating them. [→ Hoppe T 2026](#hoppe-t-2026)
@@ -65,3 +65,4 @@ Conceptual argument citing fairness and AI-literature (e.g., Barocas et al., 202
 - [Automated LLM feedback may reduce instructor unconscious bias by evaluating responses equally without identification](llm-feedback-reduce-instructor-unconscious-bias.md) — related
 - [Video-based GenAI outputs currently lack the scientific precision needed for accurate representations in factually rigorous domains](video-genai-lacks-scientific-precision.md) — a narrower finding that bears on this claim
 - [Exploratory quality metrics showed near-ceiling base rates: no biased language in 543 problems, only five non-grounded hallucinations, and one unrealistic-data case](exploratory-metrics-near-ceiling-base-rates.md) — related
+- [Early prompt versions produced diagnostically unusable outputs through severe hallucinations (V0) and keyword-driven over-tagging (V1)](early-prompt-versions-hallucination-overtagging.md) — a narrower finding that bears on this claim

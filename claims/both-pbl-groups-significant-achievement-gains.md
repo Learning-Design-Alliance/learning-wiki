@@ -53,3 +53,4 @@ Paired-samples t-tests within each group of the quasi-experimental study (n=30 p
 - [Consistent and knowledgeable use of manipulatives improves students' mathematical achievement and attitudes toward mathematics](manipulatives-improve-math-achievement-and-attitudes.md) — related
 - [Both the manipulatives group and the traditional-instruction group improved significantly in mathematics achievement from pretest to posttest](within-group-achievement-gains-both-groups-manipulatives-study.md) — related
 - [Explanatory writing scores rose with statistically significant pretest-to-posttest differences within both the GIL and PBL groups in a pre-post study](gil-pbl-prepost-significant-improvement-explanatory-writing.md) — related
+- [The astronomy curriculum improved scientific ability in both EG and CG, with larger gains in EG](astronomy-curriculum-improves-scientific-ability-both-groups.md) — related

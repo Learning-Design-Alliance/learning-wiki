@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-04
 sources:
   - id: van-der-kooy-hofland-2012
     resource: "https://doi.org/10.1007/s11145-011-9328-5"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Treatment children significantly outperformed controls on phonological skills (d = .47), invented spelling (d = .46) and word recognition (d = .48) at spring kindergarten. [→ Van der Kooy-Hofland 2012](#van-der-kooy-hofland-2012)

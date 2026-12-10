@@ -23,7 +23,7 @@ sources:
 # Rapid-guessing detection using item response-time thresholds
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 5 studies (3 associational, 1 design, 1 theoretical), `q1`–`q3` · 0 of 5 report an effect size · 6 claims rest on one study
+> **Evidence** · 8 claims (7 for, 1 mixed) · 6 studies (3 associational, 1 quant-synthesis, 1 design, 1 theoretical), `q1`–`q3` · 1 of 6 report an effect size · 8 claims rest on one study
 
 ## Description
 This framework identifies disengaged item responses on computer-based tests using response times—the seconds between item presentation and answer. Responses are "often termed “rapid guessing” because responses are, when effectively detected, correct at a rate no better than chance." Thresholds separate engaged from disengaged responses (e.g., 10% of average item response time, maximum 10 seconds), and student engagement is summarized as the proportion of non-rapid responses. The paper applies this framework to flag disengaged test events (rapid guessing on 10% or more of items) and re-estimate achievement for evaluation metrics.
@@ -33,15 +33,17 @@ This framework identifies disengaged item responses on computer-based tests usin
 - **Rapid-guessing detection framework using item response time thresholds**: This framework identifies disengaged item responses on computer-based tests using response times—the seconds between item presentation and answer. Responses are "often termed “rapid guessing” because responses are, when effectively detected, correct at a rate no better than chance." Thresholds separate engaged from disengaged responses (e.g., 10% of average item response time, maximum 10 seconds), and student engagement is summarized as the proportion of non-rapid responses. The paper applies this framework to flag disengaged test events (rapid guessing on 10% or more of items) and re-estimate achievement for evaluation metrics. (Kuhfeld et al. (2019))
 - **Item response time as a measure of examinee test-taking effort classifying rapid-guessing versus solution behavior**: Computer-based testing enables measuring examinee effort through response times: "At the item level, responses can be classified as exhibiting either rapid-guessing behavior or solution behavior based on the item response time." This study applied that classification approach to a commercially available, low-stakes instrument rather than the locally developed instruments used in most prior response-time research. (Steven Wise et al. (2013))
 - **Normative threshold (NT15) response-time criterion for classifying rapid-guessing trials**: The NT15 criterion is an item-specific, normative response-time threshold used to separate rapid-guessing trials from solution behavior, under which response times shorter than a fixed percentage of the item's mean solution time are classified as rapid guesses. After validating candidate thresholds against absolute thresholds, visual inspection, and guessing probabilities, the study "used the NT15 criterion," which "resulted in an average item-specific threshold of M = 5.6 s (SD = 1.4)" across the 36 science items. (Lindner et al. (2019))
+- **Three-typology taxonomy of response time threshold procedures for rapid guessing**: The article organizes RT threshold procedures into "three distinct typologies, corresponding to methods that utilize: (a) no empirical data (NED); (b) only response time information (RT); and (c) a combination of response time and accuracy information (RTRA)". NED procedures include surface feature and common k-second thresholds; RT procedures include percentile and bimodal distribution thresholds; RTRA procedures set thresholds where accuracy exceeds chance. The meta-analysis uses this taxonomy to structure its six comparison pairings and moderator analyses. (Joseph A. Rios et al. (2021))
 
 ### Claims
-
 - [Disengaged test-taking rates varied greatly by subgroup, grade, and term in this sample](../claims/disengagement-rates-vary-subgroup-grade-term.md) [+M]
 - [Response-time threshold-setting methods for detecting noneffortful item responses were compared using reading scores from over 728,923 US students in 2,056 schools](../claims/threshold-methods-compared-large-scale-reading-data.md) [+M]
 - [Rapid guessing can be identified from item-level response time, and its proper interpretation depends on contextual requirements](../claims/rapid-guessing-identification-and-context.md) [+M]
 - [Information-based rapid-guessing threshold methods set thresholds more reliably than methods based on response accuracy or visual inspection](../claims/information-based-thresholds-more-reliable-than-accuracy-visual-methods.md) [+M]
 - [Rapid guessing on achievement tests varies across grades, subjects, and teachers](../claims/rapid-guessing-varies-grade-subject-teacher.md) [~W]
 - [Detecting noneffortful responses requires setting response time thresholds that separate effortful from noneffortful responses](../claims/rt-thresholds-separate-noneffortful-responses.md) [+W]
+- [The choice of RT threshold procedure is associated with non-negligible differences in the proportion of RG responses identified (average Cohen's h = 0.26)](../claims/rt-threshold-procedure-differences-rg-responses.md) [+M]
+- [Threshold procedures differ non-negligibly in the proportion of examinees engaging in RG (average Cohen's h = 0.35), with RT thresholds classifying a higher proportion than NED thresholds in most studies](../claims/rt-threshold-procedure-differences-rg-examinees.md) [+M]
 
 ## Related Research Methods
 -
@@ -51,6 +53,7 @@ This framework identifies disengaged item responses on computer-based tests usin
 - Steven Wise, J. Carl Setzer, Jill R. van den Heuvel, Guangming Ling. (2013). An investigation of examinee test-taking effort on a large-scale assessment. Applied Measurement in Education, 26(1), 34–49. https://www.nwea.org/research/publication/an-investigation-of-examinee-test-taking-effort-on-a-large-scale-assessment/
 <!-- merged 2026-10-10 from theories/rapid-guessing-response-time-threshold-framework ("Rapid-guessing detection framework using item response time thresholds"), misfiled as a theorie and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 - Lindner, M. A., Lüdtke, O., & Nagy, G. (2019). The Onset of Rapid-Guessing Behavior Over the Course of Testing Time: A Matter of Motivation and Cognitive Resources. Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2019.01533
+- Joseph A. Rios and Jiayi Deng. (2021). Does the choice of response time threshold procedure substantially affect inferences concerning the identification and exclusion of rapid guessing responses? A meta-analysis. Large-scale Assessments in Education 9:18. https://doi.org/10.1186/s40536-021-00110-8
 
 # Rapid-guessing detection framework using item response time thresholds
 

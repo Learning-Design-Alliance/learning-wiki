@@ -60,3 +60,4 @@ In the same RCT, the t-test comparison of objective multiple-choice scores betwe
 - [No significant between-group difference in objective-question scores](no-difference-objective-question-scores.md) — related
 - [Spinal surgery trainees taught traditionally scored higher on objective multiple-choice questions than trainees taught with PBL plus 3D visualization](lecture-higher-objective-question-scores-spinal-surgery.md) — reports the opposite
 - [PBL students made significantly fewer inappropriate therapy choices; the difference in erroneous prescriptions was not statistically significant](pbl-fewer-inappropriate-therapy-choices.md) — related
+- [Group differences in accuracy were significant for multiple-choice questions 1, 2, 4, and 5 (P < 0.01) but not for questions 3 and 6 (P > 0.05)](per-item-significance-mcq-hyperbola-test.md) — related

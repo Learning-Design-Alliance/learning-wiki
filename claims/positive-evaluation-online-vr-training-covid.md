@@ -54,3 +54,4 @@ Voluntary anonymous 12-item questionnaire survey of sixth-year medical students 
 - [Undergraduate course satisfaction dropped sharply after courses moved fully online during COVID-19, with very satisfied students falling from 51 percent to 19 percent](satisfaction-drop-sudden-online-covid.md) — reports the opposite
 - [During the COVID-19 pandemic, pediatric SBME shifted from shared simulation environments to e-learning platforms, 360-degree virtual reality videos, and individual just-in-time training](covid-shift-remote-sbme-pediatrics.md) — related
 - [During the COVID-19 pandemic, 84% of surveyed pre-graduated medical students considered future VS training useful in addition to bedside apprenticeship](covid-survey-84-percent-vs-useful.md) — related
+- [Medical students highly appreciated the 360° VR video of a caesarean section and recommended more VR videos for future training](360-vr-video-high-student-appreciation.md) — related

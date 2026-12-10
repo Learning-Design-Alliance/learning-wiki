@@ -51,3 +51,5 @@ One-sample and paired-samples t-tests on feedback RPE slopes in 79 participants 
 - [Group-by-RPE interaction in the anterior insula without a general group effect in overall activation](ains-group-by-rpe-interaction-omnibus.md) — related
 - [Adolescents show increased anterior insula responses specifically to negative reward prediction errors](adolescent-ains-increased-negative-rpe-response.md) — related
 - [Pairing tVNS with feedback after correct responses does not enhance speech category learning, suggesting the enhancement is not driven by a reward signal](tvns-enhancement-not-reward-driven.md) — related
+- [Larger absolute reward prediction errors enhance item recognition memory regardless of the sign of the error](absolute-prediction-errors-enhance-recognition-memory.md) — reports the opposite
+- [Adjacent trials' prediction errors do not enhance recognition memory for a given scene (Experiment 3 null result)](no-spillover-adjacent-prediction-errors.md) — related

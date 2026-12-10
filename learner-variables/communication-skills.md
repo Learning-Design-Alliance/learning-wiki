@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 191 claims (134 show a difference, 32 mixed, 25 no difference) · 158 studies (53 causal, 26 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 20 of 158 report an effect size · 188 claims rest on one study
+> **Evidence** · 194 claims (136 show a difference, 33 mixed, 25 no difference) · 161 studies (55 causal, 27 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 21 of 161 report an effect size · 191 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -254,6 +254,9 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [Seventh-grade students taught with generative learning assisted by teaching aids reached the minimum completeness criterion of 70 in written mathematical communication ability](../claims/generative-learning-teaching-aids-reaches-completeness-70.md) [+M] — measured as an outcome of the instruction studied
 - [The completeness proportion of written mathematical communication ability was better under generative learning assisted by teaching aids (87.5%) than under discovery learning (72.5%)](../claims/generative-completeness-proportion-better-than-discovery.md) [+M] — measured as an outcome of the instruction studied
 - [The improvement (normalized gain) in written mathematical communication ability was higher under generative learning assisted by teaching aids than under discovery learning](../claims/generative-gain-improvement-higher-than-discovery.md) [+M] — measured as an outcome of the instruction studied
+- [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](../claims/bebs-child-language-gains.md) [~M] — measured as an outcome of the instruction studied
+- [Mathematical communication skills of 7th-grade algebra students taught with the PINTER model are better than those of students taught with traditional learning](../claims/pinter-communication-better-than-traditional.md) [+M] — measured as an outcome of the instruction studied
+- [PBL curricula instill more confidence in social and communication skills among undergraduate medical students](../claims/pbl-confidence-social-communication-skills.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

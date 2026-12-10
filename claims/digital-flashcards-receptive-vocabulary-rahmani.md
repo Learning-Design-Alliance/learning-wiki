@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: teymouri-r-2024
     title: Teymouri R 2024
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review reports, citing Rahmani et al. (2022), that learners using digital flashcards on mobile devices showed significantly greater improvements in receptive vocabulary knowledge than those using paper-based word lists. [→ Teymouri R 2024](#teymouri-r-2024)
@@ -56,3 +56,4 @@ Narrative review attributing this second-hand finding to Rahmani et al. (2022); 
 - [A larger percentage of the paper-flashcard group studied the target vocabulary outside class than the digital-flashcard group](pf-group-more-out-of-class-study-time.md) — related
 - [Productive vocabulary scores rose significantly from pre-test to post-test within both the paper-flashcard and digital-flashcard groups in the 12-week study](pf-df-significant-pv-gains.md) — related
 - [MAVL with digital flashcards yields higher vocabulary gains than traditional methods in EFL contexts](mavl-higher-vocabulary-gains-than-traditional.md) — a broader claim this one bears on
+- [The digital flashcard group outperformed the paper flashcard and word-list groups, and paper flashcards outperformed the word list, on post-test academic vocabulary](df-outperform-paper-flashcards-word-lists.md) — related
