@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 397 claims (273 show a difference, 76 mixed, 48 no difference) · 263 studies (105 associational, 73 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 63 of 263 report an effect size · 385 claims rest on one study
+> **Evidence** · 397 claims (273 show a difference, 76 mixed, 48 no difference) · 263 studies (105 associational, 73 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 64 of 263 report an effect size · 385 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.

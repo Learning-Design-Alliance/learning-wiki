@@ -14,7 +14,7 @@ generated:
 # Problem Solving
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 20 claims (10 for, 8 mixed, 2 against) · 29 studies (11 causal, 6 review, 5 theoretical, 2 quant-synthesis, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 7 of 29 report an effect size · 16 claims rest on one study
+> **Evidence** · 20 claims (10 for, 8 mixed, 2 against) · 29 studies (11 causal, 6 review, 5 theoretical, 2 quant-synthesis, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 8 of 29 report an effect size · 16 claims rest on one study
 
 ## Description
 Problem solving is the element in which learners identify, analyze, and respond to a challenge by generating and evaluating possible solutions. It is useful when the instructional goal is not only recall, but reasoned action in the face of constraints.

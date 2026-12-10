@@ -51,7 +51,7 @@ sources:
 # Inquiry-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 119 claims (73 for, 36 mixed, 10 against) · 117 studies (50 causal, 20 quant-synthesis, 13 theoretical, 12 review, 11 design, 7 qualitative, 4 associational), `q1`–`q4` · 28 of 117 report an effect size · 105 claims rest on one study
+> **Evidence** · 119 claims (73 for, 36 mixed, 10 against) · 117 studies (50 causal, 20 quant-synthesis, 13 theoretical, 12 review, 11 design, 7 qualitative, 4 associational), `q1`–`q4` · 29 of 117 report an effect size · 105 claims rest on one study
 
 ## Conditional relationship
 

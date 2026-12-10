@@ -49,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 3 associational `r1` · `q2`–`q3`
-> **Currency** · newest study 2007 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 

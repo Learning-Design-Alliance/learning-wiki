@@ -24,7 +24,7 @@ sources:
 # Children who are among the youngest in their school grade score lower in mathematics and science at grades 4 and 8 across OECD countries, and the gap shrinks but persists
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small · n=TIMSS 1995 and 1999, 228,629 student observations in 10 OECD countries (grade 4) and 18 (grade 8); US ECLS-K n=6,091 and NELS n=15,155
+> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small · n=228,629 TIMSS student observations; US ECLS-K 6,091, NELS 15,155
 > **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
 
 A single school-entry cut-off date makes the oldest children in a grade about a year older than the youngest. This claim is about that within-grade **relative age**, measured as birth month relative to the cut-off, not about how old children are when the whole cohort starts school.

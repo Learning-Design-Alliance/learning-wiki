@@ -13,7 +13,7 @@ generated:
 # Age and Developmental Stage
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 291 claims (189 show a difference, 64 mixed, 38 no difference) · 241 studies (99 associational, 50 causal, 33 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 32 of 241 report an effect size · 288 claims rest on one study
+> **Evidence** · 293 claims (191 show a difference, 64 mixed, 38 no difference) · 242 studies (99 associational, 51 causal, 33 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 33 of 242 report an effect size · 290 claims rest on one study
 
 ## Description
 Age and developmental stage cover a learner's chronological age, grade level, and the cognitive, language and social development that comes with them. Research uses them as a predictor (growth curves, when skills emerge), as a moderator (an approach that works for older students but not younger ones, or for adults but not children) and to define a population (early childhood, adolescents, adult learners). Age is often a stand-in for what actually matters, such as prior knowledge, reading skill or self-regulation, so a finding that differs by age is a reason to ask which of those it reflects.

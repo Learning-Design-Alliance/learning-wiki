@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Among four DIEW model variations, the complete mediation model best described the data: discourse-level oral language and transcription skills directly related to writing, while other language and cognitive skills related to writing only indirectly. [→ Kim Young-Suk Grace 2017](#kim-young-suk-grace-2017)

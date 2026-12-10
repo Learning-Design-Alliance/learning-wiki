@@ -5,8 +5,8 @@ description: Vicarious failure with high solution diversity is as effective as e
 id: vf-high-as-effective-as-pf
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-18
+  by: "process:article-ingest"
+  at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2025
 sources:
@@ -45,6 +45,7 @@ In the same randomized four-condition experiment, Bonferroni-corrected post-hoc 
 
 
 ## Related Claims
+- [Generating solutions before instruction beat studying peers' failed solutions on conceptual understanding and transfer, while studying them beat instruction first on conceptual understanding only](generating-solutions-beats-studying-peer-failures.md) — reports the opposite, with a different vicarious condition
 - [No significant differences among PF, VF-high, VF-low, and DI conditions on procedural knowledge acquisition](no-condition-effect-procedural-knowledge.md) — related
 - [Students observing high-diversity vicarious failure (VF-high) significantly outperform students in VF-low and DI conditions on conceptual knowledge](vf-high-outperforms-vf-low-and-di-conceptual.md) — related
 - [Observing the complete problem-solving-and-failing process (VF-process) was more effective for conceptual knowledge acquisition than generating one's own failed solutions (PF) prior to instruction](vf-process-outperforms-pf-conceptual-knowledge.md) — related

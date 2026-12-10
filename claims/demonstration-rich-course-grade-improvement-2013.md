@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2013 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The modal grade rose from C to B+ between the 2011 conventional course and the 2013 course with in-class demonstrations, at identical grade thresholds. [→ Muhammad Sabieh Anwar 2013](#muhammad-sabieh-anwar-2013)

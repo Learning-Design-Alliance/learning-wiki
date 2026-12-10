@@ -24,7 +24,7 @@ sources:
 # Being among the youngest in a school grade lowers the chance of being on a university-preparatory track and of entering a four-year college
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · n=British Columbia grade-9 entrants n=106,917; US NELS n=10,200 (SAT/ACT) and n=7,644 (college enrolment)
+> **Evidence** · 1 study · causal `r2` · `q2` · n=106,917 British Columbia students; US NELS 10,200 and 7,644
 > **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
 
 Relative age here is a student's birth month relative to the school-entry cut-off, so the comparison is between the oldest and youngest children of one school cohort.

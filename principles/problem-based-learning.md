@@ -32,7 +32,7 @@ sources:
 # Problem-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 155 claims (68 for, 77 mixed, 10 against) · 93 studies (32 quant-synthesis, 25 causal, 12 review, 8 associational, 8 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 22 of 93 report an effect size · 150 claims rest on one study
+> **Evidence** · 155 claims (68 for, 77 mixed, 10 against) · 93 studies (32 quant-synthesis, 25 causal, 12 review, 8 associational, 8 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 23 of 93 report an effect size · 150 claims rest on one study
 
 ## Conditional relationship
 

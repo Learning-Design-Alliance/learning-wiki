@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2019 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Of nine studies evaluating behaviour change, only the study comparing email-delivered spaced education to no intervention reported improvement (RR 0.75, 95% CI 0.69–0.82), sustained at 18 months. [→ Tudor Car Lorainne 2019](#tudor-car-lorainne-2019)

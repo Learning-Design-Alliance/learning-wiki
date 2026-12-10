@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Overall difficulty index values improved significantly from pre- to post-training (χ²=11.61, p=0.003), with moderate-difficulty items rising from 62.5% to 76.3% and easy items falling from 36.7% to 22.5%. [→ Abdulghani 2015](#abdulghani-2015)

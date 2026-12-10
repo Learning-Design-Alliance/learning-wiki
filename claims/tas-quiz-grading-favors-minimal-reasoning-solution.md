@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 1 associational `r1`, 1 qualitative `r2` · `q2`
-> **Currency** · newest study 2016 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 

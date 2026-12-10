@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The digital flashcard group outperformed both the paper flashcard group and the word-list control group on post-test NAWLT and VKT scores (p < 0.001). [→ Xodabande I 2022](#xodabande-i-2022)

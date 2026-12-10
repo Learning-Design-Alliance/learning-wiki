@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Most quantitative studies indicate minor change in sharing, team reflection, team activity, co-construction and constructive conflict, with mean differences between .01 and .15. [→ Andreas Widmann 2025](#andreas-widmann-2025)

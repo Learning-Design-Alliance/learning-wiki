@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2021 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Emotional empathy increased significantly after the intervention (d = 0.60), and emotional control and regulation increased significantly (d = 0.38). [→ Sergio Rivera-Pérez 2021](#sergio-rivera-perez-2021)

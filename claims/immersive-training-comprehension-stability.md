@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Comprehension performance was significantly better in the immersive than the auditory training session (main effect of modality). [→ Vanessa Frei & Nathalie Giroud 2025](#vanessa-frei-nathalie-giroud-2025)

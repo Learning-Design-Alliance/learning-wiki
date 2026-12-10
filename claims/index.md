@@ -2,7 +2,7 @@
 
 Empirical claims with evidence ratings, sources, and competing views.
 
-**94416 entries** · 0 stable · 94416 in review · 0 drafts
+**94417 entries** · 0 stable · 94417 in review · 0 drafts
 
 ---
 
@@ -29476,6 +29476,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Generating predictions does not by itself improve overall memory performance relative to generating examples](prediction-no-memory-advantage-over-example.md) - Generating predictions does not by itself improve overall memory performance relative to generating examples
 * [Generating predictions is effective from lower elementary grades onward, with children benefiting more from predicting than from generating examples](predicting-effective-young-children.md) - Generating predictions is effective from lower elementary grades onward, with children benefiting more from predicting than from generating examples
 * [Generating questions is effective for university students but likely ineffective for younger elementary students, working at intermediate ages only with instructional scaffolding](question-generation-ineffective-young.md) - Generating questions is effective for university students but likely ineffective for younger elementary students, working at intermediate ages only with instructional scaffolding
+* [Generating solutions before instruction beat studying peers' failed solutions on conceptual understanding and transfer, while studying them beat instruction first on conceptual understanding only](generating-solutions-beats-studying-peer-failures.md) - In one randomized study of standard deviation with ninth-graders, problem solving before instruction outperformed studying and evaluating peers' failed solutions, which in turn outperformed instruction first on conceptual understanding but not on transfer.
 * [Generating their own faulty variance formulas first helped students appreciate strengths and weaknesses of non-standard formulas, unlike directly taught students](generate-first-variance-appreciation.md) - Generating their own faulty variance formulas first helped students appreciate strengths and weaknesses of non-standard formulas, unlike directly taught students
 * [Generation 5 LLMs reach near-perfect scores on text-based undergraduate physics benchmarks, with standard errors near zero](gen5-llms-saturate-text-physics-benchmarks.md) - Generation 5 LLMs reach near-perfect scores on text-based undergraduate physics benchmarks, with standard errors near zero
 * [Generation and elaboration specificity correlate for autobiographical memory but not for problem solving in both age groups](generation-elaboration-correlation-memory-only.md) - Generation and elaboration specificity correlate for autobiographical memory but not for problem solving in both age groups

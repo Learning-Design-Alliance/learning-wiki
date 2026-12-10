@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Two-way ANOVA found no significant main effects of condition or prior knowledge, nor an interaction, on students' frequency of engaging with optional tasks (overall M = 55% of opportunities). [→ Man Su 2025](#man-su-2025)

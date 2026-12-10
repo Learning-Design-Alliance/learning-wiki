@@ -1,6 +1,6 @@
 {
 "counts":{
-"claim":94416,
+"claim":94417,
 "design":6357,
 "element":1057,
 "learner-variable":75,
@@ -34521,6 +34521,7 @@
 "generating-for-others-beats-notetaking-question-generation":"generating-for-others-beats-notetaking-question-generation",
 "generating-harder-than-interpreting-expressions":"generating-harder-than-interpreting-expressions",
 "generating-hypotheses-discordant-data-final-diagnoses":"generating-hypotheses-discordant-data-final-diagnoses",
+"generating-solutions-beats-studying-peer-failures":"generating-solutions-beats-studying-peer-failures",
 "generation-approaches-elicit-more-elaborative-processes":"generation-approaches-elicit-more-elaborative-processes",
 "generation-approaches-elicit-more-learning-processes":"generation-approaches-elicit-more-learning-processes",
 "generation-differences-drawing-centrality":"generation-differences-drawing-centrality",

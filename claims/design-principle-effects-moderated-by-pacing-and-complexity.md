@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · quant-synthesis `r3` · `q3` · `i2` medium
-> **Currency** · newest study 2022 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 <!-- title before 2026-10-14: Design principle effects are moderated by pacing and element interactivity, but not by learner prior knowledge -->
 

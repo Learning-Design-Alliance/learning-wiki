@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 review `r3` · `q2`–`q3`
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 This claim concerns [case-based learning](../elements/case-based-learning.md) — instruction organized around the analysis of realistic, contextualized cases — and its effect on performance on course examinations relative to conventional instruction.
 

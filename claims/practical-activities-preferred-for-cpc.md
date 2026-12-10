@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Practical training scenarios, cardiac re-certification, e-learning followed by related practice, and simulation manikin training were rated relevant by large majorities of both cohorts. [→ Knox S 2015](#knox-s-2015)

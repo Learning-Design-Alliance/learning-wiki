@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r3` · `q3`
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Mathematics self-concept predicted future skill gains via lagged effects (β2 = [.111, .159], p < .001), with contemporaneous effects nonsignificant. [→ Núñez-Regueiro 2026](#nunez-regueiro-2026)

@@ -3086,6 +3086,13 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ## 2026-12-04
 
+* **Structure**: [claims/pf-vf-process-not-superior-to-vf-outcome](claims/pf-vf-process-not-superior-to-vf-outcome.md) — Related claim link to generating-solutions-beats-studying-peer-failures (Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107)
+* **Structure**: [claims/vf-process-outperforms-pf-conceptual-knowledge](claims/vf-process-outperforms-pf-conceptual-knowledge.md) — Related claim link to generating-solutions-beats-studying-peer-failures (Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107)
+* **Structure**: [claims/vf-high-as-effective-as-pf](claims/vf-high-as-effective-as-pf.md) — Related claim link to generating-solutions-beats-studying-peer-failures (Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107)
+* **Claim**: [principles/productive-failure](principles/productive-failure.md) — Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107: vicarious-failure comparison listed under further evidence
+* **Source**: [claims/rsm-diversity-correlates-with-pf-learning](claims/rsm-diversity-correlates-with-pf-learning.md) — Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107: solution-count correlations added as evidence
+* **Source**: [claims/productive-failure-improves-conceptual-learning](claims/productive-failure-improves-conceptual-learning.md) — Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107: evidence entry re-read from the full text (n, d values, procedural F, i3, r2)
+* **Ingest**: [claims/generating-solutions-beats-studying-peer-failures](claims/generating-solutions-beats-studying-peer-failures.md) — Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107: new claim (Study 2, PF vs VF vs DI)
 * **Ingest**: [strategies/novice-structured-vp-solving-strategy](strategies/novice-structured-vp-solving-strategy.md) — Ingested from oa-w2236389059 (The effect of constructing versus solving virtual patient cases on transfer of learning: a randomized trial) via eval_harness.py + ingest_extractions.py
 * **Ingest**: claims/transfer-in-only-assessment-limit (removed 2026-12-04) — Ingested from oa-w2236389059 (The effect of constructing versus solving virtual patient cases on transfer of learning: a randomized trial) via eval_harness.py + ingest_extractions.py
 * **Ingest**: [claims/expertise-reversal-vp-construction-hypothesis](claims/expertise-reversal-vp-construction-hypothesis.md) — Ingested from oa-w2236389059 (The effect of constructing versus solving virtual patient cases on transfer of learning: a randomized trial) via eval_harness.py + ingest_extractions.py

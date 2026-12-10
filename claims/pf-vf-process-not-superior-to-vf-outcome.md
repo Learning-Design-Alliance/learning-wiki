@@ -5,8 +5,8 @@ description: Students who generated their own solutions or observed the full pro
 id: pf-vf-process-not-superior-to-vf-outcome
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-15
+  by: "process:article-ingest"
+  at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2021
 sources:
@@ -45,6 +45,7 @@ In the same ANCOVA on conceptual knowledge with covariates, the second a priori 
 
 
 ## Related Claims
+- [Generating solutions before instruction beat studying peers' failed solutions on conceptual understanding and transfer, while studying them beat instruction first on conceptual understanding only](generating-solutions-beats-studying-peer-failures.md) — reports the opposite
 - [PF students reported more awareness of knowledge gaps than example observers, but awareness of knowledge gaps did not correlate with conceptual knowledge acquisition](knowledge-gap-awareness-not-linked-to-learning.md) — related
 - [Prior knowledge moderated the VF-process advantage over PF: the benefit of observing the process grew with prior knowledge, while in the PF condition prior knowledge showed only a small, non-significant correlation with post-test performance](prior-knowledge-moderates-vf-process-vs-pf.md) — related
 - [Observing the complete problem-solving-and-failing process (VF-process) was more effective for conceptual knowledge acquisition than generating one's own failed solutions (PF) prior to instruction](vf-process-outperforms-pf-conceptual-knowledge.md) — reports the opposite

@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Students reported organizational challenges—time constraints, curriculum structure, trainer shortages, and poor coordination—that limited simulation learning opportunities. [→ Niyongombwa Irenee 2025](#niyongombwa-irenee-2025)

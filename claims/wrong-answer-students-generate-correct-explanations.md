@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2019 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` On Two Boats Q1, 11 of the 13 students who believed strongly in the incorrect answer provided a valid explanation for the correct answer when prompted. [→ Nolan K. Weinlader 2019](#nolan-k-weinlader-2019)

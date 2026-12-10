@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` OHB-Composite sustainability of RR-OHE over six months was about 100% higher than one-time OHE (OR: 2.22, CI: 2.08–2.37 vs OR: 1.18, CI: 1.11–1.25). [→ Haleem Abdul 2016](#haleem-abdul-2016)
