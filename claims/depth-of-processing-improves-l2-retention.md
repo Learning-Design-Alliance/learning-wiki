@@ -56,3 +56,4 @@ The article reports, citing Hulstijn and Laufer (2001), a study of advanced L2 l
 - [Grades themselves, regardless of formula, detrimentally affect creative thinking, long-term retention, interest in learning, and preference for challenging tasks](grades-detrimental-creative-thinking-retention.md) — related
 - [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — related
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — related
+- [Design thinking cultivation, interest-based goals, and knowledge integration capabilities showed good improvement and long-term learning effects](design-thinking-knowledge-integration-improvement.md) — related

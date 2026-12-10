@@ -96,3 +96,4 @@ Results-section synthesis describing narrative medicine as an approach that "has
 - [Students self-assessed all five targeted skills as significantly improved after the combined simulation and bedside course](self-assessed-competence-gains-pain-course.md) — a narrower finding that bears on this claim
 - [Core concepts such as active listening and respect emerge after the lecture curriculum but decrease in prominence after the clinical skills curriculum](active-listening-respect-not-instilled.md) — related
 - [Reflective writing interventions significantly changed student empathy in all analysed studies](reflective-writing-empathy-change.md) — a narrower finding that bears on this claim
+- [PBL curricula instill more confidence in social and communication skills among undergraduate medical students](pbl-confidence-social-communication-skills.md) — related

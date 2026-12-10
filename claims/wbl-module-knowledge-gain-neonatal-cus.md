@@ -51,3 +51,4 @@ One-group pre/post knowledge assessment of 22 trainees completing both 12-item t
 - [One year after implementation, 78% of surveyed trainees reported still using their neonatal CUS interpretation skills and sharing them with junior trainees](wbl-module-one-year-behaviour-change.md) — related
 - [Trainees reported high satisfaction with the module, with all respondents agreeing the training was excellent and 91% finding the content relevant to practice](wbl-module-satisfaction-neonatal-cus.md) — related
 - [E-learning test performance rose significantly from pre-test to post-test after the online ultrasound modules, in one uncontrolled pre-post study](e-learning-post-test-score-improvement-us-modules.md) — a narrower finding that bears on this claim
+- [The largest hands-on self-efficacy gain was performing hip ultrasound on a neonate, while making a final diagnosis showed the least](largest-se-gain-hip-ultrasound-neonate.md) — related

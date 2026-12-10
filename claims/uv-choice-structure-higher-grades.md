@@ -55,3 +55,4 @@ In the same RCT's performance analyses, the choice contrast compared the choice 
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Choice-based personalization did not affect assignment submission likelihood, essay length, or self-reported time-on-task](choice-personalization-no-assignment-effort-effect.md) — related
 - [The utility-value intervention produced a small significant improvement in course grade for all students on average (d = 0.06)](uv-intervention-small-main-effect-course-grade.md) — related
+- [Students who perceive high utility value in giving peer feedback may give better feedback (authors' expectancy-value interpretation)](utility-value-better-peer-feedback.md) — related

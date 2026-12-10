@@ -56,3 +56,4 @@ Cross-sectional survey (STROBE-reported) of 585 undergraduates at a Brazilian fe
 - [Low physical activity and psychological distress are highly prevalent among Saudi physical therapy students](high-prevalence-low-activity-distress-saudi-pt-students.md) — related
 - [Most students reported that the pandemic worsened their academic performance (75.0%) and professional outlook (52.0%), and 85.1% felt overloaded with academic activities](students-report-pandemic-worsened-performance-and-outlook.md) — related
 - [Moderate-to-severe stress and depression are highly prevalent among the sampled medical students](high-stress-depression-prevalence-ksu-medical-students.md) — a narrower finding that bears on this claim
+- [Canadian postsecondary students report high rates of mental health conditions, and chronic distress reduces students' capacity to learn](canadian-student-mental-health-prevalence-impairs-learning.md) — related

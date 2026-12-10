@@ -48,3 +48,4 @@ Multiple stepwise linear regression with dummy-coded group inclusion as dependen
 - [Law enforcement recruits who graduated were significantly faster in the 75-yard pursuit run than recruits who separated due to physical training failures or injury](grad-faster-75pr-than-sepfi.md) — related
 - [Graduating recruits completed significantly more MSFT shuttles than recruits who separated for personal reasons or for physical training failures or injury](grad-more-msft-shuttles-than-seppr-sepfi.md) — related
 - [Recruits who failed academic or scenario training were significantly older than graduates, and age predicted inclusion in that separation group](sepas-older-than-grad-age-predicts.md) — possibly the same claim (merge candidate)
+- [Age and teaching course predict resistance to change only trivially, with an insignificant regression model fit](age-course-regression-insignificant-fit.md) — related

@@ -71,3 +71,4 @@ Model 2 of the same regression tested intervention moderation of these self-repo
 - [Students with disabilities are more likely than nondisabled peers to be nominated as victims and bully-victims and less likely to be noninvolved in peer victimization](swd-more-likely-victims-bully-victims.md) — related
 - [Students with disabilities show more stable peer victimization involvement across fifth and sixth grade, whereas academically gifted students show less stable involvement](swd-stable-victimization-involvement.md) — related
 - [The SEALS intervention showed no significant effect on peer victimization subtype placement, but students in intervention schools showed less variability in involvement over time](seals-no-effect-subtype-placement.md) — related
+- [Students in BASE classrooms experience more supportive peer cultures, belonging, positive peer affiliations, and less peer support for bullying](base-classrooms-student-social-outcomes.md) — related

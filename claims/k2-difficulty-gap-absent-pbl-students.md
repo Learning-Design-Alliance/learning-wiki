@@ -66,3 +66,4 @@ Reported proportions of students answering K2-type questions correctly in the tw
 ## Related Claims
 - [New-curriculum students scored significantly higher on MCQ examinations than old-curriculum students](pbl-higher-mcq-scores-psychiatry.md) — related
 - [E-learning participants rated the knowledge-question questions as easier and fewer rated them difficult compared with traditional-lecture students](e-learning-group-question-ease-perceptions.md) — related
+- [Scenario-based K2 questions rose from 30% to 45.5% of SAQs, while K1 questions fell from 70% to 54.5% from pre-workshop to post-workshop in one group with no comparison group](fdp-workshop-shifts-saqs-toward-k2-scenario-questions.md) — related

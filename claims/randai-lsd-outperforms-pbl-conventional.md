@@ -65,3 +65,4 @@ The same LSD results reported as corrected item-total means for the three classe
 
 ## Related Claims
 - [The RANDAI learning model has a statistically significant effect on pre-service biology teachers' critical thinking skills.](randai-ancova-effect-critical-thinking.md) — a broader claim this one bears on
+- [POPBLSTAD integration produced higher creative thinking scores than STAD, POPBL, and conventional learning](popblstad-higher-creative-thinking-lsd.md) — related

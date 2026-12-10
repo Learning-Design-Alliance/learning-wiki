@@ -52,3 +52,4 @@ The essay's introduction cites multiple studies and a meta-analysis of group wor
 - [First-year engineering students taught integration through group work achieved higher average exam performance ratios than a comparable class taught traditionally](group-work-higher-integration-performance-ratio.md) — related
 - [A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.](no-difference-heterogeneous-vs-random-biology-lab.md) — related
 - [Group work that promotes collaboration toward shared learning goals increases student achievement, persistence, and attitudes toward science.](group-work-increases-achievement-persistence-attitudes.md) — possibly the same claim (merge candidate)
+- [Active learning is reported to increase students' self-efficacy (review-attributed)](active-learning-increases-math-self-efficacy-indonesia.md) — related

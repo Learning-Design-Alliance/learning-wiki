@@ -280,3 +280,5 @@ Intrinsic interest is less reliably shapeable in the short term than utility val
 - [Observer ratings of teachers' motivational-engagement support correlated with students' perceived support (r = .51) and with the richness of students' portfolios (r = .65).](fidelity-observer-ratings-correlate-student-perceptions-portfolios.md) — related
 - [Positive math attitudes enhance performance through increased effort investment](attitudes-enhance-performance-through-effort.md) — a narrower finding that bears on this claim
 - [Generalization of effort's value across physical and cognitive domains is inconsistent](effort-value-generalization-across-domains-inconsistent.md) — related
+- [Interest predicts choosing more cognitively effortful task options across lab and field studies](interest-predicts-effortful-task-choice.md) — a narrower finding that bears on this claim
+- [School interest predicts lower temptation toward entertaining diversions during tedious academic work](school-interest-predicts-lower-temptation.md) — a narrower finding that bears on this claim

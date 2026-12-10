@@ -48,3 +48,4 @@ Third-round ranking results (n = 24 panellists) of the Delphi study, reported in
 ## Related Claims
 - [Third-round expert agreement was fair by Kendall's W (0.22), with most top-ranked competencies in the pedagogic and subject-specific didactic domain](fair-agreement-kendall-w-domain-distribution.md) — related
 - [Public health practice ability receives the highest entropy weight among the five competency dimensions](entropy-weights-practice-ability-highest-dimension.md) — related
+- [Expert teachers have well-developed pedagogical content knowledge and extensive knowledge about their learners](expert-teachers-pck-learner-knowledge.md) — related

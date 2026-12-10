@@ -65,3 +65,6 @@ Random intercept linear mixed effects model (adjusting for within-facility depen
 - [Sex, prior training in healthcare and place of study showed no significant influence on OSCE performance](no-sex-prior-training-study-place-effect-osce.md) — reports the opposite
 - [Male gender is the only significant predictor of lower overall CIA/pCIA knowledge scores in a multivariate regression](male-gender-lower-knowledge-scores.md) — related
 - [Female sex is associated with higher academic scores in linear regression but not with poor performance in multivariable analysis](female-sex-mixed-academic-performance-association.md) — related
+- [Male residents reported larger hands-on skill self-efficacy gains than female residents across all three stations](gender-difference-se-gains-hands-on-stations.md) — related
+- [Male residents reported larger self-efficacy gains than female residents for professionalism and general knowledge](gender-difference-se-gains-knowledge-assessment.md) — related
+- [Deterioration of neonatal resuscitation knowledge and skills was not associated with health workers' background characteristics after adjustment](resuscitation-decay-not-linked-to-worker-characteristics.md) — related

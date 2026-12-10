@@ -55,3 +55,4 @@ ITT regression analysis of Head Start assignment on PPVT, Woodcock–Johnson III
 - [The effect of the offer of Head Start differs by the alternative child care type a child would otherwise receive](head-start-effect-varies-by-alternative-care-type.md) — related
 - [Head Start shows larger effects on cognitive outcomes relative to non-center care than relative to center care, with non-zero effects only for Non-Center Compliers](head-start-larger-effect-noncenter-compliers.md) — related
 - Head Start had small but statistically significant average impacts on children's receptive vocabulary, early reading, early numeracy, and externalizing skills, with no average impact on oral comprehension or self-regulation — related
+- [Younger children and children with special educational needs reported greater feelings of loneliness in the trial](younger-children-send-greater-loneliness.md) — related

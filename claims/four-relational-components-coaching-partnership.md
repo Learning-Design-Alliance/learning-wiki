@@ -64,3 +64,4 @@ Requisite Relationship Components section: focus group data showed coaches empha
 - [Residents and allied healthcare professionals expressed interest in bi-directional, two-way feedback as a valued feature of a multisource feedback program](msf-bidirectional-feedback-interest.md) — related
 - [Freelance game coaches without shared formal training converge on a common session workflow of rapport building, assessment, gameplay observation, diagnosis, targeted feedback, and a closing summary](coach-session-structure-convergence.md) — related
 - [Coaches position personalized, relationship-centered instruction as their primary value over freely available online content](personalized-coaching-value-over-free-content.md) — related
+- [Expert teachers create positive, supportive learning environments and build close relationships marked by mutual respect and trust](expert-teachers-positive-relationships-trust.md) — possibly the same claim (merge candidate)

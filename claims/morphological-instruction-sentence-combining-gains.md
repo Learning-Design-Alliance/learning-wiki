@@ -51,3 +51,4 @@ Multilevel (HLM 7) analysis of posttest sentence-combining scores from 95 interv
 - [Morphological instruction increased correctly spelled morphologically complex words in sentence combining](morphological-instruction-correct-spelling-gains.md) — related
 - [Intervention effects on sentence combining were larger for lower-performing students, though the interaction was not significant when correct spelling was required](morphological-instruction-lower-performers-larger-gains.md) — related
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — a broader claim this one bears on
+- [Writing and spelling instruction improve reading outcomes, including for students with reading difficulties](writing-spelling-instruction-reading-outcomes.md) — related

@@ -66,3 +66,4 @@ Post-course evaluation questions on 5-point Likert scales administered to the 69
 - [More than 91% of surveyed participants appreciated the online physics courses and would recommend them to a peer](kahoot-courses-91-percent-satisfaction-recommendation.md) — related
 - [Teaching and Learning Physics students rated the course extremely useful and unanimously recommended it](tlp-course-evaluations-favorable.md) — related
 - [Most simulator-access students reported the program improved their code management ability and said they would use it again](simulator-users-positive-subjective-satisfaction.md) — related
+- [Participants rated the game-based simulation workshop positively, with 73% reporting it helped them acquire new knowledge](sonogames-participant-feedback-ratings.md) — related

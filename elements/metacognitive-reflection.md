@@ -13,7 +13,7 @@ generated:
 # Metacognitive Reflection
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (2 for, 5 mixed) · 6 studies (2 causal, 2 associational, 1 review, 1 qualitative), `q2`–`q3` · 3 of 6 report an effect size · 7 claims rest on one study
+> **Evidence** · 8 claims (3 for, 5 mixed) · 7 studies (3 causal, 2 associational, 1 review, 1 qualitative), `q1`–`q3` · 3 of 7 report an effect size · 8 claims rest on one study
 
 ## Description
 Metacognitive reflection is the element in which learners examine how they thought, what strategies they used, where they were confused, and what they should do next. It is useful when the goal is to make reflection more explicitly about thinking and strategy, not just about feelings or outcomes.
@@ -43,6 +43,7 @@ Metacognitive reflection is the element in which learners examine how they thoug
 - [Five- and six-year-olds describe changing thoughts more often than changing goals as a metacognitive strategy](../claims/children-change-thoughts-more-than-goals.md) [~W]
 - [Self-reflection prompts improve two specific procedural interviewing skills — specifying the problem behaviour and questioning its consequences — but not procedural skills overall](../claims/self-reflection-improves-specific-procedural-skills.md) [+M] — attached 2026-11-06 from Hoang April et al. (2025), which proposed "Asynchronous Triple P clinical skills training module with structured self-reflection prompts and mindfulness activity"; tests this page's relationship.
 - [Self-reflection prompts do not improve self-reported confidence or self-efficacy despite observed skill gains](../claims/self-reflection-no-gain-self-reported-confidence-efficacy.md) [~M] — attached 2026-11-06 from Hoang April et al. (2025), which proposed "Asynchronous Triple P clinical skills training module with structured self-reflection prompts and mindfulness activity".
+- [Experimental-group self-regulation journals showed changes in learner actions from the first meeting to the last meeting](../claims/journal-actions-changed-across-meetings.md) [+W] — attached 2026-12-10 from Winarti. et al. (2022), which proposed "Self-regulation journal structured by six MAI-based self-regulation indicators".
 
 ## Related Elements
 - [Reflection Activities](reflection-activities.md)

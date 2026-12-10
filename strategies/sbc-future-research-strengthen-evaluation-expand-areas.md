@@ -44,7 +44,8 @@ The review recommends that researchers strengthen the evaluation of SBC proposal
 - [SBC use in engineering and CS tertiary education clusters into five application areas: laboratories and e-learning, computing education, robotics, IoT, and persons with disabilities](../claims/sbc-five-educational-application-areas.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Expand design education research with qualitative and quantitative student responses and more case types](expand-studio-research-student-responses-data.md)
 
 ## Examples
 -

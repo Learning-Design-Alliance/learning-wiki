@@ -173,3 +173,5 @@ gamified vocabulary practice.
 - [Teachers perceive significantly higher student motivation in gamified examinations than in traditional examinations](gamified-exams-higher-perceived-motivation.md) — a narrower finding that bears on this claim
 - [Teachers find little difference in student performance between gamified and traditional examinations](gamified-exams-performance-little-difference.md) — related
 - [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — a narrower finding that bears on this claim
+- [The effect of gamification on attempts changed over time: moderate-to-large at time-points one and two, insignificant at three to five, small-to-moderate at six and seven](gamification-attempts-effect-varies-over-time.md) — a narrower finding that bears on this claim
+- [Gamification had an overall positive effect on CS1 STEM students' behavioral outcomes and was not negative at any point in time](gamification-overall-positive-behavioral-outcomes.md) — a narrower finding that bears on this claim

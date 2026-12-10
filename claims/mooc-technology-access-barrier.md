@@ -68,3 +68,4 @@ The review's synthesis of barriers reported in the included studies (e.g., Frict
 - [WWSL gives students around-the-clock access to experimental setups and lets any Internet-connected student participate regardless of location](wwsl-around-the-clock-and-location-independent-access.md) — related
 - [Focus-group discussion identified poor internet connectivity and limited on-campus IT facilities as key barriers, and students recommended blended rather than replacement implementation](fgd-barriers-and-implementation-suggestions.md) — related
 - [A minority of students preferred the offline task over the online task because of poor internet access](quarter-preferred-offline-due-poor-internet.md) — a narrower finding that bears on this claim
+- [Daily access to electricity, internet, and the learning hub were the main obstacles reported by Kakuma students](electricity-internet-hub-access-barriers.md) — related

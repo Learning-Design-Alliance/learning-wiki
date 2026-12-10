@@ -102,3 +102,4 @@ The review's challenges synthesis (RQ2, Table 2) codes challenges to learners (d
 - [E-learning is resource-intensive in time, cost and labour](e-learning-resource-intensive-barrier.md) — related
 - [Implementation challenges of K-12 flipped classrooms fall into three themes: student-related, faculty, and operational challenges](k12-flipped-challenges-three-themes.md) — related
 - [Parental and teacher attitudes and technology infrastructure costs are barriers to adopting games in schools](barriers-to-dgbl-adoption-attitudes-and-infrastructure.md) — related
+- [Barriers to web-based distance education in higher education cluster into personal, institutional, and pedagogical factors, with teachers' lack of computer skills the most frequently encountered barrier](ict-barriers-personal-institutional-pedagogical.md) — related

@@ -70,6 +70,7 @@ The authors recommend treating AI-enhanced simulation as an augmenting strategy 
 - [Use simulation and technology-based teaching to relieve clinical space demand in large cohorts](simulation-relieve-clinical-space-demand-large-cohorts.md)
 - [Use AI to monitor and support peer collaborations rather than replace them, combining modalities by affordance](ai-monitors-and-supports-peer-collaboration.md)
 - [Implement E-learning in pharmacology as a blended complement to didactic teaching, attending to self-directed learning dimensions, IT access and user support](blended-elearning-complement-didactic-pharmacology.md)
+- [New education technologies should mimic the key features of face-to-face teaching](mimic-face-to-face-features-in-emerging-technologies.md)
 
 ## Examples
 -

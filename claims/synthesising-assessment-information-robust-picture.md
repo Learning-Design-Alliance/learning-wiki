@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2019
+source_checked: 2026-12-10
 recheck_by: 2022
 sources:
   - id: tweed-m-2019
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q1`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` Single pieces of information from independent assessment events may generate different interpretations of readiness to progress, but synthesising them constructs a more robust picture. [→ Tweed M 2019](#tweed-m-2019)

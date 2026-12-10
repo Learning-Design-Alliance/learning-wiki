@@ -73,3 +73,4 @@ Frequency distribution of final-test scores in the control class, presented as F
 - [BOPPPS-flipped classroom reform is linked to significantly higher final examination scores and a distribution shift toward higher grade intervals](boppps-flipped-higher-final-exam-scores.md) — related
 - [Dropout rate, pass rate, academic achievement and correct-answer rate favoured the flipped classroom but did not reach statistical significance](fc-neurosurgery-secondary-outcomes-not-significant.md) — related
 - [Students showed strong mathematical reasoning on AI-related tasks, with 47.83% achieving the highest score on frequency-distribution interpretation and 43.48% scoring full marks on set-theory tasks](ai-path-strengthens-frequency-and-set-reasoning.md) — related
+- [The BOPPPS score advantage concentrated in the 80–89 band, with more control students in the 70–79 band, in a post-hoc reading of the score distribution](boppps-score-range-80-89-gain-pattern.md) — related

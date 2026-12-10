@@ -52,3 +52,4 @@ Nonrandomized control group pretest-posttest quasi-experiment with two classes o
 - [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related
+- [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related

@@ -48,6 +48,7 @@ The authors' program recommendations: focus recruitment on underrepresented stud
 ## Related Strategies
 
 - [Advise community college students to enroll in developmental mathematics in their first semester before continuing astronomy coursework](early-developmental-math-advisement-astronomy-strategy.md)
+- [Put first-year success programs in place — individualized coaching, writing classes, and first-year seminars — to improve retention](first-year-success-programs-strategy.md)
 
 ## Examples
 -

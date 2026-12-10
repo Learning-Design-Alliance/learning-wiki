@@ -47,3 +47,4 @@ Ascertaining-stage testing of 215 senior pupils in gymnasium №7 and school №
 ## Related Claims
 - [After the forming experiment, the share of senior pupils at a high level of environmental education rose from 10% to 25%](post-experiment-levels-shift-environmental-education.md) — related
 - [Ascertaining experiment found practical-content tasks rarely solved and half of pupils lacking general learning skills without dedicated teaching](ascertaining-experiment-skills-gaps.md) — related
+- [Before the intervention, only 12.46% of Aceh senior high students mastered conceptual knowledge and only 23.2% mastered environmental literacy, both in the low category](aceh-students-low-baseline-conceptual-knowledge-environmental-literacy.md) — related

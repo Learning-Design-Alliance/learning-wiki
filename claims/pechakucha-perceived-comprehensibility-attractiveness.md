@@ -49,3 +49,4 @@ Chi-square comparisons of participants' opinions on the training method (Table 3
 - [Nursing students trained with the PechaKucha method achieve higher deep breathing and coughing exercise skill scores than students trained with traditional PowerPoint instruction](pechakucha-higher-db-and-c-skill-scores.md) — related
 - [Nursing students report higher satisfaction with PechaKucha-based DB&C training than with traditional PowerPoint instruction](pechakucha-higher-satisfaction-vas.md) — related
 - [The difference between groups in finding the training method enjoyable and effective was not statistically significant](pechakucha-enjoyable-effective-null.md) — related
+- [No statistically significant L2B effects on school engagement, opinions about school, or school absence](l2b-no-school-engagement-opinions-absence-effects.md) — related

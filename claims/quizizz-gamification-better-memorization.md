@@ -60,3 +60,5 @@ The review reports, citing Mirzoyeva and Gurbanova (2021), a study of an online 
 - [Reward techniques show positive meta-analytic effects for gamification and personalization, but perceptual fluency did not directly affect learning outcomes](reward-techniques-meta-analytic-effects-mixed.md) — related
 - Digital game-based vocabulary learning increases children's motivation compared with traditional methods — related
 - [Gamification of web-based learning improves academic achievement among primary school students learning English](gamification-web-learning-improves-primary-achievement.md) — related
+- [Quizizz-supported outside-classroom vocabulary practice produced no significant overall vocabulary test advantage over paper-based study](quizizz-overall-vocabulary-no-significant-difference.md) — reports the opposite
+- [Quizizz practice scores correlated significantly and favorably with in-class vocabulary test scores](quizizz-practice-test-score-correlations.md) — related

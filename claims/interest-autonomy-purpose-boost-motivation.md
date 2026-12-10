@@ -75,3 +75,4 @@ The synthesis reports that autonomy and meaningful goals improve intrinsic motiv
 - [The most valued motivational item was autonomy or freedom of choice of the skills to acquire (M = 8.33)](maes-autonomy-choice-main-motivational-stimulus.md) — a narrower finding that bears on this claim
 - [The review reports that constructivist approaches foster intrinsic motivation through autonomy over learning](constructivist-approaches-foster-intrinsic-motivation.md) — related
 - [Autonomy is critical to teacher occupational wellbeing, increasing motivation and job satisfaction, while bureaucratic processes and unclear role expectations decrease autonomy](teacher-autonomy-wellbeing.md) — a narrower finding that bears on this claim
+- [MPOWER did not significantly change composite purpose, purpose meaningfulness, or purpose engagement](mpower-no-effect-composite-purpose-subscales.md) — related

@@ -53,3 +53,4 @@ Group comparison of 100 Dutch-speaking students with dyslexia and 100 matched co
 - [Semantic abilities indirectly predict word decoding efficiency in children with dyslexia via phonological awareness and rapid naming](semantics-indirect-word-decoding-dyslexia.md) — related
 - [Spelling deficits in higher-education students with dyslexia are large and similar at word level and sentence level](dyslexia-he-spelling-deficit-word-sentence.md) — related
 - [The cognitive profile of Dutch-speaking higher-education students with dyslexia corresponds closely to the English-language meta-analytic profile](dyslexia-profile-generalizes-across-languages.md) — related
+- [In children with dyslexia, reading accuracy for text and non-words rose from pre-test to post-test after ICT, but word-reading accuracy did not change, in a single-group pre-post study](ict-exp1-reading-accuracy-gains.md) — related

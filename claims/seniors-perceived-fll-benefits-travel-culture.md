@@ -48,3 +48,4 @@ Questionnaire results from the senior experimental group: the strongest agreemen
 - [Senior learners attribute their satisfaction with foreign language learning to social contacts, a new activity, younger tutors, and a new environment](open-ended-reasons-senior-fll-satisfaction.md) — related
 - [Teachers rate independent study, travel and living in other cultures, and administrator support as the most helpful experiences for preparing IFLT, while rating intercultural training courses low](experiences-rated-helpful-iflt-preparation.md) — related
 - [Young adult language learners show little improvement in subjective happiness despite good learning outcomes, valuing FLL mainly for career benefit](young-adults-fll-no-happiness-gain.md) — related
+- [Older adults attending foreign language courses report high positive emotional and social well-being outcomes from FLL](fll-high-wellbeing-outcomes-seniors.md) — a broader claim this one bears on

@@ -76,3 +76,4 @@ Authors' qualitative class observations during the treatment (students' activiti
 - [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — related
 - [Interactive media alone did not increase questioning and opinion expression; verbal interaction still depended on teacher prompting](sahat-verbal-interaction-teacher-prompting.md) — related
 - [Students taught with cube-presented materials showed more enthusiasm and engagement than students given the same exploration materials on paper worksheets](cube-presentation-engagement-observation.md) — related
+- [Authors' observations during implementation indicated each PjBFC syntax supported critical thinking development in the MPPG course](cl-pjbfc-syntax-observations-ct.md) — related

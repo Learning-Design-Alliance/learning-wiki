@@ -47,6 +47,7 @@ The report recommends that CCSS implementation in AI/AN communities combine an "
 - [Adapt RaT curricula to local cultural, institutional, and workforce characteristics rather than directly adopting Western-designed programs](contextually-adapted-rat-program-design.md)
 - [Local adaptation of the framework across diverse contexts](pat-framework-local-adaptation.md)
 - [Culturally based professional development that grounds curriculum in Hawaiian place and culture](culturally-grounded-faculty-development-hawaii-astronomy.md)
+- [Adapt enrichment programme resources so they are fully aligned to the national curriculum in content, sequence and language](adapt-mep-resources-to-national-curriculum.md)
 
 ## Examples
 -

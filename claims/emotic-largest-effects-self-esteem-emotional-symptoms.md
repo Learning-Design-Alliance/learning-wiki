@@ -48,3 +48,4 @@ Post-hoc effect-size reporting from the same randomised MANCOVA: the authors pri
 - [The Quiet Time Transcendental Meditation program reduced teacher-rated emotional and behavioral difficulties in primary school children compared to a waiting list condition](qt-meditation-reduces-sdq-difficulties.md) — related
 - [A 15-session socio-emotional competencies program significantly reduced school violence among third-grade primary students relative to a regular-curriculum control group](socio-emotional-program-reduced-school-violence-third-grade.md) — related
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — related
+- [No statistically significant interaction between gender and self-esteem or between gender and total socio-emotional competence](no-gender-interaction-self-esteem-sec.md) — related

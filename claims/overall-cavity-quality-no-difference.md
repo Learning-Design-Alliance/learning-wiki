@@ -47,3 +47,4 @@ One-way ANOVA across the four groups (n = 12 each) on overall cavity preparation
 ## Related Claims
 - [Among four training groups, cavity depth accuracy differs significantly, with the extracted-teeth control group performing worst (p = 0.001, Cramér's V = 0.463)](simulation-training-improves-cavity-depth-accuracy.md) — related
 - [No significant group differences emerge in cavity outline, floor, internal line angles, marginal ridge, retention form, or cavity width after short-term simulation training](no-differences-other-cavity-parameters.md) — a narrower finding that bears on this claim
+- [CPSES assessment revealed significant improvements in multiple cavity preparation dimensions for the social media–assisted group compared with the control group](cpses-dimension-improvements-wechat-cbl.md) — related

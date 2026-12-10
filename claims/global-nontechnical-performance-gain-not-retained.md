@@ -50,3 +50,4 @@ Analysis of the TEAM tool's global non-technical performance item (scored 0–10
 - [Non-technical skill gains from simulated crisis scenarios with debriefing are retained for at least two months](debriefing-skill-gains-retained-two-months.md) — related
 - [Global team non-technical skills performance on the TEAM scale improved from the first to the second simulation day](team-performance-improved-day-two.md) — related
 - [Pit-crew training does not improve team non-technical skills as measured by the TEAM tool compared with standard training](pit-crew-team-tool-nontechnical-null.md) — related
+- [No differences in Clinical Teamwork Scale (CTS) scores between the first and last simulation sessions](no-teamwork-change-clinical-teamwork-scale.md) — related

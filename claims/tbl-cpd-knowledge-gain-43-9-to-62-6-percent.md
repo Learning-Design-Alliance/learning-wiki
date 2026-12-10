@@ -55,3 +55,4 @@ Pre- and post-course knowledge test of ten identical MC questions answered via a
 - [A 3-h mixed interactive and didactic diabetic foot workshop significantly increased rural and remote health professionals' knowledge scores](diabetic-foot-workshop-knowledge-score-increase.md) — related
 - [A web-based CBL intervention with virtual patient cases improved diabetes care processes, with a decline in hemoglobin A1C in the software-only group](cbl-diabetes-care-patient-outcomes.md) — related
 - [The six-month SRCC significantly improved diabetes-related knowledge (MCQ) among Malaysian primary care physicians and nurses](srcc-improved-diabetes-knowledge-mcq.md) — related
+- [Participation in an interdisciplinary science-and-technology course produces significant short-term and long-term content knowledge gains, while a non-participating baseline group shows no significant change](interdisciplinary-course-significant-ck-gains.md) — related

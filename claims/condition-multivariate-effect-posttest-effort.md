@@ -55,3 +55,4 @@ MANCOVA on data from 89 undergraduates (G1: n = 27; G2: n = 28; G3: n = 34) in a
 - [The three groups differed significantly on posttest reading rate but not on posttest comprehension in a MANCOVA with pretest covariates](mancova-group-differences-rate-not-comprehension.md) — related
 - [Students applied more scaffolded practice elements independently on the posttest after using CodeTailor than after receiving an AI-generated solution](codetailor-higher-scaffolding-apply-rate.md) — a narrower finding that bears on this claim
 - [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related
+- [Math performance improved from pretest to posttest in all conditions, with no condition differences in progression](math-gains-all-conditions-no-condition-differences.md) — reports the opposite

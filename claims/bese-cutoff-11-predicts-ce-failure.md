@@ -51,3 +51,4 @@ ROC analysis in Results using ABP CE failure as the outcome, with predictive val
 - [ABP CE first-attempt pass rates increased at two of three programs during BESE implementation, with a ceiling effect at the third](bese-implementation-pass-rates-increased.md) — related
 - [Number of BESE quizzes completed is not associated with ABP CE failure rates or scores](quiz-completion-count-not-associated-outcomes.md) — related
 - [A simulator score of 75% discriminates experts from trainees with high sensitivity (94.7%) but low specificity (51.8%), supporting formative but not summative use](dka-simulator-roc-cutoff.md) — related
+- [ROC analysis establishes an ALMAS cutoff of 33.50 for better motivation, with 91.3% sensitivity, 76.9% specificity and an AUC of 0.878](almas-roc-cutoff-diagnostic-accuracy.md) — related

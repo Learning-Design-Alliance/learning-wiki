@@ -48,3 +48,4 @@ Repeated-measures ANOVA for Task 2 (and similarly Task 3, where all groups decli
 - [ChatGPT and Google groups significantly outperformed the control group on the immediate knowing-and-understanding (Task 1) assessment](chatgpt-google-outperform-control-task1-assessment.md) — related
 - [Significant assessment-by-retention interaction on Task 1: ChatGPT and Google groups' scores declined at three-week retention while control and e-textbook groups stayed stable](task1-retention-interaction-chatgpt-google-decline.md) — related
 - [Video tutorials produced large learning gains from pre-test to training test, with significant decline at later post-tests and no condition effect](video-tutorials-learning-gains-decline-no-condition-effect.md) — related
+- [Shoulder examination scores showed no significant change between day 5 assessment and day 19 retention in any training group](no-retention-loss-shoulder-examination-day5-day19.md) — related

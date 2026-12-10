@@ -65,6 +65,7 @@ To ensure skill retention beyond the initial course, the article's maintenance d
 - [Develop an EMS-specific simulation best-practices framework and regional/national faculty collaboration groups](ems-simulation-framework-and-workgroups-strategy.md)
 - [Use retention data to design frequent, shorter refresher courses for high-stakes, low-frequency clinical skills](retention-informed-refresher-courses-strategy.md)
 - [Maintain psychological training effects through longer continuous ACT training reinforced by organizational structures](continuous-act-training-organizational-reinforcement.md)
+- [Schedule additional self-directed maintenance practice sessions so learners can frequently practice procedural skills under self-direction](lsppdm-self-directed-maintenance-strategy.md)
 
 ## Examples
 -

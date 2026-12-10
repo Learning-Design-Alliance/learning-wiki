@@ -106,6 +106,7 @@ The SFA® staff development model "emphasizes a relatively brief initial trainin
 - [Two-phase leader training with weekly tips and motivational-interviewing support calls for afterschool physical literacy delivery](two-phase-leader-training-weekly-support-strategy.md)
 - [Deliver childcare-centre health interventions as on-site educator training plus resources and ongoing support](hsds-educator-training-support-strategy.md)
 - [Train ECEC teachers via two group training sessions with an intervening coaching-on-the-job visit](playtod-teacher-training-coaching-strategy.md)
+- [Provide teachers with three individualized 1-hour in-situ researcher visits plus email contact following initial training to improve implementation of a fluency-based intervention](safmeds-implementation-support-visits-strategy.md)
 
 ## Examples
 -

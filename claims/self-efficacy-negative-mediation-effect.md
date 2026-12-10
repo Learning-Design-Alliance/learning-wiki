@@ -52,3 +52,4 @@ Subgroup pattern within the multi-mediator meta-analysis over 70 countries: the 
 - [Class-average achievement shows a small negative indirect effect on subsequent mathematics achievement mediated through mathematics self-concept](bflpe-negative-mediation-achievement.md) — related
 - [Self-efficacy correlates positively with subsequent motivation and performance across cognitive and sport domains](self-efficacy-predicts-motivation-and-performance.md) — related
 - [Across 70 countries, socioeconomic status is positively associated with reading achievement (meta-analytic r = 0.339)](ses-reading-achievement-association-70-countries.md) — related
+- [Reading self-efficacy shows the strongest positive covariate relation, and disability, low SES, and ELL status large negative relations, with NAEP reading comprehension scores](naep2017-self-efficacy-and-status-covariate-relations.md) — reports the opposite

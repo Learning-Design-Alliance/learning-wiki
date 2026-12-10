@@ -14,7 +14,7 @@ grain_size: lesson
 # Peer Teaching
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 59 claims (32 for, 23 mixed, 4 against) · 38 studies (15 causal, 10 quant-synthesis, 4 qualitative, 4 design, 3 review, 1 associational, 1 theoretical), `q1`–`q4` · 11 of 38 report an effect size · 56 claims rest on one study
+> **Evidence** · 60 claims (33 for, 23 mixed, 4 against) · 39 studies (16 causal, 10 quant-synthesis, 4 qualitative, 4 design, 3 review, 1 associational, 1 theoretical), `q1`–`q4` · 11 of 39 report an effect size · 57 claims rest on one study
 
 ## Description and scope
 
@@ -123,6 +123,7 @@ Do not rank peer teaching above adult small-group or one-to-one teaching from th
 - [Whether peer-led training yields as many High Pass OSCE grades as expert-led training is inconclusive; the expert-led advantage could exceed the 20% boundary](../claims/high-pass-peer-vs-expert-inconclusive.md) [~W] — attached 2026-11-10 from Hughes Thomas C et al. (2010), which proposed "Train peer instructors in basic medical education before they lead advanced skills teaching in small groups".
 - [Adding a near-peer teaching course to the routine physical examination course significantly improves third-year medical students' OSCE total scores compared to the routine course alone](../claims/near-peer-addition-improves-osce-total-score.md) [+W] — attached 2026-12-01 from Blank Wolfgang A et al. (2013), which proposed "Use near-peer teaching to sustain quality hands-on clinical skills teaching where faculty time and patient resources are constrained"; tests this page's relationship.
 - [The near-peer teaching course was feasible in a resource-constrained setting without disturbing ward routine, and was well accepted by students, tutors and clinicians](../claims/near-peer-course-feasible-accepted.md) [+W] — attached 2026-12-01 from Blank Wolfgang A et al. (2013), which proposed "Use near-peer teaching to sustain quality hands-on clinical skills teaching where faculty time and patient resources are constrained".
+- [Medical students' quiz scores rose from pre-test to post-test across all five peer-taught virtual research workshops, with the greatest gain in Data Collection, Entry and Analysis, in one uncontrolled pre-post study](../claims/virtual-rw-quiz-score-improvement-all-five.md) [+W] — attached 2026-12-10 from Ronika Devi Ukrani et al. (2021), which proposed "Low-cost peer-taught virtual research workshops are a replicable, scalable model for building medical students' research skills in LMICs"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

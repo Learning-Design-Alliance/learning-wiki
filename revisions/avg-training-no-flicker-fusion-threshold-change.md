@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/avg-training-no-flicker-fusion-threshold-change.md
+---
+
+# Revision history: [claims/avg-training-no-flicker-fusion-threshold-change](../claims/avg-training-no-flicker-fusion-threshold-change.md)
+
+### 2026-12-10 · ingest · process:wiki-ingest
+Ingested from oa-w3159982905 (Action video game training improves text reading accuracy, rate and comprehension in children with dyslexia: a randomized controlled trial) via eval_harness.py + ingest_extractions.py

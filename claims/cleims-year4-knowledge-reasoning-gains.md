@@ -50,3 +50,4 @@ End of Year 4 week assessments; Table 3 reports MCQ4 15.0 (60%) vs 13.3 (53%), P
 - [The second simulation week improved a new prescribing exercise and sped initiation of fluid resuscitation in a paediatric scenario](cleims-year4-prescribing-fluid-resuscitation.md) — related
 - [Serious-game simulation and traditional teaching produce no significant immediate difference in script concordance test scores for detecting patient deterioration in nursing students](sg-vs-tt-no-immediate-sct-difference.md) — related
 - [SCT performance was not correlated with multiple-choice factual knowledge performance (r = 0.11)](sct-uncorrelated-with-mcq-performance.md) — related
+- [Clinical reasoning exercise grades differ by academic year, with second-year students scoring significantly higher than first-year students](academic-year-effect-clinical-reasoning-grades.md) — related

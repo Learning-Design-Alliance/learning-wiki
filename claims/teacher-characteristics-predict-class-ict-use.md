@@ -50,3 +50,4 @@ Multilevel final-model results for the 574-teacher sample; the article reports s
 - [Teachers' perceptions of school ICT policy predict classroom ICT use, whereas principals' perspectives show no significant effect](teacher-perceptions-not-principal-views-predict-ict-use.md) — related
 - [Constructivist teacher beliefs positively predict primary teachers' classroom use of computers](constructivist-beliefs-positive-classroom-computer-use.md) — related
 - [Traditional teacher beliefs negatively predict primary teachers' classroom use of computers](traditional-beliefs-negative-classroom-computer-use.md) — related
+- [TPACK-framed studies report teacher concerns, beliefs, attitudes and training effectiveness as factors, and curriculum, infrastructure and ineffective professional development as barriers, to ICT integration](tpack-studies-factors-barriers-ict-integration.md) — related

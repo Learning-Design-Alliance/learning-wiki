@@ -50,3 +50,4 @@ Interview findings from ILC teacher leaders across the four sites. The report no
 - [Teacher leaders can play a valuable role in supporting the professional learning of their colleagues](teacher-leaders-support-colleague-professional-learning.md) — related
 - [Over four years, more than 250 ILC leaders provided multi-session professional learning to more than 32,000 California educators across more than 2,000 schools and at least 495 districts](ilc-reach-32000-educators-495-districts.md) — related
 - All 23 experimental group students demonstrated the desire and ability to realize innovative approaches — related
+- [Teachers trained in the BASE model are more attuned to classroom social dynamics, have greater efficacy, and use more positive management strategies](base-trained-teachers-attunement-efficacy-positive-strategies.md) — related

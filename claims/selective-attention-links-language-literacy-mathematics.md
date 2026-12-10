@@ -54,3 +54,4 @@ The review's third section examines hypothesized links between selective attenti
 - [Classic African board games function as learning spaces where multidomain learning occurs](classic-african-board-games-learning-spaces.md) — related
 - [The article hypothesizes cognitive mechanisms linking physical activity to academic achievement but offers no direct test of them](physical-activity-cognitive-mechanisms-hypothesized.md) — related
 - [The authors attribute the yoga effects to physical-activity-related brain changes, while noting research on mechanisms in children is very limited](yoga-mechanism-brain-changes-hypothesis.md) — related
+- [Executive functions and language acquisition and processing are closely interrelated](executive-functions-language-interrelated.md) — related

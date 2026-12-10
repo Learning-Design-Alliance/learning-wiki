@@ -51,3 +51,4 @@ One-way ANCOVA on the experimental group's pre- and post-test scores, controllin
 - [ANCOVA adjusting for pre-test scores showed a significant group effect favouring the peer instruction group on post-test comprehension](ancova-group-effect-peer-instruction-posttest.md) — related
 - Paired sample t-test confirms significantly higher post-test scores for the experimental group — related
 - [The teaching quality advantage remained significant after covariate adjustment, intention-to-treat, and mixed-effects sensitivity analyses](patient-in-classroom-sensitivity-analyses.md) — related
+- [Pretest and posttest metacognitive scores correlated significantly (r = 0.359), supporting use of the pretest as covariate](pretest-posttest-correlation-metacognitive-covariate.md) — related

@@ -53,6 +53,7 @@ The authors propose that future research verify S-PBL effectiveness in various h
 - [Adopt project-based learning in teaching and learning situations and verify it against traditional methods in Arab countries](adopt-pbl-and-research-arab-countries-strategy.md)
 - [Try the PBL approach in more Chinese courses to verify the meta-analytic results](try-pbl-in-more-chinese-courses.md)
 - [Evaluate digital technology for delivering PBL components beyond problem presentation, including fully distance-based PBL](evaluate-digital-technology-beyond-problem-presentation.md)
+- [Adopt learning models reported to raise self-efficacy: realistic mathematics education, Problem-Based Learning, or the ARCS model](rme-pbl-arcs-increase-math-self-efficacy.md)
 
 ## Examples
 -

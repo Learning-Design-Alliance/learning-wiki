@@ -49,6 +49,7 @@ The article's forward-looking recommendations for fully online PBL focus on supp
 
 - [Virtual Flipped Classroom](virtual_flipped_classroom.md)
 - [Extend PBL research and implementation to other student levels, larger samples, and longer assessment periods](extend-pbl-research-levels-samples-duration.md)
+- [Examine the integration of technologies and social media into PBL sessions](pbl-technology-social-media-integration-strategy.md)
 
 ## Examples
 -

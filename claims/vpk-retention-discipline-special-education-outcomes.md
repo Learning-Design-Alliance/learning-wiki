@@ -51,3 +51,5 @@ Administrative outcomes from the state education database for the randomized VPK
 - [In the Chicago Longitudinal Study, CPC preschool participation is associated with higher school readiness, achievement, high school completion, and reduced special education placement and juvenile arrest](cpc-longitudinal-benefits-chicago-longitudinal-study.md) — related
 - Children who participated in HIPPY as preschoolers appear to have benefited long-term from the experience — related
 - [A state funding report's research review, citing earlier studies, states that inclusive preschool special education benefits students with and without disabilities and that effective early education reduces later special education identification](inclusive-preschool-benefits-reduced-identification.md) — related
+- [TN-VPK participants had higher rates of disciplinary infractions from kindergarten through 6th grade, with gaps growing each year](tn-vpk-more-disciplinary-infractions.md) — a narrower finding that bears on this claim
+- [No significant effect of TN-VPK on grade retention through 6th grade](tn-vpk-no-retention-effect.md) — related

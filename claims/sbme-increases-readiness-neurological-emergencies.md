@@ -80,3 +80,4 @@ Same single-arm pre-post cohort study; readiness to manage rose from "2.61 (SD0.
 - [The training intervention significantly increases participants' confidence to teach and facilitate small groups](gp-adolescent-health-workshop-confidence-teaching-increase.md) — related
 - [Post-course self-reported competency and confidence in managing emergency situations increased after HASU simulation training](hasu-simulation-confidence-increase.md) — related
 - [Participants' self-reported self-efficacy in managing clinical scenarios rose from pre-test to post-test after one-day simulation training, in one single-group pre-post study](simulation-training-improves-self-efficacy.md) — related
+- [A game-based simulation workshop significantly increased radiology residents' self-efficacy for knowledge assessment and hands-on skills](se-gains-after-game-based-simulation-radiology.md) — a narrower finding that bears on this claim

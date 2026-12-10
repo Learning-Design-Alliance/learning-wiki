@@ -23,7 +23,7 @@ sources:
 # Drill & Practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 8 claims (4 for, 2 mixed, 2 against) · 5 studies (3 causal, 2 theoretical), `q1`–`q3` · 0 of 5 report an effect size · 8 claims rest on one study
+> **Evidence** · 9 claims (5 for, 2 mixed, 2 against) · 6 studies (4 causal, 2 theoretical), `q1`–`q3` · 1 of 6 report an effect size · 9 claims rest on one study
 
 ## Description
 Drill and practice is the element in which learners repeatedly perform a focused skill or response pattern until it becomes more fluent or automatic. It is useful when subskills need rapid, accurate execution to support later complex performance.
@@ -57,6 +57,7 @@ Drill and practice is the element in which learners repeatedly perform a focused
 - [An anomalous third-test result was attributed to urging all pupils to read as rapidly as possible, which spurred the no-drill group more](../claims/test-exhortation-unbalanced-groups.md) [-W]
 - [Typewriting practice focused on the most frequent letter combinations produced much more rapid improvement than the usual procedure](../claims/typewriting-practice-frequent-letter-combinations.md) [~W]
 - [Provisional practice requirements vary with bond difficulty and pupil ability, from twelve practices for easy bonds to hundreds for difficult ones](../claims/provisional-practice-amounts-by-difficulty.md) [~W]
+- [A class-wide peer-tutorial reading racetracks intervention with motivational components produced a significant Time × Group interaction in words read correctly (partial η2 = 0.76).](../claims/peer-tutorial-reading-racetracks-improve-sight-word-fluency.md) [+W] — attached 2026-12-10 from Anne Barwasser et al. (2022), which proposed "Reading racetracks: an educational board game for intense sight word practice".
 
 ## Related Elements
 - [Part-Task Practice](part-task-practice.md)

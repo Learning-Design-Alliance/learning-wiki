@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 226 claims (142 for, 79 mixed, 5 against) · 148 studies (90 causal, 22 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 41 of 148 report an effect size · 216 claims rest on one study
+> **Evidence** · 227 claims (143 for, 79 mixed, 5 against) · 149 studies (91 causal, 22 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 41 of 149 report an effect size · 217 claims rest on one study
 
 ## Conditional relationship
 
@@ -267,6 +267,7 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Flipped learning increases both intrinsic and extrinsic learning motivation compared with traditional teaching in high school language learning](../claims/flipped-learning-increases-intrinsic-extrinsic-motivation-language.md) [+W] — attached 2026-12-06 from Chou C-P et al. (2021), which proposed "Flipped learning pattern: pre-recorded lessons at home, interactive in-class activities replacing lecture"; tests this page's relationship.
 - [Flipped learning increases all three components of learning attitude (cognition, affection, behavioral tendency) compared with traditional teaching](../claims/flipped-learning-increases-learning-attitude-components.md) [+W] — attached 2026-12-06 from Chou C-P et al. (2021), which proposed "Flipped learning pattern: pre-recorded lessons at home, interactive in-class activities replacing lecture"; tests this page's relationship.
 - [After the intervention, academic motivation and its intrinsic and extrinsic dimensions were significantly higher in the flipped-jigsaw group than in the synchronous online group (ANCOVA p = 0.007, 0.038, 0.010)](../claims/ancova-flipped-jigsaw-higher-than-synchronous-online.md) [+W] — attached 2026-12-06 from Alireza Mortezaei Haftador et al. (2021), which proposed "Use a flipped-jigsaw combination rather than teacher-centered synchronous lecturing to support academic motivation in fully online courses".
+- [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](../claims/cl-pjbfc-higher-posttest-ct-than-pjbl.md) [+W] — attached 2026-12-10 from Listiqowati et al. (2022), which proposed "Implement online PjBFC by combining synchronous and asynchronous strategies so pre-class video study frees synchronous time for discussion and guidance".
 
 ## Objective and learner-valued goal
 

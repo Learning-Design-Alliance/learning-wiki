@@ -55,3 +55,4 @@ In the same randomized 8-month trial, the results section reports significant gr
 - [Eight months of after-school small-sided volleyball is accompanied by a significant decrease in aggression compared to physical education classes only](ssv-reduces-adolescent-aggression.md) — related
 - [The integrated program was associated with greater improvement in cardiorespiratory fitness and a reduction in resting heart rate, with no substantial change in body mass index](breakfast-morning-sport-improves-cardiorespiratory-fitness.md) — related
 - [No significant group-by-time interaction effects were found for the 20 m sprint, the 20 m shuttle run, or the medicine ball throw](no-interaction-sprint-shuttle-mbt.md) — related
+- [Cardiorespiratory fitness improved in the CVE and control groups but significantly decreased in the CE group after the 10-week intervention](cve-improves-cardiorespiratory-fitness-ce-decreases.md) — related

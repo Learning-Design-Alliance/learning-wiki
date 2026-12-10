@@ -73,3 +73,4 @@ Descriptive results in Table 4 for the experimental group: male post-test mean 7
 - Guided inquiry's advantage over conventional teaching holds for reflective but not impulsive students — related
 - [Gender had no significant influence on performance when taught solubility with practical activities](no-gender-difference-practical-activities-solubility.md) — related
 - Gender had no significant influence on performance when taught solubility with practical manual — a narrower finding that bears on this claim
+- [Gender-based learning outcome and SDL means are reported descriptively but were not tested for significance](gender-means-reported-no-additional-analysis.md) — related

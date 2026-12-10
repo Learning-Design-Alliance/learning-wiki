@@ -52,3 +52,4 @@ Pre/post quantitative survey administered to all participants in a three-arm com
 - [Discrete choice experiment scores for gender norms, beliefs and behaviors improved in all arms, with the most significant improvement in the experiential-learning arm](dce-gender-equity-group-c-greatest-gain.md) — related
 - [Generosity improvements did not reach significance in the content-only arm but were statistically significant in the reflection and full-package arms](goal-orientation-generosity-nonsignificant-group-a.md) — reports the opposite
 - [Internalizing symptoms decreased in all three intervention arms whereas externalizing symptoms decreased only in the full-package arm](internalizing-decreased-all-arms-externalizing-group-c-only.md) — related
+- [MPOWER increased adolescents’ beyond-the-self (BTS) purpose compared to control](mpower-increases-bts-purpose.md) — related

@@ -66,3 +66,4 @@ The review attributes this to Tsai and Liu (2018), reporting that learners using
 - Word analysis of 103 educational digital game studies reveals diverse terminology for the same concept — related
 - [Among the vocabulary-teaching methods used, students most often named computer games as the most enjoyable (57%), most beneficial (40%) and preferred (61%) option](students-prefer-computer-games-percentages.md) — a narrower finding that bears on this claim
 - [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — a narrower finding that bears on this claim
+- [Design thinking cultivation, interest-based goals, and knowledge integration capabilities showed good improvement and long-term learning effects](design-thinking-knowledge-integration-improvement.md) — related

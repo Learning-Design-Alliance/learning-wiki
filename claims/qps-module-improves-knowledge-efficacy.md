@@ -68,3 +68,4 @@ In the same knowledge efficacy analysis, the PPE item (item 16) moved from 3.83 
 - [A structured Quality and Patient Safety module significantly improves medical interns' knowledge test scores across graduating cohorts](qps-module-improves-intern-knowledge-scores.md) — related
 - [The QPS module significantly improves interns' overall systems thinking as measured by the Systems Thinking Scale](qps-module-improves-systems-thinking-sts.md) — related
 - [Internal medicine physicians' self-assessed periodontal knowledge increased significantly after completing the survey despite objective knowledge gaps](ims-self-assessment-increased-post-survey.md) — related
+- [Self-efficacy improved significantly across all 16 measured research-skill domains after the virtual workshop series, with the largest gains in statistical analysis items](virtual-rw-self-efficacy-improvement-16-domains.md) — related

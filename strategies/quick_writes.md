@@ -65,6 +65,7 @@ Quick Writes function as a writing-to-learn activity: composing forces learners 
 - [Retrieval Practice](retrieval-practice-activities.md) — quick writes are a generative retrieval format when prompts require recall from memory
 - [Summarization](summarizing.md) — a common quick write prompt type with its own evidence base
 - [Use the Power 10 strategies to help students comprehend, organize, and remember information in any context](power-10-comprehension-strategies.md)
+- [Brief 10-minute written utility-value reflection essays during class or laboratory sessions](brief-written-utility-value-reflection-essays.md)
 
 ## Examples
 - **Keys to Literacy** ([keytoliteracy.com](https://www.keytoliteracy.com)) — Joan Sedita's *The Key Comprehension Routine* and content-writing trainings position quick writes as a routine content-area literacy practice; teachers use them across science, social studies, and ELA to help students process and remember information.

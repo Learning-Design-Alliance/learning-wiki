@@ -83,3 +83,4 @@ Inductive grounded-theory coding of open-ended survey responses from CHW trainee
 - [Clinicians valued brief self-management training that balanced theory with opportunities to practise skills, receive feedback, and work through case studies](theory-practice-balance-valued-in-brief-skills-training.md) — related
 - [Students report a learning–realism trade-off: branching cases feel more realistic but the linear case was judged the better learning experience](vp-learning-realism-tradeoff.md) — related
 - [Interviews identified AR's real-time guidance as improving accessibility and confidence, while noting visual overload and game-like distance as trade-offs](ar-interview-accessibility-confidence-tradeoffs.md) — related
+- [Students perceive video cases as more realistic and more informative about non-verbal communication, context and empathy than paper reports](video-case-perceived-nonverbal-context-advantages.md) — related

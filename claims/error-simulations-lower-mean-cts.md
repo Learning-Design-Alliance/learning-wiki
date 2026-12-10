@@ -49,3 +49,4 @@ Comparison of CTS means between error and no-error simulations in the observatio
 - [At least one error was observed in 82% of the 176 simulated paediatric emergency scenarios, with error frequency varying by scenario](error-frequency-82-percent-simulations.md) — related
 - [Adverse safety events were more likely in teams with lower scores in communication, situational awareness, decision-making and leadership/followership, but not patient-friendliness](cts-domain-scores-error-association.md) — a narrower finding that bears on this claim
 - [A simulation-based CRM workshop significantly improves situational awareness, decision-making, and role responsibility ratings on the Clinical Teamwork Scale](simulation-crm-workshop-improves-cts-awareness-decision-role.md) — related
+- [No differences in Clinical Teamwork Scale (CTS) scores between the first and last simulation sessions](no-teamwork-change-clinical-teamwork-scale.md) — related

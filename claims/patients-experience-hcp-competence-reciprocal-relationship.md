@@ -76,3 +76,4 @@ The review's meta-aggregation (Table 4, Category 8) includes the finding 'Builds
 - [The standard training program showed intermediate effects on three values-related competencies but no effect on three technical competencies](values-competencies-intermediate-technical-no-effect.md) — related
 - [Students propose humanizing care for critically ill patients and better supporting their families, including adequate information and comfortable visiting](improving-care-families-critically-ill.md) — related
 - [Empathy is co-constructed through communication, a reciprocal dynamic the individual-faculty model does not capture](empathy-co-constructed-dynamic.md) — related
+- [Expert teachers create positive, supportive learning environments and build close relationships marked by mutual respect and trust](expert-teachers-positive-relationships-trust.md) — related

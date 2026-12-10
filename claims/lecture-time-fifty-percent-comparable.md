@@ -46,3 +46,4 @@ Model prediction from simulated COPUS data spanning the parameter space of the d
 
 ## Related Claims
 - [Faculty report spending significantly more time on lecture than any other classroom practice in their largest courses, though average lecture time is below 50%.](lecture-dominates-classroom-time.md) — related
+- [Students in active learning classrooms are 50% more likely to succeed, according to research the review reports](active-learning-classrooms-50-percent-success.md) — related

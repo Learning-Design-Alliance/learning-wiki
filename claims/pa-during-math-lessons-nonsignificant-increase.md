@@ -49,3 +49,4 @@ Accelerometry (ActiGraph) during math lessons in the cluster-randomized trial, m
 - [Physically active learning weeks increase children's cumulative weekly step counts compared with non-active learning weeks](pal-increases-weekly-steps.md) — related
 - [Physical activity levels improved in both intervention and control groups, suggesting a measurement-related study effect](pa-improved-both-groups-hawthorne.md) — related
 - [Preschools with below-average baseline motor skills showed a tendency toward larger intervention gains, short- and long-term, that did not reach statistical significance](mips-preschool-baseline-moderation.md) — related
+- [Children of experimental-condition parents showed a non-significant tendency toward lower penalty duration](dynamic-norms-penalty-duration-null.md) — related

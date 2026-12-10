@@ -65,3 +65,4 @@ Pre-/post-training objective assessment of 37 participants on standardized tasks
 - [Laparoscopic suturing task performance rose significantly from pre-test to post-test after an intensive hands-on training course, in one uncontrolled pre-post study](suturing-scores-improve-after-training-course.md) — related
 - [Task time did not decrease after TaTME training, unlike in earlier conventional laparoscopic training studies](no-task-time-reduction-tatme-training.md) — reports the opposite
 - [Drilling time and total exercise time decreased from before to after simulator training, in one uncontrolled pre-post study](simulator-training-reduces-drilling-times.md) — related
+- [A game-based simulation workshop significantly increased radiology residents' self-efficacy for knowledge assessment and hands-on skills](se-gains-after-game-based-simulation-radiology.md) — related

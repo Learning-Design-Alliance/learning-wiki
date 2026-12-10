@@ -48,3 +48,4 @@ Ten-item questionnaire (three closed-ended) on student perceptions; Table 6 repo
 - [Student participation in speaking discussions increased after pictorial aids were introduced](pictorial-aids-increase-classroom-participation.md) — related
 - [Students and teachers respond favorably to embedded aids: approximately 90% of students reported no difficulty understanding or using the aids, and over 75% wanted similar aids throughout the book.](embedded-aids-are-acceptable-to-students-and-teachers.md) — related
 - [Chinese college EFL learners held strongly favorable attitudes toward a multimedia vocabulary application, with more than 80% reacting positively](multimedia-vocabulary-app-favorable-attitudes.md) — related
+- [Junior high EFL students held both positive and negative attitudes toward multimodal input in vocabulary learning](efl-students-mixed-attitudes-multimodal-input.md) — related

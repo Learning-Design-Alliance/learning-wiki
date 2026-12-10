@@ -46,6 +46,7 @@ A delivery recommendation drawn from the discussion: because a single VR exposur
 - [Virtual patient interventions should be repeated and sustained rather than delivered as one-off sessions, since empathy declines during clinical training](repeated-sustained-vp-interventions.md)
 - [Schedule repeated simulation sessions across the psychiatric attachment and extend the program to other clinicians](repeated-psychiatric-simulation-sessions-strategy.md)
 - [Schedule repeated virtual patient training sessions to achieve sustainable knowledge effects](repeated-vp-sessions-sustainability.md)
+- [Provide repeated VR learning sessions rather than a single session when targeting procedural knowledge in VR education](repeat-vr-sessions-procedural-knowledge-strategy.md)
 
 ## Examples
 -

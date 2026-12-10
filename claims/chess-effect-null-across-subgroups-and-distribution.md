@@ -73,3 +73,4 @@ Quantile regression estimates of the treatment effect at each decile of the Key 
 - [One year of chess lessons had no positive impact on Key Stage 2 maths, reading or science attainment in a large English clustered RCT](chess-primary-schools-null-ks2-attainment.md) — a broader claim this one bears on
 - [Predicted ITEs in the Chess in Schools trial are higher at higher KS1 maths scores, with an FSM-by-KS1-maths interaction favouring FSM students scoring between 10 and 20](ite-associated-with-k1m-and-fsm-interaction.md) — related
 - [Free school meal status strongly affects performance but not improvement or response to intervention](ses-affects-performance-not-improvement.md) — related
+- [No evidence that gender, free school meal eligibility, or predominant language moderate the effect of implementation support on children's mathematics outcomes](safmeds-outcome-no-demographic-moderation.md) — related

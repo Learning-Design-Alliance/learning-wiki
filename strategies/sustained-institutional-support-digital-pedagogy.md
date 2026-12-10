@@ -67,6 +67,7 @@ The article's concluding recommendation is that one-time training is insufficien
 - [Align infrastructural AI investment with sustained teacher professional capacity development in vocational institutions](align-infrastructure-investment-with-teacher-capacity-development.md)
 - [Implement blended simulation and e-learning through faculty development, infrastructure investment, and CBME alignment](blended-simulation-elearning-implementation-strategy.md)
 - [Establish a dedicated medical education centre to sustain faculty development gains and combine workplace-based with conventional assessment](dedicated-medical-education-centre-strategy.md)
+- [Integrate IPV communication training transversally and as an ongoing initiative rather than a single session](ongoing-transversal-ipv-curriculum-integration.md)
 
 ## Examples
 -

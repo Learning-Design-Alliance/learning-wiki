@@ -59,3 +59,4 @@ Theoretical argument in the physics module section, citing educational research 
 - [The article claims masterclasses help students see data as scientists see data through interaction with physicists during data analysis](masterclass-physicist-interaction-goal.md) — related
 - [Interactive engagement techniques are reported to dramatically outperform traditional lectures in promoting retention in astronomy instruction](interactive-engagement-outperforms-lectures-astronomy-retention.md) — a narrower finding that bears on this claim
 - [A storyline format better holds the attention of the audience than a lecture-style physics show, according to the authors' experience](storyline-holds-audience-attention-physics-show.md) — related
+- [Students in active learning classrooms are 50% more likely to succeed, according to research the review reports](active-learning-classrooms-50-percent-success.md) — a narrower finding that bears on this claim

@@ -50,3 +50,4 @@ Descriptive statement from the report about the program's scale and target popul
 - [Participation in NIH loan repayment programs is associated with longer stays at the NIH and in research careers](loan-repayment-participation-longer-research-stays.md) — related
 - [Service scholarship and loan forgiveness programs effectively recruit and retain high-quality professionals when they cover a significant portion of tuition or living costs](service-scholarships-recruit-retain-when-generous.md) — a broader claim this one bears on
 - [Exceptionalism as a script of acceptance carries psychological costs for marginalized high-achieving students](exceptionalism-script-psychological-costs.md) — related
+- [Cohort 1 scholars who elected mock NIH-like review were awarded funding at higher percentages than those who did not (20% vs. 16.7%; 60% vs. 16.7% among applicants)](mock-review-participation-associated-funding-awards.md) — related

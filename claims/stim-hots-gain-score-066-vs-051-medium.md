@@ -71,3 +71,4 @@ The conclusion reports the gain increase "occurs in every aspect of students' cr
 - [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related
 - [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](4c-critical-thinking-aspect-pattern.md) — related
 - [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — related
+- [The experimental group's N-gain average (0.5904) was higher than the control group's (0.3065), with both in the moderate category](n-gain-experimental-higher-control.md) — related

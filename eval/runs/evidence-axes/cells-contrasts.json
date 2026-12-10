@@ -141310,5 +141310,461 @@
  "guided-discovery\tproject-based science teaching with IBL activities and the INTe-L strategy\ttraditional instructivist teaching": {
   "label": "guided discovery vs direct instruction",
   "treatment_is_a": true
+ },
+ "active-learning\tBOPPPS model\ttraditional instructional approach": {
+  "label": "active/participatory learning vs traditional/teacher-led instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tBOPPPS model with participatory learning\ttraditional teacher-led instruction": {
+  "label": "active/participatory learning vs traditional/teacher-led instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL methodology\tlecture-based learning": {
+  "label": "problem-based learning vs traditional/lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL methodology\ttraditional learning": {
+  "label": "problem-based learning vs traditional/lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL methodology\ttraditional or lecture-based learning": {
+  "label": "problem-based learning vs traditional/lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL-centered curriculum\ttraditional or lecture-based learning": {
+  "label": "problem-based learning vs traditional/lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL-centred curriculum\tnot stated": {
+  "label": "problem-based learning vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive learning classroom\tlecture or passive learning": {
+  "label": "active learning vs traditional/passive instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive learning in in-class sessions\tno active learning in in-class sessions": {
+  "label": "active learning vs no active learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tcase-based small-group learning with practical simulation training\tlecture-based education": {
+  "label": "case-based small-group learning with practical simulation vs lecture-based education",
+  "treatment_is_a": true
+ },
+ "active-learning\tcase-based small-group learning with practical training\tlecture-based education": {
+  "label": "case-based small-group learning with practical training vs lecture-based education",
+  "treatment_is_a": true
+ },
+ "active-learning\tcognitive behavioral active engagement training\tcontrol training": {
+  "label": "cognitive-behavioral active engagement training vs generic control training",
+  "treatment_is_a": true
+ },
+ "active-learning\tcognitive behavioral active engagement training\tlecture-method control": {
+  "label": "cognitive-behavioral active engagement training vs lecture-method control",
+  "treatment_is_a": true
+ },
+ "active-learning\tcognitive behavioral active engagement training\twaitlisted control": {
+  "label": "cognitive-behavioral active engagement training vs waitlist control",
+  "treatment_is_a": true
+ },
+ "active-learning\tcognitive behavioral active engagement training\twaitlisted control group": {
+  "label": "cognitive-behavioral active engagement training vs waitlist control",
+  "treatment_is_a": true
+ },
+ "active-learning\tcognitive behavioral active engagement training\twaitlisted control receiving lecture-method training": {
+  "label": "cognitive-behavioral active engagement training vs waitlisted lecture-method control",
+  "treatment_is_a": true
+ },
+ "active-learning\tcognitive behavioral active engagement training with jigsaw and hands-on activities\twaitlisted control receiving lecture-method test-construction training": {
+  "label": "cognitive-behavioral active engagement training with jigsaw/hands-on activities vs waitlisted lecture-method control",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative work on shared problems and goals\tworking in isolation": {
+  "label": "collaborative learning on shared problems and goals vs individual learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tconsistent IBSE across STEM disciplines\tpre-intervention baseline": {
+  "label": "consistent inquiry-based STEM education vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tconsistent IBSE across STEM-related disciplines\tpre-intervention assessment": {
+  "label": "consistent inquiry-based STEM education vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tconsistent IBSE implementation across STEM disciplines\tpre-IBSE baseline": {
+  "label": "consistent inquiry-based STEM education vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tconsistent inquiry-based science education across STEM disciplines\tpre-intervention baseline": {
+  "label": "consistent inquiry-based STEM education vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning\tlecture": {
+  "label": "cooperative learning vs lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning during the semester\tsame students before the intervention": {
+  "label": "cooperative learning vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning plus concept mapping\tcooperative learning": {
+  "label": "cooperative learning with concept mapping vs cooperative learning alone",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning plus concept mapping\tcooperative learning alone": {
+  "label": "cooperative learning with concept mapping vs cooperative learning alone",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning plus concept mapping\tlecture": {
+  "label": "cooperative learning with concept mapping vs lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning with or without concept mapping\tlecture": {
+  "label": "cooperative learning with or without concept mapping vs lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\texperiential learning or learning by doing\tnon-experiential learning": {
+  "label": "experiential learning/learning by doing vs non-experiential learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom methodology\ttraditional methodology before the intervention": {
+  "label": "flipped classroom methodology vs traditional methodology",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning with case studies\ttraditional instruction with case studies and no pre-class assignment": {
+  "label": "flipped learning with case studies vs traditional instruction with case studies",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning with labs\ttraditional instruction with labs and no pre-class assignment": {
+  "label": "flipped learning with laboratories vs traditional instruction with laboratories",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped learning with practicals\ttraditional instruction with practicals and no pre-class assignment": {
+  "label": "flipped learning with practicals vs traditional instruction with practicals",
+  "treatment_is_a": true
+ },
+ "active-learning\tin-depth jigsaw study of a chosen subject with digitally supported tasks\tclassmates who studied other subjects in depth": {
+  "label": "jigsaw learning with digitally supported tasks vs comparison students studying other subjects",
+  "treatment_is_a": true
+ },
+ "active-learning\tjigsaw cooperative learning with digitally supported tasks\tpre-intervention baseline": {
+  "label": "jigsaw cooperative learning with digitally supported tasks vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline structured PBL through interactive small-group work\twaitlist control": {
+  "label": "problem-based learning vs waitlist control",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer modelling plus discussion\tpeer modelling without discussion": {
+  "label": "peer modelling plus discussion vs peer modelling without discussion",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer-taught virtual research workshops\tpre-workshop baseline": {
+  "label": "peer-taught virtual research workshops vs pre-workshop baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-based learning\ttraditional or lecture-based learning": {
+  "label": "problem-based learning vs traditional/lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tservice-learning programme\tpre-programme measurement": {
+  "label": "service-learning programme vs pre-programme baseline",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchoice condition\tno-choice condition": {
+  "label": "choice vs no choice",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchoice of math or literacy task\tno choice; task type assigned": {
+  "label": "choice vs no choice",
+  "treatment_is_a": true
+ },
+ "case-comparison\terror analysis with erroneous and correct examples\tcorrect-solution examples only": {
+  "label": "error analysis with erroneous and correct examples vs correct examples only",
+  "treatment_is_a": true
+ },
+ "case-comparison\terror analysis with erroneous and correct examples\tstudents' earlier understanding before the intervention": {
+  "label": "error analysis with erroneous and correct examples vs students' earlier understanding",
+  "treatment_is_a": true
+ },
+ "case-comparison\terror analysis-based learning using correct and erroneous examples\tlearning using correct examples only": {
+  "label": "error analysis with correct and erroneous examples vs correct examples only",
+  "treatment_is_a": true
+ },
+ "case-comparison\terror analysis-based learning using correct and erroneous examples\tlearning using correct-solution examples only": {
+  "label": "error analysis with correct and erroneous examples vs correct-solution examples only",
+  "treatment_is_a": true
+ },
+ "case-comparison\terror analysis-based learning using correct and erroneous examples\tlearning using correct-solution examples without error analysis": {
+  "label": "error analysis with correct and erroneous examples vs correct-solution examples without error analysis",
+  "treatment_is_a": true
+ },
+ "case-comparison\terror analysis-based learning with correct and erroneous examples\tlearning with correct-solution examples only": {
+  "label": "error analysis with correct and erroneous examples vs correct-solution examples only",
+  "treatment_is_a": true
+ },
+ "case-comparison\terror analysis-based learning with erroneous and correct examples\tlearning with correct-solution examples only": {
+  "label": "error analysis with erroneous and correct examples vs correct-solution examples only",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tDuties of a Doctor education programme\tpre-intervention baseline": {
+  "label": "training/programme vs no training or baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tDuties of a Doctor education programme\tsame-trust doctors not attending the programme": {
+  "label": "training/programme vs no training or baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tHBB training plus QI intervention\tpre-basic baseline": {
+  "label": "training/programme vs no training or baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tHBB training with QI intervention\tpre-basic assessment before training": {
+  "label": "training/programme vs no training or baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSAQ-writing faculty development workshop\tpre-workshop practice": {
+  "label": "SAQ-writing workshop vs pre-workshop practice",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tVIP hands-on skills training with instructor feedback\tpre-training skills assessment before VIP training": {
+  "label": "hands-on skills training vs pre-training assessment",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tformal spelling instruction\tcomparison conditions": {
+  "label": "explicit/formal instruction vs comparison conditions",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tintensive explicit and systematic Tier 3 intervention\tbusiness-as-usual control condition": {
+  "label": "intensive explicit systematic instruction vs business-as-usual",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpeer-taught virtual research workshops\tpre-workshop baseline": {
+  "label": "peer-taught workshop series vs pre-workshop baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpeer-taught virtual research workshops\tpre-workshop-series baseline": {
+  "label": "peer-taught workshop series vs pre-workshop baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpopulation Punnett-square instruction\tclassic equation instruction": {
+  "label": "population Punnett-square instruction vs classic equation instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher-led explicit systematic phonics tutoring\tcomparison conditions": {
+  "label": "explicit systematic phonics instruction vs comparison conditions",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttwo full-day hands-on SAQ-writing workshops with guidelines and review\tpre-workshop SAQs": {
+  "label": "SAQ-writing workshop vs pre-workshop practice",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttwo-day SAQ-writing faculty development workshop\tpre-workshop faculty practice": {
+  "label": "SAQ-writing workshop vs pre-workshop practice",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttwo-day hands-on SAQ workshop\tpre-workshop SAQs": {
+  "label": "SAQ-writing workshop vs pre-workshop practice",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttwo-day hands-on SAQ-writing workshop\tpre-workshop SAQs": {
+  "label": "SAQ-writing workshop vs pre-workshop practice",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tLearning to Be Toolkit with formative-assessment implementation\tcontrol schools on a waiting list": {
+  "label": "formative-assessment intervention vs waiting-list control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tLearning to Be formative-assessment intervention\twaiting-list control": {
+  "label": "formative-assessment intervention vs waiting-list control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tflipped learning with regular quizzes\ttraditional instruction with regular quizzes and no pre-class assignment": {
+  "label": "flipped learning with regular quizzes vs traditional instruction with regular quizzes",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment and feedback present\tformative assessment and feedback absent": {
+  "label": "formative assessment and feedback present vs absent",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment and feedback used to influence in-class experiences\tformative assessment and feedback not used to influence in-class experiences": {
+  "label": "formative assessment and feedback used to influence in-class experiences vs not used to influence in-class experiences",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment, including dynamic assessment and assessment for learning\tnot reported": {
+  "label": "formative assessment, including dynamic assessment and assessment for learning vs not reported",
+  "treatment_is_a": true
+ },
+ "gamification\tLINE ChatBot conversation practice with competition\tLINE ChatBot conversation practice without competition": {
+  "label": "competition vs no competition",
+  "treatment_is_a": true
+ },
+ "gamification\tQuizizz gamified vocabulary learning\tindependent vocabulary study using an MS Word file": {
+  "label": "Quizizz-supported vs independent MS Word study",
+  "treatment_is_a": true
+ },
+ "gamification\tQuizizz-supported vocabulary learning\tindependent vocabulary study using an MS Word file": {
+  "label": "Quizizz-supported vs independent MS Word study",
+  "treatment_is_a": true
+ },
+ "gamification\tQuizizz-supported vocabulary learning\tno explicit comparison reported for the survey ratings": {
+  "label": "Quizizz-supported vs no explicit comparison",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetition in LINE ChatBot activities\tno competition in LINE ChatBot activities": {
+  "label": "competition vs no competition",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-based learners assessed with ALMAS\ttraditional learners used as the ROC comparison group": {
+  "label": "game-based learning vs traditional learning",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-based learning activities\ttraditional learning activities": {
+  "label": "game-based learning vs traditional learning",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-based virtual reality phone application\tlaboratory class": {
+  "label": "game-based virtual reality application vs traditional laboratory class",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-based virtual reality phone application\ttraditional laboratory class": {
+  "label": "game-based virtual reality application vs traditional laboratory class",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification combined with simulation-based teaching\tpre-training": {
+  "label": "gamification combined with simulation-based instruction vs pre-training baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification combined with simulation-based teaching\tpre-training self-efficacy": {
+  "label": "gamification combined with simulation-based instruction vs pre-training baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification combined with simulation-based training\tpre-training baseline": {
+  "label": "gamification combined with simulation-based instruction vs pre-training baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified Codebench\tnon-gamified Codebench": {
+  "label": "gamified Codebench vs non-gamified Codebench",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified Codebench system\tnon-gamified Codebench system": {
+  "label": "gamified Codebench vs non-gamified Codebench",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified Codebench version\tnon-gamified Codebench version": {
+  "label": "gamified Codebench vs non-gamified Codebench",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified Codebench with fictional and competitive-collaborative elements\tnon-gamified Codebench": {
+  "label": "gamified Codebench vs non-gamified Codebench",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified Codebench with fictional narrative and competitive-collaborative elements\tnon-gamified Codebench": {
+  "label": "gamified Codebench vs non-gamified Codebench",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified Codebench with narrative and competitive-collaborative elements\tnon-gamified Codebench": {
+  "label": "gamified Codebench vs non-gamified Codebench",
+  "treatment_is_a": true
+ },
+ "gamification\tmotivational peer-tutorial reading racetracks\tmath racetracks": {
+  "label": "motivational peer-tutorial reading racetracks vs math racetracks",
+  "treatment_is_a": true
+ },
+ "gamification\tpost-intervention Quizizz perceptions\tpre-intervention Quizizz perceptions": {
+  "label": "post-intervention vs pre-intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tpost-intervention Quizizz use\tpre-intervention perceptions": {
+  "label": "post-intervention vs pre-intervention",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tSBML cricothyrotomy curriculum\tpretest before training": {
+  "label": "mastery learning vs no training/baseline",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tSBML posttest\tSBML pretest": {
+  "label": "mastery learning vs no training/baseline",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tattending SBML posttest\tattending SBML pretest": {
+  "label": "mastery learning vs no training/baseline",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tfellow SBML posttest\tfellow SBML pretest": {
+  "label": "mastery learning vs no training/baseline",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tposttest after SBML with deliberate practice\tpretest before SBML": {
+  "label": "mastery learning vs no training/baseline",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tresident SBML posttest\tresident SBML pretest": {
+  "label": "mastery learning vs no training/baseline",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tsimulation-based mastery learning cricothyrotomy curriculum\tpre-training confidence, not directly measured": {
+  "label": "mastery learning vs no training/baseline",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tsimulation-based mastery learning curriculum\tpretest before curriculum": {
+  "label": "mastery learning vs no training/baseline",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tsimulation-based mastery learning curriculum\tpretest before training": {
+  "label": "mastery learning vs no training/baseline",
+  "treatment_is_a": true
+ },
+ "media-design\tCG immediate post-test\tCG delayed post-test": {
+  "label": "immediate vs delayed post-test",
+  "treatment_is_a": true
+ },
+ "media-design\tEG immediate post-test\tEG delayed post-test": {
+  "label": "immediate vs delayed post-test",
+  "treatment_is_a": true
+ },
+ "media-design\tMMGR multimodal glossing\tTGR textual glossing": {
+  "label": "multimodal glossing vs textual glossing",
+  "treatment_is_a": true
+ },
+ "media-design\tMMGR multimodal glossing\tno glossing control": {
+  "label": "multimodal glossing vs no glossing",
+  "treatment_is_a": true
+ },
+ "media-design\tMMGR multimodal glossing program\tMMGR pretest baseline": {
+  "label": "multimodal glossing vs pretest baseline",
+  "treatment_is_a": true
+ },
+ "media-design\tMMGR with pictorial and Thai textual glosses\tTGR with Thai textual glosses": {
+  "label": "multimodal glossing vs textual glossing",
+  "treatment_is_a": true
+ },
+ "media-design\tMMGR with pictorial and Thai textual glosses\tno glossing": {
+  "label": "multimodal glossing vs no glossing",
+  "treatment_is_a": true
+ },
+ "media-design\tMMGR with pictorial-Thai meaning glosses\tno glossing control": {
+  "label": "multimodal glossing vs no glossing",
+  "treatment_is_a": true
+ },
+ "media-design\tTGR textual glossing\tTGR pretest without treatment": {
+  "label": "textual glossing vs pretest baseline",
+  "treatment_is_a": true
+ },
+ "media-design\tTGR with Thai text-only glosses\tno glossing control": {
+  "label": "textual glossing vs no glossing",
+  "treatment_is_a": true
+ },
+ "media-design\tmultimodal verbal and visual input\tmonomodal verbal input": {
+  "label": "multimodal input vs monomodal input",
+  "treatment_is_a": true
+ },
+ "media-design\tpaper case\tvideo case": {
+  "label": "video case vs paper case",
+  "treatment_is_a": false
+ },
+ "media-design\tvideo case\tpaper case": {
+  "label": "video case vs paper case",
+  "treatment_is_a": true
  }
 }

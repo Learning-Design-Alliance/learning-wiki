@@ -46,6 +46,7 @@ The authors recommend pairing an immersive case on a procedure's dangerous compl
 ## Related Strategies
 
 - [Use sedation complication simulations for new trainees at the start of the academic year and as review where a sedative is less commonly used, adding deeper consent discussion in future iterations](sedation-simulation-deployment-strategy.md)
+- [Combine case-based small-group learning with practical simulation-based training in emergency education for care workers](combine-cbl-with-practical-simulation-training.md)
 
 ## Examples
 -

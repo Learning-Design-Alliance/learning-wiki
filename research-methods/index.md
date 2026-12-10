@@ -2,7 +2,7 @@
 
 Methods for studying learning and evaluating education that are specific to it or especially useful in it. General social-science methods are not listed.
 
-**1746 entries** · 0 stable · 1746 in review · 0 drafts
+**1747 entries** · 0 stable · 1747 in review · 0 drafts
 
 ---
 
@@ -162,6 +162,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Catastrophe theory for modelling developmental transitions](catastrophe-theory-for-modelling-developmental-transitions.md) - A mathematical framework describing the relationship between control variables and behavioural (state) variables 'in so-called gradient systems', in which a system always seeks an equilibrium state.
 * [Categorization framework for test-score linking and group-invariance limits](categorization-framework-for-test-score-linking-and-group-invariance-limits.md) - Chapter 10 organizes linking through categorization schemes and criteria, including the book's new summary of the Holland and Dorans linking framework, classifying types of linking by the similarity of the scores involved.
 * [Categorization schema for classroom factors: density dependency and psychosocial vs. environmental](categorization-schema-for-classroom-factors-density-dependency-and-psychosocial-vs-environ.md) - The framework operationalizes classroom factors along two dimensions: density dependency and type.
+* [Category system for observing feminist principles, participation, educator roles, content and methods in distance education cases](category-system-for-observing-feminist-principles-participation-educator-roles-content-and.md) - The review's category system organizes observation into six feminist principles (body, voices, lives, empowerment, dialogue/community, intersectionality), three senses of student participation, the role of feminist educators, sense of content and materials, and methodological strategies.
 * [Causal mediation analysis of teacher practice in education randomized trials](causal-mediation-analysis-of-teacher-practice-in-education-randomized-trials.md) - The report defines a mediator as \"an intermediate outcome that is measured after random assignment and that can be affected by the treatment.\" Its Figure 2.1 path model posits that intervention services improve teacher knowledge, which improves teacher practices, which improve student test scores, w
 * [Causal network diagrams for analysing student alignment with canonical physics models](causal-network-diagrams-for-analysing-student-alignment-with-canonical-physics-models.md) - The article introduces causal networks (Bayes nets) as a graphical formalism of nodes and directional links representing causal influences between physical quantities, used to represent canonical physical models rather than student reasoning.
 * [Causal network framework for analyzing student explanations in physics](causal-network-framework-for-analyzing-student-explanations-in-physics.md) - A proposed analytic framework the article offers for future development: \"One plausible candidate for such a framework is the formalism of causal network , which can represent the complete set of causal relations between factors in a physical situation.\" The rationale is that \"the reasoning used for

@@ -67,3 +67,4 @@ T-test comparison of fifth-grade groups: pre-test groups were equivalent (p=0.51
 ## Related Claims
 - [Learners benefited more from metacognitive instruction on complex, multi-operation and linguistically inconsistent word problems than on simple one-operation problems](metacognitive-instruction-benefits-complex-problems.md) — a narrower finding that bears on this claim
 - [Metacognitive instruction showed no statistically significant post-test advantage for third graders, whose groups differed at pre-test](metacognitive-instruction-third-grade-null-result.md) — related
+- [A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning](srl-problem-solving-metacognitive-effect.md) — a narrower finding that bears on this claim

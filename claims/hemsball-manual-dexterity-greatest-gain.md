@@ -1,0 +1,53 @@
+---
+type: claim
+title: The authors interpret the hemsball training program as improving manual dexterity more than fine motor precision and fine motor integration
+description: The authors interpret the hemsball training program as improving manual dexterity more than fine motor precision and fine motor integration
+id: hemsball-manual-dexterity-greatest-gain
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-10
+evidence_strength: weak
+newest_evidence: 2021
+sources:
+  - id: işık-2021
+    resource: "https://doi.org/10.5539/ies.v14n4p11"
+    title: "Işık, M. & Kılıç, İ. (2021). Effect of Hemsball Shooting on Fine Motor Proficiency in Hearing Impaired Children. International Education Studies, 14(4). https://doi.org/10.5539/ies.v14n4p11"
+    author: "Işık, M. & Kılıç, İ"
+    q: 1
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# The authors interpret the hemsball training program as improving manual dexterity more than fine motor precision and fine motor integration
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q1`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q1 i?` The authors state that the program improved manual dexterity more than the other two sub-tests; this is their interpretation, not a tested contrast. [→ Işık 2021](#isk-2021)
+
+## Evidence
+
+### Işık 2021
+
+Işık, M. & Kılıç, İ. (2021). Effect of Hemsball Shooting on Fine Motor Proficiency in Hearing Impaired Children. International Education Studies, 14(4). https://doi.org/10.5539/ies.v14n4p11
+
+`q1 · i?` · `causal · r1`
+
+Authors' interpretation of the Table 1 results: "the hemsball training program applied to the experimental group improved manual dexterity more" than fine motor precision and fine motor integration; no statistical test of this difference is reported.
+
+> "it was revealed that the hemsball training program applied to the experimental group improved manual dexterity more when compared to fine motor precision and fine motor integration."
+
+## Discussion
+
+
+## Learner Variables
+- [Access](../learner-variables/access.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [Control-group pre-test and post-test mean scores were very close on all three Bot-2 sub-tests over the 10 weeks](hemsball-control-group-no-fine-motor-change.md) — related
+- [A 10-week hemsball shooting training program significantly improved fine motor precision, fine motor integration, and manual dexterity in hearing-impaired children aged 7-11](hemsball-training-improves-fine-motor-hearing-impaired.md) — related
+- [The effect of hemsball shooting techniques on motor proficiency did not differ significantly according to gender, with positive effects on both girls and boys](hemsball-motor-gains-no-gender-difference.md) — related

@@ -55,3 +55,4 @@ Descriptive synthesis of the 22 included studies in the review's Results section
 - [TBL increases student satisfaction and engagement in ethics education](tbl-increases-ethics-satisfaction-engagement.md) — a narrower finding that bears on this claim
 - [Replacing Problem-Based Learning with Team-Based Learning in a large medical programme reduced weekly staff facilitator hours by 63% and room bookings by 84% while maintaining high student satisfaction.](tbl-reduces-staff-and-room-burden-maintains-satisfaction.md) — related
 - [Students prefer more contact hours for team-based learning and simulation and fewer for large group case-based learning](contact-hour-preferences-tbl-simulation-more.md) — related
+- [Tutor satisfaction with PBL is more neutral or unfavorable than student satisfaction](pbl-tutor-satisfaction-neutral-unfavorable.md) — related

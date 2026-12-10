@@ -40,6 +40,7 @@ Based on student agreement in the trial course, the author recommends that futur
 ## Related Strategies
 
 - [Exchange personal and biographical information between speaker and students before the telelecture](exchange-personal-information-before-telelecture.md)
+- [Offer a weekly transversal-competences seminar at the start of the university course](strategy-weekly-transversal-competences-seminar.md)
 
 ## Examples
 -

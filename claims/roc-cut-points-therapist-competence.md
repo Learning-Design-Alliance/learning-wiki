@@ -50,3 +50,4 @@ ROC analysis using Rasch person locations from 22 clinicians independently judge
 - [A SCAS cut-off score of 92 distinguishes research assistants participating in at least one publication or project, with AUC 0.669](scas-cut-off-92-roc-auc-0669.md) — related
 - [Recommended MAP Growth screening cut scores yield sensitivity, specificity, and lower-bound AUC of at least 0.8 for most grades and terms](map-growth-screening-accuracy-08-criteria.md) — related
 - [ROC analysis identifies 20 cases as the cutoff point at which a trainee surgeon achieves proficiency in CT-navigated cup placement](twenty-case-cutoff-ct-navigation-cup-proficiency.md) — related
+- [ROC analysis establishes an ALMAS cutoff of 33.50 for better motivation, with 91.3% sensitivity, 76.9% specificity and an AUC of 0.878](almas-roc-cutoff-diagnostic-accuracy.md) — related

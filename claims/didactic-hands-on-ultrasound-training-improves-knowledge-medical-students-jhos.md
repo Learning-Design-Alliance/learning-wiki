@@ -74,3 +74,4 @@ Secondary stratified analysis of the same pre-post survey, splitting scores into
 - [Total mOSAUS scores of prehospital physicians rose from pre-test to post-test after a four-hour hands-on ultrasound training course preceded by e-learning, in a single-group pre-post study](four-hour-hands-on-us-training-improves-mosaus-total-score.md) — related
 - [Pre/post survey shows significant knowledge gain after the bilayer lab session](bilayer-lab-significant-knowledge-gain.md) — related
 - [Both computer-based and paper-based instruction produced statistically significant pre-to-post gains in newly acquired prenatal ultrasound knowledge](both-cbl-and-pbm-significant-prepost-gains.md) — related
+- [Knowledge test scores increased from the beginning to the end of the one-day simulation-based obstetric training, for each study year](knowledge-gain-one-day-obstetric-simulation-uganda.md) — related

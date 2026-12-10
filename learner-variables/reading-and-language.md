@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 365 claims (230 show a difference, 67 mixed, 68 no difference) · 256 studies (104 causal, 62 associational, 38 quant-synthesis, 33 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 58 of 256 report an effect size · 354 claims rest on one study
+> **Evidence** · 369 claims (233 show a difference, 67 mixed, 69 no difference) · 260 studies (105 causal, 65 associational, 38 quant-synthesis, 33 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 58 of 260 report an effect size · 357 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -443,6 +443,10 @@ What a learner can read without effort, and whether the language of instruction 
 - [SPELL shows no sustained main effect on second-grade reading: children in any of the three SPELL conditions did not differ significantly from the BAU condition in language comprehension, word decoding, or reading comprehension](../claims/spell-no-sustained-main-effect-second-grade-reading.md) [-M] — measured as an outcome of the instruction studied
 - [The multicomponent reading intervention showed no significant main effect on end-of-year reading comprehension relative to control](../claims/no-main-treatment-effect-mcri-comprehension.md) [-M] — measured as an outcome of the instruction studied
 - [The Reading + Math and Reading + Anxiety treatment conditions did not differ significantly on pretest word reading or posttest reading comprehension latent variables](../claims/treatment-arms-equivalent-reading-latent-variables.md) [-M] — measured as an outcome of the instruction studied
+- [Interindividual differences in reading comprehension did not increase during the pandemic](../claims/reading-comprehension-variance-not-increased-pandemic.md) [-W] — measured as an outcome of the instruction studied
+- [Teacher use of digital devices for practicing specific reading components is negatively related to student reading comprehension scores in both grades](../claims/naep2017-digital-component-drill-negative-comprehension.md) [+W] — measured as an outcome of the instruction studied
+- [Teacher use of digital devices for research for reading projects is positively related to student reading comprehension scores in both grades](../claims/naep2017-digital-reading-projects-positive-comprehension.md) [+W] — measured as an outcome of the instruction studied
+- [The type of language currently studied relates to perceived FLL outcomes, with significant mean differences between English, Russian and German learners in both groups](../claims/language-type-differences-perceived-outcomes.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

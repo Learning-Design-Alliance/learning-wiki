@@ -67,3 +67,4 @@ Qualitative focus-group study: six in-person focus groups with 47 BSN students a
 - [The standardized-patient simulation group outperformed the peer role-play group in the hand hygiene, personal protective equipment, respiratory etiquette, and worker safety performance subdomains, but not in safe injection practices.](sp-group-better-performance-subdomains.md) — related
 - [Prescribers reported high pre-existing confidence with slight postintervention increases in communication-related confidence](high-confidence-slight-post-intervention-increases-communication.md) — related
 - [Participants reported significant gains in communication skills, comfort providing verbal feedback, and reflection on their own learning](sat-communication-feedback-reflection-gains.md) — related
+- [PBL curricula instill more confidence in social and communication skills among undergraduate medical students](pbl-confidence-social-communication-skills.md) — related

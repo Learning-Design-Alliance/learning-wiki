@@ -49,3 +49,4 @@ The review reports, citing a mathematical-achievement study, this predictive fin
 - [Brain structural and activity indices better predict cognitive performance two years later than cognitive measures tied to past learning](brain-indices-predict-future-cognition-better-than-learning-tied-measures.md) — a broader claim this one bears on
 - [Hippocampal engagement during arithmetic problem solving increases longitudinally in children while prefrontal-parietal engagement decreases](hippocampal-engagement-increases-prefrontal-parietal-decreases.md) — related
 - [Changes in dorsal ACC–striatum connectivity predict growth-mindset gains, with dACC–striatal connectivity the strongest individual link](dacc-striatal-connectivity-predicts-mindset-gains.md) — related
+- [Prior math performance no longer predicted posttest arithmetical performance for the trained and active-control children](prior-performance-no-longer-predicts-posttest-trained-groups.md) — related

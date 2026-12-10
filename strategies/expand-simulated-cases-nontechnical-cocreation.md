@@ -46,6 +46,7 @@ Based on the study's results and qualitative feedback, the authors recommend bro
 ## Related Strategies
 
 - [Optimize teaching structure and expand case resources when integrating an academic HIS into case simulation](optimize-structure-and-resources-academic-his-simulation.md)
+- [Expand design education research with qualitative and quantitative student responses and more case types](expand-studio-research-student-responses-data.md)
 
 ## Examples
 -

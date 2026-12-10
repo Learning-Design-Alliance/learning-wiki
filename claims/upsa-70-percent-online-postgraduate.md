@@ -48,3 +48,4 @@ The review's analysis of UPSA states the university "utilizes the learning manag
 - [A learning management system is implemented in two of the three reviewed Ghanaian universities](lms-two-of-three-ghanaian-universities.md) — a broader claim this one bears on
 - [KNUST conducts almost 90% of classroom activity via virtual classroom without a learning management system](knust-90-percent-virtual-classroom-no-lms.md) — related
 - [80% of University of Ghana distance education is delivered in blended mode, with about 5600 students learning via a flipped format](ug-distance-education-80-percent-blended.md) — related
+- [Blended learning via the Moodle learning management system is the most widely used mode of web-based distance education in higher education](blended-learning-moodle-most-used-higher-education.md) — related

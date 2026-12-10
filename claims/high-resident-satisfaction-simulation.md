@@ -73,3 +73,5 @@ Post-simulation reaction survey (Kirkpatrick level 1) completed anonymously by 2
 - [Trainees rated the utility of integrating simulation into routine residency training very highly despite no measured knowledge gain](ventsim-high-rated-utility-of-simulation.md) — related
 - [Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale](np-workshop-evaluations-highly-positive.md) — related
 - [Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale](workshop-high-satisfaction-kirkpatrick-level-1.md) — related
+- [Trainees rated feedback highest and repetitive practice and controlled environment lowest among the ten instructional design features, and gave the training day an overall score of 92.8 out of 100](idsim-feature-ratings-feedback-highest-controlled-environment-lowest.md) — related
+- [In the highly open online format, students viewed other teams' work, learned adaptively, chose high-interest customized content, and collaborated in teams](open-online-format-adaptive-collaborative-learning.md) — related

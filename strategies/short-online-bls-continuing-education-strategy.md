@@ -51,6 +51,7 @@ The authors recommend short online basic life support courses as a resource for 
 - [Provide practical activity both at the beginning and at the end of an online BLS course](practical-activity-beginning-and-end-online-course.md)
 - [Combine knowledge-based BLS instruction with hands-on and simulation-based training.](combine-knowledge-instruction-with-simulation-bls.md)
 - [Use flexible, context-specific BLS training strategies — mobile learning, small-group simulation, train-the-trainer, routine refreshers and remote supervision — in conflict settings](wartime-bls-training-strategies-gaza.md)
+- [Combine a web-based theory seminar with a VR BLS training when hands-on training is not possible](web-seminar-plus-vr-bls-training-strategy.md)
 
 ## Examples
 -
