@@ -60,3 +60,4 @@ Retrospective matched-sample analysis of first-year college math students, match
 - [Addressing women in the feminine rather than the masculine in Hebrew improves their maths test scores and reduces the maths gender gap](feminine-address-improves-women-maths-scores.md) — related
 - SAT math score significantly predicts final exam performance and moderates the effect of delivery mode — related
 - [Course final scores correlate strongly with students' sessional grade point average (R2 = 0.647)](biophysics-course-scores-correlate-with-sessional-gpa.md) — related
+- [Performance under high-stakes archival SAT conditions exceeded laboratory study performance by 52.09 points on average](lab-sat-performance-below-high-stakes-records.md) — related

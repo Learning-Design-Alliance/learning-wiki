@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-18
+source_checked: 2026-12-10
 sources:
   - id: eadie-2019
     resource: "https://doi.org/10.48550/arXiv.1910.08857"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Undergraduates prefer courses in astro/physics or math/stats departments, graduate students prefer learning statistical methods within their own department, and at the postdoc level course preference drops: workshop preference stays about the same, and mentoring and meetings with statisticians are preferred relative to courses. [→ Eadie 2019](#eadie-2019)

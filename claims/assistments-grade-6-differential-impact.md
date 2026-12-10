@@ -61,3 +61,4 @@ Grade-level subgroup analysis of the quasi-experimental sample (predominantly 7t
 - [In an IES-funded randomized controlled trial, students with lower prior mathematics achievement gained more from ASSISTments homework support than students with higher prior achievement](assistments-greater-gains-lower-prior-achievement.md) — related
 - [A district-wide randomized trial of values affirmation in 7th grade produced significant but relatively modest impacts compared to prior studies](values-affirmation-district-trial-modest-impacts.md) — reports the opposite
 - [No statistically significant differences in anxiety reduction across 7th, 8th, and 9th grade students](peer-tutoring-anxiety-no-grade-differences.md) — related
+- [See Blue See STEM participation linked to higher state test scores and ACT mathematics scores than non-participants](see-blue-see-stem-higher-test-and-act-scores.md) — reports the opposite

@@ -54,3 +54,4 @@ The general discussion summarises the three experiments reported here (associati
 - [In Experiment 1, reminders speeded and interference slowed recognition response times, with reminder+interference faster than interference alone](exp1-reminder-speeds-recognition-rt.md) — a narrower finding that bears on this claim
 - [In Experiment 2, reminders improved story recall, but interference had no significant effect on recall or recognition](exp2-reminder-recall-benefit-interference-null.md) — a narrower finding that bears on this claim
 - [In Experiment 3, the reminder × interference interaction on story recall was significant but no pairwise comparison survived Bonferroni correction](exp3-recall-interaction-nonsignificant-simple-effects.md) — a narrower finding that bears on this claim
+- [Greater similarity of interpolated learning produces greater storage interference in recognition memory](similar-interpolated-learning-storage-interference.md) — related

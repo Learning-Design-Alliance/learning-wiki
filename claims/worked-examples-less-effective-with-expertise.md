@@ -119,3 +119,4 @@ The design implication is not to remove structure abruptly. It is to fade it as 
 - [For more experienced learners, problem solving proved superior to studying worked examples (a redundancy effect) in Experiment 2](redundancy-effect-problem-solving-superior-experienced-learners.md) — a narrower finding that bears on this claim
 - [In Experiment 1, the worked examples advantage disappeared after additional training raised learner experience](worked-example-advantage-disappears-with-experience.md) — a narrower finding that bears on this claim
 - [Worked example groups used fewer unnecessary expansion moves, indicating less inappropriate application of previously acquired schemas](worked-examples-reduce-unnecessary-expansion.md) — related
+- [Authors hypothesize the null VP-construction effect reflects the expertise reversal effect in novice learners](expertise-reversal-vp-construction-hypothesis.md) — a narrower finding that bears on this claim

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-23
 evidence_strength: moderate
 newest_evidence: 2009
-source_checked: 2026-11-23
+source_checked: 2026-12-10
 sources:
   - id: fuchs-2009
     resource: "https://doi.org/10.1037/a0014701"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium · n=133
-> **Currency** · newest study 2009 · checked against its sources 2026-11-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` The study reports that Pirate Math tutoring enhanced word-problem skill and also improved fluency with NCs, procedural computation, and algebra. [→ Fuchs 2009](#fuchs-2009)
@@ -54,3 +54,4 @@ A randomized control trial with 133 third graders with mathematics difficulties 
 - [Both Math Flash (NC) tutoring and Pirate Math (WP) tutoring outperform no tutoring on number-combination fluency, and the two tutoring groups do not differ](nc-and-wp-tutoring-improve-nc-fluency.md) — related
 - [Both tutoring conditions improve procedural calculation relative to no tutoring, with no difference between them](tutoring-improves-procedural-calculation.md) — related
 - [Arithmetic and algebra fundamentals must be over-learned to automaticity for well-structured science problem solving, and calculator-free computational fluency predicts general chemistry success](computation-automaticity-overlearning-required-science-problem-solving.md) — a broader claim this one bears on
+- [After PINTER instruction, students produced multiple procedurally different solutions to the same algebra word problem](pinter-students-multiple-solution-procedures.md) — related

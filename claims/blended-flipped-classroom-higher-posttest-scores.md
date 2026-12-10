@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: nava-e-2026
     resource: "https://doi.org/10.1002/ase.70169"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the study by Aristotle et al. (2021) included in the review, the blended flipped classroom method showed statistically significantly higher post-test scores compared with traditional teaching (p < 0.0001). [→ Nava E 2026](#nava-e-2026)
@@ -55,3 +55,4 @@ The review reports, from the included study by Aristotle et al. (2021) on histol
 - [MOOC-HFS blended internship improves academic performance across all assessments compared to traditional teaching](mooc-hfs-blended-improves-academic-performance.md) — related
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — possibly the same claim (merge candidate)
 - [Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training](blended-als-knowledge-posttest-equivalent.md) — related
+- [Blended discovery learning with a digital classroom produced significantly higher cognitive learning outcomes than face-to-face discovery learning in grade-12 biotechnology](blended-discovery-digital-class-higher-learning-outcomes.md) — related

@@ -53,3 +53,4 @@ Kruskal-Wallis H test of PRMQ scores across combined cortisol-tertile and stress
 - [Preclinical medical students report significantly higher perceived stress than clinical students](preclinical-students-higher-perceived-stress.md) — related
 - [Only students high on both perceived stress and hair cortisol were at significantly increased risk of lower Year-1 pass rates, particularly male students](high-stress-high-cortisol-poor-performance.md) — related
 - [Serum cortisol does not change significantly between pre- and post-examination assessments](no-cortisol-change-across-exam.md) — related
+- [The magnitude of the cortisol response to stress is not related to the effects of stress on episodic memory.](cortisol-response-magnitude-unrelated-to-memory-effects.md) — related

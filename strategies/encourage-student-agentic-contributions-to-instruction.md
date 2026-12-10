@@ -52,6 +52,7 @@ The article characterizes agentic engagement through concrete classroom acts stu
 - [Encouraging Help-Seeking Behavior](encouraging_help-seeking_behavior.md)
 - [Encouraging Self Advocacy](encouraging_self-advocacy.md)
 - [Encourage Student Self-Advocacy](encourage_student_self-advocacy.md)
+- [Students can recruit greater autonomy support by proactively communicating needs, preferences, and suggestions to teachers](agentic-engagement-recruits-autonomy-support.md)
 
 ## Examples
 -

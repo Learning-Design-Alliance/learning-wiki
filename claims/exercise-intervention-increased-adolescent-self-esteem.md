@@ -51,3 +51,4 @@ Same pre-test/post-test quasi-experiment, self-esteem subscale of the Rogers and
 - [Self-esteem, measured by the BASE scale, improved significantly more in the intervention group than controls](steps-for-life-self-esteem-improvement.md) — related
 - [Emotional comfort, internality and dominance scores did not change significantly after the 7-month exercise intervention](exercise-intervention-no-change-emotional-comfort-internality-dominance.md) — related
 - [A 6-month school-based leadership training and service learning programme did not significantly improve overall self-esteem or self-efficacy among secondary school adolescents](leadership-training-programme-no-overall-self-esteem-self-efficacy-gain.md) — related
+- [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related

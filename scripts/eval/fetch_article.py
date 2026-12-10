@@ -28,6 +28,7 @@ CACHE_DIR = EVAL_ROOT / "corpus" / "cache"
 TIMEOUT = 60
 MAX_RETRIES = 3
 RETRY_BACKOFF_BASE = 5  # seconds; doubled each attempt if the server gives no Retry-After
+MAX_RETRY_WAIT = 60  # seconds; a longer Retry-After is honoured by not retrying now
 
 
 class FetchError(RuntimeError):
@@ -52,6 +53,13 @@ def _get(url: str) -> requests.Response:
                 delay = float(retry_after) if retry_after else RETRY_BACKOFF_BASE * (2 ** attempt)
             except ValueError:
                 delay = RETRY_BACKOFF_BASE * (2 ** attempt)
+            if delay > MAX_RETRY_WAIT:
+                # The server asked us to come back much later (DSpace repositories send 900s).
+                # Stop asking rather than hold a whole batch for 45 minutes on one source: the
+                # caller treats it as not fetched, and a later run tries again.
+                print(f"  [WARN] {resp.status_code} from {url} asks for {delay:.0f}s; not waiting",
+                      file=sys.stderr)
+                resp.raise_for_status()
             print(f"  [WARN] {resp.status_code} from {url}, retrying in {delay:.0f}s "
                   f"(attempt {attempt + 1}/{MAX_RETRIES})...", file=sys.stderr)
             time.sleep(delay)

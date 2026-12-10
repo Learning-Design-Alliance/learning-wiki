@@ -42,7 +42,8 @@ The review describes two intervention formats for improving students' time manag
 - [In association-rule mining of survey data from 530 college students in online courses, goal setting, environment structuring and time management were the strategies most often associated with lower digital distraction](../claims/srl-strategies-associated-lower-digital-distraction.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use a workshop-based intervention to teach time-management skills to first-year students](time-management-workshop-intervention-first-year.md)
 
 ## Examples
 -

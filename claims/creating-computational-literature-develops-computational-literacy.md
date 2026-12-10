@@ -8,7 +8,7 @@ generated:
   at: 2026-08-29
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-04
 sources:
   - id: odden-zwickl-2025
     resource: "https://doi.org/10.1080/10508406.2025.2494791"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q1` · n=4 undergraduate physics students (two pairs)
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 Computational literacy has three interdependent pillars — material (technical coding fluency), cognitive (using computation to reason about a disciplinary problem), and social (communicating computational work) — and students can develop the cognitive and social pillars substantially through computational essay writing even when their actual code changes are small, provided they have example computational literature to draw on.
 

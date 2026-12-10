@@ -35,7 +35,7 @@ sources:
 # Explicit Instruction: Vocabulary
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 62 claims (46 for, 12 mixed, 4 against) · 63 studies (33 causal, 15 quant-synthesis, 11 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 15 of 63 report an effect size · 50 claims rest on one study
+> **Evidence** · 64 claims (48 for, 12 mixed, 4 against) · 64 studies (34 causal, 15 quant-synthesis, 11 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 15 of 64 report an effect size · 52 claims rest on one study
 
 ## Conditional relationship
 
@@ -170,6 +170,8 @@ Claims this page cited before it was rewritten as a conditional model, and other
 - [L1 translation instruction produced higher free active vocabulary scores than L2 definitions](../claims/l1-translation-boosts-free-active-vocabulary.md) [+W] — attached 2026-11-03 from Asiyaban et al. (2012), which proposed "Use L1 translation deliberately in EFL vocabulary teaching to build free active vocabulary".
 - [Corpus-based collocation instruction on lexical collocations improved collocational knowledge more than learning individual words](../claims/collocation-chunks-beat-individual-words.md) [+W] — attached 2026-11-08 from Ira Rasikawati (2019), which proposed "Integrate lexico-grammatical instruction — teaching multi-word sequences and complex syntax together — in corpus-based EAP reading classrooms".
 - [Intervention students used more correctly spelled forms of instructed words in extended writing, with no difference in general vocabulary or writing fluency](../claims/morphological-instruction-extended-writing-transfer-limited.md) [+W] — attached 2026-12-01 from McCutchen et al. (2014), which proposed "Embed morphological instruction in content-area vocabulary rather than teaching isolated roots and affixes"; tests this page's relationship.
+- [The oral+written repetition group achieved the highest delayed post-test scores while the oral group was least effective at six weeks](../claims/oral-written-superior-oral-least-effective.md) [+W] — attached 2026-12-05 from Altalhab (2018), which proposed "Prefer combined oral+written or written repetition over oral-only repetition for long-term vocabulary retention".
+- [Oral, written, and oral+written repetition strategies each produce significant vocabulary retention at one-week and six-week delayed post-tests](../claims/repetition-strategies-significant-delayed-retention.md) [+W] — attached 2026-12-05 from Altalhab (2018), which proposed "Prefer combined oral+written or written repetition over oral-only repetition for long-term vocabulary retention".
 
 ## Objective and learner-valued goal
 

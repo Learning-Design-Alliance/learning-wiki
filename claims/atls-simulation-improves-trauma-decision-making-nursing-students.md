@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: mohebi-meysam-2025
     resource: "https://doi.org/10.1186/s12909-025-08210-7"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The change in clinical decision-making scores over time was significantly greater in the intervention group than in the control group (P = 0.006), per the time × group interaction in repeated measures ANOVA. [→ Mohebi Meysam 2025](#mohebi-meysam-2025)

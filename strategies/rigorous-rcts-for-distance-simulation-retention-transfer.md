@@ -64,6 +64,7 @@ Based on the evidence gaps it identifies, the review recommends that future work
 - [Future mLearning research agenda: validated measures, powered trials, theoretical grounding, LMIC and allied-health coverage, cost and retention data](mlearning-future-research-agenda.md)
 - [Future DGBL research agenda: RCTs, learning-dynamics comparisons, broader outcome areas, and traditional-teaching comparisons](dgbl-future-research-agenda-strategy.md)
 - [Prioritize methodologically sound research on long-term effectiveness, other outcomes, cost-effectiveness, and untested forms of digital education for communication skills training](future-research-needs-communication-digital-education.md)
+- [Expand design education research with qualitative and quantitative student responses and more case types](expand-studio-research-student-responses-data.md)
 
 ## Examples
 -

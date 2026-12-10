@@ -53,3 +53,4 @@ Instructor-reported design refinement in the Methods description of the Activity
 - [Learning pitched at the edge of students' current abilities — the ZPD — is more effective than learning that is too easy or too frustrating](zpd-edge-learning-english-learners.md) — a broader claim this one bears on
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
 - [Lack of coding and mathematics preparation can lead to frustration, stress and possibly failure in physics DS/ML courses, with equity concerns about prerequisite enforcement](coding-prerequisite-gaps-cause-frustration-failure.md) — related
+- [A ZPD-based definition leads to a more complete model of efficient and effective instruction than common mastery learning criteria](zpd-more-complete-than-mastery-criteria.md) — related

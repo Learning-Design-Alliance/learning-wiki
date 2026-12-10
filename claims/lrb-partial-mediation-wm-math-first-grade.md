@@ -47,3 +47,4 @@ Mediation model (Model 1a) with the WM factorial score as predictor, teacher-rat
 ## Related Claims
 - [The association between inhibition and first-grade achievement in math, reading, and writing is fully mediated by LRBs](lrb-full-mediation-inhibition-achievement.md) — reports the opposite
 - [The association between working memory and first-grade writing is fully mediated by LRBs, with no significant direct effect](lrb-full-mediation-wm-writing-first-grade.md) — related
+- [Gaming the system fully mediated the relation between learning condition and learning outcomes](gaming-the-system-fully-mediates-condition-learning.md) — related

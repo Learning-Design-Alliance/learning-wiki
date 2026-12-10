@@ -54,3 +54,4 @@ Crossover experiment with 38 physics lab students: Group A received ChatGPT feed
 - [Students found ChatGPT responses useful but insufficient in depth and detail compared with TA responses](students-find-chatgpt-useful-but-lacking-depth.md) — related
 - [Students receiving instructor feedback showed significantly greater improvements in lab assignment scores than students receiving AI-generated feedback, after controlling for initial knowledge](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — related
 - [Students expected ChatGPT could serve as a substitute for the teacher in answering conceptual questions during labs](students-see-chatgpt-as-teacher-substitute-conceptual-questions.md) — related
+- [Questions revised using generative students' signals received significantly higher scores in a classroom experiment](generative-students-revised-question-score-increase.md) — related

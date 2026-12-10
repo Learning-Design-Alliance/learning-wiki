@@ -13,7 +13,7 @@ generated:
 # Power Law of Forgetting
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 13 claims (6 for, 7 mixed) · 4 studies (2 causal, 1 quant-synthesis, 1 review), `q2`–`q3` · 0 of 4 report an effect size · 13 claims rest on one study
+> **Evidence** · 14 claims (6 for, 8 mixed) · 5 studies (2 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q3` · 0 of 5 report an effect size · 14 claims rest on one study
 
 ## Description
 The power law of forgetting holds that retention declines with the time since learning as a power function, R = a·t^-b: most of the loss comes early, and the rate of loss keeps slowing as time passes. Wixted and Ebbesen (1991) compared six candidate functions across word recall, face recognition, pigeon delayed matching-to-sample and a reanalysis of Ebbinghaus's savings data, and the simple power function accounted for the most variance in each. Rubin and Wenzel (1996) fitted 105 two-parameter functions to 210 published retention data sets. Four fitted best and could rarely be told apart: the logarithmic, the power, the exponential in the square root of time and the hyperbola in the square root of time. All four fall more slowly over time than an exponential does.
@@ -47,6 +47,7 @@ The family matters for models that schedule practice. A hyperbolic retrievabilit
 - [The power law of forgetting has stated scope limits: it may not hold above 90% correct, at very short intervals, or over months to years](../claims/power-law-forgetting-scope-limits.md) [~W]
 - [Empirical forgetting functions are accurately described by power and logarithmic forms but poorly by the exponential, implying an ever-decreasing proportional rate of decay](../claims/forgetting-functions-power-law-not-exponential.md) [+W] — attached 2026-11-29 from John T. Wixted (2004), which proposed "Consolidation-based nonspecific retroactive interference account of everyday forgetting"; tests this page's relationship.
 - [Bayesian model selection favoring the power function of forgetting under both explicit and implicit instructions](../claims/bayesian-model-selection-favors-power-forgetting-function.md) [+W] — attached 2026-11-29 from Averell et al. (2009), which proposed "Function-and-fate framework with exponential, Pareto and power candidate forgetting functions distinguished by hazard shape"; tests this page's relationship.
+- [Averaging exponential forgetting curves with gamma-distributed forgetting rates yields a power forgetting function, corroborated by over 200 published forgetting studies](../claims/averaged-forgetting-curves-power-function-lee.md) [~W] — attached 2026-12-10 from Murre et al. (2011), which proposed "Averaging-artifact account of power laws in learning and forgetting"; tests this page's relationship.
 
 ## Related Theories
 - [Exponential Forgetting Curve with Item Difficulty](exponential-forgetting-curve-with-item-difficulty.md): the rival functional form.

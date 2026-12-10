@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-02
 sources:
   - id: ceylaner-2018
     resource: "https://doi.org/10.5539/elt.v11n9p129"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i2` After the eight-week procedure, the experimental group's posttest attitudes towards the English course scores were significantly higher than the control group's (t= -6,590; p<0,05), with a printed effect size of Cohen's d = 0.501. [→ Ceylaner 2018](#ceylaner-2018)
@@ -47,3 +46,4 @@ Independent-groups t-test on posttest Attitudes towards the English Course Scale
 
 ## Related Claims
 - [Flipped classroom instruction had a medium effect on higher-education students' attitudes towards the English course compared with traditional instruction](flipped-classroom-medium-effect-attitudes-english-course.md) — possibly the same claim (merge candidate)
+- [The flipped classroom approach showed a large effect size (2.27) on English achievement compared with traditional teaching](flipped-classroom-large-effect-size-english.md) — related

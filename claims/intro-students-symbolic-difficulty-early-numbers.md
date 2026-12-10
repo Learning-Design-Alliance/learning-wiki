@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-21
+source_checked: 2026-12-05
 sources:
   - id: andrew-j-mason-and-chandralekha-singh-2016
     resource: "https://doi.org/10.1088/0143-0807/37/5/055704"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Only approximately 35% of introductory students disagreed that symbolic problems are more difficult, and 45% agreed they prefer to solve symbolically first and plug in numbers at the very end, while faculty and Ph.D. responses were comparable to each other and more favorable. [→ Andrew J. Mason and Chandralekha Singh 2016](#andrew-j-mason-and-chandralekha-singh-2016)
@@ -68,3 +68,4 @@ Survey results for Questions 30 and 31 (Figures 6 and 7) comparing introductory 
 - [Introductory students consistently define conceptual problem-solving as understanding underlying principles without relying solely on equations, and quantitative problem-solving as applying formulas and numerical reasoning](student-definitions-conceptual-quantitative.md) — related
 - [In the formal test, children fail the same items they solved in the market because school-taught symbol routines replace quantity-based mental strategies](street-math-different-routines-two-settings.md) — related
 - [Problem type relates to gaming rates: 'check all that apply' and multiple-choice problems elicited more gaming than numeric-answer problems](problem-type-gaming-rates.md) — related
+- [Real-life proportional problems were harder to grasp than symbolic ones, and missing value problems easier than comparison problems, in students' test performance](problem-type-difficulty-proportional-test.md) — reports the opposite

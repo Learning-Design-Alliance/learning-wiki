@@ -47,3 +47,4 @@ The review reports this study, citing Knuth, Choppin, and Bieda: approximately 4
 
 ## Related Claims
 - [Review reports students did not recognize the key points an exemplary lecturer presented in a proof](students-did-not-recognize-lecture-proof-key-points.md) — related
+- [Children rarely gave conceptual rationales in their self-explanations, which the author offers as a reason self-explanation did not improve conceptual knowledge](self-explanations-rarely-conceptual.md) — related

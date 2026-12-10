@@ -51,6 +51,8 @@ The study recommends that schools "Get the benefit of the teacher guide book whi
 
 - [Teach two-dimensional shape properties through Logo construction activities sequenced by van Hiele phases](logo-van-hiele-phase-based-shape-instruction.md)
 - [Use van Hiele-based modules, with dynamic geometry software where available, to help elementary students progress through van Hiele levels](vanhiele-modules-with-geometry-software-strategy.md)
+- [Design hyperbola lessons as analogy transfer from ellipse properties via video models and guided inquiries](ellipse-to-hyperbola-analogy-transfer-strategy.md)
+- [Integrate metacognition, geometry thinking levels, and van Hiele learning phases into the geometry learning strategy](integrate-metacognition-van-hiele-geometry-strategy.md)
 
 ## Examples
 -

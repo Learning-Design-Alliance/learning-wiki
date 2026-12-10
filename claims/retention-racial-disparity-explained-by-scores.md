@@ -58,3 +58,4 @@ Observational analysis of retention probabilities by race (Graph 2), 1998-2000, 
 - [Mean racial group differences on cognitive tests, roughly 1.0 SD for African-Americans and 0.70 SD for Hispanics, explain minority underrepresentation in medical education](cognitive-test-group-differences-explain-underrepresentation.md) — related
 - Retention disproportionately affects males, non-Hispanic Black students, and students from lower income families — reports the opposite
 - [White and Asian-American students scored higher than Hispanic and African-American students on the individual test, but ethnic background added no variance beyond ability and behavior](ethnic-background-gap-not-over-ability-and-behavior.md) — related
+- [White-black and white-Hispanic gaps are roughly 1.5 grade levels in third grade, and subgroup growth-rate differences are modest](reardon-2019-racial-gaps-early-large-growth-modest.md) — related

@@ -53,3 +53,4 @@ Manikin-based two-minute CPR cycle assessment of 80 students immediately after A
 - [Ventilation outcomes after PBL with high-fidelity simulation are mixed: lower ventilation rate and tidal volume, with both groups below ERC recommendations](pbl-simulation-ventilation-quality-mixed.md) — related
 - [Bag-valve-mask ventilation proved difficult in simulation, with 60 of 70 participants failing to achieve adequate tidal volume in a paediatric manikin](bag-valve-mask-ventilation-difficult-in-simulation.md) — related
 - [Tidal volumes delivered by rural EMS providers during simulated CPR significantly exceeded the recommended maximum of 600 ml](rural-ems-tidal-volume-exceeded-600ml.md) — related
+- [Automated manikin feedback shows no significant advantage over instructor feedback for bag-valve-mask ventilation performance](automated-feedback-bvm-ventilation-no-significant-difference.md) — related

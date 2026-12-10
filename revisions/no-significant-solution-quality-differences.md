@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/no-significant-solution-quality-differences.md
+---
+
+# Revision history: [claims/no-significant-solution-quality-differences](../claims/no-significant-solution-quality-differences.md)
+
+### 2026-12-10 · ingest · process:wiki-ingest
+Ingested from oa-w3161592150 (Robust effects of the efficacy of explicit failure-driven scaffolding in problem-solving prior to instruction: A replication and extension) via eval_harness.py + ingest_extractions.py

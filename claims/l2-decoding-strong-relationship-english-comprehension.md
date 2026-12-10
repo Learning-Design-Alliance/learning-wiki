@@ -9,7 +9,7 @@ generated:
   at: 2026-10-20
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: kittle-2024
     resource: "https://doi.org/10.1007/s10648-024-09942-6"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3` · `i3` large
-> **Currency** · newest study 2024 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` A meta-analysis (Melby-Lervåg & Lervåg, 2011, as reported in this review of reviews) found a strong linear relationship between L2 decoding and L2 reading comprehension (r = 0.54, p < 0.001), and age had a significant impact in that the magnitude decreased as children got older. [→ Kittle 2024](#kittle-2024)

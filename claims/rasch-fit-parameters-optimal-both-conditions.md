@@ -56,3 +56,4 @@ Preliminary Rasch analysis of the four tests. The article also reports "the high
 - [In operational reading-test data, item parameter estimates from a standard 2PL/GPCM that ignores local dependence closely match those from the testlet model (average correlations 0.9893 and 0.9978)](local-dependence-small-impact-item-parameters-real-data.md) — related
 - [Local dependence was observed among SMCI scale items, suggesting possible multidimensionality](smci-local-dependence-multidimensionality.md) — reports the opposite
 - [Item 29 is identified as problematic by IRT fit, reliability, and inter-item correlation analyses](fci-item29-problematic.md) — reports the opposite
+- [Rasch analysis of baseline TRiPS data dropped one item due to local dependence, and the remaining 30 items showed the reported model fit](rasch-analysis-trips-30-item-fit.md) — related

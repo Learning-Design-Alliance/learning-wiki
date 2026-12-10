@@ -71,3 +71,4 @@ A control group (n = 46) served for test assessment and exclusion of external in
 - [Self-esteem, measured by the BASE scale, improved significantly more in the intervention group than controls](steps-for-life-self-esteem-improvement.md) — related
 - [The control group showed no test effect, and pre-test knowledge did not differ between treatment groups or genders.](no-test-effect-control-group.md) — related
 - [Female adolescent students in the leadership training programme showed significant improvements in both self-esteem and self-efficacy compared with female controls](leadership-programme-female-students-significant-gains.md) — related
+- [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related

@@ -49,3 +49,4 @@ The authors' overall assessment across bridge programmes, reported in the Lesson
 - [The APS Bridge Program has placed over 100 students into Bridge or graduate programs in physics while retaining 88% of those placed, 28 percentage points above the 60% national average](aps-bridge-program-100-placed-88-retention.md) — related
 - [Students placed by the APS Bridge Program are 93% URM and 24% female, with the URM group composed of 64% Hispanic, 24% African American and 5% Native American students](aps-bridge-cohort-93-urm-24-female.md) — related
 - [The APS Bridge Program aims, within a decade, to raise the URM share of physics PhDs to match the bachelor's degree share, a gap of roughly 30 more doctoral degrees](aps-bridge-goal-close-bs-phd-gap.md) — related
+- [The Journeys bridging program at Dawson College more than doubled retention to 75% for First Nations, Inuit, and Métis students](dawson-journeys-75-percent-retention.md) — related

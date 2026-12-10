@@ -54,3 +54,4 @@ Combined interpretation of the pipeline validation (LLM-judged scores favoring t
 - [Automated metrics and LLM judges can misalign with expert human preferences in non-verifiable educational evaluation](non-verifiability-crisis-llm-judges-misalign.md) — a broader claim this one bears on
 - [Anchored judge prompts restore score discrimination and raise the reward's agreement with independent human ratings (Spearman ρ 0.672→0.741)](judge-anchoring-raises-human-agreement.md) — related
 - [Human-LLM agreement remains low across constructs (κ = 0.000 to 0.419), with self-efficacy showing the best alignment and Prior KSAs none](human-llm-agreement-low-construct-varying.md) — a broader claim this one bears on
+- [LLM difficulty estimates are systematically misaligned with human judgments, and instead of aligning with humans, models converge toward a shared machine consensus](llm-difficulty-misalignment-machine-consensus.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: doo-2023
     resource: "https://doi.org/10.1007/s11423-023-10187-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The direct path from self-efficacy to learning engagement was non-significant (β = 0.056, ns), while the indirect paths were significant (β = 0.597, p < 0.05); these are SEM paths in cross-sectional survey data, so they describe associations, not causal effects. [→ Doo 2023](#doo-2023)
@@ -59,3 +59,5 @@ SEM results from the survey of 1435 undergraduates showed the direct path "β = 
 - [Self-efficacy has no significant direct effect on English learning performance; its effect is indirect through burnout](self-efficacy-effect-on-performance-mediated-by-burnout.md) — related
 - [For URM students, the self-efficacy increase fully mediates the effect of active learning on grades and KAI gains; no mediation occurs for non-URM students](self-efficacy-mediation-urm-only.md) — related
 - [SWB is associated with better academic performance only indirectly, through health behaviors and depression, consistent with full mediation](swb-indirect-gpa-full-mediation.md) — related
+- [Prior mathematics achievement is associated with cognitive engagement primarily through its relation to generalized mathematics self-efficacy](prior-achievement-cognitive-engagement-via-gms.md) — related
+- [None of the hypothesized social cognitive theory mediators was associated with treatment exposure](sct-constructs-not-associated-with-treatment.md) — related

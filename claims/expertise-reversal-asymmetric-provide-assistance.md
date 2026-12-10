@@ -9,6 +9,7 @@ generated:
   at: 2026-11-24
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-06
 sources:
   - id: tetzlaff-and-peters-2025
     resource: "https://doi.org/10.1016/j.learninstruc.2025.102142"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q4`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` The beneficial impact of providing assistance to novices is more pronounced than the impact of preventing redundant assistance for experts, indicating an ordinal interaction. [→ Tetzlaff and Peters 2025](#tetzlaff-and-peters-2025)

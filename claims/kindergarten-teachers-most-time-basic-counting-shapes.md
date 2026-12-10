@@ -46,3 +46,4 @@ Descriptive analysis of spring-kindergarten teacher survey reports on content co
 
 ## Related Claims
 - [Basic counting and shapes content is negatively associated with kindergarten math gains while more advanced content is positively associated for most children](basic-counting-content-negative-advanced-content-positive-gains.md) — related
+- [Kindergarten mathematics content coverage is poorly matched to student knowledge at entry: teachers emphasize Basic Counting and Shapes, which over 90 percent of kindergarteners had already mastered](content-coverage-mismatch-kindergarten-entry-knowledge.md) — possibly the same claim (merge candidate)

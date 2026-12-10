@@ -51,3 +51,4 @@ Reciprocal paths in the student-level (L1) portion of the ML-SEMs, testing wheth
 - [Students perceiving high task value exert greater effort and achieve more than students perceiving low value](high-task-value-effort-achievement.md) — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
 - [Perceived teacher value messages at the student level are unrelated to motivational beliefs after autoregressive controls](l1-value-message-receptivity-unrelated-to-beliefs.md) — related
+- [Emotional cost negatively predicts emotional engagement while task effort and outside effort costs show no significant associations with any engagement dimension](emotional-cost-lowers-emotional-engagement-effort-costs-null.md) — related

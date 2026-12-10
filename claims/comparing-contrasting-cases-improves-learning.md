@@ -70,7 +70,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 5 studies (6 entries) · 4 causal `r1`–`r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2016 · 1 of 6 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Comparing Contrasting Cases Improves Learning -->
 
 Learners who compare two or more cases that differ on key features — side by side, with attention directed to what varies and why — learn more than learners who study the same cases one at a time or study a single case (d = .50 across 57 experiments), and transfer the principle more often (48% vs 19% in one negotiation experiment); in one algebra experiment the gain was in procedural knowledge and flexibility, not conceptual knowledge. <!-- deprecated (2026-10-05, overstated for Rittle-Johnson & Star 2007): learn the underlying principles better than learners who study the same cases one at a time. -->
@@ -308,3 +308,5 @@ Experiment 1 of the article; numbers read from the authors' accepted manuscript.
 - [Comparing alternative solution strategies yields greater procedural flexibility than sequential study of the same strategies for fifth- and sixth-graders learning computational estimation](comparison-greater-flexibility-estimation.md) — a narrower finding that bears on this claim
 - [The comparison manipulation changed intervention activity: compare students' explanations referenced multiple strategies and made more explicit comparisons, and comparison frequency predicted flexibility gains](comparison-manipulation-check-explanations.md) — a narrower finding that bears on this claim
 - [Watching worked examples fosters narrow pattern-matching schemas rather than flexible ones](worked-examples-foster-pattern-matching-schemas.md) — related
+- [Comparing multiple remote analogs under questions highlighting abstract structural commonalities enables spontaneous analogical transfer after a one-week delay](schema-induction-facilitates-remote-transfer.md) — a narrower finding that bears on this claim
+- [After PINTER instruction, students produced multiple procedurally different solutions to the same algebra word problem](pinter-students-multiple-solution-procedures.md) — related

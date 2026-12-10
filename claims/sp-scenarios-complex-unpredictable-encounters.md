@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: mulhall-claire-m-2025
     resource: "https://doi.org/10.1093/ptj/pzaf102"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-09 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Educators valued role play and actors for refining communication with complex patients and for scenarios where patients resist or decline treatment. [→ Mulhall Claire M 2025](#mulhall-claire-m-2025)
@@ -81,3 +81,4 @@ Participant quote framing simulation as practice for adapting communication appr
 - [Teachers perceive structured role-playing as promoting active learning and professional skill development, though time-intensive](role-playing-structured-use-positively-assessed.md) — related
 - [Role-playing patients led students to reflect on the experiences of complex geriatric patients, including frustration when their perspectives were dismissed](gps-care-complex-patient-perspective-reflections.md) — related
 - [Exposure to increased patient and social complexity is reported by medical students as a barrier to empathy, though it promotes empathy in some students](patient-complexity-barrier-medical-student-empathy.md) — related
+- [Students perceive video cases as more realistic and more informative about non-verbal communication, context and empathy than paper reports](video-case-perceived-nonverbal-context-advantages.md) — related

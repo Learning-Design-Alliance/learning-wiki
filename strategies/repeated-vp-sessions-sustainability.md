@@ -46,6 +46,9 @@ The article recommends repeating virtual patient training because knowledge gain
 - [Virtual patient interventions should be repeated and sustained rather than delivered as one-off sessions, since empathy declines during clinical training](repeated-sustained-vp-interventions.md)
 - [Extend virtual patient work to pairs or groups, locally or online](vp-pair-group-collaborative-sessions.md)
 - [Investigate whether empathy training spread over a period of time is more effective and sustainable than one-time training](investigate-distributed-vs-one-time-empathy-training.md)
+- [Schedule a personalized follow-up conversation one period after the goal-setting intervention to help students internalize their goals](personalized-follow-up-goal-setting-intervention.md)
+- [Provide repeated VR simulation exposure rather than a single session](repeated-vr-simulation-exposure-strategy.md)
+- [Provide repeated VR learning sessions rather than a single session when targeting procedural knowledge in VR education](repeat-vr-sessions-procedural-knowledge-strategy.md)
 
 ## Examples
 -

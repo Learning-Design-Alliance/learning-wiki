@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-05
 sources:
   - id: neşe-kutlu-abu-2018
     resource: "https://doi.org/10.13189/ujer.2018.060312"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Post-test external goal orientation, learning control, and exam anxiety scores did not differ significantly between experimental and control groups. [→ Neşe Kutlu Abu 2018](#nese-kutlu-abu-2018)
@@ -57,3 +56,4 @@ ANOVA results for these three MSLQ sub-dimensions (Table 6: external goal orient
 - [Grid Model curriculum raises task value post-test scores of public-school students relative to controls](grid-model-raises-task-value-public-schools.md) — related
 - [Grid Model curriculum raises self-efficacy post-test scores of public-school students relative to controls](grid-model-raises-self-efficacy-public-schools.md) — related
 - [Cooperative learning raised expectancy-component motivation (control of learning beliefs, self-efficacy for learning and performance) more than lecture-based teaching](cooperative-learning-expectancy-components-motivation.md) — related
+- [The training did not significantly affect students' learning orientation (use of errors for learning)](pd-training-no-effect-learning-orientation.md) — related

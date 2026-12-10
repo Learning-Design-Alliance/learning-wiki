@@ -51,3 +51,8 @@ The Perspective reports, citing Noble and colleagues' structural MRI analysis of
 ## Related Claims
 - [The number of conversational turns is more closely associated with children's language skills and language-related brain function than the raw number of words heard, regardless of family income or education.](conversational-turns-predict-language-development.md) — related
 - [Family income is the strongest positive predictor of good academic performance among Haor secondary students](family-income-strongest-predictor-haor-academic-performance.md) — related
+- [Family income is logarithmically associated with children's total cortical surface area, with the steepest gradient at the lower end of the income distribution](family-income-log-associated-cortical-surface-area.md) — a narrower finding that bears on this claim
+- [Family income was borderline significantly associated with cortical thickness, whereas parental education was not associated with thickness](income-borderline-cortical-thickness-education-null.md) — related
+- [Family income, but not parental education, accounted for unique variance in cortical surface area when both socioeconomic factors were modeled together](income-unique-variance-surface-area.md) — a narrower finding that bears on this claim
+- [Parental education is linearly associated with children's cortical surface area, invariant across child age and genetic ancestry group](parental-education-linear-cortical-surface-area.md) — related
+- [Socioeconomic variation in cortical surface area was concentrated in regions supporting language, reading, executive functions and spatial skills](ses-surface-area-language-executive-regions.md) — a narrower finding that bears on this claim

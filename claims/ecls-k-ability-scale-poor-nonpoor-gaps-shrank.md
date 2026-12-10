@@ -50,3 +50,4 @@ Using the multilevel growth model on the ECLS-K ability scale, the article repor
 - [Children from low-income families enter kindergarten one full standard deviation (15 standard score points) behind higher-income peers in literacy and mathematics (ECLS-K, attributed to Zill & West, 2001)](ecls-kindergarten-literacy-math-gap-one-sd.md) — related
 - [Number-right scores distorted apparent gap growth in the ECLS-K](number-right-scores-distorted-ecls-k-gap-growth.md) — related
 - [Scale scores in the ECLS-K are not interval measures and their use exaggerated estimates of growing inequality relative to ability scores](scale-score-measurement-artifact-exaggerates-inequality-growth.md) — related
+- [Poor students' third-grade scores average 1.5 grade levels below nonpoor peers in the same district, while within-district growth differences average 0.04 grade levels per year](reardon-2019-poverty-gap-early-large-growth-small.md) — related

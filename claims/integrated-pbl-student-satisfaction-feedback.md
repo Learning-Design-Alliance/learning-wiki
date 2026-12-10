@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: zhan-h-q-2023
     resource: "https://doi.org/10.1097/MD.0000000000034792"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In post-course questionnaires, about 75% of students thought the integrated PBL course was worth promoting, and more than 80% agreed it improved independent learning, understanding of knowledge, and raising, analyzing and solving problems. [→ Zhan H-Q 2023](#zhan-h-q-2023)
@@ -58,3 +58,4 @@ Self-report online Likert questionnaires (5-point, Cronbach alpha 0.856 and 0.85
 - [Students across three CBR-related courses perceive PBL as an effective teaching and learning method that enhances CBR competence](pbl-perceived-effective-cbr-competence-133-students.md) — related
 - [A majority of students reported better learning, a better learning climate, and preferred PBL 2.0 over the old format](pbl2-0-majority-preferred-new-format.md) — related
 - [Students credited CST with improving information synthesis, logical thinking and independent problem-solving](cst-thinking-abilities-survey.md) — related
+- [Majority of SPOC&TBL students reported the model improved motivation, self-directed learning, teamwork, communication and clinical thinking](spoc-tbl-students-report-eight-ability-gains.md) — related

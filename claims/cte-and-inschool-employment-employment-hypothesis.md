@@ -50,3 +50,4 @@ One of five exploratory hypotheses drawn from 8 studies falling short of WWC sta
 - [Individuals involved in technology exposure and exploration programs are more likely to pursue or enroll in technology-related education and training](exposure-programs-increase-tech-pursuit.md) — related
 - [The blueprint asserts that K-12 systems are well positioned to advance students into entry-level career credentials and employment](k12-systems-positioned-for-entry-level-career-credentials.md) — a broader claim this one bears on
 - [The gap between technical AI exposure and actual employer adoption is a limited opportunity window for CTE programs to shape adoption](exposure-adoption-gap-opportunity-window.md) — related
+- [Previous research finds no consensus on whether student employment improves or worsens school performance](no-consensus-student-employment-performance.md) — related

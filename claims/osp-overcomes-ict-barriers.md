@@ -57,3 +57,4 @@ The article's authorial assertion about the OSP approach in Singapore practice, 
 - [Many teachers encounter difficulties adapting or creating OSP simulations, citing lack of programming skills and time](osp-adoption-barriers-programming-time.md) — related
 - [The Singapore OSP learning community comprises about 23 core members, of whom around 11 are very active](osp-singapore-community-size-23-members.md) — related
 - [Teachers in the Singapore OSP community appropriate Open Source Physics resources in three ways: create, adapt, and use](osp-teachers-create-adapt-use.md) — a narrower finding that bears on this claim
+- [Confidence, teaching style and overcoming barriers were the dominant creativity indicators in the student-rated SEM model](confidence-teaching-style-overcoming-barriers-dominant-creativity.md) — related

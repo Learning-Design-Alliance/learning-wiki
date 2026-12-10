@@ -49,3 +49,4 @@ The authors' retrospective reflection on the design process reports the resource
 - [Experts perform differentiation activities across four phases: period preparation, lesson preparation, the lesson, and post-lesson evaluation](four-phases-expert-differentiation.md) — related
 - [Traditional simulation development is resource-intensive: a single PhET simulation is reported to take 6-12 months and hundreds of person-hours](traditional-simulation-development-cost-barrier.md) — related
 - [Review reports that 4C/ID design is labor-intensive, support- and mentoring-heavy, and carries expert-projection risks](4cid-design-labor-and-support-burdens.md) — possibly the same claim (merge candidate)
+- [Parsing expert interview transcripts into structured knowledge in cognitive task analysis typically involves heavy human labor, motivating automated parsing](cta-transcript-parsing-heavy-human-labor.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-06
 sources:
   - id: ouyang-linxia-2025
     resource: "https://doi.org/10.1186/s40359-025-03910-7"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The indirect path growth mindset → grit → academic performance was significant (0.07, p = .005; 95% CI excluding zero), supporting H2. [→ Ouyang Linxia 2025](#ouyang-linxia-2025)

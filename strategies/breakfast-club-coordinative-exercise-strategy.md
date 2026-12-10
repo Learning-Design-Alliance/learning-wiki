@@ -56,6 +56,7 @@ The article supports healthy lifestyle programs in which adolescents consume a l
 - [Before or After-School Physical Activity Programs](before_or_after-school_physical_activity_programs.md)
 - [Support breakfast consumption and after-school physical activity programs to support student health and learning](breakfast-afterschool-programs-support-learning.md)
 - [Address regular breakfast consumption habits to shift adolescents from low-energy screen-based behaviors toward higher-intensity physical activity](regular-breakfast-habits-intervention-strategy.md)
+- [Use twice-weekly coordinative exercise in school physical education as a candidate intervention to support adolescent cognitive skills relevant to academic achievement](twice-weekly-coordinative-exercise-school-strategy.md)
 
 ## Examples
 -

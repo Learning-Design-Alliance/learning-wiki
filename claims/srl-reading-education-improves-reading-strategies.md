@@ -9,7 +9,6 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-05
 sources:
   - id: türkben-2019
     resource: "https://doi.org/10.29329/ijpe.2019.203.3"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The test group taught with the self-regulation based program scored significantly higher than the control group on the Reading Strategies Cognitive Awareness Scale at post-test. [→ Türkben 2019](#turkben-2019)
@@ -51,3 +50,4 @@ Independent samples t-test on Reading Strategies Cognitive Awareness Scale post-
 - [Self-regulation based reading education significantly improves 5th graders' motivation and learning strategies (self-regulation skills) relative to the current program](srl-reading-education-improves-self-regulation-skills.md) — related
 - [A metacognition-based instructional practice produced higher post-test metacognitive awareness than current training in planning, awareness, regulation and questioning sub-dimensions and scale-wide among prospective teachers](metacognition-practice-posttest-group-differences.md) — related
 - Learning strategies instruction increases sixth graders' awareness of learning strategies — related
+- [A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning](srl-problem-solving-metacognitive-effect.md) — a narrower finding that bears on this claim

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: mansouri-dana-dh-2026
     resource: "https://doi.org/10.1503/cjs.000126"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Median quiz scores increased significantly from 7 to 17 out of 21 after the workshop. [→ Mansouri Dana DH 2026](#mansouri-dana-dh-2026)
@@ -59,3 +59,4 @@ Single-arm prospective pilot study of 16 medical students; paired Wilcoxon signe
 - [In the simulation group, quiz scores increased significantly after both the lecture and simulator practice](simulation-group-significant-gains-lecture-and-practice.md) — related
 - [Anaesthetists' scores on a ten-question multiple-choice test of neuromuscular monitoring knowledge rose from pre-course to post-course after completing the e-learning module, in one uncontrolled pre-post study](elearning-improved-nmba-knowledge-test-scores.md) — related
 - [LP simulation training significantly improves fifth-year medical students' self-assessed theoretical knowledge and confidence in performing LP](lp-simulation-improves-knowledge-confidence.md) — a narrower finding that bears on this claim
+- [Medical students' quiz scores rose from pre-test to post-test across all five peer-taught virtual research workshops, with the greatest gain in Data Collection, Entry and Analysis, in one uncontrolled pre-post study](virtual-rw-quiz-score-improvement-all-five.md) — related

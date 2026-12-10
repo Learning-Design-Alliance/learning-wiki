@@ -54,3 +54,6 @@ Q-matrix automatic extraction analysis in the experimental setup: ASSIST09 uses 
 - [Adding regex-based rules to few-shot LLM labeling improves agreement with human annotation (0.818 to 0.852 overall)](regex-rules-improve-fewshot-llm-labeling-accuracy.md) — related
 - [DKVMN's correlation weights automatically discover underlying concepts of exercises without expert annotation](dkvmn-automatic-concept-discovery.md) — related
 - [A prerequisite score derived from HawkesKT's mutual excitation parameters automatically discovers skill prerequisite relationships consistent with expert annotations](prerequisite-score-skill-relation-discovery.md) — related
+- [Modern LLMs can, to a significant extent, infer prerequisite skill relationships from skill names and descriptions alone in a zero-shot setting](llms-infer-prerequisite-relationships-zero-shot.md) — related
+- [AFM models built on KCluster-generated Q-matrices predict student responses better than the best expert-designed KC models in both e-learning datasets](kcluster-qmatrix-outperforms-expert-kc-prediction.md) — related
+- [Lower-triangular sparse transition matrices let prerequisite relationships among concepts be extracted purely from learner response data](prerequisite-relationships-from-response-data.md) — related

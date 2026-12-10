@@ -43,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 quant-synthesis `r?` · `q4` · `i2` medium
-> **Currency** · newest study 2021 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 <!-- title before 2026-10-15: Desirable Difficulties Enhance Learning -->
 
 Introducing certain effortful conditions during learning — such as retrieval practice, spacing, and interleaving — can slow visible performance during instruction while improving long-term retention and transfer. The claim is about *desirable* difficulties specifically: conditions that are effortful but surmountable, not obstacles that exceed the learner's capacity.
@@ -181,3 +181,4 @@ A multilevel meta-analysis comparing interleaved with blocked presentation of it
 - [Retrieval practice in classroom settings consistently improves student learning, with the majority of effect sizes medium or large](retrieval-practice-classroom-benefits-majority-medium-large.md) — related
 - [Classroom retrieval practice studies without feedback yielded mostly small or very small effects, and optimal feedback timing could not be established](feedback-moderator-no-feedback-small-effects.md) — a narrower finding that bears on this claim
 - [The testing effect replicates in actual classroom settings, with results generally favorable to retrieval practice regardless of feedback](testing-effect-replicates-classroom-settings.md) — a narrower finding that bears on this claim
+- [No discernible test-score benefit has been found from working long blocks of similar practice problems in immediate succession](no-discernible-benefit-long-blocks-similar-problems.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-05
+source_checked: 2026-12-06
 recheck_by: 2027
 sources:
   - id: ebenbeck-nikola-2024
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
+> **Currency** · newest study 2024 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Words displayed for less than one second are solved correctly less frequently than words displayed longer, indicating display duration affects item difficulty. [→ Ebenbeck Nikola 2024](#ebenbeck-nikola-2024)

@@ -53,3 +53,4 @@ Logistic regression analyses (bootstrapped, 1000 resamples) with age as covariat
 - [Actively withholding the hands from the reward predicts success on delay-of-gratification tasks in two- and three-year-olds](hands-withholding-predicts-toddler-delay-success.md)
 - [Successful two- and three-year-olds initiate distraction and withholding behaviours very early, within the first 10 seconds of delay on average](rapid-initiation-delay-behaviours-successful-toddlers.md)
 - [Children's wait-times on sustained delay-of-gratification tasks reflect beliefs about environmental reliability in addition to self-control capacity](wait-times-reflect-environmental-reliability-beliefs.md) — related
+- [Intervention-group children's likelihood of delaying gratification within Gem Heroes game play increased across sessions in both studies](gem-heroes-in-game-dg-increase.md) — a narrower finding that bears on this claim

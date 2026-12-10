@@ -48,3 +48,4 @@ The review contrasts two attendance-related outcomes across delayed-start studie
 - [Delaying school start times is associated with improved mood, less illness absenteeism, better attention and reaction time, and reduced vehicle accident rates (by 16.5%)](later-start-secondary-outcomes-mood-accidents.md) — related
 - [Person-oriented classification predicted days absent significantly better than categorical, with no method differences for days tardy](person-oriented-predicts-absence-better-than-categorical.md) — related
 - [Teachers report interacting more with underserved Teacher Treatment students, while attendance and tardiness show no intervention effects](teacher-treatment-increases-reported-interactions-not-attendance.md) — related
+- [First-period tardies and absences decreased after the start-time delay at the economically disadvantaged school but not at the comparison school](later-start-attendance-improves-disadvantaged-school.md) — related

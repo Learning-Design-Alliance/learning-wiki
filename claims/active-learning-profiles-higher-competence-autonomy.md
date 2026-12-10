@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: stieha-vicki-2024
     resource: "https://doi.org/10.1152/advan.00247.2022"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students of instructors A, C, D and G (interactive-lecture and student-centred COPUS profiles) reported significantly higher perceived competence than students of didactic instructors E and F; for autonomy support, A, C, D and G differed significantly from E, but only D differed from F. The comparison is between seven instructors, several of whom showed more than one profile, so it is an instructor-level association. [→ Stieha Vicki 2024](#stieha-vicki-2024)

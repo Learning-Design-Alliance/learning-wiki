@@ -71,3 +71,4 @@ Optimal minimum distance test of the restricted VAM3 model for math gains: the e
 - [Bias from non-random classroom assignments is large relative to estimated teacher effects in VAM1 and somewhat smaller in VAM2](vam-bias-nonrandom-assignment-magnitude.md) — a broader claim this one bears on
 - [VAM specifications indicate large spurious \"effects\" of 5th grade teachers on 4th grade test score gains](spurious-fifth-grade-teacher-effects-on-fourth-grade-gains.md) — a broader claim this one bears on
 - [In North Carolina data, the exclusion restrictions of each tested VAM specification are dramatically violated](vam-exclusion-restrictions-violated-north-carolina.md) — a broader claim this one bears on
+- [Under a levels-and-differences system GMM estimator assuming inputs are constantly correlated with the omitted effect, the private school coefficient is large (0.32 to 0.38) and statistically significant.](system-gmm-private-school-coefficient.md) — related

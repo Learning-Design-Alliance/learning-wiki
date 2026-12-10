@@ -13,7 +13,7 @@ generated:
 # Yellow Trials and Tribulations
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A story-based curriculum resource developed by Rosário and colleagues that teaches self-regulated learning strategies to elementary students through narrated chapters and guided classroom discussions.
@@ -21,12 +21,15 @@ A story-based curriculum resource developed by Rosário and colleagues that teac
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **Yellow Trials and Tribulations story-tool for promoting SRL in elementary school**: The Yellow Trials and Tribulations is a story-tool developed to promote SRL at elementary school, used in condition D of this study. The narrative tells of the disappearance of the color Yellow from the Rainbow and the other colors' quest to find Yellow, during which they "learned various useful SRL strategies to overcome the obstacles found along the way." Chapters address the PLEE cyclical model (Planning, Execution, Evaluation) and were read aloud in class with discussion breaks, before students completed the same writing tasks as the SRSD-only group. (Rosário P et al. (2019))
+- **"Yellow's Trials and Tribulations" narrative-based SRL intervention for elementary students**: A narrative-based classroom intervention in which the story of the rainbow colors searching for Yellow provides contexts for learning and discussing problem-solving and self-regulation strategies. "The intervention aims to promote elementary children's SRL strategies (e.g., goal setting, time management, and help-seeking". Sessions follow a protocol of scenario arrangement, review, reading chapters aloud, discussion grounded on declarative, procedural, and conditional knowledge, a practical activity, and a take-home message. Characters such as the General-Ant act as role models, and students are encouraged to transfer strategies to their own learning context. (Cunha et al. (2023))
 
 ### Claims
 - [No statistically significant difference in writing quality between SRSD instruction alone and SRSD plus the SRL story-tool](../claims/srsd-vs-srsd-story-tool-null-h3.md) [~M]
+- [The teacher-implemented SRL narrative intervention increases all four dimensions of classroom engagement (behavioral, emotional, cognitive, agentic) with small-to-medium effects](../claims/srl-intervention-increases-four-engagement-dimensions.md) [+M]
 
 ## Related Products and Programmes
 -
 
 ## Key Sources
 - Rosário P, Högemann J, Núñez JC, Vallejo G, Cunha J, Rodríguez C, et al. (2019) The impact of three types of writing intervention on students' writing quality. PLoS ONE 14(7): e0218099. https://doi.org/10.1371/journal.pone.0218099
+- Cunha, J., Martins, J., Peseta, R., and Rosário, P. (2023). A self-regulation intervention conducted by class teachers: impact on elementary students' basic psychological needs and classroom engagement. Frontiers in Psychology 14. https://doi.org/10.3389/fpsyg.2023.1220536

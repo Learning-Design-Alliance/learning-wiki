@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-09
+source_checked: 2026-12-06
 sources:
   - id: middeke-angélina-2018
     resource: "https://doi.org/10.1371/journal.pone.0203851"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The EMERGE group (n = 78) scored significantly higher than the PBL group (n = 34) in the key feature examination (62.5% vs. 54.2%; p = 0.015). [→ Middeke Angélina 2018](#middeke-angelina-2018)

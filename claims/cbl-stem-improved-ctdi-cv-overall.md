@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-04
+source_checked: 2026-12-05
 sources:
   - id: zhu-xinhong-2020
     resource: "https://doi.org/10.1002/nop2.642"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Overall CTDI-CV critical thinking disposition scores improved significantly more in the STEM group than in the control group after the intervention. [→ Zhu Xinhong 2020](#zhu-xinhong-2020)

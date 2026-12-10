@@ -51,3 +51,5 @@ Analysis of the TRIAD evaluation of the Building Blocks curriculum in 42 low-res
 - [Intervention effects on student math progress persisted without fadeout through the 8-week post-intervention period](nudge-effects-persist-8-weeks.md) — related
 - [In the project's earlier reported years, TRIAD students learned more mathematics than controls in pre-K (g = .72) and follow-through students outperformed controls in kindergarten (ITT g = .33)](triad-prek-kindergarten-effects-prior-years.md) — related
 - [Teacher-induced learning has low persistence, with three-quarters or more fading out within one year](teacher-induced-learning-low-persistence.md) — reports the opposite
+- [Building Blocks pre-K math impacts faded as control-group children caught up: treatment gains ran about .50 sd faster than controls during the pre-K year but not afterward](building-blocks-counterfactual-catch-up-fadeout.md) — related
+- [The rescaling artifact cannot by itself explain the majority of fadeout of early interventions or of teacher effects](rescaling-artifact-cannot-explain-majority-of-fadeout.md) — related

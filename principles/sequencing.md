@@ -48,7 +48,7 @@ sources:
 # Sequencing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 66 claims (40 for, 25 mixed, 1 against) · 55 studies (26 causal, 11 theoretical, 10 review, 3 associational, 2 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 8 of 55 report an effect size · 62 claims rest on one study
+> **Evidence** · 66 claims (40 for, 25 mixed, 1 against) · 55 studies (26 causal, 11 theoretical, 10 review, 3 associational, 2 quant-synthesis, 2 design, 1 qualitative), `q1`–`q4` · 9 of 55 report an effect size · 62 claims rest on one study
 
 ## Conditional relationship
 
@@ -219,6 +219,7 @@ Performance during practice, unaided performance at the end of the unit, delayed
 - [The introduction reports that in a simulation study the CFLS planner, relying only on inferred learner behaviour, worked highly effectively even compared to a planner using external prerequisite metadata](../claims/cfls-planner-effective-without-external-metadata.md) [~W]
 
 ## Related Principles
+
 - [Holistic Learning](holistic-learning.md)
 - [Mastery Learning](mastery-learning.md)
 - [Elaboration Theory](../patterns/elaboration-theory.md) — the reusable content sequence that instantiates this principle: an epitome elaborated level by level
@@ -227,6 +228,7 @@ Performance during practice, unaided performance at the end of the unit, delayed
 - [Knowledge Organization](knowledge-organization.md) — which organisation the learner should end up holding
 - [Worked Examples](worked-examples.md) — what comes before the first problem
 - [Scaffolding and Fading](scaffolding-and-fading.md) — how support changes across the stages
+- [Example-Rule Coordination](example-rule-coordination.md)
 
 ## Examples
 

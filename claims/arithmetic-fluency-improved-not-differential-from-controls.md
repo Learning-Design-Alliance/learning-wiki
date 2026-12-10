@@ -52,3 +52,5 @@ Arithmetic fluency (3-min Basic Arithmetic test covering all four operations) an
 - [No transfer effect from addition strategy training to subtraction fluency](no-transfer-to-subtraction-fluency.md) — related
 - [In the pilot cluster-RCT, grade 5 students taught with JUMP Math progressed significantly more than school-board peers on math fluency over about 5 months](jump-pilot-math-fluency-gains.md) — reports the opposite
 - [Arithmetic fact scores rose from pre-training to follow-up, whereas written calculation scores did not show a significant pre-training-to-follow-up difference, in one uncontrolled pre-post study](arithmetic-facts-maintained-written-calculation-not-at-follow-up.md) — related
+- [Calculation fluency changed in all math-SE profiles on raw scores, but grade-adjusted (z-score) change was found only for the high-SE and low-to-high-SE profiles](se-profiles-calculation-fluency-growth.md) — related
+- [Calculation strategy training, with or without explicit SE support, increased math self-efficacy during the intervention while business-as-usual controls did not increase](strategy-training-increases-math-se-vs-controls.md) — related

@@ -78,3 +78,5 @@ Delayed posttest administered 2 weeks after the first session to 14 of the initi
 - [Students retain much of the knowledge taught in school, with mean relative loss of about 16% for recognition, 28% for recall, and 13% for cognitive skills](school-knowledge-retention-substantial.md) — related
 - [Recognition performance is maintained at a higher level than recall performance over the retention interval, and recall reflects memory of training while recognition partly reflects guessing and incidental knowledge](recognition-maintained-higher-than-recall-spanish.md) — related
 - [The intervention effect on algebraic reasoning weakened slightly on delayed measurements](balance-model-intervention-effect-weakening.md) — related
+- [Delayed posttests 10 weeks after the interventions showed participants maintained their listening and vocabulary ability](delayed-posttests-retention-10-weeks.md) — related
+- [Vocabulary meaning scores declined significantly from immediate to delayed post-test in both input groups](vocabulary-meaning-declines-week-both-input-modes.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-19
+source_checked: 2026-12-05
 recheck_by: 2028
 sources:
   - id: sangwa-2025
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-19 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` OpenAI's classifier showed meaningful false positives (9% on its challenge set) and was discontinued due to low accuracy. [→ Sangwa 2025](#sangwa-2025)
@@ -83,3 +83,5 @@ The synthesis reports, citing Liang et al. (2023), that "GPT detectors can be bi
 - [AI in accountability-oriented policy risks automated decision-making replacing human judgment and poor-quality data driving high-stakes decisions](aied-policy-automated-accountability-risks.md) — a broader claim this one bears on
 - [AI-detection tools can detect raw ChatGPT output but provide a weak standard of evidence, raising false-allegation concerns](ai-detection-tools-weak-evidence-standard.md) — a narrower finding that bears on this claim
 - [AI-text detectors are unreliable: none of 14 tested tools reached 80% accuracy, and OpenAI shut down its own classifier over a 26% true positive rate](ai-detectors-unreliable-bias-nonnative-writers.md) — a broader claim this one bears on
+- [The author argues false negatives are potentially more damaging than false positives in promotion decisions](false-negatives-more-damaging-promotion.md) — related
+- [Detection tools show a main bias towards classifying output as human-written rather than detecting AI-generated content](ai-detectors-bias-toward-human-classification.md) — related

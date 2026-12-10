@@ -88,3 +88,5 @@ Univariate ANOVAs across TEDS continuous variables; the article reports sex expl
 - [Female students rated aesthetic pictures higher than male students (d around 0.4), while motivation and interest in physics showed only weak correlations with aesthetic ratings](gender-motivation-interest-predictors-picture-ratings.md) — related
 - [Male and female learners do not differ in their enjoyment or anxiety within technology-based learning settings](tble-gender-null-enjoyment-anxiety.md) — reports the opposite
 - [Gender, interest in nursing, satisfaction and learning difficulties were associated with metacognition alongside the intervention](demographic-factors-metacognition-nursing.md) — related
+- [Gender differences in real-time motivation and engagement: males significantly lower in self-efficacy, higher in failure avoidance, and higher in planning behavior](gender-differences-real-time-me-year7.md) — reports the opposite
+- [Within the experimental group, SEL scores were higher for primary and lower secondary students, non-disadvantaged students and female students](promehs-sel-moderators-school-gender-disadvantage.md) — related

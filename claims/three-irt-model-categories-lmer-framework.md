@@ -47,3 +47,4 @@ Expository description from the article's abstract of the taxonomy it develops. 
 ## Related Claims
 - [Differential item functioning, local item dependency, and the linear logistic test model with an error term can be formulated as lmer-estimable models](dif-lid-lltm-error-estimable-with-lmer.md) — a narrower finding that bears on this claim
 - [lmer cannot estimate two-parameter, three-parameter, or polytomous IRT models because lme4 handles only univariate generalized linear mixed models](lmer-scope-excludes-2pl-3pl-polytomous.md) — related
+- [Models with item properties are linear logistic test models with an error term in the prediction of item difficulty](item-property-models-lltm-with-error-term.md) — related

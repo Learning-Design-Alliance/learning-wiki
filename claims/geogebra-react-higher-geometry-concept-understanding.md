@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-02
 sources:
   - id: jelatu-2018
     resource: "https://doi.org/10.12973/iji.2018.11421a"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students taught with the GeoGebra-aided REACT strategy achieved higher understanding of geometry concepts than students in the conventional (expository) group. [→ Jelatu 2018](#jelatu-2018)
@@ -55,3 +54,4 @@ Quasi-experiment with control class without pre-test; 60 Grade 8 students in Bor
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](geogebra-guided-discovery-quadratic-achievement-gain.md) — related
 - [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — a broader claim this one bears on
 - [Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching](tps-android-mlearning-trigonometry-understanding.md) — related
+- [GeoGebra based teaching produces greater increases in students' self-efficacy than conventional learning](geogebra-teaching-increases-self-efficacy.md) — related

@@ -1,0 +1,2 @@
+{"description":"KCluster is an openly released Phi-2-and-affinity-propagation tool developed by Wei et al.","id":"kcluster","path":"products/kcluster.md","status":"review","title":"KCluster","type":"product"}
+{"description":"KCQRL is Ozyurt et al.'s three-module framework for automated knowledge-component annotation and question-representation learning that augments existing knowledge-tracing models for adaptive exercise-response prediction.","id":"kcqrl","path":"products/kcqrl.md","status":"review","title":"KCQRL","type":"product"}

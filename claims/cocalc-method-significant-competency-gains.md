@@ -10,7 +10,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-18
+source_checked: 2026-12-04
 sources:
   - id: maiiav-popel-2018
     resource: "https://doi.org/10.33407/itlt.v68i6.2404"
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-18 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 

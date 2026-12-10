@@ -47,3 +47,4 @@ Reported result of an experimental study that was "designed as an experimental s
 
 ## Related Claims
 - [The envelope technique assists seventh-grade students in reaching rapid, correct solutions in ratio-proportion problems and is concluded to increase their mathematical achievements](envelope-technique-improves-ratio-proportion-achievement.md) — related
+- [Interviewed experimental-group students reported that error analysis-based learning improved their understanding of proportional reasoning concepts and skills](error-analysis-interview-understanding-gains.md) — related

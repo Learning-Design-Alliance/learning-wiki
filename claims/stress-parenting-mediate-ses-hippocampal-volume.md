@@ -50,3 +50,5 @@ The Perspective reports, citing a study of children that measured stress and vid
 - [Parental presence and support buffer children's neurobiological stress responses, mitigating adversity effects when support is high](parental-presence-support-buffers-stress.md) — related
 - [Children's perception and interpretation of stressors, rather than event type alone, shapes neurobiological stress responses](perception-interpretation-shapes-stress-response.md) — related
 - [Household and community factors—parenting knowledge, stress, depression, and resource scarcity—may mediate or constrain SES-related differences in input and learning](household-community-factors-constrain-input.md) — related
+- [Mothers of low SES children report higher depression and more unhealthy behaviors, while mothers of high SES children report higher work- and family-transition stress](maternal-depression-unhealthy-behaviors-low-ses.md) — related
+- [No socioeconomic associations with amygdala or income-hippocampal volume, and no mediation of income links with vocabulary or reading by surface area or thickness](ses-null-amygdala-mediation-vocabulary-reading.md) — related

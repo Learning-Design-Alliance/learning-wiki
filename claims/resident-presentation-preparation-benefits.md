@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-07
+source_checked: 2026-12-06
 sources:
   - id: horisberger-karoline-md-2022
     resource: "https://doi.org/10.1097/SLA.0000000000005642"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` All surveyed presenters reported having learned a lot from preparing their presentation, citing knowledge refreshing (50%), speaking before an audience (42%), and presenting in English (a third); 80% of advisors valued teaching a colleague most. [→ Horisberger Karoline MD 2022](#horisberger-karoline-md-2022)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-22
+source_checked: 2026-12-05
 recheck_by: 2023
 sources:
   - id: nafis-i-karim-2018
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` TAs enrolled in a semester-long professional development course struggled to identify many common student difficulties on CSEM items that persist after traditional instruction. [→ Nafis I. Karim 2018](#nafis-i-karim-2018)

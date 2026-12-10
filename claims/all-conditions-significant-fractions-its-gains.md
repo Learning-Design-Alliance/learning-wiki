@@ -55,3 +55,4 @@ A controlled comparison study with 382 4th and 5th grade students using an intel
 - [In the UK study, students using the combined ITS & ELE condition showed significant conceptual learning gains while the ITS-only condition did not](uk-combination-conceptual-gains.md) — related
 - The mixed condition's learning-gain advantage was more pronounced for 4th graders than 5th graders — related
 - [Students in the mixed condition had higher learning gains than those in the collaborative-only or individual-only conditions](mixed-condition-higher-learning-gains-than-either-alone.md) — related
+- [Elementary students using a collaborative ITS and those using it individually show equivalent learning gains on conceptual fraction test items](collaborative-its-equal-conceptual-gains-elementary.md) — a narrower finding that bears on this claim

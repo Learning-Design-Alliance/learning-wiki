@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: alharbi-f-2022
     resource: "https://doi.org/10.1186/s12909-022-03557-7"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Post-test scores did not differ significantly between the VFL and VTL groups in either lecture period (both p > 0.05). [→ Alharbi F 2022](#alharbi-f-2022)
@@ -52,3 +52,4 @@ Crossover clustered randomized pilot trial of 32 fourth-year dental students; Ma
 - [No statistically significant difference in knowledge gains between live, flipped video, and interactive flipped methods (η² = 0.009)](no-between-group-difference-three-teaching-methods.md) — related
 - [Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
 - [First-year clinical medical students show no statistically significant difference in multiple choice recall after video podcasts versus matched live lectures](video-podcast-recall-equals-live-lecture-rct.md) — related
+- [PB-ARS as a lecture adjunct shows no statistically significant effect on short-term retention of orthodontic knowledge in male undergraduate dental students](pb-ars-no-significant-short-term-retention.md) — related

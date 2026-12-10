@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 206 claims (132 show a difference, 38 mixed, 36 no difference) · 143 studies (62 causal, 31 associational, 23 quant-synthesis, 23 review, 2 design, 2 theoretical), `q1`–`q4` · 41 of 143 report an effect size · 203 claims rest on one study
+> **Evidence** · 213 claims (136 show a difference, 40 mixed, 37 no difference) · 147 studies (65 causal, 31 associational, 23 quant-synthesis, 23 review, 3 theoretical, 2 design), `q1`–`q4` · 43 of 147 report an effect size · 210 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -286,6 +286,13 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [Iranian intermediate EFL learners' listening comprehension scores rose significantly from pre-test to post-test after twelve weeks of vodcasting tasks, in one uncontrolled pre-post study](../claims/vodcasting-tasks-improve-efl-listening-comprehension.md) [+M] — measured as an outcome of the instruction studied
 - [Listening comprehension and reading comprehension correlate substantially (average weighted r = .603), with age moderating the correlation](../claims/listening-reading-comprehension-correlation-603.md) [+M] — learners who differ on it differ in outcomes
 - [The two embedded interventions did not differ significantly from each other on any oral language outcome](../claims/qa-and-ef-embeddings-equally-effective.md) [-M] — measured as an outcome of the instruction studied
+- [The blocking advantage for pronunciation learning holds on a spoken recall test](../claims/blocking-advantage-recall-test-pronunciation.md) [+W] — measured as an outcome of the instruction studied
+- [At the delayed posttest, vowel duration ratio differences were generally driven by high frequency, with a diminished contribution from talker variability](../claims/delayed-vowel-duration-gains-frequency-driven.md) [~M] — measured as an outcome of the instruction studied
+- [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](../claims/bebs-child-language-gains.md) [+M] — measured as an outcome of the instruction studied
+- [No significant differences among the four groups remained at the delayed posttest for spoken form recall or stress placement accuracy](../claims/no-delayed-group-differences-recall-stress.md) [-W] — measured as an outcome of the instruction studied
+- [Six-encounter groups (E6 and E6 + TV) significantly outperformed three-encounter groups (E3 and E3 + TV) for spoken form recall at the immediate posttest](../claims/six-encounters-better-spoken-form-recall.md) [+M] — measured as an outcome of the instruction studied
+- [Talker variability improved stress placement accuracy at three encounters, but six encounters with variability added no significant advantage over six without](../claims/talker-variability-improves-stress-placement-accuracy.md) [~M] — measured as an outcome of the instruction studied
+- [Non-linguistic cognitive training could be expected to boost language learning and linguistic skills](../claims/cognitive-training-could-boost-language-learning.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

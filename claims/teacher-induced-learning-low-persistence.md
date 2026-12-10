@@ -49,3 +49,5 @@ Analysis of student-teacher linked administrative data for North Carolina examin
 - [Grade 2 intervention effects persist in the medium term while grade 8 effects fade out and become non-significant](grade2-effects-persist-grade8-fade-out.md) — related
 - [Fadeout of early mathematics intervention effects: treatment effects fade but remain significant at kindergarten follow-up](fadeout-early-math-intervention-effects-persist-but-diminish.md) — reports the opposite
 - [PPTE responses become more likely to include solution-relevant terms after lecture coverage and exam studying, and the change persists](ppte-sensitive-to-course-coverage.md) — reports the opposite
+- [The rescaling artifact cannot by itself explain the majority of fadeout of early interventions or of teacher effects](rescaling-artifact-cannot-explain-majority-of-fadeout.md) — related
+- [About a third of the morning math effect persists over the next three years before fading, while the English GPA effect shows no persistence](morning-effect-persistence-three-years.md) — related

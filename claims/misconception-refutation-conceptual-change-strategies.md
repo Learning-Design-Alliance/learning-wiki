@@ -9,7 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2007
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: kendeou-2007
     resource: "https://doi.org/10.3758/bf03193491"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2007 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2007 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In Experiment 1, the misconception group generated significantly more conceptual change strategies than the nonmisconception group, but only during reading of the refutation text (interaction η² = .42). [→ Kendeou 2007](#kendeou-2007)
@@ -55,3 +55,4 @@ Think-aloud experiment with 86 University of Minnesota undergraduates (6 exclude
 - [Misconceptions impair comprehension of a standard text, and both a refutation text and a think sheet compensate for this detrimental effect](refutation-text-think-sheet-compensate-misconception-comprehension.md) — related
 - [Misconceptions were addressed in nine reviewed articles, all in science, via augmented activation, refutation texts, or analogical reasoning, though one study found activating inaccurate information may not be detrimental](misconception-addressing-techniques-science-review.md) — related
 - [Refutation text type shows no significant effect on binary True/False posttest scores](refutation-texts-no-tf-effect.md) — related
+- [Fourth and fifth graders gained conceptual knowledge about energy from pre-test to post-test and maintained it at delayed post-test regardless of whether they read a refutation or standard expository text](energy-knowledge-gains-maintained-regardless-of-text-type.md) — related

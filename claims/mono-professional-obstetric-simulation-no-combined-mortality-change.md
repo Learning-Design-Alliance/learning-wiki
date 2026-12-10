@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-04
 sources:
   - id: van-tetering-aac-2025
     resource: "https://doi.org/10.2196/54911"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The combined maternal and perinatal mortality rate did not differ statistically between the intervention and control groups (OR 0.98, 95% CI 0.86-1.12; P=.81). [→ van Tetering AAC 2025](#van-tetering-aac-2025)

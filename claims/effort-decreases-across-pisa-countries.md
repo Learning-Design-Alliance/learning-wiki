@@ -68,3 +68,4 @@ Numerical results across N = 65 country-level three-level analyses. The article 
 - [Individual differences in persistence exist in all countries, with about 20% of students showing zero or positive change in effort, and most persistence variance located within rather than between schools](individual-differences-in-persistence-pisa.md) — related
 - [Persistence and reading ability correlate near zero or slightly negatively within schools but positively between schools in most countries](persistence-ability-correlation-within-between-schools.md) — related
 - [Noncognitive skills, test-taking strategies, and test effort do not explain the female advantage in sustaining performance](determinants-of-sustained-performance-unexplained.md) — related
+- [In PISA 2006 data for Turkey, items became more difficult in later cluster positions across math, reading, and science, with the strongest linear effect for reading](pisa-2006-turkey-cluster-position-effect.md) — related

@@ -53,3 +53,4 @@ Results section comparison for the QC code across five model types; the few-shot
 - [Mid-range degradation is conditioned on task-specific adaptation: it is most severe for few-shot LLMs with few examples, decreases with more task-specific data, and is mildest for the fine-tuned encoder](task-specific-adaptation-conditions-mid-range-degradation.md) — a broader claim this one bears on
 - [Adding a prompt to fine-tuned LLaMA yields performance similar to unprompted fine-tuned LLaMA](prompted-llama-similar-to-unprompted.md) — related
 - [Source-free domain adaptation methods that succeed in computer vision underperform direct application of pre-trained models for retention prediction](sfda-underperforms-in-retention-prediction.md) — related
+- [KC-supervised fine-tuned BERT initialization yields small test-AUC gains over matched baselines on ASSISTments 2009 and 2012, with unchanged or lower accuracy](kc-supervised-bert-small-auc-gains.md) — related

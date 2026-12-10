@@ -57,3 +57,4 @@ Randomized trial with 8 trainees per randomized arm and 6 controls; two masked g
 - [Resident-performed MSICS after wet-laboratory training has a lower intraoperative complication rate than before its introduction (23.7% vs 15.08%)](wet-lab-training-lower-intraoperative-complications-msics.md) — related
 - [Supplemental VR simulator training produced no statistically significant difference in novices' first clinical USgABPB performance versus standard training alone in this discontinued pilot RCT](vr-simulation-no-gain-first-usgabpb-performance-pilot.md) — related
 - [The cataract surgery learning curve is steep: basic competency after about 80 cases and surgical finesse after about 300 cases](cataract-learning-curve-80-300-cases.md) — related
+- [An additional VR BLS training reduced no-flow time compared with web-based BLS training alone in first-year medical students](vr-bls-training-reduced-no-flow-time.md) — related

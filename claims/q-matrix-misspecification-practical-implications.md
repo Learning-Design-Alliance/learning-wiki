@@ -52,3 +52,4 @@ The abstract's motivating statement: expert Q-matrix construction "remains a sub
 - [A Hidden Markov Model over knowledge states identifies Analytical Thinking (A5) as the learning bottleneck with the lowest forward transition probability](hmm-identifies-a5-bottleneck.md) — related
 - [The framework generalizes under automatically generated Q-matrices without requiring expert annotation](automatic-qmatrix-extraction-generalization.md) — related
 - [A discrimination index can empirically validate Q-matrix specifications by identifying and replacing misspecified entries in the Q-matrix](discrimination-index-identifies-replaces-misspecified-q-matrix-entries.md) — related
+- [Q-matrix misspecification yields biased diagnostic classifications in cognitive diagnosis models](q-matrix-misspecification-yields-biased-classifications.md) — a narrower finding that bears on this claim

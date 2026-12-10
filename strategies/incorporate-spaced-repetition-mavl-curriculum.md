@@ -53,7 +53,8 @@ The review's practical recommendation is that educators incorporate MAVL tools, 
 - [Spaced repetition via mobile platforms improves both immediate recall and delayed retention (review citing Lei and Reynolds, 2022)](../claims/spaced-repetition-mobile-immediate-delayed-retention.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Focus vocabulary instruction on discipline-specific corpus-derived words studied with digital flashcards in EAP programs](corpus-based-discipline-words-dfs-eap-strategy.md)
 
 ## Examples
 -

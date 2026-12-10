@@ -27,7 +27,7 @@ sources:
 # Understanding must be cultivated through exploration, not described or told
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 25 claims (16 for, 5 mixed, 4 against) · 28 studies (8 causal, 5 review, 5 design, 4 quant-synthesis, 3 qualitative, 3 theoretical), `q1`–`q4` · 5 of 28 report an effect size · 20 claims rest on one study
+> **Evidence** · 25 claims (16 for, 5 mixed, 4 against) · 28 studies (8 causal, 5 review, 5 design, 4 quant-synthesis, 3 qualitative, 3 theoretical), `q1`–`q4` · 6 of 28 report an effect size · 20 claims rest on one study
 
 ## Conditional relationship
 

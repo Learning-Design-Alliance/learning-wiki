@@ -9,7 +9,6 @@ generated:
   at: 2026-10-12
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-18
 recheck_by: 2028
 sources:
   - id: vincent-zhang-2025
@@ -26,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` LR, RF and SVM performed slightly better than DTs, with SVM best at 83.9-94.4% accuracy, but SVM and RF are black-box and SVM and LR were slow to train. [→ Vincent Zhang 2025](#vincent-zhang-2025)
@@ -92,3 +91,4 @@ Comparison reported in the Results section across the same four-course module-le
 - [Elastic net logistic regression performs comparably to random forest and gradient boosting in predicting first-round Physics Olympiad success and is selected as the final model](elastic-net-comparable-performance-olympiad-success.md) — related
 - [The random forest classifier exhibited poor performance for abstract classification (recall 0.60, precision 0.13, F score 0.21)](random-forest-poor-abstract-classification.md) — related
 - [The support vector machine classifier achieved the highest recall (84%) on the test set, improving on regularized logistic regression](svm-highest-recall-test-set.md) — related
+- [Logistic regression predicted a 77.78% chance that PRT participants would reach their best competition records, indicating a positive effect of PRT on sports performance](prt-positive-effect-sports-performance-logistic-regression.md) — related

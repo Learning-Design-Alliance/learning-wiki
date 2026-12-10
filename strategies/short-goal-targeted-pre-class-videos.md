@@ -70,6 +70,7 @@ For the pre-class preparation topic, the article recommends that teachers produc
 - [Keep instructional videos within 6 minutes and total pre-class activities within about 20 minutes per lesson](six-minute-videos-20-minute-preclass-workload.md)
 - [Future flipped-classroom research should address pre-class workload, video style, and longitudinal effects](fc-future-research-workload-video-style-longitudinal.md)
 - [Remove superficially covered prerequisite content to free class time for active learning activities](remove-superficial-content-free-time-active-learning.md)
+- [Keep pre-recorded flipped-course video lessons as short as possible](limit-flipped-preview-videos-short.md)
 
 ## Examples
 -

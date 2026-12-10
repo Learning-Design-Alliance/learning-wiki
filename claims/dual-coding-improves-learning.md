@@ -43,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 causal `r?`, 1 quant-synthesis `r2`, 1 review `r?` · `q2`–`q4` · `i1` small
-> **Currency** · newest study 2025 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Dual Coding Improves Learning -->
 
 Pairing text with corresponding pictures or graphics improves learning from it: a meta-analysis of 39 experiments found a small-to-moderate benefit for reading comprehension (g = 0.39), and a narrative review concludes that carefully constructed illustrations improve text-dependent outcomes. The usual explanation, that verbal and visual processing create two memory traces rather than one ([dual coding theory](../theories/dual-coding-theory.md)), is contested: Higdon et al. (2025) found the picture-superiority effect in memory followed physical distinctiveness instead. The evidence recorded here measures comprehension and text-dependent performance more than recall as such.
@@ -188,3 +188,4 @@ Open questions: how durable the recall advantage is over long retention interval
 - [Two contextual differences — case format (serial cue vs. whole cases) and dual-channel information processing — are proposed explanations for why reflection phases are effective with text-based cases but not in simulation-based learning](case-format-and-channel-explanations-reflection-effectiveness.md) — related
 - [A pictorial 'images' method allows teleportation to be explained to laypeople using only the simplest mathematics](pictorial-images-method-explains-teleportation-laypeople.md) — a narrower finding that bears on this claim
 - [Open-ended responses identified four themes, with bolded words reported as helpful and pictures as distracting for both textbook types](open-ended-textbook-perception-themes.md) — related
+- [Mental imagery benefits are limited to imagery-friendly material, though for willing students and suitable materials it likely does not hurt learning](imagery-benefits-limited-to-imagery-friendly-material.md) — related

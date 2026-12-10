@@ -27,7 +27,7 @@ sources:
 # Standardized Test Fairness and Bias
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 82 claims (31 for, 45 mixed, 6 against) · 56 studies (20 associational, 16 causal, 9 review, 5 design, 4 theoretical, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 5 of 56 report an effect size · 81 claims rest on one study
+> **Evidence** · 83 claims (32 for, 45 mixed, 6 against) · 57 studies (20 associational, 17 causal, 9 review, 5 design, 4 theoretical, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 5 of 57 report an effect size · 82 claims rest on one study
 
 ## Conditional relationship
 
@@ -168,6 +168,7 @@ Claims found while rewriting, used in the default design or the situation table 
 - [Ranking qualified applicants by verbal GRE produced a statistically significant racial/ethnic imbalance, with White/non-Hispanic applicants overrepresented in the interview-invited pool](../claims/vgre-ranking-white-overrepresented-iti-pool.md) [+W] — attached 2026-11-22 from Eikenberry Megan PT et al. (2025), which proposed "Use race-neutral holistic review incorporating expanded URM factors to foster diversity in admissions after race-based criteria became unlawful".
 - [Simulated single-examiner analyses of ethnic bias produce massive false positives because examiner marks are confounded with candidate performance](../claims/single-examiner-bias-analysis-false-positives.md) [+W] — attached 2026-11-22 from McManus I C et al. (2013), which proposed "Use two independent examiners per station in high-stakes clinical examinations to support probity and enable bias detection"; tests this page's relationship.
 - [In MRCP(UK) PACES/nPACES, no examiners showed significant sex bias and only one examiner showed evidence consistent with ethnic bias](../claims/no-sex-bias-one-ethnic-bias-examiner.md) [~W] — attached 2026-11-22 from McManus I C et al. (2013), which proposed "Use two independent examiners per station in high-stakes clinical examinations to support probity and enable bias detection"; tests this page's relationship.
+- [Age at testing accounts for the vast majority of month-of-birth differences in children's cognitive skills](../claims/age-at-test-dominates-month-of-birth-cognitive-gap.md) [+W] — attached 2026-12-10 from Crawford Claire et al. (2014), which proposed "Age-adjust national achievement test scores to overcome the penalty associated with being born later in the academic year".
 
 ## Objective and learner-valued goal
 

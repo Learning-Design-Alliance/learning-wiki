@@ -13,7 +13,7 @@ generated:
 # Multimedia Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 95 claims (55 for, 37 mixed, 3 against) · 84 studies (57 causal, 10 quant-synthesis, 9 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 19 of 84 report an effect size · 89 claims rest on one study
+> **Evidence** · 99 claims (56 for, 39 mixed, 4 against) · 87 studies (60 causal, 10 quant-synthesis, 9 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 21 of 87 report an effect size · 93 claims rest on one study
 
 ## Description
 Multimedia instruction is the element in which teaching combines spoken or written language with visuals, diagrams, animation, or other media in a coordinated instructional sequence. It is useful when multiple representations clarify explanation and support comprehension.
@@ -150,6 +150,10 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [Physical therapist students taught ankle skills with multimedia reported significantly less group study time than live-demonstration students](../claims/ankle-multimedia-less-group-study-time.md) [~W] — attached 2026-12-01 from Smith AR Jr et al. (2011), which proposed "CD-ROM instructional multimedia of psychomotor examination techniques with concurrent audio-video and text".
 - [Multimedia-assisted teaching produces no statistically significant difference in college English test scores compared with traditional classroom teaching](../claims/multimedia-no-score-advantage-college-english.md) [-W] — attached 2026-12-01 from Liu (2010), which proposed "Multimedia courseware combining text, sound, graphics, pictures, animation and video".
 - [Technology enhanced conceptual change texts produced greater conceptual change about buoyant force than traditional instruction in a small quasi-experiment](../claims/tecct-greater-conceptual-change-than-traditional.md) [~W] — attached 2026-12-02 from Gulbin Ozkan (2015), which proposed "Technology enhanced conceptual change texts with researcher-prepared videos on buoyancy"; tests this page's relationship.
+- [Students taught Arabic with multimedia presentation reported higher learning motivation than students taught with conventional media](../claims/multimedia-presentation-higher-arabic-motivation.md) [+W] — attached 2026-12-10 from Yasin et al. (2021), which proposed "Multimedia PowerPoint-based Arabic learning combining text, graphic, audio, video and animation".
+- [Educational digital storytelling significantly improved HIV/AIDS knowledge among English language speaking children in rural Nigeria at post-treatment compared with a no-intervention control group](../claims/edsi-improves-hiv-knowledge-rural-children.md) [~W] — attached 2026-12-10 from Dike IC et al. (2021), which proposed "Educational Digital Storytelling Intervention (EDSI) package for HIV/AIDS knowledge and risk perception".
+- [Educational digital storytelling significantly increased children's perceived risk of HIV at post-treatment compared with control](../claims/edsi-improves-hiv-risk-perception-rural-children.md) [~W] — attached 2026-12-10 from Dike IC et al. (2021), which proposed "Educational Digital Storytelling Intervention (EDSI) package for HIV/AIDS knowledge and risk perception".
+- [Multimodal input showed no significant advantage over monomodal input on the immediate vocabulary meaning post-test](../claims/multimodal-no-advantage-immediate-vocabulary-posttest.md) [-W] — attached 2026-12-10 from Li W et al. (2022), which proposed "iWeb-sourced multimodal PowerPoint courseware for explicit vocabulary instruction"; tests this page's relationship.
 
 ## The evidence by question
 - *Do words with a relevant picture beat words alone?* [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+S]

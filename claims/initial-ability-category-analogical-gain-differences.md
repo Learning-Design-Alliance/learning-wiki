@@ -52,3 +52,4 @@ Two-way ANOVA on normalized gain across the same 72-student quasi-experiment; th
 - [Discovery learning produces significantly greater improvement in junior high students' mathematical analogical ability than expository teaching](discovery-learning-beats-expository-analogical-gain.md) — related
 - [No significant interaction between learning method and initial ability category on mathematical analogical gain](no-method-ability-interaction-analogical-gain.md) — related
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
+- [Mathematical initial ability significantly distinguished critical thinking gains, with high-ability students improving more than intermediate- and low-ability students](initial-ability-distinguishes-critical-thinking-gains.md) — related

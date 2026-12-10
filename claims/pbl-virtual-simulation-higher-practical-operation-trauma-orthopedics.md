@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: xue-gang-2026
     resource: "https://doi.org/10.1186/s12909-026-09558-0"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After the intervention, the experimental group achieved significantly higher practical operation scores than the control group (mean difference 9.76, 95% CI 7.89 to 11.63, P < 0.01). [→ Xue Gang 2026](#xue-gang-2026)
@@ -61,3 +61,4 @@ Same assessor-blinded RCT of 50 clinical medical students. Clinical skills were 
 - [A larger share of the combined-method group reported improved independent learning ability (88.46% vs 65.68%) and improved learning enthusiasm (89.42% vs 76.47%)](cbl-clinical-pathway-independent-learning-enthusiasm.md) — related
 - The simulation-system group outperformed the traditional-teaching group on theoretical, skill, and comprehensive ability assessments — related
 - [CBL interventions significantly improve operational skills scores (pooled MD = 5.97)](cbl-improves-operational-skills.md) — related
+- [Within the PBL-with-simulation group, gains varied by indicator: generation of alternatives (83%) and fluency (63%) improved most, while solution implementation/verification and elaboration improved least (39% each)](pbl-simulation-indicator-level-n-gain-variation.md) — related

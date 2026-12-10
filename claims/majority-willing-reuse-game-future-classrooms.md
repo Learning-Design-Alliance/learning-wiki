@@ -48,3 +48,5 @@ Self-report finding from the open-ended reflection questions on preferences and 
 - [Overall feedback on the storytelling activity was very positive, with 86.8% of students willing to participate again](positive-overall-feedback-willingness-participate-again.md) — related
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
 - [Students reported high satisfaction with the practice tool (M = 4.1/5 ease of use), and 76.3% said they would use it again, validated by a 76% voluntary adoption rate](high-satisfaction-voluntary-adoption-practice-tool.md) — related
+- [Students reported the game as enjoyable and replayable, with boys rating it more favorably than girls](game-affective-response-gender-gap.md) — related
+- [Majority of students prefer PB-ARS and report greater willingness to prepare for future lectures using it](pb-ars-preferred-adjunct-tool.md) — related

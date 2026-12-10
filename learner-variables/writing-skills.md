@@ -13,7 +13,7 @@ generated:
 # Writing Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 246 claims (173 show a difference, 44 mixed, 29 no difference) · 145 studies (77 causal, 29 associational, 16 review, 13 quant-synthesis, 5 design, 4 theoretical, 1 qualitative), `q1`–`q4` · 43 of 145 report an effect size · 241 claims rest on one study
+> **Evidence** · 251 claims (178 show a difference, 44 mixed, 29 no difference) · 149 studies (81 causal, 29 associational, 16 review, 13 quant-synthesis, 5 design, 4 theoretical, 1 qualitative), `q1`–`q4` · 44 of 149 report an effect size · 246 claims rest on one study
 
 ## Description
 Writing skills run from the foundational to the compositional. At the foundation are the motor skills of handwriting, knowledge of letters and print, spelling, punctuation, capitalisation and writing speed. Composition is the expression of ideas in writing: setting goals for a piece, deciding on content and structure, and shaping it for an audience and purpose. Genre knowledge is knowing the elements, vocabulary and order a narrative, persuasive or informative text calls for, and argumentative reasoning is the ability to make and support a claim with evidence and judge other people's arguments. The Learner Variability Navigator covers these as five factors across early childhood, the primary and secondary grades and adult learning.
@@ -316,6 +316,11 @@ They are assessed with curriculum-based measures (copying, dictation, spelling, 
 - [Fourth graders receiving any of the three writing interventions showed higher writing quality than students in the comparison condition](../claims/writing-intervention-groups-beat-comparison-h1.md) [+M] — measured as an outcome of the instruction studied
 - [The GIL and PBL models produced a statistically significant difference in fifth-graders' explanatory writing skill improvement (one-way ANOVA)](../claims/gil-pbl-significant-difference-explanatory-writing-improvement.md) [+M] — measured as an outcome of the instruction studied
 - [On all four written mathematical communication indicators, the experimental class's increase was higher than the control class's](../claims/generative-higher-increase-all-four-indicators.md) [+W] — measured as an outcome of the instruction studied
+- [Flipped writing instruction produced significantly higher overall quality of argumentative essays than traditional instruction among Iranian EFL learners](../claims/flipped-classroom-better-argumentative-essay-quality.md) [+M] — measured as an outcome of the instruction studied
+- [ADDIE-designed e-learning improves fluency in EFL creative writing more than traditional instruction](../claims/addie-elearning-fluency-efl.md) [+M] — measured as an outcome of the instruction studied
+- [Problem-based learning has a significant effect on university students' scientific writing skills compared with conventional instruction](../claims/pbl-improves-scientific-writing-skills-geography-higher-ed.md) [+M] — measured as an outcome of the instruction studied
+- [Problem-based learning together with problem-solving skills significantly influences students' scientific writing skills](../claims/pbl-and-problem-solving-influence-scientific-writing.md) [+M] — measured as an outcome of the instruction studied
+- [Explicit instruction through video-modelling affected socio-scientific content learning indirectly, through learning of argument–counterargument integration processes](../claims/explicit-instruction-indirect-effect-via-integration.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Individual Achievement Test (Third Edition)** (Breaux & Frey, 2010): This multi-battery test can be used in a variety of settings to measure ability and screen for potential learning disabilities. There are extensive written expression sub-tests to analyze Composition abilities.

@@ -54,3 +54,4 @@ Mixed ANOVA across both experiments (experiment as between-subjects factor; 1-we
 - [When reward cues precede stimuli, rewards improve memory for low-interest clips at 1 day, decreasing the interest effect (undermining effect)](pre-clip-reward-enhances-low-interest-memory.md) — related
 - [Rewards decreased the interest effect on memory when cued before clips but increased it when cued after clips, at 1 day but not 10 minutes](reward-timing-interest-effect-direction.md) — related
 - [Reward cues and delay conditions did not influence participants' interest ratings, confirming the independence of the reward manipulation from interest](reward-did-not-influence-interest-ratings.md) — related
+- [A significant delay × category interaction indicates reward-related memory benefits, including retroactive ones, emerge only after a delay](delay-by-category-interaction-reward-memory.md) — related

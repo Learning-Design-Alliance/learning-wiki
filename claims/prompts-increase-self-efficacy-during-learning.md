@@ -70,3 +70,4 @@ Follow-up t-tests comparing the prompt and no-prompt groups at the during-learni
 - [Prompted and control groups show no significant differences in separative elaborations within domains or in additions](no-prompt-effect-within-domain-elaborations-additions.md) — related
 - [Both GLA groups showed a large, significant increase in pipetting self-efficacy, with no difference between conditions](gla-self-efficacy-increase-vr.md) — related
 - [Word-targets produced the only significant increase in reading self-efficacy](word-targets-increase-reading-self-efficacy.md) — related
+- [Self-efficacy did not differ between formative assessment conditions across time after the transition to secondary education](formative-assessment-no-self-efficacy-condition-time-effect.md) — related

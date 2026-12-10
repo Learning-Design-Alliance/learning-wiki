@@ -59,3 +59,4 @@ Summative content analysis of open-ended questionnaire answers on physical sympt
 - [Users reported technical difficulties — low resolution (n = 17), irregular audio (n = 9), and dizziness after use — that qualify the simulation's usability.](360-vr-technical-difficulties-dizziness.md) — related
 - [Neither training substantially worsens short-term symptom control, though symptom resolution is slightly longer with communication training](symptom-outcomes-largely-unaffected-by-training.md) — related
 - [Mobile phone VR welding training produced cybersickness levels close to the high-end Oculus Quest](mobile-vr-cybersickness-comparable-oculus-quest.md) — related
+- [A majority of students experienced side effects such as dizziness, headache or nausea while viewing the 360° VR video](360-vr-video-side-effects-nausea-dizziness.md) — related

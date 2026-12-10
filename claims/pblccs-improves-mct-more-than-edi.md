@@ -54,3 +54,4 @@ Descriptive gain analysis of the same quasi-experiment: experiment class N_Gain 
 - [Normalized gain in mathematical critical thinking was 0.83 in the e-book class versus 0.76 in the conventional-textbook class](n-gain-083-ebook-vs-076-control.md) — related
 - [Direct CT instruction combined with modeling, coaching, and discussion yields more consistent CT improvement than implicit teaching strategies](direct-ct-instruction-outperforms-implicit-strategies.md) — related
 - [Students taught Elementary Algebra with e-books showed significantly higher mathematical critical thinking gains than students taught with conventional textbooks](ebooks-higher-critical-thinking-gain-than-textbooks.md) — related
+- [Students learning chemistry with project-based e-learning show higher critical thinking skills than students learning with direct e-learning](pjbel-higher-critical-thinking-than-del.md) — related

@@ -54,3 +54,4 @@ Mediation analysis within the SEM decomposed the total PEOU→BI effect (0.701) 
 - [Perceived usefulness and perceived ease of use are direct significant predictors of intention to use mobile library applications](pu-peou-predict-intention-mobile-library-apps.md) — related
 - [TAM analysis found perceived usefulness predicted behavioral intention and fidelity was associated with behavioral intention only among health professionals](tam-fidelity-motivates-experienced-clinicians.md) — related
 - [Sophisticated mobile proficiency mediates the effect of perceived usability and usefulness on intention to accept m-learning](mobile-proficiency-mediates-usability-usefulness-on-acceptance.md) — related
+- [Perceived usefulness and perceived ease of use are the key TAM factors for technology acceptance, with personal innovativeness raising both](tam-usefulness-ease-of-use-key-factors.md) — related

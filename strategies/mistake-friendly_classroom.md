@@ -12,7 +12,7 @@ generated:
 # Mistake-Friendly Classroom
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 12 studies (4 quant-synthesis, 3 causal, 3 review, 2 theoretical), `q2`–`q4` · 4 of 12 report an effect size
+> **Evidence** · 5 claims (5 for) · 12 studies (4 quant-synthesis, 3 causal, 3 review, 2 theoretical), `q2`–`q4` · 5 of 12 report an effect size
 
 ## Description
 A mistake-friendly classroom deliberately normalizes error as information: learners are expected to make mistakes, errors are surfaced and analyzed publicly rather than hidden, and the social climate rewards intellectual risk-taking over error avoidance. The strategy combines teacher framing (how errors are responded to), task design (activities where errors are likely and useful), and routines (error analysis, revision, and discussion) so that mistakes become objects of study rather than sources of shame.
@@ -67,6 +67,7 @@ Error tolerance changes what learners do with failure: instead of concealing or 
 - [Design computational learning environments to treat seeming mistakes as expansion possibilities and surface material contributions](value-mistakes-and-material-contributors-design.md)
 - [Focus computational-modeling instruction on debugging practice, including qualitative analysis, not only correcting procedural mistakes](teach-debugging-and-qualitative-habits-of-mind.md)
 - [Immediate computer-graded feedback with multiple attempts at full credit to promote growth mindset](immediate-feedback-multiple-attempts-growth-mindset.md)
+- [Teachers should create an error-tolerant classroom environment with an agreed motto and balance conceptual with procedural knowledge](error-analysis-classroom-environment-strategy.md)
 
 ## Examples
 - **My Favorite Mistake routine** — a common warm-up in [Number Talks](https://www.mathsolutions.com/number-talks/) classrooms: the teacher presents a student's (anonymous) incorrect solution and the class analyzes where the reasoning went wrong before correcting it.

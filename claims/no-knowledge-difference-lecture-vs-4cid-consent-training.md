@@ -9,7 +9,6 @@ generated:
   at: 2026-10-07
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-05
 sources:
   - id: khan-abdus-salam-2025
     resource: "https://doi.org/10.7759/cureus.94133"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Post-test multiple-choice knowledge scores did not differ significantly between the lecture group and the 4C/ID workshop group. [→ Khan Abdus Salam 2025](#khan-abdus-salam-2025)
@@ -59,3 +58,4 @@ A study of 21 emergency care professionals, which its authors call quasi-experim
 - [Near-peer-led and instructor-led documentation workshops produced equivalent H&P and OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
 - [The advantage of the 4C/ID-based environment over conventional instruction was much larger on learning transfer than on knowledge reproduction](4cid-transfer-advantage-exceeds-reproduction-advantage.md) — related
 - [A companion quasi-experimental study attributed greater performance and lower perceived mental effort to the 4C/ID digital environment, especially on transfer](melo-miranda-2015-efficiency-findings-attributed.md) — related
+- [Case-based small-group emergency education with practical training increased care workers' emergency performance more than lecture-based education](cbl-program-increased-emergency-performance.md) — related

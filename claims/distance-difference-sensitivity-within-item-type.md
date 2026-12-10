@@ -50,3 +50,4 @@ In the distance-item latent class analysis, the third class (estimated proportio
 - [A seven-class latent class model combining distance, conflict–weight, and conflict–balance items from Blocks 4 and 5 fit the data with the lowest BIC](seven-class-combined-item-type-model.md) — related
 - [Students most often vacillate in interpretive responses when intuitive sense conflicts with what they consider a correct response](students-vacillate-personal-versus-public-perspectives.md) — related
 - [Latent transition analysis identified five classes of balance beam strategy use, broadly matching Siegler's strategies and prior LCA findings](lta-five-classes-balance-beam-strategies.md) — related
+- [In a latent class model of children's proportional reasoning, non-monotonic Conflict-Dominant task performance is weak evidence for overall proficiency but converging evidence for stage of reasoning](cd-task-nonmonotonic-evidence-latent-class.md) — related

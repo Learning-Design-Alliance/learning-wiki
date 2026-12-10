@@ -66,3 +66,5 @@ Authors' interpretation in the Discussion of the coded implementations: "a low p
 ## Related Claims
 - [Extra instructional time raised flipped learning effects, while formative assessment and feedback and instructor consistency showed no effects](flipped-confounds-time-feedback-instructor.md) — related
 - [Presence versus absence of individual scaffolding types did not support the added-value hypothesis, but scaffolding combinations partly did](scaffolding-added-value-partly-supported.md) — related
+- [The presence of active learning in the in-class sessions of flipped classrooms did not add to the effect on learning outcomes](active-learning-in-class-no-added-benefit.md) — possibly the same claim (merge candidate)
+- [The presence or absence of formative assessment and feedback, and whether it was used to modify in-class experiences, showed no effects on learning in flipped learning implementations](formative-assessment-feedback-no-effect-flipped.md) — related

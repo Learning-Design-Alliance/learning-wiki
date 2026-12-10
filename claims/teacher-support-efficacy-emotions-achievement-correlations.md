@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: xu-bingjie-2024
     resource: "https://doi.org/10.1038/s41598-024-75768-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Pearson correlations show teacher support strongly correlated with academic self-efficacy (r = 0.884), academic emotions (r = 0.888) and academic achievement (r = 0.876), all p < 0.01. [→ Xu Bingjie 2024](#xu-bingjie-2024)

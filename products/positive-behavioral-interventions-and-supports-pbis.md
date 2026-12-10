@@ -14,7 +14,7 @@ generated:
 # Positive Behavioral Interventions and Supports (PBIS)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 15 claims (12 for, 3 mixed) · 14 studies (10 causal, 2 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 14 report an effect size · 11 claims rest on one study
+> **Evidence** · 16 claims (13 for, 3 mixed) · 15 studies (11 causal, 2 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 5 of 15 report an effect size · 12 claims rest on one study
 
 ## Description
 PBIS is an evidence-based, multitiered framework used by schools to organize data, systems, and behavioral practices through universal, targeted, and individualized supports.
@@ -28,6 +28,7 @@ PBIS is an evidence-based, multitiered framework used by schools to organize dat
 - **SWPBIS three-tiered prevention model**: SWPBIS is a universal, schoolwide prevention strategy that "aims to alter school environments by creating improved systems and procedures that promote positive change in student behavior by targeting staff behaviors." It draws on behavioral, social learning, and organizational behavioral principles, and sits at the universal level of a three-tiered public health prevention model that also includes secondary (targeted/selective) and tertiary (individual/indicated) systems of support. The universal model is implemented through seven steps covering team formation, coaching, defined and taught expectations, reward systems, response to violations, and data-based decision making. (Catherine P. Bradshaw et al. (2010))
 - **SWPBIS: a noncurricular, universal, three-tiered schoolwide behavior support model**: SWPBIS is described as "a noncurricular, universal prevention model that draws on behavioral, social learning, and organizational principles." A SWPBIS team establishes 3 to 5 positively stated schoolwide expectations that are posted, taught to all students and staff, and reinforced through praise and tangible rewards, with data on problem behaviors used to guide supervision and more intensive supports. It follows a 3-tiered public health prevention approach, layering targeted and indicated programs onto the universal model. In this trial, 21 elementary schools received training and coaching and reached high-fidelity implementation. (Waasdorp TE et al. (2012))
 - **SWPBIS is organized around three major themes: prevention, multi-tiered support, and data-based decision making**: The article defines SWPBIS as a framework whose processes are "arranged around three major themes: Prevention, Multi-Tiered Support, and Data-based Decision Making." Prevention involves describing and teaching behavioral expectations, approving and rewarding appropriate behavior, and building a regular continuation of outcomes for problem behavior. The framework aims to build a positive social atmosphere where expectations are foreseeable, directly taught, constantly approved, and actively observed. (Öğülmüş et al. (2016))
+- **SWPBIS: a systemic, dual three-tiered system of behavior and learning support**: School-Wide Positive Behavior Interventions and Supports (SWPBIS; SCP in French) is a systemic approach implemented by all educational stakeholders to support both social culture and individual behaviors. It "organizes a dual three-tiered system of support increasing in intensity according to students' needs", pairing universal prevention for all students with secondary interventions (±15–20% of students) and highly individualized tertiary interventions (±5%). Expectations are written in positive, observable terms, explicitly taught, and supported by feedback, with data collection guiding implementation. (Deltour C et al. (2021))
 
 ### Claims
 - [Schools implementing all three PBIS tiers with fidelity had significantly fewer students with OSS, fewer days missed from OSS, and fewer OSS incidents than matched non-PBIS schools during 2020–21](../claims/pbis-three-tiers-fidelity-fewer-oss-pandemic.md) [+M]
@@ -45,6 +46,7 @@ PBIS is an evidence-based, multitiered framework used by schools to organize dat
 - Rewards perceived as controlling can crowd out intrinsic motivation for some students [Autonomy-supportive framing matters for intrinsic motivation.](../claims/autonomy-supports-intrinsic-motivation.md) [~M] — acknowledgment systems should emphasize progress and competence rather than compliance-for-prizes
 - Empathic, relationship-based discipline messaging is especially effective for students at risk of suspension [Brief intervention empathic discipline cuts suspensions.](../claims/brief-intervention-empathic-discipline-cuts-suspensions.md) [+M]
 - School climate and belonging: predictable, safe environments [Belonging interventions improve outcomes.](../claims/belonging-interventions-improve-outcomes.md) [+M]
+- [SWPBIS (SCP) implementation increased teachers' perceived collective efficacy relative to control schools, with Morris' δ = +0.80 at post-test 1 and +0.71 at post-test 2](../claims/swpbis-increases-collective-efficacy-quasi-experiment.md) [+M]
 
 ## Using it in practice
 <!-- The classroom recipe from the strategy page folded into this one (2026-10-20), shown here so it stays readable; the full old body is in the merged comment below. -->
@@ -99,6 +101,7 @@ PBIS is an evidence-based, multitiered framework used by schools to organize dat
 - Simonsen, B., Fairbanks, S., Briesch, A., Myers, D., & Sugai, G. (2008). Evidence-based practices in classroom management: Considerations for research to practice. *Education and Treatment of Children, 31*(1), 351-380. [doi:10.1353/etc.0.0007](https://doi.org/10.1353/etc.0.0007)
 <!-- merged 2026-10-20 from strategies/positive-behavioral-interventions-and-supports-pbis ("Positive Behavioral Interventions and Supports (PBIS)"), misfiled as a strategie and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 - Öğülmüş, K., & Vuran, S. (2016). Schoolwide positive behavioral interventions and support practices: Review of studies in the Journal of Positive Behavior Interventions. Educational Sciences: Theory & Practice, 16, 1693–1710. https://doi.org/10.12738/estp.2016.5.0264
+- Deltour C, Dachet D, Monseur C and Baye A (2021) Does SWPBIS Increase Teachers' Collective Efficacy? Evidence From a Quasi-experiment. Front. Educ. 6:720065. https://doi.org/10.3389/feduc.2021.720065
 
 # Positive Behavioral Interventions and Supports (PBIS)
 

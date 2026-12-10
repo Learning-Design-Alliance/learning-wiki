@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: flook-lisa-2015
     resource: "https://doi.org/10.1037/a0038256"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2015 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` The KC group showed a significant group-by-time interaction advantage on teacher-rated social competence total score, with a small between-group effect (d = 0.26). [→ Flook Lisa 2015](#flook-lisa-2015)
@@ -52,3 +52,4 @@ Cluster-randomized (by classroom) RCT of 68 preschoolers comparing the Kindness 
 - [Kindness Curriculum children earned higher end-of-year grades in Approaches to Learning, Health and Physical Development, and Social and Emotional Development, but not in Cognition or Language](kc-higher-grades-three-domains.md) — related
 - [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) — related
 - [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](mindfulness-sel-reduces-preschool-mental-health-difficulties.md) — related
+- [Preschool PATHS increased observer-rated prosocial skills during play relative to wait-list control](paths-preschool-prosocial-play-gain.md) — related

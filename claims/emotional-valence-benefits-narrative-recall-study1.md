@@ -51,3 +51,5 @@ Study 1 (N = 100) free recall model showed a significant main effect of emotiona
 - [Emotional valence consistently influences narrative recall, with negative narratives most memorable, while instructed gesturing shows mixed effectiveness](emotional-valence-narrative-recall-gesture-mixed.md) — a broader claim this one bears on
 - [Gesture effects on narrative comprehension are not moderated by total task difficulty or age when measured through free recall and specific questions](gesture-comprehension-not-moderated-by-difficulty-or-age.md) — related
 - [Producing gestures shows no significant benefit for adult narrative comprehension](gesture-production-no-benefit-narrative-comprehension.md) — related
+- [Residents in the negative-emotion condition recall significantly fewer concepts from a scientific text than controls](negative-emotions-impair-resident-recall.md) — reports the opposite
+- [Meta-analyses find no overall effect of sleep preferentially benefiting emotional over neutral memories, with free recall testing and control for initial learning as moderators](meta-analyses-no-overall-sleep-benefit-emotional-memories.md) — related

@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-11-05
 sources:
   - id: kadir-demir-2018
     resource: "http://dx.doi.org/10.17220/mojet.2018.04.004"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Five randomly chosen experimental-group students described quick access to information, anywhere and anytime learning, and motivation gains, but reported Internet connection and notification problems. [→ Kadir DEMIR 2018](#kadir-demir-2018)
@@ -66,3 +65,4 @@ Semi-structured interviews with five randomly chosen mobile learning group stude
 - [Students reported high acceptance of the VR suture training system, with 92.31% finding it interesting and useful and 100% valuing anytime access](vr-suture-training-acceptance.md) — related
 - [Students valued desktop VE-based simulation for its accessibility, allowing them to log in anytime and anywhere and to stop and resume sessions](dvsim-accessible-repeatable-practice.md) — related
 - [Mobile learning offers advantages over e-learning in portability, continuous access and interactivity, but faces fragmentation, small screens and high initial costs](mobile-learning-advantages-disadvantages.md) — related
+- [Interviews indicated the e-Writing program improved writing skills, allowed study anytime and anywhere, and reinforced autonomous learning](ewriting-interview-autonomy-satisfaction-themes.md) — related

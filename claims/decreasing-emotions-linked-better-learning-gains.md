@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: ketonen-2026
     resource: "https://doi.org/10.1007/s11251-025-09771-2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Groups formed by individual emotion slopes did not differ at pre-test, but the decreasing-anxiety, decreasing-surprise and decreasing-enjoyment groups showed more positive change in concept-test scores; no associations were found for other emotions. [→ Ketonen 2026](#ketonen-2026)
@@ -58,3 +58,4 @@ Mann-Whitney U comparisons of concept-test change scores between slope groups (n
 - [Cognitive-only coaching increased deep and achieving learning approaches, academic self-concept, and reduced test anxiety and anxiety/depression, but academic performance declined relative to control; behavioural-only coaching decreased test anxiety and increased academic performance with no other effects.](cognitive-versus-behavioural-coaching-differential-effects.md) — related
 - [Teacher enjoyment and anxiety show no significant condition differences](teacher-enjoyment-anxiety-no-significant-differences.md) — related
 - Learning qualitative research initially involves considerable anxiety, frustration, and confusion for students, alongside positive emotions such as excitement, surprise, and humility — related
+- [Groups whose scores increased and decreased from Q1 to Q1AD started with similar Q1 scores but differed significantly on the matched-pair question Q2](increase-decrease-groups-differ-on-matched-pair-q2.md) — related

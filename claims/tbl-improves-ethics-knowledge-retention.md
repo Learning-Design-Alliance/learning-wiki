@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: alizadeh-maryam-2025
     resource: "https://doi.org/10.1186/s12910-025-01329-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` TBL groups outperformed lecture groups in long-term knowledge retention of medical ethics content. [→ Alizadeh Maryam 2025](#alizadeh-maryam-2025)
@@ -60,3 +60,4 @@ Ozgonul (2017) compared TBL and lecture-based instruction in a medical ethics cl
 - [Flipped learning, PBL, group discussion, and TBL were the most frequently evaluated active learning strategies, each showing superiority to lectures in direct-measure studies](flipped-pbl-discussion-tbl-most-evaluated-dental.md) — a broader claim this one bears on
 - [Active learning and team-based learning interventions have not consistently improved shelf exam scores](active-learning-no-consistent-shelf-improvement.md) — related
 - [Flipped classroom students reported significantly higher understanding of humanistic goals and medical ethics than lecture students](flipped-classroom-humanistic-ethics-understanding-gains.md) — related
+- [Flipped classroom produced higher individual readiness assurance test (IRAT) scores than the lecture format in dental education](flipped-classroom-higher-irat-scores-dental-rct.md) — related

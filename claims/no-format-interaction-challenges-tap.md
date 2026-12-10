@@ -55,3 +55,4 @@ The within-subjects ANOVA in the real-life SELF course (n = 45) tested transfer-
 - [Retrieval practice enhances performance on final inference and transfer questions relative to restudying, although a single-word fill-in-the-blank task did not](retrieval-practice-improves-final-inference-and-transfer-questions.md) — related
 - [In Experiment 3, restudy plus a second retrieval attempt increased short-answer retrieval success, and final performance showed a format × question type interaction in which multiple-choice outperformed short-answer on inference questions](exp3-restudy-interaction-inference.md) — related
 - [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — reports the opposite
+- [In Experiment 2, retrieval practice nearly doubled performance on a route-based transfer final test (47% vs. 25%)](testing-effect-transfer-final-test-experiment-2.md) — related

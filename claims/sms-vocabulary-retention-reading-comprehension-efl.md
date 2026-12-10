@@ -51,3 +51,4 @@ The review reports Motallebzadeh and Ganjali's (2011) study of 40 Iranian EFL le
 - MALL research to 2015 concentrates on vocabulary learning, SMS delivery, and sophomore university learners — related
 - Prior SMS-based vocabulary studies reviewed found posttest advantages for mobile groups but inconsistent delayed-posttest results — related
 - [The article concludes that reading comprehension in general is enhanced through collaboration and interaction](comprehension-enhanced-through-collaboration-interpretation.md) — related
+- [Reading speed and comprehension are possible to enhance in both a web-based reading portal and face-to-face delivery](reading-speed-comprehension-enhanced-both-modalities.md) — related

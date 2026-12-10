@@ -50,3 +50,4 @@ Analysis of style composition within the 12 coded group-lab units; Table 7 lists
 - [Cluster analysis of lab discourse moves identifies four student discourse styles differing significantly on all five codes with large effects](four-discourse-styles-inquiry-labs.md) — related
 - [Removing pedagogical structure in labs opened a wider range of available roles, with only 14% of inquiry-lab groups having all members in the same cluster versus 43% in traditional labs](reduced-structure-wider-roles.md) — related
 - [Lab task design influences students' on-task discourse styles, with high on-task styles more prevalent when labs require decision-making](lab-task-design-prompts-engagement.md) — related
+- [Students tend to adopt personal achievement goals that are aligned with the prevailing goal structures in their learning environment](goal-structures-align-personal-achievement-goals.md) — related

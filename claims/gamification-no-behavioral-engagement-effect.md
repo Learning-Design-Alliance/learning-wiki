@@ -55,3 +55,4 @@ Real-life randomized experiment (N=75) measuring behavioral engagement via syste
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — reports the opposite
 - [The laboratory pilot experiment showed no significant differences between the gamified and nongamified conditions, likely a power issue](pilot-experiment-no-gamification-differences.md) — reports the opposite
 - [The effect of gamification on involvement and flow was mediated by specific positive emotions (interest, enthusiasm, inspiration, attentiveness)](positive-emotions-mediate-gamification-engagement.md) — related
+- [Gamification had an overall positive effect on CS1 STEM students' behavioral outcomes and was not negative at any point in time](gamification-overall-positive-behavioral-outcomes.md) — related

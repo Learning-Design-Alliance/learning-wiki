@@ -51,3 +51,4 @@ Within-session comparison of per-question i-RAT and t-RAT performance, reported 
 - [Both course sections show the same team-over-individual RAT trend despite a significant difference in scores between the sections](rat-section-difference-same-trend.md) — related
 - [Included studies report positive correlations between TBL participation and assessment performance, with i-RAT scores predicting final examination performance](tbl-participation-correlates-assessment-performance.md) — related
 - [Students perform significantly higher on the team portion of the Readiness Assessment Test than on the individual portion in a TBL laboratory module](team-rat-scores-higher-than-individual-rat.md) — related
+- [Instructional style was positively correlated with team readiness assurance test (TRAT) scores after adjustment](instructional-style-positively-correlated-trat.md) — related

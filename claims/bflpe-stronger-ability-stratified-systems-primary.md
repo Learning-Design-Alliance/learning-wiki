@@ -54,3 +54,4 @@ Country-level correlational analysis using intracluster correlations of achievem
 - [The school-level BFLPE on math self-concept is weak once class-level achievement is controlled](school-level-bflpe-weak-after-class-control.md) — related
 - [School-average achievement negatively predicts academic self-concept (BFLPE) and GPA in the comprehensive doubly-latent model](school-average-achievement-negative-compositional-effect-asc-gpa.md) — related
 - [Equally able students have lower academic self-concepts in high-average-ability schools (the BFLPE), with a cross-national effect size of 0.49](bflpe-lower-asc-high-average-ability-schools.md) — a broader claim this one bears on
+- [School mean achievement is negatively correlated with student self-concept of learning mathematics and science in Taiwan (BFLPE)](school-mean-achievement-negative-self-concept-bflpe-taiwan.md) — related

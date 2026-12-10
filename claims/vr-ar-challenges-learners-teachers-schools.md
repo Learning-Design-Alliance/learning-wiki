@@ -9,7 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: haozhe-jiang-2025
     resource: "https://doi.org/10.1007/s10639-024-13210-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Eight reviewed articles reported VR/AR-induced distraction among learners; teachers faced loss of classroom control, difficulty designing activities and lack of technical competence; schools faced costs, inadequate infrastructure, lack of private virtual space and privacy concerns. [→ Haozhe Jiang 2025](#haozhe-jiang-2025)
@@ -102,3 +102,4 @@ The review's challenges synthesis (RQ2, Table 2) codes challenges to learners (d
 - [E-learning is resource-intensive in time, cost and labour](e-learning-resource-intensive-barrier.md) — related
 - [Implementation challenges of K-12 flipped classrooms fall into three themes: student-related, faculty, and operational challenges](k12-flipped-challenges-three-themes.md) — related
 - [Parental and teacher attitudes and technology infrastructure costs are barriers to adopting games in schools](barriers-to-dgbl-adoption-attitudes-and-infrastructure.md) — related
+- [Barriers to web-based distance education in higher education cluster into personal, institutional, and pedagogical factors, with teachers' lack of computer skills the most frequently encountered barrier](ict-barriers-personal-institutional-pedagogical.md) — related

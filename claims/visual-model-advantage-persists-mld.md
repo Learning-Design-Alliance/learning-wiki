@@ -9,7 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: mazzocco-2013
     resource: "https://doi.org/10.1016/j.jecp.2013.01.005"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q3` · `i3` large
-> **Currency** · newest study 2013 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Item format accounted for significant variance in accuracy, with matching-parts visual models easiest and Arabic numerals hardest. [→ Mazzocco 2013](#mazzocco-2013)
@@ -77,3 +77,4 @@ The Format × MLD Status interaction (Wilks’ Lambda F(6, 234) = 8.73, p < .000
 - [Fraction pairs with common denominators are compared more accurately than pairs with common numerators, but children with MLD show a crossover, improving on common numerator items while declining on common denominator items](common-denominator-advantage-mld-crossover.md) — related
 - [Mathspace dynamic representations, such as fraction smart shapes, let students see how changing the number of equal parts alters part size while the whole stays the same](mathspace-dynamic-representations-fractions.md) — related
 - The comparison of decimal fractions undergoes developmental changes over the course of learning — related
+- [Unit fraction items yield higher hit rates and accuracy than non-unit fraction items](unit-fractions-easier-than-non-unit.md) — related

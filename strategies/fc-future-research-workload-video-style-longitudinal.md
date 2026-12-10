@@ -47,6 +47,7 @@ The article calls for "well-designed and high-quality studies" to tackle issues 
 - [Keep instructional videos within 6 minutes and total pre-class activities within about 20 minutes per lesson](six-minute-videos-20-minute-preclass-workload.md)
 - [Use short (5 to 10 minute) educational videos with conversational narration and visual demonstrations to support learning](short-educational-videos-ipls.md)
 - [Limit flipped classroom video duration to around 20 minutes and use opening quizzes](limit-flipped-classroom-video-duration-and-use-quizzes.md)
+- [Keep pre-recorded flipped-course video lessons as short as possible](limit-flipped-preview-videos-short.md)
 
 ## Examples
 -

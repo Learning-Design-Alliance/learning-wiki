@@ -9,6 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-05
 sources:
   - id: cheng-wen-he-2025
     resource: "https://doi.org/10.1007/s10648-025-09993-3"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The two experiments gave opposite near-transfer results: lower-prior-knowledge introductory biology students did better with problem-solving first (supporting productive failure), higher-prior-knowledge biochemistry students did better with instruction first (supporting cognitive load theory), and neither showed a far-transfer effect; the authors conclude the effect of sequence across levels of prior knowledge "may not be as straightforward as existing theories suggest". [→ Cheng-Wen He 2025](#cheng-wen-he-2025)

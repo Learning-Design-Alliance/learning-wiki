@@ -49,6 +49,7 @@ The authors recommend extending PBL beyond medical psychology as a way of testin
 
 - [Problem Based Learning](problem-based-learning.md)
 - [Adopt project-based learning in teaching and learning situations and verify it against traditional methods in Arab countries](adopt-pbl-and-research-arab-countries-strategy.md)
+- [Verify S-PBL effectiveness across health profession courses using ARCS motivational strategies and lecture comparisons](verify-spbl-effects-arcs-motivational-strategies.md)
 
 ## Examples
 -

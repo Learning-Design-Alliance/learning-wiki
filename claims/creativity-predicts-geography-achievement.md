@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: an-zhenni-2023
     resource: "https://doi.org/10.1038/s41598-023-48833-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Creativity was positively and significantly related to geography academic achievement (path β = 0.401, SE = 0.015). [→ An Zhenni 2023](#an-zhenni-2023)

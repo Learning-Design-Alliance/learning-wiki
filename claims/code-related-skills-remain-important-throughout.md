@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2010
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: lonigan-christopher-j-shanahan-timothy-2010
     resource: "https://doi.org/10.3102/0013189X10369832"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2010 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Children's oral language skills have increasing importance as measures of reading move from those that primarily measure decoding to those that measure reading comprehension; however, code-related skills remain important throughout. [→ Lonigan Christopher J.; Shanahan Timothy 2010](#lonigan-christopher-j-shanahan-timothy-2010)

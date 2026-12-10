@@ -146,3 +146,4 @@ Human-LLM agreement for self-efficacy across configurations. Non-mini models out
 - [LLM reliability on instructional moves varies by construct: stronger on explicit, structurally constrained moves and weaker on socially and metacognitively demanding ones](llm-reliability-varies-by-talk-move-construct.md) — related
 - [Human learners' knowledge states subsume weaker learners' nearly perfectly, while LLMs show substantially lower and more fragmented subsumption](llms-lack-coherent-knowledge-subsumption.md) — related
 - [LLMs reached only moderate agreement with human raters on Metacognitive Thinking, a non-domain-specific theme](llms-moderate-only-metacognitive-thinking.md) — related
+- [Standard tailored testing yields a single number that poorly summarizes a student's knowledge state, motivating set-theoretic assessment](tailored-testing-single-number-poor-summary.md) — related

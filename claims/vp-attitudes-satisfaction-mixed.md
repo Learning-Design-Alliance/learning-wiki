@@ -88,3 +88,4 @@ Narrative synthesis of 11 attitudinal-outcome studies; the review notes diminish
 - [Self-reported motivation to use virtual patients showed no significant changes from pre- to post-test, with some items scoring lower after training](vp-training-motivation-no-significant-change.md) — related
 - [Virtual patient tools show stronger evidence of effectiveness against teaching as usual than against tutorials covering the same case](vp-effectiveness-vs-teaching-as-usual-vs-tutorials.md) — related
 - [Student attitudes toward the intervention and satisfaction favored more interactive virtual patient education over less interactive digital forms](attitudes-satisfaction-favor-vp-more-interactive.md) — related
+- [Studies of educational effects of single-encounter assessment instruments measure only user attitudes and satisfaction, not improvement of clinical skills or patient care](educational-effect-evidence-limited-to-user-satisfaction.md) — related

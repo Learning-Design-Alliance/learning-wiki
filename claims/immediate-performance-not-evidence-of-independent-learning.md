@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: wei-j-and-shang-y-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1965371"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Across the focused evidence set, even stronger behavioral designs generally stop at immediate accuracy rather than delayed, unaided learning outcomes such as retention, transfer, or independent error detection. [→ Wei J and Shang Y 2026](#wei-j-and-shang-y-2026)
@@ -91,3 +91,4 @@ The review's analysis of its Table 1 studies: several observe an immediate answe
 - [The accuracy advantage of MExplore-supported learning persisted at a 2-week retention test](mexplore-retention-advantage-two-weeks.md) — a narrower finding that bears on this claim
 - [Students demonstrated considerable short-term and long-term transfer of MSS skills after one directed self-guided activity](mss-short-long-term-transfer-one-activity.md) — related
 - [All four instructional approaches, including a two-sentence reminder, produced durable learning-oriented prompting gains that persisted six weeks later](brief-instruction-durable-prompting-gains.md) — a narrower finding that bears on this claim
+- [Prior ITS assessment work focused on predicting immediate next performance rather than long-term retention](its-work-focused-on-immediate-performance.md) — related

@@ -55,3 +55,5 @@ Authors' interpretation of the cross-sectional questionnaire study of 246 Irania
 - [Extrinsic motivation to please teachers is positively related to intrinsic motivation among Asian American students but negatively among Caucasian students](extrinsic-intrinsic-positive-link-asian-american.md) — related
 - [Higher health-related quality of life correlates strongly negatively with academic burnout, and motivation dimensions correlate positively with academic success](hrqol-burnout-motivation-correlations-nursing.md) — related
 - [Turkish EFL learners in this sample were generally extrinsically motivated, indicating moderate self-determination](turkish-efl-learners-generally-extrinsically-motivated.md) — related
+- [Learning motivation significantly and positively predicts the affection component of learning attitude](motivation-predicts-affection-component.md) — related
+- [Learning motivation significantly and positively predicts the cognition component of learning attitude](motivation-predicts-cognition-component.md) — related

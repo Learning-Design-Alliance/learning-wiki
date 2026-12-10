@@ -60,3 +60,5 @@ Independent t-test on immediate post-test scores of 45 non-English-major freshme
 - [The SMS experimental group outperformed the control group on the post-test](sms-group-outperformed-control-post-test.md) — reports the opposite
 - [Students preferred short SMS exercises answerable immediately without reference materials](sms-short-immediate-exercises-preferred.md) — related
 - [Immediately after zone 1 training, competence did not differ significantly between groups despite 100% vs 84% competence](zone0-iv-cpr-competence-immediate-nonsignificant.md) — related
+- [Multimodal input showed no significant advantage over monomodal input on the immediate vocabulary meaning post-test](multimodal-no-advantage-immediate-vocabulary-posttest.md) — related
+- [Quizizz-supported outside-classroom vocabulary practice produced no significant overall vocabulary test advantage over paper-based study](quizizz-overall-vocabulary-no-significant-difference.md) — related

@@ -49,3 +49,5 @@ Pretest–posttest single-group analysis of 143 nursing students; the Religiosit
 - [Students' perceived educational resources for addressing patients' spiritual needs significantly increase after simulation, regardless of religious beliefs](perceived-spiritual-care-resources-increase.md) — related
 - [The religious attachment dimension of spiritual health scored lowest and showed only a weak correlation with core competencies](religious-attachment-lowest-weak-correlation-competencies.md) — related
 - [Only the professional confidence subscale of the modified R‐DAQ reached statistical significance, while therapeutic optimism did not](rdaq-subscale-changes-professional-confidence-significant.md) — related
+- [Student religiosity did not decrease over a semester of reconciliation-module instruction at seven of eight institutions](religiosity-stable-after-reconciliation-module.md) — related
+- [Student self-rated religiosity did not significantly change from pre-test to post-test after reconciliation instruction, in one-group pre-post studies](reconciliation-module-religiosity-unchanged.md) — related

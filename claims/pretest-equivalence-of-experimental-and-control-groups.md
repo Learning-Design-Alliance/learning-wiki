@@ -52,3 +52,4 @@ Independent samples t tests of pre-test means between the two groups (n = 21 eac
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — related
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
 - [Baseline anxiety and self-efficacy did not differ between the intervention and control groups before the intervention](sps-cbl-baseline-equivalence-observed.md) — related
+- [Intervention classrooms scored significantly higher than control classrooms on all CLASS dimensions at baseline](baseline-imbalance-class-scores.md) — reports the opposite

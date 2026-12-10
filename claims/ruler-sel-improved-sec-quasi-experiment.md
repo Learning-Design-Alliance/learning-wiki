@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-02
 sources:
   - id: ahmed-2020
     resource: "https://doi.org/10.29333/iji.2020.13441a"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-02 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach, controlling for pre-test scores. [→ Ahmed 2020](#ahmed-2020)

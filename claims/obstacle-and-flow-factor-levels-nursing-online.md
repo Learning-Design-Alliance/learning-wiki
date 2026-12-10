@@ -47,3 +47,4 @@ Descriptive statistics from the 200-student survey (Table 1): computing environm
 ## Related Claims
 - [Satisfaction correlates strongly with cyber-class flow and negatively with obstacles, while academic achievement correlates with self-directed learning, flow, and satisfaction but not with obstacles](correlations-flow-satisfaction-achievement-obstacles.md) — related
 - [Cyber-class flow is a significant predictor of satisfaction with online classes among undergraduate nursing students, with the final model explaining 48.9% of variance](cyber-class-flow-predicts-online-satisfaction-nursing.md) — related
+- [Learning flow increases significantly after online learning among senior nursing students](online-learning-significant-learning-flow-increase.md) — related

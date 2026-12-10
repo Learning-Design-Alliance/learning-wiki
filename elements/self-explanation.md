@@ -36,6 +36,7 @@ Self-explanation is the element in which learners explain to themselves why some
 - Strengthen conceptual understanding, integration, and transfer.
 
 ### Affordances
+- [Prompted Self-Explanation](../principles/prompted-self-explanation.md): the principle of prompting this activity, with its conditions
 - [Metacognition](../principles/self-regulated-learning.md)
 - [Explaining Their Thinking](../principles/cognitive-activation.md)
 

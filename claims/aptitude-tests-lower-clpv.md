@@ -57,3 +57,4 @@ Meta-regression of nine aptitude-test CLPVs from three cohorts. The article repo
 - [UKCAT scores retain incremental predictive validity over prior educational attainment for most outcomes, with quantitative reasoning the main exception](ukcat-incremental-validity-over-attainment.md) — related
 - [The intellectually flexible facet (aptitude test score and openness) contributes to selection odds despite not differing between groups](intellectually-flexible-facet-selection-odds.md) — related
 - [The AH5 aptitude test showed inconsistent and largely non-significant correlations with medical education outcomes, unlike attainment measures](ah5-aptitude-inconsistent-prediction.md) — related
+- [Aptitude is predictive of the rate of learning rather than the level of learning attainable for approximately 90 percent of students](aptitude-rate-not-level-mastery.md) — related

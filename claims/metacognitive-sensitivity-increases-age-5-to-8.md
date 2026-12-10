@@ -53,3 +53,4 @@ A repeated measures two-way ANOVA of age group by condition on phi showed a main
 - [Numerical metacognition, but not emotion metacognition, predicts children's standardized mathematics achievement](numerical-metacognition-predicts-math-achievement.md) — related
 - [Metacognitive efficiency shows partial domain-general structure: strong shared metacognition between lexical decision and emotion recognition tasks](partial-domain-general-metacognition-early-readers.md) — related
 - [Accuracy and the proportion of high bets decrease with increasing discrimination difficulty in both domains](difficulty-reduces-accuracy-and-high-bets.md) — related
+- [In a mega-analysis of four studies, math-own gender beliefs, child gender, and task condition interacted to predict 3–6-year-olds' ANS accuracy](math-gender-beliefs-gender-condition-three-way-ans.md) — related

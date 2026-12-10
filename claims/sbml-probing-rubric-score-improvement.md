@@ -53,3 +53,4 @@ Pre–post comparison in the same 20 residents using a 40-point performance rubr
 - [Rubric-assessed PBL tutorial performance improves significantly between core time 1 and core time 2 (r=0.516)](rubric-performance-improves-across-pbl-sessions.md) — related
 - [Emergency physicians' slit-lamp exam checklist scores increased significantly from pre- to post-SBML curriculum (median 12.0 to 19.0)](sbml-slitalmp-checklist-score-increase.md) — related
 - [A one-week intensive trabeculectomy simulation course produces a large, sustained increase in residents' simulated surgical competency scores](simulation-course-sustained-trabeculectomy-competency-gain.md) — related
+- [In one uncontrolled pretest–posttest study, simulated cricothyrotomy checklist scores rose from a 70% median at pretest to 100% at posttest](sbml-cricothyrotomy-checklist-improvement.md) — related

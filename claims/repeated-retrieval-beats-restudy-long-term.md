@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: brame-cj-2015
     resource: "https://doi.org/10.1187/cbe.14-11-0208"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Testing improved retention significantly more than restudy on delayed tests, and repeated testing produced greater gains than a single test. [→ Brame CJ 2015](#brame-cj-2015)
@@ -57,3 +57,4 @@ The review reports, citing Roediger and Karpicke (2006a), a laboratory experimen
 - Active retrieval practice of newly learned names roughly doubles recall compared with repeated passive representation — a narrower finding that bears on this claim
 - [Retrieval practice (testing) often appears no better than restudying in the short term but produces better long-term retention, even without feedback](testing-effect-learning-performance-dissociation.md) — a narrower finding that bears on this claim
 - [Using tests as learning events—retrieval practice rather than restudying—produces better long-term recall, yields metacognitive diagnostic benefits, and potentiates later study even when retrieval fails](testing-as-learning-event-enhances-retention.md) — a broader claim this one bears on
+- [Retrieval practice during learning produces substantially better long-term retention than repeated studying](retrieval-practice-beats-repeated-study-long-term-retention.md) — possibly the same claim (merge candidate)

@@ -68,3 +68,4 @@ Same paired t-test analysis of deficit/surplus for PBL graduates; negative mean 
 - [PBL graduates rate seven of nine competencies as better taught in medical school than conventional graduates, with large effect sizes for six](pbl-graduates-rate-competencies-better-taught.md) — related
 - [PBL graduates rate 'Medical knowledge' and 'Research competence' as less well taught than conventional graduates, with small effect sizes](pbl-inferior-medical-knowledge-research-teaching.md) — related
 - [Job requirements are rated similarly by PBL and conventional graduates, with 'Independent learning/working', 'Practical medical skills' and 'Psycho-social competence' most required](similar-job-requirements-pbl-conventional-graduates.md) — related
+- [PBL curricula instill more confidence in social and communication skills among undergraduate medical students](pbl-confidence-social-communication-skills.md) — related

@@ -255,6 +255,7 @@ Within-system performance, aligned achievement, standardised achievement, delaye
 - [Convert fixed-level training systems to performance-based difficulty adaptation](../strategies/convert-fixed-level-to-performance-based-adaptation.md)
 - [Use learner preferences as inputs for engagement optimization in adaptive systems, rather than as static styles for improving grades](../strategies/preferences-as-engagement-optimization-inputs.md)
 - [Use intelligent tutoring systems with persistent student models to implement expertise-reversal-aligned adaptivity](../strategies/its-persistent-student-model-fading.md)
+- [Build adaptive knowledge assessment as a deterministic sequence of binary decisions over a knowledge space, with stochastic extensions for real-life use](../strategies/adaptive-assessment-binary-decision-knowledge-space.md)
 
 ### Validated
 - **[ASSISTments](https://www.assistments.org)** — Free web-based math platform (grades 6–12) that adapts problem selection and hint delivery based on item-level responses. Randomized studies across Maine schools showed significant homework-related learning gains over business-as-usual conditions (Roschelle et al., 2016, *AERJ*).

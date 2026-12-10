@@ -70,3 +70,4 @@ Between-group comparison of score gains in the same RCT: "5.15 ± 2.88 in the AI
 - [Students training with AI-VSPs complete more practice cycles than students training with traditional SPs](ai-vsp-more-training-cycles.md) — related
 - [SEGUE-based simulation training with either AI-VSPs or traditional SPs: medical students' communication scores rose significantly from pre-test to post-test in within-group comparisons](segue-simulation-training-improves-communication-scores.md) — related
 - [SP training produced no significant differences in history-taking, differential diagnosis, laboratory tests, or diagnosis scores](sp-training-no-gain-history-diagnosis-scores.md) — related
+- [Students rated realness and satisfaction of the VRNET-supported SP scenario similar to the conventional SP scenario](vrnet-realness-satisfaction-no-difference.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: farzaneh-kalantari-mahmood-hashemian-2016
     resource: "https://doi.org/10.5539/elt.v9n1p221"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group's matched t test showed a significant pretest-to-posttest vocabulary improvement (t = -28.46, df = 14, p = 0.00). [→ Farzaneh Kalantari & Mahmood Hashemian 2016](#farzaneh-kalantari-mahmood-hashemian-2016)
@@ -57,3 +57,4 @@ Matched (paired) t test on the experimental group's pretest and posttest vocabul
 - [English vocabulary test performance rose from pre-test to post-test among five-year-old Iranian kindergarten children in a one-group pre-test post-test study of storytelling instruction](storytelling-improves-kindergarten-english-vocabulary.md) — related
 - [TPR instruction significantly improves EFL young learners' L2 vocabulary knowledge from pretest to posttest](tpr-improves-iranian-efl-childrens-vocabulary.md) — related
 - [The cooperative learning group improved significantly from pretest to posttest](cooperative-group-pretest-posttest-gain.md) — a narrower finding that bears on this claim
+- [Educational digital storytelling significantly improved HIV/AIDS knowledge among English language speaking children in rural Nigeria at post-treatment compared with a no-intervention control group](edsi-improves-hiv-knowledge-rural-children.md) — related

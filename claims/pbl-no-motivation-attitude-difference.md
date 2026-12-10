@@ -54,3 +54,4 @@ In the same embedded-design study, motivation was measured with a motivation sca
 - [The web-assisted virtual material produced no statistically significant change in students' attitudes toward science and technology lesson](virtual-material-no-attitude-effect.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — related
 - [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
+- [Prospective teachers' attitudes towards chemistry differed significantly between groups in favor of problem-based learning](pbl-significant-difference-attitudes-toward-chemistry.md) — reports the opposite

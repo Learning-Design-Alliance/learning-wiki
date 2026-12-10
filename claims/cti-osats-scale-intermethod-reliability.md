@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 recheck_by: 2021
 sources:
   - id: ober-j-2018
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` Intermethod agreement between 'direct' and 'indirect' ratings of chest tube insertion was moderate for individual video raters (ICC = 0.735 and 0.722) and good for the averaged indirect rating (ICC = 0.764). [→ Ober J 2018](#ober-j-2018)

@@ -49,3 +49,4 @@ Mediation model (M6) within the ELS:2002 doubly-latent multilevel SEM framework,
 - [School-average achievement negatively predicts academic self-concept (BFLPE) and GPA in the comprehensive doubly-latent model](school-average-achievement-negative-compositional-effect-asc-gpa.md) — related
 - [Individual-student achievement and SES have consistently positive effects on long-term outcomes, with achievement effects larger than SES effects](individual-achievement-ses-positive-long-term-effects.md) — related
 - [Expectations and aspirations partly mediate the adverse impacts of school-average achievement on GPA and age-26 outcomes](expectations-mediate-school-composition-effects.md) — related
+- [No significant latent interaction between gender and individual achievement on academic self-concept](no-gender-by-achievement-interaction-self-concept.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: huang-pin-hsiang-2023
     resource: "https://doi.org/10.3352/jeehp.2023.20.26"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A first-order CFA model of the four STRICT factors showed acceptable goodness of fit (CFI=0.930, TLI=0.917, RMSEA=0.069, SRMR=0.060). [→ Huang Pin-Hsiang 2023](#huang-pin-hsiang-2023)

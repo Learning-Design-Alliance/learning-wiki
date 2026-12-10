@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: piñeros-alvarez-jl-2026
     resource: "https://doi.org/10.5811/westjem.50647"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` No significant differences were found between groups in the total ventilation target, and both groups delivered tidal volumes well below the recommended range. [→ Piñeros-Alvarez JL 2026](#pineros-alvarez-jl-2026)

@@ -12,7 +12,7 @@ generated:
 # Stick-It Together (Collaborative Problem-Solving)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 17 studies (6 quant-synthesis, 4 causal, 4 theoretical, 1 review, 1 associational, 1 qualitative), `q2`–`q4` · 6 of 17 report an effect size
+> **Evidence** · 4 claims (3 for, 1 mixed) · 17 studies (6 quant-synthesis, 4 causal, 4 theoretical, 1 review, 1 associational, 1 qualitative), `q2`–`q4` · 7 of 17 report an effect size
 
 ## Description
 Stick-It Together is a cooperative problem-solving routine in which each student first works a problem individually on a sticky note, then the small group combines their ideas onto one shared page to produce the best possible collective answer. Students must defend their own reasoning, evaluate peers' approaches, and negotiate a single response, making individual thinking visible before and during collaboration. Group solutions are then shared publicly, with the teacher facilitating comparison of strategies across groups.
@@ -69,6 +69,7 @@ The individual-first phase is the design's key move: it guarantees every student
 - [Guide peer cooperation so children assist each other in fine motor operations](folk-games-peer-cooperation-strategy.md)
 - [Colour-coded partial-credit scoring that keeps points in jeopardy during collaboration](two-colour-partial-credit-scoring-strategy.md)
 - [Configure collaborative groups of two to four students, assign roles, and still collect answers individually](a2l-collaborative-group-configuration.md)
+- [Use group competition for performance-focused students to balance group performance and prevent hitchhiking in mixed-ability groups](group-competition-balance-performance-strategy.md)
 
 ## Examples
 - A 5th-grade teacher uses Stick-It Together to review fraction addition: students solve ¾ + ⅚ individually, then groups must agree on one method and one answer, exposing the "add both numerators and denominators" misconception during negotiation.

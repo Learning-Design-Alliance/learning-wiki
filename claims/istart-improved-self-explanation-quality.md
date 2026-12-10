@@ -48,3 +48,4 @@ ANCOVA controlling for pretest self-explanation score compared iSTART (N=116) to
 - [Deterministic interaction patterns relate to delayed retention self-explanation quality but not posttest performance](hurst-relates-to-retention-not-posttest.md) — related
 - [iSTART training enhanced deep comprehension on a transfer task, shown by higher bridging inference scores](istart-transfer-bridging-inference-gains.md) — related
 - [iSTART training showed no effect on posttest comprehension when participants were prompted to self-explain](istart-no-effect-posttest-comprehension.md) — related
+- [iSTART training is as effective as human-delivered SERT in improving self-explanation quality and delayed comprehension](istart-as-effective-as-sert.md) — related

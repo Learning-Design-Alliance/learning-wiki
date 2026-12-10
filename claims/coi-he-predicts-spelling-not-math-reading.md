@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-22
+source_checked: 2026-12-06
 sources:
   - id: pardej-s-k-2026
     resource: "https://doi.org/10.1017/S1355617726101969"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` H/E Z-scores significantly predicted Spelling (p=.037, partial η2=.008; B=9.47) and marginally predicted Sentence Comprehension (p=.058), but were not significant for Math (p=.096) or Word Reading (p=.110). [→ Pardej S. K. 2026](#pardej-s-k-2026)

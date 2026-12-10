@@ -70,3 +70,4 @@ Authors' overall reading of the same learning-curve analysis: the trends "seem t
 - [LLMKT outperforms existing knowledge tracing methods at predicting student turn correctness in the CoMTA and MathDial tutoring dialogue datasets, and generally outperforms DKT-Sem.](llmkt-outperforms-existing-kt-methods-on-tutoring-dialogues.md) — related
 - [Providing the tutor with student mastery and practice-history context improved engagement and next-item correctness](student-context-personalization-improves-tutor-metrics.md) — related
 - [Separating ability estimation from correctness prediction yields smoother, more stable learning trajectories than probability-based mastery estimation](ability-difficulty-separation-stable-learning-trajectories.md) — related
+- [LLM-generated KCs yield learning curves consistent with the power law of practice and fit it better than human-written KCs (weighted R2 of 0.21 versus 0.18)](llm-generated-kcs-power-law-learning-curves.md) — related

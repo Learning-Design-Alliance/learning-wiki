@@ -50,3 +50,4 @@ A quantitative pretest–posttest single-group study with 143 first-year nursing
 - [Students' perceived educational resources for addressing patients' spiritual needs significantly increase after simulation, regardless of religious beliefs](perceived-spiritual-care-resources-increase.md) — related
 - [Students' conceptualization of spirituality after simulation centers on life, peace, freedom, love, and self-knowledge](student-spirituality-themes-peace-freedom-love.md) — related
 - [Nurses' spiritual health and spiritual care competency scores rise from before to after the training within the study group](within-group-gains-spiritual-health-competency.md) — related
+- [Student self-rated religiosity did not significantly change from pre-test to post-test after reconciliation instruction, in one-group pre-post studies](reconciliation-module-religiosity-unchanged.md) — related

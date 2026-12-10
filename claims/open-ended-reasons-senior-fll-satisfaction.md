@@ -49,3 +49,5 @@ Qualitative analysis of the open question at the end of the questionnaire showed
 - [Senior learners' subjective satisfaction with foreign language learning is very high despite very low objective L2 test outcomes](senior-l2-satisfaction-outcome-discrepancy.md) — related
 - [Senior foreign language learners most strongly endorse travel and cultural discovery as perceived benefits of FLL](seniors-perceived-fll-benefits-travel-culture.md) — related
 - [Traditional hobbies of seniors without language courses bring enjoyment but no significant improvement in wellbeing compared with seniors learning a foreign language](senior-hobbies-no-wellbeing-gain-vs-fll.md) — related
+- [Older adults attending foreign language courses report high positive emotional and social well-being outcomes from FLL](fll-high-wellbeing-outcomes-seniors.md) — related
+- [Open-ended responses identify potential cognitive enhancement and improved social connections as the main reasons seniors study a foreign language](open-ended-reasons-senior-fll.md) — related

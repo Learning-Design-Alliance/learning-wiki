@@ -48,3 +48,4 @@ This is the authors' interpretation in the General Discussion, not a separately 
 ## Related Claims
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related
 - [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — a broader claim this one bears on
+- [Skill speed-up cannot be attributed entirely to example retrieval or entirely to increased rule use; both contribute](speedup-requires-both-rules-and-retrieval.md) — related

@@ -22,7 +22,7 @@ sources:
 # Bayesian Knowledge Tracing (Two-State Hidden Markov Model)
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 26 claims (11 for, 10 mixed, 5 against) · 15 studies (5 design, 4 causal, 4 associational, 1 review, 1 theoretical), `q1`–`q3` · 2 of 15 report an effect size · 26 claims rest on one study
+> **Evidence** · 28 claims (12 for, 11 mixed, 5 against) · 16 studies (6 design, 4 causal, 4 associational, 1 review, 1 theoretical), `q1`–`q3` · 2 of 16 report an effect size · 28 claims rest on one study
 
 ## Description
 The survey describes Bayesian Knowledge Tracing (BKT), introduced by Corbett and Anderson, as a special case of the Hidden Markov Model with learning parameters (transition, forgetting) and performance parameters (guess, slip) plus an initial mastery probability. "BKT operates within a two-state student modeling framework: knowledge is either learned or unlearned, and there is no forgetting once a student has mastered the knowledge." Dynamic Bayesian knowledge tracing extends it to model hierarchies and relationships among knowledge concepts jointly.
@@ -78,6 +78,8 @@ The survey describes Bayesian Knowledge Tracing (BKT), introduced by Corbett and
 - [The contextual guess and slip model shows substantially less empirical degeneracy than baseline, Dirichlet Priors, and bounded models](../claims/contextual-guess-slip-less-degenerate.md) [+W] — attached 2026-11-29 from Baker et al. (2007), which proposed "Contextual estimation of guess and slip probabilities in Bayesian Knowledge Tracing".
 - [The contextual guess and slip model achieves higher predictive accuracy (A'=0.75, r=0.43) than baseline, bounded, and Dirichlet Priors BKT models](../claims/contextual-guess-slip-higher-accuracy.md) [+W] — attached 2026-11-29 from Baker et al. (2007), which proposed "Contextual estimation of guess and slip probabilities in Bayesian Knowledge Tracing".
 - [The contextual guess and slip method is as identifiable as the Dirichlet Priors method](../claims/contextual-method-identifiability.md) [~W] — attached 2026-11-29 from Baker et al. (2007), which proposed "Contextual estimation of guess and slip probabilities in Bayesian Knowledge Tracing".
+- [Knowledge tracing in the ACT Programming Tutor predicts student posttest performance quite accurately but with a small systematic tendency to overestimate test performance](../claims/kt-overestimates-posttest-performance.md) [+W] — attached 2026-12-05 from Corbett et al. (1997), which proposed "Knowledge tracing: Bayesian estimation of a student's growing knowledge of component production rules with a two-state learning model"; tests this page's relationship.
+- [A series of short tests of students' declarative knowledge is used to adjust knowledge tracing in the ACT Programming Tutor](../claims/declarative-tests-adjust-knowledge-tracing.md) [~W] — attached 2026-12-05 from Corbett et al. (1997), which proposed "Three-state learning model: knowledge tracing extended with a state for non-ideal programming rules that do not transfer to the test environment".
 
 ## The evidence by question
 - *Does choosing practice or scaffolding by BKT's mastery estimate improve learning or reduce the practice needed, compared with fixed or random sequencing, and for whom?* [Adaptive scaffolding policies (BKT and DRL) significantly improve posttest performance over a non-adaptive control in a logic ITS](../claims/adaptive-icap-scaffolding-improves-posttest-logic-tutor.md) [+M]

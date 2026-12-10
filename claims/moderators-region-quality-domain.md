@@ -55,3 +55,4 @@ Meta-regression moderator analyses (mixed-effects models, subgroups with ≥4 st
 - [The effect of traditional methods does not differ significantly by learning domain, department, grade, or geographical region](no-moderator-differences-categorical.md) — reports the opposite
 - [Nationality and publication status moderate mastery-based goal–performance correlations; age and sex do not](nationality-publication-moderate-mastery-goals.md) — related
 - [Process quality is negatively associated with child–caregiver ratio: quality is higher when fewer children are cared for by one caregiver](ers-ratio-negatively-associated-process-quality.md) — related
+- [Empirical results on student work and educational outcomes are more negative for studies based on European than North American data](european-studies-more-negative-than-north-american.md) — related

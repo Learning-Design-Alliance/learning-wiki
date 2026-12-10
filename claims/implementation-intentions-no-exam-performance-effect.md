@@ -56,3 +56,4 @@ Linear model predicting final exam grade from group and prior performance in the
 - [Prior science experience and science interest related less strongly to quiz performance in intervention than comparison classrooms](cooperative-learning-levels-playing-field-achievement.md) — related
 - [Course grades significantly predict participation: A students participate at far higher rates than F students, but practices did not differentially motivate high and low performers](course-grade-predicts-assessment-participation.md) — related
 - [Performance on quizzes is strongly correlated with later academic performance (r = .57)](quiz-performance-predicts-exam-performance.md) — related
+- [Quiz participation late in the course and Quiz 1 score predict final exam participation among MOOC students](quiz-participation-and-score-predict-final-participation.md) — related

@@ -56,3 +56,4 @@ Interaction analysis in Model 4 of the RCT divides students into low, middle, an
 - [Motivation partially mediates the effect of the cooperative treatment on metacognitive skills](motivation-partially-mediatates-cooperative-metacognition.md) — related
 - [The cross-level interaction favoring cooperative learning for higher-pretest students was not found at follow-up, indicating no long-term impact](cl-interaction-not-persistent-follow-up.md) — related
 - [Teacher feedback alone during Socrative polling shows no significant effect on metacognition or motivation](individual-teacher-feedback-no-significant-effect.md) — related
+- [Peer discussion followed by teacher feedback yields larger learning gains than teacher feedback alone in polling-based formative assessment](peer-discussion-plus-teacher-feedback-largest-gains.md) — related

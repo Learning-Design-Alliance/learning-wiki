@@ -9,7 +9,7 @@ generated:
   at: 2026-10-27
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: jaebong-yoo-jihie-kim-2014
     resource: "https://doi.org/10.1007/s40593-013-0010-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2014 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` APTTD correlates r = .21 (p < .01) with grade and has the second largest regression coefficient B = .20 (p < .001); procrastinating groups tend to get lower grades. [→ Jaebong Yoo & Jihie Kim 2014](#jaebong-yoo-jihie-kim-2014)

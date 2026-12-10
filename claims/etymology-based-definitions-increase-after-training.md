@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: tsesmeli-sn-2017
     title: Tsesmeli SN 2017
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The proportion of accurate answers entailing the morphological constituents of the target word (Etymology+) rose from 27.07% to 74.55% in Grade 1 and from 34.32% to 78.33% in Grade 2 after training. [→ Tsesmeli SN 2017](#tsesmeli-sn-2017)

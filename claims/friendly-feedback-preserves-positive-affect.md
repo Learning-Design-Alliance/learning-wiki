@@ -69,3 +69,4 @@ The group-by-time interaction was significant (F(16, 1117) = 3.15) and post hoc 
 - [Replacing formal tests with friendly feedback reduces medical students' experienced stress during the anatomy dissection course compared with weekly testing](friendly-feedback-reduces-stress-in-dissection-course.md) — a broader claim this one bears on
 - [Friendly Feedback raises medical students' self-efficacy during the dissection course compared with weekly testing](friendly-feedback-raises-self-efficacy.md) — related
 - [Self-perceived knowledge and preparation for the first major examination do not differ between Friendly Feedback, stress-management, and control groups despite rising from t5 to t8](self-perceived-preparation-does-not-differ-between-groups.md) — related
+- [Negative feedback decreases positive affect while positive and no-feedback produce no change in positive affect](negative-feedback-decreases-positive-affect.md) — related

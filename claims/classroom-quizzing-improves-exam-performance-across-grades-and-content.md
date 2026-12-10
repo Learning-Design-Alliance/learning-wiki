@@ -48,7 +48,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing McDaniel et al. (2011), that clicker quizzes in eighth grade science produced positive effects on all exams, even at the end of the school year. [→ Karpicke 2017](#karpicke-2017)
@@ -181,3 +181,7 @@ The chapter reports Lindsey et al. (2014), whose personalized review system impl
 - [Students under cumulative assessment scored slightly higher on questions concerning the content of the last part of the course](cumulative-assessment-slightly-higher-last-part-scores.md) — related
 - [Use of frequent low-stakes quizzes in real classes is moderately associated with students' academic performance in those classes (d = .42)](low-stakes-quizzes-associated-with-class-performance.md) — related
 - [Performance on quizzes is strongly correlated with later academic performance (r = .57)](quiz-performance-predicts-exam-performance.md) — related
+- [Middle school students' clicker scores improve from individual answer to post-discussion answer and to a matched-pair question](middle-school-clicker-scores-improve-after-peer-discussion.md) — related
+- [The retention benefit of additional retrieval practice is time-limited: it improves within-semester but not across-semester retention of precalculus knowledge](practice-amount-effect-time-limited-precalc.md) — related
+- [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related
+- [Secondary classes with weekly quizzes scored better on final exams than classes with only one or two quizzes](rosenshine-weekly-quizzes-better-final-exams.md) — a narrower finding that bears on this claim

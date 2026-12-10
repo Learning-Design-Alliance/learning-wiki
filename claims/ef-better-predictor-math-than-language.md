@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-01
+source_checked: 2026-12-06
 sources:
   - id: cortés-pascual-a-2019
     title: Cortés Pascual A 2019
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2019 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` The pooled executive-function correlation with mathematics (r = 0.365) is slightly higher than with language (r = 0.350), supporting the theory that executive functions have greater influence on mathematical performance. [→ Cortés Pascual A 2019](#cortes-pascual-a-2019)

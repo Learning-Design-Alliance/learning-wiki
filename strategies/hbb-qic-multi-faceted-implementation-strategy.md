@@ -52,7 +52,8 @@ The HBB-QIC is a multi-faceted implementation strategy pairing the two-day Helpi
 - [In a single-group pre-post study, the percentage of neonates not breathing at 1 minute and not appropriately receiving bag and mask ventilation fell from pretraining to post-training](../claims/hbb-training-increases-appropriate-bag-mask-ventilation.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use digital refresher training (VR, video or digital guide) after in-person neonatal resuscitation training to support skills retention in resource-scarce settings](digital-refresher-training-after-in-person-resuscitation-course.md)
 
 ## Examples
 -

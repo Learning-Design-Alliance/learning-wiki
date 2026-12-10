@@ -45,6 +45,7 @@ The article recommends building a bank of items calibrated on a common Rasch log
 ## Related Strategies
 
 - [Reintroduce Rasch analysis across selection processes, potentially augmented by artificial intelligence, to minimise differential attainment](rasch-analysis-selection-equity-strategy.md)
+- [Calibrate new items one at a time against items with known attribute requirements](calibrate-new-items-against-known-q-matrix-rows.md)
 
 ## Examples
 -

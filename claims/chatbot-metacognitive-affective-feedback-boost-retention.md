@@ -52,3 +52,4 @@ Randomized experiment in which 87 college students (29 per group after exclusion
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — a broader claim this one bears on
 - [Chatbot-guided feedback SRL improved university students' multimedia knowledge performance more than conventional SRL](srl-cgf-improves-multimedia-knowledge-performance.md) — related
 - [No significant between-group differences in composite score on the realistic brain tumor resection transfer task](icems-no-transfer-difference-realistic-task.md) — related
+- [The CITP learning model affects class X students' retention of Ecosystem material two weeks after learning compared with conventional learning](citp-affects-retention.md) — related

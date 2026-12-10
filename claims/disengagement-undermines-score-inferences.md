@@ -80,3 +80,4 @@ The research brief's own description announces an "examination of student diseng
 - [Computer-based tests provide unique advantages that can be used to control construct-irrelevant factors threatening test score validity](cbt-unique-advantages-control-construct-irrelevant-factors.md) — related
 - [Differing response styles create a construct-irrelevant source of bias that distorts fundamental inferences made from survey data](response-styles-construct-irrelevant-bias.md) — related
 - [A test score represents a pupil's performance under given conditions, not the pupil's ability, and conditions vary with the examiner and the pupil.](score-measures-performance-not-ability.md) — related
+- [Overstated precision may lead to inaccurate inferences such as prematurely ending an adaptive examination whose stopping rule uses the estimated standard error of proficiency](precision-overstatement-premature-adaptive-stopping.md) — related

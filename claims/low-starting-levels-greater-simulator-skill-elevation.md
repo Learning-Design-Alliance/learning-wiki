@@ -47,3 +47,4 @@ Visual analysis of simulator data for the two best (B1, B2) and two weakest (W1,
 ## Related Claims
 - [Two-day simulation-based laparoscopic suturing training halved the average time residents took to tie an intracorporeal knot](simulation-training-halves-knot-tying-time.md) — related
 - [Virtual simulator performance corresponds with operative performance: the best simulator performers received the best operative scores and the weakest the worst](simulator-performance-tracks-operative-scores.md) — related
+- [During learning, study-only accuracy far exceeded test-study accuracy in both experiments, yet testing still improved final performance](learning-phase-accuracy-so-exceeds-ts.md) — related

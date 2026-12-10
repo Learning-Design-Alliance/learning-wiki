@@ -51,3 +51,4 @@ ANCOVA on attitude scores from the same quasi-experimental study at Senior High 
 - [Students in the earthcomm experimental class were more active than students in the conventional control class](earthcomm-students-more-active-than-control.md) — related
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — a broader claim this one bears on
 - [The control class gained significantly more on the skills indicator than the experimental class](control-class-gains-more-skills-than-earthcomm.md) — related
+- [The CITP learning model affects class X students' scientific attitudes on Ecosystem material compared with conventional learning](citp-affects-scientific-attitudes.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: korda-mykhaylo-2025
     resource: "https://doi.org/10.3389/fpubh.2024.1457026"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3` · `i3` large
-> **Currency** · newest study 2025 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Pearson correlations between GPA and stress (r = −0.632), hyperarousal (r = −0.549), anxiety (r = −0.485), and depression (r = −0.378) were all significant. [→ Korda Mykhaylo 2025](#korda-mykhaylo-2025)

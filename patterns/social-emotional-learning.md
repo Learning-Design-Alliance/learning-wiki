@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 83 claims (55 for, 23 mixed, 5 against) · 82 studies (37 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 26 of 82 report an effect size · 69 claims rest on one study
+> **Evidence** · 86 claims (58 for, 23 mixed, 5 against) · 84 studies (39 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 28 of 84 report an effect size · 72 claims rest on one study
 
 ## Description and scope
 
@@ -151,6 +151,9 @@ Claims this page cited before the 2026-10-05 rewrite, or that bear on it, which 
 - [Intervention implemented below the intended intensity showed no effects on any outcome](../claims/together-at-school-below-intended-intensity-null.md) [~W] — attached 2026-12-02 from Kiviruusu O et al. (2016), which proposed "Deliver universal school-based SEL programs with a high enough dosage (intended intensity)"; tests this page's relationship.
 - [The intervention group showed significantly greater improvement in behavioral regulation (BRI) than controls, contrary to the authors' hypothesis](../claims/aol-greater-bri-improvement.md) [+M] — attached 2026-12-02 from Andersen PN et al. (2019), which proposed "Use arts-rich, globally targeted school programs to support behavioral self-regulation in young children"; tests this page's relationship.
 - [Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach](../claims/ruler-sel-improved-sec-quasi-experiment.md) [+W] — attached 2026-12-02 from Ahmed et al. (2020), which proposed "Integrate the social and emotional learning approach into the secondary school curriculum"; tests this page's relationship.
+- [A Social-Emotional Skills Training Program delivered in physical education classes significantly improved the social-emotional skills of youth school students (significant Group × Time interaction, η2 p = 0.33)](../claims/sel-training-pe-youth-schools-significant-interaction.md) [+W] — attached 2026-12-06 from Malinauskas R et al. (2021), which proposed "Five-stage in-class training sequence: description, demonstration, practice, feedback, reinforcement"; tests this page's relationship.
+- [The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving](../claims/ac1-trained-skills-improvement.md) [+M] — attached 2026-12-10 from Justicia-Arráez et al. (2021), which proposed "Deliver social-emotional learning universally in preschool as prevention of behavioral problems"; tests this page's relationship.
+- [AC1 reduced externalizing problems in the experimental group, with a small between-group effect (d = 0.24)](../claims/ac1-externalizing-problems-reduction.md) [+W] — attached 2026-12-10 from Justicia-Arráez et al. (2021), which proposed "Deliver social-emotional learning universally in preschool as prevention of behavioral problems"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 
@@ -236,6 +239,7 @@ This pattern is scoped to sustained, explicit teaching and reinforcement of name
 - **Morning Meeting in a 3rd-grade classroom:** 25-minute daily meeting — greeting around the circle, two student shares with peer questions, a quick cooperative game, and preview of the day's learning goals — followed by interactive modeling of the new math-station routine.
 - [Tailor SEL programming to developmental level, from preschool skill practice through adolescent status-and-respect opportunities](../strategies/developmentally-tailored-sel-programs.md)
 - [Embed whole-class computerized SEL activities as a universal, cost-effective supplement to PSHE provision](../strategies/whole-class-computerized-sel-universal-provision.md)
+- [Whole-school generalization of socio-emotional learning through the full teaching team, teacher training, and family involvement](../strategies/whole-school-generalization-socio-emotional-program.md)
 
 ## Key Sources
 - Durlak, J. A., Weissberg, R. P., Dymnicki, A. B., Taylor, R. D., & Schellinger, K. B. (2011). The impact of enhancing students' social and emotional learning: A meta-analysis of school-based universal interventions. *Child Development, 82*(1), 405–432. [doi:10.1111/j.1467-8624.2010.01564.x](https://doi.org/10.1111/j.1467-8624.2010.01564.x)

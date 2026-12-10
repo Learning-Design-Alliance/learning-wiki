@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-06
 sources:
   - id: qian-he-2025
     resource: "https://doi.org/10.1186/s12909-025-07978-y"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The IMR group's transverse angle (13.88°±6.98°) was significantly smaller than the control group's (20.89°±11.59°, p = 0.049), indicating better placement accuracy. [→ Qian He 2025](#qian-he-2025)

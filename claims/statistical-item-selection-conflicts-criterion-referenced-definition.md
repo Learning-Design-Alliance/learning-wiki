@@ -60,3 +60,4 @@ Theoretical argument in the section on norm-referenced scores from criterion-ref
 - Critical thinking is rarely defined in HCI research about AI, with fundamental construct and criterion validity challenges — a narrower finding that bears on this claim
 - [The pretest and posttest demonstrated significant criterion-referenced validity against the Oxford Placement Test](pretest-posttest-criterion-referenced-validity-opt.md) — related
 - [Students receive about half of items correct regardless of ability, maximizing test information](half-items-correct-regardless-of-ability.md) — related
+- [Traditional norm-referenced item statistics are inappropriate for criterion-referenced assessments](norm-referenced-item-statistics-inappropriate-criterion-referenced.md) — related

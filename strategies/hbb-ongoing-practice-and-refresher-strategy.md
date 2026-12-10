@@ -61,6 +61,7 @@ Because skills decayed more than knowledge after initial training, the article r
 - [Sustain simulation skills through ongoing practice opportunities, logbook signoffs, designated skills leads, collaborative partnerships and equipment maintenance](us-pivc-skill-maintenance-strategies.md)
 - [Deliver periodic, structured, precise HBB trainings as short one-day sessions at two-month intervals with ongoing quality monitoring through blended learning modalities.](periodic-structured-hbb-blended-training-strategy.md)
 - [Strengthen video skills research and practice: reassess at three months, use a widely accepted tool such as the OSCE, and assure video quality](video-skills-research-recommendations-strategy.md)
+- [Use digital refresher training (VR, video or digital guide) after in-person neonatal resuscitation training to support skills retention in resource-scarce settings](digital-refresher-training-after-in-person-resuscitation-course.md)
 
 ## Examples
 -

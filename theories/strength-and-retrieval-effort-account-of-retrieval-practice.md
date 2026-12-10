@@ -18,7 +18,7 @@ sources:
 # Strength and Retrieval Effort Account (New Theory of Disuse and Bifurcation)
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 24 claims (16 for, 6 mixed, 2 against) · 21 studies (8 causal, 6 quant-synthesis, 5 review, 1 design, 1 theoretical), `q1`–`q4` · 7 of 21 report an effect size · 23 claims rest on one study
+> **Evidence** · 26 claims (17 for, 7 mixed, 2 against) · 22 studies (9 causal, 6 quant-synthesis, 5 review, 1 design, 1 theoretical), `q1`–`q4` · 8 of 22 report an effect size · 25 claims rest on one study
 
 ## Description
 This account holds that effortful retrieval strengthens knowledge and that "The degree to which knowledge is strengthened is assumed to be proportional to the amount of effort involved in retrieval". Bjork and Bjork's new theory of disuse distinguishes storage and retrieval strength; the bifurcation account of Kornell et al. (2011) adds that only retrieved items are strengthened, explaining delay-dependent effects.
@@ -62,6 +62,8 @@ This account holds that effortful retrieval strengthens knowledge and that "The 
 - [Final test performance is greater after longer versus shorter interstimulus intervals between correct retrievals during practice](../claims/longer-isi-between-correct-retrievals-higher-final-recall.md) [+W] — attached 2026-11-28 from Mary A. Pyc (2009), which proposed "Retrieval effort hypothesis"; tests this page's relationship.
 - [First key press latencies confirm that retrieval is more difficult after longer ISIs and becomes less difficult as the number of correct retrievals increases](../claims/latency-confirms-isi-and-criterion-difficulty-assumptions.md) [+W] — attached 2026-11-28 from Mary A. Pyc (2009), which proposed "Retrieval effort hypothesis".
 - [Retrieval difficulty, not criterion level per se, accounts for the memorial benefit of correct retrievals](../claims/retrieval-difficulty-not-criterion-level-drives-benefit.md) [+W] — attached 2026-11-28 from Mary A. Pyc (2009), which proposed "Retrieval effort hypothesis"; tests this page's relationship.
+- [Teaching unaided from memory outperformed teaching from a script without retrieval on a delayed comprehension test](../claims/teaching-with-retrieval-outperformed-scripted-teaching.md) [+M] — attached 2026-12-05 from Koh et al. (2018), which proposed "Retrieval practice hypothesis of the learning-by-teaching benefit"; tests this page's relationship.
+- [Teaching from a script without retrieving the material did not enhance delayed comprehension relative to control](../claims/scripted-teaching-without-retrieval-no-learning-benefit.md) [~W] — attached 2026-12-05 from Koh et al. (2018), which proposed "Retrieval practice hypothesis of the learning-by-teaching benefit"; tests this page's relationship.
 
 ## The evidence by question
 

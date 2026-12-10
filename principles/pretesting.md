@@ -38,7 +38,7 @@ sources:
 # Pretesting (Prequestions Before Study)
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 36 claims (11 for, 21 mixed, 4 against) · 35 studies (20 causal, 5 quant-synthesis, 5 review, 4 theoretical, 1 associational), `q1`–`q4` · 13 of 35 report an effect size · 30 claims rest on one study
+> **Evidence** · 36 claims (11 for, 21 mixed, 4 against) · 35 studies (20 causal, 5 quant-synthesis, 5 review, 4 theoretical, 1 associational), `q1`–`q4` · 14 of 35 report an effect size · 30 claims rest on one study
 
 ## Conditional relationship
 

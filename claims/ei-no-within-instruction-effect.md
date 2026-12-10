@@ -49,3 +49,4 @@ Summary of within-instruction pairwise comparisons in the Results/Discussion of 
 - [PI+EI outperformed PBI+EI on the aural interpretation task at the immediate posttest, but the advantage did not persist at the delayed posttest](pi-ei-beats-pbi-ei-interpretation-immediate-only.md) — related
 - [All four instructional groups (PI and PBI, with and without EI) outperformed the control group on the aural interpretation task at immediate and delayed posttests](pi-pbi-interpretation-outperform-control.md) — related
 - Replication studies attribute PI's effects mainly to structured input activities rather than to explicit information or explicit feedback — possibly the same claim (merge candidate)
+- [All four programs improved argumentative synthesis integration equally over time, but the DD + EI program reached a higher final integration level than the other conditions](integration-learning-gains-dd-ei-highest.md) — related

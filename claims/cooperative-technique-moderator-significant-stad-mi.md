@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-05
+source_checked: 2026-12-06
 sources:
   - id: turgut-2018
     resource: "https://doi.org/10.12973/iji.2018.11345a"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Between-group homogeneity testing shows a statistically significant difference in effect sizes across cooperative learning techniques (QB=24,996, p=0,000), with multiple intelligence-assisted technique and STAD having the maximum effect. [→ Turgut 2018](#turgut-2018)
@@ -70,3 +70,4 @@ In the same Table 4 analysis, multiple intelligence-assisted cooperative techniq
 - [The effect of cooperative learning on mathematics achievement does not differ significantly by educational level](educational-level-moderator-not-significant.md) — related
 - [The effect of cooperative learning on mathematics achievement differs significantly by learning domain, with geometry showing the largest effect](learning-domain-moderator-significant-geometry.md) — related
 - [The effect of cooperative learning on mathematics achievement does not differ significantly by implementation period](implementation-period-moderator-not-significant.md) — related
+- [POPBL and STAD showed no significant difference in critical thinking, with low negative effect sizes between the two models on both skills](popbl-stad-no-significant-critical-difference.md) — related

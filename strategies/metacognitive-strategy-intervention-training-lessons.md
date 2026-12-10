@@ -52,6 +52,7 @@ This strategy involves integrating intervention training on metacognitive strate
 - [Teach metacognitive writing strategies through direct instruction, teacher modelling with thinking out loud, and guided application](direct-instruction-modelling-guided-application-metacognitive-writing.md)
 - [Promoting Self-Directed Learning Strategies](promoting_self-directed_learning_strategies.md)
 - [Self Regulated Learning Instruction](self-regulated-learning-instruction.md)
+- [Embed McR monitoring-and-evaluation practice in the last 10 minutes of each subject-matter session](mcr-end-of-session-monitoring-evaluation-strategy.md)
 
 ## Examples
 -

@@ -19,7 +19,7 @@ sources:
 # Preschool PATHS® Curriculum
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 4 studies (2 causal, 1 quant-synthesis, 1 review), `q3`–`q4` · 2 of 4 report an effect size · 2 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 5 studies (3 causal, 1 quant-synthesis, 1 review), `q3`–`q4` · 3 of 5 report an effect size · 5 claims rest on one study
 
 ## Description
 A social-emotional learning curriculum used within the REDI programme to develop preschoolers’ self-regulation, self-awareness, social problem-solving, and emotional control.
@@ -32,6 +32,9 @@ A social-emotional learning curriculum used within the REDI programme to develop
 - [Social-emotional learning benefits persist at follow-up](../claims/sel-benefits-persist-follow-up.md) [+M]
 - [Preschool PATHS increases emotion knowledge and parent- and teacher-rated social competence in Head Start children](../claims/paths-preschool-improves-emotion-knowledge-social-competence.md) [+M]
 - [Teachers rated PATHS intervention children as less socially withdrawn than controls at year end](../claims/paths-preschool-reduces-social-withdrawal-teacher-rated.md) [+M]
+- [Preschool PATHS improved children's emotional knowledge relative to wait-list control in a Swedish cluster randomized trial](../claims/paths-preschool-emotional-knowledge-gain.md) [+M]
+- [Preschool PATHS improved 4–5-year-olds' working memory relative to wait-list control in a Swedish cluster randomized trial](../claims/paths-preschool-working-memory-gain.md) [+M]
+- [Preschool PATHS increased observer-rated prosocial skills during play relative to wait-list control](../claims/paths-preschool-prosocial-play-gain.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -40,6 +43,7 @@ A social-emotional learning curriculum used within the REDI programme to develop
 - REDI (Research Based, Developmentally Informed). (2024). Program description page, Evidence Rating: promising. https://evidenceforessa.org/program/redi-research-based-developmentally-informed/
 <!-- merged 2026-10-10 from elements/preschool-paths-curriculum-sel-self-regulation ("Preschool PATHS Curriculum promoting self-regulation and emotional control"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 - Domitrovich, C. E., Cortes, R. C., & Greenberg, M. T. (2007). Improving Young Children's Social and Emotional Competence: A Randomized Trial of the Preschool "PATHS" Curriculum. Journal of Primary Prevention, 28, 67–91. https://doi.org/10.1007/s10935-007-0081-0
+- Eninger L, Ferrer-Wreder L, Eichas K, Olsson TM, Hau HG, Allodi MW, Smedler A-C, Sedem M, Gull IC and Herkner B (2021) A Cluster Randomized Trial of Promoting Alternative Thinking Strategies (PATHS®) With Swedish Preschool Children. Front. Psychol. 12:695288. https://doi.org/10.3389/fpsyg.2021.695288
 
 # Preschool PATHS Curriculum promoting self-regulation and emotional control
 

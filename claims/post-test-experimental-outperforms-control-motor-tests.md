@@ -52,3 +52,4 @@ Independent-samples t tests comparing post-test means of the experimental (n=30)
 - [The Skills4Genius program improved speed and agility but not vertical jump in 9-10-year-old children](skills4genius-speed-agility-not-vertical-jump.md) — related
 - [Post-test motor performance differences between the game-education and control groups favoured the experimental group](game-education-outperforms-daily-activity-posttest.md) — possibly the same claim (merge candidate)
 - [Coordination showed the largest improvement from the Kin-Ball program, with a moderate effect size (d = 0.779)](kin-ball-coordination-moderate-effect.md) — related
+- [Post-test between-group comparisons showed significant differences for the experimental group in weekend afterschool physical activity, sedentary time and speed–agility](post-test-group-differences-apa-sedentary-speed-agility.md) — related

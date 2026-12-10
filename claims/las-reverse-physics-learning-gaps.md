@@ -70,3 +70,5 @@ Same paired t-test analysis of the LASSO dataset, testing the learning gap in LA
 - [Interactive engagement teaching methods show both increases and decreases in the gender gap from pre- to posttest, so they do not reliably reduce it](interactive-engagement-not-reliably-reduce-gap.md) — related
 - [LA-supported courses have higher relative gains for underserved students (87% vs 80% of dominant-group gains)](la-support-higher-relative-underserved-gains.md) — related
 - [LA support is not associated with smaller performance gaps between demographic groups (p > 0.8, d ~ 0.01)](la-support-no-gap-reduction.md) — reports the opposite
+- [LA support is associated with higher student learning gains on concept inventories, with effects varying by course setting and instructional style](la-support-higher-concept-inventory-learning-gains.md) — related
+- [Evidence on whether LA support closes traditional learning gaps between dominant and non-dominant student demographics is mixed](la-support-learning-gaps-dominant-non-dominant.md) — possibly the same claim (merge candidate)

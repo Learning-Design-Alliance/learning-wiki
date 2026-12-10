@@ -69,3 +69,4 @@ Telephone interviews with 13 parents and 4 stakeholder gatekeepers three months 
 - [Perceived usefulness and perceived ease of use of GenAI tools significantly predict teachers' attitudes and behavioural intention](usefulness-ease-predict-attitude-intention-genai.md) — related
 - [Intentions rather than attitudes alone predict behaviour when people have control over performance](intentions-predict-behaviour-better-than-attitudes.md) — related
 - [The peer-exemplar intervention did not significantly change students' service intention during the intervention period](peer-exemplars-no-service-intention-effect.md) — related
+- [For reflective practice, only subjective norms improved; attitudes and intentions did not change significantly in the intervention group](reflection-only-subjective-norms-improved.md) — related

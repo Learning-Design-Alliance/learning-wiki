@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 recheck_by: 2020
 sources:
   - id: emily-marshman-and-chandralekha-singh-2015
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2020**: baselines and conditions change
+> **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2020**: baselines and conditions change
 
 ## Subclaims
 `q3 i?` After traditional instruction, 89% of upper-level students correctly recognized that the position-representation wave function is Ψ(x)=⟨x|Ψ⟩, but only 52% could generate the wave function in position representation from |Ψ⟩. [→ Emily Marshman and Chandralekha Singh 2015](#emily-marshman-and-chandralekha-singh-2015)

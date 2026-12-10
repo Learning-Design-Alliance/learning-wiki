@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-21
+source_checked: 2026-12-05
 sources:
   - id: karl-henrik-fredly-2026
     resource: "https://doi.org/10.1103/6fny-yzyb"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students reported that large computational projects taught them to focus on the most important aspects of a problem and abstract away the rest, because the projects were too large to hold in their heads. [→ Karl Henrik Fredly 2026](#karl-henrik-fredly-2026)

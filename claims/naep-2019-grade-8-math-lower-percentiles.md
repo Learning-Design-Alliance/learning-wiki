@@ -51,3 +51,4 @@ The NAEP 2019 results infographic reports grade 8 mathematics trends, printing "
 - [NAEP scores in 2019 were higher for most racial/ethnic groups in both subjects and grades compared to the early 1990s, but grade 8 reading was lower for all groups except Asian/Pacific Islander students compared to 2017](naep-2019-race-ethnicity-trends.md) — related
 - [Percentages of students at or above NAEP Proficient were unchanged in mathematics and lower in reading since 2017 at grades 4 and 8](naep-2019-proficient-unchanged-math-lower-reading.md) — related
 - [Average reading scores in 2019 were lower in more than half of states at grade 8 and in approximately one-third of states at grade 4, while mathematics scores were mainly steady across states](naep-2019-state-reading-declines.md) — related
+- [U.S. students at the 75th percentile in eighth-grade mathematics scored below the 25th percentile in Singapore](us-75th-percentile-below-singapore-25th.md) — related

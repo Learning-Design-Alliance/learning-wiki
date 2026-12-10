@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-22
+source_checked: 2026-12-05
 sources:
   - id: nafis-i-karim-2018
     resource: "https://doi.org/10.1103/PhysRevPhysEducRes.14.010117"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` On CSEM Q2, roughly half the TAs expected choice D to be the MCI, but that choice was selected by only 11% of students. [→ Nafis I. Karim 2018](#nafis-i-karim-2018)

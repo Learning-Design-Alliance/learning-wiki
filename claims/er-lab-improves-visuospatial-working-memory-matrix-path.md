@@ -9,6 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-10
 sources:
   - id: di-lieto-mc-2020
     title: Di Lieto MC 2020
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` First-graders who received ER-Lab training showed significantly better Matrix Path performance than the waitlist control group, with a moderate effect size (d = 0.63). [→ Di Lieto MC 2020](#di-lieto-mc-2020)

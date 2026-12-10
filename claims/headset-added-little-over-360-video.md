@@ -50,3 +50,4 @@ Focus-group finding on the headset: participants noted the headset lacked contro
 - [Teachers perceive 360° VR videos as engaging, feasible, and useful for explaining concepts difficult to demonstrate traditionally](teacher-focus-groups-vr-engagement.md) — related
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
 - [Pre-recording lectures added little production time once equipment was set up, but moving problem sets online increased grading workload](production-time-and-grading-workload-remote.md) — related
+- [Adding a 360° VR video of a caesarean section to the obstetrics internship curriculum did not improve long-term retention of specific or general obstetric knowledge](360-vr-video-no-knowledge-retention-gain.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: felszeghy-szabolcs-2019
     resource: "https://doi.org/10.1186/s12909-019-1701-0"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Felszeghy Szabolcs 2019: no comparison group (read from the study by two models, 2026-11-09)
 
 ## Subclaims
@@ -55,3 +55,4 @@ Voluntary anonymous end-of-course survey answered by 160 of 215 students (74% re
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related
 - Students taught with Kahoot reported significantly higher learning motivation than students taught with paper quizzes — related
 - [Student overall satisfaction was high for both gamification activities, with no statistically significant difference between Nanogames (93.7%) and NanoTechStart (76.2%) participants](gamification-activity-satisfaction-nanogames-nanotechstart.md) — related
+- [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — a broader claim this one bears on

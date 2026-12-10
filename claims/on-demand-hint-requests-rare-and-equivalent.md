@@ -66,3 +66,7 @@ Null check before hypothesis testing in the 100-student study. The ART ANOVA on 
 - [Markov transition analysis of tutor logs showed Buggy examples produced error-loop struggle patterns while Guided examples redirected errors toward hint-seeking](markov-behavior-patterns-logic-tutor.md) — related
 - [Proactive tutoring added error identification and directive hints without a detected change in learners' requests or requested replies](proactivity-adds-error-identification-and-directive-hints.md) — related
 - [Learners with more prior algebra knowledge work faster through the contingent tutor, make fewer errors and request help less often](prior-knowledge-predicts-tutor-process-measures.md) — reports the opposite
+- [Highly gamed sections are more difficult, showing higher assistance scores than non-highly gamed sections](highly-gamed-sections-more-difficult.md) — related
+- [Tutor log data show no difference in learning rate between the Explanation and Problem-Solving conditions over the first 237 problem-solving steps](self-explanation-no-faster-learning-rate.md) — related
+- [Boys' and girls' help-seeking rates differed by activity structure without reaching statistical significance, and the type of help requested differed by sex](sex-differences-help-seeking-rates-and-type.md) — related
+- [Student model changes can modify a tutoring system beyond problem selection, driving the creation of new problems and hint messages](student-model-changes-drive-tutor-content.md) — related

@@ -50,3 +50,4 @@ One-way ANOVA across the four conditions (PS, ErrEx, ErrEx/PS, PS/ErrEx) with 19
 - [Gaming the system is a significant negative predictor of posttest performance in the decimals game, controlling for pretest](gaming-negative-predictor-posttest-decimals-game.md) — related
 - [Erroneous examples in the game did not improve posttest performance, failing to replicate the prior intelligent-tutor finding](errex-game-no-posttest-advantage.md) — related
 - [Scores rose significantly from pretest to posttest across all four conditions in the decimals game, in a study with no comparison group](pretest-posttest-improvement-all-conditions.md) — related
+- [Students in the game condition demonstrated higher levels of confrustion during the self-explanation phase](game-condition-higher-confrustion-self-explanation.md) — related

@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2019 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group's pre- and post-test results differed significantly (t = −5.221, p < 0.001) while the control group's did not (t = −1.559, p = 0.13). [→ Ming-Hsiu Mia Chen; Shih-Ting Tsai; Chi-Cheng Chang 2019](#ming-hsiu-mia-chen-shih-ting-tsai-chi-cheng-chang-2019)

@@ -80,3 +80,4 @@ Narrative synthesis of the review's own included studies: of 11 studies included
 - [Department-wide acceptance and integration increased students' willingness to use Learning Moment, with utility rising as peer use rose](lm-department-wide-acceptance-theme.md) — related
 - [Practicing laparoscopic skills in a simulated environment is reported to yield good acceptance and improved technical skills](simulated-practice-improves-technical-skills.md) — a narrower finding that bears on this claim
 - [Students showed a high level of motivation and high acceptance when using the ALICE simulator](alice-high-student-acceptance-motivation.md) — a narrower finding that bears on this claim
+- [Experimental-group children significantly enhanced attention, preference, and willingness to participate after the innovative music-technology physical course](cl-experimental-group-learning-mentality-gains.md) — a narrower finding that bears on this claim

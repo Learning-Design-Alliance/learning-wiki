@@ -52,3 +52,4 @@ Three-level random-effects meta-analysis of 39 effect sizes from 26 studies (469
 - [Educational stage significantly moderates the digital reading-comprehension association: negative at primary and middle school, positive at high school and university](educational-stage-moderates-digital-reading-comprehension.md) — related
 - [Data collection year does not significantly predict the digital reading-comprehension association, though it becomes significant when an outlier is included](data-collection-year-moderation-mixed.md) — related
 - No evidence of publication bias, and extra-large-sample studies do not differ from the rest — related
+- [The negative association between daily digital device use and reading comprehension is about twice as large in 4th grade as in 8th grade](naep2017-device-use-association-larger-in-fourth-grade.md) — related

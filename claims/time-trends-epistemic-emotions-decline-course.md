@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 recheck_by: 2031
 sources:
   - id: ketonen-2026
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
 `q2 i?` RDSEM time-trend models controlling session type predicted lower curiosity, enjoyment, confusion and anxiety and higher boredom as calendar weeks progressed; surprise and frustration showed no trend. [→ Ketonen 2026](#ketonen-2026)
@@ -83,3 +83,4 @@ RDSEM within-person trend models (Model 3) on 212 session surveys; standardised 
 - [In an in-person classroom, a session with real-time SensEmo feedback showed more curiosity, less boredom, and higher quiz scores than a session without feedback, despite non-randomization](sensemoo-classroom-feedback-session-higher-quiz.md) — related
 - [Engaged concentration and frustration are both associated with positive learning outcomes](engaged-concentration-frustration-positive-outcomes.md) — related
 - [Math boredom remained stable while learning-related anxiety decreased from Year 2 to 3, counter to hypotheses](boredom-stable-anxiety-decreased-elementary.md) — related
+- [Boredom was fairly uncommon among Reasoning Mind students, occurring in only 10% of observations](reasoning-mind-boredom-uncommon.md) — related

@@ -50,3 +50,4 @@ A data mining study analyzing Geometry Cognitive Tutor log data examined whether
 ## Related Claims
 - [Understanding of Help Avoidance is evolving: persistence may beat help at low mastery, yet Help Avoidance predicted poorer transfer performance](help-avoidance-understanding-evolving.md) — possibly the same claim (merge candidate)
 - [Not requesting any hints in at least one problem is related to greater wheel-spinning, consistent with help avoidance](hint-avoidance-related-greater-wheel-spinning.md) — related
+- [Learning decomposition analysis finds a negative benefit for help in the Reading Tutor](learning-decomposition-negative-benefit-help.md) — related

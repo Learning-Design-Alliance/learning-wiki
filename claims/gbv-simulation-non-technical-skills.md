@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: jiménez-rodríguez-d-2020
     resource: "https://doi.org/10.3390/ijerph17228654"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students reported learning non-technical skills such as listening, communication, empathy and trust during the simulation. [→ Jiménez-Rodríguez D. 2020](#jimenez-rodriguez-d-2020)
@@ -52,3 +52,4 @@ Content analysis of student interviews (Category 3, Subcategory 3.3) on learning
 - [Panelists identified communication and relationship-building as a core collaboration domain spanning multi-modal communication, active listening, and relational trust](smh-collab-communication-relationship-domain.md) — related
 - [Students report that EI supports interpersonal relationships and teamwork through empathy, active listening, and conflict management](ei-teamwork-empathy-conflict-management.md) — related
 - [Training improves self-rated empathy alongside other communication skills items](cst-empathy-item-improvement.md) — related
+- [Students reported learning to address IPV with survivors in an empathic, non-judgmental manner](students-learned-empathic-nonjudgmental-ipv-approach.md) — related

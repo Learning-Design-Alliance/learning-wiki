@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: kooloos-jan-gm-2020
     resource: "https://doi.org/10.1002/ase.1924"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Pair-wise comparisons showed no differences in long-term retention scores among Groups 2, 3, 4, and 5, regardless of whether the repetition was a test, traditional lecture, e-learning module, or small-group session. [→ Kooloos Jan G.M. 2020](#kooloos-jan-gm-2020)

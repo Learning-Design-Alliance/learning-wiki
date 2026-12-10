@@ -58,3 +58,5 @@ Trial-level Bayesian mixed-effects logistic regression on single-trial recall ac
 - [Students with high curiosity achieved higher reading comprehension scores than students with low curiosity](high-curiosity-higher-reading-comprehension.md) — related
 - Students reported that information messages sent with supportive images increased their interest and helped recall — related
 - High-interest students outperformed medium- and low-interest students, while medium- and low-interest students did not differ — related
+- [Anticipatory activity in dopaminergic-circuit regions predicts later recall of trivia answers](anticipatory-activity-predicts-trivia-memory.md) — related
+- [Answers to high-curiosity trivia questions are recalled better than answers to low-curiosity questions](curiosity-state-improves-trivia-answer-recall.md) — related

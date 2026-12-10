@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: de-oliveira-carlota-rocha-2026
     resource: "https://doi.org/10.1111/eje.13109"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Most studies with control groups did not find significant differences in student performance between active methodologies and traditional teaching in clinical subjects. [→ de Oliveira Carlota Rocha 2026](#de-oliveira-carlota-rocha-2026)
@@ -64,3 +64,4 @@ The review's synthesis of controlled studies found that "most studies with contr
 - [Subjective confidence and safety do not differ significantly between training formats despite performance differences](ldhf-als-no-confidence-difference.md) — a narrower finding that bears on this claim
 - [The review reports domain-specific benefits of VR over traditional teaching approaches in road safety, basketball, Hajj training and abstract subjects](vr-domain-specific-benefits-over-traditional-teaching.md) — related
 - [Flipped classroom shows mixed effects on undergraduate nursing students' assessment performance, with several studies reporting improvement and others no influence](flipped-classroom-mixed-assessment-performance-nursing.md) — related
+- [Most comparative studies report PBL superior or equal to traditional methods for learning and knowledge acquisition, with heterogeneous designs](pbl-academic-performance-mostly-favorable.md) — reports the opposite

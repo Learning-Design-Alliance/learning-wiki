@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: chen-tianjiao-2023
     resource: "https://doi.org/10.3390/ijerph20054442"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Technology acceptance relates to satisfaction through the three-step serial path emotional experience → social belonging → higher-order thinking. [→ Chen Tianjiao 2023](#chen-tianjiao-2023)

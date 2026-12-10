@@ -54,3 +54,7 @@ Controlled laboratory experiment: 90 participants learned two interfering word-p
 - [Significant forgetting occurs in wake-first groups but not in sleep-first groups, and no circadian effect on encoding or immediate retrieval is found](no-forgetting-sleep-first-no-circadian-effect.md) — related
 - [Wake groups show greater recall-change differences between learning conditions than nap groups, driven by no-feedback items](wake-group-greater-recall-change-differences.md) — related
 - [Later cue-overload studies with an intermediate point of interpolated learning show an inverted-U temporal pattern of retroactive interference, contrary to the standard reading that no gradient was found](inverted-u-cue-overload-interference-gradient.md) — related
+- [Retroactive interference learning harms memory for original word pairs regardless of sleep or wake condition](interference-harms-memory-both-groups.md) — reports the opposite
+- [Sleep does not protect word-pair memories against retroactive interference: the detrimental effect of interference learning is essentially the same after sleep and after wake](sleep-fails-to-protect-against-interference-replication.md) — reports the opposite
+- [The sleep benefit cannot be explained by time of day: groups learned equally well and second-list recall did not differ between morning and evening testing](time-of-day-no-confound.md) — related
+- [Retrieval practice between two learning sessions reduces retroactive interference, paralleling the effect of sleep](retrieval-practice-reduces-retroactive-interference.md) — related

@@ -84,3 +84,5 @@ Descriptive results from the attitude items (A1–A5) of the cross-sectional que
 - [Students' attitudes, willingness to refer the course, and likelihood of taking a similar course were considerably lower in the simulation condition than in flipped or regular classrooms](simulation-condition-lower-attitudes-referral.md) — related
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](blended-higher-satisfaction-interest-interaction.md) — related
 - [Learners wanted more simulation lessons in future (91.2% agreeing or strongly agreeing) and 78.1% reported no difficulty manipulating the simulation](learners-prefer-future-simulation-lessons-low-difficulty.md) — related
+- [Most PediSepsisAR participants reported enhanced awareness of patient blood flow, while a minority found the app distracting](pedisepsisar-enhanced-perfusion-awareness-and-distraction.md) — related
+- [Students' baseline technology acceptance toward the virtual microbiology tool was overwhelmingly positive](positive-technology-acceptance-vumie-baseline.md) — related

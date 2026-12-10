@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: şimşek-emine-2026
     resource: "https://doi.org/10.1186/s12909-026-09577-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Şimşek Emine 2026: the intervention came bundled with another change (read from the study by two models, 2026-11-04)
 
 ## Subclaims
@@ -64,3 +64,4 @@ Randomized controlled parallel-group study of 30 fourth-year dental students (15
 - [Augmenting conventional pre-clinical simulation with HVRS training produced no significant differences in pulpotomy performance scores, instructor prompts, or procedural time compared with conventional simulation alone](hvrs-augmentation-no-performance-difference-pulpotomy.md) — related
 - [Adding an endodontic e-learning application to the traditional curriculum significantly improved dental students' performance scores on their first real-patient root canal treatment](e-learning-app-improves-first-rct-performance.md) — related
 - [Virtual reality showed significant benefits in most endodontics studies, especially with haptic simulators and augmented kinematic feedback](vr-endodontics-significant-benefits.md) — a broader claim this one bears on
+- [Dental students taught with a case-based social media–assisted method scored significantly higher on objective cavity preparation skill evaluation than students taught with the traditional method](cpses-scores-higher-wechat-cbl-cariology.md) — related

@@ -118,6 +118,7 @@ SRL instruction works best when strategy teaching is embedded in authentic subje
 - [Integrating intervention training on indirect metacognitive strategies (self-planning, self-monitoring, self-evaluating) into English lessons to manage vocabulary learning.](metacognitive-strategy-intervention-training-lessons.md)
 - [Scaffold reflection prompts in assessment tasks early, then remove the scaffolding to promote autonomy](scaffold-reflection-prompts-assessment-tasks.md)
 - [Use journals and metacognitive questions during science methods coursework to prompt metacognitive strategy use](journals-and-metacognitive-questions-in-science-methods-course.md)
+- [Embed McR monitoring-and-evaluation practice in the last 10 minutes of each subject-matter session](mcr-end-of-session-monitoring-evaluation-strategy.md)
 
 ## Examples
 - **[Reciprocal Teaching](reciprocal_teaching.md) (Palincsar & Brown)** — small groups rotate the roles of summarizer, questioner, clarifier, and predictor while reading; the teacher models then fades, transferring regulation to students over ~20 sessions.

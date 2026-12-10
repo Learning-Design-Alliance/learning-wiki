@@ -9,7 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: demir-2021
     resource: "https://doi.org/10.34293/education.v9iS2-Sep.4366"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The central executive controls the phonological loop and visuospatial sketchpad, relates them to long-term memory, and is responsible for language-learning functions including strategy switching, selective attention, retrieval from long-term memory, and dual-task coordination. [→ Demir 2021](#demir-2021)
@@ -60,3 +60,4 @@ Narrative review statement attributed to Baddeley (1996) and Morris & Gruneberg 
 - [The phonological loop plays a significant role in vocabulary acquisition and second language learning](phonological-loop-vocabulary-acquisition-l2.md) — related
 - [Phonological processing is affected by and affects language control in switching, though effects are not uniform across studies](phonology-role-in-language-control.md) — related
 - [Visuospatial processing plays a pivotal role for learning](visuospatial-processing-pivotal-for-learning.md) — related
+- [Executive functions and language acquisition and processing are closely interrelated](executive-functions-language-interrelated.md) — a broader claim this one bears on

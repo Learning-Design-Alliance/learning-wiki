@@ -17,7 +17,7 @@ sources:
 # Use examples of another student's complete failed problem-solving process prior to instruction as an implementable alternative to productive failure
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (2 for, 3 mixed) · 5 studies (2 causal, 2 theoretical, 1 quant-synthesis), `q2`–`q4` · 3 of 5 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (2 for, 3 mixed) · 5 studies (2 causal, 2 theoretical, 1 quant-synthesis), `q2`–`q4` · 4 of 5 report an effect size · 4 claims rest on one study
 
 ## Description
 The article suggests that having students observe a model's complete problem-solving-and-failing process before instruction is an interesting addition for educational practice: it is "easy to implement in online as well as classroom learning environments" and "may be less frustrating and less cognitively demanding than attempting (and failing) to solve a problem oneself without a loss of effectiveness". In the study, observing the process with video and audio of the model generating six failed solutions prepared students at least as well as generating their own attempts.

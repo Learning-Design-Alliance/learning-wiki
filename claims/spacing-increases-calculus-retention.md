@@ -55,3 +55,7 @@ Within-participants classroom experiment in a Fall 2020 calculus course for engi
 - [Benefits of testing extend to classroom settings, including daily exams, online quizzes, and end-of-lecture recall (review-reported)](testing-benefits-extend-to-classroom.md) — related
 - [Single-paper meta-analysis of nine courses (including calculus) showed a significant positive spacing effect on criterial-test performance](meta-analysis-nine-courses-significant-spacing-effect.md) — a broader claim this one bears on
 - [Spaced retrieval practice did not significantly improve criterial-test performance in any of eight STEM courses in the full dataset](no-significant-spacing-effect-criterial-test-full-dataset.md) — related
+- [The retention benefit of additional retrieval practice is time-limited: it improves within-semester but not across-semester retention of precalculus knowledge](practice-amount-effect-time-limited-precalc.md) — related
+- [Precalculus knowledge declines substantially between the end of a precalculus course and the start of a calculus course four weeks later](precalc-knowledge-loss-across-semester-break.md) — related
+- [Increasing the spacing of retrieval practice improves across-semester retention of precalculus knowledge measured at the start of a subsequent calculus course](spacing-retrieval-practice-across-semester-precalc.md) — related
+- [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related

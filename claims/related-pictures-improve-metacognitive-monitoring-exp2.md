@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-10
 sources:
   - id: demian-scherer-2023
     resource: "https://doi.org/10.1007/s11251-023-09618-8"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Eighth-grade students learning with related decorative pictures showed higher absolute accuracy (AC) and better discrimination (DIS) of confidence judgments for knowledge items than students learning without pictures. [→ Demian Scherer 2023](#demian-scherer-2023)

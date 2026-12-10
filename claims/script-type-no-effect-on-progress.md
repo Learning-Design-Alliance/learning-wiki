@@ -46,3 +46,4 @@ ANOVA and Kruskall-Wallis tests in the randomized four-script experiment testing
 
 ## Related Claims
 - [Game script type significantly affects grade 3-6 players' perception of the player character's likeability and the game's humor, but not enjoyment or interest in history](script-type-affects-likability-and-perceived-humor.md) — related
+- [AUDIT-C did not significantly predict time spent playing the serious game](audit-c-no-effect-on-game-time.md) — related

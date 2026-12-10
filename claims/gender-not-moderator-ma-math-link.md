@@ -80,3 +80,4 @@ Gender moderator analysis restricted to the 7 studies providing transferable cor
 - [The relationship between possible GAD and GPA is moderated by gender: anxious females have lower GPAs while males show no significant difference](gad-gpa-moderated-by-gender.md) — related
 - [Patient characteristics (gender, IQ, anxiety/depression comorbidity) did not moderate between-group RT variability differences](patient-characteristics-do-not-moderate-rt-variability.md) — related
 - [Change in anxiety across the semester is negatively correlated with course grade and GPA for male students but not female students](anxiety-change-performance-correlation-males.md) — related
+- [No significant relationship between student sex and the homework–achievement link in the earlier synthesis](cooper-1989-sex-homework-relationship-nonsignificant.md) — related

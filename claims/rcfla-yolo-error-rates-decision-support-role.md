@@ -48,3 +48,4 @@ Error analysis of YOLOv11m predictions on the RCFL test subset reported in the D
 ## Related Claims
 - [The RCFLA-YOLO model based on YOLOv11m achieves 77.51% precision, 79.03% recall, 78.28% F1-score and 87.89% mAP50 for assessing root canal filling length acceptability on the RCFL dataset](rcfla-yolo-yolov11m-performance-rcfl-dataset.md) — related
 - [Among YOLOv5, YOLOv8 and YOLOv11 variants trained identically, YOLOv11m achieved the highest mAP50, outperforming the other tested models](yolov11m-highest-map50-among-yolo-variants.md) — related
+- [The author argues false negatives are potentially more damaging than false positives in promotion decisions](false-negatives-more-damaging-promotion.md) — related

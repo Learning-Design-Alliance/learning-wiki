@@ -50,3 +50,4 @@ In the interview analysis, students expressed that knowledge must be formed duri
 - [Teachers attribute students' lack of pronunciation progress mainly to instruction and practice factors rather than learner factors](teachers-blame-instruction-over-learners-for-progress.md) — related
 - [By the end of the teaching interview, all students articulated a conceptual progression from a presence/absence perspective to a 'more or less' approach and expressed intellectual satisfaction](conceptual-progression-and-intellectual-satisfaction.md) — related
 - [Most physics majors believed professors' pedagogical choices hindered their learning](pedagogical-choices-hinder-physics-learning.md) — related
+- [The presence or absence of formative assessment and feedback, and whether it was used to modify in-class experiences, showed no effects on learning in flipped learning implementations](formative-assessment-feedback-no-effect-flipped.md) — reports the opposite

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: perron-je-2021
     resource: "https://doi.org/10.2196/22920"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 70% (16/23) agreed they had improved understanding of CPR, 78% (18/23) agreed it would help prepare for real-life clinical scenarios, and 91% (21/23) agreed developing additional cases would benefit learning. [→ Perron JE 2021](#perron-je-2021)

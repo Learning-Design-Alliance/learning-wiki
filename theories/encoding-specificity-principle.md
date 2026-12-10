@@ -13,7 +13,7 @@ generated:
 # Encoding Specificity Principle
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 7 claims (6 for, 1 mixed) · 2 studies (2 causal), `q3` · 0 of 2 report an effect size · 7 claims rest on one study
 
 ## Description
 Tulving and Thomson (1973) state the principle in its broadest form as: only that can be retrieved that has been stored, and how it can be retrieved depends on how it was stored. Its testable form is that the memory trace of an event, and hence what makes an effective retrieval cue, is set by the specific encoding operations performed when the event was studied. A cue works if the information it carries was part of the trace, not because it is generally associated with the item.
@@ -34,9 +34,14 @@ For instruction, the principle explains why knowledge learned with one set of cu
 - Recall and recognition of studied material; choosing the cues and contexts learners meet at study so that they match the ones they will meet at use.
 
 ## Claims
+
 - [Subjects consistently fail to recognize many target words they can recall with input cues (recognition failure of recallable words)](../claims/recognition-failure-of-recallable-words.md) [+M]
 - [Recognition failure persists under forced-choice recognition with confidence ratings, ruling out response bias as the sole explanation](../claims/forced-choice-recognition-failure-exp3.md) [+M]
 - [Pairing targets with weak input cues does not impair generation of targets to strong extralist cues from semantic memory](../claims/generation-unaffected-by-input-pairing.md) [+M]
+- [Among familiar odors, a contextually inappropriate odor (peppermint) improved recall over no odor, while a contextually appropriate odor (clean fresh pine) did not](../claims/contextually-inappropriate-odor-better-cue-than-appropriate.md) [+W] — attached 2026-12-10 from Herz (1997), which proposed "Contextual distinctiveness account of odor-based context-dependent memory".
+- [Ambient odor cues facilitated recall only when present at both encoding and retrieval, confirming encoding specificity for odor cues](../claims/odor-cue-encoding-retrieval-overlap-interaction.md) [+W] — attached 2026-12-10 from Herz (1997), which proposed "Contextual distinctiveness account of odor-based context-dependent memory"; tests this page's relationship.
+- [When present at both encoding and retrieval, recall with the novel osmanthus cue was virtually identical to the familiar peppermint cue](../claims/novel-odor-not-superior-to-familiar-distinctive-cue.md) [+W] — attached 2026-12-10 from Herz (1997), which proposed "Contextual distinctiveness account of odor-based context-dependent memory".
+- [One Experiment 2 odor substudy showed no significant effects or interactions, with an attenuated trend toward higher recall at study and test](../claims/pine-odor-substudy-no-significant-effects.md) [~W] — attached 2026-12-10 from Herz (1997), which proposed "Contextual distinctiveness account of odor-based context-dependent memory".
 
 ## Related Theories
 - [Information Processing Theory](information-processing-theory.md): the broader account of encoding, storage and retrieval.

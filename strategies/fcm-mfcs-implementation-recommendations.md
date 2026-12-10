@@ -50,6 +50,7 @@ Drawing on their teaching experience with the model, the authors give educators 
 - [Provide adaptive online support and targeted guidance for students with weaker self-study motivation in blended flipped courses](adaptive-online-support-varied-self-study-strategy.md)
 - [Phased implementation strategy for adopting design-thinking flipped classrooms: pilot small, train teachers, provide demonstrations and feedback](phased-dt-flipped-adoption-strategy.md)
 - [Recommendations for implementing non-conventional instruction: FCM for lower-confidence speakers, structured lesson plans for unplugged teaching](nonconventional-implementation-recommendations.md)
+- [Use flipped classrooms in hazardous areas or where multi-shift schooling reduces class time](flipped-classroom-for-multi-shift-hazardous-areas-strategy.md)
 
 ## Examples
 -

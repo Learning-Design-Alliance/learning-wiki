@@ -52,7 +52,7 @@ newest_evidence: 2018
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 quant-synthesis `r?`, 1 causal `r1`, 1 associational `r1` · `q2`–`q4` · `i2` medium
-> **Currency** · newest study 2018 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Self-explanation improves conceptual understanding and problem-solving performance. -->
 
 Generating explanations for oneself while studying worked examples or solving problems helps learners bridge gaps in their knowledge, integrate new information with prior schemas, and monitor their own comprehension.
@@ -257,3 +257,11 @@ The effectiveness of self-explanation can be limited by a learner's prior knowle
 - [Better schema abstraction is associated with greater transfer of the principle to a novel problem](schema-quality-predicts-transfer.md) — related
 - [Self-explanation prompts did not improve learning more than solving additional practice problems at equal time on task](self-explanation-no-benefit-over-extra-practice.md) — related
 - [Watching worked examples fosters narrow pattern-matching schemas rather than flexible ones](worked-examples-foster-pattern-matching-schemas.md) — related
+- [Neither self-explanation prompts nor instructional condition improved children's conceptual knowledge of mathematical equivalence, though all groups gained over the delay](neither-manipulation-improved-conceptual-knowledge.md) — a narrower finding that bears on this claim
+- [Self-explanation prompts increased monitoring statements but did not affect access of prior knowledge during study](self-explanation-increases-monitoring-not-knowledge-access.md) — related
+- [Self-explanation promotes invention of correct procedures, including briefly used transition procedures, and helps children discover procedures while explaining how another child solved a problem](self-explanation-promotes-procedure-invention.md) — a narrower finding that bears on this claim
+- [Prompted self-explanation improves children's procedural transfer on mathematical equivalence problems regardless of instructional condition, and the benefit persists over a 2-week delay](self-explanation-promotes-transfer-regardless-of-condition.md) — a narrower finding that bears on this claim
+- [Self-explanation prompts improve undergraduates' conceptual learning of fraction division from worked examples](self-explanation-prompts-improve-conceptual-fraction-division-learning.md) — a narrower finding that bears on this claim
+- [Self-explanation prompts were associated with more accurate encoding of problem structure and possible mental model revision, with caution advised](self-explanation-structure-encoding-mental-model-revision.md) — a narrower finding that bears on this claim
+- [Worked examples reduce cognitive load and have been used successfully in mathematics, science, writing, and reading comprehension](rosenshine-worked-examples-reduce-cognitive-load.md) — related
+- [Self-explanation during practice improves transfer to novel problems, with one experiment showing threefold better final test performance](self-explanation-improves-transfer-performance.md) — a narrower finding that bears on this claim

@@ -79,6 +79,7 @@ Design Thinking situates learning in ill-structured, authentic problems, which s
 - [Participatory, V-model systems-engineering design process with end-user engagement](participatory-v-model-simulation-design.md)
 - [Materialize design knowledge as artifacts to sustain organization-level design conversations](materialized-artifacts-design-conversations.md)
 - [Enhancement approaches per WoT4EDP element for instructors](wot4edp-enhancement-approaches-strategy.md)
+- [Sequence blended-learning stages of problem organization, field investigation, and development to build learning-media design innovation](blended-stages-problem-investigation-development-media-design.md)
 
 ## Examples
 - **Stanford d.school K12 Lab** (https://dschool.stanford.edu) — publishes design challenge curricula and the "wallet project" sprint used widely in schools and universities

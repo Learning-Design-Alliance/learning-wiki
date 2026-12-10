@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r2` · `q3`–`q4` · `i0`–`i1`
-> **Currency** · newest study 2021 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Structured Literacy Interventions Help Struggling Readers -->
 
 Structured literacy is explicit, systematic, cumulative instruction in phonemic awareness, phonics, and decoding. Two meta-analyses are recorded for students who struggle: among treatments for children and adolescents with reading disabilities, phonics instruction was the only one with a statistically confirmed effect, and that effect was small after adjustment for publication bias (g′ = 0.198); Orton-Gillingham interventions (branded programs and unbranded interventions based on OG principles) showed positive but non-significant effects (ES = 0.22 and 0.14).
@@ -125,3 +125,5 @@ A meta-analysis of 24 identified studies (15 quasi-experimental and 9 randomized
 - [Read-aloud interventions did not produce a statistically significant effect on word recognition outcomes](read-alouds-no-word-recognition-effect.md) — related
 - [Null fluency effects in some teacher-led interventions were attributed to insufficient decoding instruction or unmastered foundational skills](decoding-support-null-fluency-findings.md) — related
 - [Explicit and systematic instruction in phonological awareness, letter knowledge, and phonics improves children's word-decoding skills](explicit-systematic-phonics-improves-decoding.md) — a broader claim this one bears on
+- [Multi-sensory Orton-Gillingham (OG) reading interventions show no statistically significant advantage over comparison conditions, with small mean effects](orton-gillingham-no-significant-advantage.md) — related
+- [Writing and spelling instruction improve reading outcomes, including for students with reading difficulties](writing-spelling-instruction-reading-outcomes.md) — related

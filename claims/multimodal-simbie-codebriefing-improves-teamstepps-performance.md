@@ -9,7 +9,6 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
 sources:
   - id: khuansiri-narajeenron-et-al-2025
     resource: "https://doi.org/10.2196/67001"
@@ -41,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Arm B (movie + MOOC + 3D computer SimBIE + co-debriefing) improved overall mTPOT scores significantly more than control arm A (mean improvement 0.63, 95% CI 0.45-0.81, P<.001). [→ Khuansiri Narajeenron et al 2025](#khuansiri-narajeenron-et-al-2025)

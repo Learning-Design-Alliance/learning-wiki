@@ -50,3 +50,4 @@ Narrative review of prior observational ECLS-K studies (Cannon et al. 2006, DeCi
 - [Preschool attendees outperform informal-care peers on academic achievement from kindergarten through early adolescence](preschool-academic-benefits-persist-through-adolescence.md) — related
 - Head Start impacts at the end of preschool were concentrated on language and literacy for 4-year-olds and on cognitive, social-emotional, health, and parenting outcomes for 3-year-olds, but faded by kindergarten and first grade — related
 - [Out-of-school contexts — home cognitive stimulation and household poverty — partly explain both the kindergarten-year advantage of full-day kindergarten and its later fade-out](home-contexts-explain-part-of-full-day-advantage.md) — related
+- [The rescaling artifact cannot by itself explain the majority of fadeout of early interventions or of teacher effects](rescaling-artifact-cannot-explain-majority-of-fadeout.md) — related

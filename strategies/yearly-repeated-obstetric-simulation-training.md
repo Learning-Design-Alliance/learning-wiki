@@ -63,6 +63,8 @@ The article's discussion aligns with professional societies and guidelines "reco
 - [Structure self-directed e-learning with a delivery schedule over fixed time periods and recurrent facilitator-led feedback sessions](scheduled-elearning-with-facilitator-feedback-sessions.md)
 - [Use quantified decay benchmarks to schedule refresher training before skill proficiency declines](refresher-training-decay-benchmarks.md)
 - [Train nearly all eligible personnel and provide at least yearly refresher training to sustain behavior change](train-near-all-personnel-yearly-refreshers.md)
+- [Repeat generic-skill training at every meeting and practice it over an extended period so skills internalize](repeated-generic-skill-training-each-meeting.md)
+- [Schedule additional self-directed maintenance practice sessions so learners can frequently practice procedural skills under self-direction](lsppdm-self-directed-maintenance-strategy.md)
 
 ## Examples
 -

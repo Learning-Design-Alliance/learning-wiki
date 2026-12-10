@@ -9,7 +9,7 @@ generated:
   at: 2026-09-24
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: guo-et-al-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1766890"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · `q3` network meta-analysis of quasi-experiments · `i3` large · n=65 studies (8,027 participants)
-> **Currency** · newest study 2026 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 Teaching Games for Understanding (TGfU) sets students a tactical problem in a modified game before any
 technical skill work, where traditional physical education drills the technique first and plays the

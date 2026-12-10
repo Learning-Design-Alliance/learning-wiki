@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-22
+source_checked: 2026-12-10
 sources:
   - id: liu-zeqi-2024
     resource: "https://doi.org/10.3389/fpubh.2024.1472397"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Residents with normal sleep had higher competency (β = 0.20, 95% CI [0.09, 0.32]) and were 1.24 times more likely to develop high performance than those with insomnia. [→ Liu Zeqi 2024](#liu-zeqi-2024)

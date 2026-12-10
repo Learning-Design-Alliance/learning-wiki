@@ -60,6 +60,7 @@ The article recommends that instructors moving lectures outside the classroom as
 - [Use instructional multimedia as pre-class preparation to improve classroom efficiency in psychomotor skill courses](multimedia-preclass-preparation-efficiency-strategy.md)
 - [Recommendations for flipped classroom implementation: preparation responsibility, out-of-class materials, and further testing](flipped-classroom-implementation-recommendations-ceylaner.md)
 - [Use video demonstrations to teach basic concepts and theory, reserving bedside tutorials for applied learning and practical skills](video-for-basics-bedside-for-application-strategy.md)
+- [Combine flipped instruction with video screencasting, collaborative writing, and in-class teacher-learner interaction and negotiation](flipped-writing-active-engagement-techniques.md)
 
 ## Examples
 -

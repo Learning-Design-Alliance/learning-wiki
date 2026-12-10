@@ -50,3 +50,4 @@ Null comparison reported in Results across participation levels (median 15 quizz
 - [Residents in the bottom composite BESE score quartile are more likely to fail the ABP CE on first attempt](bottom-quartile-bese-higher-failure-risk.md) — related
 - [A composite BESE cutoff score of 11 or below predicts first-attempt ABP CE failure with 54% sensitivity and 80% specificity](bese-cutoff-11-predicts-ce-failure.md) — related
 - [Composite BESE quiz scores weakly correlate with first-attempt ABP Certifying Examination scores among pediatric residents](bese-composite-score-correlates-abp-ce.md) — related
+- [Per-protocol case completion correlated positively with exam scores in the intervention group but negatively in the control group, with a significant difference in slope](per-protocol-case-completion-exam-score-correlation-differs-by-group.md) — related

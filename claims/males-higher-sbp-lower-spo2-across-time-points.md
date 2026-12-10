@@ -51,3 +51,4 @@ Sex-stratified comparison (28 women, 27 men) in the same observational cohort, r
 - [Testosterone concentration is significantly higher 120 minutes after high-fidelity simulation than before and immediately after](testosterone-higher-at-t2-after-hfs.md) — related
 - [Male students scored significantly higher than female students on total knowledge score, with a negligible standardized effect](gender-difference-clinical-surgical-knowledge-syria.md) — a broader claim this one bears on
 - [Male students report slightly higher SDL-R than female students, with small effect sizes and no difference in interpersonal communication](sex-differences-sdlr-small-effect-sizes.md) — a broader claim this one bears on
+- [Salivary testosterone concentration differed between female and male adolescents before and after the intervention](sex-difference-salivary-testosterone-adolescents.md) — reports the opposite

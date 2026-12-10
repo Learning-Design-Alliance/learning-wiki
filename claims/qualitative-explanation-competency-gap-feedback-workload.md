@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: mao-jing-2026
     resource: "https://doi.org/10.1002/nop2.70621"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Interviewed trainees reported struggling to meet requirements and feeling performance pressure; the authors also say instructors cited busy schedules limiting observation and timely feedback, although only the 15 trainees were interviewed, so that part is the authors' account rather than instructors' interview data. [→ Mao Jing 2026](#mao-jing-2026)

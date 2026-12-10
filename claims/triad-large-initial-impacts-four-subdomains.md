@@ -52,3 +52,5 @@ Cluster-randomized TRIAD evaluation; end-of-preschool knowledge was assessed wit
 - [TRIAD's pre-K and follow-through effects show no persistent impact on the full sample in children's fourth-grade year](triad-no-persistent-full-sample-impact-fourth-grade.md) — related
 - [Building Blocks for Math has positive effects on preschool mathematics achievement according to the WWC](building-blocks-prek-positive-effects-math.md) — related
 - [In the project's earlier reported years, TRIAD students learned more mathematics than controls in pre-K (g = .72) and follow-through students outperformed controls in kindergarten (ITT g = .33)](triad-prek-kindergarten-effects-prior-years.md) — related
+- [Building Blocks pre-K math impacts faded as control-group children caught up: treatment gains ran about .50 sd faster than controls during the pre-K year but not afterward](building-blocks-counterfactual-catch-up-fadeout.md) — related
+- [A pre-K mathematics curriculum's large end-of-treatment impact faded to about 40% of its initial value by the end of first grade and almost completely by fourth grade](building-blocks-prek-math-fadeout-control-catch-up.md) — related

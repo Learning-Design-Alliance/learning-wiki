@@ -62,6 +62,7 @@ Family- and parent-focused components reliably strengthen school-based physical 
 - [Design joint school–family work programs that make parents aware of their support for adolescent physical activity](joint-school-family-parental-support-programs.md)
 - [Parent-implemented at-home active motor training with sticky mittens](parent-implemented-sticky-mittens-home-training.md)
 - [Involve parents alongside children in health game interventions for childhood obesity](parent-involvement-child-health-games.md)
+- [Physical educators can share lesson plans with videos and equipment ideas so parents of children with ASD can practice FMS at home](physical-educators-share-lesson-plans-videos-home-practice.md)
 
 ## Examples
 - **[SPARK](https://sparkpe.org)** (Sports, Play, and Active Recreation for Kids) — an evidence-based elementary PE program that explicitly includes family take-home activities and parent promotion as part of its design ([Sallis et al., 1997](https://doi.org/10.2105/ajph.87.8.1328)).

@@ -54,3 +54,4 @@ Direct between-condition comparison of first-retrieval gains in the 27-child exp
 - [In the Wake-Sleep condition, recall did not increase significantly over the wake interval but rose significantly after the subsequent sleep interval](wake-sleep-condition-recall-gain-after-delayed-sleep.md) — related
 - [Children retain significantly more learned word pairs after a retention interval containing sleep than after one containing wakefulness](sleep-interval-enhances-word-pair-retention-children.md) — a broader claim this one bears on
 - [In the Sleep-Wake condition, children's recall increased significantly after the post-learning sleep interval but showed no further increase after the subsequent wake interval](sleep-wake-condition-recall-gain-after-sleep-only.md) — related
+- [Recall of verbal paired associates is greater after a 12-hour retention interval containing sleep than one containing wakefulness](sleep-better-recall-than-wake-12h.md) — related

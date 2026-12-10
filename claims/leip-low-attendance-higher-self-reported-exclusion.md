@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-02
 sources:
   - id: obsuth-i-2016
     title: Obsuth I 2016
@@ -29,7 +28,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2016 · checked against its sources 2026-12-02 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Pupils in treatment schools who attended less than 10 of both group and one-to-one sessions were significantly more likely to self-report exclusion than controls (OR = 1.81, p = 0.01). [→ Obsuth I 2016](#obsuth-i-2016)

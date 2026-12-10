@@ -67,3 +67,4 @@ Same intragroup pre-post analysis of the experimental group on the D2 test's tot
 - [D2 total hits increased significantly from pre-test to post-test in both the control group (d = 0.21) and the experimental group (d = 0.44)](d2-total-hits-increased-both-groups.md) — related
 - [Both experimental and control groups improved on D2 attention performance over time, with the greater gain in the experimental group once pretest levels were controlled](both-groups-improved-d2-gain-greater-experimental.md) — related
 - [Selective attention (d2 test accuracy) showed no significant changes in either group over the 16-week intervention](d2-attention-no-significant-change.md) — reports the opposite
+- [Eight weeks of soroban abacus training improved concentration but not selective attention in primary school children](abacus-concentration-improved-attention-not.md) — related

@@ -47,3 +47,4 @@ Quasi-experimental single-group pre-test/post-test study; analysis restricted to
 ## Related Claims
 - [Post-test scores improved significantly in each of the three endocrine pharmacology units, with per-unit normalized gains of 0.5773, 0.5890 and 0.3462](per-unit-cognitive-gain-endocrine-units.md) — a narrower finding that bears on this claim
 - [Class-average normalized knowledge gain from pre-test to post-test after the one-day workshop was 46% in one uncontrolled pre-test/post-test study](normalized-gain-46-percent-pa-workshop.md) — related
+- [Pharmacology students who used crossword puzzles in a self-learning module scored significantly higher on the post-test than control students (p < 0.001)](crossword-puzzles-higher-posttest-pharmacology.md) — related

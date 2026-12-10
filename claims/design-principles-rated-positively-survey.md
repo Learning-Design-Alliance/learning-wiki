@@ -82,3 +82,4 @@ Same end-of-term survey (176 respondents). The article contrasts the two DP2 sub
 - [Students rate the lecture component satisfactorily but with high variability](lecture-ratings-variable-3-7.md) — related
 - [Interviewed students rated micro-lectures highly but online exercises poorly, and most preferred traditional face-to-face teaching](mbfl-interviews-lectures-vs-exercises.md) — reports the opposite
 - [Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale](workshop-high-satisfaction-kirkpatrick-level-1.md) — related
+- [Senior nursing students report above-average satisfaction with the online learning method](high-satisfaction-online-learning-method-nursing.md) — related

@@ -47,3 +47,4 @@ Subgroup analysis of the same pre-post study: the 5 senior house officers had a 
 ## Related Claims
 - [Basic obstetric ultrasound knowledge scores rose from pre-test to post-test among medical students and junior house officers in a low-resource setting after a combined didactic and hands-on ultrasound teaching session, in one single-group pre-post study](didactic-hands-on-ultrasound-training-improves-knowledge-medical-students-jhos.md) — related
 - [Self-reported comfort performing basic obstetric ultrasound increased for all participant groups after the training intervention](ultrasound-training-increases-self-reported-comfort-all-groups.md) — related
+- [Knowledge test scores increased from the beginning to the end of the one-day simulation-based obstetric training, for each study year](knowledge-gain-one-day-obstetric-simulation-uganda.md) — related

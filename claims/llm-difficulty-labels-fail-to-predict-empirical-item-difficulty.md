@@ -66,3 +66,4 @@ Construct-validity audit (Stage 2) of 311 deployed LLM-generated MCQs in two dat
 - [SEC remains effective when curriculum categories are automatically inferred from empirical success rates rather than manual difficulty labels](sec-works-with-inferred-curriculum-categories.md) — related
 - [Bloom's taxonomy cognitive level of multiple-choice items shows no significant relationship to actual item difficulty or item discrimination](cognitive-level-no-relation-difficulty.md) — related
 - [Faculty members differ significantly in their individual ability to predict item difficulty, with success rates ranging from 27% to 75%](individual-variation-difficulty-prediction.md) — related
+- [Prior question-difficulty prediction approaches require large amounts of student question-solving records and ignore subjective difficulties perceived by different student groups](prior-difficulty-prediction-requires-records-ignores-group-subjectivity.md) — related

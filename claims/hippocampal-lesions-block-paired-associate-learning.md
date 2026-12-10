@@ -49,3 +49,4 @@ Experiment 1, neurotoxic hippocampal lesions made before training in the paired-
 - [In animal studies, hippocampal-system lesions within 24 hours of an experience produced chance-level performance, while later lesions produced much better performance](lesion-delay-animal-retrograde-gradients.md) — a broader claim this one bears on
 - [A consistent activated schema is causally necessary for rapid one-trial learning: new pairs are learned and retained only in the consistent-schema context](consistent-schema-causal-for-one-trial-learning.md) — related
 - [Learning a new set of paired associates in a novel arena is gradual even for experienced animals, arguing against a context-independent learning-set strategy](new-context-learning-remains-gradual.md) — related
+- [An acquired schema speeds systems consolidation of new paired associates in rats](schema-prior-knowledge-rapid-consolidation-tse.md) — related

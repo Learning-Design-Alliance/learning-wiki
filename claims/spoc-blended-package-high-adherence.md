@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: chen-j-2026
     resource: "https://doi.org/10.1097/MD.0000000000049908"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Adherence to the intervention was generally high: mean micro-video completion rate was 96.7%, online quiz participation rate was 100%, and mean face-to-face seminar attendance was 93.3%. [→ Chen J 2026](#chen-j-2026)
@@ -70,3 +70,4 @@ Intervention adherence assessed using platform-generated learning records and in
 - [Participation in the Gravitas online seminars was substantial, with around 270 visualizations per YouTube video and 80 students on average during live sessions](gravitas-online-seminar-participation.md) — related
 - [The cohort scored a mean quiz grade of 78.0 ± 12.4 out of 100](quiz-mean-grade-78-out-of-100.md) — related
 - [The application reduced average mastery time by approximately 44% compared to the traditional Iqro' method (18 hours vs. 32 hours)](mastery-time-reduced-44-percent-vs-iqro.md) — related
+- [The coordinative training program was feasible and well attended, with 89.6% adherence and no injuries](coordinative-program-feasibility-adherence.md) — related

@@ -67,3 +67,4 @@ Experiment 2 analysis of division accuracy across assessments found a significan
 - [Blocked practice on one fraction operation improves that operation but produces interference-based decline on the other operation](interference-between-fraction-operations-blocked-practice.md) — related
 - [Interleaved fraction addition and multiplication practice produces better learning than conventional blocked addition-to-multiplication practice](interleaving-fraction-operations-beats-blocked-order.md) — possibly the same claim (merge candidate)
 - [Blocked practice in the reversed order (fraction multiplication before fraction addition) outperforms the standard blocked addition-to-multiplication order and matches interleaving](reversed-blocked-order-multiplication-before-addition.md) — related
+- [Blocked practice yields better performance than interleaved and increasing practice during training itself](blocking-better-during-training.md) — reports the opposite

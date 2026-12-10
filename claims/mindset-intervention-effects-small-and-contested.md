@@ -72,3 +72,4 @@ Narrative review attribution: the review reports Macnamara and Burgoyne's (2023)
 - [The meta-analytic relationship between SES and academic performance in higher education is positive but weak (ES = .06)](ses-weak-positive-relationship-higher-education.md) — related
 - [Across all growth mindset intervention studies, the meta-analytic effect on academic achievement is small and non-significant after correcting for publication bias](growth-mindset-interventions-small-effect-nonsignificant-after-bias-correction.md) — related
 - [Meta-analyses find negligible association between mindset scale scores and academic outcomes among undergraduates, unlike younger students](meta-analyses-negligible-mindset-outcome-undergrads.md) — a narrower finding that bears on this claim
+- [The growth mindset intervention did not significantly increase non-low achievers' GPA across schools](no-gpa-effect-non-low-achievers.md) — a narrower finding that bears on this claim

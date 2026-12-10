@@ -9,7 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: detlef-urhahne-lisette-wijnia-2023
     resource: "https://doi.org/10.1007/s10648-023-09767-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Basic psychological need satisfaction is positively associated with autonomous forms of motivation; the need for competence most strongly predicted intrinsic and identified motivation. [→ Detlef Urhahne · Lisette Wijnia 2023](#detlef-urhahne-lisette-wijnia-2023)
@@ -74,3 +74,6 @@ Meta-analysis reported in the self-determination theory section "confirmed that 
 - [Competence- and relatedness-supportive behaviors explain incremental variance in basic need satisfaction beyond autonomy support](competence-relatedness-support-incremental-over-autonomy.md) — related
 - [Cultural individualism moderates need-support effects in opposite directions for autonomy and relatedness support](individualism-moderates-autonomy-relatedness-support.md) — a narrower finding that bears on this claim
 - [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](need-supports-relate-to-need-satisfaction-and-frustration.md) — related
+- [The SRL narrative intervention did not produce group differences in perceived autonomy or perceived relatedness](srl-intervention-no-autonomy-relatedness-gains.md) — related
+- [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](p4c-no-effect-competence-relatedness-need-satisfaction.md) — related
+- [Players' perceived justice, collective efficacy and satisfaction with the coach showed no significant group-by-time change, while perceived autonomy and competence need-support rose over time in both groups](player-justice-collective-efficacy-no-change.md) — related

@@ -43,6 +43,7 @@ A forward-looking design recommendation drawn from the study's null result: beca
 
 - [Provide feedback in the problem-solving phase to foster negative knowledge and multiple solution attempts](feedback-in-problem-solving-phase-negative-knowledge.md)
 - [Design empirical feedback in digital inquiry environments to explicitly prompt interpretation and strategic revision](feedback-designs-prompting-interpretation-revision.md)
+- [Reserve self-guided VP case construction for advanced learners; give novices structured VP solving](novice-structured-vp-solving-strategy.md)
 
 ## Examples
 -

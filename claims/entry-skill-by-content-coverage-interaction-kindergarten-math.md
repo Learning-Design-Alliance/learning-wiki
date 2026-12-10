@@ -46,3 +46,6 @@ Regression models testing interactions between fall kindergarten skill levels an
 
 ## Related Claims
 - [Basic counting and shapes content is negatively associated with kindergarten math gains while more advanced content is positively associated for most children](basic-counting-content-negative-advanced-content-positive-gains.md) — a broader claim this one bears on
+- [Time on basic mathematics content (Basic Counting and Shapes; Patterns and Measurement) is negatively associated with kindergarten mathematics achievement gains in both cohorts](basic-content-time-negative-association-kindergarten-math.md) — related
+- [Kindergarten mathematics content coverage is poorly matched to student knowledge at entry: teachers emphasize Basic Counting and Shapes, which over 90 percent of kindergarteners had already mastered](content-coverage-mismatch-kindergarten-entry-knowledge.md) — related
+- [Teachers reported increased coverage of advanced mathematics content between the 1998-99 and 2010-11 cohorts, but continued to emphasize basic content](increased-advanced-coverage-but-basic-emphasis-persists.md) — related

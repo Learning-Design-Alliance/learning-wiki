@@ -56,3 +56,4 @@ The ordering matches achievement-goal theory: mastery goals go with persistence 
 - [Achievement goals show small consistent correlations with academic achievement, positive for approach goals and negative for avoidance goals](achievement-goals-small-correlations-achievement.md) — related
 - [Mathematics self-concept correlates strongly with mathematics achievement (r = .43), while verbal self-concept barely does (r = .12)](math-self-concept-correlates-strongly-with-math-achievement.md) — related
 - [Mastery goals are often unrelated to academic achievement](mastery-goals-often-unrelated-achievement.md) — reports the opposite
+- [The performance-avoidance goal structure showed the largest relation with personal performance-avoidance goals, the achievement goal type the article calls most detrimental](pav-goal-structure-largest-relation.md) — related

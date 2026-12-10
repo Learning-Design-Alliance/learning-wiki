@@ -60,3 +60,5 @@ Posttest t-test analysis of the same two intact sections (control N 26, treatmen
 - [The Constructivist Learning Model improved eighth-grade students' scientific thinking more than traditional teaching](clm-improves-scientific-thinking.md) — related
 - [The Constructivist Learning Model improved eighth-grade science achievement more than traditional teaching](clm-improves-8th-grade-science-achievement.md) — related
 - [No statistically significant difference in mathematics achievement between objectivist-based and constructivist-based teaching strategies](no-significant-difference-objectivist-constructivist-online-math.md) — reports the opposite
+- [Mathematical communication skills of 7th-grade algebra students taught with the PINTER model are better than those of students taught with traditional learning](pinter-communication-better-than-traditional.md) — related
+- [Higher-order thinking skills of 7th-grade algebra students taught with the PINTER model are better than those of students taught with traditional learning](pinter-hots-better-than-traditional.md) — related

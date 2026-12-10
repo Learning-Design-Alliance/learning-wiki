@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: mixed
 newest_evidence: 2025
-source_checked: 2026-11-16
+source_checked: 2026-12-06
 sources:
   - id: daniell-difrancesca-2025
     resource: "https://doi.org/10.1007/s11251-025-09741-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-16 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` For quiz 1, the Kahoot-performance-by-competitiveness interaction was significant, with a positive Kahoot-quiz relationship for the HC group only; the interactions for quizzes 2 and 3 were not significant. [→ Daniell DiFrancesca 2025](#daniell-difrancesca-2025)
@@ -51,3 +51,4 @@ A moderation analysis with averaged early Kahoot scores predicting quiz 1 (trans
 - [Absolute monitoring accuracy showed a mixed, inconsistent group-by-time interaction rather than a stable competitiveness difference](inconsistent-absolute-accuracy-competitiveness.md) — related
 - [Metacognitive monitoring bias during competitive Kahoots did not differ by competitive preference, though bias shifted across time](no-competitiveness-difference-monitoring-bias.md) — related
 - [Monitoring accuracy score does not moderate the effort–monitoring correlation](monitoring-accuracy-no-moderation.md) — related
+- [Non-competitive game-based learning yielded higher quiz scores than competitive game-based learning](non-competitive-gbl-higher-test-scores-than-competitive.md) — related

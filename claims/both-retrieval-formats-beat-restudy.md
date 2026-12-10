@@ -75,3 +75,4 @@ In Experiment 1, covert retrieval of definitions also beat restudy with printed 
 - [Covert retrieval is the most time-efficient practice strategy, yielding the largest gains per minute of practice for both terms and definitions](covert-retrieval-most-efficient-gains-per-minute.md) — related
 - [The overt-retrieval advantage does not significantly differ by definition complexity (number of idea units), contrary to a retrieval-dynamics prediction](overt-advantage-not-moderated-by-idea-units.md) — related
 - [Overt student behavior is an unreliable proxy for covert cognitive engagement and instructional effectiveness](overt-behavior-unreliable-proxy-engagement.md) — related
+- [In Experiment 1, retrieval practice also enhanced the standard final test (56% vs. 34%), with a slightly smaller effect than for transfer](testing-effect-standard-final-test-experiment-1.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: krispenz-a-and-dickhäuser-o-2018
     resource: "https://doi.org/10.3389/fpsyg.2018.00201"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` University students who explored their worry thought with IBSR reported significantly lower thought-related test anxiety than participants in the two pooled control groups at post-test and 2-day follow-up. [→ Krispenz A and Dickhäuser O 2018](#krispenz-a-and-dickhauser-o-2018)

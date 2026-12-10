@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: gilar-corbí-r-2018
     title: Gilar-Corbí R 2018
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Within the experimental group, significant differences favored the coaching methodology (Group 3) over the other modalities. [→ Gilar-Corbí R 2018](#gilar-corbi-r-2018)
@@ -51,3 +51,4 @@ Repeated-measures ANOVA post-hoc comparisons among the three experimental modali
 - [Emotional competence can be taught and effectively learned by university students](emotional-competence-can-be-taught-higher-education.md) — a broader claim this one bears on
 - [EITP significantly improves both trait EI (EQ-i factors) and skill-based EI (STEU and STEM) after the intervention](eitp-improves-eqi-and-steu-stem.md) — related
 - [Control-group students showed no improvement in emotional competence over the seven-week period](control-group-no-ei-improvement.md) — related
+- [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: gur-2018
     resource: "https://doi.org/10.14689/ejer.2018.73.5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After the TMPT Program, the experimental group scored significantly higher than the control group on the Wally Social Problem-Solving Test (t = 2.79, p = .007). [→ Gur 2018](#gur-2018)
@@ -55,3 +55,4 @@ Pre-test/post-test control group experiment with 32 experimental and 38 control 
 - [Directed educational games significantly improve overall social skills of 8-12-year-old educable mentally retarded girls compared with conventional class instruction](educational-games-improve-social-skills-mentally-retarded-girls.md) — related
 - [The Peaceful Life Skills Education Program produced higher posttest social adaptation and skills scores than the conventional curriculum in 5-year-old kindergartners](peaceful-life-skills-program-higher-posttest-social-adaptation.md) — related
 - [Montessori method supported by a Social Skills Training Program improves kindergarten children's social problem-solving skills](montessori-social-skills-training-improves-social-problem-solving.md) — related
+- [The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving](ac1-trained-skills-improvement.md) — related

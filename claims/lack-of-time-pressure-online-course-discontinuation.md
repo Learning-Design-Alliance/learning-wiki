@@ -52,3 +52,4 @@ Guided interviews with ten medical students analysed by qualitative content anal
 - [Common barriers to pressure injury prevention include staff shortages, high workload, limited resources, and insufficient institutional support.](systemic-barriers-pi-prevention.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Students showed a trend to associate topic difficulty with preferring the face-to-face format](topic-difficulty-trend-face-to-face-preference.md) — related
+- [Learner barriers and preferences for ECG learning favored interactive, online, and self-directed resources across all three sites](ecg-learning-preferences-favor-interactive-online-self-directed.md) — related

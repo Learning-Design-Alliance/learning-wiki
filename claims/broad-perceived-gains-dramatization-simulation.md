@@ -50,3 +50,4 @@ The review's results section, synthesizing 53 included studies, enumerates the p
 - [Simulation type–outcome alignment: high-fidelity formats favour judgment and decision-making, VR and games favour empathy and reflection](simulation-type-outcome-alignment.md) — related
 - [Health students and professionals perceive communication skill development as the standout gain from clinical simulation with dramatization](communication-standout-gain-dramatization-simulation.md) — related
 - [Empathy development is a perceived gain of dramatization-based simulation, measured during role play in some studies](empathy-gain-role-play-simulation.md) — a narrower finding that bears on this claim
+- [The researcher observed greater interaction, motivation and satisfaction among role playing students](role-playing-student-motivation-satisfaction-observation.md) — a narrower finding that bears on this claim

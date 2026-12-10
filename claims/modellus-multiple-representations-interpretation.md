@@ -9,7 +9,7 @@ generated:
   at: 2026-11-16
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 sources:
   - id: rui-gomes-neves-2010
     resource: "https://doi.org/10.48550/arXiv.1006.4662"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2010 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In the motion and parametric equations activities, students who were not at ease distinguishing trajectories from coordinate graphs came to recognise that modelling with Modellus was more effective in helping them manipulate, distinguish and correctly interpret these different representations. [→ Rui Gomes Neves 2010](#rui-gomes-neves-2010)

@@ -14,7 +14,7 @@ grain_size: course
 # AI Tutoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 456 claims (204 for, 195 mixed, 57 against) · 313 studies (128 causal, 60 review, 42 design, 28 theoretical, 22 quant-synthesis, 17 associational, 16 qualitative), `q1`–`q4` · 69 of 313 report an effect size · 439 claims rest on one study
+> **Evidence** · 457 claims (205 for, 195 mixed, 57 against) · 314 studies (129 causal, 60 review, 42 design, 28 theoretical, 22 quant-synthesis, 17 associational, 16 qualitative), `q1`–`q4` · 69 of 314 report an effect size · 440 claims rest on one study
 
 ## Description and scope
 
@@ -328,6 +328,7 @@ Claims linked to this pattern that the model above does not use. All were read a
 - [In a simulated interaction, the NuPaD skill file's structural constraints override a GenAI's default tendency toward immediate, superficial answers](../claims/nupad-skill-file-overrides-answer-tendency.md) [+W] — attached 2026-11-21 from Chong Qi (2026), which proposed "Structured questioning loop mapped to Bloom's revised taxonomy with a four-step escalation ladder".
 - [By session 3, SG-tutor students achieved significantly greater pre-to-post learning gains than PR-tutor students despite lower pre-test scores](../claims/sg-greater-learning-gains-session3.md) [+M] — attached 2026-11-21 from Jérôme Brender et al. (2026), which proposed "Design LLM tutors with response-level Socratic guidance rather than prompt-efficiency training to foster durable, understanding-oriented LLM use"; tests this page's relationship.
 - [Students perceived the PR tutor as more effective than the SG tutor despite its weaker learning outcomes](../claims/pr-tutor-perceived-more-favorable.md) [~M] — attached 2026-11-21 from Jérôme Brender et al. (2026), which proposed "Design LLM tutors with response-level Socratic guidance rather than prompt-efficiency training to foster durable, understanding-oriented LLM use"; tests this page's relationship.
+- [Chatbot-based punctuation practice produced significantly higher posttest scores than traditional paper exercises in a quasi-experimental pretest-posttest study](../claims/chatbot-practice-improves-punctuation-posttest-scores.md) [+W] — attached 2026-12-06 from Vázquez-Cano et al. (2021), which proposed "Use chatbots as anonymous, asynchronous, scalable and personalizable tutors for content requiring continuous practice and feedback"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

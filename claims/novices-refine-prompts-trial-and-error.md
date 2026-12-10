@@ -56,3 +56,4 @@ Deductive coding of Dataset 1, five pair-produced reports from a home assignment
 - [Iterative prompt refinement and expert pilot-testing may partly explain favorable LLM virtual patient output quality](iterative-prompt-refinement-expert-testing-improves-output.md) — related
 - [Novice learners may struggle to identify ChatGPT errors or provide the prompt detail needed for high-quality output](novice-learners-struggle-to-spot-chatgpt-errors.md) — related
 - [A single learner→teacher→evaluator iteration yields sufficiently accurate output; additional refinement iterations did not improve results](facet-single-iteration-sufficient.md) — related
+- [Early prompt versions produced diagnostically unusable outputs through severe hallucinations (V0) and keyword-driven over-tagging (V1)](early-prompt-versions-hallucination-overtagging.md) — related

@@ -79,6 +79,7 @@ The article conceptualizes asynchronous videos not merely as supplementary resou
 - [Use instructional multimedia as pre-class preparation to improve classroom efficiency in psychomotor skill courses](multimedia-preclass-preparation-efficiency-strategy.md)
 - [Having students record and share their own course videos](students-record-share-own-videos-strategy.md)
 - [Implement flipped learning via pre-class audiovisual content, in-class practical activities, and post-class digital reinforcement](flipped-learning-three-phase-implementation-strategy.md)
+- [Provide sufficient pre-briefing time and question-and-answer feedback sessions to maximize learning transfer in simulation and demonstration](sufficient-prebriefing-qa-feedback-learning-transfer.md)
 
 ## Examples
 -

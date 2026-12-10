@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r?`, 1 quant-synthesis `r2` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 2021 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 Retrieval practice strengthens long-term retention, and providing feedback after retrieval attempts further improves learning by correcting errors and confirming correct responses. This page treats the *interaction* — whether feedback adds incremental value beyond retrieval alone — as a distinct claim requiring its own evidence.
 
@@ -149,3 +149,4 @@ Pashler, H., Cepeda, N. J., Wixted, J. T., & Rohrer, D. (2005). When does feedba
 - [Feedback appears important for short-answer retrieval practice in classrooms, occurring only when feedback was present in the contrasting studies](feedback-important-short-answer-classroom.md) — a narrower finding that bears on this claim
 - [Fill-in-the-gaps retrieval practice produced testing effects after one week in the two reviewed classroom studies, including third-grade children without feedback](fill-in-gaps-testing-effect-classroom.md) — related
 - [Multiple-choice retrieval practice benefited learning in all seven reviewed classroom studies, across young adults and children](multiple-choice-tests-beneficial-classroom.md) — related
+- [Correct-answer feedback enhances the benefits of testing, and delayed feedback produces better retention than immediate feedback](feedback-enhances-testing-effect-delayed-better.md) — related

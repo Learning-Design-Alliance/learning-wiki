@@ -50,3 +50,4 @@ An experimental study with 57 preservice teachers found that the model-based sup
 - [All participants reported higher teaching self-efficacy after the teaching-simulation training](teaching-simulation-training-raises-self-efficacy.md) — related
 - [Only the model-based support group showed a significant within-group improvement in teaching self-efficacy from pre- to post-test](model-based-support-within-group-self-efficacy-gain.md) — related
 - [Trainee teachers who receive voice training with VR classroom simulations show greater improvement in communication self-efficacy in noise than those receiving an information session only](vr-voice-training-greater-self-efficacy-gains-than-information-only.md) — related
+- [In Year 2, intervention teachers improved on the self-report measure but not the numerical cognition test, with some evidence of student numeration gains](year2-pd-mixed-effects.md) — related

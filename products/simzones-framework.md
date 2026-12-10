@@ -30,3 +30,4 @@ A five-zone framework proposed by Roussin and Weinstock for organizing simulatio
 
 ## Key Sources
 - Trampal Ramos Á, Charneco Salguero G, González-Tejerina B, Moreno-Palacios E, Leal-Costa C. (2026). Feasibility of Self-Directed Learning of Cardiopulmonary Resuscitation Skills Using Interactive Video in SimZone 0: Pilot Randomized Educational Trial. JMIR Formative Research. https://doi.org/10.2196/95529
+- Peñataro-Pintado, E.; Díaz-Agea, J.L.; Castillo, I.; Leal-Costa, C.; Ramos-Morcillo, A.J.; Ruzafa-Martínez, M.; Rodríguez-Higueras, E. (2021). Self-Learning Methodology in Simulated Environments (MAES©) as a Learning Tool in Perioperative Nursing. An Evidence-Based Practice Model for Acquiring Clinical Safety Competencies. Int. J. Environ. Res. Public Health 18(15), 7893. https://doi.org/10.3390/ijerph18157893

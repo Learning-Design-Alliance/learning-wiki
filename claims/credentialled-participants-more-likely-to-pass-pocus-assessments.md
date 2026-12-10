@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-22
+source_checked: 2026-12-10
 sources:
   - id: ferreira-k-2025
     resource: "https://doi.org/10.4102/safp.v67i1.6151"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All 11 credentialled participants passed both assessments, versus 87.0% (20/23) of non-credentialled participants in eFAST and 65.2% (15/23) in cardiac ultrasound (both p < 0.001). [→ Ferreira K 2025](#ferreira-k-2025)

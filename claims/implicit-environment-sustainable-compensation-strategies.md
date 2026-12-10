@@ -54,3 +54,4 @@ Aiso Heinze, Julia Arend, Meike Gruessing, Frank Lipowsky. (2018). Instructional
 - [Implicit and explicit learning environments do not differ in third graders' skills in adaptive use of strategies at post-test or at 3- and 8-month follow-ups](implicit-explicit-no-difference-adaptive-strategy-use.md) — related
 - [The strategy intervention improved third graders' adaptive use of strategies relative to untreated classmates](intervention-improved-adaptive-use-versus-classmates.md) — related
 - [Explicitly instructed students memorized more movement-related rules than implicitly instructed students after three training sessions](explicit-group-recalled-more-rules.md) — related
+- [Adaptive use of subtraction strategies increased over time from pretest to the 5-week follow-up](adaptive-use-increases-over-measurement-points.md) — related

@@ -55,3 +55,4 @@ Comparison of self-reported study times before and after class between the two g
 - [FC-TCLEBL students spent more time preparing before class but less time reviewing after class than LBC students, with no difference in total time](fc-tclebl-preparation-review-time-tradeoff.md) — related
 - [Students spent more time preparing all learning objectives under PBL 2.0, but less or equal time on their own assigned objective](pbl2-0-more-preparation-time-all-objectives.md) — related
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — related
+- [Students spent less total time doing activities than reading pages, arguing against time-on-task as an explanation for the doing advantage](doing-time-less-than-reading-time.md) — related

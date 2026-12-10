@@ -9,7 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: suya-liu-yun-dai-oi-lam-ng-zhihui-cai-2025
     resource: "https://doi.org/10.1007/s10648-025-10095-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q4`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` Across 53 studies and 100 effect sizes, the three-level random-effects meta-analysis yields an overall effect size of g = 0.106 (95% CI [0.024, 0.188], p < 0.05) favoring males. [→ Suya Liu · Yun Dai · Oi Lam Ng · Zhihui Cai 2025](#suya-liu-yun-dai-oi-lam-ng-zhihui-cai-2025)
@@ -76,3 +76,4 @@ Three-level random-effects meta-analysis (REML, metafor in R) of 53 studies yiel
 - [A gender gap in individual exam performance narrows but persists from Exam I to Exam III](pronoun-gap-individual-exams-narrows-persists.md) — a narrower finding that bears on this claim
 - [Female students receive significantly less individual attention than male students, with the largest gap in mixed-gender pairs](gender-gap-tutor-attention-mixed-gender-pairs.md) — a narrower finding that bears on this claim
 - [Interactive engagement narrowed the gender gap in quantum physics learning outcomes among senior secondary students](interactive-engagement-narrows-gender-gap.md) — related
+- [In gender comparisons, g identifies males as learning more far more often than d does, confirming g's bias in favor of higher pretest populations](normalized-gain-overestimates-gender-inequities.md) — related

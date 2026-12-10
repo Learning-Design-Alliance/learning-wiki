@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: mixed
 newest_evidence: 2019
-source_checked: 2026-12-02
+source_checked: 2026-12-06
 sources:
   - id: tudor-car-lorainne-2019
     resource: "https://doi.org/10.1186/s12916-019-1370-1"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Of three studies measuring knowledge comparing more to less interactive digital education, only the spaced education game favoured the more interactive form (SMD 0.81, 95% CI 0.43–1.20). [→ Tudor Car Lorainne 2019](#tudor-car-lorainne-2019)

@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: van-yperen-2015
     resource: "https://doi.org/10.1080/08959285.2015.1006772"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q4`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` Relative to avoidance goals (performance-avoidance or mastery-avoidance), approach goals (mastery-approach or performance-approach) enhance task performance. [→ Van Yperen 2015](#van-yperen-2015)

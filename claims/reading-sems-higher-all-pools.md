@@ -51,3 +51,4 @@ Reading CAT simulations (40-item tests) for on-grade simulees. The on-grade pool
 - [On-grade mathematics item pools yield larger SEMs and lower efficiency than all-grade pools for on-grade students, especially at the low end of the scale](on-grade-math-pools-larger-sem-low-end.md) — related
 - [Bias and RMSE of ability estimates are larger for on-grade item pools than for ±1-grade and all-grade pools across content areas and simulee types](on-grade-pools-larger-bias-rmse.md) — related
 - [Restricted item pools show higher item use rates than all-grade pools, and use rates drop sharply for off-grade simulees](pool-utilization-higher-restricted-pools.md) — related
+- [Overstated precision may lead to inaccurate inferences such as prematurely ending an adaptive examination whose stopping rule uses the estimated standard error of proficiency](precision-overstatement-premature-adaptive-stopping.md) — related

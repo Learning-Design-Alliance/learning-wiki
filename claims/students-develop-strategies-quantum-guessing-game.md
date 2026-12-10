@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-05
 sources:
   - id: theodore-a-corcovilos-2018
     resource: "https://doi.org/10.1119/1.5036620"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` During informal classroom observations, students moved from simple state-elimination strategies to more skeptical, statistically-aware play, showing more accurate and more aggressive guessing and better scores. [→ Theodore A. Corcovilos 2018](#theodore-a-corcovilos-2018)

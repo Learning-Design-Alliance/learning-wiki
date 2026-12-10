@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-02
 sources:
   - id: ceylaner-2018
     resource: "https://doi.org/10.5539/elt.v11n9p129"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i3` After the eight-week procedure, the experimental group's posttest self-directed learning readiness scores were significantly higher than the control group's (t= 6,766; p<0,05), with a printed effect size of Cohen's d = 1.948. [→ Ceylaner 2018](#ceylaner-2018)

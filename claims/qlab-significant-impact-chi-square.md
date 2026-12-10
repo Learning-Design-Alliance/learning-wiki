@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-21
+source_checked: 2026-12-10
 sources:
   - id: hongbin-song-2025
     resource: "https://doi.org/10.48550/arXiv.2503.23813"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Survey responses deviated significantly from an even distribution across the five Q1 options in 2022–2023 (χ²=50.71) and 2023–2024 (χ²=43.43), which the author reads as rejecting H01 of no impact on learning; the test compares answer frequencies with an even spread and does not measure learning. [→ Hongbin Song 2025](#hongbin-song-2025)

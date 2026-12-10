@@ -49,3 +49,4 @@ Joint display integration identified this as a divergence. Qualitative subtheme 
 - [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
 - [Low psychological readiness and fear of complications cause hesitancy and referral preferences among junior staff administering MgSO4](low-confidence-mgso4-hesitancy.md) — related
 - [Junior nurses hesitate to seek guidance from senior colleagues and physicians about medication procedures, creating error risk](junior-nurse-communication-hesitation-medication-errors.md) — related
+- [Different components of intolerance of uncertainty are linked to burnout in different physician populations](pru-components-burnout-vary.md) — related

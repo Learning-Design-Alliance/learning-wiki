@@ -59,3 +59,4 @@ Secondary analysis within the same ANCOVA of the three groups (n = 90 as printed
 - [Pretest, quiz 1, and quiz 2 scores significantly predict posttest, while female and English-language-learner indicators do not](prior-scores-predict-posttest-gender-ell-do-not.md) — a broader claim this one bears on
 - [Aislados produced a small significant improvement in adolescent health-related quality of life (d = 0.22)](aislados-increased-health-related-quality-of-life.md) — related
 - [Pretest (initial achievement) covariate significantly predicted posttest physics achievement](pretest-covariate-physics-achievement.md) — possibly the same claim (merge candidate)
+- [Pretest and posttest metacognitive scores correlated significantly (r = 0.359), supporting use of the pretest as covariate](pretest-posttest-correlation-metacognitive-covariate.md) — possibly the same claim (merge candidate)

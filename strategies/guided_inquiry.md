@@ -12,7 +12,7 @@ generated:
 # Guided Inquiry
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 18 studies (5 causal, 5 quant-synthesis, 4 review, 3 theoretical, 1 associational), `q1`–`q4` · 5 of 18 report an effect size · 1 claim rests on one study
+> **Evidence** · 6 claims (5 for, 1 mixed) · 18 studies (5 causal, 5 quant-synthesis, 4 review, 3 theoretical, 1 associational), `q1`–`q4` · 6 of 18 report an effect size · 1 claim rests on one study
 
 ## Description
 Guided inquiry positions learners as investigators who generate questions, gather evidence, and build explanations, while the instructor supplies structure — task framing, scaffolds, prompts, and just-in-time direct instruction — that keeps the investigation productive. It sits between pure discovery, which offers minimal support, and [Direct Instruction](../patterns/direct-instruction.md), which specifies most of the path. The guidance is calibrated: enough to prevent unproductive search, not so much that learners stop reasoning for themselves.
@@ -80,6 +80,7 @@ Guided inquiry outperforms unguided discovery because learners lack the prior kn
 - [Use an open problem with discrepant data to scaffold student knowledge construction in the laboratory](open-problem-discrepancy-knowledge-construction.md)
 - [Phase-specific adaptivity: strong AI guidance during critical procedural phases and lighter guidance during open-ended exploration](phase-specific-adaptivity-strategy.md)
 - [Adapt open inquiry for low-ability students with advance instructions, general procedures and example observation before class](adapt-open-inquiry-low-ability-students.md)
+- [Reserve self-guided VP case construction for advanced learners; give novices structured VP solving](novice-structured-vp-solving-strategy.md)
 
 ## Examples
 - **[IQWST (Investigating and Questioning our World through Science and Technology)](https://iqwst.org)** — a middle-school science curriculum in which lessons are organized around guided investigations of canonical phenomena, with embedded question prompts and reading scaffolds.

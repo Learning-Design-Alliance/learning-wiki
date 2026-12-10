@@ -70,3 +70,5 @@ Post-intervention feedback survey administered only to the experimental group (n
 - [Students rated arts-based entropy exercises as interesting and helpful for understanding key concepts, though somewhat complex](entropy-arts-qualitative-questionnaire.md) — related
 - [Open-ended responses and classroom observations showed students valued real-time feedback and competition, with previously passive students becoming involved](missionmotion-student-perceptions-observations.md) — a broader claim this one bears on
 - [Students most often cited fun among the flipped classroom's effects on their attitudes towards the English course](attitudes-qualitative-themes-fun-f52.md) — related
+- [Most students in the game-based groups reported the digital game approach was fun, effective, interesting, and confidence-building, with EG2 students citing peer interaction and competition](student-perceptions-dgbl-interviews.md) — related
+- [Participants rated the game-based simulation workshop positively, with 73% reporting it helped them acquire new knowledge](sonogames-participant-feedback-ratings.md) — related

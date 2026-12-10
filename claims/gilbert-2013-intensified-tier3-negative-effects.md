@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-02
 sources:
   - id: austin-2017
     resource: "https://doi.org/10.1177/0731948717714446"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3` · `i2` medium
-> **Currency** · newest study 2017 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` The intensified Tier 3 group performed worse than controls continuing Tier 2 without intensification on word-level measures (e.g., Phonemic Decoding Efficiency d = −0.57). [→ Austin 2017](#austin-2017)

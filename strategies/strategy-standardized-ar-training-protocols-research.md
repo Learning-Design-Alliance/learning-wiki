@@ -59,6 +59,7 @@ The authors' forward-looking research and design recommendation for AR in surgic
 - [Prioritize randomized controlled trials, established validity frameworks, and protocol publication in future VRS simulation research](future-vrs-simulation-research-recommendations.md)
 - [Prioritise flexible, ergonomically adaptable haptic input devices and standardised, longer training protocols in future VR surgical training research](flexible-haptic-input-devices-and-standardised-protocols-strategy.md)
 - [Strengthen interinstitutional collaboration and investigate emerging technologies (3D printing, augmented reality) in simulation-based medical education research](strengthen-collaboration-emerging-technologies-strategy.md)
+- [Include long-term follow-up assessments of outcomes and mechanisms in intervention studies to enable a model-based theory of persistence and fadeout](long-term-followup-and-mechanism-assessments.md)
 
 ## Examples
 -

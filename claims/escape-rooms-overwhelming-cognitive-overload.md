@@ -51,3 +51,4 @@ Focus group interview and video data from the Round 1 pilot (n = 34) showed the 
 - [In gamers' interview reports, sustained gaming engagement appeared closely related to controlling an optimal level of challenge: games too hard were often abandoned and games too easy lost their interest](optimal-challenge-sustains-gaming-engagement.md) — a broader claim this one bears on
 - [Prior escape room research lacks robust effectiveness evidence, with very few controlled or pre-post designs](escape-room-evidence-gap-few-controlled-studies.md) — related
 - [About half of teams (89 of 185) completed the escape room within the time limit, with a mean completion time of 93.4 minutes, and the last puzzle was the hardest](escape-room-team-performance-completion.md) — related
+- [Helplessness effects transfer across situations, tasks, and motivational systems](helplessness-transfer-generality.md) — related

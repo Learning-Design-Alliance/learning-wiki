@@ -48,3 +48,4 @@ Future-prediction items on the 5-point scale are summarized in Table 3 for n=90:
 ## Related Claims
 - [Technology implementation in higher education depends on individual initiative rather than institutional systems, with governance structures rarely including those responsible for implementation](implementation-depends-on-individual-initiative-not-systems.md) — related
 - [94.3% of Chinese GP training base respondents support enhancing PMSC for GPs in SRTP, indicating a favorable institutional climate for curriculum development.](strong-support-enhancing-pmsc-training.md) — related
+- [Most students rated the communication system with faculty and the attention received during the pandemic-adapted subject as very adequate](flipped-classroom-communication-system-satisfaction.md) — related

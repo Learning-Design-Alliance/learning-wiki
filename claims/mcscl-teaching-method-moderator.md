@@ -56,3 +56,4 @@ Random-effects moderator analysis of teaching methods. Table 4 reports LT g = 0.
 - Students taught Basics of Political Science with the GI cooperative learning model achieved higher learning results than students taught with STAD — related
 - [Students taught with the TGT cooperative learning model achieve higher physics learning outcomes overall than students taught with conventional learning models](tgt-higher-physics-outcomes-than-conventional.md) — related
 - [Low-motivation students taught with TGT show learning outcomes not significantly lower than conventional students, though the two cells differ significantly](tgt-low-motivation-not-significantly-lower.md) — related
+- [POPBL and STAD showed no significant difference in critical thinking, with low negative effect sizes between the two models on both skills](popbl-stad-no-significant-critical-difference.md) — related

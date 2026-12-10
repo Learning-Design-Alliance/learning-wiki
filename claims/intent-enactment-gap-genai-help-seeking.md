@@ -82,3 +82,4 @@ Same correlational intent-enactment analysis, reporting null associations for le
 - [Goal orientation affects children's help-seeking behaviour in Ecolab II](goal-orientation-affects-help-seeking-ecolab-ii.md) — related
 - [After-school moderated chat sessions enable scaffolded problem-solving discussion beyond classroom hours](after-school-chat-sessions-scaffold-problem-solving.md) — related
 - [The intervention increases students' intention to choose complex tasks and shifts goal orientation toward learning goals](intervention-increases-complex-task-intention-and-learning-goals.md) — related
+- [Executive help use is not significantly correlated with any achievement goal in an ILE](executive-help-no-goal-correlation.md) — related

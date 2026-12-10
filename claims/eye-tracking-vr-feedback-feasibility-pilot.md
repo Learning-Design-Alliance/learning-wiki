@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: emadi-navaz-2026
     resource: "https://doi.org/10.3352/jeehp.2026.23.8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All 35 randomized participants completed three sessions and the posttest (100% completion), with no VR technical failures beyond two initial calibration failures. [→ Emadi Navaz 2026](#emadi-navaz-2026)
@@ -61,3 +61,4 @@ Feasibility outcomes from the pilot trial: 40 interns enrolled, 5 excluded befor
 - [A remote, fully online pilot RCT design for e-learning evaluation is feasible, with 61.4% of randomised participants completing the trial](remote-pilot-rct-feasible-elearning.md) — related
 - [Automated eye-tracking feedback improves resident sensitivity for suspicious pulmonary nodules more than no feedback (38.89% vs 5.56% absolute improvement)](eye-tracking-feedback-improves-nodule-detection-sensitivity.md) — related
 - [In pilot trials, undergraduate students reproduced the full molecular communication chain within a single laboratory session and achieved stable data rates of up to 0.5 bit/s over a 15 cm channel](pilot-students-reproduce-mc-chain-0-5-bits.md) — related
+- [Media-supported feedback methods are curricularly feasible: implementation within a practical skills training week was possible without complication](media-supported-feedback-curricularly-feasible.md) — related

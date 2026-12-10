@@ -72,3 +72,4 @@ The same regression model (Table III) tested concept-inventory and interaction e
 - [LA support is not associated with smaller performance gaps between demographic groups (p > 0.8, d ~ 0.01)](la-support-no-gap-reduction.md) — reports the opposite
 - [The article reports larger pretest-to-posttest gains in collaborative-learning and LA-supported courses than in traditional courses, though the collaborative-only model coefficient was not reported as significant](collaborative-learning-larger-gains-than-traditional-physics.md) — related
 - [The study's two-administration design with long gaps provides evidence that the FMCE yields reliable measures of students' learning over time and multiple implementations](fmce-test-retest-reliability-evidence.md) — related
+- [Evidence on whether LA support closes traditional learning gaps between dominant and non-dominant student demographics is mixed](la-support-learning-gaps-dominant-non-dominant.md) — related

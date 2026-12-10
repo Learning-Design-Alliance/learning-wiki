@@ -48,3 +48,4 @@ A preliminary case study was developed in the first phase of the CoCreat project
 - [Older adults manifest more than twice as many user difficulties as younger users in ICT contexts](older-adults-twice-user-difficulties-ict.md) — related
 - [The OSP approach helps users overcome barriers in creating, using and scaling up meaningful ICT use in education](osp-overcomes-ict-barriers.md) — related
 - [Casual games show weak to no cognitive benefits compared to other interventions, except for elderly adults and people with specific cognitive impairments](casual-games-weak-cognitive-benefits-except-elderly.md) — related
+- [Confidence, teaching style and overcoming barriers were the dominant creativity indicators in the student-rated SEM model](confidence-teaching-style-overcoming-barriers-dominant-creativity.md) — related

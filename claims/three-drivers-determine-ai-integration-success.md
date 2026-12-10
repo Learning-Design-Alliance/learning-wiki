@@ -57,3 +57,4 @@ This is the review's culminating synthesis, naming three drivers whose combined 
 - [Teachers play a key role in determining students' success in school districts and CMOs](teachers-key-role-student-success-districts-cmos.md) — related
 - [Institutional environment — leadership, policy debate, and school culture — significantly affects success in developing teachers' digital literacy](institutional-environment-affects-digital-literacy-development.md) — related
 - [Successful AI feedback adoption is conditional on teacher preparedness, institutional support and governance, pedagogical fit, and infrastructure](conditional-ai-feedback-implementation-conditions.md) — a narrower finding that bears on this claim
+- [Teacher training, with special emphasis on initial training, stands out as the determining variable to strengthen for classroom integration of digital technologies](teacher-training-determining-factor-dt-integration.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 recheck_by: 2021
 sources:
   - id: ober-j-2018
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-09 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
+> **Currency** · newest study 2018 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` In 'direct' rating, the 'advanced' group (≥3 prior seen insertions, N = 9) scored significantly higher than the 'none' group (N = 9), p = 0.037. [→ Ober J 2018](#ober-j-2018)

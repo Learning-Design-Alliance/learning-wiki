@@ -72,3 +72,4 @@ The review, citing Dunlosky et al., lists techniques educators should avoid beca
 - [Mnemonic Instruction Improves Recall For Students With Disabilities](mnemonic-instruction-improves-recall-for-students-with-disabilities.md) — related
 - [Descriptive habit-strength ratings rank highlighting highest, followed by rereading, self-testing, and concept mapping](habit-strength-descriptives-four-strategies.md) — related
 - [The Study Smart program improved students’ declarative metacognitive knowledge about (in)effective learning strategies in the short and long term](study-smart-improved-declarative-metacognitive-knowledge.md) — related
+- [Rereading shows inconsistent and possibly short-lived benefits, and highlighting has failed to help students across populations](rereading-and-highlighting-weak-effects.md) — related

@@ -55,3 +55,4 @@ Agreement: Felt comfortable asking questions in class 0.22 0.02 ***"
 - [Viewing STEM courses as competitive was associated with impostorship and, in turn, lower engagement and grades, especially for first-generation students](competitive-stem-courses-impostorship.md) — related
 - PBL students experienced the dynamic interplay of lecture and group work as providing security and comfort, and highlighted realistic project tasks as motivating — related
 - [Most students in a hybrid PA programme agreed that live online classes, questions, and breakout rooms encouraged engagement, but only half felt connected to other class members](hybrid-pa-survey-connection-engagement.md) — related
+- [Perceived engagement with faculty and classmates positively predicted perceived effectiveness of online courses](engagement-predicts-online-effectiveness.md) — related

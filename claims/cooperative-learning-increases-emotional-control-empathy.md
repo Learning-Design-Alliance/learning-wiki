@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2021 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Emotional empathy increased significantly after the intervention (d = 0.60), and emotional control and regulation increased significantly (d = 0.38). [→ Sergio Rivera-Pérez 2021](#sergio-rivera-perez-2021)
@@ -73,3 +73,4 @@ Table 2 of the same Wilcoxon analysis prints emotional recognition at 4.12 ± 0.
 - [Self-reported emotion regulation and social adaptability scores rose significantly within all three swimming teaching groups over 16 weeks, with significant time × group interaction effects](swimming-intervention-omnibus-time-group-interaction.md) — related
 - [Facial emotion recognition performance is positively associated with cognitive empathy in adolescents, but not with global or affective empathy.](fer-cognitive-empathy-association.md) — related
 - [An 8-week cooperative learning intervention in physical education significantly increased primary students' self-approach goals (d = 0.32)](cooperative-learning-increases-self-approach-goals.md) — related
+- [Online empathy did not change significantly after the Cooperative Project-Based Learning intervention](cpbl-no-online-empathy-change.md) — related

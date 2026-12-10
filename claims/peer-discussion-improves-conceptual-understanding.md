@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r?` · `q2`
-> **Currency** · newest study 2011 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 Structured discussion with peers — articulating reasoning, confronting alternative ideas, and negotiating shared understanding — deepens conceptual learning beyond what passive reception achieves. The claim is scoped to *conceptual* outcomes (explanations, transfer, misconception resolution), not procedural fluency or recall.
 
@@ -158,3 +158,8 @@ An open question is how much of the benefit comes from the discussion itself ver
 - [Students pair with neighbors who share their level of understanding more than expected by chance](students-self-pair-by-similar-understanding.md) — related
 - [Project-based learning is widely used in SynBio course designs and is associated with improved achievement, motivation, conceptual understanding, and collaboration skills](pbl-synbio-course-effectiveness.md) — related
 - [Allowing students to talk to one another before random call is a hypothesized critical component that instructors use to relieve anxiety](random-call-peer-discussion-before-call.md) — related
+- [Performance increases were not simply due to one student telling peers the correct answer](answer-telling-concern-not-supported.md) — a narrower finding that bears on this claim
+- [Middle school students' clicker scores improve from individual answer to post-discussion answer and to a matched-pair question](middle-school-clicker-scores-improve-after-peer-discussion.md) — related
+- [Correct-vote switching after peer discussion depends strongly on whether the peer answered correctly, but subsequent isomorphic-question success is similar across peer-correctness subgroups](peer-answer-correctness-moderates-vote-switching.md) — related
+- [Students who switch from an incorrect to a correct vote after peer discussion transfer the learning to a new isomorphic question at a rate exceeding a no-feedback reference group](potential-learner-group-transfers-peer-learning.md) — a narrower finding that bears on this claim
+- [Teacher feedback alone during polling-based formative assessment positively affects learning gains on isomorphic follow-up questions compared with no feedback](teacher-feedback-polling-improves-learning-gains.md) — related

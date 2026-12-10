@@ -50,3 +50,4 @@ Repeated-measures ANOVA of IRI scores in the RCT with 82 professionals; the tota
 - [Both groups' JSPE-HPS scores increased over time, suggesting a general effect of theoretical empathy education](jspe-time-effect-both-groups.md) — related
 - [Lower-empathy students' gains appeared in fantasy, empathic concern and personal distress sub-scales but not perspective-taking](pbl-empathy-subscale-pattern.md) — related
 - [Role-playing empathy training significantly raises all three Jefferson Scale dimensions — perspective-taking, compassionate care, and standing in patient's shoes — versus control](empathy-training-raises-all-jse-dimensions.md) — related
+- [Perspective taking, empathic concern, and personal distress did not change significantly after simulation problem-based learning](no-significant-empathy-subscale-change-after-spbl.md) — related

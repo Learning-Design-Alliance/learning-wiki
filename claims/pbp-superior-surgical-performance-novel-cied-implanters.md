@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: mascheroni-j-2024
     resource: "https://doi.org/10.1093/europace/euae229"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q4`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-08 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` Novice implanters trained with PBP completed 11.0% more procedural Steps and made 61.2% fewer Critical Errors and 60.7% fewer All Errors Combined than SIM-trained peers in blinded video assessment. [→ Mascheroni J 2024](#mascheroni-j-2024)
@@ -82,3 +82,5 @@ Results section of the randomized trial reports that apart from non-critical Err
 - [Proficiency-based progression training reduces labour epidural failure rate compared with simulation-only training in novice anaesthetic trainees](pbp-training-reduces-labour-epidural-failure-rate.md) — a narrower finding that bears on this claim
 - [The Proficiency-Based Progression model has demonstrated reduced errors and improved performance across surgical domains, as the authors attribute to prior reviews and trials](pbp-demonstrated-reduced-errors-improved-performance.md) — a broader claim this one bears on
 - [A systematic review and meta-analysis synthesizes prospective, randomized, and blinded clinical studies of proficiency-based progression simulation training using objective performance metrics](systematic-review-meta-analysis-pbp-objective-metrics.md) — related
+- [PBP training did not significantly change the number of procedure steps completed compared with standard training](pbp-procedure-steps-not-significant.md) — related
+- [PBP simulation training reduced objectively assessed critical errors by 33% compared with standard training in a randomized trial of utility workers](pbp-simulation-reduces-critical-errors-33-percent.md) — related

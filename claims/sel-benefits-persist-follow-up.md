@@ -9,7 +9,6 @@ id: sel-benefits-persist-follow-up
 aliases: [sel-long-term-sustained-effects]
 evidence_strength:
 newest_evidence: 2026
-source_checked: 2026-11-05
 sources:
   - id: taylor-et-al-2017
     resource: "https://doi.org/10.1111/cdev.12864"
@@ -43,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 causal `r2`, 1 quant-synthesis `r?`, 1 review `r2` · `q3`–`q4` · `i1` small
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 Students who participate in social-emotional learning (SEL) programs retain gains in skills, attitudes, and behavior after the program ends, rather than showing only immediate post-intervention effects.
 
@@ -165,3 +164,4 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](mindfulness-sel-reduces-preschool-mental-health-difficulties.md) — related
 - [No statistically significant effects of SEL interventions for teachers were found at follow-up assessments](sel-teacher-interventions-no-significant-follow-up-effects.md) — related
 - [Greater belonging is consistently associated with more positive psychosocial outcomes](belonging-associated-positive-psychosocial-outcomes.md) — related
+- [End-of-treatment impacts of skill-targeted interventions fade substantially within months to years, according to multiple meta-analyses](skill-targeted-interventions-show-widespread-fadeout.md) — reports the opposite

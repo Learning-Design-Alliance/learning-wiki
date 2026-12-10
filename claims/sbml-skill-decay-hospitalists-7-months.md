@@ -75,3 +75,4 @@ Wilcoxon rank sum tests compared mean checklist scores at baseline and delayed r
 - [The authors report that in nuclear physics, around 40% of 60 students passed the exam, rising to approximately 73% counting only students who regularly attended lessons.](nuclear-physics-40-percent-pass-60-students.md) — related
 - [Retention at performance benchmarks is mixed: about 85% of participants maintained benchmarks at 12 months in two studies, while only 54.5% did in another](benchmark-retention-mixed-at-12-months.md) — related
 - [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — related
+- [All 37 surgeons reached the minimum passing standard at posttest after SBML, compared with one at pretest, in one group with no comparison group](sbml-cricothyrotomy-mastery-standard-attainment.md) — related

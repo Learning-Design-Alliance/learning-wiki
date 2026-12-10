@@ -51,3 +51,4 @@ Chi-square tests of association across the three largest course types (Introduct
 - [The Devalued/Ambivalent profile is significantly overrepresented in academically selective magnet schools, and Resistors are underrepresented there](devalued-ambivalent-profile-overrepresented-in-magnet-schools.md) — related
 - [Cluster membership is significantly associated with grade level but not gender](cluster-membership-grade-association.md) — related
 - [PLIC profile membership shows low autoregressive stability relative to affective constructs, suggesting epistemic profiles are comparatively malleable within a term](low-stability-plic-profile-membership.md) — related
+- [Learning strategy (cluster membership) is independent of experimental representation condition, suggesting pre-existing learner profiles.](strategy-independent-of-condition.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: tangkiengsirisin-2025
     resource: "https://doi.org/10.70730/UFRC4620"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Tangkiengsirisin 2025: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 <!-- title before 2026-10-15: Thai business undergraduates' vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group -->
 <!-- deprecated title (2026-10-05, overstated its evidence): Four weeks of out-of-class role-playing gamification with Mangomon significantly improved Thai undergraduates' business vocabulary test scores -->
@@ -73,3 +73,5 @@ The design is a single group of 21 students tested before and after, with no com
 - [A majority of students (circa 80%) reportedly keep playing Bioblox2.5D or BioBlox2D during school breaks after it is introduced in class](bioblox-majority-students-play-during-breaks.md) — related
 - [The RPG condition showed 21–27% higher one-week vocabulary retention than the control, whose retention declined](rpg-higher-one-week-retention-slang.md) — related
 - [Role-play leads elementary EFL learners to the highest vocabulary gain among four post-teaching activity types (M=19.27, SD=3.70)](role-play-highest-vocabulary-gain-elementary-efl.md) — related
+- [Perceptions of gamification for enhancing learner autonomy in vocabulary learning did not significantly change](quizizz-autonomy-perceptions-no-significant-change.md) — related
+- [Students' perceptions of gamification as a facilitator of vocabulary training significantly decreased after the intervention](quizizz-training-perceptions-significant-decrease.md) — related

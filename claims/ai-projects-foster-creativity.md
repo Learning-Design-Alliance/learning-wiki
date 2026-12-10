@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-19
+source_checked: 2026-12-05
 sources:
   - id: nathan-wang-2022
     resource: "http://dx.doi.org/10.21300/23.1.2023.2"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-19 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The authors argue AI projects make it easier for students to be original because the capacity for originality is proportional to the multiplicity of potential design decisions. [→ Nathan Wang 2022](#nathan-wang-2022)

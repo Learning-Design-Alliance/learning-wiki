@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-04
 sources:
   - id: amir-abdalla-minalla-2018
     resource: "https://doi.org/10.5539/elt.v11n3p1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Participants in the experimental group reportedly expressed themselves freely without the common anxiety and fear of making mistakes. [→ Amir Abdalla Minalla 2018](#amir-abdalla-minalla-2018)

@@ -10,7 +10,6 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-22
 sources:
   - id: stormark-km-2019
     title: Stormark KM 2019
@@ -24,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 

@@ -50,3 +50,4 @@ Comparison of participants' actual selections with model-based selections comput
 - [People significantly underestimate AI-assisted completion times on simple cognitive tasks, even though AI assistance saves little or no actual time (the speedup illusion)](speedup-illusion-ai-assisted-time-underestimation.md) — related
 - [Secondary school students selecting tasks without guidance base most selections on content and rarely on difficulty or support level](students-select-tasks-mostly-on-content.md) — related
 - [Most students' self-regulated task selections match instructional design principles, with the simple-to-complex principle least often fully applied](task-selections-match-instructional-design-principles.md) — related
+- [People generally minimize effort by selecting easier options and reduce effortful engagement over time](people-minimize-effort-selecting-easier-options.md) — related

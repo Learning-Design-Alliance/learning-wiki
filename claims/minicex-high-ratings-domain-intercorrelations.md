@@ -47,3 +47,4 @@ Analysis of the 1427 assessment forms' performance ratings; the article reports 
 
 ## Related Claims
 - [Across all 53 trainees, mean Mini-CEX ratings were highest in communication skills (7.26 ± 1.20) and lowest in organization and efficiency (6.79 ± 1.16)](mini-cex-mean-ratings-communication-highest.md) — related
+- [Most undergraduate medical students are positive about and find useful the mini-CEX as a formative assessment tool](mini-cex-positive-student-perceptions.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-05
+source_checked: 2026-12-10
 sources:
   - id: vula-et-al-2017
     resource: "https://doi.org/10.26822/iejee.2017131886"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Fifth-grade experimental classes scored significantly higher than control classes on the post-test of math word problems. [→ Vula et al. 2017](#vula-et-al-2017)
@@ -67,3 +67,4 @@ T-test comparison of fifth-grade groups: pre-test groups were equivalent (p=0.51
 ## Related Claims
 - [Learners benefited more from metacognitive instruction on complex, multi-operation and linguistically inconsistent word problems than on simple one-operation problems](metacognitive-instruction-benefits-complex-problems.md) — a narrower finding that bears on this claim
 - [Metacognitive instruction showed no statistically significant post-test advantage for third graders, whose groups differed at pre-test](metacognitive-instruction-third-grade-null-result.md) — related
+- [A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning](srl-problem-solving-metacognitive-effect.md) — a narrower finding that bears on this claim

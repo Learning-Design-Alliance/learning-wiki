@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: mora-gonzalez-jose-2020
     resource: "https://doi.org/10.3390/ijerph17030877"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Mora-Gonzalez Jose 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-08)
 
 ## Subclaims
@@ -56,3 +56,4 @@ Quasi-experimental non-randomized controlled trial with 112 college students (56
 - [Only the intervention group showed significant within-group CRF improvement from pre- to post-assessment](within-group-crf-gains-only-intervention-group.md) — a narrower finding that bears on this claim
 - [A 1-year school-based karate intervention improved cardiorespiratory fitness more than traditional PE lessons](karate-intervention-improves-cardiorespiratory-fitness.md) — related
 - [A 9-month afterschool physical activity program improved cardiorespiratory fitness and the cognitive control of working memory, with ERP evidence of more effective cognitive control](kamijo-afterschool-fitness-working-memory.md) — related
+- [Cardiorespiratory fitness improved in the CVE and control groups but significantly decreased in the CE group after the 10-week intervention](cve-improves-cardiorespiratory-fitness-ce-decreases.md) — related

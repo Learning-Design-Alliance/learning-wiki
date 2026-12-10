@@ -56,3 +56,4 @@ Written practicality survey administered before the effectiveness test to 16 ins
 - [Teachers rated current student critical thinking as moderate and need for the model as highest](teacher-needs-survey-critical-thinking.md) — related
 - [Experts judged the contextual mathematical thinking learning model valid, with an average evaluation score of 4.23](cmtl-model-expert-validation.md) — related
 - [Observed implementation of the model was practical: learning-activity elements averaged in the good category and 85.7% of students responded positively](cmtl-model-practicality-observations.md) — related
+- [Worksheet performance in the data collection syntax reached good-to-very-good categories, while stimulation and problem identification syntaxes were difficult to achieve](cdl-later-syntaxes-good-very-good-performance.md) — related

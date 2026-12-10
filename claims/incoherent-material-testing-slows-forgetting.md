@@ -68,3 +68,4 @@ Follow-up t-tests within Experiment 2 conditions: the restudy condition showed a
 - [Testing effect disappears for a coherent complex text but reappears, as reduced forgetting, when the same sentences are scrambled](testing-effect-disappears-coherent-text-reappears-scrambled.md) — related
 - [The retention-interval main effect shows forgetting occurred over one week in both experiments](one-week-forgetting-main-effect-both-experiments.md) — related
 - [Scrambling sentence order successfully disrupted text coherence as measured by latent semantic analysis](scrambling-disrupted-text-coherence-lsa.md) — related
+- [Test scores decline between one and four weeks regardless of practice amount in Experiment 2](retention-interval-decline-exp2.md) — related

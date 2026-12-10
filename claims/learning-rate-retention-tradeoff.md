@@ -78,3 +78,5 @@ The review reports, citing Smith, Ghazizadeh and Shadmehr (2006), evidence from 
 - [Interleaved practice produces superior long-term retention and transfer compared with blocked practice, despite blocked practice yielding faster gains during training](interleaving-beats-blocking-long-term.md) — a narrower finding that bears on this claim
 - [Process data show interleaved practice slows progression on the procedure-selection skill of deciding whether to convert fractions, yet yields better pre-post gains](procedure-selection-practice-interleaved-process-data.md) — a narrower finding that bears on this claim
 - [Flashcard training focus did not differentially affect reading accuracy, and no speed-accuracy trade-off occurred](no-speed-accuracy-tradeoff-flashcard-focus.md) — related
+- [Difficulty during studying is a misleading sign that one is not learning](study-difficulty-misleading-sign-of-learning.md) — a broader claim this one bears on
+- [The slow learning module accounts for more than half of total adaptation by the end of the first learning block](slow-module-majority-short-term-adaptation.md) — related

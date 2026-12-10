@@ -63,3 +63,4 @@ Immediate post-workshop Likert feedback survey (Kirkpatrick level 1) in the pilo
 - [Attendees rate the streamlined train-the-trainer workshop highly satisfactory](ft-workshop-satisfaction-ratings.md) — related
 - [Students rated educational workshops the most desired program development, above higher stipends](konkoly-survey-workshops-most-wanted.md) — related
 - [Students rate USEQIP lab activities highly on interest, relevance, and novelty](useqip-lab-likert-ratings-high.md) — related
+- [Teachers rated the RP training as predominantly relevant but used the RP methods only to a small extent](teachers-rate-rp-training-relevant-low-use.md) — related

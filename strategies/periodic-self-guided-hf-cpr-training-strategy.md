@@ -49,6 +49,7 @@ The authors recommend that after initial instruction, students should undertake 
 - [Daily self-led skill drills with automated simulator feedback to maintain neonatal resuscitation skills](daily-skill-drills-simulator-feedback-strategy.md)
 - [Sustain simulation skills through ongoing practice opportunities, logbook signoffs, designated skills leads, collaborative partnerships and equipment maintenance](us-pivc-skill-maintenance-strategies.md)
 - [Sustain resuscitation skills with daily practice, equipment checks, supportive supervision, and periodic refresher training](hbb-ongoing-practice-and-refresher-strategy.md)
+- [Repeat generic-skill training at every meeting and practice it over an extended period so skills internalize](repeated-generic-skill-training-each-meeting.md)
 
 ## Examples
 -

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: silveira-breno-wellington-mesquita-2022
     resource: "https://doi.org/10.1590/0100-6991e-20223095"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the post-test, all 51 participants stated the simulation trained motor coordination and the brain for 2D perception, allowed better understanding of laparoscopy, consolidated learning, and should be used before the real situation. [→ Silveira Breno Wellington Mesquita 2022](#silveira-breno-wellington-mesquita-2022)

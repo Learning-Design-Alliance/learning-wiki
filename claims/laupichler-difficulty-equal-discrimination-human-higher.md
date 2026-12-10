@@ -54,3 +54,4 @@ Second-hand citation: the review reports this result from a paper by Laupichler 
 - [Discriminative power peaks for questions of moderate difficulty (0.4–0.7) and declines at both extremes in both groups](discrimination-peaks-moderate-difficulty.md) — related
 - [Item analysis found acceptable discriminatory quality in student-authored questions, with only two of 300 most-answered questions below the local r-pbis threshold](student-authored-question-quality-item-analysis.md) — related
 - [Second-year student-authored questions were significantly easier and less discriminatory than first-year questions](year2-questions-easier-less-discriminatory.md) — related
+- [Immunology examination true/false items were easier, more discriminating, and more reliable than Microbiology examination items](immunology-tf-items-easier-more-discriminating.md) — related

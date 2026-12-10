@@ -49,3 +49,4 @@ Independent-samples t-test on MLTA post-test for all 70 students (t = .914, df =
 - [Mathematical proof was the most difficult MLTA component for students in both teaching approaches](mathematical-proof-most-difficult-mlta-item.md) — related
 - [Metacognitive teaching-learning produced higher MLTA post-test scores and N-gain than conventional teaching among medium-MPK students, but not among low-MPK students or the total sample](mtl-better-mlta-medium-mpk-only.md) — related
 - [Students' mathematical prior knowledge strongly influences MLTA: the higher the MPK, the higher the MLTA and its N-gain in both teaching approaches](mpk-influences-mlta.md) — related
+- [Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation](cirgi-mean-differences-all-metacognitive-indicators.md) — related

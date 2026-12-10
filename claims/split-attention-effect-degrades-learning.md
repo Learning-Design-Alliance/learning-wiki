@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 theoretical `r2` · `q3`–`q4` · `i2` medium · n=2426 (58 independent comparisons)
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 When learners must mentally integrate information that is physically or temporally separated — such as a diagram and its explanatory text presented apart — working memory resources are consumed by search-and-match processes, degrading learning relative to integrated presentations.
 
@@ -215,3 +215,4 @@ Boundary conditions follow from the same mechanism. Integration benefits are lar
 - [A diagram-only format is processed faster than integrated or conventional formats when text is redundant, and integrated formats are processed faster than conventional split-source formats](diagram-only-fastest-redundant-text-exp4.md) — related
 - [Physical integration of text and diagrams yields no benefit when the sources of information are independently intelligible (redundant)](integration-no-benefit-redundant-sources-exp2.md) — reports the opposite
 - [In an industrial training setting, integrated instructions produced superior written test performance to conventional split-source instructions over a 3-month period when material required mental integration to be understood](integrated-instructions-superior-written-tests-exp1.md) — a narrower finding that bears on this claim
+- [The authors attribute the null knowledge effect to split-attention between two simultaneous information sources and to the immersive format increasing cognitive workload](split-attention-explanation-vr-null-effect.md) — a narrower finding that bears on this claim

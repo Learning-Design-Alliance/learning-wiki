@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-08
+source_checked: 2026-12-06
 sources:
   - id: kaneko-regina-mayumi-utiyama-2022
     resource: "https://doi.org/10.1371/journal.pone.0274239"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Among 28 facilitators who built a scenario with ForPEC version 1.3, agreement was 100% on statements 1 and 2, 100% on statement 5 (27 respondents; one did not use the examples) and 96.43% on statement 4, but 25% did not agree that the form was easy to use: 4 (14.29%) neither agreed nor disagreed and 3 (10.71%) disagreed. [→ Kaneko Regina Mayumi Utiyama 2022](#kaneko-regina-mayumi-utiyama-2022)

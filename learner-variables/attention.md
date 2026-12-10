@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 260 claims (166 show a difference, 57 mixed, 37 no difference) · 192 studies (70 causal, 44 associational, 34 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 40 of 192 report an effect size · 252 claims rest on one study
+> **Evidence** · 265 claims (168 show a difference, 59 mixed, 38 no difference) · 197 studies (75 causal, 44 associational, 34 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 41 of 197 report an effect size · 256 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -307,6 +307,11 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Both experimental and control groups improved on D2 attention performance over time, with the greater gain in the experimental group once pretest levels were controlled](../claims/both-groups-improved-d2-gain-greater-experimental.md) [+M] — measured as an outcome of the instruction studied
 - [Both training forms improved attention control in training and competition, with mixed effects on cognitive interference](../claims/shared-attention-control-improvement.md) [~M] — measured as an outcome of the instruction studied
 - [Visual attention gains from the maths app are independent of the intervention's mathematics learning gains](../claims/attention-gains-independent-of-math-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Two nights of 9-h recovery sleep were insufficient to return sustained attention and subjective sleepiness to baseline after a week of sleep restriction](../claims/cl-two-recovery-nights-insufficient.md) [+M] — measured as an outcome of the instruction studied
+- [Book-sharing training improved child sustained attention at 6-month follow-up on the ECVT, while observed free-play attention improved only at post-test](../claims/bebs-child-attention-follow-up-benefit.md) [~M] — measured as an outcome of the instruction studied
+- [Control-group children showed no significant improvement in attention, preference, or willingness to participate after traditional physical courses](../claims/cl-control-group-no-mentality-gains.md) [-M] — measured as an outcome of the instruction studied
+- [With both child and classroom covariates, Brain Games showed positive impacts on global EFs, prosocial behavior, and attention control and impulsivity](../claims/bg-model4-positive-impacts.md) [+M] — measured as an outcome of the instruction studied
+- [With child covariates, Brain Games showed marginal positive impacts on regulation-related behaviors and attention control and impulsivity, but negative effects on global EF and marginal increases in discipline problems](../claims/bg-model2-mixed-classroom-impacts.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

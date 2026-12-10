@@ -47,6 +47,7 @@ The article recommends that improvements in students' social-emotional competenc
 - [Social Awareness Instruction with Current Events](social_awareness_instruction_with_current_events.md)
 - [Practice Responsible Decision-Making](practice_responsible_decision-making.md)
 - [Regular mood plotting with the mood meter to build self-regulation and relationship management](mood-meter-plotting-strategy.md)
+- [Provide broad play opportunities through scientific approach-based learning to improve problem-solving abilities](broad-play-opportunities-scientific-approach-strategy.md)
 
 ## Examples
 -

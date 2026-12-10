@@ -51,3 +51,6 @@ Multivariate interaction analysis in the randomized pretest-posttest study showe
 - [EITP significantly improves both trait EI (EQ-i factors) and skill-based EI (STEU and STEM) after the intervention](eitp-improves-eqi-and-steu-stem.md) — related
 - [Control-group students showed no improvement in emotional competence over the seven-week period](control-group-no-ei-improvement.md) — related
 - [Ten-session social-emotional skills training significantly increased elementary teachers' total social-emotional intelligence and its components compared to control](sel-training-increases-teacher-social-emotional-intelligence.md) — possibly the same claim (merge candidate)
+- [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related
+- [The programme was not effective for the intrapersonal and stress management scales](intrapersonal-stress-scales-not-improved.md) — reports the opposite
+- [The socio-emotional program significantly improved emotional intelligence (EQ-i total, partial η² = 0.57) in third-grade students](socio-emotional-program-improved-eq-i-emotional-intelligence.md) — related

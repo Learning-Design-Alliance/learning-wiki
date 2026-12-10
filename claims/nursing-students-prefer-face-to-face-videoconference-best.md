@@ -73,3 +73,4 @@ Within the teaching-methodologies theme, students valued videoconferences most: 
 - [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — related
 - [Interviewed students rated micro-lectures highly but online exercises poorly, and most preferred traditional face-to-face teaching](mbfl-interviews-lectures-vs-exercises.md) — related
 - [Students who met via videoconference were more likely to prefer online meetings than students who met in person](mcf-online-meeters-prefer-online-meetings.md) — reports the opposite
+- [During the COVID-19 pandemic, most universities providing web-based distance education used a combination of synchronous and asynchronous teaching](covid-universities-synchronous-asynchronous-web-learning.md) — related

@@ -57,3 +57,4 @@ The article’s stated central finding, presented in the abstract as evidence on
 - [The entrance-age achievement association is especially pronounced among children from upper-income families](entrance-age-gap-largest-upper-income-families.md) — related
 - [Test scores measure accumulated knowledge at a moment in time, not innate student ability](test-scores-measure-opportunity-not-innate-ability.md) — a broader claim this one bears on
 - [Older entrants show higher kindergarten growth rates but lower growth rates in 1st and 2nd grades](entry-age-growth-rate-tradeoff.md) — related
+- [Variance in accumulated knowledge rises between 37 and 56 percent from kindergarten to the end of high school, with most accumulation in the earliest grades](knowledge-variance-rises-37-56-percent-kindergarten-to-high-school.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 1980
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: glenberg-1980
     resource: "https://doi.org/10.3758/bf03213772"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 1980 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 1980 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In Experiment 3 the lag-by-list-by-retention-interval interaction only approached significance (F(1,56) = 3.37, p = .07), but the lag effect in List 2 tested immediately was significant [F(1,28) = 6.67]. [→ Glenberg 1980](#glenberg-1980)
@@ -71,3 +71,4 @@ Floor-effect check in Experiment 3 comparing twice-presented to once-presented w
 - [Recall of words repeated across lists spaced up to 1 week follows a proportionality rule: recall is better after short spacing at short retention intervals but better after long spacing at long retention intervals](proportionality-rule-long-spacing-weeks.md) — related
 - [With constant judgment standards, the same-different orienting task at repetitions did not affect the within-list lag effect, arguing against inattention and encoding-variability explanations](same-different-task-no-lag-interaction.md) — related
 - Unintentional learning of word associations occurs when items co-occur in the focus of attention — related
+- [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](distributed-beats-clustered-and-massed.md) — related

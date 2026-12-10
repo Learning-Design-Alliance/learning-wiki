@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: baxmann-martin-2024
     resource: "https://doi.org/10.1186/s12909-024-06425-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Orthodontic students in scenario-based simulations scored significantly higher on communication assessment scales than those receiving traditional lecture-based training. [→ Baxmann Martin 2024](#baxmann-martin-2024)

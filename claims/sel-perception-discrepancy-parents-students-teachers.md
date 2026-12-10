@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: asadi-2026
     resource: "https://doi.org/10.1111/bjep.70044"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Two-way repeated-measures ANOVA revealed a significant main effect of informant group on SEL composite ratings, with parents (M = 4.03) higher than students (M = 3.86) and teachers lowest (M = 3.68); a group × grade interaction meant that in third grade students did not differ from parents or teachers, in fifth grade students differed only from teachers, and all three groups differed only in seventh and ninth grades. [→ Asadi 2026](#asadi-2026)

@@ -48,3 +48,7 @@ The editorial reports, citing the 1999 TIMSS-R comparative assessment of eighth 
 ## Related Claims
 - [U.S. students' relative performance on international science and mathematics exams declines with grade level](us-timss-relative-performance-declines-with-grade-level.md) — a broader claim this one bears on
 - [On nationally normed state tests through 2002, computation scores declined while reasoning scores rose or held steady](state-test-computation-declined-reasoning-rose.md) — related
+- [Czech Republic average grade 8 mathematics achievement declined significantly between 1995 and 1999 and was not measurably different from the United States in 1999](czech-republic-significant-decline-1995-1999.md) — related
+- [Japanese and Hong Kong SAR eighth-graders were among the highest achieving on the TIMSS 1995 mathematics assessment and not significantly different from each other](japan-hong-kong-highest-1995-not-different.md) — related
+- [U.S. eighth-graders scored significantly lower on TIMSS mathematics than peers in the other participating countries in 1995, and participating countries again outscored the U.S. in 1999 except the Czech Republic](us-eighth-graders-significantly-lower-timss-mathematics.md) — related
+- [U.S. eighth-grade mathematics textbooks cover far more topics than Japanese textbooks](us-math-textbooks-more-topics-than-japan.md) — related

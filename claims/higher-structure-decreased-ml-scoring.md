@@ -49,3 +49,4 @@ Spearman's rho correlation across 17 items between Structure level (alignment to
 - [Higher Complexity of assessment items is associated with decreased ML scoring model performance](higher-complexity-decreased-ml-scoring.md) — related
 - [No significant differences in ML model performance across the three science item contexts](no-context-difference-ml-performance.md) — related
 - [No correlation between evenness of response score distribution and ML model performance](no-correlation-evenness-ml-performance.md) — related
+- [The type of assessment structure chosen will have an important influence on the design of items](assessment-structure-influences-item-design.md) — related

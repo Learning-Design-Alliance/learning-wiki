@@ -64,3 +64,4 @@ Quasi-experimental one-group pretest–posttest study (Noh et al. 2020, South Ko
 - [The web-based PFA simulation program improves nurses' problem-solving ability more than e-book self-learning (medium effect)](web-pfa-sim-improves-problem-solving.md) — related
 - [A web-based PFA simulation program raised nurses' self-reported disaster response competence more than e-book self-learning (medium effect)](web-pfa-sim-raises-disaster-competencies.md) — related
 - [Virtual reality simulation training combined with skills training produces higher emergency care capability ratings than conventional training in reserve nurses](vr-simulation-higher-emergency-care-capability.md) — related
+- [Case-based small-group emergency education increased care workers' self-efficacy in coping with emergencies more than lecture-based education](cbl-program-increased-coping-self-efficacy.md) — related

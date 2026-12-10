@@ -52,3 +52,4 @@ Cross-sectional SEM analysis of survey data from 566 Chinese non-English majors;
 - [Positive academic emotions strongly predict agentic engagement](pae-predict-agentic-engagement.md) — related
 - [Perceived teacher autonomy support positively predicts university EFL students' agentic engagement, with mastery-approach goals as a mediator](autonomy-support-predicts-agentic-engagement-map-mediated.md) — possibly the same claim (merge candidate)
 - [Perceived controlling teaching negatively predicts university EFL students' agentic engagement despite a positive indirect path through performance-approach goals](controlling-teaching-negatively-predicts-agentic-engagement.md) — related
+- [Supplemental analyses show the four engagement aspects predict perceived autonomy-supportive teaching with roughly equal magnitude, qualifying the uniqueness of agentic engagement](engagement-aspects-roughly-equal-predictors.md) — related

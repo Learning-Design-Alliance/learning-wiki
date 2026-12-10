@@ -13,7 +13,7 @@ generated:
 # Access
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 142 claims (106 show a difference, 26 mixed, 10 no difference) · 110 studies (40 associational, 17 design, 16 causal, 16 review, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 110 report an effect size · 137 claims rest on one study
+> **Evidence** · 147 claims (109 show a difference, 26 mixed, 12 no difference) · 111 studies (40 associational, 17 causal, 17 design, 16 review, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 111 report an effect size · 142 claims rest on one study
 
 ## Description
 Whether a learner can perceive and operate the material at all: device, bandwidth, screen reader, captions, motor demands. Distinct from [digital literacy](digital-literacy.md), which is whether they can *drive* it. Access is binary in a way the other dimensions are not — a design that cannot be perceived does not teach less, it teaches nothing — which is why it is checked rather than optimised.
@@ -194,6 +194,11 @@ Whether a learner can perceive and operate the material at all: device, bandwidt
 - All focus group participants expressed the need for information and confirmation about their actions, and screen-reader desynchronisation forced visually impaired participants into extra non-task actions [+M] — learners who differ on it differ in outcomes
 - [Focus group participants with and without visual impairment correctly identified a decreasing function and three spectral emission peaks via audio sonification](../claims/sonouno-audio-identification-peaks-decreasing-function.md) [-M] — learners who differ on it differ in outcomes
 - [The technology domain received the lowest Hybrid satisfaction rating, and Hybrid participants reported technological problems accessing videos due to limited internet](../claims/technology-barriers-dilute-hybrid-learning.md) [+M] — measured as an outcome of the instruction studied
+- [A 10-week hemsball shooting training program significantly improved fine motor precision, fine motor integration, and manual dexterity in hearing-impaired children aged 7-11](../claims/hemsball-training-improves-fine-motor-hearing-impaired.md) [+M] — measured as an outcome of the instruction studied
+- [Control-group pre-test and post-test mean scores were very close on all three Bot-2 sub-tests over the 10 weeks](../claims/hemsball-control-group-no-fine-motor-change.md) [-M] — measured as an outcome of the instruction studied
+- [The authors interpret the hemsball training program as improving manual dexterity more than fine motor precision and fine motor integration](../claims/hemsball-manual-dexterity-greatest-gain.md) [+W] — measured as an outcome of the instruction studied
+- [The effect of hemsball shooting techniques on motor proficiency did not differ significantly according to gender, with positive effects on both girls and boys](../claims/hemsball-motor-gains-no-gender-difference.md) [+M] — measured as an outcome of the instruction studied
+- [The interaction between groups and time was not significant in the repeated-measures two-way ANOVA on motor proficiency](../claims/hemsball-group-time-interaction-not-significant.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

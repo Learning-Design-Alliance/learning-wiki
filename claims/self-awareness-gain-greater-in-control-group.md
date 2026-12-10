@@ -55,3 +55,4 @@ GEE analysis of MINS self-awareness pre/post scores in the quasi-experiment; the
 - [Subscale SDLR differences between FCM and CTM groups were not statistically significant, with self-control the one subscale where the CTM group was at best](fcm-subscale-differences-nonsignificant-self-control.md) — related
 - Students taught with the flipped classroom strategy scored significantly higher on a self-regulated learning skills scale than traditionally taught students — related
 - [Experimental-group students' self-regulated learning skills scores rose significantly from pre-test to post-test under the flipped classroom strategy](fcrs-pre-post-srls-gain.md) — related
+- [L2B intervention-group students showed statistically significantly higher self-awareness than controls after the intervention](l2b-higher-self-awareness-post-intervention.md) — reports the opposite

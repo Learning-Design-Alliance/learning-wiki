@@ -9,7 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: luotong-hui-2021
     resource: "https://doi.org/10.1007/s10648-021-09604-x"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2021 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Students performed significantly better on a 7-day delayed test after retrieval practice than after restudy in Experiment 1 (d = .25). [→ Luotong Hui 2021](#luotong-hui-2021)
@@ -76,3 +76,4 @@ Experiment 2, a mixed two-factor design with 124 university students (individual
 - [Prequestions and postquestions yield equivalent delayed multiple choice performance, both exceeding restudy](prequestions-postquestions-equivalent-multiple-choice.md) — a narrower finding that bears on this claim
 - [Retrieval practice (testing) often appears no better than restudying in the short term but produces better long-term retention, even without feedback](testing-effect-learning-performance-dissociation.md) — related
 - [Using tests as learning events—retrieval practice rather than restudying—produces better long-term recall, yields metacognitive diagnostic benefits, and potentiates later study even when retrieval fails](testing-as-learning-event-enhances-retention.md) — a broader claim this one bears on
+- [Retrieval practice during learning produces substantially better long-term retention than repeated studying](retrieval-practice-beats-repeated-study-long-term-retention.md) — possibly the same claim (merge candidate)

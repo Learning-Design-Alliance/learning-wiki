@@ -59,3 +59,4 @@ The study's central contribution is methodological: by instrumenting each proces
 - [Peer review helped students notice their own mistakes through reviewing others' work](peer-review-reveals-own-mistakes.md) — related
 - [Over 60% of Feedback participants reported noticing the peer attention cues, though the authors argue influence may also be unconscious](peer-attention-cue-awareness-self-report.md) — related
 - [Checking feedback after a non-maximal, non-terminal submission is associated with a higher probability of scoring higher on the next submission](checking-feedback-raises-next-submission-score-probability.md) — related
+- [Peer modelling plus discussion increased positive peer feedback relative to a non-peer modelled example, but not relative to peer modelling without discussion](peer-modelling-discussion-positive-feedback.md) — related

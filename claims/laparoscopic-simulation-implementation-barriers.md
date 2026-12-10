@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: vega-ochoa-ad-2026
     resource: "https://doi.org/10.1186/s12909-026-10009-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Included implementation evidence maps barriers of cost, equipment availability, maintenance, faculty training, lack of standardized protocols and institutional inequalities, particularly relevant for Latin American and other resource-constrained contexts. [→ Vega Ochoa AD 2026](#vega-ochoa-ad-2026)
@@ -82,3 +82,4 @@ Narrative mapping across included studies, notably the Wilkinson et al. systemat
 - [Physics capacity development in Africa is constrained by lack of research facilities, low doctoral enrolment and graduates, low publication output, and few research institutes and industry opportunities.](african-physics-capacity-challenges.md) — related
 - [The authors assert that VR laboratory simulation democratizes learning opportunities at a fraction of the cost](vr-labs-democratize-access-assertion.md) — reports the opposite
 - [Infrastructure, educator, socioeconomic, and gender barriers severely constrain STEM education in underdeveloped regions](stem-infrastructure-barriers-underdeveloped-regions.md) — a narrower finding that bears on this claim
+- [Implementing ECD faces four stated challenges: upfront resource investment, dependence on proper infrastructure, barrier-forming terminology and jargon, and the need for a fresh perspective on evidence](ecd-implementation-challenges-four-barriers.md) — related

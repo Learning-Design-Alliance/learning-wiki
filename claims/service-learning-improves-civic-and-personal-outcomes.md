@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-05
 sources:
   - id: naval-2022
     resource: "https://doi.org/10.3390/educsci12040240"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students in integrated quality projects using service-learning reported improvements in self-efﬁcacy, self-esteem, positive attitudes towards school, and increased community-participation behaviors. [→ Naval 2022](#naval-2022)
@@ -101,3 +100,4 @@ A second reviewed finding attributes greater social responsibility, community aw
 - [Project-based learning improves learning attitudes, long-term retention, and skill development, often in interdisciplinary environments](pbl-improves-attitudes-retention-skills.md) — related
 - [Teachers reported improved confidence and relationship building as social and personal benefits of community involvement in the responsive PD program](confidence-and-bonding-benefits-of-responsive-cop.md) — related
 - [Providing constructive feedback and role-playing opportunities is reported to have a significant and positive impact on students' confidence and self-esteem](feedback-role-playing-confidence-self-esteem.md) — related
+- [Service-learning is associated with teamwork gains in the experimental group only, while leadership improves in both groups and civic-social competences show no between-group differences at posttest](sl-teamwork-gain-eg-only-leadership-both-groups.md) — related

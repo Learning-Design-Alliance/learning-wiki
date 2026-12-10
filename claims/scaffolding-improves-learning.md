@@ -9,7 +9,6 @@ id: scaffolding-improves-learning
 aliases: [scaffolding-improves-learning-outcomes]
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-05
 sources:
   - id: belland-et-al-2017
     resource: "https://doi.org/10.3102/0034654316670999"
@@ -35,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r2` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 Learners who receive support — hints, prompts, models, or structured tools — during instruction show better learning outcomes than those given no support or less contingent support. Whether the support is faded did not change the effect in the one meta-analysis recorded here (Belland et al. 2017), so fading is a design recommendation from scaffolding theory, not a condition these entries show the benefit depends on.
 <!-- deprecated (2026-10-05, the Belland entry found no difference by fading): Learners who receive temporary, adaptive support — hints, prompts, models, or structured tools — during instruction show better learning outcomes than those left to unsupported discovery, provided the support is faded as competence develops. -->
@@ -169,3 +168,6 @@ A systematic review of scaffolding research in primary/secondary teacher–stude
 - [Scaffolded hints were followed by greater confusion decrease in high-cognitive-load and low-confusion conceptual contexts](scaffolded-hints-confusion-decrease-contexts.md) — a narrower finding that bears on this claim
 - [Reviewed evidence supports positive effects of computer-assisted instruction, project-based instruction, and educational games on STEM education](cai-pbl-games-positive-effects-stem.md) — related
 - [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-scaffolding-no-gameplay-differences-yoked-rct.md) — a narrower finding that bears on this claim
+- [Bayesian Evaluation and Assessment finds help promotes long-term learning and scaffolds the current problem](bea-help-promotes-learning-and-scaffolding.md) — a narrower finding that bears on this claim
+- [Scaffolds such as prompts, thinking aloud, checklists, and expert models helped students learn difficult tasks](rosenshine-scaffolds-difficult-tasks.md) — a narrower finding that bears on this claim
+- [Students given scaffolding questions performed better than students given hints that told the same information on a set of 4 items, though the results were not always statistically significant](scaffolds-outperform-tell-hints-assistment.md) — a narrower finding that bears on this claim

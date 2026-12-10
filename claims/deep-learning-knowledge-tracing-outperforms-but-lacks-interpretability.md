@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: mixed
 newest_evidence: 2021
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 recheck_by: 2024
 sources:
   - id: shuanghong-shen-2021
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` The review asserts deep learning KT models exhibit superior performance compared to Bayesian and logistic models while leaving significant room for improvement in interpretability and explainability. [→ Shuanghong Shen 2021](#shuanghong-shen-2021)
@@ -82,3 +82,4 @@ Narrative review summary of the fundamental models section, with no pooled compa
 - [The survey reports, citing Qiu et al., that BKT consistently overestimates the accuracy of students' answers when a day or more has elapsed since their previous responses.](bkt-overestimates-accuracy-after-a-day-elapses.md) — related
 - [COTUTOR outperforms BKT, DKT, and Code-DKT across all evaluation metrics on the EdNet KT1 benchmark](cotutor-outperforms-baselines-ednet-benchmark.md) — a narrower finding that bears on this claim
 - [SAINT achieved state-of-the-art knowledge tracing performance with a dramatic AUROC improvement when trained on EdNet-KT1](saint-sota-on-ednet-kt1.md) — related
+- [The authors assert that the lack of interpretability of DLKT models has painfully impeded their practical applications](dlkt-interpretability-impedes-practical-application.md) — related

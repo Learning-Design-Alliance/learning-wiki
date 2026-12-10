@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-05
 sources:
   - id: maskur-2020
     resource: "https://doi.org/10.12973/eu-jer.9.1.375"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Maskur 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-01)
 
 ## Subclaims
@@ -61,3 +60,4 @@ Quasi-experimental posttest-only comparison of two experimental classes, one tau
 - [Grade-ten students taught with problem-based learning achieved higher mathematics critical thinking scores than students taught with conventional learning](pbl-higher-critical-thinking-than-conventional.md) — related
 - [Students taught with C-K theory-based lesson plans achieved higher creativity scores than those taught with regular lesson plans](ck-theory-lesson-plans-higher-creativity-scores.md) — related
 - [Students' mathematical creative thinking ability is lowest on complex tasks requiring idea extension and linking facts to mathematical models](creative-thinking-lowest-on-complex-tasks.md) — related
+- [PBL combined with computer simulation significantly improves students’ creative thinking skills compared with PBL only and conventional instruction](pbl-simulation-improves-creative-thinking-physics.md) — related

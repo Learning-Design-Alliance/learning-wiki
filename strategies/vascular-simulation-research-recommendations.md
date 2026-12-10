@@ -63,6 +63,7 @@ The review's forward-looking recommendations for integrating simulation into vas
 - [Enhance lacrimal irrigation simulation training with force-sensitive gloves, longitudinal validation, and motion analytics](future-enhanced-simulation-validation-motion-analytics.md)
 - [Develop structured in vitro training curricula with objectively evaluated procedural metrics for endovascular skills](structured-in-vitro-endovascular-curriculum-strategy.md)
 - [Incorporate a 2-week mentored simulation course into vascular resident training](two-week-mentored-vascular-simulation-course.md)
+- [Include long-term follow-up assessments of outcomes and mechanisms in intervention studies to enable a model-based theory of persistence and fadeout](long-term-followup-and-mechanism-assessments.md)
 
 ## Examples
 -

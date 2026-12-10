@@ -100,3 +100,4 @@ Table I comparison of solo-phase exam percentages between female (N=521) and mal
 - [Prospective teachers' prior knowledge (half-length FCI) showed no significant relationship with the quality of the tasks they created](fci-prior-knowledge-unrelated-to-task-quality.md) — related
 - [On average there was no gender difference in course performance, though the two largest absolute gains were both women](tlp-gender-performance-pattern.md) — reports the opposite
 - [Statistically significant gender gaps favoring men appear on physics concept inventories at pretest and posttest](gender-gaps-physics-concept-inventories.md) — a broader claim this one bears on
+- [In gender comparisons, g identifies males as learning more far more often than d does, confirming g's bias in favor of higher pretest populations](normalized-gain-overestimates-gender-inequities.md) — related

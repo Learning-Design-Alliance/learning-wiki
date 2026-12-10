@@ -75,3 +75,5 @@ Correlational analysis of all measured variables (Table 1) among 188 adult learn
 - [Dashboard use raises self-efficacy and cognitive strategy use but not intrinsic motivation](srl-lad-raises-self-efficacy-strategies.md) — related
 - [The AES correlates positively with autonomous motivation and negatively with controlled motivation (Study 2)](aes-correlates-autonomous-controlled-motivation.md) — related
 - [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](high-stakes-exams-reduce-intrinsic-motivation.md) — related
+- [In a digital game-based learning setting, self-efficacy and learning motivation positively affect learning performance, and emotional state negatively affects learning motivation and self-efficacy](sct-paths-dgbl-motivation-performance.md) — related
+- [Self-regulation, intrinsic motivation, and self-efficacy were significantly positively correlated at the follow-up measurement](self-regulation-motivation-self-efficacy-correlated-follow-up.md) — related

@@ -47,3 +47,4 @@ Maximum likelihood analysis of the Averell and Heathcote (2009) cued recall data
 
 ## Related Claims
 - [Bayesian model selection favoring the power function of forgetting under both explicit and implicit instructions](bayesian-model-selection-favors-power-forgetting-function.md) — reports the opposite
+- [Deviance is preferable to Pearson's X² for assessing goodness of fit after maximum-likelihood parameter estimation](deviance-preferred-over-pearson-chi-square.md) — related

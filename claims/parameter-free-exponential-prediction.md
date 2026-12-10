@@ -70,3 +70,4 @@ Secondary analysis of Kail (1988, Exp. 2) data on four tasks (mental rotation, m
 ## Related Claims
 - [The youth-adult slowing coefficient declines nonlinearly with age, well described by an exponential function](slowing-coefficient-declines-exponentially.md) — a broader claim this one bears on
 - [The multiplicative model holds for practiced performance: predicted slowing coefficients still characterize youth-adult RTs after extended practice](practice-preserves-slowing-coefficient.md) — related
+- [Parameter estimates of the quadratic and exponential models are consistent across independent longitudinal samples](quadratic-exponential-parameters-consistent-across-samples.md) — related

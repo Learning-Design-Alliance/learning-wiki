@@ -82,3 +82,5 @@ Descriptive distribution analysis of final grades across the 2021–2024 academi
 - [Hands-on model practice shifted the distribution of performance grades, with more excellent and fewer poor scores than video-and-literature training alone](model-practice-performance-grade-distribution.md) — related
 - [Interactive learning students significantly outperformed traditional learning students on the cumulative final examination](interactive-finalexam-outperforms-traditional.md) — related
 - [Pre-shift web modules with chief-complaint-themed shifts did not improve multiple-choice exam scores compared with standard learning in the EM clerkship](flipped-em-clerkship-no-exam-improvement.md) — related
+- [Flipped-teaching students outperformed controls in retained learning effectiveness on national model exams taken after the course ended](flipped-electronics-retained-effectiveness.md) — related
+- [The BOPPPS score advantage concentrated in the 80–89 band, with more control students in the 70–79 band, in a post-hoc reading of the score distribution](boppps-score-range-80-89-gain-pattern.md) — a narrower finding that bears on this claim

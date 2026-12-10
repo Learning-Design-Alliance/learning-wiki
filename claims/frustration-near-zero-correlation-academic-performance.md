@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: strong
 newest_evidence: 2021
-source_checked: 2026-12-01
+source_checked: 2026-12-10
 sources:
   - id: camacho-morles-2021
     resource: "https://doi.org/10.1007/s10648-020-09585-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i0` negligible
-> **Currency** · newest study 2021 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i0` Across 9 independent samples (N = 1,418), frustration shows no significant relation with academic performance (ρ = -.02, 95% CI -.11 to .07). [→ Camacho-Morles 2021](#camacho-morles-2021)

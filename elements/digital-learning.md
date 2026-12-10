@@ -13,7 +13,7 @@ generated:
 # Digital Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 79 claims (43 for, 32 mixed, 4 against) · 63 studies (29 causal, 9 review, 7 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 6 of 63 report an effect size · 78 claims rest on one study
+> **Evidence** · 81 claims (45 for, 32 mixed, 4 against) · 65 studies (31 causal, 9 review, 7 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 7 of 65 report an effect size · 80 claims rest on one study
 
 ## Description
 Digital learning is the element in which instruction, resources, or interaction are mediated through digital tools, platforms, or networks. It is useful when learners need flexible access, interactive media, or non-linear exploration.
@@ -118,6 +118,8 @@ Digital learning is the element in which instruction, resources, or interaction 
 - [No statistically significant difference between the experimental and control groups in final assessment scores after the podcasting intervention](../claims/podcasting-no-achievement-difference-greek-secondary-esl.md) [-W] — attached 2026-12-02 from Nikolou et al. (2018), which proposed "Five-week 5E-based podcasting intervention for Greek secondary ESL"; tests this page's relationship.
 - [Digital training was hampered by technical challenges including poor connectivity, app loading failures, and navigation difficulty](../claims/technical-challenges-digital-training-pilot.md) [~W] — attached 2026-12-02 from Shital S. Muke et al. (2020), which proposed "Smartphone-based digital training program delivering the HAP manuals via Moodle across 16 modules".
 - [Blended learning produced higher overall post-test paragraph writing scores than traditional instruction among Saudi EFL students](../claims/blended-learning-higher-paragraph-writing-posttest.md) [+W] — attached 2026-12-04 from Omar Obaid Alrouji (2020), which proposed "Blended learning paragraph-writing intervention at Shaqra University"; tests this page's relationship.
+- [Students using digital learning material scored significantly higher on social skills than students using printed-out textbooks in social studies learning](../claims/digital-learning-material-higher-social-skills-sig-028.md) [+W] — attached 2026-12-06 from Sariyatun et al. (2021), which proposed "Internet-connected digital learning material Social Studies Learning with Scientific-Thematic Approach".
+- [CALL- and MALL-based instruction yielded significantly higher posttest motivation than face-to-face instruction](../claims/call-mall-outperformed-ftf-motivation.md) [+W] — attached 2026-12-10 from Dong L et al. (2022), which proposed "Skype-based CALL and WhatsApp-based MALL instruction for Iranian EFL learners"; tests this page's relationship.
 
 ## Related Elements
 

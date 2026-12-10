@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-10
+source_checked: 2026-12-10
 sources:
   - id: nguyen-anh-tv-2013
     resource: "https://doi.org/10.1186/1476-7120-11-42"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2013 · checked against its sources 2026-11-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Three novices trained for 15 days had 85-97% of maximal coronal aortic measurements within the 0.5 cm clinically acceptable difference of assessor measurements, with variability of 0.47-0.50 cm. [→ Nguyen Anh TV 2013](#nguyen-anh-tv-2013)

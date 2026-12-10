@@ -17,7 +17,7 @@ sources:
 # Academic behaviors and mindsets as student outcomes beyond test scores
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 associational), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The paper treats a set of non-tested student outcomes — "a range of academic behaviors and mindsets other than test scores" — as important contributors to children's long-term success and as legitimate targets of teacher effects. The measured outcomes named in the summary are self-reported behavior in class, self-efficacy in math, and happiness in class. This outcome set functions as the paper's focal construct, contrasted throughout with math test scores.

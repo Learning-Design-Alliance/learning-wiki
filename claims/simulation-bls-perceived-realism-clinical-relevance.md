@@ -68,3 +68,4 @@ Qualitative thematic finding from focus group discussions with 40 undergraduate 
 - [Realism of the dramatization strategy contributes to perceived legitimacy and triggers psychological reactions resembling actual practice](realism-legitimacy-dramatization-simulation.md) — related
 - [Informants valued realistic scenarios and repetitive practice as learning features that changed clinical PPH behaviour](realism-repetition-valued-pph-simulation.md) — related
 - [Students found the real-patient ward setting highly realistic, with filming itself only a minor behavioural confounder](ward-setting-realism-video-supervision.md) — related
+- [First-year medical students rated the VR BLS module highly usable, with 96% wanting to use it more frequently](vr-bls-high-system-usability.md) — related

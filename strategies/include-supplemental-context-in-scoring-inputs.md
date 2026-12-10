@@ -43,6 +43,7 @@ When human raters score a target response with access to supplemental items (mul
 ## Related Strategies
 
 - [Scaffold note-taking in learning apps with drag-and-drop information items rather than free-form input](scaffolded-drag-and-drop-note-taking.md)
+- [Supplement visual item content with structured JSON input when using AI for Q-matrix construction](multimodal-json-input-ai-qmatrix-precision.md)
 
 ## Examples
 -

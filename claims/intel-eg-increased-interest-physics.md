@@ -9,7 +9,6 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-04
 sources:
   - id: žaneta-gerhátová-2020
     resource: "https://doi.org/10.3390/educsci10120371"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Post-teaching interviews indicated that pupils of the EG became more interested in physics and its applications in real life compared to the CG, verifying sub-hypothesis H3. [→ Žaneta Gerhátová 2020](#zaneta-gerhatova-2020)
@@ -66,3 +65,4 @@ Interview data on positive attitudes towards the project-based teaching: pupils 
 
 ## Related Claims
 - [Post-test scores of the project-based INTe-L experimental group were significantly better than those of the traditionally taught control group in 9th-grade physics](intel-project-posttest-significantly-higher.md) — related
+- [Most experimental-group third graders found the IBL temperature project interesting and half wanted more experiments](third-graders-positive-perceptions-ibl-temperature.md) — related

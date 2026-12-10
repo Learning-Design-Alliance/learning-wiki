@@ -27,7 +27,8 @@ A Unity-based AI-driven virtual-patient platform developed for emergency-medicin
 - [Technical limitations including delayed responses and transcription errors constrained AIVP realism and rapport-building](../claims/aivp-technical-limitations-constrained-realism.md) [-M]
 
 ## Related Products and Programmes
--
+
+- [Web-SP](web-sp.md)
 
 ## Key Sources
 - Chan Betty S., Marjot Jack, Dodds Timothy, Jo Lucy S. R., Yang Hyun, Xiang Jen, Dyer Paul, Kannan Bhavani, Hannah Graham, Torda Adrienne. (2026). Enhancing objective structured clinical examination performance through an artificial intelligence virtual patient: a proof-of-concept study. Proceedings (Baylor University. Medical Center). https://doi.org/10.1080/08998280.2026.2699604

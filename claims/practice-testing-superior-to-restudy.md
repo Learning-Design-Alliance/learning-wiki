@@ -9,7 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: thomas-m-cavanagh-2023
     resource: "https://doi.org/10.1007/s11423-022-10181-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Meta-analyses confirm practice testing is superior to both no-activity controls and restudy conditions, with short-answer and free-recall formats more effective than multiple-choice or recognition tests, and delayed feedback more effective than immediate feedback. [→ Thomas M. Cavanagh 2023](#thomas-m-cavanagh-2023)
@@ -62,3 +62,5 @@ The review reports two recent meta-analyses (Adesope et al., 2017; Rowland, 2014
 - [Practising retrieval in any question format enhances 1-week retention on both verbatim and inference questions relative to a no-retrieval study-only control](retrieval-practice-all-formats-enhance-retention.md) — a narrower finding that bears on this claim
 - [Studies with multiple delayed assessments showed superior skill retention relative to those with a single delayed assessment](multiple-delayed-assessments-superior-retention.md) — related
 - [Fill-in-the-gaps retrieval practice produced testing effects after one week in the two reviewed classroom studies, including third-grade children without feedback](fill-in-gaps-testing-effect-classroom.md) — a narrower finding that bears on this claim
+- [Correct-answer feedback enhances the benefits of testing, and delayed feedback produces better retention than immediate feedback](feedback-enhances-testing-effect-delayed-better.md) — possibly the same claim (merge candidate)
+- [Retrieval practice alone (two rounds) did not enhance 48-h-delayed vocabulary test performance relative to restudying (Experiment 1)](exp1-no-testing-effect-without-keyword-48h.md) — a narrower finding that bears on this claim

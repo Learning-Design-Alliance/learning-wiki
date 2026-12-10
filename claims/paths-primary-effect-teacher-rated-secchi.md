@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 sources:
   - id: humphrey-2016
     resource: "https://doi.org/10.1016/j.jsp.2016.07.002"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2016 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Humphrey 2016: the intervention came bundled with another change (teacher training and ongoing technical support/coaching) (read from the study by two models, 2026-11-09)
 
 ## Subclaims
@@ -56,3 +56,4 @@ Intention-to-treat hierarchical linear modeling of the two-year cluster RCT's te
 - [PATHS showed no statistically significant primary effects on child-rated SSIS social skills or teacher-rated pro-social behavior](paths-no-primary-effects-child-rated-sec.md) — related
 - [PATHS produced secondary effects increasing pro-social behavior and engagement among children classified as at-risk at baseline](paths-secondary-sel-gains-at-risk-children.md) — related
 - [Usual school provision outperformed PATHS on the primary outcomes of teacher-rated peer problems and emotional symptoms](paths-primary-effects-favoring-usual-provision.md) — related
+- [Two years of the PATHS curriculum significantly reduced loneliness in primary school children in a cluster randomized controlled trial](paths-rct-reduced-child-loneliness.md) — related

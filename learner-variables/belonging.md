@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 211 claims (146 show a difference, 47 mixed, 18 no difference) · 149 studies (34 associational, 31 review, 28 causal, 25 qualitative, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 13 of 149 report an effect size · 206 claims rest on one study
+> **Evidence** · 223 claims (156 show a difference, 47 mixed, 20 no difference) · 157 studies (35 associational, 34 causal, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 15 of 157 report an effect size · 217 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].
@@ -252,6 +252,18 @@ Whether a learner expects to be treated as a full participant here — and how m
 - [The effect of cooperative games on enjoyment is partly mediated by social relatedness and by perceived competence](../claims/relatedness-competence-mediate-enjoyment.md) [+M] — learners who differ on it differ in outcomes
 - [ABG participants showed significantly greater gains in connectedness to teachers than controls between baseline and 6 months](../claims/abg-teacher-connectedness-6-month-between-group.md) [+M] — measured as an outcome of the instruction studied
 - [ABG participants showed sustained within-group improvements in connectedness to parents and awareness of connectedness through 24 months, with no significant between-group trajectory differences](../claims/abg-parent-connectedness-awareness-within-group-gains.md) [~M] — measured as an outcome of the instruction studied
+- [Class-level average democratic school climate predicts class-mean sense of community in school](../claims/class-level-democratic-climate-predicts-sense-of-community.md) [+M] — learners who differ on it differ in outcomes
+- [More parental monitoring and less parental control predict adolescents' sense of community in school](../claims/parental-monitoring-control-predict-school-sense-of-community.md) [+M] — learners who differ on it differ in outcomes
+- [School-level democratic climate and school-mean SES predict between-school variation in sense of community, while structural school characteristics do not](../claims/school-level-climate-and-ses-predict-sense-of-community.md) [+M] — learners who differ on it differ in outcomes
+- [Students' individual perception of a democratic school climate is the strongest predictor of their sense of community in school](../claims/individual-democratic-climate-predicts-school-sense-of-community.md) [+M] — learners who differ on it differ in outcomes
+- [The SRL narrative intervention did not produce group differences in perceived autonomy or perceived relatedness](../claims/srl-intervention-no-autonomy-relatedness-gains.md) [-W] — measured as an outcome of the instruction studied
+- [Belonging uncertainty before college predicted lower first-year persistence among urban charter graduates](../claims/belonging-uncertainty-predicted-charter-persistence.md) [+W] — learners who differ on it differ in outcomes
+- [Greater feelings of social and academic fit one year after intervention mediated the treatment's effect on disadvantaged students' enrollment through the third year.](../claims/social-academic-fit-mediates-persistence-gain.md) [+M] — measured as an outcome of the instruction studied
+- [The social belonging intervention increased disadvantaged students' social and academic integration, which mediated the enrollment effect in experiment 1](../claims/belonging-intervention-integration-mediated-enrollment-exp1.md) [+M] — measured as an outcome of the instruction studied
+- [The treatment eliminated the negative daily association between adversity and feelings of social and academic fit among disadvantaged students in the days after intervention.](../claims/belonging-treatment-decouples-daily-adversity-fit.md) [+M] — measured as an outcome of the instruction studied
+- [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](../claims/p4c-no-effect-competence-relatedness-need-satisfaction.md) [-M] — measured as an outcome of the instruction studied
+- [Prototype match shows a significant main effect on anticipated belonging, with mixed-match students reporting lower belonging than full-match and no-match students](../claims/prototype-match-main-effect-belonging-mixed-lowest.md) [+W] — measured as an outcome of the instruction studied
+- [Students in BASE classrooms experience more supportive peer cultures, belonging, positive peer affiliations, and less peer support for bullying](../claims/base-classrooms-student-social-outcomes.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]

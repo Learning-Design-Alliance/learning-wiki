@@ -69,7 +69,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 6 studies · 5 causal `r2`, 1 quant-synthesis `r?` · `q2`–`q3` · `i1` small
-> **Currency** · newest study 2020 · 1 of 6 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-09-30, overstated its evidence): Interesting but irrelevant details impair learning -->
 <!-- deprecated title (2026-10-05, did not fit the three absorbed studies, and only one entry prints an effect size): Interesting but irrelevant details can impair learning, but the recorded effects are small and depend on the material and the learner -->
 
@@ -289,3 +289,4 @@ This study found that the seductive details effect was not uniform: readers with
 - [For Grade 8 students facing high intrinsic load, the multimedia appeared to act as seductive details, with traditional direct instruction yielding significantly higher immediate retrieval scores](grade8-multimedia-seductive-details-direct-instruction-higher.md) — a narrower finding that bears on this claim
 - [Incoherent text content led to better knowledge acquisition than coherent content in IVR, regardless of environmental detail, contrary to the coherence-based hypothesis](incoherent-content-better-knowledge-acquisition-ivr.md) — related
 - [Situated 360° scenes increased enjoyment and drew attention to environmental features but did not improve learning and impaired it when content was coherent](situated-scenes-enjoyment-not-learning.md) — a narrower finding that bears on this claim
+- [Mental imagery benefits are limited to imagery-friendly material, though for willing students and suitable materials it likely does not hurt learning](imagery-benefits-limited-to-imagery-friendly-material.md) — related

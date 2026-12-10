@@ -49,3 +49,8 @@ Observational finding from the same classroom study: gaming frequency and on-tas
 - [Frequency of on-task conversation with the teacher or another student was significantly negatively correlated with post-test score (r = -0.24).](on-task-conversation-negative-posttest-correlation.md) — related
 - [The frequency of gaming the system is the only off-task behavior significantly negatively correlated with post-test score in cognitive tutor classrooms (r = -0.38).](gaming-system-frequency-negative-posttest-correlation.md) — related
 - [Overall off-task frequency correlated negatively with post-test score (r = -0.33), but the type of off-task behavior mattered more than its quantity.](offtask-quantity-versus-type-learning.md) — related
+- [The 2004 cohort gamed 88% more frequently than the 2003 cohort, but a lower proportion of its gaming students had poor learning](cohort-gaming-frequency-difference.md) — related
+- [Harmful gaming the system is correlated with disliking computers and disliking the tutor](harmful-gaming-linked-disliking-computers-tutor.md) — related
+- [Harmful gaming the system is negatively correlated with post-test score controlling for pre-test, replicating poorer learning](harmful-gaming-negatively-correlated-learning-replication.md) — related
+- [Performance-based gaming is a major off-task behavior issue in intelligent tutoring systems](performance-based-gaming-major-its-issue.md) — related
+- [Off-task behavior in Cognitive Tutor is associated with disliking computers, disliking mathematics, passive-aggressiveness, and marginally with low educational self-drive.](offtask-associated-negative-attitudes-computers-math.md) — related

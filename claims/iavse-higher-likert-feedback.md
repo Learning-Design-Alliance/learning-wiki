@@ -71,3 +71,4 @@ Questionnaire administered to all 102 students after the intervention with 100% 
 - [Students reported overall high satisfaction with the application (2.84, S.D. 0.13), with enjoyment rated highest](place-value-app-student-satisfaction-high.md) — related
 - [Compared to students in traditional lecture-based courses, HoS students changed in the opposite direction on all four attitude dimensions (significant group × time interactions)](hos-versus-lecture-opposite-attitude-change.md) — related
 - [Experimental evaluations of educational chatbots primarily point to improved learning and subjective satisfaction](chatbot-experiments-improved-learning.md) — a broader claim this one bears on
+- [Experimental-group students rated classroom satisfaction, content acceptance, examination satisfaction, and method effectiveness higher than control-group students](experimental-group-higher-course-evaluation-ratings.md) — related

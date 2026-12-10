@@ -9,7 +9,6 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-04
 sources:
   - id: valizadeh-2020
     resource: "https://doi.org/10.29333/iji.2020.13351a"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` After ten sessions, the flipped group scored significantly higher on the grammatical competence posttest than the non-flipped group (M = 94.07 vs 84.19), with eta squared = 1.21 described as very large. [→ Valizadeh 2020](#valizadeh-2020)
@@ -55,3 +54,4 @@ Independent t-test comparing grammatical competence posttest scores of the flipp
 - [Flipped classroom instruction produced higher oral proficiency posttest scores than both unplugged and conventional instruction among upper-intermediate EFL learners](fcm-outperforms-ucm-control-oral-proficiency.md) — related
 - [Egyptian EFL students' listening comprehension scores rose from pre-test to post-test in a one-group pre-posttest study of the flipped classroom model](flipped-classroom-improves-efl-listening-comprehension.md) — related
 - [TBLT produced higher grammar posttest scores than traditional instruction among 80 female pre-intermediate EFL students at one Iranian junior high school](tblt-improves-grammar-achievement-iranian-junior-high.md) — related
+- [Flipped writing instruction produced significantly higher overall quality of argumentative essays than traditional instruction among Iranian EFL learners](flipped-classroom-better-argumentative-essay-quality.md) — related

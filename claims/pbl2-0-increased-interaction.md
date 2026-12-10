@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-11-10
+source_checked: 2026-12-10
 sources:
   - id: wiznia-daniel-2012
     resource: "https://doi.org/10.3402/meo.v17i0.17375"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-11-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 43% of students answered that the majority of presentation time was interactive, and 59% found that the group worked better through the case. [→ Wiznia Daniel 2012](#wiznia-daniel-2012)

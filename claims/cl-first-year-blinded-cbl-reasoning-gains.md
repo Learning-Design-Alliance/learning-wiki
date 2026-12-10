@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: waliany-s-2019
     resource: "https://doi.org/10.1186/s12909-019-1453-x"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` First-year participants self-assessed significantly greater improvement than controls in understanding how clinicians work through patient cases step-by-step to arrive at a diagnosis (P = 0.049, d = 1.04). [→ Waliany S 2019](#waliany-s-2019)

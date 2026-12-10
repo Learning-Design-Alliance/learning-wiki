@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2012
+source_checked: 2026-12-10
 sources:
   - id: ning-wang-2012
     resource: "https://doi.org/10.53761/1.9.2.8"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a quasi-experimental comparison, students who participated in the social and emotional learning seminars showed growth in social and emotional competence relative to students enrolled in other freshman seminars, which the authors hedge with may contribute. [→ Ning Wang 2012](#ning-wang-2012)

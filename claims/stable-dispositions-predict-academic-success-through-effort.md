@@ -69,3 +69,4 @@ The review reports this synthesis of educational research on Stable Dispositions
 - [Task aversiveness, task delay, self-efficacy, impulsiveness, and conscientiousness facets are strong and consistent predictors of procrastination](strong-predictors-of-procrastination-meta-analysis.md) — related
 - [Time spent focused on a novel Deliberate Practice Task predicts GPA and shows convergent validity with conscientiousness, grit, and self-control in middle schoolers](dpt-time-focused-predicts-gpa-and-self-regulation.md) — a narrower finding that bears on this claim
 - [The dispositional indicators with the largest score differences between positive- and negative-disposition groups were connections, attitude, self-concept, and effort/persistence](disposition-indicator-differences-connections-attitude-self-concept-effort.md) — related
+- [Self-efficacy does not reliably predict engagement in effortful tasks](self-efficacy-does-not-predict-effortful-engagement.md) — related

@@ -50,3 +50,4 @@ ANCOVA analysis within the same quasi-experimental study of Year 1 and 2 medical
 - [TBL sessions improved knowledge acquisition: tRAT and end-of-session test scores were significantly higher than iRAT scores (p < 0.0001).](tbl-improved-knowledge-acquisition-irat-comparison.md) — related
 - [Criterion-referenced peer review identifies the same struggling students as the iRAT, with students in the lowest iRAT decile receiving significantly lower peer ratings during themes 1–4.](tbl-peer-review-identifies-struggling-students.md) — related
 - [iRAT scores vary significantly between curriculum themes, indicating that readiness data can function as a real-time curriculum signal for content difficulty and alignment.](tbl-irat-theme-variation-curriculum-signal.md) — related
+- [Number of online accesses, not instructional style, predicted individual knowledge acquisition (IRAT) scores](online-accesses-predict-irat-not-instructional-style.md) — related

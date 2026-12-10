@@ -52,3 +52,4 @@ The review reports, citing Kornell and Bjork (2008), that after a final test in 
 - [Learners systematically misjudge which practice conditions benefit them, judging blocking more effective than interleaving and being overconfident after blocked practice](metacognitive-illusion-blocked-practice-overconfidence.md) — a broader claim this one bears on
 - [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) — a broader claim this one bears on
 - [The spacing advantage in perceptual induction learning persists when the memory load is low (only three similar artists to learn)](interleaving-benefit-persists-low-memory-load.md) — related
+- [Learners overwhelmingly believe blocking helps pronunciation learning more than interleaving](metacognitive-belief-blocking-better-pronunciation.md) — related

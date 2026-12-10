@@ -3,13 +3,14 @@ type: claim
 title: An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control
 description: An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control
 id: ei-program-increases-adolescent-ei
+aliases: [tmms-attention-clarity-repair-gains]
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-12-02
 evidence_strength: moderate
-newest_evidence: 2015
-source_checked: 2026-12-02
+newest_evidence: 2021
+source_checked: 2026-12-06
 sources:
   - id: garaigordobil-m-and-peña-sarrionandia-a-2015
     resource: "https://doi.org/10.3389/fpsyg.2015.00743"
@@ -27,17 +28,28 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: vila-sara-2021
+    resource: "https://doi.org/10.3390/ijerph18105498"
+    title: "Vila Sara, Gilar-Corbí Raquel, Pozo-Rico Teresa. (2021). Effects of Student Training in Social Skills and Emotional Intelligence on the Behaviour and Coexistence of Adolescents in the 21st Century. International Journal of Environmental Research and Public Health, 18(10), 5498. https://doi.org/10.3390/ijerph18105498"
+    author: Vila Sara, Gilar-Corbí Raquel, Pozo-Rico Teresa
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 1
 ---
 
 # An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-02 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 2 causal `r1`–`r2` · `q3`
+> **Currency** · newest study 2021 · checked against its sources 2026-12-06 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
+
 `q3 i?` The program produced a statistically significant multivariate difference between experimental and control groups in pretest–posttest change, with a large effect size. [→ Garaigordobil M and Peña-Sarrionandia A 2015](#garaigordobil-m-and-pena-sarrionandia-a-2015)
 `q3 i?` Experimental adolescents improved significantly more than controls on emotional attention, clarity, and emotional repair. [→ Garaigordobil M and Peña-Sarrionandia A 2015 (2)](#garaigordobil-m-and-pena-sarrionandia-a-2015-2)
+
+`q3 i?` The experimental group improved significantly compared to the control group on the TMMS dimensions of attention, clarity, and repair after the programme. [→ Vila Sara 2021](#vila-sara-2021)
 
 ## Evidence
 
@@ -61,16 +73,31 @@ Pretest–posttest ANCOVAs with pretest scores as covariates compared the experi
 
 > "signiﬁcant improvement in its three factors, emotional attention (Me = 4.71, Mc =− 1.05), emotional clarity (Me = 4.96, Mc =− 0.06), and emotional repair (Me = 4.56, Mc =− 0.03)"
 
+### Vila Sara 2021
+
+Vila Sara, Gilar-Corbí Raquel, Pozo-Rico Teresa. (2021). Effects of Student Training in Social Skills and Emotional Intelligence on the Behaviour and Coexistence of Adolescents in the 21st Century. International Journal of Environmental Research and Public Health, 18(10), 5498. https://doi.org/10.3390/ijerph18105498
+
+`q3 · i?` · `causal · r1`
+
+Results of the same repeated-measures GLM analysis; the article reports a significant pre-test to post-test improvement in the experimental group relative to controls, "Confirmed through the TMMS for the three dimensions: attention, clarity, and repair".
+
+> "Confirmed through the TMMS for the three dimensions: attention, clarity, and repair."
+
 ## Discussion
 
 
+
 ## Learner Variables
+
 - [Attention](../learner-variables/attention.md) — outcome: measured as an outcome of the instruction studied
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
 - [The program affected both genders similarly, except boys improved significantly more in emotional attention, clarity, and assertive strategies](ei-program-gender-differential-effect.md) — a narrower finding that bears on this claim
 - [Nursing students showed adequate baseline emotional intelligence with no differences between groups](baseline-emotional-intelligence-adequate-no-group-differences.md) — related
 - [The program significantly increased assertive social-conflict resolution strategies in adolescents](ei-program-increases-assertive-strategies.md) — a narrower finding that bears on this claim
 - [MIT-based instruction produced a statistically significant post-test emotional-yield advantage over traditional instruction](mit-emotional-posttest-advantage.md) — related
 - [Aislados produced a small significant improvement in adolescent mental health (d = 0.29)](aislados-increased-mental-health.md) — related
+- [The emoTIC programme did not significantly improve adolescents' emotional intelligence (attention, clarity, repair).](emotic-no-significant-emotional-intelligence-change.md) — reports the opposite
+- [EI training reduced antisocial and criminal behaviour among secondary students](antisocial-criminal-behaviour-reduction.md) — related

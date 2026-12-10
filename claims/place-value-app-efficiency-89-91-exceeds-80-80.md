@@ -52,3 +52,4 @@ Efficiency evaluation under the 80/80 standard using the E1/E2 formula with the 
 - [Model effectiveness reached 76.30/77.47 on critical thinking and 76.30/76.67 on achievement](model-effectiveness-e1-e2-scores.md) — related
 - Descriptive gains show the experimental group's attitude change exceeded the control group's, and pretesting had no effect on the intervention — related
 - [Pratomsuksa 1 students learning place value with the developed mobile application scored higher on the post-lesson test than the pre-lesson test](place-value-app-post-higher-than-pre.md) — related
+- [STEM education lesson plans for an undergraduate research course achieved an efficiency of 87.12/74.17, meeting the set 75/75 criteria](stem-lesson-plans-efficiency-87-12-74-17.md) — related

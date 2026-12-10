@@ -52,3 +52,4 @@ Paired-samples t-tests on Mathematics Attitude Questionnaire scores (n=30 per gr
 - Project based learning improved students' attitudes toward mathematics more than traditional teaching — related
 - [Peer education and traditional teaching both improved attitudes toward physical education, with no significant difference between the two groups.](peer-education-no-group-difference-pe-attitudes.md) — related
 - [Consistent and knowledgeable use of manipulatives improves students' mathematical achievement and attitudes toward mathematics](manipulatives-improve-math-achievement-and-attitudes.md) — related
+- [The astronomy curriculum improved scientific ability in both EG and CG, with larger gains in EG](astronomy-curriculum-improves-scientific-ability-both-groups.md) — related

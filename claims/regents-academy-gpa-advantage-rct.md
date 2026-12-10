@@ -9,7 +9,6 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-12-01
 sources:
   - id: wilson-ds-2011
     resource: "https://doi.org/10.1371/journal.pone.0027826"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-01 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a randomized control design, RA students reached a mean final grade of 78.61 versus 45.46 for the BHS comparison group, t(95) = 11.345, p,.001. [→ Wilson DS 2011](#wilson-ds-2011)

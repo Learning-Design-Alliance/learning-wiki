@@ -49,3 +49,4 @@ Descriptive result from the overall evaluation group discussion of the 48-studen
 - [In the overall evaluation, most hematology postgraduates reported satisfaction with WeChat-PBL, with 81.2% judging it better than traditional PBL and 91.7% reporting improved clinical and research skills](wechat-pbl-overall-evaluation-satisfaction.md) — related
 - [Students in the WeChat-based PBL group perceived the course as occupying too much of their spare time](wechat-pbl-spare-time-burden-perception.md) — related
 - [Hematology postgraduates in the WeChat-PBL program achieved high average quiz scores across five hematological diseases, ranging from 77.5% for lymphoma to 89.0% for acute myelogenous leukemia](wechat-pbl-quiz-scores-five-diseases.md) — related
+- [Experimental-group students reported immediate answers to questions posted on the WeChat platform and found the tool portable and instantly accessible](immediate-wechat-answers-student-perception.md) — related

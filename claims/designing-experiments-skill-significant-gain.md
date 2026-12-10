@@ -69,3 +69,4 @@ Authors' interpretation in the conclusions linking the significant skill-level g
 - [FACTs benefit lower-performing students most: significant gains for Passed and Passed-very-well students but not for Passed-with-distinction students](facts-benefit-lower-performing-students.md) — related
 - [Gender was not a determining factor in FACT efficacy, although only males showed a significant pre-to-post gain](gender-not-determining-factor-facts.md) — related
 - [No class performed well on the graph-interpretation and data-analysis problem; this was the one problem where inquiry-based students did not do as well](graph-interpretation-weak-across-all-classes.md) — related
+- [Determine accuracy showed the highest inquiry-skill improvement (almost 15%), with larger gains than Design experiment and Transform data to standard forms](determine-accuracy-largest-inquiry-skill-gain.md) — reports the opposite

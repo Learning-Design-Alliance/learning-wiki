@@ -76,3 +76,4 @@ Alternative repeated-measures linear mixed effects analysis with time, group and
 - [Music training improves phonological awareness (pseudoword repetition and phonemic blending) more than painting training](music-training-phonological-awareness-dyslexia.md) — related
 - [Interventions explicitly described as multisensory do not differ in effectiveness from interventions not characterized as multisensory for students with or at risk for dyslexia](multisensory-instruction-no-differential-effect.md) — related
 - [Working memory did not change from before to after the phonological training programs, with no session-by-group interaction](working-memory-unchanged-phonological-training.md) — related
+- [Action video game training improves rapid automatic naming speed in dyslexic children relative to a treatment-as-usual comparison group](avg-training-improves-rapid-naming-dyslexia.md) — related

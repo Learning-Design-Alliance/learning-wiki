@@ -52,3 +52,4 @@ In Experiment 1's mixed-effects model, retention interval (uncontrolled trivia-t
 - [Retrieval practice format, levels of thinking and retention interval show no significant three-way interaction on undergraduates' reading comprehension](retrieval-format-levels-of-thinking-retention-interval-three-way-interaction-not-significant.md) — related
 - [No testing effect was found for acquiring problem-solving skills through worked example study across eight experiments](testing-effect-absent-worked-example-study.md) — related
 - [Knowledge-state contents reconfigure AlgoBo's MCQ performance by knowledge type](reflect-respond-reconfigures-algobo-knowledge-level.md) — related
+- [Presentation-format effects were obtained on transfer questions but not on factual retention in either experiment](redundancy-effect-transfer-not-factual.md) — related

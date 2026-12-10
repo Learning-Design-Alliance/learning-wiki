@@ -50,3 +50,4 @@ The review reports, citing Yeager et al. (2019), that mindset intervention "gain
 - [Cross-school variability in the GPA treatment effect was significant while variability in the mindset treatment effect was not](heterogeneous-gpa-effects-homogeneous-mindset-effects.md) — related
 - [Brief online growth-mindset interventions produce modest academic gains concentrated among students at risk of underperformance](online-growth-mindset-intervention-modest-effects.md) — related
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — related
+- [Challenge-seeking significantly mediated the intervention's GPA impact among low-achieving students only in medium-achieving schools, not in low- or high-achieving schools](challenge-seeking-mediation-medium-achieving-schools.md) — related

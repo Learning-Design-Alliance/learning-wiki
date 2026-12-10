@@ -56,3 +56,4 @@ Randomized 2-year intervention with 192 children in Grades 2 and 3, analyzed wit
 - [At high pretest WMC, the visual-only condition outperformed verbal-only, verbal+visual, and control on solution accuracy](high-wmc-visual-only-outperforms.md) — a narrower finding that bears on this claim
 - [At low pretest WMC, control children outperformed the strategy conditions on solution accuracy](low-wmc-control-beats-strategy-conditions.md) — related
 - [The treatment x WMC interaction persists after controlling reading, calculation, and fluid intelligence](wmc-interaction-robust-to-basic-skills-controls.md) — related
+- [Children with lower pretest working memory benefited more from non-speeded practice relative to control on third-grade number sets](lower-working-memory-nonspeeded-benefit-grade-3.md) — related

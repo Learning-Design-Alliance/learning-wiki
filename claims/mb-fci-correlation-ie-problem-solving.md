@@ -50,3 +50,4 @@ Plot of average post-course Mechanics Baseline scores against FCI scores for 30 
 ## Related Claims
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
 - [Active student engagement during class significantly improves conceptual understanding and problem solving over traditional passive lectures](active-engagement-beats-passive-lecture-hake.md) — related
+- [IE courses show higher Mechanics Baseline problem-solving scores than traditional courses, and MB and FCI posttest scores correlate strongly (r = + 0.91)](ie-enhances-problem-solving-mb-fci-r91.md) — possibly the same claim (merge candidate)

@@ -53,3 +53,4 @@ Exploratory correlation analysis of fast spindle-slow oscillation coupling stren
 - [Napping reduces forgetting only for items learned by retrieval practice without feedback, not for restudied or feedback-retrieved items](nap-reduces-forgetting-only-no-feedback-retrieval.md) — related
 - [Wake groups show greater recall-change differences between learning conditions than nap groups, driven by no-feedback items](wake-group-greater-recall-change-differences.md) — related
 - [In the personalized TMR group, memory improvement for challenging items correlates positively with SW-spindle coupling (r = 0.70), but no such correlation appears in the All condition or other groups](sw-spindle-coupling-correlates-l3-gains.md) — related
+- [A significant positive correlation between the Training-to-Study RT difference and associative memory appears only in the High PE condition](rt-slowdown-correlates-associative-memory-high-pe.md) — related

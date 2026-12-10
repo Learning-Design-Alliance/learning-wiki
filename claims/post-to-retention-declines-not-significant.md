@@ -58,3 +58,4 @@ McNemar tests comparing post-test and retention-test benchmark attainment in the
 - [Performance declined from final post-test to 4-week retention test, but the deterioration was not statistically significant](retention-deterioration-not-significant-bronchoscopy.md) — possibly the same claim (merge candidate)
 - [Newly acquired ECG interpretation skills decline significantly between post-test and retention-test at every follow-up interval](ecg-skills-decline-after-tutorial.md) — related
 - [Training gains were not maintained at three-month follow-up, with no significant carry-forward differences between groups and deterioration in many outcome scores](no-carry-forward-effect-three-months.md) — related
+- [TEE view-interpretation performance declined significantly from 1 week to 1 month after training in both groups](tee-retention-declines-week-to-month.md) — related

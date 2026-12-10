@@ -51,3 +51,4 @@ Simulation of 1000 students learning one KC across 100 trials, with data generat
 - [Standard knowledge tracing models in use do not allow individual learning rates or individualized initial knowledge](standard-knowledge-tracing-lacks-individualization.md) — a broader claim this one bears on
 - [Allowing knowledge-tracing learning and performance parameters to vary across rules substantially improves fit to tutor performance data](kt-per-rule-parameter-fit.md) — related
 - [The predicted tipping point is robust to population size, stabilizing at about 24.2% for populations above 1,000](tipping-point-robust-population-size-24-2.md) — related
+- [Trial-by-trial learning rates are higher in low-risk contexts and increase with larger absolute prediction errors](learning-rate-higher-low-risk-larger-prediction-errors.md) — related

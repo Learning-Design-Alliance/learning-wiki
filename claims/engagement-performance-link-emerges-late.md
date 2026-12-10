@@ -53,3 +53,4 @@ Longitudinal analysis of five collections showed "In the ﬁrst collection, no c
 - [Classroom interaction networks shift over the semester from numerous seatmate ties to fewer, more selective cross-group connections](network-selection-effect-over-semester.md) — related
 - [Out-of-class networks are basically fully developed by midsemester, with about 95% of eventual members already present by week 8](out-of-class-networks-developed-by-midsemester.md) — related
 - [In Semester 2, no centrality/grade correlations were statistically significant](semester2-no-centrality-grade-correlations.md) — related
+- [Later school start times were associated with higher second-semester science grades (median 77.5% to 82%)](later-start-associated-higher-grades.md) — related

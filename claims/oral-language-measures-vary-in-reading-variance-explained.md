@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2010
-source_checked: 2026-12-01
+source_checked: 2026-12-10
 sources:
   - id: lonigan-christopher-j-shanahan-timothy-2010
     resource: "https://doi.org/10.3102/0013189X10369832"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2010 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Some measures of oral language consistently explained less than 10% of the variance in later reading, whereas other measures explained about 50% of this variance. [→ Lonigan Christopher J.; Shanahan Timothy 2010](#lonigan-christopher-j-shanahan-timothy-2010)

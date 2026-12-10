@@ -51,3 +51,5 @@ Repeated-measures univariate ANOVA (Table 2) on 192 students: Intra*Entre effect
 - [The EITP significantly improves university students' emotional intelligence in all three delivery modalities compared with a control group](eitp-improves-ei-three-modalities.md) — related
 - [Emotional competence can be taught and effectively learned by university students](emotional-competence-can-be-taught-higher-education.md) — a broader claim this one bears on
 - [The training program increases teachers' emotional intelligence on the EQ-i](teacher-training-increases-emotional-intelligence-eqi.md) — related
+- [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related
+- [The programme was not effective for the intrapersonal and stress management scales](intrapersonal-stress-scales-not-improved.md) — reports the opposite

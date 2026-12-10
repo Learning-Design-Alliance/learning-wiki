@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: luthfiana-nurtamara-2020
     resource: "https://doi.org/10.5539/ies.v13n1p11"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2020 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Twelfth-grade students taught with the PBL-based biotechnology module scored significantly higher on socioscientific decision-making skills than students taught with school biology books (partial eta squared = 0.384). [→ Luthfiana Nurtamara 2020](#luthfiana-nurtamara-2020)
@@ -53,3 +53,4 @@ Quasi-experimental ANCOVA on pre/post essay-test scores of two intact classes (2
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Science lessons built on students' meaningful pre-inquiries produce higher total science process skills than traditional textbook lessons in 6th-grade classes](pre-inquiry-lessons-improve-science-process-skills.md) — related
+- [Blended discovery learning with a digital classroom produced significantly higher cognitive learning outcomes than face-to-face discovery learning in grade-12 biotechnology](blended-discovery-digital-class-higher-learning-outcomes.md) — related

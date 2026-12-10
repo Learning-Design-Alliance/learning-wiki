@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 89 claims (65 for, 20 mixed, 4 against) · 56 studies (34 causal, 8 review, 7 quant-synthesis, 4 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 15 of 56 report an effect size · 88 claims rest on one study
+> **Evidence** · 94 claims (69 for, 20 mixed, 5 against) · 60 studies (38 causal, 8 review, 7 quant-synthesis, 4 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 16 of 60 report an effect size · 93 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -118,6 +118,11 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Fourth-grade EFL students taught with a Power Point game show significantly higher learning motivation than students taught with visualization through pictures](../claims/powerpoint-game-higher-learning-motivation.md) [+W] — attached 2026-12-04 from Budasi et al. (2020), which proposed "Power Point game as a technology-integrated medium for teaching English to young learners"; tests this page's relationship.
 - [Students taught with the Power Point game report very good perceptions of its effectiveness, with percentages of 90.6, 89.3 and 93.1 across three vocabulary-related aspects](../claims/powerpoint-game-very-good-student-perception.md) [+W] — attached 2026-12-04 from Budasi et al. (2020), which proposed "Power Point game as a technology-integrated medium for teaching English to young learners".
 - [A board-game gamification intervention produced significantly greater one-month AMR knowledge retention than a conventional lecture covering the same information.](../claims/board-game-better-amr-retention-than-lecture.md) [+M] — attached 2026-12-04 from Khalid Aboalshamat et al. (2020), which proposed "The Chancellor: a custom-made two-player competitive educational board game for AMR knowledge"; tests this page's relationship.
+- [Pharmacology students who used crossword puzzles in a self-learning module scored significantly higher on the post-test than control students (p < 0.001)](../claims/crossword-puzzles-higher-posttest-pharmacology.md) [+M] — attached 2026-12-04 from Gaikwad N (2012), which proposed "Pre-validated self-learning crossword puzzle modules on antihypertensive and antiepileptic drug terms".
+- [Students rated crossword puzzles highly: 82.86% strongly agreed they were enjoyable and 85.71% strongly felt they enhanced learning through recreation](../claims/students-rate-crosswords-useful-enjoyable.md) [+W] — attached 2026-12-04 from Gaikwad N (2012), which proposed "Pre-validated self-learning crossword puzzle modules on antihypertensive and antiepileptic drug terms".
+- [Gamification had an overall positive effect on CS1 STEM students' behavioral outcomes and was not negative at any point in time](../claims/gamification-overall-positive-behavioral-outcomes.md) [+W] — attached 2026-12-10 from Rodrigues et al. (2022), which proposed "Codebench gamification design combining a medieval fantasy narrative with competitive-collaborative monster-fighting"; tests this page's relationship.
+- [After the intervention, the game-based virtual reality phone application group had higher mean compliance scores across all standard precautions domains than the traditional laboratory class group.](../claims/game-based-vr-app-higher-posttest-compliance-standard-precautions.md) [+W] — attached 2026-12-10 from AL-Mugheed K et al. (2022), which proposed "Game-based virtual reality phone application for standard precautions compliance training"; tests this page's relationship.
+- [Adding a competition element to LINE ChatBot conversation exercises did not significantly affect English speaking or listening performance](../claims/competition-no-effect-speaking-listening.md) [-W] — attached 2026-12-10 from Chien Y-C et al. (2022), which proposed "LINE ChatBot competition scoring mechanism based on correctness, speed, and peer-averaged speaking scores".
 
 ## Examples
 

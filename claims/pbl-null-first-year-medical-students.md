@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: ge-wei-li-2025
     resource: "https://doi.org/10.1186/s12909-025-06951-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A meta-analysis of first-year medical students found no significant differences between PBL and non-PBL groups on critical thinking knowledge assessment (p = 0.29), problem-solving (p = 0.47), or self-directed learning (p = 0.34). [→ Ge Wei-Li 2025](#ge-wei-li-2025)
@@ -56,3 +56,4 @@ Umbrella review reports the Manuaba et al. meta-analysis of 7 studies (622 first
 - [PBL shows no statistically significant advantage for self-directed learning in first-year students (p = 0.34), with the pooled fixed-effect estimate inclined toward the conventional method](pbl-no-advantage-self-directed-learning.md) — a narrower finding that bears on this claim
 - [PBL shows no statistically significant advantage over conventional learning for critical thinking/knowledge in first-year medical students (p = 0.29)](pbl-no-significant-critical-thinking-first-year.md) — possibly the same claim (merge candidate)
 - [PBL significantly improves nursing students' critical thinking compared with traditional lectures, with a small pooled effect size (ES=0.29).](pbl-improves-nursing-critical-thinking-small-effect.md) — related
+- [PBL is more effective than lecture-based learning for problem-solving and self-learning skills in undergraduate medical education](pbl-superior-problem-solving-self-learning.md) — reports the opposite

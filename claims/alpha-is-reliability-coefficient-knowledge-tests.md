@@ -60,3 +60,4 @@ Analytical derivation in the commentary: assuming standardized parallel items, a
 - [The 40-item tests showed poor to moderate reliability, with the pre-course test highly random (alpha −0.022)](anatomical-test-reliability-poor-moderate.md) — a narrower finding that bears on this claim
 - [The BDF/PCC instrument showed high internal consistency, with Cronbach's α of 0.98 for the full scale](bdf-pcc-cronbach-alpha-0-98.md) — a narrower finding that bears on this claim
 - [Classical test theory's validity and reliability claims cannot be generalized to individual assessment of nonstationary processes such as development and learning](test-theory-inapplicable-to-nonergodic-individuals.md) — related
+- [Students and practitioners initially grasp generalizability theory more readily when its results are related to classical reliability coefficients](reliability-coefficient-bridge-gt-instruction.md) — related

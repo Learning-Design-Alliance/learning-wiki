@@ -9,7 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: harms-madeline-b-2018
     resource: "https://doi.org/10.1111/desc.12596"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Stress-exposed adolescents had greater difficulty updating learned contingencies when contingencies reversed, improving less over time than controls. [→ Harms Madeline B. 2018](#harms-madeline-b-2018)
@@ -60,3 +60,4 @@ Reversal-condition ANOVA in 26 early-stress and 21 control adolescents (switch t
 - [Acute psychosocial stress differentially affects cognitive flexibility by sex (significant Sex × Condition interaction on perseverative errors)](acute-stress-sex-specific-cognitive-flexibility.md) — related
 - [Children exposed to early adversity are at increased risk for a broad range of developmental difficulties affecting both cognitive and emotional adjustment](early-adversity-increases-developmental-risk-cognitive-emotional.md) — a broader claim this one bears on
 - [Expectancy difference scores reverse as contingencies change in both groups, but only the Instructed Group's expectations varied significantly by phase](expectancy-reversals-larger-in-instructed-group.md) — a narrower finding that bears on this claim
+- [Uncontrollability produces a negative cognitive set that retards perception of response-outcome contingency](cognitive-deficit-negative-set-uncontrollability.md) — related

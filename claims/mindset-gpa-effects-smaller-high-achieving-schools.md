@@ -58,3 +58,4 @@ Pre-registered moderation test in the national experiment, standardized β = −
 - [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
 - [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — related
 - [An expanded 50-minute intervention raised fourth-quarter GPA for sixth graders, driven by lower-achievers](expanded-intervention-raises-fourth-quarter-gpa-study4.md) — related
+- [Challenge-seeking significantly mediated the intervention's GPA impact among low-achieving students only in medium-achieving schools, not in low- or high-achieving schools](challenge-seeking-mediation-medium-achieving-schools.md) — related

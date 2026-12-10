@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: yang-x-2024
     resource: "https://doi.org/10.1097/MD.0000000000039376"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
-> **Currency** · newest study 2024 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Undergraduate pharmacology students taught with PBL achieve higher examination scores than those taught with LBL (SMD = 2.03, 95% CI 1.53–2.53). [→ Yang X 2024](#yang-x-2024)

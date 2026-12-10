@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: jordan-talan-2025
     resource: "https://doi.org/10.2196/62803"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-02 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Implementation of a VR simulation curriculum required extensive resources, particularly upfront costs in funding and time commitments. [→ Jordan Talan 2025](#jordan-talan-2025)
@@ -73,3 +73,4 @@ Theme 3 participant quote on barriers to sharing software programs; others felt 
 - [Institutional support and opportunities to teach were identified as key facilitators, while time constraints were the primary barrier to sustained skill application](facilitators-and-barriers-to-sustained-teaching-skills.md) — related
 - [Informatization of higher education institution management faces high costs, missing specialists, and missing links between facilities](informatization-management-problems.md) — related
 - [The authors assert that VR laboratory simulation democratizes learning opportunities at a fraction of the cost](vr-labs-democratize-access-assertion.md) — reports the opposite
+- [Implementing ECD faces four stated challenges: upfront resource investment, dependence on proper infrastructure, barrier-forming terminology and jargon, and the need for a fresh perspective on evidence](ecd-implementation-challenges-four-barriers.md) — related

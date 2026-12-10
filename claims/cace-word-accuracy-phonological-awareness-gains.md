@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: cogo-moreira-h-2013
     title: Cogo-Moreira H 2013
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2013 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` CACE estimates showed complier children read 13.98 more correct words per minute and scored 19.72 points higher on phonological awareness than non-compliers, both statistically significant. [→ Cogo-Moreira H 2013](#cogo-moreira-h-2013)

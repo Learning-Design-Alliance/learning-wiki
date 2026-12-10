@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-09
+source_checked: 2026-12-04
 sources:
   - id: ramo-thomas-2026
     resource: "https://doi.org/10.1186/s12909-026-09549-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants reported that being close in academic stage made it easier to understand learners' perspectives and fostered openness and psychological safety. [→ Ramo Thomas 2026](#ramo-thomas-2026)
@@ -84,3 +84,4 @@ Interview quote from Respondent 4 in the 'Developing a culture of peer teaching 
 - [Groups with higher levels of psychological safety tend to have higher levels of trust, and psychologically safe environments encourage authenticity and risk-taking](psychological-safety-higher-group-trust.md) — related
 - [PAL is reported to yield benefits beyond academic performance, including student confidence, motivation, and reduced faculty teaching load](pal-benefits-beyond-performance.md) — related
 - [Focus group interviews confirm that peer tutoring reduced students' learning and evaluation anxiety](focus-groups-confirm-anxiety-reduction.md) — related
+- [Expert teachers create positive, supportive learning environments and build close relationships marked by mutual respect and trust](expert-teachers-positive-relationships-trust.md) — related

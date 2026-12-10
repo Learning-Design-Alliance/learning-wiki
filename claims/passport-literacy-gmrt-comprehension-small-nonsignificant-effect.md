@@ -51,3 +51,4 @@ Partially nested randomized controlled trial with 221 fourth graders assigned wi
 - [The multi-component intervention produced statistically significant advantages over business-as-usual on one decoding measure (ES = 0.58) and one fluency measure (ES = 0.46), but not on reading comprehension](intervention-gains-decoding-fluency-not-comprehension.md) — related
 - [Passport to Literacy showed no significant effects on word reading, decoding, or oral reading fluency outcomes](passport-literacy-no-word-reading-fluency-effects.md) — related
 - [RAVE instruction did not improve standardized general reading comprehension in Year 1](rave-no-gmrt-effect-year1.md) — related
+- [In the original SPELL trial, all three intervention conditions significantly improved children's literacy skills on a three-task composite, with ds of 0.22, 0.27, and 0.21](spell-short-term-literacy-effects.md) — related

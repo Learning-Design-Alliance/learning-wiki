@@ -69,3 +69,4 @@ Descriptive participation analysis across 45 observed classrooms. "Three-quarter
 - [Use of participation-enforcement techniques (cold call, stretch it: explain logic) and participation rates declined over the term, while student-initiated contact and group volunteering increased](participation-techniques-declined-over-term.md) — related
 - [Group cold calling produced a higher proportion of unique responders than individual cold calling, yet GTAs used it less frequently](group-cold-call-unique-responders-underused.md) — related
 - [After group work, cold-calling an individual and asking the group for volunteers produced no significant difference in unique responder rates, though GTAs preferred volunteering](no-difference-coldcall-volunteer-after-groupwork.md) — related
+- [Student questions in classrooms are infrequent (roughly 1.3 to 4.0 per class hour) and unsophisticated](classroom-student-questions-infrequent-and-unsophisticated.md) — related

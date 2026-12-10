@@ -49,3 +49,4 @@ Readability assessment of the 22 websites using the Flesch Reading Ease and Fles
 - [No significant differences between Google and HON search engines in contents, quality and legibility of retrieved oral cancer screening websites](no-search-engine-differences-website-quality.md) — related
 - [All EUS-generated LLM texts show low Flesch Reading Ease scores, indicating substantial reading difficulty](low-fre-llm-pharmacy-texts.md) — related
 - [Included oral cancer screening websites are mostly government or nonprofit affiliated, with low specialization: only 5 (22.7%) exclusively about oral cancer screening](website-affiliation-and-specialization-profile.md) — related
+- [Scientific web site materials were more difficult than history materials](science-materials-more-difficult-than-history.md) — related

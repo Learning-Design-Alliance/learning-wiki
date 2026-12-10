@@ -9,7 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2007
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: marsh-2007
     resource: "https://doi.org/10.3758/bf03194051"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2007 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2007 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students correctly answered more SAT II-derived questions on a later cued recall test if they had previously taken the multiple-choice test than if they had not. [→ Marsh 2007](#marsh-2007)
@@ -56,3 +56,4 @@ Experiment using published SAT II materials (biology, chemistry, U.S. and world 
 - [A knowledge test taken 14 weeks after learning was as efficient as scheduled repetition activities for long-term recall](testing-effect-14-weeks-as-efficient-as-repetition.md) — related
 - [The article asserts that students practiced on OE questions can pick correct choices from distracters at least as well as MC-trained students, but the converse does not hold](oe-practice-transfers-to-mc-not-reverse.md) — related
 - [No significant condition differences appear on transfer multiple-choice answer selection, including NEI transfer MCQ, though the NEI MCQ estimate favored open-ended in the same direction (d=0.26).](no-significant-transfer-mcq-condition-differences.md) — related
+- [Practice testing substantially boosts student learning compared with rereading, especially when tests require recall from memory](practice-testing-boosts-retention-versus-rereading.md) — related

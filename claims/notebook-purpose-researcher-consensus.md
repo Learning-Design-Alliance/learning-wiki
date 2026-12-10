@@ -9,7 +9,6 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-11-18
 sources:
   - id: jacob-t-stanley-and-h-j-lewandowski-2017
     resource: "https://doi.org/10.1119/1.5001933"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Interviewed physics graduate student researchers generally agreed the notebook serves to record what was done, help make sense of the experiment, develop future ideas, corroborate publications, and communicate progress to others. [→ Jacob T. Stanley and H. J. Lewandowski 2017](#jacob-t-stanley-and-h-j-lewandowski-2017)

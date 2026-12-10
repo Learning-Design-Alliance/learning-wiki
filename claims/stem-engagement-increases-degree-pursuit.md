@@ -9,7 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-20
+source_checked: 2026-12-05
 sources:
   - id: c-paz-soldan-2025
     resource: "https://doi.org/10.48550/arXiv.2501.03372"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Middle-school students who engage with STEM professionals and take part in science-related activities are 70% more likely, and high-school students 85% more likely, to pursue STEM degrees, according to data the report cites from UC Davis. [→ C. Paz-Soldan 2025](#c-paz-soldan-2025)

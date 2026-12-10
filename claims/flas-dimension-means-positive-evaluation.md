@@ -52,3 +52,4 @@ Descriptive analysis of FLAS dimension scores for 432 nursing students after the
 - [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
 - [Students rated lecturer's work highest and comparison with traditional classes lowest among FLAS dimensions](flas-dimension-means-lecturer-highest-comparison-lowest.md) — possibly the same claim (merge candidate)
 - [Nursing students rated satisfaction and self-confidence above 4 on the 5-point scale, with satisfaction (4.2) slightly higher than self-confidence (4.1)](scls-spanish-high-satisfaction-selfconfidence-scores.md) — related
+- [Students expressed high satisfaction with the flipped classroom methodology across theoretical and practical credits, teaching quality and organisation](flipped-classroom-student-satisfaction-credits-teaching.md) — related

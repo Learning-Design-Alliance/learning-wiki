@@ -60,6 +60,7 @@ The review synthesizes implementable strategies for improving AI-generated virtu
 - [Use a simulated multiagent prompt combining role, instruction-based, chain, and few-shot prompting to generate OSCE stations with an LLM](simulated-multiagent-prompting-for-osce-generation.md)
 - [Design GPT feedback prompts with few-shot examples covering each response category and documented student preconceptions as context](few-shot-prompt-with-preconceptions-for-feedback-generation.md)
 - [Decomposed coding with a GPT-polished few-shot prompt for reliable LLM text classification](polished-few-shot-decomposed-coding-strategy.md)
+- [Prompt LLMs to simulate knowledge-deficient students by providing example MCQs, role-playing a predicting teacher, and leaving some rules unknown](prompt-engineering-simulating-knowledge-deficient-students.md)
 
 ## Examples
 -

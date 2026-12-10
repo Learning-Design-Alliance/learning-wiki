@@ -54,3 +54,4 @@ All-candidates multivariate logistic regression on UKMED data; prior attainment 
 - [Total written assessment time at medical school correlates positively with graduates' mean first-attempt postgraduate examination performance, including after controlling for entry qualifications.](assessment-time-correlates-postgraduate-attainment.md) — related
 - [Prior educational attainment significantly predicts first-year medical school performance (r = .362)](educational-attainment-predicts-first-year-medical-performance.md) — related
 - [UCAS Tariff score is a strong predictor of first-class STEM degree outcomes, with each SD raising odds by 1.48](tariff-score-predicts-first-class-degrees.md) — related
+- [Final score in the Kakuma intervention group was predicted by written exam time, previous medical experience, and gender (adjusted R² = 0.87)](regression-final-score-intervention-predictors.md) — related

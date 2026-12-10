@@ -49,6 +49,7 @@ The article recommends adapting recruitment implementation for first-responder p
 
 - [Plan school-based intervention research around recruitment, scheduling, dosage, and fidelity challenges](school-based-intervention-research-challenges-strategies.md)
 - [Implement student-support mechanisms and embed well-being in the medical curriculum to sustain strength of motivation](student-support-mechanisms-sustain-motivation.md)
+- [Plan post-test retention anticipatorily and consider longer school-wide and single-class RP implementations](anticipatory-post-test-planning-rp-studies.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Single 5-second trials on nine positions from Reinfeld's (1945) puzzle book, non
 - [Expert performance rests on a large base of domain-specific patterns accessed by recognition, not on general reasoning alone](expertise-depends-on-domain-specific-pattern-base.md) — a broader claim this one bears on
 - [On random unstructured positions, memory performance showed no relation to playing strength](random-positions-eliminate-chess-skill-recall-advantage.md) — related
 - [Experts' superior memory for domain materials disappears when the materials are randomly rearranged](expert-memory-advantage-disappears-random-arrangement.md) — related
+- [Chess masters reproduce real game positions from brief exposure with high accuracy, but their advantage disappears with random board arrangements](chess-expert-memory-disappears-random-boards.md) — a broader claim this one bears on

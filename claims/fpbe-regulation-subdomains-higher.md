@@ -67,3 +67,5 @@ Independent-samples t test on planning knowledge (Table 8); the FPBE group score
 - [A larger share of FPBE students reached a high post-test metacognition level (83.6%) than control students (46.1%)](fpbe-high-metacognition-proportion.md) — related
 - [Nursing students taught via FPBE scored significantly higher on overall post-test metacognition than students taught by conventional instruction](fpbe-higher-posttest-metacognition.md) — a broader claim this one bears on
 - [FPBE students scored higher on regulation of cognition, while control students scored higher on knowledge-about-cognition subdomains](fpbe-regulation-versus-knowledge-cognition.md) — related
+- [MMS training significantly improves all five measured regulation-of-cognition components: planning, information management, monitoring, evaluation and debugging](mms-training-improves-regulation-components.md) — related
+- [Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation](cirgi-mean-differences-all-metacognitive-indicators.md) — related

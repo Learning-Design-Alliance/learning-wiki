@@ -72,6 +72,9 @@ Games are powerful because they embed [Practice](../elements/practice.md) and [A
 - [Embed the evolutive patient model in computer-based simulations and serious games for major incident management training, then assess teaching impact through randomized trials](embed-evolutive-patient-model-in-simulations.md)
 - [Use tabletop simulation and role-play in small groups so faculty can rehearse exact words, receive feedback, and retry](tabletop-roleplay-rehearsal-microaggression-skills.md)
 - [Use game-based e-learning for self-instruction on topics where student motivation is a problem](gbel-self-instruction-motivation-problem-topics.md)
+- [Design computer science courses combining digital game-based learning with a competitive, entrepreneurship-oriented structure](dgbl-competition-course-design-strategy.md)
+- [Combine implicit and explicit life skills coaching with autonomy-supportive team game facilitation in PE](implicit-explicit-life-skills-pe-strategy.md)
+- [Design serious games to mirror the real clinical environment and increase interaction speed and feedback](realistic-environment-fast-feedback-game-design.md)
 
 ## Examples
 - **[Duolingo](https://www.duolingo.com)** — gamified language learning using streaks, points, and levels to sustain daily practice.

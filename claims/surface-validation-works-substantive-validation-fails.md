@@ -58,3 +58,4 @@ The article reports Vicente and Matute's (2023) experiment: participants exposed
 - [Optimizing prompts can vastly improve the accuracy of LLM outputs, but critical evaluation of the resulting outputs still requires domain expertise.](prompt-optimization-improves-accuracy-expertise-still-needed.md) — related
 - [Experimental-group students detected AI errors and enacted verification and ethical self-regulation as routine practices](verification-routines-ethical-self-regulation.md) — reports the opposite
 - [Students' reliance on surface-level evaluation strategies declined after the modules, including trust in dot-org domains, links, appearance, and About pages](surface-strategies-declined-after-modules.md) — related
+- [LLMs show a critical lack of introspection, failing to predict their own limitations](llm-lack-of-introspection-own-limitations.md) — related

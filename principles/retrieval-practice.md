@@ -23,7 +23,7 @@ sources:
 # Retrieval Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 169 claims (77 for, 82 mixed, 10 against) · 91 studies (48 causal, 18 review, 10 quant-synthesis, 6 associational, 6 theoretical, 3 qualitative), `q1`–`q4` · 29 of 91 report an effect size · 160 claims rest on one study
+> **Evidence** · 172 claims (80 for, 82 mixed, 10 against) · 93 studies (50 causal, 18 review, 10 quant-synthesis, 6 associational, 6 theoretical, 3 qualitative), `q1`–`q4` · 31 of 93 report an effect size · 163 claims rest on one study
 
 ## Conditional relationship
 
@@ -129,6 +129,9 @@ None at present. The sixteen restored claims were read on 2026-10-15; the eleven
 - [In Experiment 3, restudy plus a second retrieval attempt increased short-answer retrieval success, and final performance showed a format × question type interaction in which multiple-choice outperformed short-answer on inference questions](../claims/exp3-restudy-interaction-inference.md) [+M] — attached 2026-11-25 from Megan A. Smith et al. (2014), which proposed "Design retrieval practice so that retrieval is successful; greater retrieval difficulty does not by itself produce better learning"; tests this page's relationship.
 - [In Experiment 4, piloted question selection and shorter texts narrowed but did not eliminate the initial retrieval success gap between multiple-choice and short-answer formats](../claims/exp4-pilot-equated-initial-success.md) [+M] — attached 2026-11-25 from Megan A. Smith et al. (2014), which proposed "Design retrieval practice so that retrieval is successful; greater retrieval difficulty does not by itself produce better learning".
 - [Retrieval practice's advantage over alternative learning strategies in classrooms is unresolved, with studies using stronger controls less conclusive](../claims/retrieval-practice-vs-alternative-strategies-unresolved.md) [~W] — attached 2026-12-02 from Moreira BFT et al. (2019), which proposed "Treat retrieval practice as a promising but not yet preferred classroom strategy until compared against alternative learning activities"; tests this page's relationship.
+- [Teaching unaided from memory outperformed teaching from a script without retrieval on a delayed comprehension test](../claims/teaching-with-retrieval-outperformed-scripted-teaching.md) [+M] — attached 2026-12-05 from Koh et al. (2018), which proposed "Presenters should internalize the to-be-presented material before communicating it rather than rely on study notes"; tests this page's relationship.
+- [In Experiment 1, retrieval practice enhanced children's performance on a transfer final test more than study alone (26% vs. 11%)](../claims/testing-effect-transfer-final-test-experiment-1.md) [+M] — attached 2026-12-05 from Doug Rohrer et al. (2010), which proposed "Use test-enhanced learning even when assessment will require transfer, since retrieval practice benefits are not compromised by transfer demands"; tests this page's relationship.
+- [In Experiment 2, retrieval practice nearly doubled performance on a route-based transfer final test (47% vs. 25%)](../claims/testing-effect-transfer-final-test-experiment-2.md) [+M] — attached 2026-12-05 from Doug Rohrer et al. (2010), which proposed "Use test-enhanced learning even when assessment will require transfer, since retrieval practice benefits are not compromised by transfer demands"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -51,3 +51,4 @@ Meta-analytic POM-by-age curves (Figs. 1-3) across 198 studies show mean-level i
 - [The meaning of Bear/Dragon task performance changes with age: go and no-go trial performance was inversely correlated at 30 months (r = −.67) but not at 42 months (r = .12)](bear-dragon-task-meaning-shifts-with-age.md) — related
 - [Task-based inhibitory control (Stop Signal Task) improves curvilinearly from ages 11 to 15, with growth slowing around middle adolescence](sst-inhibitory-control-curvilinear-growth-adolescence.md) — related
 - Average and superior children develop at different levels and grow increasingly dissimilar with age, with superior children showing adolescent mental acceleration about one year earlier — related
+- [Inhibitory control tasks showed ceiling effects that increased from pretest to posttest in this sample](ic-task-ceiling-effects-kenya-pretest-posttest.md) — related

@@ -55,3 +55,4 @@ PLS-SEM hypothesis tests of the 531-student Indonesian secondary survey; three o
 - [Students' well-being significantly and positively affects both interest in learning mathematics and mathematics achievement](wellbeing-boosts-interest-and-achievement.md) — related
 - [Parental support reduces doctoral students' stress levels but has no significant direct effect on their academic performance](parental-support-reduces-stress-no-direct-performance-effect.md) — reports the opposite
 - [Student engagement directly and positively affects doctoral students' academic performance and well-being, but does not significantly reduce stress](student-engagement-doctoral-performance-wellbeing.md) — related
+- [Emotional state does not significantly affect social support, and social support does not significantly affect learning performance, in the overall model](social-support-null-paths-dgbl.md) — related

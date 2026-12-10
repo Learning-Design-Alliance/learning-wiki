@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-09
+source_checked: 2026-12-06
 sources:
   - id: cerutti-bernard-2019
     resource: "https://doi.org/10.1186/s12909-019-1651-6"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
-> **Currency** · newest study 2019 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i0` There was no significant difference in discriminatory power (point biserial correlation) between long-menu and Type A versions of the same questions, with a printed effect size of 0.03. [→ Cerutti Bernard 2019](#cerutti-bernard-2019)

@@ -50,3 +50,4 @@ Survey finding visible in Figs. 1 & 2 and discussed in Sec. II-D6: despite IE cl
 - [Interactive engagement instruction yields significantly higher normalized learning gains than traditional lecture on both the FCI and FMCE](ie-higher-gains-than-lecture-physics-50k.md) — related
 - [Active student engagement during class significantly improves conceptual understanding and problem solving over traditional passive lectures](active-engagement-beats-passive-lecture-hake.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
+- [The IE gain advantage holds across high schools, colleges, and universities, with IE courses about equally effective at each level](ie-gains-across-school-levels.md) — related

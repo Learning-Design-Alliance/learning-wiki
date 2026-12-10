@@ -53,3 +53,4 @@ Random-effects moderator analysis of group size. Table 4 reports tetrad g = 0.81
 - [mCSCL effects vary significantly by intervention duration, peaking at 1–4 weeks](mcscl-intervention-duration-moderator.md) — related
 - [mCSCL benefits learning achievement, learning attitude, and peer interaction, with the largest effect on achievement](mcscl-benefits-three-outcome-types.md) — related
 - [mCSCL produces a medium overall effect on learning performance (Hedges's g = 0.516)](mcscl-medium-overall-effect-0-516.md) — related
+- [Students discussing in four-member groups improved their learning more than students in dyads or working alone, but did not diﬀer signiﬁcantly from triads](four-member-outperformed-dyads-alone-not-triads.md) — related

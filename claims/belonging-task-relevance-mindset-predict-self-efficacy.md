@@ -9,7 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: hanson-2017
     resource: "https://doi.org/10.5296/jei.v3i1.10479"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The three PERTS independent variables explained a significant proportion of variance in self-efficacy (R2 = .276), with belonging the strongest predictor (β = .335), followed by task relevance (β = .222) and individual mindset (β = .157). [→ Hanson 2017](#hanson-2017)
@@ -53,3 +53,4 @@ Multiple regression on the district PERTS survey data with belonging, task relev
 - [Belonging may be more predictive of students' classroom participation and learning behavior than self-efficacy](belonging-more-predictive-than-self-efficacy.md) — related
 - [Regression analysis in iteration 1 identifies which skill sets significantly predict student assessment scores](regression-iteration1-skill-predictors.md) — related
 - [Time 1 competence expectancy and sense of belonging to math predicted algebra post-test scores](motivation-predicts-algebra-posttest.md) — related
+- [Prior general academic motivation and engagement significantly predicts real-time motivation and engagement in every factor and truncates between-student variance by about half](prior-general-me-predicts-real-time-me.md) — related

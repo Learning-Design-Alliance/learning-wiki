@@ -13,7 +13,7 @@ generated:
 # Emotion Regulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 38 claims (17 for, 20 mixed, 1 against) · 40 studies (13 causal, 8 review, 7 quant-synthesis, 7 associational, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 11 of 40 report an effect size · 33 claims rest on one study
+> **Evidence** · 39 claims (18 for, 20 mixed, 1 against) · 41 studies (14 causal, 8 review, 7 quant-synthesis, 7 associational, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 12 of 41 report an effect size · 34 claims rest on one study
 
 ## Description
 Emotion regulation in learning design refers to the deliberate integration of strategies and supports that help learners recognize and manage their emotional responses to academic demands. Drawing on Gross's process model, regulation can target the situation (choosing or modifying tasks), attention (redirecting focus), cognition (reappraising the meaning of stress), or response (calming techniques) ([Gross, 1998](https://doi.org/10.1037/1089-2680.2.3.271)). In instructional contexts, the designer's role is to build regulation opportunities into the learning environment rather than assuming learners arrive with these skills.
@@ -87,6 +87,7 @@ Emotions are not noise around learning — they shape attention, working memory 
 - [The iCare Stress Management e-Training Program significantly reduced perceived stress in the iCare condition but not the education-only condition](../claims/icare-stress-training-reduced-caregiver-stress.md) [~W]
 - [An anxiety coping program before an OSCE substantially reduced pre- to post-exam anxiety scores among first-year nursing students](../claims/anxiety-coping-program-reduced-osce-anxiety.md) [+W] — attached 2026-12-02 from Sadaf Mojarrab et al. (2020), which proposed "Pre-exam anxiety coping program combining OSCE familiarization, relaxation, diaphragmatic breathing, and progressive muscle relaxation with music".
 - [The anxiety coping program improved final OSCE exam results relative to midterm results in the intervention group](../claims/coping-program-improved-final-exam-results.md) [~W] — attached 2026-12-02 from Sadaf Mojarrab et al. (2020), which proposed "Pre-exam anxiety coping program combining OSCE familiarization, relaxation, diaphragmatic breathing, and progressive muscle relaxation with music".
+- [Students receiving reading intervention with integrated anxiety management (RANX) significantly outperformed BAU students on researcher-developed reading comprehension (ES = 1.22)](../claims/ranx-outperformed-bau-reading-comprehension.md) [+W] — attached 2026-12-10 from Vaughn Sharon et al. (2022), which proposed "Strong Students Toolbox (SST): cognitive-behavioral anxiety management instruction integrated within reading lessons".
 
 ## The evidence by question
 - *Does a brief regulation exercise before an evaluation (writing about worries, relabelling the feeling) protect anxious learners' performance?* [Brief expressive writing before an exam can raise test-anxious students' scores, but across the wider literature its effect on test performance is negligible](../claims/expressive-writing-improves-exam-performance.md) [~S]

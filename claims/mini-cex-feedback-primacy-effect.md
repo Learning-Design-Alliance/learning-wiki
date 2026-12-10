@@ -51,3 +51,4 @@ The authors' interpretation (in the Discussion, illustrated in Fig. 1) of their 
 - [Improvements were attributable to the first intervention: comment box placement and a dedicated recommendations box, not to checklist reduction or a rubric hyperlink](comment-box-placement-recommendation-box-effective.md) — related
 - Feedback provision dipped in weeks three and six across all groups, possibly because the skills taught those weeks had fewer components — related
 - [Trauma surgeons provided feedback less often than emergency physicians on paper-format mini-CEXs, with no-feedback rates of 29.7% versus 5.1%](specialty-differences-feedback-provision.md) — related
+- [Formative mini-CEX assessments during clinical placement are feasible, with all intervention students completing the pre-planned minimum of eight assessments](mini-cex-feasible-undergraduate-clinical-placement.md) — related

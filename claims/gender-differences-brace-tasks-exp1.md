@@ -49,3 +49,4 @@ Preliminary logistic regressions in Experiment 1 on age and gender; age did not 
 - [Effects of high-alignable comparison and contrastive labeling on brace placement persist over a 2- to 5-day delay](alignment-label-effects-persist-delay.md) — related
 - [Comparing highly alignable model buildings helps 5- to 7-year-olds place a diagonal brace in a repair task better than comparing surface-dissimilar buildings](high-alignment-improves-brace-repair.md) — related
 - [No interaction between alignment and contrastive labeling in Experiment 1: the label did not reduce the HA advantage over LA](no-alignment-language-interaction-exp1.md) — related
+- [Girls outperformed boys on the ANS task overall, a gender difference the authors note stands in contrast to prior meta-analytic work](girls-outperform-boys-ans-overall.md) — related

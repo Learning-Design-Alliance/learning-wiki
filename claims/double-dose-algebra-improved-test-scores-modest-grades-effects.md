@@ -75,3 +75,4 @@ Cohort comparison across percentile rank groups; the article explains grades dep
 - [Double-dose algebra was least effective for students with the weakest incoming skills, most of whom received special education services](double-dose-least-effective-weakest-students.md) — related
 - [Double-dose algebra was discontinued before its benefits were documented, though subsequent research found long-term benefits](double-dose-algebra-discontinued-prematurely.md) — related
 - [Double-dose algebra improved algebra test scores for targeted students just below the cutoff, with a larger post-policy gain than for students just above the cutoff](double-dose-algebra-test-score-gains-targeted-students.md) — a narrower finding that bears on this claim
+- [Double-dose algebra assignment in Chicago raised high school graduation and college enrollment, with larger effects on 11th-grade ACT verbal than ACT math scores](double-dose-algebra-foot-in-the-door.md) — related

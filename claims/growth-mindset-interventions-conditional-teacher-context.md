@@ -9,7 +9,6 @@ generated:
   at: 2026-10-10
 evidence_strength: mixed
 newest_evidence: 2025
-source_checked: 2026-11-05
 sources:
   - id: fitz-2025
     resource: "https://doi.org/10.54300/967.472"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a nationally representative double-blind clinical trial with 8,775 9th-graders and 223 math teachers, the growth mindset intervention lowered fixed-mindset beliefs for all intervention students, but only students taught by growth-mindset teachers showed significant math-grade improvements. [→ Fitz 2025](#fitz-2025)
@@ -92,3 +91,4 @@ The review reports that meta-analyses find benefits concentrated among "economic
 - [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
 - [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — possibly the same claim (merge candidate)
 - [The growth mindset intervention did not improve students' GPA compared to control](mindset-intervention-no-gpa-improvement.md) — related
+- [The growth mindset intervention significantly increased low-achieving 9th graders' GPA by 0.213 grade points in the population of schools, with significant between-school variation in the impact](nslm-gpa-gain-low-achievers-0-213.md) — related

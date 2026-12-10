@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 recheck_by: 2031
 sources:
   - id: quang-thanh-nguyen-2026
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
 `q1 i?` Students with access to paid AI tools, stronger digital literacy, better language proficiency, or more supportive faculty may benefit more than their peers, and institutions need explicit data governance rules. [→ Quang Thanh Nguyen 2026](#quang-thanh-nguyen-2026)

@@ -49,3 +49,4 @@ Poisson-regression ANOVA on weighted phase counts comparing immobile and express
 - [Knee flexion causally predicts pitch expectation in expressive playing (Granger causality)](knee-flexion-granger-predicts-pitch-expectation.md) — related
 - [Knee flexion also predicts pitch expectation when players are instructed to be immobile](knee-flexion-predicts-pitch-expectation-immobile.md) — related
 - [Rhythmical density correlates negatively with knee movement amplitude and positively with flexion frequency](rhythmical-density-knee-movement-correlation.md) — related
+- [The model's predicted gaming actions occur in clusters substantially more than chance would produce](predicted-gaming-actions-cluster.md) — related

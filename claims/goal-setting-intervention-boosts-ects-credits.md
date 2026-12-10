@@ -48,3 +48,4 @@ Time-lagged quasi-experimental cohort comparison of two goal-setting cohorts ver
 - [Extent of participation in the goal-setting intervention is linearly and positively related to academic performance](participation-extent-linearly-related-to-credits.md) — related
 - [Number of words written in the goal-setting exercise is positively related to academic performance](word-count-related-to-academic-performance.md) — related
 - [Whether students write about academic versus non-academic goals is not related to academic performance, contrary to goal-setting theory](goal-type-academic-vs-nonacademic-not-related.md) — a narrower finding that bears on this claim
+- [A reflective goal-setting intervention increased first-year students' course credits after one semester and after one year, with small effect sizes](reflective-goal-setting-increases-course-credits.md) — related

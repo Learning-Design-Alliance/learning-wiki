@@ -53,3 +53,4 @@ Observational analysis of assessment marks for the post-Smartwork cohorts (n = 4
 - [Engagement with online quizzes is associated with higher practical exam scores](quiz-engagement-linked-to-practical-exam.md) — related
 - [Participation in the Pharmacotrophy tournament was associated with 20.1% higher pharmacology exam marks than non-participants, with comparable overall academic levels](pharmacotrophy-higher-pharmacology-marks.md) — a narrower finding that bears on this claim
 - [Final exam marks increased post-Smartwork in five named courses while overall module and class test marks showed no change for any individual course](post-smartwork-exam-increase-five-courses.md) — related
+- [Secondary classes with weekly quizzes scored better on final exams than classes with only one or two quizzes](rosenshine-weekly-quizzes-better-final-exams.md) — related

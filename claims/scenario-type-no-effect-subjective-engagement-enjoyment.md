@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: walls-risheka-2024
     resource: "https://doi.org/10.1186/s12916-024-03433-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Pearson chi-square tests found no significant difference between scenarios for engagement (p = 0.265) or enjoyment (p = 0.494). [→ Walls Risheka 2024](#walls-risheka-2024)

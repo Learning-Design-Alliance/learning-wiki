@@ -50,3 +50,4 @@ Numerical simulation comparing PFAP (population parameters) with EPFA (PFA plus 
 - [Learner models with individual-difference features (PEV, student-level proportional correctness) improve cross-validated fit on six educational datasets](individual-difference-features-improve-fit-six-datasets.md) — related
 - [Adding PEV or student-level proportional correctness significantly reduces the absolute value of student-level signed error in all six datasets](pev-student-proportion-reduce-signed-error.md) — related
 - [Learner models with population-level parameters systematically misestimate the trial of mastery for most students whose learning rates vary](population-parameters-systematic-mastery-error.md) — related
+- [Trial-by-trial learning rates are higher in low-risk contexts and increase with larger absolute prediction errors](learning-rate-higher-low-risk-larger-prediction-errors.md) — related

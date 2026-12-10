@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-04
+source_checked: 2026-12-10
 sources:
   - id: juana-garcía-garcía-david-manzano-sánchez-noelia-belando-pedreño-alfonso-valero-valenzuela-2020
     resource: "https://doi.org/10.3390/ijerph17093184"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The control group's antisocial behaviour mean rose significantly from pre-test to post-test (p = 0.009), whereas the experimental group showed no significant change. [→ Juana García-García; David Manzano-Sánchez; Noelia Belando-Pedreño; Alfonso Valero-Valenzuela 2020](#juana-garcia-garcia-david-manzano-sanchez-noelia-belando-pedreno-alfonso-valero-valenzuela-2020)
@@ -52,3 +52,4 @@ Estimated marginal means from the repeated-measures MANOVA of the TISS antisocia
 ## Related Claims
 - [TPSR students started with significantly lower personal responsibility than controls but the gap disappeared by post-test](tpsr-personal-responsibility-gap-closed.md) — related
 - [Observed-violence perceptions differed in favour of the TPSR experimental group at post-test](tpsr-observed-violence-posttest-advantage.md) — related
+- [EI training improved social skills on the MESSY aggressiveness/antisocial behaviour, social skills/assertiveness, and full scale](messy-social-skills-gains.md) — related

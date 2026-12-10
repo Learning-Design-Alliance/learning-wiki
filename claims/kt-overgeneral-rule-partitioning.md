@@ -68,3 +68,4 @@ Model-revision statement following the generalization failures: the curriculum's
 - [Applying skill theory to grammar conflates constructs: pedagogical rules are not what exists in learners' mental representation](grammar-as-skill-is-a-conflation.md) — related
 - [Declarative memory predicts learning of complex grammatical rules during initial grammar learning](declarative-memory-predicts-complex-grammar-learning.md) — related
 - [Aggregating Lisp learning data by production rule yields systematic learning curves, while aggregation by more superficial units does not](production-rule-learning-curves-lisp-tutor.md) — related
+- [A three-state knowledge-tracing model with non-ideal, non-transferable programming rules eliminates over-prediction of posttest performance and more accurately predicts individual differences among students](three-state-model-eliminates-overprediction.md) — related

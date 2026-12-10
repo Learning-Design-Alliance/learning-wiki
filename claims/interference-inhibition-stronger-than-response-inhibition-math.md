@@ -50,3 +50,4 @@ Bivariate moderator analysis in the three-level meta-analysis found a significan
 - [Interference suppression, but not response inhibition, relates to academic achievement and schooling skills](interference-suppression-not-response-inhibition-predicts-school-competence.md) — related
 - [The inhibitory control–mathematical ability correlation does not differ across domains of mathematical ability](no-domain-moderation-inhibitory-control-math.md) — related
 - [Moderate-intensity physical activity is positively associated with mathematics and overall academic achievement](moderate-intensity-activity-improves-mathematics-and-overall-achievement.md) — related
+- [Inhibition is the ability to block dominant but inappropriate responses that are automatically activated](inhibition-blocks-dominant-inappropriate-responses.md) — related

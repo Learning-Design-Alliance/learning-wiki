@@ -9,7 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-10
 sources:
   - id: han-jiang-2026
     resource: "https://doi.org/10.1038/s41539-026-00415-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Working memory measures showed consistent significant main effects of Time and Group but non-significant interactions, so there was no evidence that the NAT group improved more over time than the control group. [→ Han Jiang 2026](#han-jiang-2026)
@@ -52,3 +52,4 @@ Working memory task (hidden-figure search, distinct from training tasks) in the 
 - [Working memory performance increases from baseline to the first post-induction trial across all age groups and conditions, consistent with practice effects](nback-practice-effect-all-groups.md) — related
 - [In linear mixed-effects models, the GROUP × TIME interaction was not significant for most outcomes, indicating similar temporal patterns of change](lmm-group-time-interaction-not-significant.md) — possibly the same claim (merge candidate)
 - [No consistent GROUP × TIME interactions emerged, indicating all learner groups improved or stabilized at similar rates](no-consistent-group-time-interaction.md) — related
+- [No significant group by time interaction was found for single-word learning, with both groups improving over time](no-group-by-time-interaction-single-words.md) — related

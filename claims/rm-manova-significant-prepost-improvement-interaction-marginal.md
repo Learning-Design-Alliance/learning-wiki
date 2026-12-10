@@ -66,3 +66,4 @@ Training-by-group interaction from the same RM MANOVA (Table 2): Wilks' Lambda =
 ## Related Claims
 - [Significant multivariate pre-post changes occurred only in participants without dementia; in the dementia group changes were not significant, though observed power was low and the effect size was high](multivariate-changes-only-in-healthy-group.md) — related
 - [Computerized cognitive training produces a small but statistically significant improvement in cognitive performance in healthy older adults](cct-small-significant-overall-effect-healthy-older-adults.md) — a broader claim this one bears on
+- [Wilks' Lambda MANOVA showed significant posttest differences among the three groups with a large multivariate effect size (η² = .53)](wilks-lambda-manova-group-differences-vocabulary.md) — related

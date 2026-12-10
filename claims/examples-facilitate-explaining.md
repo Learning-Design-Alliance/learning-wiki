@@ -9,7 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-10-22
+source_checked: 2026-12-05
 sources:
   - id: fiorella-2023
     resource: "https://doi.org/10.1007/s10648-023-09769-7"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-10-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Prompting high school learners to self-explain probability worked examples by identifying the underlying principle led to greater transfer than no self-explanation prompting (Atkinson et al., 2003, as reported). [→ Fiorella 2023](#fiorella-2023)
@@ -73,3 +73,5 @@ Narrative review attributing this to Gentner et al. (2003): college students lea
 - [Adding a self-explanation feature to a base game improved transfer performance](self-explanation-feature-improved-game-transfer.md) — related
 - [Comparing two cases yields a marked advantage over studying the same two cases separately for schema abstraction and transfer](comparison-beats-separate-case-study.md) — related
 - [Better schema abstraction is associated with greater transfer of the principle to a novel problem](schema-quality-predicts-transfer.md) — related
+- [Self-explanation prompts were associated with more accurate encoding of problem structure and possible mental model revision, with caution advised](self-explanation-structure-encoding-mental-model-revision.md) — related
+- [Self-explanation during practice improves transfer to novel problems, with one experiment showing threefold better final test performance](self-explanation-improves-transfer-performance.md) — related

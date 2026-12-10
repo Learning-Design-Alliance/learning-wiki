@@ -69,3 +69,5 @@ Same experiment, third condition: students analyzed the contrasting cases a seco
 - [Over-assimilating new problems to everyday intuitions produces wrong decisions, whereas formulating learning goals from contrasting cases supports adaptive expertise](assimilation-impedes-adaptive-learning-goals-support.md) — related
 - [Students told concepts and formulas before practicing contrasting cases recall the ratio deep structure of those cases less well than students who invent first](telling-first-reduces-deep-structure-recall.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
+- [Students learn from applying material to new problems rather than from lectures or reading (authors' teaching experience)](students-learn-by-applying-bnin-exercises.md) — reports the opposite
+- [Analyzing contrasting cases before a lecture improved later transfer on a memory prediction task, but contrasting cases without the lecture did not](contrasting-cases-prepare-lecture-learning.md) — possibly the same claim (merge candidate)

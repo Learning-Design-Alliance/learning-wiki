@@ -69,3 +69,4 @@ Authors' interpretive explanation (Discussion) for the unexpected procedural-ski
 - [The SP-trained cohort outperformed the roleplay cohort in the generic communication skills OSCE domain](sp-cohort-superior-generic-communication-osce.md) — related
 - [Volunteer simulated patient communication skills training produced higher total OSCE scores than student roleplay training among second-year medical students](volunteer-sp-cst-higher-osce-total-than-roleplay.md) — related
 - [Role-play scores did not correlate with next-day patient-encounter scores when the complaint was the same](same-complaint-no-correlation-roleplay-encounter.md) — related
+- [The 2021 online cohort's affective-domain history-taking scores were significantly better than the 2019 face-to-face cohort's (median 80% vs 70%, p < 0.05), and the blended group outperformed the e-learning group (p < 0.05)](online-cohort-affective-osce-beat-face-to-face.md) — related

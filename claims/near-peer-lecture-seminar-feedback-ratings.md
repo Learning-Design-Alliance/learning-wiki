@@ -69,3 +69,4 @@ Feedback on the small-group seminar rotation from the same 118-student cohort; d
 - [Pediatric sedation simulation participants rated the scenarios as clinically relevant, comfort-improving, and the debrief as valuable and safe, with means above 4 on a 5-point Likert scale](sedation-simulation-likert-ratings-favorable.md) — related
 - [Learners reported high satisfaction, rating the simulation 97% relevant, 97% effective, and 90% high quality](brown-bag-simulation-high-satisfaction.md) — related
 - [Students rated all student-facing design principles positively, with formative assessment and learning content rated highest (above 6 on a 7-point scale)](design-principles-rated-positively-survey.md) — related
+- [Teachers rated the RP training as predominantly relevant but used the RP methods only to a small extent](teachers-rate-rp-training-relevant-low-use.md) — related

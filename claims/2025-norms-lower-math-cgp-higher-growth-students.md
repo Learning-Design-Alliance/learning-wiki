@@ -56,3 +56,4 @@ The paper's illustrative math example in the teacher-evaluation section: a sixth
 - [Average growth maintains rather than improves a student's achievement percentile; growth must exceed average for a student to gain ground](average-growth-maintains-percentile.md) — related
 - [The 2025 MAP Growth Norms are based on national test samples from 2022–23 and 2023–24, and dashboard results are not comparable to reports using 2020 norms](2025-norms-based-on-2022-23-and-2023-24-samples.md) — related
 - [The 2020 norms report states the MAP Growth scale remains stable while status patterns shifted relative to the 2015 norms](map-growth-scale-stable-2020-norms.md) — related
+- [Academic growth rate is related to starting achievement status: lower-starting students tend to show greater raw growth, so 2020 growth norms treat starting score as a factor](map-growth-related-to-starting-status.md) — related

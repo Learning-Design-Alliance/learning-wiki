@@ -51,3 +51,4 @@ Experiment 2 global ANOVA over sleep/wake and intense/weak encoding groups: the 
 - [Retention of a single noninterfering word-pair list was high and did not differ between sleep and wake conditions, suggesting ceiling effects](single-list-retention-ceiling-sleep-wake.md) — related
 - [With weak encoding and no retroactive interference (A-B, C-D), sleep enhanced retention of both lists to a similar extent; with intense encoding, no sleep benefit appeared for either list](sleep-benefit-weak-encoding-ab-cd.md) — related
 - [Sleep after learning provides recovery from retroactive interference, preferentially improving recall of the first (A-B) list compared with wakefulness in an A-B, A-C paradigm](sleep-recovery-retroactive-interference-ab-list.md) — related
+- [Sleep mitigates the negative effect of interference on recall, shown by a significant Sleep-by-Interference interaction](sleep-by-interference-interaction.md) — related

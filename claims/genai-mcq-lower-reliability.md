@@ -73,3 +73,4 @@ Alpha-if-item-deleted sensitivity analysis identified a specific problematic Gen
 - [GenAI-assisted items showed weaker corrected point-biserial discrimination and more negative discrimination than educator-crafted items](genai-mcq-weaker-discrimination.md) — related
 - [The final exam multiple-choice set showed acceptable internal consistency (KR-20 = 0.63) and item-total correlations from 0.15 to 0.51](final-exam-kr20-reliability-063.md) — related
 - [The QMFPS is reliable and shows good item discrimination for low-stakes assessment](qmfps-reliable-kr20-item-discrimination.md) — related
+- [The written test comparison was underpowered and limited by low reliability](mini-cex-written-test-underpowered-low-reliability.md) — related

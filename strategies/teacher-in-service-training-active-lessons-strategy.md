@@ -51,6 +51,7 @@ A implementable training recipe for classroom-delivered active lessons: "Teacher
 - [Layered implementation support: initial on-site training plus follow-up modeling, observations, coaching, and monthly virtual sessions](bridge-to-reading-layered-implementation-support.md)
 - [Provide 70 hours of professional development in three phases: intensive training, practice, and implementation](corrective-reading-70-hour-three-phase-pd-strategy.md)
 - [Implement TPSR through teacher co-design, professional development, and existing PE programs](tpsr-codesign-pd-implementation-strategy.md)
+- [Train ECEC teachers via two group training sessions with an intervening coaching-on-the-job visit](playtod-teacher-training-coaching-strategy.md)
 
 ## Examples
 -

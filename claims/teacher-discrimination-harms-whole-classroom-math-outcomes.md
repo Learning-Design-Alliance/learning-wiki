@@ -50,3 +50,4 @@ The review reports this large-scale longitudinal study: in classrooms with more 
 - [Racial achievement gaps in Chicago increased in all three eras, with African American students falling behind all other groups, especially in Era 3](cps-racial-gaps-increased-african-american-students.md) — related
 - [Age moderates the discrimination–private regard relation: discrimination at Time 2 predicts lower private regard at Time 3 among late (17–18) but not middle adolescents](age-moderates-discrimination-private-regard.md) — related
 - [Perceived racial discrimination at Time 1 is negatively linked to public regard at Time 2 among African American adolescents](discrimination-negatively-predicts-public-regard.md) — related
+- [Racial and ethnic minority students report more positive academic and social experiences in BASE classrooms](base-classrooms-minority-student-outcomes.md) — related

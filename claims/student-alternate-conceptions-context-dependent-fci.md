@@ -50,3 +50,4 @@ Table 1 reports pre- and post-test incorrect-answer percentages for ~900 introdu
 - [Student alternate conceptions related to Newton's third law — and instructors' and TAs' ability to identify them — are context dependent on the FCI](newtons-third-law-pck-context-dependent.md) — possibly the same claim (merge candidate)
 - [The strength of an alternate conception is not correlated with instructors' or graduate students' PCK performance on that item](alternate-conception-strength-uncorrelated-pck.md) — related
 - [Students can simultaneously possess alternate knowledge frameworks whose development and use are context dependent](alternate-frameworks-context-dependent-use.md) — a broader claim this one bears on
+- [Students' alternate conceptions related to Newton's third law and experts' ability to identify them are both context dependent](newtons-third-law-alternate-conceptions-context-dependent.md) — a broader claim this one bears on

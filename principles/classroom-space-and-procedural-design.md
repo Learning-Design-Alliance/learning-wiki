@@ -144,12 +144,14 @@ Less disruption, more minutes on task, learners' sense of predictability and ach
 - [Standing desks are associated with higher academic engagement in primary-school classrooms](../claims/standing-desks-higher-academic-engagement.md) [+W]
 
 ## Related Principles
+
 - [Scaffolding & Fading](scaffolding-and-fading.md) — the general principle behind moderate, calibrated structure that fades over time
 - [Effective Classroom Management Plan Criteria](effective-classroom-management-plan.md) — this page implements that principle's "prevent attention-seeking and work-avoidance behaviors" criterion
 - [Immediate Feedback](immediate-feedback.md) — timely feedback on behavior, alongside space and procedural design, is part of communicating that learning and positive behavior are classroom priorities
 - [Sequencing](sequencing.md) — owns the order of a unit's parts; this page uses only "open the unit with familiar tasks and diagnose"
 - [Clear Structure](clear-structure.md) — owns making the organisation of lesson content visible
 - [Culturally Responsive Classroom Norms](culturally-responsive-classroom-norms.md) — the interaction and correction norms the rules and procedures should be checked against
+- [Intermediate Difficulty (Goldilocks)](intermediate-difficulty.md)
 
 ## Examples
 

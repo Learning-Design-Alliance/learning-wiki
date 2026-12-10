@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-05
 sources:
   - id: sophie-morin-2016
     resource: "https://doi.org/10.48550/arXiv.1602.02643"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` T-test analysis of pre-post CEDA scores indicated a significant increase for fluidity, flexibility and usefulness, while originality did not show an important increase. [→ Sophie Morin 2016](#sophie-morin-2016)
@@ -56,3 +57,4 @@ Pre-post experiment using the CEDA test administered on the 2nd and 14th class, 
 - [CREATE meta-creative pedagogy produces a significant omnibus intervention effect on creative thinking components simultaneously in elementary students](create-omnibus-immediate-effect-creative-thinking.md) — related
 - [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — related
 - [Experimental group's total creativity rose significantly from pre-test to post-test after CREACT practice](creact-experimental-prepost-total-gain.md) — related
+- [STEAM-based curriculum significantly improves the fluency and flexibility components of scientific creativity but not the originality component](steam-improves-fluency-flexibility-not-originality.md) — related

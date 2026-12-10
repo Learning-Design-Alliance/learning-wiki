@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-10
+source_checked: 2026-12-10
 sources:
   - id: west-courtney-2014
     resource: "https://doi.org/10.5116/ijme.5439.6491"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Among ten LASSI subscales, only Concentration was a statistically significant predictor of Step 1 score in both regression models (Model 1 β = .264; Model 2 β = .254). [→ West Courtney 2014](#west-courtney-2014)

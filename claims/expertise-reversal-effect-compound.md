@@ -9,7 +9,7 @@ generated:
   at: 2026-10-13
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: sweller-2019
     resource: "https://doi.org/10.1007/s10648-019-09465-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Instructional procedures benefiting novices processing high element interactivity information become counterproductive with increasing expertise as elements become embedded in long-term memory structures. [→ Sweller 2019](#sweller-2019)
@@ -80,3 +80,4 @@ This narrative review attributes the expertise reversal effect to Kalyuga et al.
 - [The expertise reversal effect extends beyond the redundancy principle to other cognitive-load design principles, with direction depending on the principle](expertise-reversal-generalizes-across-principles.md) — a narrower finding that bears on this claim
 - [The article attributes problem-solving first advantages in the literature to relatively low element interactivity of conceptual tasks](literature-explained-by-low-element-interactivity.md) — a narrower finding that bears on this claim
 - [Functional alignment and cognitive-load displacement are key boundary conditions for embodied learning](functional-alignment-boundary-condition-embodied.md) — related
+- [In Experiment 2, the reversal of the imagination effect was moderated by element interactivity, with a significant three-way interaction among instruction, phase, and element interactivity.](exp2-three-way-interaction-element-interactivity.md) — a narrower finding that bears on this claim

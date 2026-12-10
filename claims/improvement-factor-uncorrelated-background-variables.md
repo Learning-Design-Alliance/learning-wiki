@@ -50,3 +50,4 @@ Secondary correlational analysis pooling both cohorts in the prospective study; 
 - [Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy](demographics-null-associations-academic-success.md) — related
 - [The spaced and massed cohorts differed significantly in age, numbers of non-traditional students, and years between undergraduate and DPT anatomy](long-short-cohort-demographic-differences.md) — related
 - [Pre-test anatomy score correlated strongly and negatively with improvement factor across the combined cohorts](pretest-improvement-negative-correlation-anatomy.md) — related
+- [None of the studied background variables (age group, sex, sexual orientation, marital status, IPV survivor status) significantly relate to changes in IPV self-efficacy](no-background-variable-effect-on-ipv-se-change.md) — related

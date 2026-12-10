@@ -71,3 +71,4 @@ Analysis of self-reported schooling time for 121 pupils grouped by retardation o
 - Separate subtests of the short form correlate .41 to .68 with their corresponding long scales — related
 - [First-year and sixth-year GPA were very highly correlated (r=0.745)](first-year-and-sixth-year-gpa-highly-correlated.md) — related
 - [Long-term pass rates of remediated medical students correlate strongly with teacher context experience (r = 0.81) and total teaching experience (r = 0.72)](teacher-experience-correlates-remediation-outcomes.md) — related
+- [Self- and teacher marks correlate on average at r = 0.39](self-teacher-mark-correlation-mean-r-0-39.md) — related

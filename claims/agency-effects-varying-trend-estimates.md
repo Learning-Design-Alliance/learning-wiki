@@ -53,3 +53,4 @@ Agency Effects results compare the four survey agents. PISA estimates a median t
 - [Over a decade of legally mandated synthetic phonics in England has not improved standardized reading outcomes (PIRLS, PISA, SATs)](england-mandated-phonics-no-standardized-outcome-gains.md) — related
 - The study examines the social gradient in students’ achievement motivation through an integrative data analysis spanning two decades of PISA data — related
 - [Hasil Indonesia pada studi internasional PIRLS, PISA, dan TIMSS konsisten menempatkan negara pada peringkat nyaris terendah](peringkat-nyaris-terendah-pirls-pisa-timss.md) — related
+- [The age of peak vocabulary performance increased across cohorts, by an estimated 0.96 years annually when datasets are combined](vocabulary-peak-age-increasing-across-cohorts.md) — related

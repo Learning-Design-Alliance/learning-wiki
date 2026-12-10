@@ -69,3 +69,6 @@ Concept discovery on ASSISTments2009 (Figure 5), visualized via t-SNE projection
 - [The framework generalizes under automatically generated Q-matrices without requiring expert annotation](automatic-qmatrix-extraction-generalization.md) — related
 - [DKVMN can depict a student's changing mastery state of individual concepts over a practice sequence](dkvmn-knowledge-state-depiction.md) — related
 - [A prerequisite score derived from HawkesKT's mutual excitation parameters automatically discovers skill prerequisite relationships consistent with expert annotations](prerequisite-score-skill-relation-discovery.md) — related
+- [The article studies the extent to which prerequisite relations between knowledge concepts in MOOCs can be inferred automatically.](mooc-prerequisite-relations-auto-inferable.md) — related
+- [DKT conditional-influence graphs recovered latent concept structure: perfect clustering of five synthetic concepts and a graph of eighth-grade Common Core concept relationships](dkt-influence-graphs-recover-concept-structure.md) — related
+- [Lower-triangular sparse transition matrices let prerequisite relationships among concepts be extracted purely from learner response data](prerequisite-relationships-from-response-data.md) — related

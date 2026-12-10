@@ -49,3 +49,4 @@ Longitudinal pre-post cohort assessment: 835 active birth attendants who passed 
 - [Among birth attendants, OSCE B resuscitation skill pass rates rose from 81% before to 99% after a half-day refresher training, in one group with no comparison group](hbb-refresher-training-restores-skills.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [Providers' hands-on resuscitation skills (OSCE B) scores declined significantly from immediately post-training to 4 and 9 months after training in one uncontrolled pre-post study](osce-b-skills-decline-after-training.md) — related
+- [Knowledge and skill pass rates rose after basic training and fell by refresher training](hbb-qi-pass-rate-changes-over-time.md) — reports the opposite

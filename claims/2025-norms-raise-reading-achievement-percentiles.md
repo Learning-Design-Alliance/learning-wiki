@@ -59,3 +59,4 @@ The paper's Table 2 summary of how metrics shift under the 2025 norms states for
 - [The 2025 MAP Growth Norms are based on national test samples from 2022–23 and 2023–24, and dashboard results are not comparable to reports using 2020 norms](2025-norms-based-on-2022-23-and-2023-24-samples.md) — related
 - [The 2020 norms report states the MAP Growth scale remains stable while status patterns shifted relative to the 2015 norms](map-growth-scale-stable-2020-norms.md) — related
 - [Removing high-scoring students lowered Test 1 and Test 3 correlations contrary to the ease hypothesis](easy-tests-hypothesis-reversed.md) — related
+- [The 2020 MAP Growth norms show student achievement declined relative to the 2015 norms across subject areas, grades, and terms, with grade 4 and 8 drops consistent with NAEP declines](2020-map-norms-achievement-declines-naep-consistent.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: barua-2024
     resource: "https://doi.org/10.1007/s44217-024-00213-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review reports that integrating flexibility in courses has been shown to have positive outcomes in student impact, commitment to learning, learner engagement, motivation, and performance. [→ Barua 2024](#barua-2024)

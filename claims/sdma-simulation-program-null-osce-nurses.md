@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: lin-mei-hsiang-2021
     resource: "https://doi.org/10.1371/journal.pone.0257902"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group's average SDMA score (17.78) was slightly higher than the control group's (17.62), but the difference was not statistically significant. [→ Lin Mei-Hsiang 2021](#lin-mei-hsiang-2021)
@@ -53,3 +53,4 @@ Quasi-experimental study of 100 nurses at a Taiwanese medical center, assigned 1
 - [Pre-post evaluations in reviewed SBLE studies report significant gains in EOL knowledge and attitudes, but not uniformly across studies](pre-post-sble-gains-mixed.md) — related
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [Examiner and standardized-patient evaluations in an OSCE were blinded and internally consistent, supporting the validity of the attitude assessment](blinded-osce-examiner-sp-assessment-validity.md) — related
+- [Nursing students' communication self-efficacy rose significantly from pre-test to post-test after a standardised patient simulation programme for chronicity and end-of-life scenarios, in one uncontrolled pre-post study](sp-simulation-improves-communication-self-efficacy-nursing.md) — related

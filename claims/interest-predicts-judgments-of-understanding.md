@@ -54,3 +54,4 @@ Regression analysis in the 120-participant study: "ratings of interest were foun
 - [Sketching and viewing animations produced the best understanding of a geoscience text, while the photograph condition produced the worst](sketching-animation-best-understanding-photograph-worst.md) — related
 - [Monitoring judgments are positively associated with learning outcomes (β = 0.29)](monitoring-judgments-positively-related-to-learning-outcomes-masem.md) — related
 - [A feature-level analysis found Valence associated with perceptions only, while an instructional composite was associated with both perceptions and uptake, most strongly with uptake](valence-versus-instructional-composite-dissociation.md) — related
+- [Subjective assessment of visual-aid helpfulness dissociates from actual putting learning: the V-in-front group rated the aid most helpful while showing the worst retention consistency](preference-performance-dissociation-golf-putting.md) — related

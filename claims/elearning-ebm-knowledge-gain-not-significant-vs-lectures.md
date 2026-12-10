@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2009
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: kulier-r-2009
     resource: "https://doi.org/10.1186/1472-6920-9-21"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2009 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After adjusting for baseline knowledge, postgraduate trainees in the clinically integrated e-learning course scored 3.5 points higher than lecture-based controls, a difference that was not statistically significant. [→ Kulier R 2009](#kulier-r-2009)

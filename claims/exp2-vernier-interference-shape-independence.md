@@ -48,3 +48,4 @@ Experiment 2 (N = 14, two groups trained in Vernier and shape search in opposite
 - [Later sequence position worsens initial performance in low- and mid-level perceptual tasks (Experiment 1A)](anterograde-interference-initial-performance-exp1a.md) — related
 - [No retrograde interference: forgetting after months is comparable for early- and late-trained tasks (Experiment 1B)](no-retrograde-interference-retention-exp1b.md) — a broader claim this one bears on
 - [Shape search and N-back tasks show no sequence position effect in session-level analysis](shape-nback-independent-of-sequence-position.md) — related
+- [In simulation, the multi-rate model predicts slower learning of a second, opposite adaptation (anterograde interference)](multi-rate-model-anterograde-interference.md) — related

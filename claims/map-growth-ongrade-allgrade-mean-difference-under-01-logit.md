@@ -56,3 +56,4 @@ Study 1 recalibrated 2,716 MAP Growth items with on-grade samples using the stan
 - [Representative and university samples differ in mean accuracy but yield convergent estimates of item difficulty (ρ = 0.96)](sample-groups-differ-in-mean-but-not-item-difficulty.md) — a narrower finding that bears on this claim
 - [Item difficulty increases across grades, with Grade 6 items tailored to less capable students](item-difficulty-increases-across-grades.md) — related
 - [Rasch-model difficulty estimates confirmed the three test sets were of augmented difficulty and that Post-Tests were less difficult than their corresponding Pre-Tests](rasch-difficulty-pre-post-tests.md) — related
+- [Pre- and post-test difficulty equivalence was uncertain: correlations between pre- and post-test performance ranged from .39 to .56 across the three subtests](pre-post-test-difficulty-equivalence-uncertain.md) — related

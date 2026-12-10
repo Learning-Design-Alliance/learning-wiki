@@ -72,3 +72,4 @@ Multiple linear regression on the survey data identified sex and admission year 
 - Female students used the application more and learned more vocabulary, while male students scored higher on performance rating and posttest — related
 - [Female physicians rate all six competency domains higher than male physicians](female-physicians-higher-competency-domain-scores.md) — related
 - [Male sex of the depicted physician was positively associated with medical students' ratings of trustworthiness, competence, professionalism and appropriateness of actions](male-sex-positively-correlated-physician-ratings.md) — related
+- [QualityIQ scores differed by sex, specialty, practice type, region, and number of participation rounds](qualityiq-score-subgroup-and-dose-differences.md) — reports the opposite

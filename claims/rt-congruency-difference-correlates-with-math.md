@@ -66,3 +66,4 @@ Experiment 1 correlational analysis treating the RT difference between trial typ
 - [The correlation between ANS-task performance and mathematical performance appears significant only when incongruent trials requiring inhibition are considered](ans-math-link-incongruent-trials-inhibition.md) — related
 - [Spatial separation of digits congruent with the rules of arithmetic facilitates calculation performance](spatial-digit-grouping-facilitates-arithmetic.md) — related
 - [Children show a larger Stroop-like congruency effect than adults in non-symbolic magnitude comparison, which cognitive-control accounts attribute to poorer inhibition](children-larger-congruency-effect-poorer-inhibition.md) — related
+- [Fourth graders show a natural number bias in reaction times but not significantly in accuracy when comparing fractions](natural-number-bias-reaction-time-fraction-comparison.md) — related

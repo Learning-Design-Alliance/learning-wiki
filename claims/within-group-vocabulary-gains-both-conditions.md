@@ -68,3 +68,4 @@ Paired-samples t-test within the experimental group (n = 34) comparing pre-test 
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
 - [Raw post-test descriptive means rose for the PowerPoint group (59.9 to 68.4) but stayed flat for the control group (58.45 to 58.1)](ppt-listening-pre-post-descriptives.md) — reports the opposite
 - Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — reports the opposite
+- [Both intervention and control groups improved significantly from pre-test to post-test, with larger absolute and relative gains in the crossword group](crossword-group-larger-learning-gain.md) — related

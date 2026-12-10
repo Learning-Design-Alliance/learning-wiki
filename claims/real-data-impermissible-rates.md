@@ -49,3 +49,4 @@ Real data analysis of responses to 15 syllogistic reasoning items from 769 under
 - [In the real data analysis, restricted estimation improves BIC for every model, while AIC shows a mixed pattern, and HDCM-H fits better than LCDM-H](real-data-bic-improvement-restricted.md) — related
 - [Unrestricted estimation produces impermissible attribute pattern rates around 42.6% to 47.8% in simulation, while restricted estimation produces 0% by construction](unrestricted-estimation-ipr-simulation.md) — related
 - [Under restricted estimation, even parsimonious models such as DINA produce reasonable classification results under attribute hierarchy, as shown in the real data analysis](dina-restricted-reasonable-classification.md) — related
+- [In an empirical example, data from a test of English grammar were more adequately represented by a hierarchical attribute structure than by a crossed, nonhierarchical structure](hdcm-english-grammar-hierarchy-fit.md) — related

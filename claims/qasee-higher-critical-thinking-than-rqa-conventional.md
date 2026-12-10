@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: saputri-2020
     resource: "https://doi.org/10.12973/eu-jer.9.2.853"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Corrected mean critical thinking scores were 12.80% higher under QASEE than under RQA and 36.93% higher than under conventional learning. [→ Saputri 2020](#saputri-2020)
@@ -58,3 +58,4 @@ Quasi-experimental pretest-posttest nonequivalent control group study of 107 pre
 - [Post-test critical thinking scores significantly higher than pre-test after model instruction](pretest-posttest-critical-thinking-gain.md) — related
 - [Among the four model-by-ability groups, open inquiry with high academic ability scored highest and conventional with low ability lowest](open-inquiry-high-group-highest-metacognitive.md) — related
 - [Pre-service teachers taught with the CEL-BaDiS model achieved a higher creative-thinking N-gain than the existing class on the simple food biotechnology topic](cel-badis-higher-creative-thinking-n-gain.md) — related
+- [The CITP learning model affects class X students' critical thinking skills on Ecosystem material compared with conventional learning](citp-affects-critical-thinking-skills.md) — related

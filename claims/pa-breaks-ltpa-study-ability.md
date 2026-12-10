@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-06
 sources:
   - id: teuber-monika-2024
     resource: "https://doi.org/10.1186/s12889-024-18082-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Daily PA break time (b = 0.121, p < 0.001) and LTPA time (b = 0.012, p < 0.001) each positively predict the study ability index. [→ Teuber Monika 2024](#teuber-monika-2024)

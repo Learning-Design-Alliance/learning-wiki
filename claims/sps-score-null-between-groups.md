@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: lin-mei-hsiang-2021
     resource: "https://doi.org/10.1371/journal.pone.0257902"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group's average SPS score (8.06) was slightly higher than the control group's, but not significantly (p = .78). [→ Lin Mei-Hsiang 2021](#lin-mei-hsiang-2021)
@@ -51,3 +51,4 @@ In the same quasi-experimental OSCE assessment of 100 Taiwanese nurses, standard
 - [Pre-post evaluations in reviewed SBLE studies report significant gains in EOL knowledge and attitudes, but not uniformly across studies](pre-post-sble-gains-mixed.md) — related
 - [The examiner-rated SDMA scale scores are significantly and positively correlated with SDMA global, SPS, and SPS global scores](sdma-sps-scales-positive-correlations.md) — related
 - [Standardized patients rated the experimental group's post-test OSCE communication performance significantly higher than pre-test on all questions (p < 0.001)](osce-sp-rated-performance-gains.md) — related
+- [Self-rated attitudes towards communication did not change significantly from pre-test to post-test in one group after the SP simulation programme](sp-simulation-no-attitude-improvement.md) — possibly the same claim (merge candidate)

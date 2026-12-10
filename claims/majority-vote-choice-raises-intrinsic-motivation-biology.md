@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-11-29
+source_checked: 2026-12-10
 sources:
   - id: meyer-2013
     resource: "https://doi.org/10.12973/eu-jer.2.4.185"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Meyer 2013: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-03)
 
 ## Subclaims

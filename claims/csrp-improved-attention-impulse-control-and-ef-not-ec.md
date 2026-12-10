@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-05
 sources:
   - id: raver-c-cybele-2011
     resource: "https://doi.org/10.1111/j.1467-8624.2010.01561.x"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2011 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Children in CSRP treatment classrooms scored significantly higher in executive function and were rated as showing better attention and lower impulsivity than control children in spring, after controlling for baseline scores, with effect sizes ranging from .37 to .43. [→ Raver C. Cybele 2011](#raver-c-cybele-2011)
@@ -81,3 +82,6 @@ Same ITT HLM analysis of the CSRP cluster-randomized trial: the treatment-contro
 - [CSRP showed no long-run effects on adolescent internalizing or externalizing behavioral problems](csrp-no-long-term-behavior-effects.md) — related
 - [SSEL participation directly increased preschool spring executive functioning relative to control in both SEM models](ssel-increased-preschool-executive-functioning.md) — related
 - [By Spring, children in Tools classrooms showed better real-world self-regulation than control children: they got back to work after breaks and could work unsupervised far longer](tools-rct-real-world-self-regulation.md) — related
+- [With both child and classroom covariates, Brain Games showed positive impacts on global EFs, prosocial behavior, and attention control and impulsivity](bg-model4-positive-impacts.md) — related
+- [Educator attitudes at baseline significantly predicted children's end-of-year self-regulation and change in self-regulation in control-group (routine practice) classrooms](educator-attitudes-predict-child-self-regulation-control.md) — related
+- [The RLPL games did not improve executive function skills in preprimary classrooms in Kenya relative to a wait-list control condition](rlpl-no-ef-gains-kenya-preprimary.md) — related

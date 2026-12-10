@@ -62,3 +62,5 @@ Review-based claim from the Shing and Brod article as summarized here. The intro
 - [Sleep duration the night before the test increases as test start time is delayed across shifts](later-test-shift-longer-sleep.md) — related
 - [Delaying school start times is associated with improved mood, less illness absenteeism, better attention and reaction time, and reduced vehicle accident rates (by 16.5%)](later-start-secondary-outcomes-mood-accidents.md) — related
 - [Delaying school start times substantially delays students' wake time and increases total sleep duration](later-start-times-increase-adolescent-sleep-duration.md) — related
+- [Delaying high school start times by 55 min increased median school-day sleep duration by 34 min, measured objectively with wrist actigraphy](later-start-34-min-sleep-increase-school-days.md) — related
+- [Delaying school start times significantly reduced adolescent social jet lag (difference in sleep timing between school and nonschool days)](later-start-reduces-social-jet-lag.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-20
+source_checked: 2026-12-04
 sources:
   - id: anthony-j-dominic-iii-2025
     resource: "https://doi.org/10.1021/acs.jchemed.4c01439"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students in two upper-division physical chemistry lab courses completed the activities independently, found them manageable in difficulty, and most correctly identified the unknown chemical at the end of Activity 3. [→ Anthony J. Dominic III 2025](#anthony-j-dominic-iii-2025)

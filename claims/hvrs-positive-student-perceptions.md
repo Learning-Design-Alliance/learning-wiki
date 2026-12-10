@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: şimşek-emine-2026
     resource: "https://doi.org/10.1186/s12909-026-09577-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Most experimental-group students agreed HVRS increased confidence (46.7% agree), reduced procedure time (46.7%), helped locate canal orifices (60.0%), and prevented iatrogenic errors (53.3%); 46.7% strongly agreed HVRS should be incorporated into the curriculum. [→ Şimşek Emine 2026](#simsek-emine-2026)

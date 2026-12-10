@@ -47,3 +47,4 @@ Repeated-measures ANOVAs on mental calculation accuracy and response time in the
 - [Ten-day mental rotation training improves accuracy and response time, with behavioral benefits maintained up to 90 days post-training](mr-training-accuracy-rt-gains-90-days.md) — related
 - [Written calculation gains were greater in the experimental than the control group, with a modest group-by-time interaction](written-calculation-modest-interaction-favoring-experimental.md) — related
 - [Arithmetic fact scores rose from pre-training to follow-up, whereas written calculation scores did not show a significant pre-training-to-follow-up difference, in one uncontrolled pre-post study](arithmetic-facts-maintained-written-calculation-not-at-follow-up.md) — related
+- [Number Race training improved mental calculation in the experimental group from pre-test to post-test and follow-up, with only anecdotal evidence for group differences](number-race-mental-calculation-gain-ds.md) — related

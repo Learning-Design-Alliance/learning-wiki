@@ -55,3 +55,4 @@ Final step of the hierarchical regression added personal innovativeness, technol
 - [Technology anxiety is a positive predictor of AI literacy once other determinants are controlled, despite a negative zero-order correlation](technology-anxiety-positive-predictor-ai-literacy.md) — related
 - [GenAI literacy dimensions predict critical monitoring beyond traits, use frequency, and perceptions, with critical-ethical awareness the strongest predictor](genai-literacy-predicts-critical-monitoring.md) — related
 - [Digital mindset facets differentially predict leadership practices: proactivity predicts both, perspective taking only transformational, technology orientation only digital instructional, openness neither](digital-mindset-facets-leadership-practices.md) — related
+- [Digital literacy skills correlate with learning outcomes (r = .505) and predict 25.5% of their variance](digital-literacy-predicts-learning-outcomes-regression.md) — related

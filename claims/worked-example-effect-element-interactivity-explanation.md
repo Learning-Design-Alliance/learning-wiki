@@ -9,7 +9,7 @@ generated:
   at: 2026-10-20
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: ouhao-chen-fred-paas-john-sweller-2023
     resource: "https://doi.org/10.1007/s10648-023-09782-w"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Studying worked examples reduces extraneous cognitive load compared with problem solving because learners process fewer interacting elements, and for more knowledgeable learners the advantage is reduced or eliminated. [→ Ouhao Chen · Fred Paas · John Sweller 2023](#ouhao-chen-fred-paas-john-sweller-2023)
@@ -68,3 +68,4 @@ Theoretical explanation in the review: novices solving problems use means-ends a
 - [Understanding depends on the degree of interaction among elements of information](understanding-depends-on-element-interaction.md) — related
 - [Working on understanding-activities reduced errors in subsequent perception-activities, with no evidence for the reverse direction](understanding-activities-reduced-subsequent-perception-errors.md) — related
 - [The article attributes problem-solving first advantages in the literature to relatively low element interactivity of conceptual tasks](literature-explained-by-low-element-interactivity.md) — a narrower finding that bears on this claim
+- [Worked examples reduce cognitive load and have been used successfully in mathematics, science, writing, and reading comprehension](rosenshine-worked-examples-reduce-cognitive-load.md) — a broader claim this one bears on

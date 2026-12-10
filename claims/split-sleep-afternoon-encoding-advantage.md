@@ -9,7 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: cousins-2019
     resource: "https://doi.org/10.1038/s41539-019-0047-z"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
-> **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Adolescents on a split sleep schedule (5 h nocturnal + 1.5 h nap) recognized more incidentally encoded pictures after two recovery nights than those with 6.5 h continuous nocturnal sleep, with d = 0.66. [→ Cousins 2019](#cousins-2019)
@@ -56,3 +56,4 @@ Controlled laboratory-classroom experiment of incidental picture encoding (build
 - [Splitting sleep with an afternoon nap does not impair morning learning in sleep-restricted adolescents despite reduced nocturnal sleep](split-sleep-no-morning-learning-cost.md) — related
 - [A split sleep schedule reduces 24-hour total sleep time and REM sleep duration relative to equal-duration continuous nocturnal sleep, with no consistent reduction in other sleep stages](split-sleep-reduces-total-and-rem-sleep.md) — related
 - [Sleep deprivation after learning detrimentally affects memory even after a night of recovery sleep](sleep-deprivation-detrimental-after-recovery-sleep.md) — related
+- [After two nights of recovery sleep, sleep-restricted adolescents remained significantly poorer than the control group on both speed-of-processing tasks](cl-processing-speed-poorer-after-recovery.md) — related

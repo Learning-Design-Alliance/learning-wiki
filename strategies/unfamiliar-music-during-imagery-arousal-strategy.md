@@ -45,6 +45,7 @@ The article's concluding recommendation is that "Practitioners can apply unfamil
 ## Related Strategies
 
 - [Classical Music](classical_music.md)
+- [Teach athletes, especially elite players in sports with the lowest effects, to independently plan specific, achievable training goals and use self-talk, breathing, or meditation to regulate arousal](teach-elite-athletes-goal-planning-and-arousal-regulation-strategies.md)
 
 ## Examples
 -

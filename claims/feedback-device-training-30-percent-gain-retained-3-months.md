@@ -57,3 +57,4 @@ Tukey post hoc comparisons following the significant measurement-sequence main e
 - [The 95% confidence interval of the difference in total chest compressions at 6 months did not exceed the a priori clinically important difference of 20 compressions](cpr-compression-ci-within-clinically-important-difference.md) — related
 - [CPR feedback devices improve skill retention at 3 months for compliance and overall metrics, but not for mean depth or mean rate](feedback-devices-skill-retention-three-months.md) — related
 - [Theoretical knowledge and practical skills scores improved significantly across pre-test, post-test and 2 months post-training (main effect of time) in both arms](pocus-scores-improved-main-effect-time.md) — related
+- [Both groups retained their GMQ scores three months after the intervention](fit-families-gmq-retention-three-months.md) — related

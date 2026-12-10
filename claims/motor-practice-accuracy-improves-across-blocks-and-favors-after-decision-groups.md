@@ -76,3 +76,4 @@ Same practice ANOVA: "only the After groups were significantly more accurate dur
 - [When restricted to three knowledge-of-results requests per 10-trial block, all three self-controlled groups requested KR mostly on early trials of a block, a massed schedule.](self-controlled-learners-request-kr-early-in-practice-blocks.md) — related
 - [Students become faster and more accurate in equation rearrangement over a short practice session even without feedback](short-practice-improves-equation-rearrangement.md) — related
 - [Graduated self-evaluative standards surpassed absolute or no standards in motor-skill learning and motivational beliefs](graduated-self-evaluative-standards-motor-skill.md) — related
+- [Adding the visual circle improved putting accuracy (AE, |CE|) from pre-test to the first acquisition block, but no group differences emerged in any measure during acquisition or transfer](visual-aid-improved-accuracy-not-consistency.md) — related

@@ -47,3 +47,4 @@ Time-series assessment of all 137 nurses in a Kathmandu tertiary hospital using 
 ## Related Claims
 - [HBB simulation training significantly increases health care workers' newborn resuscitation knowledge at district hospitals in northern Tanzania](hbb-training-increases-hcw-knowledge-tanzania.md) — related
 - [HBB knowledge and OSCE A pass rates rose significantly from pre-test to post-test after trainings one and two only, with no significant change after the third session, in one uncontrolled pre-post study](hbb-knowledge-osce-a-improved-first-two-trainings.md) — related
+- [Neonatal resuscitation knowledge scores rose from pre-basic to post-basic during basic HBB training within a scaled-up QI package in 12 Nepali public hospitals](hbb-qi-knowledge-gain-basic-training.md) — related

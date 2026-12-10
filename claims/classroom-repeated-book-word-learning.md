@@ -47,3 +47,4 @@ Classroom study by Wilkinson and Houston-Price (in press) as reported in this re
 - [With total exposures held constant, preschoolers learn more words from three readings of one story than from one reading containing each word three times](mcleod-mcdade-repeated-story-exposures.md) — related
 - [Three repetitions of dictionary word meanings produced significant progress in word explanation, and three more repetitions (six total) brought further progress](six-word-meaning-exposures-beat-three-for-explanation.md) — related
 - [Only children read the same stories repeatedly retained word-object associations one week later; children read different stories performed at chance](contextual-replication-60-vs-44.md) — related
+- [A six-year-old nonreader produced narrative text by seeing, saying, and then writing words while working with wordless picture books](wordless-picture-book-see-say-write-narrative-production.md) — related

@@ -71,3 +71,5 @@ The article's review of its kindergarten-year evaluation, attributed to Sarama, 
 - [Fadeout of early mathematics intervention effects: treatment effects fade but remain significant at kindergarten follow-up](fadeout-early-math-intervention-effects-persist-but-diminish.md) — related
 - [The TRIAD preschool math intervention produced a large end-of-pre-K impact (.63 SD) and significant impacts on all four REMA subdomains](triad-large-initial-impacts-four-subdomains.md) — related
 - [Matched control children with similar post-test scores outperform matched treatment children at follow-up](matched-controls-outperform-matched-treatment-at-followup.md) — related
+- [Building Blocks pre-K math impacts faded as control-group children caught up: treatment gains ran about .50 sd faster than controls during the pre-K year but not afterward](building-blocks-counterfactual-catch-up-fadeout.md) — related
+- [A pre-K mathematics curriculum's large end-of-treatment impact faded to about 40% of its initial value by the end of first grade and almost completely by fourth grade](building-blocks-prek-math-fadeout-control-catch-up.md) — related

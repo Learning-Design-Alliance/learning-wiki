@@ -50,3 +50,4 @@ This is the authors' theoretical argument in the advantages section, not a teste
 - [The authors attribute the competition group's advantage to stimulated motivation, peer guidance, and task-reporting debriefing rather than to additional equipment or instructor time](competition-mechanism-peer-evaluation-mechanism-account.md) — related
 - [The article claims WeChat–PBL stimulates learning interest and enthusiasm, improves self-directed learning and enhances peer collaboration](wechat-pbl-overall-benefits-claim.md) — related
 - [The article claims its collaborative-writing rules originate from the authors' own frustrating and stressful experiences rather than from systematic study](rules-originate-from-authors-experience.md) — related
+- [The authors attribute the CBL advantage partly to repetition, feedback, and higher student motivation](cbl-advantage-attributed-to-repetition-feedback-motivation.md) — related

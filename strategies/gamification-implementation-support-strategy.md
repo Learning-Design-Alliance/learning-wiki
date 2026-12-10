@@ -59,6 +59,7 @@ The review's challenges section recommends that institutions implementing gamifi
 - [Crossover gamified childbirth-protocol training design: half the topics gamified, half lectured, then reversed](crossover-gamified-protocol-training-strategy.md)
 - [Provide teacher-centered implementation support: training, clear student instructions, and inclusive materials](teacher-centered-implementation-support-strategy.md)
 - [Maximize Power Point game as an alternative teaching and learning strategy for young learners](powerpoint-game-teaching-young-learners-strategy.md)
+- [Equip schools with technology infrastructure and provide professional development before implementing flipped classroom instruction](flipped-classroom-technology-and-pd-recommendations.md)
 
 ## Examples
 -

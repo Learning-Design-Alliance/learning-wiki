@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 recheck_by: 2022
 sources:
   - id: wei-chung-jen-2019
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` The nine-domain instrument, validated by five experts via two Delphi rounds and evaluator workshops, showed inter-rater reliability of 0.7. [→ Wei Chung-Jen 2019](#wei-chung-jen-2019)
@@ -50,3 +50,4 @@ Reliability computed from eight evaluators' second-round video-scoring after wor
 ## Related Claims
 - [The nursing-specific Mini-CEX achieved an inter-rater reliability of 0.7 and face validity via a two-round Delphi method](mini-cex-reliability-0-point-7-delphi-validity.md) — related
 - [The final indicator system shows good reliability (ICC = 0.86) and content validity (S-CVI = 0.92; I-CVI 0.85–1.00)](icc-and-cvi-reliability-validity-tb-educator-indicator-system.md) — related
+- [A rater-training workshop did not improve inter-rater reliability of mini-CEX scores compared with no training](rater-training-workshop-no-reliability-improvement-mini-cex.md) — related

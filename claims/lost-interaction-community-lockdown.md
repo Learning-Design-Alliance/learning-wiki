@@ -9,7 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: dilani-gedera-dianne-forbes-cheryl-brown-maggie-hartnett-ashwini-datt-2023
     resource: "https://doi.org/10.1007/s11423-023-10284-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students expressed that a lack of interpersonal engagement, interaction and collaboration impacted their learning; 45% reported isolation. [→ Dilani Gedera · Dianne Forbes · Cheryl Brown · Maggie Hartnett · Ashwini Datt 2023](#dilani-gedera-dianne-forbes-cheryl-brown-maggie-hartnett-ashwini-datt-2023)

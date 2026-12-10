@@ -53,3 +53,4 @@ Object category recognition task (sample 10 min; delays 30 min and 1 h) in the f
 - [Obstacle Course enrichment enhances long-term object recognition memory in mice, exceeding the effects of enriched housing at long retention delays](oc-enrichment-enhances-long-term-object-recognition.md) — related
 - [Obstacle Course enrichment supports view-invariant object recognition, with OC mice treating rotated objects as familiar while enriched-housing mice treated them as novel](oc-enrichment-view-invariant-object-recognition.md) — related
 - [Obstacle Course enrichment enhances spatial object location memory in mice, outperforming enriched housing with a shortened sample phase](oc-enrichment-enhances-object-location-memory.md) — related
+- [A 60-minute training interval, but not 20 or 120 minutes, enhances object recognition learning in wild-type and fragile X model mice](mice-60-minute-interval-object-recognition.md) — related

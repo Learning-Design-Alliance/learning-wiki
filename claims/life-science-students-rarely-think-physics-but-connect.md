@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 recheck_by: 2023
 sources:
   - id: abhilash-nair-2018
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
 
 ## Subclaims
 `q1 i?` In a case study of three life-science students, the students do not commonly think of or talk about physics outside the classroom, but nonetheless make varied real-world connections to physics. [→ Abhilash Nair 2018](#abhilash-nair-2018)

@@ -50,3 +50,4 @@ Kruskal-Wallis tests at each timepoint with Mann-Whitney U pairwise comparisons,
 - [Post-intervention, PBP e-learning produced the highest simulation proficiency (81.1%) among the three training groups, significantly above both comparison groups](pbp-elearning-highest-post-simulation-proficiency.md) — related
 - [Prospective randomised blinded trials in other interventional disciplines show PBP training yields 40%–60% better intraoperative performance than traditional training](pbp-simulation-better-intraoperative-performance.md) — related
 - [E+PBP training produced more completed steps and fewer combined errors and critical errors than E or E+S training](pbp-more-steps-fewer-errors-secondary-outcomes.md) — related
+- [PBP simulation training reduced objectively assessed critical errors by 33% compared with standard training in a randomized trial of utility workers](pbp-simulation-reduces-critical-errors-33-percent.md) — related

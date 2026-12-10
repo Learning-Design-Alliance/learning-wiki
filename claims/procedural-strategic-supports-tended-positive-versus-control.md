@@ -69,3 +69,4 @@ The review reports these two head-to-head comparisons as exceptions to the posit
 - [Generating keywords after a delay increases relative judgment accuracy compared with no keyword generation, replicating the keyword effect with a new sample and new materials](keyword-effect-delayed-generation-relative-accuracy-replication.md) — related
 - [Disciplinary Literacy Instruction Improves Comprehension](disciplinary-literacy-instruction-improves-comprehension.md) — related
 - [Effect sizes are higher against education-as-usual controls and lower against reading-treatment control conditions](control-condition-moderates-word-reading-effects.md) — related
+- [Comprehension gains from iSTART depend on learners' prior knowledge of reading strategies](istart-gains-depend-on-prior-knowledge.md) — a narrower finding that bears on this claim

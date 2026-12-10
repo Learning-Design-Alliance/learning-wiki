@@ -58,6 +58,7 @@ The article's practical-implications section recommends that teachers "create an
 - [Teaching for grit: build autonomy-supportive classroom climates with collaboration, low-competition culture, constructive feedback, and challenging long-horizon learning experiences](teaching-for-grit-autonomy-support-strategy.md)
 - [Multi-stakeholder support for students' self-management and self-efficacy (parents, teachers, administrators)](multi-stakeholder-support-self-management-self-efficacy.md)
 - [Create a climate of usability so students recognize and apply the opportunities feedback offers](climate-of-usability-for-feedback.md)
+- [Build capacity of caregivers and teachers in positive disciplining strategies and strengthen home and school environments alongside behaviour work](positive-discipline-capacity-building-strategy.md)
 
 ## Examples
 -

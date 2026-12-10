@@ -9,7 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-20
+source_checked: 2026-12-10
 sources:
   - id: rismanchian-2024
     resource: "https://doi.org/10.48550/arXiv.2408.13364"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Once learners have gained more knowledge, active and constructive learning overtake passive learning despite their higher cognitive load, consistent with the expertise reversal effect. [→ Rismanchian 2024](#rismanchian-2024)
@@ -52,3 +52,4 @@ Continuation of the same 60-step, 50-learner-per-condition simulation on the 20-
 - [Before around step 35, passive learning is consistently at least as good as (and typically better than) active and constructive learning, replicating the worked example effect](worked-example-effect-low-expertise.md) — related
 - [Expertise reversal: high-guidance worked examples become ineffective or detrimental once learners have developed cognitive schemata](expertise-reversal-worked-examples.md) — possibly the same claim (merge candidate)
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — a broader claim this one bears on
+- [Authors hypothesize the null VP-construction effect reflects the expertise reversal effect in novice learners](expertise-reversal-vp-construction-hypothesis.md) — related

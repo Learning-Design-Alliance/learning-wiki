@@ -52,3 +52,4 @@ A theoretical argument in the general discussion: because first-graders rehearse
 - [Grade level and repetition spacing interact significantly in children's free recall](grade-by-spacing-interaction-free-recall.md) — related
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on
 - [Whether children's learning profits from spaced versus massed study is predicted to depend on rapidly developing individual differences, so early-education spacing research must account for them](spacing-effect-children-individual-differences.md) — related
+- [Spacing benefits are attributed to encoding variability accounts, but the data rule out developmental explanations of the lag effect](lag-effect-rules-out-developmental-accounts.md) — related

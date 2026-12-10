@@ -85,3 +85,5 @@ Mann-Whitney test on total writing scores (table 5, U = 16.000, Z = -6.851): two
 - [Experimental group students reported positive impressions of the PBSL implementation based on gugur gunung at Lake Buret](pbsl-student-positive-responses.md) — related
 - [Scientific writing gains varied across rubric indicators: the PBSL group was higher on six indicators and the control group higher on two](pbsl-writing-indicator-differences.md) — a narrower finding that bears on this claim
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
+- [Problem-based learning together with problem-solving skills significantly influences students' scientific writing skills](pbl-and-problem-solving-influence-scientific-writing.md) — related
+- [Problem-based learning has a significant effect on university students' scientific writing skills compared with conventional instruction](pbl-improves-scientific-writing-skills-geography-higher-ed.md) — possibly the same claim (merge candidate)

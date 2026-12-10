@@ -9,7 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: boelens-2017
     resource: "https://doi.org/10.1016/j.edurev.2017.06.001"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In six of the nine studies that explicitly reported on interaction, an introductory face-to-face meeting was organized to create a sense of community; afterwards the online environment was "often" used for additional synchronous and asynchronous communication (not stated for all six). The other 11 of the 20 reviewed studies did not report explicitly on interaction. [→ Boelens 2017](#boelens-2017)

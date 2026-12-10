@@ -52,3 +52,4 @@ Pearson correlation analysis using T2 data in the quasi-experimental sample supp
 - [Self-directed learning ability and autonomous motivation each significantly and partially mediate the effect of flipped classroom on physical activity.](sdl-and-am-partially-mediate-fc-pa.md) — related
 - [Autonomous regulation correlates positively with self-efficacy, learning strategies, and behavioral engagement, while controlled regulation shows no significant linear relations with these outcomes](autonomous-regulation-correlations-outcomes.md) — related
 - [Psychological needs correlate more strongly with more self-determined motivation types, from intrinsic motivation down to near-zero with external regulation](needs-gradient-correlations-motivation-types.md) — related
+- [Experimental sequence studies using the rigorous transfer method support hypothesized prerequisite relations among elements](rigorous-sequence-studies-support-hierarchies.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: espinoza-celi-v-and-vargas-saritama-a-2026
     title: Espinoza-Celi V and Vargas-Saritama A 2026
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Infrastructure and access constraints — unstable internet connectivity, outdated hardware, software incompatibility, licensing restrictions, limited platform availability, and insufficient technical support — were reported in 18 studies (33%). [→ Espinoza-Celi V and Vargas-Saritama A 2026](#espinoza-celi-v-and-vargas-saritama-a-2026)
@@ -118,3 +118,4 @@ Study-level frequency analysis across the 54 included studies identifies infrast
 - [Focus-group discussion identified poor internet connectivity and limited on-campus IT facilities as key barriers, and students recommended blended rather than replacement implementation](fgd-barriers-and-implementation-suggestions.md) — a narrower finding that bears on this claim
 - [The preliminary study found technology infrastructure present but no integrated interactive multimedia in CRE instruction](sahat-preliminary-infrastructure-use-divergence.md) — related
 - [EIA's mobile-technology scheme ignored contextual constraints: teachers could not charge devices due to insufficient electricity supply](eia-technology-electricity-mismatch.md) — a narrower finding that bears on this claim
+- [Barriers to web-based distance education in higher education cluster into personal, institutional, and pedagogical factors, with teachers' lack of computer skills the most frequently encountered barrier](ict-barriers-personal-institutional-pedagogical.md) — related

@@ -84,3 +84,4 @@ Figure 2 comparison of LLM-predicted versus empirical IRT difficulty shows non-f
 - [Instructors report using in-class quizzes with misconception traps, prediction-based discussions, and demonstrations, judging them useful without measured outcomes](instructor-quantum-diagnostic-instructional-practices.md) — related
 - [LLM grading bias relative to TAs varies with question difficulty: near-zero on trivial and easy questions, mildly stringent on medium, and more generous than TAs on hard questions](llm-grading-bias-varies-by-question-difficulty.md) — related
 - [Students answer non-problems with numerical answers, and the tendency increases from kindergarten through 6th grade](students-answer-non-problems-numerically.md) — related
+- [Generative and real students show overlapping hard and easy questions and considerable overlap in frequently picked wrong options](generative-students-hard-question-overlap.md) — related

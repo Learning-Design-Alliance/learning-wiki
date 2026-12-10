@@ -51,3 +51,4 @@ Secondary outcome analysis of individual observations in the practical test from
 - [Individual self-practice of the ABCDE approach in an immersive and interactive VR application is non-inferior to individual self-practice with traditional equipment for first-year medical and nursing students](vr-self-practice-abcde-non-inferior.md) — a broader claim this one bears on
 - [The application's usability in two RCTs was similar to practicing the ABCDE approach with physical equipment](vr-abcde-usability-similar-to-physical-equipment.md) — a broader claim this one bears on
 - [Eight basic ABCDE observations were selected for the VR application based on UK resuscitation guidelines and expert input](eight-abcde-observations-selected.md) — related
+- [Traditional-practice students more often observed respiratory frequency correctly on the practical test than VR students](tp-better-respiratory-frequency-reporting.md) — reports the opposite

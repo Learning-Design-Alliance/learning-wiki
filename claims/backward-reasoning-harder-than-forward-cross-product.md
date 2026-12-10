@@ -53,3 +53,4 @@ Regression analysis of 2119 coded problems from think-aloud interviews found the
 - [The foresight bias has behavioral consequences: learners allocate similar study time to backward and forward pairs despite markedly lower recall for backward pairs](foresight-bias-distorts-study-time-allocation.md) — related
 - Experts work forwards from givens while novices work backwards via means-ends analysis — related
 - [Physical awkwardness and plane of vectors each significantly impact correctness and response time on right-hand rule problems](orientation-comfort-plane-significant-impact.md) — related
+- [Novices solve kinematics problems by working backward from the unknown while experts usually work forward from the givens on easy problems](novice-backward-expert-forward-strategy.md) — related

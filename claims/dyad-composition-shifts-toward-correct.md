@@ -51,3 +51,4 @@ Chi-square analysis of dyad compositions (C–C, I–C, I–I, I–I*) before an
 - [In one single-group pre-post study, dyads with high joint on-task engagement and high equality and mutuality of engagement included one student who showed substantial conceptual change and another who showed none](high-equality-mutuality-not-sufficient-conceptual-change.md) — related
 - [Knowledge level shift differs significantly across peer-interaction and control groups, with less-knowledgeable children differing from both controls and more-knowledgeable peers](group-effect-knowledge-shift-anova.md) — related
 - [Peer instruction outperforms self-explanation in improving comprehension of physiological concepts in first-year medical students](pi-outperforms-se-physiology-comprehension.md) — related
+- [Performance increases were not simply due to one student telling peers the correct answer](answer-telling-concern-not-supported.md) — related

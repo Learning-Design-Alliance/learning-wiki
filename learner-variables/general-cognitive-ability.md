@@ -13,7 +13,7 @@ generated:
 # General Cognitive Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 267 claims (171 show a difference, 55 mixed, 41 no difference) · 178 studies (69 associational, 63 causal, 23 quant-synthesis, 15 review, 4 design, 4 theoretical), `q1`–`q4` · 42 of 178 report an effect size · 264 claims rest on one study
+> **Evidence** · 278 claims (177 show a difference, 57 mixed, 44 no difference) · 186 studies (71 associational, 66 causal, 23 quant-synthesis, 17 review, 5 theoretical, 4 design), `q1`–`q4` · 44 of 186 report an effect size · 275 claims rest on one study
 
 ## Description
 General cognitive ability is what intelligence and reasoning tests measure: fluid reasoning, crystallised knowledge and processing speed. It is a strong predictor of achievement, and research uses it as a covariate and as a moderator: some designs, such as highly structured instruction, help lower-ability learners more, while discovery-based designs can favour higher-ability learners (aptitude-treatment interactions). It overlaps with [prior knowledge](prior-knowledge.md) and [working memory](working-memory.md), and studies often cannot separate them.
@@ -323,6 +323,17 @@ General cognitive ability is what intelligence and reasoning tests measure: flui
 - [Students with mathematical logic intelligence taught with the direct learning model achieved significantly higher mathematics achievement than students with spatial intelligence taught with the direct learning model](../claims/direct-model-favours-logic-over-spatial.md) [+M] — learners who differ on it differ in outcomes
 - [There was a significant interaction effect between learning model and multiple intelligence type on mathematics achievement](../claims/learning-model-intelligence-interaction-math-achievement.md) [+M] — an instructional effect differs with it
 - [Under the PBL model, mathematics achievement did not differ significantly between students with spatial intelligence and students with mathematical logic intelligence](../claims/pbl-equalizes-logic-and-spatial-achievement.md) [-M] — learners who differ on it differ in outcomes
+- [Aptitude is predictive of the rate of learning rather than the level of learning attainable for approximately 90 percent of students](../claims/aptitude-rate-not-level-mastery.md) [+M] — learners who differ on it differ in outcomes
+- [Home tutoring matched to the individual learner eliminated the aptitude-achievement relationship in one algebra course](../claims/home-tutoring-zero-aptitude-achievement-link.md) [-M] — an instructional effect differs with it
+- [In adapting instruction and time to individual learners, the correlation between aptitude and achievement should approach zero](../claims/aptitude-achievement-correlation-approaches-zero.md) [-W] — an instructional effect differs with it
+- [Perry Preschool's IQ impact faded from .75 sd to an insignificant .08 sd by age 8, while the Abecedarian Project's IQ impacts persisted well beyond age 8](../claims/perry-iq-fadeout-abecedarian-persistence.md) [~M] — measured as an outcome of the instruction studied
+- [Student cognitive ability shows a significant cross-level interaction with supportive climate in predicting science understanding](../claims/cognitive-ability-supportive-climate-cross-level-interaction.md) [~M] — an instructional effect differs with it
+- [Help-seeking bids of average-ability students were ignored and rejected more often than those of low- and high-ability students](../claims/average-ability-help-requests-ignored-rejected.md) [+M] — learners who differ on it differ in outcomes
+- [Schooling raises IQ and appears to raise income beyond its effect on IQ, suggesting transfer to out-of-school contexts](../claims/schooling-raises-iq-and-income.md) [+M] — measured as an outcome of the instruction studied
+- [Negative and positive parenting each directly predict both executive function and IQ at age 3](../claims/parenting-direct-effects-ef-iq.md) [+M] — learners who differ on it differ in outcomes
+- [High-initial-ability students gained more in mathematical critical thinking under the concept attainment model than under conventional learning](../claims/cam-high-ability-gain-advantage.md) [+M] — an instructional effect differs with it
+- [Mathematical initial ability significantly distinguished critical thinking gains, with high-ability students improving more than intermediate- and low-ability students](../claims/initial-ability-distinguishes-critical-thinking-gains.md) [+M] — learners who differ on it differ in outcomes
+- [Reading-speed improvement after ICT was not associated with IQ in children with dyslexia](../claims/ict-exp1-iq-speed-increase-null.md) [-M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a learner's general cognitive ability predict how well they achieve, and how much of achievement does it explain?* [Secondary academic performance is predicted by cognitive ability more strongly than by curiosity](../claims/cognitive-ability-predicts-secondary-gpa-more-than-curiosity.md) [+M]

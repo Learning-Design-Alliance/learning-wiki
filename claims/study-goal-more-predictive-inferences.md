@@ -51,3 +51,4 @@ Same think-aloud experiment (71 analyzed undergraduates, four expository texts, 
 - [Readers with a study goal paraphrase and repeat text more often than readers with an entertainment goal](study-goal-more-paraphrase-repetition.md) — related
 - [Readers with an entertainment goal generate more associative inferences than readers with a study goal, though the participant-level test was marginal](entertainment-goal-more-associations.md) — reports the opposite
 - [In a follow-up self-paced reading study, readers with a study goal read considerably more slowly than readers with an entertainment goal](study-goal-slower-reading-times.md) — related
+- [Argument-condition readers show a second phase of selective re-reading of inference-relevant sentences](argument-second-phase-selective-rereading.md) — related

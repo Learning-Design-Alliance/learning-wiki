@@ -59,3 +59,4 @@ Interobserver agreement analysis of anonymized video evaluations by two expert o
 - [CURrENT scoring rubric achieves high inter-rater reliability](current-rubric-high-inter-rater-reliability.md) — related
 - [The Evaluation Agent's post-session feedback was rated appropriate in 87% of 60 sampled sessions with substantial inter-expert agreement (κ = 0.76)](evaluation-agent-feedback-validation.md) — related
 - [Blind human validation establishes near-perfect inter-rater reliability and 98–99% accuracy of the grounded competency extraction](grounded-extraction-blind-validation-accuracy.md) — related
+- [True scores underlying expert ratings and automated scores are highly related, with estimated true-score correlations near 1.0](clauser-1999-true-score-correlations-near-1-across-scoring-methods.md) — related

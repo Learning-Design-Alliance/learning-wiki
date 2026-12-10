@@ -93,3 +93,4 @@ FCI administered as pre-test at the start of CLASP A and post-test at the end of
 - [In a sophomore mechanics course with little active learning, pre-instruction FMCE performance was weak and normalized gains were low](low-fmce-gains-advanced-mechanics-lecture-course.md) — related
 - [TTU students in the inquiry-based algebra-based course showed FCI gains of about 30% absolute and normalized gain about 0.4, significantly better than traditionally taught TTU classes](fci-gains-inquiry-algebra-based-ttu.md) — related
 - [In a multi-institution survey, 90% of Peer Instruction courses fell in Hake's medium-g normalized-gain range with a class-average gain of 0.39, and over 80% of instructors planned to continue using PI](pi-survey-multi-institution-gains-and-adoption.md) — related
+- [The IE-versus-traditional gain difference is not sensitive to the fraction of course time spent on mechanics](gain-advantage-insensitive-to-mechanics-time-fraction.md) — related

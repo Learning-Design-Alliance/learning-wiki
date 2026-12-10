@@ -9,7 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-11-18
+source_checked: 2026-12-10
 sources:
   - id: karpov-2020
     resource: "https://doi.org/10.1088/1361-6404/ab7c6a"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Instructors observed higher student enthusiasm toward in-class and home assignments when qualitative-methods examples were blended into 4000- and 7000-level QM courses, compared to standard QM items. [→ Karpov 2020](#karpov-2020)

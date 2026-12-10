@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: mixed
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: wang-lw-2025
     resource: "https://doi.org/10.1111/medu.15751"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Advanced methodologies such as simulators, three-dimensional models, or cadaver-based practice were associated with superior Acquisition retention compared to traditional hands-on approaches. [→ Wang L‐W 2025](#wang-lw-2025)
@@ -98,3 +98,5 @@ The review reports contradictory individual findings: Zhao et al (2021), Ochoa e
 - [Cadaver models were helpful for teaching ultrasound-guided thoracentesis but less effective for teaching paracentesis](cadavers-helpful-thoracentesis-less-paracentesis.md) — related
 - [Blending e-learning before and simulation-based hands-on training afterwards enhances engagement, performance, and skill acquisition](blended-elearning-simulation-enhances-engagement-performance.md) — related
 - [Adding open patient cases, whether low-fidelity text-based or high-fidelity game-based, did not improve novice medical students' emergency care skills over an e-module alone](open-cases-no-skill-gain-novices-emergency-care.md) — related
+- [Simulation-based training after a theoretical lecture outperforms video-based training on 1-month retention of TEE view interpretation in novice medical students](tee-simulation-better-retention-1-month.md) — a narrower finding that bears on this claim
+- [Simulation-based training after a theoretical lecture outperforms video-based training on 1-week retention of TEE view interpretation in novice medical students](tee-simulation-better-retention-1-week.md) — a narrower finding that bears on this claim

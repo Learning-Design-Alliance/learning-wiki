@@ -18,7 +18,7 @@ sources:
 # The effort-moderated IRT model of test-taking motivation
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 8 claims (8 for) · 4 studies (2 associational, 2 theoretical), `q1`–`q2` · 0 of 4 report an effect size · 8 claims rest on one study
+> **Evidence** · 10 claims (10 for) · 5 studies (2 associational, 2 theoretical, 1 design), `q1`–`q2` · 0 of 5 report an effect size · 10 claims rest on one study
 
 ## Description
 The effort-moderated IRT model (S. L. Wise & DeMars, 2006) represents unmotivated test taking by specifying two item response functions: one for solution behavior, modeled with a monotonically increasing function such as the Rasch model, and one for rapid-guessing behavior, "modeled as a constant value at (or near) chance level regardless of the test taker's achievement level." Each response is classified by comparing response time to a per-item threshold, and rapid guesses are excluded from scoring. Unlike absorbing state, decreasing effort, or difficulty-based models, it "makes no assumptions about patterns of motivational behavior that are exhibited during a test event."
@@ -27,6 +27,7 @@ The effort-moderated IRT model (S. L. Wise & DeMars, 2006) represents unmotivate
 <!-- How each source describes or uses the method -->
 - **The effort-moderated IRT model of test-taking motivation**: The effort-moderated IRT model (S. L. Wise & DeMars, 2006) represents unmotivated test taking by specifying two item response functions: one for solution behavior, modeled with a monotonically increasing function such as the Rasch model, and one for rapid-guessing behavior, "modeled as a constant value at (or near) chance level regardless of the test taker's achievement level." Each response is classified by comparing response time to a per-item threshold, and rapid guesses are excluded from scoring. Unlike absorbing state, decreasing effort, or difficulty-based models, it "makes no assumptions about patterns of motivational behavior that are exhibited during a test event." (Wise et al. (2015))
 - **Multilevel IRT model of persistence: item-position effects as person-specific change in examinee effort decomposed within and between schools**: The article proposes an IRT model in which the linear effect of item position (y + δp) captures "the change in petformance that takes place during testing", where y is the average change and δp the person's deviation, referred to as persistence. Ability and persistence follow a bivariate normal distribution, so their correlation is a free parameter rather than assumed zero. A multilevel extension decomposes the variances and covariance of ability and persistence into a between-school and a within-school part, with responses nested in students and students nested in schools. The model requires only response accuracy data, not response times or self-reports. (Debeer et al. (2014))
+- **Effort-moderated IRT model: an item response model moderated by response strategy**: An item response model in which the probability of a correct response is moderated by the examinee's response strategy on each item. Because the strategy indicator is dichotomous, "the effort-moderated model specifies two item response functions—one for solution behaviors and one for rapid-guessing behaviors": solution behavior follows a traditional increasing IRT function such as the 3PL, while rapid guessing follows a constant-probability function. (Wise et al. (2005))
 
 ### Claims
 - [Rapid-guessing behavior on an adaptive achievement test is inconsistent with most proposed models of unmotivated test taking except the effort-moderated model](../claims/rapid-guessing-inconsistent-with-unmotivated-models-except-effort-moderated.md) [+W]
@@ -38,6 +39,8 @@ The effort-moderated IRT model (S. L. Wise & DeMars, 2006) represents unmotivate
 - [Examinee effort decreases consistently across all 65 countries during the PISA 2009 reading assessment, with items later in the test effectively harder by about 0.17 SD on average](../claims/effort-decreases-across-pisa-countries.md) [+M]
 - [Individual differences in persistence exist in all countries, with about 20% of students showing zero or positive change in effort, and most persistence variance located within rather than between schools](../claims/individual-differences-in-persistence-pisa.md) [+M]
 - [Persistence and reading ability correlate near zero or slightly negatively within schools but positively between schools in most countries](../claims/persistence-ability-correlation-within-between-schools.md) [+M]
+- [In a low-stakes computer-based test with rapid guessing, response patterns were more likely under the effort-moderated model than under the standard 3PL model](../claims/effort-moderated-better-fit-rapid-guessing.md) [+M]
+- [In simulated data with rapid guessing, standard 3PL item parameters were positively biased while effort-moderated estimates showed smaller bias and RMSE](../claims/simulation-effort-moderated-parameter-recovery.md) [+W]
 
 ## Related Research Methods
 -
@@ -46,6 +49,7 @@ The effort-moderated IRT model (S. L. Wise & DeMars, 2006) represents unmotivate
 - Wise, S. L., & Kingsbury, G. G. (2015). Modeling Student Test-Taking Motivation in the Context of an Adaptive Achievement Test. Paper presented at the annual meeting of the National Council on Measurement in Education, Chicago. https://eric.ed.gov/?q=Modeling+Student+Test-Taking+Motivation+in+the+Context+of+an+Adaptive+Achievement+Test
 <!-- merged 2026-10-10 from theories/effort-moderated-irt-model ("The effort-moderated IRT model of test-taking motivation"), misfiled as a theorie and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 - Debeer, Dries; Buchholz, Janine; Hartig, Johannes; Janssen, Rianne (2014). Student, School, and Country Differences in Sustained Test-Taking Effort in the 2009 PISA Reading Assessment. Journal of Educational and Behavioral Statistics, 39(6), 502-523. https://doi.org/10.3102/1076998614558485
+- Wise, S. L., DeMars, C. E., and Kong, X. (2005). An Application of Item Response Time: The Effort-Moderated IRT Model. Paper presented at the annual meeting of the American Educational Research Association, Montreal. https://eric.ed.gov/?q=effort-moderated+IRT+model
 
 # The effort-moderated IRT model of test-taking motivation
 

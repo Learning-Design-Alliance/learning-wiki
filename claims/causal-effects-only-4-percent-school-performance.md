@@ -9,7 +9,7 @@ generated:
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-06
+source_checked: 2026-12-06
 sources:
   - id: kevenaar-2023
     resource: "https://doi.org/10.1038/s41539-023-00198-3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the causal model with A confounding, total explained variance is 16.8%, of which 12.4% is genetic confounding and 4.4% is attributed to the model's putatively causal regression paths; within the 4.4%, self-control's variance component (2.84%) is larger than grit's (0.27%), although the test of the self-control coefficient was not statistically significant. [→ Kevenaar 2023](#kevenaar-2023)

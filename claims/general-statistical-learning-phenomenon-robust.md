@@ -47,3 +47,4 @@ This Perspective article, a narrative synthesis of the statistical learning lite
 
 ## Related Claims
 - [Core statistical learning abilities are conserved across primate taxa and appear highly robust, but species differences become pronounced as regularity complexity increases](species-differences-statistical-learning-complexity.md) — a broader claim this one bears on
+- [Incidental environmental context effects on memory are reliable, with a modest average effect size](environmental-context-reinstatement-reliable-small-effect.md) — a narrower finding that bears on this claim

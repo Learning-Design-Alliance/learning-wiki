@@ -50,3 +50,5 @@ Pre-test/post-test control-group study of 60 pre-school children; the experiment
 - [The stopping skill was resistant to improvement through game education in pre-school children](stopping-skill-resistant-to-game-education.md) — a narrower finding that bears on this claim
 - [On average, preschool children performed better on motor competence tests and were more physically active at one-year follow-up than at baseline](preschool-mc-pa-improve-over-one-year.md) — related
 - [Vertical jump improved after SSV training but without significant differences between groups](ssv-cmj-no-group-difference.md) — related
+- [Experimental-group children significantly improved balance beam, 10-m turnback run, and standing long jump performance after the innovative course](cl-experimental-group-motor-skill-gains.md) — related
+- [The innovative course produced significantly larger motor skill gains than traditional teaching on balance beam, 10-m turnback run, and standing long jump](cl-innovative-course-superior-motor-change.md) — related

@@ -48,3 +48,4 @@ Conditional growth models in the randomized trial tested the SSRS Academic Compe
 - [Parent ratings of home reading behavior moderate response to intervention on decodable word fluency](parent-home-reading-rating-moderates-word-fluency-response.md) — related
 - [Teacher-rated social skills and problem behaviors correlated significantly with posttest decoding and spelling scores in severely struggling middle school readers](social-skills-behavior-correlate-decoding-spelling.md) — related
 - [Higher adult-observed cognitive engagement during GL play was related to larger gains in word reading and reading fluency](observed-cognitive-engagement-predicts-gains.md) — related
+- [Teachers' perceptions of students' social skills and behavior problems predicted their ratings of academic competence, and social skills perceptions predicted mathematics but not reading gains](teacher-perceptions-social-skills-behavior-ratings-and-math-gains.md) — related

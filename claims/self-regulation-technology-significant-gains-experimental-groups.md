@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
 sources:
   - id: maria-odinokaya-2019
     resource: "https://doi.org/10.3390/educsci9030200"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Experimental groups showed a significant difference in self-regulation level between the initial and final stages of the experiment for both 1st-Year and 2nd-Year students. [→ Maria Odinokaya 2019](#maria-odinokaya-2019)

@@ -59,3 +59,4 @@ Observation from the Year Three cross-state evaluation of AD interviews and coll
 - [An experienced bottom-up manager with communication and structuring skills improved acceptance and early successes in curriculum mapping](bottom-up-manager-acceptance.md) — related
 - [Project-based funding for OER risks the resource becoming obsolete when the funding duration runs out](oer-project-funding-obsolescence.md) — possibly the same claim (merge candidate)
 - [The exhibition acted as a connection bridge between astronomy outreach entities that had not previously met](exhibition-bridge-between-astronomy-entities.md) — related
+- [Collaboration and knowledge sharing within and beyond the school foster sustainability of educational innovations](collaboration-knowledge-sharing-sustain-innovations.md) — a broader claim this one bears on

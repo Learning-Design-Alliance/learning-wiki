@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r?` · `q3` · `i1` small
-> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 When learners generate and answer their own questions during reading or study, their comprehension of the material improves relative to reading alone. The mechanism is generally understood as generative processing: posing questions forces learners to identify main ideas, connect them to prior knowledge, and monitor their own understanding.
 
@@ -125,3 +125,4 @@ This review examined 35 experimental research studies that taught self-questioni
 - [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](scaffolded-prompts-error-based-self-explanation-study2.md) — related
 - [Single-subject comprehension studies report comprehension scores that rose from baseline to post-intervention after strategy instruction, but no unprompted transfer to general education settings, in one-group studies with no comparison group](single-subject-comprehension-limited-transfer.md) — related
 - [Self-regulated comprehension strategy instruction (TWA) outperformed reciprocal questioning at posttest and 3-week follow-up](twa-strategy-outperforms-reciprocal-questioning.md) — a narrower finding that bears on this claim
+- [Reading scientific texts with support for generating either Extra-Text or Within-Text linking self-questions was more effective for scientific literacy growth than reading without such support](self-questioning-support-beats-no-support-scientific-literacy.md) — a narrower finding that bears on this claim

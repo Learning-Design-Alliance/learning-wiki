@@ -9,7 +9,6 @@ generated:
   at: 2026-11-16
 evidence_strength: weak
 newest_evidence: 2009
-source_checked: 2026-11-16
 sources:
   - id: jeffrey-m-hawkins-2009
     resource: "https://doi.org/10.1063/1.3266745"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2009 · checked against its sources 2026-11-16 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In interview settings, students often choose one solution method and then use that method on all different representations of the vector addition question during the interview. [→ Jeffrey M. Hawkins 2009](#jeffrey-m-hawkins-2009)

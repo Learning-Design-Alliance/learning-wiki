@@ -49,3 +49,4 @@ Pre-intervention paired-samples t-tests on TMMS-24 dimensions (Table 1) for the 
 - [Before the presentation, intervention and control groups did not differ on theory of intelligence, task intentions or goal orientation](baseline-equivalence-intervention-control-groups.md) — related
 - [The intervention and control groups did not differ significantly in GPA, supporting the intervention rather than baseline ability as the source of the competence difference](no-gpa-difference-between-groups.md) — related
 - [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](ei-program-increases-adolescent-ei.md) — related
+- [The emoTIC programme did not significantly improve adolescents' emotional intelligence (attention, clarity, repair).](emotic-no-significant-emotional-intelligence-change.md) — related

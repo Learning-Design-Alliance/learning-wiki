@@ -72,3 +72,4 @@ The editorial reports, citing Ma, Zhang, Ni and Zhou, a latent profile analysis 
 - [Four latent profiles of students emerged from non-cognitive measures: high grit, moderate, high intrinsic motivation, and low grit](four-latent-profiles-noncognitive-high-school.md) — related
 - [Latent profile analysis identifies four distinct student profiles differing in their balance of teaching, social and cognitive presences](lpa-four-student-profiles-blended.md) — related
 - [A 'struggling students' cluster shows high adaptive engagement yet low mathematics scores, contrary to prior findings](struggling-students-cluster-low-math-scores.md) — related
+- [Ability and non-English speaking background are associated with real-time motivation and engagement: ability with planning, task management and disengagement; NESB with anxiety and failure avoidance](ability-nesb-real-time-me-associations.md) — related

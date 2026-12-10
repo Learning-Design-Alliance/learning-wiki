@@ -9,7 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 recheck_by: 2023
 sources:
   - id: james-soland-2018
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
+> **Currency** · newest study 2018 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: baselines and conditions change
 
 ## Subclaims
 `q3 i?` Male-female gap conclusions and gap trajectories across grades are sensitive to whether models account for test effort. [→ James Soland 2018](#james-soland-2018)
@@ -69,3 +69,4 @@ Sensitivity analysis of achievement gap estimates with and without adjustment fo
 - [Gender is not significantly related to rapid-guessing behavior or its onset](gender-not-significantly-related-rgb.md) — related
 - [A small male advantage on Level 3/4 complex problem solving appears in high school (d = +0.16) but reverses among college students (d = −0.11), based on few studies](complex-problem-solving-high-school-male-advantage-d016.md) — related
 - [Accounting for rapid guessing left estimated ability differences between girls and boys essentially unchanged](rapid-guessing-filtering-minimal-impact-gender-ability-gaps.md) — reports the opposite
+- [Early tests differed markedly in sensitivity to instruction, biasing research that ignored sensitivity](tests-differ-markedly-instructional-sensitivity.md) — related

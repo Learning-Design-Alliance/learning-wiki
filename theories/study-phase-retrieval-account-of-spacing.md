@@ -13,7 +13,7 @@ generated:
 # Study-Phase Retrieval (Reminding) Account of the Spacing Effect
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 9 claims (7 for, 2 mixed) · 2 studies (2 quant-synthesis), `q1`–`q3` · 0 of 2 report an effect size · 9 claims rest on one study
+> **Evidence** · 10 claims (8 for, 2 mixed) · 3 studies (2 quant-synthesis, 1 causal), `q1`–`q3` · 1 of 3 report an effect size · 10 claims rest on one study
 
 ## Description
 Study-phase retrieval accounts hold that a repeated item benefits from spacing because, at the second presentation, the learner retrieves the first one, and that retrieval strengthens memory. Retrieval alone predicts the wrong direction (retrieval is most likely at short gaps), so the accounts that work add that a retrieval helps more the more difficult it was (Bjork, 1988; [Pavlik & Anderson, 2005](https://doi.org/10.1207/s15516709cog0000_14)).
@@ -39,6 +39,7 @@ The model produces superadditive, nonmonotonic lag functions. To capture the int
 - Retention of repeated material; choosing the lag between repetitions for an intended retention interval.
 
 ## Claims
+
 - [Meta-analysis of 829 conditions from 72 articles shows spaced repetitions increasingly exceed the independence baseline as lag grows](../claims/superadditivity-ubiquitous-meta-analysis.md) [+M]
 - [Cued-recall conditions also show superadditivity, ruling out list-strength output-interference artifact](../claims/superadditivity-cued-recall-rules-out-list-strength.md) [+M]
 - [A well-controlled experiment (Begg & Green, 1988) found superadditivity in all ten possible comparisons](../claims/begg-green-superadditivity-serial-position-controls.md) [+M]
@@ -48,6 +49,7 @@ The model produces superadditive, nonmonotonic lag functions. To capture the int
 - [The lag effect is non-monotonic: beyond an optimal ISI, further increases in ISI reduce final-test accuracy for a given retention interval](../claims/non-monotonic-lag-effect-optimal-isi.md) [+M]
 - [Spaced presentations produce better final-test recall than massed presentations, and this spacing benefit is not modulated by retention interval](../claims/spacing-beats-massed-recall-regardless-of-retention-interval.md) [+M]
 - [Expanding inter-study intervals tend to produce better retention than fixed intervals, but conclusions are tentative due to large between-study variability](../claims/expanding-versus-fixed-isi-tentative-benefit.md) [~M]
+- [Adding temporal spacing to blocked schedules improved classification performance (Experiment 2)](../claims/spacing-improves-blocked-classification.md) [+M] — attached 2026-12-05 from Sana et al. (2016), which proposed "Discriminative-contrast and commonality-abstraction accounts of blocking and interleaving benefits"; tests this page's relationship.
 
 ## Related Theories
 - [Strength and Retrieval Effort Account](strength-and-retrieval-effort-account-of-retrieval-practice.md): the retrieval-difficulty principle the account relies on.

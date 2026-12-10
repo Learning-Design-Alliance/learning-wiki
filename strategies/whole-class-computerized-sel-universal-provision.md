@@ -48,6 +48,7 @@ The article recommends delivering socio-emotional learning as a universal whole-
 - [Social Emotional Learning Routines](social-emotional-learning-routines.md)
 - [Deliver scalable socio-emotional support in ITSs via LLM-based mindful chat, breathing exercises, and mindful hint language](llm-mindfulness-layer-in-its.md)
 - [Integrate peer-to-peer Puzzle activities into the regular academic schedule to maximize participation](integrate-puzzle-regular-academic-schedule.md)
+- [Whole-school generalization of socio-emotional learning through the full teaching team, teacher training, and family involvement](whole-school-generalization-socio-emotional-program.md)
 
 ## Examples
 -

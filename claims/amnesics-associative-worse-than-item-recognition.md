@@ -69,3 +69,4 @@ The review reports that ROC modeling of amnesic recognition data indicates "only
 - [Recollection relates to free recall and familiarity to conceptual implicit memory, with dissociable relations to perceptual implicit memory](recollection-recall-familiarity-conceptual-implicit.md) — related
 - [Associative recognition decisions are accompanied by more remember responses than item recognition decisions](associative-recognition-more-remember-responses.md) — related
 - [For associative recognition, A' is significantly greater for remember responses than for overall recognition, indicating remember and know decisions are based on different information](associative-remember-a-prime-greater-recollection.md) — related
+- [Patients with medial temporal lobe lesions recall remote events with as many details as controls](remote-episodic-retrieval-independent-of-mtl.md) — related

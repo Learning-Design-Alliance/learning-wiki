@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: kızılırmak-burcu-2025
     resource: "https://doi.org/10.1186/s12909-025-08020-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Post hoc comparison of conventional post-test versus simulation post-test shows the simulation group significantly higher (p <.001, Cohen's d = -0.8756 as printed for the C-Post vs S-Post contrast). [→ Kızılırmak Burcu 2025](#kzlrmak-burcu-2025)
@@ -49,3 +49,4 @@ Post hoc Tukey comparisons in the randomized trial (n = 20 per group). Table 3 p
 - [Digital feedback improves accuracy across multiple tooth preparation dimensions, particularly taper angle and finish line standardization](digital-feedback-multi-dimension-accuracy-taper-finish-line.md) — a broader claim this one bears on
 - [Simulation training produces a large pre-to-post gain in tooth preparation scores, larger than the conventional group's gain](simulation-prepost-gain-large.md) — related
 - [Training method and test stage show significant main effects and a significant method-by-stage interaction on tooth preparation scores, while evaluation criteria do not differ](vr-simulation-anova-method-stage-interaction-tooth-preparation.md) — a broader claim this one bears on
+- [Post-hoc comparisons show the PBL-with-simulation group outperformed both the PBL-only and conventional groups on posttest scores](pbl-simulation-posthoc-outperformed-both-groups.md) — related

@@ -70,3 +70,4 @@ The review's overall assessment, referencing Figures 1 and 2, is that positive t
 - [Taking a multiple-choice test produces a testing effect on later cued recall, but testing without study or feedback can be net harmful](mc-testing-effect-and-net-harm-boundary.md) — related
 - [Positive and negative testing effects occur for questions tapping higher levels of Bloom's taxonomy, and question level does not change the memorial consequences of testing](testing-effects-bloom-higher-levels.md) — related
 - [Taking a multiple-choice test boosts performance on later tests compared with nontested control conditions, including with complex SAT II materials](mc-testing-boosts-later-performance.md) — related
+- [Multiple-choice tests can lead students to learn incorrect information, and feedback completely nullifies this negative effect](multiple-choice-lures-negative-suggestion-effect.md) — related

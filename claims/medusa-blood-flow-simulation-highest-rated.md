@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: gmeiner-m-2025
     resource: "https://doi.org/10.1007/s10143-025-03846-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants rated the blood flow simulation highest among simulator components (mean 4.25) and rated the simulator's potential for preoperative planning at 4.20. [→ Gmeiner M 2025](#gmeiner-m-2025)

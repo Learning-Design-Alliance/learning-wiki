@@ -39,6 +39,7 @@ This prompting strategy instructs the LLM to take the teacher's perspective and 
 ## Related Strategies
 
 - [Perspective Taking Prompts](perspective-taking-prompts.md)
+- [Prompt LLMs to simulate knowledge-deficient students by providing example MCQs, role-playing a predicting teacher, and leaving some rules unknown](prompt-engineering-simulating-knowledge-deficient-students.md)
 
 ## Examples
 -

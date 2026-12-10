@@ -50,3 +50,4 @@ Repeated-measures comparison across the four randomized delivery groups (email o
 - [Knowledge and confidence improvements were affected by enrollment period and practice status](hds-gains-enrollment-period-practice-status.md) — related
 - [Communication practice improvements were statistically significant but small](hds-communication-improvements-significant-but-small.md) — related
 - [Clinicians' knowledge scores rose from baseline to 6–10 month follow-up after completing the online HDS curriculum, in one uncontrolled pre-post study](hds-e-curriculum-sustained-knowledge-gains.md) — related
+- [Push-communication recruitment through targeted emails and outreach was judged more effective than pull-communication via the NRMN website and broad announcements](push-communication-outperformed-pull-recruitment.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: samaresh-adak-2017
     resource: "https://doi.org/10.5897/ERR2017.3298"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Post-test mean difference between experimental and control groups was 4.24 with t = 5.627, significant at the 0.01 level. [→ Samaresh Adak 2017](#samaresh-adak-2017)
@@ -145,3 +145,6 @@ Gain-score comparison in the same quasi-experiment: experimental group mean gain
 - [Guided inquiry outperforms conventional learning on interpreting, exemplifying, inferring, and explaining indicators of concept understanding, but not on comparing](guided-inquiry-concept-indicators-null-comparing.md) — related
 - [The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course](5e-cycle-spatial-textbook-higher-gain-score.md) — related
 - [Post-test scores of the project-based INTe-L experimental group were significantly better than those of the traditionally taught control group in 9th-grade physics](intel-project-posttest-significantly-higher.md) — related
+- [Home related science activities enhanced junior secondary students' basic science performance better than utilizing only school science or classroom activities](home-related-science-activities-improve-basic-science-performance.md) — related
+- [In Experiment 1, the teacher who best applied constructivist principles (teacher 3) had students with the highest mathematics scores](constructivist-practice-level-relates-to-student-performance.md) — related
+- [Higher-order thinking skills of 7th-grade algebra students taught with the PINTER model are better than those of students taught with traditional learning](pinter-hots-better-than-traditional.md) — related

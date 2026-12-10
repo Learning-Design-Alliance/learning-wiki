@@ -50,3 +50,4 @@ Observational analysis of a 30-minute segment of one interactive physics class u
 - [LAs tend to engage in more dialogue than their faculty partners, which the authors connect to pedagogical training emphasizing dialogue](las-more-dialogue-than-faculty.md) — related
 - [Instructor interaction types during small group time vary widely, from explaining to student-shared dialogue](small-group-interaction-type-variation.md) — related
 - [In Physics 50W, interactions following TA observations of student work were distributed nearly evenly between directly correcting students and including them in the reasoning process](observing-followups-evenly-split-50w.md) — related
+- [LAs increase time spent in productive clicker-question discussion, and the discussion techniques LAs use shape that discussion](la-technique-shapes-clicker-discussion.md) — related

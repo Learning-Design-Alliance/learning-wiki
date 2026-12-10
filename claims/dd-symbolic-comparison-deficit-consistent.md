@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 recheck_by: 2018
 sources:
   - id: de-smedt-2013
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: baselines and conditions change
+> **Currency** · newest study 2013 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2018**: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Across studies of developmental dyscalculia, children with DD perform more weakly than controls on symbolic comparison tasks, with the difference most robust for global RTs. [→ De Smedt 2013](#de-smedt-2013)

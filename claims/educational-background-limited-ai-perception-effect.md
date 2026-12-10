@@ -59,3 +59,4 @@ One-way ANOVA by educational level in the quantitative phase (N = 302). The arti
 - [Higher educational attainment was associated with better qualification up to a plateau at the doctoral level](education-level-qualification-plateau-doctorate.md) — related
 - [The professional profile of the sampled teachers is dominated by recent entrants holding specialization (lato-sensu) degrees rather than masters or doctorates](teacher-profile-specialization-degrees.md) — related
 - [Extended teacher preparation programs show no discernible advantage over traditional bachelor's programs and a negative effect on career-satisfaction attitudes](extended-teacher-preparation-programs-no-advantage.md) — related
+- [Resistance differs by academic degree and by teaching level, highest among high school (baccalaureate) teachers](resistance-degree-teaching-level-differences.md) — related

@@ -46,6 +46,7 @@ Based on the finding that negative perceptions may have dampened VT's impact, th
 ## Related Strategies
 
 - [Require regular online instructor participation in asynchronous discussions, which may mitigate the lack of face-to-face interaction](regular-instructor-asynchronous-participation.md)
+- [Blend synchronous and asynchronous delivery and shift some face-to-face content online post-pandemic](blend-synchronous-asynchronous-delivery-strategy.md)
 
 ## Examples
 -

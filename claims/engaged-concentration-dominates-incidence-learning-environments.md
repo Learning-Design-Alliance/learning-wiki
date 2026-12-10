@@ -88,3 +88,4 @@ Same aggregated analysis: "Surprise was by far the rarest state", occurring an a
 - [Confusion and engaged concentration persist in AutoTutor and The Incredible Machine but not in Aplusix](confusion-engaged-concentration-persistence-varies-by-environment.md) — related
 - [Surprise is the most transitory cognitive-affective state, showing no persistence in any environment](surprise-most-transitory-cognitive-affective-state.md) — related
 - [Affective states shifted over tutor usage: confusion decreased while engaged concentration and boredom increased](affect-shifts-over-tutor-usage.md) — related
+- [Boredom was fairly uncommon among Reasoning Mind students, occurring in only 10% of observations](reasoning-mind-boredom-uncommon.md) — related

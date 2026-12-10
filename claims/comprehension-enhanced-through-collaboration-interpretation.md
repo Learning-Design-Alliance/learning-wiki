@@ -53,3 +53,4 @@ Authors' interpretive conclusion in the Discussion section, drawing on their own
 - [NLP instruction significantly improves ESP reading comprehension of Iranian undergraduate EFL learners](nlp-instruction-improves-esp-reading-comprehension.md) — related
 - [Microblogging and mobile blogging promote target-language interaction, cultural understanding, and a sense of community among language learners](microblogging-promotes-interaction-community-language-learners.md) — related
 - [Discussion-based instruction improves interpretive comprehension over basal instruction in EFL college students](discussion-based-instruction-improves-interpretive-comprehension-efl.md) — a narrower finding that bears on this claim
+- [Reading speed and comprehension are possible to enhance in both a web-based reading portal and face-to-face delivery](reading-speed-comprehension-enhanced-both-modalities.md) — related

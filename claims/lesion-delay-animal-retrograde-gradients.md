@@ -47,3 +47,6 @@ Review of animal lesion studies plotted in Figure 1 (panels a-b): rats' food-cho
 ## Related Claims
 - [Hippocampal lesions made before training prevent cued recall of flavor-place paired associates in rats](hippocampal-lesions-block-paired-associate-learning.md) — a narrower finding that bears on this claim
 - [Prior schema learning allows one-trial paired associates to be recalled 24 hours later and consolidated within 48 hours, becoming hippocampus-independent](schema-enables-rapid-consolidation-48-hours.md) — related
+- [The rr-gradient transformation makes retrograde amnesia data insensitive to manipulation of item difficulty, with an initial verification in Korsakoff and animal data](rr-gradient-insensitive-to-item-difficulty.md) — related
+- [Rapid hippocampus-independent neocortical learning without intervening sleep occurs via schema-based learning and fast mapping](rapid-neocortical-learning-schema-fast-mapping.md) — related
+- [An acquired schema speeds systems consolidation of new paired associates in rats](schema-prior-knowledge-rapid-consolidation-tse.md) — related

@@ -48,3 +48,4 @@ Two experiments by Chen et al. (2018) described in the review: primary school st
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on
 - [With incidental orienting tasks that focus processing on individual words and give no incentive to form associations, distributed presentations produce better free recall than massed presentations](contextual-spacing-effect-survives-orienting-tasks.md) — related
 - [Eight-day review improved a five-week science test versus one-day review in a simulated university classroom](eight-day-review-improves-five-week-science-test-versus-one-day-review.md) — related
+- [In Experiment 1, spaced practice led to higher working memory test scores and higher fraction-addition post-test scores than massed practice](exp1-spaced-beats-massed-wm-and-posttest.md) — a narrower finding that bears on this claim

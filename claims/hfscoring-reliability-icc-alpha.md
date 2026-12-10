@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-09
+source_checked: 2026-12-04
 recheck_by: 2028
 sources:
   - id: ntumi-simon-2025
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` Inter-rater reliability (ICC 0.77–0.84) and internal consistency (alpha 0.83) support the scoring inference that trained assessors applied the rubric consistently. [→ Ntumi Simon 2025](#ntumi-simon-2025)
@@ -98,3 +98,5 @@ Reliability analysis of simulation scoring reported in Results (Table 3), based 
 - [VRDC assessments showed strong inter-rater reliability across all five managerial competencies (rwg = 0.82–0.95; ICC(2) = 0.76–0.92)](vrdc-strong-inter-rater-reliability.md) — related
 - [The 12-item BLS observation checklist showed high interrater reliability (ICC = 0.83)](bls-checklist-icc-083.md) — a narrower finding that bears on this claim
 - [The Liverpool Communication Skills Assessment Scale showed high internal consistency (α = 0.83) when completed by simulated patients and faculty across four OSCE stations](lcsas-reliability-local-context.md) — related
+- [Acceptable reliability of single-encounter work-based assessment instruments can be achieved with a sample of 10 encounters, but assessor sampling matters](mini-cex-reliability-ten-encounters-assessor-sampling.md) — related
+- [Blinded dual assessment of shoulder examination performance showed strong inter-rater agreement (κ = .839)](strong-inter-rater-reliability-blinded-shoulder-assessment.md) — a narrower finding that bears on this claim

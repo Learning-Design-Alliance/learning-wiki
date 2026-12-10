@@ -48,3 +48,4 @@ The elderly control group, seniors with traditional hobbies such as gardening, r
 - [Older adults engaged in foreign language learning report higher subjective wellbeing and happiness than both younger adult language learners and seniors without language courses](fll-improves-senior-subjective-wellbeing.md) — a broader claim this one bears on
 - [Senior learners attribute their satisfaction with foreign language learning to social contacts, a new activity, younger tutors, and a new environment](open-ended-reasons-senior-fll-satisfaction.md) — related
 - [Young adult language learners show little improvement in subjective happiness despite good learning outcomes, valuing FLL mainly for career benefit](young-adults-fll-no-happiness-gain.md) — related
+- [Older adults attending foreign language courses report high positive emotional and social well-being outcomes from FLL](fll-high-wellbeing-outcomes-seniors.md) — related

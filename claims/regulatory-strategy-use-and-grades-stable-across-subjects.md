@@ -73,3 +73,4 @@ Analyses of teacher-reported grades (standardized within teachers) found no subj
 - [Test anxiety was highest in social studies and lowest in English, with the pattern differing by gender](test-anxiety-varies-by-subject-and-gender.md) — related
 - [Male gender predicted lower grades, moderated by cohort](gender-and-cohort-predict-grading-scores.md) — reports the opposite
 - [Gender and grade interact: fourth-grade males show higher disengagement and maladaptive motivation than females, but the gender gap narrows in higher grades](gender-grade-interaction-mes.md) — related
+- [In subsidiary analyses, students scored significantly higher in English than mathematics for planning behavior and lower in English for disengagement, with no significant difference on most MES factors](english-mathematics-planning-disengagement-differences.md) — related

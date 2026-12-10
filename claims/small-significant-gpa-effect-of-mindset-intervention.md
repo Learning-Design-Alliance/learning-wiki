@@ -51,3 +51,4 @@ In the NSLM randomized controlled trial, the difference in GPA change between co
 - [Broda et al. (2018) found indeterminate effects on GPA, full-time enrollment, and credits completed in a large randomized trial](broda-2018-indeterminate-effects-large-trial.md) — related
 - [The growth mindset intervention reduced fixed-mindset beliefs among lower-achieving adolescents, with no significant variation in this effect detected across schools](growth-mindset-reduces-fixed-mindset-beliefs.md) — related
 - [The growth mindset intervention did not improve students' GPA compared to control](mindset-intervention-no-gpa-improvement.md) — reports the opposite
+- [MPOWER increased adolescents’ grade point average compared to control, with a negligible printed effect size](mpower-increases-gpa.md) — related

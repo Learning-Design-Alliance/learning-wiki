@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-05
+source_checked: 2026-12-06
 sources:
   - id: al-masri-2019
     resource: "https://doi.org/10.5539/ies.v12n2p82"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group taught with brainstorming scored significantly higher than the control group on the total posttest of creative thinking (significant at 0.01). [→ Al Masri 2019](#al-masri-2019)
@@ -53,3 +53,5 @@ Semi-experimental two-group comparison of 168 tenth-grade students (84 experimen
 - [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — a narrower finding that bears on this claim
 - [Control group showed no significant total creativity gain, improving significantly only on fluency](control-group-no-total-creativity-gain.md) — related
 - [Experimental-group students showed higher creative thinking than the traditionally taught control group at the .01 level of significance](experimental-higher-creative-thinking-than-control.md) — related
+- [PBL combined with computer simulation significantly improves students’ creative thinking skills compared with PBL only and conventional instruction](pbl-simulation-improves-creative-thinking-physics.md) — related
+- [Experimental-group students scored higher on creative thinking skill posttest than control-group students (mean 67.84 vs 58.8)](treffinger-rme-higher-creative-thinking-posttest.md) — related

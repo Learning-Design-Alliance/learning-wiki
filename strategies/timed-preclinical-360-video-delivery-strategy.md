@@ -53,6 +53,7 @@ The article's findings indicate that 360-video and VR resources should be introd
 - [Use screen-based 360° contextual simulation videos as a scalable supplement when supervised practice opportunities are constrained](360-video-scalable-supplement-nursing.md)
 - [Hold the patient experience simulation early in orientation, before interns know the staff and location](simulation-early-orientation-timing-strategy.md)
 - [Ensure participant familiarity with VR before deploying it for instruction](ensure-vr-familiarity-before-instruction.md)
+- [Use a 360° VR video of a surgical procedure as a low-cost alternative or preparation when in-person attendance opportunities are limited or unpredictable](360-vr-video-alternative-limited-procedure-attendance.md)
 
 ## Examples
 -

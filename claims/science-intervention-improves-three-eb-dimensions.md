@@ -52,3 +52,5 @@ Randomized block design with treated control group (speech training) and repeate
 - [Children with lower prior certainty beliefs benefited more from the intervention than those with higher prior certainty beliefs](lower-prior-certainty-benefited-more.md) — related
 - [The intervention increased children's epistemic curiosity relative to the control group](science-intervention-increases-epistemic-curiosity.md) — related
 - [Explicit reflection on epistemic beliefs during science units has been followed by changes in student teachers' epistemic beliefs](explicit-reflection-interventions-change-teacher-beliefs.md) — related
+- [Justification-dimension epistemic beliefs increased on average from pre- to post-test in both assessment versions](justification-eb-mean-increase-inclusive-science.md) — related
+- [Students learning with an extensive UDL environment did not outperform students learning in a multiple-representations environment on epistemic beliefs](udl-environment-no-outperformance-epistemic-beliefs.md) — related

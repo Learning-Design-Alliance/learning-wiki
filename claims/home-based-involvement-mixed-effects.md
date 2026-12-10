@@ -71,3 +71,5 @@ The review reports that meta-analytic correlations for parents' homework involve
 - [Parental home supervision has the weakest relationship with students' academic achievement among involvement components](parental-home-supervision-weakest-relationship.md) — related
 - [Parents' positive perceptions of children's academic competence foreshadow children's achievement even after adjusting for earlier achievement](parent-positive-beliefs-foreshadow-achievement.md) — related
 - [Parents' school-based involvement is fairly consistently associated with benefits for children's achievement](school-based-involvement-benefits-achievement.md) — related
+- [Home related science activities enhanced junior secondary students' basic science performance better than utilizing only school science or classroom activities](home-related-science-activities-improve-basic-science-performance.md) — related
+- [Junior high achievement plateaued once homework exceeded 1–2 hours a night, and the homework–performance line was flat for young children (earlier synthesis)](cooper-1989-junior-high-homework-plateau-1-2-hours.md) — related

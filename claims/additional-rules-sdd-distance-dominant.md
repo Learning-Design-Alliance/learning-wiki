@@ -70,3 +70,4 @@ In the conflict–balance analysis, the fourth latent class (estimated proportio
 - [Children use rules when solving balance scale problems, as shown by readily interpretable latent classes in well-fitting latent class models](children-use-rules-balance-scale-lca.md) — a broader claim this one bears on
 - [Children of different ages use different rules on the balance scale task](age-differences-balance-scale-rules.md) — related
 - [Latent transition analysis identified five classes of balance beam strategy use, broadly matching Siegler's strategies and prior LCA findings](lta-five-classes-balance-beam-strategies.md) — related
+- [In a latent class model of children's proportional reasoning, non-monotonic Conflict-Dominant task performance is weak evidence for overall proficiency but converging evidence for stage of reasoning](cd-task-nonmonotonic-evidence-latent-class.md) — related

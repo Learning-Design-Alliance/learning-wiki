@@ -49,3 +49,4 @@ Regression analysis on given scores across conditions; the authors interpret low
 - [Anonymous peer assessment via CRT reduces pupils' fear of disapproval when evaluating peers](crt-anonymity-reduces-fear-of-disapproval.md) — related
 - [Anonymous CRT peer assessment shows lower criterion-related validity but acceptable face validity compared with card raising](crt-validity-mixed-criterion-face.md) — related
 - [Receiving anonymous visual feedback via CRT does not increase assessees' discomfort compared with card raising](crt-feedback-no-extra-discomfort-assessees.md) — related
+- [Peer assessment procedure factors: group assessees and non-random matching lower agreement, while voluntary participation, non-anonymity, and scores-plus-comments raise it](peer-assessment-procedure-factors-agreement.md) — related

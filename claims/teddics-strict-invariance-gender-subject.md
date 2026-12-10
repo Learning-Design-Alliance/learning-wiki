@@ -47,3 +47,4 @@ Multi-group ESEM invariance testing (Table 5) with changes in CFI, TLI, and RMSE
 
 ## Related Claims
 - [TEDDICS differs across main subjects — humanities teachers emphasize digital skills more — but not across gender groups](teddics-subject-differences-no-gender-differences.md) — related
+- [Strict factorial invariance is required for fairness in employment/admissions testing and salary equity to exist](strict-factorial-invariance-required-for-fairness.md) — related

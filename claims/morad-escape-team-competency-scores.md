@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-07
+source_checked: 2026-12-06
 recheck_by: 2028
 sources:
   - id: mirshahi-arvin-2025
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: local conditions change quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: local conditions change quickly
 
 ## Subclaims
 `q2 i?` Across 12 teams of five, mean raw checklist score was 336 ± 137.1 (range 112.5–500), mean negative score 38.8 ± 20.9, and mean final score 298 ± 150.1 (range 42.5–485). [→ Mirshahi Arvin 2025](#mirshahi-arvin-2025)

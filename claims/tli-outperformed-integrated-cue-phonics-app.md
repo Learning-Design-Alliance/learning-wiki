@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-02
+source_checked: 2026-12-05
 sources:
   - id: maria-nicholas-2017
     resource: "https://doi.org/10.5539/jel.v6n1p267"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After a 10-week trial, the teacher-led group identified on average 4 more letter-sound associations than the integrated-cue application group, a statistically significant difference. [→ Maria Nicholas 2017](#maria-nicholas-2017)
@@ -55,3 +55,4 @@ Quasi-experimental study of three first-year classrooms (n = 16 per group) with 
 - [A 4-week embodied learning intervention with movement-phonemes improves grade 1 children's letter-sound knowledge more than regular classroom teaching](movement-phonemes-improve-letter-sound-knowledge-grade-1.md) — related
 - [Whole-body movement teaching improves 5–6-year-olds' letter-sound naming more than non-motor teaching, immediately and at 17–22-week retention](whole-body-movement-improves-letter-sound-naming.md) — related
 - [The three classrooms entered the trial with no statistically significant differences in letter-sound knowledge](pretest-letter-sound-equivalence-three-groups.md) — related
+- [Distributing everyday reading lessons into three 2-minute daily sessions produces larger phonics gains than one 6-minute clustered session in Year 1 classrooms](distributed-classroom-reading-lessons-improve-phonics.md) — related

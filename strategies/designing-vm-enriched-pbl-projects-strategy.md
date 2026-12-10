@@ -48,6 +48,7 @@ The article's concluding recommendations for implementing VM-enriched PBL in mat
 ## Related Strategies
 
 - [Implementation tips for ICM instruction: preparation materials, incentives, assessment, structure, no repetition, learning groups, iterative feedback and easy-access technology](icm-implementation-tips-strategy.md)
+- [Adapt enrichment programme resources so they are fully aligned to the national curriculum in content, sequence and language](adapt-mep-resources-to-national-curriculum.md)
 
 ## Examples
 -

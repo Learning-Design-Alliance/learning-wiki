@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-09
+source_checked: 2026-12-05
 recheck_by: 2024
 sources:
   - id: bobos-pavlos-2021
@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r1` · `q2` · `i3` large
-> **Currency** · newest study 2021 · checked against its sources 2026-11-09 (automated, 3 of 3 entries) · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
+> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 3 of 3 entries) · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Supervised clinical practice performance correlated very weakly with OSCE scores (Spearman ρ = -0.13 in 48 postgrad students). [→ Bobos Pavlos 2021](#bobos-pavlos-2021)
@@ -104,3 +104,5 @@ Single cross-sectional simulation study (Silva et al. 2011) comparing a six-stat
 - [Case report marks correlated with academic rather than clinical performance, questioning their validity as clinical indicators](case-reports-correlate-with-academic-not-clinical-performance.md) — related
 - [All P1–P6 exam question scores correlated positively and relatively strongly with the overall CSR exercise grade](pearson-correlations-question-exercise-grade.md) — related
 - [MPI total scores show moderate correlations with first-year OSCE performance (r = 0.24 physical examination, r = 0.33 communication, r = 0.30 total), supporting the extrapolation inference](mpi-predictive-validity-first-year-osce.md) — related
+- [Criterion validity of the mini-CEX and the clinical encounter card is supported by strong and significant correlations with other valid assessments](mini-cex-clinical-encounter-card-criterion-validity-correlations.md) — related
+- [Integrative achievement test scores correlated at roughly 0.90 with exam scores, indicating high validity of both context-based and traditional test formats](cbt-traditional-test-validity-correlations.md) — related

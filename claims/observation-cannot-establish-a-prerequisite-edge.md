@@ -79,3 +79,4 @@ shown to be unrelated.
 - [The orientation statistic read from learner records is a difficulty sort.](observation-orients-edges-only-where-prerequisites-gate.md) — why a direction read from records is not evidence for an edge
 - [The greedy cycle-break algorithm functions as a safety mechanism: none of the five evaluation topics required prerequisite-edge removal](cycle-break-safety-mechanism-concept-graphs.md) — related
 - [Nearly 20 students dropped the course in its first week, which the authors attribute in part to the missing prerequisite listing](prerequisite-listing-error-first-week-dropout.md) — related
+- [Graph understanding levels and concept mastery levels moved together before and after learning, supporting graph understanding as a prerequisite skill for concept mastery](graph-understanding-concept-mastery-correlation.md) — a narrower finding that bears on this claim

@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-05
 sources:
   - id: michael-j-weiss-2023
     resource: "https://doi.org/10.33009/fsop_jpss132759"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Across 39 community college interventions, the mean effect on cumulative credits earned rises from 0.47 credits in semester 1 to 2.46 credits in semester 6, with 1.14 credits at semester 3. [→ Michael J. Weiss 2023](#michael-j-weiss-2023)
@@ -51,3 +50,4 @@ FIRC reanalysis of MDRC's THE-RCT student-level RCT data (39 interventions, up t
 - [Mean effects of community college interventions on marginal (per-semester) enrollment and credits earned decrease over time](cc-intervention-marginal-outcome-effects-decrease-over-time.md) — related
 - [The Detroit Promise Path effect of 1.8 credits earned after two semesters sits at the 83rd percentile of the distribution of community college intervention effects, indicating a quite large effect](dpp-credit-effect-83rd-percentile-benchmark.md) — related
 - [For credits earned in semester 1, the estimated distribution of true intervention effects has a mean of 0.48 credits, a cross-intervention standard deviation of 0.55 credits, and a 75th percentile of 0.60 credits](semester1-credits-effect-distribution-benchmarks.md) — related
+- [A reflective goal-setting intervention increased first-year students' course credits after one semester and after one year, with small effect sizes](reflective-goal-setting-increases-course-credits.md) — a narrower finding that bears on this claim

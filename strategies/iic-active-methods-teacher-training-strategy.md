@@ -45,6 +45,7 @@ To move from traditional pedagogical approaches to active learning in intensive 
 - [Tailor active methodologies to the specific educational context and subject matter](tailor-active-methods-to-context-dentistry.md)
 - [Sustain technology integration through ongoing professional development, technical support, and sharing of best practices](sustained-institutional-support-digital-pedagogy.md)
 - [Sustain doctoral methodological competence through continued practice, feedback, and authentic application rather than isolated short courses](sustained-practice-for-doctoral-methodological-skills.md)
+- [Support STEM-based research courses with advice, questions and rewards, application-focused competency testing, and extension to other subjects and variables](stem-research-course-practical-suggestions.md)
 
 ## Examples
 -

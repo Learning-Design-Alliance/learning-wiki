@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: myrnerts-höök-susanna-2025
     resource: "https://doi.org/10.1136/bmjopen-2024-094012"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Midwives report that high patient volumes and inadequate supplies directly impact neonatal resuscitation and survival rates. [→ Myrnerts Höök Susanna 2025](#myrnerts-hook-susanna-2025)

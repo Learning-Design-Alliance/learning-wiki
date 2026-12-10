@@ -48,3 +48,4 @@ Post-session feedback collected from students and faculty after each PBL session
 - [PA-PBL participants rated all four feedback questionnaire domains above 4.7 on a 5-point scale](pa-pbl-high-satisfaction-reaction-level.md) — related
 - [In one uncontrolled pre-post study, 93% of residents self-reported highly favorable ratings of PBL-STH sessions versus 50% for traditional sessions in the feedback survey](pbl-sth-resident-satisfaction-survey.md) — related
 - [Revising PBL problems and delivery with the 3C3R model significantly improved perceived PBL quality, with mean QAQ scores rising from 2.7 to 4.0 on a five-point scale](pbl-3c3r-revision-qaq-improvement.md) — related
+- [Senior nursing students report above-average satisfaction with the online learning method](high-satisfaction-online-learning-method-nursing.md) — related

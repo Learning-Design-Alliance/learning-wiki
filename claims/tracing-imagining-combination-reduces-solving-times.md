@@ -49,3 +49,4 @@ The review cites a recent study (Wang et al., 2022) combining a minor motor acti
 - [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — related
 - [Imagining worked examples benefits learners with adequate prior knowledge but harms performance for low-knowledge learners](imagined-worked-examples-prior-knowledge.md) — related
 - [Combining drawing with mentally imagining produces a negative effect of drawing, qualified by a significant interaction](drawing-mental-imagery-negative-interaction.md) — related
+- [Worked examples reduce cognitive load and have been used successfully in mathematics, science, writing, and reading comprehension](rosenshine-worked-examples-reduce-cognitive-load.md) — related

@@ -48,6 +48,7 @@ For evaluators with appropriate computer-based test metadata, the paper recommen
 ## Related Strategies
 
 - [Use survey and assessment disengagement metadata as a new source of SEL data for practice, policy, and research](use-disengagement-metadata-as-sel-data-source.md)
+- [Use response time in low-stakes testing to monitor effort, filter low-effort data, or model rapid guessing with the effort-moderated IRT model](response-time-effort-management-low-stakes-testing.md)
 
 ## Examples
 -

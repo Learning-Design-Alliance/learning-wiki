@@ -68,3 +68,4 @@ Lottery-based tracking study of 2,066 applicants compares students attending bot
 - [The study long-term tracked 1,177 students who applied to 13 oversubscribed KIPP middle schools through 2008 or 2009 admissions lotteries](kipp-tracking-1177-lottery-applicants-13-schools.md) — related
 - [KIPP's Five Pillars strongly influenced the charter school community and traditional public schools](kipp-five-pillars-influenced-charter-sector.md) — related
 - [No detectable effects of KIPP Atlanta Collegiate High School on overall credential completion during the study period](kipp-atlanta-no-credential-completion-effect.md) — related
+- [Students offered admission to high-performing charter schools reported more school order, more teacher support for college and more structured disciplinary style than control students](charter-admission-higher-school-order-and-structure-perceptions.md) — related

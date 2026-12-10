@@ -53,3 +53,4 @@ Cluster-randomized trial of the Chicago School Readiness Project with Head Start
 - [Cluster-randomized trials of self-regulation-targeting interventions provide a conservative experimental test of the causal role of socioemotional competence in academic achievement](cluster-randomized-trials-test-self-regulation-causality.md) — a broader claim this one bears on
 - [CSRP intervention services significantly reduced preschool teachers' feelings of stress on the job](csrp-reduced-teacher-job-stress.md) — related
 - [End-of-preschool evaluations of CSRP reported reduced behavioral problems (ds = 0.53–0.89) and boosted EF, reading, language, and math skills (ds = 0.20–0.63)](csrp-end-of-preschool-initial-impacts.md) — related
+- [Educator attitudes at baseline significantly predicted children's end-of-year self-regulation and change in self-regulation in control-group (routine practice) classrooms](educator-attitudes-predict-child-self-regulation-control.md) — related

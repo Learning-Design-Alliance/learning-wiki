@@ -52,3 +52,4 @@ Cohort-control regression analysis of N = 2740 first graders (Cohort 1 pre-pande
 - [One year or more after the first lockdown, students had not recovered the learning deficits caused by Covid-19 school closures](covid-no-catch-up-one-year-after-lockdown.md) — related
 - [Low teacher–student contact during pandemic closures was associated with negative effects on first-grade students' reading and writing motivation](low-teacher-contact-motivation-decline.md) — related
 - [The COVID-19 school closures in the Netherlands produced declines in learning gains in reading, spelling and math for almost 300,000 primary students](covid-dutch-primary-learning-gain-declines-three-domains.md) — reports the opposite
+- [Self-determined reading motivation (intrinsic motivation and identified regulation) did not differ between the pandemic cohort and the pre-pandemic cohort at the end of grade two](no-reading-motivation-difference-covid-cohort.md) — related

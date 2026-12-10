@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-01
+source_checked: 2026-12-05
 sources:
   - id: nikas-dimitrios-2025
     resource: "https://doi.org/10.5644/ama2006-124.481"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Most studies of AR and VR head-mounted devices for medical education showed results at least non-inferior to conventional teaching and training. [→ Nikas Dimitrios 2025](#nikas-dimitrios-2025)

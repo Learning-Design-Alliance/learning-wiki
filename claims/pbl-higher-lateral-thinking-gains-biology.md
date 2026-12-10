@@ -48,3 +48,4 @@ Quasi-experimental pre-test post-test control group study of 64 class X students
 - [The largest PBL-versus-conventional difference among four lateral thinking factors is on recognizing the dominant idea of the problem](pbl-dominant-idea-factor-largest-gain.md) — a narrower finding that bears on this claim
 - [PBL was superior to conventional teaching on every measured lateral thinking factor](pbl-superior-on-all-four-lateral-factors.md) — possibly the same claim (merge candidate)
 - [Grade-ten students taught with problem-based learning achieved higher mathematics critical thinking scores than students taught with conventional learning](pbl-higher-critical-thinking-than-conventional.md) — related
+- [PBL delivered through e-learning produced higher post-test creative thinking scores and a higher normalized gain than e-learning without PBL in grade 12 biology during COVID-19](pbl-elearning-higher-creative-thinking-posttest.md) — related

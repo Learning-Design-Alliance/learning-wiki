@@ -48,3 +48,4 @@ Multiple logistic regression analysis of the study's T0 and T1 measures, with T0
 - [Static balance (BESS total score) improved over six months in young ballet students regardless of mirror condition](bess-improvement-over-six-months-young-dancers.md) — related
 - [Six months of ballet lessons with a mirror did not improve static balance more than lessons without a mirror in 9–10-year-old female dancers](mirror-lessons-no-balance-benefit-young-dancers.md) — related
 - [Right limb dominance was associated with more balance errors on unstable (foam) surfaces in double- and single-leg stances](right-dominance-foam-surface-balance-errors.md) — related
+- [Static postural control improvements in the foam-surface conditions did not reach statistical significance despite improvement trends](sl-static-foam-conditions-not-significant.md) — related

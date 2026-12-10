@@ -55,3 +55,4 @@ Theoretical argument in a philosophy-of-education article: the author reasons th
 - [Students attended to bodily expressions of people in the VR film as resources for interpreting emotional states and engaging with their stories](attending-to-bodily-expressions-in-vr.md) — related
 - [Students' own bodily responses to the VR film became resources in reflective dialogue for characterizing emotional reactions and reinterpreting prior experiences](students-own-bodily-responses-vr.md) — related
 - [Students characterized their VR experience through a feeling of taking part in conversations, showing co-presence with the people in the film during collaborative reflection](feeling-of-taking-part-in-vr-conversations.md) — related
+- [The existential P4C intervention was feasible and positively received in elementary classrooms](p4c-feasibility-acceptability-elementary-classrooms.md) — related

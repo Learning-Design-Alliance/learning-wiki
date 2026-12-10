@@ -58,3 +58,4 @@ Clement (1983) asked first-year pre-engineering college students to draw a force
 - [Students transformed the linear-motion misconception that constant net force implies constant velocity into constant net torque implying constant angular velocity](constant-torque-constant-angular-velocity-misconception.md) — related
 - [Instruction moved most interviewed students to a pure Newtonian model, with the reasoning that constant speed means no net force driving the change](instruction-shift-pure-newtonian-state.md) — related
 - [Students confuse velocity with acceleration, believing zero velocity implies zero net force](zero-velocity-zero-force-misconception.md) — a narrower finding that bears on this claim
+- [Despite the large effect of error analysis-based learning, major conceptual errors in proportional reasoning persisted in students' test responses](conceptual-errors-persist-error-analysis.md) — a narrower finding that bears on this claim

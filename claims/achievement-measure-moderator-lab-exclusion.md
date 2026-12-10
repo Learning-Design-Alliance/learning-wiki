@@ -61,3 +61,4 @@ Sensitivity analysis excluding 24 laboratory-based effect sizes from Meta-Analys
 - [Project-lab format selection showed no significant correlation with student course grade](claim-no-correlation-project-selection-course-grade.md) — related
 - [I/E correlations are more positive when grades rather than standardized tests are the achievement indicator](grades-strengthen-ie-correlations.md) — related
 - [Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites](mindset-intervention-effects-small-and-contested.md) — related
+- [Correlations of close and proximal assessments with distal scores were similar and moderate, dropping when adjusted for general ability](proximal-distal-correlations-ability-adjusted.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: ji-y-2026
     resource: "https://doi.org/10.1186/s12909-026-09808-1"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Pre-course correct response rates ranged widely across the 20 items (5% to 100% in Table 2); the authors' text singles out conceptual items on the classification of hyperthyroidism and its nuclear medicine diagnosis as exceeding 90% (Table 2: 95% on the most common clinical type and 100% on typical laboratory findings, but 65% on characteristic nuclear medicine findings), and application items on treatment modality choice, iodine-131 dose, the iodine-131 treatment process and precautions as below 65%, though item-level rates are mixed within each category (e.g. 35% on clinical manifestations; 70% and 50% on the two dose-adjustment items). [→ Ji Y 2026](#ji-y-2026)

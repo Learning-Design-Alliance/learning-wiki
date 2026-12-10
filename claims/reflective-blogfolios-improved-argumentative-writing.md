@@ -9,7 +9,6 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-05
 sources:
   - id: ammar-2016
     resource: "http://dx.doi.org/10.7575/aiac.alls.v.7n.5p.247"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After a semester of reflective blogfolios, EFL tertiary students' argumentative essay writing scores improved significantly over pre-assessment scores. [→ Ammar 2016](#ammar-2016)
@@ -56,3 +55,4 @@ One-group quasi-experimental pre-post study of 51 EFL tertiary students in the E
 - [Blog-integrated writing instruction produced greater writing-score gains than traditional in-class process-oriented instruction in Chinese tertiary EFL classes](blog-integrated-writing-instruction-better-performance.md) — related
 - [Offline Task 2 essays scored higher than online Task 1 essays in descriptive means, with no statistical test reported](hots-task2-offline-mean-higher-than-task1.md) — related
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
+- [Thai EFL learners' essay writing scores were higher at post-test than at pre-test after the 15-week e-Writing instructional design program, in one single-group pre-post study with no comparison group; statistical significance at the 0.001 level](ewriting-program-improved-essay-writing-scores.md) — related

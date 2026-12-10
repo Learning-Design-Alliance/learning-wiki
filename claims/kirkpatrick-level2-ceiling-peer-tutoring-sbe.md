@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-04
 sources:
   - id: bertiola-flores-claudio-2026
     resource: "https://doi.org/10.1186/s12909-026-09582-0"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The highest Kirkpatrick level achieved among the reviewed studies was Level 2, reported in nine out of ten studies assessing knowledge, skills, and attitudes; one study reached only Level 1, evaluating participant reaction exclusively. [→ Bertiola-Flores Claudio 2026](#bertiola-flores-claudio-2026)
@@ -72,3 +72,4 @@ Review analysis of intervention outcomes by Kirkpatrick level across the include
 - [Evaluation of the auscultation lab is limited to Kirkpatrick level one perception data, with insufficient data on knowledge retention in clinical practice](auscultation-lab-evaluation-limited-to-level-one.md) — related
 - [A 2016 systematic search identified 84 articles on audio podcasts in medical education, stratified by Kirkpatrick's hierarchy as 24 reaction, 11 learning, 1 behavior, and 0 patient-outcome studies](84-articles-podcasts-kirkpatrick-stratification.md) — related
 - [Evidence for VS effectiveness in undergraduate medical education concentrates at Kirkpatrick Level 2b (knowledge/skills), with no studies reaching practice-change or patient-outcome levels](vs-review-kirkpatrick-level-2b-dominance.md) — related
+- [Studies of educational effects of single-encounter assessment instruments measure only user attitudes and satisfaction, not improvement of clinical skills or patient care](educational-effect-evidence-limited-to-user-satisfaction.md) — related

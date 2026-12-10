@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 389 claims (270 show a difference, 74 mixed, 45 no difference) · 257 studies (102 associational, 70 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 63 of 257 report an effect size · 377 claims rest on one study
+> **Evidence** · 397 claims (273 show a difference, 76 mixed, 48 no difference) · 263 studies (105 associational, 73 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 64 of 263 report an effect size · 385 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -447,6 +447,14 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [The five-level combination of self-regulation and regulatory teaching significantly predicts coping strategies, with higher combinations favoring problem-focused coping](../claims/five-level-combination-predicts-coping.md) [+M] — an instructional effect differs with it
 - [Health outcome changes reached up to medium size in patients with lower active coping and lower pain coping before serious gaming](../claims/larger-gains-in-low-coping-patients.md) [+M] — an instructional effect differs with it
 - [SEI-S sub-dimension scores moved differently: optimism/mood regulation rose in both groups, utilization of emotions fell, and appraisal of emotions rose only in the experimental group](../claims/tpsr-sel-subdimension-patterns.md) [~M] — measured as an outcome of the instruction studied
+- [Frustration and boredom sequences show unexpectedly similar relationships with student activity, contradicting the claim that frustration is better for learning than boredom](../claims/frustration-boredom-similar-implications.md) [~M] — learners who differ on it differ in outcomes
+- [Frustration shows no statistically significant correlation with standardized state test scores in Reasoning Mind](../claims/frustration-null-correlation-staar.md) [-M] — learners who differ on it differ in outcomes
+- [Mathematics anxiety is primarily associated with cognitive disengagement, with assignment anxiety positively linked to disorganized learning strategies](../claims/math-anxiety-cognitive-disengagement-association.md) [+M] — learners who differ on it differ in outcomes
+- [Skipping confusion when transitioning from engaged concentration (to frustration or boredom) is associated with lower positive activity, while sustained engaged concentration is positively correlated](../claims/skipping-confusion-lower-positive-behavior.md) [~M] — learners who differ on it differ in outcomes
+- [Students shifting from engaged concentration to frustration make fewer actions in Reasoning Mind, with the strongest negative correlations of the study](../claims/eng-to-frustration-fewer-actions.md) [+M] — learners who differ on it differ in outcomes
+- [Students' anxiety in error situations was not reduced by the training, and experimental-group students reported higher anxiety at post-test](../claims/pd-training-anxiety-not-reduced.md) [-M] — measured as an outcome of the instruction studied
+- [Group×time interactions were significant in emotion regulation, communication skills, sharing personal belongings, and solving problems, with emotion regulation and sharing personal belongings improving only in the experimental group](../claims/ac1-group-time-interaction-program-outcomes.md) [+M] — measured as an outcome of the instruction studied
+- [The formative assessment intervention did not affect students' external regulation after the transition to secondary education](../claims/formative-assessment-no-effect-external-regulation.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

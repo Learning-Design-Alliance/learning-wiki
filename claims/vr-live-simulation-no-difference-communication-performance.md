@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: sok-ying-liaw-2020
     resource: "https://doi.org/10.2196/17279"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In an RCT of 120 medical and nursing students, team-based simulation assessment showed no significant differences in overall communication performance posttest scores between the virtual and simulation groups. [→ Sok Ying Liaw 2020](#sok-ying-liaw-2020)

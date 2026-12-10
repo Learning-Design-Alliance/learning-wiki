@@ -48,3 +48,4 @@ Confirmatory factor analyses compared the latent structure of phonological aware
 - [Wagner and Torgesen's (1987) tripartite phonological processing model transfers to German and its transparent orthography](phonological-processing-model-transfers-german.md) — related
 - [Measurement and structural invariance of the phonological processing model holds across typical learners and children with reading disorder](measurement-invariance-phonological-processing-rd.md) — possibly the same claim (merge candidate)
 - [RAN predicts reading deficits but not isolated writing deficits, whereas phonological awareness is worse in children with isolated writing deficits](ran-predicts-reading-not-isolated-writing.md) — related
+- [Strict factorial invariance is required for fairness in employment/admissions testing and salary equity to exist](strict-factorial-invariance-required-for-fairness.md) — related

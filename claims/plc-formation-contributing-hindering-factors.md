@@ -9,7 +9,7 @@ generated:
   at: 2026-10-07
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-10
 sources:
   - id: layton-jaramillo-2025
     resource: "https://doi.org/10.3926/jotse.3115"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Inductive content analysis of final project reports identified common interests, communication systems, mutual learning, collaborative work, and UNAL values as factors contributing to PLC formation. [→ Layton-Jaramillo 2025](#layton-jaramillo-2025)
@@ -69,3 +69,4 @@ Content analysis of project reports identified three hindering categories, illus
 - [Teams from all three I3P calls functioned as PLCs at the implementation stage, with no statistically significant differences between calls across the five PLC dimensions](i3p-calls-plc-implementation-stage-no-significant-differences.md) — related
 - [Teams consolidated as PLCs regardless of the type of prior connections that formed them, with no significant differences across connection types](plc-consolidation-independent-of-prior-connections.md) — related
 - [Time constraints and intra-group conflicts were the major hindering factors reported in the collaborative writing activity](time-conflicts-hindered-collaborative-protocol-writing.md) — related
+- [In the highly open online format, students viewed other teams' work, learned adaptively, chose high-interest customized content, and collaborated in teams](open-online-format-adaptive-collaborative-learning.md) — related

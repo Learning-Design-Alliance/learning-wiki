@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 recheck_by: 2026
 sources:
   - id: pietersen-pia-iben-2023
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` Using the contrasting groups' method, the pass/fail score was set at 71 of 105 points; no novices passed and no experienced operators failed, and pass/fail categorisation was statistically significant (Fisher's exact test, p < 0.001). [→ Pietersen Pia Iben 2023](#pietersen-pia-iben-2023)

@@ -9,7 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: ives-robert-a-2026
     resource: "https://doi.org/10.1021/acscentsci.6c00822"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` First-generation chemists may experience a persistent sentiment of not belonging that manifests as imposter syndrome, reducing confidence and causing hesitation in pursuing opportunities or advocating for themselves. [→ Ives Robert A. 2026](#ives-robert-a-2026)
@@ -59,3 +59,4 @@ Reflective editorial section identifying psychological factors as an "often unde
 - [A reported 93% of NAC students indicated they struggle with imposter syndrome, which the authors argue is rarely discussed openly](nac-students-imposter-syndrome-prevalence.md) — related
 - [Relationships with peers and mentors in academia reduce the prevalence of imposter phenomenon, including among students from HMGs](academic-relationships-reduce-imposter-phenomenon.md) — related
 - [Participation in a welcoming research community of practice built astronomy identity, belonging, and competence, and mitigated imposter syndrome](research-community-astronomy-identity.md) — related
+- [Minoritized students are less likely to see themselves as scientists and mathematicians and feel they do not belong in STEM](minoritized-students-lack-stem-belonging.md) — related

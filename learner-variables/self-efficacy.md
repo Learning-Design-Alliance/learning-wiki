@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 402 claims (306 show a difference, 56 mixed, 40 no difference) · 316 studies (103 causal, 102 associational, 37 review, 29 qualitative, 23 design, 12 quant-synthesis, 9 theoretical), `q1`–`q4` · 64 of 316 report an effect size · 397 claims rest on one study
+> **Evidence** · 407 claims (311 show a difference, 56 mixed, 40 no difference) · 321 studies (106 causal, 103 associational, 37 review, 29 qualitative, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q4` · 66 of 321 report an effect size · 402 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -451,6 +451,11 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [Confidence in the ability to use PPE was maintained in the e-learning group but significantly decreased in the control group](../claims/e-learning-preserved-ppe-confidence.md) [+M] — measured as an outcome of the instruction studied
 - [Cooperative games increase students' perceived competence in physical education class](../claims/cooperative-games-increase-perceived-competence.md) [+W] — measured as an outcome of the instruction studied
 - [VSP and academic study conditions show no differences in self-reported MI knowledge, skills, confidence, or self-efficacy despite skill differences](../claims/no-self-report-perception-differences-vsp.md) [-M] — learners who differ on it differ in outcomes
+- [A teacher-implemented SRL narrative intervention increases elementary students' perceived competence relative to a comparison group, with a small effect size](../claims/srl-narrative-intervention-increases-perceived-competence.md) [+W] — measured as an outcome of the instruction studied
+- [Low-achieving 2nd-graders overestimated their abilities and did not seek help even when they objectively needed it](../claims/low-achievers-illusory-confidence-no-help-seeking.md) [+M] — learners who differ on it differ in outcomes
+- [Students at all IMA levels report that GeoGebra based teaching fosters independence and confidence through visualization and retrying tasks](../claims/geogebra-interview-student-responses-ima.md) [+M] — measured as an outcome of the instruction studied
+- [Integrating explicit self-efficacy support with calculation strategy training improved math self-efficacy among low-performing children with initially low math self-efficacy (large effect size)](../claims/integrated-se-intervention-boosts-math-se-low-se-children.md) [+M] — measured as an outcome of the instruction studied
+- [Self-efficacy shows a strong positive pooled correlation with students' mathematics learning ability in Indonesia (M* = 0.65)](../claims/self-efficacy-math-ability-indonesia-pooled-r065.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

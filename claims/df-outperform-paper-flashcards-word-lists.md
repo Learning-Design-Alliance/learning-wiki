@@ -1,0 +1,73 @@
+---
+type: claim
+title: The digital flashcard group outperformed the paper flashcard and word-list groups, and paper flashcards outperformed the word list, on post-test academic vocabulary
+description: The digital flashcard group outperformed the paper flashcard and word-list groups, and paper flashcards outperformed the word list, on post-test academic vocabulary
+id: df-outperform-paper-flashcards-word-lists
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-10
+evidence_strength: moderate
+newest_evidence: 2022
+sources:
+  - id: xodabande-i-2022
+    resource: "https://doi.org/10.3389/fpsyg.2022.893821"
+    title: "Xodabande I, Iravi Y, Mansouri B and Matinparsa H (2022). Teaching Academic Words With Digital Flashcards: Investigating the Effectiveness of Mobile-Assisted Vocabulary Learning for University Students. Front. Psychol. 13:893821. https://doi.org/10.3389/fpsyg.2022.893821"
+    author: Xodabande I, Iravi Y, Mansouri B and Matinparsa H
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+  - id: xodabande-i-2022-2
+    resource: "https://doi.org/10.3389/fpsyg.2022.893821"
+    title: "Xodabande I, Iravi Y, Mansouri B and Matinparsa H (2022). Teaching Academic Words With Digital Flashcards: Investigating the Effectiveness of Mobile-Assisted Vocabulary Learning for University Students. Front. Psychol. 13:893821. https://doi.org/10.3389/fpsyg.2022.893821"
+    author: Xodabande I, Iravi Y, Mansouri B and Matinparsa H
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# The digital flashcard group outperformed the paper flashcard and word-list groups, and paper flashcards outperformed the word list, on post-test academic vocabulary
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` The digital flashcard group outperformed both the paper flashcard group and the word-list control group on post-test NAWLT and VKT scores (p < 0.001). [→ Xodabande I 2022](#xodabande-i-2022)
+`q3 i?` The paper flashcard group outperformed the word-list control group on post-test NAWLT and VKT scores (mean differences 3.08 and 3.81, p < 0.001). [→ Xodabande I 2022 (2)](#xodabande-i-2022-2)
+
+## Evidence
+
+### Xodabande I 2022
+
+Xodabande I, Iravi Y, Mansouri B and Matinparsa H (2022). Teaching Academic Words With Digital Flashcards: Investigating the Effectiveness of Mobile-Assisted Vocabulary Learning for University Students. Front. Psychol. 13:893821. https://doi.org/10.3389/fpsyg.2022.893821
+
+`q3 · i?` · `causal · r2`
+
+Tukey pairwise comparisons of post-test scores in the three-group experiment: the digital flashcard group "outperformed the experimental group 2" (NAWLT mean difference 4.22, VKT 6.27, p<0.001) and the control group (NAWLT 7.29, VKT 10.08, p<0.001).
+
+> "the experimental group 1 that used DFs for learning academic vocabulary outperformed the experimental group 2 (mean differences: NAWLT = 4.22, VKT = 6.27, p < 0.001) and the control group (mean differences: NAWLT = 7.29, VKT = 10.08, p < 0.001)."
+
+### Xodabande I 2022 (2)
+
+Xodabande I, Iravi Y, Mansouri B and Matinparsa H (2022). Teaching Academic Words With Digital Flashcards: Investigating the Effectiveness of Mobile-Assisted Vocabulary Learning for University Students. Front. Psychol. 13:893821. https://doi.org/10.3389/fpsyg.2022.893821
+
+`q3 · i?` · `causal · r2`
+
+Tukey pairwise comparisons in the same experiment showed the paper flashcard group "outperformed the control group" on both measures (NAWLT mean difference 3.08, VKT 3.81, p<0.001).
+
+> "Moreover, the participants in experimental group 2 that used paper flashcards for vocabulary learning outperformed the control group (mean differences: NAWLT = 3.08, VKT = 3.81, p < 0.001)."
+
+## Discussion
+
+
+## Learner Variables
+- [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [After a semester of treatment, the three learning conditions differed significantly in receptive academic vocabulary knowledge, with very large effects on both measures](df-posttest-anova-large-effects.md) — related
+- [Digital flashcards on mobile devices improve receptive vocabulary knowledge more than paper-based word lists (review citing Rahmani et al., 2022)](digital-flashcards-receptive-vocabulary-rahmani.md) — related
+- [Over the semester, the digital flashcard group learned around 126 more items, reaching around 68% mastery (35% improvement) of the 361 target words](df-semester-68-percent-mastery-gains.md) — related
+- [Before treatment, the three groups did not differ significantly in receptive knowledge of the 361 target academic words](pretest-equivalence-three-vocabulary-groups.md) — related

@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-02
 sources:
   - id: fuad-2017
     resource: "https://doi.org/10.12973/iji.2017.1017a"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students taught with DSI scored significantly higher on critical thinking than those taught conventionally (adjusted posttest means 74,29-75,11 vs 66,17-67,92). [→ Fuad 2017](#fuad-2017)
@@ -54,3 +53,4 @@ LSD post-hoc comparison following ANCOVA in the quasi-experimental study (n=96).
 - [Normalized gain in mathematical critical thinking was 0.83 in the e-book class versus 0.76 in the conventional-textbook class](n-gain-083-ebook-vs-076-control.md) — related
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — related
 - [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
+- [The CITP learning model affects class X students' critical thinking skills on Ecosystem material compared with conventional learning](citp-affects-critical-thinking-skills.md) — related

@@ -54,3 +54,4 @@ Behavioral assessment of math ability in 97 children (50 girls, 47 boys) aged ro
 - [No gender × question-type interaction and no gender main effect on TEMA-3 formal vs. informal math items](no-gender-question-type-interaction-formal-informal-math.md) — related
 - The effect of number relationships instruction on posttest scores does not differ by child age — related
 - [No significant gender differences in sCPEP-3 performance within the ASD group (multivariate F(13, 466) = 0.72, Wilks' Lambda = 0.98, p = .74)](scpep3-no-gender-differences-asd-group.md) — related
+- [Boys aged 3–6 showed no significant interaction between condition and math-gender beliefs predicting ANS performance](boys-unaffected-by-math-gender-stereotype-framing.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: mixed
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: visier-alfonso-me-2020
     resource: "https://doi.org/10.1371/journal.pone.0231246"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In gender-stratified mediation analyses controlling for mother educational level, cognitive flexibility mediation was not significant in girls and inhibition mediation was not significant in boys. [→ Visier-Alfonso ME 2020](#visier-alfonso-me-2020)

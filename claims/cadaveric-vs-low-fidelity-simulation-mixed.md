@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: mixed
 newest_evidence: 2019
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: james-2019
     resource: "https://doi.org/10.1002/bjs.11325"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Of four RCTs comparing cadaveric with low-fidelity simulation, two showed cadaveric superiority, one showed equivalence with bench-model training, and one showed cadaveric training was inferior to the bench-model alternative. [→ James 2019](#james-2019)

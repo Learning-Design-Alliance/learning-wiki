@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-02
 sources:
   - id: sailer-2024
     resource: "https://doi.org/10.1016/j.lindif.2024.102446"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q2` · `i1` small
-> **Currency** · newest study 2024 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i1` Thirteen effect sizes in which technology provided additional cognitive support for cognitive processes (storing, activating, linking, inferring) at the same ICAP level all indicated significant positive results, ranging from g = 0.24 to d = 2.13. [→ Sailer 2024](#sailer-2024)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: spiller-j-2023
     resource: "https://doi.org/10.1371/journal.pone.0291796"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Parallel mediation models showed significant indirect paths from both verbal and visuospatial WM to mathematics achievement through all four specific mathematical skills, with the algebra path strongest. [→ Spiller J 2023](#spiller-j-2023)

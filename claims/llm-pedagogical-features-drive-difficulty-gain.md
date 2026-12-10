@@ -51,3 +51,4 @@ Feature ablation study on the test set, four models sharing the same architectur
 - [LLM-extracted cognitive and linguistic features add predictive value beyond readily available item metadata (grade, domain, item type, word count)](llm-features-add-value-beyond-item-metadata.md) — related
 - [Combining semantic and process features yields the best difficulty prediction; semantic embeddings alone trail the full model by 7.4–12.1 macro-F1 points on SAT Math](full-representation-beats-semantic-only-ablation.md) — related
 - [An expanded 67-feature model of P(J) gave only a minor correlation improvement over the original feature set in ASSISTments.](expanded-feature-set-minor-improvement.md) — related
+- [Deep-IRT difficulty estimates correlate with item analysis and IRT difficulty estimates on a secondary mathematics dataset](deep-irt-difficulty-correlates-item-analysis-irt.md) — related

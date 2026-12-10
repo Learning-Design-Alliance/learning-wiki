@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 recheck_by: 2028
 sources:
   - id: yu-ching-hsiang-2025
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Model C had the highest calculated difficulty score (4.430), the longest intubation time (58.84 ± 22.63 seconds, P <.001) and the lowest first-attempt success rate (57.89%, P <.001), and was rated most difficult by participants. [→ Yu Ching-Hsiang 2025](#yu-ching-hsiang-2025)

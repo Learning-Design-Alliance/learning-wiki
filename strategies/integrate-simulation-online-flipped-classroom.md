@@ -48,6 +48,7 @@ The article recommends leveraging the demonstrated advantages of interactive sim
 
 - [Integrate synchronous discussion tools into online flipped learning environments to maximize engagement and self-regulation](integrate-synchronous-discussion-flipped-learning.md)
 - [Integrate interactive digital tools into large-enrollment courses to teach conceptually demanding content where lab access is limited](digital-tools-for-large-enrollment-conceptually-dense-content.md)
+- [Implement flipped learning with ICT tools to shift content outside class and expand in-class practice time for conceptually demanding computing topics](flipped-ict-shift-content-expand-practice-strategy.md)
 
 ## Examples
 -

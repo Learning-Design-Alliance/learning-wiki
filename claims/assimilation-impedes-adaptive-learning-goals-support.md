@@ -66,3 +66,5 @@ Wineburg’s case study of a historian analyzing documents outside his specialty
 ## Related Claims
 - [Analyzing contrasting cases before a lecture prepared college students to learn memory concepts from it, but cases without the lecture did not](contrasting-cases-prepared-lecture-learning.md) — related
 - [On a question-generation transfer measure, college students but not fifth graders framed eagle recovery questions around interdependence](eagle-question-generation-reveals-pfl-differences.md) — related
+- [Analyzing contrasting cases before a lecture improved later transfer on a memory prediction task, but contrasting cases without the lecture did not](contrasting-cases-prepare-lecture-learning.md) — related
+- [On a question-generation transfer measure, college students framed eagle recovery issues around interdependence more than fifth graders, though neither group produced an adequate plan](eagle-recovery-question-generation-pfl.md) — related

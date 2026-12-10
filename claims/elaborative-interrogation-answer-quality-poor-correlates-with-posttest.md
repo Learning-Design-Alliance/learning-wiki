@@ -96,3 +96,4 @@ Spearman rank-order correlation in the embedded-questioning condition (mean 3.08
 - Answers to embedded questions and elaborative interrogations were of poor quality, and elaborative-interrogation answer quality correlated with posttest scores only for pretest-incorrect students — related
 - For students who answered the pretest incorrectly, reading the lesson twice yielded higher posttest scores than either embedded questioning or elaborative interrogation — related
 - [Higher performance on embedded comprehension questions predicted higher posttest scores on the Hurricane! Concept Knowledge Task](embedded-questions-predict-hurricane-posttest.md) — related
+- [Quality of prompt elaboration has a positive, large effect on argumentation competence after the intervention (Study 1, experimental condition).](prompt-elaboration-quality-large-effect-posttest.md) — related

@@ -146,3 +146,4 @@ either. Any design that rests on this claim is resting on a mechanism, and shoul
 - [Training with consistent mapping in visual search yields automatic, load-insensitive performance](consistent-mapping-yields-automatic-processing.md) — a narrower finding that bears on this claim
 - [Null fluency effects in some teacher-led interventions were attributed to insufficient decoding instruction or unmastered foundational skills](decoding-support-null-fluency-findings.md) — related
 - [The three-cueing approach to early word recognition conflicts with the evidence on orthographic mapping and impedes automatic word recognition](three-cueing-lacks-support.md) — a narrower finding that bears on this claim
+- [Better decoding and reading comprehension are associated with greater use of morphological cues in lexical inferencing](decoding-and-comprehension-moderate-morphological-cue-use.md) — related

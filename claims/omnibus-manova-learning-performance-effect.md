@@ -48,3 +48,4 @@ Omnibus test in the three-group experiment (analyzed N = 83): "The results of th
 - [Multivariate analysis confirmed a significant overall group effect, and all outcome variables correlated positively in both groups](ai-ibi-multivariate-group-effect-positive-correlations.md) — a broader claim this one bears on
 - [In a three-group eye-tracking experiment, the pointing group significantly outperformed both the tracing group and the no-touch group on comprehension performance](pointing-outperforms-tracing-and-no-touch-comprehension.md) — related
 - [Pointing outperformed tracing on the terminology test, while neither touch-based group differed significantly from the no-touch group on terminology](pointing-beats-tracing-terminology-only.md) — related
+- [The authors report that learning-strategy effects persisted across all six comprehension test items](strategy-effects-persisted-across-six-test-items.md) — related

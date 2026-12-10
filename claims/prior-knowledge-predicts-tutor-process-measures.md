@@ -50,3 +50,4 @@ Correlational analysis of learner-system interaction logs from 42 pupils using Q
 - [Simple on-line process measures (time per operation, errors, help seeking) model prior knowledge and predict probe-test outcomes](process-measures-model-ability-and-outcomes.md) — related
 - [Students rarely request on-demand hints in this tutor, with no significant differences between conditions or proficiency groups](on-demand-hint-requests-rare-and-equivalent.md) — reports the opposite
 - [After partialling out prior knowledge, errors remain a negative correlate of outcomes while slower operation predicts better outcomes](partialled-process-measures-reverse-associations.md) — related
+- [Home tutoring matched to the individual learner eliminated the aptitude-achievement relationship in one algebra course](home-tutoring-zero-aptitude-achievement-link.md) — related

@@ -127,8 +127,14 @@ def deposit_metadata(rec: dict, rid: str, version: str) -> dict:
             related.append({"identifier": loc["ref"], "relation": "references",
                             "scheme": "doi"})
     if r.get("supersedes"):
-        related.append({"identifier": f"{rid}@{r['supersedes']}", "relation": "isNewVersionOf",
-                        "scheme": "other"})
+        # Zenodo accepts only identifiers it recognises (a bare "<id>@<version>" with scheme "other" is refused
+        # with 400 "No valid scheme recognized"), so the earlier version is cited by its DOI. A new version
+        # follows only a published one, so that DOI exists; a missing one is refused, never left out.
+        _, prev = load_release(rid, str(r["supersedes"]))
+        prev_doi = ((prev or {}).get("release") or {}).get("doi")
+        if not prev_doi:
+            raise Refusal(f"{rid} {r['supersedes']}, which this version supersedes, has no release.doi")
+        related.append({"identifier": str(prev_doi), "relation": "isNewVersionOf", "scheme": "doi"})
     meta = {
         "title": para(r.get("title")),
         "upload_type": "publication",

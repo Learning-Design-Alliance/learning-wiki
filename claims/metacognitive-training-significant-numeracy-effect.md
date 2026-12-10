@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-05
 sources:
   - id: gbenga-akanmu-jegede-2019
     resource: "https://doi.org/10.5430/wje.v9n1p221"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Meta-cognitive training produced a statistically significant difference in pupils' numeracy performance in a computer-mediated classroom. [→ Gbenga-Akanmu & Jegede 2019](#gbenga-akanmu-jegede-2019)
@@ -56,3 +55,4 @@ ANCOVA of pretest–posttest control-group quasi-experiment with 39 primary thre
 - [The intervention group was reported to explain 15% of the variation in pupils' numeracy performance, but the table prints that effect size on the cognitive-style row](intervention-group-15-percent-performance-variation.md) — related
 - [Prior syntheses of educational technology effects show inconsistent findings, with mobile learning meta-analysis finding near-zero maths effects and reading interventions comparatively more effective](prior-technology-meta-analyses-inconsistent-effects.md) — related
 - [Using computerized systems as a differentiation tool has small to moderate positive effects on primary students' language and math performance](computerized-differentiation-systems-positive-effects-primary.md) — a broader claim this one bears on
+- [A 12-hour MMS training course has a statistically significant positive impact on postgraduate students' overall metacognitive competencies](mms-training-improves-metacognitive-competencies.md) — related

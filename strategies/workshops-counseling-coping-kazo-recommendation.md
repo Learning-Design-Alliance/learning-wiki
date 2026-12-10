@@ -57,6 +57,7 @@ The article's recommendation section proposes concrete school-level actions base
 - [Universities should evaluate psychological support, academic advising, time-management resources, mentoring and realistic information about medical training demands](evaluate-student-support-against-career-regret.md)
 - [Universities should provide psychopedagogical support and coordinate student mental-health follow-up with the public health network, and faculty should organize teaching tasks in a balanced way to prevent overload](institutional-psychopedagogical-support-post-pandemic-strategy.md)
 - [Faculty should consider assessment impact on student stress and provide coping support such as counselling and stress management programmes](faculty-support-student-assessment-coping.md)
+- [Use a workshop-based intervention to teach time-management skills to first-year students](time-management-workshop-intervention-first-year.md)
 
 ## Examples
 -

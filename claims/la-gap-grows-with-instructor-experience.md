@@ -51,3 +51,4 @@ Model-based predictions from the HLM analysis, illustrated in Figure 2, show the
 - [LA-supported courses show higher student posttest scores than traditional courses across all demographics](la-support-higher-posttest-scores.md) — related
 - [LA-supported collaborative courses show higher posttest scores than collaborative courses without LAs in introductory physics](la-support-adds-gains-beyond-collaborative-learning.md) — related
 - [LA-supported introductory physics courses are associated with lower overall DFW rates than traditional courses taught by the same instructors](la-support-lower-overall-dfw-rates.md) — related
+- [Instructor experience teaching with LAs is associated with higher student learning gains, and LA support remediates declining gains among faculty without LAs](instructor-la-experience-higher-student-gains.md) — a broader claim this one bears on

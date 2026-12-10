@@ -68,3 +68,4 @@ Within-group pre-post questionnaire comparison of self-assessed CPR competence f
 - [Subjective confidence and safety do not differ significantly between training formats despite performance differences](ldhf-als-no-confidence-difference.md) — related
 - [Students' self-evaluation of competence rose after the CPR course in both teaching techniques, to a level the authors judge too high relative to measured performance](post-course-self-evaluation-inflated-both-techniques.md) — related
 - [Simulator-access students reported significantly lower subjective confidence after the Mega Code than controls despite outperforming them](simulator-access-lower-confidence-despite-performance.md) — related
+- [VR BLS training produced a significantly greater subjective learning gain than classic training in 6 out of 11 comparative self-assessment items](vr-bls-higher-csa-learning-gain.md) — related

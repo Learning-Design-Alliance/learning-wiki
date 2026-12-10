@@ -9,7 +9,6 @@ generated:
   at: 2026-12-04
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-12-04
 sources:
   - id: pócsová-2020
     resource: "https://doi.org/10.3390/educsci10110333"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 2 of 24 pilot-group students failed the course (8%) versus 54 of 141 traditionally taught students (38.3%). [→ Pócsová 2020](#pocsova-2020)

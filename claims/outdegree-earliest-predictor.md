@@ -52,3 +52,4 @@ Bootstrapped multiple regression on the week-6 collection network (73-student MI
 - [The relationship between classroom engagement and future academic performance does not emerge until the second half of the semester](engagement-performance-link-emerges-late.md) — a broader claim this one bears on
 - [Final grade adds predictive power beyond centrality for outdegree and closeness, but indegree no longer predicts persistence once grade is accounted for](grade-moderates-indegree-persistence-link.md) — related
 - [Out-of-class networks are basically fully developed by midsemester, with about 95% of eventual members already present by week 8](out-of-class-networks-developed-by-midsemester.md) — related
+- [Later school start times were associated with higher second-semester science grades (median 77.5% to 82%)](later-start-associated-higher-grades.md) — related

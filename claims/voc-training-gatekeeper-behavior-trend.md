@@ -9,7 +9,6 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-11-29
 sources:
   - id: cate-2015
     resource: "https://doi.org/10.24059/olj.v19i1.485"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The composite gatekeeper behavior score at 3-month follow-up compared to before VOC training was trending toward a statistically significant increase, t(257) = 1.41, p = .160. [→ Cate 2015](#cate-2015)

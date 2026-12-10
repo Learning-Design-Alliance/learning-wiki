@@ -9,7 +9,7 @@ generated:
   at: 2026-10-15
 evidence_strength: moderate
 newest_evidence: 2007
-source_checked: 2026-11-17
+source_checked: 2026-12-04
 sources:
   - id: crouch-2007
     resource: "https://doi.org/10.1119/RevPERv1.1.3"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2007 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2007 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Average FCI posttest score in the calculus-based course increased dramatically when instruction changed from traditional (1990) to PI (1991), and normalized gain continued to rise with continued use and course improvements. [→ Crouch 2007](#crouch-2007)
@@ -124,3 +124,4 @@ Course-level comparison of FCI results across years of the Harvard calculus-base
 - [In a multi-institution survey, 90% of Peer Instruction courses fell in Hake's medium-g normalized-gain range with a class-average gain of 0.39, and over 80% of instructors planned to continue using PI](pi-survey-multi-institution-gains-and-adoption.md) — related
 - [Students taught with Peer Instruction scored significantly higher on a repeated traditional all-quantitative final examination (63% to 69%, effect size 0.34)](pi-traditional-final-exam-gain-effect-size-0-34.md) — related
 - [Peer instruction outperforms self-explanation in improving comprehension of physiological concepts in first-year medical students](pi-outperforms-se-physiology-comprehension.md) — related
+- [The integrated teaching methodology outperforms traditional academic lectures in large size classes, though the effect was negligible in the more difficult year](itm-beats-traditional-lectures-lsc.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-10
 recheck_by: 2029
 sources:
   - id: chenguang-wang-2026
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` On four benchmarks (SAT Math, SAT Reading & Writing, Cambridge, USMLE), Epi2Diff achieves the best performance across all test sets and all reported metrics compared with conventional and LLM-based baselines. [→ Chenguang Wang 2026](#chenguang-wang-2026)
@@ -62,3 +63,4 @@ Benchmark evaluation on four educational datasets (SAT Math, SAT Reading & Writi
 - [Student simulation is key for item difficulty prediction in low-resource settings with few training items](simulation-key-few-training-items.md) — related
 - [SMART outperforms direct item difficulty prediction methods on both datasets, largely maintaining the advantage with a 1B base LLM](smart-outperforms-direct-difficulty-prediction.md) — related
 - [LLM judges rate pipeline-generated explanations higher than direct prompting and hand-crafted templates across USML domains](llm-judges-rate-pipeline-explanations-higher.md) — related
+- [Zero-shot LLaSA estimates question difficulty without student question-solving records, with performance comparable to strong baseline models](zeroshot-llasa-difficulty-estimation-without-records.md) — related

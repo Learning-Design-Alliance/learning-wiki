@@ -51,3 +51,4 @@ Checklist-item analysis in the ten-caregiver pilot. The article reports a post-t
 - [Overall PBLS performance scores of caregivers of children with Rett syndrome were higher after simulation-based PBLS training in one uncontrolled pre-post study](simulation-pbls-improves-rett-caregiver-performance.md) — related
 - [The proportion of successful attempts on key PBLS actions rose significantly from pre-test to post-test after training, in one uncontrolled pre-post study](simulation-pbls-increases-successful-attempts.md) — related
 - [Simulation-based PBLS training significantly improves specific life-support skills including airway opening, rescue breathing, and chest compression quality](simulation-pbls-improves-specific-pbls-steps.md) — related
+- [Medical technical skills did not improve significantly overall; only the provision of drugs improved statistically significantly](technical-skills-only-drug-provision-improved.md) — related

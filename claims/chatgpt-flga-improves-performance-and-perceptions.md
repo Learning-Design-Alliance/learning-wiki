@@ -9,7 +9,7 @@ generated:
   at: 2026-10-15
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: li-2023
     resource: "https://doi.org/10.14742/ajet.8923"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium · n=81
-> **Currency** · newest study 2023 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Students in the experimental class learning with ChatGPT-FLGA scored higher on project performance (partial η² = .09) and rated their self-efficacy, learning attitudes, intrinsic motivation and creative thinking higher (partial η² = .05–.09) than the control class. [→ Li 2023](#li-2023)
@@ -79,3 +79,6 @@ A quasi-experiment in a courseware project compared two intact classes: one (42 
 - [Interactive learning raised extrinsic and general motivation but left intrinsic motivation unaffected](interactive-motivation-extrinsic-up-intrinsic-null.md) — related
 - [The review reports that project-based learning participation was associated with higher motivation and academic achievement than traditional instruction](pbl-higher-motivation-achievement-review.md) — related
 - [ChatGPT-based writing instruction improved learners' writing skills and motivation, and in one program teacher self-efficacy, relative to controls](chatgpt-instruction-improves-writing-skills-motivation.md) — related
+- [After the intervention, academic motivation and its intrinsic and extrinsic dimensions were significantly higher in the flipped-jigsaw group than in the synchronous online group (ANCOVA p = 0.007, 0.038, 0.010)](ancova-flipped-jigsaw-higher-than-synchronous-online.md) — related
+- [Flipped learning increases both intrinsic and extrinsic learning motivation compared with traditional teaching in high school language learning](flipped-learning-increases-intrinsic-extrinsic-motivation-language.md) — related
+- [Flipped learning increases all three components of learning attitude (cognition, affection, behavioral tendency) compared with traditional teaching](flipped-learning-increases-learning-attitude-components.md) — related

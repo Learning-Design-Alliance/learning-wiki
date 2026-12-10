@@ -54,3 +54,4 @@ Correlation matrix (Table 2) and discussion of the 250-student sample; the print
 - [Intrinsic and extrinsic motivation directly predict university students' self-efficacy, with intrinsic motivation the far stronger predictor](motivation-predicts-self-efficacy-university-path-model.md) — related
 - [Academic performance correlates positively with intrinsic knowledge motivation, intrinsic achievement motivation, and self-efficacy](performance-correlates-intrinsic-motivation-self-efficacy.md) — related
 - [Extrinsic motivation was not significantly correlated with online learning outcomes in two of six studies](extrinsic-motivation-null-online.md) — related
+- [Self-regulation, intrinsic motivation, and self-efficacy were significantly positively correlated at the follow-up measurement](self-regulation-motivation-self-efficacy-correlated-follow-up.md) — related

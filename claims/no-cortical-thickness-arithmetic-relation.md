@@ -49,3 +49,4 @@ Exploratory surface-based morphometry analysis using the CAT12 pipeline on the s
 - [Cortical thinning in anterior and superior frontal cortex is associated with better arithmetic achievement across all children](frontal-cortical-thinning-associated-better-arithmetic.md) — reports the opposite
 - Prior structural brain-wide association studies of arithmetic skills used small samples (n = 11 to n = 59), risking inflated, hard-to-replicate effects — related
 - [Higher diligence is associated with less gyrification of the right inferior frontal gyrus (exploratory), with no association for cortical thickness or fractal dimension](diligence-less-right-ifg-gyrification.md) — related
+- [Family income was borderline significantly associated with cortical thickness, whereas parental education was not associated with thickness](income-borderline-cortical-thickness-education-null.md) — related

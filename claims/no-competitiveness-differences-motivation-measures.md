@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: daniell-difrancesca-2025
     resource: "https://doi.org/10.1007/s11251-025-09741-8"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q3` · `i2` medium
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Self-efficacy, metacognitive self-regulation and performance avoidance showed no significant group, time, or interaction effects; mastery approach and mastery avoidance showed no group or interaction effects but did change over time (mastery approach decreased, mastery avoidance increased), and performance approach was the one measure that differed by competitiveness group (higher in highly competitive students, with a group-by-time interaction). [→ Daniell DiFrancesca 2025](#daniell-difrancesca-2025)
@@ -80,3 +80,5 @@ A 2x2 mixed ANOVA on educational psychology interest (η2 = 0.084 time effect) s
 - [Achievement goal pursuit is largely stable across a semester, yet poor early exam performance predicts decreased mastery and performance-approach goal pursuit and increased performance-avoidance goal pursuit](exam-feedback-regulates-achievement-goals.md) — related
 - [Over a semester, endorsement of mastery and performance-approach goals declined while performance-avoidance goal endorsement increased](semester-decline-approach-goals-increase-avoidance.md) — related
 - [Equivalence across goal orientations holds except for a mastery-orientation-by-setting interaction on self-efficacy](mastery-orientation-self-efficacy-interaction-setting.md) — related
+- [Mastery-approach goals decrease and performance-avoidance goals increase over an exam sequence, while performance-approach goals show mean-level stability](mean-level-change-mastery-down-avoidance-up.md) — related
+- [MPOWER decreased adolescents’ performance-avoidance goal orientation compared to control](mpower-decreases-performance-avoidance-orientation.md) — related

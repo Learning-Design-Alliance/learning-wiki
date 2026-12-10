@@ -46,3 +46,4 @@ KANO questionnaire results for interface features: enable/disable pop-ups for in
 
 ## Related Claims
 - [Teachers prioritized interface features over metacognitive indicators, with a quick overview of student status rated highest (TS 0.90, DS -0.61)](teachers-prioritize-interface-features-over-indicators.md) — related
+- [In the preliminary study, the video-based representation had advantages over the pop-up text but not over the comic-based representation](video-representation-advantage-over-popup-text.md) — related

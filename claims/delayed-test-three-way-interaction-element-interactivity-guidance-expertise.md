@@ -9,7 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-06
+source_checked: 2026-12-05
 sources:
   - id: relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016
     resource: "https://doi.org/10.1016/j.learninstruc.2016.06.007"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2016 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` The delayed test yielded a significant three-way interaction of element interactivity, guidance and expertise (ηp² = .076). [→ Relations Between the Worked Example and Generation Effects on Immediate and Delayed Tests 2016](#relations-between-the-worked-example-and-generation-effects-on-immediate-and-delayed-tests-2016)
@@ -76,3 +76,4 @@ Simple-effects test for Year 10 novices on delayed high element interactivity ma
 - [The effectiveness of instructional techniques and procedures interacts with levels of learner prior knowledge, a pattern known as the expertise reversal effect](expertise-reversal-prior-knowledge-interaction.md) — a broader claim this one bears on
 - [The expertise reversal effect: a significant knowledge-by-instructional-format disordinal interaction detected using the rapid test](expertise-reversal-interaction-rapid-test.md) — related
 - [The expertise reversal effect is a strong overall interaction effect (d = 0.971)](expertise-reversal-strong-interaction-effect.md) — related
+- [In Experiment 1, no significant three-way interaction among instruction, phase, and element interactivity was obtained, with a negligible effect size and low statistical power.](exp1-null-three-way-interaction.md) — related

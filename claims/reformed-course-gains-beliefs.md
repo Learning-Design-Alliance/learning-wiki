@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: mixed
 newest_evidence: 2008
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 sources:
   - id: s-b-mckagan-2008
     resource: "https://doi.org/10.1119/1.2885199"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r3` · `q2`
-> **Currency** · newest study 2008 · checked against its sources 2026-11-17 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2008 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The reformed course for engineering majors showed high learning gains on the Quantum Mechanics Conceptual Survey and a lack of shift in beliefs about physics on the Colorado Learning Attitudes about Science Survey. [→ S. B. McKagan 2008](#s-b-mckagan-2008)
@@ -93,3 +93,4 @@ Comparison courses reported in the same section: the pre-reform engineering cour
 - [Physics majors started the QMCS consistently higher than engineering majors but ended lower than engineering majors in the reformed courses](physics-majors-start-higher-end-lower.md) — related
 - [Traditional modern physics courses produced large statistically significant shifts toward novice-like beliefs on CLASS, while reformed courses showed no statistically significant shifts](reformed-course-eliminates-belief-decline.md) — possibly the same claim (merge candidate)
 - [A PER-reformed modern physics course for engineering majors produced higher normalized gains on the QMCS than traditional modern physics courses](reformed-modern-physics-higher-qmcs-gains.md) — related
+- [Students learning with an extensive UDL environment did not outperform students learning in a multiple-representations environment on epistemic beliefs](udl-environment-no-outperformance-epistemic-beliefs.md) — related

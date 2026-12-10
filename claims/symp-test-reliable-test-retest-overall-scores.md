@@ -50,3 +50,4 @@ Test-retest analysis in a large sample retested 3–5 weeks after first assessme
 - [Spanish Math and Reading scores show high marginal reliability and moderate-to-strong test-retest stability, lowest for fall–spring and kindergarten](spanish-reliability-marginal-test-retest.md) — related
 - [Between-term score correlations are moderate and lowest for Phonological Awareness](spanish-foundational-skills-between-term-correlations.md) — related
 - [School VA mathematics scores show only moderate stability over two years in primary school (r = .34)](va-math-school-scores-moderate-two-year-stability.md) — related
+- [Pre- and post-test difficulty equivalence was uncertain: correlations between pre- and post-test performance ranged from .39 to .56 across the three subtests](pre-post-test-difficulty-equivalence-uncertain.md) — related

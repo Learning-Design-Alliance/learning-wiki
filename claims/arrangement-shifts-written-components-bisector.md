@@ -9,7 +9,6 @@ generated:
   at: 2026-11-16
 evidence_strength: mixed
 newest_evidence: 2009
-source_checked: 2026-11-16
 sources:
   - id: jeffrey-m-hawkins-2009
     resource: "https://doi.org/10.1063/1.3266745"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2009 · checked against its sources 2026-11-16 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students were more likely to explain their reasoning with the components method on aligned-arrangement questions and about equally likely to use components or bisector methods on divergent-arrangement questions, significant (p < .05) only for the no-grid pair. [→ Jeffrey M. Hawkins 2009](#jeffrey-m-hawkins-2009)

@@ -124,3 +124,4 @@ Thematic analysis of open-ended greatest-challenge responses found motivation, m
 - [LPQs were broadly reported to keep most students engaged and to motivate participation in in-person lectures](lpq-kept-students-engaged-motivated.md) — related
 - [Students reported that pandemic suspension of laboratory activities negatively impacted their learning, even with remote experiments, and preferred in-person lab work](students-prefer-in-person-labs-over-remote.md) — related
 - [Workshop and interview feedback named collaboration, content sharing, and tool accessibility as the most valuable aspects, with connectivity, learning curves, and inclusive materials as challenges](educator-feedback-collaboration-accessibility-challenges.md) — related
+- [Most students rated the communication system with faculty and the attention received during the pandemic-adapted subject as very adequate](flipped-classroom-communication-system-satisfaction.md) — related

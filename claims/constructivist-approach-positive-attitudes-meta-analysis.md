@@ -62,3 +62,4 @@ Meta-analysis of 43 studies (28 theses, 15 articles) conducted in Turkey between
 - TAI and framing strategies were more effective than the traditional method in promoting students' attitudes toward mathematics — related
 - [Problem-based learning has a low positive effect on students' attitudes toward courses compared to traditional teaching (random effects g = 0.44)](pbl-low-positive-effect-attitude-meta-analysis.md) — a narrower finding that bears on this claim
 - [Constructivist instruction shows a medium random-effects effect size on learner attitudes (ES = 0.4394)](constructivist-approach-attitude-es-0-4394.md) — related
+- [Undergraduate students' attitude toward research conduction was significantly higher after implementing the STEM lesson plans than before](research-attitude-increase-after-stem.md) — related

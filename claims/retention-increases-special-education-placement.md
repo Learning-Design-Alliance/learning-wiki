@@ -53,3 +53,4 @@ Tracking of retained cohorts under the CPS promotional policy shows an 18 percen
 - [Retained students showed smaller three-year achievement gains than previously socially promoted students, though Rasch adjustment erased the gap for once-retained third graders](retained-students-smaller-gains-than-social-promotes.md) — related
 - [Fewer than 60 percent of retained third and sixth graders in 1998 and 1999 raised their test scores to the promotional cutoff even with an extra January chance to pass](retained-students-struggled-second-time-through-gate.md) — related
 - Students retained in first or second grade differ demographically from promoted peers before retention — related
+- [Abecedarian reduced special education placement and grade retention relative to controls, consistent with foot-in-the-door advantages in school structures](abecedarian-special-education-grade-retention-effects.md) — related

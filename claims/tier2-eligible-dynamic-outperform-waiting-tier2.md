@@ -47,3 +47,5 @@ Subgroup contrast from the same randomized intent-to-treat HLM analysis (Table 1
 ## Related Claims
 - [First graders assigned to Dynamic RTI scored significantly higher on spring reading outcomes than students assigned to Typical RTI, with a moderate effect size of .36](dynamic-rti-beats-typical-rti-spring-reading.md) — a broader claim this one bears on
 - [Students initially eligible for Tier 3 who received Tier 3 intervention immediately achieved higher Brief Reading scores than Tier 3-eligible students who waited until Session 3](tier3-immediate-higher-brief-reading.md) — related
+- [Dynamic RTI produced higher posttest reading scores than Typical RTI with a moderate effect size](dynamic-rti-beats-typical-rti.md) — a broader claim this one bears on
+- [Tier 3 intensive RtI reading interventions show significant effects in some studies, including an advantage for upside-down RTI over regular RTI](tier3-intensive-reading-intervention-effects.md) — related

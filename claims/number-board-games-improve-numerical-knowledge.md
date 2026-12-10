@@ -85,3 +85,4 @@ Boundary conditions and open questions remain. Gains are expected to be largest 
 - [Math-trained preschool children show immediate gains on symbolic mathematical skills](math-games-immediate-symbolic-gains.md) — related
 - [Math game training confers no advantage in subsequent learning of the language and concepts of school mathematics](math-games-no-formal-math-advantage.md) — related
 - [DGBL research in mathematics education shows mixed findings, with some studies reporting positive effects and others no advantage over standard teaching](dgbl-mixed-findings-math.md) — a broader claim this one bears on
+- [In Year 2, intervention teachers improved on the self-report measure but not the numerical cognition test, with some evidence of student numeration gains](year2-pd-mixed-effects.md) — related

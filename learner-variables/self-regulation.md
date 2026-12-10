@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 288 claims (203 show a difference, 51 mixed, 34 no difference) · 210 studies (76 causal, 49 associational, 41 review, 18 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 41 of 210 report an effect size · 279 claims rest on one study
+> **Evidence** · 292 claims (206 show a difference, 51 mixed, 35 no difference) · 214 studies (78 causal, 51 associational, 41 review, 18 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 41 of 214 report an effect size · 282 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -347,6 +347,10 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [A self-regulation formation technology used in an English course produced a statistically significant increase in self-regulation levels in experimental groups of 1st- and 2nd-year engineering students](../claims/self-regulation-technology-significant-gains-experimental-groups.md) [+M] — measured as an outcome of the instruction studied
 - [Control groups showed no significant change in self-regulation level between the initial and final stages of the experiment](../claims/control-groups-no-significant-self-regulation-change.md) [-M] — measured as an outcome of the instruction studied
 - [Students with low metacognitive skills benefit significantly more from the cooperative polling feedback treatment than students with high metacognitive skills](../claims/low-metacognition-students-benefit-more-cooperative-treatment.md) [~M] — an instructional effect differs with it
+- [GeoGebra based teaching improves self-regulated learning at high, medium, and low initial mathematical ability levels](../claims/geogebra-self-regulated-across-ima-levels.md) [+W] — measured as an outcome of the instruction studied
+- [GeoGebra based teaching produces greater increases in students' self-regulated learning than conventional learning](../claims/geogebra-teaching-increases-self-regulated.md) [+W] — measured as an outcome of the instruction studied
+- [Educator attitudes at baseline significantly predicted children's end-of-year self-regulation and change in self-regulation in control-group (routine practice) classrooms](../claims/educator-attitudes-predict-child-self-regulation-control.md) [+S] — measured as an outcome of the instruction studied
+- [Reflective goal-setting produced no significant growth in self-regulated learning, grit, resilience, engagement, or well-being, and did not mediate the performance effects](../claims/no-mediation-srl-grit-resilience-engagement.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

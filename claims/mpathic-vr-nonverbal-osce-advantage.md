@@ -10,7 +10,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-08
+source_checked: 2026-12-05
 sources:
   - id: kron-frederick-w-md-2017
     resource: "https://doi.org/10.1016/j.pec.2016.10.024"
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2`–`r3` · `q3` · `i1` small
-> **Currency** · newest study 2019 · checked against its sources 2026-11-08 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 

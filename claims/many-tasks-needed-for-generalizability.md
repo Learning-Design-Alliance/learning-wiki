@@ -49,3 +49,4 @@ D-study projections from the five person x rater x task G studies, with relative
 - [Stratifying tasks into science-content strata only slightly reduces relative task-sampling variability and increases the number of tasks needed for .80 reliability (27 to 38)](stratification-does-not-solve-task-sampling.md) — a narrower finding that bears on this claim
 - [Reaching .80 school-level generalizability requires large student-by-task samples (e.g., about 50 students on 15 tasks for absolute decisions)](school-dstudy-student-task-tradeoffs.md) — related
 - [Task-sampling variability is the major source of measurement error, requiring large numbers of tasks for generalizable scores](task-sampling-major-error-source.md) — possibly the same claim (merge candidate)
+- [Achieving moderate generalizability requires numerous tasks: approximately 12 tasks for a generalizability of .70 and at least 16 for .80](clauser-1999-twelve-tasks-for-generalizability-70.md) — related

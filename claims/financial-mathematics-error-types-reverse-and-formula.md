@@ -53,3 +53,4 @@ Error analysis of question 2.2 of the FMAT pre-test with 57 participants. The ar
 - Two types of equation in school mathematics are easily confused and the confusion can be avoided by suggested means — related
 - [Thematic coding of sentence misinterpretations yields three categories: lexical confusion, structure misinterpretation, and partial recognition with wrong sequencing](thematic-categories-sentence-misinterpretation.md) — related
 - [A slight change in coordinate system on the 2007 final caused severe setup errors whose hierarchical coding hid the prevalence of boundary condition errors](coordinate-change-hides-error-prevalence.md) — related
+- [Most errors on simple multiplication problems are tabled answers (correct products to other tested problems), replicating prior findings](tabled-errors-ninety-percent-multiplication.md) — related

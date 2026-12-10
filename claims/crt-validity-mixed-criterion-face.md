@@ -51,3 +51,4 @@ Criterion-related validity analysis correlating pupils' scores with the third au
 - [Receiving anonymous visual feedback via CRT does not increase assessees' discomfort compared with card raising](crt-feedback-no-extra-discomfort-assessees.md) — related
 - [Peer and teacher ratings of PtBL video presentations correlate substantially (r = 0.73), supporting criterion-related validity](peer-teacher-rating-correlation-ptbl.md) — related
 - [Response cards markedly increase student responding and quiz scores compared with hand raising](response-cards-increase-responding-and-quiz-scores.md) — related
+- [Peer assessment procedure factors: group assessees and non-random matching lower agreement, while voluntary participation, non-anonymity, and scores-plus-comments raise it](peer-assessment-procedure-factors-agreement.md) — a broader claim this one bears on

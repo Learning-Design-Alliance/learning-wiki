@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-05
+source_checked: 2026-12-10
 sources:
   - id: esin-özdemir-2016
     resource: "http://dx.doi.org/10.11114/jets.v4i5.1453"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` University EFL students taught a grammar unit with self-regulated jigsaw IV achieved significantly higher achievement gain scores than students taught with traditional methods. [→ Esin Özdemir 2016](#esin-ozdemir-2016)
@@ -54,3 +54,4 @@ Quasi-experimental non-equivalent control group pre-test/post-test study with 40
 - [Jigsaw IV instruction produced a statistically significant pre-to-post achievement gain in the experiment group](jigsaw-iv-significant-pre-post-gain.md) — related
 - [Jigsaw cooperative learning produced higher achievement than traditional teaching in the 7th-grade unit \"Science within Time\"](jigsaw-higher-achievement-science-within-time.md) — related
 - [Jigsaw cooperative learning produces higher posttest achievement than traditional teaching for preschool sense-organs instruction](jigsaw-outperforms-traditional-preschool-sense-organs.md) — a narrower finding that bears on this claim
+- [A jigsaw and digitally supported task program produced significant pre-to-post increases in all measured psychological and motivational variables](jigsaw-digital-program-prepost-psychological-gains.md) — related

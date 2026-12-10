@@ -9,7 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: osman-homira-2026
     resource: "https://doi.org/10.1177/22143602261416298"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Pre- and post-workshop surveys of 79 allied health professionals showed an average 75% increase in self-reported preparedness and familiarity across all COAs covered in the training; with no comparison group, this is a before-after change and does not show that the workshops caused it. [→ Osman Homira 2026](#osman-homira-2026)

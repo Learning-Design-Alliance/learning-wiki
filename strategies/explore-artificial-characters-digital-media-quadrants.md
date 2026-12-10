@@ -47,6 +47,7 @@ The author recommends that video producers and educators move beyond replicating
 - [Adopt emerging gesture-capture and telestration technologies to extend embodied anatomical teaching in dental education](telestration-gesture-tech-dental-future-directions.md)
 - [Design AI-supported VET environments that augment human judgment and strengthen learner agency rather than replicating human instruction (avoiding the Turing Trap)](avoid-turing-trap-augment-human-judgment-vet-ai.md)
 - [Use multiple teaching methodologies — case- or team-based learning, flipped classrooms, simulation, augmented reality, and interactive virtual patients — to build TDI competence](multiple-teaching-methods-tdi-confidence.md)
+- [Extend research on e-learning strategies and learning styles for self-regulated learning skills and learning retention](future-elearning-strategies-srl-retention-research.md)
 
 ## Examples
 -

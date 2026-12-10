@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-07
+source_checked: 2026-12-05
 sources:
   - id: shilling-v-2025
     resource: "https://doi.org/10.1186/s12909-025-06726-6"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` UTAUT2 responses indicated acceptance of virtual learning for communication training; the highest-rated item was that VL provides a more psychologically safe place to learn (mean 6.45, S.D. 1.10). [→ Shilling V 2025](#shilling-v-2025)

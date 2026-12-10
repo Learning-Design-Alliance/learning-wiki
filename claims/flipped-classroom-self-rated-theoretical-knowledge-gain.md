@@ -49,3 +49,4 @@ Questionnaire comparison (10-point scale, 100% response rate in both groups of 1
 - Flipped courses show no reduction in academic performance compared with lecture-based courses. — related
 - [Flipped classrooms are associated with higher theoretical knowledge scores than lecture-based teaching in medical education (pooled SMD = 1.26), with very high heterogeneity](flipped-classroom-theoretical-knowledge-medical-education.md) — a broader claim this one bears on
 - [Theoretical examination scores did not differ between flipped classroom and lecture-based residents](fc-lb-theoretical-exam-no-difference.md) — related
+- [Flipped learning students rated significantly higher than lecture-centered peers on all six learning-performance sub-dimensions across Bloom's three domains](flipped-learning-significant-all-six-subdimensions.md) — a broader claim this one bears on

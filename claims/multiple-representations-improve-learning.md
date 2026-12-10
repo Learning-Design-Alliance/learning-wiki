@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 review `r?` · `q2` · `i2` medium
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 Presenting the same content in more than one representational format (e.g., verbal and visual, or concrete and abstract) can support learning by giving learners complementary routes into the material. The benefit depends on the representations being relevant, well-coordinated, and manageable within working memory.
 
@@ -149,3 +149,6 @@ This review addresses the "representation dilemma": students often must learn un
 - [Simultaneous multiple representations in educational technologies are associated with improved conceptual understanding](multiple-representations-improve-conceptual-understanding.md) — a broader claim this one bears on
 - [Higher explanatory quality remained rare across conditions, and representational integration was not consistently accompanied by higher explanatory quality](ar-integration-not-higher-quality.md) — related
 - [Presenting material in multiple sensory modalities remains useful even though learning styles lack support](multimodal-presentation-still-useful.md) — related
+- [Students in multiple graphical representation conditions show greater adjusted delayed post-test gains than students in the single representation condition.](mgr-condition-delayed-posttest-association.md) — a narrower finding that bears on this claim
+- [Multiple graphical representations lead to better learning than a single graphical representation, provided that students receive self-explanation prompts](multiple-graphical-representations-benefit-with-self-explanation-prompts.md) — related
+- [Multiple cognitive mechanisms support MoL effectiveness, all of which align with the levels of processing framework](mol-mechanisms-levels-of-processing.md) — related

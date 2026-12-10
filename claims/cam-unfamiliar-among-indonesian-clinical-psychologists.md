@@ -52,3 +52,4 @@ Semi-structured face-to-face interviews with 43 clinical psychologists at Indone
 - [Barriers to improving CAM knowledge were financial cost, time constraints, scarce credible psychology-aware educators, and limited institutional support](cam-education-barriers-cost-time-credibility.md) — related
 - [Participants recommended teaching only CAM treatments that fit brief psychotherapy sessions, favoring NLP, hypnotherapy, brain gym, and EMDR](brief-session-cam-treatments-endorsed.md) — related
 - [Elementary teachers had limited prior quantum knowledge, largely derived from popular culture rather than formal education](elementary-teachers-limited-quantum-knowledge-pop-culture.md) — related
+- [Participants were mostly novices in the targeted concept (Anscombe's Quartet) but reported some domain-specific familiarity with numerical and graphical representations](participants-novice-anscombes-quartet.md) — a narrower finding that bears on this claim

@@ -50,3 +50,4 @@ Randomized controlled trial in one Hong Kong secondary school: 180 grade 4 stude
 - [The HIIT-style VPA intervention did not significantly improve internalising or externalising symptoms or self-esteem in young adolescents](fit-to-study-null-mental-health.md) — related
 - [The intervention did not significantly reduce anxiety symptoms, negative automatic thoughts, or improve self-esteem immediately or at 6 months](doremifa-no-anxiety-negative-thoughts-self-esteem-effect.md) — related
 - [The Web-based course produced no significant change in health care professionals' self-esteem](web-course-no-self-esteem-change.md) — related
+- [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related

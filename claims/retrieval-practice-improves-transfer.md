@@ -8,7 +8,7 @@ generated:
 id: retrieval-practice-improves-transfer
 evidence_strength: provisional
 newest_evidence: 2018
-source_checked: 2026-11-05
+source_checked: 2026-12-04
 sources:
   - id: pan-rickard-2018
     resource: "https://doi.org/10.1037/bul0000151"
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r?`, 1 quant-synthesis `r2` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 2018 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 Practicing retrieval of learned material (rather than rereading or restudying) improves learners' ability to apply that knowledge to new problems and contexts, not just to recall it verbatim.
 
@@ -139,3 +139,5 @@ Participants studied prose passages and then either repeatedly restudied them or
 - [Quiz-based feedback methods showed a consistent but non-significant trend of stronger performance on novel post-learning tasks involving new concept combinations](quiz-feedback-trend-novel-task-transfer.md) — a narrower finding that bears on this claim
 - [Practising retrieval in any question format enhances 1-week retention on both verbatim and inference questions relative to a no-retrieval study-only control](retrieval-practice-all-formats-enhance-retention.md) — related
 - [Final-assessment performance was higher on verbatim questions than on inference questions across experiments](verbatim-outperform-inference-questions.md) — a narrower finding that bears on this claim
+- [In Experiment 1, retrieval practice enhanced children's performance on a transfer final test more than study alone (26% vs. 11%)](testing-effect-transfer-final-test-experiment-1.md) — a narrower finding that bears on this claim
+- [Repeated testing produces better transfer of learning than repeated studying, including far transfer to new knowledge domains](retrieval-practice-enhances-transfer-butler.md) — a narrower finding that bears on this claim

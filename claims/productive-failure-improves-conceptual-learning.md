@@ -50,7 +50,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 theoretical `r2`–`r3`, 1 causal `r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i1`–`i3`
-> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 When learners attempt to solve novel problems *before* receiving canonical instruction, they often perform worse on those attempts but learn more from the subsequent instruction than learners who receive instruction first.
 
@@ -272,3 +272,4 @@ The article reports a randomized-controlled experiment comparing problem solving
 - [Solving unfamiliar problems before explicit instruction improves children's conceptual knowledge of mathematical equivalence at posttest and 2-week retention](solve-before-instruct-better-conceptual-knowledge.md) — a narrower finding that bears on this claim
 - [Analyzing contrasting cases before a lecture prepared college students to learn memory concepts from it, but cases without the lecture did not](contrasting-cases-prepared-lecture-learning.md) — related
 - [Problem-solving prior to instruction benefited learning in both traditional and flipped instruction, consistent with the productive failure effect](problem-solving-before-instruction-productive-failure.md) — a narrower finding that bears on this claim
+- [Analyzing contrasting cases before a lecture improved later transfer on a memory prediction task, but contrasting cases without the lecture did not](contrasting-cases-prepare-lecture-learning.md) — a narrower finding that bears on this claim

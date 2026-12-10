@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 198 claims (132 show a difference, 39 mixed, 27 no difference) · 147 studies (71 causal, 24 associational, 17 review, 12 qualitative, 11 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 34 of 147 report an effect size · 197 claims rest on one study
+> **Evidence** · 199 claims (133 show a difference, 39 mixed, 27 no difference) · 148 studies (72 causal, 24 associational, 17 review, 12 qualitative, 11 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 34 of 148 report an effect size · 198 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -253,6 +253,7 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ metacognitive awareness](../claims/metacognitive-strategies-increased-prospective-teacher-metacognitive-awareness.md) [+M] — measured as an outcome of the instruction studied
 - [Flipped learning has a positive effect on academic achievement, motivation, metacognitive awareness and related outcomes](../claims/flipped-learning-positive-outcomes.md) [+M] — measured as an outcome of the instruction studied
 - [Students with low metacognitive skills benefit significantly more from the cooperative polling feedback treatment than students with high metacognitive skills](../claims/low-metacognition-students-benefit-more-cooperative-treatment.md) [+M] — an instructional effect differs with it
+- [McR intervention improved ADHD students' metacognition across knowledge, experience, and regulation while controls showed no significant change](../claims/mcr-intervention-improves-adhd-metacognition.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

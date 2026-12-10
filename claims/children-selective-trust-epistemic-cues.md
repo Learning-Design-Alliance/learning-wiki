@@ -47,3 +47,4 @@ Narrative review of 101 experimental studies of children's selective trust, appr
 ## Related Claims
 - [Non-clinical adults, like children, are generally open to communicated knowledge and use cues to decide whom to trust](adults-open-communicated-knowledge-cues.md) — related
 - [When epistemic cues and social markers conflict, children tend to prioritize epistemic cues, and with age increasingly so](children-prioritize-epistemic-cues-over-social-markers.md) — related
+- [The epistemic trust model captures children's use of informant accuracy to infer whom to trust, with weak preference at intermediate accuracy gaps](model-captures-accuracy-based-informant-trust.md) — a narrower finding that bears on this claim

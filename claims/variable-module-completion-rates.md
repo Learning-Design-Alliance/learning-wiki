@@ -49,3 +49,4 @@ Completion monitoring among the 22 elective participants during the December 202
 - [A resident needs assessment survey with 66 responses identified the four pulmonary topics the modules covered](needs-assessment-selected-module-topics.md) — related
 - [Average posttest scores improved across all four pediatric pulmonary e-learning modules, with gains ranging from 9% to 21%](posttest-gains-across-four-pulmonary-modules.md) — related
 - [The obstructive sleep apnea module showed the largest score improvement (21%) and the chronic cough module the smallest (9%)](osa-largest-chronic-cough-smallest-gain.md) — related
+- [Compliance with the crossword activity was 100% and the average crossword completion index was 92.86%](crossword-completion-index-92-86.md) — related

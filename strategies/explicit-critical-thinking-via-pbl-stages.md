@@ -54,6 +54,7 @@ The article states that "Critical thinking skill s can be taught  explicitly" th
 - [Teach critical thinking strategies explicitly, within subject matter, with staged practice and fading cues](explicit-contextualized-critical-thinking-strategy-teaching.md)
 - [Direct Instruction: Problem-Solving Strategies](direct_instruction-problem-solving_strategies.md)
 - [Implement inquiry lessons through the stages of problem orientation, formulation, exploration, investigation, and conclusion](inquiry-syntax-five-stages-strategy.md)
+- [Implement the 4C model through heterogeneous five-person groups, staged inquiry, and end-of-lesson quiz and rewards](4c-implementation-stages-strategy.md)
 
 ## Examples
 -

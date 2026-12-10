@@ -9,7 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: fabic-2019
     resource: "https://doi.org/10.1007/s40593-019-00184-0"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Both groups improved significantly on harder-to-guess questions from pre- to post-test (experimental W = 368, p = .001; control W = 472, p = .003). [→ Fabic 2019](#fabic-2019)
@@ -52,3 +52,4 @@ Following Aleven and Koedinger (2002), questions were classified into easier-to-
 - [Direct instruction training improved 5th graders' task-model construction (question analysis) relative to an active control](direct-instruction-improves-task-model-construction.md) — related
 - [Training improved 5th graders' answer construction and evaluation within the experimental group, but not significantly relative to controls at post-test](training-improves-construct-response-within-group.md) — related
 - [EDI qualitatively outperformed DI on MMA normalized gain, though both groups' gains were in the low category](edi-mma-gain-outperforms-di.md) — related
+- [Post-test performance on Easier-to-Guess versus Harder-to-Guess Answer items favored the Explanation condition on Harder-to-Guess items, but not significantly](guessability-post-test-null-difference.md) — related

@@ -55,3 +55,4 @@ Framing statement of the commentary: computer-based testing brought "the capabil
 - [Disengaged test taking materially impacts individual state summative test scores but may have relatively minor impact on score aggregations](disengagement-material-individual-summative-scores-minor-aggregations.md) — related
 - [Test-taking disengagement distorts both individual and aggregated test scores](disengagement-distorts-individual-and-aggregated-scores.md) — related
 - [Time students spend on math test questions is studied as a potential source of information about motivation and self-efficacy](math-response-times-motivation-self-efficacy.md) — related
+- [A Bayesian procedure for detecting aberrant response times was derived from a lognormal response-time model](bayesian-procedure-aberrant-response-times.md) — a narrower finding that bears on this claim

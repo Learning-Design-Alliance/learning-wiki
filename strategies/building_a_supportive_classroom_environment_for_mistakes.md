@@ -69,6 +69,7 @@ Error is one of the most information-rich events in learning, but only when it i
 - [Teacher practices for building confidence and eliminating intimidation in P.E.](sbsm-teacher-confidence-practices.md)
 - [Normalize failure and integrate post-traumatic growth through faculty disclosure of mistakes and structured reflection](failing-forward-ptg-reflection-strategy.md)
 - [Offer anonymous online parenting support to lower barriers to help-seeking for parents with mental illness](anonymity-lowers-help-seeking-barriers-strategy.md)
+- [Teachers should create an error-tolerant classroom environment with an agreed motto and balance conceptual with procedural knowledge](error-analysis-classroom-environment-strategy.md)
 
 ## Examples
 - **"Mistake of the Week" bulletin board** — an anonymized student error is posted; the class discusses what the reasoning reveals and how to fix it, positioning the error as instructive rather than shameful.

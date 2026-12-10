@@ -9,7 +9,7 @@ generated:
   at: 2026-11-16
 evidence_strength: weak
 newest_evidence: 2010
-source_checked: 2026-11-17
+source_checked: 2026-12-05
 sources:
   - id: watkins-2010
     resource: "https://doi.org/10.1063/1.3515237"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
-> **Currency** · newest study 2010 · checked against its sources 2026-11-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Ashlyn reported disliking thinking of biology in terms of numbers and variables, associating such representations with physics and calculus, and planned to memorize equations for the exam. [→ Watkins 2010](#watkins-2010)

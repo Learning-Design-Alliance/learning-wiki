@@ -79,3 +79,5 @@ Message-length analysis over the complete collection of messages (n = 1,342). Fo
 - [Discussion forums were rated moderately positively (mean 3.4–3.8 of 5) but obligatory participation and message volume drew negative comments](discussion-forums-moderately-positive-obligatory-comments-negative.md) — related
 - [Participation in the online discussion boards varied widely, with seven students contributing disproportionately and no one reading all 156 messages](uneven-discussion-board-participation-online-pbl.md) — related
 - [Web-forum peer interaction produced significantly greater student satisfaction with the social aspect of e-learning](web-forum-raises-social-satisfaction.md) — related
+- [Students using MIM (WeChat) were more behaviorally engaged than students using AOD (Moodle forum), producing more messages and showing higher participation and interaction rates](mim-higher-behavioral-engagement-than-aod.md) — related
+- [Students' peer feedback predominantly addressed style issues and text clarification, with three feedback types containing more than half of all comments](style-clarification-dominate-peer-feedback.md) — related

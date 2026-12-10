@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-05
 sources:
   - id: mohammad-aniq-amdan-2026
     resource: "https://doi.org/10.55197/qjssh.v7i1.787"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- title before 2026-10-15: AI tools support adaptive and personalized learning experiences that improve learner engagement and problem-solving skills in PBL -->
 
 ## Subclaims
@@ -64,3 +64,4 @@ Thematic synthesis of the 50 included studies in this systematic review; the rev
 - [A systematic review identifies four overarching themes of factors affecting student engagement in adaptive learning platforms: system quality, information quality, learner characteristics and preferences, and affordances that mimic real-life social interactions](four-themes-engagement-adaptive-platforms.md) — related
 - [Case studies linking physics concepts to real-world pharmaceutical problems improve student engagement and comprehension](physics-case-studies-improve-engagement-comprehension.md) — related
 - [Learner-centered teaching dominates the cognitive learning key concept (97 of 110 passages) but carries stated limitations](learner-centered-teaching-cognitive-theme-with-limitations.md) — related
+- [Integrated STEAM inquiries engaging students in empathetic problem solving provided the most transformative learning experiences](empathetic-problem-solving-most-transformative.md) — a narrower finding that bears on this claim
