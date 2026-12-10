@@ -3086,6 +3086,8 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ## 2026-12-04
 
+* **Claim**: [principles/productive-failure](principles/productive-failure.md) — Kapur (2008) Productive failure, Cognition and Instruction, doi:10.1080/07370000802212669 (conference version: Kapur 2006, ICLS): group-failure claim listed under further evidence
+* **Source**: [claims/productive-failure-group-failure-beats-structured-success](claims/productive-failure-group-failure-beats-structured-success.md) — Kapur (2008) Productive failure, Cognition and Instruction, doi:10.1080/07370000802212669 (conference version: Kapur 2006, ICLS): primary evidence entry, two subclaims, discussion
 * **Structure**: [claims/pf-vf-process-not-superior-to-vf-outcome](claims/pf-vf-process-not-superior-to-vf-outcome.md) — Related claim link to generating-solutions-beats-studying-peer-failures (Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107)
 * **Structure**: [claims/vf-process-outperforms-pf-conceptual-knowledge](claims/vf-process-outperforms-pf-conceptual-knowledge.md) — Related claim link to generating-solutions-beats-studying-peer-failures (Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107)
 * **Structure**: [claims/vf-high-as-effective-as-pf](claims/vf-high-as-effective-as-pf.md) — Related claim link to generating-solutions-beats-studying-peer-failures (Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107)
