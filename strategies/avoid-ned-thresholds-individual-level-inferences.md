@@ -44,7 +44,8 @@ The article recommends that when individual examinee score inferences matter (e.
 - [Response-time threshold-setting methods for detecting noneffortful item responses were compared using reading scores from over 728,923 US students in 2,056 schools](../claims/threshold-methods-compared-large-scale-reading-data.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use response time in low-stakes testing to monitor effort, filter low-effort data, or model rapid guessing with the effort-moderated IRT model](response-time-effort-management-low-stakes-testing.md)
 
 ## Examples
 -

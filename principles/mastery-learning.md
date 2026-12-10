@@ -18,7 +18,7 @@ sources:
 # Mastery Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 43 claims (21 for, 19 mixed, 3 against) · 37 studies (12 causal, 7 quant-synthesis, 7 review, 5 theoretical, 2 associational, 2 qualitative, 2 design), `q1`–`q4` · 7 of 37 report an effect size · 39 claims rest on one study
+> **Evidence** · 47 claims (22 for, 22 mixed, 3 against) · 40 studies (12 causal, 7 quant-synthesis, 7 review, 6 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 7 of 40 report an effect size · 42 claims rest on one study
 
 ## Conditional relationship
 
@@ -94,6 +94,10 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Mastery learning approach significantly improves senior school students' achievement in circle geometry compared with conventional teaching](../claims/mastery-learning-improves-circle-geometry-achievement.md) [+W] — attached 2026-12-02 from Adeniji et al. (2018), which proposed "Use mastery learning for difficult mathematics concepts, with teacher training and equal priority for all students"; tests this page's relationship.
 - [No significant gender difference in achievement among students taught circle geometry with mastery learning](../claims/mastery-learning-no-gender-difference-circle-geometry.md) [~W] — attached 2026-12-02 from Adeniji et al. (2018), which proposed "Use mastery learning for difficult mathematics concepts, with teacher training and equal priority for all students".
 - [No significant difference in achievement across high, medium and low scoring students taught with mastery learning](../claims/mastery-learning-levels-scoring-students-equally.md) [~W] — attached 2026-12-02 from Adeniji et al. (2018), which proposed "Use mastery learning for difficult mathematics concepts, with teacher training and equal priority for all students".
+- [Even with ground-truth parameters and perfectly matching data, BKT brings no significant improvement over the N consecutive correct mastery criterion](../claims/bkt-no-significant-improvement-over-ncc.md) [~W] — attached 2026-12-10 from Experimental analysis of mastery learning criteria, which proposed "Use learner models for offline analysis and simple, robust methods for online mastery decisions".
+- [Higher mastery thresholds improve post-mastery score at the cost of higher effort, and a reasonable threshold is where the effort-score curve levels off](../claims/effort-score-threshold-tradeoff.md) [~W] — attached 2026-12-10 from Experimental analysis of mastery learning criteria, which proposed "Give mastery threshold setting significant attention and use effort-score graphs to choose thresholds".
+- [For difficult knowledge components in real grammar-practice data, the effort-score analysis suggests a mastery threshold of 0.95 is a reasonable compromise](../claims/threshold-0-95-reasonable-compromise.md) [~M] — attached 2026-12-10 from Experimental analysis of mastery learning criteria, which proposed "Give mastery threshold setting significant attention and use effort-score graphs to choose thresholds".
+- [Commonly used mastery thresholds conflate the degree of achieved knowledge with the uncertainty of the knowledge estimate](../claims/mastery-threshold-conflates-knowledge-and-uncertainty.md) [+W] — attached 2026-12-10 from Radek Pelánek (2017), which proposed "Mastery decisions should explicitly separate the estimated degree of knowledge from the uncertainty of the estimate".
 
 ## Objective and learner-valued goal
 

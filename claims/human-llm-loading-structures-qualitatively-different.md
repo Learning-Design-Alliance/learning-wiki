@@ -48,3 +48,4 @@ Qualitative visual analysis of EFA loading structures (Figure 1) for both instru
 - Parallel analysis yields different factor counts for humans and LLMs on both instruments — related
 - [LLM-human factor-structure similarity is consistently lower than human-human similarity on both assessments](llm-human-factor-congruence-lower-than-human-human.md) — related
 - [Exploratory factor analysis in the pilot stage supported a four-factor solution, with three items removed (a weak loading, a cross-loading, and a low item–total correlation with duplicated content)](pilot-efa-four-factor-solution.md) — related
+- [Visual analysis shows the expert and factorization item-to-skill mappings share a relatively similar pattern, although differences arise](visual-similarity-expert-and-factorized-item-skill-mappings.md) — related

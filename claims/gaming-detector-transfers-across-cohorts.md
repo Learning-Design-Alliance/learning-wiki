@@ -50,3 +50,4 @@ Cross-validation analysis of detector transfer between the 2003 and 2004 cohorts
 - [Training the detector to target only GAMED-HURT students and adding asymptotic-skill features significantly improved detection within the original cohort](gamed-hurt-training-improves-detector.md) — related
 - [The gaming detector does not transfer across tutor lessons without re-training](gaming-detector-fails-across-lessons.md) — related
 - [Automated detectors of disengaged behaviors inferred from interaction-log data alone reached AUC over 0.8 for gaming and correlated 0.55 with observed off-task behavior](sensor-free-disengagement-detectors-accuracy.md) — a broader claim this one bears on
+- [A cross-validated machine-learned classifier significantly better than chance detects GAMED-HURT students, with high hits and low false positives](lrm-detects-gamed-hurt-students.md) — related

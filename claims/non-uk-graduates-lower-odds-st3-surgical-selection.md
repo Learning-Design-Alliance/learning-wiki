@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-22
+source_checked: 2026-12-10
 sources:
   - id: seehra-jaspreet-kaur-2025
     resource: "https://doi.org/10.1136/bmjopen-2025-106487"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2025 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` International medical graduates had lower odds of receiving offers in each of the five specialties with adjusted models (paediatric surgery, with 84 applicants and 9 offers, was not tested), with the largest reductions in general surgery (aOR=0.21) and trauma and orthopaedics (aOR=0.14). [→ Seehra Jaspreet Kaur 2025](#seehra-jaspreet-kaur-2025)

@@ -52,3 +52,5 @@ Prior experiments by the authors (Gick & Holyoak, 1980), reported in this articl
 - [Students tend to focus on a problem's surface structure, blocking transfer of a known solution to a new scenario](surface-structure-blocks-analogical-transfer.md) — related
 - [Adding an explicit verbal principle to a single story analog does not increase analogical transfer, though the principle alone supports solution generation](verbal-principle-added-to-analog-no-transfer-benefit.md) — related
 - [Children and novices often fail to notice or benefit from instructional comparisons presented without supportive cues](novices-fail-to-benefit-from-uncued-comparisons.md) — a broader claim this one bears on
+- [Children transfer principles most successfully when they understand events at a deep causal level rather than as surface behaviors](deep-causal-understanding-promotes-transfer.md) — related
+- [Most trained participants do not transfer spontaneously, but virtually all solve the transfer problem when explicitly told to think about the training problem](hinted-analogical-transfer-spontaneous-failure.md) — possibly the same claim (merge candidate)

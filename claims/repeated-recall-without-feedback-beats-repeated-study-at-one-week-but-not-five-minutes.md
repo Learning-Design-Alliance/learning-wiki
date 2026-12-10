@@ -96,3 +96,4 @@ The chapter describes Hanawalt's (1937) experiment with geometric line drawings 
 - [The pretesting effect on text memory grows with retention interval, being largest at one week](pretesting-effect-grows-with-retention-interval.md) — related
 - [Free-recall retrieval practice outperformed rereading and note-taking after one week in the single reviewed classroom study](free-recall-benefits-classroom-single-study.md) — a narrower finding that bears on this claim
 - [Retrieval practice during learning produces substantially better long-term retention than repeated studying](retrieval-practice-beats-repeated-study-long-term-retention.md) — related
+- [In the Roediger and Karpicke (2006) testing-effect data, the study condition follows a power function while the test condition follows a linear function](testing-effect-function-form-difference.md) — related

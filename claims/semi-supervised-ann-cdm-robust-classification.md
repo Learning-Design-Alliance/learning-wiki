@@ -55,3 +55,4 @@ The abstract reports experimental results from both a simulated study and a real
 - [Q-matrix misspecification, if left unchecked, can have important practical implications](q-matrix-misspecification-practical-implications.md) — related
 - [Reliability of a test is a prerequisite for valid comparison, experimentation, classification and diagnosis](reliability-prerequisite-for-test-uses.md) — related
 - [Combining CDM and KST identifiability results yields a fairly complete picture of the identifiability of these models](combined-identifiability-picture.md) — related
+- [Q-matrix misspecification yields biased diagnostic classifications in cognitive diagnosis models](q-matrix-misspecification-yields-biased-classifications.md) — related

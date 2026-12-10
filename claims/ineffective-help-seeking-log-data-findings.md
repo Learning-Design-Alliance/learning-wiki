@@ -73,3 +73,5 @@ The same log-data study found raw frequency of on-demand help use correlated neg
 - [Students' tutor actions conformed to the help-seeking model only 27% of the time, with Clicking Through Hints the most frequent bug (33%)](73-percent-help-seeking-errors-log-analysis.md) — related
 - [Learning decomposition analysis finds a negative benefit for help in the Reading Tutor](learning-decomposition-negative-benefit-help.md) — related
 - [The help-seeking model's real-time assessment of help-seeking behavior correlates with independent measures of help seeking](help-seeking-model-construct-validity.md) — related
+- [The frequency of students' help-seeking bugs strongly predicts lower post-test performance, but meta-cognitive success adds no significant variance beyond cognitive success](help-seeking-bug-rate-correlates-lower-posttest.md) — related
+- [Students' actions in the Geometry Cognitive Tutor's Angles unit did not conform to the help-seeking model 73% of the time, with Help Abuse and Clicking Through Hints the most frequent meta-cognitive errors](help-seeking-errors-73-percent-of-actions.md) — related

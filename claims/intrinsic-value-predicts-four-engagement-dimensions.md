@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-04
+source_checked: 2026-12-10
 sources:
   - id: gladstone-2026
     resource: "https://doi.org/10.1007/s41979-026-00193-4"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Intrinsic value significantly positively predicted behavioral (β = 0.24–0.29), emotional (β = 0.57–0.64), social (marginal), and agentic engagement (β = 0.31–0.38), and was the most consistent motivation predictor across models. [→ Gladstone 2026](#gladstone-2026)

@@ -57,3 +57,4 @@ Performance comparison on three datasets (ASSISTments2009, EdNet-KT1, XES3G5M) w
 - [Symbolic knowledge injection improves temporal reliability of predictions, yielding lower early- and mid-sequence errors and the lowest prediction inconsistency rates across sequence lengths](responsible-dkt-temporal-reliability.md) — related
 - [SAINT achieved state-of-the-art knowledge tracing performance with a dramatic AUROC improvement when trained on EdNet-KT1](saint-sota-on-ednet-kt1.md) — related
 - [Augmenting DLKT models with XES3G5M auxiliary information improves AUC, with early fusion performing best](auxiliary-info-early-fusion-improves-kt.md) — related
+- [KCQRL consistently improves AUC across 15 KT models on two math datasets and raises the state-of-the-art performance on both](kcqrl-consistent-auc-gains-across-15-kt-models.md) — related

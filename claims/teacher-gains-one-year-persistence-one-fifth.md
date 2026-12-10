@@ -50,3 +50,4 @@ Instrumental variables estimation on administrative panel data from a mid-size w
 - [Persistence of teacher value-added gains is symmetric for positive and negative teacher shocks: the article cannot reject equal persistence for unusually good and unusually bad teachers](symmetric-persistence-positive-negative-teacher-shocks.md) — related
 - [About one-eighth of the original student gains from a high value-added teacher persist over two years, with most first-year-persisting gains continuing into the second](teacher-gains-two-year-persistence-one-eighth.md) — related
 - [Conventional measures of individual teachers' value added fade out very quickly](teacher-value-added-fades-quickly.md) — possibly the same claim (merge candidate)
+- [About a third of the morning math effect persists over the next three years before fading, while the English GPA effect shows no persistence](morning-effect-persistence-three-years.md) — related

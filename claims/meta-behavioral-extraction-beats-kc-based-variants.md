@@ -58,3 +58,4 @@ Ablation on ASSISTments2009 across six architectures (DKT, DKVMN, AKT, SAINT, Re
 - [On the Fraction dataset, InitialD outperforms random sampling, uncertainty sampling and a normal adaptive test in cold-start response-pattern reconstruction](initiald-outperforms-strategies-fraction-cold-start.md) — related
 - [The quantization layer is important to SBRKT: removing it (dense variant) underperforms significantly, and auxiliary KCs from quantized variants transfer better](quantization-layer-ablation.md) — related
 - [Learner-state conditioning is often weak: inferred states can show limited sensitivity to student errors and drift over sustained tutoring](learner-state-conditioning-weak-sensitivity-drift.md) — related
+- [KCQRL consistently improves AUC across 15 KT models on two math datasets and raises the state-of-the-art performance on both](kcqrl-consistent-auc-gains-across-15-kt-models.md) — related

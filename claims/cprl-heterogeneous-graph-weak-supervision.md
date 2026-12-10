@@ -44,3 +44,4 @@ The survey reports, citing Jia et al., the CPRL model and its two weakly supervi
 ## Related Claims
 - [Heterogeneous KCs-LOs graphs leverage LO contextual information to bridge sparsity in direct KC-KC prerequisite relations](heterogeneous-kc-lo-graph-pr-learning.md) — a broader claim this one bears on
 - [The PREREQ model, synthesizing multiple educational data sources, outperforms existing methods on standard datasets](prereq-outperforms-standard-datasets.md) — related
+- [A representation learning-based method achieves significant F1-score improvements of +5.9-48.0% over existing methods for prerequisite relation learning on three Coursera datasets.](prerequisite-relation-learning-f1-improvements-coursera.md) — related

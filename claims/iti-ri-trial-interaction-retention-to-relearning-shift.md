@@ -9,7 +9,6 @@ generated:
   at: 2026-11-29
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-29
 sources:
   - id: walsh-2018
     resource: "https://doi.org/10.1037/xge0000416"
@@ -41,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-29 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In Experiment 1, the three-way interaction between ITI, retention interval, and trial number was significant on the intermediate retention tests. [→ Walsh 2018](#walsh-2018)
@@ -91,3 +90,4 @@ In Experiment 1, "when the retention interval was long (e.g., 21 days), the rela
 - [In simulations, PPE uniquely predicted that initial spacing would accelerate relearning, with the long–short ITI difference increasing across retention-test trials while decreasing for P&A and SAM](ppe-unique-spacing-accelerated-relearning-prediction.md) — related
 - [Spacing practice enhanced retention: accuracy was higher for items initially studied at a long ITI than at a short ITI on the intermediate retention tests of Experiment 1](spacing-enhanced-retention-long-iti-advantage.md) — related
 - [The optimal interstudy interval increases as the retention interval increases](optimal-isi-increases-with-retention-interval.md) — related
+- [Hits at first relearning differed significantly across retention intervals while false alarms did not](hits-significant-false-alarms-null-relearning.md) — related

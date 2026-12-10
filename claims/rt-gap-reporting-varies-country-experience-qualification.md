@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 recheck_by: 2030
 sources:
   - id: skariah-tisha-ann-2025
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Chi-square tests showed statistically significant associations between reported competency deficiencies and country (χ2=595.89, p<0.001), experience (χ2=599.67, p=0.038), and qualification (χ2=745.63, p=0.030). [→ Skariah Tisha Ann 2025](#skariah-tisha-ann-2025)

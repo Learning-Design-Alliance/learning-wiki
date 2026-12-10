@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: mixed
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: kikuchi-m-2021
     resource: "https://doi.org/10.1097/MD.0000000000027201"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Puncture accuracy measured as needle tip distance from the vessel center significantly improved (P = .03), while shaft distance did not (P = .10). [→ Kikuchi M 2021](#kikuchi-m-2021)

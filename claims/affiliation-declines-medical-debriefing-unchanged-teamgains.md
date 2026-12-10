@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: mixed
 newest_evidence: 2019
-source_checked: 2026-12-04
+source_checked: 2026-12-10
 sources:
   - id: eismann-h-2019
     resource: "https://doi.org/10.1186/s12909-019-1765-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2019 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In the medical debriefing group, affiliation significantly declined (p = 0.008; r = 0.31), whereas in the TeamGAINS group no significant change in affiliation could be shown (p = 0.148). [→ Eismann H 2019](#eismann-h-2019)

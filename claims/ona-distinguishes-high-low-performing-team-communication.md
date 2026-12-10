@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: popov-v-2025
     resource: "https://doi.org/10.1186/s12909-025-07062-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2` · `i3` large
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` In simulated MH crisis scenarios, the overall communication patterns (code frequencies and temporal sequences) of high-performing teams differed significantly from low-performing teams, with a large printed effect size (Cohen's d = 1.72). [→ Popov V 2025](#popov-v-2025)

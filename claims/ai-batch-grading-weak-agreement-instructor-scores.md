@@ -50,3 +50,4 @@ Quantitative comparison in the Results section of AI batch grading versus offici
 - [Out-of-the-box LLMs agree with human essay grades far less than human raters agree with each other](llm-essay-scoring-weak-human-agreement.md) — related
 - [LLM-generated total scores showed moderate agreement with faculty ratings of VSP history-taking performance (ICC(2,1)=0.51)](llm-vsp-scoring-moderate-agreement-faculty.md) — related
 - [LLM marking agrees with human markers on only about half of graded Physics answers, and assigns higher, less variable normalized scores than humans](llm-marking-concordance-with-humans-about-half.md) — related
+- [On average 64.1% of self-assessors' grades agree with faculty marks](self-teacher-agreement-averages-64-percent.md) — related

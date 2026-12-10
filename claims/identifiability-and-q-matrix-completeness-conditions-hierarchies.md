@@ -48,3 +48,5 @@ Statement of the article's analytical objective, from the abstract. The article 
 ## Related Claims
 - [Hierarchical organization of attributes constrains the latent attribute space so that some proficiency classes are no longer defined](attribute-hierarchy-constrains-latent-space-proficiency-classes.md) — related
 - [Misspecification of theoretical diagnostic classification models and inaccurate Q-matrices impact classification accuracy](tdcm-qmatrix-misspecification-hurts-classification.md) — related
+- [Latent attributes following hierarchical structures are anticipated in many areas of educational and psychological assessment, but current psychometric models are limited in their capacity to objectively evaluate such hierarchies](current-dcms-limited-hierarchy-evaluation.md) — related
+- [Q-matrix misspecification yields biased diagnostic classifications in cognitive diagnosis models](q-matrix-misspecification-yields-biased-classifications.md) — related

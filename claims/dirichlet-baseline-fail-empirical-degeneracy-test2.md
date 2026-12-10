@@ -51,3 +51,5 @@ Empirical degeneracy test on Middle School Tutor log data: whether a student get
 - [The Dirichlet Priors and baseline BKT fitting approaches produce theoretically degenerate models for approximately three-quarters of skills](dirichlet-priors-baseline-bkt-theoretically-degenerate.md) — related
 - [The contextual guess and slip model achieves higher predictive accuracy (A'=0.75, r=0.43) than baseline, bounded, and Dirichlet Priors BKT models](contextual-guess-slip-higher-accuracy.md) — related
 - [Dirichlet-prior-biased models yield more plausible estimates of student learning that track background knowledge](dirichlet-priors-plausible-learning-estimates.md) — related
+- [BKT and logistic models are special cases or close approximations of the LogisticHMM model](bkt-logistic-special-cases-logistichmm.md) — related
+- [BKT applied to multi-degree knowledge data yields high guess and slip parameters and premature mastery declarations at the 0.95 threshold](bkt-premature-mastery-binary-assumption.md) — related

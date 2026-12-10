@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: alqahtani-ss-2025
     resource: "https://doi.org/10.1371/journal.pone.0327242"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` PSF was not a significant predictor of end-of-year WRF in the multiple regressions for either grade at fall or mid-year; in the hierarchical mid-year model for grade 1, PSF2 printed β = .094, p = .032 (unstarred against the table's p < .005 marker). [→ Alqahtani SS 2025](#alqahtani-ss-2025)

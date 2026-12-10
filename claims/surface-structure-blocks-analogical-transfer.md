@@ -51,3 +51,4 @@ An experiment in which subjects first read four problems with solutions, includi
 - [Novices and experts differ in problem representation: novices segment the problem and use surface analogies, while experts apply general underlying principles](novices-segment-experts-generalize-problem-representation.md) — related
 - [Guided analogical encoding training enables novices to transfer negotiation principles to a novel test case relative to no training](guided-analogy-training-novice-transfer.md) — related
 - [Spontaneous noticing of a disparate-domain analogy is rare even when the analog is available and applicable](spontaneous-analogy-noticing-gap.md) — related
+- [Children transfer principles most successfully when they understand events at a deep causal level rather than as surface behaviors](deep-causal-understanding-promotes-transfer.md) — a narrower finding that bears on this claim

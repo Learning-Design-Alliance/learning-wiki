@@ -67,3 +67,4 @@ Results across the 100 replications: "All the parameter estimates, except that o
 - [A Bayesian DINA model converges successfully on educational response data with 91.3% sparsity where the EM algorithm failed](bayesian-dina-converges-sparse-data.md) — related
 - [EM-algorithm-based computing procedures make marginal maximum likelihood estimation of item parameters practical](em-algorithm-makes-mml-practical.md) — a broader claim this one bears on
 - [Markov chain Monte Carlo algorithms are given for estimating parameters of the higher-order cognitive diagnosis model under selected response distributions](mcmc-estimation-higher-order-cdm.md) — related
+- [Monte Carlo evidence supports parameter recovery accuracy for the Bayesian DINA Q-matrix estimation algorithm](monte-carlo-evidence-dina-q-parameter-recovery.md) — related

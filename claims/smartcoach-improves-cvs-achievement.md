@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: wu-shangdi-2024
     resource: "https://doi.org/10.1097/JS9.0000000000001798"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` CVS completion rate improved significantly in the coaching group (11% to 78%, P=0.021) but not in the self-learning group (0% to 11%, P=1.000). [→ Wu Shangdi 2024](#wu-shangdi-2024)

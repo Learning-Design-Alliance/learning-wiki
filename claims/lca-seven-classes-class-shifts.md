@@ -73,3 +73,4 @@ Class-membership evolution between pretest and posttest (Table 7, Figure 8). The
 - [Latent class analysis identified two teacher profiles differing sharply in knowledge of ADHD, knowledge of behavior modification, and internal locus of control for student failure](two-teacher-latent-classes-knowledge-beliefs.md) — related
 - [Four distinct LLM learner profiles emerge from latent class analysis of learning contexts, tasks, and devices](four-llm-learner-profiles-lca.md) — related
 - [The rules governing pretest-to-posttest cognitive change are qualitatively and quantitatively different for the development-prone and the misconception problems](structural-model-different-rules-two-problems.md) — related
+- [SLAT standard scores across the intervention sequence show the Wiener simplex pattern](slat-scores-show-wiener-simplex-pattern.md) — related

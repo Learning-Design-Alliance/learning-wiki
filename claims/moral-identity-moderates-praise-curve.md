@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-22
+source_checked: 2026-12-10
 sources:
   - id: zhu-xiaobo-2024
     resource: "https://doi.org/10.1371/journal.pone.0295705"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The interaction between the praise square and moral identity negatively predicts antisocial behavior. [→ Zhu Xiaobo 2024](#zhu-xiaobo-2024)

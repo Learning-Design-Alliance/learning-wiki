@@ -51,3 +51,4 @@ Student-level paths from the multilevel path analysis of 507 students in 28 clas
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — a broader claim this one bears on
 - [Students' perceptions of their teacher's fixed mindset positively predict students' own fixed mindset in math at the student level](perceived-teacher-fixed-mindset-predicts-student-mindset.md) — related
 - [Students' fixed mindsets mediate the links between socializers' beliefs and students' math motivation and behavioural outcomes at the student level](student-mindsets-mediate-socializer-belief-effects.md) — related
+- [Teachers' Mathematical Errors are negatively related to students' Self-Efficacy in Math and Happiness in Class](mathematical-errors-negatively-related-to-attitudes.md) — related

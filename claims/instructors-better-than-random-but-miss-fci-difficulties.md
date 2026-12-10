@@ -57,3 +57,4 @@ Study of 30 physics instructors at a large US research university who took the F
 - [Recent teaching experience in introductory mechanics does not correlate with instructors' ability to identify students' alternate conceptions on the FCI](teaching-experience-not-correlated-fci-pck.md) — related
 - [Prior studies using the same method found TAs' knowledge of alternate conceptions is context dependent and that TAs struggled more with the CSEM than the FCI or TUG-K](prior-ta-pck-studies-context-dependence-csem.md) — related
 - [Instructors new to CCSs are often shocked by how incorrect their expectations of student comprehension are](ccs-reveals-instructor-expectation-errors.md) — a narrower finding that bears on this claim
+- [Physics instructors and graduate TAs identified students' most common incorrect FCI answers better than random guessing but did not differ from each other overall](instructors-tas-beat-random-guessing-fci-pck.md) — related

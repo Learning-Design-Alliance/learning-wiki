@@ -60,3 +60,4 @@ Random-effects meta-analysis of 23 studies (26 alpha values) categorized by stat
 - [A seven-station virtual OSCE showed Cronbach's alpha of 0.67 across stations, with no station deletion improving alpha](virtual-osce-cronbach-alpha-067.md) — related
 - [The basic thoracic ultrasound OSCE shows high internal consistency reliability (Cronbach's alpha 0.87 across practical stations)](osce-tus-internal-consistency-alpha-087.md) — related
 - [The Liverpool Communication Skills Assessment Scale showed high internal consistency (α = 0.83) when completed by simulated patients and faculty across four OSCE stations](lcsas-reliability-local-context.md) — related
+- [OSCE reliability tends to increase as the number of stations increases](osce-reliability-increases-with-station-count.md) — reports the opposite

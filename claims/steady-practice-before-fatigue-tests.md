@@ -59,3 +59,4 @@ The correlations show only that the class's rank order had settled after five pr
 - [Settling on final age-range or universal test scales is premature while competing test systems correlate over 90 per cent](premature-universal-test-scales-high-correlations.md) — related
 - [Test fatigue does not affect item difficulty among students who devote effort, but students who quit midway show order effects](fatigue-no-effect-effortful-students-order-effects-quitters.md) — related
 - [Case scenario scores decline with later position in the administration order, suggesting participant fatigue influences scores](scenario-order-fatigue-effect.md) — related
+- [Learning time rose steadily by 2.67 s per day across the 75-day experiment in one uncontrolled pre-post study](learning-time-increase-2-67s-per-day.md) — related

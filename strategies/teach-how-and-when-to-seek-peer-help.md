@@ -46,6 +46,7 @@ The article recommends that teachers address peer help-seeking directly rather t
 
 - [Encouraging Students to Ask for Help](encouraging_students_to_ask_for_help.md)
 - [Help Seeking](help-seeking.md)
+- [Manage activity structure and provide alternative help resources when the teacher is unavailable](activity-structure-and-alternative-help-resources-strategy.md)
 
 ## Examples
 -

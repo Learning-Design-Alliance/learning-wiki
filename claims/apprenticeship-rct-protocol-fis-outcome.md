@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-22
+source_checked: 2026-12-10
 sources:
   - id: brattland-heidi-2022
     resource: "https://doi.org/10.1371/journal.pone.0272164"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The trial randomizes 120 first-year Master's clinical psychology students 1:1 to training-as-usual or training-as-usual plus apprenticeship, with the FIS performance test as the main outcome at post-intervention and two-year follow-up. [→ Brattland Heidi 2022](#brattland-heidi-2022)

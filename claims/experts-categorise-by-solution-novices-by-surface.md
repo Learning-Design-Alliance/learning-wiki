@@ -157,3 +157,4 @@ Qualitative analysis of Study One, in which eight physics PhD students and eight
 - [No child ever used an illegitimate addition strategy, suggesting a goal sketch constrains strategy generation](goal-sketch-constrains-strategy-discovery.md) — related
 - [Students tend to focus on a problem's surface structure, blocking transfer of a known solution to a new scenario](surface-structure-blocks-analogical-transfer.md) — related
 - [In textbook kinematics problems, experts solve in less than one-quarter the time novices require and with fewer errors](expert-faster-fewer-errors-kinematics.md) — related
+- [Children transfer principles most successfully when they understand events at a deep causal level rather than as surface behaviors](deep-causal-understanding-promotes-transfer.md) — a narrower finding that bears on this claim

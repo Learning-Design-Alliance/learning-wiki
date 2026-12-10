@@ -58,3 +58,4 @@ Analysis of the reading sections of six operational test forms (2005-2007 admini
 - [CTT-based quiz difficulty rankings are validated by IRT analysis with near-perfect rank correlation](irt-validates-ctt-quiz-difficulty-ranking.md) — related
 - [The two-parameter logistic model showed acceptable to excellent fit for all three course assessments](2pl-model-fit-preclinical-exams.md) — related
 - [Fit parameters and local independence assumptions were satisfied in both scoring conditions](rasch-fit-parameters-optimal-both-conditions.md) — related
+- [Ignoring a linear item-position effect biases item difficulties upward, while the position model recovers the effect well under random item ordering](simulation-position-effect-recovery-and-bias.md) — related

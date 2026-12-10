@@ -8,6 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-19
 evidence_strength: weak
+source_checked: 2026-12-10
 sources:
   - id: angela-zavaleta-bernuy-2022
     title: Angela Zavaleta-Bernuy 2022
@@ -27,7 +28,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
-> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Angela Zavaleta-Bernuy 2022: no comparison group · Angela Zavaleta-Bernuy 2022 (2): no comparison group (read from the study by two models, 2026-11-19)
 
 ## Subclaims

@@ -68,3 +68,4 @@ Real data analysis comparing HDCM-H and LCDM-H fit indices on the syllogistic re
 - [Under restricted estimation, even parsimonious models such as DINA produce reasonable classification results under attribute hierarchy, as shown in the real data analysis](dina-restricted-reasonable-classification.md) — related
 - [In a real syllogistic reasoning analysis, unrestricted estimation assigns 40.7% to 89.5% of examinees to impermissible attribute profiles depending on the CDM](real-data-impermissible-rates.md) — related
 - [Restricted estimation improves model fit and item parameter recovery in simulation, with the largest item-parameter gains for the saturated GDINA model](restricted-estimation-fit-rmse-simulation.md) — related
+- [In an empirical example, data from a test of English grammar were more adequately represented by a hierarchical attribute structure than by a crossed, nonhierarchical structure](hdcm-english-grammar-hierarchy-fit.md) — related

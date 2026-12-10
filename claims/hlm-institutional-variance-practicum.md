@@ -51,3 +51,4 @@ Secondary HLM analysis reported in Results (Table 4), accounting for students ne
 - [Nearly half the variance in kindergarten-entry scores lies between districts, with less variance in achievement trends at the district level](district-level-variance-kindergarten-entry-scores.md) — related
 - [Most variance in students' epistemic emotions was situational (within-person) fluctuation, with 18–37% due to between-person variability.](within-person-fluctuation-dominates-epistemic-emotions.md) — related
 - [Simulation scores significantly predict clinical practicum performance (R² = 0.42, p < 0.01), supporting the extrapolation inference](simulation-predicts-practicum-performance.md) — related
+- [About 10% of the variance in students' work avoidance goals lies between classes](between-class-variance-in-work-avoidance-goals.md) — related

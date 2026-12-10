@@ -47,3 +47,4 @@ An analysis of tutor log data during algebra tutor development revealed the cogn
 
 ## Related Claims
 - [Across a geometry curriculum, overall percent correct stays fairly constant over time while percent correct on actions involving a single skill increases, as ACT-R's knowledge-component claim predicts](constant-error-rate-rising-skill-correct.md) — related
+- [Strategies combining data visualization and modeling tools with human input discover flaws and improvements in existing student models, as demonstrated on a Geometry model](human-machine-student-model-discovery.md) — related

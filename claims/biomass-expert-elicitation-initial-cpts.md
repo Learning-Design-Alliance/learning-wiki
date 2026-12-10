@@ -46,3 +46,4 @@ Descriptive account of the elicitation procedure used across the Biomass prototy
 
 ## Related Claims
 - [In the Agouti 4 task, experts specified an inhibition relationship: the examinee must be at least medium on DKMendel before inquiry skill (WKInqry) influences the observable](agouti4-inhibition-relationship-cpt.md) — related
+- [Biomass was a ground-up demonstration of ECD design with web-delivered interactive science assessment and automated scoring of inquiry investigations](biomass-ground-up-ecd-bayes-net-assessment.md) — a broader claim this one bears on

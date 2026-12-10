@@ -44,7 +44,8 @@ The authors recommend altering the design of intelligent tutoring systems to ove
 - [A warning message about potential AI mistakes increases seventh-graders' hint requests in a math intelligent tutoring system](../claims/ai-fallibility-warning-increases-help-seeking.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use mixture modeling of improving and wheel-spinning learners as a conceptual stopping criterion with probability thresholds](mixture-modeling-stopping-criterion.md)
 
 ## Examples
 -

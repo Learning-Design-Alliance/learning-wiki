@@ -73,3 +73,4 @@ Inter-rater agreement analysis of ratings assigned by three different raters (Ra
 - [The AIxSuture dataset shows strong inter-rater agreement (average pairwise Pearson correlation of 0.8) with systematic individual rater biases](open-suturing-rater-agreement-and-bias.md) — related
 - [Inter-rater agreement among PBL tutors is low for most groups, with only three groups reaching moderate agreement](low-icc-agreement-pbl-tutor-ratings.md) — related
 - [Analytical scoring of compositions showed very high inter-rater and intra-rater reliability](writing-scoring-inter-intra-rater-reliability-high.md) — related
+- [Peer and teacher ratings correlate at a moderately strong r = .63 across studies published since 1999](peer-teacher-rating-agreement-63-since-1999.md) — related

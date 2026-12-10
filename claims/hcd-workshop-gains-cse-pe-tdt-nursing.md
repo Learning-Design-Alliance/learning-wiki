@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: holt-jm-2025
     resource: "https://doi.org/10.1097/NNE.0000000000001778"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-07 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Pretest means did not differ across the three workshop dates, but posttest means did, for creative self-efficacy, psychological empowerment and traits of design thinkers (P < .001 for each construct, Bonferroni-adjusted alpha .0045); this ANOVA compares workshops at posttest, not pretest with posttest. [→ Holt JM 2025](#holt-jm-2025)

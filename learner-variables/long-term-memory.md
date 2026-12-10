@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 311 claims (183 show a difference, 78 mixed, 50 no difference) · 209 studies (116 causal, 42 review, 18 quant-synthesis, 14 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 64 of 209 report an effect size · 300 claims rest on one study
+> **Evidence** · 313 claims (183 show a difference, 80 mixed, 50 no difference) · 211 studies (116 causal, 43 review, 18 quant-synthesis, 15 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 65 of 211 report an effect size · 302 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.
@@ -361,6 +361,8 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [Retrieval practice during learning produces substantially better long-term retention than repeated studying](../claims/retrieval-practice-beats-repeated-study-long-term-retention.md) [+M] — measured as an outcome of the instruction studied
 - [Repetition strategy type significantly affects meaning recall at one-week and six-week delays, with the oral group showing meaning attrition](../claims/meaning-recall-strategy-differences.md) [+W] — measured as an outcome of the instruction studied
 - [PB-ARS shows no statistically significant effect on long-term (10-week) retention of orthodontic knowledge](../claims/pb-ars-no-significant-long-term-retention.md) [-M] — measured as an outcome of the instruction studied
+- [Amnesic patient H. M. showed essentially the same long-term decay rate as normal subjects, with the deficit localized to initial degree of learning](../claims/hm-amnesic-decay-rate-normal-acquisition-deficit.md) [~M] — learners who differ on it differ in outcomes
+- [Prior memory performance does not uniformly predict later retention; deviations are systematic across four retention periods](../claims/prior-performance-fails-to-predict-later-memory-across-periods.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

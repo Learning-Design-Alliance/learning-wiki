@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: chung-eva-yin-han-2019
     resource: "https://doi.org/10.1186/s12909-019-1868-4"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a case study of students in three CBR courses (n = 133 in the text, 113 in the questionnaire table), questionnaire responses showed students perceived PBL as effective and as enhancing their CBR competence, with no effect size printed. [→ Chung Eva Yin-han 2019](#chung-eva-yin-han-2019)

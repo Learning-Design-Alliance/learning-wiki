@@ -49,3 +49,4 @@ The paper's summary reports that non-tested outcomes are "predicted by teaching 
 - [Child and guardian reports add minimal predictive power beyond teacher reports of noncognitive skills](child-guardian-reports-minimal-power-beyond-teacher.md) — related
 - [Students with more positively oriented academic mindsets show better academic behaviors and earn better grades than students for whom the mindset beliefs do not feel true](positive-mindsets-better-behaviors-grades.md) — related
 - [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](mindsets-increase-perseverance-behaviors-grades.md) — related
+- [Classroom Organization predicts better student-reported behavior but is negatively associated with happiness in class](classroom-organization-behavior-happiness-tradeoff.md) — a narrower finding that bears on this claim

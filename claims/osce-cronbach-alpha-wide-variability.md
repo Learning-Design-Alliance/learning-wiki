@@ -65,3 +65,5 @@ Descriptive synthesis of all 26 alpha values from 23 studies. The wide range (0.
 - [MCQ entrance exam reliability measured by Cronbach's alpha ranged from 0.530 to 0.747 across recruitment years](mcq-exam-reliability-range.md) — related
 - [ProtoPIQL whole-test scores are fairly normally distributed with mean 11 of 18 but internal reliability below accepted thresholds](protopiql-score-distribution-reliability.md) — related
 - [The FCI showed very low reliability (alpha = 0.15) and high standard error of measurement (SEM = 2.1) in the Ugandan sample](fci-uganda-low-reliability-alpha-0-15.md) — related
+- [OSCE reliability tends to increase as the number of stations increases](osce-reliability-increases-with-station-count.md) — related
+- [OSCE reliability estimates vary widely even at a given number of stations](osce-reliability-unexplained-variability.md) — related

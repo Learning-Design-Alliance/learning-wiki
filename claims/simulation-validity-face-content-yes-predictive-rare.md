@@ -64,3 +64,4 @@ In the Discussion, the review reports that "the majority demonstrated face valid
 - [Virtual reality simulation is a valid training tool for the early phase of robotic surgery training, with validity established for six major commercial simulators](vr-simulation-validity-robotic-training.md) — related
 - [No studies validated the use of cadavers for robotic surgical training, and no empirical evidence demonstrates transfer of cadaver training skills to live operating rooms](no-validated-cadaver-robotic-training-studies.md) — related
 - [Only 3 of 17 studies evaluated skills transfer to patients or live animals after simulator training, limiting evidence for clinical outcomes](clinical-transfer-evaluated-in-three-of-seventeen.md) — related
+- [Validity evidence for technology-enhanced simulation-based assessments is sparse and concentrated in relations with learner characteristics](sim-assess-validity-evidence-sparse-concentrated.md) — related

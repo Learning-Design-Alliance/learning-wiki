@@ -66,3 +66,5 @@ The review reports re-analysis of Newton & Wickens (1956) Experiment 1 data; the
 ## Related Claims
 - [Retroactive interference is greatest when interfering mental activity occurs soon after learning, a temporal gradient observed when the retention interval is otherwise mentally quiet](temporal-gradient-retroactive-interference.md) — a broader claim this one bears on
 - [Sleep after learning provides recovery from retroactive interference, preferentially improving recall of the first (A-B) list compared with wakefulness in an A-B, A-C paradigm](sleep-recovery-retroactive-interference-ab-list.md) — related
+- [The interference effect of similar interpolated learning is restricted to the interpolation period, leaving subsequent decay rate parallel to control](interference-effect-restricted-to-interpolation-period.md) — related
+- [Storage interference from similar interpolated learning is independent of the interval between original and interpolated learning](interference-independent-of-interpolation-interval.md) — reports the opposite

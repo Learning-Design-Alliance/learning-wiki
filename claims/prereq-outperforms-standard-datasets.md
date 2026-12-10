@@ -44,3 +44,4 @@ The survey reports, citing Roy et al., that the PREREQ model extracts latent KC 
 ## Related Claims
 - [The CPRL model predicts KC prerequisite relations from a KCs-LOs heterogeneous graph with weakly supervised variants](cprl-heterogeneous-graph-weak-supervision.md) — related
 - [Reference distance (RefD) models prerequisite relations via asymmetry of Wikipedia reference patterns](refd-reference-asymmetry-wikipedia.md) — related
+- [A representation learning-based method achieves significant F1-score improvements of +5.9-48.0% over existing methods for prerequisite relation learning on three Coursera datasets.](prerequisite-relation-learning-f1-improvements-coursera.md) — related
