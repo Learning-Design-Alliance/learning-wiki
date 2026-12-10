@@ -80,3 +80,5 @@ Same intervention trial, control schools keeping the 7:30am start time; Table 6 
 - [Delaying school start times substantially delays students' wake time and increases total sleep duration](later-start-times-increase-adolescent-sleep-duration.md) — possibly the same claim (merge candidate)
 - [Delaying school start times reduces adolescent daytime sleepiness, with two exceptions among the reviewed studies](later-start-times-reduce-daytime-sleepiness.md) — a broader claim this one bears on
 - [Students with more than five courses per semester more frequently had daytime sleepiness](five-plus-courses-daytime-sleepiness.md) — related
+- [Later school start times were associated with lower daytime sleepiness in students](later-start-lower-daytime-sleepiness.md) — related
+- [Delaying school start times significantly reduced adolescent social jet lag (difference in sleep timing between school and nonschool days)](later-start-reduces-social-jet-lag.md) — related

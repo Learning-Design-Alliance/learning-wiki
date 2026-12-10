@@ -56,3 +56,4 @@ Narrative review of intervention studies: the article reports, citing Lunn Brown
 - [Paragraphs presenting inconsistent information in refutation texts elicit activating epistemic emotions and suppress deactivating emotions, with text condition × paragraph interactions](inconsistent-paragraphs-activate-epistemic-emotions.md) — related
 - [A prediction-test sequence with metal blocks induces cognitive conflict, and a paper-transparency activity suggests the electromagnetic interaction underlying friction](cognitive-conflict-metal-blocks-electromagnetic-friction.md) — related
 - [Cross-validation evidence questions the usefulness of the EBI for properly addressing epistemic beliefs](ebi-insufficient-for-properly-epistemic-beliefs.md) — related
+- [Teachers' subject-matter beliefs may constrain them from adopting instructional practices that conflict with those beliefs.](subject-matter-beliefs-constrain-reform-practices.md) — related

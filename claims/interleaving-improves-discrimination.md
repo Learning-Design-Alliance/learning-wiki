@@ -172,3 +172,4 @@ narrow claim may be better supported than a general "interleaving improves learn
 - [Learners judged blocked, increasing, and interleaved practice schedules as equally effective despite different delayed outcomes](judgments-of-learning-no-differences.md) — related
 - [Low-discriminability materials produced lower overall inductive-learning accuracy than high-discriminability materials](low-discriminability-lower-overall-accuracy.md) — related
 - [Participants judged massing more effective than spacing even when their performance favored interleaving](massing-judged-more-effective-despite-performance.md) — related
+- [Interleaved practice produces much greater retention than massed practice in problem-solving domains, though benefits do not extend to all disciplines](interleaved-practice-improves-retention-mixed-domains.md) — related

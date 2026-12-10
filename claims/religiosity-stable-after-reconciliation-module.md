@@ -66,3 +66,4 @@ Same pre/post religiosity analysis; the Results report that "Whereas (MSU) had a
 ## Related Claims
 - [A reconciliation module increased evolution acceptance at five of eight religiously affiliated institutions, with gains varying across I-SEA subscales](reconciliation-module-evolution-acceptance-gains.md) — related
 - [Religiosity perceptions do not change after spiritual care simulation, while the Religiosity subscale stays flat (p = 0.4862)](religiosity-subscale-unchanged-after-simulation.md) — related
+- [Student self-rated religiosity did not significantly change from pre-test to post-test after reconciliation instruction, in one-group pre-post studies](reconciliation-module-religiosity-unchanged.md) — a narrower finding that bears on this claim

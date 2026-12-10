@@ -123,3 +123,5 @@ Undergraduates read educational texts (textbook chapters or a Scientific America
 - [Class slides (both types), old exams, and homework problems rate above the overall helpfulness rating of 3.44 while rereading the textbook and reading quizzes rate below it](study-method-helpfulness-groups-ohr-344.md) — related
 - [Free-recall retrieval practice outperformed rereading and note-taking after one week in the single reviewed classroom study](free-recall-benefits-classroom-single-study.md) — related
 - [Explaining to a fictitious student outperformed restudying for conceptual knowledge acquisition, with evidence limited to video and oral explanation modes](explaining-fictitious-student-beats-restudying.md) — related
+- [Practice testing substantially boosts student learning compared with rereading, especially when tests require recall from memory](practice-testing-boosts-retention-versus-rereading.md) — related
+- [Rereading shows inconsistent and possibly short-lived benefits, and highlighting has failed to help students across populations](rereading-and-highlighting-weak-effects.md) — a broader claim this one bears on

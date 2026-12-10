@@ -50,3 +50,4 @@ Psychometric comparison of scale scores and 3PL IRT theta scores in the ECLS-K:1
 - [With ability (theta) scores, total test score variance is substantial at the start of kindergarten and shrinks over the next two to three school years](theta-scores-total-variance-shrinks-after-kindergarten.md) — related
 - [Number-right scores distorted apparent gap growth in the ECLS-K](number-right-scores-distorted-ecls-k-gap-growth.md) — related
 - [SES gaps in reading and math are present at the start of kindergarten and shrink during the school years rather than growing](ses-gaps-shrink-during-school-years.md) — related
+- [In the ECLS-K application, student risks, SES, and neighborhood climate relate to school mean math proficiency, and private schools show less variance](ecls-k-covariates-school-mean-and-variance-math.md) — related

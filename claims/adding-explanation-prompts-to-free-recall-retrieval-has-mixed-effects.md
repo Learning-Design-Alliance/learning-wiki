@@ -76,3 +76,4 @@ The chapter reports Smith et al. (2016), in which "prompting students to describ
 - [No intervention benefits on source references in students' written conclusions (far transfer question)](sourcing-intervention-no-far-transfer-benefit.md) — related
 - [Students who include more elaborations in their instructional explanations learn better](elaborations-in-explanations-predict-learning.md) — related
 - [Existing evidence is mixed on whether explaining to others outperforms recalling in learning performance](mixed-evidence-explaining-versus-recalling.md) — related
+- [Self-explanation during practice improves transfer to novel problems, with one experiment showing threefold better final test performance](self-explanation-improves-transfer-performance.md) — related

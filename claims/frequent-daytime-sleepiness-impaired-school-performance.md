@@ -93,3 +93,4 @@ Same prospective cohort, baseline sleepiness predicting follow-up school perform
 - [Students with more than five courses per semester more frequently had daytime sleepiness](five-plus-courses-daytime-sleepiness.md) — related
 - [No significant association was found between sleep quality and academic achievement (GPA)](no-association-sleep-quality-gpa.md) — related
 - [Snoring and daytime sleepiness subscales show no significant association with academic performance or brain volumes](snoring-sleepiness-subscale-null-academic-brain.md) — reports the opposite
+- [Later school start times were associated with lower daytime sleepiness in students](later-start-lower-daytime-sleepiness.md) — related

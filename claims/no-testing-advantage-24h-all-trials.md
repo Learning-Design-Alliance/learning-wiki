@@ -68,3 +68,4 @@ Day 2 final-test accuracy across the three conditions in the same behavioral ana
 - [Retrieval practice with feedback improves 24-hour cued recall more than restudy, and high semantic relatedness raises overall accuracy, but the Training Task × Relatedness ANOVA interaction is non-significant](testing-effect-robust-relatedness-anova-interaction-null.md) — reports the opposite
 - [Retrieval practice yields better delayed test performance than restudy (the testing effect) in both experiments](testing-effect-confirmed-anatomical-image-name-pairs.md) — reports the opposite
 - [Group-level accuracy benefits of peer attention were not always significant when videos were analyzed individually](peer-attention-video-level-significance-limited.md) — related
+- [Retrieval practice alone (two rounds) did not enhance 48-h-delayed vocabulary test performance relative to restudying (Experiment 1)](exp1-no-testing-effect-without-keyword-48h.md) — related

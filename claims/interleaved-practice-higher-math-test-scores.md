@@ -80,3 +80,4 @@ Classroom experiment with 126 seventh-graders practicing the same graph and slop
 - [Interleaved practice improves formula retrieval and final test performance for math volume problems compared with blocked practice](interleaving-benefits-volume-formula-learning.md) — related
 - [Recent studies have each found a spacing effect in mathematics classrooms, extending an effect established mostly with laboratory verbal materials](spacing-effect-mathematics-classrooms.md) — related
 - [Teachers in an interleaving trial largely endorsed interleaved practice, though most reported that problems are easier within blocks](teachers-endorse-interleaved-practice-feasibility.md) — related
+- [Interleaved practice produces much greater retention than massed practice in problem-solving domains, though benefits do not extend to all disciplines](interleaved-practice-improves-retention-mixed-domains.md) — a broader claim this one bears on

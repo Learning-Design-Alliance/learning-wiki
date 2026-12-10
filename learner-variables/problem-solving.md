@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 246 claims (179 show a difference, 27 mixed, 40 no difference) · 199 studies (107 causal, 25 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 37 of 199 report an effect size · 239 claims rest on one study
+> **Evidence** · 247 claims (180 show a difference, 27 mixed, 40 no difference) · 200 studies (107 causal, 26 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 37 of 200 report an effect size · 240 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -303,6 +303,7 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Regression analysis indicates a significant positive effect of the scientific approach on problem-solving ability](../claims/regression-positive-effect-scientific-approach-problem-solving.md) [+W] — measured as an outcome of the instruction studied
 - [Students’ problem-solving skills and creative thinking skills are strongly positively correlated](../claims/problem-solving-creative-thinking-strong-correlation.md) [+M] — learners who differ on it differ in outcomes
 - [The working-with-real-problems stage with guidance, networking, and gradation principles supported multiple correct solution paths](../claims/working-problems-stage-flexibility-finding.md) [+W] — measured as an outcome of the instruction studied
+- [Self-explanation during practice improves transfer to novel problems, with one experiment showing threefold better final test performance](../claims/self-explanation-improves-transfer-performance.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

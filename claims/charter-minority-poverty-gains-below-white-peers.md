@@ -58,3 +58,4 @@ Student-level subgroup analysis in the national charter school study finds "stro
 - [Young white students progress more slowly in math and reading than Asian, black, and Hispanic students, with differences attenuating at older ages](ethnic-differences-younger-student-gains.md) — related
 - [Charter students receiving special education services show smaller learning gains than matched traditional public school peers](charter-special-education-smaller-gains.md) — related
 - [Charter schools in many of the 10 studied cities make overall positive contributions to students' learning growth relative to state averages](credo-cohort1-charter-positive-growth-contributions.md) — related
+- [White-black and white-Hispanic gaps are roughly 1.5 grade levels in third grade, and subgroup growth-rate differences are modest](reardon-2019-racial-gaps-early-large-growth-modest.md) — related

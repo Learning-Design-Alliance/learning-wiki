@@ -364,3 +364,4 @@ Open questions that evidence entries should address include: how retrieval pract
 - [The testing effect replicates in actual classroom settings, with results generally favorable to retrieval practice regardless of feedback](testing-effect-replicates-classroom-settings.md) — a narrower finding that bears on this claim
 - [Restudied information benefits more from sleep than retrieved information](restudy-benefits-more-from-sleep-than-retrieval.md) — related
 - [Testing effects are strongest at long retention delays of several days to weeks](testing-effects-strongest-long-delays.md) — a narrower finding that bears on this claim
+- [Practice testing substantially boosts student learning compared with rereading, especially when tests require recall from memory](practice-testing-boosts-retention-versus-rereading.md) — possibly the same claim (merge candidate)

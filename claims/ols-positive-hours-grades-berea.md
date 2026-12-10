@@ -48,3 +48,4 @@ OLS regressions of first- and second-semester GPA on weekly work hours and obser
 - [Fixed effects estimates showed no change in academic performance from pre-test to post-test alongside additional work hours, in one group with no comparison group](fixed-effects-null-hours-grades-berea.md) — related
 - [Hours-grade estimates within each assigned first-year job are all positive, which the authors attribute to motivation-driven selection](within-job-ols-positive-motivation-berea.md) — related
 - [GPA by weekly work hours follows an inverted-U pattern for P1 and P3 students, with 1–15 h/week highest and 16–40 h/week associated with lower GPA](inverted-u-workload-gpa-1-15-hours.md) — related
+- [Age of school entry is endogenous: OLS estimates are negative, while instrumental variable estimation switches the sign from negative to positive](school-entry-age-endogenous-ols-negative-iv-positive.md) — related

@@ -55,3 +55,4 @@ The issue brief's own summary of its analysis of how students' high school compe
 - [Redshirting kindergartners likely carries costs that outweigh its academic benefits](redshirting-costs-outweigh-academic-benefits.md) — related
 - [Redshirted children may gain a physical maturity advantage over peers, which some parents cite for sports](redshirting-physical-maturity-advantage-sports.md) — related
 - [The programme was reportedly more effective for students with an internal locus of control than an external locus of control](internal-locus-of-control-benefits-from-multicultural-programme.md) — related
+- [School accountability systems may be worthwhile because even aggressive financial rewards for raising student performance are a small fraction of the potential labor market value for students](accountability-rewards-small-fraction-of-student-labor-market-value.md) — related

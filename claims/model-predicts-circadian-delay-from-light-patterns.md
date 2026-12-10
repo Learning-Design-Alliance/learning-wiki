@@ -67,3 +67,4 @@ Individual-level comparison of model-predicted versus observed DLMO showed the m
 - [GPA difference between full-30-day Regular and Irregular groups was significant, but the 14-day-designated subgroup difference was not](gpa-regular-vs-irregular-subgroups.md) — related
 - [Irregular sleepers show delayed circadian phase: later melatonin onset and later sleep-propensity peak than Regular sleepers](irregular-sleepers-delayed-circadian-phase.md) — related
 - [Irregular sleepers have a lower-amplitude light rhythm, less daytime light and relatively more nighttime light than Regular sleepers](irregular-sleepers-lower-amplitude-light-rhythm.md) — related
+- [After the start-time delay, students' first daily exposure to 50-lux light occurred later on school days, with no change in evening light exposure](later-start-morning-light-delayed-evening-unchanged.md) — related

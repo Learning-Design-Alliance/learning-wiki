@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-10
 sources:
   - id: barnes-m-elizabeth-2017
     resource: "https://doi.org/10.1187/cbe.17-04-0062"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a study from the authors' research group, having a Catholic biologist discuss his acceptance of evolution and his Catholic faith reduced by half the number of introductory biology students who saw a conflict between evolution and religion. [→ Barnes M. Elizabeth 2017](#barnes-m-elizabeth-2017)

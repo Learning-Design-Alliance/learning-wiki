@@ -67,3 +67,4 @@ Partial-replication test in the same model: the low-performance-expectancy moder
 - [Among students with low performance expectations, self-first variety (a self-focused essay followed by other-focused letters) produced higher grades than other-first variety](uv-self-first-variety-low-expectations.md) — related
 - [In replication analyses, the variety conditions were particularly beneficial for students with low prior GPAs, while the same-type-only conditions had negligible effect sizes](uv-variety-benefits-low-prior-gpa.md) — related
 - [Timing of a single UV essay is moderated by prior performance: early UV essays help low performers, late UV essays help high performers](uv-timing-moderated-by-prior-gpa.md) — related
+- [Persistence benefits held regardless of disadvantaged students' prior performance, but GPA gains were greatest among students who struggled most in their first semester.](belonging-gains-greatest-among-struggling-students.md) — related

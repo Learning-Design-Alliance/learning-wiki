@@ -128,3 +128,4 @@ Open questions include durability (whether effects persist beyond the transition
 - [Self-affirmation improves school belonging (all eight assessing studies) and reduces disciplinary incidents, with effects stronger for belonging than psychological distress](affirmation-belonging-discipline-effects.md) — related
 - [Brief social-belonging interventions can produce long-lasting benefits for minority students](brief-social-belonging-interventions-long-lasting.md) — related
 - [A brief belonging reappraisal intervention raises sixth-grade GPAs and reduces failing grades during the middle school transition](belonging-reappraisal-improves-gpa-middle-school.md) — related
+- [Belonging uncertainty before college predicted lower first-year persistence among urban charter graduates](belonging-uncertainty-predicted-charter-persistence.md) — related

@@ -68,3 +68,4 @@ Aggregated-level data covered 6,871 schools and 128 school districts; correlatio
 - [Replicating White's 1982 procedures shows a slight decrease in the average SES-achievement correlation (.299 vs. .343)](ses-achievement-correlation-decline-since-white-1982.md) — related
 - [The type of achievement measure moderates the SES-achievement correlation, with single-subject measures yielding larger correlations than general achievement measures](achievement-measure-type-moderates-ses-correlation.md) — related
 - [SES longitudinally predicts later reading (r = 0.24), and phonological awareness and vocabulary jointly explain about 45% of that association](longitudinal-ses-predicts-reading-linguistic-skills-explain-variance.md) — related
+- [District socioeconomic status is positively associated with both third-grade scores and growth rates, but much more strongly with third-grade scores](reardon-2019-ses-weaker-growth-association.md) — related

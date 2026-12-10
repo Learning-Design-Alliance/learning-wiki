@@ -181,3 +181,4 @@ Two meta-analyses: the first (k=273 studies, N=365,915) examined the correlation
 - [Growth mindset shifts indirectly predicted higher final 10th-grade averages, though the total effect on grades was not significant](mindset-indirect-effect-grades.md) — related
 - [Brief pre-exam emotion regulation writing exercises significantly improve final examination performance for lower-income ninth-grade students](pre-exam-emotion-regulation-boosts-lower-income-exam-performance.md) — related
 - [Meta-analyses find negligible association between mindset scale scores and academic outcomes among undergraduates, unlike younger students](meta-analyses-negligible-mindset-outcome-undergrads.md) — related
+- [A prematriculation social belonging intervention raised first-year full-time enrollment among urban charter graduates, while growth mindset alone did not](prematriculation-belonging-raised-charter-graduate-enrollment.md) — related
