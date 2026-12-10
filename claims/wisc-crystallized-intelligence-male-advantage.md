@@ -68,3 +68,4 @@ Subtest-level meta-analysis (Table 2) of gC subtests; Vocabulary (d = 0.138) and
 - [Cognitive subdomains differ in association strength with SiN perception, from r = .18 (crystallized IQ, nonsignificant) to r = .39 (processing speed)](subdomain-associations-range-18-39.md) — related
 - [Gender differences on WISC subtests and factors are generally smaller or unchanged with newer WISC versions, never larger](wisc-newer-versions-smaller-gender-differences.md) — related
 - [Females outperform males on WISC processing speed (gS) with a medium advantage (d = -0.37), larger for Coding than Symbol search](wisc-processing-speed-female-advantage.md) — related
+- [WISC and key stage 1 scores contain similar information about pupils' cognitive development](wisc-ks1-measure-similar-cognition.md) — related

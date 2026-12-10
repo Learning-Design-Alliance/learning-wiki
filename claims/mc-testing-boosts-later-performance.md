@@ -56,3 +56,4 @@ Experiment using published SAT II materials (biology, chemistry, U.S. and world 
 - [A knowledge test taken 14 weeks after learning was as efficient as scheduled repetition activities for long-term recall](testing-effect-14-weeks-as-efficient-as-repetition.md) — related
 - [The article asserts that students practiced on OE questions can pick correct choices from distracters at least as well as MC-trained students, but the converse does not hold](oe-practice-transfers-to-mc-not-reverse.md) — related
 - [No significant condition differences appear on transfer multiple-choice answer selection, including NEI transfer MCQ, though the NEI MCQ estimate favored open-ended in the same direction (d=0.26).](no-significant-transfer-mcq-condition-differences.md) — related
+- [Practice testing substantially boosts student learning compared with rereading, especially when tests require recall from memory](practice-testing-boosts-retention-versus-rereading.md) — related

@@ -48,6 +48,7 @@ The article recommends delivering conflict-reducing practices through a short pr
 
 - [Pre-recorded Instructional Video](pre-recorded_instructional_video.md)
 - [Micro Flipped Classroom](micro_flipped_classroom.md)
+- [Start reconciliatory evolution instruction earlier, in high school](reconciliation-approach-start-in-high-school.md)
 
 ## Examples
 -

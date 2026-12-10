@@ -68,6 +68,7 @@ The commentary recommends that instructors "use frequent, low-stakes, cumulative
 - [Adopt programmatic assessment to diversify assessment and reduce reliance on high-stakes final examinations](programmatic-assessment-reduces-high-stakes-reliance.md)
 - [Provide retrieval practice with both multiple-choice and short answer formats, matching final test format, regardless of precise timing](retrieval-practice-classroom-implementation-recommendations.md)
 - [Use multiple or hybrid question formats, matching format to assessment purpose](multi-format-assessment-recommendations.md)
+- [Embed effective strategies in classroom routines: low-stakes review quizzes, cumulative exams, study planners, and mixed math problem sets](classroom-routines-embed-effective-strategies.md)
 
 ## Examples
 -

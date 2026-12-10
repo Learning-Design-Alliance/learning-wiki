@@ -58,3 +58,4 @@ Practitioner-guide assertion (expert interpretation, no empirical study reported
 - [Adaptive skill is becoming increasingly essential for life and work](adaptive-skill-essential-life-work.md) — related
 - [School reform toward making-centered curricula requires substantial adaptation of educators' skills and beliefs](maker-reform-requires-educator-adaptation.md) — a narrower finding that bears on this claim
 - [Instructors' strategies and beliefs were associated with the organization and trajectory in which they worked](organization-associated-with-instructor-beliefs.md) — related
+- [Teachers may positively value a subject-matter reform and believe they are implementing it while failing to actually implement it in their classrooms.](teachers-value-reform-but-fail-to-implement.md) — a narrower finding that bears on this claim

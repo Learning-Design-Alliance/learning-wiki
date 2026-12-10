@@ -82,3 +82,4 @@ Time-use survey of 311 current first-year students at Berea; 'the median student
 - [Indirect checks support instrument validity: ACT scores are balanced across first-year jobs and a test statistic of .949 does not reject the null](job-assignment-instrument-validity-berea.md) — related
 - [OLS estimates show that Berea College students who work more hours receive higher grade point averages](ols-positive-hours-grades-berea.md) — related
 - [Hours-grade estimates within each assigned first-year job are all positive, which the authors attribute to motivation-driven selection](within-job-ols-positive-motivation-berea.md) — related
+- [Age of school entry is endogenous: OLS estimates are negative, while instrumental variable estimation switches the sign from negative to positive](school-entry-age-endogenous-ols-negative-iv-positive.md) — related

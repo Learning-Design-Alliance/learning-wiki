@@ -69,3 +69,5 @@ Same SEM analysis of the survey data; the authors state 'the relative importance
 - [Students taught only evolution in high school show higher acceptance of evolution than peers taught creationism](high-school-evolution-only-higher-acceptance.md) — related
 - [Religiosity is the greatest predictor of whether a person accepts evolution, per research the essay reviews](religiosity-strongest-predictor-evolution-acceptance.md) — related
 - [Religious identity and religious service attendance are associated with lower acceptance of evolution](religious-students-lower-evolution-acceptance.md) — related
+- [Genesis interpretation and high school reaction to evolution predict pre-instruction evolution acceptance](genesis-interpretation-hs-reaction-predict-pre-acceptance.md) — related
+- [No measured demographic variable predicted change in evolution acceptance](no-demographic-predictors-of-acceptance-change.md) — related

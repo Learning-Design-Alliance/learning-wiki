@@ -186,3 +186,4 @@ Open questions include how the effect scales across media formats (static illust
 - [Twenty of 36 reviewed articles tested or recommended Mayer's multimedia learning principles, which the review treats as the foundation of the content domain](mayer-principles-foundation-content-domain-postgraduate-me.md) — a broader claim this one bears on
 - [A pictorial 'images' method allows teleportation to be explained to laypeople using only the simplest mathematics](pictorial-images-method-explains-teleportation-laypeople.md) — a narrower finding that bears on this claim
 - [Cognitive Load Theory effects constrain the design of multiple external representations in QIST teaching](clt-effects-constrain-mer-design-qist.md) — related
+- [Mental imagery benefits are limited to imagery-friendly material, though for willing students and suitable materials it likely does not hurt learning](imagery-benefits-limited-to-imagery-friendly-material.md) — related

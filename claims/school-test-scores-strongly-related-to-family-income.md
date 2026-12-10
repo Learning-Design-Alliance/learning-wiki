@@ -103,3 +103,5 @@ Observational analysis of 2019 data for Illinois schools plotted in Figure 1, re
 - [Enrollment in intensified ELA rises sharply with prior achievement, and higher-SES students are more likely to enroll at nearly every achievement level](enrollment-rises-sharply-prior-achievement-ses-gap.md) — related
 - [Low-SES children score lower than mid- or high-SES children on both behavioral engagement and reading achievement at every measured grade](ses-gaps-engagement-and-reading.md) — related
 - [State K-12 science standard grades correlate negatively with state religiosity and positively with educational attainment](state-standards-correlate-religiosity-education.md) — related
+- [In the ECLS-K application, student risks, SES, and neighborhood climate relate to school mean math proficiency, and private schools show less variance](ecls-k-covariates-school-mean-and-variance-math.md) — related
+- [District socioeconomic status is positively associated with both third-grade scores and growth rates, but much more strongly with third-grade scores](reardon-2019-ses-weaker-growth-association.md) — related

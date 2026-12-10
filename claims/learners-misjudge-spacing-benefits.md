@@ -144,3 +144,4 @@ Participants used a web-based programme to learn GRE-type vocabulary word pairs,
 - [Learners judged blocked, increasing, and interleaved practice schedules as equally effective despite different delayed outcomes](judgments-of-learning-no-differences.md) — related
 - [Participants judged massing more effective than spacing even when their performance favored interleaving](massing-judged-more-effective-despite-performance.md) — a narrower finding that bears on this claim
 - [No discernible test-score benefit has been found from working long blocks of similar practice problems in immediate succession](no-discernible-benefit-long-blocks-similar-problems.md) — related
+- [Interleaved practice produces much greater retention than massed practice in problem-solving domains, though benefits do not extend to all disciplines](interleaved-practice-improves-retention-mixed-domains.md) — related

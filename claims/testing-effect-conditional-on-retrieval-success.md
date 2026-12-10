@@ -89,3 +89,4 @@ Pairwise comparison at Phase 4 between the two tested conditions in the same con
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — a broader claim this one bears on
 - [Adding corrective feedback to weekend quizzes improved student performance on identical summative examination items between the first and second course iterations](quiz-feedback-improved-exam-item-performance.md) — a narrower finding that bears on this claim
+- [Retrieval practice alone (two rounds) did not enhance 48-h-delayed vocabulary test performance relative to restudying (Experiment 1)](exp1-no-testing-effect-without-keyword-48h.md) — related

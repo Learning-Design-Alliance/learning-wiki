@@ -140790,5 +140790,49 @@
  "interleaving\tblocking practice\tmixing practice": {
   "label": "interleaved vs blocked",
   "treatment_is_a": false
+ },
+ "explicit-instruction\tkeyword-present conditions\tkeyword-absent conditions": {
+  "label": "keyword-present vs keyword-absent",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treconciliation module on faith/evolution compatibility\tpre-instruction baseline": {
+  "label": "reconciliation instruction vs no reconciliation instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treconciliation module on faith/evolution compatibility\tpre-intervention baseline": {
+  "label": "reconciliation instruction vs no reconciliation instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treligion-specific reconciliation module\tpreinstruction baseline": {
+  "label": "reconciliation instruction vs no reconciliation instruction",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice of French vocabulary categories\tmassed within-category practice": {
+  "label": "interleaved vs massed",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice of comma-usage rules\tmassed practice of comma-usage rules": {
+  "label": "interleaved vs massed",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice of volume problems\tmassed practice by solid type": {
+  "label": "interleaved vs massed",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice of volume problems\tmassed practice of volume problems": {
+  "label": "interleaved vs massed",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved review of algebra rules\tmassed review of algebra rules": {
+  "label": "interleaved vs massed",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved review of algebra rules\treview of only the previous session's rule": {
+  "label": "interleaved vs single-rule review",
+  "treatment_is_a": true
+ },
+ "media-design\timagery for text\tbetter learning strategies": {
+  "label": "imagery for text vs better learning strategies",
+  "treatment_is_a": true
  }
 }

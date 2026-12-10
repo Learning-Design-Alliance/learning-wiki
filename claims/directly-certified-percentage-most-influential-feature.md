@@ -47,3 +47,4 @@ Permutation importance analysis of the deep learning models (Table 6, Figures 18
 ## Related Claims
 - [A deep learning model predicted the economic achievement gap with strong fit (R2 0.860), and higher Directly Certified Percentage was associated with a smaller economic gap](georgia-economic-achievement-gap-model-findings.md) — related
 - [A deep learning model predicted the White-Black racial achievement gap with moderate fit (R2 0.574), and higher student achievement scores were associated with a larger achievement gap](georgia-racial-achievement-gap-model-findings.md) — related
+- [Between-district economic segregation is more strongly associated with between-district test score variation than racial segregation](economic-segregation-stronger-than-racial-association.md) — related

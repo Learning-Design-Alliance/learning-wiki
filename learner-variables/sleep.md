@@ -13,7 +13,7 @@ generated:
 # Sleep
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 147 claims (93 show a difference, 34 mixed, 20 no difference) · 70 studies (37 associational, 23 causal, 8 review, 2 quant-synthesis), `q2`–`q3` · 20 of 70 report an effect size · 146 claims rest on one study
+> **Evidence** · 150 claims (96 show a difference, 34 mixed, 20 no difference) · 71 studies (37 associational, 24 causal, 8 review, 2 quant-synthesis), `q2`–`q3` · 21 of 71 report an effect size · 149 claims rest on one study
 
 ## Description
 Sleep is the period in which consciousness is suspended and the body and brain rest and recuperate. During sleep the brain consolidates memories, the body heals and recovers energy, and waste products of brain activity may be cleared. Its quantity, regularity and quality matter for nearly every aspect of cognition, as well as for physical and emotional well-being. When learners do not get enough good sleep, mood and cognitive skills suffer and focus is lost more easily. Sleep is measured with self-report and parent-report questionnaires on sleep habits, timing, quality and daytime sleepiness. The LVN treats it as relevant from pre-kindergarten to adulthood, and suggests extra cognitive supports, such as redirecting attention when a learner's mind wanders, for students who are short of sleep. It overlaps with [physical well-being](physical-wellbeing.md), of which adequate sleep is a part, and with [long-term memory](long-term-memory.md) through consolidation.
@@ -184,6 +184,9 @@ Sleep is the period in which consciousness is suspended and the body and brain r
 - [Selective REM sleep deprivation after training selectively impairs human procedural memory while declarative tasks are spared](../claims/rem-sleep-deprivation-impairs-procedural-memory.md) [+M] — learners who differ on it differ in outcomes
 - [Selective REM sleep deprivation mostly fails to impair retention of simple declarative materials](../claims/rem-deprivation-declarative-simple-materials-null.md) [-M] — learners who differ on it differ in outcomes
 - [Sleep occurring shortly after learning benefits retention more than sleep delayed by many hours](../claims/sleep-timing-after-learning-affects-retention.md) [+M] — learners who differ on it differ in outcomes
+- [Delaying high school start times by 55 min increased median school-day sleep duration by 34 min, measured objectively with wrist actigraphy](../claims/later-start-34-min-sleep-increase-school-days.md) [+W] — measured as an outcome of the instruction studied
+- [Delaying school start times significantly reduced adolescent social jet lag (difference in sleep timing between school and nonschool days)](../claims/later-start-reduces-social-jet-lag.md) [+M] — measured as an outcome of the instruction studied
+- [Later school start times were associated with lower daytime sleepiness in students](../claims/later-start-lower-daytime-sleepiness.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Sleep Timing Questionnaire** (Monk et al., 2003): self-report of sleep-wake patterns on weekdays and weekends.

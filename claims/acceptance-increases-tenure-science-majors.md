@@ -68,3 +68,4 @@ Same survey comparing science and non-science majors within each academic level;
 - [Religiosity and religious identity outweigh education in predicting college students' evolution understanding](religiosity-outweighs-education-evolution-understanding.md) — related
 - [Acceptance of evolution improved in two of three biology courses, but only seldom/never-attending students improved regardless of class](biology-course-gains-limited-to-low-religiosity.md) — related
 - [Student understanding of evolution is not associated, or only weakly associated, with acceptance of evolution](evolution-understanding-weakly-tied-to-acceptance.md) — related
+- [Genesis interpretation and high school reaction to evolution predict pre-instruction evolution acceptance](genesis-interpretation-hs-reaction-predict-pre-acceptance.md) — related

@@ -66,3 +66,4 @@ In the same mediation model, controlling for all effects, the relationship betwe
 ## Related Claims
 - [Prior Knowledge Predicts Curiosity Judgments](prior-knowledge-predicts-curiosity-judgments.md)
 - [Prior knowledge positively predicted JOLs for domain-relevant items](prior-knowledge-predicts-jols-domain-relevant.md) — related
+- [Mediating unfamiliar material with familiar individuals improves final-test performance even when the new information is conceptually unrelated to prior knowledge (Experiment 3)](unrelated-mediated-learning-aids-retention-exp3.md) — related

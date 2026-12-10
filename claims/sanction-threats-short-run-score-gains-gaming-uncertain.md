@@ -72,3 +72,4 @@ The same background statement notes that "the extent to which these test score i
 - [Low examinee effort is a major threat to valid uses of many test scores](low-examinee-effort-threat-to-score-validity.md) — related
 - [Single composite accountability indicators are susceptible to gaming and Campbell's Law corruption pressures](composite-indicators-gaming-campbells-law.md) — related
 - [Accountability sanction effects were not consistent across years and outcomes](ayp-effects-inconsistent-across-years-and-outcomes.md) — related
+- [Rewards or sanctions for schools with scores at either extreme primarily affect small schools and provide weak incentives to large ones](extreme-score-rewards-sanctions-fall-on-small-schools.md) — related

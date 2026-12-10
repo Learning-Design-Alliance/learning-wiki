@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 216 claims (150 show a difference, 47 mixed, 19 no difference) · 151 studies (35 associational, 31 review, 29 causal, 25 qualitative, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 13 of 151 report an effect size · 211 claims rest on one study
+> **Evidence** · 220 claims (154 show a difference, 47 mixed, 19 no difference) · 153 studies (35 associational, 31 causal, 31 review, 25 qualitative, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 14 of 153 report an effect size · 215 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].
@@ -257,6 +257,10 @@ Whether a learner expects to be treated as a full participant here — and how m
 - [School-level democratic climate and school-mean SES predict between-school variation in sense of community, while structural school characteristics do not](../claims/school-level-climate-and-ses-predict-sense-of-community.md) [+M] — learners who differ on it differ in outcomes
 - [Students' individual perception of a democratic school climate is the strongest predictor of their sense of community in school](../claims/individual-democratic-climate-predicts-school-sense-of-community.md) [+M] — learners who differ on it differ in outcomes
 - [The SRL narrative intervention did not produce group differences in perceived autonomy or perceived relatedness](../claims/srl-intervention-no-autonomy-relatedness-gains.md) [-W] — measured as an outcome of the instruction studied
+- [Belonging uncertainty before college predicted lower first-year persistence among urban charter graduates](../claims/belonging-uncertainty-predicted-charter-persistence.md) [+W] — learners who differ on it differ in outcomes
+- [Greater feelings of social and academic fit one year after intervention mediated the treatment's effect on disadvantaged students' enrollment through the third year.](../claims/social-academic-fit-mediates-persistence-gain.md) [+M] — measured as an outcome of the instruction studied
+- [The social belonging intervention increased disadvantaged students' social and academic integration, which mediated the enrollment effect in experiment 1](../claims/belonging-intervention-integration-mediated-enrollment-exp1.md) [+M] — measured as an outcome of the instruction studied
+- [The treatment eliminated the negative daily association between adversity and feelings of social and academic fit among disadvantaged students in the days after intervention.](../claims/belonging-treatment-decouples-daily-adversity-fit.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]
