@@ -49,3 +49,4 @@ Offline evaluation (Table 1, unseen-card columns) tests content-aware models on 
 - [KAR3L outperforms existing student models at predicting flashcard recall on seen cards, with the best AUC and calibration](kar3l-best-seen-card-recall-prediction.md) — related
 - [In a single-group pre-post simulation with no comparison group, KAR3L's recall prediction for a semantically related, unstudied flashcard rose from before to after one flashcard was correctly recalled](semantic-transfer-forgetting-curve.md) — related
 - [Retrieving a moderate number of similar cards improves unseen-card predictions, but retrieving too many harms all metrics](retrieval-k-tradeoff-recall-prediction.md) — related
+- [SINKT predicts responses to newly added, unseen questions better than existing KT models on the inductive KT task](sinkt-inductive-kt-unseen-questions.md) — related

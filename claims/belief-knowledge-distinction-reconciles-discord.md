@@ -69,3 +69,4 @@ Rasch analysis of the Australian survey shows ITEM 80 ('The principles of evolut
 - [Malaysian Muslim students' discord scores are inversely related to sophistication of epistemological beliefs](discord-inversely-related-epistemological-beliefs.md)
 - [Students at the Melbourne Islamic schools describe the school as a safe haven whose religious security supports their learning](islamic-school-safe-haven-supports-learning.md)
 - [Pupils' religiously grounded objections to the Big Bang cannot be simply resolved by citing scientific evidence](religious-objections-not-resolved-by-evidence.md) — related
+- [A reconciliation module increased evolution acceptance at five of eight religiously affiliated institutions, with gains varying across I-SEA subscales](reconciliation-module-evolution-acceptance-gains.md) — related

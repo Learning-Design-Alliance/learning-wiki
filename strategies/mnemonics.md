@@ -63,6 +63,9 @@ Mnemonics work by imposing meaningful organization on otherwise arbitrary associ
 - [Teach even-odd digit-pair-to-image encoding as a memory aid in educational and training programs](digit-image-pair-image-encoding-strategy.md)
 - [Have students create their own keywords, definitions, and visuals with technology](student-created-keywords-visuals-tablet.md)
 - [Use familiar songs as mnemonic devices for practicing and memorizing vocabulary](familiar-song-mnemonic-vocabulary-practice-strategy.md)
+- [Teach the method of loci as a four-step procedure: select a space with distinct locations, create vivid images, link them to locations, and retrieve by mental navigation](method-of-loci-four-step-procedure.md)
+- [Use insights from neuroimaging of mnemonic techniques to broaden memory improvement for the general population and the memory-impaired](mnemonic-technique-neuroimaging-memory-improvement-scope.md)
+- [Six-week home-based method-of-loci training regimen with adaptive list length and weekly supervised sessions](six-week-home-method-of-loci-training-regimen.md)
 
 ## Examples
 - **Keyword vocabulary instruction** — a Spanish learner links *pato* (duck) to the image of a pot with a duck in it; widely studied in foreign-language learning research.

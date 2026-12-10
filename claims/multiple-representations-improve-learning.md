@@ -151,3 +151,4 @@ This review addresses the "representation dilemma": students often must learn un
 - [Presenting material in multiple sensory modalities remains useful even though learning styles lack support](multimodal-presentation-still-useful.md) — related
 - [Students in multiple graphical representation conditions show greater adjusted delayed post-test gains than students in the single representation condition.](mgr-condition-delayed-posttest-association.md) — a narrower finding that bears on this claim
 - [Multiple graphical representations lead to better learning than a single graphical representation, provided that students receive self-explanation prompts](multiple-graphical-representations-benefit-with-self-explanation-prompts.md) — related
+- [Multiple cognitive mechanisms support MoL effectiveness, all of which align with the levels of processing framework](mol-mechanisms-levels-of-processing.md) — related

@@ -62,3 +62,4 @@ Second performance prediction test reproducing the in-the-wild scenario, where c
 - [R2DE estimates the IRT difficulty and discrimination of unseen multiple-choice questions from text with a relative MAE of 6.39% and 9.4% respectively](r2de-latent-trait-estimation-accuracy.md) — related
 - [A Random Forest regressor with question_only text encoding performed best for estimating both IRT latent traits in cross-validated model choice](r2de-random-forest-question-only-best.md) — related
 - [R2DE's relative difficulty-estimation error (8.23%) is smaller than that of recent NLP difficulty-prediction works, though this does not assure better performance across datasets](r2de-difficulty-error-smaller-than-prior-work.md) — related
+- [Multiple approaches to question difficulty estimation from text have been proposed in recent years, according to the survey](recent-approaches-qdet-proposed.md) — a broader claim this one bears on

@@ -50,3 +50,4 @@ Experiment 2 repeated one quarter of training instances of each rule while never
 - [Practice reduces latency and increases accuracy for practiced problems while novel-problem performance stays constant](practice-latency-accuracy-practiced-vs-novel-pyramid.md) — related
 - [Correct retrievals were faster and more accurate than restudied-only items at final test, but response speed did not differ between one and two prior tests](rt-advantage-prior-retrieval.md) — related
 - [Skill speed-up cannot be attributed entirely to example retrieval or entirely to increased rule use; both contribute](speedup-requires-both-rules-and-retrieval.md) — related
+- [Failure to report implicitly learned rules often reflects knowledge of instances or fragments of training stimuli rather than unconscious rules](unreportable-knowledge-instances-fragments.md) — related

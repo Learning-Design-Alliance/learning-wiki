@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 288 claims (176 show a difference, 62 mixed, 50 no difference) · 215 studies (121 associational, 53 causal, 17 review, 14 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 29 of 215 report an effect size · 286 claims rest on one study
+> **Evidence** · 289 claims (176 show a difference, 62 mixed, 51 no difference) · 216 studies (122 associational, 53 causal, 17 review, 14 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 29 of 216 report an effect size · 287 claims rest on one study
 
 ## How to read this page
 
@@ -417,6 +417,7 @@ A learner's economic and social position: family income or poverty (often measur
 - [The MOOC treatment showed positive and significant effects across student subgroups defined by ethnicity, gender, economic disadvantage, ELL status, special education status, and grade](../claims/mooc-effects-across-student-subgroups.md) [+M] — an instructional effect differs by group
 - [A $1,000 increase in family income raises children's combined math-reading test scores by 6% of a standard deviation in the short run (EITC instrumental variables estimate)](../claims/eitc-income-1000-raises-achievement-6-percent-sd.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Effects of family income on achievement are greater for more disadvantaged children, but the subgroup difference is statistically significant only by maternal education](../claims/income-effects-larger-for-disadvantaged-children.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Generational status, socioeconomic background, and family composition do not explain the ethnic differences in the assistance days–GPA association](../claims/family-background-not-explain-assistance-gpa-link.md) [-M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

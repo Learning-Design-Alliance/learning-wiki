@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-01
+source_checked: 2026-12-10
 sources:
   - id: szalay-et-al-2023
     resource: "https://doi.org/10.1039/d2rp00260d"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2023 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` After the first school year, Group 3 students who designed experiments guided by the scheme showed a significant positive effect on experimental design skills compared to the control group, with a printed Cohen's d of 0.28. [→ Szalay et al. 2023](#szalay-et-al-2023)

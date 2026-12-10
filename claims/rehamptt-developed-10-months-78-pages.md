@@ -9,7 +9,6 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-06
 recheck_by: 2028
 sources:
   - id: egen-c-2025
@@ -34,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2028: local conditions change quickly
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: local conditions change quickly
 
 ## Subclaims
 `q2 i?` An interdisciplinary team completed all content within the planned 8-month window and finished bilingual ILIAS implementation after 2 further months. [→ Egen C 2025](#egen-c-2025)

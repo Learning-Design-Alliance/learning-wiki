@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 sources:
   - id: van-den-berg-v-2017
     resource: "https://doi.org/10.3390/ijerph14101160"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Most teachers (n = 13) and principals (n = 7) considered PA breaks within or between academic lessons feasible, while integration of PA with academic subjects was suggested by fewer participants (5 teachers and 5 principals). [→ van den Berg V. 2017](#van-den-berg-v-2017)

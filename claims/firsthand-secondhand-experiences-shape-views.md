@@ -46,3 +46,4 @@ Discussion of Q2 findings from the interview study with 35 upper-division lab st
 
 ## Related Claims
 - [Students view fabrication-oriented activities as conditional features of experimentation that depend on available project resources](fabrication-activities-resource-dependent.md) — related
+- [What students were taught in high school shapes their views on what should be taught in high school](high-school-experience-shapes-should-be-taught-views.md) — a narrower finding that bears on this claim

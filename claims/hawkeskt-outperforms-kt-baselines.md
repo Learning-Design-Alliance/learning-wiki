@@ -75,3 +75,4 @@ Same comparative experiment, geography dataset result. The authors attribute the
 - [TSDR improves the AUC of six state-of-the-art KT backbones across nine real-world benchmark datasets](tsdr-improves-kt-backbone-auc-benchmarks.md) — related
 - [The slepemapy.cz answer logs capture varied prior knowledge, forgetting and short-term memory effects, and response time–correctness relations, per the authors' description](slepemapy-data-captures-prior-knowledge-forgetting-response-times.md) — related
 - [Temporal features like timestamps improve knowledge tracing: DKT-F outperforms DKT on XES3G5M](timestamps-improve-kt-dktf-vs-dkt.md) — related
+- [DKT achieved a 25% AUC gain over the previous best reported result on the Assistments benchmark (AUC 0.86 vs 0.69)](dkt-25-percent-auc-gain-assistments.md) — related

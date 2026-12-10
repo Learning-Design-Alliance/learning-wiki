@@ -140778,5 +140778,17 @@
  "formative-assessment\tsingle-encounter work-based assessment instruments\tnot stated": {
   "label": "single-encounter work-based assessment instruments vs no work-based assessment instrument",
   "treatment_is_a": true
+ },
+ "example-problem-sequencing\texpectimax curriculum planning eight exercises ahead (MDP-8)\tblocking and mixing curricula": {
+  "label": "adaptive curriculum planning vs blocking/mixing curricula",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\texpectimax planning with eight-exercise lookahead (MDP-8)\texpectimax planning with one-exercise lookahead (MDP-1)": {
+  "label": "longer lookahead vs shorter lookahead",
+  "treatment_is_a": true
+ },
+ "interleaving\tblocking practice\tmixing practice": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": false
  }
 }

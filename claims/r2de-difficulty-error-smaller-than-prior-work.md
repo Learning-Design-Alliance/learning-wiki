@@ -45,3 +45,4 @@ Comparison of relative difficulty-estimation error against recent NLP difficulty
 - [R2DE estimates the IRT difficulty and discrimination of unseen multiple-choice questions from text with a relative MAE of 6.39% and 9.4% respectively](r2de-latent-trait-estimation-accuracy.md) — related
 - [In reviewed studies, word embeddings and linguistic features were the strongest difficulty predictors, with combined features giving the best results (RMSE 22.45 vs ZeroR 23.65)](embeddings-linguistic-features-strongest-predictors.md) — related
 - [Latent traits estimated by R2DE from question text yield performance prediction close to IRT-estimated traits and generally outperform majority prediction](r2de-performance-prediction-accuracy.md) — related
+- [Multiple approaches to question difficulty estimation from text have been proposed in recent years, according to the survey](recent-approaches-qdet-proposed.md) — a broader claim this one bears on

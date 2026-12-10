@@ -56,3 +56,4 @@ Pearson correlations in the 147-student sample (Table 2). For uncertainty tolera
 - [Distress tolerance and intolerance of uncertainty are consistently associated with mental health problems](distress-tolerance-uncertainty-intolerance-associations.md) — related
 - [Conscientiousness exploratorily moderated the effect of ITS condition on subjective difficulty and enjoyment](conscientiousness-moderates-difficulty-enjoyment-adaptive-its.md) — related
 - [Extraversion correlates negatively with well-being decline in wartime students, though less strongly than emotional stability](extraversion-protective-wellbeing-wartime.md) — related
+- [Medical students with psychological distress show higher intolerance of uncertainty but no difference in tolerance of ambiguity](student-distress-uncertainty-not-ambiguity.md) — related

@@ -54,6 +54,7 @@ The article's implementable recipe for educational prompting: "a prompt was craf
 - [Use an iteratively crafted system prompt requiring one correct answer, three plausible distractors, no giveaway clues, parallel options, and mixed cognitive levels](llm-mcq-generation-prompt-template.md)
 - [Constrain LLM feedback prompts to physics content with a rubric and ideal-answer example](llm-feedback-prompt-constraints-strategy.md)
 - [Decomposed coding with a GPT-polished few-shot prompt for reliable LLM text classification](polished-few-shot-decomposed-coding-strategy.md)
+- [Prompt LLMs to simulate knowledge-deficient students by providing example MCQs, role-playing a predicting teacher, and leaving some rules unknown](prompt-engineering-simulating-knowledge-deficient-students.md)
 
 ## Examples
 -

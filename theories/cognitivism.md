@@ -13,7 +13,7 @@ generated:
 # Cognitivism
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 12 claims (9 for, 3 mixed) · 13 studies (4 associational, 3 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q3` · 1 of 13 report an effect size · 11 claims rest on one study
+> **Evidence** · 13 claims (10 for, 3 mixed) · 14 studies (4 review, 4 associational, 3 theoretical, 1 qualitative, 1 design), `q1`–`q3` · 1 of 14 report an effect size · 12 claims rest on one study
 
 ## Description
 Cognitivism emerged in the late 1950s as a reaction against behaviorism's refusal to look inside the "black box" of the mind. Rather than treating learning as a change in observable stimulus-response associations, cognitivists treat it as a change in internal mental structures — the way information is received, organized, stored, and retrieved. Learning is equated with discrete changes between states of knowledge, not with changes in the probability of a response, and the learner is viewed as an active participant who attends to, codes, transforms, rehearses, and stores information rather than merely reacting to it ([Ertmer & Newby, 2013](https://doi.org/10.1002/piq.21143)).
@@ -59,6 +59,7 @@ Cognitivism is the broader theoretical paradigm; [Information Processing Theory]
 - [Graduate students categorize introductory mechanics problems better than introductory students but not as well as physics faculty](../claims/grad-students-categorize-between-novices-and-faculty.md) [+W] — attached 2026-11-17 from Chandralekha Singh (2016), which proposed "Expert-novice differences in physics problem categorization: experts group by underlying principles, novices by surface features".
 - [Elementary students' internal thinking in geometry involves two types of distortion: process and product](../claims/distortion-process-product-types.md) [+W] — attached 2026-11-18 from F R Fiantika et al. (2018), which proposed "Internal representation framework of abstraction and distortion in geometry problem solving".
 - [Chess masters reproduce real game positions from brief exposure with high accuracy, but their advantage disappears with random board arrangements](../claims/chess-expert-memory-disappears-random-boards.md) [+W] — attached 2026-12-05 from Jill Larkin et al. (1980), which proposed "Pattern-indexed production systems and schemata as the mechanism of expert intuition"; tests this page's relationship.
+- [Failure to report implicitly learned rules often reflects knowledge of instances or fragments of training stimuli rather than unconscious rules](../claims/unreportable-knowledge-instances-fragments.md) [+W] — attached 2026-12-10 from Shanks et al. (1994), which proposed "Instance versus rule learning as a sound and meaningful taxonomy of human learning".
 
 ## Related Theories
 

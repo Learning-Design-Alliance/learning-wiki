@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 sources:
   - id: multi-society-consensus-contributors-2016
     resource: "https://doi.org/10.1177/1591019916636801"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A meta-analysis of the five thrombectomy trials showed the vast majority of thrombectomies were performed by experienced neurointerventionalists, and no trial enrolled physicians without previous mechanical thrombectomy experience. [→ Multi-society consensus contributors 2016](#multi-society-consensus-contributors-2016)

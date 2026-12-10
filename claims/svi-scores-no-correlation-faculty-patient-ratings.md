@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-11-22
+source_checked: 2026-12-10
 recheck_by: 2022
 sources:
   - id: hall-matthew-m-2019
@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r1` · `q2` · `i0`–`i1`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-22 (automated, 3 of 3 entries) · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 3 of 3 entries) · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i0` SVI scores did not correlate with faculty evaluation of professionalism (rho = 0.09, p=0.13). [→ Hall Matthew M. 2019](#hall-matthew-m-2019)

@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: dowker-a-2016
     title: Dowker A 2016
@@ -35,7 +35,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q3`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-02 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Children receiving Catch Up Numeracy made significantly greater numeracy standard score gains than the Business as Usual group, but neither differed significantly from the Matched Time group. [→ Dowker A 2016](#dowker-a-2016)

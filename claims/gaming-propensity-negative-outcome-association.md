@@ -51,3 +51,4 @@ FLPS outcomes submodel from the randomized trial (Section 5.2.2). The article re
 - [Students receiving personalized problems gamed the tutoring system less during the personalized unit, with no difference in a later unit](personalization-reduces-gaming-behavior.md) — related
 - [Gaming the system on problem-solving questions significantly predicted lower posttest and delayed posttest scores](gaming-problem-solving-predicts-lower-outcomes.md) — related
 - [Harmful gaming the system is correlated with disliking computers and disliking the tutor](harmful-gaming-linked-disliking-computers-tutor.md) — related
+- [Off-task behavior in Cognitive Tutor is associated with disliking computers, disliking mathematics, passive-aggressiveness, and marginally with low educational self-drive.](offtask-associated-negative-attitudes-computers-math.md) — related

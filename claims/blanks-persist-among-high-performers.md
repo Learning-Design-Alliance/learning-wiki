@@ -52,3 +52,4 @@ Subset analysis limited to students whose average of completed test items was a 
 - [First-generation college students leave more blank answers than non-first-generation students](first-gen-students-leave-more-blank-answers.md) — related
 - [URM students leave a larger fraction of exam answers blank than non-URM and white students in introductory physics courses](urm-students-leave-more-blank-answers.md) — related
 - [There is no significant gender difference in uncollected test item responses in introductory physics exams, correcting the authors' earlier finding](no-gender-difference-uncollected-items.md) — related
+- [A high course grade average is associated with more correct and fewer blank answers in both examinations](course-grade-average-correct-blank-answers.md) — related

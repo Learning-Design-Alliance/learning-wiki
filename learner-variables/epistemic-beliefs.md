@@ -13,7 +13,7 @@ generated:
 # Epistemic Beliefs
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 97 claims (67 show a difference, 19 mixed, 11 no difference) · 70 studies (18 causal, 16 qualitative, 11 design, 9 review, 8 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q3` · 6 of 70 report an effect size · 95 claims rest on one study
+> **Evidence** · 101 claims (70 show a difference, 20 mixed, 11 no difference) · 72 studies (19 causal, 16 qualitative, 11 design, 9 review, 9 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q3` · 6 of 72 report an effect size · 99 claims rest on one study
 
 ## Description
 Epistemic (or epistemological) beliefs are what a learner takes knowledge and knowing to be. Learners who see knowledge as certain, simple and given by authority tend to read conflicting sources less critically and to expect quick answers; learners who see it as tentative and evidence-based integrate sources and argue more. Beliefs are measured by questionnaires and interviews and vary by domain. They predict comprehension of conflicting texts and argumentation, moderate inquiry-based designs, and are an outcome that instruction in the nature of science or in sourcing can change.
@@ -133,10 +133,18 @@ Epistemic (or epistemological) beliefs are what a learner takes knowledge and kn
 - [Children with lower prior certainty beliefs benefited more from the intervention than those with higher prior certainty beliefs](../claims/lower-prior-certainty-benefited-more.md) [~M] — an instructional effect differs with it
 - [Justification-dimension epistemic beliefs increased on average from pre- to post-test in both assessment versions](../claims/justification-eb-mean-increase-inclusive-science.md) [+M] — measured as an outcome of the instruction studied
 - [Students learning with an extensive UDL environment did not outperform students learning in a multiple-representations environment on epistemic beliefs](../claims/udl-environment-no-outperformance-epistemic-beliefs.md) [-M] — measured as an outcome of the instruction studied
+- [BYUP students also reported discussions of their religion's history of discomfort with evolution and of the nature of science as influential](../claims/secondary-influences-religion-history-nature-of-science.md) [+M] — measured as an outcome of the instruction studied
+- [Domain-specific and topic-specific epistemic beliefs describe different facets of learning processes and outcomes](../claims/domain-topic-epistemic-beliefs-distinct-facets.md) [+M] — learners who differ on it differ in outcomes
+- [Domain-specific epistemic beliefs predict achievement and motivation in accounting and marketing more strongly than general epistemic beliefs](../claims/domain-specific-epistemic-beliefs-stronger-predictors.md) [+M] — learners who differ on it differ in outcomes
+- [Topic-specific epistemic beliefs add explanatory power beyond domain-specific beliefs for all outcomes except motivation in marketing](../claims/topic-specific-epistemic-beliefs-add-explanatory-power.md) [~M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Can instruction shift learners' views of how scientific knowledge is made and judged, and do the shifts last?* [Both instructional conditions produced statistically significant pre-test to post-test gains in NOS and SK views, with larger effect sizes in the experimental group](../claims/both-conditions-significant-prepost-gains-larger-experimental-effect-sizes.md) [+M]
 - *Do learners' beliefs about knowledge go with how they think and study, and with the kind of help they want?* [Reflective thinking dimensions correlate positively with learning process/expert knowledge, and most correlate positively with learning effort and negatively with innate/fixed ability and certainty of knowledge](../claims/reflective-thinking-correlates-epistemological-beliefs.md) [+M]
+
+## Examples
+
+- [Concentrate research on domain- and topic-specific epistemic beliefs rather than general beliefs](../strategies/research-focus-domain-topic-epistemic-beliefs.md)
 
 ## Related Learner Variables
 - [Self-Regulation](self-regulation.md)

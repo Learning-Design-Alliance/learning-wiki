@@ -68,3 +68,4 @@ An explicit scope restriction printed as a footnote to the second proof: the rel
 - [For two tests of the same trait with unequal reliabilities, the line of true correspondence is y = (σY/σX)√(rYY/rXX)·x, measured from the respective means](otis-1922-relation-line-with-reliabilities.md) — related
 - [The standard deviation of true scores equals the square root of the reliability coefficient times the standard deviation of obtained scores](otis-1922-true-score-sd-formula.md) — related
 - [When the selector variables are fallible, the optimum selection contour may appropriately be shifted to obtain more or fewer selectees.](fallible-selectors-contour-shifting-appropriate.md) — related
+- [Arguments for using multiple cutting scores are theoretically inapplicable when the selection measures are fallible](multiple-cutting-scores-inapplicable-fallible-measures.md) — related

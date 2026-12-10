@@ -51,3 +51,4 @@ Derivation allowing true scores of the two tests not to be identical traits, by 
 - [The standard deviation of true scores equals the square root of the reliability coefficient times the standard deviation of obtained scores](otis-1922-true-score-sd-formula.md) — related
 - [Preliminary findings indicate close correspondence between standard errors estimated from the derived formulae with plausible parameter values and standard errors obtained from fitting models to actual data.](csits-formulae-correspondence-actual-data.md) — related
 - [When the selector variables are fallible, the optimum selection contour may appropriately be shifted to obtain more or fewer selectees.](fallible-selectors-contour-shifting-appropriate.md) — related
+- [Arguments for using multiple cutting scores are theoretically inapplicable when the selection measures are fallible](multiple-cutting-scores-inapplicable-fallible-measures.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: becker-2025
     resource: "https://doi.org/10.1111/bjep.12738"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the full model, student teachers with prior teaching experience reported lower anxiety (β = −.19, p < .05) and slightly higher control appraisals (β = .20, p = .06); those coached by a trained cooperating teacher reported higher anxiety (β = .24, p < .05). [→ Becker 2025](#becker-2025)

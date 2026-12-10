@@ -50,3 +50,4 @@ Evaluation on the 470-question holdout test set of a dataset of 251,851 student 
 - [Simulated-response difficulty estimates match the accuracy of a traditional 1PL analysis using approximately 5,818 real student answers (about 22.87% of available data)](rmse-efficiency-5818-real-answers.md) — related
 - [The simulated-respondent approach recovers the guessing parameter c at correlation 0.48, far above regression baselines, suggesting it captures genuine response behavior](simulated-respondents-recover-guessing-parameter-048.md) — related
 - [An expanded 67-feature model of P(J) gave only a minor correlation improvement over the original feature set in ASSISTments.](expanded-feature-set-minor-improvement.md) — related
+- [Zero-shot LLaSA difficulty estimates show a high correlation with the regressed IRT curve derived from student question-solving records](zeroshot-llasa-correlates-irt-difficulty.md) — related

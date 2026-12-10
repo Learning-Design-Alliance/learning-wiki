@@ -49,3 +49,4 @@ A 2 (PPT availability) x 3 (response type) ANOVA on response patterns; correct r
 - [Slide provision reduces unprompted class attendance when attendance carries no grade consequence](slide-provision-reduces-unprompted-attendance.md) — related
 - [Academic engagement moderates the relationship between slide provision and exam performance](engagement-moderates-slide-provision-effect.md) — related
 - [Organisation is the only factor predicting exam scores in the slide-provided condition](organisation-predicts-y-ppt-scores.md) — related
+- [A high course grade average is associated with more correct and fewer blank answers in both examinations](course-grade-average-correct-blank-answers.md) — related

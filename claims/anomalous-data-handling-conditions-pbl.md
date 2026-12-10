@@ -47,3 +47,4 @@ From the stimulated recall protocols collected during problem analysis, the stud
 ## Related Claims
 - [Conceptual change by students during PBL problem analysis can be made visible in stimulated recall protocols](stimulated-recall-makes-conceptual-change-visible.md) — related
 - [PBL group discussion during problem analysis mainly concerns theory building, with less data exploration and meta-reasoning](pbl-discussion-mainly-theory-building.md) — related
+- [Only one of the seven responses to anomalous data changes the theory; the other six are theory-preserving responses that shield current beliefs](six-theory-preserving-responses-anomalous-data.md) — related

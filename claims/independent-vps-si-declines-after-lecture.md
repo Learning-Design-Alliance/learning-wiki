@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: fuoad-sura-ali-2022
     resource: "https://doi.org/10.1186/s12909-022-03831-8"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Among Group 1 students who received a lecture followed by an independent VP session, median situational interest differed significantly across repeated time points during the independent VPs, with a significant decline between 30 and 40 minutes. [→ Fuoad Sura Ali 2022](#fuoad-sura-ali-2022)

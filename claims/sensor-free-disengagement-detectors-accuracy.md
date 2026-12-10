@@ -89,3 +89,5 @@ Off-task behavior detection (Baker 2007, as reported here) relied solely on sema
 - [The gaming detector generalizes to new students, achieving A’ = 0.73 under leave-one-out cross-validation](gaming-detector-generalizes-new-students.md) — a narrower finding that bears on this claim
 - [Harmful gaming is behaviorally characterized by repeated errors on a specific problem step, rapid actions after errors, and clustered help requests on steps the student likely knows](harmful-gaming-behavioral-signature.md) — related
 - [Performance-based gaming is a major off-task behavior issue in intelligent tutoring systems](performance-based-gaming-major-its-issue.md) — related
+- [A machine-learned log-file detector identifies each student's prevalence of off-task behavior in Cognitive Tutor mathematics classrooms more accurately than a time-cutoff model.](log-file-offtask-detector-beats-time-cutoff.md) — related
+- [The machine-learned off-task detector distinguishes off-task behavior from on-task conversation better than a time-cutoff model, though imperfectly.](offtask-detector-distinguishes-ontask-conversation.md) — related

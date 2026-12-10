@@ -86,6 +86,7 @@ The micro flipped approach combines first exposure outside class with active lea
 - [Three deployment modes for a single-meeting quantum module: full, compressed, and flipped](three-deployment-modes-quantum-module.md)
 - [Flip lectures into vodcasts plus application workshops with immediate-feedback formative cases](vodcasts-workshops-cards-flipped-model.md)
 - [Use flipped classrooms in hazardous areas or where multi-shift schooling reduces class time](flipped-classroom-for-multi-shift-hazardous-areas-strategy.md)
+- [Deliver conflict-reducing practices through a short prerecorded video completed outside class](prerecorded-out-of-class-crp-video-strategy.md)
 
 ## Examples
 - **[Khan Academy](https://www.khanacademy.org)** — short single-concept videos with embedded practice; a ready-made micro-content library teachers assign before class.
