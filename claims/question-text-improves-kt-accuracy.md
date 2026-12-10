@@ -51,3 +51,5 @@ Controlled ablation experiment (RQ2, Table 2) comparing three input conditions: 
 - [Both BERT content embeddings and flashcard-level study features contribute to KAR3L's prediction accuracy and calibration](kar3l-ablation-content-and-history-both-help.md) — related
 - [Removing any single modality degrades CF–KG only moderately, with text removal causing the largest drop (NDCG 0.625 to 0.593)](cfkg-robust-modality-removal.md) — related
 - [The best textual encoder depends on text granularity: BERT for short concept texts, Vicuna when question descriptions are available](sinkt-encoder-choice-text-granularity.md) — related
+- [KC generation input ablations: correct student submissions are crucial, while incorrect solutions and very few submissions hurt KT performance](kc-generation-input-ablations-affect-kt-performance.md) — related
+- [In the full-data setting, no validation-selected semantic configuration exceeds baseline DKT test AUC on any evaluated dataset](semantic-initialization-no-fulldata-auc-gain.md) — related

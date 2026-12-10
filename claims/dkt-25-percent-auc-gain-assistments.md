@@ -54,3 +54,4 @@ Benchmark evaluation on the Assistments 2009-2010 public dataset with 5-fold cro
 - [AKT outperforms existing knowledge tracing methods on benchmark datasets in predicting future learner responses](akt-outperforms-kt-baselines-auc-benchmarks.md) — related
 - [Temporal features like timestamps improve knowledge tracing: DKT-F outperforms DKT on XES3G5M](timestamps-improve-kt-dktf-vs-dkt.md) — related
 - [Models integrating both question and KC representations outperform KC-only models on XES3G5M, with IEKT achieving the best AUC and accuracy](iekt-best-auc-xes3g5m-benchmark.md) — related
+- [KC-supervised fine-tuned BERT initialization yields small test-AUC gains over matched baselines on ASSISTments 2009 and 2012, with unchanged or lower accuracy](kc-supervised-bert-small-auc-gains.md) — related

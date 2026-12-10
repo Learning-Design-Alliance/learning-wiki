@@ -111,3 +111,4 @@ This systematic review looked at 20 studies of mnemonic interventions with 669 s
 - [Mnemonic instruction improves recall of social studies content in students with learning disabilities compared with traditional instruction](mnemonic-instruction-social-studies-recall-ld.md) — a narrower finding that bears on this claim
 - [Students using mnemonic strategies took longer to respond on science recall tasks than students in comparison groups](mnemonic-response-latency-delay.md) — a narrower finding that bears on this claim
 - [Students with learning problems rated mnemonic strategies as more helpful and reported greater willingness to reuse them than comparison-group students](mnemonic-student-acceptability-preferences.md) — related
+- [A mnemonic acronym speeds learning of an eight-step sequential task relative to learning without an acronym](mnemonic-acronym-faster-learning-sequential-task.md) — a narrower finding that bears on this claim

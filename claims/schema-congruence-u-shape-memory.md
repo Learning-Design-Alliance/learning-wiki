@@ -67,3 +67,4 @@ Review reports Cortese et al. (2019), a Stroop color-naming study with congruent
 - [Congruent new information is better remembered, though strongly surprising incongruent information can also be learned well](memory-congruency-effect-prior-knowledge.md) — a broader claim this one bears on
 - [In the laboratory experiment, next-day recognition was higher for congruent new-word meanings than for incongruent items, while day-1 performance showed the opposite pattern](exp1-recognition-congruent-over-incongruent.md) — possibly the same claim (merge candidate)
 - [Congruency enhanced item recognition of new descriptions in experiment 2 but not in experiment 1](congruency-item-recognition-exp2-only.md) — related
+- [Congruency advantage: the authors argue the PE memory benefit depends on excluding trained items from the response options](congruency-advantage-test-format-moderator.md) — related

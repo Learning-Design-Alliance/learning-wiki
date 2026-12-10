@@ -52,3 +52,4 @@ Paired t test within the n = 19 group reporting awakenings by word stimulation; 
 - [Unsupervised TMR of Dutch vocabulary during three nights of sleep at home does not generally improve memory for cued over uncued words](unsupervised-home-tmr-no-general-benefit.md) — related
 - [In the whole sample, home TMR benefits vocabulary memory only across the third night, for both remembered and newly gained words](tmr-night3-only-benefit-home.md) — related
 - [Sleep-disturbance group moderates the effect of unsupervised home TMR: significant cueing × disturbance-group interaction on vocabulary memory](tmr-sleep-disturbance-group-interaction.md) — related
+- [Odor cues presented during vocabulary learning at home and continuously during seven nights of sleep improve school vocabulary test performance](odor-cue-learning-sleep-school-vocabulary.md) — related

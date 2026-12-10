@@ -72,3 +72,4 @@ ROI subsequent memory analysis of first-test trials in the SST-T condition, back
 - [Brain activation during successful retrieval predicts whether the same word pair will be recalled correctly on a later test](retrieval-activation-predicts-later-recall.md) — related
 - [Right PFC and right PPC predict subsequent memory during retrieval but not during encoding, whereas left PFC, left PPC and bilateral hippocampus show encoding subsequent-memory effects](right-pfc-ppc-retrieval-only-subsequent-memory.md) — related
 - [Behavioral accuracy improved from 37% on Test 1 to 57% on Test 2, with 36% of Test 1-correct pairs lost by Test 2](test1-to-test2-accuracy-gain.md) — related
+- [Subsequent memory effects during object viewing did not differ between the choice and fixed conditions, including in hippocampal ROIs](no-differential-subsequent-memory-effects-object-viewing.md) — related

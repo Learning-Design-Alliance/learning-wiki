@@ -72,3 +72,5 @@ Qualitative case study visualizing relations among top-10 frequency skills learn
 - [DKVMN's correlation weights automatically discover underlying concepts of exercises without expert annotation](dkvmn-automatic-concept-discovery.md) — related
 - [Latent concepts discovered by GRATE are meaningful and go beyond the labeled topics in the data](grate-latent-concepts-beyond-topics.md) — related
 - [The article studies the extent to which prerequisite relations between knowledge concepts in MOOCs can be inferred automatically.](mooc-prerequisite-relations-auto-inferable.md) — a broader claim this one bears on
+- [The extracted directed exercise relation graph reveals a meaningful causal structure, such as Pie Charts 1 as a prerequisite for multiple exercises](dkt-extracted-dag-reveals-prerequisite-structure.md) — related
+- [Lower-triangular sparse transition matrices let prerequisite relationships among concepts be extracted purely from learner response data](prerequisite-relationships-from-response-data.md) — related

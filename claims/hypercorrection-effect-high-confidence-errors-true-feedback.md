@@ -49,3 +49,4 @@ Experiment 1, a laboratory study with 29 Columbia University students answering 
 - [Higher-confidence errors are more likely to reappear among retest responses, consistent with confidence reflecting memory strength](high-confidence-errors-stronger-in-memory.md) — related
 - [Participants hyper'correct' false feedback when they had erred initially, showing vulnerability to misinformation after errors](hypercorrection-false-feedback-after-errors.md) — related
 - [When told the truth value of feedback, false information following correct responses had no effect on final correct recall](informed-truth-value-eliminates-false-feedback-decrement.md) — related
+- [The hypercorrection effect persists over a 1-week delay: higher-confidence errors are more likely to be corrected at both short and long retention intervals](hypercorrection-effect-persists-one-week.md) — related

@@ -52,3 +52,5 @@ ANOVA on face recognition accuracy (hits minus false alarms) with factors pre-an
 - [Memory for incidental scholastic facts is worse when the facts are paired with pre-determined high- versus low-curiosity trivia questions across three task versions](high-curiosity-trivia-pairs-worse-scholastic-memory.md) — related
 - [Scholastic memory differed between task versions, with Early Anticipation outperforming Late Anticipation but not differing from Post Satisfaction](task-version-differences-scholastic-memory.md) — related
 - [Higher curiosity is associated with better memory for the correct answer](curiosity-associated-with-better-memory.md) — related
+- [Faces encoded during states of high curiosity are recognized better than faces encoded during low-curiosity states](curiosity-state-improves-incidental-face-recognition.md) — reports the opposite
+- [The one-day-delayed incidental recognition benefit for faces is specific to confidently recognized faces](delayed-incidental-recognition-advantage-confident-faces.md) — reports the opposite

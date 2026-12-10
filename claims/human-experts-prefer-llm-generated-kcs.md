@@ -86,3 +86,7 @@ The same procedure with three E-Learning instructional staff on 52 mismatched MC
 - [Human expert evaluators preferred original dataset KCs over LLM-generated KC annotations only 5% of the time](human-evaluators-prefer-llm-kc-annotations.md) — related
 - [Blind expert verification shows no overall preference for human over LLM qualitative coding when sources are judged symmetrically](blind-verification-no-overall-human-preference.md) — related
 - [Most author-assigned KCs appeared within the LLM's top five suggestions, but 21% of Chemistry and 38% of E-Learning MCQs matched none](llm-top-five-kc-suggestions-partial-match.md) — related
+- [LLM concept extraction produces excessive, redundant KC labels — 4.5 times more labels than the expert Skill model on ScienceQA](concept-extraction-redundant-kc-labels.md) — related
+- [Human evaluation finds LLM-generated KCs more interpretable than human-written KCs, with comparable mapping precision and equal-or-greater coverage](human-evaluation-llm-generated-kc-quality.md) — related
+- [LLM KC extraction produces superfluous labels with slightly different wording for questions a teacher would label with a single KC](llm-kc-labels-superfluous-wording.md) — related
+- [LLM simulated textbook KC extraction scaled to 646 MCQs fits student data significantly worse than the expert-designed KC model](llm-simulated-textbook-kc-worse-than-expert-model.md) — related

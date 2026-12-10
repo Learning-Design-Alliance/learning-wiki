@@ -89,3 +89,4 @@ Narrative synthesis: generative AI and chatbot-based virtual patients "more comm
 - [Early adopters use immersive VR simulation primarily to teach cognitive skills, with psychomotor skill teaching limited by haptic technology](vr-simulation-teaches-cognitive-skills-limited-psychomotor.md) — related
 - [Haptic technology with force feedback efficiently trained hand-eye coordination and spatial reasoning in junior dental students](haptic-technology-force-feedback-dental-training.md) — related
 - [Virtual technologies improved dental education outcomes in a majority of reviewed studies and were positively perceived by participants](vr-improves-dental-education-outcomes-review.md) — a broader claim this one bears on
+- [Meta-thematic analysis identified psychomotor effects of immersive VR: improving technical skills, increasing mind-muscle coordination, and improving fitness](immersive-vr-meta-thematic-psychomotor-effects.md) — related

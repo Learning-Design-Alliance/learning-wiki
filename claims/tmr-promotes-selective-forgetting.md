@@ -74,3 +74,4 @@ The review attributes to Whitmore and colleagues the finding that manipulating c
 - [TMR during REM sleep, but not SWS, reduces arousal ratings of negative emotional pictures](tmr-rem-reduces-emotional-arousal.md) — related
 - [TMR-SD auditory cues presented during sleep did not reliably weaken week-old spatial memories compared to uncued objects](tmr-sd-no-weakening-week-old-memories.md) — related
 - [A tutor can observe real student group behaviour by pretending to be inactive, with students typically forgetting the observer's presence after about half an hour](unobtrusive-tutor-observation-half-hour.md) — related
+- [Sounds associated with learned objects, replayed during non-REM sleep, improve later spatial recall of the cued objects' locations compared with uncued objects](auditory-cues-during-sleep-improve-spatial-recall.md) — related

@@ -49,3 +49,4 @@ Benchmark comparison on three datasets (MOOC, LectureBank, UCD) against general-
 - [Removing any ProPRL component reduces F1 on all three datasets, with multi-hop propagation having the largest overall impact](proprl-ablation-components-contribute.md) — related
 - [ProPRL incurs moderate overhead over DGCPL but remains lightweight, using under 40 MB GPU memory and under 0.18 seconds test-time inference](proprl-acceptable-computational-overhead.md) — related
 - [ProPRL is sensitive to learning rate but comparatively insensitive to its structural hyperparameters, with propagation depth around 5 capturing most multi-hop benefit](proprl-hyperparameter-sensitivity.md) — related
+- [LECDPR outperforms ten baselines on ACC, AUC and F1 across the UCD, LectureBank and MOOC prerequisite-prediction benchmarks](lecdpr-outperforms-baselines-three-datasets.md) — related

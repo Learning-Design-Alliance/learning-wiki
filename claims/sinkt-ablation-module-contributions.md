@@ -46,3 +46,4 @@ Ablation study (RQ3, Table 4) on all four datasets with variants SINKT-Linear, S
 - [Removing the cognitive load module causes the largest ablation performance drop, while state fusion has a smaller effect](cognitive-load-module-largest-ablation-drop.md) — related
 - [The best textual encoder depends on text granularity: BERT for short concept texts, Vicuna when question descriptions are available](sinkt-encoder-choice-text-granularity.md) — related
 - [Under data sparsity, SINKT's performance declines more gradually than baselines as training students decrease](sinkt-cold-start-gradual-decline.md) — related
+- [Ablation on UCD shows every LECDPR module contributes, with graph embedding and fusion removal reducing the model to a pure text-matching classifier](lecdpr-ablation-module-contributions.md) — related

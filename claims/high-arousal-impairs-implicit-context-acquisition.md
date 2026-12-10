@@ -49,3 +49,4 @@ The commentary reports a recent neurobehavioural experiment, citing Maran et al.
 - [With inter-object intervals held comparable, memory accuracy is significantly higher for the within-Mission/across-Spatial level than for the across-Mission/within-Spatial level](mission-beats-spatial-boundary-comparable-intervals.md) — related
 - [Crossing a spatial boundary shows no significant effect on temporal order memory accuracy, and no significant mission-by-spatial interaction, in the VR salesperson task](spatial-boundary-null-effect-vr-accuracy.md) — related
 - [Confidence in correct memory responses is higher when both spatial and mission boundaries are not crossed, with an interaction between the two boundary types](confidence-highest-within-both-boundaries-vr.md) — related
+- [Sequence memory is better for item pairs from the high-risk context, controlling for temporal distance](high-risk-context-sequence-memory.md) — reports the opposite

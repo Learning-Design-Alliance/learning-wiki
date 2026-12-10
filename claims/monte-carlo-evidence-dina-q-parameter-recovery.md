@@ -50,3 +50,4 @@ A Monte Carlo simulation study is reported supporting 'the accuracy of parameter
 - [The EM algorithm for the DINA model provides accurate parameter estimates in simulation, with estimated standard errors faithfully reflecting the variability of the estimates across samples.](em-algorithm-dina-accurate-parameter-estimates.md) — related
 - [A Bayesian DINA model converges successfully on educational response data with 91.3% sparsity where the EM algorithm failed](bayesian-dina-converges-sparse-data.md) — related
 - [With dependent attributes, Q-matrix estimation accuracy improves with sample size and with attribute correlation, and SCAD is nearly perfect even at sample size 500](simulation-dependent-attributes-qmatrix-recovery.md) — related
+- [SPARFA-Trace parameter estimation improves as the number of learners increases, remaining accurate even with 50 learners](sparfa-trace-parameter-estimation-scales-with-learners.md) — related

@@ -89,3 +89,5 @@ The effect is dependent on receiving immediate, non-punitive, and clear correcti
 - [N-coding groups were more confident of their wrong answers after instruction than the control group (p=0.016)](increased-wrong-answer-confidence-interactive-engagement.md) — related
 - [Higher-confidence errors are more likely to reappear among retest responses, consistent with confidence reflecting memory strength](high-confidence-errors-stronger-in-memory.md) — related
 - [Participants hypercorrect high-confidence errors: feedback following high-confidence errors is remembered better than feedback following low-confidence errors across all five experiments](hypercorrection-effect-high-confidence-errors-true-feedback.md) — related
+- [High-confidence errors are more likely than low-confidence errors to be reproduced on a final test given 1 week later](high-confidence-errors-reproduced-after-delay.md) — related
+- [The hypercorrection effect persists over a 1-week delay: higher-confidence errors are more likely to be corrected at both short and long retention intervals](hypercorrection-effect-persists-one-week.md) — related

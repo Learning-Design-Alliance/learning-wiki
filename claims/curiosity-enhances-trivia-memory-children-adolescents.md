@@ -57,3 +57,4 @@ ANOVA on proportion correctly recalled trivia answers in N = 60 participants (ch
 - [Participants rated pre-determined high-curiosity trivia questions as more curious than pre-determined low-curiosity questions, equally across task versions](manipulation-check-curiosity-ratings.md) — related
 - [Scholastic memory differed between task versions, with Early Anticipation outperforming Late Anticipation but not differing from Post Satisfaction](task-version-differences-scholastic-memory.md) — related
 - [Higher curiosity is associated with better memory for the correct answer](curiosity-associated-with-better-memory.md) — possibly the same claim (merge candidate)
+- [Answers to high-curiosity trivia questions are recalled better than answers to low-curiosity questions](curiosity-state-improves-trivia-answer-recall.md) — possibly the same claim (merge candidate)

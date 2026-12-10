@@ -53,3 +53,4 @@ Experiments (Stahl & Feigenson, 2015; 2017) in which the taught object had not p
 - [Infants' exploratory behavior after a core knowledge violation is tailored to the type of violation seen](violation-specific-hypothesis-testing-exploration.md) — related
 - [Impossible but not improbable events boost children's word learning, with step-like rather than graded performance](impossible-not-improbable-events-boost-learning.md) — related
 - [Infant look-away follows a U-shaped pattern of information content, consistent with maintaining intermediate rates of information absorption (Goldilocks effect)](infant-goldilocks-look-away-u-shaped.md) — related
+- [Violating trained valence expectations improves one-shot scene–word associative memory (Experiment 1: High PE better than Low PE, d = .57)](high-pe-inconsistent-pairing-better-3afc-exp1.md) — related

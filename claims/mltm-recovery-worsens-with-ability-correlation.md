@@ -73,3 +73,4 @@ Same simulation study, with Figure 3 scatterplots of generating versus estimated
 - [Estimated initial ability and modifiability show a negative bias in their correlation even when generated as uncorrelated](mrmlc-estimate-correlation-negative-bias.md) — related
 - [A partial Bayes factor cross-validation criterion identifies the generating MIRT model in simulation, though the M2PL also fits MLTM data closely](partial-bayes-factor-identifies-generating-mirt-model.md) — related
 - [A simulation study was conducted to evaluate parameter recovery for the item-family model](item-family-model-parameter-recovery-simulation.md) — related
+- [SPARFA-Trace parameter estimation improves as the number of learners increases, remaining accurate even with 50 learners](sparfa-trace-parameter-estimation-scales-with-learners.md) — related

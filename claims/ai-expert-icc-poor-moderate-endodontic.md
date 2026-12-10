@@ -52,3 +52,4 @@ Reliability analysis of the pilot study's 32 postoperative radiographs scored in
 - [Cohen's kappa indicates consistently low AI–expert agreement across all five endodontic criteria (all κ < 0.4; one criterion negative)](ai-expert-kappa-low-agreement.md) — related
 - [Pearson correlations between AI and expert scores are weak (all r < 0.3) and statistically non-significant across all five criteria](ai-expert-pearson-weak-nonsignificant.md) — related
 - [Item-level scoring consistency is poor for several subjective rubric items, with ICCs near or below 0.4](poor-item-level-icc-subjective-osce-items.md) — related
+- [Expert adjudication of discrepant q-entries split between the two sources, overriding ChatGPT-4o on attribute G4 and endorsing its coding on attribute D7](chatgpt4o-qmatrix-discrepancy-expert-adjudication.md) — related

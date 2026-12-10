@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 260 claims (166 show a difference, 57 mixed, 37 no difference) · 193 studies (71 causal, 44 associational, 34 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 40 of 193 report an effect size · 251 claims rest on one study
+> **Evidence** · 261 claims (167 show a difference, 57 mixed, 37 no difference) · 194 studies (72 causal, 44 associational, 34 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 40 of 194 report an effect size · 252 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -307,6 +307,7 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Both experimental and control groups improved on D2 attention performance over time, with the greater gain in the experimental group once pretest levels were controlled](../claims/both-groups-improved-d2-gain-greater-experimental.md) [+M] — measured as an outcome of the instruction studied
 - [Both training forms improved attention control in training and competition, with mixed effects on cognitive interference](../claims/shared-attention-control-improvement.md) [~M] — measured as an outcome of the instruction studied
 - [Visual attention gains from the maths app are independent of the intervention's mathematics learning gains](../claims/attention-gains-independent-of-math-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Two nights of 9-h recovery sleep were insufficient to return sustained attention and subjective sleepiness to baseline after a week of sleep restriction](../claims/cl-two-recovery-nights-insufficient.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

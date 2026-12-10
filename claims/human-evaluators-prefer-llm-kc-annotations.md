@@ -48,3 +48,5 @@ Human evaluation on 100 randomly selected XES3G5M questions: seven domain expert
 ## Related Claims
 - [Domain experts preferred LLM-generated KC labels over human-generated ones about two-thirds of the time across both domains](human-experts-prefer-llm-generated-kcs.md) — related
 - [KC annotations grounded in generated solution steps are preferred over annotations without solution steps, and larger LLMs annotate better](solution-step-grounded-kc-annotations-preferred.md) — related
+- [LLM concept extraction produces excessive, redundant KC labels — 4.5 times more labels than the expert Skill model on ScienceQA](concept-extraction-redundant-kc-labels.md) — related
+- [Human evaluation finds LLM-generated KCs more interpretable than human-written KCs, with comparable mapping precision and equal-or-greater coverage](human-evaluation-llm-generated-kc-quality.md) — related

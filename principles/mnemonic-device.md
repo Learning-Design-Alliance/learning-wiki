@@ -22,7 +22,7 @@ sources:
 # Mnemonic Device
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 23 claims (14 for, 6 mixed, 3 against) · 28 studies (10 causal, 9 quant-synthesis, 9 review), `q2`–`q4` · 12 of 28 report an effect size · 18 claims rest on one study
+> **Evidence** · 25 claims (15 for, 7 mixed, 3 against) · 29 studies (11 causal, 9 quant-synthesis, 9 review), `q2`–`q4` · 13 of 29 report an effect size · 20 claims rest on one study
 
 ## Conditional relationship
 
@@ -125,6 +125,8 @@ Learners, outcomes and comparisons differ across these claims (students with dis
 - [Across three experiments, retrieval practice without keywords showed no benefit (d = .06) and the catalytic testing × keyword interaction was reliable](../claims/combined-analyses-testing-keyword-interaction-reliable.md) [+W] — attached 2026-12-10 from Miyatsu et al. (2019), which proposed "Incorporate effective encoding techniques such as the keyword mnemonic prior to retrieval practice to augment its effectiveness for vocabulary learning"; tests this page's relationship.
 - [Mnemonic instruction improves recall of science facts in students with learning disabilities compared with questioning, free-study, and non-mnemonic instruction](../claims/mnemonic-instruction-science-facts-recall-ld.md) [+W] — attached 2026-12-10 from Lubin et al. (2016), which proposed "Model mnemonic technique use and explicitly teach application strategies, planning intensively, because effective implementation requires preparation"; tests this page's relationship.
 - [Mnemonic instruction improves recall of social studies content in students with learning disabilities compared with traditional instruction](../claims/mnemonic-instruction-social-studies-recall-ld.md) [+W] — attached 2026-12-10 from Lubin et al. (2016), which proposed "Model mnemonic technique use and explicitly teach application strategies, planning intensively, because effective implementation requires preparation"; tests this page's relationship.
+- [A mnemonic acronym speeds learning of an eight-step sequential task relative to learning without an acronym](../claims/mnemonic-acronym-faster-learning-sequential-task.md) [+W] — attached 2026-12-10 from Tara Radović et al. (2019), which proposed "Use mnemonic acronyms as learning supports for sequential procedures that must be performed from memory"; tests this page's relationship.
+- [A mnemonic acronym does not significantly improve speed or accuracy of uninterrupted execution of a learnt sequential task](../claims/acronym-no-benefit-uninterrupted-execution.md) [~W] — attached 2026-12-10 from Tara Radović et al. (2019), which proposed "Use mnemonic acronyms as learning supports for sequential procedures that must be performed from memory".
 
 ## Objective and learner-valued goal
 

@@ -52,3 +52,4 @@ Controlled lab experiment (N = 40) with feature search training among similar di
 - [Singleton search training induces value-driven relational attention regardless of target-distractor similarity](singleton-training-relational-attention-both-similarities.md) — reports the opposite
 - [Reward-associated distractors elicited attentional capture rather than suppression in Experiment 2c](reward-distractor-capture-not-suppression-exp2c.md) — related
 - [High-reward distractors matching trained feature values slow search RTs in singleton search training regardless of target-distractor similarity](value-driven-capture-trained-feature-values-singleton-search.md) — related
+- [Memory was better for High PE than Baseline once statistical power was increased (Experiment 2c), after a marginal effect in Experiment 2b](high-pe-beats-baseline-powered-exp2c.md) — related

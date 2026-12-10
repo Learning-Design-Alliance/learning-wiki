@@ -69,3 +69,4 @@ Same influence-graph technique applied to Khan Academy eighth-grade data: "The r
 - [DKVMN's correlation weights automatically discover underlying concepts of exercises without expert annotation](dkvmn-automatic-concept-discovery.md) — related
 - [On simulated students, RNN and LSTM knowledge tracing matched an oracle with perfect knowledge of model parameters without concept labels, while BKT prediction degraded as hidden concepts increased](dkt-matches-oracle-simulated-data.md) — related
 - [LSTM-based Deep Knowledge Tracing reached AUC 0.85 on Khan Academy eighth-grade math data, a notable improvement over standard BKT's AUC 0.68](dkt-lstm-auc-0-85-khan-math.md) — related
+- [Stabilized probing changes the top predicted knowledge components after concept 278, surfacing integer-operation exercises more directly relevant than the DKT method's geometry-related picks](stabilized-probing-changes-top-kc-predictions-concept-278.md) — related

@@ -52,3 +52,5 @@ Benchmarking experiment (RQ1) on the Eedi dataset with identical data splits acr
 - [Frontier LLMs barely exceed a trivial baseline on knowledge tracing, with the best model surpassing always-predict-correct by only about five percentage points](llms-barely-exceed-trivial-baseline-kt.md) — related
 - [In user cold-start scenarios, NTKT achieves higher F1 than baselines from the first interaction and personalises rapidly as history grows](ntkt-user-cold-start-fast-personalisation.md) — related
 - [DKT achieved a 25% AUC gain over the previous best reported result on the Assistments benchmark (AUC 0.86 vs 0.69)](dkt-25-percent-auc-gain-assistments.md) — related
+- [PSI-KT generalizes better to unseen learners than baselines, except on Junyi15 with fine-tuning](psi-kt-between-learner-generalization.md) — related
+- [In the full-data setting, no validation-selected semantic configuration exceeds baseline DKT test AUC on any evaluated dataset](semantic-initialization-no-fulldata-auc-gain.md) — related

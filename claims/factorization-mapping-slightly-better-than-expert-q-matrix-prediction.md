@@ -49,3 +49,4 @@ The chapter reports a comparison of the expert and matrix factorization mappings
 ## Related Claims
 - [Visual analysis shows the expert and factorization item-to-skill mappings share a relatively similar pattern, although differences arise](visual-similarity-expert-and-factorized-item-skill-mappings.md) — related
 - [LFA-discovered cognitive models outperformed both original in-use and best hand-generated models in all eleven DataShop datasets](lfa-discovered-models-beat-hand-generated-eleven-datasets.md) — a broader claim this one bears on
+- [AFM models built on KCluster-generated Q-matrices predict student responses better than the best expert-designed KC models in both e-learning datasets](kcluster-qmatrix-outperforms-expert-kc-prediction.md) — related

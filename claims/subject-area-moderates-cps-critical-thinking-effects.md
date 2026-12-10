@@ -75,3 +75,4 @@ Subgroup analysis by subject area (Table 4): mathematics (4 effect quantities, E
 - [Informal PjBL has a significantly greater impact for general science subjects than for engineering, mathematics, or STEM](general-science-subjects-greater-pjbl-impact.md) — reports the opposite
 - [Digital games showed positive effects across science, mathematics, and technology/engineering, with science highest (ES = 0.750) but no significant between-discipline difference](science-highest-es-subject-discipline.md) — related
 - [Peer-teacher agreement is significantly lower in medical/clinical subject areas than in social science/arts or science/engineering](medical-clinical-peer-assessment-lower-agreement.md) — related
+- [The effect of immersive virtual reality on academic achievement was largest in occupational safety (d = 2.124) and STEM (d = 0.700) among subject areas](immersive-vr-effect-size-subject-area-moderator.md) — related

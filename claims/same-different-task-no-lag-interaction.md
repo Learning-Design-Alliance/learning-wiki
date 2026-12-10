@@ -74,3 +74,4 @@ Experiment 3 analysis of words repeated within List 3, presented and tested in t
 - Verbal learning tasks with intervals filled with other to-be-learned items test the discriminative-contrast hypothesis rather than the spacing effect — related
 - Unintentional learning of word associations occurs when items co-occur in the focus of attention — related
 - [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](distributed-beats-clustered-and-massed.md) — related
+- [Difference affects memory without perceptual salience when sufficient item information is encoded to represent the differences among items](distinctive-trace-without-perceptual-salience.md) — related
