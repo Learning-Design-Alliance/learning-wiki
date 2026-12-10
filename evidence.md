@@ -6,10 +6,10 @@ What the wiki's evidence adds up to. Every number counts **distinct studies**, k
 
 ## In short
 
-The wiki holds **21,668 distinct studies** behind 94,900 claims. What they add up to (the sections below have the detail):
+The wiki holds **21,670 distinct studies** behind 94,903 claims. What they add up to (the sections below have the detail):
 
 - **Few studies can show a cause.** 32% are experiments or systematic reviews (`q3` or `q4`); only 1% are pre-registered trials or well-powered meta-analyses (`q4`). 58% are quasi-experiments, observational studies or narrative reviews, and 10% are case studies, opinion or theory.
-- **Few print an effect size.** 5,386 of 21,668 studies (25%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
+- **Few print an effect size.** 5,388 of 21,670 studies (25%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
 - **Strong work is not only trials.** 2,386 studies are rated `r3`, done well for their kind; 1,604 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
 - **Most findings stand alone.** 99% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
 - **Not all research reaches design.** 77% of studies, and 50% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
@@ -21,18 +21,18 @@ These figures describe two things at once: what education research has produced,
 
 | | |
 |---|---|
-| Claims | 94,900 |
-| Evidence entries | 113,288 |
-| Distinct studies | 21,668 |
-| Claims resting on one study | 93,788 (99%) |
+| Claims | 94,903 |
+| Evidence entries | 113,293 |
+| Distinct studies | 21,670 |
+| Claims resting on one study | 93,789 (99%) |
 | Claims with no coded evidence | 3 |
-| Studies reporting an effect size | 5,386 of 21,668 (25%) |
+| Studies reporting an effect size | 5,388 of 21,670 (25%) |
 
 **Studies by kind and rigour** (rigour is judged against the standard of the study's own kind, so an `r3` interview study and an `r3` trial are each strong for what they are; `r?` means the text available could not show it):
 
 | kind | r3 | r2 | r1 | r? | all |
 |---|---|---|---|---|---|
-| causal | 198 | 4,031 | 2,780 | 483 | 7,492 |
+| causal | 198 | 4,034 | 2,780 | 482 | 7,494 |
 | quant-synthesis | 274 | 533 | 98 | 151 | 1,056 |
 | review | 418 | 1,222 | 188 | 164 | 1,992 |
 | associational | 310 | 2,802 | 1,527 | 328 | 4,967 |
@@ -45,9 +45,9 @@ These figures describe two things at once: what education research has produced,
 
 | q1 case / opinion / theory | q2 quasi-experiment, observational, narrative review | q3 experiment or systematic review | q4 pre-registered RCT or well-powered meta-analysis |
 |---|---|---|---|
-| 2,137 (10%) | 12,625 (58%) | 6,668 (31%) | 238 (1%) |
+| 2,137 (10%) | 12,626 (58%) | 6,669 (31%) | 238 (1%) |
 
-**Studies per claim:** 0: 3, 1: 93,788, 2: 978, 3: 104, 4 or more: 27.
+**Studies per claim:** 0: 3, 1: 93,789, 2: 980, 3: 104, 4 or more: 27.
 
 Most claims rest on one study because of how the wiki grows: an extraction turns one article into claims, so every new claim starts with exactly one source, and gains a second only when a later article is merged into it. The single-study share measures how much merging remains, as much as it measures the literature.
 

@@ -10,6 +10,13 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ---
 
+## 2026-12-09
+
+* **Content**: [claims/birth-month-predicts-retention-all-grades](claims/birth-month-predicts-retention-all-grades.md) — Linked claims from Bedard & Dhuey (2006), doi:10.1162/qjec.121.4.1437
+* **Content**: [claims/rae-small-significant-effect-eighth-grade](claims/rae-small-significant-effect-eighth-grade.md) — Linked claims from Bedard & Dhuey (2006), doi:10.1162/qjec.121.4.1437
+* **Content**: [learner-variables/age-and-developmental-stage](learner-variables/age-and-developmental-stage.md) — Linked claims from Bedard & Dhuey (2006), doi:10.1162/qjec.121.4.1437
+* **Ingest**: [claims/relative-age-lowers-university-track-and-college-entry](claims/relative-age-lowers-university-track-and-college-entry.md) — Bedard & Dhuey (2006), The persistence of early childhood maturity, QJE, doi:10.1162/qjec.121.4.1437
+* **Ingest**: [claims/relative-age-lowers-maths-science-scores-grades-4-8](claims/relative-age-lowers-maths-science-scores-grades-4-8.md) — Bedard & Dhuey (2006), The persistence of early childhood maturity, QJE, doi:10.1162/qjec.121.4.1437
 ## 2026-12-10
 
 * **Ingest**: [strategies/stem-inquiry-based-learning-strategy](strategies/stem-inquiry-based-learning-strategy.md) — Ingested from oa-w4313436000 (A Framework for Incorporating the “Learning How to Learn” Approach in Teaching STEM Education) via eval_harness.py + ingest_extractions.py
@@ -3671,6 +3678,15 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ## 2026-12-04
 
+* **Claim**: [principles/productive-failure](principles/productive-failure.md) — Kapur (2008) Productive failure, Cognition and Instruction, doi:10.1080/07370000802212669 (conference version: Kapur 2006, ICLS): group-failure claim listed under further evidence
+* **Source**: [claims/productive-failure-group-failure-beats-structured-success](claims/productive-failure-group-failure-beats-structured-success.md) — Kapur (2008) Productive failure, Cognition and Instruction, doi:10.1080/07370000802212669 (conference version: Kapur 2006, ICLS): primary evidence entry, two subclaims, discussion
+* **Structure**: [claims/pf-vf-process-not-superior-to-vf-outcome](claims/pf-vf-process-not-superior-to-vf-outcome.md) — Related claim link to generating-solutions-beats-studying-peer-failures (Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107)
+* **Structure**: [claims/vf-process-outperforms-pf-conceptual-knowledge](claims/vf-process-outperforms-pf-conceptual-knowledge.md) — Related claim link to generating-solutions-beats-studying-peer-failures (Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107)
+* **Structure**: [claims/vf-high-as-effective-as-pf](claims/vf-high-as-effective-as-pf.md) — Related claim link to generating-solutions-beats-studying-peer-failures (Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107)
+* **Claim**: [principles/productive-failure](principles/productive-failure.md) — Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107: vicarious-failure comparison listed under further evidence
+* **Source**: [claims/rsm-diversity-correlates-with-pf-learning](claims/rsm-diversity-correlates-with-pf-learning.md) — Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107: solution-count correlations added as evidence
+* **Source**: [claims/productive-failure-improves-conceptual-learning](claims/productive-failure-improves-conceptual-learning.md) — Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107: evidence entry re-read from the full text (n, d values, procedural F, i3, r2)
+* **Ingest**: [claims/generating-solutions-beats-studying-peer-failures](claims/generating-solutions-beats-studying-peer-failures.md) — Kapur (2014) Productive failure in learning math, doi:10.1111/cogs.12107: new claim (Study 2, PF vs VF vs DI)
 * **Ingest**: [strategies/novice-structured-vp-solving-strategy](strategies/novice-structured-vp-solving-strategy.md) — Ingested from oa-w2236389059 (The effect of constructing versus solving virtual patient cases on transfer of learning: a randomized trial) via eval_harness.py + ingest_extractions.py
 * **Ingest**: claims/transfer-in-only-assessment-limit (removed 2026-12-04) — Ingested from oa-w2236389059 (The effect of constructing versus solving virtual patient cases on transfer of learning: a randomized trial) via eval_harness.py + ingest_extractions.py
 * **Ingest**: [claims/expertise-reversal-vp-construction-hypothesis](claims/expertise-reversal-vp-construction-hypothesis.md) — Ingested from oa-w2236389059 (The effect of constructing versus solving virtual patient cases on transfer of learning: a randomized trial) via eval_harness.py + ingest_extractions.py

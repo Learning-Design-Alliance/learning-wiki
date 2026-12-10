@@ -31,7 +31,7 @@ sources:
 # Explicit Instruction: Math Strategies
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (21 for, 5 mixed, 2 against) · 37 studies (22 causal, 5 review, 4 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 8 of 37 report an effect size · 20 claims rest on one study
+> **Evidence** · 28 claims (21 for, 5 mixed, 2 against) · 37 studies (22 causal, 5 review, 4 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 9 of 37 report an effect size · 20 claims rest on one study
 
 ## Conditional relationship
 

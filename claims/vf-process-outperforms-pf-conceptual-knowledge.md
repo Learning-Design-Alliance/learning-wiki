@@ -5,8 +5,8 @@ description: "Observing the complete problem-solving-and-failing process (VF-pro
 id: vf-process-outperforms-pf-conceptual-knowledge
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-15
+  by: "process:article-ingest"
+  at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2021
 source_checked: 2026-10-20
@@ -46,6 +46,7 @@ Randomized experiment with N = 173 secondary students assigned to PF, VF-process
 
 
 ## Related Claims
+- [Generating solutions before instruction beat studying peers' failed solutions on conceptual understanding and transfer, while studying them beat instruction first on conceptual understanding only](generating-solutions-beats-studying-peer-failures.md) — reports the opposite, with a different vicarious condition
 - [PF students reported more awareness of knowledge gaps than example observers, but awareness of knowledge gaps did not correlate with conceptual knowledge acquisition](knowledge-gap-awareness-not-linked-to-learning.md) — related
 - [Prior knowledge moderated the VF-process advantage over PF: the benefit of observing the process grew with prior knowledge, while in the PF condition prior knowledge showed only a small, non-significant correlation with post-test performance](prior-knowledge-moderates-vf-process-vs-pf.md) — related
 - [Students who generated their own solutions or observed the full process did not significantly outperform students who only viewed the outcomes of failed solution attempts on conceptual knowledge](pf-vf-process-not-superior-to-vf-outcome.md) — reports the opposite

@@ -29,7 +29,7 @@ grain_size: unit
 # Problem-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 206 claims (94 for, 97 mixed, 15 against) · 116 studies (44 causal, 33 quant-synthesis, 13 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 28 of 116 report an effect size · 201 claims rest on one study
+> **Evidence** · 206 claims (94 for, 97 mixed, 15 against) · 116 studies (44 causal, 33 quant-synthesis, 13 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 29 of 116 report an effect size · 201 claims rest on one study
 
 ## Description and scope
 
@@ -386,7 +386,7 @@ Problem-Based Learning uses an authentic or ill-structured problem to drive inqu
 # Problem-Based Learning (PBL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 10 studies (4 causal, 2 qualitative, 2 theoretical, 1 quant-synthesis, 1 review), `q2`–`q4` · 0 of 10 report an effect size · 3 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 mixed) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 Problem-Based Learning is a pattern that organizes a course, unit, or module around a complex problem that learners must investigate and respond to. Instead of teaching all required content first, the pattern uses the problem to generate the need for inquiry, evidence gathering, collaboration, and explanation. Learners identify what they need to know, research relevant information, test ideas, and refine proposed responses.

@@ -25,7 +25,7 @@ sources:
 # Direct Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 61 claims (33 for, 24 mixed, 4 against) · 60 studies (27 causal, 14 quant-synthesis, 12 review, 5 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 17 of 60 report an effect size · 54 claims rest on one study
+> **Evidence** · 61 claims (33 for, 24 mixed, 4 against) · 60 studies (27 causal, 14 quant-synthesis, 12 review, 5 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 18 of 60 report an effect size · 54 claims rest on one study
 
 ## Description and scope
 
@@ -264,7 +264,7 @@ Direct instruction is the short-form canonical pattern for explicit explanation,
 # Explicit Teaching
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Explicit teaching is the short-form canonical pattern for clearly stating goals, demonstrating performance, and guiding practice.
@@ -288,7 +288,7 @@ Explicit teaching is the short-form canonical pattern for clearly stating goals,
 # Direct Instruction's distinctive teaching practices: scripted presentation, small groups, unison responding, signals, pacing, correction procedures, and oral reading
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 According to the article, Watkins (1988) identified the practices that distinguish Direct Instruction from more traditional approaches. The article lists them as "scripted presentation, small groups,unisonresponding,signals,pacing,correction procedures and oral reading." These lesson-level routines structure how teachers present material, how students respond, and how errors are corrected during instruction.
@@ -328,7 +328,7 @@ According to the article, Watkins (1988) identified the practices that distingui
 # Hunter's Effective Teaching Model
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Madeline Hunter combined a number of direct-instruction techniques into a single, comprehensive approach she called **mastery teaching** (distinct from the separate term "mastery learning") or the **effective teaching model** (M. Hunter, 1982; R. Hunter, 2004). Its features span before, during, and after a lesson.

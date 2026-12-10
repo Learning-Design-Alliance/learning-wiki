@@ -7,13 +7,13 @@ canonical: true
 status: review
 generated:
   by: "process:article-ingest"
-  at: 2026-11-05
+  at: 2026-12-09
 ---
 
 # Age and Developmental Stage
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 292 claims (190 show a difference, 64 mixed, 38 no difference) · 242 studies (99 associational, 51 causal, 33 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 32 of 242 report an effect size · 289 claims rest on one study
+> **Evidence** · 294 claims (192 show a difference, 64 mixed, 38 no difference) · 243 studies (99 associational, 52 causal, 33 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 33 of 243 report an effect size · 291 claims rest on one study
 
 ## Description
 Age and developmental stage cover a learner's chronological age, grade level, and the cognitive, language and social development that comes with them. Research uses them as a predictor (growth curves, when skills emerge), as a moderator (an approach that works for older students but not younger ones, or for adults but not children) and to define a population (early childhood, adolescents, adult learners). Age is often a stand-in for what actually matters, such as prior knowledge, reading skill or self-regulation, so a finding that differs by age is a reason to ask which of those it reflects.
@@ -34,6 +34,8 @@ Age and developmental stage cover a learner's chronological age, grade level, an
 <!-- Claims reporting findings about this variable, with evidence tags -->
 - [A practitioner digest asserts, without cited studies, that no research evidence suggests older adults cannot succeed in learning another language](../claims/no-evidence-older-adults-cannot-learn-language.md) [-W] — learners who differ on it differ in outcomes
 - [A relationship exists between students' relative age among their peers and their probability of disability classification](../claims/relative-age-relates-disability-classification.md) [+W] — learners who differ on it differ in outcomes
+- [Being among the youngest in a school grade lowers the chance of being on a university-preparatory track and of entering a four-year college](../claims/relative-age-lowers-university-track-and-college-entry.md) [+M] — learners who differ on it differ in outcomes
+- [Children who are among the youngest in their school grade score lower in mathematics and science at grades 4 and 8 across OECD countries, and the gap shrinks but persists](../claims/relative-age-lowers-maths-science-scores-grades-4-8.md) [+M] — learners who differ on it differ in outcomes
 - [Absenteeism severity varies by grade level, peaking in kindergarten, middle school, and 12th grade](../claims/absenteeism-severity-grade-level-pattern.md) [+M] — learners who differ on it differ in outcomes
 - [Academic and nonacademic skills developed in preschool and early elementary years are foundational to important longer-term outcomes](../claims/early-years-skills-foundational-longer-term-outcomes.md) [+W] — learners who differ on it differ in outcomes
 - [Achievement growth patterns between Catholic and public school students varied by age and subject](../claims/sector-growth-patterns-vary-age-and-subject.md) [~W] — an instructional effect differs with it

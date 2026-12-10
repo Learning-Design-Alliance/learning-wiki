@@ -5,10 +5,10 @@ description: Diversity of student-generated representations and solution methods
 id: rsm-diversity-correlates-with-pf-learning
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-18
+  by: "process:article-ingest"
+  at: 2026-12-04
 evidence_strength: moderate
-newest_evidence: 2012
+newest_evidence: 2014
 sources:
   - id: manu-kapur-2012
     resource: "https://doi.org/10.1007/s11251-012-9235-4"
@@ -18,16 +18,27 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: kapur-2014
+    resource: "https://doi.org/10.1111/cogs.12107"
+    title: "Kapur, M. (2014). Productive failure in learning math. *Cognitive Science, 38*(5), 1008–1022. [doi:10.1111/cogs.12107](https://doi.org/10.1111/cogs.12107)"
+    author: Kapur, M.
+    q: 2
+    i: "?"
+    n: 74 productive-failure students (37 per study)
+    kind: associational
+    rigour: 2
 ---
 
 # Diversity of student-generated representations and solution methods is significantly correlated with learning from PF
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 2 studies · 1 review `r2`, 1 associational `r2` · `q2`–`q3` · n=74 productive-failure students (37 per study)
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The diversity of student-generated RSMs significantly correlates with how much students learn from productive failure. [→ Manu Kapur 2012](#manu-kapur-2012)
+
+`q2 i?` In two randomized studies of standard deviation, the number of solutions ninth-graders generated before instruction correlated with their immediate post-test conceptual understanding (r = .65 and .82) and transfer (r = .81 and .88), but not with procedural knowledge; the same correlations were not found in the instruction-first condition. [→ Kapur 2014](#kapur-2014)
 
 ## Evidence
 
@@ -40,6 +51,14 @@ Manu Kapur, Nikol Rummel. (2012). Productive failure in learning from generation
 Replication within Kapur's classroom-based variance study with 9th-graders: the editorial reports the correlation between RSM diversity and PF learning was replicated. No effect size is printed.
 
 > "Interestingly, Kapur also replicated the ﬁnding that the diversity of student-generated RSMs is signiﬁcantly correlated with how much students learn from PF."
+
+### Kapur 2014
+
+Kapur, M. (2014). Productive failure in learning math. *Cognitive Science, 38*(5), 1008–1022. [doi:10.1111/cogs.12107](https://doi.org/10.1111/cogs.12107)
+
+`q2 · correlations within the productive-failure arm of two randomized experiments` · `i? · correlations, not a standardised difference: r=.65 and .82 conceptual, .81 and .88 transfer` · `n=74 productive-failure students (37 per study)` · `associational · r2`
+
+In both studies of the article, ninth-graders in India worked alone for an hour on a data problem about standard deviation before being taught it, producing about six solutions each (M = 6.08 and 6.15). The author counts the solutions a student generated as a proxy for how far the student activated and differentiated prior knowledge. That count correlated with conceptual understanding (Study 1, r = .65; Study 2, r = .82) and transfer (r = .81 and .88) on a post-test taken immediately after the lesson, but not with procedural knowledge; there were no such correlations in the instruction-first condition. The article counts solutions, not their diversity of representation, and the correlations are within a condition, so they do not show that more solutions cause more learning. In the same article, the number of evaluations written by students who studied peers' solutions did not correlate with their scores.
 
 ## Discussion
 
