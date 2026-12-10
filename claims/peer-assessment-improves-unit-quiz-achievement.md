@@ -89,3 +89,4 @@ Crossover RCT in a large introductory statistics class using within-student comp
 - [Any clicker participation outperforms absence on exam questions, but the lowest quartile sees no significant benefit](any-clicker-pattern-beats-absence-except-lowest-quartile.md) — related
 - [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) — related
 - [Critical reflection during peer evaluation of peer presentations does not significantly improve quiz performance in a physics senior seminar](critical-reflection-peer-evaluation-no-quiz-gain.md) — related
+- [Questions revised using generative students' signals received significantly higher scores in a classroom experiment](generative-students-revised-question-score-increase.md) — related

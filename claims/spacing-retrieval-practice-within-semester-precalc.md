@@ -56,3 +56,4 @@ Within-subjects ANOVA of final-exam proportion correct in a precalculus course f
 - [Spaced recall quizzing improves long-term retention even when immediate feedback is not provided](testing-effect-persists-without-immediate-feedback.md) — related
 - [Spaced quizzing reduces overall performance on calculus practice quizzes relative to massed quizzing](spacing-reduces-quiz-practice-performance.md) — related
 - [Regular low-stakes tests during the semester support knowledge retention better than single high-stakes final examinations](low-stakes-regular-tests-beat-final-exams-for-retention.md) — related
+- [Secondary classes with weekly quizzes scored better on final exams than classes with only one or two quizzes](rosenshine-weekly-quizzes-better-final-exams.md) — related

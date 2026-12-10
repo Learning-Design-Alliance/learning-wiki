@@ -49,6 +49,7 @@ The article describes "a novel human-machine collaboration annotation collaborat
 - [Instruction-guided LLM annotation with human-in-the-loop prompt refinement for large-scale interaction labeling](instruction-guided-llm-annotation-interaction-labels.md)
 - [Use iterative prompt engineering mirroring human coders' labeling processes to refine LLM classification prompts](iterative-prompt-engineering-mirroring-human-coder-refinement.md)
 - [Future directions: fine-tuning on human-refined frameworks and hybrid human–LLM or multi-agent annotation systems](future-hybrid-human-llm-annotation-systems.md)
+- [Lightweight Expert-in-the-Loop prompt calibration for Q-matrix generation](lightweight-expert-in-the-loop-prompt-calibration.md)
 
 ## Examples
 -

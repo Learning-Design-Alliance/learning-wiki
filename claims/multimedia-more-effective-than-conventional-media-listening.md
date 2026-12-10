@@ -68,3 +68,4 @@ Quasi-experimental classroom study with three experimental and three control cla
 - A cited quasi-experimental study found no visible listening-comprehension difference for multimedia use, though experimental students were more motivated — reports the opposite
 - [Multimedia-assisted teaching produces no statistically significant difference in college English test scores compared with traditional classroom teaching](multimedia-no-score-advantage-college-english.md) — related
 - [Grade 12 students using InoChemLaW achieved higher post-test learning achievement than students using ConChemLaW, with a significant difference](inochemlaw-higher-cognitive-achievement.md) — a narrower finding that bears on this claim
+- [Students taught Arabic with multimedia presentation reported higher learning motivation than students taught with conventional media](multimedia-presentation-higher-arabic-motivation.md) — related

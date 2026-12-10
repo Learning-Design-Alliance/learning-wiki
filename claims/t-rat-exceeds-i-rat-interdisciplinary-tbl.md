@@ -96,3 +96,4 @@ Within-phase-2 process measure from the 49-student study: team consensus answers
 - [Both course sections show the same team-over-individual RAT trend despite a significant difference in scores between the sections](rat-section-difference-same-trend.md) — related
 - [TBL sessions improved knowledge acquisition: tRAT and end-of-session test scores were significantly higher than iRAT scores (p < 0.0001).](tbl-improved-knowledge-acquisition-irat-comparison.md) — related
 - [Team readiness assurance test (TRAT) scores are significantly higher than individual readiness assurance test (IRAT) scores in an interprofessional TBL session](tbl-trat-scores-significantly-higher-than-irat.md) — a broader claim this one bears on
+- [Instructional style was positively correlated with team readiness assurance test (TRAT) scores after adjustment](instructional-style-positively-correlated-trat.md) — related

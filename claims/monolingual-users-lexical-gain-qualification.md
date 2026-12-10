@@ -48,3 +48,4 @@ Authors' interpretation (type e) in the discussion section, not a directly teste
 - [Bilingual (E-P) desk dictionaries are the most frequently used type and bilingual (P-E) desk and mobile dictionaries the least favored among Iranian upper-intermediate learners](bilingual-ep-desk-dictionary-most-used.md) — related
 - [Dictionary type used is significantly associated with lexical proficiency in writing among upper-intermediate Iranian EFL learners](dictionary-type-associated-lexical-proficiency-writing.md) — related
 - [Skill in dictionary use correlates strongly with lexical proficiency in writing](dictionary-use-skill-correlates-lexical-proficiency.md) — related
+- [Bilingual dictionaries or glossaries show no positive effect on ELLs' performance, with effects moderated by study design](bilingual-dictionaries-glossaries-null-effect-design-moderated.md) — related

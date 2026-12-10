@@ -56,3 +56,4 @@ Post-instruction survey of 40 intermediate Turkish learners of English in a flip
 - Iraqi EFL learners held predominantly positive attitudes toward flipped classroom instruction — related
 - [K-12 student attitudes toward flipped classrooms are mixed: generally satisfied, but some studies report significantly lower satisfaction than traditional classrooms](k12-flipped-classroom-attitude-mixed.md) — related
 - [Female English majors in both flipped courses reported positive attitudes and satisfaction toward the flipped learning model](positive-student-attitudes-toward-flipped-learning.md) — a narrower finding that bears on this claim
+- [Most flipped-classroom electronics students reported positive views, and peer discussion helped both lower-graded and higher-graded students](flipped-electronics-student-perceptions.md) — related

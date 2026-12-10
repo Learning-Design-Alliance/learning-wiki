@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 74 claims (46 for, 28 mixed) · 77 studies (27 causal, 14 quant-synthesis, 14 review, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 20 of 77 report an effect size · 61 claims rest on one study
+> **Evidence** · 77 claims (49 for, 28 mixed) · 80 studies (30 causal, 14 quant-synthesis, 14 review, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 20 of 80 report an effect size · 62 claims rest on one study
 
 ## Description
 
@@ -163,6 +163,9 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Use of frequent low-stakes quizzes in real classes is moderately associated with students' academic performance in those classes (d = .42)](../claims/low-stakes-quizzes-associated-with-class-performance.md) [+W] — attached 2026-12-02 from Sotola et al. (2021), which proposed "Incorporate frequent low-stakes quizzes into real classes, ideally with quiz performance contributing to course grades"; tests this page's relationship.
 - [Use of quizzes is associated with a large increase in the odds of passing a class (odds ratio = 2.566)](../claims/quizzes-associated-with-increased-odds-of-passing.md) [+W] — attached 2026-12-02 from Sotola et al. (2021), which proposed "Incorporate frequent low-stakes quizzes into real classes, ideally with quiz performance contributing to course grades"; tests this page's relationship.
 - [Diagnostic testing produced a significant treatment effect on SS3 students’ achievement in quantitative economics in favor of the DQEST with feedback and remediation group only](../claims/dqest-feedback-remediation-achievement-effect.md) [+W] — attached 2026-12-04 from Nkechi Patricia-Mary Esomonu (2020), which proposed "Use diagnostic tests together with feedback and remediation rather than alone"; tests this page's relationship.
+- [Formative self- and peer-assessment interventions improved sixth graders' self-regulation at posttest, and the gains persisted after the transition to secondary education](../claims/formative-assessment-self-regulation-gains-persist-transition.md) [+W] — attached 2026-12-10 from Beekman K et al. (2021), which proposed "Develop self-regulation through formative assessment in upper primary education because the gains persist into secondary education"; tests this page's relationship.
+- [Formative assessment intervention effects on intrinsic motivation emerged by posttest and showed no decrease after the transition to secondary education](../claims/formative-assessment-intrinsic-motivation-gains-persist-transition.md) [+W] — attached 2026-12-10 from Beekman K et al. (2021), which proposed "Develop self-regulation through formative assessment in upper primary education because the gains persist into secondary education"; tests this page's relationship.
+- [MIPS-related scoring items with baseline performance below 80% demonstrated strong, statistically significant improvements through serial measurement and feedback](../claims/mips-measures-low-baseline-improve-serial-feedback.md) [+W] — attached 2026-12-10 from Burgon T et al. (2021), which proposed "Serial measurement, feedback, and remeasurement over multiple gamified case rounds".
 
 ## Source verification and open tests
 

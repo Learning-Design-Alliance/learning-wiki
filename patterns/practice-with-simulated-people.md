@@ -14,7 +14,7 @@ grain_size: unit
 # Practice with Simulated People
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 303 claims (168 for, 115 mixed, 20 against) · 174 studies (61 causal, 37 review, 26 design, 21 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 33 of 174 report an effect size · 294 claims rest on one study
+> **Evidence** · 304 claims (169 for, 115 mixed, 20 against) · 175 studies (62 causal, 37 review, 26 design, 21 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 33 of 175 report an effect size · 295 claims rest on one study
 
 ## Description and scope
 
@@ -231,6 +231,7 @@ Read against the model on 2026-10-19; these bear on the page but do not change a
 - [In one group of resident psychiatrists, scores on a knowledge test covering PTSD diagnosis, clinical management and basic communication skills were higher immediately after one virtual patient session than before it](../claims/vp-session-immediate-knowledge-gain.md) [+W] — attached 2026-11-09 from Pantziaras I et al. (2015), which proposed "Pair virtual patient encounters with individualized automated feedback to support knowledge acquisition"; tests this page's relationship.
 - [Faculty-rated basic communication skills with standardized patients increase significantly during the program in both the 2008 and 2009 cohorts](../claims/faculty-rated-sp-communication-skills-increase-both-cohorts.md) [+W] — attached 2026-11-10 from Carvalho IP et al. (2014), which proposed "Structure communication skills training around cognitive, modeling and behavioral components with intensive practice".
 - [Students regarded the primary care VP as an authentic intermediate learning activity between theory and clinical practice with immediate feedback](../claims/vp-intermediate-learning-activity-authenticity.md) [+W] — attached 2026-11-10 from Helena Salminen et al. (2014), which proposed "Five-cycle VP structure aligned with an authentic patient consultation".
+- [OSCE-LBP scores increased within both the simulated-patient and role-playing simulation groups after the pedagogic process](../claims/osce-lbp-scores-increased-both-simulation-groups.md) [+W] — attached 2026-12-10 from Sandoval-Cuellar et al. (2021), which proposed "Role-playing simulation session sequence for LBP decision-making practice".
 
 ## Illustrative design instance and observation record
 

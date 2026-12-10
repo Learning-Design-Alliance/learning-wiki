@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: zdradzinski-michael-j-2019
     resource: "https://doi.org/10.15766/mep_2374-8265.10853"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Four of 60 residents did not request a medical interpreter during the case; two of these were native Spanish speakers who were instead evaluated for direct communication. [→ Zdradzinski Michael J. 2019](#zdradzinski-michael-j-2019)

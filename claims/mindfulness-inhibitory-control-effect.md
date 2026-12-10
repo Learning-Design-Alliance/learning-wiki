@@ -52,3 +52,4 @@ Univariate random-effects meta-analysis of inhibitory control outcomes among the
 - [Mindfulness meditation training shows a small-to-medium pooled effect on executive control in adult RCTs (g = 0.34)](mindfulness-executive-control-pooled-effect.md) — related
 - [Mindfulness meditation training shows a small-to-medium pooled effect on working memory (g = 0.42)](mindfulness-working-memory-effect.md) — related
 - [Open-skill exercises yield larger executive function benefits than closed-skill exercises for inhibitory control and working memory](open-skill-exercise-larger-ef-benefits.md) — related
+- [All five executive function measures improved significantly from pre-test to post-test across conditions, with small effect sizes except a medium one for inhibitory control](ef-measures-improved-pre-post-all-conditions.md) — related

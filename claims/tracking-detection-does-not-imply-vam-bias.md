@@ -63,3 +63,4 @@ Theoretical and simulation analysis reported by the authors, showing that the te
 - [Bias from non-random classroom assignments is large relative to estimated teacher effects in VAM1 and somewhat smaller in VAM2](vam-bias-nonrandom-assignment-magnitude.md) — related
 - [Falsification tests based on future teachers' inability to influence past achievement can be used to evaluate value-added model specifications](falsification-tests-future-teachers-vam.md) — related
 - [VAM specifications indicate large spurious \"effects\" of 5th grade teachers on 4th grade test score gains](spurious-fifth-grade-teacher-effects-on-fourth-grade-gains.md) — related
+- [Simulations calibrated to Boston data indicate policy decisions based on conventional lagged-achievement VAMs are likely to generate substantial achievement gains](conventional-vam-policy-decisions-yield-achievement-gains-simulation.md) — related

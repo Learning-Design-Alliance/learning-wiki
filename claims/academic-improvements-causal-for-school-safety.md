@@ -51,3 +51,4 @@ The review reports, citing Benbenishty et al. (2016), that "improvements in acad
 - [Schools where students report feeling more safe, supported, and challenged show stronger academic and social-emotional growth, and student reports predict future school improvement](student-reports-safe-supported-challenged-growth.md) — related
 - [Positive developmental relationships and school connectedness protect against violence, absenteeism, and substance abuse, and increase threat reporting](positive-relationships-protect-against-violence.md) — related
 - [Students report feeling less safe and more likely to perceive violence and disorder in schools with metal detectors](metal-detectors-lower-student-safety-perceptions.md) — related
+- [Perceived violence decreased in the whole-context group but not to a statistically significant extent](tpsr-violence-decrease-non-significant.md) — related

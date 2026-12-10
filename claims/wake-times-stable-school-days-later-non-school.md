@@ -50,3 +50,4 @@ ANOVA of wake times in the cohort found significant day type × age (P < 0.0001)
 - [Non-school day sleep is on average 16 min longer than school day sleep, with the gap widening with age](non-school-day-sleep-longer-widening-gap.md) — related
 - [Sleep duration of 9-18 year old Australians declines with age at 12 min/night per year on school days but only 4 min/night per year on non-school days](sleep-duration-declines-with-age-faster-school-days.md) — related
 - [Delaying school start times substantially delays students' wake time and increases total sleep duration](later-start-times-increase-adolescent-sleep-duration.md) — related
+- [Delaying high school start times by 55 min increased median school-day sleep duration by 34 min, measured objectively with wrist actigraphy](later-start-34-min-sleep-increase-school-days.md) — related

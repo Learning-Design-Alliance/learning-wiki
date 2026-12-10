@@ -61,3 +61,4 @@ Retrospective national cohort linking neonatal records to statutory education da
 - [The impact of maternal social factors on achievement-test scores is similar across all gestational-age groups (no GA × social factors interaction)](social-factor-effect-similar-across-ga-groups.md) — related
 - [VPT 13-year-olds perform below FT peers in mathematics even after controlling for age and social risk](vpt-below-ft-mathematics-age-social-risk-adjusted.md) — related
 - [Negative effects of prematurity on academic outcomes appear unchanged despite increased survival in the antenatal steroids and surfactant era](preterm-academic-outcomes-unchanged-surfactant-era.md) — a broader claim this one bears on
+- [Children born just after the academic-year cut-off sit national achievement tests almost a year older, but show no significant difference in age at their age-8 IQ test](cut-off-raises-national-test-age-not-iq-test-age.md) — related

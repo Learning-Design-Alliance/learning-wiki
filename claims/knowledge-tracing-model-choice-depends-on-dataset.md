@@ -65,3 +65,10 @@ The study compares prediction accuracy only; it does not test whether a more acc
 - [Cross-skill effects exist in knowledge tracing: mastery of a target skill depends on previous interactions with other, related skills, not only the same skill](cross-skill-effects-in-knowledge-tracing.md) — related
 - [LKT-LASSO models with approximately 25 features outperformed DKT, SAKT, and IKT on two of three datasets, and fit benefits diminish as retained features increase](lkt-lasso25-feature-plateau.md) — a narrower finding that bears on this claim
 - [Cross-validated LKT-LASSO logistic models retaining approximately 100 features outperformed DKT, SAKT, and IKT on all three tested datasets](lkt-search-outperforms-dkt-sakt-ikt.md) — reports the opposite
+- [Bayesian knowledge tracing captures temporal learning dynamics, achieving a mean 11% relative improvement in prediction over a stationary-response baseline across the five datasets](bkt-captures-learning-dynamics-11-percent.md) — related
+- [Finer-grained skill models predict student performance better on online ASSISTment tutoring data](finer-granularity-better-online-prediction-bayes-nets.md) — related
+- [DAS3H outperforms DASH, IRT, MIRTb, PFA and AFM in AUC and NLL on three real-world educational datasets](das3h-outperforms-edm-models-three-datasets.md) — reports the opposite
+- [DASH trained on item-level versus KC-level practice history shows comparable AUC on ASSISTments 2012-2013](dash-items-vs-kc-comparable-auc.md) — related
+- [Prior ITS assessment work focused on predicting immediate next performance rather than long-term retention](its-work-focused-on-immediate-performance.md) — related
+- [Under reduced behavioral data, semantic initialization improves test AUC at eight of nine nested sample sizes on ASSISTments 2017, with weak or unstable effects on 2009 and 2012](semantic-initialization-reduced-data-2017-gain.md) — related
+- [SPARFA-Trace outperforms knowledge tracing in predicting responses for new learners in an OpenStax Tutor computer engineering course](sparfa-trace-beats-kt-new-learners.md) — related

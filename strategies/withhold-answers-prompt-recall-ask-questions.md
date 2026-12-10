@@ -57,6 +57,7 @@ A concrete implementable recipe drawn from what students themselves requested an
 - [Activate an assessment-aware mode that refuses complete solutions, offers step-by-step hints, and surfaces an academic-integrity banner for active assignment queries](assessment-aware-homework-guardrail-strategy.md)
 - [Deepening Prompt v1.0: a five-component Socratic tutoring prompt structure for evaluating AI tutors](deepening-prompt-v1-socratic-components.md)
 - [Encouraging learners to generate self-explanations](encouraging-self-explanations-instruction.md)
+- [Author hint messages that tell the same information the scaffolding questions ask](tell-hints-matched-to-scaffold-questions.md)
 
 ## Examples
 -

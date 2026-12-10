@@ -50,3 +50,5 @@ Mixed-model 2 (group) × 2 (time) ANOVA in a quasi-experimental pre–post study
 - [The multisport group showed a significantly larger increase in standing long jump performance than the control group over nine months](standing-long-jump-greater-increase-msg.md) — a narrower finding that bears on this claim
 - [No significant group-by-time interaction effects were found for the 20 m sprint, the 20 m shuttle run, or the medicine ball throw](no-interaction-sprint-shuttle-mbt.md) — related
 - [The PLUS intervention showed no significant effects on musculoskeletal fitness (standing long jump and grip strength)](plus-no-musculoskeletal-fitness-effect.md) — reports the opposite
+- [Experimental-group children significantly improved balance beam, 10-m turnback run, and standing long jump performance after the innovative course](cl-experimental-group-motor-skill-gains.md) — related
+- [The innovative course produced significantly larger motor skill gains than traditional teaching on balance beam, 10-m turnback run, and standing long jump](cl-innovative-course-superior-motor-change.md) — related

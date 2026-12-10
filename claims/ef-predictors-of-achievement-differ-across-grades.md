@@ -59,3 +59,4 @@ Cross-sectional regression results across three grade cohorts (243, 284, and 203
 - [Children's executive function scores are negatively associated with their Chinese and mathematics achievement, with inhibition control a stronger predictor than working memory](ef-negative-association-chinese-math-achievement-chinese-schoolchildren.md) — related
 - [Beyond crystallized abilities, preschool fluid abilities retain only small direct contributions to later-grade achievement, while cognitive flexibility contributes none](modest-direct-fluid-contributions-later-grades.md) — related
 - [Executive functions and intelligence quotient show similar predictive capacity for primary-school performance](ef-and-iq-similar-predictive-capacity.md) — related
+- [Schooling raises IQ and appears to raise income beyond its effect on IQ, suggesting transfer to out-of-school contexts](schooling-raises-iq-and-income.md) — related

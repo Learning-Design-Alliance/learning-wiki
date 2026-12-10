@@ -53,3 +53,4 @@ Comparison of LT-MKT against eleven baselines (DKT, GKT, AKT, SINKT, promptKT, T
 - [LFA-discovered cognitive models outperformed both original in-use and best hand-generated models in all eleven DataShop datasets](lfa-discovered-models-beat-hand-generated-eleven-datasets.md) — related
 - [CSG-KT significantly outperforms classical, graph-based and SOTA knowledge tracing baselines across four real-world datasets](csg-kt-outperforms-kt-baselines.md) — related
 - [RA4KT outperforms mainstream reverse attribution baselines on core metrics across two KT datasets](ra4kt-outperforms-reverse-attribution-baselines.md) — related
+- [SINKT significantly outperforms 12 existing transductive KT models across four real-world datasets on both accuracy and AUC](sinkt-outperforms-transductive-kt-baselines.md) — related

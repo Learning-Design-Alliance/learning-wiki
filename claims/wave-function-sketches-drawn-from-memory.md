@@ -73,3 +73,4 @@ From a semi-structured think-aloud interview: one student claimed a qualitative 
 - [Think-aloud interviews reveal students modifying the problem to fit their diagram and failing to use knowledge they possessed when drawing diagrams of standing waves](diagram-difficulties-standing-waves-interviews.md) — related
 - [When sketching tunnelling wave functions, students show an axis shift, treating the height of the oscillation axis as indicating particle energy](axis-shift-wave-function-sketches.md) — related
 - [Students cannot reason with graphs, missing physical implications such as the rolling condition v = rω](graphical-reasoning-difficulty.md) — related
+- [In semi-structured interviews, experimental-group students showed various representations of the derivative concept in drawing, while all interviewed control-group students showed difficulties dealing with the drawings.](interview-representation-differences-fcscts.md) — related

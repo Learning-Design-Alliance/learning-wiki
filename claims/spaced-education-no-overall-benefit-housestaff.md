@@ -49,3 +49,4 @@ Randomized, self-matched trial at a single academic medical center in which Pear
 - [Each quiz included both intervention and control questions, which the authors state substantially minimized bias from the low 20% response rate](self-matched-quiz-design-minimizes-low-response-bias.md) — related
 - [Spaced education reinforcement significantly improved retention among interns but not among junior and senior residents](spaced-education-benefit-interns-only.md) — related
 - [A resident-authored case-based ECG email curriculum did not significantly improve ECG test performance compared to standard training among first-year internal medicine residents](ecg-email-curriculum-no-significant-improvement-over-control.md) — related
+- [Alerts encouraging spaced education produced no significant improvement in clinical knowledge among Family Medicine residents](spaced-education-alerts-no-significant-clinical-knowledge-gain.md) — related

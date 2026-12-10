@@ -71,3 +71,6 @@ Same study: gaming frequency was unrelated to other off-task behavior, and the 8
 - [Gaming behavior is qualitatively similar across lessons, but lesson-specific top features correlate weakly with gaming in the other lesson](cross-lesson-feature-correlation-weak.md) — related
 - [Harmful gaming the system is correlated with disliking computers and disliking the tutor](harmful-gaming-linked-disliking-computers-tutor.md) — related
 - [Harmful gaming the system is negatively correlated with post-test score controlling for pre-test, replicating poorer learning](harmful-gaming-negatively-correlated-learning-replication.md) — related
+- [Performance-based gaming is a major off-task behavior issue in intelligent tutoring systems](performance-based-gaming-major-its-issue.md) — related
+- [Off-task behavior in Cognitive Tutor is associated with disliking computers, disliking mathematics, passive-aggressiveness, and marginally with low educational self-drive.](offtask-associated-negative-attitudes-computers-math.md) — related
+- [Harmful gaming and off-task behavior are negatively correlated despite similar associated attitudes and motivations.](offtask-gaming-negative-correlation-similar-attitudes.md) — related

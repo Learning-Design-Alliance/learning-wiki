@@ -48,3 +48,4 @@ Trained observers scored a seven-item fidelity checklist of listening-center com
 - [Educators reported high satisfaction with Story Friends, but some found repeated listens and scheduling challenging](story-friends-social-validity-teachers.md) — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related
 - [All participating students completed 100% of simulation checklist items, supporting feasibility of the program.](simulation-checklist-completion-feasibility.md) — related
+- [The existential P4C intervention was feasible and positively received in elementary classrooms](p4c-feasibility-acceptability-elementary-classrooms.md) — related

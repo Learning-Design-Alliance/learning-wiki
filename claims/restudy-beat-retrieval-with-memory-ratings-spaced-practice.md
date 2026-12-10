@@ -71,3 +71,4 @@ Exploratory corrected t-test in the same Experiment 1 sample (n = 259), with pri
 - [The memory rating requirement moderated the restudy-versus-retrieval pattern: interference on retrieval trials and facilitation on restudy trials both contributed to the restudy superiority.](memory-rating-reactivity-moderates-restudy-advantage.md) — possibly the same claim (merge candidate)
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — related
 - [Cued recall testing with correct-answer feedback significantly enhances vocabulary learning across three consecutive tests](feedback-enhances-vocabulary-learning-across-consecutive-tests.md) — related
+- [Retrieval practice alone (two rounds) did not enhance 48-h-delayed vocabulary test performance relative to restudying (Experiment 1)](exp1-no-testing-effect-without-keyword-48h.md) — related

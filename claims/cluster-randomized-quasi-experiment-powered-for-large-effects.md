@@ -77,3 +77,4 @@ Sensitivity analysis reported in §4.2 using G*Power 3.1 (two-tailed independent
 - The study was adequately powered only for medium-to-large effects on the critical three-way interaction — related
 - The study was powered to detect effect sizes from d = 0.34 to 0.65 across the five tasks, so smaller effects would not have been reliably detected — related
 - [Simulation-based power analysis shows DCF detection achieves adequate power (> 0.8) for group sizes above roughly 250-350 students depending on effect size](dcf-power-analysis-simulation.md) — related
+- [Cohen's generic small, medium, and large conventions mislead for education outcomes; by appropriate norms an effect size of .25 on standardized achievement tests is large and .50 is huge](cohen-benchmarks-misleading-education-effects.md) — related

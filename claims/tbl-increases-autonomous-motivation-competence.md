@@ -53,3 +53,4 @@ Repeated-samples t tests in a quasi-experimental one-group pretest–posttest st
 - [Satisfaction of basic psychological needs is positively associated with autonomous motivation, with competence the strongest predictor](basic-needs-satisfaction-autonomous-motivation.md) — related
 - [Competence need satisfaction is the strongest psychological-need predictor of students' self-determined motivation types](competence-strongest-need-predictor-student-motivation.md) — related
 - [A pilot study of 24 biology students found preliminary TBL effects but revealed design concerns about missing data, topic differences, and short TBL duration](pilot-study-tbl-design-concerns.md) — related
+- [Players' perceived justice, collective efficacy and satisfaction with the coach showed no significant group-by-time change, while perceived autonomy and competence need-support rose over time in both groups](player-justice-collective-efficacy-no-change.md) — related

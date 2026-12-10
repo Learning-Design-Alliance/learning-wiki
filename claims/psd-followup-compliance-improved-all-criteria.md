@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: tan-jing-2023
     resource: "https://doi.org/10.1097/XEB.0000000000000377"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Screening upon admission, patient/caregiver education, and nurse training each reached 100% compliance at follow-up, up from 0% at baseline. [→ Tan Jing 2023](#tan-jing-2023)

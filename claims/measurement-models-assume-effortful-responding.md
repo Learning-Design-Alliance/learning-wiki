@@ -55,3 +55,4 @@ The abstract states the assumption directly: "current measurement models underly
 - [Rapid guessing can be identified from item-level response time, and its proper interpretation depends on contextual requirements](rapid-guessing-identification-and-context.md) — related
 - [Rapid guessing is a validated indicator of disengaged item responding](rapid-guessing-validated-disengagement-indicator.md) — related
 - Manipulation trials were excluded from performance scoring to preserve WAIS-III validity — related
+- [Current psychometric approaches assume within-subject speed and ability are constant, so within-subject departures remain undetected in the model residual](irt-within-subject-constancy-assumption.md) — related

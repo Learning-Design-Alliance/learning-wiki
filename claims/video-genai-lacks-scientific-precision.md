@@ -53,3 +53,4 @@ The authors' evaluation of video-based GenAI systems such as Synthesia and InVid
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
 - [AI-assisted scientific writing assignments risk fabricated references and altered chemical meaning](genai-writing-fabricated-references.md) — related
 - [Gen-AI hallucinates sources and values and produces convincing but incorrect explanations, risking student misinformation](genai-hallucination-convincing-incorrect-explanations.md) — related
+- [Early prompt versions produced diagnostically unusable outputs through severe hallucinations (V0) and keyword-driven over-tagging (V1)](early-prompt-versions-hallucination-overtagging.md) — related

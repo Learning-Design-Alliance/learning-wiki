@@ -58,3 +58,5 @@ Narrative review synthesis of recent declarative-memory TMR studies (word pairs,
 - [Focal analyses: NREM TMR significantly benefits spatial memory, associative learning, language acquisition, skill learning, and cognitive bias modification, but not false memories or fear extinction](tmr-focal-analyses-nrem-domains.md) — related
 - [TMR influences declarative memory, skill learning, and other learning types, but not conditioning](tmr-learning-type-moderator.md) — a broader claim this one bears on
 - [TMR effectiveness depends on cueing stage: significant for N2 and SWS, not for REM, unsupervised cueing, or wakefulness](tmr-cueing-stage-nrem-effective-rem-wake-not.md) — a narrower finding that bears on this claim
+- [Odor cues presented during vocabulary learning at home and continuously during seven nights of sleep improve school vocabulary test performance](odor-cue-learning-sleep-school-vocabulary.md) — a narrower finding that bears on this claim
+- [Odor cueing during learning and test alone, without cueing during sleep, did not improve performance — the cue effect required night-time cueing](odor-cue-without-sleep-cueing-no-effect.md) — related

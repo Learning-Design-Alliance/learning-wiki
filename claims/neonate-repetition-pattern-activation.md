@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: weak
 newest_evidence: 2011
-source_checked: 2026-12-01
+source_checked: 2026-12-10
 sources:
   - id: benavides-varela-s-2011
     title: Benavides-Varela S 2011
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Newborns can learn and detect repetition patterns (e.g., words like "mubaba," "penana"), which evoke greater activation in specific brain areas than non-repeating sequences (e.g., "mubage," "penaku"). [→ Benavides-Varela S 2011](#benavides-varela-s-2011)

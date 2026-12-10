@@ -51,3 +51,4 @@ Comparison of classroom-observation gaming data between the 2003 and 2004 cohort
 - [The frequency of gaming the system is the only off-task behavior significantly negatively correlated with post-test score in cognitive tutor classrooms (r = -0.38).](gaming-system-frequency-negative-posttest-correlation.md) — related
 - [A machine-learned gaming detector transfers across student cohorts, performing significantly better than chance when applied as-is to a new cohort](gaming-detector-transfers-across-cohorts.md) — related
 - [Overall off-task frequency correlated negatively with post-test score (r = -0.33), but the type of off-task behavior mattered more than its quantity.](offtask-quantity-versus-type-learning.md) — related
+- [Performance-based gaming is a major off-task behavior issue in intelligent tutoring systems](performance-based-gaming-major-its-issue.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-11-18
+source_checked: 2026-12-10
 sources:
   - id: colleen-l-countryman-and-m-a-paesler-2016
     resource: "https://doi.org/10.48550/arXiv.1607.03736"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-18 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A new group of students asked the same 12-year-old-brother question after exposure to MyTech gave different, more detailed explanations than the preliminary group, with examples describing three sensors and a spring/ball mechanism. [→ Colleen L. Countryman and M. A. Paesler 2016](#colleen-l-countryman-and-m-a-paesler-2016)

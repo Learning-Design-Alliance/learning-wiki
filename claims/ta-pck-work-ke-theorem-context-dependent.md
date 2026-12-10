@@ -52,3 +52,4 @@ Question-level PCK analysis of the three work-kinetic energy theorem items (Q8, 
 - [Physics instructors and graduate TAs perform better than random guessing at identifying introductory students' most common incorrect FCI answers, but both average only about two-thirds of the maximum possible PCK score](instructors-tas-above-chance-fci-pck.md) — related
 - [Physics TAs struggle to identify many common alternate conceptions of introductory students that persist after traditional instruction on the CSEM](tas-struggle-identify-persistent-alternate-conceptions-csem.md) — related
 - [TAs' PCK performance was bimodal across the 18 EMCS questions with student difficulties: poor on nine, moderate on two, and good on seven](ta-emcs-pck-bimodal-performance.md) — related
+- [Students' alternate conceptions related to Newton's third law and experts' ability to identify them are both context dependent](newtons-third-law-alternate-conceptions-context-dependent.md) — related

@@ -61,3 +61,8 @@ Developmental review (Annual Review of Psychology) summarizing findings from the
 - [Poverty, stress, and related environmental risk factors are correlated with deficits in children's EF](poverty-stress-correlated-ef-deficits.md) — a broader claim this one bears on
 - [High-risk students (high stress plus elevated cortisol) show increased risk of lower GPA in both semesters (RR 3.10 and 2.54)](high-risk-profile-lower-gpa-two-semesters.md) — related
 - [Tools of the Mind alters stress response physiology in high-poverty schools: higher cortisol and lower salivary alpha amylase during assessment](tools-mind-stress-physiology-high-poverty.md) — related
+- [Typical cortisol is higher in African American than White children and partially mediates the association of African American ethnicity with lower executive function](cortisol-higher-african-american-children.md) — related
+- [Low SES children aged 6 to 10 present significantly higher salivary cortisol levels than high SES children](low-ses-children-6-10-higher-cortisol.md) — related
+- [Mothers of low SES children report higher depression and more unhealthy behaviors, while mothers of high SES children report higher work- and family-transition stress](maternal-depression-unhealthy-behaviors-low-ses.md) — related
+- [The effect of positive parenting on executive function at age 3 is partially mediated through cortisol, with no significant mediated effect on IQ](positive-parenting-ef-mediated-cortisol.md) — related
+- [Poverty indicators show no direct effects on executive function or IQ at age 3; their relations run indirectly through parenting and household risk](poverty-indirect-parenting-household-risk.md) — related

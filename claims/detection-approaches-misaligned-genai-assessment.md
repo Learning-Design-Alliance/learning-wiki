@@ -54,3 +54,4 @@ Theoretical argument in the section on why detection-oriented approaches are mis
 - [GenAI-era assessment reform should move beyond defensive approaches focused primarily on preventing misconduct or detecting AI use](beyond-defensive-assessment-genai-era.md) — possibly the same claim (merge candidate)
 - Standard empirical review criteria are not relevant to theoretical scholarship and may lead reviewers to reject it — related
 - [Binary use/don't-use approaches to GenAI in assessment are inadequate; a scalar approach is needed](binary-genai-bans-inadequate-scalar-approach.md) — related
+- [Standardized assessment arguments yield efficiencies but impose two responsibilities: establishing the common argument's credentials and detecting students for whom it does not hold](standardization-common-argument-responsibilities.md) — related

@@ -51,3 +51,4 @@ Formal derivation (Theorem 6) showing expected selection rate is maximized by ta
 - [Statistical sampling theory shows high-confidence validation of misconception tracking is feasible with approximately 100 students and roughly 25 questions per student](sampling-theory-feasible-validation-student-counts.md) — related
 - [LLMs predict common distractors above chance but fall 15 percentage points below chance at predicting which errors students rarely select](llm-distractor-prediction-asymmetry.md) — related
 - [Candidate selection is a second bottleneck: an oracle ranker over proposed candidates substantially raises proportional match, and plausibility checks reject some valid distractors](candidate-selection-loss-oracle-ranker.md) — related
+- [The authors conclude that general problem-solving capability does not imply an understanding of human cognitive struggles](capability-does-not-imply-understanding-struggles.md) — related

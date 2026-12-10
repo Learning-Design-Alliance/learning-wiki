@@ -87,3 +87,4 @@ Quasi-experimental non-equivalent groups comparison of grades in the course "Did
 - [No difference between flipped and traditional cohorts on non-hepatology content ratings or gastroenterology exam scores](flipped-classroom-no-difference-non-hepatology.md) — related
 - [Flipped classroom students scored significantly higher on hepatology exam items (d = 0.3) with no difference on non-hepatology items](flipped-classroom-higher-hepatology-exam-scores.md) — related
 - [Integrating flipped learning with ICT tools produced significantly higher academic achievement than traditional instruction in a secondary ADT computing module](flipped-learning-ict-higher-adt-achievement.md) — a narrower finding that bears on this claim
+- [Flipped-teaching students outperformed controls in retained learning effectiveness on national model exams taken after the course ended](flipped-electronics-retained-effectiveness.md) — related

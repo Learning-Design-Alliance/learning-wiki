@@ -60,3 +60,4 @@ Observational analysis of the 2010-11 cohort; the Attendance Support sample for 
 - [Students in higher CPS EOT categories had progressively higher rates of high school graduation and college enrollment](cps-eot-five-category-progressive-outcomes.md) — related
 - [Low attendance is linked with lower academic skills, grades, and high school graduation, and high attendance with higher ones](attendance-linked-academic-skills-grades-graduation.md) — related
 - [Elementary students with 90%+ attendance and GPA 3.0+ in grades 3-8 were more likely to graduate high school with a 3.0+ GPA than peers in other EOT categories](elementary-on-track-categories-predict-graduation.md) — related
+- [Adolescents who participated in more years of the study had higher GPAs, fewer assistance days, greater study time, and fewer learning and attendance problems](participation-degree-linked-higher-gpa.md) — related

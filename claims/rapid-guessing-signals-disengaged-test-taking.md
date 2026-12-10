@@ -66,3 +66,4 @@ The article's abstract states the premise of the study: that in computer-based t
 - [Academic and test disengagement are connected through a common association with poor self-management](self-management-common-link-disengagement.md) — related
 - [After a proctor notification triggered by rapid-guessing detection, test-taking engagement tended to increase](proctor-notification-increases-engagement.md) — related
 - [Aberrant student behavior produces systematic, non-random data biases: cheating concentrated in difficult exercises and domain-dependent rapid guessing](aberrant-behavior-systematic-data-biases.md) — a narrower finding that bears on this claim
+- [A power study using simulated cheating behavior on an adaptive test evaluated the detection procedures](power-study-simulated-cheating-adaptive-test.md) — related

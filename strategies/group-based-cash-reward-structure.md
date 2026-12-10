@@ -45,6 +45,7 @@ The paper proposes dividing students into groups of three, four, or five, consti
 
 - [Cooperative Classroom Activities](cooperative_classroom_activities.md)
 - [Use competition between colleagues, more than between organisations, to motivate skills practice](colleague-competition-motivate-skills-practice.md)
+- [Investigate how school reward structures and the hidden curriculum align with students' religious commitments](investigate-religion-schooling-interplay-hidden-curriculum.md)
 
 ## Examples
 -

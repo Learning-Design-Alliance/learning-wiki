@@ -55,3 +55,4 @@ Narrative synthesis within the scoping review. For work experience, the review r
 - [Healthcare work experience shows a significant inverse relationship with clinical competence scores, contrary to prior findings](work-experience-inverse-relationship-clinical-competence.md) — related
 - [Younger and male postgraduate students reported more negative academic effects of blended learning, with females studying longer](age-gender-study-time-performance-differences.md) — related
 - Direct support professionals' age has a significantly positive effect on capability and opportunity scores; profession, educational level and internal support show no effect in the final models — related
+- [Change patterns were associated with age and years of experience among ASHAs](change-patterns-age-experience-associations.md) — related

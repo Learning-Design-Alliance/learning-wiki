@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: sekar-dheepa-r-2024
     resource: "https://doi.org/10.15766/mep_2374-8265.11420"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The mean total utility score of real MedHub end-of-rotation evaluations rose from 13.7 preworkshop to 15.0 postworkshop, with p < .05. [→ Sekar Dheepa R. 2024](#sekar-dheepa-r-2024)

@@ -48,3 +48,4 @@ PSM subgroup analyses for each of the five disciplines in the same 54,398-studen
 - [Success in medical sciences requires more academic interest than in humanities or social sciences, but not more than in natural sciences or engineering](medical-sciences-interest-requirement-between-disciplines.md) — related
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — related
 - [Flipped classroom effects differ by subject type, favoring science (SMD = 0.75) and liberal arts (SMD = 0.72) over engineering (SMD = 0.34)](flipped-classroom-effect-varies-by-subject-type.md) — related
+- [Peer-teacher agreement is significantly lower in medical/clinical subject areas than in social science/arts or science/engineering](medical-clinical-peer-assessment-lower-agreement.md) — related

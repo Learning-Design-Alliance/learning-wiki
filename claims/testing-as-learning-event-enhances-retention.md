@@ -88,3 +88,4 @@ The chapter reports, citing Kornell, Hays, and Bjork (2009), that unsuccessful r
 - [Repeated retrieval enhances long-term retention more than repeated study, with multiple tests better than one (review-reported laboratory studies with undergraduates)](repeated-retrieval-beats-restudy-long-term.md) — a narrower finding that bears on this claim
 - [Retrieval practice yields better delayed test performance than restudy (the testing effect) in both experiments](testing-effect-confirmed-anatomical-image-name-pairs.md) — a narrower finding that bears on this claim
 - [Retrieval practice during learning produces substantially better long-term retention than repeated studying](retrieval-practice-beats-repeated-study-long-term-retention.md) — possibly the same claim (merge candidate)
+- [Rereading shows inconsistent and possibly short-lived benefits, and highlighting has failed to help students across populations](rereading-and-highlighting-weak-effects.md) — related

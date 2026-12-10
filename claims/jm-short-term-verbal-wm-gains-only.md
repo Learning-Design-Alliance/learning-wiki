@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2016
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: nelwan-m-and-kroesbergen-eh-2016
     title: Nelwan M and Kroesbergen EH 2016
@@ -29,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-02 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the first training period, Bayesian analysis showed some support for short-term effects of Jungle Memory on verbal working memory, but no support for effects on visual working memory. [→ Nelwan M and Kroesbergen EH 2016](#nelwan-m-and-kroesbergen-eh-2016)

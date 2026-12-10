@@ -48,3 +48,4 @@ Analysis of repeat test-takers in the sample (2,486 took Math and Reading twice,
 - [Self-reported test preparation showed no significant difference in ACT composite scores in a national sample (Scholes & Lain, 1997, Experiment 2)](self-reported-act-prep-no-significant-difference-scholes-lain.md) — related
 - [Seriously disengaged initial testers who stopped rapid-guessing on retest showed large RIT gains, averaging about 6 points in Reading and 12 in Math](serious-disengagement-retest-zero-guessing-gains.md) — related
 - [Rapid guesses on MAP Growth reflect a lack of engagement rather than a lack of knowledge](rapid-guessing-reflects-disengagement-not-lack-of-knowledge.md) — related
+- [Large-scale admissions-test studies found extended-time score gains for students with disabilities several times larger than gains for students without disabilities retesting under standard conditions](admissions-test-extended-time-gains-swd.md) — related

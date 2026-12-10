@@ -1,0 +1,91 @@
+---
+type: claim
+title: The method of loci shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88)
+description: The method of loci shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88)
+id: mol-large-effect-immediate-serial-recall-adults
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-10
+evidence_strength: moderate
+newest_evidence: 2025
+sources:
+  - id: ondřej-2025
+    resource: "https://doi.org/10.1111/bjop.12799"
+    title: "Ondřej, J. (2025). The method of loci in the context of psychological research: A systematic review and meta‐analysis. British Journal of Psychology, 116, 930–986. https://doi.org/10.1111/bjop.12799"
+    author: Ondřej, J.
+    q: 3
+    i: 3
+    kind: quant-synthesis
+    rigour: 2
+  - id: ondřej-2025-2
+    resource: "https://doi.org/10.1111/bjop.12799"
+    title: "Ondřej, J. (2025). The method of loci in the context of psychological research: A systematic review and meta‐analysis. British Journal of Psychology, 116, 930–986. https://doi.org/10.1111/bjop.12799"
+    author: Ondřej, J.
+    q: 2
+    i: 2
+    kind: quant-synthesis
+    rigour: 3
+  - id: ondřej-2025-3
+    resource: "https://doi.org/10.1111/bjop.12799"
+    title: "Ondřej, J. (2025). The method of loci in the context of psychological research: A systematic review and meta‐analysis. British Journal of Psychology, 116, 930–986. https://doi.org/10.1111/bjop.12799"
+    author: Ondřej, J.
+    q: 3
+    i: "?"
+    kind: quant-synthesis
+    rigour: 2
+---
+
+# The method of loci shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (3 entries) · quant-synthesis `r2`–`r3` · `q2`–`q3` · `i2`–`i3`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i3` MoL shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88, BF = 161.94). [→ Ondřej 2025](#ondrej-2025)
+`q2 i2` A previous meta-analysis of the MoL research history estimated a moderate pooled effect (d = 0.65) but did not assess RCT risk of bias with RoB 2. [→ Ondřej 2025 (2)](#ondrej-2025-2)
+`q3 i?` The main meta-analysis included only 13 effect sizes for immediate serial recall versus rehearsal, because differing calculation formulas across studies reduced estimate accuracy. [→ Ondřej 2025 (3)](#ondrej-2025-3)
+
+## Evidence
+
+### Ondřej 2025
+
+Ondřej, J. (2025). The method of loci in the context of psychological research: A systematic review and meta‐analysis. British Journal of Psychology, 116, 930–986. https://doi.org/10.1111/bjop.12799
+
+`q3 · i3` · `quant-synthesis · r2`
+
+RoBMAPSMA Bayesian meta-analysis reported in the review's synthesis of adult MoL studies. The review reports "a large effect on immediate serial recall compared with rehearsal", d = 0.88, 95% CI [0.47, 1.25], P(M|data) = 0.994, BF = 161.94.
+
+> "The MoL showed strong evidence for a large effect on immediate serial recall compared with rehearsal (d = 0.88, 95% CI [0.47, 1.25], P(M|data) = 0.994, BF = 161.94) in adult populations."
+
+### Ondřej 2025 (2)
+
+Ondřej, J. (2025). The method of loci in the context of psychological research: A systematic review and meta‐analysis. British Journal of Psychology, 116, 930–986. https://doi.org/10.1111/bjop.12799
+
+`q2 · i2` · `quant-synthesis · r3`
+
+The review reports, citing Twomey and Kroneisen (2021), a previous meta-analysis of MoL effectiveness across its research history finding "promising results (d = 0.65, 95% CI [0.45, 0.85])", which did not assess RCT risk of bias with RoB 2.
+
+> "Despite its promising results (d = 0.65, 95% CI [0.45, 0.85]), the meta‐analysis does not evaluate the risk of bias of randomized control trials (RCTs) with the Cochrane Risk of Bias 2 tool (RoB 2; Sterne et al., 2019)"
+
+### Ondřej 2025 (3)
+
+Ondřej, J. (2025). The method of loci in the context of psychological research: A systematic review and meta‐analysis. British Journal of Psychology, 116, 930–986. https://doi.org/10.1111/bjop.12799
+
+`q3 · i?` · `quant-synthesis · r2`
+
+Scope of the quantitative synthesis: effect sizes were calculable for 18 of 37 young-adult experiments, but "only 13 effect sizes assessing serial immediate recall compared with rehearsal were included in the meta‐analysis" because alternative formulas gave imprecise estimates.
+
+> "Effect sizes were possible to calculate for 18 out of 37 experiments, but only 13 effect sizes assessing serial immediate recall compared with rehearsal were included in the meta‐analysis due to differing calculation formulas."
+
+## Discussion
+
+
+## Related Claims
+- [About 89.2% of experiments on MoL effectiveness in young adults have a high risk of bias, and GRADE rates this evidence very low certainty](mol-young-adults-high-risk-of-bias.md) — related
+- [Evidence for MoL effectiveness in older adults is rated very low certainty, with 55.6% of experiments at high and 44.4% at serious risk of bias](mol-older-adults-very-low-certainty.md) — related
+- [Six weeks of method-of-loci training improves 24-hour delayed free recall more than active and passive control conditions](mnemonic-training-improves-24h-recall.md) — related
+- [Six weeks of method-of-loci training improves 20-minute free recall more than active and passive control conditions](mnemonic-training-improves-20min-recall.md) — related
+- [Multiple cognitive mechanisms support MoL effectiveness, all of which align with the levels of processing framework](mol-mechanisms-levels-of-processing.md) — related
+- [Neuroimaging studies show consistent MoL activation of spatial-memory and navigation brain regions, and MoL training induces structural and functional brain changes](mol-neuroimaging-spatial-navigation-activation.md) — related

@@ -46,6 +46,7 @@ Because API-level telemetry captures interaction patterns but not intent, the ar
 
 - [Instructor pre-tests the workflow and designates student anomalies as scientifically interesting starting points](instructor-pilot-run-and-anomaly-review-strategy.md)
 - [Sampled oral code interviews over accepted solutions](sampled-oral-code-interviews.md)
+- [Use the copying index to target monitoring and corroborate allegations rather than as sole grounds for sanctions](w-index-monitoring-corroboration-strategy.md)
 
 ## Examples
 -

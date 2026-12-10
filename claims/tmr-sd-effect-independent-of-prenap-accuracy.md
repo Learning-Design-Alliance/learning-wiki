@@ -53,3 +53,6 @@ Wilcoxon rank-sum test on the TMR-SD effect for low versus high pre-nap error ob
 - [TMR efficacy depends on memory strength and task difficulty: benefits concentrate on moderately strong and challenging items, with limited advantage for easy (L1) items](tmr-efficacy-depends-memory-strength-difficulty.md) — reports the opposite
 - [Total learning time does not differ by condition, ruling out time-on-task as an explanation for the differential-associative processing advantage](total-time-equivalent-across-conditions.md) — related
 - [Higher-confidence errors are more likely to reappear among retest responses, consistent with confidence reflecting memory strength](high-confidence-errors-stronger-in-memory.md) — related
+- [Sounds associated with learned objects, replayed during non-REM sleep, improve later spatial recall of the cued objects' locations compared with uncued objects](auditory-cues-during-sleep-improve-spatial-recall.md) — related
+- [Participants were unaware of which sounds were presented during their sleep, performing near chance in a forced recognition test](participants-unaware-sleep-sound-cues.md) — related
+- [Cued objects showed a smaller decline in spatial accuracy from pre- to post-nap test, with the advantage evident in 10 of 12 participants](smaller-forgetting-decline-cued-objects-sleep.md) — related

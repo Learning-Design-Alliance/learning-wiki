@@ -69,3 +69,4 @@ Review cites a meta-analysis finding "children’s age as a substantial moderato
 ## Related Claims
 - [Sleep's association with inhibitory control and working memory remains significant after controlling for the other EF components, but cognitive flexibility's does not](sleep-ic-wm-direct-flexibility-nonsignificant-partial.md) — a narrower finding that bears on this claim
 - [Path analysis shows sleep disturbance relates to cognitive flexibility indirectly via inhibitory control and working memory, with a non-significant direct path](path-analysis-indirect-sleep-flexibility-via-ic-wm.md) — reports the opposite
+- [Children's whole-brain surface area partially mediated the association between family income and executive function performance on flanker and working memory tasks](surface-area-partially-mediates-income-executive-function.md) — related

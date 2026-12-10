@@ -9,6 +9,7 @@ generated:
   at: 2026-12-06
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-10
 sources:
   - id: anzman-frasca-s-2020
     resource: "https://doi.org/10.3389/fpsyg.2020.581025"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Intervention-group children's likelihood of choosing the delayed reward during game play increased from Session 1 to Session 2 in Study 1. [→ Anzman-Frasca S 2020](#anzman-frasca-s-2020)

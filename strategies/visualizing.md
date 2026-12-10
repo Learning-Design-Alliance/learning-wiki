@@ -68,6 +68,7 @@ Visualizing improves comprehension and problem solving because external represen
 - [Provide specific instruction on drawing diagrams to increase students' use of diagrams in problem solving](specific-diagram-instruction-strategy.md)
 - [Design risk-explanation visuals with external consistency to established clinical charts, grid lines for what-if reasoning, and legends mapping encodings to risk levels](petal-x-design-decisions-strategy.md)
 - [Guide students to begin problem solving with qualitative reasoning and a diagram before formal mathematical manipulation](qualitative-first-diagram-before-formal-manipulation-strategy.md)
+- [Hand-drawn pictorial illustration sessions in which learners draw their ideas](hand-drawn-pictorial-illustration-attention-sessions.md)
 
 ## Related Elements
 - [Demonstration](../elements/demonstration.md) — modeling how to construct a representation

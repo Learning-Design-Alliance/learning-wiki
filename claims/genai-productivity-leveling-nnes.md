@@ -49,3 +49,4 @@ Subgroup productivity analysis in the same study: NES students (n = 11) reduced 
 - [NNES graduate students perceive genAI as more useful for writing and report marginally increased writing self-efficacy](genai-nnes-perceived-usefulness-competency.md) — related
 - [GenAI assistance shows a leveling effect on writing quality for non-native English speaking students](genai-quality-leveling-nnes.md) — related
 - [AI assistance reduces task completion time in both education groups, the only outcome without an equalizing pattern](ai-reduces-completion-time-no-equalizing-pattern.md) — related
+- [The combined purpose intervention and note closed the writing performance gap between nonnative and native English speakers](combined-purpose-interventions-closed-nonnative-achievement-gap.md) — related

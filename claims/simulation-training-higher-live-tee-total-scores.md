@@ -54,3 +54,4 @@ Clinical randomized controlled trial of 44 first- through third-year anesthesia 
 - [Simulator training substantially shortened the total time novices needed to complete the 16-view simulated TEE examination](tee-simulator-training-shortens-examination-time.md) — related
 - [Simulation-mannequin training yields higher post-training practical TEE examination scores than e-learning or hands-on operating-room training](simulation-mannequin-higher-post-training-tee-practical-scores.md) — related
 - [Simulation-mannequin training yields higher post-training theoretical TEE test scores than e-learning or hands-on operating-room training in novice residents](simulation-mannequin-higher-post-training-tee-theoretical-scores.md) — related
+- [Simulation-based training after a theoretical lecture outperforms video-based training on 1-week retention of TEE view interpretation in novice medical students](tee-simulation-better-retention-1-week.md) — related

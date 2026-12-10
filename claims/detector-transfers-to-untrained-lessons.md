@@ -47,3 +47,4 @@ Prior validation study (reference [6]) in which the gaming detector was trained 
 
 ## Related Claims
 - [The gaming detector does not transfer across tutor lessons without re-training](gaming-detector-fails-across-lessons.md) — reports the opposite
+- [Detectors trained on three Cognitive Tutor lessons transfer to a left-out fourth lesson with no statistically significant degradation](gaming-detector-transfers-across-lessons.md) — possibly the same claim (merge candidate)

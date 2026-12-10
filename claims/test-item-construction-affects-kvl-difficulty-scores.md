@@ -51,3 +51,4 @@ Analysis of high-trickiness items (Section 6.3, Table 6) using GPT-4.1-mini resp
 - [Incidental vocabulary learning through viewing TV was affected by frequency of occurrence, prior vocabulary knowledge, and cognateness](viewing-vocabulary-learning-affected-by-frequency-prior-knowledge-cognateness.md) — related
 - [LLM-extracted cognitive and linguistic features add predictive value beyond readily available item metadata (grade, domain, item type, word count)](llm-features-add-value-beyond-item-metadata.md) — related
 - [Prompt-level interventions to reduce cognates mostly failed, while lower sampling temperature and model self-checking offered partial mitigation](prompt-interventions-cognate-mitigation.md) — related
+- [The type of assessment structure chosen will have an important influence on the design of items](assessment-structure-influences-item-design.md) — related

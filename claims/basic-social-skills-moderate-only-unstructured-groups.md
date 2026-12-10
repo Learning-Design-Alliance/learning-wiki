@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: mixed
 newest_evidence: 2018
+source_checked: 2026-12-10
 sources:
   - id: mendo-lázaro-s-2018
     resource: "https://doi.org/10.3389/fpsyg.2018.01536"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In the control group, basic social skills significantly predicted post-test CHSEA scores, with low-skill students declining significantly more than high- and medium-skill students. [→ Mendo-Lázaro S 2018](#mendo-lazaro-s-2018)

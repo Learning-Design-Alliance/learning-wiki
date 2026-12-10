@@ -84,3 +84,4 @@ Descriptive analysis of a locally developed 23-item five-point Likert questionna
 - [Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale](workshop-high-satisfaction-kirkpatrick-level-1.md) — related
 - [Senior nursing students report above-average satisfaction with the online learning method](high-satisfaction-online-learning-method-nursing.md) — related
 - [Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150](vrbsg-usability-high-rating.md) — related
+- [Learners' satisfaction with the e-Writing instructional design program averaged 4.34, an excellent level](ewriting-satisfaction-rated-excellent-434.md) — related

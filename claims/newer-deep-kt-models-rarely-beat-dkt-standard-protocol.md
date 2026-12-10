@@ -73,3 +73,8 @@ The benchmark compares models from the deep learning family only; it does not in
 - [HawkesKT trains faster with fewer parameters than state-of-the-art baselines, making it applicable to large-scale educational settings](hawkeskt-training-efficiency-advantage.md) — related
 - [Models integrating both question and KC representations outperform KC-only models on XES3G5M, with IEKT achieving the best AUC and accuracy](iekt-best-auc-xes3g5m-benchmark.md) — related
 - [Temporal features like timestamps improve knowledge tracing: DKT-F outperforms DKT on XES3G5M](timestamps-improve-kt-dktf-vs-dkt.md) — related
+- [A Knowledge Tracing model using partial credit input (KTPC) outperforms the original Knowledge Tracing model (OKT) reliably on real data](ktpc-outperforms-okt.md) — related
+- [DKT achieved a 25% AUC gain over the previous best reported result on the Assistments benchmark (AUC 0.86 vs 0.69)](dkt-25-percent-auc-gain-assistments.md) — related
+- [LSTM-based Deep Knowledge Tracing reached AUC 0.85 on Khan Academy eighth-grade math data, a notable improvement over standard BKT's AUC 0.68](dkt-lstm-auc-0-85-khan-math.md) — related
+- [KC-supervised fine-tuned BERT initialization yields small test-AUC gains over matched baselines on ASSISTments 2009 and 2012, with unchanged or lower accuracy](kc-supervised-bert-small-auc-gains.md) — related
+- [PSI-KT achieves robustly higher within-learner prediction accuracy than baselines on three online-learning datasets, except in the largest cohorts](psi-kt-superior-within-learner-prediction.md) — related

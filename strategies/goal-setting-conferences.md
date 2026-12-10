@@ -83,6 +83,7 @@ Goal setting conferences operationalize two well-supported findings: specific an
 - [5-Minute Writing Conferences](5-minute_writing_conferences.md) — a compressed conference routine applied to writing workshop
 - [Academic Choice (Planning, Working, Reflecting)](academic-choice-planning-working-reflecting.md) — the broader autonomy structure within which goal conferences sit
 - [Help students set clear, specific, challenging, and proximal goals to grow self-efficacy](clear-specific-proximal-goals-efficacy-strategy.md)
+- [Schedule a personalized follow-up conversation one period after the goal-setting intervention to help students internalize their goals](personalized-follow-up-goal-setting-intervention.md)
 
 ## Examples
 - **Reading workshop conferring** (Teachers College Reading & Writing Project, [https://readingandwritingproject.org](https://readingandwritingproject.org)): teachers hold 3–5 minute goal conferences during independent reading, each ending with a recorded goal the student pursues until the next conference.

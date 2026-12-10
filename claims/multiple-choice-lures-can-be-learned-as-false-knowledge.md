@@ -119,3 +119,4 @@ The chapter reports Marsh et al. (2009), with college students answering SAT II 
 - [Incorrect answers used as false feedback were as lexically associated with the questions as correct answers, isolating truth value as the difference](false-feedback-equally-associated-with-questions-as-true.md) — related
 - [Most errors on simple multiplication problems are tabled answers (correct products to other tested problems), replicating prior findings](tabled-errors-ninety-percent-multiplication.md) — related
 - [Multiple-choice tests can lead students to learn incorrect information, and feedback completely nullifies this negative effect](multiple-choice-lures-negative-suggestion-effect.md) — related
+- [Selecting an occluder induces preference changes for the selected cues in the choice condition, but selection frequency does not predict memory for the underlying objects](choice-induced-preference-unrelated-to-memory.md) — related

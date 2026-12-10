@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-10
 sources:
   - id: puro-vezolu-2025
     resource: "https://doi.org/10.1371/journal.pone.0337342"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` The experimental group (M = 16.91, SD = 3.02) scored significantly higher than the control group (M = 13.65, SD = 2.15) on writing post-test scores, a 3.26-point difference with a large effect size. [→ Puro Vezolu 2025](#puro-vezolu-2025)

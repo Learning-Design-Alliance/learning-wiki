@@ -50,3 +50,4 @@ Experiment 1 authors' summary of the wedge-problem contrasts: remote-interleaved
 - [The remote-practice advantage appears for difficult (spheroid) but not easy (wedge) problems, moderating the interleaving effect](problem-difficulty-moderates-remote-advantage.md) — related
 - [Interleaving lowers practice-session performance while boosting final test performance](interleaving-lowers-practice-boosts-test.md) — related
 - [The interleaving benefit is not caused by spacing, and the benefit extends to delayed tests](interleaving-not-spacing-persists-over-delay.md) — related
+- [Interleaved practice produces much greater retention than massed practice in problem-solving domains, though benefits do not extend to all disciplines](interleaved-practice-improves-retention-mixed-domains.md) — related

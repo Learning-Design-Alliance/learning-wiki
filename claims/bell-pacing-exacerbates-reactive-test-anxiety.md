@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-04
 evidence_strength: moderate
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: obj2-posthoc-reactive
     title: obj2-posthoc-reactive
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q3`
-> **Currency** · no dated study recorded · checked against its sources 2026-11-06 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-10 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` While completing the BP condition, students experienced a statistically significant increase in anxiety pre- to post-exam (M = 5.67 ± 1.73, p < 0.01), whereas while completing the SP condition, students experienced no significant change (M = 1.08 ± 1.73, p = 0.54). [→ obj2-posthoc-reactive](#obj2-posthoc-reactive)

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: brendan-a-schuetze-2024
     resource: "https://doi.org/10.1007/s10648-024-09853-6"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Approximately 8.5% of simulation runs produced negative correlations between time-on-task and achievement, which the author suggests could be explained by the norm of study constraint leading high-performing students to study less. [→ Brendan A. Schuetze 2024](#brendan-a-schuetze-2024)

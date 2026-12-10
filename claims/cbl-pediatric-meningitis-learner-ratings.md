@@ -52,3 +52,4 @@ Anonymous postsession learner evaluation survey (61.3% response rate) at two res
 - [Residents self-report high knowledge acquisition from online pediatric endocrinology CBL modules](online-cbl-self-reported-knowledge-gain-endocrinology.md) — related
 - [Most students were satisfied with the gas exchange program and a higher percentage rated it extremely useful compared with didactic lectures](student-ratings-gas-exchange-program-useful.md) — related
 - [Learner satisfaction with the CONSULT consultation curriculum was high in both second-year and fourth-year cohorts](consult-curriculum-learner-satisfaction.md) — related
+- [Physicians reported satisfaction and self-anticipated practice change after the gamified case series](physicians-self-report-practice-change-and-satisfaction.md) — related

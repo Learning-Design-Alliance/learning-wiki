@@ -9,7 +9,6 @@ generated:
   at: 2026-11-23
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-23
 sources:
   - id: golda-s-ginsburg-2019
     title: Golda S. Ginsburg 2019
@@ -23,7 +22,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Children in both CALM and CALM-R showed similar, statistically significant positive changes over time on all outcome measures, with generally large within-group effect sizes. [→ Golda S. Ginsburg 2019](#golda-s-ginsburg-2019)

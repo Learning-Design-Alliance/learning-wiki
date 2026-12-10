@@ -62,3 +62,4 @@ Pre/post attitude scale comparison within each group in the quasi-experiment, us
 - [Project Physics, a humanistic history-based physics curriculum, improved students' attitudes towards science while successfully teaching physics content](project-physics-attitudes-content.md) — related
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — related
 - [Reading-skill gains after WM training were not attributable to group differences in motivation or attitude](wm-training-gains-not-motivation-artifact.md) — related
+- [The disability training programme significantly improved normalised-life attitudes in the experimental group, while the control group showed no significant changes on any variable](disability-training-improves-normalised-life-experimental-group.md) — related

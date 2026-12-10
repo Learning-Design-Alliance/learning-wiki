@@ -47,3 +47,4 @@ Descriptive statistics of total scores (Table 5, n = 128). The article reports t
 ## Related Claims
 - [Final exam performance in the graduate course shows no significant correlation with undergraduate-level QMCS conceptual scores](final-exam-uncorrelated-qmcs.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
+- [Provider care variation decreased across serial cases, with a 37.0% relative standard deviation reduction in the diabetes cases](qualityiq-reduces-care-variation-diabetes.md) — related

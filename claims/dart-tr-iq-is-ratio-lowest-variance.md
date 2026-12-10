@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 recheck_by: 2025
 sources:
   - id: baliga-kaushik-2022
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
+> **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Across the pilot ratings, the mean CV% for the TR:[IQ + IS] ratio (28.0%) was lower than for the IS (39.5%) and TR (34.8%) tallies and the IQ:IS ratio (40.8%), and close to, slightly above, the IQ tally (27.8%). [→ Baliga Kaushik 2022](#baliga-kaushik-2022)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: kim-2020
     resource: "https://doi.org/10.1080/10872981.2020.1742965"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students in the lower pre-test empathy group improved significantly over the semester (t = 3.44, p < .01), whereas the higher-empathy group's change was not significant. [→ Kim 2020](#kim-2020)
@@ -53,3 +53,4 @@ Paired t-tests comparing pre/post K-IRI scores for groups split at the median pr
 - [Empathy showed no significant post-test group difference but a significant group-by-time interaction, with the experimental group catching up from a lower baseline](empathy-group-by-time-interaction-catch-up.md) — related
 - [Second-year nursing students who received empathy mapping with mini-simulation showed significantly higher post-test communication self-confidence than controls](empathy-mapping-mini-simulation-higher-communication-confidence.md) — related
 - [Residents did not report significant decreases in anxiety or improvements in management of emotions after PERCS-ICU](percs-icu-no-anxiety-or-emotion-management-gains.md) — related
+- [Online empathy did not change significantly after the Cooperative Project-Based Learning intervention](cpbl-no-online-empathy-change.md) — related

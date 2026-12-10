@@ -50,3 +50,4 @@ Partial correlation analysis of the QUADRATIC sample (§3.2). The article report
 - [ANS acuity is not related to algebra achievement once covariates are controlled, whereas retrieval errors remain predictive](ans-not-related-to-algebra-achievement-after-covariates.md) — related
 - [Learners with more prior algebra knowledge work faster through the contingent tutor, make fewer errors and request help less often](prior-knowledge-predicts-tutor-process-measures.md) — related
 - [Frequency of meta-cognitive bugs strongly predicts lower post-test scores (partial r = -0.65), but the relation is correlational](bug-rate-correlates-with-learning-partial-r-065.md) — related
+- [Help Abuse and Miscellaneous Bugs correlate negatively with learning, whereas Try-Step Abuse and Help Avoidance do not](help-abuse-misc-bugs-correlate-learning.md) — related

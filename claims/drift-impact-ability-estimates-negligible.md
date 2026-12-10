@@ -55,3 +55,4 @@ Rescoring analysis: up to 3,000 test events were randomly selected in each subje
 - [Including or excluding calibration status 10 items in scoring has a negligible impact on Spanish student RIT scores for monolingual and bilingual students](status-10-items-negligible-score-impact.md) — related
 - [Adding collateral information has little effect on ability and item parameter estimates but more effect on speed parameter estimates](ci-effects-small-on-ability-item-larger-on-speed.md) — related
 - [Outlier rates in Spanish item calibration are extremely low, which the authors take as evidence of very high calibration quality](spanish-calibration-outlier-rates-extremely-low.md) — related
+- [Student ability estimates were generally unchanged by introducing the .99 upper asymptote](ability-estimates-unchanged-upper-asymptote.md) — related

@@ -51,3 +51,4 @@ The review's synthesis of daytime sleepiness outcomes across delayed-start studi
 - [Delaying school start time by 30 or 60 minutes increased children's sleep duration and reduced daytime sleepiness over two years](delayed-school-start-time-increases-sleep-duration.md) — a narrower finding that bears on this claim
 - [Frequent daytime sleepiness is associated with impaired academic achievement, attention, and learning motivation in school-aged children](frequent-daytime-sleepiness-impaired-school-performance.md) — related
 - [Sleep problems are common in school-aged children, with prevalence estimates ranging widely depending on assessment mode and definition](child-sleep-problem-prevalence-range.md) — related
+- [Later school start times were associated with lower daytime sleepiness in students](later-start-lower-daytime-sleepiness.md) — possibly the same claim (merge candidate)

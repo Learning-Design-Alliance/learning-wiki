@@ -68,3 +68,4 @@ Classroom experiment at a secondary school in Tokyo with 252 seventh-grade stude
 - [Uncertainty-driven advice collection changes when advice is requested from the teacher, spreading requests across training rather than consuming the budget early](uncertainty-driven-advising-changes-advice-schedule.md) — related
 - [Sixth graders request more process-related hints and fewer answers or vague expressions of non-understanding than third graders during tutored problem solving](grade-differences-adaptive-help-seeking.md) — related
 - [Infants strategically ask for help to avoid making mistakes in a nonverbal memory-monitoring paradigm](infants-strategically-ask-for-help-to-avoid-mistakes.md) — related
+- [Student model changes can modify a tutoring system beyond problem selection, driving the creation of new problems and hint messages](student-model-changes-drive-tutor-content.md) — related

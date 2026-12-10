@@ -78,3 +78,6 @@ Forgetting across sleep-filled 12 hr intervals was similar regardless of timing 
 - [Intrinsic motivation correlates with word-pair performance at training and retest but not with memory change over the retention interval and does not favor sleep over wake](intrinsic-motivation-correlates-performance-not-consolidation.md) — related
 - [Recall of verbal paired associates is greater after a 12-hour retention interval containing sleep than one containing wakefulness](sleep-better-recall-than-wake-12h.md) — related
 - [No evidence of forgetting was found over the 10-day retention interval compared with the 10-min interval](ci-no-forgetting-ten-day-interval.md) — related
+- [The rate of forgetting differs between retention periods: it is slower in Period 3 than in Periods 2 and 4, and slower in Period 1 than in Period 2](forgetting-rate-shifts-across-retention-periods.md) — related
+- [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](sleep-after-learning-reduces-forgetting.md) — related
+- [Sleep occurring shortly after learning benefits retention more than sleep delayed by many hours](sleep-timing-after-learning-affects-retention.md) — related

@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 357 claims (228 show a difference, 64 mixed, 65 no difference) · 252 studies (101 causal, 61 associational, 38 quant-synthesis, 33 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 56 of 252 report an effect size · 346 claims rest on one study
+> **Evidence** · 365 claims (230 show a difference, 67 mixed, 68 no difference) · 256 studies (104 causal, 62 associational, 38 quant-synthesis, 33 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 58 of 256 report an effect size · 354 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -435,6 +435,14 @@ What a learner can read without effort, and whether the language of instruction 
 - [Learners' prior vocabulary knowledge significantly predicts incidental collocation learning gains](../claims/prior-vocabulary-knowledge-predicts-collocation-gains.md) [+W] — learners who differ on it differ in outcomes
 - [Long-lasting improvements in word-reading fluency transferred to reading fluency for pseudowords, English words, texts, and to spelling](../claims/long-term-reading-fluency-gains-grade-6.md) [+W] — measured as an outcome of the instruction studied
 - [Prior knowledge of general vocabulary made no significant contribution to learning single words or collocations through lecture viewing](../claims/prior-vocabulary-knowledge-no-significant-contribution.md) [-W] — learners who differ on it differ in outcomes
+- [Ability differences in help-seeking rates ran in opposite directions in math and reading](../claims/ability-differences-help-seeking-rates-subject-specific.md) [~W] — learners who differ on it differ in outcomes
+- [At posttest, indirect effects of background knowledge and vocabulary on comprehension via strategies were significant](../claims/posttest-indirect-effects-via-strategies.md) [+M] — learners who differ on it differ in outcomes
+- [Child age and comprehension pretest scores moderated SPELL effects on second-grade language comprehension, with older children and children with higher comprehension pretest scores benefiting more in the SPELL condition](../claims/spell-age-pretest-moderation-language-comprehension.md) [~M] — an instructional effect differs with it
+- [Children with immigrant status benefited more than ethnic Danish children from SPELL+PD on second-grade language comprehension](../claims/spell-immigrant-status-spell-pd-moderation.md) [~M] — measured as an outcome of the instruction studied
+- [Pretest word reading significantly predicted end-of-year reading comprehension among third- and fourth-grade students with reading difficulties, controlling for condition](../claims/pretest-word-reading-predicts-posttest-comprehension.md) [+M] — learners who differ on it differ in outcomes
+- [SPELL shows no sustained main effect on second-grade reading: children in any of the three SPELL conditions did not differ significantly from the BAU condition in language comprehension, word decoding, or reading comprehension](../claims/spell-no-sustained-main-effect-second-grade-reading.md) [-M] — measured as an outcome of the instruction studied
+- [The multicomponent reading intervention showed no significant main effect on end-of-year reading comprehension relative to control](../claims/no-main-treatment-effect-mcri-comprehension.md) [-M] — measured as an outcome of the instruction studied
+- [The Reading + Math and Reading + Anxiety treatment conditions did not differ significantly on pretest word reading or posttest reading comprehension latent variables](../claims/treatment-arms-equivalent-reading-latent-variables.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

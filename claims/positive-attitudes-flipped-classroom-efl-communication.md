@@ -68,3 +68,4 @@ Descriptive Likert-scale analysis of the 20 experimental students' questionnaire
 - [Kuwaiti pre-service teachers held favourable perceptions of flipped learning, with over 90% agreement on six questionnaire items](positive-student-perceptions-flipped-learning.md) — related
 - [Iranian EFL learners in the flipped group held mostly positive attitudes toward flipped instruction](positive-efl-attitudes-toward-flipped-instruction.md) — related
 - [Experimental-group students held positive attitudes toward the flipped model across peers, teacher, ICT tools and motivation, with ICT tools rated highest](positive-attitudes-flipped-adt-four-dimensions.md) — related
+- [Sixth-grade students expressed positive attitudes towards the flipped classroom's effect on their science performance, with maximum agreement that it made learning easier and more motivating](grade6-students-positive-attitudes-flipped-classroom.md) — related

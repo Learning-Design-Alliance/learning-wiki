@@ -81,6 +81,7 @@ Well-designed hints keep learners in productive struggle rather than either flou
 - [Instructor-mediated questioning prompts that move students from time to energy, from energy to mass-normalized energy, and toward interpreting the fitted constant](instructor-prompts-scaling-rescaling.md)
 - [Provide real-time hints and automated feedback on qualitative analysis within an unconstrained online problem-solving environment](pslp-real-time-hints-and-text-feedback-strategy.md)
 - [Deliver interventionist dynamic assessment mediation as written hint forms graduated from the most implicit to the most explicit hint](interventionist-da-graduated-written-hint-forms.md)
+- [Author hint messages that tell the same information the scaffolding questions ask](tell-hints-matched-to-scaffold-questions.md)
 
 ## Examples
 - **[ASSISTments](https://www.assistments.org)** — online math homework system with structured hint ladders; research using its logged hint data showed that bottom-out hint usage predicts lower learning gains [+M]

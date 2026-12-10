@@ -49,3 +49,4 @@ Analysis of GCN AUC variance across training runs (Fig. 3) for individual course
 - [GCN predictor performs better on aggregated yearly on-campus data than on individual course instances, with AUC rising to 90% for 2021 and 82% for 2022](gcn-aggregated-oncampus-data-higher-auc.md) — related
 - [A GCN trained on heterogeneous knowledge graph clickstream and assessment data predicts problem-set pass outcomes with 70-90% accuracy](gcn-hkg-predicts-problem-set-pass-70-90-accuracy.md) — related
 - [GCN models trained on one course instance are non-transferable to other course instances due to differences in data shape](gcn-models-non-transferable-across-instances.md) — related
+- [TransKT performance depends on the regularization factor λ and graph convolution depth, with shallow GCNs preferred](transkt-hyperparameter-sensitivity-lambda-gcn-depth.md) — related

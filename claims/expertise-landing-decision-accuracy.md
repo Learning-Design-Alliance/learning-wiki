@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-11-10
+source_checked: 2026-12-10
 sources:
   - id: adamson-maheen-m-2014
     resource: "https://doi.org/10.1371/journal.pone.0112607"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2` · `i3` large
-> **Currency** · newest study 2014 · checked against its sources 2026-11-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` High Expertise (CFII/ATP) pilots achieved higher decision sensitivity (d′) than Moderate Expertise (IFR) pilots on the simulated landing decision task. [→ Adamson Maheen M. 2014](#adamson-maheen-m-2014)

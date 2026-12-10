@@ -48,3 +48,4 @@ Between-subject experiment with 80 Northwestern undergraduates, 20 per condition
 - [Correspondence listing alone does not produce quality alignment; joint interpretation plus correspondence yields more correct correspondences](correspondence-alone-insufficient.md) — related
 - [For heat flow scenarios, both joint presentation conditions produced more alignable differences than sequential presentation, but only the instructed joint-presentation condition outperformed sequential presentation on causal relevance and similarity rating](heat-flow-joint-presentation-alignable-differences.md) — related
 - [Joint interpretation plus correspondence participants rate the two scenarios as more similar than noncomparing participants](joint-corr-higher-similarity.md) — related
+- [Highly similar word pairs elicit more differences, more likely aligned to a relation between the items, than less similar pairs](aligned-differences-more-available-retrieval.md) — related

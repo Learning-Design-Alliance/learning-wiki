@@ -51,3 +51,4 @@ Manipulation-check ANOVA of average curiosity ratings in the main task (N = 239)
 - [Curiosity ratings are functionally distinct from subjective uncertainty ratings: uncertainty declines near-linearly with confidence while curiosity is inverted-U shaped](curiosity-distinct-from-subjective-uncertainty.md) — related
 - [Scholastic memory differed between task versions, with Early Anticipation outperforming Late Anticipation but not differing from Post Satisfaction](task-version-differences-scholastic-memory.md) — related
 - [States of high pre-answer curiosity enhance memory for trivia answers similarly in children and adolescents](curiosity-enhances-trivia-memory-children-adolescents.md) — related
+- [Curiosity ratings linearly increase anticipatory activity in the nucleus accumbens and SN/VTA](curiosity-linearly-increases-accumbens-snvta-activity.md) — related

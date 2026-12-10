@@ -51,3 +51,4 @@ Analysis of data from a large urban district shows a monotonic pattern: "the low
 - [Multiple-choice state tests are prone to ceiling and floor effects and do not measure higher-order skills well](multiple-choice-state-tests-limits-high-low-performers.md) — a broader claim this one bears on
 - The paper clarifies confusion about the use of value-added information in teacher evaluation — a broader claim this one bears on
 - [Multiple sources of student information can be accumulated to estimate teacher effectiveness](multiple-sources-accumulate-teacher-effectiveness.md) — related
+- [School-level test scores are quite imprecise measures of school performance because the median elementary school contains only 69 children per grade level](school-level-test-scores-imprecise-small-grade-cohorts.md) — related

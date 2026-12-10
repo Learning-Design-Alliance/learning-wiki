@@ -58,3 +58,4 @@ Challenge identified in the I-PREP statewide scan. The combination of multiple r
 - [Stakeholders worry administrative and managerial skills have been de-emphasized despite instructional leadership being a clear focus](managerial-skills-deemphasized-worry.md) — related
 - [External challenges to Assessment Centers include inflexible copied foreign models, unstable organizational placement, and political influences on appointments](external-organizational-political-ac-challenges.md) — related
 - How to create opportunities for the internship and placement period in online health-professions education remains an open question requiring further research — related
+- [Teachers largely appreciated the RtI model, citing early identification and collaboration, while noting it was resource-intensive and inflexible](teachers-appreciated-rti-model-swedish.md) — related

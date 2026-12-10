@@ -55,3 +55,4 @@ Summary finding stated in the article's abstract for the two PALMA machine learn
 - [Predictor variables beyond prior achievement and school track add predictive value for next-year math achievement, with the smallest added effects for the final-year outcome](predictors-beyond-prior-achievement-add-predictive-value.md) — a narrower finding that bears on this claim
 - [Executive functions and intelligence quotient show similar predictive capacity for primary-school performance](ef-and-iq-similar-predictive-capacity.md) — related
 - [Motivational constructs predict school achievement with importance at least comparable to intelligence, per the review's report of Steinmayr and Spinath](motivation-predicts-achievement-comparable-to-intelligence.md) — related
+- [Schooling raises IQ and appears to raise income beyond its effect on IQ, suggesting transfer to out-of-school contexts](schooling-raises-iq-and-income.md) — related

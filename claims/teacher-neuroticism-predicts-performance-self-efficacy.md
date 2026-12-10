@@ -66,3 +66,4 @@ Level-1 results of the same PSE regressions, where student-level variables predi
 - [Teacher personality does not predict student academic achievement when previous achievement is controlled](teacher-personality-no-achievement-effect.md) — related
 - [Neuroticism and self-efficacy are substantially negatively correlated](neuroticism-self-efficacy-negative-correlation.md) — related
 - [Neuroticism is negatively related to academic satisfaction (corrected mean correlation –.369)](neuroticism-academic-satisfaction-negative.md) — related
+- [Teachers' Mathematical Errors are negatively related to students' Self-Efficacy in Math and Happiness in Class](mathematical-errors-negatively-related-to-attitudes.md) — related

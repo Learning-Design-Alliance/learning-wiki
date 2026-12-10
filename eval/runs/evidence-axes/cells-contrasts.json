@@ -140610,5 +140610,705 @@
  "media-design\tvideo-based representation\tpop-up text": {
   "label": "video-based representation vs pop-up text",
   "treatment_is_a": true
+ },
+ "?\tMMP\tMMT": {
+  "label": "MMP vs MMT",
+  "treatment_is_a": true
+ },
+ "?\tPREAP\tMMP": {
+  "label": "PREAP vs MMP",
+  "treatment_is_a": true
+ },
+ "?\tPREAP\tMMT": {
+  "label": "PREAP vs MMT",
+  "treatment_is_a": true
+ },
+ "active-learning\tapplying material to new problems\tlectures or writing": {
+  "label": "active learning vs passive learning",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcomparison questions across multiple examples\tno comparison-question support": {
+  "label": "comparison questions vs no comparison-question support",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmore time in lecture, demonstration, questioning, and working examples\tless time presenting new material": {
+  "label": "More explicit instruction vs less explicit instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttheoretical explanation of optical refraction\tno explanation of optical refraction": {
+  "label": "Explicit explanation vs no explanation",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttheoretical explanation of optical refraction\tno theoretical explanation": {
+  "label": "Explicit explanation vs no explanation",
+  "treatment_is_a": true
+ },
+ "feedback-type\tboth scores and qualitative comments\tonly scores": {
+  "label": "scores plus qualitative comments vs scores only",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tBKT mastery threshold criterion\tN consecutive correct criterion": {
+  "label": "BKT mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tEMA mastery criterion\tN consecutive correct criterion": {
+  "label": "EMA mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tEMA mastery criterion with optimized decay and threshold\tN consecutive correct criterion": {
+  "label": "Optimized-decay EMA mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tEMA mastery criterion with optimized α and threshold\tN consecutive correct criterion": {
+  "label": "Optimized-α EMA mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tEMA mastery threshold above 0.95\tEMA mastery thresholds at or below 0.95": {
+  "label": "Mastery threshold above 0.95 vs at or below 0.95",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tEMA or learner model using response times\tcorresponding method using correctness only": {
+  "label": "Response-time-informed mastery model vs correctness-only mastery model",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tExponential moving average criterion\tLogisticHMM mastery criterion": {
+  "label": "EMA mastery criterion vs LogisticHMM mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tExponential moving average mastery criterion\tLogisticHMM mastery criterion": {
+  "label": "EMA mastery criterion vs LogisticHMM mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM criterion\tN consecutive correct criterion": {
+  "label": "LogisticHMM mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM mastery criterion\tBKT mastery criterion with a 0.95 threshold": {
+  "label": "LogisticHMM mastery criterion vs BKT mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM mastery criterion\tBayesian knowledge tracing criterion": {
+  "label": "LogisticHMM mastery criterion vs BKT mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM mastery criterion\tBayesian knowledge tracing mastery criterion": {
+  "label": "LogisticHMM mastery criterion vs BKT mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM mastery criterion\tN consecutive correct criterion": {
+  "label": "LogisticHMM mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM mastery criterion\texponential moving average criterion": {
+  "label": "EMA mastery criterion vs LogisticHMM mastery criterion",
+  "treatment_is_a": false
+ },
+ "mastery-learning\tLogisticHMM mastery criterion\tsingle-number mastery criteria": {
+  "label": "LogisticHMM mastery criterion vs single-number mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM mastery criterion with a 0.95 uncertainty threshold\tBKT mastery criterion with a 0.95 threshold": {
+  "label": "LogisticHMM mastery criterion vs BKT mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tN consecutive correct criterion\tLogisticHMM mastery criterion": {
+  "label": "LogisticHMM mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": false
+ },
+ "mastery-learning\texponential moving average mastery criterion\tLogisticHMM mastery criterion": {
+  "label": "EMA mastery criterion vs LogisticHMM mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\thigher NCC mastery threshold\tlower NCC mastery threshold": {
+  "label": "Higher vs lower N-consecutive-correct mastery threshold",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tmastery threshold above 0.95\tmastery threshold at or below 0.95": {
+  "label": "Mastery threshold above 0.95 vs at or below 0.95",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tthreshold at the point where the effort-score curve starts to level off\tthresholds requiring additional effort beyond the leveling-off point": {
+  "label": "Threshold beyond the effort-score leveling-off point vs threshold at the leveling-off point",
+  "treatment_is_a": false
+ },
+ "mastery-learning\ttwo-threshold LogisticHMM mastery criterion\tsingle-threshold mastery criteria": {
+  "label": "Two-threshold LogisticHMM mastery criterion vs single-threshold mastery criterion",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting cases plus lecture\tsummarize plus lecture": {
+  "label": "contrasting cases vs summarizing",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tassessor workshop training\tno assessor training": {
+  "label": "assessor training vs no assessor training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcontrasting cases followed by clarifying lecture\tcontrasting cases analyzed a second time without lecture": {
+  "label": "clarifying lecture vs additional case analysis without lecture",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treader training on mode differences\tno special reader training": {
+  "label": "reader training vs no reader training",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfeedback in bedside formative assessment\tnot stated": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tautomatic reassessment and relearning information\tassessment without reassessment and relearning information": {
+  "label": "automatic reassessment and relearning information vs assessment without reassessment and relearning information",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tbedside formative assessment\tnot stated": {
+  "label": "bedside formative assessment vs no formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tlater LEP ratings after one year\tearlier LEP ratings": {
+  "label": "later vs earlier assessment ratings",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tlater mini-CEX ratings after one year\tearlier mini-CEX ratings": {
+  "label": "later vs earlier assessment ratings",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpost-observation clinical skills rating\tpre-observation clinical skills rating": {
+  "label": "post-observation vs pre-observation clinical skills ratings",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tsingle-encounter work-based assessment instruments\tnot stated": {
+  "label": "single-encounter work-based assessment instruments vs no work-based assessment instrument",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\texpectimax curriculum planning eight exercises ahead (MDP-8)\tblocking and mixing curricula": {
+  "label": "adaptive curriculum planning vs blocking/mixing curricula",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\texpectimax planning with eight-exercise lookahead (MDP-8)\texpectimax planning with one-exercise lookahead (MDP-1)": {
+  "label": "longer lookahead vs shorter lookahead",
+  "treatment_is_a": true
+ },
+ "interleaving\tblocking practice\tmixing practice": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": false
+ },
+ "explicit-instruction\tkeyword-present conditions\tkeyword-absent conditions": {
+  "label": "keyword-present vs keyword-absent",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treconciliation module on faith/evolution compatibility\tpre-instruction baseline": {
+  "label": "reconciliation instruction vs no reconciliation instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treconciliation module on faith/evolution compatibility\tpre-intervention baseline": {
+  "label": "reconciliation instruction vs no reconciliation instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treligion-specific reconciliation module\tpreinstruction baseline": {
+  "label": "reconciliation instruction vs no reconciliation instruction",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice of French vocabulary categories\tmassed within-category practice": {
+  "label": "interleaved vs massed",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice of comma-usage rules\tmassed practice of comma-usage rules": {
+  "label": "interleaved vs massed",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice of volume problems\tmassed practice by solid type": {
+  "label": "interleaved vs massed",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved practice of volume problems\tmassed practice of volume problems": {
+  "label": "interleaved vs massed",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved review of algebra rules\tmassed review of algebra rules": {
+  "label": "interleaved vs massed",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved review of algebra rules\treview of only the previous session's rule": {
+  "label": "interleaved vs single-rule review",
+  "treatment_is_a": true
+ },
+ "media-design\timagery for text\tbetter learning strategies": {
+  "label": "imagery for text vs better learning strategies",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchoice condition\tfixed condition": {
+  "label": "choice/opportunity to choose vs fixed/instructed selection",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchoice condition objects\tnovel foil objects": {
+  "label": "choice-condition objects vs novel foil objects",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchoice condition with opportunity to choose\tfixed condition with instructed selection": {
+  "label": "choice/opportunity to choose vs fixed/instructed selection",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchoice cue\tfixed cue": {
+  "label": "choice cue vs fixed cue",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tfixed condition objects\tnovel foil objects": {
+  "label": "fixed-condition objects vs novel foil objects",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tleft striatal activation on choice cues\tleft striatal activation on fixed cues": {
+  "label": "choice-cue activation vs fixed-cue activation",
+  "treatment_is_a": true
+ },
+ "autonomy-support\topportunity to choose which occluder to remove\tinstructed selection of a specified occluder": {
+  "label": "choice/opportunity to choose vs fixed/instructed selection",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpost-learning instruction that one category was relevant for future testing\tpost-learning instruction that the other category was irrelevant": {
+  "label": "relevant-future-use instruction vs irrelevant-future-use instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpost-learning relevance instruction for relevant associations\tirrelevant associations": {
+  "label": "relevant-future-use instruction vs irrelevant-future-use instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\trelevant-future-use instruction\tirrelevant-future-use instruction": {
+  "label": "relevant-future-use instruction vs irrelevant-future-use instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tmathematics video-game instruction\ttraditional classroom instruction": {
+  "label": "video-game instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tmathematics video-game instruction\ttraditional non-video-game classroom instruction": {
+  "label": "video-game instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tmathematics video-game instruction\ttraditional, non-video game-based classroom instruction": {
+  "label": "video-game instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tmathematics video-gaming instruction\ttraditional, non-video game-based classroom instruction": {
+  "label": "video-game instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "learner-difference\t10% longer average Ramadan fasting hours\tshorter average Ramadan fasting hours": {
+  "label": "longer vs shorter Ramadan fasting hours",
+  "treatment_is_a": true
+ },
+ "learner-difference\t106-skill model\t1-skill model": {
+  "label": "more fine-grained vs less fine-grained skill model",
+  "treatment_is_a": true
+ },
+ "learner-difference\t106-skill model\tcoarser skill models": {
+  "label": "more fine-grained vs coarser skill model",
+  "treatment_is_a": true
+ },
+ "learner-difference\t2011 student cohort\t2000 student cohort": {
+  "label": "newer vs older student cohort",
+  "treatment_is_a": true
+ },
+ "learner-difference\t39-skill model\t1-, 5-, and 106-skill models": {
+  "label": "intermediate-grained vs other skill-model granularities",
+  "treatment_is_a": true
+ },
+ "learner-difference\t39-skill model\t106-skill model": {
+  "label": "more fine-grained vs less fine-grained skill model",
+  "treatment_is_a": false
+ },
+ "learner-difference\t7-year-old children\tolder age groups": {
+  "label": "younger vs older learners",
+  "treatment_is_a": true
+ },
+ "learner-difference\t8- to 9-year-old children\t19- to 27-year-old adults": {
+  "label": "children vs adults",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAbsences among low-income students\tAbsences among more affluent students": {
+  "label": "low-income vs more affluent learners",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAcademic/Physician group\tManager/Physician group": {
+  "label": "Academic/Physician occupational group vs Manager/Physician occupational group",
+  "treatment_is_a": true
+ },
+ "active-learning\t150-hour service-learning program in EGI\tEGI pre-test": {
+  "label": "service-learning intervention vs pretest/baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\t45-hour service-learning program in EGII\tEGII pre-test": {
+  "label": "service-learning intervention vs pretest/baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tIBL activities with integrated e-learning\ttraditional instructivist teaching": {
+  "label": "inquiry-based/e-learning instruction vs traditional instructivist teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tdiscussion in four-member groups\talone, dyads, or triads": {
+  "label": "four-member peer discussion vs alone, dyads, or triads",
+  "treatment_is_a": true
+ },
+ "active-learning\tdiscussion in four-member groups\tdiscussion in dyads": {
+  "label": "four-member peer discussion vs dyad discussion",
+  "treatment_is_a": true
+ },
+ "active-learning\tdiscussion in four-member groups\tother experimental conditions": {
+  "label": "four-member peer discussion vs other experimental conditions",
+  "treatment_is_a": true
+ },
+ "active-learning\tdiscussion in four-member groups\tworking alone": {
+  "label": "four-member peer discussion vs working alone",
+  "treatment_is_a": true
+ },
+ "active-learning\tfemale students in four-member peer-discussion groups\tfemale students working alone": {
+  "label": "four-member peer discussion vs working alone",
+  "treatment_is_a": true
+ },
+ "active-learning\tfive-week Philosophy for Children intervention\twait-list control": {
+  "label": "active-learning intervention vs wait-list control",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom\tlecture format": {
+  "label": "flipped teaching vs traditional lecture-based teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom based on critical-thinking skills\tusual teaching strategy": {
+  "label": "flipped teaching vs traditional lecture-based teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with collaborative in-class quizzes\tlecture format without interactive quizzes": {
+  "label": "flipped teaching vs traditional lecture-based teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with online preparation and in-class quizzes\tlecture format with text preparation": {
+  "label": "flipped teaching vs traditional lecture-based teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with online preparation materials\tlecture format with text only": {
+  "label": "flipped teaching vs traditional lecture-based teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with online videos, text, and in-class group quizzes\tlecture format with text and didactic lectures": {
+  "label": "flipped teaching vs traditional lecture-based teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped instructional style\tlecture instructional style": {
+  "label": "flipped teaching vs traditional lecture-based teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped teaching with pre-class videos and in-class discussion and exercises\ttraditional teaching with teacher lessons and after-class exercises": {
+  "label": "flipped teaching vs traditional lecture-based teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped teaching with pre-class videos and in-class exercises\ttraditional teaching": {
+  "label": "flipped teaching vs traditional lecture-based teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tfour-member peer discussion\ttriad peer discussion": {
+  "label": "four-member peer discussion vs triad discussion",
+  "treatment_is_a": true
+ },
+ "active-learning\thigher-duration/intensity EGI service-learning\tlower-duration/intensity EGII service-learning": {
+  "label": "higher-duration/intensity service-learning vs lower-duration/intensity service-learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer discussion in four-member groups\talone, dyad or triad conditions": {
+  "label": "four-member peer discussion vs alone, dyads, or triads",
+  "treatment_is_a": true
+ },
+ "active-learning\tproject-based science teaching with guided inquiry and integrated e-learning\ttraditional instructivist teaching": {
+  "label": "inquiry-based/e-learning instruction vs traditional instructivist teaching",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t8-session dialogic book-sharing training\twait-list control": {
+  "label": "dialogic book-sharing training vs wait-list control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t8-week dialogic book-sharing program\twait-list control": {
+  "label": "dialogic book-sharing training vs wait-list control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t90-min theoretical lecture\tpre-lecture baseline": {
+  "label": "theoretical lecture vs pre-lecture baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tDD + EI: deliberative dialogues plus explicit instruction through video modelling\tDD + G + EI: deliberative dialogues, guide, and explicit instruction": {
+  "label": "explicit instruction plus guide vs explicit instruction without guide",
+  "treatment_is_a": false
+ },
+ "explicit-instruction\tDD + EI: deliberative dialogues plus explicit instruction through video modelling\tDD + G: deliberative dialogues plus guide": {
+  "label": "explicit instruction vs guide",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tDD + EI: deliberative dialogues plus explicit instruction through video modelling\tDD: deliberative dialogues without explicit instruction or guide": {
+  "label": "explicit instruction vs no explicit instruction or guide",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\teight-session dialogic book-sharing intervention\twait-list control": {
+  "label": "dialogic book-sharing training vs wait-list control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\teight-session dialogic book-sharing training\twait-list control": {
+  "label": "dialogic book-sharing training vs wait-list control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit instruction through video modelling\tno explicit instruction": {
+  "label": "explicit instruction vs no explicit instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit instruction through video-modelling\tabsence of instructional aids": {
+  "label": "explicit instruction vs absence of instructional aids",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinstructed verbal JME\tspontaneous non-instructed JME": {
+  "label": "instructed verbal JME vs spontaneous non-instructed JME",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinstructed verbal JME\tspontaneous, non-instructed JME": {
+  "label": "instructed verbal JME vs spontaneous non-instructed JME",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinstructed verbal JME strategy\tspontaneous non-instructed JME": {
+  "label": "instructed verbal JME strategy vs spontaneous non-instructed JME",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinstructional condition with deliberative dialogues and argumentative synthesis writing\tother instructional conditions": {
+  "label": "deliberative dialogues with argumentative synthesis writing vs other instructional conditions",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher professional development on questioning strategies\tcontrol teachers without the professional development": {
+  "label": "teacher professional development on questioning strategies vs no professional development",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttext processing plus foundational skills\tbusiness as usual": {
+  "label": "text processing plus foundational skills vs business as usual",
+  "treatment_is_a": true
+ },
+ "feedback-presence\titerative measurement, feedback, and remeasurement over multiple cases\tinitial case performance": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tserial case simulations with real-time evidence-based feedback\tfirst case before the serial feedback sequence": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tserial measurement and real-time evidence-based feedback\tbaseline performance before repeated measurement and feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tserial measurement and real-time evidence-based feedback\tbaseline performance before serial measurement and feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tserial measurement with real-time evidence-based feedback\tbaseline performance before serial measurement and feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tserial measurement with real-time evidence-based feedback in subsequent cases\tbaseline case before repeated feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tserial measurement, feedback, and remeasurement across related cases\tfirst case in each case-type pair": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tserial web-based case simulations with immediate evidence-based feedback\tinitial case before serial feedback exposure": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-timing\tserial cases with real-time evidence-based feedback\tbaseline performance before repeated measurement and feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tnarrative feedback\te-learning module": {
+  "label": "narrative feedback vs e-learning module",
+  "treatment_is_a": true
+ },
+ "feedback-type\tnarrative feedback\trealistic video": {
+  "label": "narrative feedback vs realistic video",
+  "treatment_is_a": true
+ },
+ "feedback-type\tnarrative feedback on pretest answers\tpretest score contribution to posttest": {
+  "label": "narrative feedback vs score feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\trealistic video\te-learning module": {
+  "label": "realistic video vs e-learning module",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tA2i assessment-informed individualized instruction\tMath PALS control with paper assessment reports": {
+  "label": "assessment-informed individualized instruction vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tA2i assessment-informed individualized literacy instruction\tMath PALS control with paper assessment reports": {
+  "label": "assessment-informed individualized instruction vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tA2i assessment-informed instruction\tMath PALS control": {
+  "label": "assessment-informed instruction vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tAssessment-to-Instruction (A2i) assessment-informed individualized literacy instruction\tMath PALS control": {
+  "label": "assessment-informed individualized instruction vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tAssessment-to-Instruction (A2i) training and technology\tMath PALS control with paper assessment reports": {
+  "label": "assessment-informed instruction and technology vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tLPA for teachers\tbusiness-as-usual control": {
+  "label": "learning progress assessment vs business-as-usual",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tLPA plus Reading Sportsman materials\tbusiness-as-usual control": {
+  "label": "learning progress assessment plus Reading Sportsman materials vs business-as-usual",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tLPA with Reading Sportsman materials\tbusiness-as-usual control": {
+  "label": "learning progress assessment with Reading Sportsman materials vs business-as-usual",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tLPA with or without Reading Sportsman materials\tbusiness-as-usual control instruction": {
+  "label": "learning progress assessment with or without Reading Sportsman materials vs business-as-usual",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tcomputerized learning progress assessment (LPA)\tbusiness-as-usual control instruction": {
+  "label": "computerized learning progress assessment vs business-as-usual",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tfull-scale three-tier RtI reading intervention\ttreatment as usual": {
+  "label": "full-scale three-tier RtI reading intervention vs treatment as usual",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tfull-scale three-tier RtI reading interventions\ttreatment as usual": {
+  "label": "full-scale three-tier RtI reading intervention vs treatment as usual",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tfull-scale three-tier RtI reading program\ttreatment as usual": {
+  "label": "full-scale three-tier RtI reading program vs treatment as usual",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tfull-scale three-tier RtI with progress monitoring and tiered support\ttreatment as usual": {
+  "label": "full-scale three-tier RtI with progress monitoring and tiered support vs treatment as usual",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpeer-assessment\tcontrol": {
+  "label": "peer assessment vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpeer-assessment formative assessment\tcontrol condition": {
+  "label": "peer assessment vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpeer-assessment formative assessment\tcontrol writing instruction": {
+  "label": "peer assessment vs control writing instruction",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpeer-assessment formative assessment\tself-assessment formative assessment": {
+  "label": "peer assessment vs self-assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpeer-assessment intervention\tcontrol condition": {
+  "label": "peer assessment vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tself-assessment\tcontrol": {
+  "label": "self-assessment vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tself-assessment formative assessment\tcontrol condition": {
+  "label": "self-assessment vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tself-assessment formative assessment\tcontrol writing instruction": {
+  "label": "self-assessment vs control writing instruction",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tself-assessment intervention\tcontrol condition": {
+  "label": "self-assessment vs control",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tserial measurement with real-time evidence-based feedback\tbaseline performance before serial measurement and feedback": {
+  "label": "serial measurement with real-time evidence-based feedback vs baseline without serial measurement and feedback",
+  "treatment_is_a": true
+ },
+ "gamification\tBrain Games\tbusiness-as-usual control": {
+  "label": "game-based/gamified learning vs conventional/non-game instruction or control",
+  "treatment_is_a": true
+ },
+ "gamification\tBrain Games classroom intervention\tbusiness-as-usual control": {
+  "label": "game-based/gamified learning vs conventional/non-game instruction or control",
+  "treatment_is_a": true
+ },
+ "gamification\tDementia Game\tpre-game baseline": {
+  "label": "game-based intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tDementia Game, among participants who did not work with people living with dementia\tpre-game ADQ baseline, same subgroup": {
+  "label": "game-based intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tDementia Game, among participants who had a family member or close friend living with dementia\tpre-game ADQ baseline, same subgroup": {
+  "label": "game-based intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tDementia Game, among participants who worked with people living with dementia\tpre-game ADQ baseline, same subgroup": {
+  "label": "game-based intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tDementia Game, among participants without a family member or close friend living with dementia\tpre-game ADQ baseline, same subgroup": {
+  "label": "game-based intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tEscape COVID-19 serious game\tstandard IPC material": {
+  "label": "game-based/gamified learning vs conventional/non-game instruction or control",
+  "treatment_is_a": true
+ },
+ "gamification\tEscape COVID-19 serious game\tstandard online IPC guidelines": {
+  "label": "game-based/gamified learning vs conventional/non-game instruction or control",
+  "treatment_is_a": true
+ },
+ "gamification\tSECURe Brain Games\tnot stated": {
+  "label": "game-based/gamified learning vs conventional/non-game instruction or control",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetitive game-based learning\tnon-competitive game-based learning": {
+  "label": "competitive vs non-competitive game-based learning",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetitive individual game-based learning\tnon-competitive individual game-based learning": {
+  "label": "competitive vs non-competitive game-based learning",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetitive versus non-competitive game-based learning across group and individual formats\tno format-by-competitiveness interaction": {
+  "label": "format-by-competitiveness interaction vs no interaction",
+  "treatment_is_a": true
+ },
+ "gamification\tgroup game-based learning\tindividual game-based learning": {
+  "label": "group game-based learning vs individual game-based learning",
+  "treatment_is_a": true
+ },
+ "gamification\thybrid TPSR and gamification PE program\ttraditional teacher-directed PE": {
+  "label": "hybrid TPSR-plus-gamification PE program vs traditional teacher-directed PE",
+  "treatment_is_a": true
+ },
+ "gamification\tindividual non-competitive game-based learning\tgroup non-competitive game-based learning": {
+  "label": "group game-based learning vs individual game-based learning",
+  "treatment_is_a": false
+ },
+ "gamification\tnon-competitive WISC games\tcompetitive Cell Game": {
+  "label": "competitive vs non-competitive game-based learning",
+  "treatment_is_a": false
+ },
+ "gamification\tplaying the digital dementia game\tpre-game baseline": {
+  "label": "game-based intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tproject-based IBL with INTe-L\ttraditional instructivist teaching": {
+  "label": "guided discovery vs direct instruction",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tproject-based science teaching with IBL activities and the INTe-L strategy\ttraditional instructivist teaching": {
+  "label": "guided discovery vs direct instruction",
+  "treatment_is_a": true
  }
 }

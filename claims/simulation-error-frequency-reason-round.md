@@ -49,3 +49,4 @@ Survey of postgraduate simulation course participants and tutors at Masaryk Univ
 - [Peer review helped students notice their own mistakes through reviewing others' work](peer-review-reveals-own-mistakes.md) — related
 - [A literature review up to 2024 revealed a knowledge gap: no existing medical error taxonomy adequately addresses the needs of simulation-based medical education, particularly in Critical Care](taxonomy-gap-simulation-based-education.md) — related
 - [Communication breakdown is a leading cause of surgical errors, and more than half of surgical errors could be avoided with proper use of non-technical skills](communication-breakdown-leading-cause-surgical-errors.md) — related
+- [Video analysis of the UGIB simulations found the noticing phase most frequently performed and the reflecting phase least frequently performed](video-analysis-noticing-most-reflecting-least.md) — related

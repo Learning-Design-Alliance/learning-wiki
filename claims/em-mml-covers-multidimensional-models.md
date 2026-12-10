@@ -51,3 +51,6 @@ The abstract states that the class of general item-response models to which the 
 - [Full information MML estimation of the bi-factor model requires only two-dimensional integrations under more general conditions than the probit-link, multivariate-normal derivation of Gibbons and Hedeker](mml-bifactor-two-dimensional-integrals-general-conditions.md) — related
 - [Empirically characterizing the ability distribution avoids arbitrary assumptions about its form](empirical-ability-distribution-avoids-assumptions.md) — related
 - [Graphical models offer a more general expression of probability-based evidence accumulation than traditional psychometric models such as IRT and latent class models](graphical-models-generalize-psychometric-evidence-accumulation.md) — related
+- [The bi-factor restriction permits conditional dependence within identified subsets of items under marginal maximum likelihood estimation](bifactor-permits-conditional-dependence-item-subsets.md) — a narrower finding that bears on this claim
+- [The Partial Credit model permits specifically objective comparisons of persons and items through parameter separability](partial-credit-parameter-separability.md) — related
+- [An unconditional maximum likelihood procedure is developed for estimating Partial Credit model parameters](partial-credit-unconditional-mle-estimation.md) — related

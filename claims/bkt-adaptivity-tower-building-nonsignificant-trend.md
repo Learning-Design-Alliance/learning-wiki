@@ -9,7 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-05
+source_checked: 2026-12-10
 sources:
   - id: yannier-2024
     resource: "https://doi.org/10.1007/s40593-023-00388-5"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Yannier 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-28)
 
 ## Subclaims
@@ -50,3 +50,4 @@ Tower-building transfer measure scored on height, symmetry, and center of mass p
 - [BKT adaptivity in a mixed-reality Intelligent Science Station improves children's post-test learning of scientific principles compared to random task selection](bkt-adaptivity-mixed-reality-improves-science-learning.md) — related
 - [A non-significant trend favored expansive framing on transfer-of-learning of facts (36% vs. 13%, p = .09)](transfer-of-learning-facts-trend-expansive.md) — related
 - [Expansive framing increased transfer-after-exposure of facts (d = .94)](expansive-framing-boosts-transfer-after-exposure-facts.md) — related
+- [Self-reported non-violent and psychologically violent discipline showed nonsignificant trends favoring the intervention group](bebs-self-reported-discipline-trends.md) — related

@@ -57,7 +57,9 @@ Physical activity is not time taken from learning; it supports it. Regular activ
 5. Track activity and well-being, and adjust the plan rather than abandoning it when a week goes off-schedule.
 
 ## Related Strategies
+
 - [Active Recess](active-recess.md) — an institutionally planned variant that embeds activity in the school day
+- [Develop children's exercise habits across the teaching process to secure the enduring effect of diverse exercise](develop-exercise-habits-enduring-effect.md)
 
 ## Examples
 - **CDC Comprehensive School Physical Activity Program (CSPAP)** ([https://www.cdc.gov/healthyschools/cspap.htm](https://www.cdc.gov/healthyschools/cspap.htm)) — a national framework that plans activity across physical education, recess, classroom breaks, and active transport.

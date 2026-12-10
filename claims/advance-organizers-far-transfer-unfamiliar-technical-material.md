@@ -50,3 +50,4 @@ The review reports Mayer's (1979) argument that organizers work only when learne
 - [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — related
 - [Prior-knowledge activation instructions before study had little effect on retention in Experiment 2](prior-knowledge-activation-little-effect-on-retention.md) — related
 - [No intervention benefits on source references in students' written conclusions (far transfer question)](sourcing-intervention-no-far-transfer-benefit.md) — related
+- [Mediating unfamiliar material with familiar individuals improves final-test performance even when the new information is conceptually unrelated to prior knowledge (Experiment 3)](unrelated-mediated-learning-aids-retention-exp3.md) — a narrower finding that bears on this claim

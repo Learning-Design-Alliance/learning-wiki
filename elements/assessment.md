@@ -18,7 +18,7 @@ sources:
 # Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 50 claims (22 for, 25 mixed, 3 against) · 43 studies (11 causal, 9 design, 8 review, 6 quant-synthesis, 5 associational, 3 qualitative, 1 theoretical), `q1`–`q4` · 6 of 43 report an effect size · 48 claims rest on one study
+> **Evidence** · 52 claims (24 for, 25 mixed, 3 against) · 44 studies (11 causal, 9 design, 8 review, 6 quant-synthesis, 6 associational, 3 qualitative, 1 theoretical), `q1`–`q4` · 6 of 44 report an effect size · 50 claims rest on one study
 
 ## Description
 Assessment is the structured collection of evidence about learner understanding, performance, or progress for the purposes of feedback, decision making, grading, or revision.
@@ -102,6 +102,8 @@ Assessment is the structured collection of evidence about learner understanding,
 - [The hybrid exam did not induce significantly more preparation stress than traditional testing (pMW = 0.492)](../claims/hybrid-exam-preparation-stress-null.md) [~W] — attached 2026-11-20 from Paul Stonaha (2023), which proposed "Hybrid take-home/in-class summative exam for introductory physics".
 - [Applicants flagged as a concern at two or more MMI stations scored significantly lower on the MMI than those flagged at one or none, with no corresponding PI difference](../claims/mmi-concern-two-stations-lower-mmi-score.md) [+W] — attached 2026-11-22 from Allan Pau et al. (2016), which proposed "Ten-station multiple mini interview with per-station concern flagging for medical school applicant selection".
 - [The MMI was rated acceptable by applicants, with no statistically significant sex or race differences in acceptability item scores](../claims/mmi-acceptable-multicultural-context.md) [~W] — attached 2026-11-22 from Allan Pau et al. (2016), which proposed "Ten-station multiple mini interview with per-station concern flagging for medical school applicant selection".
+- [Individual WBA tools reach a generalisability coefficient of at least 0.80 with nine DOPS, eight mini-CEX, and nine MSF rounds](../claims/individual-wba-tools-g08-thresholds.md) [+W] — attached 2026-12-10 from Moonen-van Loon et al. (2013), which proposed "WBA toolbox of mini-CEX, DOPS and MSF in the resident portfolio".
+- [Combining WBA tools in a portfolio reaches a reliability coefficient of 0.80 with seven mini-CEX, eight DOPS, and one MSF round (six DOPS and five mini-CEX for the year-1 portfolio)](../claims/portfolio-composite-reliability-g08.md) [+W] — attached 2026-12-10 from Moonen-van Loon et al. (2013), which proposed "WBA toolbox of mini-CEX, DOPS and MSF in the resident portfolio".
 
 ## The evidence by question
 - *Does using assessment evidence during instruction raise achievement compared with the usual teaching?* [Assessment for learning improves achievement](../claims/assessment-for-learning-improves-achievement.md) [+S]

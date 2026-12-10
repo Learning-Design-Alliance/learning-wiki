@@ -8,7 +8,7 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-11-18
 evidence_strength: moderate
-source_checked: 2026-11-18
+source_checked: 2026-12-10
 sources:
   - id: luca-benedetto-2020
     title: Luca Benedetto 2020
@@ -28,7 +28,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 design `r2` · `q2`
-> **Currency** · no dated study recorded · checked against its sources 2026-11-18 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` On the held-out test questions, R2DE estimated difficulty with a MAE of 0.639, i.e. 6.39% of the difficulty range. [→ Luca Benedetto 2020](#luca-benedetto-2020)
@@ -63,3 +63,5 @@ Test of R2DE's discrimination estimation on the same held-out question set, comp
 - [R2DE's relative difficulty-estimation error (8.23%) is smaller than that of recent NLP difficulty-prediction works, though this does not assure better performance across datasets](r2de-difficulty-error-smaller-than-prior-work.md) — related
 - [A Random Forest regressor with question_only text encoding performed best for estimating both IRT latent traits in cross-validated model choice](r2de-random-forest-question-only-best.md) — related
 - [Latent traits estimated by R2DE from question text yield performance prediction close to IRT-estimated traits and generally outperform majority prediction](r2de-performance-prediction-accuracy.md) — related
+- [Multiple approaches to question difficulty estimation from text have been proposed in recent years, according to the survey](recent-approaches-qdet-proposed.md) — a broader claim this one bears on
+- [Publisher difficulty ratings are only weakly correlated with Deep-IRT difficulty estimates](publisher-difficulty-weakly-correlated-deep-irt.md) — related

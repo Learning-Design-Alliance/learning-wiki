@@ -79,3 +79,4 @@ Pre/posttest of conceptual and procedural knowledge of linear systems (six items
 - [Mathematics anxiety shows mixed relations to algebraic thinking across studies](math-anxiety-mixed-algebra-relations.md) — related
 - [An intelligent affective tutoring system recognizing facial expressions reduced anxiety and improved Japanese learning](affective-tutoring-reduces-japanese-learning-anxiety.md) — related
 - [PP interventions reduce language learning anxiety](pp-interventions-reduce-language-anxiety.md) — related
+- [Main effect of time was significant while main effect of condition was not in the linear mixed model](time-main-effect-significant-condition-not-online-chemistry.md) — related

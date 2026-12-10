@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 499 claims (318 show a difference, 126 mixed, 55 no difference) · 359 studies (144 associational, 107 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 95 of 359 report an effect size · 487 claims rest on one study
+> **Evidence** · 502 claims (319 show a difference, 127 mixed, 56 no difference) · 364 studies (144 associational, 112 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 96 of 364 report an effect size · 489 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -575,6 +575,9 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [Early-semester emotional engagement does not predict increases in perceived autonomy-supportive teaching when entered as the sole engagement predictor](../claims/emotional-engagement-null-predictor-autonomy-support.md) [-M] — learners who differ on it differ in outcomes
 - [The STEAM approach showed no statistically significant effect on internal motivation, grade motivation, career motivation, self-efficacy, or teacher obedience](../claims/steam-no-effect-five-motivation-constructs.md) [-M] — measured as an outcome of the instruction studied
 - [Floods were the disaster students were most interested in preparing for in both groups, with a more even interest distribution in the experimental group](../claims/flood-highest-student-disaster-interest.md) [~M] — measured as an outcome of the instruction studied
+- [Adult-led sociodramatic play improved motor persistence more than the control condition, while motor persistence declined in the Free play and Control groups](../claims/adult-led-play-motor-persistence-gains.md) [~W] — measured as an outcome of the instruction studied
+- [The hybrid TPSR–gamification program did not significantly improve intrinsic motivation, extrinsic motivation or amotivation](../claims/no-motivation-change-hybrid-tpsr-gamification.md) [-M] — measured as an outcome of the instruction studied
+- [The hypothesis test on the motivation factor rejected H0B, indicating motivation does not have the same effect on learning outcomes (FB = 11.315 > Ftable = 3.988)](../claims/motivation-factor-f-test-rejected-h0b.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

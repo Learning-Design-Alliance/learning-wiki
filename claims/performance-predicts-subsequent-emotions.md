@@ -67,3 +67,4 @@ In the reciprocal relations model with 1,242 primary students, test performance 
 - [Enjoyment and math grades are linked by positive reciprocal effects over time](enjoyment-grades-positive-reciprocal-effects.md) — reports the opposite
 - [Math achievement influences children's performance-avoidance goal orientation rather than vice versa in the primary grades](achievement-drives-performance-avoidance-primary-math.md) — related
 - [Teacher-rated effort has a reciprocal relationship with children's math grades across the primary years](teacher-rated-effort-reciprocal-math-grades.md) — related
+- [Students' emotional sides were neglected when mathematics teachers relied on cognitive mathematics tasks, and students reported boredom](cognitive-task-focus-neglects-student-emotion.md) — related

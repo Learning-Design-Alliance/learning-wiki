@@ -55,3 +55,6 @@ Mixed-model analysis on collapsed data from both experiments; Table 2 reports th
 - [Choice-outcome-incorporated (signed) prediction error shows a positive relationship with recognition memory](signed-pe-positive-memory-relation.md) — related
 - [For correct predictions, stronger prediction errors during encoding lead to enhanced recognition memory](pe-enhances-memory-correct-predictions.md) — related
 - [Feedback-stage reward prediction errors, signed or unsigned, do not modulate memory in either learning condition](feedback-rpe-no-memory-effect.md) — related
+- [Larger absolute reward prediction errors enhance item recognition memory regardless of the sign of the error](absolute-prediction-errors-enhance-recognition-memory.md) — reports the opposite
+- [A high-risk reward context enhances recognition memory, independently of prediction-error magnitude](high-risk-context-enhances-recognition-memory.md) — related
+- [Adjacent trials' prediction errors do not enhance recognition memory for a given scene (Experiment 3 null result)](no-spillover-adjacent-prediction-errors.md) — related

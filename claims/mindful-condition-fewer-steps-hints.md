@@ -80,3 +80,5 @@ Log-data analysis of hint use per completed step (three hints available per step
 - [Sixth graders request more process-related hints and fewer answers or vague expressions of non-understanding than third graders during tutored problem solving](grade-differences-adaptive-help-seeking.md) — related
 - [Students in a collaborative ITS complete significantly fewer problems than individual students within the same time, yet match their learning gains](collaborative-its-fewer-problems-same-gains.md) — related
 - [Students with performance goals answer tutor steps more slowly and make fewer errors, completing the same number of steps](performance-goals-slow-fewer-errors.md) — related
+- [In a four-student pilot with the Help Tutor, one session produced a statistically significant reduction in students' meta-cognitive error rate](pilot-significant-reduction-metacognitive-error-rate.md) — related
+- [Student model changes can modify a tutoring system beyond problem selection, driving the creation of new problems and hint messages](student-model-changes-drive-tutor-content.md) — related

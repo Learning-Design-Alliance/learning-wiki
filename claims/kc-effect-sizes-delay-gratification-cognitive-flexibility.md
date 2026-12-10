@@ -54,3 +54,4 @@ Behavioral tasks (delay of gratification and DCCS) in the RCT showed no signific
 - [Control-group children became more selfish over time on a sharing task while the Kindness Curriculum group did not](kc-sharing-task-control-more-selfish.md) — related
 - [On the hardest cognitive flexibility task (DCCS level three), intervention children scored significantly lower than control children, though fewer control children progressed to that task](leaps-cognitive-flexibility-final-subset-lower.md) — related
 - [8 weeks of street-dance training significantly promotes cognitive flexibility in preschool children on the DCCS task](street-dance-training-promotes-cognitive-flexibility.md) — related
+- [All five executive function measures improved significantly from pre-test to post-test across conditions, with small effect sizes except a medium one for inhibitory control](ef-measures-improved-pre-post-all-conditions.md) — related

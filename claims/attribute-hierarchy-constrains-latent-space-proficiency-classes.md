@@ -47,3 +47,4 @@ Theoretical statement from the article's abstract about how attribute hierarchie
 
 ## Related Claims
 - [The article studies conditions of identifiability of the latent attribute space and conditions of Q-matrix completeness under attribute hierarchies](identifiability-and-q-matrix-completeness-conditions-hierarchies.md) — related
+- [Latent attributes following hierarchical structures are anticipated in many areas of educational and psychological assessment, but current psychometric models are limited in their capacity to objectively evaluate such hierarchies](current-dcms-limited-hierarchy-evaluation.md) — related

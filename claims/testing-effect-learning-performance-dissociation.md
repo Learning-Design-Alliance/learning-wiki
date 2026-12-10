@@ -72,3 +72,4 @@ Narrative review of Hogan and Kintsch (1971), in which participants studied 40 w
 - [Fill-in-the-gaps retrieval practice produced testing effects after one week in the two reviewed classroom studies, including third-grade children without feedback](fill-in-gaps-testing-effect-classroom.md) — a narrower finding that bears on this claim
 - [The testing effect replicates in actual classroom settings, with results generally favorable to retrieval practice regardless of feedback](testing-effect-replicates-classroom-settings.md) — related
 - [Retrieval practice during learning produces substantially better long-term retention than repeated studying](retrieval-practice-beats-repeated-study-long-term-retention.md) — possibly the same claim (merge candidate)
+- [Testing effects are strongest at long retention delays of several days to weeks](testing-effects-strongest-long-delays.md) — related

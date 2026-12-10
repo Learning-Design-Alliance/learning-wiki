@@ -48,3 +48,4 @@ A conference presentation by Soland and Rios at the 2020 NCME virtual conference
 - [Current measurement models underlying achievement testing assume students respond effortfully to test items](measurement-models-assume-effortful-responding.md) — related
 - [Effort-moderated scoring estimates disengaged test takers' performance by excluding disengaged responses and scoring the remaining responses](em-scoring-excludes-disengaged-responses.md) — related
 - [E-M scoring assumes the remaining responses are unaffected by disengagement, and this assumption can fail under partial engagement](em-scoring-assumes-remaining-responses-unaffected.md) — related
+- [Current psychometric approaches assume within-subject speed and ability are constant, so within-subject departures remain undetected in the model residual](irt-within-subject-constancy-assumption.md) — related

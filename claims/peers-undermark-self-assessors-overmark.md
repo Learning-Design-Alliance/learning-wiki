@@ -75,3 +75,4 @@ Descriptive mean difference from the same CA-2006 item analysis: self-assessors 
 - Item analysis flags items whose marking instructions mislead peer assessors — related
 - [In the authors' protocol, teacher's instruction produced a statistically significant Q1-to-Q2 mark improvement while peer instruction did not](wilcoxon-significant-for-ti-not-pi.md) — related
 - [Reviews from the 1980s found higher-performing students were better self-assessors than poorer-performing students](higher-performers-better-self-assessors.md) — related
+- [On average 64.1% of self-assessors' grades agree with faculty marks](self-teacher-agreement-averages-64-percent.md) — related

@@ -17,7 +17,7 @@ sources:
 # Improve or develop language-specific AI-text detection algorithms for academic settings where students do not write in English
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (9 for) · 5 studies (2 review, 2 qualitative, 1 theoretical), `q1`–`q2` · 0 of 5 report an effect size · 9 claims rest on one study
+> **Evidence** · 9 claims (9 for) · 6 studies (2 review, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q3` · 0 of 6 report an effect size · 8 claims rest on one study
 
 ## Description
 The article recommends that institutions and developers address the weakness of current AI-text detectors in non-English academic settings. Because "most classifiers are intended for English and usually have disclaimers for performance in other languages", the authors argue this "raises the necessity of improving existing algorithms for different languages or developing language-specific ones". In their Croatian-language study, the available detector produced false positives on human-written control essays.
@@ -50,7 +50,8 @@ The article recommends that institutions and developers address the weakness of 
 - [A majority of universities with faculty guidelines discourage reliance on AI detection tools due to unreliability and bias](../claims/universities-discourage-ai-detection-tools.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Caution against using GPT detectors in evaluative or educational settings, particularly for non-native English speakers](caution-against-gpt-detectors-in-evaluative-educational-settings.md)
 
 ## Examples
 -

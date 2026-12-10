@@ -58,3 +58,4 @@ Null decay-inference analysis comparing the second half of the sleep–wake inte
 - [Sleep shortly after learning stabilizes declarative memories, slowing the rate of forgetting during subsequent wakefulness](sleep-stabilizes-memories-against-wake.md) — reports the opposite
 - [Proactive interference appears not to be a major source of forgetting in everyday life, since it disappears when prior learning is spaced and word-versus-trigram forgetting rates are equal](proactive-interference-not-everyday-forgetting.md) — related
 - [Sleep does not protect word-pair memories against retroactive interference: the detrimental effect of interference learning is essentially the same after sleep and after wake](sleep-fails-to-protect-against-interference-replication.md) — reports the opposite
+- [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](sleep-after-learning-reduces-forgetting.md) — reports the opposite

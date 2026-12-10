@@ -48,3 +48,4 @@ Theoretical statement from the chapter's abstract defining the family of item-pr
 ## Related Claims
 - [Differential item functioning, local item dependency, and the linear logistic test model with an error term can be formulated as lmer-estimable models](dif-lid-lltm-error-estimable-with-lmer.md) — related
 - [The lmer-based framework yields three broad categories of IRT models: item covariate, person covariate, and person-by-item covariate models](three-irt-model-categories-lmer-framework.md) — related
+- [GLTM can be used to test hypotheses about theoretical variables underlying response difficulty and to estimate item parameters by basic substantive properties](gltm-hypothesis-testing-and-item-parameter-estimation.md) — related

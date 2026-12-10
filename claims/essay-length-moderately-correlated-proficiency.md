@@ -45,3 +45,4 @@ Correlational analysis of the MEWS large-scale dataset (N = 2,722 upper-secondar
 ## Related Claims
 - [Text length explains additional variance in expert text quality ratings beyond English language proficiency](text-length-incremental-variance-beyond-proficiency.md) — related
 - [Word-level CEFR distributions predicted with an LLM differentiate essay-level proficiency bands better than PoS-based predictions and yield stronger holistic-score correlations on EFCAMDAT](llm-word-features-essay-proficiency-efcamdat.md) — related
+- [Additional writing time produces moderate score increases, with mixed evidence on group effects](additional-essay-time-moderate-score-gains.md) — related

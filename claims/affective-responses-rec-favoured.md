@@ -116,3 +116,4 @@ significantly higher for the Rec-tasks than for the Pro-tasks
 - [Students taught with structured inquiry report more favourable attitudes and perceptions than conventionally taught students](structured-inquiry-favourable-student-attitudes-perceptions.md) — related
 - [Affective experience during situated collaborative problem solving is organized around a stable epistemic core linking curiosity, optimism, and confusion with short-range persistence](stable-epistemic-core-curiosity-optimism-confusion-cps.md) — related
 - Curiosity was stimulated by both outdoor and indoor experiential programmes but not by traditional teaching methods, with the outdoor programme more effective — related
+- [Help-seeking rates varied significantly across classroom activity structures, with math rates highest in RECITATION-TASK](activity-structure-effects-help-seeking-rates.md) — related

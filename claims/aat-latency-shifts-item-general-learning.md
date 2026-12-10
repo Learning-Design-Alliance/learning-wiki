@@ -51,3 +51,4 @@ Experiment with 39 participants trained on an alphabet arithmetic task under hig
 - [Learning in the matrix task is instance-specific: performance slows markedly when new stimuli replace practiced ones](instance-learning-is-stimulus-specific.md) — related
 - [Automatization is item-based: learning is specific to trained stimuli and transfers poorly to different stimuli](automatization-item-based-poor-transfer.md) — reports the opposite
 - [Stimuli that are easy to remember show evidence of automaticity sooner than hard-to-remember stimuli](memorability-rates-automatization.md) — related
+- [Failure to report implicitly learned rules often reflects knowledge of instances or fragments of training stimuli rather than unconscious rules](unreportable-knowledge-instances-fragments.md) — reports the opposite

@@ -63,3 +63,4 @@ Component ablation (Figure 9) of SKG, DPM, or both from the full pipeline. The a
 - [Static onboarding metadata personalization yields the highest adaptability scores in AI tutoring responses](static-onboarding-metadata-highest-adaptability.md) — related
 - [Removing the retrieval component sharply reduced instructional accuracy and expressive clarity of generated content](retrieval-augmentation-crucial-for-accuracy-clarity.md) — related
 - Component ablations show the empirical value of adaptive selection and archive regularization is domain dependent — related
+- [Ablation on UCD shows every LECDPR module contributes, with graph embedding and fusion removal reducing the model to a pure text-matching classifier](lecdpr-ablation-module-contributions.md) — related

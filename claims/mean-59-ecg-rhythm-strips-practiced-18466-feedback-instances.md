@@ -52,3 +52,4 @@ Observational cohort study of 314 consenting first-year students at two Canadian
 - [Summative examinations increase the odds of correctly identifying at least three of five ECG diagnoses about five-fold compared with formative examinations](summative-assessment-increases-ecg-diagnosis-odds.md) — related
 - [A majority (54%) of entitled students voluntarily used the VP module, averaging 91 minutes total use](voluntary-vp-uptake-54-percent.md) — related
 - [Decreasing the student/model ratio from 8 to 2 significantly increased the number of practice times but did not improve mean assessment scores](more-practice-opportunities-not-better-scores.md) — related
+- [Per-protocol case completion correlated positively with exam scores in the intervention group but negatively in the control group, with a significant difference in slope](per-protocol-case-completion-exam-score-correlation-differs-by-group.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: cevriye-ergül-2016
     resource: "https://doi.org/10.11114/jets.v4i7.1565"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` ADR implemented in only one setting (either at home or in the classroom) promoted higher achievement in language. [→ Cevriye Ergül 2016](#cevriye-ergul-2016)

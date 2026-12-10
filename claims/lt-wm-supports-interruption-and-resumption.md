@@ -54,3 +54,4 @@ This is the article's own theoretical argument (type e) for why temporary-storag
 - [Working memory slots are unlimited for relationships quickly recallable from long-term memory but very limited for other data](wm-unlimited-for-recallable-relationships.md) — related
 - [Selective attention facilitates working memory retrieval, and selecting from WM resembles visual search](attention-facilitates-wm-retrieval.md) — related
 - [Memories can persist and be reinstated in the absence of learning-induced synaptic alterations, supporting cell-intrinsic storage](memory-persists-despite-synaptic-disruption-supporting-cell-intrinsic-storage.md) — related
+- [Interruption-task accuracy correlates with resumption time only in the no-acronym group](interruption-accuracy-resumption-correlation-no-acronym-only.md) — related

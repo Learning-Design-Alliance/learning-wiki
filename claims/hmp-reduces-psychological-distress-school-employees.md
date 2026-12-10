@@ -72,3 +72,4 @@ Same intention-to-treat mixed effects models at the three-month follow-up (T6) i
 - [Treatment effects were not moderated by employment category (teacher vs. other) or by intervention timing (summer vs. school year)](hmp-effects-not-moderated-employment-timing.md) — related
 - [Psychological distress decreased significantly from baseline to post-treatment in group-based MBCT completers](distress-reduction-group-mbct-cancer-completers.md) — related
 - [Employees with higher initial psychological distress and lower support-seeking were more likely to drop out of the computer-based stress management program](higher-distress-noncompleters-dropout.md) — related
+- [A five-week P4C intervention lowered anxiety symptoms in elementary students compared to a wait-list control group](p4c-decreased-anxiety-elementary-cluster-trial.md) — related

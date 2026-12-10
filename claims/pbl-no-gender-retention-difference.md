@@ -9,7 +9,6 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-29
 sources:
   - id: ajai-2015
     resource: "https://doi.org/10.21890/ijres.76785"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2015 · checked against its sources 2026-11-29 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Among SS1 students taught algebra using PBL, retention mean scores of male and female students did not differ significantly (t=0.508, p=.611). [→ Ajai 2015](#ajai-2015)

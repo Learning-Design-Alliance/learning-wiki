@@ -52,3 +52,4 @@ The abstract reports that latent class analyses indicated "children of different
 - [Both consistent and inconsistent rule use occur, with responses to the first items deviating and suggesting a need for practice](consistent-and-inconsistent-rule-use.md) — related
 - [Latent class analysis revealed additional rules beyond Siegler's four: the smallest distance down rule and the distance dominant rule](additional-rules-sdd-distance-dominant.md) — related
 - [Rule I and the addition rule were clearly established, but Rule III was difficult to detect and there was no indication of consistent use of the QP rule](rule-i-addition-established-rule-iii-qp-not.md) — a narrower finding that bears on this claim
+- [In a latent class model of children's proportional reasoning, non-monotonic Conflict-Dominant task performance is weak evidence for overall proficiency but converging evidence for stage of reasoning](cd-task-nonmonotonic-evidence-latent-class.md) — related

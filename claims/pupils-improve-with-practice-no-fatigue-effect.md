@@ -70,3 +70,6 @@ Morning-versus-afternoon correct-judgment totals in the Freeland and Woodland St
 - [The digit memory-span increases with age rather than with grade-promotion measures of intelligence, reaching a limit of six digits for most grammar and high school pupils](memory-span-increases-with-age-not-intelligence.md) — related
 - [Psychological methods of fatigue measurement afford useful average values and reliable information about the course and effect of fatigue (Offner)](psychological-methods-useful-fatigue-information.md) — related
 - Fifteen days of one-hour daily practice produced fairly steady four-place by four-place mental multiplication — related
+- [Learning time rose steadily by 2.67 s per day across the 75-day experiment in one uncontrolled pre-post study](learning-time-increase-2-67s-per-day.md) — related
+- [Savings after 1 day seems higher than expected, suggesting a jump upwards at the 24-hour point](savings-jump-after-24-hours.md) — related
+- [Unconscious learning has not been satisfactorily established in subliminal learning, conditioning, artificial grammar learning, instrumental learning, or sequence learning](unconscious-learning-not-established-five-paradigms.md) — reports the opposite

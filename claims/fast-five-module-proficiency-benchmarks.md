@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: davis-eric-2026
     resource: "https://doi.org/10.2196/82723"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Time and error benchmarks were derived for Probing (<95 s, no errors), Ring Transfer (<134 s, ≤1 dropped ring), Maze (<99 s, no balls off platform), Meniscectomy (<68 s, ≤1 area of over- or underresection), and Suture Passing (<195 s, <1 mm from target, no anchor unloads). [→ Davis Eric 2026](#davis-eric-2026)

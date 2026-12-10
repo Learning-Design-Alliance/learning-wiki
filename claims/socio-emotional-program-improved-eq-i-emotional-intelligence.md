@@ -9,6 +9,7 @@ generated:
   at: 2026-12-06
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-10
 sources:
   - id: santamaría-villar-mb-2021
     resource: "https://doi.org/10.3389/fpsyg.2021.659348"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` The time × group interaction for the EQ-i Total score was significant with partial η² = 0.57, favoring the experimental group. [→ Santamaría-Villar MB 2021](#santamaria-villar-mb-2021)

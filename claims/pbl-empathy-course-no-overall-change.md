@@ -52,3 +52,4 @@ Pre/post paired t-test on K-IRI total scores for 45 Year 2 medical students comp
 - [Residents did not report significant decreases in anxiety or improvements in management of emotions after PERCS-ICU](percs-icu-no-anxiety-or-emotion-management-gains.md) — related
 - [A semester-long seminar co-taught by educational specialists with intellectual disabilities showed no statistically significant scale-level pre–post changes in pre-service teachers' inclusion attitudes or self-efficacy](seminar-cotaught-id-no-scale-level-attitude-change.md) — related
 - [Pre-test empathy scores did not differ by gender in this cohort](pbl-empathy-no-gender-difference.md) — related
+- [Online empathy did not change significantly after the Cooperative Project-Based Learning intervention](cpbl-no-online-empathy-change.md) — related

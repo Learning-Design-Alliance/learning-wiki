@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-21
+source_checked: 2026-12-10
 recheck_by: 2029
 sources:
   - id: eugenio-tufino-2026
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` On a novel 21-item concept inventory administered 30 times per item per model, all three frontier LLMs achieved higher mean accuracy than the 267-student sample, though each had low accuracy on a few items (on Q16, 56.7%, 33.3% and 3.3%), and only GPT-5.2 failed an item completely (0% on Q4). [→ Eugenio Tufino 2026](#eugenio-tufino-2026)

@@ -86,3 +86,4 @@ Between-group comparison of permanence-test means (experimental 74.74, control 6
 - [Performance declined from final post-test to 4-week retention test, but the deterioration was not statistically significant](retention-deterioration-not-significant-bronchoscopy.md) — related
 - [Significant assessment-by-retention interaction on Task 1: ChatGPT and Google groups' scores declined at three-week retention while control and e-textbook groups stayed stable](task1-retention-interaction-chatgpt-google-decline.md) — related
 - [The program's effects were permanent: experimental-group scores continued to improve significantly between posttest and the three-week monitoring test](mcep-effects-permanent-monitoring-test.md) — related
+- [Delayed posttests 10 weeks after the interventions showed participants maintained their listening and vocabulary ability](delayed-posttests-retention-10-weeks.md) — related

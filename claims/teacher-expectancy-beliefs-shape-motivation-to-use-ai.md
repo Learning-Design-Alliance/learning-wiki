@@ -123,3 +123,4 @@ Theoretical argument in the same section, offered as an example with no data: th
 - [Outreach that shows girls they can succeed in science cannot erase past social influences; it overwrites them with a new influence favoring scientific fields](outreach-overwrites-rather-than-erases-biases.md) — a narrower finding that bears on this claim
 - [Poor motivation and expectation are barriers to e-learning in health sciences education](poor-motivation-expectation-barrier-e-learning.md) — related
 - [Science teachers hold high acceptance and positive attitudes toward AI, correlated with self-efficacy, ease of use, and perceived reduced effort](positive-teacher-attitudes-ai-science.md) — related
+- [Educator attitudes and self-efficacy significantly predicted whether educators instigated engagement with the intervention's online professional development](educator-attitudes-self-efficacy-predict-instigation-engagement.md) — related

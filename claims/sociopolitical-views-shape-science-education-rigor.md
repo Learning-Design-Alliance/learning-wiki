@@ -48,3 +48,4 @@ The article's concluding historical argument: across the 20th century the US had
 - [Cold War era science education tended toward higher rigor than the decades directly preceding or following it](cold-war-era-higher-rigor-than-adjacent-decades.md) — a narrower finding that bears on this claim
 - [Science-as-social-endeavor eras were highly cognitively demanding but fell short of maximum rigor due to shallow content connections](social-endeavor-eras-high-demand-shallow-content.md) — a narrower finding that bears on this claim
 - [Students characterize rigor differently by course level: workload for introductory courses, cognitive demand for upper-level courses](student-rigor-views-workload-versus-cognitive-demand.md) — related
+- [What students were taught in high school shapes their views on what should be taught in high school](high-school-experience-shapes-should-be-taught-views.md) — related

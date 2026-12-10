@@ -90,3 +90,4 @@ Synthesized finding from the meta-synthesis of 17 qualitative studies, drawing o
 - [Personality and psychological features shape engagement and outcomes in online peer feedback](psychological-features-shape-peer-feedback-engagement.md) — related
 - [Virtual patients positively impacted manual skills and theoretical knowledge while reducing anxiety and building confidence with real patients](virtual-patients-dental-education-benefits.md) — related
 - [The Lego® simulation significantly increased situational interest-feeling (enjoyment) relative to the control condition, with a medium effect size](lego-simulation-increased-si-feeling.md) — related
+- [Meta-thematic analysis identified affective effects of immersive VR: sense of presence, motivation, excitement, satisfaction, interest, and increased self-confidence](immersive-vr-meta-thematic-affective-effects.md) — related

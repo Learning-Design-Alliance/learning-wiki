@@ -66,6 +66,7 @@ The review concludes that several types of school-based PA can be recommended to
 - [Incorporate varied exercise modalities, including resistance exercise, into school settings to support academic performance and health](varied-exercise-modalities-in-schools-strategy.md)
 - [Embed short vigorous activity bursts into existing PE lessons to raise adolescent activity without disrupting curriculum delivery](embed-vpa-bursts-within-pe-lessons-strategy.md)
 - [Use twice-weekly coordinative exercise in school physical education as a candidate intervention to support adolescent cognitive skills relevant to academic achievement](twice-weekly-coordinative-exercise-school-strategy.md)
+- [Develop children's exercise habits across the teaching process to secure the enduring effect of diverse exercise](develop-exercise-habits-enduring-effect.md)
 
 ## Examples
 -

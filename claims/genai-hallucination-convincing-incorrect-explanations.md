@@ -112,3 +112,4 @@ Observation from the WBA transcripts (e.g. a developmental psychology question i
 - [GenAI writing support shows mixed evidence: drafting time falls but accuracy and independent skill development are threatened](genai-writing-support-mixed-evidence.md) — a broader claim this one bears on
 - [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — related
 - [ChatGPT-3.5's explanations were rated effective, detailed, and comprehensible across four studies](chatgpt-explanations-rated-effective.md) — related
+- [Early prompt versions produced diagnostically unusable outputs through severe hallucinations (V0) and keyword-driven over-tagging (V1)](early-prompt-versions-hallucination-overtagging.md) — related

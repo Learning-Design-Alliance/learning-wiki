@@ -50,3 +50,5 @@ Cross-study comparison quantifying TMR-SD as the ratio of cued to uncued forgett
 - [TMR-SD auditory cues presented during sleep did not reliably weaken week-old spatial memories compared to uncued objects](tmr-sd-no-weakening-week-old-memories.md) — related
 - [Sleep-stage durations, sleep fragmentation, and pre- and post-cue EEG band power were not significantly correlated with forgetting of cued items or the TMR-SD effect](sleep-measures-uncorrelated-with-tmr-sd-outcomes.md) — related
 - [The TMR-SD effect did not differ for objects with low versus high pre-nap spatial error, ruling out memory strength as the explanation](tmr-sd-effect-independent-of-prenap-accuracy.md) — related
+- [EEG responses to sleep-presented sound cues were larger for object locations with less forgetting, indexing sound-induced memory processing during sleep](erp-amplitude-sound-cues-less-forgetting.md) — related
+- [Cued objects showed a smaller decline in spatial accuracy from pre- to post-nap test, with the advantage evident in 10 of 12 participants](smaller-forgetting-decline-cued-objects-sleep.md) — related

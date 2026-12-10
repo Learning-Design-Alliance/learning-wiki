@@ -52,3 +52,4 @@ Theoretical argument in the commentary: the increasing efficiency effect "appear
 - [How commonly the increased efficiency effect is present in test data is unclear](increased-efficiency-prevalence-unclear.md) — related
 - [Processing speed measured with response times is better represented as four distinct cognitive processes (planning, attention, simultaneous, successive) than as a unitary speed factor](processing-speed-distinct-abilities-not-unitary.md) — related
 - [Tests may appear to measure an ability while actually measuring an unintended one, such as speed of writing figures or attention](face-validity-failure-speed-attention.md) — related
+- [A Bayesian procedure for detecting aberrant response times was derived from a lognormal response-time model](bayesian-procedure-aberrant-response-times.md) — related

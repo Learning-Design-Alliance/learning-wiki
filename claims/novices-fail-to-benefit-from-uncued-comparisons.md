@@ -48,3 +48,4 @@ The article states this as a summary of prior laboratory research on relational 
 - [Diagrams paired with a story analog do not aid spontaneous transfer, and diagram information presented alone is applied only after a hint](diagrams-alone-never-spontaneously-noticed.md) — a narrower finding that bears on this claim
 - [Spontaneous noticing of a disparate-domain analogy is rare even when the analog is available and applicable](spontaneous-analogy-noticing-gap.md) — a narrower finding that bears on this claim
 - [A metacognitive hint that two problems are similar raises solution rates but leaves most solvers unable to proceed](metacognitive-hint-improves-but-insufficient.md) — related
+- [Most trained participants do not transfer spontaneously, but virtually all solve the transfer problem when explicitly told to think about the training problem](hinted-analogical-transfer-spontaneous-failure.md) — a narrower finding that bears on this claim

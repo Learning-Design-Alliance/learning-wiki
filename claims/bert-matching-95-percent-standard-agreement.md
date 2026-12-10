@@ -9,7 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-20
+source_checked: 2026-12-10
 recheck_by: 2027
 sources:
   - id: tamador-alkhidir-2024
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-20 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Checked against the MOE framework's existing standard groupings as a proxy, 7,072 of 7,431 learning outcomes matched by the BERT topic method fell in the same standard, a 95% agreement. [→ Tamador Alkhidir 2024](#tamador-alkhidir-2024)

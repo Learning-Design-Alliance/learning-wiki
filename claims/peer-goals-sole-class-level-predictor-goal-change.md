@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-10
 sources:
   - id: bossert-2025
     resource: "https://doi.org/10.1111/bjep.12756"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In multilevel models with both class-level predictors entered simultaneously, peer achievement goals remained the single significant predictor of changes in the corresponding individual achievement goal, for mastery, performance-approach, and performance-avoidance goals. [→ Bossert 2025](#bossert-2025)

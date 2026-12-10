@@ -48,6 +48,7 @@ The authors recommend that "psychologists, educators and healthcare professional
 ## Related Strategies
 
 - [Assess sleep problems early in primary school and provide preventive intervention, including sleep hygiene education, to protect later academic performance](early-assessment-preventive-sleep-intervention.md)
+- [Pair delayed school start times with sleep hygiene advice, including limiting evening screen use](pair-delayed-starts-with-sleep-hygiene-advice.md)
 
 ## Examples
 -

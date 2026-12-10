@@ -48,3 +48,4 @@ Correlation test with the age variable of respondents, using Spearman's coeffici
 - [Midwifery educators' quality of life is positively and significantly correlated with students' perceived clinical education quality at the institutional level (r = 0.219, p = 0.042).](educator-qol-institutional-clinical-training-correlation.md) — related
 - [No significant correlation exists between educators' quality of life and their work experience (r = 0.179, p = 0.098) or age (r = 0.128, p = 0.238).](educator-qol-no-work-experience-age-correlation.md) — related
 - [Associations of work experience and age with nurses' EBHC competence are mixed, with both shorter and longer durations and both younger and older age reported as positive](mixed-work-experience-age-associations-ebhc-competence.md) — related
+- [Change patterns were associated with age and years of experience among ASHAs](change-patterns-age-experience-associations.md) — related

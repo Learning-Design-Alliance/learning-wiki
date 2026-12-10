@@ -48,3 +48,4 @@ Randomized controlled pretest/posttest study of N = 190 seventh-graders solving 
 - [Conceptual feedback significantly reduces the effect of prior knowledge on achievement](conceptual-feedback-nullifies-prior-knowledge-effect.md) — related
 - [Conceptual and procedural elaborated feedback do not differ significantly in effectiveness](conceptual-vs-procedural-feedback-no-difference.md) — related
 - [Elaborated feedback did not significantly outperform non-elaborated KR feedback on achievement](elaborated-not-superior-to-kr-feedback.md) — related
+- [Evidence-based evolution instruction including human examples yielded higher end-of-semester knowledge and relevance scores than conceptual instruction](evidence-based-instruction-raises-evolution-knowledge.md) — related

@@ -51,3 +51,4 @@ Model 1 of the multilevel analysis included only individual-level predictors: th
 - [Class-level classroom goal structures (injunctive norms) predict changes in individual achievement goals when tested alone, but not when peer achievement goals are included](class-goal-structures-alone-not-with-peer-goals.md) — related
 - [Peer achievement goals, as descriptive norms, remain the single significant classroom-level predictor of changes in individual achievement goals when class-level classroom goal structures are also included](peer-goals-sole-class-level-predictor-goal-change.md) — related
 - [Between-classroom variation in individual achievement goals is small, explaining only 3–4% of variance at T2](small-between-class-variance-achievement-goals.md) — related
+- [Classmates' Time 1 work avoidance goals predict a student's own Time 2 work avoidance goals (social contagion effect)](classmates-t1-work-avoidance-predict-t2-work-avoidance.md) — related

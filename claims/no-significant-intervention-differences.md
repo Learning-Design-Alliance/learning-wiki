@@ -102,3 +102,4 @@ The editorial reports that Scarborough, Sabatini, Shore, Cutting, Pugh, and Katz
 - [Program group students received 48 minutes of additional reading instruction per week relative to the control group, so impacts should be interpreted as relative to other supplemental service receipt.](service-contrast-48-minutes-additional-instruction.md) — related
 - [The paired reading program produced no effects on general reading ability at post-test or follow-up](paired-reading-no-effect-general-reading-ability.md) — related
 - [Math outcomes did not differ significantly between Tools and control classes, though Tools classes tended to be better](tools-rct-math-null-result.md) — related
+- [Instructional program (explicit instruction, guide, or both) had no direct effect on socio-scientific content learning in either topic](no-direct-instructional-effect-content-learning.md) — possibly the same claim (merge candidate)

@@ -51,3 +51,4 @@ Correlational analysis comparing MWCS and VASS scores per student across the Sol
 - [Attitude and motivation towards learning physics show a high positive correlation among the 446 students](high-positive-correlation-attitude-motivation-physics.md) — related
 - [Perceived helpfulness of in-class lectures is positively correlated with science attitudes, while the instructor-attitude correlation disappears in that subset](lecture-helpfulness-correlated-attitude.md) — related
 - [Participation and strongly-connected-group metrics show very low correlations with physics knowledge (MBT) and attitudes (CLASS)](participation-metrics-uncorrelated-survey-scores.md) — related
+- [Teacher effects on math achievement correlate only weakly with teacher effects on students' attitudes and behaviors](weak-cross-outcome-teacher-effect-correlations.md) — related

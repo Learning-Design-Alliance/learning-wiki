@@ -56,3 +56,4 @@ Null result on the inhibitory-control measure in the RCT: both groups improved w
 - [Null Flanker effects under ecologically realistic exercise constrain claims of broad, generalized enhancement of executive control](null-flanker-effects-constrain-generalized-enhancement.md) — related
 - [Baseline social competence and executive functioning moderated treatment effects, with lower-baseline KC children showing larger social competence gains](kc-baseline-functioning-moderates-gains.md) — related
 - [Control-group children became more selfish over time on a sharing task while the Kindness Curriculum group did not](kc-sharing-task-control-more-selfish.md) — related
+- [All five executive function measures improved significantly from pre-test to post-test across conditions, with small effect sizes except a medium one for inhibitory control](ef-measures-improved-pre-post-all-conditions.md) — related

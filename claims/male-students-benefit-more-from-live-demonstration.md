@@ -92,3 +92,4 @@ The gender analyses were exploratory with limited subgroup sizes; Table 3 footno
 - [Female students achieved higher MSE accuracy than male students across intervention groups](sex-difference-mse-accuracy-females-higher.md) — related
 - [Quizzical participation showed no gender difference even though males outperformed females on course exams in both cohorts](no-gender-difference-quizzical-participation.md) — reports the opposite
 - [Students who viewed expert histology technique demonstration videos or completed the online e-Learning module had significantly higher final grades than students who did not](expert-videos-elearning-module-higher-final-grades.md) — related
+- [Gender moderated the effect of discussion group size on learning gain: the benefit of four-member groups appeared among female students only](gender-moderates-group-size-learning-gain.md) — related

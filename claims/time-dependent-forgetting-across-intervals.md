@@ -59,3 +59,5 @@ The image-recall ANOVA showed a significant interval main effect, F(2, 155) = 10
 - [The slepemapy.cz answer logs capture varied prior knowledge, forgetting and short-term memory effects, and response time–correctness relations, per the authors' description](slepemapy-data-captures-prior-knowledge-forgetting-response-times.md) — related
 - [Test scores decline between one and four weeks regardless of practice amount in Experiment 2](retention-interval-decline-exp2.md) — related
 - [No evidence of forgetting was found over the 10-day retention interval compared with the 10-min interval](ci-no-forgetting-ten-day-interval.md) — reports the opposite
+- [Forgetting over the retention interval concentrated in positions 3-8 and 9-10, with nearly horizontal regression lines for positions 11-13 and 1-2](serial-position-forgetting-middle-syllables.md) — a narrower finding that bears on this claim
+- [Final-test accuracy and the overall proportion of errors corrected decline after a 1-week delay compared with a 6-min delay](error-correction-declines-one-week-delay.md) — a narrower finding that bears on this claim

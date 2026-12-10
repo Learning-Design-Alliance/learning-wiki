@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-12-01
+source_checked: 2026-12-10
 sources:
   - id: chang-2014
     resource: "https://doi.org/10.5539/ies.v7n1p1"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-01 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After realistic-context grade-skipping instruction, 36 eighth graders did not differ significantly from 79 traditionally taught twelfth graders on the linear programming achievement test (t (113) = .280, p > .05). [→ Chang 2014](#chang-2014)

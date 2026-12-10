@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-04
+source_checked: 2026-12-10
 sources:
   - id: matthew-y-w-kwan-2020
     resource: "https://doi.org/10.3390/ijerph17165832"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Significant time-by-condition interactions were found for laps completed (F(1, 61) = 10.01, p = 0.002, ηp2 = 0.14), final stage achieved (ηp2 = 0.12), and predicted CRF (ηp2 = 0.12), with intervention participants increasing and controls decreasing or stable. [→ Matthew Y. W. Kwan 2020](#matthew-y-w-kwan-2020)

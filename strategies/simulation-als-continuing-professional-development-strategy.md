@@ -57,6 +57,7 @@ The article recommends embedding simulation-based life support training in conti
 - [Incorporate structured non-technical skills training and structured debriefing sessions within simulation-based education](structured-nts-training-debriefing-recommendation.md)
 - [Incorporate virtual patient cases into continuous professional development of nurses at primary health centers](vp-cases-cpd-primary-health-nurses-strategy.md)
 - [Design continuing professional development as interactive blended programmes with multiple teaching strategies and self-set quality improvement targets](interactive-blended-multiple-strategies-cpd.md)
+- [Embed interprofessional simulation scenarios on infection control in health professionals' continuous professional development](ipsshaic-cpd-training-recommendation.md)
 
 ## Examples
 -

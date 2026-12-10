@@ -50,3 +50,6 @@ The abstract presents this as a methodological advantage of the paper's approach
 - [The method applies to any educational test because it assumes neither normality of score distributions nor error independence, and generalizes to fractional item scores via normalization](method-assumption-free-generalization.md) — related
 - [The EM-based MML procedure applies to general item-response models lacking simple sufficient statistics for ability](em-mml-applies-to-general-irt-models.md) — related
 - [The EM-based MML procedure covers item-response models with more than one latent dimension](em-mml-covers-multidimensional-models.md) — related
+- [Standard maximum likelihood or empirical Bayes scoring may seriously underestimate the uncertainty in estimated ability when the pretest sample is only moderately large](ml-eb-underestimate-ability-uncertainty-moderate-pretest.md) — related
+- [In Rasch's item-response model, item parameters can be estimated independently of person parameters, and person parameters independently of item parameters](rasch-separable-parameter-estimation.md) — related
+- [An unconditional maximum likelihood procedure is developed for estimating Partial Credit model parameters](partial-credit-unconditional-mle-estimation.md) — related

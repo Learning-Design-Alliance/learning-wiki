@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: bi-yingchen-2023
     resource: "https://doi.org/10.3390/ijerph20010181"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2` · `i0` negligible
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i0` The interaction of physical activity (primary moderator) and gender (secondary moderator) significantly moderated the effect of peer relationships on academic performance (β = −0.04, p < 0.05), a small printed standardized coefficient. [→ Bi Yingchen 2023](#bi-yingchen-2023)

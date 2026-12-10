@@ -75,3 +75,4 @@ Table 1 entry for Jacob et al. (2019a), a preschooler SRL training study (n = 23
 - [Training executive function shows mixed effects: near transfer in children without far transfer, near and far transfer in adults, and no causal evidence that EF training improves academic achievement](ef-training-mixed-transfer-and-achievement.md) — related
 - [Young children’s EF skills show a robust positive relationship with academic outcomes in preschool through third grade](ef-correlates-academic-outcomes-preschool-third-grade.md) — related
 - [Cognitive training in preschoolers shows significant far-transfer effects to untrained executive processes, with no significant difference between near and far transfer](far-transfer-among-executive-processes-preschoolers.md) — reports the opposite
+- [At posttest, executive functioning outcomes were significantly correlated with intervention condition (r = −0.54)](posttest-ef-condition-correlation.md) — related

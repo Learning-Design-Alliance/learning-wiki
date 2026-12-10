@@ -49,3 +49,4 @@ Figure 4 analysis of the 27 children whose implicit use preceded explicit report
 - [Unconscious use of the shortcut strategy precedes conscious, verbalizable recognition of it in children's strategy discovery](unconscious-shortcut-precedes-conscious-report.md) — related
 - [Children discovered the five strategies in an order closely paralleling their hypothesized order of sophistication](strategy-discovery-order-matches-sophistication.md) — related
 - [Blocked-condition children solved inversion problems faster than mixed-condition children, with no difference in accuracy](blocked-problems-faster-solutions-equal-accuracy.md) — related
+- [Unconscious learning has not been satisfactorily established in subliminal learning, conditioning, artificial grammar learning, instrumental learning, or sequence learning](unconscious-learning-not-established-five-paradigms.md) — reports the opposite

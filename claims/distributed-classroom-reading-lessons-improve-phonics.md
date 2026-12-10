@@ -46,3 +46,4 @@ Experiment 3, a classroom study with 34 Year 1 children from two ERR schools, re
 
 ## Related Claims
 - [Teacher-led instruction significantly outperformed self-directed use of a phonics application using integrated picture cues in first-year letter-sound learning](tli-outperformed-integrated-cue-phonics-app.md) — related
+- [Daily review was part of a successful elementary school mathematics experiment with higher achievement scores](rosenshine-daily-review-higher-math-achievement.md) — related

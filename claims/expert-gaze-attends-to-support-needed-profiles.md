@@ -93,3 +93,4 @@ Whole-class instruction scene of the same eye-tracking study showed no significa
 - [Higher perceived cognitive load during IVR teaching is associated with worse visual attention performance on disruptions](cognitive-load-lower-visual-attention.md) — related
 - [The expert leader established eye contact with team members more frequently during direct orders](fpa-expert-eye-contact-during-direct-orders.md) — related
 - [Experts show fewer and longer fixations than residents during ECG interpretation, indicating more targeted visual search](experts-fewer-longer-fixations-ecg.md) — related
+- [More time in guided practice and brief teacher monitoring during seatwork were linked to more engaged independent practice](rosenshine-guided-practice-engaged-seatwork.md) — related

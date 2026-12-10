@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 200 claims (118 show a difference, 40 mixed, 42 no difference) · 127 studies (44 associational, 40 causal, 20 review, 17 quant-synthesis, 5 theoretical, 1 design), `q1`–`q4` · 34 of 127 report an effect size · 197 claims rest on one study
+> **Evidence** · 207 claims (123 show a difference, 41 mixed, 43 no difference) · 130 studies (45 associational, 42 causal, 20 review, 17 quant-synthesis, 5 theoretical, 1 design), `q1`–`q4` · 36 of 130 report an effect size · 202 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -238,6 +238,13 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [On the hardest cognitive flexibility task (DCCS level three), intervention children scored significantly lower than control children, though fewer control children progressed to that task](../claims/leaps-cognitive-flexibility-final-subset-lower.md) [~M] — measured as an outcome of the instruction studied
 - [SSEL participation directly increased preschool spring executive functioning relative to control in both SEM models](../claims/ssel-increased-preschool-executive-functioning.md) [+M] — measured as an outcome of the instruction studied
 - [In Montessori classrooms, initial executive function does not predict academic achievement growth, unlike in conventional schools](../claims/montessori-executive-function-achievement-decoupling.md) [-W] — learners who differ on it differ in outcomes
+- [Higher typical cortisol across infancy and toddlerhood predicts lower executive function at age 3, with only a marginal relation to IQ](../claims/cortisol-inverse-executive-function-age3.md) [+M] — measured as an outcome of the instruction studied
+- [Negative and positive parenting each directly predict both executive function and IQ at age 3](../claims/parenting-direct-effects-ef-iq.md) [+M] — measured as an outcome of the instruction studied
+- [Poverty indicators show no direct effects on executive function or IQ at age 3; their relations run indirectly through parenting and household risk](../claims/poverty-indirect-parenting-household-risk.md) [~M] — measured as an outcome of the instruction studied
+- [The effect of positive parenting on executive function at age 3 is partially mediated through cortisol, with no significant mediated effect on IQ](../claims/positive-parenting-ef-mediated-cortisol.md) [+M] — measured as an outcome of the instruction studied
+- [All five executive function measures improved significantly from pre-test to post-test across conditions, with small effect sizes except a medium one for inhibitory control](../claims/ef-measures-improved-pre-post-all-conditions.md) [+M] — measured as an outcome of the instruction studied
+- [Child-led sociodramatic play improved children's inhibitory control more than Adult-led play, Free play, and a story-listening control group](../claims/child-led-play-inhibitory-control-gains.md) [+M] — measured as an outcome of the instruction studied
+- [No significant effects of play condition on children's gains in cognitive flexibility or working memory were registered](../claims/no-condition-effect-cognitive-flexibility-working-memory.md) [-W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

@@ -63,3 +63,4 @@ One-month follow-up in the 45-nurse trial showed between-group differences remai
 - [VR-based basic life support training shows comparable three-month retention to traditional training despite lower immediate post-training scores](vr-bls-comparable-three-month-retention.md) — related
 - [Retention differs by content: organ-system knowledge is better retained than general knowledge, and abnormal-process items improved while normal-process items declined](content-type-differences-retention.md) — related
 - [Despite decline from post-simulation levels, delayed procedural skill scores remain significantly above pre-simulation baseline](delayed-scores-above-baseline.md) — related
+- [TEE view-interpretation performance declined significantly from 1 week to 1 month after training in both groups](tee-retention-declines-week-to-month.md) — related

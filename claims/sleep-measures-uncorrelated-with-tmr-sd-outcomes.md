@@ -66,3 +66,8 @@ Exploratory Spearman rank correlations with Benjamini-Hochberg corrections acros
 - [Sleep TMR produces a small-to-moderate overall improvement in memory (Hedges' g=0.29)](tmr-overall-sleep-effect-g-029.md) — related
 - [Sleep duration does not significantly moderate TMR effects (0.67-hour naps to 8-hour nights)](tmr-sleep-duration-no-moderation.md) — a broader claim this one bears on
 - [TMR effects depend on outcome measure: significant for recall and behavioral performance, not for recognition, SCR, or subjective ratings](tmr-outcome-measure-moderator.md) — related
+- [Sounds associated with learned objects, replayed during non-REM sleep, improve later spatial recall of the cued objects' locations compared with uncued objects](auditory-cues-during-sleep-improve-spatial-recall.md) — related
+- [EEG responses to sleep-presented sound cues were larger for object locations with less forgetting, indexing sound-induced memory processing during sleep](erp-amplitude-sound-cues-less-forgetting.md) — related
+- [Nap onset time was not associated with overall post-nap spatial recall accuracy or with the size of the cued-object memory advantage](nap-onset-time-unrelated-spatial-recall.md) — related
+- [Participants were unaware of which sounds were presented during their sleep, performing near chance in a forced recognition test](participants-unaware-sleep-sound-cues.md) — related
+- [Cued objects showed a smaller decline in spatial accuracy from pre- to post-nap test, with the advantage evident in 10 of 12 participants](smaller-forgetting-decline-cued-objects-sleep.md) — related

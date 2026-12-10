@@ -13,7 +13,7 @@ generated:
 # General Cognitive Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 272 claims (172 show a difference, 57 mixed, 43 no difference) · 181 studies (69 associational, 64 causal, 23 quant-synthesis, 16 review, 5 theoretical, 4 design), `q1`–`q4` · 43 of 181 report an effect size · 269 claims rest on one study
+> **Evidence** · 277 claims (177 show a difference, 57 mixed, 43 no difference) · 185 studies (71 associational, 65 causal, 23 quant-synthesis, 17 review, 5 theoretical, 4 design), `q1`–`q4` · 43 of 185 report an effect size · 274 claims rest on one study
 
 ## Description
 General cognitive ability is what intelligence and reasoning tests measure: fluid reasoning, crystallised knowledge and processing speed. It is a strong predictor of achievement, and research uses it as a covariate and as a moderator: some designs, such as highly structured instruction, help lower-ability learners more, while discovery-based designs can favour higher-ability learners (aptitude-treatment interactions). It overlaps with [prior knowledge](prior-knowledge.md) and [working memory](working-memory.md), and studies often cannot separate them.
@@ -328,6 +328,11 @@ General cognitive ability is what intelligence and reasoning tests measure: flui
 - [In adapting instruction and time to individual learners, the correlation between aptitude and achievement should approach zero](../claims/aptitude-achievement-correlation-approaches-zero.md) [-W] — an instructional effect differs with it
 - [Perry Preschool's IQ impact faded from .75 sd to an insignificant .08 sd by age 8, while the Abecedarian Project's IQ impacts persisted well beyond age 8](../claims/perry-iq-fadeout-abecedarian-persistence.md) [~M] — measured as an outcome of the instruction studied
 - [Student cognitive ability shows a significant cross-level interaction with supportive climate in predicting science understanding](../claims/cognitive-ability-supportive-climate-cross-level-interaction.md) [~M] — an instructional effect differs with it
+- [Help-seeking bids of average-ability students were ignored and rejected more often than those of low- and high-ability students](../claims/average-ability-help-requests-ignored-rejected.md) [+M] — learners who differ on it differ in outcomes
+- [Schooling raises IQ and appears to raise income beyond its effect on IQ, suggesting transfer to out-of-school contexts](../claims/schooling-raises-iq-and-income.md) [+M] — measured as an outcome of the instruction studied
+- [Negative and positive parenting each directly predict both executive function and IQ at age 3](../claims/parenting-direct-effects-ef-iq.md) [+M] — learners who differ on it differ in outcomes
+- [High-initial-ability students gained more in mathematical critical thinking under the concept attainment model than under conventional learning](../claims/cam-high-ability-gain-advantage.md) [+M] — an instructional effect differs with it
+- [Mathematical initial ability significantly distinguished critical thinking gains, with high-ability students improving more than intermediate- and low-ability students](../claims/initial-ability-distinguishes-critical-thinking-gains.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a learner's general cognitive ability predict how well they achieve, and how much of achievement does it explain?* [Secondary academic performance is predicted by cognitive ability more strongly than by curiosity](../claims/cognitive-ability-predicts-secondary-gpa-more-than-curiosity.md) [+M]

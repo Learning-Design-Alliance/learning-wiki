@@ -53,3 +53,4 @@ Cold-start experiment on JuniorH where the testing set contains 33 unseen concep
 - [The interactive open learner modelling approach was suitable for dealing with cold start in user-adaptive systems (OWL-OLM trial)](iolm-suitable-for-cold-start.md) — related
 - [NTKT maintains stable performance on unseen cold-start questions while baselines show a significant drop between seen and unseen questions](ntkt-question-cold-start-stability.md) — related
 - [In user cold-start scenarios, NTKT achieves higher F1 than baselines from the first interaction and personalises rapidly as history grows](ntkt-user-cold-start-fast-personalisation.md) — related
+- [Integrating the cross-course concept graph and semantic-enhanced knowledge transfer module improves baseline KT models](semantic-enhanced-transfer-improves-baselines.md) — related

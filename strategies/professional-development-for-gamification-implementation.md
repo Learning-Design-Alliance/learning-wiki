@@ -46,6 +46,7 @@ The review states that "Professional development for educators is essential to e
 - [CEO Forum recommendations: prepare and certify teachers for technology integration across pre-service, licensure, and in-service career stages](ceoforum-teacher-tech-integration-recommendations.md)
 - [Provide faculty professional development in adult learning theory and pedagogy for career pathways instruction](faculty-pd-adult-learning-career-pathways.md)
 - [Integrate gamified formats into continuing medical education to support lifelong learning](gamification-in-cme-strategy.md)
+- [Equip schools with technology infrastructure and provide professional development before implementing flipped classroom instruction](flipped-classroom-technology-and-pd-recommendations.md)
 
 ## Examples
 -

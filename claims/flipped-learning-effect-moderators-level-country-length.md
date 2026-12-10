@@ -66,3 +66,4 @@ Moderator analysis of intervention length within the same meta-analysis: "Shorte
 ## Related Claims
 - [Intervention effect sizes on mathematics are negatively associated with participants' age and intervention duration, while intervention type does not explain heterogeneity](pa-math-effect-modifiers-age-duration.md) — related
 - [Flipped classroom students are nearly twice as likely to meet physical activity recommendations as traditional-instruction students immediately post-course.](fc-doubles-odds-of-meeting-pa-guidelines.md) — related
+- [Grade level, instrument type, intervention length, and country did not significantly moderate mathematics game-based learning effects](gbl-math-null-moderators-grade-instrument-length-country.md) — reports the opposite

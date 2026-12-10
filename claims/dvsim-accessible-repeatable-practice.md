@@ -55,3 +55,4 @@ Participant account from the reflective-observation theme of the interview study
 - [Students reported that iPads helped them learn science by providing resource access for student-directed research and by supporting personal learning needs such as pace and ease of use](ipads-support-student-directed-learning.md) — related
 - [Mobile learning offers advantages over e-learning in portability, continuous access and interactivity, but faces fragmentation, small screens and high initial costs](mobile-learning-advantages-disadvantages.md) — related
 - [Learners perceived the system as supporting resuming and reflecting on learning, but support for adapting strategies over time was weaker](perceived-self-regulation-support-mixed-by-item.md) — related
+- [Interviews indicated the e-Writing program improved writing skills, allowed study anytime and anywhere, and reinforced autonomous learning](ewriting-interview-autonomy-satisfaction-themes.md) — related

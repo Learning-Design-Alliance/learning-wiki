@@ -75,3 +75,4 @@ McNemar comparison of the proportion of highly anxious students between time poi
 - [Level of anxiety was not associated with academic achievement in fully adjusted regression models at either time point](anxiety-not-predicting-achievement-latvia.md) — related
 - [Girls had significantly higher anxiety and lower quality of life than boys across all SF-36 domains at both time points](girls-higher-anxiety-lower-qol.md) — related
 - [Medical students' quality of life is significantly lower before a major examination than after it](pre-exam-qol-lower-than-post-exam-med-students.md) — related
+- [Exploratory measures showed low stable chemistry interest, moderate anxiety without significant change, and positive micro-lecture ratings](affective-measures-unchanged-online-chemistry-micro-lecture.md) — related

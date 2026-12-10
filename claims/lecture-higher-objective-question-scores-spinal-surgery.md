@@ -50,3 +50,4 @@ Same randomized comparison of 106 interns: objective-question scores were "39.53
 - [Spinal surgery trainees taught with PBL plus 3D visualization scored higher on subjective case-analysis questions than trainees taught traditionally](pbl-3dv-higher-case-analysis-scores-spinal-surgery.md) — related
 - [PBL with 3D visualization raised spinal surgery trainees' learning interest, classroom atmosphere, interaction and teaching satisfaction compared with traditional teaching](pbl-3dv-higher-interest-interaction-satisfaction.md) — related
 - [Spinal surgery trainees taught with PBL plus 3D visualization self-rated their professional knowledge higher than traditionally taught trainees](pbl-3dv-higher-self-rated-professional-knowledge.md) — related
+- [Group differences in accuracy were significant for multiple-choice questions 1, 2, 4, and 5 (P < 0.01) but not for questions 3 and 6 (P > 0.05)](per-item-significance-mcq-hyperbola-test.md) — related

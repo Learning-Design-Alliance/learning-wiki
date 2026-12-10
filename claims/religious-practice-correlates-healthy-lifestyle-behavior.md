@@ -49,3 +49,4 @@ Bivariate correlation analysis in the 440-student survey found religious practic
 - [Healthy lifestyle behavior did not mediate the relationship between religious practice and academic achievement](no-mediation-healthy-lifestyle-religiosity-achievement.md) — related
 - [Academic achievement showed no relationship with religious practice or healthy lifestyle behavior](no-relationship-achievement-religiosity-health-behavior.md) — related
 - [Religious affiliation, but not gender, batch, region, or university, is associated with differences in university students' religious practice](religious-affiliation-differences-religious-practice-ethiopian-universities.md) — related
+- [Evidence is mixed on whether religiosity is associated with better standardized test scores](religiosity-standardized-test-scores-mixed.md) — related

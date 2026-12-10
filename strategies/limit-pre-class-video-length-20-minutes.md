@@ -59,6 +59,7 @@ The article reports that pre-class videos "cannot be too long and should be rest
 - [Keep instructional videos within 6 minutes and total pre-class activities within about 20 minutes per lesson](six-minute-videos-20-minute-preclass-workload.md)
 - [Future flipped-classroom research should address pre-class workload, video style, and longitudinal effects](fc-future-research-workload-video-style-longitudinal.md)
 - [Flip lectures into vodcasts plus application workshops with immediate-feedback formative cases](vodcasts-workshops-cards-flipped-model.md)
+- [Keep pre-recorded flipped-course video lessons as short as possible](limit-flipped-preview-videos-short.md)
 
 ## Examples
 -

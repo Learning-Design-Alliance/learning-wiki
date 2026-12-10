@@ -53,3 +53,4 @@ The article summarizes its three prior studies using the TUG-K, FCI, and CSEM, a
 - [Physics TAs often expected incorrect answer choices to be common among introductory students when those choices were in fact not common](tas-misidentify-common-incorrect-answers-csem.md) — related
 - [Prior research found large learning-gain differences between students taught by teachers who could versus could not identify alternate conceptions on strong-distractor items](teacher-mci-knowledge-linked-to-learning-gains.md) — a broader claim this one bears on
 - [TAs' narrow predicted-difficulty range (45%-65% for all but five questions) indicates they lacked a sense of question difficulty from students' perspective](tas-narrow-predicted-difficulty-range.md) — related
+- [Students' alternate conceptions related to Newton's third law and experts' ability to identify them are both context dependent](newtons-third-law-alternate-conceptions-context-dependent.md) — related

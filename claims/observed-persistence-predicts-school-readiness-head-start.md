@@ -80,3 +80,4 @@ Same regression models predicting teacher-rated learning-related behaviors; "Inc
 - [Academic readiness and adaptive behaviors at school entry predict higher academic achievement at the end of first grade](school-readiness-predicts-first-grade-achievement-latino.md) — related
 - [The researcher observed social-skill gains (communication, responsibility, motivation) in the jigsaw group](observed-social-skill-gains-jigsaw-preschool.md) — related
 - [Controlling teachers rated as more competent despite poorer learner performance](controlling-teacher-competence-perception-bias.md) — related
+- [Teachers' perceptions of students' social skills and behavior problems predicted their ratings of academic competence, and social skills perceptions predicted mathematics but not reading gains](teacher-perceptions-social-skills-behavior-ratings-and-math-gains.md) — related

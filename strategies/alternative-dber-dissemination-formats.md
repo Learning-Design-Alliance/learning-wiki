@@ -52,6 +52,7 @@ The authors conclude that alternative methods of sharing research, such as non-p
 - [Five recommendations for scientists venturing into science communication with teachers](five-recommendations-scientists-scicomm.md)
 - [Sustain research-dissemination efforts over time rather than one-time workshops](sustained-dissemination-over-time.md)
 - [Have CURE students disseminate their findings through conference poster presentations](cure-conference-poster-dissemination.md)
+- [Teach generalizability theory without matrix operators to keep it accessible to students and practitioners](omit-matrix-notation-gt-accessibility.md)
 
 ## Examples
 -

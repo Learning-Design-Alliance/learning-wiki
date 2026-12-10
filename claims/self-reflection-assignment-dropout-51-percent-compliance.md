@@ -49,3 +49,4 @@ Descriptive compliance analysis in the randomized field experiment found "a grad
 - [A University of Pennsylvania study found only about half of MOOC registrants viewed a lecture and only about four percent finished a course entirely](mooc-completion-four-percent.md) — related
 - [Only 23.1% of registrants attended all four sessions, with a 26.6% dropout rate](low-completion-voluntary-course.md) — related
 - [Most intervention physicians engaged with the Web-based intervention at least once, but fewer than half completed the course](low-completion-high-partial-engagement.md) — related
+- [Implementation fidelity of the goal-setting intervention was moderate, with 69.9% of completers reporting serious participation](moderate-implementation-fidelity-reflective-goal-setting.md) — related

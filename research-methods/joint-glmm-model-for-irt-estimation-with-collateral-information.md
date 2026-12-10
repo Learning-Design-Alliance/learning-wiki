@@ -26,6 +26,7 @@ The article applies a multivariate joint model under the generalized linear mixe
 ## Accounts
 <!-- How each source describes or uses the method -->
 - **Joint GLMM model regressing person ability and speed on person covariates for IRT estimation with collateral information**: The article applies a multivariate joint model under the generalized linear mixed models framework that "simultaneously models binary item response and continuous RT response on test items that nested within person" (Klein Entink, Fox, & van der Linden, 2009). A Rasch logit submodel for responses and a lognormal submodel for response times are joined, with a covariance parameter ρ modeling ability-speed dependence. Person covariates (cross-test raw score, gender, ethnicity) enter as fixed-effect regressions on the random ability and speed effects, and the full model is fit with SAS PROC GLIMMIX via restricted maximum likelihood. (Wang et al. (2011))
+- **Hierarchical framework combining response-time and response models to supply collateral information on speed**: An hierarchical framework combining the response-time model with a regular response model, yielding an alternative detection procedure in which 'collateral information on the test takers’ speed is derived from their response vectors.' The framework lets response accuracy contribute information about speed, supplementing the response times themselves when identifying aberrant response-time patterns. (Wim J. van der Linden et al. (2008))
 
 ### Claims
 - [Joint IRT models including collateral information (raw score, gender, ethnicity) fit better than item-only base models for both tests](../claims/collateral-information-improves-joint-model-fit.md) [+M]
@@ -39,8 +40,8 @@ The article applies a multivariate joint model under the generalized linear mixe
 
 ## Key Sources
 - Wang, S., & Jiao, H. (2011). Incorporating Person Covariates and Response Times as Collateral Information to Improve Person and Item Parameter Estimations. Paper presented at the annual meeting of the National Council on Measurement in Education, New Orleans, LA. https://www.nwea.org/research/publication/incorporating-person-covariates-and-response-times-as-collateral-information-to-improve-person-and-item-parameter-estimations/
-
 <!-- merged 2026-10-10 from theories/joint-glmm-collateral-information-model ("Joint GLMM model regressing person ability and speed on person covariates for IRT estimation with collateral information"), misfiled as a theorie and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
+- Wim J. van der Linden & Fanmin Guo. (2008). Bayesian Procedures for Identifying Aberrant Response-Time Patterns in Adaptive Testing. Psychometrika, 73(3), 365-384. https://doi.org/10.1007/s11336-007-9046-8
 
 # Joint GLMM model regressing person ability and speed on person covariates for IRT estimation with collateral information
 

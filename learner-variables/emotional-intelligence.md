@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 179 claims (124 show a difference, 31 mixed, 24 no difference) · 107 studies (43 causal, 29 associational, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 38 of 107 report an effect size · 175 claims rest on one study
+> **Evidence** · 184 claims (126 show a difference, 33 mixed, 25 no difference) · 110 studies (46 causal, 29 associational, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 39 of 110 report an effect size · 180 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -223,6 +223,11 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [The emoTIC programme did not significantly improve adolescents' emotional intelligence (attention, clarity, repair).](../claims/emotic-no-significant-emotional-intelligence-change.md) [-W] — measured as an outcome of the instruction studied
 - [The programme was not effective for the intrapersonal and stress management scales](../claims/intrapersonal-stress-scales-not-improved.md) [-W] — measured as an outcome of the instruction studied
 - [The socio-emotional program significantly improved emotional intelligence (EQ-i total, partial η² = 0.57) in third-grade students](../claims/socio-emotional-program-improved-eq-i-emotional-intelligence.md) [+M] — measured as an outcome of the instruction studied
+- [Social emotional mindsets and skills outcomes rose from pre-test to post-test among very young adolescents in all three study arms](../claims/sel-outcomes-improved-all-three-arms.md) [+M] — measured as an outcome of the instruction studied
+- [Experimental-group membership predicted literacy competence one year later, while moral emotions, online empathy, and anger management did not](../claims/intervention-group-predicts-literacy-longitudinal.md) [-M] — learners who differ on it differ in outcomes
+- [Group×time interactions were significant in emotion regulation, communication skills, sharing personal belongings, and solving problems, with emotion regulation and sharing personal belongings improving only in the experimental group](../claims/ac1-group-time-interaction-program-outcomes.md) [~M] — measured as an outcome of the instruction studied
+- [Moral emotions, online empathy, and anger management related to social and emotional competencies and empathy but not to literacy competence](../claims/moral-emotions-online-empathy-anger-not-literacy.md) [~M] — learners who differ on it differ in outcomes
+- [The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving](../claims/ac1-trained-skills-improvement.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

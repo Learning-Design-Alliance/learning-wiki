@@ -51,3 +51,4 @@ Mixed-model fixed effects from the collapsed analysis: learning rate main effect
 - [Choice-outcome-incorporated (signed) prediction error shows a positive relationship with recognition memory](signed-pe-positive-memory-relation.md) — related
 - [For incorrect predictions, stronger prediction errors during encoding lead to impaired recognition memory](pe-impairs-memory-incorrect-predictions.md) — related
 - [For correct predictions, stronger prediction errors during encoding lead to enhanced recognition memory](pe-enhances-memory-correct-predictions.md) — related
+- [Trial-by-trial learning rate does not predict recognition memory, suggesting dissociable mechanisms for prediction-error effects on learning and memory](learning-rate-memory-dissociation.md) — related

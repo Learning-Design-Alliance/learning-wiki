@@ -50,3 +50,4 @@ The review reports, citing prior work, this mathematical method for recognising 
 - [A Hidden Markov Model over knowledge states identifies Analytical Thinking (A5) as the learning bottleneck with the lowest forward transition probability](hmm-identifies-a5-bottleneck.md) — related
 - [Lag-sequential Analysis reveals temporal ordering patterns in CSCL interaction that traditional coding-and-counting approaches hide](lag-sequential-analysis-reveals-interaction-ordering.md) — related
 - [Traditional answer-oriented problem solving imposes severe cognitive load, predisposing students to means–ends analysis at the expense of pattern noticing](traditional-problems-cognitive-load-means-ends.md) — related
+- [A confirmatory and an exploratory application demonstrate the practical value of the hidden Markov IRT modeling approach](hmm-irt-applications-practical-value.md) — related

@@ -74,3 +74,4 @@ Subgroup analysis of intervention duration: the shortest interventions had the l
 - [mCSCL effects vary significantly by intervention duration, peaking at 1–4 weeks](mcscl-intervention-duration-moderator.md) — related
 - [Interventions longer than one month showed the largest effect size for robot-assisted STEM learning, though duration was not a significant moderator overall](duration-over-one-month-largest-robotics-effect.md) — related
 - [SEM intervention periods of no more than 18 sessions are effective; periods of 18 or more sessions show no significant effect](sem-period-moderator.md) — related
+- [Psychological skills training effects are larger for archery players training over 12 weeks than under 12 weeks](pst-archery-training-period-moderator.md) — related

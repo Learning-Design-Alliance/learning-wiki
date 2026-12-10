@@ -60,3 +60,6 @@ Comparison of 30 instructors and 25 graduate students in a TA training course ag
 - [TAs' ability to identify student alternate conceptions related to the work-kinetic energy theorem is context dependent, ranging from 90% on Q24 to 36% on Q25](ta-pck-work-ke-theorem-context-dependent.md) — related
 - [Physics TAs' average normalized PCK score across the full EMCS was 58%, with scores distributed close to normal and 90% of TAs between 45% and 75%](ta-emcs-pck-average-58-percent.md) — related
 - [Teachers whose profession involves teaching or training others perform better as agent trainers](teaching-experience-better-agent-trainer.md) — related
+- [Working in groups improved graduate students' FCI-related PCK performance, and discussions tended to converge on more common student alternate conceptions](group-discussion-improves-graduate-fci-pck.md) — related
+- [Physics instructors and graduate TAs identified students' most common incorrect FCI answers better than random guessing but did not differ from each other overall](instructors-tas-beat-random-guessing-fci-pck.md) — possibly the same claim (merge candidate)
+- [Students' alternate conceptions related to Newton's third law and experts' ability to identify them are both context dependent](newtons-third-law-alternate-conceptions-context-dependent.md) — related

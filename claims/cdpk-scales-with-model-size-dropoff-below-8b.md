@@ -69,3 +69,5 @@ Numerical analysis of CDPK accuracy against parameter count for open-weight mode
 - Injected conceptual hints consistently improve performance on logic and planning tasks across model sizes, with the largest gains in smaller models — related
 - Larger Qwen-3 models show lower in-context function-learning error, with a boost from 8B to larger sizes but no significant difference between 14B and 32B — related
 - Scaling model parameters brings only marginal gains in logical reasoning, and even the largest base models fall short of reasoning models — related
+- [INSTRUCTKG performance improves with model size, with the largest gains between 8B and 14B](instructkg-performance-improves-with-model-size.md) — related
+- [On LectureBank, LECDPR's two-stage prompting retains strong performance with a 1.5B LLM, while marginal gains vanish once the Qwen2 family exceeds 7B parameters](two-stage-prompting-robust-across-llm-scales.md) — related

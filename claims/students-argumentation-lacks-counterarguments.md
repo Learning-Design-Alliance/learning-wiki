@@ -51,3 +51,4 @@ The review reports the authors' own study (Van Drie et al. 2006) of pre-universi
 ## Related Claims
 - [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
 - [Rubric dimensions were revised in 2023 to sharpen argumentation, contextualization, and Level 1 descriptions](rubric-2023-revisions-argumentation-contextualization.md) — related
+- [Under ECD, a reasoning claim such as analyzing historical patterns is supported by enumerated observable evidence including depth of historical information, synthesis into persuasive argument, and application across contexts](observable-evidence-analysis-historical-patterns.md) — related

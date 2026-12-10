@@ -69,3 +69,4 @@ Chi-square comparison of difficulty distributions between the two papers in the 
 - [Students scored significantly higher on the AI-generated examination than on the human-designed examination, with a narrower score range](ai-exam-higher-total-scores.md) — related
 - [A GPT-4-generated periodontology examination achieved higher syllabus content coverage than a human-designed examination (81.3% vs. 72.4%)](ai-exam-higher-content-coverage-periodontology.md) — related
 - [Students rated the AI-generated examination significantly lower on difficulty adaptability, knowledge coverage, and learning inspiration](students-rate-ai-exam-lower-feedback.md) — related
+- [Immunology examination true/false items were easier, more discriminating, and more reliable than Microbiology examination items](immunology-tf-items-easier-more-discriminating.md) — related

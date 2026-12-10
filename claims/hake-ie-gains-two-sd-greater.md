@@ -127,3 +127,4 @@ The article reports (Introduction) Hake's large multi-course survey as backgroun
 - [High-gain IE courses are disproportionately taught by instructors active in physics-education research](high-gain-ie-courses-linked-to-per-active-instructors.md) — a narrower finding that bears on this claim
 - [IE courses show higher Mechanics Baseline problem-solving scores than traditional courses, and MB and FCI posttest scores correlate strongly (r = + 0.91)](ie-enhances-problem-solving-mb-fci-r91.md) — related
 - [The IE gain advantage holds across high schools, colleges, and universities, with IE courses about equally effective at each level](ie-gains-across-school-levels.md) — a narrower finding that bears on this claim
+- [Pretest scores contributed little to posttest scores under narrative feedback (r about 0.11) but were highly correlated under the e-learning module (r = 0.56)](pretest-contribution-varies-by-treatment.md) — related

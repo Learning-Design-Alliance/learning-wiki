@@ -48,3 +48,4 @@ An analytical result in Section 8.1 deriving the 2PL Fisher information and the 
 - [The EDGE index policy is a near-optimal (1/(1+ϵ))-approximation to the optimal budgeted scheduling policy under separable gains](edge-index-policy-near-optimal-scheduling.md) — related
 - [Introducing the learner traits stabilizes item parameter estimates: difficulty divergence is absorbed and more items show positive discrimination](learner-traits-stabilize-item-parameters.md) — related
 - [Students receive about half of items correct regardless of ability, maximizing test information](half-items-correct-regardless-of-ability.md) — a narrower finding that bears on this claim
+- [The preface reports, citing Birnbaum (1968), that unless guessing is possible, the optimal adaptive-testing item has the highest discrimination parameter and a difficulty parameter equal to the examinee's ability](birnbaum-optimal-item-rule.md) — possibly the same claim (merge candidate)

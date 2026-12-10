@@ -57,3 +57,4 @@ Laboratory nap study (N=24) in which a subset of spoken names plus music from on
 - [Sleep-stage durations, sleep fragmentation, and pre- and post-cue EEG band power were not significantly correlated with forgetting of cued items or the TMR-SD effect](sleep-measures-uncorrelated-with-tmr-sd-outcomes.md) — related
 - [Sleep duration does not significantly moderate TMR effects (0.67-hour naps to 8-hour nights)](tmr-sleep-duration-no-moderation.md) — related
 - [TMR effects depend on outcome measure: significant for recall and behavioral performance, not for recognition, SCR, or subjective ratings](tmr-outcome-measure-moderator.md) — related
+- [Participants were unaware of which sounds were presented during their sleep, performing near chance in a forced recognition test](participants-unaware-sleep-sound-cues.md) — related

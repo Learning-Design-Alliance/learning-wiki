@@ -69,3 +69,4 @@ Two-way ANOVA on enhancement of MPSA by MPK category (Table 3): interaction F = 
 - [GeoGebra-assisted learning significantly benefits students with high and medium prior mathematical ability but shows no significant difference for students with low prior ability](geogebra-benefit-moderated-by-prior-mathematical-ability.md) — related
 - [Learning evolution under PEIM was similar across IQ categories, though higher-ability students scored slightly higher](peim-learning-evolution-similar-across-iq.md) — related
 - [Learning strategy and school system interact in their effect on students' Adversity Quotient](strategy-school-system-interaction-aq.md) — related
+- [Mathematical initial ability significantly distinguished critical thinking gains, with high-ability students improving more than intermediate- and low-ability students](initial-ability-distinguishes-critical-thinking-gains.md) — related

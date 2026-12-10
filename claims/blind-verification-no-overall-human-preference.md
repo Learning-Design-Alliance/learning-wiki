@@ -88,3 +88,4 @@ Baseline checks within the same blind verification protocol. Position of the two
 - [LLM-generated feedback was rated as fairer, more useful and more acceptable when perceived as coming from a human source rather than from an LLM](llm-feedback-rated-higher-when-ascribed-human.md) — related
 - [Blind expert reviewers ranked PAGE-generated personalized content far above the human-authored baseline on personalization relevance and student engagement](page-expert-eval-outperforms-human-baseline.md) — related
 - [Multi-model cross-verification outperformed the single best model, reaching 94.17% accuracy with two models and 96.33% with three](multimodel-cross-verification-accuracy-gains.md) — related
+- [Domain experts preferred LLM-generated KC labels over human-generated ones about two-thirds of the time across both domains](human-experts-prefer-llm-generated-kcs.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-06
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-10
 sources:
   - id: sang-gil-han-2021
     resource: "https://doi.org/10.1186/s12909-021-02920-4"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a prospective randomized single-blind study, the SP with VRNET group scored higher on the NPE (3.81 ± 0.92) than the SP group (3.40 ± 1.01), a statistically significant difference (p = 0.043). [→ Sang Gil Han 2021](#sang-gil-han-2021)

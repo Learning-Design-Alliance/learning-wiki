@@ -55,3 +55,4 @@ Graphical normality checks (histograms, Q-Q plots, CDF curves, and residuals fro
 - The outcome data met t-test assumptions: Lilliefors normality (Lo < Lt for both classes) and variance homogeneity (F count 0.579 < F table 1.84) — related
 - [WGS demonstrates stable inferential behavior despite deviations from normality in both datasets](wgs-robust-nonnormal-data.md) — related
 - [Accelerometer fluctuations of a mobile device laid on a table or hand-held follow a normal distribution](sensor-fluctuations-normal-distribution-table-handheld.md) — related
+- [The 82 statistic's assumptions for estimating response probabilities are untenable, likely causing its distribution to deviate from normality](g2-probability-assumptions-nonnormal-distribution.md) — related

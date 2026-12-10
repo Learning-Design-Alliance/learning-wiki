@@ -49,3 +49,4 @@ Three-way mixed ANOVA (algo x choice x pre/post) on pre/post math test scores in
 - [After 15 activity steps, ZPDES-based conditions reach and succeed at more diverse and difficult activities than the linear-curriculum conditions](zpdes-curricula-more-diverse-difficult-after-15-steps.md) — related
 - [Learning gains correlate with in-app progression and motivation only under LP-based personalization conditions, most fully when choice is added](learning-progress-motivation-correlations-lp-conditions.md) — related
 - [Choice shows a non-significant tendency toward higher motivation, with a significant pairwise difference only under uncorrected testing](choice-motivation-tendency-nonsignificant-omnibus.md) — related
+- [Main effect of time was significant while main effect of condition was not in the linear mixed model](time-main-effect-significant-condition-not-online-chemistry.md) — reports the opposite

@@ -49,3 +49,4 @@ Email follow-up 4 weeks after end-of-rotation (response rates 85%, 87%, 93%); in
 - [Gains in patient-centered communication competence are retained at 6-week follow-up regardless of teaching method](pcc-gains-retained-six-week-follow-up.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [OSCAR-based training produced greater improvement in skill-related statements 1–2 than regular framework training](oscar-greater-skill-statement-improvement.md) — related
+- [Cultural competence training improved provider and patient outcomes in medicine and counseling, per studies the essay cites](cultural-competence-training-improves-client-outcomes.md) — related

@@ -64,3 +64,4 @@ GLM of repeated measures with gender as covariate (non-significant) on mean acad
 - [The cooperative learning program showed no significant effect on language achievement in fourth-grade students](cooperative-learning-no-language-effect.md) — reports the opposite
 - [Students taught with the Learning Together technique achieved significantly higher psychology posttest scores than students taught by lecture-based teaching](learning-together-higher-achievement-posttest.md) — related
 - [Grade 10 learners taught financial mathematics with a group approach significantly outperformed learners taught with conventional non-group instruction](group-approach-outperforms-non-group-grade10-financial-maths.md) — related
+- [The Cooperative Project-Based Learning intervention significantly increased anger management compared to control, with a very small printed effect size](cpbl-intervention-increased-anger-management.md) — related

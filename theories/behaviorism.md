@@ -118,6 +118,7 @@ Behaviorism is criticized as overly deterministic and as denying free will; by t
 - [Teach response precision and new associations with minimal errors, using mediators and stimulus fading](../principles/minimize-errors-for-precision-and-associations.md)
 - [Use tasks without explicit feedback or rewards to study intrinsic reinforcement responses](../strategies/no-feedback-paradigm-for-intrinsic-reinforcement.md)
 - [Use token reinforcement as a flexible differentiation strategy while applying standards-based practices and larger samples to strengthen generalizability](../strategies/token-reinforcement-differentiation-with-standards.md)
+- [Use self-monitoring, added challenge, or rewards for quick non-gamed completion as constructive responses to off-task behavior](../strategies/self-monitoring-offtask-response-strategy.md)
 
 ## Key Sources
 - Skinner, B. F. (1954). The science of learning and the art of teaching. *Harvard Educational Review, 24*, 86–97.

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2011
-source_checked: 2026-11-10
+source_checked: 2026-12-10
 sources:
   - id: munro-malcolm-gordon-md-2011
     resource: "https://doi.org/10.4293/108680811X13071180406312"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2011 · checked against its sources 2026-11-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the 3-minute exercise, experts removed a mean of 97.3% of the virtual myoma versus 66.1% for novices, a significant difference. [→ Munro Malcolm Gordon MD 2011](#munro-malcolm-gordon-md-2011)

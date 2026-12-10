@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-02
 sources:
   - id: cocca-2020
     resource: "https://doi.org/10.3390/ijerph17155532"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
-> **Currency** · newest study 2020 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` EG pupils scored significantly higher than CG pupils on all six fitness components at post-test (ANCOVA adjusting for pre-test scores). [→ Cocca 2020](#cocca-2020)

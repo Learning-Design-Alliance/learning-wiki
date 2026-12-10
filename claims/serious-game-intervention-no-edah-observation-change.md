@@ -50,3 +50,4 @@ Parent-completed EDAH scale scores (attention deficit, hyperactivity/impulsivity
 - [NAT significantly reduced homeroom teacher-rated inattention and hyperactivity/impulsivity relative to control](nat-teacher-rated-symptoms-improvement.md) — related
 - [Cog-Fun intervention significantly reduced impulsive near-miss errors on the Children's Color Trails Test in school-aged children with ADHD](cctt-near-misses-decreased-cog-fun.md) — related
 - [Adaptive working-memory and cognitive-flexibility game training showed no statistically significant group differences over mock training in children with ASD, with a 26% attrition rate](braingame-brian-executive-function-training-no-group-differences.md) — related
+- [Impulsivity decreased in the abacus group but increased in the control group over the intervention](abacus-impulsivity-decreased-in-eg.md) — reports the opposite

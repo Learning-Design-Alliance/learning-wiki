@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: yuhang-lin-2020
     resource: "https://doi.org/10.3390/ijerph17197140"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2020 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In multivariate logistic regression, phonological awareness, rapid automatized naming, and orthographic awareness were each negatively associated with children's dyslexia. [→ Yuhang Lin 2020](#yuhang-lin-2020)

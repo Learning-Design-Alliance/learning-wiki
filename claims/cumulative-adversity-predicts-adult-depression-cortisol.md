@@ -51,3 +51,4 @@ Narrative review synthesis of two longitudinal studies supporting cumulative mod
 - [Sexual abuse and physical neglect exposure are negatively associated with academic achievement (WRAT-3) scores in healthy adults](sexual-abuse-physical-neglect-wrat3-achievement.md) — related
 - [How People Learn II updates and extends the 2000 How People Learn report by synthesizing research on learning from birth through adulthood in formal and informal settings](hpl-ii-updates-extends-hpl-2000-lifespan.md) — related
 - [Chronicity, developmental timing, and intensity of adversity exposure shape children's neurobiological stress responses](adversity-timing-intensity-shape-responses.md) — related
+- [Positive interpretation of ambiguous scenarios predicts lower depressive symptom risk, and depressed residents report more stress from uncertainty](ambiguity-depression-interpretation-bias.md) — related

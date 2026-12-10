@@ -53,3 +53,4 @@ Motor tests (countermovement jump, 15m straight sprint, modified agility T-test)
 - [At post-test the experimental group significantly outperformed the control group on all six motor tests, at significance levels varying from p<0.05 to p<0.001](post-test-experimental-outperforms-control-motor-tests.md) — related
 - [Differential learning training produces greater skill development than traditional training in Illinois agility, creative speed and ball-dribbling performance in young football players](differential-learning-beats-traditional-training-ill-cst-dt.md) — related
 - [Vertical jump improved after SSV training but without significant differences between groups](ssv-cmj-no-group-difference.md) — related
+- [Post-test between-group comparisons showed significant differences for the experimental group in weekend afterschool physical activity, sedentary time and speed–agility](post-test-group-differences-apa-sedentary-speed-agility.md) — related

@@ -54,3 +54,4 @@ An authors' interpretation in the Discussion, described by them as based on "wea
 - [Aerobic fitness group differences in cortical thickness are regionally specific, absent in middle frontal, middle temporal, and parietal areas](fitness-cortical-thickness-differences-regionally-specific.md) — related
 - [Higher fit children show superior mathematics achievement but no reading or spelling advantage over lower fit children](higher-fit-children-superior-arithmetic-no-reading-spelling-difference.md) — related
 - [The left ventral occipito-temporal cortex becomes increasingly specialized for print during reading acquisition, with an inverted U-shaped developmental trajectory](vot-print-specialization-inverted-u-development.md) — related
+- [Family income was borderline significantly associated with cortical thickness, whereas parental education was not associated with thickness](income-borderline-cortical-thickness-education-null.md) — related

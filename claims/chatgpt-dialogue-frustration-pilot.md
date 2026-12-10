@@ -56,3 +56,4 @@ Self-reported reflections from the 17-participant pilot study. "5 of them also e
 - [Pre-service teachers successfully guided ChatGPT-3.5 to improve most wrong initial answers in a pilot study](pilot-teachers-guide-chatgpt35-successfully.md) — related
 - [Simulation interventions showed positive usability and feasibility, with technical preparation needs sometimes causing non-completion](usability-feasibility-technical-issues.md) — related
 - [The review reports that ChatGPT's lack of emotional intelligence may leave students frustrated or feeling alienated when their problems are not properly handled](chatgpt-lacks-emotional-intelligence-alienation.md) — related
+- [Some students found being forced to do scaffolding in the Assistment system sometimes frustrating](forced-scaffolding-sometimes-frustrating.md) — related

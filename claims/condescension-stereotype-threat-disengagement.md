@@ -76,3 +76,4 @@ Case-study interview evidence: Paulette's account of male professors' condescens
 - At the unit level, out-group requests for change are experienced by the privileged in-group as status threats, producing defensiveness that deepens group separation — related
 - [Perceived fixed-ability and stereotyping messages interacted to lower women's sense of belonging, an effect not found for men](entity-stereotyping-erode-women-belonging.md) — related
 - [Perceived malleable-ability environments buffered women's sense of belonging against perceived stereotyping](malleable-environment-buffers-women-belonging.md) — related
+- [When instructors avoid discussing religious beliefs, religious students assume instructors do not accept their beliefs and feel left out](unacknowledged-beliefs-alienate-religious-students.md) — related

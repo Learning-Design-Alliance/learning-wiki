@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: managheb-seyed-esmaeil-2025
     resource: "https://doi.org/10.1186/s12909-025-07748-w"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The VFB group scored significantly higher than the GD group on the post-intervention OSLER (p < 0.001), with a mean improvement of 12.33 ± 2.53 versus 4.05 ± 2.05. [→ Managheb Seyed Esmaeil 2025](#managheb-seyed-esmaeil-2025)

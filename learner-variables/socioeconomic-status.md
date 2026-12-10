@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 288 claims (176 show a difference, 62 mixed, 50 no difference) · 215 studies (121 associational, 53 causal, 17 review, 14 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 29 of 215 report an effect size · 286 claims rest on one study
+> **Evidence** · 297 claims (181 show a difference, 64 mixed, 52 no difference) · 221 studies (125 associational, 55 causal, 17 review, 14 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 30 of 221 report an effect size · 295 claims rest on one study
 
 ## How to read this page
 
@@ -417,6 +417,15 @@ A learner's economic and social position: family income or poverty (often measur
 - [The MOOC treatment showed positive and significant effects across student subgroups defined by ethnicity, gender, economic disadvantage, ELL status, special education status, and grade](../claims/mooc-effects-across-student-subgroups.md) [+M] — an instructional effect differs by group
 - [A $1,000 increase in family income raises children's combined math-reading test scores by 6% of a standard deviation in the short run (EITC instrumental variables estimate)](../claims/eitc-income-1000-raises-achievement-6-percent-sd.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Effects of family income on achievement are greater for more disadvantaged children, but the subgroup difference is statistically significant only by maternal education](../claims/income-effects-larger-for-disadvantaged-children.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Generational status, socioeconomic background, and family composition do not explain the ethnic differences in the assistance days–GPA association](../claims/family-background-not-explain-assistance-gpa-link.md) [-M] — an instructional effect differs by group
+- [First-period tardies and absences decreased after the start-time delay at the economically disadvantaged school but not at the comparison school](../claims/later-start-attendance-improves-disadvantaged-school.md) [+M] — an instructional effect differs by group
+- [Low SES children aged 6 to 10 present significantly higher salivary cortisol levels than high SES children](../claims/low-ses-children-6-10-higher-cortisol.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [SES differences in basal cortisol disappear at school transition, with no SES differences observed during high school](../claims/ses-cortisol-difference-disappears-school-transition.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Blood Omega-3 LC-PUFA concentrations differed by sex and age in UK schoolchildren, with males higher than females on DHA and the Omega-3 Index and no difference by free school meal entitlement](../claims/dolab-fatty-acid-sex-age-differences.md) [-W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Family income is logarithmically associated with children's total cortical surface area, with the steepest gradient at the lower end of the income distribution](../claims/family-income-log-associated-cortical-surface-area.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Family income was borderline significantly associated with cortical thickness, whereas parental education was not associated with thickness](../claims/income-borderline-cortical-thickness-education-null.md) [~W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Family income, but not parental education, accounted for unique variance in cortical surface area when both socioeconomic factors were modeled together](../claims/income-unique-variance-surface-area.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Family income interacted positively with the SPELL and SPELL+HOME conditions for second-grade word decoding](../claims/spell-family-income-moderation-decoding.md) [+M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

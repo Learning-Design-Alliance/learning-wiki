@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 recheck_by: 2030
 sources:
   - id: pérez-chicharro-maría-2025
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` In the single-group pre–post study (37 students with complete data), Spearman correlations of T0–T1 change scores link sensitivity change in the dominant-hand ring fingers with change in dominant-hand grip strength (rho = −0.396 and −0.394); the non-dominant-hand association the text reports (0.632) is, in Table 3, a correlation between two sensitivity measures, not with strength. [→ Pérez-Chicharro María 2025](#perez-chicharro-maria-2025)

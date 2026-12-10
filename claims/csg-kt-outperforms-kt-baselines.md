@@ -57,3 +57,5 @@ Five-fold cross-validated comparison on four public datasets (Math1, Math2, FrcS
 - [Rule-based simulated cognitive structures alone nearly match or slightly surpass classical KT and CD baselines](rule-based-simulation-matches-classical-baselines.md) — related
 - [Cross-skill effects exist in knowledge tracing: mastery of a target skill depends on previous interactions with other, related skills, not only the same skill](cross-skill-effects-in-knowledge-tracing.md) — related
 - [RA4KT outperforms mainstream reverse attribution baselines on core metrics across two KT datasets](ra4kt-outperforms-reverse-attribution-baselines.md) — related
+- [SINKT significantly outperforms 12 existing transductive KT models across four real-world datasets on both accuracy and AUC](sinkt-outperforms-transductive-kt-baselines.md) — related
+- [Integrating the cross-course concept graph and semantic-enhanced knowledge transfer module improves baseline KT models](semantic-enhanced-transfer-improves-baselines.md) — related
