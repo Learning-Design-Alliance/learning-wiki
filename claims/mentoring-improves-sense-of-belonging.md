@@ -9,7 +9,7 @@ generated:
   at: 2026-11-20
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-20
+source_checked: 2026-12-10
 sources:
   - id: latouf-2024
     resource: "https://doi.org/10.3847/25c2cfeb.31201d9b"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Mentoring relationships drastically improve a mentee's sense of belonging, and peer mentoring has a profound impact on students' sense of belonging. [→ Latouf 2024](#latouf-2024)

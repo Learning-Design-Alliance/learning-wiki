@@ -51,3 +51,4 @@ Subgroup analysis of skills demonstration outcomes comparing learning durations:
 - [Simulations shorter than 800 minutes show larger effects than simulations of 800 minutes or more](simulation-duration-under-800-minutes-larger-effects.md) — related
 - [Exercise session time of 30 minutes or less yields a larger working memory effect than longer sessions in chronic exercise interventions](shorter-session-time-larger-working-memory-effect.md) — related
 - [Game duration moderates the effect of game-based learning on motivation, with longer game sessions showing a larger effect than shorter sessions](longer-game-sessions-larger-motivation-effect.md) — related
+- [Mean SAT performance increased with longer total test sessions, contradicting the expectation that longer tests impair performance](ackerman-kanfer-sat-performance-increased-longer-sessions.md) — related

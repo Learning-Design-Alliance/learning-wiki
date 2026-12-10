@@ -54,3 +54,5 @@ A 2x2 mixed ANOVA (Sleep v. Wake between subjects, Interference v. No-Interferen
 - [Sleep mitigates the negative effect of interference on recall, shown by a significant Sleep-by-Interference interaction](sleep-by-interference-interaction.md) — reports the opposite
 - [Sleep after learning provides recovery from retroactive interference, preferentially improving recall of the first (A-B) list compared with wakefulness in an A-B, A-C paradigm](sleep-recovery-retroactive-interference-ab-list.md) — reports the opposite
 - [Sleep does not substantially reduce forgetting during the subsequent waking day, providing no evidence that sleep protects traces against interference](sleep-no-next-day-protection.md) — reports the opposite
+- [Retrieval practice between two learning sessions reduces retroactive interference, paralleling the effect of sleep](retrieval-practice-reduces-retroactive-interference.md) — related
+- [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](sleep-after-learning-reduces-forgetting.md) — reports the opposite

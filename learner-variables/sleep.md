@@ -13,7 +13,7 @@ generated:
 # Sleep
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 144 claims (91 show a difference, 34 mixed, 19 no difference) · 69 studies (37 associational, 23 causal, 7 review, 2 quant-synthesis), `q2`–`q3` · 20 of 69 report an effect size · 143 claims rest on one study
+> **Evidence** · 147 claims (93 show a difference, 34 mixed, 20 no difference) · 70 studies (37 associational, 23 causal, 8 review, 2 quant-synthesis), `q2`–`q3` · 20 of 70 report an effect size · 146 claims rest on one study
 
 ## Description
 Sleep is the period in which consciousness is suspended and the body and brain rest and recuperate. During sleep the brain consolidates memories, the body heals and recovers energy, and waste products of brain activity may be cleared. Its quantity, regularity and quality matter for nearly every aspect of cognition, as well as for physical and emotional well-being. When learners do not get enough good sleep, mood and cognitive skills suffer and focus is lost more easily. Sleep is measured with self-report and parent-report questionnaires on sleep habits, timing, quality and daytime sleepiness. The LVN treats it as relevant from pre-kindergarten to adulthood, and suggests extra cognitive supports, such as redirecting attention when a learner's mind wanders, for students who are short of sleep. It overlaps with [physical well-being](physical-wellbeing.md), of which adequate sleep is a part, and with [long-term memory](long-term-memory.md) through consolidation.
@@ -181,6 +181,9 @@ Sleep is the period in which consciousness is suspended and the body and brain r
 - [Sleep duration does not significantly moderate TMR effects (0.67-hour naps to 8-hour nights)](../claims/tmr-sleep-duration-no-moderation.md) [-W] — an instructional effect differs with it
 - [Sleep benefits retention of word pairs prior to interference: sleep participants recalled more B words at the pre-interference retest](../claims/sleep-benefit-pre-interference-retention.md) [+W] — learners who differ on it differ in outcomes
 - [Sleep does not protect word-pair memories against retroactive interference: the detrimental effect of interference learning is essentially the same after sleep and after wake](../claims/sleep-fails-to-protect-against-interference-replication.md) [-M] — an instructional effect differs with it
+- [Selective REM sleep deprivation after training selectively impairs human procedural memory while declarative tasks are spared](../claims/rem-sleep-deprivation-impairs-procedural-memory.md) [+M] — learners who differ on it differ in outcomes
+- [Selective REM sleep deprivation mostly fails to impair retention of simple declarative materials](../claims/rem-deprivation-declarative-simple-materials-null.md) [-M] — learners who differ on it differ in outcomes
+- [Sleep occurring shortly after learning benefits retention more than sleep delayed by many hours](../claims/sleep-timing-after-learning-affects-retention.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Sleep Timing Questionnaire** (Monk et al., 2003): self-report of sleep-wake patterns on weekdays and weekends.

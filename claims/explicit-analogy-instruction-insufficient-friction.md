@@ -59,3 +59,4 @@ Recitation-class study with 37 students in an algebra-based introductory physics
 - [Giving both problems of a car-on-incline isomorphic problem pair did not improve performance on the friction problem](ipp-friction-car-incline-no-transfer.md) — related
 - [Among 131 students answering both problems in a work-on-ramp isomorphic pair, correct-answer rates fell from 65% on the frictionless ramp work problem to 27% on the rough-ramp problem](ipp-work-ramp-friction-distractor.md) — related
 - [After tutorial or worked-example instruction students solve the identical problem well but transfer poorly to a similar-context problem; adding an on-ramp module improves pre-instruction transfer](on-ramp-modules-improve-transfer-tutorial-sequence.md) — related
+- [Semantic similarity has greater impact on analogical access than on mapping, whereas isomorphism has greater impact on mapping than on access](semantic-similarity-greater-impact-on-access-than-mapping.md) — related

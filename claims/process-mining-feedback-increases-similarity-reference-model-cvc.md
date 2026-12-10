@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: de-la-fuente-rene-2025
     resource: "https://doi.org/10.1186/s12871-025-03341-2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` At the end of training, the process-oriented group showed greater similarity to the reference model than the control group. [→ de la Fuente Rene 2025](#de-la-fuente-rene-2025)

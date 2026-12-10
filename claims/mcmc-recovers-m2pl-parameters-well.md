@@ -48,3 +48,4 @@ Monte Carlo simulation of two-dimensional M2PL estimation in which sample size, 
 ## Related Claims
 - [MCMC parameter recovery for the M2PL is consistently inferior to NOHARM, whose RMSEs are approximately half the size](mcmc-m2pl-inferior-to-noharm.md) — reports the opposite
 - [Real-data MLTM difficulty estimates carry much larger standard errors than M2PL estimates, indicating generally more difficult parameter recovery](mltm-harder-to-estimate-than-m2pl.md) — related
+- [A simulation study was conducted to evaluate parameter recovery for the item-family model](item-family-model-parameter-recovery-simulation.md) — related

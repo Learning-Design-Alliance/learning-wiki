@@ -61,3 +61,4 @@ Within the Sleep-Wake condition of the 27-child experiment, paired t-tests showe
 - [Sleep following learning within a few hours enhances hippocampus-dependent declarative vocabulary memory in high school students](sleep-after-learning-enhances-declarative-vocabulary-memory.md) — related
 - [Intrinsic motivation correlates with word-pair performance at training and retest but not with memory change over the retention interval and does not favor sleep over wake](intrinsic-motivation-correlates-performance-not-consolidation.md) — related
 - [Recall of verbal paired associates is greater after a 12-hour retention interval containing sleep than one containing wakefulness](sleep-better-recall-than-wake-12h.md) — related
+- [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](sleep-after-learning-reduces-forgetting.md) — related

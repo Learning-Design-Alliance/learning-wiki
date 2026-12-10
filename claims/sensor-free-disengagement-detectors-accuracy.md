@@ -86,3 +86,6 @@ Off-task behavior detection (Baker 2007, as reported here) relied solely on sema
 - [A machine-learned gaming detector transfers across student cohorts, performing significantly better than chance when applied as-is to a new cohort](gaming-detector-transfers-across-cohorts.md) — a narrower finding that bears on this claim
 - [Off-task behavior shows the strongest negative correlation with standardized state test scores among all measured detectors in Reasoning Mind](off-task-strong-negative-correlation-staar.md) — related
 - [Students using Reasoning Mind were on-task 82% of observed time and in engaged concentration 71% of the time](reasoning-mind-high-engagement-qfo.md) — related
+- [The gaming detector generalizes to new students, achieving A’ = 0.73 under leave-one-out cross-validation](gaming-detector-generalizes-new-students.md) — a narrower finding that bears on this claim
+- [Harmful gaming is behaviorally characterized by repeated errors on a specific problem step, rapid actions after errors, and clustered help requests on steps the student likely knows](harmful-gaming-behavioral-signature.md) — related
+- [Performance-based gaming is a major off-task behavior issue in intelligent tutoring systems](performance-based-gaming-major-its-issue.md) — related

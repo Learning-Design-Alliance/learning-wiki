@@ -9,6 +9,7 @@ generated:
   at: 2026-12-06
 evidence_strength: weak
 newest_evidence: 2020
+source_checked: 2026-12-10
 sources:
   - id: anzman-frasca-s-2020
     resource: "https://doi.org/10.3389/fpsyg.2020.581025"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Study 2 found no significant effect of study group on changes in Marshmallow Test DG, though equivalence was not tested. [→ Anzman-Frasca S 2020](#anzman-frasca-s-2020)

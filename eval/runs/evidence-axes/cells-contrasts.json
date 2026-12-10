@@ -140734,5 +140734,49 @@
  "mastery-learning\ttwo-threshold LogisticHMM mastery criterion\tsingle-threshold mastery criteria": {
   "label": "Two-threshold LogisticHMM mastery criterion vs single-threshold mastery criterion",
   "treatment_is_a": true
+ },
+ "case-comparison\tcontrasting cases plus lecture\tsummarize plus lecture": {
+  "label": "contrasting cases vs summarizing",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tassessor workshop training\tno assessor training": {
+  "label": "assessor training vs no assessor training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcontrasting cases followed by clarifying lecture\tcontrasting cases analyzed a second time without lecture": {
+  "label": "clarifying lecture vs additional case analysis without lecture",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treader training on mode differences\tno special reader training": {
+  "label": "reader training vs no reader training",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfeedback in bedside formative assessment\tnot stated": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tautomatic reassessment and relearning information\tassessment without reassessment and relearning information": {
+  "label": "automatic reassessment and relearning information vs assessment without reassessment and relearning information",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tbedside formative assessment\tnot stated": {
+  "label": "bedside formative assessment vs no formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tlater LEP ratings after one year\tearlier LEP ratings": {
+  "label": "later vs earlier assessment ratings",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tlater mini-CEX ratings after one year\tearlier mini-CEX ratings": {
+  "label": "later vs earlier assessment ratings",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpost-observation clinical skills rating\tpre-observation clinical skills rating": {
+  "label": "post-observation vs pre-observation clinical skills ratings",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tsingle-encounter work-based assessment instruments\tnot stated": {
+  "label": "single-encounter work-based assessment instruments vs no work-based assessment instrument",
+  "treatment_is_a": true
  }
 }

@@ -71,3 +71,4 @@ The review reports marking-cost comparisons: open-ended items cost 300 times mor
 - [Well-constructed context-rich multiple-choice items can assess five of Bloom's six cognitive levels, so the question's phrasing rather than the response format determines the cognitive level tested](context-rich-mcq-higher-order.md) — related
 - [Open response format is associated with higher Alpha than multiple choice in knowledge tests](knowledge-test-alpha-response-format.md) — reports the opposite
 - Output format, not knowledge domain, dictates reasoning-distillation efficiency: open-ended tasks reach the Pareto frontier while multiple-choice tasks fall behind — related
+- [Multiple category scoring is substantially more precise than dichotomous scoring for subjects of less than median ability, and about equally precise above the median](multiple-scoring-more-precise-below-median-ability.md) — related

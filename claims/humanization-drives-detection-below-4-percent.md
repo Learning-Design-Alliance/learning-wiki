@@ -58,3 +58,4 @@ Controlled re-scoring of all LLM rewrite variants after Undetectable AI v11 huma
 - [Both detectors achieved substantially lower accuracy on scientific writing than on humanities texts](detectors-lower-accuracy-scientific-writing.md) — related
 - [An experienced supervisor linked rising student writing proficiency to AI tools while flagging copy-pasting and undetectable AI-generated content](expert-flags-copy-pasting-undetectable-ai-content.md) — related
 - [GPTZero, an AI detector built for writing, fails to detect AI-generated code, assigning AI solutions lower suspicion scores than human solutions](gptzero-fails-ai-generated-code.md) — related
+- [Manual editing and machine paraphrasing of AI-generated text sharply reduce detection accuracy](obfuscation-worsens-ai-detection.md) — related

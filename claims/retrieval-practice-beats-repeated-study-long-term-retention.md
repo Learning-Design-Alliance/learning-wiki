@@ -73,3 +73,4 @@ Figure 1 caption reporting the same experiment: retrieval practice "doubled reca
 - [Repeated test-restudy trials produced higher final cued recall than study-only or single test-restudy controls across both experiments](test-restudy-beats-controls.md) — related
 - [Using tests as learning events—retrieval practice rather than restudying—produces better long-term recall, yields metacognitive diagnostic benefits, and potentiates later study even when retrieval fails](testing-as-learning-event-enhances-retention.md) — possibly the same claim (merge candidate)
 - [Retrieval practice yields better delayed test performance than restudy (the testing effect) in both experiments](testing-effect-confirmed-anatomical-image-name-pairs.md) — possibly the same claim (merge candidate)
+- [Testing effects are strongest at long retention delays of several days to weeks](testing-effects-strongest-long-delays.md) — related

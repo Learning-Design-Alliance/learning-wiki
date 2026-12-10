@@ -60,3 +60,4 @@ Review synthesis of validity evidence across included studies. The review report
 - [Written examination scores (in-training and final) are positively correlated with final OSCE performance](written-exam-scores-correlate-final-osce.md) — related
 - [Participation split by modality: orally strong students also outperformed in written forum interactions, while less orally participative students published most written interactions](participation-imbalance-oral-written-forums.md) — reports the opposite
 - [Corrective feedback with suggestions on how to improve is associated with higher clinical reasoning performance in final practical examinations](corrective-feedback-with-suggestions-improves-clinical-reasoning.md) — related
+- [Criterion validity of the mini-CEX and the clinical encounter card is supported by strong and significant correlations with other valid assessments](mini-cex-clinical-encounter-card-criterion-validity-correlations.md) — related

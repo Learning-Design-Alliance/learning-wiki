@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-22
+source_checked: 2026-12-10
 sources:
   - id: gumz-antje-2025
     resource: "https://doi.org/10.1136/bmjopen-2024-098343"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Two recent studies demonstrated an effect of AFT on therapists' skills. [→ Gumz Antje 2025](#gumz-antje-2025)

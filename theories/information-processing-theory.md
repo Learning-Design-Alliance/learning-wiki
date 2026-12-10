@@ -18,7 +18,7 @@ sources:
 # Information Processing Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 161 claims (96 for, 63 mixed, 2 against) · 106 studies (51 causal, 28 associational, 16 review, 5 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 24 of 106 report an effect size · 156 claims rest on one study
+> **Evidence** · 163 claims (98 for, 63 mixed, 2 against) · 107 studies (51 causal, 29 associational, 16 review, 5 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 24 of 107 report an effect size · 158 claims rest on one study
 
 ## Description
 Information Processing Theory treats learning as the movement and transformation of information through attention, working memory, encoding, storage, and retrieval. In broad terms, the theory asks what learners notice, how much they can actively process at once, how they organize new information, and how it becomes retrievable later.
@@ -225,6 +225,8 @@ Information processing models are often criticized as overly linear and serial, 
 - [Storage interference from similar interpolated learning is independent of the interval between original and interpolated learning](../claims/interference-independent-of-interpolation-interval.md) [~W] — attached 2026-12-10 from Wickelgren (1974), which proposed "Single-trace fragility theory: one memory trace with strength and fragility, where consolidation reduces fragility rather than growing strength".
 - [The interference effect of similar interpolated learning is restricted to the interpolation period, leaving subsequent decay rate parallel to control](../claims/interference-effect-restricted-to-interpolation-period.md) [~M] — attached 2026-12-10 from Wickelgren (1974), which proposed "Single-trace fragility theory: one memory trace with strength and fragility, where consolidation reduces fragility rather than growing strength".
 - [Amnesic patient H. M. showed essentially the same long-term decay rate as normal subjects, with the deficit localized to initial degree of learning](../claims/hm-amnesic-decay-rate-normal-acquisition-deficit.md) [~W] — attached 2026-12-10 from Wickelgren (1974), which proposed "Single-trace fragility theory: one memory trace with strength and fragility, where consolidation reduces fragility rather than growing strength".
+- [From 6 years onward, working memory performance is fit by three distinct but correlated factors corresponding to the Baddeley and Hitch working memory model](../claims/three-factor-wm-structure-from-age-6.md) [+W] — attached 2026-12-10 from Gathercole et al. (2004), which proposed "The Baddeley and Hitch (1974) working memory model as a multi-component framework for children's working memory structure".
+- [The basic modular structure of working memory is present from 6 years of age and possibly earlier, with each component undergoing sizable expansion in functional capacity through the school years to adolescence](../claims/wm-modular-structure-from-6-capacity-expansion.md) [+W] — attached 2026-12-10 from Gathercole et al. (2004), which proposed "The Baddeley and Hitch (1974) working memory model as a multi-component framework for children's working memory structure".
 
 ## The evidence by question
 - *How large should a unit be, and does grouping static material help?* [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [+S]

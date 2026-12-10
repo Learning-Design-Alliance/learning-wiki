@@ -57,3 +57,4 @@ Controlled laboratory experiment: 90 participants learned two interfering word-p
 - [Retroactive interference learning harms memory for original word pairs regardless of sleep or wake condition](interference-harms-memory-both-groups.md) — reports the opposite
 - [Sleep does not protect word-pair memories against retroactive interference: the detrimental effect of interference learning is essentially the same after sleep and after wake](sleep-fails-to-protect-against-interference-replication.md) — reports the opposite
 - [The sleep benefit cannot be explained by time of day: groups learned equally well and second-list recall did not differ between morning and evening testing](time-of-day-no-confound.md) — related
+- [Retrieval practice between two learning sessions reduces retroactive interference, paralleling the effect of sleep](retrieval-practice-reduces-retroactive-interference.md) — related

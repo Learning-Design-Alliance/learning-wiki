@@ -66,3 +66,6 @@ Figures 4 and 5 display item intercept and loading estimates with 95% confidence
 - [Fit parameters and local independence assumptions were satisfied in both scoring conditions](rasch-fit-parameters-optimal-both-conditions.md) — related
 - [Introducing the learner traits stabilizes item parameter estimates: difficulty divergence is absorbed and more items show positive discrimination](learner-traits-stabilize-item-parameters.md) — related
 - [Ignoring a linear item-position effect biases item difficulties upward, while the position model recovers the effect well under random item ordering](simulation-position-effect-recovery-and-bias.md) — related
+- [IRT models that assume conditional independence overestimate the precision with which examinee proficiency is measured](conditional-independence-overestimates-proficiency-precision.md) — related
+- [Items within testlets sharing a single common stimulus are unlikely to be conditionally independent given examinee proficiency](testlet-common-stimuli-local-dependence.md) — related
+- [Simulation results indicate the degree of precision bias is a function of the variability of the testlet effects and of the testlet design](testlet-precision-bias-depends-on-effect-variability-and-design.md) — related

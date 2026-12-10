@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: orri-m-2019
     resource: "https://doi.org/10.1371/journal.pone.0219133"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` The treatment group scored significantly higher than controls on HOME Organization at 36 months (g = 0.37) and showed a significantly less steep decline in organization over time (slope g = 0.32). [→ Orri M 2019](#orri-m-2019)

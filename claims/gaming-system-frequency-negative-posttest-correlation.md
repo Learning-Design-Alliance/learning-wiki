@@ -93,3 +93,5 @@ Same observational study. Inactivity and off-task solitary behavior showed no si
 - [The 2004 cohort gamed 88% more frequently than the 2003 cohort, but a lower proportion of its gaming students had poor learning](cohort-gaming-frequency-difference.md) — related
 - [Harmful gaming the system is correlated with disliking computers and disliking the tutor](harmful-gaming-linked-disliking-computers-tutor.md) — related
 - [Harmful gaming the system is negatively correlated with post-test score controlling for pre-test, replicating poorer learning](harmful-gaming-negatively-correlated-learning-replication.md) — possibly the same claim (merge candidate)
+- [Gaming the system divides into two differentiable types of behavior, only one of which is associated with poorer learning](gaming-two-types-harmful-and-nonharmful.md) — related
+- [Performance-based gaming is a major off-task behavior issue in intelligent tutoring systems](performance-based-gaming-major-its-issue.md) — a broader claim this one bears on

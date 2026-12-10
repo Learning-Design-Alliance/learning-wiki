@@ -82,3 +82,5 @@ ANOVA on immediate retrieval data with time of learning (morning/evening) as bet
 - [Failure in the Point task cannot be attributed to forgetting the hiding location, as memory-test retrieval was high across groups.](point-task-failure-not-memory-failure.md) — related
 - [Recall of verbal paired associates is greater after a 12-hour retention interval containing sleep than one containing wakefulness](sleep-better-recall-than-wake-12h.md) — related
 - [The sleep benefit cannot be explained by time of day: groups learned equally well and second-list recall did not differ between morning and evening testing](time-of-day-no-confound.md) — related
+- [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](sleep-after-learning-reduces-forgetting.md) — a broader claim this one bears on
+- [Sleep occurring shortly after learning benefits retention more than sleep delayed by many hours](sleep-timing-after-learning-affects-retention.md) — related

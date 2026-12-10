@@ -50,3 +50,4 @@ Reliability computed from eight evaluators' second-round video-scoring after wor
 ## Related Claims
 - [The nursing-specific Mini-CEX achieved an inter-rater reliability of 0.7 and face validity via a two-round Delphi method](mini-cex-reliability-0-point-7-delphi-validity.md) — related
 - [The final indicator system shows good reliability (ICC = 0.86) and content validity (S-CVI = 0.92; I-CVI 0.85–1.00)](icc-and-cvi-reliability-validity-tb-educator-indicator-system.md) — related
+- [A rater-training workshop did not improve inter-rater reliability of mini-CEX scores compared with no training](rater-training-workshop-no-reliability-improvement-mini-cex.md) — related

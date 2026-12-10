@@ -50,3 +50,4 @@ Analytical result stated in the article's abstract: alongside the simplified lik
 - [The EM-based MML procedure covers item-response models with more than one latent dimension](em-mml-covers-multidimensional-models.md) — a broader claim this one bears on
 - [EM-algorithm-based computing procedures make marginal maximum likelihood estimation of item parameters practical](em-algorithm-makes-mml-practical.md) — a broader claim this one bears on
 - [Computational complexity of the graph-based MML procedure scales with the number of latent variables within a conditionally independent subset, and brute-force integration scales exponentially with dimensionality](mml-complexity-scales-with-clique-state-spaces.md) — related
+- [The Partial Credit model permits specifically objective comparisons of persons and items through parameter separability](partial-credit-parameter-separability.md) — related

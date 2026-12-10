@@ -72,3 +72,4 @@ A small EduRef.net study in which professors graded mixed human and GPT-3 essays
 - [In a documented exploratory audit, one human-authored manuscript received materially different classifications from five commercial detectors, spanning 0% human to Human Generated](multi-tool-audit-cross-tool-inconsistency.md) — related
 - [AI text detectors can return high AI-detection scores for human-written academic text, raising fairness concerns about authenticity evaluation](ai-detectors-misscore-human-written-text.md) — related
 - [AI-generated text can pass as human-authored in up to 80% of cases, making reliable differentiation a significant challenge](ai-text-passes-as-human-up-to-80-percent.md) — related
+- [Detection tools for AI-generated text are neither accurate nor reliable, with all tested tools scoring below 80% accuracy](ai-text-detectors-below-80-percent-accuracy.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-05
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-10
 sources:
   - id: wael-i-seitan-2020
     resource: "https://doi.org/10.5539/ies.v13n2p1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Wael I. Seitan 2020: the intervention came bundled with another change (read from the study by two models, 2026-12-05)
 
 ## Subclaims

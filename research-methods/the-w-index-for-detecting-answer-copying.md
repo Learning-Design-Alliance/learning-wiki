@@ -29,4 +29,4 @@ The article introduces w, a statistical index for detecting answer copying on mu
 -
 
 ## Key Sources
-- Wollack, J. A. (1997). A Nominal Response Model Approach for Detecting Answer Copying. Applied Psychological Measurement, 21(4). https://journals.sagepub.com
+- Wollack, J. A. (1997). A Nominal Response Model Approach for Detecting Answer Copying. Applied Psychological Measurement, 21(4). https://journals.sagepub.com. [doi:10.1177/01466216970214002](https://doi.org/10.1177/01466216970214002)

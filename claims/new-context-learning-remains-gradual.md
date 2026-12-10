@@ -48,3 +48,4 @@ After experiment 2, the same animals were trained on a new set of PAs first in t
 - [A consistent activated schema is causally necessary for rapid one-trial learning: new pairs are learned and retained only in the consistent-schema context](consistent-schema-causal-for-one-trial-learning.md) — related
 - [Hippocampal lesions made before training prevent cued recall of flavor-place paired associates in rats](hippocampal-lesions-block-paired-associate-learning.md) — related
 - [Prior schema learning allows one-trial paired associates to be recalled 24 hours later and consolidated within 48 hours, becoming hippocampus-independent](schema-enables-rapid-consolidation-48-hours.md) — related
+- [Rapid hippocampus-independent neocortical learning without intervening sleep occurs via schema-based learning and fast mapping](rapid-neocortical-learning-schema-fast-mapping.md) — related

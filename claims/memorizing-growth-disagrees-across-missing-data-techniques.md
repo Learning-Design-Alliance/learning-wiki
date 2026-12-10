@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 sources:
   - id: coertjens-liesje-2017
     resource: "https://doi.org/10.1371/journal.pone.0182615"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` For memorizing, LD and MAR models estimated a significant negative mean slope whereas H&G, neighbouring-case and available-case MNAR models estimated no significant change over time. [→ Coertjens Liesje 2017](#coertjens-liesje-2017)

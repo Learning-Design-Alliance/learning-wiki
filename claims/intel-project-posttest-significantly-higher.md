@@ -9,7 +9,6 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-04
 sources:
   - id: žaneta-gerhátová-2020
     resource: "https://doi.org/10.3390/educsci10120371"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the pedagogical experiment on the topic Energy Sources (EG 85, CG 70), the post-test scores of the EG and CG differed statistically significantly, with better scores in the EG (t = 2.39, P < 0.05). [→ Žaneta Gerhátová 2020](#zaneta-gerhatova-2020)

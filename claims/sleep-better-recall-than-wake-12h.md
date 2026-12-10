@@ -54,3 +54,4 @@ Two-way mixed-effects ANOVA (N = 45) on B-word recall with Sleep v. Wake and Int
 - [Significant forgetting occurs in wake-first groups but not in sleep-first groups, and no circadian effect on encoding or immediate retrieval is found](no-forgetting-sleep-first-no-circadian-effect.md) — related
 - [The recall gain after sleep was significantly larger when sleep immediately followed learning than when it followed a day of wakefulness](immediate-sleep-larger-retention-gain-than-delayed-sleep.md) — related
 - [Sleep mitigates the negative effect of interference on recall, shown by a significant Sleep-by-Interference interaction](sleep-by-interference-interaction.md) — related
+- [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](sleep-after-learning-reduces-forgetting.md) — possibly the same claim (merge candidate)

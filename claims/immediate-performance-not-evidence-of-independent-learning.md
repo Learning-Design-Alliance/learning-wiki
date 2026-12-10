@@ -91,3 +91,4 @@ The review's analysis of its Table 1 studies: several observe an immediate answe
 - [The accuracy advantage of MExplore-supported learning persisted at a 2-week retention test](mexplore-retention-advantage-two-weeks.md) — a narrower finding that bears on this claim
 - [Students demonstrated considerable short-term and long-term transfer of MSS skills after one directed self-guided activity](mss-short-long-term-transfer-one-activity.md) — related
 - [All four instructional approaches, including a two-sentence reminder, produced durable learning-oriented prompting gains that persisted six weeks later](brief-instruction-durable-prompting-gains.md) — a narrower finding that bears on this claim
+- [Prior ITS assessment work focused on predicting immediate next performance rather than long-term retention](its-work-focused-on-immediate-performance.md) — related

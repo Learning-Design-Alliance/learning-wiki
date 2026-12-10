@@ -53,3 +53,6 @@ The article's abstract states the central computational contribution: MML estima
 - [The bi-factor restriction permits conditional dependence within identified subsets of items under marginal maximum likelihood estimation](bifactor-permits-conditional-dependence-item-subsets.md) — a narrower finding that bears on this claim
 - [Standard maximum likelihood or empirical Bayes scoring may seriously underestimate the uncertainty in estimated ability when the pretest sample is only moderately large](ml-eb-underestimate-ability-uncertainty-moderate-pretest.md) — related
 - [In Rasch's item-response model, item parameters can be estimated independently of person parameters, and person parameters independently of item parameters](rasch-separable-parameter-estimation.md) — related
+- [Marginal maximum likelihood estimation algorithms were developed for the nested logit models, and the models were examined in simulation and real data analyses](mml-estimation-nested-logit-simulation-real-data.md) — related
+- [The Partial Credit model permits specifically objective comparisons of persons and items through parameter separability](partial-credit-parameter-separability.md) — related
+- [An unconditional maximum likelihood procedure is developed for estimating Partial Credit model parameters](partial-credit-unconditional-mle-estimation.md) — related

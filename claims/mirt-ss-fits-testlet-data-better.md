@@ -63,3 +63,4 @@ Model-fit comparison across the six operational reading data sets using the like
 - [Technical digital literacy measured with authentic software applications is not a unidimensional construct; a four-dimensional exploratory MIRT model fits best](dl-authentic-software-four-dimensions.md) — related
 - [The two-parameter logistic model showed acceptable to excellent fit for all three course assessments](2pl-model-fit-preclinical-exams.md) — related
 - [Fit parameters and local independence assumptions were satisfied in both scoring conditions](rasch-fit-parameters-optimal-both-conditions.md) — related
+- [Items within testlets sharing a single common stimulus are unlikely to be conditionally independent given examinee proficiency](testlet-common-stimuli-local-dependence.md) — related

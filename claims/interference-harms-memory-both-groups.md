@@ -51,3 +51,4 @@ From the same 2x2 ANOVA on B-word recall at retest in 97 students. The article r
 - [With weak encoding and no retroactive interference (A-B, C-D), sleep enhanced retention of both lists to a similar extent; with intense encoding, no sleep benefit appeared for either list](sleep-benefit-weak-encoding-ab-cd.md) — related
 - [Retention of a single noninterfering word-pair list was high and did not differ between sleep and wake conditions, suggesting ceiling effects](single-list-retention-ceiling-sleep-wake.md) — related
 - [Sleep mitigates the negative effect of interference on recall, shown by a significant Sleep-by-Interference interaction](sleep-by-interference-interaction.md) — related
+- [Retrieval practice between two learning sessions reduces retroactive interference, paralleling the effect of sleep](retrieval-practice-reduces-retroactive-interference.md) — related

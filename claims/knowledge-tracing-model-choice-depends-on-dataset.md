@@ -67,3 +67,6 @@ The study compares prediction accuracy only; it does not test whether a more acc
 - [Cross-validated LKT-LASSO logistic models retaining approximately 100 features outperformed DKT, SAKT, and IKT on all three tested datasets](lkt-search-outperforms-dkt-sakt-ikt.md) — reports the opposite
 - [Bayesian knowledge tracing captures temporal learning dynamics, achieving a mean 11% relative improvement in prediction over a stationary-response baseline across the five datasets](bkt-captures-learning-dynamics-11-percent.md) — related
 - [Finer-grained skill models predict student performance better on online ASSISTment tutoring data](finer-granularity-better-online-prediction-bayes-nets.md) — related
+- [DAS3H outperforms DASH, IRT, MIRTb, PFA and AFM in AUC and NLL on three real-world educational datasets](das3h-outperforms-edm-models-three-datasets.md) — reports the opposite
+- [DASH trained on item-level versus KC-level practice history shows comparable AUC on ASSISTments 2012-2013](dash-items-vs-kc-comparable-auc.md) — related
+- [Prior ITS assessment work focused on predicting immediate next performance rather than long-term retention](its-work-focused-on-immediate-performance.md) — related

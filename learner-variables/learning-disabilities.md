@@ -13,7 +13,7 @@ generated:
 # Learning Disabilities and Developmental Differences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 212 claims (146 show a difference, 40 mixed, 26 no difference) · 118 studies (60 associational, 28 causal, 12 review, 9 quant-synthesis, 5 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 28 of 118 report an effect size · 210 claims rest on one study
+> **Evidence** · 214 claims (147 show a difference, 40 mixed, 27 no difference) · 119 studies (60 associational, 28 causal, 13 review, 9 quant-synthesis, 5 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 28 of 119 report an effect size · 212 claims rest on one study
 
 ## Description
 Identified differences in how a learner learns: specific learning disabilities such as dyslexia and dyscalculia, autism, intellectual disability, and the special educational needs (an IEP in the United States, an EHC plan in England) that formally record them. In the research it appears as a population a design targets, as a moderator (an approach that works differently for these learners), and as a predictor of outcomes. It is distinct from [access](access.md), which is about perceiving and operating the material (sensory and motor impairments, devices); a learner can need both. Attention-related differences such as ADHD sit on [attention](attention.md).
@@ -250,6 +250,8 @@ Identified differences in how a learner learns: specific learning disabilities s
 - [The numerical-task deficit of children with dyscalculia is accounted for by a single global factor, with group differences growing linearly with condition difficulty (Brinley slope 2.04, R2 = 0.99)](../claims/dyscalculia-numerical-deficit-single-global-factor.md) [+M] — learners who differ on it differ in outcomes
 - [Bilingualism × Dyslexia interaction in accuracy: the negative effect of dyslexia was limited to monolingual children, with bilingual dyslexics performing more accurately than monolingual dyslexics](../claims/bilingual-dyslexics-more-accurate-than-monolingual-dyslexics.md) [~M] — learners who differ on it differ in outcomes
 - [Phonological awareness, rapid automatized naming, and orthographic awareness are negatively associated with dyslexia in multivariate logistic regression](../claims/phonological-ran-orthographic-deficits-associated-dyslexia.md) [+M] — learners who differ on it differ in outcomes
+- [Extended time helped both students with and without learning disabilities across studies, leading Zuriff to conclude the maximum potential thesis is not empirically supported](../claims/zuriff-extended-time-maximum-potential-not-supported.md) [-M] — an instructional effect differs with it
+- [In a yoked repeated-measures experiment, students without disabilities given accommodations also made substantial score gains, though gains for students with disabilities were larger](../claims/schulte-accommodation-gains-both-groups.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Do learners with disabilities reach lower achievement, graduation and postsecondary outcomes than their peers, by how much, and does it differ by disability type?* [Students with disabilities attained postsecondary readiness and success outcomes at about one half to one third the rate of students without disabilities, the largest difference between any student group and its counterpart](../claims/disability-largest-postsecondary-outcome-gap.md) [+M]

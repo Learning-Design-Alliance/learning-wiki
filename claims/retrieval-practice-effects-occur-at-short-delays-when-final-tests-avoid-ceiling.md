@@ -88,3 +88,4 @@ The chapter's own methodological argument: because restudy reexposes the whole s
 - [Classroom retrieval practice benefits are larger at shorter delays (1-3 days) than end-of-semester delays, opposite to laboratory findings](classroom-delay-shorter-larger-benefit.md) — related
 - [Classroom retrieval practice benefits occur regardless of whether final test performance counted toward grades](grades-moderator-benefits-regardless.md) — related
 - [Retrieval practice with longer intervals between retrievals yields better retention, and five to seven successful retrievals seem optimal in that paradigm](retrieval-interval-and-count-conditions-pyc-rawson.md) — related
+- [Benefits of prior experience with one text editor emerged on the second day of learning a second editor, beyond what one-shot tests detect](delayed-transfer-emergence-text-editor.md) — related

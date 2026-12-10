@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: weak
 newest_evidence: 2012
+source_checked: 2026-12-10
 recheck_by: 2015
 sources:
   - id: liu-jingchen-2012
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q1`
-> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2015**: tool and model accuracy changes quickly
+> **Currency** · newest study 2012 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2015**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` Absent a complete Q-matrix or with unknown guessing parameters, the identifiability of the Q-matrix is weaker, corresponding to a coarser quotient set of distinguishable matrices. [→ Liu Jingchen 2012](#liu-jingchen-2012)

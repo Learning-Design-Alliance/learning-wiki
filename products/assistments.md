@@ -34,7 +34,7 @@ sources:
 # ASSISTments
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 17 claims (16 for, 1 mixed) · 10 studies (4 causal, 3 associational, 2 qualitative, 1 design), `q2`–`q3` · 4 of 10 report an effect size · 17 claims rest on one study
+> **Evidence** · 19 claims (17 for, 2 mixed) · 11 studies (5 causal, 3 associational, 2 qualitative, 1 design), `q2`–`q3` · 4 of 11 report an effect size · 19 claims rest on one study
 
 ## Description
 ASSISTments is a free web-based platform developed and operated by the ASSISTments Project for assigning mathematics practice, providing feedback, and reporting student-performance data to teachers.
@@ -56,6 +56,8 @@ ASSISTments is a free web-based platform developed and operated by the ASSISTmen
 - **Five design features making an assessment system effective as a formative assessment tool**: The article enumerates five reasons it expected ASSISTments to work as a formative assessment tool: "1. teacher workload is not increased; 2. the structure of the assessment data is fine-grained; 3. the results are timely; 4. it mimics a human tutor by scaffolding problems into individual skills and knowledge components; and 5. students are provided individually adapted feedback." The pattern combines assessment and instruction so learning opportunities continue during assessment, avoiding lost instructional time. (Koedinger et al. (2010))
 - **ASSISTments math tutoring system log-data as the data source for longitudinal affect-outcome analysis**: The ASSISTments math tutoring system provided the log-data analysed in this study. The authors write they "used data from the ASSISTments math tutoring system", from which affect and behaviour detectors estimated per-action probabilities across the school year. These data support both the fine-grained correlational analyses of boredom, confusion, engaged concentration and frustration, and the unified exam-score prediction model. (Pardos et al. (2014))
 - **The ASSISTment system: online tutoring that assists while it assesses**: The ASSISTment system is a web-based math tutoring system, first created in 2004, built from released 8th-grade MCAS test items. "The key feature of ASSISTments is that they provide instructional assistance while assessing students": students who answer an original question wrong must work through scaffolding questions, possibly with hints and buggy messages, until they get the problem correct. The system logs accuracy, speed, help-seeking and attempts, and feeds teacher reports such as the Grade Book. More than 3000 Massachusetts students used it in 2007-2008. (Feng et al. (2009))
+- **Assistment System**: The Assistment system is an intelligent tutoring system that blends assessment and assisting. When a student gets an item wrong, the system forces the student through the scaffolding questions the authors created — the "intelligent tutoring" that they "force students to do if they get an item wrong". Students learn at the computer, and the scaffolding content of this system was the focus of the reported scaffolding-versus-hints experiment. (Razzaq et al. (2006))
+- **Assistments intelligent tutoring system as the setting for gaming analysis**: Assistments is the intelligent tutoring system within which this study examined off-task gaming; the abstract locates the research 'within the Assistments system'. A cited reference in the article describes the Assistment Project as 'Blending Assessment and Assisting', indicating the system's dual assessment and tutoring role. The preview text prints no further system details. (Walonoski et al. (2006))
 
 ### Claims
 - [ASSISTments use in seventh grade produces a statistically significant long-term math achievement effect of 0.10 SD one year after implementation ends](../claims/assistments-long-term-eog-effect-0-10.md) [+M]
@@ -75,6 +77,8 @@ ASSISTments is a free web-based platform developed and operated by the ASSISTmen
 - [Engaged concentration and frustration are both associated with positive learning outcomes](../claims/engaged-concentration-frustration-positive-outcomes.md) [+M]
 - [In the ASSISTment system, models using tutoring-interaction data predict end-of-year MCAS math scores better than a correctness-only IRT model (2004-05 data)](../claims/interaction-data-improves-mcas-prediction-0405.md) [+M]
 - [The interaction-data advantage replicates on 2005-06 data (mixed model r = .853), though the help model no longer reliably beats the assistance model](../claims/interaction-data-improves-mcas-prediction-0506.md) [+M]
+- [Some students found being forced to do scaffolding in the Assistment system sometimes frustrating](../claims/forced-scaffolding-sometimes-frustrating.md) [~M]
+- [Students given scaffolding questions performed better than students given hints that told the same information on a set of 4 items, though the results were not always statistically significant](../claims/scaffolds-outperform-tell-hints-assistment.md) [+W]
 
 ## Related Products and Programmes
 
@@ -104,6 +108,8 @@ ASSISTments is a free web-based platform developed and operated by the ASSISTmen
 - Koedinger, K. R., McLaughlin, E. A., & Heffernan, N. T. (2010). A quasi-experimental evaluation of an on-line formative assessment and tutoring system. Journal of Educational Computing Research, 43(4), 489-510. https://doi.org/10.2190/EC.43.4.d
 - Pardos, Z. A., Baker, R. S., San Pedro, M., Gowda, S. M., & Gowda, S. M. (2014). Affective States and State Tests: Investigating How Affect and Engagement during the School Year Predict End-of-Year Learning Outcomes. Journal of Learning Analytics, 1(1), 107-128. https://doi.org/10.18608/jla.2014.11.6
 - Feng, M., Heffernan, N.T., & Koedinger, K.R. (2009). Addressing the Assessment Challenge with an Online System That Tutors as it Assesses. User Modeling and User-Adapted Interaction: The Journal of Personalization Research (UMUAI journal), 19(3), 243-266. http://www.doe.mass.edu/mcas/2002/results/summary.pdf. [doi:10.1007/s11257-009-9063-7](https://doi.org/10.1007/s11257-009-9063-7)
+- Razzaq, L., Heffernan, N.T. (2006). Scaffolding vs. Hints in the Assistment System. In: Ikeda, M., Ashley, K.D., Chan, T.W. (eds), Intelligent Tutoring Systems (ITS 2006), Lecture Notes in Computer Science, vol 4053. Springer, Berlin, Heidelberg. https://doi.org/10.1007/11774303_63
+- Walonoski, J.A., Heffernan, N.T. (2006). Detection and Analysis of Off-Task Gaming Behavior in Intelligent Tutoring Systems. In: Ikeda, M., Ashley, K.D., Chan, T.-W. (eds), Intelligent Tutoring Systems (ITS 2006), Lecture Notes in Computer Science, Springer, Berlin, Heidelberg. https://doi.org/10.1007/11774303_38
 
 # ASSISTments/E-TRIALS: free A/B testing platform integrated with a K-12 math practice platform
 

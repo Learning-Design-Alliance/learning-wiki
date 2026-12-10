@@ -56,3 +56,4 @@ Detectors were built by hand-labeling log data via text replay coding (800 probl
 - [Self-efficacy interventions triggered by interaction-based detectors enhanced outcomes in one of two intervention experiments, with mixed overall results](detector-triggered-interventions-mixed-results.md) — related
 - [Lower-performing students gamed more: lower state test scores predicted gaming, and math anxiety showed a nonlinear negative association](predictors-of-gaming-propensity.md) — related
 - [Students in the non-game condition gamed the system at nearly twice the level of students in the game condition during problem solving](non-game-condition-double-gaming-the-system.md) — related
+- [Harmful gaming is behaviorally characterized by repeated errors on a specific problem step, rapid actions after errors, and clustered help requests on steps the student likely knows](harmful-gaming-behavioral-signature.md) — related

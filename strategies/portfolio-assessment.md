@@ -77,6 +77,7 @@ Portfolios shift assessment from a summative snapshot toward [Assessment for Lea
 - [Implement comprehensive portfolios as learner charts within programmatic assessment, documenting progress longitudinally to service both learning and assessment](comprehensive-portfolio-learner-chart-programmatic-assessment.md)
 - [Weekly guided reflections on lifelong learning skills with individualized instructive and affective feedback](guided-reflections-individualized-feedback-strategy.md)
 - [Recommend specific e-portfolio improvements when adopting electronic portfolios: a structured feedback template, simplified learning-plan iterations, more upload space, a mobile application and personalisation.](eportfolio-implementation-improvement-recommendations.md)
+- [Redesign recommendations: simplify rubrics, restrict portfolio tasks, and clarify achievement domains to raise scoring reliability and validity](vermont-portfolio-scoring-redesign-recommendations.md)
 
 ## Examples
 - **National Board Certification (USA)** — teachers submit portfolio entries with student work samples, video, and written analysis scored against professional standards ([https://www.nbpts.org](https://www.nbpts.org)).

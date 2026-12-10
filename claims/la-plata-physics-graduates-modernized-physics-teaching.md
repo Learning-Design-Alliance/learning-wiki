@@ -9,7 +9,7 @@ generated:
   at: 2026-11-23
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-23
+source_checked: 2026-12-10
 sources:
   - id: gangui-2022
     resource: "https://doi.org/10.3989/asclepio.2022.14"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The article argues that the national contribution of the physics texts it discusses stands out as one of the most significant and socially tangible achievements of the state's economic effort on the Institute. [→ Gangui 2022](#gangui-2022)
