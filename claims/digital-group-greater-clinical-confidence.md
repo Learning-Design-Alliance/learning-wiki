@@ -51,3 +51,4 @@ Questionnaire 1 self-report data from 186 traditional-group students (recovery r
 - [Most students rated the colored tooth and digital evaluation system positively, though only 60% endorsed the system's scoring fairness](positive-student-perceptions-colored-tooth-digital-evaluation.md) — related
 - [Only 3.7% of respondents reported exposure to VR or AR in school learning, while cavity preparation training and video demonstration predominated](minimal-vr-ar-exposure-dental-education.md) — related
 - [Repeated practice with the Aizhixing digital real-time evaluation system significantly reduced Class II cavity preparation operation time across four examinations](aizhixing-practice-reduces-operation-time.md) — related
+- [Dental students taught with a case-based social media–assisted method scored significantly higher on objective cavity preparation skill evaluation than students taught with the traditional method](cpses-scores-higher-wechat-cbl-cariology.md) — related

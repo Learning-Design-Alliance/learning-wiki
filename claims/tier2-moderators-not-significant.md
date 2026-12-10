@@ -57,3 +57,4 @@ Mixed-effects moderator analyses across the four meta-analyses of 72 studies, te
 - [Student grade level did not significantly moderate intervention effects, though Grade 3–5 studies descriptively showed smaller effects (g = 0.16) than Grade K-2 studies (g = 0.36)](grade-level-moderator-not-significant-dyslexia.md) — related
 - [Tested covariates do not significantly predict the effects of SEL interventions for teachers](sel-teacher-intervention-covariates-non-significant.md) — related
 - [The number of training sessions did not predict or moderate reading gains](training-sessions-not-predicting-reading-gains.md) — a narrower finding that bears on this claim
+- [K-3 intervention effects are largely similar regardless of intervention type, grade level, implementer, group size, or hours, though code-focused interventions including spelling or writing showed stronger effects](k-3-moderator-analyses-null.md) — possibly the same claim (merge candidate)

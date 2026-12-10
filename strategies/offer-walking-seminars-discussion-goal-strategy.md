@@ -53,6 +53,7 @@ The authors recommend that programmes adopt outdoor walking seminars as a way to
 ## Related Strategies
 
 - [Offer interactive seminars as an option alongside small group tutorials where resources are constrained](interactive-seminars-as-cost-effective-alternative-option.md)
+- [Offer a weekly transversal-competences seminar at the start of the university course](strategy-weekly-transversal-competences-seminar.md)
 
 ## Examples
 -

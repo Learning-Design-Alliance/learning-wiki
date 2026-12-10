@@ -51,3 +51,4 @@ Cross-sectional survey of 36 directors rating the importance of 31 obesity-relat
 - [Most medical students rate team competencies as very important for future practice and report high interest in interprofessionalism](students-rate-team-competencies-important-high-interest.md) — related
 - [Competencies covering non-modifiable causes of obesity (genetics/epigenetics, pathophysiology, inequities) receive little to no coverage in 47%, 36%, and 36% of programs respectively](non-modifiable-cause-competencies-little-coverage.md) — related
 - [More than 40% of dietetic supervised practice directors report obesity education is not a formal program objective](obesity-education-not-formal-objective-42-percent.md) — related
+- [Students reported learning to address IPV with survivors in an empathic, non-judgmental manner](students-learned-empathic-nonjudgmental-ipv-approach.md) — related

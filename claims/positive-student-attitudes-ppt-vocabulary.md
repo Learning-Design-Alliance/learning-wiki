@@ -48,3 +48,4 @@ Descriptive analysis of a 24-item Likert questionnaire (four clusters: cognitive
 - Students held positive attitudes toward mobile-assisted vocabulary exercises, with an overall mean of 3.98 on a five-point scale — related
 - Game-based and PowerPoint instruction produced no significant difference in students' attitudes toward the nutrition course — related
 - [Grade-10 EFL students taught vocabulary with PowerPoint-enhanced lessons retained more vocabulary than students in traditional lessons](ppt-vocabulary-retention-outperforms-traditional.md) — related
+- [Junior high EFL students held both positive and negative attitudes toward multimodal input in vocabulary learning](efl-students-mixed-attitudes-multimodal-input.md) — related

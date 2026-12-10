@@ -55,3 +55,4 @@ Structural equation modeling in the pre-literacy/language model of the cluster r
 - [The CSRP intervention improved low-income preschoolers' attention/impulse control and executive function from fall to spring of the Head Start year, but not effortful control](csrp-improved-attention-impulse-control-and-ef-not-ec.md) — related
 - [CSRP improved low-income children's executive function and pre-academic skills from fall to spring of the Head Start year, with effect sizes ranging from .34 to .63](csrp-improved-executive-function-and-preacademic-skills.md) — related
 - [SSEL had no direct effects on pre-academic skills, on-task behavior, or kindergarten readiness](ssel-no-direct-effects-readiness.md) — reports the opposite
+- [The RLPL games did not improve executive function skills in preprimary classrooms in Kenya relative to a wait-list control condition](rlpl-no-ef-gains-kenya-preprimary.md) — related

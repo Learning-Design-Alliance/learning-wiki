@@ -60,3 +60,4 @@ Narrative review statement attributed to Baddeley (1996) and Morris & Gruneberg 
 - [The phonological loop plays a significant role in vocabulary acquisition and second language learning](phonological-loop-vocabulary-acquisition-l2.md) — related
 - [Phonological processing is affected by and affects language control in switching, though effects are not uniform across studies](phonology-role-in-language-control.md) — related
 - [Visuospatial processing plays a pivotal role for learning](visuospatial-processing-pivotal-for-learning.md) — related
+- [Executive functions and language acquisition and processing are closely interrelated](executive-functions-language-interrelated.md) — a broader claim this one bears on

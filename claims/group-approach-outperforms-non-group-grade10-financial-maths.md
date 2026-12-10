@@ -53,3 +53,4 @@ Quasi-experimental classroom study with a non-equivalent control group: 413 lear
 - Small-group problem-based instruction (PBIS) produced the highest adjusted mathematics achievement among the four treatment conditions — related
 - Paired sample t-test confirms significantly higher post-test scores for the experimental group — related
 - [A cooperative/cooperative-learning-and-projects intervention significantly improves primary students' overall academic performance in language and mathematics in vulnerable-context schools](cooperative-learning-intervention-improves-academic-performance.md) — related
+- [A nine-month MEP intervention produced significantly higher mathematics post-test scores in Jamaican grade one students after adjusting for pre-test scores, with a large effect (η² = 0.215)](mep-higher-post-test-scores-jamaican-grade-one.md) — related

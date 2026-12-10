@@ -54,6 +54,7 @@ The article prescribes a concrete three-phase implementation recipe for each cas
 - [Anchor voluntary case-based e-learning in exam relevance and repeatedly reference it in in-person teaching](exam-relevance-and-repeated-referencing-strategy.md)
 - [Pre-class case distribution plus in-class group reporting within a flipped classroom](pre-class-case-distribution-group-reporting-strategy.md)
 - [Run the MF + CBL course as a two-period sequence: teacher-led CBL discussion first, student micro-film presentations with expert comments second](two-period-cbl-then-micro-film-presentation.md)
+- [Run participatory learning as group case discussion with representative answers and teacher commentary](boppps-participatory-group-case-discussion.md)
 
 ## Examples
 -

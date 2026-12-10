@@ -54,3 +54,4 @@ Error-penalty comparison during the real task: the article reports 9 RO particip
 - [3D VR acclimatisation reduces simulator penalty scores versus 2D video, with task-level effects mixed](3d-vr-reduces-penalty-scores.md) — related
 - [AR training is consistently associated with reduced procedural errors across all studies measuring that outcome](ar-reduces-procedural-errors.md) — related
 - [Open-ended VR training produced non-significant positive trends on real machining performance: higher completion rate (75% vs 64%), fewer weighted errors, and less time on task than classroom instruction](open-ended-vr-better-psychomotor-trends.md) — related
+- [The VR BLS training group received fewer checklist penalty points, indicating better overall BLS performance, than the web-based control group](vr-bls-training-better-overall-bls-performance.md) — related

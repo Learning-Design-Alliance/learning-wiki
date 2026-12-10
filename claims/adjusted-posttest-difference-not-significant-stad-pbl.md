@@ -50,3 +50,4 @@ Baseline-adjusted multiple linear regression with posttest score as dependent va
 - [Both Edu-Board Game-Assisted STAD and ice-cream-stick-assisted PBL produced substantial pretest-to-posttest improvement in Grade IV mathematical problem solving](both-active-conditions-substantial-lcm-gcf-gains.md) — related
 - [The experimental group achieved a significantly higher normalized gain than the PBL comparison group, with a large standardized difference](n-gain-significantly-higher-edu-board-game-stad.md) — related
 - [The two intact classes differed significantly in pretest mathematical problem-solving performance, favoring the experimental group](baseline-difference-intact-classes-lcm-gcf.md) — related
+- [POPBL and STAD showed no significant difference in critical thinking, with low negative effect sizes between the two models on both skills](popbl-stad-no-significant-critical-difference.md) — related

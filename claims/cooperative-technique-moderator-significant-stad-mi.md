@@ -70,3 +70,4 @@ In the same Table 4 analysis, multiple intelligence-assisted cooperative techniq
 - [The effect of cooperative learning on mathematics achievement does not differ significantly by educational level](educational-level-moderator-not-significant.md) — related
 - [The effect of cooperative learning on mathematics achievement differs significantly by learning domain, with geometry showing the largest effect](learning-domain-moderator-significant-geometry.md) — related
 - [The effect of cooperative learning on mathematics achievement does not differ significantly by implementation period](implementation-period-moderator-not-significant.md) — related
+- [POPBL and STAD showed no significant difference in critical thinking, with low negative effect sizes between the two models on both skills](popbl-stad-no-significant-critical-difference.md) — related

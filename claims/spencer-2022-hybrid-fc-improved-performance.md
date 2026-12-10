@@ -69,3 +69,4 @@ Review's account of Spencer et al.'s (2022) blended/hybrid FC implementation in 
 - [Modules using only video showed lower post-test scores, suggesting passive formats were less effective for learning new concepts](passive-video-modules-lower-posttest.md) — related
 - [CCS-based instruction produces more learning than the traditional lecture format and learning of a different, more conceptual kind](ccs-more-different-learning-than-lecture.md) — related
 - [Students found the flipped classroom approach more motivating because it allowed greater differentiation of instruction](flipped-classroom-motivating-differentiation.md) — related
+- [Blended discovery learning with a digital classroom produced significantly higher cognitive learning outcomes than face-to-face discovery learning in grade-12 biotechnology](blended-discovery-digital-class-higher-learning-outcomes.md) — related

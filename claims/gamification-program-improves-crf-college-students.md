@@ -56,3 +56,4 @@ Quasi-experimental non-randomized controlled trial with 112 college students (56
 - [Only the intervention group showed significant within-group CRF improvement from pre- to post-assessment](within-group-crf-gains-only-intervention-group.md) — a narrower finding that bears on this claim
 - [A 1-year school-based karate intervention improved cardiorespiratory fitness more than traditional PE lessons](karate-intervention-improves-cardiorespiratory-fitness.md) — related
 - [A 9-month afterschool physical activity program improved cardiorespiratory fitness and the cognitive control of working memory, with ERP evidence of more effective cognitive control](kamijo-afterschool-fitness-working-memory.md) — related
+- [Cardiorespiratory fitness improved in the CVE and control groups but significantly decreased in the CE group after the 10-week intervention](cve-improves-cardiorespiratory-fitness-ce-decreases.md) — related

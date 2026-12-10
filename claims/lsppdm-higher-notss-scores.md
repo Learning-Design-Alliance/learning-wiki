@@ -49,3 +49,4 @@ NOTSS ratings in the same live-pig cholecystectomy assessment, n = 30 per group.
 - [Flipped classroom raises ANTS decision making, team-working and leadership, and task management scores, but not situation awareness](fc-ants-subscores-situation-awareness-null.md) — related
 - [LSPPDM group scored higher on the laparoscopic theoretical knowledge assessment](lsppdm-higher-theoretical-knowledge-scores.md) — related
 - [LSPPDM-based laparoscopic training improved technical and non-technical skills versus traditional training](lsppdm-improves-laparoscopic-training-outcomes.md) — a broader claim this one bears on
+- [The LSPPDM group's post-intervention scores were significantly higher than the traditional group's on the first seven non-technical resuscitation skills](lsppdm-seven-nontechnical-skills-significant.md) — related

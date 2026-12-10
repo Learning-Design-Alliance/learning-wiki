@@ -51,3 +51,4 @@ Post-hoc validity ANOVAs using class membership as the grouping variable found s
 - No statistically significant mean differences by sleep health class on literacy, mathematics, or executive functioning after covariate adjustment — related
 - [School language achievement differs largely across the three motivation–metacognition profiles after adjusting for covariates](achievement-differs-large-across-mmsr-profiles.md) — related
 - [No significant associations were found between mathematics goal profile membership and developments in mathematics achievement](no-profile-math-achievement-association.md) — related
+- [Calculation fluency changed in all math-SE profiles on raw scores, but grade-adjusted (z-score) change was found only for the high-SE and low-to-high-SE profiles](se-profiles-calculation-fluency-growth.md) — related

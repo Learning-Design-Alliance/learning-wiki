@@ -72,6 +72,7 @@ Group norms function as procedural scaffolds: they remove the need for learners 
 - [Establish team ground rules—such as listening to others' opinions and controlling tone—to encourage discussion and team functioning](team-ground-rules-discussion-strategy.md)
 - [Use a pre-brief that explicitly establishes psychological safety and equal voice before interprofessional peer feedback](pre-brief-psychological-safety-equal-voice.md)
 - [Promote quality group experiences by monitoring groups, setting norms, using peer evaluation, assigning roles, and prompting elaborated explanations.](monitor-groups-set-norms-roles-elaborated-explanations.md)
+- [Seven-task dynamic-norms intervention combining reading and writing tasks to scaffold parents' internalization of sportspersonship norms](seven-task-dynamic-norms-intervention.md)
 
 ## Examples
 - **Cooperative learning structures (Kagan; Johnson & Johnson)** — Team norms such as "everyone participates, no one dominates" are built into structures like RoundRobin and paired with individual accountability quizzes.

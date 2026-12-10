@@ -50,3 +50,4 @@ Propensity score matching analysis (ATT, kernel matching) of 550 NLSCY children 
 - [Household income and maternal work status moderated the childcare–higher education association: formal childcare increased enrollment probability only for low-income and non-working families](childcare-effect-moderated-by-income-work-status.md) — related
 - [Early childhood education attendance is associated with higher high school completion, college attendance, and employment](ece-higher-completion-college-employment.md) — a broader claim this one bears on
 - [Neither child sex nor early childcare attendance moderates the genetic pathways to academic achievement](no-sex-childcare-moderation-genetic-pathways.md) — related
+- [Canadian high school students living more than 80 km from a university are 42% less likely to attend, after accounting for family background](geographic-distance-reduces-university-attendance.md) — related

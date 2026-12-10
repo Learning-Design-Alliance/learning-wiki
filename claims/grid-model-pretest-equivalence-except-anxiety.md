@@ -74,3 +74,4 @@ ANOVA of pre-test MSLQ scores (Table 5; test anxiety F = 3,466, p = ,021). Posth
 - [The formative assessment intervention raised students' self-efficacy regarding a forthcoming test](fa-intervention-raises-self-efficacy.md) — related
 - [Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension](pretest-equivalence-of-experimental-and-control-groups.md) — related
 - [Equivalence across goal orientations holds except for a mastery-orientation-by-setting interaction on self-efficacy](mastery-orientation-self-efficacy-interaction-setting.md) — related
+- [Self-efficacy rose from pre to post in the experimental group but not in the control group, and post-intervention self-efficacy differed between groups](microlearning-raises-nursing-self-efficacy.md) — related

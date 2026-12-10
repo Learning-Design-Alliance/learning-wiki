@@ -78,3 +78,4 @@ The review reports, citing Hoq, that in Saudi Arabia universities hired new ICT 
 - [Free or low-cost robotic telescope access equalises instrumentation access across socioeconomic and physical barriers](robotic-telescope-equity-access.md) — related
 - [Requiring ROOT software installation limits accessibility of the original ALICE Masterclass](root-installation-barrier-limits-access.md) — related
 - [Under Other Skies delivered material infrastructure (internet antennas and an artesian well) to the indigenous village](under-other-skies-infrastructure-outcomes.md) — related
+- [The NPHS 2020-2024 Strategic Development Plan contains no activity dedicated explicitly to ICT use in education and provides no specific financial resources for it](nphs-sdp-no-ict-dedicated-activities.md) — related

@@ -122,3 +122,4 @@ The review compiles zero-order correlations from published meta-analyses (each w
 - [Physics Olympiad participants differ most strongly from non-participants (|d| ≥ 1.0) in STEM-related skills, physics-specific motivational-affective variables, and physics and mathematics self-concept](descriptive-group-differences-olympiad-participants.md) — related
 - [Math anxiety is negatively related to math achievement in both grade five and grade eight students](math-anxiety-negatively-related-math-achievement-grades-5-8.md) — a narrower finding that bears on this claim
 - [Teacher effects on math achievement correlate only weakly with teacher effects on students' attitudes and behaviors](weak-cross-outcome-teacher-effect-correlations.md) — related
+- [Most of the 40 included Indonesian studies report large correlations between self-efficacy and mathematics learning ability](self-efficacy-math-indonesia-40-study-corpus.md) — a narrower finding that bears on this claim

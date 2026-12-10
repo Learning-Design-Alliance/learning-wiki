@@ -48,3 +48,4 @@ Within-group pre/post comparison of the 15 children with Down syndrome (Table 4)
 - [Within the ASD group, statistically significant pre-test to post-test differences were observed in static balance, dynamic balance, coordination and flexibility after 16 weeks of gymnastics training combined with music](asd-gains-gymnastics-music-16-weeks.md) — related
 - [Post-training balance, coordination and flexibility were significantly better in the ASD group than in the DS group](asd-outperformed-ds-post-training.md) — related
 - [Gymnastics training combined with music improved balance, loco-motor level, coordination and flexibility in children with DS and ASD overall](gymnastics-music-effective-both-groups.md) — a broader claim this one bears on
+- [Coordinative exercise training improved static balance in adolescents, who performed significantly better than the CVE and control groups after the intervention](ce-improves-static-balance-adolescents.md) — related

@@ -46,3 +46,4 @@ Comparison of correct-answer percentages for the four overlapping questions (Tab
 
 ## Related Claims
 - [Final-exam questions previously answered with Kahoot! showed a significantly higher difficulty index (were easier) than the rest of the exam questions](kahoot-questions-easier-on-final-exam.md) — related
+- [Percentages of right answers on content Kahoots were significantly higher after students viewed the video tutorials, with the lowest item rising above 60%](kahoot-item-accuracy-improvement-after-videos.md) — related

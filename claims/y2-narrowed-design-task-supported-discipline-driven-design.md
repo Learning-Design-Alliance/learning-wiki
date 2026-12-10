@@ -52,3 +52,4 @@ Case study of a Y2 focal group (pangolin) in a rural enrichment block: the narro
 - [Y2 students did not always extend their animal structure–function understanding to the choice or use of building materials](y2-materials-choice-gap.md) — related
 - [With the revised Y3 curriculum, students conducted more in-depth structure–function analyses that guided their robot designs, mimicking both structure and function](y3-deeper-analysis-guided-design.md) — related
 - [The Y1 curriculum's engineering design goals were too extensive for an integrated project](y1-ed-goals-too-extensive-for-integration.md) — related
+- [Implementation checks confirmed that students in both conditions worked with the resource prompts and perceived resource separateness as intended](implementation-manipulation-check.md) — related

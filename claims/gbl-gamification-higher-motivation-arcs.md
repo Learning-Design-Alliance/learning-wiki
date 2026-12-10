@@ -52,3 +52,4 @@ MAKE questionnaire (five-point Likert items) administered within one week after 
 - [Game-based learning shows significant positive pooled effects on cognitive, social, emotional, motivation, and engagement outcomes in early childhood education](gbl-moderate-effects-early-childhood-five-outcomes.md) — a broader claim this one bears on
 - [GBL and gamification produced significantly higher sexual health post-test scores than traditional teaching in a Tanzanian secondary school RCT](gbl-gamification-higher-sexual-health-posttest-than-traditional.md) — related
 - [Knowledge-gain components were rated significantly higher under GBL and gamification than traditional teaching](knowledge-components-higher-gbl-gamification.md) — related
+- [Higher motivation to engage in GBL, measured by the ALMAS, is associated with and prognostic of higher attainment of learning outcomes among game-based learners](almas-motivation-predicts-attainment.md) — related

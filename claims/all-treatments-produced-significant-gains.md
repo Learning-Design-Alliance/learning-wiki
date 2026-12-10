@@ -61,3 +61,4 @@ Paired t-tests on pre/post achievement for each of the ten multimedia conditions
 - Conceptual change texts produced a significant pre-to-post achievement gain in the experimental group — a narrower finding that bears on this claim
 - Teachers and pupils perceived multimedia as an effective instructional medium, conditional on adequate facilities and curriculum-aligned materials — related
 - [Accuracy rose significantly and reaction times accelerated significantly from pretest to retest across all three treatment conditions in one uncontrolled pre-post study](all-treatments-significant-gains.md) — related
+- [Multimedia based on multiple representations of Hess' Law produced a statistically significant increase from pre-test to post-test scores](hess-law-multimedia-significant-pre-post-gain.md) — a narrower finding that bears on this claim

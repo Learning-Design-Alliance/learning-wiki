@@ -30,7 +30,7 @@ sources:
 # Cooperative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 99 claims (64 for, 34 mixed, 1 against) · 82 studies (43 causal, 19 quant-synthesis, 7 review, 6 design, 4 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 25 of 82 report an effect size · 91 claims rest on one study
+> **Evidence** · 102 claims (67 for, 34 mixed, 1 against) · 84 studies (45 causal, 19 quant-synthesis, 7 review, 6 design, 4 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 27 of 84 report an effect size · 93 claims rest on one study
 
 ## Description and scope
 
@@ -139,6 +139,9 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Students expressed positive anonymous opinions about the tournament as a less stressful, cooperative form of assessment](../claims/students-positive-opinions-tournament-assessment.md) [+W] — attached 2026-11-17 from Daniel Dziob et al. (2015), which proposed "Use a class tournament as summative assessment to merge assessment of, for, and as learning".
 - [Continuity of cooperative methodology over a full academic year produces greater social-skill gains than one semester of use](../claims/cooperative-learning-duration-continuity-effect.md) [+W] — attached 2026-12-02 from Mendo-Lázaro S et al. (2018), which proposed "Sustain the use of cooperative methodology over time to develop teamwork social skills".
 - [Self-rated scores for all five cooperative learning elements and the global cooperation factor rose significantly from pre-test to post-test, with large effect sizes, in one uncontrolled pre-post study](../claims/cooperative-learning-elements-increased-fidelity.md) [+M] — attached 2026-12-02 from Sergio Rivera-Pérez et al. (2021), which proposed "Cooperative learning structured around five basic elements: interpersonal skills, group processing, positive interdependence, promotive interaction and individual accountability".
+- [Structured cooperative learning raises university students' learning goals relative to traditional group work](../claims/cooperative-learning-raises-learning-goals.md) [+W] — attached 2026-12-10 from Mendo-Lázaro S et al. (2022), which proposed "Structured cooperative learning programme: small heterogeneous teams, high-interdependence techniques and active teacher monitoring".
+- [Traditional group work without structured interdependence was followed by falling learning and achievement goals and rising social reinforcement goals](../claims/unstructured-group-work-shifts-goals-social-reinforcement.md) [+W] — attached 2026-12-10 from Mendo-Lázaro S et al. (2022), which proposed "Structured cooperative learning programme: small heterogeneous teams, high-interdependence techniques and active teacher monitoring".
+- [Within the cooperative learning group, learning goals increased significantly from pretest to posttest](../claims/cooperative-learning-within-group-learning-goals-increase.md) [+M] — attached 2026-12-10 from Mendo-Lázaro S et al. (2022), which proposed "Use structured cooperative learning techniques in university classrooms to foster learning goals"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 
@@ -243,6 +246,7 @@ This pattern is scoped to small-group work where each member's individual learni
 - [Use STAD-style individual progress scores with translated group scores as grade incentives in cooperative learning](../strategies/individual-progress-score-group-incentive-strategy.md)
 - [Implement active learning techniques including peer collaboration, presentations, debates, and online discussion forums in writing and research instruction](../strategies/active-learning-techniques-writing-research-strategy.md)
 - [Make student oral presentations of laboratory results the central activity](../strategies/student-oral-talks-central-activity-strategy.md)
+- [Invest in cooperative learning methods such as Think-Pair-Share and Jigsaw to promote critical and creative thinking in higher education](../strategies/invest-in-cl-tps-jigsaw-cct.md)
 
 ## Key Sources
 - Johnson, D. W., & Johnson, R. T. (2009). An educational psychology success story: Social interdependence theory and cooperative learning. *Educational Researcher, 38*(5), 365–379. [doi:10.3102/0013189X09339057](https://doi.org/10.3102/0013189X09339057)

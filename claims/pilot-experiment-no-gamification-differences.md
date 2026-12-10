@@ -50,3 +50,4 @@ Laboratory pilot experiment with 19 psychology students (11 gamified, 8 nongamif
 - [A gamified Web-based well-being intervention produced higher flow, a combination of cognitive and affective engagement, than the nongamified version in a single real-life session](gamification-increases-flow-single-session.md) — related
 - [In a single real-life session, a gamified Web-based well-being intervention produced higher cognitive engagement (involvement) than the nongamified version of the same intervention](gamification-increases-involvement-single-session.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — reports the opposite
+- [Gamification had an overall positive effect on CS1 STEM students' behavioral outcomes and was not negative at any point in time](gamification-overall-positive-behavioral-outcomes.md) — related

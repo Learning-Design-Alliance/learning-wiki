@@ -49,3 +49,4 @@ Comparison of raw versus transformed mastery speeds in the regression analysis o
 - [Regression Accuracy Invariant To Transformation Method](regression-accuracy-invariant-to-transformation-method.md)
 - [Students' performance on prerequisite skills significantly predicts their performance on post-requisite skills for a subset of the examined prerequisite links](prerequisite-mastery-speed-predicts-postrequisite-performance.md) — related
 - [A teacher survey largely confirms the regression-based link strength findings, rating 16 of 24 links as good prerequisite relationships](teacher-survey-confirms-regression-link-strengths.md) — related
+- [Determine accuracy showed the highest inquiry-skill improvement (almost 15%), with larger gains than Design experiment and Transform data to standard forms](determine-accuracy-largest-inquiry-skill-gain.md) — related

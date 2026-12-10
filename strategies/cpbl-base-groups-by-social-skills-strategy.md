@@ -47,7 +47,8 @@ The authors' forward-looking recommendations for improving the intervention: org
 - [Experimental-group membership predicted literacy competence one year later, while moral emotions, online empathy, and anger management did not](../claims/intervention-group-predicts-literacy-longitudinal.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Examine the integration of technologies and social media into PBL sessions](pbl-technology-social-media-integration-strategy.md)
 
 ## Examples
 -

@@ -68,3 +68,5 @@ Significance tests for the reversal at one SD below mean school value added: "st
 - [Neither VPK participation alone nor teacher or school quality alone showed main effects on 3rd grade achievement](no-main-effects-teacher-school-quality-vpk-third-grade.md) — related
 - [VPK participants outperformed non-participants in 3rd grade math and ELA when they experienced both highly effective teachers and high quality schools](vpk-persists-with-effective-teachers-high-quality-schools.md) — related
 - [VPK participants scored higher than non-participants when they attended higher quality schools, but these two-way estimates were imprecise](vpk-school-quality-two-way-interaction-imprecise.md) — related
+- [TN-VPK participants scored significantly lower than controls on 6th-grade achievement tests, with larger gaps than in 3rd grade](tn-vpk-sixth-grade-achievement-lower.md) — related
+- [Control children outperformed TN-VPK participants on 3rd-grade state achievement tests](tn-vpk-third-grade-achievement-lower.md) — related

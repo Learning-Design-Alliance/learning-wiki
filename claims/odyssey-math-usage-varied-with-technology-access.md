@@ -52,3 +52,4 @@ Implementation detail from the DiLeo (2007) cluster randomized trial. In two sch
 - [Treatment students substantively engaged with RM-CC5 across the school year and all treatment schools met the program's implementation intensity benchmarks, though engagement varied widely between schools and students](rm-cc5-student-engagement-implementation-fidelity.md) — related
 - [Most intervention teachers implemented CMP2 at levels consistent with publisher recommendations on class time and units completed](cmp2-implementation-fidelity.md) — related
 - [Treatment parents averaged eight weeks of intervention engagement, ranging from four to fifteen weeks](intervention-fidelity-eight-weeks-average.md) — related
+- [Implementation fidelity was insufficient: classrooms accessed a little less than half of the SNUDLE investigations offered](snudle-implementation-fidelity-insufficient.md) — related

@@ -58,3 +58,4 @@ Pedagogical observations, quick interviews, and worksheet analysis during the ex
 - [Speaking practice opportunities and teacher support reduced classroom anxiety and increased self-efficacy for one learner](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
 - [Lack of practice ranks fourth among speaking anxiety sources, which the authors suggest may be due to teacher-centered Iranian classrooms](lack-of-practice-teacher-centered-anxiety.md) — related
 - [Most students did not perceive the mathematical formalism as an obstacle, instead coming to see mathematics as an interpretative language](mathematics-as-interpretive-language-quantum.md) — related
+- [Experimental-group students reported that error analysis-based learning reduced their fear of making errors and improved their attitudes toward learning mathematics](error-analysis-reduced-error-fear.md) — related

@@ -47,3 +47,4 @@ Institutional usage report in the Outcomes section: an observational account of 
 
 ## Related Claims
 - [ELM-ART served more than 20,000 users over more than 15 years, with more than 1000 completing the whole course](elm-art-usage-longevity-figures.md) — related
+- [Virtual research workshops catered to more than three times as many students as in-person workshops at about 5% of the total cost](virtual-rws-cost-fraction-of-in-person.md) — related

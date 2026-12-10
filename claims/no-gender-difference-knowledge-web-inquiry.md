@@ -56,3 +56,4 @@ Multilevel Model 1 fixed-effect results from the pretest/posttest study. The Gir
 - [Under authentic learning, girls outperformed boys at posttest although both genders improved](authentic-learning-girls-outperform-boys-posttest.md) — related
 - [Girls outperformed boys on the immediate post-test but this gender difference disappeared at delayed post-test](gender-gap-post-test-disappears-delayed.md) — reports the opposite
 - [Scaffolding does not preferentially benefit female students; apparent preferential gain is an artifact of achievement-level composition](scaffolding-gains-level-dependent-not-gender.md) — related
+- [Boys had a higher mean inquiry-skill gain than girls, a statistically significant difference without practical importance (η2 = 0.004)](gender-gap-inquiry-gain-without-practical-importance.md) — related

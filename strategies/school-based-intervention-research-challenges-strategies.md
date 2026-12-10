@@ -48,6 +48,7 @@ The article's discussion of challenges yields implementable guidance for classro
 - [Implement Renzulli Learning as 2-3 hours of weekly use over 16 weeks in treatment classrooms](renzulli-learning-weekly-dosage-schedule.md)
 - [Brief professional development plus sequenced curriculum units with videoed implementation to support Pre-K teachers' engineering teaching](sos-pd-and-sequenced-implementation-strategy.md)
 - [Schedule the motivational intervention early in the academic year and consider longer practice sessions when recruiting students into first responder systems](early-motivational-intervention-longer-practice-strategy.md)
+- [Plan post-test retention anticipatorily and consider longer school-wide and single-class RP implementations](anticipatory-post-test-planning-rp-studies.md)
 
 ## Examples
 -

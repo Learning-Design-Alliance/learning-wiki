@@ -49,3 +49,4 @@ A correlational analysis (Figure 3) relating average review quiz (homework) scor
 - [Homework and reading completion predicted final exam performance more strongly under the formative format](homework-reading-predictors-formative-format.md) — related
 - [Student quiz performance appears correlated with final examination scores in the upgraded dental programme](quiz-performance-correlates-final-exams-dental.md) — related
 - [Distance-education students using GEAS laboratory projects scored significantly better than on-campus peers on the laboratory portion of an identical final exam](geas-remote-cohort-outperformed-on-campus-lab-exam.md) — related
+- [Quiz averages correlated strongly with final scores in the Kakuma intervention cohort (ρ = 0.94)](quiz-final-score-correlation-rho-094.md) — related

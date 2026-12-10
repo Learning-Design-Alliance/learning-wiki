@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 187 claims (126 show a difference, 32 mixed, 29 no difference) · 126 studies (51 causal, 30 associational, 26 quant-synthesis, 13 review, 4 design, 2 theoretical), `q1`–`q4` · 48 of 126 report an effect size · 179 claims rest on one study
+> **Evidence** · 194 claims (129 show a difference, 34 mixed, 31 no difference) · 130 studies (54 causal, 30 associational, 26 quant-synthesis, 14 review, 4 design, 2 theoretical), `q1`–`q4` · 51 of 130 report an effect size · 185 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -241,6 +241,13 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [Intervention conditions altered relations between component skills and posttest comprehension: word reading mattered only in BAU, vocabulary in TX1, and inferencing and background knowledge in TX2](../claims/intervention-alters-dime-structure-posttest.md) [~M] — learners who differ on it differ in outcomes
 - [Pretest word reading did not significantly moderate the effect of treatment assignment on posttest reading comprehension](../claims/no-word-reading-by-condition-interaction.md) [-M] — an instructional effect differs with it
 - [Pretest word reading significantly predicted end-of-year reading comprehension among third- and fourth-grade students with reading difficulties, controlling for condition](../claims/pretest-word-reading-predicts-posttest-comprehension.md) [+M] — learners who differ on it differ in outcomes
+- [A class-wide peer-tutorial reading racetracks intervention with motivational components produced a significant Time × Group interaction in words read correctly (partial η2 = 0.76).](../claims/peer-tutorial-reading-racetracks-improve-sight-word-fluency.md) [+M] — measured as an outcome of the instruction studied
+- [Early reading interventions in Grades K-3 yield moderate positive effects on code-focused reading skills](../claims/k-3-code-focused-interventions-moderate-effects.md) [+M] — measured as an outcome of the instruction studied
+- [In children with dyslexia, reading accuracy for text and non-words rose from pre-test to post-test after ICT, but word-reading accuracy did not change, in a single-group pre-post study](../claims/ict-exp1-reading-accuracy-gains.md) [~M] — measured as an outcome of the instruction studied
+- [Math racetracks control group tutees showed no statistically significant pairwise changes in words read correctly across the four measurement times.](../claims/math-racetrack-control-no-significant-wrc-gains.md) [-M] — measured as an outcome of the instruction studied
+- [Multi-sensory Orton-Gillingham (OG) reading interventions show no statistically significant advantage over comparison conditions, with small mean effects](../claims/orton-gillingham-no-significant-advantage.md) [-M] — measured as an outcome of the instruction studied
+- [Sight word fluency gains of the reading racetracks group persisted at the five- and ten-week follow-ups relative to pretest, but words read correctly declined from posttest to follow-up 2.](../claims/racetrack-fluency-gains-persist-then-decline.md) [~M] — measured as an outcome of the instruction studied
+- [The reading racetracks treatment group significantly outperformed the math racetracks control group at posttest and at both follow-up measurements.](../claims/reading-racetracks-outperformed-control-posttest-followups.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

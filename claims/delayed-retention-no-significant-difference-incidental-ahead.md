@@ -54,3 +54,5 @@ Delayed posttest administered four weeks after reading in the same comparison-gr
 - [Intentional learning outperformed incidental learning on durability of initially learned collocations](intentional-learning-durability-collocations.md) — reports the opposite
 - [Intentional learning produced lasting retention of collocations at delayed posttest with moderate effect size 0.7](intentional-learning-retention-collocations.md) — reports the opposite
 - [One week later, the sentence-making task retained significantly more vocabulary overall, and more spellings and collocations, than the multiple-choice task](sentence-making-task-delayed-retention-advantage.md) — related
+- [Delayed post-test scores were slightly lower but statistically significant, indicating vocabulary gains may be lost without reinforcement](delayed-posttest-gains-loss-without-reinforcement.md) — related
+- [Multimodal input showed no significant advantage over monomodal input on the immediate vocabulary meaning post-test](multimodal-no-advantage-immediate-vocabulary-posttest.md) — related

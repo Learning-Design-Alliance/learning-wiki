@@ -40,6 +40,7 @@ The guide recommends structuring master schedules so teachers in shared-curricul
 
 - [Integrate Emotions into Daily Schedule and Routine](integrate_emotions_into_daily_schedule_and_routine.md)
 - [Schedule regular protected blocks for interdisciplinary meetings, planning, and case consultation, with structured reflection routines](protected-blocks-interdisciplinary-smh-teams.md)
+- [Plan social and emotional learning courses for at least two academic years, embedded in regular subjects](sel-two-years-embedded-regular-subjects.md)
 
 ## Examples
 -

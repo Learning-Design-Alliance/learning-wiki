@@ -70,3 +70,4 @@ Meta-analyzed D-UV × Choice interaction coefficients from Studies 3 and 4 (comb
 - [Utility value manipulation, but not choice, increases voluntary requests for statistics resources, a behavioral indicator of emerging individual interest](utility-value-increases-resource-requests-emerging-individual-interest.md) — related
 - [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](choice-increases-autonomy-triggered-situational-interest.md) — related
 - [Choice decreases self-reported distraction during the lesson, while utility value's effect on distraction depends on baseline interest in statistics](choice-decreases-distraction-uv-interest-interaction.md) — related
+- [Neither interest variables nor the intervention predicted course performance in the introductory animal science course](no-interest-intervention-effect-on-course-performance.md) — related

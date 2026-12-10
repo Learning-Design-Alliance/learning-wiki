@@ -69,3 +69,4 @@ Authors' interpretation of the questionnaire data: the lowest-ranked items were 
 - [Students reported above-average interest/enjoyment after playing Quantum Dreams, but did not perceive it as feeling like other good games](imi-scores-quantum-dreams-play-session.md) — related
 - [The RPG condition showed 21–27% higher one-week vocabulary retention than the control, whose retention declined](rpg-higher-one-week-retention-slang.md) — related
 - [Gamification improves student intrinsic motivation in the majority of reviewed studies](gamification-improves-intrinsic-motivation-review.md) — related
+- [Students rated Quizizz favorably for vocabulary training and autonomy, with all means above 3.5](quizizz-favorable-perception-means-above-3-5.md) — related

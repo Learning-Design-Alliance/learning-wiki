@@ -53,3 +53,4 @@ ANCOVA of critical thinking essay scores from 107 fifth-semester pre-service bio
 - [Learning model significantly affects junior high students' critical thinking skills, with DSI combined with mind map producing the highest scores](dsi-mind-map-highest-critical-thinking.md) — a broader claim this one bears on
 - [RICOSRE produces higher critical thinking skills than conventional learning in eleventh-grade biology](ricosre-beats-conventional-critical-thinking.md) — related
 - [Grade-ten students taught with problem-based learning achieved higher mathematics critical thinking scores than students taught with conventional learning](pbl-higher-critical-thinking-than-conventional.md) — related
+- [Learning model type had a significant effect on both critical thinking and creative thinking skills of Indonesian biology students](learning-model-effect-critical-creative-thinking-ancova.md) — a broader claim this one bears on

@@ -45,6 +45,7 @@ The authors adapt the same curriculum to learner background: sessions for experi
 - Single Session Procedural Sim Curriculum Pattern
 - [Differentiate transition curricula by prior experience level, offering abbreviated foundational modules and extended advanced sessions for experienced practitioners](experience-differentiated-transition-pathways.md)
 - [Include regular refresher or booster courses to maintain and advance resuscitation and teamwork competencies](regular-refresher-courses-resuscitation-skills.md)
+- [Schedule additional self-directed maintenance practice sessions so learners can frequently practice procedural skills under self-direction](lsppdm-self-directed-maintenance-strategy.md)
 
 ## Examples
 -

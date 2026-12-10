@@ -70,3 +70,5 @@ Multilevel modeling of posttest RTs on the hearts and flowers incongruent condit
 - [MindUP children showed a marginal trend toward higher year-end math grades than BAU children (t(87) = 1.76, p = .07, d = .38)](mindup-math-grades-trend.md) — related
 - [MindUP children improved in self-reported empathy, perspective-taking, optimism, emotional control, school self-concept, and mindfulness, and decreased depressive symptoms, while BAU children declined (omnibus F(7, 88) = 2.14, p = .04)](mindup-self-reported-wellbeing-gains.md) — related
 - [At posttest, executive functioning outcomes were significantly correlated with intervention condition (r = −0.54)](posttest-ef-condition-correlation.md) — related
+- [Executive functions improved from pretest to posttest in all conditions, with no greater improvement under ExeFun-Mat than under the control conditions](ef-gains-all-conditions-no-exefun-mat-advantage.md) — related
+- [The RLPL games did not improve executive function skills in preprimary classrooms in Kenya relative to a wait-list control condition](rlpl-no-ef-gains-kenya-preprimary.md) — related

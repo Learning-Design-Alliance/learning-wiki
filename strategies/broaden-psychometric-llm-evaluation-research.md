@@ -43,6 +43,7 @@ The authors' forward-looking recommendation for the emerging field of applying p
 - [Broaden measured outcomes beyond high-stakes assessments to include durable skills](broaden-outcomes-to-durable-skills.md)
 - [Future research should use broader question formats, non-English training data, and LLMs beyond ChatGPT](future-research-broader-questions-non-english-llms.md)
 - [Researchers should target key validity evidence sources within a structured validity argument and use reporting instruments](target-key-validity-evidence-sources.md)
+- [Expand design education research with qualitative and quantitative student responses and more case types](expand-studio-research-student-responses-data.md)
 
 ## Examples
 -

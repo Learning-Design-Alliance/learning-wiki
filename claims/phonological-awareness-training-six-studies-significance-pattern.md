@@ -68,3 +68,4 @@ The WWC's findings summary for the phonological processing domain across the six
 - [The 3-week intervention produced gains in visual perception of letters, writing, and reading fluency, with a two-fold increase in reading speed in first graders](targeted-training-doubles-reading-fluency-first-graders.md) — related
 - [Medium value-added effect sizes favor ABRA intervention over control teaching on three of five early literacy outcome measures](abra-value-added-effect-sizes-three-of-five.md) — a narrower finding that bears on this claim
 - [Preschool phonological awareness training produced no durable effects on Grade 6 reading measures relative to control](phoneme-training-no-grade6-effect.md) — related
+- [None of the three school-based interventions significantly improved preschoolers' phonological awareness](no-intervention-improved-phonological-awareness.md) — reports the opposite

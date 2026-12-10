@@ -49,3 +49,4 @@ Wilcoxon rank-sum comparisons excluding paediatric residents showed no significa
 - [PICU staff's minimum competency scores fell at 3-month and 12-month follow-up assessments compared with post-baseline scores after high flow training, in one single-group pre-post study](highflow-retention-loss-3-12-months.md) — related
 - [Whether RCDP skill gains transfer to real clinical care and are retained over time remains untested](rcdp-transfer-and-retention-untested.md) — related
 - [Short-term, non-longitudinal training programmes pose challenges for estimating long-term skill retention](short-term-training-challenges-long-term-skill-retention.md) — related
+- [Participation in an interdisciplinary science-and-technology course produces significant short-term and long-term content knowledge gains, while a non-participating baseline group shows no significant change](interdisciplinary-course-significant-ck-gains.md) — related

@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Overall difficulty index values improved significantly from pre- to post-training (χ²=11.61, p=0.003), with moderate-difficulty items rising from 62.5% to 76.3% and easy items falling from 36.7% to 22.5%. [→ Abdulghani 2015](#abdulghani-2015)
@@ -66,3 +66,5 @@ ANOVA of item analysis per course block, reported in Table 3. Each of the three 
 ## Related Claims
 - [MCQ discrimination index values rose from pre-training to post-training after faculty development training in one single-group pre-post study, but the change was not statistically significant](fdp-discrimination-index-not-significant.md) — related
 - [Item writing flaws in MCQ examinations dropped roughly tenfold after faculty development training](fdp-reduces-item-writing-flaws.md) — related
+- [Scenario-based K2 questions rose from 30% to 45.5% of SAQs, while K1 questions fell from 70% to 54.5% from pre-workshop to post-workshop in one group with no comparison group](fdp-workshop-shifts-saqs-toward-k2-scenario-questions.md) — related
+- [Hard or difficult SAQs reduced and moderated questions rose from 50% to 54.5% after the workshop](saq-difficulty-profile-shifted-after-fdp-workshop.md) — related

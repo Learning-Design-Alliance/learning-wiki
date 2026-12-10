@@ -37,7 +37,8 @@ The article proposes that any cost-efficient initiative against student attritio
 - Reducing student attrition through targeted, evaluated support
 
 ## Related Strategies
-- 
+
+- [Put first-year success programs in place — individualized coaching, writing classes, and first-year seminars — to improve retention](first-year-success-programs-strategy.md)
 
 ## Examples
 -

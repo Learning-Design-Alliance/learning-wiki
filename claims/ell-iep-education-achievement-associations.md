@@ -57,3 +57,4 @@ Covariate patterns from the ordered logistic regression models of MCAS scores (n
 - [Changes in physical activity, BMI, smoking, and alcohol status were not significantly associated with changes in academic achievement over 12 months](pa-bmi-smoking-alcohol-change-null-achievement.md) — reports the opposite
 - [Parents' socio-educational level predicts adolescent achievement, with maternal education a direct predictor and paternal education indirect](parental-education-predicts-adolescent-achievement.md) — related
 - [Non-ELLs outscore ELLs in math, reading, and self-efficacy at every timepoint, with a 2015 self-efficacy gap exceeding .35 standard deviations](ell-non-ell-gaps-math-reading-self-efficacy.md) — related
+- [Reading self-efficacy shows the strongest positive covariate relation, and disability, low SES, and ELL status large negative relations, with NAEP reading comprehension scores](naep2017-self-efficacy-and-status-covariate-relations.md) — related

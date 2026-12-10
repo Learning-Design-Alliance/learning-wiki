@@ -48,6 +48,7 @@ The article recommends asynchronous pre-recorded lectures so synchronous meeting
 - [Pre-recorded Instructional Video](pre-recorded_instructional_video.md)
 - [Prefer structured courseware with modularized videos, integrated assessments, and set schedules, and engage actively with discussion forums](prefer-structured-courseware-and-forums.md)
 - [Pre-record didactic lectures for online viewing before class and devote at least 80% of class time to active learning](prerecorded-lectures-80-percent-active-class-time.md)
+- [Begin web-based distance education with asynchronous delivery (prerecorded lectures, presentations, or SMS text messages) before attempting synchronous forms](asynchronous-first-distance-education-rollout.md)
 
 ## Examples
 -

@@ -46,6 +46,7 @@ A future-directions recommendation for sport organizations: extend ACT beyond an
 - [Deliver ACT as four weekly 30-45 minute group sessions with experiential exercises, homework and weekly phone feedback](act-four-session-group-training-ice-hockey.md)
 - [Sustain program effects through refresher sessions, peer support, and integration into routine clinical practice](sustain-ehealth-learning-refresher-peer-support-strategy.md)
 - [Sustain simulation skills through ongoing practice opportunities, logbook signoffs, designated skills leads, collaborative partnerships and equipment maintenance](us-pivc-skill-maintenance-strategies.md)
+- [Schedule additional self-directed maintenance practice sessions so learners can frequently practice procedural skills under self-direction](lsppdm-self-directed-maintenance-strategy.md)
 
 ## Examples
 -

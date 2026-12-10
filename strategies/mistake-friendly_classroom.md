@@ -67,6 +67,7 @@ Error tolerance changes what learners do with failure: instead of concealing or 
 - [Design computational learning environments to treat seeming mistakes as expansion possibilities and surface material contributions](value-mistakes-and-material-contributors-design.md)
 - [Focus computational-modeling instruction on debugging practice, including qualitative analysis, not only correcting procedural mistakes](teach-debugging-and-qualitative-habits-of-mind.md)
 - [Immediate computer-graded feedback with multiple attempts at full credit to promote growth mindset](immediate-feedback-multiple-attempts-growth-mindset.md)
+- [Teachers should create an error-tolerant classroom environment with an agreed motto and balance conceptual with procedural knowledge](error-analysis-classroom-environment-strategy.md)
 
 ## Examples
 - **My Favorite Mistake routine** — a common warm-up in [Number Talks](https://www.mathsolutions.com/number-talks/) classrooms: the teacher presents a student's (anonymous) incorrect solution and the class analyzes where the reasoning went wrong before correcting it.

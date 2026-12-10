@@ -54,3 +54,5 @@ Quasi-experimental study of 120 vocational college students in two intact classe
 - [The personalized teaching intervention was associated with significantly greater vocabulary breadth gains than conventional instruction (d = 0.93).](personalized-teaching-vocabulary-breadth-gains.md) — related
 - [Self-reported SRL questionnaire scores rose over a five-week goal-setting intervention in all conditions, with no differences between conditions](srl-skills-increase-all-conditions.md) — related
 - [Experimental-group students who received metacognitive strategy training outperformed control-group students on the post-training vocabulary test](metacognitive-training-vocabulary-posttest-gain.md) — related
+- [Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation](cirgi-mean-differences-all-metacognitive-indicators.md) — related
+- [CirGI students' metacognitive skills increased on all indicators, with the largest gain in evaluation and the smallest in planning](cirgi-metacognitive-gains-evaluation-highest-planning-lowest.md) — related

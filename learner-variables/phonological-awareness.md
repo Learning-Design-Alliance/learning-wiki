@@ -13,7 +13,7 @@ generated:
 # Phonological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 131 claims (82 show a difference, 20 mixed, 29 no difference) · 84 studies (34 causal, 30 associational, 9 quant-synthesis, 7 review, 2 design, 2 theoretical), `q1`–`q4` · 29 of 84 report an effect size · 128 claims rest on one study
+> **Evidence** · 132 claims (82 show a difference, 20 mixed, 30 no difference) · 85 studies (35 causal, 30 associational, 9 quant-synthesis, 7 review, 2 design, 2 theoretical), `q1`–`q4` · 29 of 85 report an effect size · 129 claims rest on one study
 
 ## Description
 Phonological awareness is the ability to hear and manipulate the sound structure of spoken words: recognising rhymes, splitting words into syllables and individual sounds (phonemes), and blending sounds into words. The broader term phonological processing, which this page also covers, includes detecting and handling speech sounds rapidly in both spoken and written words and holding sound information briefly in memory. These skills are measured with tasks such as rhyming, blending (combining separate sounds into a word), elision (saying what remains when a sound is removed) and phoneme manipulation.
@@ -187,6 +187,7 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Visuospatial n-back working memory training did not improve phonological awareness in Chinese children with dyslexia](../claims/visuospatial-wm-training-no-phonological-gain.md) [-W] — measured as an outcome of the instruction studied
 - [Only metalinguistic training improved children's phonological skills, in both Chinese and English, with no significant gains in the working-memory or control groups](../claims/metalinguistic-training-phonological-skills-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Phonological awareness, rapid automatized naming, and orthographic awareness are negatively associated with dyslexia in multivariate logistic regression](../claims/phonological-ran-orthographic-deficits-associated-dyslexia.md) [+M] — learners who differ on it differ in outcomes
+- [None of the three school-based interventions significantly improved preschoolers' phonological awareness](../claims/no-intervention-improved-phonological-awareness.md) [-W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **The Phonological Awareness Test 2 (PAT 2)** (Robertson & Salter, 2007): covers rhyming and detecting and manipulating phonemes, ages 5 to 9.

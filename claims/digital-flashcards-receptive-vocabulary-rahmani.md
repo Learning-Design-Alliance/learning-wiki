@@ -56,3 +56,4 @@ Narrative review attributing this second-hand finding to Rahmani et al. (2022); 
 - [A larger percentage of the paper-flashcard group studied the target vocabulary outside class than the digital-flashcard group](pf-group-more-out-of-class-study-time.md) — related
 - [Productive vocabulary scores rose significantly from pre-test to post-test within both the paper-flashcard and digital-flashcard groups in the 12-week study](pf-df-significant-pv-gains.md) — related
 - [MAVL with digital flashcards yields higher vocabulary gains than traditional methods in EFL contexts](mavl-higher-vocabulary-gains-than-traditional.md) — a broader claim this one bears on
+- [The digital flashcard group outperformed the paper flashcard and word-list groups, and paper flashcards outperformed the word list, on post-test academic vocabulary](df-outperform-paper-flashcards-word-lists.md) — related

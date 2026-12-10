@@ -82,3 +82,4 @@ Commentary assertion citing Deslauriers et al. (2019) via footnote; the article 
 - [Students in active classrooms report a lower feeling of learning than students in passive lectures](active-learning-lower-fol-randomized-crossover.md) — a narrower finding that bears on this claim
 - [Medical students perceive elearning as intrinsically lower value than face-to-face teaching, generating a sense of injustice that obstructs engagement](elearning-injustice-theme-medical-students.md) — related
 - [A second research question asks whether students perceive a game-based methodology as a learning process, motivated by prior evidence that students in active classrooms learned more but felt they learned less](rpg-newton-perception-research-question.md) — possibly the same claim (merge candidate)
+- [Students in active learning classrooms are 50% more likely to succeed, according to research the review reports](active-learning-classrooms-50-percent-success.md) — related

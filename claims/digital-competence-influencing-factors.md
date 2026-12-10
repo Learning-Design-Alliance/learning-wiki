@@ -77,3 +77,4 @@ Review reports, attributing to Grande-de-Prado et al. (2020), a gender differenc
 - Gender differences in prior disassembly experience and perceived competence did not affect DAA learning or transfer outcomes — related
 - [Training-related factors positively influenced confidence and performance](training-factors-boost-confidence-and-performance.md) — a narrower finding that bears on this claim
 - [Prior experience, gender, age, and preferred orientation showed no significant influence on the learning curve, though men benefited more from training in clinical yield](no-experience-influence-on-learning-curve-male-benefit.md) — related
+- [Only previous transversal competences influenced pre-to-post changes, favoring students with greater awareness of digitally supported tools and bibliographic searches](transversal-competences-covariate-favors-gains.md) — a narrower finding that bears on this claim

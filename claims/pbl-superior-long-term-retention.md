@@ -56,3 +56,4 @@ A qualitative meta-synthesis of prior meta-analyses comparing PBL with tradition
 - [PBL students outperform traditional-curriculum students on long-term retention of core knowledge measured by progress tests](pbl-better-long-term-core-knowledge-retention.md) — a narrower finding that bears on this claim
 - [Prior reviews report PBL does not improve knowledge acquisition or test scores but may increase long-term retention and critical thinking](pbl-reviews-retention-not-acquisition.md) — possibly the same claim (merge candidate)
 - [Project-based learning improves learning attitudes, long-term retention, and skill development, often in interdisciplinary environments](pbl-improves-attitudes-retention-skills.md) — a broader claim this one bears on
+- [Most comparative studies report PBL superior or equal to traditional methods for learning and knowledge acquisition, with heterogeneous designs](pbl-academic-performance-mostly-favorable.md) — related

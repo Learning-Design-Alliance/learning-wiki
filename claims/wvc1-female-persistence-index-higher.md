@@ -53,3 +53,4 @@ Attendance analysis of the six-day 1st Workshop on Vector Calculus, where 66 mal
 - [In the classical electromagnetism workshop, the female participants' persistence index was 26.9% higher than the male participants'](wem1-female-persistence-index-higher.md) — related
 - [Persistence indices for both male and female participant groups increased as workshop workload increased, a pattern the authors flag as requiring further study](workload-persistence-increase-untested.md) — related
 - [Conceptual understanding and motivation gains were similar for male and female students using the software](no-gender-difference-motion-vector-software-outcomes.md) — related
+- [Female learners scored higher than male learners on all six self-regulated learning indicators](female-higher-srl-indicators.md) — related

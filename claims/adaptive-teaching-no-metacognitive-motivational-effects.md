@@ -55,3 +55,4 @@ Same quasi-experimental study, same models as the learning outcome. Delayed post
 - [Technology-enhanced adaptive teaching improves delayed but not immediate learning outcomes compared with business-as-usual teaching](adaptive-teaching-delayed-learning-benefit.md) — related
 - [Neither monitoring feedback nor performance feedback improved kindergarteners' monitoring accuracy relative to an active control](feedback-training-no-improvement-kindergarten-monitoring-accuracy.md) — related
 - [Neither metacognitive support (performance threshold or self-assessment) enhanced learning outcomes](metacognitive-supports-no-effect-istart.md) — related
+- [McR intervention enhanced ADHD students' science learning motivation](mcr-intervention-enhances-adhd-science-motivation.md) — reports the opposite

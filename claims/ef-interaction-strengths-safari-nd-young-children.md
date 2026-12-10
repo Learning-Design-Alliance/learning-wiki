@@ -70,3 +70,5 @@ The Results summary of the same pilot quasi-experiment states the within-groups 
 - [Dual-factor profiles shifted dramatically for the intervention group at posttest, while waitlist control profiles changed far less](dual-factor-profile-shifts-intervention-group.md) — related
 - [The intervention group showed significantly greater improvement in behavioral regulation (BRI) than controls, contrary to the authors' hypothesis](aol-greater-bri-improvement.md) — related
 - [Children receiving the Art of Learning intervention showed significantly greater improvement in global executive composite scores than controls over the study period](aol-greater-gec-improvement.md) — related
+- [Executive functions improved from pretest to posttest in all conditions, with no greater improvement under ExeFun-Mat than under the control conditions](ef-gains-all-conditions-no-exefun-mat-advantage.md) — related
+- [The RLPL games did not improve executive function skills in preprimary classrooms in Kenya relative to a wait-list control condition](rlpl-no-ef-gains-kenya-preprimary.md) — related

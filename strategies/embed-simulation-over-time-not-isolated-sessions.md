@@ -41,7 +41,8 @@ Based on the finding that cardiac-arrest skills declined significantly at one mo
 
 
 ## Related Strategies
-- 
+
+- [Integrate IPV communication training transversally and as an ongoing initiative rather than a single session](ongoing-transversal-ipv-curriculum-integration.md)
 
 ## Examples
 -

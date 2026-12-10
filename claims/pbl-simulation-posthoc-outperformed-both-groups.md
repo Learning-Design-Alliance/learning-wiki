@@ -50,3 +50,4 @@ Post-hoc pairwise comparison on posttest scores (Table 7): PBL using simulation 
 - [PBL combined with computer simulation significantly improves students’ problem-solving skills compared with PBL only and conventional instruction](pbl-simulation-improves-problem-solving-physics.md) — possibly the same claim (merge candidate)
 - [The simulation group's post-test tooth preparation performance significantly exceeds the conventional group's post-test performance](simulation-posttest-outperforms-conventional-posttest.md) — related
 - [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
+- [POPBLSTAD integration produced higher creative thinking scores than STAD, POPBL, and conventional learning](popblstad-higher-creative-thinking-lsd.md) — related

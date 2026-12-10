@@ -47,3 +47,4 @@ Exploratory comparison of normalized change for the five Podium Players who took
 ## Related Claims
 - [Students who played Kahoot! quizzes showed significant positive self-efficacy gains while Non-Players did not, though participation alone did not correspond to greater self-efficacy](kahoot-players-significant-gains-non-players-not.md) — related
 - [CT self-efficacy gains varied by gender, grade, and prior Minecraft experience, with significant increases for female students, Grade 8 students, and students with limited Minecraft experience](gbl-ct-self-efficacy-moderators.md) — related
+- [Male residents reported larger hands-on skill self-efficacy gains than female residents across all three stations](gender-difference-se-gains-hands-on-stations.md) — related

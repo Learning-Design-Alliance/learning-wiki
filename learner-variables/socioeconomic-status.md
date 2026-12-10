@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 297 claims (181 show a difference, 64 mixed, 52 no difference) · 221 studies (125 associational, 55 causal, 17 review, 14 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 30 of 221 report an effect size · 295 claims rest on one study
+> **Evidence** · 300 claims (182 show a difference, 65 mixed, 53 no difference) · 223 studies (125 associational, 57 causal, 17 review, 14 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 30 of 223 report an effect size · 298 claims rest on one study
 
 ## How to read this page
 
@@ -426,6 +426,9 @@ A learner's economic and social position: family income or poverty (often measur
 - [Family income was borderline significantly associated with cortical thickness, whereas parental education was not associated with thickness](../claims/income-borderline-cortical-thickness-education-null.md) [~W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Family income, but not parental education, accounted for unique variance in cortical surface area when both socioeconomic factors were modeled together](../claims/income-unique-variance-surface-area.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Family income interacted positively with the SPELL and SPELL+HOME conditions for second-grade word decoding](../claims/spell-family-income-moderation-decoding.md) [+M] — an instructional effect differs by group
+- [No evidence that gender, free school meal eligibility, or predominant language moderate the effect of implementation support on children's mathematics outcomes](../claims/safmeds-outcome-no-demographic-moderation.md) [-W] — an instructional effect differs by group
+- [PROMEHS was effective for both disadvantaged and non-disadvantaged students, with only a marginal indication of larger benefit for disadvantaged students and no compensatory levelling of post-test gaps](../claims/promehs-disadvantaged-benefit-no-compensation.md) [~M] — an instructional effect differs by group
+- [Within the experimental group, SEL scores were higher for primary and lower secondary students, non-disadvantaged students and female students](../claims/promehs-sel-moderators-school-gender-disadvantage.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

@@ -66,3 +66,4 @@ Same activity-present comparison from Table 6: "when using Labs, Practicals, cas
 ## Related Claims
 - [Flipped classroom design features — start-of-class quizzes, patient case discussion, and short pre-class videos — are each associated with advantages over traditional teaching](flipped-pharmacy-design-features-subgroups.md) — reports the opposite
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — related
+- [Flipping was most effective when the in-class session included a lecture, whereas with labs, practicals, case studies, or regular quizzes the effects were greater in the control (traditional) group](flipped-lecture-advantage-traditional-active-reversal.md) — possibly the same claim (merge candidate)

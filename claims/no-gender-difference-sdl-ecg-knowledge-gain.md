@@ -54,3 +54,5 @@ Secondary subgroup analysis of the 50-nurse sample: the Mann-Whitney U test foun
 - [Nurses' ECG arrhythmia interpretation knowledge rose significantly from pre-test to post-test after a self-directed e-learning package in cardiology units, in one uncontrolled pre-test/post-test study](sdl-package-improves-nurse-ecg-arrhythmia-interpretation.md) — related
 - [SDL readiness shows no significant differences by gender, living condition, or presence of a doctor in the immediate family](no-sdl-differences-gender-living-family-doctor.md) — related
 - EBPQ and PES-NWI scores show no difference between female and male primary care nurses — related
+- [Male residents reported larger self-efficacy gains than female residents for professionalism and general knowledge](gender-difference-se-gains-knowledge-assessment.md) — related
+- [Gender-based learning outcome and SDL means are reported descriptively but were not tested for significance](gender-means-reported-no-additional-analysis.md) — related

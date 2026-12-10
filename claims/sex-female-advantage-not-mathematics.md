@@ -58,3 +58,5 @@ Regression analysis reported in the Discussion of results from both school group
 - [Sex differences in SIMCE achievement appear only in high school, favouring males in both language and mathematics](sex-differences-simce-high-school-males.md) — reports the opposite
 - [Sex did not predict math anxiety, engagement, or achievement; general anxiety positively predicted all three MA dimensions](covariate-effects-sex-general-anxiety-ma.md) — related
 - [No statistically significant gender differences in pretest or posttest mathematics anxiety in either group](peer-tutoring-anxiety-no-gender-differences.md) — related
+- [Female learners scored higher than male learners on all six self-regulated learning indicators](female-higher-srl-indicators.md) — related
+- [Within the experimental group, SEL scores were higher for primary and lower secondary students, non-disadvantaged students and female students](promehs-sel-moderators-school-gender-disadvantage.md) — related

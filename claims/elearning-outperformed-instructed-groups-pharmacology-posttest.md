@@ -48,3 +48,4 @@ Randomised trial with 223 analysed third-year medical students in a standardised
 - [First-year medical students who completed an integrated blended-learning course scored higher on a video-based shoulder examination than students in a lecture-and-self-study control group](integrated-blended-learning-improves-shoulder-exam-performance.md) — related
 - [Blended learning produces significantly better theoretical knowledge gains than face-to-face lecture or e-learning alone in teaching local anaesthesia](blended-beats-lecture-elearning-theory-local-anaesthesia.md) — related
 - [Minimally instructed self-study students exceeded the lecture group but did not differ significantly from the seminar group](self-study-exceeded-lecture-not-seminar.md) — related
+- [Face-to-face seminar teaching outperformed both the video tutorial and the textbook for shoulder examination scores](seminar-beats-video-and-textbook-shoulder-examination.md) — reports the opposite

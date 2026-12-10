@@ -13,7 +13,7 @@ generated:
 # Achievement Goal Orientation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 219 claims (119 show a difference, 66 mixed, 34 no difference) · 95 studies (41 associational, 29 causal, 11 review, 10 quant-synthesis, 4 theoretical), `q1`–`q4` · 34 of 95 report an effect size · 215 claims rest on one study
+> **Evidence** · 222 claims (121 show a difference, 66 mixed, 35 no difference) · 96 studies (41 associational, 30 causal, 11 review, 10 quant-synthesis, 4 theoretical), `q1`–`q4` · 34 of 96 report an effect size · 218 claims rest on one study
 
 ## Description
 Achievement goal theory distinguishes mastery goals (developing competence and understanding) from performance goals (showing competence relative to others), each with an approach form (seeking success) and an avoidance form (avoiding failure or looking incompetent). Goals are measured by self-report and are shaped by classroom goal structures: how tasks, evaluation and recognition are organised. Mastery-approach goals generally go with persistence and deeper processing, performance-avoidance goals with anxiety and lower achievement. It is one part of [motivation](motivation.md).
@@ -258,6 +258,9 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [Students tend to adopt personal achievement goals that are aligned with the prevailing goal structures in their learning environment](../claims/goal-structures-align-personal-achievement-goals.md) [+M] — measured as an outcome of the instruction studied
 - [Study 3 replicates the stability-and-change pattern in the 2x2 framework, adding mastery-avoidance goals](../claims/study3-replicates-pattern-2x2-framework.md) [~M] — measured as an outcome of the instruction studied
 - [The performance-avoidance goal structure showed the largest relation with personal performance-avoidance goals, the achievement goal type the article calls most detrimental](../claims/pav-goal-structure-largest-relation.md) [+M] — measured as an outcome of the instruction studied
+- [MPOWER decreased adolescents’ performance-approach goal orientation compared to control](../claims/mpower-decreases-performance-approach-orientation.md) [+W] — measured as an outcome of the instruction studied
+- [MPOWER decreased adolescents’ performance-avoidance goal orientation compared to control](../claims/mpower-decreases-performance-avoidance-orientation.md) [+W] — measured as an outcome of the instruction studied
+- [MPOWER did not significantly change mastery goal orientation](../claims/mpower-no-effect-mastery-orientation.md) [-W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

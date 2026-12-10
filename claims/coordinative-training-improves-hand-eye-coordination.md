@@ -45,3 +45,4 @@ Two-factor repeated measures ANOVA on the RCT’s motor outcome (n = 60). The in
 ## Related Claims
 - [A 12-week coordinative ability training program improves adolescent visuospatial working memory more than general wellness training (Corsi span, large effect)](coordinative-training-improves-corsi-span-adolescents.md) — related
 - [Both QET and TT groups improved catch success with no significant between-group difference in children with DCD](catch-success-improved-both-groups-no-group-difference-dcd.md) — related
+- [Both coordinative and cardiovascular exercise training improved hand–eye coordination in adolescents relative to the control condition](ce-cve-improve-hand-eye-coordination.md) — related

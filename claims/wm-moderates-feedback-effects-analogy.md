@@ -52,3 +52,4 @@ Model M2 in the explanatory IRT analysis, run on the 738 of the study's 999 chil
 - [Children who initially used non-analogical strategies improved more from pretest to posttest than analogical reasoners, especially with tutoring feedback](non-analogical-reasoners-gain-more-feedback.md) — related
 - [Interactive tutoring feedback leads to greater progression in children's analogy solving than multiple-try feedback, which is more effective than no feedback](tutoring-feedback-greatest-analogy-gains-children.md) — related
 - [Working memory capacity is related to initial analogical reasoning ability in children](wm-related-initial-analogy-ability.md) — related
+- [Math performance improved from pretest to posttest in all conditions, with no condition differences in progression](math-gains-all-conditions-no-condition-differences.md) — related

@@ -54,3 +54,4 @@ Randomized controlled trial of 30 fourth-year preclinical dental students (15 VR
 - [VR simulation is rated highly effective for distinguishing tooth textures and more engaging than manikin training](vr-engagement-tactile-tooth-texture.md) — related
 - [Photodocumentation completeness improved in both feedback and control groups, but gastroscopic inspection time did not improve in either](endo-adm-photodoc-improved-inspection-time-not.md) — related
 - [Virtual reality improved prosthodontics training outcomes, particularly tooth preparation skills, in most reviewed studies](vr-prosthodontics-preparation-skills.md) — related
+- [CPSES assessment revealed significant improvements in multiple cavity preparation dimensions for the social media–assisted group compared with the control group](cpses-dimension-improvements-wechat-cbl.md) — related

@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 152 claims (96 show a difference, 29 mixed, 27 no difference) · 95 studies (48 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 24 of 95 report an effect size · 151 claims rest on one study
+> **Evidence** · 159 claims (101 show a difference, 30 mixed, 28 no difference) · 98 studies (51 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 26 of 98 report an effect size · 157 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -204,6 +204,13 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Reading speed and comprehension are possible to enhance in both a web-based reading portal and face-to-face delivery](../claims/reading-speed-comprehension-enhanced-both-modalities.md) [+W] — measured as an outcome of the instruction studied
 - [Students in both the experimental and control groups successfully boosted their reading speed and comprehension](../claims/experimental-and-control-groups-boosted-reading-speed-and-comprehension.md) [+M] — measured as an outcome of the instruction studied
 - [Long-lasting improvements in word-reading fluency transferred to reading fluency for pseudowords, English words, texts, and to spelling](../claims/long-term-reading-fluency-gains-grade-6.md) [+W] — measured as an outcome of the instruction studied
+- [Five hours of action video game training improves reading rate and reading comprehension in dyslexic children relative to a treatment-as-usual comparison group](../claims/avg-training-improves-reading-rate-comprehension-dyslexia.md) [+M] — measured as an outcome of the instruction studied
+- [Five hours of action video game training improves text reading accuracy in children with dyslexia compared with a treatment-as-usual comparison group](../claims/avg-training-improves-reading-accuracy-dyslexia.md) [+M] — measured as an outcome of the instruction studied
+- [Greater improvement in low-contrast magnocellular temporal processing after training predicts greater reading accuracy improvement in dyslexic children](../claims/low-contrast-flicker-improvement-predicts-reading-accuracy-gain.md) [+M] — measured as an outcome of the instruction studied
+- [In children with dyslexia, reading accuracy for text and non-words rose from pre-test to post-test after ICT, but word-reading accuracy did not change, in a single-group pre-post study](../claims/ict-exp1-reading-accuracy-gains.md) [~M] — measured as an outcome of the instruction studied
+- [Reading-speed improvement after ICT was not associated with IQ in children with dyslexia](../claims/ict-exp1-iq-speed-increase-null.md) [-M] — measured as an outcome of the instruction studied
+- [Reading speed for text, words and non-words rose from pre-test to post-test after seven months of Integrated Cognitive Training in children with dyslexia, in one uncontrolled pre-post study](../claims/ict-exp1-reading-speed-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Text-reading speed gains after ICT were 494.4% higher than the expected natural improvement rate](../claims/ict-exp1-gains-exceed-natural-rate.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

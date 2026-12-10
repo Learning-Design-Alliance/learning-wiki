@@ -49,6 +49,7 @@ The article recommends combining traditional teaching with computer-assisted lea
 - [Balance virtual simulation training with sufficient hands-on technical skills practice time](balance-virtual-and-skills-training-time.md)
 - [Introduce global health through e-learning in conjunction with face-to-face small group teaching](e-learning-combined-with-face-to-face-global-health-teaching.md)
 - [Combine VR training with hands-on haptic skills training in hybrid BLS lessons](hybrid-vr-haptic-bls-lesson-strategy.md)
+- [Combine a web-based theory seminar with a VR BLS training when hands-on training is not possible](web-seminar-plus-vr-bls-training-strategy.md)
 
 ## Examples
 -

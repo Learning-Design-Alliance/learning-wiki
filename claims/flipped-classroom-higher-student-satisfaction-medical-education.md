@@ -65,3 +65,4 @@ Meta-analysis of 27 studies (5,842 participants) reporting student satisfaction 
 - [Residents in the integrated-teaching group report higher overall satisfaction with instructors, driven by skill training and bedside teaching](integrated-teaching-higher-instructor-satisfaction.md) — related
 - [Flipped classroom residents reported significantly higher overall satisfaction with teaching than lecture-based residents](fc-higher-overall-teaching-satisfaction.md) — a narrower finding that bears on this claim
 - [Blended learning produced higher knowledge gain than traditional lecture in an evidence-based medicine course for medical postgraduates](blended-learning-higher-knowledge-gain-ebm-course.md) — related
+- [Students expressed high satisfaction with the flipped classroom methodology across theoretical and practical credits, teaching quality and organisation](flipped-classroom-student-satisfaction-credits-teaching.md) — a narrower finding that bears on this claim

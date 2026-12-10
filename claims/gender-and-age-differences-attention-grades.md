@@ -73,3 +73,4 @@ Model 3 covariate effect; authors explain that older retained learners may inclu
 - [Gender differences: boys more often below grade in reading and non-eligible for higher education; girls show higher internalizing problems at age 20](gender-differences-academic-and-mental-health.md) — reports the opposite
 - [Baseline scores, older age, and male gender predicted post-intervention motor competence](baseline-age-gender-predict-post-motor-competence.md) — related
 - [Hispanic children scored significantly lower than non-Hispanic children on post-intervention 12-skills, while boys and girls were not differentially impacted](all4kids-ethnicity-gap-no-sex-difference.md) — related
+- [Within the experimental group, SEL scores were higher for primary and lower secondary students, non-disadvantaged students and female students](promehs-sel-moderators-school-gender-disadvantage.md) — related

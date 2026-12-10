@@ -49,3 +49,4 @@ Quasi-experimental pre-test/post-test study without a control group of 1044 MDs 
 - [Relative knowledge gain differed by module from pre-test to post-test in one group with no comparison group: PA prescription and assessment had greater gains than benefits-and-risks](module-level-gains-pa-prescription-assessment.md) — related
 - [Participants rated the one-day workshop highly, with overall satisfaction averaging 4.78 out of 5](pa-workshop-satisfaction-478-of-5.md) — related
 - [QS1 knowledge scores rose significantly after the workshop, with overall averages increasing from 62% to 73.5%](vicious-worm-qs1-knowledge-uptake.md) — related
+- [Student mean scores and passing rates on SAQ assessments improved after the faculty development workshop](student-saq-mean-score-and-passing-rate-improved.md) — related

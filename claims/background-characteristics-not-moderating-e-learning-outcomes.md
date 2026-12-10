@@ -88,3 +88,4 @@ Comparison of average scores across age categories under the two teaching method
 - [SDL readiness among nurses shows no significant correlation with age, gender, academic status, or marital status](sdl-readiness-no-demographic-correlations.md) — related
 - [Demographic moderators (child gender, parent gender, ethnicity, sample type, socio-economic status) show limited moderating effects on the self-efficacy–partnership association](limited-demographic-moderators.md) — related
 - [Effects of pre-admission predictors on GPA are moderated by interactions, including age moderated by high school grade and aptitude score and conditional effects of gender, marital status, suspension, and English proficiency](interaction-effects-moderate-gpa-predictors.md) — related
+- [Balance tests showed no significant differences between treated and control groups in gender, age, mother's education, or parental status](edsi-covariate-balance-treatment-control.md) — related

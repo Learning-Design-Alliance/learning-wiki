@@ -73,3 +73,5 @@ The design is a single group of 21 students tested before and after, with no com
 - [A majority of students (circa 80%) reportedly keep playing Bioblox2.5D or BioBlox2D during school breaks after it is introduced in class](bioblox-majority-students-play-during-breaks.md) — related
 - [The RPG condition showed 21–27% higher one-week vocabulary retention than the control, whose retention declined](rpg-higher-one-week-retention-slang.md) — related
 - [Role-play leads elementary EFL learners to the highest vocabulary gain among four post-teaching activity types (M=19.27, SD=3.70)](role-play-highest-vocabulary-gain-elementary-efl.md) — related
+- [Perceptions of gamification for enhancing learner autonomy in vocabulary learning did not significantly change](quizizz-autonomy-perceptions-no-significant-change.md) — related
+- [Students' perceptions of gamification as a facilitator of vocabulary training significantly decreased after the intervention](quizizz-training-perceptions-significant-decrease.md) — related

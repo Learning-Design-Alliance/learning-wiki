@@ -48,3 +48,4 @@ Qualitative finding from the content analysis of students' free responses (emoti
 - [Structured analytical (GAS) debriefing in MAES is perceived to support learning from errors without students feeling evaluated](structured-analytical-debriefing-learning-from-errors.md) — related
 - [Clinical simulation is perceived as a safe environment that allows learning from mistakes without risk to patients](simulation-safe-environment-learning-from-errors.md) — related
 - [Students reported higher satisfaction with MAES© (M = 8.57) than with other simulation methodologies (M = 7.18)](maes-satisfaction-higher-than-other-simulation.md) — related
+- [Students perceived the clinical simulation training as a safe environment to focus on and accept feelings](simulation-safe-environment-perception-ipv.md) — related

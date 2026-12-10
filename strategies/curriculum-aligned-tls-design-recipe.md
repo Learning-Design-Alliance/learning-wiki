@@ -45,6 +45,7 @@ The article recommends grounding science teaching-learning proposals in curricul
 ## Related Strategies
 
 - [Lesson Plans](lesson_plans.md)
+- [Adapt enrichment programme resources so they are fully aligned to the national curriculum in content, sequence and language](adapt-mep-resources-to-national-curriculum.md)
 
 ## Examples
 -

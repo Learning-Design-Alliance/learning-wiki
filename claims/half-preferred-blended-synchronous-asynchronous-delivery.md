@@ -50,3 +50,4 @@ Survey item offering three choices (synchronous, asynchronous, combination); the
 - [Physiotherapy students prefer a combination of online e-learning and lecture-style learning formats for chronic disease management](physiotherapy-students-prefer-blended-e-learning-lecture-formats.md) — related
 - [Most remote courses used both synchronous and asynchronous delivery mechanisms](remote-courses-mixed-synchronous-asynchronous-delivery.md) — related
 - [Approximately 50% of surveyed instructors would structure synchronous versus asynchronous course time differently if teaching remotely again](restructure-sync-async-remote-lab-time.md) — related
+- [During the COVID-19 pandemic, most universities providing web-based distance education used a combination of synchronous and asynchronous teaching](covid-universities-synchronous-asynchronous-web-learning.md) — a broader claim this one bears on

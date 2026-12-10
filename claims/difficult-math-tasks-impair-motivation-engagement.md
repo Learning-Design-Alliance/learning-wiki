@@ -53,3 +53,4 @@ MANCOVA in a randomized 2x2 experiment with 479 fourth graders; difficulty main 
 - [A mathematics game with embedded diagnostic mechanisms enhanced students' interest and reduced their mathematics anxiety](diagnostic-mechanism-math-game-interest-anxiety.md) — related
 - [The simulation game group felt significantly less competent than the no-game group, with no significant differences in interest or effort](simulation-game-lowers-competence-no-interest-effort-effect.md) — related
 - [GAMED-HURT students' predicted gaming concentrates on difficult skills while GAMED-NOT-HURT students' does not differ by difficulty](gamed-hurt-game-on-difficult-skills.md) — related
+- [People generally minimize effort by selecting easier options and reduce effortful engagement over time](people-minimize-effort-selecting-easier-options.md) — related

@@ -196,3 +196,4 @@ The standard remedy in the cooperative learning literature is **individual accou
 - [Observed cooperative lessons enacted the five CL principles, with strongest observer agreement on positive interdependence and individual accountability](lesson-observation-confirmed-five-cl-principles.md) — related
 - [The 7-week cooperative-games program worked better than the 14-week program](short-program-outperformed-long-program.md) — related
 - [Cooperative learning signiﬁcantly improves overall learning motivation under both grouping methods](cooperative-learning-improves-motivation-both-groupings.md) — related
+- [Traditional group work without structured interdependence was followed by falling learning and achievement goals and rising social reinforcement goals](unstructured-group-work-shifts-goals-social-reinforcement.md) — related

@@ -74,3 +74,4 @@ Questionnaire and Spearman correlation analysis of teacher attitudes; the articl
 - [Most survey respondents reported increased preparation demands, but fewer than half endorsed the flipped classroom as a useful overall strategy](flipped-classroom-survey-preparation-and-endorsement.md) — related
 - [Majorities of flipped-classroom students reported increased workload and fragmented knowledge delivery](flipped-workload-fragmented-concerns.md) — related
 - [Teachers invested far more preparation time in the flipped classroom than in lecture-based learning](teacher-time-investment-flipped-higher.md) — a narrower finding that bears on this claim
+- [Legislative changes and teachers’ perception of having excessive functions are the most widely shared resistance-related statements](legislative-changes-excess-functions-top-resistance.md) — related

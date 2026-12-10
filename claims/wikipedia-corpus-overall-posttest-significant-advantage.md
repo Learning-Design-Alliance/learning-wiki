@@ -55,3 +55,4 @@ Analysis of pretest and posttest scores from the 48-participant quasi-experiment
 - [For advanced (Level I) learners, conventional instruction was slightly more suitable than corpus-based instruction, though the difference was not statistically significant.](wikipedia-corpus-advanced-learners-no-significant-difference.md) — related
 - The RS group scored significantly lower on grammar posttests — related
 - Overall grammar achievement gains were significantly higher for the instructional media group than the conventional group across all four grammar items — related
+- [The experimental group's N-gain average (0.5904) was higher than the control group's (0.3065), with both in the moderate category](n-gain-experimental-higher-control.md) — related

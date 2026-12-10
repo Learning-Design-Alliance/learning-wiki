@@ -77,3 +77,4 @@ Second meta-analysis of mind-set interventions (k = 43 effect sizes, N = 57,155)
 - [No theoretically-meaningful moderators of the growth mindset intervention effect were significant](no-significant-theoretical-moderators.md) — related
 - [Meta-analyses find negligible association between mindset scale scores and academic outcomes among undergraduates, unlike younger students](meta-analyses-negligible-mindset-outcome-undergrads.md) — related
 - [The growth mindset intervention did not significantly increase non-low achievers' GPA across schools](no-gpa-effect-non-low-achievers.md) — a narrower finding that bears on this claim
+- [PROMEHS was effective for both disadvantaged and non-disadvantaged students, with only a marginal indication of larger benefit for disadvantaged students and no compensatory levelling of post-test gaps](promehs-disadvantaged-benefit-no-compensation.md) — related

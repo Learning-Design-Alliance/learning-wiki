@@ -54,3 +54,4 @@ Quasi-experimental non-equivalent control group pre-test/post-test study with 40
 - [Jigsaw IV instruction produced a statistically significant pre-to-post achievement gain in the experiment group](jigsaw-iv-significant-pre-post-gain.md) — related
 - [Jigsaw cooperative learning produced higher achievement than traditional teaching in the 7th-grade unit \"Science within Time\"](jigsaw-higher-achievement-science-within-time.md) — related
 - [Jigsaw cooperative learning produces higher posttest achievement than traditional teaching for preschool sense-organs instruction](jigsaw-outperforms-traditional-preschool-sense-organs.md) — a narrower finding that bears on this claim
+- [A jigsaw and digitally supported task program produced significant pre-to-post increases in all measured psychological and motivational variables](jigsaw-digital-program-prepost-psychological-gains.md) — related

@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 161 claims (100 for, 59 mixed, 2 against) · 142 studies (41 causal, 31 review, 28 associational, 13 theoretical, 12 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 24 of 142 report an effect size · 146 claims rest on one study
+> **Evidence** · 165 claims (103 for, 60 mixed, 2 against) · 144 studies (43 causal, 31 review, 28 associational, 13 theoretical, 12 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 26 of 144 report an effect size · 150 claims rest on one study
 
 ## Conditional relationship
 
@@ -242,6 +242,10 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [Intrinsic value shows the most consistent associations with engagement, predicting behavioral, emotional, social, and agentic engagement but not cognitive engagement](../claims/intrinsic-value-predicts-four-engagement-dimensions.md) [~M] — attached 2026-12-04 from Gladstone et al. (2026), which proposed "Tailor motivational support to the specific engagement dimension targeted in introductory STEM courses".
 - [Competence-related beliefs prospectively predict cognitive and emotional engagement, but not behavioral, social, or agentic engagement, in undergraduate introductory math and science courses](../claims/competence-beliefs-cognitive-emotional-engagement-stem.md) [~W] — attached 2026-12-04 from Gladstone et al. (2026), which proposed "Tailor motivational support to the specific engagement dimension targeted in introductory STEM courses".
 - [Utility value is associated with cognitive engagement only among the five engagement dimensions](../claims/utility-value-cognitive-engagement-only.md) [~W] — attached 2026-12-04 from Gladstone et al. (2026), which proposed "Tailor motivational support to the specific engagement dimension targeted in introductory STEM courses".
+- [Integrating explicit self-efficacy support with calculation strategy training improved math self-efficacy among low-performing children with initially low math self-efficacy (large effect size)](../claims/integrated-se-intervention-boosts-math-se-low-se-children.md) [+W] — attached 2026-12-10 from Koponen T et al. (2021), which proposed "Integrate explicit self-efficacy support targeting all four SE sources with calculation strategy training for low-performing children".
+- [Among children with initially low math self-efficacy, the SE group increased math self-efficacy more than the skill-only group (r = 0.39)](../claims/low-se-children-se-group-exceeds-skill-group.md) [+W] — attached 2026-12-10 from Koponen T et al. (2021), which proposed "Integrate explicit self-efficacy support targeting all four SE sources with calculation strategy training for low-performing children".
+- [Females from negatively stereotyped ethnic minority groups, who do not match the gifted prototype, anticipated higher belonging in the malleable-excellence organization than in the fixed-excellence organization](../claims/minority-females-lower-belonging-fixed-excellence.md) [+M] — attached 2026-12-10 from Bauer C et al. (2021), which proposed "Use malleable, effort-based excellence messages in selective organizations' recruitment materials to support underrepresented students' anticipated belonging".
+- [White/Asian males, who fully match the gifted prototype, anticipated higher belonging in the fixed-excellence organization than in the malleable-excellence organization](../claims/white-asian-males-higher-belonging-fixed-excellence.md) [~M] — attached 2026-12-10 from Bauer C et al. (2021), which proposed "Use malleable, effort-based excellence messages in selective organizations' recruitment materials to support underrepresented students' anticipated belonging".
 
 ## Objective and learner-valued goal
 

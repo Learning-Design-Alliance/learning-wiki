@@ -45,6 +45,7 @@ The article recommends that self-regulated learning interventions should not rel
 
 - [Use person-centered trajectory identification to target motivational interventions at at-risk students](person-centered-motivation-trajectory-screening.md)
 - [Instill Intrinsic Motivation](instill_intrinsic_motivation.md)
+- [Motivate peer feedback effort with incentives: clinically relevant tasks, utility value for future teaching, and altruism and professional accountability](incentives-utility-value-peer-feedback.md)
 
 ## Examples
 -

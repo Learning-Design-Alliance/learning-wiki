@@ -43,7 +43,8 @@ The authors' forward-looking recommendation is to test whether repeated exposure
 - [Among students reporting regular video game play, VR produced significantly higher gains on dipole question pairs than video (d = 0.30) and static images (d = 0.42)](../claims/vr-gains-advantage-frequent-gamers.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Provide repeated VR learning sessions rather than a single session when targeting procedural knowledge in VR education](repeat-vr-sessions-procedural-knowledge-strategy.md)
 
 ## Examples
 -

@@ -66,6 +66,7 @@ Writing is generative: composing requires learners to retrieve knowledge, select
 - [Peer Feedback](../elements/peer-feedback.md) — a natural follow-through that turns private writing into dialogue
 - [Think-Pair-Share](../patterns/think-pair-share.md) — the written variant ("write-pair-share") adds retrieval before discussion
 - [Use explanation essays as a sensitive measure of student understanding](explanation-essays-assess-understanding.md)
+- [Brief 10-minute written utility-value reflection essays during class or laboratory sessions](brief-written-utility-value-reflection-essays.md)
 
 ## Examples
 - **Physics "minute papers"** — end-of-class prompts such as "Explain to your absent lab partner why the cart accelerated"; widely used in interactive lecture formats like [Peer Instruction](../patterns/peer-instruction.md).

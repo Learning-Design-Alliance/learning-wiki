@@ -70,3 +70,4 @@ Descriptive statistics from the quasi-experiment (Table 3): control group M 51.6
 - [Students in labs designed to teach critical thinking score about 0.52 points higher at post-test controlling for pre-score](ctlabs-higher-post-scores.md) — related
 - [Experimental group's CT scores rose significantly from pretest to posttest after CT-infused writing instruction](eg-prepost-significant-gain.md) — related
 - [Teaching philosophy for children increased critical thinking disposition scores among female first-grade junior high students](p4c-increased-critical-thinking-khash-girls.md) — related
+- [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related

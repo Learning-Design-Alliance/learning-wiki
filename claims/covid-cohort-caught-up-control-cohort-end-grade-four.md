@@ -50,3 +50,4 @@ Same DiD regression on the Bavarian longitudinal sample; Table 4 reports β4 = 2
 - [Grade 4 cohorts affected by COVID-19 restrictions showed significant negative trends in verbal achievement for non-SEN and SEN-L-R students in all three domains, and for SEN-L-S students only in orthography](grade4-negative-verbal-cohort-trends-sen-l.md) — reports the opposite
 - [Significant achievement gaps between COVID-year students and pre-pandemic peers persisted at the end of 2022-23](persistent-achievement-gaps-2022-23.md) — reports the opposite
 - [Students in The Netherlands lost on average 3.16 percentile points (0.08 SD) in achievement during the 8-week COVID-19 lockdown](dutch-lockdown-learning-loss-3-percentile-points.md) — related
+- [Reading competencies at the end of grade two did not differ between the pandemic cohort and the pre-pandemic cohort](no-t2-reading-competency-difference-covid-cohort.md) — related

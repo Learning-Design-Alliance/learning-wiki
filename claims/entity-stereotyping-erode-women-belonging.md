@@ -91,3 +91,4 @@ Multigroup model-invariance testing of the hypothesized mediation model in AMOS;
 - [Perceived condescension from male professors activated stereotype threat for a woman physics major, reducing her sense of belonging and discouraging her from asking questions](condescension-stereotype-threat-disengagement.md) — related
 - [Stereotype threat affects women's attribution of failure in a computer task: under negative threat, women attribute failure more internally and men more externally](stereotype-threat-attribution-of-failure-computer-task.md) — related
 - [Female STEM majors report significantly lower sense of belonging than male majors](female-majors-report-less-belonging-than-male-majors.md) — related
+- [The effect of fixed versus malleable organizational excellence messages on students' anticipated belonging depends on their degree of match with the gifted White/Asian male prototype](prototype-match-moderates-excellence-theory-belonging.md) — related

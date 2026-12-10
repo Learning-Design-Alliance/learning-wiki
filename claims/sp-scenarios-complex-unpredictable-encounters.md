@@ -81,3 +81,4 @@ Participant quote framing simulation as practice for adapting communication appr
 - [Teachers perceive structured role-playing as promoting active learning and professional skill development, though time-intensive](role-playing-structured-use-positively-assessed.md) — related
 - [Role-playing patients led students to reflect on the experiences of complex geriatric patients, including frustration when their perspectives were dismissed](gps-care-complex-patient-perspective-reflections.md) — related
 - [Exposure to increased patient and social complexity is reported by medical students as a barrier to empathy, though it promotes empathy in some students](patient-complexity-barrier-medical-student-empathy.md) — related
+- [Students perceive video cases as more realistic and more informative about non-verbal communication, context and empathy than paper reports](video-case-perceived-nonverbal-context-advantages.md) — related

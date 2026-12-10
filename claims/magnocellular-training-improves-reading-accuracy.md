@@ -53,3 +53,4 @@ Repeated-measures ANOVA of APRA reading accuracy in the 24-student matched contr
 - [Visual reading errors decreased after magnocellular training, but only from the twelfth session onward](visual-reading-errors-reduced-late.md) — related
 - [Reading comprehension improved in both groups, with a between-group difference only at follow-up](comprehension-gains-limited-follow-up-only.md) — related
 - [Phonological errors unexpectedly increased in the trained group, interpreted via the dual route model as reliance on the lexical route](phonological-errors-increased-after-training.md) — related
+- [Greater improvement in low-contrast magnocellular temporal processing after training predicts greater reading accuracy improvement in dyslexic children](low-contrast-flicker-improvement-predicts-reading-accuracy-gain.md) — related

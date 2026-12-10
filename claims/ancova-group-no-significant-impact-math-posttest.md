@@ -50,3 +50,4 @@ ANCOVA on math post-test scores with group as independent variable and pre-test 
 - [Neither group, field of study, nor gender significantly predicted math post-test scores in the extended ANCOVA model](ancova-field-gender-no-significant-impact.md) — related
 - [Students' math scores on transformation matrices rose significantly from pre-test to post-test within both AR and non-AR workshop groups, with a larger observed rise in the AR group](brickxart-math-scores-improve-both-workshops.md) — related
 - [Pretest (initial achievement) covariate significantly predicted posttest physics achievement](pretest-covariate-physics-achievement.md) — related
+- [Pretest and posttest metacognitive scores correlated significantly (r = 0.359), supporting use of the pretest as covariate](pretest-posttest-correlation-metacognitive-covariate.md) — related
