@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-11-10
+source_checked: 2026-12-10
 sources:
   - id: helena-salminen-2014
     resource: "https://doi.org/10.2196/jmir.2616"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students described the VP as an intermediate learning activity between theory and practice, with authentic content and appreciated immediate feedback. [→ Helena Salminen 2014](#helena-salminen-2014)

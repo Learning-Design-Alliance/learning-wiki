@@ -70,3 +70,5 @@ Study 1 median-split analysis on hypothetical dilemmas assessment: fewer-error s
 - [Immediate metacognitive feedback on help-seeking errors improves students' help-seeking behavior while learning with a tutoring system](metacognitive-feedback-improves-help-seeking-behavior.md) — related
 - [Students frequently used on-demand help ineffectively, and raw help frequency correlated negatively with learning gains](ineffective-help-seeking-log-data-findings.md) — related
 - [Metacognitive feedback did not reduce help avoidance or improve performance on paper-based help-seeking measures in Study 1](help-tutor-no-effect-avoidance-paper-measures.md) — related
+- [Help Abuse and Miscellaneous Bugs correlate negatively with learning, whereas Try-Step Abuse and Help Avoidance do not](help-abuse-misc-bugs-correlate-learning.md) — related
+- [The frequency of students' help-seeking bugs strongly predicts lower post-test performance, but meta-cognitive success adds no significant variance beyond cognitive success](help-seeking-bug-rate-correlates-lower-posttest.md) — related

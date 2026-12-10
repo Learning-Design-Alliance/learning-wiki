@@ -51,3 +51,4 @@ Theoretical argument based on the structure of the fitting process: Dirichlet pr
 - [The Dirichlet Priors and baseline BKT fitting approaches produce theoretically degenerate models for approximately three-quarters of skills](dirichlet-priors-baseline-bkt-theoretically-degenerate.md) — related
 - [The Dirichlet Priors and baseline BKT models fail the second empirical degeneracy test for 23% of skills, versus 5% for the bounded approach](dirichlet-baseline-fail-empirical-degeneracy-test2.md) — related
 - [Dirichlet-prior-biased models yield more plausible estimates of student learning that track background knowledge](dirichlet-priors-plausible-learning-estimates.md) — related
+- [BKT and logistic models are special cases or close approximations of the LogisticHMM model](bkt-logistic-special-cases-logistichmm.md) — related

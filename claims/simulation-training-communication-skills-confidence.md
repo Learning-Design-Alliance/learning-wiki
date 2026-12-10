@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: faulkner-nicholas-2020
     resource: "https://doi.org/10.1136/bmjopen-2019-034994"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Perceived skills and confidence in communicating during board meetings was higher after training than in the wait list control (mean difference 0.31), but with one-sided p=0.068 at the pre-specified p<0.1 threshold, d=0.40. [→ Faulkner Nicholas 2020](#faulkner-nicholas-2020)

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-10
 sources:
   - id: papanagnou-d-2016
     resource: "https://doi.org/10.1186/s12909-016-0720-3"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students whose self-perceived learning style matched their instructor's teaching style showed no statistically significant difference in IV placement attempts or first-attempt success compared to unmatched students. [→ Papanagnou D 2016](#papanagnou-d-2016)

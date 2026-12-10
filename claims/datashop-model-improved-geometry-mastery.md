@@ -47,3 +47,5 @@ The article reports, citing Koedinger and Stamper (2013), a study where fine-gra
 - [LFA-discovered cognitive models outperformed both original in-use and best hand-generated models in all eleven DataShop datasets](lfa-discovered-models-beat-hand-generated-eleven-datasets.md) — related
 - [LFA discovered that backward application of the circle area formula is a distinct, harder skill with no transfer from forward application](lfa-circle-area-backward-separate-skill.md) — related
 - [Students using the Redesigned Tutor mastered more total knowledge (more skills) but not more average mastery per skill than Original Tutor students](redesigned-tutor-total-knowledge-mastery.md) — related
+- [Strategies combining data visualization and modeling tools with human input discover flaws and improvements in existing student models, as demonstrated on a Geometry model](human-machine-student-model-discovery.md) — related
+- [Distinguishing problem steps requiring problem decomposition planning from steps requiring only plan execution improves student model fit across three data sets](separate-planning-from-execution-student-model.md) — related

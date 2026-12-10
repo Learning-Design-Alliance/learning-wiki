@@ -53,3 +53,4 @@ Authors' summary of the model-based estimates in the introduction: the artifact 
 - [Prior observational studies find full-day kindergarten literacy advantages that fail to persist beyond the kindergarten year](observational-full-day-advantages-fade-first-grade.md) — related
 - [Teacher-induced learning has low persistence, with three-quarters or more fading out within one year](teacher-induced-learning-low-persistence.md) — related
 - [Positive long-term impacts arise for a preschool intervention that improves adolescent behavioral outcomes but not test scores, suggesting test score fadeout may mask persistent effects on skill formation.](preschool-fadeout-masks-persistent-skill-effects.md) — related
+- [About a third of the morning math effect persists over the next three years before fading, while the English GPA effect shows no persistence](morning-effect-persistence-three-years.md) — related

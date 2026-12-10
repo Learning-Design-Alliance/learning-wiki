@@ -164,6 +164,7 @@ Immediate comprehension of a simplified text, comprehension of the original, del
 - [Adapt age-appropriate texts by shortening and simplifying them, and enrich them with pictures, objects, and vocabulary definitions during shared reading](../strategies/adapt-and-enrich-texts-shared-reading-id.md)
 - [Match passage difficulty to students' English proficiency and check readability before teaching academic content-area reading](../strategies/match-passage-difficulty-to-proficiency-readability.md)
 - [Use timed reading activity with level-appropriate passages to build reading speed, while providing separate vocabulary-focused activities for comprehension](../strategies/timed-reading-speed-strategy.md)
+- [Teach generalizability theory without matrix operators to keep it accessible to students and practitioners](../strategies/omit-matrix-notation-gt-accessibility.md)
 
 ## Key Sources
 - Binder, K. S., Tremblay, K. A., & Joseph, A. (2020). Vocabulary accessibility and acquisition: Do you get more from a financestor or a sociophite? *Journal of Research in Reading, 43*(4), 395-416. [doi:10.1111/1467-9817.12314](https://doi.org/10.1111/1467-9817.12314)

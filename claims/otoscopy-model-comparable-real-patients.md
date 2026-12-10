@@ -50,3 +50,4 @@ The review reports a study on the Japanese otoscopy model used in international 
 - [No longitudinal studies or RCTs demonstrate that AI-acquired skills transfer to the operating room](no-longitudinal-evidence-ai-skill-transfer-or.md) — related
 - [VR training simulators develop perceptual-motor skills for machinery operation, but real-world skill transfer remains difficult to assess](vr-simulators-perceptual-motor-skills-transfer-challenge.md) — related
 - [Simulation-trained medical students obtain higher tutor-rated practical patient-education scores than students trained with real patients or with theory alone](simulation-training-higher-practical-patient-education-scores.md) — related
+- [Higher simulator scores were associated with higher real-patient performance in all 28 studies comparing the two](simulator-scores-track-real-patient-performance.md) — related

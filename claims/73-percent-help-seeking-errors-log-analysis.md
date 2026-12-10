@@ -49,3 +49,5 @@ Off-line replay ('meta-cognitive model tracing after the fact') of logs from 49 
 - [Students frequently used on-demand help ineffectively, and raw help frequency correlated negatively with learning gains](ineffective-help-seeking-log-data-findings.md) — related
 - [Frequency of meta-cognitive bugs strongly predicts lower post-test scores (partial r = -0.65), but the relation is correlational](bug-rate-correlates-with-learning-partial-r-065.md) — related
 - [In a four-student pilot, one session with the Help Tutor produced a statistically significant reduction in students' meta-cognitive error rate](pilot-significant-reduction-metacognitive-error-rate.md) — related
+- [Help Abuse and Miscellaneous Bugs correlate negatively with learning, whereas Try-Step Abuse and Help Avoidance do not](help-abuse-misc-bugs-correlate-learning.md) — related
+- [Students' actions in the Geometry Cognitive Tutor's Angles unit did not conform to the help-seeking model 73% of the time, with Help Abuse and Clicking Through Hints the most frequent meta-cognitive errors](help-seeking-errors-73-percent-of-actions.md) — possibly the same claim (merge candidate)

@@ -69,3 +69,4 @@ Concept discovery on ASSISTments2009 (Figure 5), visualized via t-SNE projection
 - [The framework generalizes under automatically generated Q-matrices without requiring expert annotation](automatic-qmatrix-extraction-generalization.md) — related
 - [DKVMN can depict a student's changing mastery state of individual concepts over a practice sequence](dkvmn-knowledge-state-depiction.md) — related
 - [A prerequisite score derived from HawkesKT's mutual excitation parameters automatically discovers skill prerequisite relationships consistent with expert annotations](prerequisite-score-skill-relation-discovery.md) — related
+- [The article studies the extent to which prerequisite relations between knowledge concepts in MOOCs can be inferred automatically.](mooc-prerequisite-relations-auto-inferable.md) — related

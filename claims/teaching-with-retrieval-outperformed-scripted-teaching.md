@@ -9,6 +9,7 @@ generated:
   at: 2026-12-05
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-10
 sources:
   - id: koh-2018
     resource: "https://doi.org/10.1002/acp.3410"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Participants who taught the material without notes (teaching group) scored higher on the one-week-delayed comprehension test than participants who taught reading an experimenter-provided script (TnRP group), d = 0.583. [→ Koh 2018](#koh-2018)

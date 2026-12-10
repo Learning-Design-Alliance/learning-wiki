@@ -51,3 +51,4 @@ Two-state Markov interaction model on addition-game training data (n = 105,864);
 - [Post-error quitting decreases with playing experience, suggesting an experience-related build-up of tolerance to errors](post-error-quitting-decreases-with-experience.md) — related
 - [Sequential errors predict transitions into both soft-quit and hard-quit states in an online learning environment](sequential-errors-predict-quitting-ole.md) — related
 - [Individual differences in error-induced quitting are stable across the addition and subtraction domains](error-induced-quitting-stable-across-domains.md) — related
+- [GAMED-HURT students' predicted gaming concentrates on difficult skills while GAMED-NOT-HURT students' does not differ by difficulty](gamed-hurt-game-on-difficult-skills.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: kang-kyungja-yu-mi-2025
     resource: "https://doi.org/10.1038/s41598-025-97222-w"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The authors note RCDP's frequent pauses and feedback can impose high cognitive load on educators and learners. [→ Kang Kyungja; Yu Mi 2025](#kang-kyungja-yu-mi-2025)

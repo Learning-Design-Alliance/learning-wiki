@@ -184,3 +184,4 @@ The chapter reports Lindsey et al. (2014), whose personalized review system impl
 - [Middle school students' clicker scores improve from individual answer to post-discussion answer and to a matched-pair question](middle-school-clicker-scores-improve-after-peer-discussion.md) — related
 - [The retention benefit of additional retrieval practice is time-limited: it improves within-semester but not across-semester retention of precalculus knowledge](practice-amount-effect-time-limited-precalc.md) — related
 - [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related
+- [Secondary classes with weekly quizzes scored better on final exams than classes with only one or two quizzes](rosenshine-weekly-quizzes-better-final-exams.md) — a narrower finding that bears on this claim

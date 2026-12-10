@@ -66,3 +66,5 @@ The review reports that Skaggs (1925), using practiced subjects and quiet rest i
 ## Related Claims
 - [Later cue-overload studies with an intermediate point of interpolated learning show an inverted-U temporal pattern of retroactive interference, contrary to the standard reading that no gradient was found](inverted-u-cue-overload-interference-gradient.md) — a narrower finding that bears on this claim
 - [Retroactive interference immediately after practice reduces the learning rate relative to interference after 10 s of rest, indicating within-seconds memory stabilization](microscale-stabilization-early-versus-late-interference.md) — a narrower finding that bears on this claim
+- [The interference effect of similar interpolated learning is restricted to the interpolation period, leaving subsequent decay rate parallel to control](interference-effect-restricted-to-interpolation-period.md) — related
+- [Storage interference from similar interpolated learning is independent of the interval between original and interpolated learning](interference-independent-of-interpolation-interval.md) — reports the opposite

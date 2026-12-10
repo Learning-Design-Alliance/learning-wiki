@@ -65,3 +65,4 @@ Figures 4 and 5 display item intercept and loading estimates with 95% confidence
 - [Ignoring cluster dependence in analysis (naive analysis) inflates significance, making new teaching methods appear better than they are](naive-analysis-false-significance-cluster-studies.md) — related
 - [Fit parameters and local independence assumptions were satisfied in both scoring conditions](rasch-fit-parameters-optimal-both-conditions.md) — related
 - [Introducing the learner traits stabilizes item parameter estimates: difficulty divergence is absorbed and more items show positive discrimination](learner-traits-stabilize-item-parameters.md) — related
+- [Ignoring a linear item-position effect biases item difficulties upward, while the position model recovers the effect well under random item ordering](simulation-position-effect-recovery-and-bias.md) — related

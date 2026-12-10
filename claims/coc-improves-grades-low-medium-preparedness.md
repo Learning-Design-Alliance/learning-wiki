@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: hawkins-whitney-2021
     resource: "https://doi.org/10.1187/cbe.20-06-0117"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Low-preparedness full CoC participants scored significantly better on exam 2 than nonparticipants (p = 0.043); their final-grade difference was not significant (1.73 vs 1.26, p = 0.078). [→ Hawkins Whitney 2021 (2)](#hawkins-whitney-2021-2)

@@ -61,3 +61,4 @@ Randomized classroom experiment in 17 sections of a precalculus course at USMAPS
 - [The retention benefit of additional retrieval practice is time-limited: it improves within-semester but not across-semester retention of precalculus knowledge](practice-amount-effect-time-limited-precalc.md) — related
 - [Increasing the spacing of retrieval practice improves across-semester retention of precalculus knowledge measured at the start of a subsequent calculus course](spacing-retrieval-practice-across-semester-precalc.md) — related
 - [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related
+- [Secondary classes with weekly quizzes scored better on final exams than classes with only one or two quizzes](rosenshine-weekly-quizzes-better-final-exams.md) — related

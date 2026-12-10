@@ -64,3 +64,4 @@ Random effects meta-analysis of Pearson correlations between OSCE station scores
 - [OSCE scores correlate only weakly with subsequent workplace mini-CEX scores in clerkships (r = 0.26 overall, r = 0.27 domain)](osce-mini-cex-weak-correlation-r026.md) — related
 - [Bloom-based presentation scores and 5Cs SJT scores are not significantly correlated, suggesting the two assessments measure distinct attributes](bloom-presentation-sjt-uncorrelated-distinct-constructs.md) — a narrower finding that bears on this claim
 - [Low between-station correlations (r = 0.06–0.27) suggest the MPI's four stations insufficiently sample assessed constructs and do not overcome context specificity](mpi-between-station-correlations-insufficient-sampling.md) — a narrower finding that bears on this claim
+- [Mean reliability of overall OSCE scores is modest: alpha 0.66 across stations and 0.78 within stations](osce-mean-alpha-across-stations-0-66.md) — related

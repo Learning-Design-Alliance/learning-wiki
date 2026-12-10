@@ -3,6 +3,7 @@ type: claim
 title: The frequency of gaming the system is the only off-task behavior significantly negatively correlated with post-test score in cognitive tutor classrooms (r = -0.38).
 description: The frequency of gaming the system is the only off-task behavior significantly negatively correlated with post-test score in cognitive tutor classrooms (r = -0.38).
 id: gaming-system-frequency-negative-posttest-correlation
+aliases: [gaming-frequency-negative-learning-correlation]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -35,8 +36,11 @@ sources:
 > **Currency** · newest study 2004 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
+
 `q3 i3` Frequency of gaming the system was significantly correlated with post-test score, r = -0.38, and remained significant controlling for pre-test and general academic achievement, partial correlation = -0.34. [→ Baker et al. 2004](#baker-et-al-2004)
 `q3 i?` Other off-task behaviors were not significantly correlated with post-test: talking off-task r = -0.19 (p = 0.12), inactivity r = -0.08, off-task solitary behavior r = -0.08. [→ Baker et al. 2004 (2)](#baker-et-al-2004-2)
+
+`q2 i?` In the authors' prior observational study, students' frequency of gaming the system was strongly negatively correlated with learning, but other off-task behavior was not correlated with learning or with gaming. [→ Baker et al. 2004](#baker-et-al-2004)
 
 ## Evidence
 
@@ -49,6 +53,18 @@ Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger, Angela Z. Wagner. (20
 Observational study of 70 students across 5 middle-school classrooms using a cognitive tutor, with 563 20-second behavior observations. The correlation of gaming frequency with post-test was r = -0.38, "the only off-task behavior which was significantly correlated with the post-test".
 
 > "The frequency of gaming the system was the only off-task behavior which was significantly correlated with the post-test, F(1,68)=11.82, p<0.01, r= -0.38."
+
+<!-- merged 2026-12-10 from gaming-frequency-negative-learning-correlation: that page's entry for this study, which differed from the one above, kept verbatim.
+### Baker et al. 2004
+
+Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger. (2004). Detecting Student Misuse of Intelligent Tutoring Systems. https://scholar.google.com/scholar?q=Detecting+Student+Misuse+of+Intelligent+Tutoring+Systems
+
+`q2 · i?`
+
+The authors report, from their prior quantitative observational study of students using a Cognitive Tutor lesson (Baker et al., 2004), that gaming frequency was "strongly negatively correlated with learning" while other off-task behavior was neither correlated with gaming nor with learning.
+
+> "a student's frequency of gaming was strongly negatively correlated with learning, but was not correlated with the frequency of other off-task behavior; nor was other off-task behavior significantly correlated with learning"
+-->
 
 ### Baker et al. 2004 (2)
 
@@ -63,7 +79,9 @@ Same observational study. Inactivity and off-task solitary behavior showed no si
 ## Discussion
 
 
+
 ## Related Claims
+
 - [Students who gamed the system had lower prior knowledge and achievement, but gaming frequency was unrelated to other off-task behavior, arguing against lack of interest as the cause.](gaming-correlates-low-prior-knowledge-not-other-offtask.md) — related
 - [Students who gamed the system more frequently also talked on-task with the teacher or other students more frequently (r = 0.37).](gaming-frequency-on-task-conversation-correlation.md) — related
 - [Frequency of on-task conversation with the teacher or another student was significantly negatively correlated with post-test score (r = -0.24).](on-task-conversation-negative-posttest-correlation.md) — reports the opposite

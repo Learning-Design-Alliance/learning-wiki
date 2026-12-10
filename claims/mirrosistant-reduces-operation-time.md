@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 sources:
   - id: chu-fengqing-2023
     resource: "https://doi.org/10.1186/s12909-023-04300-6"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-07 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` On the 2nd examination the Exp group spent significantly less total time than the Ctrl group (243.28 ± 132.83 vs. 328.53 ± 111.89 s, P = 0.0013). [→ Chu Fengqing 2023](#chu-fengqing-2023)

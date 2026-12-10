@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-02
 sources:
   - id: filella-g-2018
     title: Filella G 2018
@@ -29,7 +28,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i0` negligible
-> **Currency** · newest study 2018 · checked against its sources 2026-12-02 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i0` Emotion regulation and social competence showed no statistically significant change, though small effect sizes were printed (d = 0.03 each). [→ Filella G 2018](#filella-g-2018)

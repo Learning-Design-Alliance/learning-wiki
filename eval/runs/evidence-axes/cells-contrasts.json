@@ -140610,5 +140610,129 @@
  "media-design\tvideo-based representation\tpop-up text": {
   "label": "video-based representation vs pop-up text",
   "treatment_is_a": true
+ },
+ "?\tMMP\tMMT": {
+  "label": "MMP vs MMT",
+  "treatment_is_a": true
+ },
+ "?\tPREAP\tMMP": {
+  "label": "PREAP vs MMP",
+  "treatment_is_a": true
+ },
+ "?\tPREAP\tMMT": {
+  "label": "PREAP vs MMT",
+  "treatment_is_a": true
+ },
+ "active-learning\tapplying material to new problems\tlectures or writing": {
+  "label": "active learning vs passive learning",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcomparison questions across multiple examples\tno comparison-question support": {
+  "label": "comparison questions vs no comparison-question support",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmore time in lecture, demonstration, questioning, and working examples\tless time presenting new material": {
+  "label": "More explicit instruction vs less explicit instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttheoretical explanation of optical refraction\tno explanation of optical refraction": {
+  "label": "Explicit explanation vs no explanation",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttheoretical explanation of optical refraction\tno theoretical explanation": {
+  "label": "Explicit explanation vs no explanation",
+  "treatment_is_a": true
+ },
+ "feedback-type\tboth scores and qualitative comments\tonly scores": {
+  "label": "scores plus qualitative comments vs scores only",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tBKT mastery threshold criterion\tN consecutive correct criterion": {
+  "label": "BKT mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tEMA mastery criterion\tN consecutive correct criterion": {
+  "label": "EMA mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tEMA mastery criterion with optimized decay and threshold\tN consecutive correct criterion": {
+  "label": "Optimized-decay EMA mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tEMA mastery criterion with optimized α and threshold\tN consecutive correct criterion": {
+  "label": "Optimized-α EMA mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tEMA mastery threshold above 0.95\tEMA mastery thresholds at or below 0.95": {
+  "label": "Mastery threshold above 0.95 vs at or below 0.95",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tEMA or learner model using response times\tcorresponding method using correctness only": {
+  "label": "Response-time-informed mastery model vs correctness-only mastery model",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tExponential moving average criterion\tLogisticHMM mastery criterion": {
+  "label": "EMA mastery criterion vs LogisticHMM mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tExponential moving average mastery criterion\tLogisticHMM mastery criterion": {
+  "label": "EMA mastery criterion vs LogisticHMM mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM criterion\tN consecutive correct criterion": {
+  "label": "LogisticHMM mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM mastery criterion\tBKT mastery criterion with a 0.95 threshold": {
+  "label": "LogisticHMM mastery criterion vs BKT mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM mastery criterion\tBayesian knowledge tracing criterion": {
+  "label": "LogisticHMM mastery criterion vs BKT mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM mastery criterion\tBayesian knowledge tracing mastery criterion": {
+  "label": "LogisticHMM mastery criterion vs BKT mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM mastery criterion\tN consecutive correct criterion": {
+  "label": "LogisticHMM mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM mastery criterion\texponential moving average criterion": {
+  "label": "EMA mastery criterion vs LogisticHMM mastery criterion",
+  "treatment_is_a": false
+ },
+ "mastery-learning\tLogisticHMM mastery criterion\tsingle-number mastery criteria": {
+  "label": "LogisticHMM mastery criterion vs single-number mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tLogisticHMM mastery criterion with a 0.95 uncertainty threshold\tBKT mastery criterion with a 0.95 threshold": {
+  "label": "LogisticHMM mastery criterion vs BKT mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tN consecutive correct criterion\tLogisticHMM mastery criterion": {
+  "label": "LogisticHMM mastery criterion vs N consecutive correct criterion",
+  "treatment_is_a": false
+ },
+ "mastery-learning\texponential moving average mastery criterion\tLogisticHMM mastery criterion": {
+  "label": "EMA mastery criterion vs LogisticHMM mastery criterion",
+  "treatment_is_a": true
+ },
+ "mastery-learning\thigher NCC mastery threshold\tlower NCC mastery threshold": {
+  "label": "Higher vs lower N-consecutive-correct mastery threshold",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tmastery threshold above 0.95\tmastery threshold at or below 0.95": {
+  "label": "Mastery threshold above 0.95 vs at or below 0.95",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tthreshold at the point where the effort-score curve starts to level off\tthresholds requiring additional effort beyond the leveling-off point": {
+  "label": "Threshold beyond the effort-score leveling-off point vs threshold at the leveling-off point",
+  "treatment_is_a": false
+ },
+ "mastery-learning\ttwo-threshold LogisticHMM mastery criterion\tsingle-threshold mastery criteria": {
+  "label": "Two-threshold LogisticHMM mastery criterion vs single-threshold mastery criterion",
+  "treatment_is_a": true
  }
 }

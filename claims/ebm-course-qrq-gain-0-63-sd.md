@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 sources:
   - id: masel-j-2015
     resource: "https://doi.org/10.1187/cbe.15-04-0079"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2015 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In the Spring 2014 offering (40 students), overall QRQ scores increased significantly from pretest to posttest, by 0.63 pretest SDs; with no comparison group, the gain is observed after the course, not attributed to it. [→ Masel J. 2015](#masel-j-2015)

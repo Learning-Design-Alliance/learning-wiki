@@ -52,3 +52,4 @@ Proficiency projection analysis (Table 3.4) from the Minnesota MCA-III Mathemati
 - [The conditional growth index serves as a descriptive indicator of student learning progress](conditional-growth-index-descriptive-indicator.md) — related
 - [MAP Growth spring RIT cut scores classify students as proficient or not proficient on the MCA-III Mathematics test with 0.87–0.90 overall accuracy](map-growth-cut-scores-classification-accuracy-mca-iii.md) — related
 - [Linking studies predict proficiency on state summative assessments from MAP Growth scores](map-growth-linking-studies-predict-state-proficiency.md) — a broader claim this one bears on
+- [The 82 statistic's assumptions for estimating response probabilities are untenable, likely causing its distribution to deviate from normality](g2-probability-assumptions-nonnormal-distribution.md) — related

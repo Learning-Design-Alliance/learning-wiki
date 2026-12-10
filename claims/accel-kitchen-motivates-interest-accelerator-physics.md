@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-11-19
+source_checked: 2026-12-10
 sources:
   - id: ks-tanaka-2022
     resource: "https://doi.org/10.1088/1361-6552/ac510a"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-11-19 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` After participating in the two-day Accel Kitchen workshops, participants reported increased interest in accelerator physics and radiation, and some later entered related university departments. [→ K.S. Tanaka 2022](#ks-tanaka-2022)

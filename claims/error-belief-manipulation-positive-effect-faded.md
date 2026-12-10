@@ -89,3 +89,4 @@ Study 1 results report that "there was no statistically significant difference b
 - [Prompts for adaptive action-related error responses increase metacognitive strategy use (Study 2)](action-related-prompts-increase-metacognitive-strategy-use.md) — related
 - [Neither error-belief inductions nor post-error prompts affected knowledge post-test performance](no-knowledge-gains-from-error-manipulations.md) — related
 - [Inducing negative beliefs about errors reduces action-related responses, persistence, and metacognitive control (Study 1)](negative-error-beliefs-reduce-adaptive-responses.md) — related
+- [Within a timescale of minutes, two distinct fast-acting processes with different error sensitivity and retention drive motor adaptation](two-fast-adaptive-processes-short-term-motor-adaptation.md) — related

@@ -50,3 +50,4 @@ In the same band-problem experiment, a hint naming the similarity increased solv
 - [After learning from the solved isomorphic problem, students could invoke the relevant principles but were often unable to apply them correctly when application details changed](invoke-but-not-apply-principles-isomorphic-transfer.md) — related
 - [Spontaneous noticing of a disparate-domain analogy is rare even when the analog is available and applicable](spontaneous-analogy-noticing-gap.md) — related
 - [Children and novices often fail to notice or benefit from instructional comparisons presented without supportive cues](novices-fail-to-benefit-from-uncued-comparisons.md) — related
+- [Most trained participants do not transfer spontaneously, but virtually all solve the transfer problem when explicitly told to think about the training problem](hinted-analogical-transfer-spontaneous-failure.md) — related

@@ -68,3 +68,4 @@ Theoretical explanation in the review: novices solving problems use means-ends a
 - [Understanding depends on the degree of interaction among elements of information](understanding-depends-on-element-interaction.md) — related
 - [Working on understanding-activities reduced errors in subsequent perception-activities, with no evidence for the reverse direction](understanding-activities-reduced-subsequent-perception-errors.md) — related
 - [The article attributes problem-solving first advantages in the literature to relatively low element interactivity of conceptual tasks](literature-explained-by-low-element-interactivity.md) — a narrower finding that bears on this claim
+- [Worked examples reduce cognitive load and have been used successfully in mathematics, science, writing, and reading comprehension](rosenshine-worked-examples-reduce-cognitive-load.md) — a broader claim this one bears on

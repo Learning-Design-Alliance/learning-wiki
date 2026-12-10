@@ -18,7 +18,7 @@ sources:
 # DataShop
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (2 design, 1 associational), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 DataShop is an online repository and analysis platform created by the Pittsburgh Science of Learning Center for storing, sharing, and analyzing educational learning data.
@@ -32,6 +32,8 @@ DataShop is an online repository and analysis platform created by the Pittsburgh
 ### Claims
 - [A DataShop-derived cognitive model of problem-decomposition planning skills improved learner mastery when used to redesign a geometry cognitive tutor unit](../claims/datashop-model-improved-geometry-mastery.md) [+W]
 - [LFA-discovered cognitive models outperformed both original in-use and best hand-generated models in all eleven DataShop datasets](../claims/lfa-discovered-models-beat-hand-generated-eleven-datasets.md) [+M]
+- [Strategies combining data visualization and modeling tools with human input discover flaws and improvements in existing student models, as demonstrated on a Geometry model](../claims/human-machine-student-model-discovery.md) [+M]
+- [Distinguishing problem steps requiring problem decomposition planning from steps requiring only plan execution improves student model fit across three data sets](../claims/separate-planning-from-execution-student-model.md) [+M]
 
 ## Related Products and Programmes
 
@@ -43,6 +45,7 @@ DataShop is an online repository and analysis platform created by the Pittsburgh
 - Kenneth R. Koedinger, Albert T. Corbett, Charles Perfetti. (2010). The Knowledge-Learning-Instruction (KLI) Framework: Toward Bridging the Science-Practice Chasm to Enhance Robust Student Learning. Carnegie Mellon University Technical Report. http://learnlab.org/research/wiki
 - Kenneth R. Koedinger, Emma Brunskill, Ryan S.J.d. Baker, Elizabeth A. McLaughlin, and John Stamper. (2012). New Potentials for Data-Driven Intelligent Tutoring System Development and Optimization. http://learnlab.org/datashop
 - Niels Pinkwart. (2016). Another 25 Years of AIED? Challenges and Opportunities for Intelligent Educational Technologies of the Future. Int J Artif Intell Educ 26:771–783. https://doi.org/10.1007/s40593-016-0099-7
+- Stamper, J.C., Koedinger, K.R. (2011). Human-Machine Student Model Discovery and Improvement Using DataShop. In: Biswas, G., Bull, S., Kay, J., Mitrovic, A. (eds) Artificial Intelligence in Education. AIED 2011. Lecture Notes in Computer Science, vol 6738. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-642-21869-9_46
 
 # DataShop educational data repository and analysis platform
 

@@ -49,3 +49,4 @@ This is the preface's technological-perspective argument (type (e), authors' int
 - [AI-generated assessment items frequently need faculty correction, supporting AI as a draft generator within quality assurance](genai-assessment-items-draft-generator-quality-assurance.md) — related
 - [Students articulated problem solutions in well-defined rules and steps, proposing gamified area-calculation games](students-articulate-game-rules-steps.md) — a narrower finding that bears on this claim
 - [Following a formal problem-solving rubric without activating sense-making intuition can produce nonsense, even by professionals](rubric-without-intuition-produces-nonsense.md) — reports the opposite
+- [Studies in science areas appear to produce more accurate self-assessment than studies from other areas](science-area-studies-more-accurate-self-assessment.md) — related

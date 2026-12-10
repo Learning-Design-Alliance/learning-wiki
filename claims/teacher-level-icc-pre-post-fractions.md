@@ -58,3 +58,4 @@ Intraclass correlation analysis of the multilevel data structure: "0.117 and 0.4
 - [Between-class variance accounts for roughly a quarter of variance in students' system-thinking performance measures](between-class-variance-system-thinking.md) — related
 - [Course-level features explain 29% of variance in student physics performance, student-level features 71%](course-features-explain-29-percent-variance.md) — related
 - [Group membership and pre-test score were the only substantial predictors of post-test achievement in simultaneous regression models](group-and-pretest-only-substantial-predictors.md) — related
+- [About 10% of the variance in students' work avoidance goals lies between classes](between-class-variance-in-work-avoidance-goals.md) — related

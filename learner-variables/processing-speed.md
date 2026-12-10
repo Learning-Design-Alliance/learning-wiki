@@ -13,7 +13,7 @@ generated:
 # Processing Speed
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 121 claims (67 show a difference, 35 mixed, 19 no difference) · 87 studies (40 causal, 31 associational, 8 quant-synthesis, 5 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 26 of 87 report an effect size · 118 claims rest on one study
+> **Evidence** · 122 claims (67 show a difference, 36 mixed, 19 no difference) · 88 studies (40 causal, 32 associational, 8 quant-synthesis, 5 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 26 of 88 report an effect size · 119 claims rest on one study
 
 ## Description
 Processing speed (the LVN calls it speed of processing) is how quickly a learner perceives and processes information and formulates a response. Reading and mathematics both require it constantly: a reader takes in letters, words, punctuation and layout, a mathematics learner numbers, shapes and symbols, and each has to choose and apply the right skills fast enough to keep the whole task in view. It grows quickly in the early years and keeps improving through adolescence, may dip during puberty, and declines with age in older adults. It is measured with timed tasks, such as pattern-matching and cancellation subtests of cognitive batteries and rapid automatised naming, though naming tasks also draw on vocabulary. It is related to [working memory](working-memory.md), since faster processing lets more be rehearsed and held, and to fluid reasoning in [general cognitive ability](general-cognitive-ability.md). Slow processing is also reported in learners with hearing loss and with dyslexia, which overlaps [learning disabilities](learning-disabilities.md).
@@ -161,6 +161,7 @@ Processing speed (the LVN calls it speed of processing) is how quickly a learner
 - [Motor imagery training limited the Ramadan-related increase in receiver reaction time, with control-group times higher only at end of Ramadan](../claims/motor-imagery-limits-reaction-time-increase-ramadan.md) [+W] — measured as an outcome of the instruction studied
 - [No global group-time interaction was found for reaction time, though planned comparisons showed GME improved faster than CON from T0 to T1](../claims/reaction-time-no-global-interaction-gme-post-hoc.md) [~M] — measured as an outcome of the instruction studied
 - [The on-field perceptual-cognitive training shows no significant time-by-group effect for left-sided peripheral reaction time](../claims/no-left-sided-peripheral-reaction-training-effect.md) [-M] — measured as an outcome of the instruction studied
+- [Ability differences in help-seeking rates ran in opposite directions in math and reading](../claims/ability-differences-help-seeking-rates-subject-specific.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Woodcock-Johnson Tests of Cognitive Abilities** (Schrank, Mather, & McGrew, 2014): includes number-pattern matching, pair cancellation and letter-pattern matching subtests of processing speed.

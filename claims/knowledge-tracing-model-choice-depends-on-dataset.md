@@ -65,3 +65,5 @@ The study compares prediction accuracy only; it does not test whether a more acc
 - [Cross-skill effects exist in knowledge tracing: mastery of a target skill depends on previous interactions with other, related skills, not only the same skill](cross-skill-effects-in-knowledge-tracing.md) — related
 - [LKT-LASSO models with approximately 25 features outperformed DKT, SAKT, and IKT on two of three datasets, and fit benefits diminish as retained features increase](lkt-lasso25-feature-plateau.md) — a narrower finding that bears on this claim
 - [Cross-validated LKT-LASSO logistic models retaining approximately 100 features outperformed DKT, SAKT, and IKT on all three tested datasets](lkt-search-outperforms-dkt-sakt-ikt.md) — reports the opposite
+- [Bayesian knowledge tracing captures temporal learning dynamics, achieving a mean 11% relative improvement in prediction over a stationary-response baseline across the five datasets](bkt-captures-learning-dynamics-11-percent.md) — related
+- [Finer-grained skill models predict student performance better on online ASSISTment tutoring data](finer-granularity-better-online-prediction-bayes-nets.md) — related

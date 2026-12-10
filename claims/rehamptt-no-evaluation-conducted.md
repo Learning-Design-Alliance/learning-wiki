@@ -9,7 +9,6 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-11-06
 sources:
   - id: egen-c-2025
     resource: "https://doi.org/10.1007/s00113-025-01543-4"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` An evaluation of usage, comprehensibility and effectiveness was desirable but could not be carried out in the main target group for organisational, financial and capacity reasons. [→ Egen C 2025](#egen-c-2025)

@@ -55,3 +55,4 @@ Comparison of SALG Likert survey pre/post deltas with CAT results across the thr
 - [Students reported strong gains in modeling content, modeling process skills, and cooperative skills on a retrospective SALG survey (N = 89).](salg-strong-gains-modeling-content-process-cooperative.md) — related
 - [Students assessed that they made great gains in understanding real scientific research and real world issues](salg-great-gains-real-world-research.md) — related
 - [Post-training gist-reasoning scores correlate significantly with the TAKS Applying Critical Thinking Skills objective, and TAKS reading gains showed a trend only for the SMART group](gist-correlates-taks-critical-thinking.md) — related
+- [Students in advanced courses appear to be more accurate self-assessors than students in introductory courses](advanced-course-students-more-accurate-self-assessors.md) — related

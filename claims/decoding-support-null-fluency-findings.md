@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-12-02
 sources:
   - id: alida-hudson-2020
     resource: "https://doi.org/10.3390/educsci10030052"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In three studies where a trained teacher facilitated repeated reading, no effects on rate and accuracy were found, with authors citing decoding-skill issues. [→ Alida Hudson 2020](#alida-hudson-2020)

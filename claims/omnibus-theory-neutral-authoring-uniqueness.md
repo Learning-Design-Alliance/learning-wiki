@@ -48,3 +48,4 @@ The authors' own characterization of OMNIBUS/SMARTIES in their retrospective, re
 
 ## Related Claims
 - [FIMA-light automatically builds goal-decomposition trees from teachers' lesson plans with about 90% accuracy of estimated hidden sub-goals](fima-light-decomposition-tree-accuracy.md) — related
+- [Probability-based reasoning in assessment is neutral toward evidence forms, performance conditions, and psychological frameworks](probability-reasoning-framework-neutral.md) — related

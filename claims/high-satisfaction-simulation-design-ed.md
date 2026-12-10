@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: dos-santos-emílio-carlos-alves-2021
     resource: "https://doi.org/10.1590/1518-8345.3932.3406"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` On the Simulation Design Scale, the five factor means ranged from 4.45 to 4.66 (1–5 scale; item means 4.34 to 4.79), with feedback/reflection highest (4.66) followed by support (4.60); the overall scale mean was 4.55 with Cronbach's alpha 0.898. [→ dos Santos Emílio Carlos Alves 2021](#dos-santos-emilio-carlos-alves-2021)

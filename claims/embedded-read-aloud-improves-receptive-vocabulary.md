@@ -9,7 +9,7 @@ generated:
   at: 2026-12-04
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-04
+source_checked: 2026-12-10
 sources:
   - id: chien-hy-2020
     resource: "https://doi.org/10.3389/fpsyg.2019.02932"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Both the Q&A group (post-test 34.83) and the EF group (30.47) scored significantly higher on curriculum-based receptive vocabulary than the control group (28.94), with no significant difference between the two experimental groups. [→ Chien HY 2020](#chien-hy-2020)

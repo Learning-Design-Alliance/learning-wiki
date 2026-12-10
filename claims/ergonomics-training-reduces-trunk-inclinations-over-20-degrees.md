@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: kozak-agnessa-2017
     resource: "https://doi.org/10.1093/annweh/wxw002"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-08 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Six months after a 2-day basic seminar plus follow-up sessions, the median proportion of shift time spent in sagittal inclinations >20° fell from 35.4% to 25.3% (P < 0.001), a 29% relative reduction; with no control group, the authors say the design cannot establish that the training caused it. [→ Kozak Agnessa 2017](#kozak-agnessa-2017)

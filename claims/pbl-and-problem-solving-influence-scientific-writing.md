@@ -9,6 +9,7 @@ generated:
   at: 2026-12-06
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-10
 sources:
   - id: sari-2021
     resource: "https://doi.org/10.29333/iji.2021.1422a"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A Friedman test across the combined data (N = 62) found a significant joint influence of the PBL model and problem-solving skills on scientific writing skills (p = .000). [→ Sari 2021](#sari-2021)

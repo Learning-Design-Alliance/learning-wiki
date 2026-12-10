@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: tortella-p-2016
     title: Tortella P 2016
@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After ten weekly visits, the experimental group performed significantly better than controls in Putting a Medicine Ball, One Leg Balance on left foot, Balance on Beam and Balance on Platform, while balance on the right leg was not modified. [→ Tortella P 2016](#tortella-p-2016)

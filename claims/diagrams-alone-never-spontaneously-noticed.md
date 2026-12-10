@@ -50,3 +50,4 @@ In the diagrams-only condition (n = 15), only 7% produced the convergence soluti
 - [Adding an explicit verbal principle to a single story analog does not increase analogical transfer, though the principle alone supports solution generation](verbal-principle-added-to-analog-no-transfer-benefit.md) — related
 - [Reading an analogous story analog substantially increases production of the analogous solution to a transfer problem](story-analog-facilitates-analogous-solution.md) — related
 - [Children and novices often fail to notice or benefit from instructional comparisons presented without supportive cues](novices-fail-to-benefit-from-uncued-comparisons.md) — a broader claim this one bears on
+- [Most trained participants do not transfer spontaneously, but virtually all solve the transfer problem when explicitly told to think about the training problem](hinted-analogical-transfer-spontaneous-failure.md) — related

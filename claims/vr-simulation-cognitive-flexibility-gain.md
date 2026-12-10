@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: kim-kyeng-jin-2025
     resource: "https://doi.org/10.1371/journal.pone.0329563"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Cognitive flexibility increased significantly more in the VR group (0.28 ± 0.36) than in the control group, which decreased (−0.20 ± 0.35); t = 5.47, p < .001. [→ Kim Kyeng-Jin 2025](#kim-kyeng-jin-2025)

@@ -47,3 +47,4 @@ The combined analysis used distance, conflict–weight, and conflict–balance i
 ## Related Claims
 - [Latent class analysis revealed additional rules beyond Siegler's four: the smallest distance down rule and the distance dominant rule](additional-rules-sdd-distance-dominant.md) — related
 - [Some children were sensitive to quantitative variations within item types, answering distance items with larger distance differences more accurately](distance-difference-sensitivity-within-item-type.md) — related
+- [In a latent class model of children's proportional reasoning, non-monotonic Conflict-Dominant task performance is weak evidence for overall proficiency but converging evidence for stage of reasoning](cd-task-nonmonotonic-evidence-latent-class.md) — related

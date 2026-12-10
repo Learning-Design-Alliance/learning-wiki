@@ -9,7 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-11-20
+source_checked: 2026-12-10
 sources:
   - id: morales-navarro-2023
     resource: "https://doi.org/10.22318/icls2023.582416"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-11-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Among students doing the DbD activity, the extent to which they completed their intentionally buggy projects correlated with significant increases in fascination in design (r = .257*) and programming growth mindset (r = .313**). [→ Morales-Navarro 2023](#morales-navarro-2023)

@@ -48,3 +48,4 @@ t-tests comparing daytime and evening section averages across two years (Fall 20
 - [Improvement from midterm to final exam was larger for the peer-reflection group, while final exam scores showed essentially no difference between groups](peer-reflection-larger-midterm-to-final-gain.md) — related
 - [Replacing weekly recitation quizzes with peer reflection activities did not adversely affect the PR group's exam performance](peer-reflection-without-quizzes-not-harmful.md) — possibly the same claim (merge candidate)
 - [Students in a peer-reflection recitation group drew diagrams on significantly more final-exam problems than students in a traditional recitation group](peer-reflection-group-more-diagrams-final-exam.md) — related
+- [Secondary classes with weekly quizzes scored better on final exams than classes with only one or two quizzes](rosenshine-weekly-quizzes-better-final-exams.md) — related

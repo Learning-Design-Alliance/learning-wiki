@@ -49,3 +49,4 @@ In the same Experiment 2, principle-only subjects (n = 29) produced the converge
 - [Guided analogical encoding training enables novices to transfer negotiation principles to a novel test case relative to no training](guided-analogy-training-novice-transfer.md) — related
 - [Reading an analogous story analog substantially increases production of the analogous solution to a transfer problem](story-analog-facilitates-analogous-solution.md) — related
 - [Spontaneous noticing of a disparate-domain analogy is rare even when the analog is available and applicable](spontaneous-analogy-noticing-gap.md) — related
+- [Most trained participants do not transfer spontaneously, but virtually all solve the transfer problem when explicitly told to think about the training problem](hinted-analogical-transfer-spontaneous-failure.md) — related

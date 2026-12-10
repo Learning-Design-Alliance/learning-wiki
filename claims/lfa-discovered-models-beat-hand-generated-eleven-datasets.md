@@ -55,3 +55,4 @@ Automated LFA search over Q matrices was run on eleven DataShop datasets across 
 - The LFA implementation evaluates a single model in seconds and searches hundreds of models in 4-5 hours — related
 - [Searching from a merged model, LFA recovers most original skill distinctions but suggests Circle-circumference and Circle-diameter need not be separate skills](lfa-merged-model-skill-recovery.md) — a narrower finding that bears on this claim
 - [Full LFA is marginally superior to PFA on LL and BIC in 3 of 4 datasets, but PFA ties or beats LFA on the Fractions dataset](pfa-approaches-lfa-accuracy.md) — related
+- [In a linear model of skills assessment and item outcome prediction, the factorization-derived item-to-skill mapping performs slightly better than the original expert Q-matrix](factorization-mapping-slightly-better-than-expert-q-matrix-prediction.md) — a narrower finding that bears on this claim

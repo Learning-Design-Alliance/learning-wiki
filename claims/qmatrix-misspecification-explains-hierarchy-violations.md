@@ -68,3 +68,4 @@ Quantitative comparison of two hierarchy specifications using the shortest remed
 - [Q-matrix misspecification, if left unchecked, can have important practical implications](q-matrix-misspecification-practical-implications.md) — a broader claim this one bears on
 - [Reliability of a test is a prerequisite for valid comparison, experimentation, classification and diagnosis](reliability-prerequisite-for-test-uses.md) — related
 - [DIF severity classifications are 100% invariant across alternative FCI Q-matrix specifications](fci-dif-severity-invariant-across-q-matrices.md) — related
+- [Q-matrix misspecification yields biased diagnostic classifications in cognitive diagnosis models](q-matrix-misspecification-yields-biased-classifications.md) — a broader claim this one bears on
