@@ -56,3 +56,4 @@ Narrative background synthesis of parent-perception studies cited in the protoco
 - [Conflated program rationales can place competing and unrealistic expectations on scholarship students](competing-rationales-burden-students.md) — related
 - [Rate limiters restrict individual learning trajectories and educators can mediate them](rate-limiters-restrict-learning-trajectories.md) — related
 - [Polled MICA members who discontinued VW use most often cited lack of time, with avatar stigma and user-experience quality as additional factors](academic-non-uptake-of-vws-reasons.md) — related
+- [Time was a key parental barrier to implementing physical literacy activities at home, with facilitators including simple, inclusive activities and minimal equipment](playshop-home-implementation-barriers-facilitators.md) — related

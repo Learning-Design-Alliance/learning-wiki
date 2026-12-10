@@ -102,3 +102,5 @@ The authors place this alongside earlier cross-domain findings of a modest link 
 - [Big Five traits do not predict academic retention; Conscientiousness–retention could not be meta-analyzed for lack of coefficients](big-five-no-retention-prediction.md) — related
 - [Facet-level analyses show only openness to ideas among Openness facets, and four of six Neuroticism facets, have significant validity for grades](facet-level-validity-openness-neuroticism.md) — related
 - [Personality traits correlate with GPA: openness, agreeableness and conscientiousness positively, neuroticism negatively, per the review's report](personality-traits-correlate-with-gpa.md) — related
+- [Eight tested determinants, including cognitive ability, conscientiousness, gender, and performance-avoidance, show no significant meta-analytic effect on achievement](nonsignificant-determinants-personality-cognitive-ability.md) — reports the opposite
+- [Weight analysis identifies academic self-efficacy, conscientiousness, cognitive ability, SES, gender, and performance-avoidance as leading determinants of high school achievement](weight-analysis-leading-determinants.md) — related

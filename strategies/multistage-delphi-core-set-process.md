@@ -50,6 +50,7 @@ The article describes a five-stage process (2019–2024) for building a shared c
 - [Use eDelphi studies with expert panels to establish consensus on definitions of emergent learning design constructs](edelphi-consensus-emergent-constructs.md)
 - [Use a modified Delphi expert-consensus process to identify, define, and weigh the steps of a procedure-specific assessment score](modified-delphi-score-development-strategy.md)
 - [Six-step structured prioritisation strategy: exclusion criteria, Delphi filtering, significance scoring, usefulness survey, AHP combination, final selection](six-step-competency-prioritisation-strategy.md)
+- [Multi-stage instrument development combining a systematic review, Delphi expert rounds and teacher consultation](ecaq-multi-stage-item-development-strategy.md)
 
 ## Examples
 -

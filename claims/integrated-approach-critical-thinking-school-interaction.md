@@ -51,3 +51,4 @@ Three-way ANOVA with one repeated measure on critical thinking pre/post scores. 
 - [The integrated approach worked similarly across two universities with different environments and cultures, including students of different English proficiency levels](integrated-approach-consistent-across-two-universities.md) — reports the opposite
 - [The integrated approach produced significantly greater critical thinking skill improvement than the conventional method at both universities](integrated-approach-critical-thinking-improvement.md) — related
 - [No significant overall change in CCT-X scores from pre-test to post-test regardless of group](measurement-main-effect-not-significant.md) — related
+- [One-way ANOVA confirmed the post-test difference in overall critical thinking in favor of the interventional group](anova-confirms-posttest-difference.md) — related

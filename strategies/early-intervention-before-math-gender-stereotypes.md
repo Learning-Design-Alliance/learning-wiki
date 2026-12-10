@@ -51,6 +51,7 @@ The article recommends that efforts to sustain girls' engagement in mathematics 
 
 - [Start early: foster a positive math climate at home and school to prevent the distal avoidance pathway](early-positive-math-climate-prevention.md)
 - [Introduce computer science to girls in elementary school, before gender-interest stereotypes take root](introduce-cs-early-before-interest-stereotypes-take-root.md)
+- [Start SEL programs in early adolescence and time internship modules to when students enter workplaces](start-sel-early-adolescence-timing-strategy.md)
 
 ## Examples
 -

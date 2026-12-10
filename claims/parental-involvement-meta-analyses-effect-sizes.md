@@ -56,3 +56,4 @@ A series of statistical meta-analyses of parental involvement research; a 2017 m
 - [The parental involvement–achievement relationship is stronger for global achievement indicators (e.g., GPA) than for subject-specific indicators (e.g., math grade)](involvement-stronger-with-global-achievement-indicators.md) — related
 - [Parental involvement has a small to moderate, practically meaningful relationship with students' academic achievement](parental-involvement-small-to-moderate-achievement-relationship.md) — a broader claim this one bears on
 - [Current ideas about the home/school relation and parent involvement may inhibit justice, equity, and excellence in education](parent-involvement-ideas-inhibit-equity.md) — related
+- [Parental involvement shows a positive, significant meta-analytic effect on high school achievement](parental-involvement-positive-achievement.md) — related

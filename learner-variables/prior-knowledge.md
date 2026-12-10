@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 336 claims (201 show a difference, 90 mixed, 45 no difference) · 266 studies (89 causal, 56 associational, 41 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 44 of 266 report an effect size · 318 claims rest on one study
+> **Evidence** · 338 claims (203 show a difference, 90 mixed, 45 no difference) · 268 studies (91 causal, 56 associational, 41 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 44 of 268 report an effect size · 320 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -406,6 +406,8 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [At posttest, indirect effects of background knowledge and vocabulary on comprehension via strategies were significant](../claims/posttest-indirect-effects-via-strategies.md) [+W] — learners who differ on it differ in outcomes
 - [Background knowledge and vocabulary affected inferencing indirectly via strategies in Grades 4 and 5](../claims/indirect-effects-strategies-inferencing-mediation.md) [+W] — learners who differ on it differ in outcomes
 - [Intervention conditions altered relations between component skills and posttest comprehension: word reading mattered only in BAU, vocabulary in TX1, and inferencing and background knowledge in TX2](../claims/intervention-alters-dime-structure-posttest.md) [~M] — learners who differ on it differ in outcomes
+- [Posttest learning outcomes and religious character correlate with pretest scores, with the pretest covariate significant for both outcomes](../claims/pretest-covariate-significant-both-outcomes.md) [+M] — learners who differ on it differ in outcomes
+- [Pretest scores significantly predicted posttest scores on both MAP and oral reading fluency outcomes](../claims/pretest-predicts-posttest-both-outcomes.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

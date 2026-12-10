@@ -13,15 +13,17 @@ generated:
 # DigCompEdu six-area framework of educators' digital competence
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The European Commission's framework organizes educators' digital competence into six areas—professional engagement, digital resources, teaching and learning, assessment, empowering learners, and facilitating learners' digital competence—for professional development, evaluation, certification, and accreditation.
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **DigCompEdu six-level progression of teachers' digital teaching competence**: The DigCompEdu framework organizes teachers' digital teaching competence into six progressive levels used as the basis of this study: "Novice (A1); Explorer (A2); Integrator (B1); Expert (B2); Leader (C1); and Pioneer (C2)". The associated DigCompEdu Check-In instrument measures self-perceived competence across six areas (professional commitment, digital resources, digital pedagogy, evaluation and feedback, empowering students, and facilitating students' digital competence) with 22 questions scored 0–4, giving a maximum overall score of 88 that places a teacher at a level. The article applies this framework to classify 3,142 Peruvian basic education teachers. (Hurtado-Mazeyra A et al. (2022))
 
 ### Claims
+- [Very low percentages of teachers reach the leadership levels Leader (C1) and Pioneer (C2)](../claims/low-percentages-leader-pioneer-levels.md) [+M]
 
 ## Related Products and Programmes
 
@@ -32,3 +34,4 @@ The European Commission's framework organizes educators' digital competence into
 
 ## Key Sources
 - Zhao Yu, Pinto Llorente Ana María, Sánchez Gómez María Cruz. (2021). Digital competence in higher education research: A systematic literature review. Computers & Education, 168, 104212. https://doi.org/10.1016/j.compedu.2021.104212
+- Hurtado-Mazeyra A, Núñez-Pacheco R, Barreda-Parra A, Guillén-Chávez E-P and Turpo-Gebera O. (2022). Digital competencies of Peruvian teachers in basic education. Front. Educ. 7:1058653. https://doi.org/10.3389/feduc.2022.1058653

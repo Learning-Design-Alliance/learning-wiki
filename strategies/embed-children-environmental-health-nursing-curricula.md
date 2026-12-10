@@ -45,6 +45,7 @@ The authors recommend that topics on children's environmental health be included
 ## Related Strategies
 
 - [Raise future competence levels through health-focused and early-environmental interventions including pre-school education, reading to children, and cognitive training](health-and-preschool-interventions-competence.md)
+- [Implement longer, interdisciplinary sustainability interventions in PE rather than short single-subject units](longer-interdisciplinary-esd-interventions.md)
 
 ## Examples
 -

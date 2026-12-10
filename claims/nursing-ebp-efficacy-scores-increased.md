@@ -54,3 +54,4 @@ Pre-post evaluation of a multifaceted intervention (lectures, individual mentori
 - [Self-efficacy and knowledge rose from pre-test to post-test within the full sample, with the knowledge change significant and self-efficacy change also significant overall](full-sample-pre-post-increases-haematology.md) — related
 - [Nurse self-rated attitudes toward EBP were more positive post-intervention than pre-intervention in one uncontrolled pre-post study](web-based-ebp-training-improved-nurse-attitudes.md) — related
 - [School nurses report moderate self-efficacy for EBP, lowest for reading English research articles](school-nurses-moderate-self-efficacy-ebp.md) — related
+- [The didactic interventions on light and color produce a positive evolution in trainee teachers' teaching self-efficacy, with large increases in the percentage of students reporting competent levels](optics-interventions-increase-teacher-self-efficacy.md) — related

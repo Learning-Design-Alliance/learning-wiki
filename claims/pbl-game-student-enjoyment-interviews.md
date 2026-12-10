@@ -93,3 +93,4 @@ Qualitative interviews with experimental-group participants. Student C said "The
 - [Participants rated the educational board game extremely positively on satisfaction, enjoyment, usefulness and willingness to recommend it.](board-game-high-satisfaction-ratings.md) — related
 - [Pupils' negative attitudes towards physics were attributed mainly to the lack of practical examples during traditional learning and boredom during classes](negative-physics-attitudes-lack-practical-examples.md) — related
 - [Most experimental-group third graders found the IBL temperature project interesting and half wanted more experiments](third-graders-positive-perceptions-ibl-temperature.md) — related
+- [Sixth-grade primary students enjoyed building their own PE materials and most preferred playing with self-built rather than purchased materials](self-construction-student-enjoyment.md) — related

@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` During an initial ChatGPT-3.5 phase only 6 of 23 students correctly learned the Randleman criteria, while all 23 answered correctly in a subsequent internet-search phase, and the model had fabricated a similarly named syndrome. [→ Zhao J 2026](#zhao-j-2026)

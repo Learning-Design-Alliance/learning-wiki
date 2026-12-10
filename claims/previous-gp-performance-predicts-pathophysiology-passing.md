@@ -49,3 +49,4 @@ Multivariate logistic regression in the same cohort of 96 examinees; Table 1 als
 - [Doing more web-based clinical-case formative assessment exercises is independently associated with passing the pathophysiology end-of-semester exam](clinical-case-formative-assessment-passing-association.md) — related
 - [Students who passed the pathophysiology exam had both higher previous academic performance and higher formative assessment participation in univariate analysis](univariate-passing-factors-cases-and-gp.md) — related
 - [Among students with intermediate previous academic performance, those who passed the pathophysiology exam completed more formative assessment cases than those who failed](intermediate-performers-more-cases-passed.md) — a narrower finding that bears on this claim
+- [FC physiology teaching yields higher scores in follow-up basic medical courses (pathophysiology, pathology, pharmacology) one semester later](fc-long-term-basic-courses.md) — related

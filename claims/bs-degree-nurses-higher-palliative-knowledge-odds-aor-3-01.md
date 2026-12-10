@@ -59,3 +59,4 @@ Meta-analysis of educational status as a factor associated with nurses' palliati
 - [Holding a BSc degree or above was associated with over four times higher odds of neonatal resuscitation skill retention](bsc-degree-associated-nr-skill-retention.md) — related
 - [Genomic knowledge scores increase with level of academic preparation and differ by nursing role](genomic-knowledge-scores-education-gradient.md) — related
 - [ICU nurses' educational level is significantly associated with eye care knowledge scores, with postgraduate nurses scoring highest](icu-nurse-education-level-eye-care-knowledge.md) — related
+- [Socio-demographic characteristics show no significant association with post-intervention learning except that BSc-degree nurses improved more than Diploma holders in leadership and communication](bsc-nurses-greater-leadership-learning-gains.md) — related

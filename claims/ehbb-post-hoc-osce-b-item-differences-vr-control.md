@@ -47,3 +47,5 @@ Post hoc analysis of OSCE B item performance at the 6-month follow-up in the RCT
 ## Related Claims
 - [Six-month neonatal resuscitation pass rates did not differ significantly between VR, video and control refresher-training groups](ehbb-no-between-group-difference-6-month-pass-rates.md) — related
 - [OSCE B pass rates in the VR group were numerically higher than the immediate postcourse baseline at 3 and 6 months, while video and control declined](ehbb-osce-b-vr-numerically-higher-over-time.md) — related
+- [Manikin-recorded ventilation metrics were similar between groups, with head-tilt ventilations numerically higher in the VR group but not significantly](manikin-ventilation-metrics-similar.md) — related
+- [The VR group performed better on the critical OSCE A step of positioning the head and clearing the airway](vr-group-better-airway-positioning-step.md) — related

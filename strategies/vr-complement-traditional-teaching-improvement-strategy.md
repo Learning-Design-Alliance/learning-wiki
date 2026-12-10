@@ -59,6 +59,7 @@ The article's forward-looking recommendations combine a caution and an improveme
 - [Add virtual simulation to the online platform of blended clinical skills courses](virtual-simulation-in-blended-skills-platform.md)
 - [Blend IVR simulation training into an existing e-learning curriculum for procedural skills](blend-ivr-into-elearning-curriculum-strategy.md)
 - [New education technologies should mimic the key features of face-to-face teaching](mimic-face-to-face-features-in-emerging-technologies.md)
+- [Combine virtual simulation experimental teaching with real experiments so the two complement each other in experimental courses](combine-virtual-simulation-with-real-experiments.md)
 
 ## Examples
 -

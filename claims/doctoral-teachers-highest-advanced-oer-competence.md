@@ -52,3 +52,4 @@ Descriptive classification by educational level and competence level (Table 3) f
 - [Openness in education shifts the focus from content (OER) to practices (OEP)](openness-shifts-oer-to-oep.md) — related
 - [Teachers' ICT-use competence is high and statistically independent of educational level](ict-competence-independent-of-education-level.md) — related
 - [University students and teachers generally show basic or intermediate digital competence, with safety a weakness](digital-competence-basic-medium-level-safety-weakness.md) — related
+- [Very low percentages of teachers reach the leadership levels Leader (C1) and Pioneer (C2)](low-percentages-leader-pioneer-levels.md) — related

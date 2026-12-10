@@ -53,6 +53,7 @@ The article recommends EFL teachers incorporate the concept map strategy as a br
 - [Allow learners to create multiple mind maps across sessions to gain proficiency before testing outcomes](multiple-mind-map-sessions-proficiency-strategy.md)
 - [Concept-map group construction, presentation and reflection lesson sequence for History lessons](concept-map-group-construction-lesson-sequence.md)
 - [Nursing educators implementing STEM-concept education should use concept mapping, case-based multidisciplinary sessions, dynamic group sessions and reflective writing, and examine effects over a longer period](nursing-stem-educators-concept-mapping-strategy.md)
+- [Guide students to expand pre-built core idea maps across science subjects with teacher collaboration and feedback](student-expanded-core-idea-map-intervention-strategy.md)
 
 ## Examples
 -

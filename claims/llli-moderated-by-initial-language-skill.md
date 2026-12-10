@@ -56,3 +56,4 @@ Moderator analyses in the HLM models (Table 5) added a Language × Treatment int
 - [Students with the lowest initial word decoding skills benefited most from the intervention (significant interaction of group assignment and initial decoding)](lowest-decoders-benefited-most-interaction.md) — related
 - [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — related
 - [The effect of Tools of the Mind did not vary with children's initial language skills](tools-effect-not-moderated-by-initial-language.md) — related
+- [The intervention was more beneficial for students with low reading comprehension than for students with high reading comprehension](srl-intervention-moderated-by-reading-comprehension.md) — reports the opposite

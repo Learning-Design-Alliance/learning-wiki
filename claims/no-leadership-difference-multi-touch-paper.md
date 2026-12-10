@@ -53,3 +53,4 @@ Comparison of leadership moves by task (math or history) and condition (multi-to
 - [Leadership in collaborative learning is an interactional group phenomenon requiring bids to be taken up](leadership-interactional-group-phenomenon.md) — a broader claim this one bears on
 - [Without assigned roles, all group members generally participate in many core dimensions of group leadership, which emerges as an interactive group phenomenon](distributed-leadership-emergent-group-phenomenon.md) — related
 - [Patterns of emergent leadership differed across disciplinary content areas, with some students leading in math but not history](leadership-patterns-vary-across-content-areas.md) — related
+- [Emerged and distributed leadership appeared alongside assigned leadership, taking the forms of substitution and distribution](emerged-distributed-leadership-substitution-distribution.md) — related

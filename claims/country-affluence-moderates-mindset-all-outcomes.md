@@ -51,3 +51,4 @@ Model 2 interaction tests using log-transformed 2018 GDP per capita as country a
 - [Socioeconomic status significantly moderated the growth mindset–math achievement association in 33 of 74 countries, with no consistent direction](ses-moderates-mindset-33-of-74.md) — related
 - [In 26 countries growth mindsets benefited higher-SES students more, while in 7 countries they benefited lower-SES students more](ses-moderation-direction-split-26-7.md) — related
 - [Growth mindsets are positively associated with academic achievement, intrinsic motivation and academic engagement after controlling for covariates](growth-mindset-positive-association-learning-outcomes-pisa-2018.md) — related
+- [Country-level moderators (PISA, HDI, Education Index) do not significantly moderate the self-efficacy and SES effects on achievement](no-country-moderators-selfefficacy-ses.md) — related

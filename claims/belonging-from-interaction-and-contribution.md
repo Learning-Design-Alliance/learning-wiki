@@ -58,3 +58,4 @@ Authors' summary of the qualitative coding of mentee SoB quotes (N=46 coded segm
 - [Mentoring relationships improve mentees' sense of belonging, with peer mentors having a profound impact](mentoring-improves-sense-of-belonging.md) — related
 - [Peer mentorship helps women in physics engage with their physics community and fosters a sense of belonging](peer-mentorship-belonging-physics-community.md) — related
 - [Students new to research did not know how to approach their REU mentors with questions or needs, hindered by the mentor–mentee power dynamic](reu-students-unsure-approaching-mentors.md) — related
+- [Peer mentoring for students with disabilities facilitates transition to higher education by reducing stress and supporting academic and social engagement for mentees](mentoring-transition-benefits-mentees-disabilities.md) — related

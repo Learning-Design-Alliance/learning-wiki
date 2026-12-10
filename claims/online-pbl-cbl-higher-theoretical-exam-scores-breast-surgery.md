@@ -124,3 +124,4 @@ Same RCT, Results section, reporting the two examination subsections. Basic theo
 - [Other blended learning technologies show mixed effects on theoretical knowledge acquisition across individual studies](blended-other-technologies-knowledge-mixed.md) — related
 - [Senior medical students taught with the MF + CBL model scored higher on the aggregate final examination than students taught with LBL](mf-cbl-higher-final-exam-score.md) — related
 - [Fifth-year medical students taught with the SPOC&TBL blended model scored significantly higher on comprehensive analysis questions than conventionally taught peers](spoc-tbl-higher-comprehensive-analysis-scores.md) — related
+- [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](online-pbl-higher-test-gains-chinese-engineering.md) — related

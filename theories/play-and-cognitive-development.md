@@ -86,6 +86,7 @@ Vygotsky treated pretend play as central to development in its own right: it let
 
 - [Support children's attention development by sharing time playing various games and puzzles](../strategies/play-games-with-children-to-support-attention.md)
 - [YMCA Playing to Learn (PTL)](../products/ymca-playing-to-learn-ptl.md)
+- [Teachers can add EF-related tasks, frequent movement changes, and cooperative-competitive group play to preschool sports activities](../strategies/add-ef-tasks-and-group-play-to-preschool-pa.md)
 
 ## Key Sources
 - Piaget, J. (1952). *The origins of intelligence in children*. International Universities Press.

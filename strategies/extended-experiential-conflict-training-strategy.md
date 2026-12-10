@@ -53,6 +53,7 @@ Based on the null results, the article recommends that conflict orientation trai
 - [Incorporate experiential learning programs into the learning process so students strengthen attitudes, abilities, and skills](incorporate-elp-into-learning-process-strategy.md)
 - [Provide teachers with diversity training and conflict-resolution skills for facilitating heterogeneous PBL groups](diversity-training-for-pbl-facilitators.md)
 - [Repeat generic-skill training at every meeting and practice it over an extended period so skills internalize](repeated-generic-skill-training-each-meeting.md)
+- [Use the conflict resolution learning model as an alternative strategy for teaching civic education](conflict-resolution-model-strategy-civic-lecturers.md)
 
 ## Examples
 -

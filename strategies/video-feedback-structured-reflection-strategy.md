@@ -61,6 +61,7 @@ After the simulation, the entire teaching session is reviewed on video with resi
 - [Include video debriefing and reflective writing in the description and analysis stages of simulation debriefing](video-debriefing-reflective-writing-in-protocol.md)
 - [Use simulated ward rounds with standardized patients to teach ward round competences to students](ward-round-simulation-strategy.md)
 - [Deliver video-based feedback as a composite teaching tool: record the oral presentation, then hold an immediate group debriefing led by a senior physician](vbf-composite-teaching-tool-strategy.md)
+- [Combine teacher-recorded photos and videos with peer discussion and reflective dialogue to enhance young children's metacognition](photo-video-sharing-discussion-metacognition-strategy.md)
 
 ## Examples
 -

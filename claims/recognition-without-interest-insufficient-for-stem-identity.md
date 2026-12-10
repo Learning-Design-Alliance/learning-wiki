@@ -52,3 +52,4 @@ Cross-case observation from the interviews: non-STEM participants held awards, c
 - [Physics identity at the end of physics 2 is directly influenced by perceived recognition (largest effect, b = 0.71) and self-efficacy, with a small direct effect from interest](physics-identity-predicted-recognition-largest.md) — related
 - [Mentored participants' computing identity narratives show stronger connections among interest, competence, recognition, and sense of belonging](mentorship-integrated-identity-network.md) — related
 - [Recognition and misrecognition events were associated with strong emotions: pride for recognition, isolation and rejection for misrecognition](recognition-events-strong-emotions-pride-isolation.md) — related
+- [Youth STEM interest, self-efficacy, and career aspirations explain a large portion of students' pathways to STEM careers](stem-interest-explains-career-pathways.md) — related

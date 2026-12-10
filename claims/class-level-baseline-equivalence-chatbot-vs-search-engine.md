@@ -82,3 +82,5 @@ Quasi-experimental baseline check comparing the two intact classes on previous-s
 - [The intervention's benefit on composite scores was consistent across baseline classes two, three and four](stripes-effect-consistent-across-classes.md) — related
 - [Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test](inochemlaw-pretest-equivalence.md) — related
 - [The CBAET and waitlist control groups showed no significant baseline differences in test construction skills or in demographic composition](cbaet-groups-baseline-equivalence.md) — related
+- [The two comparison groups did not differ in initial chemistry ability before the intervention](no-initial-ability-difference-groups.md) — related
+- [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related

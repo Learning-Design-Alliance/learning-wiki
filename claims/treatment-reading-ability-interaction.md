@@ -50,3 +50,4 @@ MANCOVA interaction of treatment and reading ability (df = 1) in the interventio
 ## Related Claims
 - [MANCOVA showed significant treatment effects for 11 of 15 dependent measures with consistently high effect sizes, while L2 reading speed, L2 spelling, L2 rapid digit naming and L3 stimulated vocabulary retrieval did not change as a function of the intervention](mancova-treatment-effects-11-of-15.md) — related
 - [Treatment effect interacts with exam sub-section, with oral comprehension showing the largest LWPA advantage](lwpa-by-exam-subsection-interaction.md) — related
+- [The intervention was more beneficial for students with low reading comprehension than for students with high reading comprehension](srl-intervention-moderated-by-reading-comprehension.md) — related

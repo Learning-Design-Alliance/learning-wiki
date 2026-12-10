@@ -23,7 +23,7 @@ sources:
 # Lexia Core5 Reading
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 causal, 1 associational), `q2`–`q3` · 1 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 against) · 4 studies (3 causal, 1 associational), `q2`–`q3` · 2 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 Lexia Learning's Lexia Core5 Reading is a blended digital literacy programme for pre-K–5 students that provides personalized foundational-reading instruction, embedded assessment, and teacher support resources.
@@ -33,11 +33,14 @@ Lexia Learning's Lexia Core5 Reading is a blended digital literacy programme for
 - **Lexia Core5 Reading blended literacy program**: Lexia Core5 Reading is a blended learning program aiming to "accelerate the development of fundamental literacy skills for students of all abilities in grades pre-K-5". It provides "explicit, systematic instruction through personalized learning paths", adapts to target skill gaps as they emerge, and equips teachers with data and instructional resources for personalized offline instruction. An embedded assessment supplies ongoing actionable data, and an online student dashboard encourages students to take ownership of their learning. It runs on PC, Mac, Chromebook, iPad, and Android devices. (Lexia® Core5® Reading evidence summary (2023))
 - **Lexia Reading Core5 blended learning reading program**: Core5 is a personalized, adaptive digital reading program for preschool through grade five, providing "a structured (i.e., explicitly teaches word identification and decoding), sequential approach" across phonological awareness, phonics, structural analysis, automaticity/fluency, vocabulary, and comprehension. It contains 18 levels subdivided into 89 activities and 1,243 units of 4-8 minutes, with an adaptive auto placement tool, scaffolded guided-practice steps, immediate corrective feedback, individualized Prescriptions of Intensity (20–80 min per week), teacher reports, and offline Lexia Lessons and Skill Builders. In this study it was integrated into standard ELA instruction via station or lab rotation models. (Elizabeth R. Kazakoff et al. (2018))
 - **Lexia Reading Core5: adaptive computerized reading program used as active control**: Lexia Reading Core5 is the commercially available adaptive computerized reading program administered to the active-control group. The article describes it as an adaptive program with "no memory training component", consisting of 18 levels and 89 activities delivering individualized training in six reading areas: Phonological Awareness, Structural Analysis, Vocabulary, Phonics, Fluency, and Comprehension. It controls for the experience of sitting at a computer engaging with fun learning tasks, matched to Cogmed's dose of 50 minutes daily for 5 weeks. (Sood Nikita et al. (2018))
+- **Lexia Core5 Reading blended-learning program**: Core5 is a supplemental blended-learning literacy program combining online activities with teacher-led lessons and paper-based materials across six skill areas: "phonological awareness, phonics, structural analysis, fluency/automaticity, vocabulary, and comprehension." Students take an adaptive auto placement test into one of 18 levels, need at least 90% per activity to advance, and can choose which activities to work on each day. When students struggle, the program recommends teachers deliver scripted offline Lexia Lessons; completing a level generates Certificates and Skill Builder worksheets, and a teacher dashboard reports progress data. (Hurwitz Lisa B. (2023))
 
 ### Claims
 - [Core5 students in grades 3-5 showed significantly larger reading achievement gains than a matched comparison group (ES = +0.11)](../claims/core5-matched-comparison-es-011.md) [+W]
 - [Elementary students in blended learning schools using Core5 obtained significantly higher posttest reading scores than control students after controlling for pretest differences](../claims/core5-blended-learning-higher-posttest-reading.md) [+M]
 - [First-grade ELs in the blended learning program significantly outperformed matched non-ELs on aimsweb by end of Year One](../claims/first-grade-els-outperform-non-els-blended-learning.md) [+M]
+- [Core5 use as a Tier 1 supplement produced a small, statistically significant improvement in MAP Growth Reading scores among elementary students with reading or language-based disabilities](../claims/core5-map-gains-reading-disabilities.md) [+M]
+- [Core5 supplementation produced no significant difference in oral reading fluency relative to business-as-usual supplemental instruction](../claims/core5-null-oral-reading-fluency.md) [-M]
 
 ## Related Products and Programmes
 -
@@ -50,6 +53,7 @@ Lexia Learning's Lexia Core5 Reading is a blended digital literacy programme for
 - Paul Macaruso, Shani Wilkes, Jen Elise Prescott. (2020). An investigation of blended learning to support reading instruction in elementary schools. Education Tech Research Dev. https://doi.org/10.1007/s11423-020-09785-2
 - Elizabeth R. Kazakoff, Paul Macaruso, Pam Hook. (2018). Efficacy of a blended learning approach to elementary school reading instruction for students who are English Learners. Education Tech Research Dev 66:429–449. https://doi.org/10.1007/s11423-017-9565-7
 - Sood Nikita, Godfrey Celia, Anderson Vicki, Catroppa Cathy. (2018). Rehabilitation of Executive function in Paediatric Traumatic brain injury (REPeaT): protocol for a randomized controlled trial for treating working memory and decision-making. BMC Pediatrics. https://doi.org/10.1186/s12887-018-1338-x
+- Hurwitz Lisa B., Vanacore Kirk P. (2023). Educational Technology in Support of Elementary Students With Reading or Language-Based Disabilities: A Cluster Randomized Control Trial. Journal of Learning Disabilities, 56(6), 453-466. https://doi.org/10.1177/00222194221141093
 
 # Lexia Core5 Reading: blended, personalized fundamental literacy instruction for grades pre-K-5
 

@@ -71,3 +71,5 @@ The same study found "high motivation and satisfaction were noted among escape r
 - [Prior escape room research lacks robust effectiveness evidence, with very few controlled or pre-post designs](escape-room-evidence-gap-few-controlled-studies.md) — related
 - [Students learning software modeling through an educational escape room outperform students taught by traditional lecture in knowledge acquisition (ANCOVA-adjusted post-test, r = 0.25)](escape-room-outperforms-lecture-software-modeling.md) — related
 - [No negative outcomes of gamification were reported in any included health professions education study](gamification-no-negative-outcomes-reported.md) — reports the opposite
+- [Students who completed the escape room achieved higher academic performance than controls, with a small-medium effect](escape-room-academic-performance-advantage.md) — related
+- [A digital escape room on severe mental illness reduces nursing students' stigmatizing attitudes more than transmissive lecture, with large effect sizes](escape-room-reduces-stigma-nursing-students.md) — related

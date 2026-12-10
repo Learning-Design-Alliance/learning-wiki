@@ -105,3 +105,5 @@ Same thematic analysis of open-ended responses: constraints included needing mor
 - [Students most often cited time management among the flipped classroom's effects on their self-directed learning readiness](sdlr-qualitative-themes-time-management-f41.md) — related
 - [Students and teachers hold positive views on flipped learning](flipped-learning-positive-views.md) — related
 - [Log records showed intensive interface use: 28 video assignments totalling 315.07 min, with PSTs averaging 1192 min watching time and spending more than four times the original video length per assignment](interface-log-records-intensive-video-engagement.md) — related
+- [Qualitative feedback indicated instructor guidance and flexibility benefits of e-service learning, alongside reported challenges with workload, online interactivity, and remote communication for some students](esl-qualitative-feedback-benefits-challenges.md) — related
+- [Teachers perceive flipped classroom implementation as beneficial for engagement, interaction and student-centered learning](fc-teacher-perceived-benefits.md) — related

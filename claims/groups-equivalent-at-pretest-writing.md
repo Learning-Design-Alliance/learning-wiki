@@ -81,3 +81,4 @@ Independent-samples t-test on pre-test essay scores of both groups (N = 25 each)
 - [Creativity level (high vs low) showed no significant effect on writing skill among learners taught with process writing combined with video-based mobile learning](creativity-level-no-effect-video-mobile-writing.md) — related
 - [Scientific writing gains varied across rubric indicators: the PBSL group was higher on six indicators and the control group higher on two](pbsl-writing-indicator-differences.md) — related
 - [An ADDIE-designed Blackboard e-learning environment improves EFL freshmen's overall creative writing performance more than traditional face-to-face instruction](addie-blackboard-improves-efl-creative-writing.md) — related
+- [Scenario-based reading and writing education yields a small significant positive effect on VET students' text quality over one semester](scenario-based-reading-writing-improves-vet-text-quality.md) — related

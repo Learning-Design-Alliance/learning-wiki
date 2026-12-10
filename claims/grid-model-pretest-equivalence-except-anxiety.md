@@ -75,3 +75,6 @@ ANOVA of pre-test MSLQ scores (Table 5; test anxiety F = 3,466, p = ,021). Posth
 - [Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension](pretest-equivalence-of-experimental-and-control-groups.md) — related
 - [Equivalence across goal orientations holds except for a mastery-orientation-by-setting interaction on self-efficacy](mastery-orientation-self-efficacy-interaction-setting.md) — related
 - [Self-efficacy rose from pre to post in the experimental group but not in the control group, and post-intervention self-efficacy differed between groups](microlearning-raises-nursing-self-efficacy.md) — related
+- [Experimental-group students showed higher perceived self-efficacy than controls for most intervention core ideas, with domain-dependent exceptions](experimental-vs-control-self-efficacy-comparison.md) — related
+- [Neither intervention produced significant changes in stress perception or general teacher self-efficacy compared to control](no-significant-effects-stress-self-efficacy.md) — related
+- [Intrinsic motivation, self-efficacy, and knowledge showed large pre-to-post increases in the SB-VLS group during a molecular cloning unit](sb-vls-large-within-group-gains-motivation-efficacy-knowledge.md) — related

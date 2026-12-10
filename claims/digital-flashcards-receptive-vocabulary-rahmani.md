@@ -57,3 +57,7 @@ Narrative review attributing this second-hand finding to Rahmani et al. (2022); 
 - [Productive vocabulary scores rose significantly from pre-test to post-test within both the paper-flashcard and digital-flashcard groups in the 12-week study](pf-df-significant-pv-gains.md) — related
 - [MAVL with digital flashcards yields higher vocabulary gains than traditional methods in EFL contexts](mavl-higher-vocabulary-gains-than-traditional.md) — a broader claim this one bears on
 - [The digital flashcard group outperformed the paper flashcard and word-list groups, and paper flashcards outperformed the word list, on post-test academic vocabulary](df-outperform-paper-flashcards-word-lists.md) — related
+- [Digital flashcard instruction improved Thai primary school students' productive word form (spelling) more than traditional teaching](digital-flashcards-improve-productive-word-form-thai-primary.md) — related
+- [Digital flashcard instruction improved Thai primary school students' productive word meaning more than traditional teaching](digital-flashcards-improve-productive-word-meaning-thai-primary.md) — related
+- [Digital flashcard instruction improved Thai primary school students' receptive word form (spelling) more than traditional teaching](digital-flashcards-improve-receptive-word-form-thai-primary.md) — related
+- [Digital flashcard instruction improved Thai primary school students' receptive word meaning more than traditional teaching](digital-flashcards-improve-receptive-word-meaning-thai-primary.md) — related

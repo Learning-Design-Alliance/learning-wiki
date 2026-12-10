@@ -46,3 +46,5 @@ Paired t-test on the 32 experimental-class students (Table 6: mean difference �
 - [Inquiry learning using SSI context produced a significant simultaneous difference in students' SHOM and chemical literacy versus the scientific-approach control (MANOVA p = 0.000, 32.3% effective contribution)](ssi-inquiry-manova-omnibus-significant.md) — related
 - [Within the experimental class, SHOM scores rose significantly from pre- to post-test (d = 2.94, effect size 0.662, moderate), with open-mindedness showing the largest gain (0.312) and objectivity decreasing](shom-prepost-gain-experimental-class.md) — related
 - [The between-group advantage of SSI-inquiry learning held for chemical literacy (p = 0.000, 32.2%) but not for SHOM (p = 0.663; d = 0.025, zero effect size)](ssi-inquiry-between-subjects-literacy-yes-shom-no.md) — related
+- [The SOIE strategy shows large effects on content and epistemic knowledge aspects of chemical literacy](soie-large-effect-content-epistemic.md) — related
+- [The SSI-context-based SOIE strategy significantly improves university students' chemical literacy compared with expository teaching](soie-ssi-improves-chemical-literacy.md) — related

@@ -51,3 +51,4 @@ Growth-curve analysis in the same cluster-randomized trial found a significant T
 - [The Positive Action program showed no significant effects on global, family, appearance, or sports self-esteem](positive-action-no-effect-global-family-appearance-sports-self-esteem.md) — related
 - [In the Chicago trial, Positive Action improved a range of social-emotional, mental health and health-related outcomes](positive-action-improves-social-emotional-health-outcomes.md) — related
 - [Psychosocial interventions for low-income urban youth are more effective when delivered in community-based settings than within schools.](community-based-interventions-more-effective-than-school-based-in-urban-poverty.md) — related
+- [The BCLT program did not significantly improve youth participants' self-esteem compared to controls](bclt-self-esteem-not-significant.md) — related

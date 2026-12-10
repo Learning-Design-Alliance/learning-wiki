@@ -51,3 +51,4 @@ Repeated measures ANOVA on the two groups over three assessments one week apart 
 - [ATLS simulation training produces a significantly greater improvement in clinical decision-making scores over time than no training (significant time × group interaction).](atls-simulation-improves-trauma-decision-making-nursing-students.md) — related
 - [Self-directed learning scores increase significantly across the three measurements over the semester](self-directed-learning-increases-across-three-measurements.md) — related
 - [Some instruments show construct-validity indications from ratings increasing over time, but for most instruments validity evidence remains to be provided](construct-validity-inferred-from-ratings-increasing-over-time.md) — related
+- [Clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course](within-group-competency-increase-both-groups.md) — related

@@ -60,3 +60,5 @@ Quasi-experiment with pre-test/post-test control group design; 18 prospective te
 - [Posttest problem solving skills were significantly higher for the LWB-ELSII experimental group than the traditional-lecture control group](lwb-elsii-posttest-problem-solving-advantage.md) — related
 - [Problem-based learning outperforms lecture-based learning in enhancing higher-order thinking skills of highly passive learners in a Financial Management class](pbl-outperforms-lecture-higher-order-thinking.md) — related
 - [PBL combined with computer simulation significantly improves students’ problem-solving skills compared with PBL only and conventional instruction](pbl-simulation-improves-problem-solving-physics.md) — related
+- [A training program based on mathematical problem-solving strategies produced significantly higher overall critical thinking post-test scores among seventh-grade male students](anova-confirms-posttest-difference.md) — related
+- [Practical STEM workshops raise trainee primary teachers' teaching self-efficacy more than traditional expository teaching](stem-workshops-raise-trainee-teacher-self-efficacy.md) — related

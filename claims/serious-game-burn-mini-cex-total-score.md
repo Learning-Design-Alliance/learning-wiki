@@ -53,3 +53,4 @@ A parallel-group randomized controlled trial of 70 medical students (35 per grou
 - [AI-Mentor pilot improves overall clinical competence on Mini-CEX from pretest to posttest](ai-mentor-pilot-improves-overall-mini-cex.md) — related
 - [PBL-DeepSeek students show higher Mini-CEX clinical competence across all seven domains than traditionally taught students](deepseek-pbl-minicex-clinical-gains.md) — related
 - [Prehospital staff showed inadequate burns assessment skills, with only 13% of resuscitation fluid calculations correct in one simulation study](inadequate-burns-assessment-skills-prehospital-staff.md) — related
+- [Mini-CEX evaluation produced significantly higher post-intervention clinical competency scores than portfolio evaluation in nursing students](mini-cex-higher-clinical-competency-than-portfolio.md) — related

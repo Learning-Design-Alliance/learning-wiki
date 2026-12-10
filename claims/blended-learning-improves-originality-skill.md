@@ -52,3 +52,4 @@ ANCOVA on the originality subskill of the Torrance test for the same two cohorts
 - [Blended learning raises fifth graders' achievement in My Beautiful Language Textbook more than traditional instruction](blended-learning-improves-arabic-textbook-achievement-grade5.md) — related
 - [Blended learning improves the flexibility skill of verbal creative thinking](blended-learning-improves-flexibility-skill.md) — related
 - [Blended learning improves the fluency skill of verbal creative thinking](blended-learning-improves-fluency-skill.md) — related
+- [A digital–physical combined escape room significantly improved fifth graders' verbal creative thinking (overall, fluency, and flexibility) versus a control group, with no significant difference in originality](escape-room-improves-verbal-creative-thinking.md) — related

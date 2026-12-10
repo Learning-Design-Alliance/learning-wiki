@@ -66,3 +66,4 @@ Descriptive per-scenario contrasts from the same trial's results. The article pr
 ## Related Claims
 - [Using the Emergency Protocols Handbook during simulated resuscitation crises significantly reduced team error rates, with an estimated relative reduction of 54.0%](cognitive-aid-handbook-halves-resuscitation-error-rates.md) — related
 - [The error-reducing effect of the handbook did not differ significantly across the four resuscitation scenarios (no handbook-by-scenario interaction)](handbook-effect-consistent-across-scenarios.md) — related
+- [Per-protocol MECA use yields a larger reduction in failure of critical process steps (17% absolute, 28% relative), significant for each scenario type](meca-per-protocol-risk-reduction.md) — related

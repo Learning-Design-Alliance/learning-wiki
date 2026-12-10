@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r?` · `q3` · `i2` medium
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 Question prompts are questions embedded in learning materials, tasks, or dialogue that ask learners to respond before, during, or after instruction. They are hypothesized to improve learning by prompting active processing — retrieval, self-explanation, and connection to prior knowledge — rather than passive reading or listening.
 

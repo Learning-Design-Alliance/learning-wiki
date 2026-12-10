@@ -127,3 +127,4 @@ Same PISA secondary analysis, Results section. The article reports the average r
 - [Girls' mathematics self-concept was significantly lower than boys' and the gap persisted throughout the intervention](girls-math-self-concept-lower-persisted.md) — related
 - [Male students scored on average 2.6 points higher than female students on the SEPA-math post-test, a difference that was not statistically significant](sex-difference-posttest-not-significant.md) — a narrower finding that bears on this claim
 - [Girls outperformed boys on the ANS task overall, a gender difference the authors note stands in contrast to prior meta-analytic work](girls-outperform-boys-ans-overall.md) — reports the opposite
+- [Reading comprehension post-test scores differed by gender in favor of female third-grade students](gender-effect-favoring-females-third-grade-reading-comprehension.md) — a narrower finding that bears on this claim

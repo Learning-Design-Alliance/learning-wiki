@@ -92,6 +92,7 @@ Gallery walks operationalize [Active Learning](../principles/active-learning.md)
 - Station Rotation (blended learning) — the technology-integrated cousin, where stations include digital activities
 - [Rotate students through experimental roles and run a mid-session mini-conference to build collaboration](rotating-experimental-roles-mini-conference.md)
 - [Gallery walk with keeper and visitor roles for product-plan critique within CEL-BaDiS](gallery-walk-in-cel-badis-stages.md)
+- [Gallery walk with seller-buyer role play for product communication](gallery-walk-seller-buyer-product-communication.md)
 
 ## Examples
 - **EL Education protocols** ([https://eleducation.org](https://eleducation.org)) — published gallery walk and "gallery critique" protocols used in expeditionary learning classrooms, with structured peer-feedback norms

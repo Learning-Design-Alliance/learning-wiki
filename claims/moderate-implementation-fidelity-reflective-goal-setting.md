@@ -85,3 +85,4 @@ Responsiveness-word-count correlation in the RCT: seriousness 'correlated signif
 ## Related Claims
 - [NS1 was implemented with moderate overall fidelity and substantial variability between groups, with treatment students completing on average 18.6 sessions and 499.8 practice opportunities](nsl1-moderate-fidelity-variability-dosage.md) — related
 - [Only 51% of treated underperforming students completed at least four of the seven self-reflection assignments, with dropout increasing gradually over the intervention period](self-reflection-assignment-dropout-51-percent-compliance.md) — related
+- [Participants who watched the intervention video completely and with concentration benefited more from it](treatment-fidelity-concentration-benefit.md) — related

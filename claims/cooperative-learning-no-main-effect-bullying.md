@@ -50,3 +50,4 @@ Post-hoc exploratory analysis in the cluster randomized trial tested the interve
 ## Related Claims
 - [Cooperative learning reduced emotional problems and increased peer relatedness for all students, not only marginalized students](cooperative-learning-main-effects-emotional-problems-relatedness.md) — related
 - [Cooperative learning significantly reduced bullying among marginalized (low-engagement) middle school students in a cluster randomized trial](cooperative-learning-reduces-bullying-marginalized-students.md) — related
+- [The Learning Together Intervention improves well-being and reduces bullying, police contact and substance use in secondary schools (SIGN grade A)](learning-together-intervention-secondary-wellbeing-bullying.md) — related

@@ -48,3 +48,4 @@ GLM moderation analysis in the group-randomized trial checking alphabetic vs. no
 - [Intervention effects of SRI did not differ by student background or ability variables](sri-no-differential-effects-background-ability.md) — a broader claim this one bears on
 - [No clear differential effects of morphology instruction by child factors: age, reading ability, SES, or linguistic background](morphology-no-child-factor-moderators.md) — a broader claim this one bears on
 - [None of the three school-based interventions significantly improved preschoolers' phonological awareness](no-intervention-improved-phonological-awareness.md) — related
+- [The intervention effect on text quality occurs similarly across linguistic background groups (L1, 2L1, L2)](intervention-effect-independent-of-linguistic-background.md) — related

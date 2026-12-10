@@ -72,3 +72,4 @@ Correlational analyses in the study of 209 children administered measures of cre
 - [Creativity rating does not associate with effect sizes on fluid intelligence or on-task behaviour](pa-creativity-no-association-fluid-intelligence-on-task.md) — related
 - [Field dependent-independent cognitive style fully mediates the association between fluid intelligence and divergent thinking creativity in school-age children](fdi-fully-mediates-gf-dt-children.md) — related
 - [Neuropsychological double dissociations and fractionation evidence contradict interpreting g as a within-individual general cognitive ability](neuropsychological-dissociation-against-general-ability.md) — related
+- [Motor creativity correlates weakly to moderately with motor coordination, creative thinking, and inhibition but not working memory, with correlations stronger in males](baseline-correlates-motor-creativity.md) — a narrower finding that bears on this claim

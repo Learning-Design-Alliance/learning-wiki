@@ -47,6 +47,7 @@ The article recommends that teachers screen songs before classroom use. Problems
 
 - [Implement song education through in-class guided listening and lyric analysis plus out-of-class singing and appreciation](guided-song-education-procedure.md)
 - [Language Songs](language_songs.md)
+- [Five-week song-based vocabulary teaching sequence moving from listening enjoyment to creative lyric production](song-based-vocabulary-teaching-sequence.md)
 
 ## Examples
 -

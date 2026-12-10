@@ -54,3 +54,4 @@ The review reports Seo and Lee's study using National Study of Learning Mindsets
 - [Sociocultural factors including stereotype threat, teacher interactions, and parental perceptions are discussed as likely sources of later-emerging gender differences in math](sociocultural-sources-of-gender-differences-in-math.md) — related
 - [Anxiety and toxic stress from stereotypes, bullying, and exclusionary practices impede learning by preoccupying the brain with worry and fear](toxic-stress-impedes-learning.md) — a broader claim this one bears on
 - [Students who took the MOOC reported significantly higher growth mindset, perceptions of mathematics as creative, and lower fear of math than control students](mooc-improved-math-mindset-beliefs.md) — related
+- [Self-reflection lowers fear of negative evaluation for growth-mindset learners but raises it for fixed-mindset learners (Study 1)](self-reflection-mindset-fear-negative-evaluation-interaction.md) — related

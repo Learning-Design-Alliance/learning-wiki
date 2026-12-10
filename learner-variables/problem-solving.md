@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 251 claims (184 show a difference, 27 mixed, 40 no difference) · 203 studies (109 causal, 27 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 37 of 203 report an effect size · 243 claims rest on one study
+> **Evidence** · 252 claims (185 show a difference, 27 mixed, 40 no difference) · 204 studies (110 causal, 27 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 37 of 204 report an effect size · 244 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -308,6 +308,7 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [After the intervention, students' perceived self-efficacy was significantly higher than before in three factors: cognitive and problem-solving skills, critical thinking and mindset for scientific research](../claims/three-factors-significantly-higher-post-intervention.md) [+M] — measured as an outcome of the instruction studied
 - [In the Vaccination scenario, involving a core idea related to genetic variation, students' perceived self-efficacy towards cognitive and problem-solving skills was significantly higher after the intervention](../claims/vaccination-scenario-boosted-problem-solving-self-efficacy.md) [+M] — measured as an outcome of the instruction studied
 - [PBL is more effective than lecture-based learning for problem-solving and self-learning skills in undergraduate medical education](../claims/pbl-superior-problem-solving-self-learning.md) [+M] — measured as an outcome of the instruction studied
+- [The SciPreneur skill aspects of critical thinking, problem-solving, communication, collaboration, observation, and creativity could be improved through CEL-BaDiS Up activities](../claims/scipreneur-aspects-improved-celbadis.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

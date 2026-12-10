@@ -49,3 +49,4 @@ Self-reported open-ended responses from 58 of 71 participants, coded qualitative
 - [Teachers rated all five evaluated aspects of the TTPGE positively, with theme means between 5.60 and 5.82 on a 6-point scale](ttpge-positive-ratings-all-themes.md) — a broader claim this one bears on
 - [Teachers rated the instructors' field-related and pedagogical qualifications very positively (M = 5.72 and M = 5.82)](ttpge-instructor-qualifications-positive.md) — related
 - [Guidance and Development Policy Instruments Are Individually Insufficient for Instructional Change](guidance-development-instruments-insufficient-alone.md) — related
+- [Teachers in both conditions reported accurate and positive beliefs about 2e and CLED students from the onset of the study](teachers-baseline-accurate-positive-beliefs-2e-cled.md) — related

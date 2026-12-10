@@ -47,6 +47,7 @@ For students with low motivation, the teacher experts recommended engagement-ori
 - [Creative Writing](creative_writing.md)
 - [Refine digital escape rooms with adaptive difficulty, clear feedback and instructions, and collaborative gameplay](escape-room-design-refinements-strategy.md)
 - [Study effort regulation in real-world, personally relevant contexts over longer timeframes, including via ecological momentary assessment](study-effort-regulation-real-world-contexts.md)
+- [Integrate real-world tasks into escape rooms to link course knowledge with daily life](integrate-real-world-tasks-in-escape-rooms.md)
 
 ## Examples
 -

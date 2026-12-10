@@ -69,3 +69,4 @@ Gender was included in the dominance models because it had a significant effect 
 - [Additional aptitude measures (HS GPA, standardized test scores) narrow but do not eliminate gendered performance differences](covariates-do-not-explain-gpd.md) — related
 - [At baseline, teachers rated girls higher on social skills and boys higher on problem behaviors, including internalizing problems](preschool-gender-differences-social-skills-baseline.md) — related
 - [Girls outperformed boys on the Vocabulary of Emotions Test at all three timepoints and showed better emotional understanding on the Test of Emotional Understanding](girls-outperform-boys-vet-teu.md) — related
+- [Girls outperformed boys in overall academic achievement in the study sample](girls-outperformed-boys-overall-achievement.md) — related

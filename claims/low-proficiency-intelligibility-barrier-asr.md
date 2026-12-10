@@ -52,3 +52,5 @@ From the interview analysis in the Results and discussion section: some particip
 - [Interviews reveal ESL learners valued ASR for bypassing orthography and grammar concerns, pronunciation practice, self-efficacy, and user-friendly voice commands](interviews-asr-ease-and-speaking-benefits.md) — related
 - [Low- and intermediate-proficiency students report higher perceived usefulness, ease of use, and satisfaction for AI-assisted English tools than high-proficiency students](proficiency-group-acceptance-differences.md) — related
 - [Pre-deep-learning speech recognition was markedly less accurate on non-native speech, undermining automated oral feedback for learners, as the article reports citing prior studies](asr-accuracy-drop-non-native-learner-speech.md) — related
+- [ASR recognition accuracy is degraded by testing environment and network conditions, per learner reports](asr-recognition-environment-network-limits.md) — related
+- [Learners perceive ASR scoring as more objective and fair than teacher assessment](asr-scoring-perceived-objectivity.md) — related

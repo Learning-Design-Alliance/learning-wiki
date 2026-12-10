@@ -19,7 +19,7 @@ sources:
 # Support Early Language Development
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 29 claims (20 for, 6 mixed, 3 against) · 30 studies (10 quant-synthesis, 7 causal, 6 review, 5 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 8 of 30 report an effect size · 23 claims rest on one study
+> **Evidence** · 30 claims (21 for, 6 mixed, 3 against) · 31 studies (10 quant-synthesis, 8 causal, 6 review, 5 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 9 of 31 report an effect size · 24 claims rest on one study
 
 ## Conditional relationship
 
@@ -133,6 +133,7 @@ Claims bearing on the page that were read but not used as core evidence above.
 - [Teacher vocabulary used in related turns (following the child's lead) is more strongly related to child within-session vocabulary use than vocabulary in any utterance](../claims/related-turns-stronger-vocabulary-relation.md) [+W] — attached 2026-11-01 from Ragan H. McLeod et al. (2019), which proposed "Teach vocabulary in play contexts by following the child's lead and using vocabulary supports"; tests this page's relationship.
 - [Teacher use of vocabulary support strategies during EMT play sessions is significantly related to child target word use within the session](../claims/vocabulary-supports-related-child-target-tokens.md) [+W] — attached 2026-11-01 from Ragan H. McLeod et al. (2019), which proposed "Teach vocabulary in play contexts by following the child's lead and using vocabulary supports".
 - [Treatment intensity moderated child performance: ADR in only one setting promoted higher achievement in language while ADR in both settings promoted higher achievement in early literacy](../claims/adr-treatment-intensity-moderates-language-literacy-outcomes.md) [+W] — attached 2026-12-02 from Cevriye Ergül et al. (2016), which proposed "Match the number of dialogic reading implementation settings to the targeted outcome domain".
+- [One year after the program, RRR children used more dialogue in their story retellings than control children (g = 0.68)](../claims/rrr-one-year-dialogue-quality-benefit.md) [+M] — attached 2026-12-10 from Reese et al. (2023), which proposed "Combined interactive reading with post-reading elaborative reminiscing at increasing demand levels".
 
 ## Objective and learner-valued goal
 

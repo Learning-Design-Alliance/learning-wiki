@@ -52,3 +52,4 @@ Reflexive thematic analysis of four triangulated qualitative datasets (62 journa
 - [Dispositions such as openness and shared responsibility are shaped by conditions, not fixed individual traits](dispositions-shaped-by-conditions.md) — a broader claim this one bears on
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — related
 - [Permanent group membership over a six-week course may cause students to lose motivation, and rotating group members is recommended.](permanent-groups-reduce-motivation-rotation-recommended.md) — related
+- [Emerged and distributed leadership appeared alongside assigned leadership, taking the forms of substitution and distribution](emerged-distributed-leadership-substitution-distribution.md) — related

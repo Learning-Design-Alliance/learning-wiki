@@ -25,7 +25,7 @@ sources:
 # Direct Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 60 claims (32 for, 24 mixed, 4 against) · 59 studies (26 causal, 14 quant-synthesis, 12 review, 5 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 17 of 59 report an effect size · 53 claims rest on one study
+> **Evidence** · 61 claims (33 for, 24 mixed, 4 against) · 60 studies (27 causal, 14 quant-synthesis, 12 review, 5 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 18 of 60 report an effect size · 54 claims rest on one study
 
 ## Description and scope
 
@@ -121,6 +121,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Direct instruction strategy improves basic mathematics achievement of 4th- and 5th-grade students with learning difficulties compared with traditional teaching](../claims/direct-instruction-improves-math-achievement-learning-difficulties.md) [+W] — attached 2026-11-02 from Ahmad Abdulhameed Aufan Al-Makahleh (2011), which proposed "Eight-step direct instruction lesson sequence for skill mastery"; tests this page's relationship.
 - [Kindergarten teachers new to the ELM program significantly increased rates of all four evidence-based teaching practices in Year-2 relative to their Year-1 standard instruction](../claims/con-elm-teachers-increase-explicit-practices-year2.md) [+W] — attached 2026-11-03 from Doabler et al. (2018), which proposed "Embed explicit teaching practices within core mathematics programs to increase teachers' use of evidence-based practices".
 - [A 10-minute-per-lesson Direct Instruction music literacy program significantly improves Year 7 students' music literacy over one trimester](../claims/di-music-literacy-significant-improvement-year7.md) [+W] — attached 2026-11-03 from Lowe et al. (2012), which proposed "Ten-minute Direct Instruction bursts at the start of regular lessons"; tests this page's relationship.
+- [Direct instruction routine produced higher reading comprehension post-test scores than conventional teaching among third-grade students](../claims/direct-instruction-routine-improves-third-grade-reading-comprehension.md) [+M] — attached 2026-12-10 from Yaghmour et al. (2022), which proposed "Direct instruction routine: preparation, modeling, guided practice, feedback, independent practice, and procedural evaluation"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 
@@ -263,7 +264,7 @@ Direct instruction is the short-form canonical pattern for explicit explanation,
 # Explicit Teaching
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Explicit teaching is the short-form canonical pattern for clearly stating goals, demonstrating performance, and guiding practice.
@@ -287,7 +288,7 @@ Explicit teaching is the short-form canonical pattern for clearly stating goals,
 # Direct Instruction's distinctive teaching practices: scripted presentation, small groups, unison responding, signals, pacing, correction procedures, and oral reading
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 According to the article, Watkins (1988) identified the practices that distinguish Direct Instruction from more traditional approaches. The article lists them as "scripted presentation, small groups,unisonresponding,signals,pacing,correction procedures and oral reading." These lesson-level routines structure how teachers present material, how students respond, and how errors are corrected during instruction.
@@ -327,7 +328,7 @@ According to the article, Watkins (1988) identified the practices that distingui
 # Hunter's Effective Teaching Model
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Madeline Hunter combined a number of direct-instruction techniques into a single, comprehensive approach she called **mastery teaching** (distinct from the separate term "mastery learning") or the **effective teaching model** (M. Hunter, 1982; R. Hunter, 2004). Its features span before, during, and after a lesson.

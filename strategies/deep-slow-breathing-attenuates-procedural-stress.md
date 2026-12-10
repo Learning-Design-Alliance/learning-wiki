@@ -52,6 +52,7 @@ The article includes deep slow breathing (DSB) in its educational program as an 
 - [Embed practical stress-management and self-care strategies into existing daily routines](embed-wellbeing-strategies-daily-routines.md)
 - [Integrate mindfulness throughout the school day via mindful moments, pausing before reacting, and reflective norms](integrate-mindfulness-schoolwide-daily-routines.md)
 - [Include multiple observers in simulation scenarios for stressful procedures so trainees learn to manage audience-related stress](audience-observers-in-simulation-scenarios.md)
+- [Use a five-minute standardized relaxing breathing exercise (4-second inspiration, 6-second expiration) immediately after scenario briefing before high-stakes performance](five-minute-pre-scenario-relaxing-breathing-strategy.md)
 
 ## Examples
 -

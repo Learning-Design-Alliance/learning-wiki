@@ -72,3 +72,4 @@ Orthogonal contrasts on the same four-group comparison confirmed the FT advantag
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
 - [Probability of notable grades is substantially higher under flipped classroom methodology](flipped-classroom-notable-grade-odds.md) — related
 - [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
+- [Flipped and traditional groups do not differ in educational material development scores](flipped-classroom-no-material-development-difference.md) — related

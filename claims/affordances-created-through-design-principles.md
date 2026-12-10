@@ -49,3 +49,4 @@ The editors' organizing argument for the issue, stated at the outset as a take-h
 - [Without attention, educational innovations tend to exacerbate rather than reduce learning gaps between well-off and lower-resourced individuals](educational-innovations-exacerbate-learning-gaps-without-attention.md) — related
 - [Computer-supported collaboration can promote important cognitive results among kindergarten students when properly structured](kindergarten-cscl-cognitive-results-structured.md) — related
 - Special-issue frameworks argue for design-thinking-based and originary theory development in learning design and technology — related
+- [Collaboration skills can be applied and cultivated among students through project-based learning](pbl-cultivates-collaboration.md) — related

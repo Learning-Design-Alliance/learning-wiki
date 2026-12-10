@@ -49,6 +49,7 @@ The article proposes haptic technologies as an alternative or complement to audi
 - [Refine tactile properties of 3D-printed simulators by adjusting photopolymer resin formulations](refine-tactile-properties-resin-formulation-adjustment.md)
 - [Future VR-NRP development: add tactile feedback, target rural access, and adapt the environment to CPR and ACLS training](vr-nrp-future-directions-tactile-rural-cpr-acls.md)
 - [Integrate 3D-printed biomimetic phantoms into VR/MR environments to create a 'see–feel–do' training continuum](integrate-3d-printed-phantoms-vr-mr-continuum.md)
+- [Use haptic devices and direct skill interaction in future VR nursing programs](haptic-devices-future-vr-nursing-strategy.md)
 
 ## Examples
 -

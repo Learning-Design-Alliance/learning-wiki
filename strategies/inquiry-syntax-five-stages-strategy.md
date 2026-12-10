@@ -46,6 +46,7 @@ A concrete lesson recipe: run inquiry learning through the stages of "problem or
 
 - [Structured inquiry session sequence: introduction, questioning, investigation, presentations, and synthesis](inquiry-session-sequence-questioning-investigation-presentation-synthesis.md)
 - [Teach critical thinking explicitly through sequenced problem-solving stages with reading, questioning, and solution review](explicit-critical-thinking-via-pbl-stages.md)
+- [Use critical reading of scientific references after investigation to help students analyze data and draw conclusions](critical-reading-after-investigation-strategy.md)
 
 ## Examples
 -

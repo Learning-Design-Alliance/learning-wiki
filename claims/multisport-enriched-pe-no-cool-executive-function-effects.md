@@ -50,3 +50,4 @@ In the same class-randomized cross-over trial, cool executive functions were ass
 - [Enriched PE showed no differential effect on working memory updating or attention outcomes relative to traditional PE](no-differential-effect-working-memory-attention.md) — a narrower finding that bears on this claim
 - [Post-intervention ball skills, but not manual dexterity or balance, mediate the beneficial effect of enriched PE on inhibition](ball-skills-mediate-inhibition-benefit.md) — related
 - [The narrative review reports inhibition enhanced by motor skills coupled with enriched cognitive task demands, and spatial abilities and working memory enhanced more by cognitively engaging than simply aerobic activities](review-moderators-inhibition-spatial-working-memory.md) — related
+- [Enriched PE improved aiming/catching skills and inhibition more than conventional PE, but groups did not differ at post-test](enriched-pe-secondary-motor-cognitive-outcomes.md) — related

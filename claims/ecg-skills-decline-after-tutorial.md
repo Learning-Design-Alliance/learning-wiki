@@ -55,3 +55,4 @@ Randomised retention analysis with retention-tests at 2–4, 10–12, or 18–20
 - [A standalone web-based ECG tutorial significantly improves medical students' ECG interpretation test scores immediately after training](web-ecg-tutorial-improves-post-test-scores.md) — related
 - [Procedural skill performance differences grow by 0.08 SD units per month for accuracy measures and 0.06 SD units per month for speed-based and mixed measures](procedural-skill-decay-rate-per-month.md) — related
 - [TEE view-interpretation performance declined significantly from 1 week to 1 month after training in both groups](tee-retention-declines-week-to-month.md) — related
+- [The ECG interpretation advantage of the CRISP-plus-flipped-classroom group persisted at 24 weeks, although scores in both groups decreased significantly](crisp-flipped-ecg-retention-24-weeks.md) — related

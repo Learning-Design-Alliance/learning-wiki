@@ -54,3 +54,4 @@ Thematic synthesis of gaps in this conceptual review of 39 articles. The review 
 - [College leaders identify educator unfamiliarity with GenAI, lack of training infrastructure, and institutional unpreparedness as key challenges](educator-ai-literacy-professional-learning-gaps.md) — related
 - [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
 - [Parental and teacher attitudes and technology infrastructure costs are barriers to adopting games in schools](barriers-to-dgbl-adoption-attitudes-and-infrastructure.md) — related
+- [Flipped classroom implementation faces challenges of insufficient training, technology access, and teacher motivation linked to salary cuts](fc-implementation-challenges-palestine.md) — a narrower finding that bears on this claim

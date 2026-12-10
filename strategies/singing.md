@@ -67,6 +67,7 @@ Melody provides a retrieval scaffold: sung text is recalled better than spoken t
 - [Implement song education through in-class guided listening and lyric analysis plus out-of-class singing and appreciation](guided-song-education-procedure.md)
 - [Play humorous songs immediately after regular course-material listening, without follow-up questioning, to keep learners relaxed](humorous-song-after-listening-no-questions.md)
 - [Use familiar songs as mnemonic devices for practicing and memorizing vocabulary](familiar-song-mnemonic-vocabulary-practice-strategy.md)
+- [Five-week song-based vocabulary teaching sequence moving from listening enjoyment to creative lyric production](song-based-vocabulary-teaching-sequence.md)
 
 ## Examples
 - **The Alphabet Song** — the canonical case: a familiar melody carrying a 26-item arbitrary sequence, used across virtually all early-literacy curricula

@@ -61,3 +61,5 @@ Retrospective cohort comparison of exam results: 97 FC students (2021–2022) ve
 - [Pharmacology, theoretical semiology, and pathology scores rose from pre-test to post-test after e-learning in one uncontrolled pre-post study (P < 0.001)](e-learning-significant-theoretical-course-gains.md) — related
 - [Short-time chapter-based mid-semester assessments are associated with significantly higher mid-exam pass rates than long-time unit-based assessments](chapter-based-short-time-mid-exams-higher-pass-rate.md) — related
 - [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — related
+- [FC physiology teaching yields higher scores in follow-up basic medical courses (pathophysiology, pathology, pharmacology) one semester later](fc-long-term-basic-courses.md) — related
+- [Flipped classroom based on micro-video class produced significantly higher pharmacology theory test scores than traditional teaching](micro-video-flipped-classroom-higher-pharmacology-test-scores.md) — related

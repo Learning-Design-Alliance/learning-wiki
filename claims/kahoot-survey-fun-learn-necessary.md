@@ -46,3 +46,4 @@ Satisfaction survey carried out during the 10th theoretical session, answered by
 - [Students prefer Kahoot questionnaires at the end of sessions, of 5–15 minutes' length, and combined with theoretical explanation and practical exercises](kahoot-format-preferences-end-of-session.md) — related
 - [Teachers of the involved classes reported student enjoyment and stated they would reuse the course materials and Kahoot! with their pupils](teachers-reuse-intent-kahoot-materials.md) — related
 - [Students highly valued Kahoot! for ease of use, content comprehension and teacher-student interaction, but not for motivating review or debate](kahoot-student-satisfaction-profile.md) — related
+- [Sixth-grade primary students enjoyed building their own PE materials and most preferred playing with self-built rather than purchased materials](self-construction-student-enjoyment.md) — related

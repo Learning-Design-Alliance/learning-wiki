@@ -51,3 +51,4 @@ Quasi-experimental pre/post study of PLTL peer leaders in introductory biology a
 - [PLTL peer leaders show no significant overall critical thinking difference from a matched non-PLTL control group, though controls trended toward negative gains](pltl-vs-control-cctst-no-significant-interaction.md) — related
 - [Recent studies found LSAT-measured effect sizes three times smaller than CCTST-measured effect sizes for critical-thinking training](lsat-effect-sizes-smaller-than-cctst.md) — related
 - [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related
+- [One-way ANOVA confirmed the post-test difference in overall critical thinking in favor of the interventional group](anova-confirms-posttest-difference.md) — related

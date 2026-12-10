@@ -13,7 +13,7 @@ generated:
 # Classroom Space and Procedural Design
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 17 claims (10 for, 7 mixed) · 28 studies (9 review, 5 causal, 5 qualitative, 3 quant-synthesis, 3 associational, 3 theoretical), `q1`–`q4` · 4 of 28 report an effect size · 13 claims rest on one study
+> **Evidence** · 18 claims (10 for, 7 mixed, 1 against) · 30 studies (9 review, 7 causal, 5 qualitative, 3 quant-synthesis, 3 associational, 3 theoretical), `q1`–`q4` · 4 of 30 report an effect size · 13 claims rest on one study
 
 ## Conditional relationship
 
@@ -127,6 +127,7 @@ Claims this page cited before it was rewritten, and one found while rewriting, t
 - [Strict AI prohibitions can intensify students' moral conflict without preventing AI use](../claims/strict-ai-prohibition-intensifies-moral-conflict.md) [~W] — one interviewed student; used above only in the row on rules about AI use. Bears weakly on rule design (a rule learners will not keep).
 - [Physical environment elements — sunlight, nature views, temperature, and lighting — affect learning](../claims/physical-environment-affects-learning.md) [+M] — a review reporting that sunlight and views of nature boost achievement, well-being and behaviour; bears on choosing and arranging a room, not on procedures.
 - [Rigid pacing guides push teachers toward teacher-centered lessons](../claims/pacing-guides-force-teacher-centered-lessons.md) [~W] — an argument cited in a policy report (q1); bears on the pacing step only as a teacher-side pressure.
+- [Boys in fixed classrooms report significantly fewer internalizing problems and emotional symptoms than boys in flexible classrooms](../claims/fixed-seating-better-boys-mental-health.md) [-M] — attached 2026-12-10 from Bluteau J et al. (2022), which proposed "Prepare students for flexible seating change and support those needing coping strategies"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

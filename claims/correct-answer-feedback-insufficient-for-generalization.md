@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In Study 1's exploratory model, correct-response feedback was significantly less effective than lecture for generalization (.36 SD difference). [→ Michael W. Asher & Paulo F. Carvalho 2026](#michael-w-asher-paulo-f-carvalho-2026)

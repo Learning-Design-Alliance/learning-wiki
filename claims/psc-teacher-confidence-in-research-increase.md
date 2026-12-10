@@ -49,3 +49,4 @@ Pre/post survey evaluation of PSC II teachers scored on a 5-point Likert scale, 
 - [Undergraduate mentors' self-rated self-efficacy toward research skills (d = 1.5) and research understanding (d = 2.2) rose from pre-test to post-test in PSC II, in one uncontrolled pre-post study](psc-mentor-research-self-efficacy-increase.md) — related
 - [Undergraduate mentors in the PSC showed statistically significant increases in research knowledge, confidence, and collaboration-related skills](psc-undergrad-mentor-gains.md) — related
 - [After the PSC Summer Camp, 85% of participants reported increased understanding and competency, with 80% feeling part of a team](psc-summer-camp-understanding-gains.md) — related
+- [One reviewed study reported a medium effect of mentoring on students' self-efficacy post-scores; most studies reported no effect sizes](mentoring-medium-effect-self-efficacy-grogan-mcconnell.md) — related

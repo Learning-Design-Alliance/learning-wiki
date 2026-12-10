@@ -63,3 +63,4 @@ Observational analysis of SNAPP visualisations of discussion-board interactions 
 - [Moving the activity to an online forum with task-based prompts produced no student-to-student interaction and an assessment-centered discussion](online-forum-implementation-no-interaction-assessment-centered.md) — reports the opposite
 - [The article reports, citing prior work, that asynchronous forums and discussion boards can cause too much interaction, student overload, dissatisfaction, and backwardness](asynchronous-forums-overload-dissatisfaction.md) — related
 - [Posting quantity does not reflect the cognitive quality of online discussion](posting-quantity-does-not-reflect-cognitive-quality.md) — related
+- [Online groups transition more quickly to smaller-group or individual work with minimal discussion during integration, unlike face-to-face groups](online-task-sharing-smaller-units.md) — related

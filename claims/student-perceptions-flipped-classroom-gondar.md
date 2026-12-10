@@ -61,3 +61,4 @@ Descriptive survey of the 50 flipped classroom students using a validated 5-poin
 - [Technology-enhanced pre-instructional peer assessment helps students prepare for new content acquisition in the following lesson, per students' perceptions](pre-instructional-peer-assessment-prepares-content-acquisition.md) — related
 - [Most students in a large numerical analysis class reported that clicker questions helped them better understand lecture material](clickers-improve-perceived-understanding-numerical-analysis.md) — related
 - [Students valued the flipped classroom positively (6.2) and the follow-up sessions (6.4) but preferred traditional teaching](student-satisfaction-flipped-physics.md) — reports the opposite
+- [Experimental-group students reported that the flipped classroom advanced self-efficacy and supported learner engagement](fc-students-report-engagement-self-efficacy.md) — related

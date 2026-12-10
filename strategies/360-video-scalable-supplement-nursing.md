@@ -61,6 +61,7 @@ The authors recommend that "screen-based 360° contextual simulation videos may 
 - [Sequence 360-degree NRP video first as a refresher, then the VR simulation, and offer both as adjuncts to in-person NRP training](sequence-360-video-then-vr-simulation-nrp.md)
 - [Deliver training as self-paced, mobile-accessible modules at learners' convenience](self-paced-mobile-accessible-modules.md)
 - [Use a 360° VR video of a surgical procedure as a low-cost alternative or preparation when in-person attendance opportunities are limited or unpredictable](360-vr-video-alternative-limited-procedure-attendance.md)
+- [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
 
 ## Examples
 -

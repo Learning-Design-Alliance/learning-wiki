@@ -85,6 +85,8 @@ The authors recommend integrating well-designed VSGs into nursing education as p
 - [Expand interactive simulation methods such as virtual patient and peer simulation in nursing education for communication-skill topics](expand-virtual-patient-and-peer-simulation-nursing-communication-topics.md)
 - [Implement E-learning in pharmacology as a blended complement to didactic teaching, attending to self-directed learning dimensions, IT access and user support](blended-elearning-complement-didactic-pharmacology.md)
 - [Use virtual patient tools to complement face-to-face teaching, especially when face-to-face opportunities are limited](vp-complement-face-to-face-teaching-strategy.md)
+- [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
+- [Use virtual training as a complement or alternative to in-person training for staff who cannot attend face-to-face courses](virtual-training-complement-for-non-attenders.md)
 
 ## Examples
 -

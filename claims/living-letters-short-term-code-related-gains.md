@@ -56,3 +56,4 @@ Complex Samples Analyses (General Linear Model) in an RCT of 110 at-risk kinderg
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) — related
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — a broader claim this one bears on
 - [Invented writing group spelled more orthographically challenging words correctly at the follow-up test](invented-writing-orthographic-spelling-followup.md) — related
+- [Spelling showed only a small differential effect, consistent with the authors' view that spelling is more challenging than reading](see-word-spelling-small-effect.md) — related

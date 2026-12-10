@@ -48,6 +48,7 @@ Within nonlinear pedagogy, the program implemented small-sided games promoting e
 
 - [Match task opposition level to player expertise: greater numerical superiority for lower-skilled players](match-opposition-level-to-skill-expertise.md)
 - [Playground Pickup Sports and Jam Sessions](playground-pickup_sports_and_jam_sessions.md)
+- [Enrich PE with progressive manipulation of environmental and task constraints plus cognitive stimulation to foster children's motor creativity](constraints-led-cognitive-stimulation-pe-strategy.md)
 
 ## Examples
 -

@@ -42,7 +42,8 @@ GeCAA's Estonian organizers "scheduled two lectures by an eminent astronomer and
 - [A post-competition survey found that GeCAA made a positive impact on participants' views of astronomy and astrophysics](../claims/gecaa-2020-survey-positive-impact-views.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use face-to-face contact with eminent role models as a CPD component to support career planning](role-model-face-to-face-cpd-strategy.md)
 
 ## Examples
 -

@@ -74,3 +74,4 @@ Null b-paths for mastery self-talk, self-defeating self-talk and self-consequati
 - [Self-regulation is the most potent personal predictor of academic achievement in Colombian adolescents](self-regulation-strongest-personal-predictor-adolescent-achievement.md) — related
 - [Motivational regulation strategies correlate positively with cognitive learning strategies but not with academic performance](mrs-cls-correlations-not-gpa.md) — reports the opposite
 - [Learning self-efficacy is positively related to academic achievement and predicts learning motivation and effectiveness](learning-self-efficacy-predicts-motivation-achievement.md) — related
+- [Motivation, sleep habits, mastery avoidance, and work avoidance are significant promising predictors of high school achievement](promising-significant-predictors-motivation-sleep-avoidance.md) — related

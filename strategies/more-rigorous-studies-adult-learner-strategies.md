@@ -41,7 +41,8 @@ The report's forward-looking recommendation is that the field conduct "more rigo
 - [There is not yet much rigorous evidence to guide decision making around instructional and support strategies for adult learners](../claims/little-rigorous-evidence-adult-learner-strategies.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Broaden reading literacy research to adults and L2 learners and develop support or intervention measures](future-reading-literacy-adults-l2-interventions.md)
 
 ## Examples
 -

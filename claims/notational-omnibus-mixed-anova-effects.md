@@ -63,3 +63,4 @@ Between-group tests of the same mixed ANOVA: linguistic background "F(1, 47.74) 
 ## Related Claims
 - [The effect of the school-based interventions on BLM children's notational knowledge was not moderated by whether their L1 transcription was alphabetic or non-alphabetic](l1-transcription-type-no-moderation.md) — related
 - [Only the 30-week PASSI intervention closed the baseline notational-knowledge gap between bilingual and monolingual preschoolers; gaps persisted after normal teaching (d = 1.21) and the 12-week dosage (d = 0.55)](passi-30-week-closed-notational-gap.md) — related
+- [The intervention effect on text quality occurs similarly across linguistic background groups (L1, 2L1, L2)](intervention-effect-independent-of-linguistic-background.md) — related

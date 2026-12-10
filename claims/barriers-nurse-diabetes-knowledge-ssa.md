@@ -61,3 +61,4 @@ The review reports barriers identified in included studies, quoting that "Barrie
 - [Nurse mentors identified knowledge gaps, resource shortages, staff hierarchy, and poor patient relationships as barriers to high-quality PE/E care in Bihar](mentor-identified-barriers-pe-e-care-bihar.md) — related
 - Lack of knowledge about the guidelines was the most frequently self-reported barrier to adequate practice in asymptomatic hyperuricemia — related
 - Most clinicians caring for febrile children lack paediatric-specific training, and resource gaps including diagnostics, equipment, staffing, and medications impede assessment and treatment — related
+- [Flipped classroom implementation faces challenges of insufficient training, technology access, and teacher motivation linked to salary cuts](fc-implementation-challenges-palestine.md) — related

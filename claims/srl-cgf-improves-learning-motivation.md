@@ -49,3 +49,4 @@ ANCOVA of posttest learning motivation (Wang & Chen questionnaire, Cronbach's al
 - [Chatbot-guided feedback SRL improved university students' meta-cognition tendency and self-regulated learning more than conventional SRL](srl-cgf-improves-metacognition-and-srl.md) — related
 - [Chatbot-guided feedback SRL improved university students' multimedia knowledge performance more than conventional SRL](srl-cgf-improves-multimedia-knowledge-performance.md) — related
 - [Chatbot-guided feedback SRL improved university students' reflection more than conventional SRL](srl-cgf-improves-reflection.md) — related
+- [Using the 4Planning app for 10 weeks increased first-year university students' self-reported self-regulated learning in virtual mode](4planning-app-increases-srl-self-report-virtual-mode.md) — related

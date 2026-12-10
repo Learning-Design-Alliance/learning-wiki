@@ -122,3 +122,4 @@ The review narrates a TeamSTEPPS study in surgical and pediatric intensive care 
 - [Prior pesticide-safety educational interventions improved farmers' knowledge and attitudes but were less successful at changing behaviour and lowering exposure risks, largely because follow-up was short](pesticide-education-improves-kap-knowledge-not-behaviour-short-followup.md) — related
 - [Simulation-based team training did not add benefits over classroom-based team training in one randomized controlled trial](simulation-team-training-no-added-benefit.md) — related
 - [Clinic teams achieved 66 % of the strategic improvement goals set after training, and no tested predictor of goal achievement was statistically significant](pronto-goal-achievement-and-predictors.md) — a narrower finding that bears on this claim
+- [FC through NPE did not improve patient safety knowledge retention relative to conventional teaching over 2 months](fcnpe-no-retention-advantage.md) — related

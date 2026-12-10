@@ -51,6 +51,7 @@ The article describes the concrete ways socio-scientific issues were integrated 
 - [Use educational discussion and debate to form ecological and moral convictions](discussion-debate-ecological-convictions.md)
 - [Virtual Argumentation strategy integrating Google Classroom, videos, sentence openers, prompt questions and instructor feedback](virtual-argumentation-strategy.md)
 - [Define and Apply Ethical Responsibility](define_and_apply_ethical_responsibility.md)
+- [Use globally relevant SSI contexts (global warming themes) to anchor chemistry instruction](global-warming-ssi-contexts-chemistry.md)
 
 ## Examples
 -

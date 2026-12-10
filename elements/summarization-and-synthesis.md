@@ -88,6 +88,7 @@ Summarization is one of the most consistently supported study strategies, but on
 **Cornell Note-Taking system** — The cue-column and summary section require learners to write a bottom-of-page summary within 24 hours, embedding summarization into routine note review.
 
 **3-2-1 exit tickets** — Learners record 3 things learned, 2 things interesting, 1 question; a brief structured summary closing a lesson.
+- [Mind mapping after reading and discussion to summarize biological concepts and support memory and creativity](../strategies/mind-mapping-after-reading-discussion-strategy.md)
 
 ## Key Sources
 - Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology. *Psychological Science in the Public Interest, 14*(1), 4–58. [doi:10.1177/1529100612453266](https://doi.org/10.1177/1529100612453266)

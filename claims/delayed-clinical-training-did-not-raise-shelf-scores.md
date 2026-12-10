@@ -51,3 +51,4 @@ Prespecified subgroup analysis comparing 37 EBC students with 31 EADC students v
 - [Clinical exposure and performance are not consistently associated with shelf exam scores](clinical-exposure-inconsistent-shelf-scores.md) — related
 - [Students reported learning clinical skills beyond the virtual rotation's scope poorly or not at all, raising questions about shelf exam validity](shelf-exam-may-miss-clinically-relevant-skills.md) — related
 - [Students perceived time allocations in the virtual rotation as appropriate, with most reporting daily or weekly use of prespecified resources](virtual-rotation-time-and-resource-perceptions-favorable.md) — related
+- [Flipped classroom and online-only instruction produce no statistically significant difference in knowledge outcomes (NBME shelf and clinical reasoning exam) in a neurology clerkship](flipped-vs-online-only-no-knowledge-difference.md) — related

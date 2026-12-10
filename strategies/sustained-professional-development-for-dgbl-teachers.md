@@ -49,6 +49,7 @@ The article recommends creating professional development opportunities for in-se
 - [Distribute stimulating teaching and learning tasks coupled with real equipment through professional development workshops for teachers](stimulating-tasks-with-real-equipment-distribution.md)
 - [Strengthen BEES training with integrated STEM courses, workshops, and technology-pedagogy integration](bees-stem-training-strengthening-strategy.md)
 - [Provide pre-service training and professional development in CAI for teachers](pre-service-and-pd-training-in-cai.md)
+- [Train L2 teachers in social media and digital literacy through pre- and in-service teacher education](l2-teacher-social-media-digital-literacy-training.md)
 
 ## Examples
 -

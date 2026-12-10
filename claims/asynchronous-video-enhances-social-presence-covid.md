@@ -67,3 +67,4 @@ The article attributes to Lowenthal et al. (2020) the report that "asynchronous 
 - [Percentage of isolated students decreased from 37% to 26% with the change to virtual context](isolated-students-decreased-virtual.md) — related
 - [Human connections with instructors and peers were the factors most tied to student satisfaction and performance in pandemic online courses](human-connection-tied-to-online-satisfaction.md) — related
 - [Socratic teaching can be accomplished virtually via combined video and audio conferencing](socratic-teaching-virtually-zoom.md) — related
+- [Video-conferencing platforms make it difficult to observe and interact with other groups, isolating in-group from out-group online](online-inter-group-isolation-boundary.md) — related

@@ -70,3 +70,4 @@ Authors' interpretation (type e): the absence of raised in-class pressure may re
 - [ChatGPT-guided PBL shifted study time toward pre-class preparation without increasing total learning time](chatgpt-pbl-shifts-study-time-total-unchanged.md) — related
 - [CBL/FC students are more satisfied with classes than LBT students without spending more preparation time](cbl-fc-satisfaction-without-extra-burden.md) — reports the opposite
 - [Flipped classroom shifts study time toward pre-class preparation and away from post-class review, with no difference in total studying time](fc-study-time-reallocation-total-equal.md) — related
+- [The micro-video flipped classroom model imposes substantially increased preparation time and pressure on both teachers and students](micro-video-flipped-classroom-preparation-burden.md) — related

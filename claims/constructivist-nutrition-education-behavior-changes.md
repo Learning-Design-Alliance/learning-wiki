@@ -61,3 +61,5 @@ Self-reported dietary behaviors by food group from the quasi-experimental study,
 - [Low-GI education used as a supplement to standard care does not diverge from current dietary recommendations](low-gi-education-supplement-not-diverging-guidelines.md) — related
 - [Foodbot Factory produced significant gains in the Vegetables and Fruits, Protein Foods, and Whole Grain Foods sub-scores, but not in the Drinks sub-score](foodbot-factory-subscore-gains-drinks-null.md) — related
 - [No between-group behavioral changes occurred, while physical activity decreased and dietary behavior improved over time in both groups](kop-no-behavioral-group-changes.md) — related
+- [Behavior changes concentrated in easily adjusted behaviors: breakfast and egg intake rose while fast food and sugary drink intake declined](board-game-behavior-change-easy-types.md) — related
+- [The board game significantly increased food intake frequency and reading food labels but not balanced intake of nutrients](board-game-behavior-gains-easy-to-adjust.md) — related

@@ -56,3 +56,4 @@ Baseline comparison in the randomized trial found "no significant differences we
 - [Before training, the two groups showed no significant differences in CPR knowledge, skill scores, or technique performance](no-pre-training-differences-between-groups.md) — related
 - [First theoretical examination scores showed no significant difference across the four training groups before intervention](baseline-theoretical-scores-equivalent-across-groups.md) — related
 - [The experimental and control groups differed significantly on pre-test scores before instruction](iwb-study-pretest-group-difference.md) — reports the opposite
+- [Before training, the experimental and control groups did not differ significantly on the baseline theoretical examination](virtual-simulation-pulpotomy-baseline-equivalence.md) — related

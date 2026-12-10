@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`–`q3` · `i1` small
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 Teaching students the specialized ways of reading, writing, and thinking within a discipline — rather than generic comprehension strategies alone — improves their ability to comprehend discipline-specific texts.
 

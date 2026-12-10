@@ -69,3 +69,4 @@ Baseline total performance time on SIMODONT compared between groups (unpaired St
 - [Mirror training using Mirrosistant improves dental students' SIMODONT mirror-operation scores compared with control training](mirrosistant-training-improves-simodont-mirror-scores.md) — related
 - [Control-group SIMODONT scores were slightly but not significantly higher from the first to the second examination after practice with a dental mirror and dentognathic model](control-mirror-practice-no-significant-gain.md) — related
 - [Dental students report positive perceptions of Mirrosistant training, especially improved direction and distance perception](student-positive-perceptions-mirrosistant.md) — related
+- [Before training, the experimental and control groups did not differ significantly on the baseline theoretical examination](virtual-simulation-pulpotomy-baseline-equivalence.md) — related

@@ -51,3 +51,4 @@ Posttest ANCOVA co-varying pretest scores in the quasi-experimental study: "a sm
 - [Aislados did not significantly improve trait emotional intelligence](aislados-no-trait-ei-improvement.md) — related
 - [Aislados did not significantly improve satisfaction with life or reduce negative affect](aislados-no-swl-or-negative-affect-improvement.md) — related
 - [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](ei-program-increases-adolescent-ei.md) — related
+- [Universal school-based mental health promotion programs show varied positive outcomes in 27 of 29 reviewed studies](school-mental-health-promotion-varied-positive-outcomes.md) — a broader claim this one bears on

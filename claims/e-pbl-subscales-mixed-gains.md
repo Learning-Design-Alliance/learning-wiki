@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Self-confidence (t = −4.50, p < 0.001) and systematicity (t = −4.011, p < 0.001) improved significantly in the experimental group relative to control. [→ Choi Young-Rim 2022](#choi-young-rim-2022)

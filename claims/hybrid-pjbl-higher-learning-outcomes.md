@@ -53,3 +53,4 @@ Nonrandomized control group pretest-posttest quasi-experiment with two classes o
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related
 - [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
+- [Project-based learning showed no significant effect on empowering SciPreneur skills in the control class](pjbl-no-significant-scipreneur-effect.md) — related

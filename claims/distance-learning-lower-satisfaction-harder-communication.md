@@ -68,3 +68,4 @@ Preference-domain survey item on session format. Students preferred synchronous 
 - [Student satisfaction with telemedicine ultrasound teaching is similar to traditional teaching, and distance formats are widely accepted by students](telemedicine-teaching-student-satisfaction-acceptance.md) — reports the opposite
 - [For ultrasound-guided venous access procedures, comparative studies show no agreement on whether distance or traditional teaching is more effective](venous-access-teaching-no-agreement.md) — related
 - [Disappearing students complicated maintaining constructivist groups in the online course](disappearing-students-online-group-work.md) — related
+- [Distance learners report similar satisfaction to face-to-face learners but nearly half cite visuospatial and connectivity difficulties](dl-suturing-satisfaction-visuospatial-difficulties.md) — reports the opposite

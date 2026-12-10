@@ -48,3 +48,4 @@ Necessity analysis in the fsQCA study of 276 undergraduates at Hebei Agricultura
 - [Academic achievement correlates positively with all five antecedent conditions in the sample](positive-correlations-five-antecedents-achievement.md) — related
 - [Three configurational pathways drive high academic achievement among Chinese undergraduates](three-configurations-high-academic-achievement.md) — related
 - [No barrier is necessary and no barrier configuration is sufficient for low AI readiness (fsQCA null result)](fsqca-no-necessary-or-sufficient-barrier-low-readiness.md) — related
+- [No single antecedent condition is necessary for improving entrepreneurial attitude in BSGs; improvement results from combinations of conditions](no-necessary-condition-attitude-improvement.md) — related

@@ -13,7 +13,7 @@ generated:
 # Mindset
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 128 claims (68 show a difference, 47 mixed, 13 no difference) · 59 studies (29 associational, 13 causal, 8 review, 5 quant-synthesis, 4 theoretical), `q1`–`q4` · 20 of 59 report an effect size · 126 claims rest on one study
+> **Evidence** · 134 claims (73 show a difference, 48 mixed, 13 no difference) · 60 studies (29 associational, 14 causal, 8 review, 5 quant-synthesis, 4 theoretical), `q1`–`q4` · 20 of 60 report an effect size · 132 claims rest on one study
 
 ## Description
 Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset holds that ability is set, a growth mindset that it can be developed. It is measured with short self-report scales. Research tests it as a predictor of achievement, as a moderator, and above all as an outcome of brief growth-mindset interventions. Large preregistered trials and meta-analyses find that the average effect of those interventions on achievement is small and concentrated in lower-achieving students in supportive settings, and that the correlation between mindset and achievement is weak.
@@ -162,6 +162,12 @@ Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset h
 - [The growth mindset intervention increased personality mindset beliefs at 3 weeks post-test, an effect that disappeared by the second follow-up](../claims/mindset-intervention-increased-personality-mindset-short-term.md) [~M] — measured as an outcome of the instruction studied
 - [The incremental-belief–achievement link is strongest in middle school and weakens across higher educational levels](../claims/educational-level-moderates-iti-link.md) [~W] — learners who differ on it differ in outcomes
 - [Growth mindset shifts indirectly predicted higher final 10th-grade averages, though the total effect on grades was not significant](../claims/mindset-indirect-effect-grades.md) [~W] — learners who differ on it differ in outcomes
+- [Fixed mindset predicts performance goals and growth mindset predicts mastery goals (Study 1)](../claims/mindset-predicts-goal-orientation-study1.md) [+M] — learners who differ on it differ in outcomes
+- [Growth-mindset learners who perform self-compassion perceive the task as more difficult (Study 2)](../claims/self-compassion-hurts-growth-mindset-perceived-difficulty.md) [+M] — an instructional effect differs with it
+- [Growth-mindset learners who self-reflect show the highest performance, with a marginally significant interaction (Study 2)](../claims/self-reflection-benefits-growth-mindset-performance.md) [~M] — an instructional effect differs with it
+- [Self-compassion helps fixed-mindset learners cope with failure and increases intention to review errors (Study 2)](../claims/self-compassion-helps-fixed-mindset-coping.md) [+M] — an instructional effect differs with it
+- [Self-reflection lowers fear of negative evaluation for growth-mindset learners but raises it for fixed-mindset learners (Study 1)](../claims/self-reflection-mindset-fear-negative-evaluation-interaction.md) [+M] — an instructional effect differs with it
+- [Self-reflection worsens performance and perceived self-competence for fixed-mindset learners in an experimental task (Study 2)](../claims/self-reflection-harms-fixed-mindset-performance.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Do growth-mindset interventions raise achievement, and for which learners and in which settings?* [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](../claims/growth-mindset-improves-achievement.md) [+S]

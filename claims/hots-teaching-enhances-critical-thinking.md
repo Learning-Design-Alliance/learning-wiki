@@ -61,3 +61,4 @@ Longitudinal case study with a pre-, post-, and post–post experimental design 
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](traditional-teaching-no-critical-thinking-gain.md) — related
 - [Metacognitive strategies show a high effect size of ES = 0.69 on student achievement](metacognitive-strategies-high-effect-size.md) — related
 - [No significant group differences on the higher-order (Task 3) assessment, with the control group showing the best performance](no-group-differences-task3-assessment.md) — reports the opposite
+- [Flipped classroom implementation improves grade 9 students' critical thinking skills relative to traditional instruction](fc-improves-grade9-critical-thinking.md) — a narrower finding that bears on this claim

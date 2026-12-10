@@ -74,3 +74,4 @@ Internal consistency was examined using Cronbach's alpha. Values were acceptable
 - [The BSEC demonstrates good reliability: subscale Cronbach's alphas of .79–.90, total alpha of .82, and test-retest ICC of .92](bsec-reliability-alpha-icc.md) — related
 - [The 8-item DialogPR shows acceptable-to-good internal consistency (Cronbach's alpha = 0.82) and SEM = 2.0 in a combined sample of 49 mother-child dyads](dialogpr-internal-consistency-alpha-082.md) — related
 - [Test-retest reliability of the EBMQ was mixed, with most items showing good or fair correlations but some low](ebmq-test-retest-reliability-mixed.md) — related
+- [The ECAQ general factor shows excellent internal consistency and good one-month test-retest reliability](ecaq-reliability-omega-icc.md) — related

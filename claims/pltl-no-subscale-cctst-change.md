@@ -70,3 +70,4 @@ Nonparametric between-group tests (used because sub-scale distributions were non
 - [Overall critical thinking scores did not significantly change from pre-test to post-test in either group](integrated-training-no-critical-thinking-gain.md) — related
 - [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related
 - [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](4c-critical-thinking-aspect-pattern.md) — related
+- [The training program improved four of five critical thinking subtests (identifying assumptions, interpretation, discussion, deduction) but not the conclusion subtest](subtest-gains-except-conclusion.md) — related

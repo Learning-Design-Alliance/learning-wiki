@@ -51,3 +51,4 @@ Attitude scale administered only to the experimental group (N=20) after the modu
 - [Experimental-group students held positive attitudes toward the flipped classroom and agreed it enhanced communication with teacher and classmates](positive-attitudes-flipped-classroom-efl-communication.md) — related
 - [Iranian EFL learners in the flipped group held mostly positive attitudes toward flipped instruction](positive-efl-attitudes-toward-flipped-instruction.md) — related
 - [Sixth-grade students expressed positive attitudes towards the flipped classroom's effect on their science performance, with maximum agreement that it made learning easier and more motivating](grade6-students-positive-attitudes-flipped-classroom.md) — related
+- [Thai grade-six EFL students held very positive attitudes toward using digital flashcards for vocabulary learning](thai-primary-students-positive-attitudes-digital-flashcards.md) — related

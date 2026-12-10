@@ -55,3 +55,4 @@ Inferential analyses using Mann-Whitney U and Kruskal-Wallis tests across demogr
 - [Pre-course skill levels differ by professional occupation, with doctors and nurses scoring lower than operational staff on several emergency-response items](metra-course-occupation-subgroup-differences.md) — related
 - [AMD knowledge differs by professional title on five items, with family medicine specialists demonstrating higher knowledge than general practitioners and residents](amd-knowledge-differs-by-professional-title.md) — a narrower finding that bears on this claim
 - [Only complications knowledge differed significantly by ED experience, with the <1-year group scoring lower than the 1–2-year group](complications-knowledge-differs-by-experience.md) — related
+- [Item-level post-test results show significant intervention-group advantages on specific knowledge, confidence, and ability items in all three learning areas](whatsapp-item-level-significant-improvements.md) — related

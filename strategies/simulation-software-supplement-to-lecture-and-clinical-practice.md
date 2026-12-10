@@ -53,6 +53,7 @@ The article concludes that nursing educational software should be layered on top
 - [Integrate e-learning and game-based approaches into nursing education to leverage the strengths of both methods](integrate-elearning-and-game-based-nursing-education.md)
 - [Integrate simulation-based education into traditional lecture-based teaching during the clinical apprenticeship phase of medical imaging courses](integrate-sbe-into-tbe-clinical-apprenticeship-phase.md)
 - [Adopt practical training scenario simulation teaching in teaching-hospital internships while managing preparation burden via standardized case templates or digital platforms](adopt-scenario-simulation-manage-preparation-burden.md)
+- [Augment technology-based phonics tools with additional methods for English-inconsistent graphemes and English-specific phonemes for bilingual learners](augment-phonics-apps-bilingual-challenges.md)
 
 ## Examples
 -

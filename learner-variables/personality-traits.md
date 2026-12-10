@@ -13,7 +13,7 @@ generated:
 # Personality Traits
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 202 claims (132 show a difference, 44 mixed, 26 no difference) · 96 studies (53 associational, 18 review, 11 causal, 9 quant-synthesis, 5 theoretical), `q1`–`q4` · 34 of 96 report an effect size · 202 claims rest on one study
+> **Evidence** · 203 claims (132 show a difference, 44 mixed, 27 no difference) · 97 studies (53 associational, 18 review, 11 causal, 10 quant-synthesis, 5 theoretical), `q1`–`q4` · 34 of 97 report an effect size · 203 claims rest on one study
 
 ## Description
 Personality traits are relatively stable individual differences, most often measured on the Big Five dimensions. For learning, conscientiousness (being organised, persistent and self-controlled) is the trait most consistently associated with achievement, and openness (curiosity, breadth of interests) the second; agreeableness, extraversion and neuroticism show little association. Traits correlate with other variables here, such as [self-regulation](self-regulation.md) and [need for cognition](need-for-cognition.md).
@@ -240,6 +240,7 @@ Personality traits are relatively stable individual differences, most often meas
 - [Personality traits correlate with GPA: openness, agreeableness and conscientiousness positively, neuroticism negatively, per the review's report](../claims/personality-traits-correlate-with-gpa.md) [+M] — learners who differ on it differ in outcomes
 - [Individual factors — Big Five personality traits and coping strategies — differentially moderate burnout](../claims/individual-factors-moderate-burnout.md) [~W] — an instructional effect differs with it
 - [Among high-GPA students, the short-term amotivation reduction was driven by low-Grit students, whose amotivation dropped by almost 40% at the first post-test](../claims/low-grit-students-drove-short-term-amotivation-drop.md) [+M] — an instructional effect differs with it
+- [Eight tested determinants, including cognitive ability, conscientiousness, gender, and performance-avoidance, show no significant meta-analytic effect on achievement](../claims/nonsignificant-determinants-personality-cognitive-ability.md) [-W] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

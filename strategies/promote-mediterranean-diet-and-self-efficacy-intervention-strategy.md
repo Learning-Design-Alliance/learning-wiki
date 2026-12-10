@@ -54,6 +54,7 @@ Based on the longitudinal findings, the authors conclude that "education interve
 - [School-based nutrition education, healthy food provision and smoking-prevention sessions to support adolescent achievement](school-nutrition-education-smoking-prevention-strategy.md)
 - [Deliver intervention programs within the educational context to improve healthy dietary and physical activity habits of adolescents](school-based-healthy-habits-intervention-programs.md)
 - [Universities should deliver targeted multidimensional interventions — food security programs, nutrition education, and psychosocial support — for socially and nutritionally vulnerable student profiles](targeted-multidimensional-nutrition-support-interventions.md)
+- [Implement self-efficacy-enhancing interventions and avoidance-reduction discussions to support high school achievement](self-efficacy-enhancing-interventions-strategy.md)
 
 ## Examples
 -

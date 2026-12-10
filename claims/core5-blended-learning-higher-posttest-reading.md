@@ -50,3 +50,4 @@ Quasi-experimental ANCOVA with 2217 treatment and 1504 control students in kinde
 - [A treatment school serving 80% free/reduced-price lunch students showed reading gains nearly identical to the whole treatment group](core5-promising-effects-low-ses-students.md) — related
 - All three instructional groups improved from pretest to posttest, with the blended learning group showing the highest mean gain score — related
 - [The experimental and control groups differed significantly in reading performance before the treatment](pretest-group-difference-pkbm-reading.md) — related
+- [Core5 use as a Tier 1 supplement produced a small, statistically significant improvement in MAP Growth Reading scores among elementary students with reading or language-based disabilities](core5-map-gains-reading-disabilities.md) — related

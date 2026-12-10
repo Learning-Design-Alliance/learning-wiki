@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 theoretical `r2` · `q2`–`q3` · n=309 eleventh-graders in 103 triads (50 ill-structured, 53 well-structured), 7 schools
-> **Currency** · newest study 2008 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a randomized study of 309 eleventh-graders in 103 triads, students whose groups had worked without help on ill-structured kinematics problems by text chat outperformed students from groups given the same problems in well-structured form, on an individual well-structured post-test (χ² = 22.82, p < .001) and on a later ill-structured post-test with new concepts (χ² = 27.21, p < .001). [→ Kapur 2008](#kapur-2008)

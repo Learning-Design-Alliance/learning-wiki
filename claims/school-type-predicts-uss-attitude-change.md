@@ -52,3 +52,4 @@ Univariate follow-up to the MANOVA on the 10-item Environmental Protection Scale
 - [Test condition did not affect pre-post learning-outcome differences, but school type was a significant factor in the multivariate model](school-type-significant-condition-not.md) — related
 - [The VR application did not increase students' interest in biodiversity, and only the academic-track control group showed a significant interest increase](vr-did-not-increase-interest.md) — related
 - [A brief VR Moon-phases activity did not affect students' environmental attitudes compared with desktop and hands-on conditions](vr-no-effect-environmental-attitudes.md) — related
+- [A four-week self-construction-of-materials PE intervention produced no significant change in primary students' pro-environmental attitudes](self-construction-pe-no-attitude-change.md) — related

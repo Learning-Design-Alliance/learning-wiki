@@ -40,7 +40,8 @@ Based on the finding that the cloze approach was superior to conventional instru
 
 
 ## Related Strategies
-- 
+
+- [Encourage early childhood and Arabic language teachers to implement the direct instruction routine in teaching reading skills](encourage-teachers-implement-direct-instruction-routine.md)
 
 ## Examples
 -

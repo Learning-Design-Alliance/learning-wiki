@@ -74,6 +74,7 @@ Culturally responsive teaching improves engagement and achievement when cultural
 - [Use a vernacular-language anchor character to state objectives and guide learners](vernacular-anchor-objectives-strategy.md)
 - [Incorporate student cultural identities and perspectives into course content to build personal relevance](incorporate-cultural-identities-personal-relevance.md)
 - [Integrate Islamic values into science lessons by inserting relevant Qur'an/Hadith verses, revealing benefits of Islamic worship, and demonstrating Allah's power in natural objects](insert-verses-reveal-worship-benefits-demonstrate-majesty.md)
+- [Invite community professionals (clerics) into inquiry lessons to connect subject matter with religious character values](invite-community-professionals-into-inquiry-lessons.md)
 
 ## Examples
 - **Funds of Knowledge project (Moll et al., Tucson, AZ)** — Teachers visited students' households, documented community knowledge (farming, mechanics, carpentry), and built math and literacy lessons around those practices.

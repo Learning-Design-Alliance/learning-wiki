@@ -49,3 +49,4 @@ Hierarchical logistic regression on children below a good level of development i
 - [Children with EAL are more likely than monolingual peers with comparable reception-year English proficiency to meet Year 2 curriculum targets](eal-more-likely-on-target-year2.md) — related
 - [Children with EAL and monolingual peers with comparable English language proficiency are equally likely to achieve a good level of development in reception year](eal-equal-gld-reception.md) — related
 - [Before language proficiency is considered, children with EAL show lower attainment than monolingual children, but all effects are small and progression is equal](raw-eal-attainment-gap-small.md) — reports the opposite
+- [For the whole cohort, neurocognitive measures predict literacy gains over the school year, but receptive vocabulary predicts literacy only for children without English as an Additional Language](vocabulary-predicts-literacy-only-non-eal.md) — related

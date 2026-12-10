@@ -50,3 +50,4 @@ The review's synthesis of challenges reported in the eWIL literature: partner ac
 - Only 3 of 22 reviewed studies examine technology-blended delivery of WIL, and 4 examine fully technology-based WIL — related
 - [Technology can remove geographical barriers and allow rural and external students to engage in WIL activities](ewil-removes-geographical-barriers.md) — related
 - [Synchronous and asynchronous communication technologies are commonly employed to support communication between students, industry partners and teaching staff during WIL](communication-technologies-support-wil.md) — related
+- [Social marketing plans developed in the course were implemented by community partners beyond the classroom, regardless of delivery mode](esl-impact-beyond-classroom.md) — related

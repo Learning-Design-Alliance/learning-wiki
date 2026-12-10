@@ -49,6 +49,7 @@ The authors recommend building on the inquiry learning model by making regulatio
 ## Related Strategies
 
 - [Teach Self Regulation Strategies](teach-self-regulation-strategies.md)
+- [Use inquiry-based learning starting from children's everyday experiences](stem-inquiry-based-learning-strategy.md)
 
 ## Examples
 -

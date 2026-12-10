@@ -77,3 +77,5 @@ Baseline comparison of the two intact classes before treatment: control M=5.730 
 - [Before treatment, the flipped and non-flipped groups showed no significant difference in grammatical competence or paragraph writing pretest scores.](pretest-group-equivalence-grammar-writing.md) — a broader claim this one bears on
 - [Experimental and control groups were statistically equivalent on the pre-test before the flipped classroom treatment](pretest-equivalence-flipped-groups.md) — related
 - [Internal and external locus of control groups were statistically equivalent on the achievement pretest before the flipped learning treatment](flipped-pretest-homogeneity-internal-external.md) — related
+- [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related
+- [Before training, the experimental and control groups did not differ significantly on the baseline theoretical examination](virtual-simulation-pulpotomy-baseline-equivalence.md) — related

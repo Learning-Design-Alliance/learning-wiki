@@ -54,3 +54,4 @@ The delayed delayed-post-test in week 12 (11 weeks after the first post-test) wa
 - [Experimental-group EFL students taught with working memory strategies significantly outperformed control-group students on a vocabulary post-test](wm-strategies-improve-efl-vocabulary-retention.md) — related
 - [Experimental group significantly outperformed control group on post-test vocabulary learning strategies questionnaire total score](experimental-group-outperformed-control-vls-posttest.md) — related
 - EFL students using Web 2.0 learner-created content scored significantly higher on a vocabulary post-test than a lecture-based control group — related
+- [Song-based instruction significantly improved EFL learners' vocabulary retention on a delayed post-test three weeks later](songs-improve-vocabulary-retention-delayed.md) — related

@@ -53,6 +53,7 @@ Within the questioning and communicating syntaxes, learning runs as a gallery wa
 - [Kagan Cooperative Learning Strategies](kagan_cooperative_learning_strategies.md)
 - [Building Community Through Peer Feedback in PBL](building_community_through_peer_feedback_in_pbl.md)
 - [Exhibition Of Learning](exhibition-of-learning.md)
+- [Gallery walk with seller-buyer role play for product communication](gallery-walk-seller-buyer-product-communication.md)
 
 ## Examples
 -

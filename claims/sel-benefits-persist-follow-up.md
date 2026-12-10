@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 causal `r2`, 1 quant-synthesis `r?`, 1 review `r2` · `q3`–`q4` · `i1` small
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 Students who participate in social-emotional learning (SEL) programs retain gains in skills, attitudes, and behavior after the program ends, rather than showing only immediate post-intervention effects.
 
@@ -165,3 +165,7 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [No statistically significant effects of SEL interventions for teachers were found at follow-up assessments](sel-teacher-interventions-no-significant-follow-up-effects.md) — related
 - [Greater belonging is consistently associated with more positive psychosocial outcomes](belonging-associated-positive-psychosocial-outcomes.md) — related
 - [End-of-treatment impacts of skill-targeted interventions fade substantially within months to years, according to multiple meta-analyses](skill-targeted-interventions-show-widespread-fadeout.md) — reports the opposite
+- [Effects of PSC programs persist between six months and four years after the intervention ends](psc-program-effects-persist-long-term.md) — a narrower finding that bears on this claim
+- [The adapted Skills4Life program produced no overall effects on SEL competencies or psychosocial health at post-test or follow-up in low-achieving prevocational students](s4l-no-overall-effects-low-achieving.md) — a narrower finding that bears on this claim
+- [Universal school-based mental health promotion programs show varied positive outcomes in 27 of 29 reviewed studies](school-mental-health-promotion-varied-positive-outcomes.md) — related
+- [Effects of adolescent SEL programs on self-regulation and interpersonal skills appear greater when evaluation occurs later after the intervention](sel-self-regulation-effects-greater-at-later-evaluation.md) — related

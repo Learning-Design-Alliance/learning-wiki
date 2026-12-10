@@ -53,3 +53,4 @@ Delayed posttest comparison after a two-week interval: experimental group (M=19.
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — related
 - [The authors interpret the PBL group's better retention of later-module (harder) items as evidence that authentic learning environments aid difficult vocabulary](pbl-authentic-environment-difficult-words-interpretation.md) — related
 - PBL-taught learners showed significantly higher vocabulary retention on delayed post-tests in all modules except module 3 — a narrower finding that bears on this claim
+- [Song-based instruction significantly improved EFL learners' vocabulary retention on a delayed post-test three weeks later](songs-improve-vocabulary-retention-delayed.md) — related

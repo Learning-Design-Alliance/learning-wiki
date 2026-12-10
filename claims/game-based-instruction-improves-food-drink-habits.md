@@ -54,3 +54,4 @@ ANCOVA on the 20-item food-and-drink habits questionnaire (Cronbach's α = 0.85)
 - [High intake of lemonade, sugar-sweetened soft drinks and salty snacks is associated with decreased odds of high academic achievement, mainly in girls](unhealthy-beverage-snack-intake-associated-lower-achievement.md) — related
 - [Published studies of homemade PowerPoint games show no significant performance difference between game-creating and control groups](ppt-games-no-performance-difference-studies.md) — related
 - [Model education outperformed video education on fluoride use and brushing frequency, while video was more effective in reducing unhealthy snacking](model-vs-video-differential-habit-effects.md) — related
+- [Effects differed by gender: only girls improved significantly in importance awareness, willingness to adjust, and food intake frequency, while only boys improved in self-efficacy](board-game-effects-differ-by-gender.md) — related

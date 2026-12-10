@@ -68,3 +68,4 @@ Component analysis of the primary outcome via LMM: on insertion-related items (m
 - [CI VR simulation performance improved during training but the improvement did not reach significance](ci-vr-simulator-performance-improvement-trend.md) — related
 - [CI VR simulation training showed a non-significant trend toward less need for guidance during cadaver surgery](ci-vr-training-guidance-trend-not-significant.md) — related
 - [A non-significant trend showed a longer interval from traditional training to block performance in the simulation group than the control group](longer-training-to-block-interval-simulation-group-trend.md) — related
+- [HMD-based VR simulation improves nursing students' post-intervention knowledge of Chemoport insertion surgery nursing more than handout self-learning](hmd-vrp-improves-nursing-knowledge-chemoport.md) — related

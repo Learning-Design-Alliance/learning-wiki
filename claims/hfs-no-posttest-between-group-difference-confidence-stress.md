@@ -54,3 +54,4 @@ Between-group independent-samples t-tests at posttest (two weeks after intervent
 - [Both high-fidelity simulation and case-based discussion increased medical students' self-confidence, with no significant difference between groups](hfs-cbd-equal-self-confidence-gains.md) — related
 - [The Tanner-CJM-based UGIB simulation scenario did not significantly increase nursing students' self-confidence](cjm-ugib-simulation-no-confidence-increase.md) — related
 - [No statistically significant difference emerged between emergency knowledge and performance levels at posttest in either group](no-knowledge-performance-difference-posttest.md) — related
+- [No significant group-by-time interaction for perceived learning, knowledge, academic stress, or learning flow in the AR versus textbook pilot RCT](no-group-time-interaction-pl-knowledge-stress-flow.md) — related

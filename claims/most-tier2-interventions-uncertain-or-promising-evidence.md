@@ -56,3 +56,4 @@ Systematic review of 20 studies covering 18 interventions, all meeting WWC 5.0 s
 - Tier 2 type reading interventions in grades K-3 show a moderate positive effect on not-standardized measures of foundational reading skills (mean ES = 0.62 across 33 studies). — related
 - Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49 across 63 studies). — related
 - Tier 2 type reading interventions in grades K-3 show a small to moderate positive effect on standardized language/comprehension measures (mean ES = 0.38 across 31 studies). — related
+- [Core5 use as a Tier 1 supplement produced a small, statistically significant improvement in MAP Growth Reading scores among elementary students with reading or language-based disabilities](core5-map-gains-reading-disabilities.md) — related

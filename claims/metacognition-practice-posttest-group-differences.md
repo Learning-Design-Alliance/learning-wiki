@@ -59,3 +59,5 @@ Mann-Whitney U tests of post-test Metacognitive Awareness Scale scores in a pre-
 - [Post-training reading speed differs significantly between the trained and untrained groups, which did not differ before training](between-group-speed-difference-post-training.md) — related
 - [The control group also improved significantly on most sub-dimensions, but no sub-dimension reached full development and its general developmental level did not change significantly](control-group-prepost-gains-limited.md) — related
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ metacognitive awareness](metacognitive-strategies-increased-prospective-teacher-metacognitive-awareness.md) — possibly the same claim (merge candidate)
+- [Gain scores in metacognitive ability were significantly higher for the CCMT group than the control group](ccmt-gain-scores-significantly-higher.md) — related
+- [Before the intervention, the experimental and control groups showed no significant differences in any metacognition dimension](ccmt-pretest-no-group-differences.md) — related

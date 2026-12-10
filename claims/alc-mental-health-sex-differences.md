@@ -50,3 +50,5 @@ Review synthesis of two studies using the BASC-3 questionnaire; the review repor
 ## Related Claims
 - [Effects of ALCs on physical activity are mixed, with some studies showing lower PA in ALCs than traditional classrooms](alc-mixed-physical-activity.md) — related
 - [ALC interventions have no observed effect on adiposity and no clear negative effect on musculoskeletal pain](alc-no-adiposity-effect-pain-neutral.md) — related
+- [Boys in fixed classrooms report significantly fewer internalizing problems and emotional symptoms than boys in flexible classrooms](fixed-seating-better-boys-mental-health.md) — a narrower finding that bears on this claim
+- [Fixed and flexible classroom groups show no statistically significant difference in wellbeing or mental health indicators when both genders are combined](flexible-seating-no-overall-group-difference.md) — related

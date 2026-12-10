@@ -51,3 +51,4 @@ One-way between-groups ANOVA on pre-test scores of the 86 participants found no 
 - [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
 - [Before implementation, the experimental and control groups showed no statistically significant difference in academic achievement pre-test scores](absl-social-studies-pretest-equivalence.md) — related
 - [The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881)](groups-homogeneous-placement-test.md) — related
+- [Digital flashcard instruction improved Thai primary school students' receptive word form (spelling) more than traditional teaching](digital-flashcards-improve-receptive-word-form-thai-primary.md) — related

@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r?` · `q3` · `i2` medium
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 Preparing to teach and teaching improve the tutor's own learning. (Whether tutors gain *more* than their tutees is often said but is not established by the evidence below, which does not compare the two.) Preparing to teach, explaining aloud, and responding to a learner's questions drive the tutor to organize, elaborate, and fill gaps in their own understanding.
 

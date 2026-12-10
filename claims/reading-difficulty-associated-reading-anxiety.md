@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2` · `i2`–`i3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` A history of reading difficulties is associated with greater social and non-social reading anxiety (r = 0.420 and r = 0.501), and these correlations remain large after controlling for trait anxiety. [→ Soares 2023](#soares-2023)

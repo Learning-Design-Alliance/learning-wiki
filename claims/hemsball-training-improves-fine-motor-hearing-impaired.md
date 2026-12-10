@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Experimental-group scores rose on all three Bot-2 sub-tests over the 10-week program, with printed gains of 29.4% (fine motor precision), 19.8% (fine motor integration) and 29.5% (manual dexterity). [→ Işık 2021](#isk-2021)

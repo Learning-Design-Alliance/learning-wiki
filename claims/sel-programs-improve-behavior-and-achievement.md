@@ -43,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 quant-synthesis `r?` · `q3`–`q4` · `i0`–`i1`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): SEL Programs Improve Behavior And Achievement -->
 
 School-based social-emotional learning (SEL) programs that explicitly teach self-regulation, social skills, and responsible decision-making improve students' behavioral outcomes. Their effect on academic achievement is positive but small in the 2011 synthesis (ES 0.27) and negligible in a 2025 synthesis restricted to rigorous designs (g = 0.08; 0.063 in randomised trials).
@@ -225,3 +225,4 @@ Open questions include the durability of achievement effects after programs end,
 - [Prior randomized evaluation of the 4Rs program found moderate to large positive impacts on teacher practices and small positive impacts on student outcomes](prior-4rs-rct-impacts.md) — a narrower finding that bears on this claim
 - [Cluster-randomized trials of self-regulation-targeting interventions provide a conservative experimental test of the causal role of socioemotional competence in academic achievement](cluster-randomized-trials-test-self-regulation-causality.md) — a narrower finding that bears on this claim
 - [Whole-school approaches with organizational elements improve reading outcomes; those without do not](whole-school-organizational-elements-reading.md) — related
+- [Universal school-based mental health promotion programs show varied positive outcomes in 27 of 29 reviewed studies](school-mental-health-promotion-varied-positive-outcomes.md) — related

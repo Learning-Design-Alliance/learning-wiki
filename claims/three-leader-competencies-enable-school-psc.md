@@ -52,3 +52,4 @@ Qualitative explanatory case study at an Aotearoa New Zealand secondary school u
 - Staff and parent support, recognition by the school, confidence, cohesive leader teams and time together enabled cyber leadership, while lack of staff support inhibited it — related
 - [Eight enabling factors support relationship-centered school transformation in comprehensive high school settings](enabling-factors-relationship-centered-transformation.md) — related
 - [Panelists identified communication and relationship-building as a core collaboration domain spanning multi-modal communication, active listening, and relational trust](smh-collab-communication-relationship-domain.md) — related
+- [The most effective PSC programs are interactive, use role plays, and provide structured activities guiding students toward specific goals](interactive-structured-psc-programs-most-effective.md) — related

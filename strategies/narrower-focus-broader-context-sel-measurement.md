@@ -45,6 +45,7 @@ The article's third recommendation addresses measurement practice for middle chi
 - [Sequence SEL intervention content by developmental stage, targeting skills most salient to each grade or age that serve as building blocks for later complex skills](developmentally-sequenced-sel-skills.md)
 - [Combine existing school climate instruments with theoretically aligned SEL modules rather than developing new measures](combine-climate-instruments-with-sel-modules.md)
 - [Attend to both SEL status and SEL growth when identifying students who may need supports to stay on track to graduate](use-both-sel-status-and-growth-for-early-warning.md)
+- [Evaluate SEL programs with measures of the specific skills targeted rather than broad outcome measures](measure-targeted-sel-skills-specifically.md)
 
 ## Examples
 -

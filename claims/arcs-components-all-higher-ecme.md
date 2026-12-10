@@ -75,3 +75,4 @@ satisfaction 40.86±2.71 50.17±7.34 6.51 0.001"
 - [Students in GBL and gamification conditions reported higher motivation than traditional teaching students across ARCS components](gbl-gamification-higher-motivation-arcs.md) — related
 - [Learning motivation increased significantly more for students taught reading with EBMA than for control students](ebma-increases-learning-motivation.md) — related
 - [Satisfaction is the one IMMS dimension without a statistically significant difference between video and paper case formats](satisfaction-not-significantly-different-case-format.md) — related
+- [HMD-based VR does not improve total learning motivation but raises the attention and relevance sub-domains versus handout self-learning](hmd-vrp-motivation-attention-relevance.md) — related

@@ -75,3 +75,4 @@ School-record grade comparison across trajectory groups reported in the results;
 - [Online engagement at any single time-point is not a consistent indicator of high achievement across a full program, whereas longitudinal patterns of engagement and grades forecast stable academic trajectories](single-timepoint-engagement-not-consistent-achievement-indicator.md) — related
 - Survey responses showed a sharp decline in aspiration to attend higher education, with only limited evidence of increases in determination and aspiration — related
 - STEM intention switching concentrates early in students' careers, with the share of STEM-trajectory students sharply dropping during the second year and a switching spike after the fourth quarter — related
+- [Youth STEM interest, self-efficacy, and career aspirations explain a large portion of students' pathways to STEM careers](stem-interest-explains-career-pathways.md) — related

@@ -49,3 +49,4 @@ Chi-square tests on contingency tables of bullying (Table 2) and discrimination 
 - [Differences between uniform groups in educational and psychosocial outcomes were not affected by the school vulnerability index, contrary to the study hypothesis](school-vulnerability-index-did-not-modify-uniform-outcome-differences.md) — related
 - [Most adolescents (64.1%) believe wearing a traditional uniform affects their physical activity](adolescents-perceive-traditional-uniforms-affect-physical-activity.md) — related
 - [Adolescents wearing traditional uniforms show no significant difference in academic achievement compared with those wearing sports uniforms](no-academic-achievement-difference-traditional-vs-sports-uniforms.md) — related
+- [Bullying differences between Happy Sport and control groups were significant at baseline but not at post-intervention](happy-sport-bullying-null-post.md) — related

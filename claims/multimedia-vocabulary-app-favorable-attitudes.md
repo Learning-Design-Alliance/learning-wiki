@@ -57,3 +57,4 @@ Questionnaire data from the experimental study of 80 freshmen using the multimed
 - [Student attitudes toward LLM graders became more positive over the semester, and students strongly felt a manual-review option must remain available](student-attitudes-toward-llm-graders-improved-over-semester.md) — related
 - [Students in the blog-integrated condition reported largely positive attitudes toward blog writing instruction](blog-writing-questionnaire-positive-attitudes.md) — related
 - [Junior high EFL students held both positive and negative attitudes toward multimodal input in vocabulary learning](efl-students-mixed-attitudes-multimodal-input.md) — related
+- [EFL learners held positive attitudes toward using social media, including Instagram, to support learning](positive-attitudes-social-media-efl-learning.md) — related

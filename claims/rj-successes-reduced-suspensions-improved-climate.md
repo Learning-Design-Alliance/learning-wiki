@@ -90,3 +90,4 @@ Interview findings on school climate: experts "frequently stated that the ways R
 - [Experts report there is neither a clear definition nor a widely accepted model of restorative justice in schools](no-clear-definition-or-accepted-model-of-school-rj.md) — related
 - [National school crime indicators show schools became safer as exclusionary discipline reductions were underway, with 79% of schools recording incidents in 2015-16 versus 85-89% in prior years](schools-safer-as-exclusions-declined.md) — related
 - [School exclusionary policies paradoxically worsen dropout, delinquency, and achievement](school-exclusion-paradox-worse-outcomes.md) — related
+- [WSRA based on the International Institute of Restorative Practices model improve teacher-student relationships and reduce exclusionary discipline, but one RCT found no student benefits over control](iirp-wsra-relationships-discipline-mixed-rct.md) — related

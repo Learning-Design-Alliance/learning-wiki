@@ -53,3 +53,4 @@ Cluster randomized trial of 15 rural middle schools (N = 1,460 7th graders) usin
 - [Cooperative learning significantly reduced victimization among marginalized middle school students](cooperative-learning-reduces-victimization-marginalized.md) — related
 - [Cooperative learning significantly reduced perceived stress among marginalized middle school students](cooperative-learning-reduces-perceived-stress-marginalized.md) — related
 - [Cooperative learning is associated with greater peer acceptance and cross-group friendships and has been shown to reduce bullying and perceived stress among marginalized students](cooperative-learning-promotes-inclusion.md) — a broader claim this one bears on
+- [The Learning Together Intervention improves well-being and reduces bullying, police contact and substance use in secondary schools (SIGN grade A)](learning-together-intervention-secondary-wellbeing-bullying.md) — related

@@ -57,6 +57,7 @@ The initiative paired 15 one-hour live webinars with expert presentations, count
 
 - [Community Of Inquiry](../principles/community-of-inquiry.md)
 - [Extend competition benefits beyond participants by sharing excellent works, videos, and operational guidance through open online registration](open-resource-sharing-extend-competition-benefits.md)
+- [Use moderated, self-paced WhatsApp groups with bilingual materials for continued learning of frontline healthcare practitioners](moderated-whatsapp-groups-bilingual-continued-learning.md)
 
 ## Examples
 -

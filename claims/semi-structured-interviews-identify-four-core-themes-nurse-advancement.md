@@ -52,3 +52,4 @@ Qualitative analysis of semi-structured interviews with 10 peritoneal dialysis S
 - [Two rounds of Delphi expert consultation with 22 experts demonstrate significant consensus and refine the retraining program from 9 to 11 learning modules.](delphi-consultation-refines-retraining-program-modules.md) — related
 - [Educational needs vary by occupational group, supporting differentiated role-based training modules](fgi-role-differentiated-training-needs.md) — related
 - [Semi-structured interviews identified nurses' palliative care learning needs that informed the design of the educational sessions](interviews-informed-session-design.md) — related
+- [Qualitative interviews identified four themes in military nurses' CPD experience: motivation and barriers, professional growth, role models promoting career planning, and learning environment](four-themes-military-nurse-cpd-experience.md) — related

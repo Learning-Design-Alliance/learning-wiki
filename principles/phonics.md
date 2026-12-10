@@ -31,7 +31,7 @@ sources:
 # Phonics
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 36 claims (21 for, 9 mixed, 6 against) · 50 studies (14 quant-synthesis, 13 causal, 11 review, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 14 of 50 report an effect size · 24 claims rest on one study
+> **Evidence** · 37 claims (22 for, 9 mixed, 6 against) · 51 studies (14 causal, 14 quant-synthesis, 11 review, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 15 of 51 report an effect size · 25 claims rest on one study
 
 ## Conditional relationship
 
@@ -143,6 +143,7 @@ Now in the model: [Automatization of the phonological component through pronunci
 - [Phonics instruction has a large overall effect on the decoding skills of students with intellectual disability (g = 1.42)](../claims/phonics-large-effect-decoding-intellectual-disability.md) [+W] — attached 2026-10-21 from Sermier Dessemontet et al. (2019), which proposed "Phonics instruction for students with intellectual disability was typically delivered as systematic, direct instruction in a one-to-one format"; tests this page's relationship.
 - [Letter-speech sound integration training produced large gains in total word reading fluency in dyslexic children relative to waiting-list controls](../claims/lss-training-large-fluency-gains-dyslexia.md) [+W] — attached 2026-12-02 from Fraga González G et al. (2015), which proposed "Teach letter-speech sound correspondences explicitly before providing massive practice to automatize the mappings".
 - [Phonological-based instruction shows moderate median effects on non-word reading in primary-school EFL students, with all six comparisons significant](../claims/nonword-reading-moderate-effects-efl.md) [+W] — attached 2026-12-02 from Huo S et al. (2017), which proposed "Include phonological-based instruction in the primary EFL English curriculum to build decoding skills, while recognizing unproven transfer to real word recognition and comprehension"; tests this page's relationship.
+- [A supplementary iPad phonics program with picture-embedded cues produced greater growth in word reading and decoding than an active control in bilingual kindergarteners](../claims/see-word-reading-rct-literacy-gains.md) [+W] — attached 2026-12-10 from Beth A. O'Brien et al. (2022), which proposed "Three-level phonics lesson structure: letter-sound, word building, and storybook levels with fading picture cues"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -57,3 +57,4 @@ One-way ANOVA and t-tests on MSCS subdimension scores. Table 2 reports η² = 0.
 - [Post-intervention EBP knowledge differed by workplace and years of experience but not by age, sex, or academic qualification](ebp-knowledge-workplace-experience-differences.md) — related
 - [Age, years since graduation, weekly service hours, and daily patient load are statistically associated with EBP questionnaire categories](demographics-associated-ebp-categories.md) — related
 - [ONN competency scores differ significantly by nurse experience, training frequency, age, and education, with the largest difference for experience (d = 1.73)](onn-competency-differs-by-experience-training-age-education.md) — related
+- [Post-training PCSMN competency scores were higher than pre-training but the difference was not statistically significant](pcsmn-gains-not-significant-military-nurse-cpd.md) — related

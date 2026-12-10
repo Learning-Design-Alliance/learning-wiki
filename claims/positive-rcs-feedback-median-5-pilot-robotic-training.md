@@ -49,3 +49,4 @@ Descriptive evaluation using the RCS-developed Participant Feedback Questionnair
 - [Students rated the virtual simulation system highly across learning effectiveness, usability, instructional value, and satisfaction (means above 4.2/5; Cronbach's α > 0.80)](vs-irrigation-questionnaire-high-acceptability.md) — related
 - [Participant feedback was uniformly positive and a six-month survey provides weak evidence of skill retention and long-term impact](participant-feedback-and-six-month-retention-survey.md) — related
 - [A pilot robotic simulation course adapted from Intuitive Surgical training was successfully implemented with senior medical students](pilot-robotic-course-implemented-senior-students.md) — related
+- [Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme](military-nurse-cpd-100-percent-satisfaction.md) — related

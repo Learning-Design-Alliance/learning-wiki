@@ -56,3 +56,4 @@ The review reports Vincent et al.'s (2016) study of student opinion shifts after
 - [Adjusting for perceived school supports and safety eliminates the transgender/non-transgender school connectedness gap and halves mental health, motivation, and middle school performance gaps](supports-safety-account-transgender-disparities.md) — related
 - [Equalizing perceived supports and safety would reduce gay/lesbian/bisexual versus straight disparities in connectedness by 90-100 percent and other disparities by half](supports-safety-account-orientation-disparities.md) — related
 - [Anxiety and toxic stress from stereotypes, bullying, and exclusionary practices impede learning by preoccupying the brain with worry and fear](toxic-stress-impedes-learning.md) — related
+- [The Restorative Whole-School Approach reduces bullying and increases empathy and self-esteem in secondary schools (SIGN grade B)](restorative-whole-school-approach-bullying-empathy.md) — related

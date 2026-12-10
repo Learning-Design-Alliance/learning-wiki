@@ -54,3 +54,4 @@ Repeated-measures MANOVA of accuracy percentages on the seven reading tests foun
 - [Exposure duration decreased across training sessions, and decreased more for children informed about the training focus](exposure-duration-decreased-informed-more.md) — related
 - [Across the preclinical-to-clinical transition students become faster while cleaning quality declines — a speed–accuracy trade-off independent of training schedule](speed-accuracy-tradeoff-clinical-transition.md) — related
 - [Faster rate of learning may be negatively related to long-term retention (efficiency-effectiveness trade-off)](learning-rate-retention-tradeoff.md) — related
+- [The contrasting pattern of significant speed fluency growth without lexical accuracy improvement lends some support to Skehan's Trade-off Hypothesis in ASR-enhanced task-based language learning](asr-tradeoff-hypothesis-support.md) — related

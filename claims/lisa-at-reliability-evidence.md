@@ -68,3 +68,4 @@ Internal-structure analysis of the first simulation round (33 participants, two 
 - [CSCS total score shows high internal consistency, with most reliable variance attributable to a general factor](cscs-total-score-reliability.md) — related
 - [The PSSM shows strong internal consistency and moderate 4-week test-retest reliability in middle- and high-school students](pssm-reliability-adolescents-hagborg.md) — related
 - [RJI scores are stable across a 2-week retest, with only a small, inconsistent practice effect on Time 2 RJI scores in the experimental condition](rji-stable-across-retest-small-practice-effect.md) — related
+- [The ECAQ general factor shows excellent internal consistency and good one-month test-retest reliability](ecaq-reliability-omega-icc.md) — related

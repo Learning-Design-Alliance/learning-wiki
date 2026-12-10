@@ -90,3 +90,4 @@ Omnibus model results from the TEACHOUT analysis: "In all generalised linear mod
 - [Regular EOtC participation is associated with more daily time in MVPA, VPA and MPA than comparison classes](eotc-more-daily-mvpa-vpa-mpa.md) — a broader claim this one bears on
 - [Daily physical activity declined with age in both groups, with no significant age by group interaction](eotc-pa-declines-with-age.md) — related
 - [No differences in daily light physical activity were found between EOtC and comparison groups](eotc-no-lpa-difference.md) — related
+- [Girls were generally less active than boys during PE lessons](girls-less-mvpa-than-boys-pe.md) — related

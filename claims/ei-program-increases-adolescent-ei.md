@@ -101,3 +101,5 @@ Results of the same repeated-measures GLM analysis; the article reports a signif
 - [Aislados produced a small significant improvement in adolescent mental health (d = 0.29)](aislados-increased-mental-health.md) — related
 - [The emoTIC programme did not significantly improve adolescents' emotional intelligence (attention, clarity, repair).](emotic-no-significant-emotional-intelligence-change.md) — reports the opposite
 - [EI training reduced antisocial and criminal behaviour among secondary students](antisocial-criminal-behaviour-reduction.md) — related
+- [The EI intervention significantly improved EFL learners' perceived flow in online education relative to ordinary instruction](ei-intervention-improves-perceived-flow-online.md) — related
+- [An emotional education programme for teachers produced significant pre–post improvements in emotional intelligence factors in the experimental group, with no changes in the control group](emotional-education-programme-effective-teachers.md) — related

@@ -69,3 +69,4 @@ Confidence-building Likert item from the same survey; students rated confidence 
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Virtual labs increase confidence but cannot fully replace hands-on experimental learning](virtual-labs-cannot-replace-hands-on-learning.md) — related
 - [The author argues that combining simulations with experiments helps students see the connection between them and understand their limitations](simulation-experiment-combination-builds-connection-awareness.md) — related
+- [All experimental-group students reported the virtual simulation platform was very helpful for learning, and more than 90% liked the teaching method](virtual-simulation-pulpotomy-positive-student-feedback.md) — related

@@ -51,3 +51,4 @@ Narrative review of studies from 1998 to 2019 on health behaviors and cognition 
 - [High intake of fruit and berries is associated with increased odds of high academic achievement in girls and boys, and high vegetable intake in girls](fruit-berries-vegetable-intake-associated-academic-achievement.md) — related
 - [Consuming one or more sugar-sweetened beverages per day is associated with higher odds of poor ELA performance](sugar-sweetened-beverage-poor-ela-performance.md) — related
 - [Snacking on vegetables and fruits is associated with higher subjective academic achievement, though the association is weaker than other dietary factors](fruit-vegetable-snacks-higher-saas.md) — related
+- [Behavior changes concentrated in easily adjusted behaviors: breakfast and egg intake rose while fast food and sugary drink intake declined](board-game-behavior-change-easy-types.md) — related

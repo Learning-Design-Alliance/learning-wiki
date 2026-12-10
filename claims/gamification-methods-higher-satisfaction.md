@@ -69,3 +69,4 @@ Pairwise satisfaction comparisons in the same trial's Results section: the two g
 - [Midwifery students reported significantly greater satisfaction with the gamified training method than with the traditional lecture method](gamification-greater-satisfaction-midwifery-students.md) — a narrower finding that bears on this claim
 - [The flipped classroom alone showed no significant advantage over traditional teaching on class performance, practical assessment, or theoretical examination in this course](fcm-alone-no-advantage-over-traditional.md) — related
 - [All four teaching methods were followed by significant pre-to-post gains in learning, satisfaction and self-efficacy](all-methods-pre-post-gains.md) — related
+- [Student satisfaction does not differ overall between flipped and online-only instruction, but in-class-preferring students are less satisfied with online-only instruction](satisfaction-no-difference-except-in-class-learners.md) — related

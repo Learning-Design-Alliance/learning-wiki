@@ -73,3 +73,4 @@ Semi-structured interviews with 14 intervention-group interns, analyzed via dire
 - [Counselors rate AI feedback highly for awareness, direction, and confidence in interviews](counselor-interview-ratings-ai-feedback.md) — related
 - [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related
 - [Design thinking cultivation, interest-based goals, and knowledge integration capabilities showed good improvement and long-term learning effects](design-thinking-knowledge-integration-improvement.md) — related
+- [Qualitative interviews identified four themes in military nurses' CPD experience: motivation and barriers, professional growth, role models promoting career planning, and learning environment](four-themes-military-nurse-cpd-experience.md) — related

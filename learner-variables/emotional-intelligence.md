@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 187 claims (127 show a difference, 34 mixed, 26 no difference) · 113 studies (49 causal, 29 associational, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 40 of 113 report an effect size · 183 claims rest on one study
+> **Evidence** · 192 claims (130 show a difference, 36 mixed, 26 no difference) · 115 studies (51 causal, 29 associational, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 40 of 115 report an effect size · 188 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -231,6 +231,11 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [Undergraduate students' classroom action research competency, attitude toward research, and emotional quotient scores were significantly higher from pre-test to post-test in one uncontrolled pre-post study of STEM lesson plans (Multivariate Paired Hotelling's T-Square)](../claims/hotelling-t2-post-stem-gains-significant.md) [+W] — measured as an outcome of the instruction studied
 - [Boys in the Emotional Literacy program improved self-perceived emotional competence at both post-tests, an effect not found for girls (significant group × gender × time interaction on the ESCQ-C)](../claims/el-boys-escq-c-posttest-improvement.md) [~W] — measured as an outcome of the instruction studied
 - [No statistically significant improvement in total socio-emotional competence after the L2B intervention](../claims/l2b-no-total-sec-improvement.md) [-W] — measured as an outcome of the instruction studied
+- [A 10-week emotional intelligence intervention significantly raised EFL learners' trait EI in online classes compared with ordinary online instruction](../claims/ei-intervention-raises-efl-trait-ei-online.md) [+W] — measured as an outcome of the instruction studied
+- [Women showed significant pre-test-to-post-test differences in all three emotional intelligence factors, whereas men showed none, within the experimental group](../claims/gender-difference-programme-gains.md) [~W] — measured as an outcome of the instruction studied
+- [An emotional education programme for teachers produced significant pre–post improvements in emotional intelligence factors in the experimental group, with no changes in the control group](../claims/emotional-education-programme-effective-teachers.md) [+W] — measured as an outcome of the instruction studied
+- [Rural teachers in the experimental group showed significant pre-test-to-post-test differences in all three emotional intelligence factors, while urban teachers showed differences only in emotional perception](../claims/rural-urban-programme-gains.md) [~W] — measured as an outcome of the instruction studied
+- [Teachers with a permanent appointment showed significant pre–post differences in all three emotional intelligence factors](../claims/permanent-appointment-three-factor-gains.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

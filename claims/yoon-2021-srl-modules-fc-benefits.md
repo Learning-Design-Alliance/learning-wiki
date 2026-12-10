@@ -68,3 +68,5 @@ Review's account of Yoon et al.'s (2021) study facilitating SRL in a three-week 
 - [A theory-driven SRL learning analytics dashboard improves academic writing knowledge gains in human-AI collaborative writing](srl-lad-improves-writing-knowledge-gains.md) — a narrower finding that bears on this claim
 - [An eight-week flipped classroom procedure increased ninth graders' self-directed learning readiness relative to traditional instruction](flipped-classroom-increased-self-directed-learning-readiness.md) — related
 - [Under a flipped learning strategy, university students with internal locus of control scored significantly higher on self-regulated learning skills than students with external locus of control](flipped-srl-internal-outperforms-external.md) — related
+- [The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-self-efficacy.md) — related
+- [Experimental-group students reported that the flipped classroom advanced self-efficacy and supported learner engagement](fc-students-report-engagement-self-efficacy.md) — related

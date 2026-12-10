@@ -116,3 +116,4 @@ A scoping review of simulation-based education (SBE) for delirium recognition. I
 - [Prior ICU experience did not significantly moderate the effect of remote simulation training on knowledge scores](ventsim-subgroup-icu-experience-null.md) — related
 - [Confidence improvements with moulage are widely reported but reach statistical significance in only a minority of studies](moulage-confidence-gains-inconsistent.md) — related
 - [Within-arm competency change was significant for F2F and DGT+ but not for DGT alone](wilcoxon-within-arm-competency-change.md) — related
+- [The metaverse simulation program did not improve learning self-efficacy or learning satisfaction and confidence relative to an online lecture alone](metaverse-simulation-no-self-efficacy-satisfaction-gains.md) — related

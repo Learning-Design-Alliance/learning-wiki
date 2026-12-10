@@ -69,3 +69,4 @@ ANCOVA on the same 48-student quasi-experiment tested the gender main effect on 
 - No statistically significant difference in reading comprehension due to gender alone — related
 - [No statistically significant interaction effects by gender or socioeconomic status in improvement of geospatial skills or atmospheric science knowledge](no-gender-ses-interaction-gst-learning-gains.md) — related
 - [Gender moderated the effect of discussion group size on learning gain: the benefit of four-member groups appeared among female students only](gender-moderates-group-size-learning-gain.md) — related
+- [No statistically significant interaction between teaching method and gender on third-grade reading comprehension scores](no-method-gender-interaction-reading-comprehension.md) — related

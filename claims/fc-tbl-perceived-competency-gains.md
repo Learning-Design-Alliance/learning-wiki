@@ -71,3 +71,4 @@ Questionnaire survey of all 109 students (100% response rate, Cronbach's alpha 0
 - [TBL promoted classroom engagement but did not seem associated with better learning outcomes](tbl-engagement-not-better-outcomes.md) — related
 - [Flipped learning did not significantly improve critical thinking, problem resolution, class time (primary), content interaction (primary), or evaluation-test ratings in physical education](flipped-pe-null-critical-thinking-ratings.md) — related
 - [Majority of SPOC&TBL students reported the model improved motivation, self-directed learning, teamwork, communication and clinical thinking](spoc-tbl-students-report-eight-ability-gains.md) — related
+- [Students in the micro-video flipped classroom reported significantly higher satisfaction, learning interest, efficiency, and autonomous learning and problem-solving abilities than traditional-class students](micro-video-flipped-classroom-higher-student-satisfaction.md) — related

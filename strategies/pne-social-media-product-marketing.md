@@ -45,6 +45,7 @@ In the final Persuasion and Networking Entrepreneurship stage, students market t
 - Cel Badis Six Syntax Model
 - [Incorporate social media and emerging interactive technologies into online EBM modules to enhance connectedness and satisfaction](social-media-enhance-online-ebm-connectedness.md)
 - [Use Facebook applications to deliver Islamic Studies content with student choice of access](facebook-applications-deliver-content-student-choice-access.md)
+- [Social media marketing of student-made science products](social-media-marketing-student-products.md)
 
 ## Examples
 -

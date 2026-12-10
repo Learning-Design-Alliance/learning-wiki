@@ -54,3 +54,4 @@ Wick Katharina, Faude Oliver, Manes Susanne, Zahner Lukas, Donath Lars. (2018). 
 - [Standing desks are associated with higher academic engagement in primary-school classrooms](standing-desks-higher-academic-engagement.md) — related
 - [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) — related
 - [Three-year-olds in a public Montessori preschool had significantly higher Flanker inhibitory control task scores at post-test than at pre-test over one school year in a one-group pre-post study with no comparison group, with a large effect size](montessori-3yo-flanker-improvement.md) — related
+- [The intervention improved Stroop and flanker accuracy but not reaction speed, which improved in both groups](stroop-flanker-accuracy-improved-speed-did-not.md) — related

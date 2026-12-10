@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 143 claims (86 for, 54 mixed, 3 against) · 108 studies (54 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 30 of 108 report an effect size · 137 claims rest on one study
+> **Evidence** · 145 claims (88 for, 54 mixed, 3 against) · 111 studies (57 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 31 of 111 report an effect size · 138 claims rest on one study
 
 ## Conditional relationship
 
@@ -206,6 +206,8 @@ Claims read against this model that do not change it. Each says what it is and w
 - [Group-based game-based learning produced higher feedback, goal clarity, and social interaction flow than individual format](../claims/group-format-higher-feedback-goal-clarity-social-interaction.md) [+W] — attached 2026-12-10 from Chan K et al. (2021), which proposed "Optimize knowledge-oriented game-based learning by targeting cognitive flow dimensions, performance monitoring, and social learning in Asian tertiary contexts".
 - [Game-based learners attained a significantly higher total exam average than traditional learners in a pharmacy practice experience course](../claims/gbl-higher-total-exam-average-ppe.md) [+W] — attached 2026-12-10 from Dabbous et al. (2022), which proposed "Implement game-based learning in pharmacy practice experience courses, with activities and questions mapped to the course's intended learning outcomes"; tests this page's relationship.
 - [Higher motivation to engage in GBL, measured by the ALMAS, is associated with and prognostic of higher attainment of learning outcomes among game-based learners](../claims/almas-motivation-predicts-attainment.md) [+M] — attached 2026-12-10 from Dabbous et al. (2022), which proposed "Implement game-based learning in pharmacy practice experience courses, with activities and questions mapped to the course's intended learning outcomes".
+- [Four configurations of five antecedent conditions (teacher participation, failure, participation, flow experience, operating performance) are sufficient for improving entrepreneurial attitude in BSGs](../claims/four-fsqca-configurations-attitude-promotion.md) [+W] — attached 2026-12-10 from Chen J et al. (2022), which proposed "Design BSG courses to actively cultivate flow experience, because good flow alone can effectively improve entrepreneurial attitude even when other conditions are unfavourable".
+- [A four-week cognitively challenging physical activity game intervention improved children's design fluency performance more than regular physical education](../claims/cognitively-challenging-pa-games-improve-design-fluency.md) [+W] — attached 2026-12-10 from Kolovelonis et al. (2022), which proposed "Physical educators should systematically include cognitively challenging physical activity games in their programs to enhance children's executive functions"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

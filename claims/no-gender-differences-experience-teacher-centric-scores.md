@@ -67,3 +67,4 @@ Same survey sample (n = 43 male, n = 50 female); Mann-Whitney U test of ITTF tea
 ## Related Claims
 - [Pakistani medical and dental educators predominantly report a blended teaching approach combining information transmission and conceptual change intentions](blended-teaching-approach-medical-educators-pakistan.md) — related
 - [Female medical and dental educators score higher on student-centred teaching than male educators in Karachi, Pakistan](female-educators-higher-student-centric-scores-pakistan.md) — related
+- [Male teachers score slightly higher than female teachers in digital resources, digital pedagogy, and facilitating students' digital competence, with no differences in three other areas](sex-differences-three-dtc-areas.md) — related

@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 407 claims (311 show a difference, 56 mixed, 40 no difference) · 321 studies (106 causal, 103 associational, 37 review, 29 qualitative, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q4` · 66 of 321 report an effect size · 402 claims rest on one study
+> **Evidence** · 410 claims (313 show a difference, 57 mixed, 40 no difference) · 323 studies (108 causal, 103 associational, 37 review, 29 qualitative, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q4` · 67 of 323 report an effect size · 405 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -456,6 +456,9 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [Students at all IMA levels report that GeoGebra based teaching fosters independence and confidence through visualization and retrying tasks](../claims/geogebra-interview-student-responses-ima.md) [+M] — measured as an outcome of the instruction studied
 - [Integrating explicit self-efficacy support with calculation strategy training improved math self-efficacy among low-performing children with initially low math self-efficacy (large effect size)](../claims/integrated-se-intervention-boosts-math-se-low-se-children.md) [+M] — measured as an outcome of the instruction studied
 - [Self-efficacy shows a strong positive pooled correlation with students' mathematics learning ability in Indonesia (M* = 0.65)](../claims/self-efficacy-math-ability-indonesia-pooled-r065.md) [+M] — learners who differ on it differ in outcomes
+- [A three-way interaction of disability type, teaching self-efficacy, and student/trainee status shapes perceived self-efficacy in inclusive education](../claims/three-way-interaction-disability-self-efficacy-status.md) [~W] — an instructional effect differs with it
+- [Item-level post-test results show significant intervention-group advantages on specific knowledge, confidence, and ability items in all three learning areas](../claims/whatsapp-item-level-significant-improvements.md) [+M] — measured as an outcome of the instruction studied
+- [Student and trainee teachers with high teaching self-efficacy report more perceived self-efficacy in and more positive attitudes toward inclusive education than those with low teaching self-efficacy](../claims/teaching-self-efficacy-main-effect-inclusive-attitudes.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

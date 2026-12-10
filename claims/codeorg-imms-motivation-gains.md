@@ -71,3 +71,4 @@ Per-dimension paired t-tests on IMMS. Attention (t = -5.24), Relevance (t = -6.1
 - [AI-featured methods significantly increased motivation across all four ARCS categories for computational problem-solving activities](ai-scaffolding-computational-problems-increases-all-arcs-motivation.md) — related
 - [Primary students' self-reported computational thinking (PCTS) scores rose significantly on every dimension after an 18-lesson Code.org course, in one uncontrolled pre-post group](codeorg-pcts-gains-primary.md) — related
 - [Students rated the program's ARCS confidence component significantly lower than attention, relevance, and satisfaction](arcs-confidence-lower-than-other-components.md) — related
+- [Post-training PCSMN competency scores were higher than pre-training but the difference was not statistically significant](pcsmn-gains-not-significant-military-nurse-cpd.md) — related

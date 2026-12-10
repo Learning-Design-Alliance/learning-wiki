@@ -56,3 +56,4 @@ Quasi-experimental study of 68 boys and 68 girls; ANCOVA showed no significant g
 - No statistically significant gender difference in first graders' scientific concepts acquisition — related
 - The effect of Jigsaw teaching on scientific concept acquisition did not differ by student gender — related
 - [No statistically significant gender difference in direct achievement of scientific concepts](no-gender-difference-direct-achievement-modules-study.md) — related
+- [No statistically significant interaction between teaching method and gender on third-grade reading comprehension scores](no-method-gender-interaction-reading-comprehension.md) — related

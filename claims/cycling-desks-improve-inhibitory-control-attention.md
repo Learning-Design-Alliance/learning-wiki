@@ -82,3 +82,5 @@ Table 4 entry for Ruiter et al. (2019), a non-randomized trial in which grade-8 
 - [Standing desk use shows no meaningful group or group × time effects on inhibitory control (Eriksen flanker task)](standing-desks-no-flanker-effect.md) — related
 - [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) — related
 - [In the Stroop task incongruent block, the low-performing intervention group benefited the most from training while maintaining pre-training reaction times](stroop-lpg-int-greatest-incongruent-gain.md) — related
+- [The intervention improved Stroop and flanker accuracy but not reaction speed, which improved in both groups](stroop-flanker-accuracy-improved-speed-did-not.md) — related
+- [The waiting-list control group improved most executive function measures after receiving the intervention, except Stroop accuracy and flanker speed](waitlist-control-improved-after-intervention.md) — related

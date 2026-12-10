@@ -52,3 +52,5 @@ Post-internship professionalism comparison of 68 students (N = 30 vs N = 38) in 
 - [Students in the PBL-online group had significantly higher grade point averages in their internship semester than the traditional group, but the two groups were not equivalent at baseline](pbl-online-group-gpa-difference.md) — related
 - [Integrated online-PBL-CBL teaching improves overall Mini-CEX clinical competence but not its individual sub-dimensions](online-pbl-cbl-minicex-overall-competence-gain.md) — related
 - [Students in the blended PBL-CBL-seminar group report higher teaching-mode evaluation, internship-effect self-evaluation, and satisfaction than LBL students](blended-group-higher-questionnaire-satisfaction.md) — related
+- [Online PBL students reported a stronger sense of connectedness than traditional online students on the Classroom Community Scale](online-pbl-connectedness-higher.md) — related
+- [Online PBL students reported a stronger sense of class learning than traditional online students](online-pbl-learning-subscale-higher.md) — related

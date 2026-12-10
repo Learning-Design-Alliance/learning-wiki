@@ -133,3 +133,4 @@ Contrast finding from the same reflection analysis: when staff assumed too much 
 - [Collaboration and knowledge sharing within and beyond the school foster sustainability of educational innovations](collaboration-knowledge-sharing-sustain-innovations.md) — related
 - [Leaders providing individualized support and facilitation (time, money, resources) enhances sustainability of educational innovations](leader-individualized-support-facilitation-sustainability.md) — related
 - [In the highly open online format, students viewed other teams' work, learned adaptively, chose high-interest customized content, and collaborated in teams](open-online-format-adaptive-collaborative-learning.md) — related
+- [Emerged and distributed leadership appeared alongside assigned leadership, taking the forms of substitution and distribution](emerged-distributed-leadership-substitution-distribution.md) — related

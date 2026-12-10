@@ -60,3 +60,4 @@ Repeated measures ANOVA in a two-arm randomized controlled trial of 41 trainee t
 - [VR-trained students showed a significantly smaller gain in self-efficacy for understanding the material than control students, despite better objective performance](vr-smaller-self-efficacy-understanding-gain.md) — reports the opposite
 - [A voice-based assistant combined with a VR tool (SelVReflect) using voice-prompt constraints helped participants better understand a personal challenge and themselves](selvreflect-voice-vr-fosters-reflection.md) — related
 - [Trainees showed greater communication practice improvements than practitioners](hds-trainees-greater-communication-gains.md) — related
+- [The didactic interventions on light and color produce a positive evolution in trainee teachers' teaching self-efficacy, with large increases in the percentage of students reporting competent levels](optics-interventions-increase-teacher-self-efficacy.md) — related

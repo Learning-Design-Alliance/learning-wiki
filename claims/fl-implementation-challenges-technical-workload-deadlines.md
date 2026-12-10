@@ -57,3 +57,4 @@ Content analysis of the eight interviews; Table 1 reports all three implementati
 - [The workload and topic coverage of the first course offering were too ambitious for the average CS student, and the programming competition added undue pressure](course-workload-too-ambitious-first-offering.md) — related
 - [Piloted tools showed distinct usability trade-offs: Miro's collaboration offset by technical difficulties, Wizer.me limited by public publishing, Formative strong on analytics but weak on visual emphasis](pilot-tool-specific-usability-tradeoffs.md) — related
 - [Implementation challenges of K-12 flipped classrooms fall into three themes: student-related, faculty, and operational challenges](k12-flipped-challenges-three-themes.md) — a broader claim this one bears on
+- [The micro-video flipped classroom model imposes substantially increased preparation time and pressure on both teachers and students](micro-video-flipped-classroom-preparation-burden.md) — related

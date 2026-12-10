@@ -47,3 +47,4 @@ Feasibility observation from the descriptive-statistics section of the cross-sec
 ## Related Claims
 - [The 8-item DialogPR shows acceptable-to-good internal consistency (Cronbach's alpha = 0.82) and SEM = 2.0 in a combined sample of 49 mother-child dyads](dialogpr-internal-consistency-alpha-082.md) — related
 - [DialogPR total scores correlate positively with the validated StimQ-P READ subscale (Spearman's rho = 0.53, p < 0.001), supporting criterion-related validity](dialogpr-criterion-validity-stimq-read-rho-053.md) — related
+- [The ECAQ takes about 7 minutes per child for a teacher to complete, faster than researcher-administered tests such as the AKT or EMT](ecaq-administration-time-seven-minutes.md) — related

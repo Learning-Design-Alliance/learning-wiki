@@ -45,6 +45,7 @@ Based on the evaluation, the authors recommend concrete improvements to the TARG
 ## Related Strategies
 
 - [Complement existing writing instruction with a pre-class textual simulation plus curated reading materials and mentor forums](simulation-complement-to-writing-instruction-workflow.md)
+- [Improve the board game via an assisting app, progressive knowledge sequencing, and added character-card scenarios](board-game-improvement-strategies.md)
 
 ## Examples
 -

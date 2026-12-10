@@ -49,3 +49,4 @@ Control-variable analyses in the latent variable model of the 226-child sample. 
 - [Boys received more process praise and scored higher in 4th grade math than girls in this sample](gender-differences-process-praise-and-fourth-grade-math.md) — related
 - [Family income-to-needs at age 3 predicts both EF and ToM through age 5](income-to-needs-predicts-ef-and-tom.md) — related
 - Girls showed more SRL strategic behaviours than boys but did not outperform boys on task performance; child age correlated with metacognitive, motivational behaviours and performance — related
+- [Girls showed weak-to-moderate advantages over boys on some story retelling quality measures at follow-up](gender-differences-story-retelling-quality.md) — related

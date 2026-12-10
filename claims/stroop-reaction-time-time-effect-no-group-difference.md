@@ -53,3 +53,4 @@ GEE analysis of computerized Stroop Color word test reaction times pre/post in t
 - [Children using cycling desks showed improved inhibitory control and selective attention on some tasks](cycling-desks-improve-inhibitory-control-attention.md) — related
 - [Stroop color-word scores improved significantly during Cog-Fun intervention for all three participants](stroop-color-word-improved-cog-fun.md) — related
 - [Standing desk use shows no meaningful group or group × time effects on inhibitory control (Eriksen flanker task)](standing-desks-no-flanker-effect.md) — related
+- [The intervention improved Stroop and flanker accuracy but not reaction speed, which improved in both groups](stroop-flanker-accuracy-improved-speed-did-not.md) — related

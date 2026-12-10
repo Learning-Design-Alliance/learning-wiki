@@ -71,3 +71,4 @@ The same questionnaire administered to Grade 5 students showed CBL/FC ratings hi
 - [CBL/FC students are more satisfied with classes than LBT students without spending more preparation time](cbl-fc-satisfaction-without-extra-burden.md) — related
 - [SDH integration does not compromise theoretical knowledge, physical examination, or diagnostic analysis versus CBL alone](sdh-integration-preserves-core-clinical-knowledge.md) — related
 - [Medical students taught with combined CBL/FC outperform lecture-based peers on clinical case scenarios in nephrology bedside teaching](cbl-fc-superior-clinical-case-scenario-nephrology.md) — related
+- [Students in the FC physiology course report positive perceptions of its effect on learning, motivation and thinking skills](fc-student-positive-perceptions.md) — related

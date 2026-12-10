@@ -43,6 +43,7 @@ In each guided reflection session, the teacher reflects on their previously vide
 - [Use video-recorded simulation sessions followed by instructor-led structured self-reflection and peer review to enable reflection-on-action](video-feedback-structured-reflection-strategy.md)
 - [Accompany content teachers with a CLIL-specialist teacher using the LOCIT structure of lesson observation and critical incident feedback](locit-teacher-accompaniment-strategy.md)
 - [Use MET video feedback with novice-led think-aloud discourse in teacher education, prompting trainees to also identify positive aspects of their teaching](met-feedback-novice-led-discourse-strategy.md)
+- [Use video-recorded practical teaching episodes, selected by the pre-service teachers themselves, to stimulate reflection on inclusive teaching experiences and feelings](video-stimulated-reflection-inclusive-pe-practicum.md)
 
 ## Examples
 -

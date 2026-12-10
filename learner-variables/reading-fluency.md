@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 159 claims (101 show a difference, 30 mixed, 28 no difference) · 98 studies (51 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 26 of 98 report an effect size · 157 claims rest on one study
+> **Evidence** · 161 claims (102 show a difference, 30 mixed, 29 no difference) · 99 studies (52 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 26 of 99 report an effect size · 159 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -211,6 +211,8 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Reading-speed improvement after ICT was not associated with IQ in children with dyslexia](../claims/ict-exp1-iq-speed-increase-null.md) [-M] — measured as an outcome of the instruction studied
 - [Reading speed for text, words and non-words rose from pre-test to post-test after seven months of Integrated Cognitive Training in children with dyslexia, in one uncontrolled pre-post study](../claims/ict-exp1-reading-speed-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Text-reading speed gains after ICT were 494.4% higher than the expected natural improvement rate](../claims/ict-exp1-gains-exceed-natural-rate.md) [+M] — measured as an outcome of the instruction studied
+- [Core5 supplementation produced no significant difference in oral reading fluency relative to business-as-usual supplemental instruction](../claims/core5-null-oral-reading-fluency.md) [-M] — measured as an outcome of the instruction studied
+- [Pretest scores significantly predicted posttest scores on both MAP and oral reading fluency outcomes](../claims/pretest-predicts-posttest-both-outcomes.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

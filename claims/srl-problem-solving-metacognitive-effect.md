@@ -51,3 +51,4 @@ Quasi-experimental study with a pre-test and post-test control group design at S
 - [When SRL is measured at a coarse grain size (global self-regulation), students are relatively well able to report on their strategy use](coarse-grained-srl-self-reports-relatively-calibrated.md) — related
 - [Self-regulation based reading education significantly increases 5th graders' use of reading strategies relative to the current program](srl-reading-education-improves-reading-strategies.md) — a broader claim this one bears on
 - [Tenth-graders show few signs of global task awareness when selecting text fragments, rarely rereading or deeply processing task instructions](few-signs-global-task-awareness-selection.md) — related
+- [Gain scores in metacognitive ability were significantly higher for the CCMT group than the control group](ccmt-gain-scores-significantly-higher.md) — related

@@ -57,6 +57,7 @@ The article recommends that dental institutions integrate blended learning — "
 - [Use blended learning for hands-on fields such as sports, medicine, and nursing where fully distance education is not viable](blended-learning-hands-on-fields-strategy.md)
 - [Incorporate blended learning into the dental curriculum by combining the best features of classroom and distance learning](blended-learning-dental-curriculum-strategy.md)
 - [Implement blended simulation and e-learning through faculty development, infrastructure investment, and CBME alignment](blended-simulation-elearning-implementation-strategy.md)
+- [Implement e-service learning with self-paced lessons, clear expectations, milestone breakdown, and attention to digital divides](esl-implementation-strategy-crisis-contexts.md)
 
 ## Examples
 -

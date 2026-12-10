@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The digital flashcard group outperformed both the paper flashcard group and the word-list control group on post-test NAWLT and VKT scores (p < 0.001). [→ Xodabande I 2022](#xodabande-i-2022)
@@ -71,3 +71,6 @@ Tukey pairwise comparisons in the same experiment showed the paper flashcard gro
 - [Digital flashcards on mobile devices improve receptive vocabulary knowledge more than paper-based word lists (review citing Rahmani et al., 2022)](digital-flashcards-receptive-vocabulary-rahmani.md) — related
 - [Over the semester, the digital flashcard group learned around 126 more items, reaching around 68% mastery (35% improvement) of the 361 target words](df-semester-68-percent-mastery-gains.md) — related
 - [Before treatment, the three groups did not differ significantly in receptive knowledge of the 361 target academic words](pretest-equivalence-three-vocabulary-groups.md) — related
+- [Digital flashcard instruction improved Thai primary school students' productive word form (spelling) more than traditional teaching](digital-flashcards-improve-productive-word-form-thai-primary.md) — related
+- [Digital flashcard instruction improved Thai primary school students' productive word meaning more than traditional teaching](digital-flashcards-improve-productive-word-meaning-thai-primary.md) — related
+- [Digital flashcard instruction improved Thai primary school students' receptive word form (spelling) more than traditional teaching](digital-flashcards-improve-receptive-word-form-thai-primary.md) — related

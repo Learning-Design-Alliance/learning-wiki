@@ -50,3 +50,4 @@ Discussion-section synthesis of the qualitative findings from 21 postgraduate nu
 - [Postgraduate nursing students in a PBL course experience external stressors from time pressure and task complexity that exceed current competencies](pbl-postgraduate-nursing-external-stressors.md) — related
 - [In a postgraduate PBL course the teacher functions as a positive enabler through facilitation, emotional support, and professional role modeling](pbl-teacher-as-positive-enabler.md) — a narrower finding that bears on this claim
 - [Self-directed learning in postgraduate PBL develops along a trajectory from initially triggered motivation to sustained reinforcement through reflection](pbl-self-directed-learning-trajectory.md) — a narrower finding that bears on this claim
+- [Collaboration skills can be applied and cultivated among students through project-based learning](pbl-cultivates-collaboration.md) — related

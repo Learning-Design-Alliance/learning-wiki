@@ -49,3 +49,4 @@ Single-group questionnaire of the experimental group on the virtual simulation e
 - [Students report high acceptance of the virtual system: 98.9% improved comprehension, 89.3% willing to adopt it, and 97.2% overall satisfaction](high-satisfaction-and-willingness-virtual-simulation.md) — related
 - [Participants express high satisfaction with VR MCI training and motivation to repeat it](vr-mci-training-satisfaction-motivation-repeat.md) — related
 - [Teacher-rated debridement animal experiment reports scored higher for the virtual simulation group than the MOOC group](virtual-simulation-higher-lab-report-ratings.md) — related
+- [All experimental-group students reported the virtual simulation platform was very helpful for learning, and more than 90% liked the teaching method](virtual-simulation-pulpotomy-positive-student-feedback.md) — related

@@ -52,3 +52,4 @@ Authors' summary of the mixed regression results (Tables 3–5) for the full sam
 - [Sex, hemoglobin level, age, and baseline scores were significant predictors of cognitive and academic outcomes](kazifya-sex-hb-baseline-predictors.md) — reports the opposite
 - [Socioeconomic status and epilepsy-related clinical variables show no significant effect on cognitive test scores in this sample](clinical-variables-no-cognitive-effect.md) — related
 - [Post-intervention executive functions are predicted by pre-intervention EF, age, and socioeconomic status in preschool children](ef-post-predicted-by-pre-age-ses.md) — reports the opposite
+- [Socioeconomic status is a statistically significant positive predictor of high school academic achievement](ses-significant-predictor-high-school-achievement.md) — reports the opposite

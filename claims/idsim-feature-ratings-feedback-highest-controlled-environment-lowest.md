@@ -65,3 +65,4 @@ For Kirkpatrick level 1, participants gave an overall rating for the training da
 
 ## Related Claims
 - [Residents reported very high satisfaction with the team-based simulation course (96.3 ± 3.7 of 100)](high-resident-satisfaction-simulation.md) — related
+- [Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme](military-nurse-cpd-100-percent-satisfaction.md) — related

@@ -67,3 +67,4 @@ Direction of the significant dimension changes: "students' scores in terms of el
 - [Students reported that tangram activities provided opportunities to think creatively](tangram-activities-students-think-creatively-perceptions.md) — related
 - [No significant change in fluency or abstractness of title after the tangram intervention](tangram-intervention-fluency-abstractness-no-change.md) — related
 - [Total figural creativity scores changed significantly after the Van Hiele phase-based tangram intervention](tangram-van-hiele-total-ttct-significant-change.md) — related
+- [The combined escape room intervention significantly improved figural creative thinking across all four TTCT dimensions versus control, including elaboration](escape-room-improves-figural-creative-thinking.md) — related

@@ -54,3 +54,4 @@ Item-level comparison within the self-reported critical thinking dimension of th
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
 - No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest — related
+- [Several Classroom Community Scale items showed no significant difference between the PBL and control groups](ccs-items-null-pbl-control.md) — related

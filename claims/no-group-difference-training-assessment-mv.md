@@ -49,3 +49,4 @@ Training assessment of the same randomized trial: both groups performed five acu
 - [Only the mannequin-trained group showed significant improvement in scores from training to final assessment](only-mannequin-group-improved-training-to-final.md) — related
 - [Resident experience level predicted training assessment scores but not final assessment scores after simulation training](experience-predicts-training-not-final-scores.md) — related
 - [Computer, mannequin, and combined simulation all significantly improve ACLS technical skills (megacode scores, CPR initiation time, defibrillation time) with no significant between-group differences](three-simulation-modes-equal-technical-acls-gains.md) — related
+- [No significant difference in acquired or retained intubation skills between residents trained on high- versus low-fidelity mannequins at any assessment point](no-fidelity-difference-intubation-skills.md) — related

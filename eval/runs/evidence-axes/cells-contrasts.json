@@ -141766,5 +141766,313 @@
  "media-design\tvideo case\tpaper case": {
   "label": "video case vs paper case",
   "treatment_is_a": true
+ },
+ "active-learning\t32-hour experiential, participative emotional-education programme\tno emotional-education programme": {
+  "label": "experiential/participatory emotional-education programme vs no emotional-education programme",
+  "treatment_is_a": true
+ },
+ "active-learning\tCRISP method with flipped classroom\tlecture-based learning": {
+  "label": "CRISP flipped classroom vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tFlipped classroom through near-peer education\tConventional workshop teaching": {
+  "label": "near-peer flipped classroom vs conventional workshop teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tGIReSiMCo learning model\tconventional learning": {
+  "label": "GIReSiMCo learning model vs conventional learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tPLAYshop parent workshop with interactive activities, materials, equipment, and booster emails\tdelayed-workshop control": {
+  "label": "interactive PLAYshop workshop vs delayed-workshop control",
+  "treatment_is_a": true
+ },
+ "active-learning\tPLAYshop participation\tno qualitative comparison group reported": {
+  "label": "PLAYshop participation vs no reported comparison group",
+  "treatment_is_a": true
+ },
+ "active-learning\tTAI cooperative learning\tconventional learning": {
+  "label": "cooperative learning vs conventional learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tcritically reflective dialogue\tSDoH discussion": {
+  "label": "critically reflective dialogue vs standard discussion",
+  "treatment_is_a": true
+ },
+ "active-learning\texpanding disciplinary and interdisciplinary core idea maps\tpre-intervention self-efficacy": {
+  "label": "expanding disciplinary/interdisciplinary core-idea mapping vs pre-intervention self-efficacy (non-comparable contrast)",
+  "treatment_is_a": true
+ },
+ "active-learning\tface-to-face team-based collaborative learning class\tpre-class face-to-face SOCS score": {
+  "label": "face-to-face team-based collaborative learning vs pre-class face-to-face SOCS score (non-comparable contrast)",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom physiology teaching\ttraditional lecture physiology teaching": {
+  "label": "flipped classroom vs traditional lecture teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom through near-peer education\tconventional workshop teaching": {
+  "label": "near-peer flipped classroom vs conventional workshop teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with CRISP method\tlecture-based learning": {
+  "label": "CRISP flipped classroom vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with interactive multimedia preparation and interactive classroom activities\ttraditional teacher-centred approach": {
+  "label": "interactive-multimedia flipped classroom vs traditional teacher-centred teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with interactive videos and in-class group assignments\tface-to-face lessons with out-of-class group assignments": {
+  "label": "flipped classroom vs face-to-face lessons with out-of-class group work",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with interactive, collaborative in-class activities\ttraditional teacher-centred teaching": {
+  "label": "interactive-collaborative flipped classroom vs traditional teacher-centred teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with multimedia lessons and interactive in-class activities\torthodox teacher-centred didactic teaching": {
+  "label": "multimedia flipped classroom vs orthodox teacher-centred teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with synchronous hands-on learning\tinteractive asynchronous online-only instruction": {
+  "label": "synchronous hands-on flipped classroom vs asynchronous online-only instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with video preparation and classroom activities\ttraditional teaching": {
+  "label": "video-preparation flipped classroom vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated practical STEM project intervention in EG1\tintegrated practical STEM project intervention in EG2": {
+  "label": "integrated practical STEM project in EG1 vs integrated practical STEM project in EG2",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated practical STEM projects\ttraditional expository methodology": {
+  "label": "integrated practical STEM projects vs traditional expository teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated practical STEM projects and workshops\ttraditional expository methodology and laboratory practices": {
+  "label": "integrated practical STEM projects and workshops vs traditional expository/laboratory teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive, role-play-based, structured activities\tless interactive, non-role-play, or less structured programs": {
+  "label": "interactive role-play-based structured activities vs less interactive or less structured programmes",
+  "treatment_is_a": true
+ },
+ "active-learning\tmicro-video-based flipped classroom\ttraditional teacher-centered classroom": {
+  "label": "micro-video flipped classroom vs traditional teacher-centred classroom",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline PBL learning\ttraditional online learning": {
+  "label": "online problem-based learning vs traditional online learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline PBL learning\ttraditional online teaching": {
+  "label": "online problem-based learning vs traditional online teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline problem-based learning\ttraditional online learning": {
+  "label": "online problem-based learning vs traditional online learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline problem-based learning\ttraditional online teaching": {
+  "label": "online problem-based learning vs traditional online teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline problem-based learning with collaborative group projects\ttraditional online teaching with lectures, pre-reading, and small-class discussions": {
+  "label": "online problem-based learning with collaborative projects vs traditional online teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline problem-based learning with collaborative group work\ttraditional online teaching": {
+  "label": "online problem-based learning with collaborative group work vs traditional online teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline problem-based learning with group projects and discussion\ttraditional online teaching with lectures and limited discussion": {
+  "label": "online problem-based learning with group projects and discussion vs traditional online teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline team-based collaborative learning class\tpre-class online SOCS score": {
+  "label": "online team-based collaborative learning vs pre-class online SOCS score (non-comparable contrast)",
+  "treatment_is_a": true
+ },
+ "active-learning\tpractical STEM experiences and hyper-realistic simulations\tacademic-expositional teaching": {
+  "label": "practical STEM experiences and hyper-realistic simulations vs academic-expositional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tpractical STEM projects and workshops\ttraditional expository methodology and laboratory practices": {
+  "label": "practical STEM projects and workshops vs traditional expository/laboratory teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tpractical integrated STEM projects and workshops\texpository teaching, exercises and traditional laboratory practices": {
+  "label": "practical integrated STEM projects and workshops vs expository teaching, exercises, and traditional laboratory practices",
+  "treatment_is_a": true
+ },
+ "active-learning\tpractical integrated STEM projects and workshops\ttraditional expository methodology": {
+  "label": "practical integrated STEM projects and workshops vs traditional expository teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tvirtual escape room\tvirtual lecture": {
+  "label": "virtual escape room vs virtual lecture",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tflexible classroom seating\tfixed classroom seating": {
+  "label": "flexible seating vs fixed seating",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t3-minute video instruction using Tukey Tri-Split\tbrief text hint": {
+  "label": "explicit instruction vs brief hint",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tASR practice plus weekly teacher guidance on ASR feedback\tASR practice without teacher guidance": {
+  "label": "teacher-guided practice vs unguided practice",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcontrol-group posttest\tcontrol-group pretest": {
+  "label": "posttest vs pretest",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tconventional patient-safety workshop\tpretest baseline before instruction": {
+  "label": "instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect instruction routine\tconventional teaching method": {
+  "label": "direct instruction vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfour-week SRL strategy instruction and practice\tpre-intervention baseline": {
+  "label": "instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tMini-CEX evaluation with direct observation and feedback\tportfolio evaluation": {
+  "label": "Mini-CEX evaluation with feedback vs portfolio evaluation",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tMini-CEX evaluation with feedback\tportfolio evaluation": {
+  "label": "Mini-CEX evaluation with feedback vs portfolio evaluation",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tMini-CEX evaluation with verbal feedback\tpediatric-department portfolio evaluation": {
+  "label": "Mini-CEX evaluation with feedback vs portfolio evaluation",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tfive-strategy formative assessment instructional approach\tconventional teaching approach": {
+  "label": "Formative-assessment instructional approach vs conventional teaching approach",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment instructional approach\tconventional teaching approach": {
+  "label": "Formative-assessment instructional approach vs conventional teaching approach",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tportfolio assessment\tobjective assessment": {
+  "label": "Portfolio assessment vs objective assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tportfolio versus objective assessment effects across learning models\tsame assessment contrast without model dependence": {
+  "label": "Portfolio assessment vs objective assessment",
+  "treatment_is_a": true
+ },
+ "gamification\t100% online e-service learning with the Karma Participation point system\ttraditional face-to-face course iteration without the Karma Participation system": {
+  "label": "gamified instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\t6-week nutrition board game\tpre-test": {
+  "label": "post-intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tHappy Sport emotional education program\tno treatment": {
+  "label": "gamified intervention vs no treatment",
+  "treatment_is_a": true
+ },
+ "gamification\tHappy Sport gamified emotional education program\tno treatment/control": {
+  "label": "gamified intervention vs no treatment",
+  "treatment_is_a": true
+ },
+ "gamification\tHappy Sport gamified emotional-education software\tno-treatment control": {
+  "label": "gamified intervention vs no treatment",
+  "treatment_is_a": true
+ },
+ "gamification\tHappy Sport program\tcontrol group without treatment": {
+  "label": "gamified intervention vs no treatment",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital escape room\texperimental group's pre-test": {
+  "label": "post-intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital escape room\ttraditional lectures and complementary work": {
+  "label": "gamified instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital escape room with sensitizing material on severe mental disorder\texperimental-group pre-test baseline": {
+  "label": "post-intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital escape room with sensitizing material on severe mental disorder\ttraditional lectures and complementary work": {
+  "label": "gamified instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital escape room with sensitizing material on severe mental disorders\ttraditional transmissive lecture class": {
+  "label": "gamified instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital-physical combined escape rooms\tdidactic instruction and group discussion": {
+  "label": "gamified instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital-physical combined escape rooms\tdidactic instruction and group discussion without escape rooms": {
+  "label": "gamified instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital–physical combined escape rooms\tdidactic instruction and group discussion without escape rooms": {
+  "label": "gamified instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital–physical combined escape rooms\tsame science instruction without escape rooms": {
+  "label": "gamified instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\texperimental-group posttest\texperimental-group pretest": {
+  "label": "posttest vs pretest",
+  "treatment_is_a": true
+ },
+ "gamification\tnutrition board game\tpre-test": {
+  "label": "post-intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tnutrition educational board game\tpre-intervention baseline": {
+  "label": "post-intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tnutrition educational board game\tpre-test": {
+  "label": "post-intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tnutrition educational board game with delayed follow-up\tpre-test baseline": {
+  "label": "post-intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tonline digital escape room\ttraditional Mental Health lectures and complementary work": {
+  "label": "gamified instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tpost-test after digital escape room\t6-month retest": {
+  "label": "immediate posttest vs delayed follow-up",
+  "treatment_is_a": true
+ },
+ "gamification\tsix-week nutrition board game\tpre-test baseline": {
+  "label": "post-intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tsix-week nutrition board game with teacher guidance\tpre-intervention baseline": {
+  "label": "post-intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tsix-week nutrition educational board game\tpre-test baseline": {
+  "label": "post-intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tvirtual escape room\tlecture": {
+  "label": "gamified instruction vs conventional instruction",
+  "treatment_is_a": true
  }
 }

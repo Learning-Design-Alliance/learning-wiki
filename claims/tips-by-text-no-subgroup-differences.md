@@ -53,3 +53,4 @@ Novel secondary moderation analyses extending the RCT's impact analysis: separat
 - [The impact of FAST did not differ significantly by student subgroups or school characteristics in the RCT](fast-no-subgroup-differential-impact.md) — related
 - [Effects were larger in intervention schools with a higher percentage of economically disadvantaged students or a lower percentage of White students](assistments-school-composition-moderators.md) — related
 - [Benefits of CCSPP community schools were largest for Black students, English learners, and socioeconomically disadvantaged students](ccspp-largest-benefits-underserved-students.md) — related
+- [Tier 1 intervention effects did not differ across socioeconomic groupings](bsla-effects-no-ses-difference.md) — a narrower finding that bears on this claim

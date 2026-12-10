@@ -28,3 +28,4 @@ A six-component framework proposed by Clarke et al. for designing educational es
 
 ## Key Sources
 - Mirshahi Arvin, Khanipour-Kencha Ali, Keyvanpour Sogol, Motlagh Maryam Karbasi. (2025). “MORAD ESCAPE”, a novel research-based escape room approach for evaluating research competencies of health professions students. BMC Medical Education. https://doi.org/10.1186/s12909-025-06781-z
+- Hsu-Chan Kuo, Ai-Jou Pan, Cai-Sin Lin, and Chu-Yang Chang. (2022). Let’s Escape! The Impact of a Digital-Physical Combined Escape Room on Students’ Creative Thinking, Learning Motivation, and Science Academic Achievement. Educ. Sci. 12(9), 615. https://doi.org/10.3390/educsci12090615

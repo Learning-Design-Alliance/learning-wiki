@@ -69,3 +69,4 @@ Descriptive comparison from the same quasi-experimental study: controls' mean po
 - [Peer leaders' overall CCTST critical thinking scores showed no significant change from pre-test to post-test in the PLTL training and leadership-experience group](pltl-peer-leaders-no-overall-cctst-gain.md) — related
 - [Peer leaders attribute critical thinking change to interacting with others, utilizing different approaches to learning, and problem solving](peer-leaders-attributed-ct-factors-three-themes.md) — related
 - [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related
+- [One-way ANOVA confirmed the post-test difference in overall critical thinking in favor of the interventional group](anova-confirms-posttest-difference.md) — related

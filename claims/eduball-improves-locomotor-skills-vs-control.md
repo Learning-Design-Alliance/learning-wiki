@@ -1,0 +1,51 @@
+---
+type: claim
+title: Eduball PE produces greater progress in total locomotor skills (galloping, hopping) than traditional PE, with only a trend for object control skills
+description: Eduball PE produces greater progress in total locomotor skills (galloping, hopping) than traditional PE, with only a trend for object control skills
+id: eduball-improves-locomotor-skills-vs-control
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-10
+evidence_strength: moderate
+newest_evidence: 2022
+sources:
+  - id: wawrzyniak-2022
+    resource: "https://doi.org/10.3390/ijerph19031275"
+    title: "Wawrzyniak, S.; Korbecki, M.; Cichy, I.; Kruszwicka, A.; Przybyla, T.; Klichowski, M.; Rokita, A. (2022). Everyone Can Implement Eduball in Physical Education to Develop Cognitive and Motor Skills in Primary School Students. Int. J. Environ. Res. Public Health 19(3), 1275. https://doi.org/10.3390/ijerph19031275"
+    author: Wawrzyniak, S.; Korbecki, M.; Cichy, I.; Kruszwicka, A.; Przybyla, T.; Klichowski, M.; Rokita, A.
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Eduball PE produces greater progress in total locomotor skills (galloping, hopping) than traditional PE, with only a trend for object control skills
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` The Eduball group progressed significantly more than the no-Eduball group in total locomotor skills and in the galloping and hopping subscales, while total object control skills showed only a trend. [→ Wawrzyniak 2022](#wawrzyniak-2022)
+
+## Evidence
+
+### Wawrzyniak 2022
+
+Wawrzyniak, S.; Korbecki, M.; Cichy, I.; Kruszwicka, A.; Przybyla, T.; Klichowski, M.; Rokita, A. (2022). Everyone Can Implement Eduball in Physical Education to Develop Cognitive and Motor Skills in Primary School Students. Int. J. Environ. Res. Public Health 19(3), 1275. https://doi.org/10.3390/ijerph19031275
+
+`q3 · i?` · `causal · r2`
+
+ANCOVA of the one-year experiment comparing the combined Eduball groups against the control group on TGMD-2 outcomes. The article reports significant advantages for the Eduball group in "total locomotor skills (and in galloping and hopping in subscale)".
+
+> "there were significant differences in reading and writing skills, as well as in total locomotor skills (and in galloping and hopping in subscale) between the groups, with the Eduball group making more progress relative to the no-Eduball one."
+
+## Discussion
+
+
+## Related Claims
+- [Cognitive and motor gains from Eduball do not differ depending on whether classes are led by a classroom teacher, a PE specialist, or both collaboratively](eduball-effective-regardless-of-teacher-type.md) — related
+- [A five-month BRAINballs PE program produced significantly better locomotor and object control skills than traditional PE in seven-year-old Vietnamese pupils](brainballs-improve-gross-motor-skills-ancova.md) — related
+- [Minor subscale differences favour the classroom-teacher-led Eduball group in sliding and catching](eduball-subscale-differences-sliding-catching.md) — related
+- [Within all Eduball groups, cognitive-skill effect sizes over the year were huge or very large and locomotor effect sizes very large or large](eduball-within-group-effect-sizes-large.md) — related

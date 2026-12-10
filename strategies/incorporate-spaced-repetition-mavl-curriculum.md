@@ -55,6 +55,7 @@ The review's practical recommendation is that educators incorporate MAVL tools, 
 ## Related Strategies
 
 - [Focus vocabulary instruction on discipline-specific corpus-derived words studied with digital flashcards in EAP programs](corpus-based-discipline-words-dfs-eap-strategy.md)
+- [Use digital flashcards as a deliberate vocabulary teaching method in EFL classrooms](digital-flashcards-deliberate-vocabulary-teaching-strategy.md)
 
 ## Examples
 -

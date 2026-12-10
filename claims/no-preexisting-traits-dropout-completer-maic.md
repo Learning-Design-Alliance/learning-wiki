@@ -70,3 +70,4 @@ Authors' discussion-section statement summarizing the null findings across prior
 - [Of the Big Five personality traits, only conscientiousness (r = .22) and openness (r = .13) correlate appreciably with mathematics achievement](big-five-traits-correlate-weakly-with-math-achievement.md) — related
 - [All five Big Five personality traits significantly predict academic achievement among medical master's students](big-five-traits-predict-achievement-medical-postgraduates.md) — related
 - [Conscientiousness shows the strongest links to SRL and robustly predicts academic performance even after accounting for cognitive ability](conscientiousness-predicts-achievement-srl-link.md) — related
+- [At pre-measurement the three groups already differed significantly on all attitude subscales and on self-efficacy, with IG 2 highest](pre-measurement-group-differences-attitudes.md) — related

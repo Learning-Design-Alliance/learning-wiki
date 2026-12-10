@@ -57,3 +57,4 @@ ANCOVA of the practical-activities group (53 students) classified by gender with
 - [Both genders showed equal interest and enthusiasm in learning science, with no gender influence observed](equal-gender-interest-lower-primary-science.md) — related
 - [No significant gender difference in achievement among students taught circle geometry with mastery learning](mastery-learning-no-gender-difference-circle-geometry.md) — related
 - [Gender and the interaction between gender and approach were not significant for basic science performance under home related science activities](gender-and-gender-approach-interaction-not-significant-basic-science.md) — related
+- [Gender did not significantly influence mathematics posttest achievement, and gender did not interact with teaching approach](no-gender-effect-mathematics-achievement.md) — related

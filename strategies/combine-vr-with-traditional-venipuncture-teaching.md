@@ -46,6 +46,7 @@ The article recommends introducing immersive VR simulation as a complement to, n
 - [Integrate virtual and augmented reality as supplementary tools rather than full replacements for traditional learning methods](integrate-vr-ar-as-supplementary-tools.md)
 - [Use risk-free high-fidelity VR simulation to complement physical training for hazardous clinical procedures](risk-free-vr-pretraining-for-hazardous-procedures.md)
 - [Use VR simulation as a supplement to, not a replacement for, traditional audiology training](vr-as-supplement-to-traditional-audiology-training.md)
+- [Combine VR simulation with conventional IV arm simulator training rather than using either alone](combine-vrs-and-arm-simulator-training.md)
 
 ## Examples
 -

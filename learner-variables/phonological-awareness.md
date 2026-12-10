@@ -13,7 +13,7 @@ generated:
 # Phonological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 132 claims (82 show a difference, 20 mixed, 30 no difference) · 85 studies (35 causal, 30 associational, 9 quant-synthesis, 7 review, 2 design, 2 theoretical), `q1`–`q4` · 29 of 85 report an effect size · 129 claims rest on one study
+> **Evidence** · 135 claims (84 show a difference, 20 mixed, 31 no difference) · 86 studies (35 causal, 31 associational, 9 quant-synthesis, 7 review, 2 design, 2 theoretical), `q1`–`q4` · 29 of 86 report an effect size · 132 claims rest on one study
 
 ## Description
 Phonological awareness is the ability to hear and manipulate the sound structure of spoken words: recognising rhymes, splitting words into syllables and individual sounds (phonemes), and blending sounds into words. The broader term phonological processing, which this page also covers, includes detecting and handling speech sounds rapidly in both spoken and written words and holding sound information briefly in memory. These skills are measured with tasks such as rhyming, blending (combining separate sounds into a word), elision (saying what remains when a sound is removed) and phoneme manipulation.
@@ -188,6 +188,9 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Only metalinguistic training improved children's phonological skills, in both Chinese and English, with no significant gains in the working-memory or control groups](../claims/metalinguistic-training-phonological-skills-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Phonological awareness, rapid automatized naming, and orthographic awareness are negatively associated with dyslexia in multivariate logistic regression](../claims/phonological-ran-orthographic-deficits-associated-dyslexia.md) [+M] — learners who differ on it differ in outcomes
 - [None of the three school-based interventions significantly improved preschoolers' phonological awareness](../claims/no-intervention-improved-phonological-awareness.md) [-W] — measured as an outcome of the instruction studied
+- [Executive function, phoneme awareness and rhythmic synchronisation do not interact in predicting progression through GG Rime](../claims/no-interaction-ef-phoneme-synchronisation-gg-rime.md) [-W] — learners who differ on it differ in outcomes
+- [Phoneme awareness and executive function remain significant predictors of GG Rime progression even after controlling for the autoregressor of prior responsiveness to phonics tuition](../claims/phoneme-awareness-dsb-survive-autoregressor.md) [+W] — learners who differ on it differ in outcomes
+- [Pre-existing phonological awareness and executive function skills predict progression through the GG Rime intervention once active trial time and non-verbal cognitive ability are controlled](../claims/phonological-awareness-ef-predict-gg-rime-progression.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **The Phonological Awareness Test 2 (PAT 2)** (Robertson & Salter, 2007): covers rhyming and detecting and manipulating phonemes, ages 5 to 9.

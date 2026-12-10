@@ -71,3 +71,4 @@ T tests in the longitudinal sample (N=214 at T1) showed girls higher on all thre
 - [Baseline scores, older age, and male gender predicted post-intervention motor competence](baseline-age-gender-predict-post-motor-competence.md) — related
 - [Hispanic children scored significantly lower than non-Hispanic children on post-intervention 12-skills, while boys and girls were not differentially impacted](all4kids-ethnicity-gap-no-sex-difference.md) — related
 - [Girls outperformed boys on the Vocabulary of Emotions Test at all three timepoints and showed better emotional understanding on the Test of Emotional Understanding](girls-outperform-boys-vet-teu.md) — related
+- [Girls outperformed boys in overall academic achievement in the study sample](girls-outperformed-boys-overall-achievement.md) — related

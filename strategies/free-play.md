@@ -90,6 +90,7 @@ Free play supports holistic development — physical, social, cognitive, and cre
 - [Future experiential learning interventions should apply self-efficacy-enhancing strategies such as self-regulation development, social support and playful motor-creativity activities](self-efficacy-strategies-future-experiential-pa-interventions.md)
 - [Use outdoor experiential activities engaging the five senses to activate adult learners' affective domain in environmental education](outdoor-five-senses-experiential-activities-adults.md)
 - [Future research and intervention design should examine what type of physical activity supports motor skill development in early childhood](examine-pa-type-for-motor-development-strategy.md)
+- [Enrich PE with progressive manipulation of environmental and task constraints plus cognitive stimulation to foster children's motor creativity](constraints-led-cognitive-stimulation-pe-strategy.md)
 
 ## Examples
 - **Anji Play (China)** — a published approach in which children engage in extended outdoor self-directed play with large, open materials (ladders, barrels, planks) while teachers observe and document; teachers later discuss play stories with children ([https://www.anjiplay.com](https://www.anjiplay.com))

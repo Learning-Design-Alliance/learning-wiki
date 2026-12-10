@@ -57,3 +57,4 @@ Quasi-experimental randomized comparison of 60 phase 2 MBBS students (30 per gro
 - [Peer-assisted learning by trained student tutors is equivalent to faculty-led skills lab training and is used in about 90% of surveyed German skills labs](peer-assisted-learning-equivalent-faculty.md) — possibly the same claim (merge candidate)
 - [German Skills-Lab PAL programs differ considerably between faculties in size, facilities and content focus](pal-program-variation-across-faculties.md) — related
 - [Peer-taught and faculty-taught groups showed no difference in patient-centred interview skills (Nestel & Kidd 2003)](peer-tutors-no-difference-interview-skills.md) — related
+- [Distance learning of basic suturing yields performance scores comparable to face-to-face learning in novice learners](dl-suturing-comparable-effectiveness-novices.md) — related

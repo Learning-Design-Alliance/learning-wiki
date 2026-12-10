@@ -51,6 +51,7 @@ Planned sessions with 'national and international PhD researchers and industry p
 - [Strengthen the quantum-physics learning ecosystem through researcher-teacher dialogue, sharing and collaboration](strengthen-quantum-learning-ecosystem-collaboration.md)
 - [Host a researcher-industry networking event at a shared venue with pre-distributed project catalogues to create a forum for direct technology-transfer dialogue](smarthep-meets-industry-event-format.md)
 - [Support quantum career preparation by connecting coursework to experiential learning opportunities and professional networks](experiential-learning-quantum-career-preparation-strategy.md)
+- [Invite community professionals (clerics) into inquiry lessons to connect subject matter with religious character values](invite-community-professionals-into-inquiry-lessons.md)
 
 ## Examples
 -

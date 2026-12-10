@@ -65,6 +65,7 @@ Guided writing works because it reduces the working-memory and self-regulation d
 - [Sequence summarizing instruction from explicit macrorule modelling on short texts to independent summarizing of curriculum texts](macrorule-training-sequence-strategy.md)
 - [Provide teacher scaffolding throughout all stages of the writing process, giving feedback on drafts and gradually transferring responsibility to learners.](teacher-scaffolding-throughout-writing-process.md)
 - [Embed VR lessons in pre-VR lecture and post-VR peer activity using gradually released instruction](gradual-release-embedding-vr-lessons.md)
+- [Implement macro-scaffolding through teacher-planned support materials within scenario-based reading and writing lessons](macro-scaffolding-scenario-reading-writing.md)
 
 ## Examples
 - **[The Writing Revolution](https://www.thewritingrevolution.org)** — Hochman & Wexler's method embeds guided sentence-level and paragraph-level composition within content instruction; teachers model, then guide, then release.

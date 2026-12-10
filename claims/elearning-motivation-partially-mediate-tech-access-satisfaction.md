@@ -50,3 +50,4 @@ Mediation analysis using Hayes' process macro model 4 with 5000 bootstrapping re
 - [Self-efficacy partially mediates the relationship between autonomous motivation and innovative teaching](self-efficacy-partially-mediates-motivation-innovation.md) — related
 - [Deep learning partially mediates the relationship between online real-time teaching interaction and teaching effect (indirect effect 0.165, 36.344% of total effect)](deep-learning-partially-mediation-interaction-teaching-effect.md) — related
 - [Technology access shows a moderate positive correlation with nursing students' satisfaction with e-learning](tech-access-correlates-satisfaction-nursing.md) — related
+- [Task value mediates the relationship between student–student interaction and learning satisfaction](task-value-mediation-ss-satisfaction.md) — related

@@ -2,7 +2,7 @@
 
 Methods for studying learning and evaluating education that are specific to it or especially useful in it. General social-science methods are not listed.
 
-**1747 entries** · 0 stable · 1747 in review · 0 drafts
+**1748 entries** · 0 stable · 1748 in review · 0 drafts
 
 ---
 
@@ -1702,6 +1702,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [trifactor model](trifactor-model.md) - The trifactor model is a structural equation modeling approach developed by Bauer et al.
 * [Trio-ethnography](trio-ethnography.md) - Trio-ethnography brings three participants (here two computing educators with contrasting instructional philosophies and one undergraduate student) into reflective conversation as co-inquirers.
 * [Trustworthiness lens for evaluating LLMs in education](trustworthiness-lens-for-evaluating-llms-in-education.md) - The article proposes adapting trustworthiness criteria from the ML community as a structured lens for LLM evaluation in education.
+* [Tukey Tri-Split (Median Based Slope)](tukey-tri-split-median-based-slope.md) - The Tukey Tri-Split (Tukey, 1977), also called the Median Based Slope, is \"a graphical method by which a trend line can be plotted based on the first and third segments of a dot-line plot divided into three sections.\" The graph is divided into three equal-sized sections (with the middle segment long
 * [TuRBO (Team Reflection Behavioral Observation) coding framework](turbo-team-reflection-behavioral-observation-coding-framework.md) - TuRBO is a structured observation framework for in-action team reflection in acute care teams, adapted in this study from Schmutz et al.
 * [Turing-like validation criterion for simulated learners](turing-like-validation-criterion-for-simulated-learners.md) - The review proposes a universal validation criterion for simulated learners modeled on Turing's Test.
 * [Turn-level and lesson-level classroom dialogue coding](turn-level-and-lesson-level-classroom-dialogue-coding.md) - An observational scheme coding every speaker turn for codes such as ELI, EL, REI, RE, OI, UC, Q, SC, RC, RB and RW, plus five holistic lesson-level ratings (Aims, Monitoring, Reflection, Talk Rules, Student Participation).

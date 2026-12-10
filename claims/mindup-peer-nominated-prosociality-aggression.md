@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Peer-nominated sharing (d = .42), trustworthiness (d = .76), helpfulness (d = .72), and taking others' views (d = .87) improved significantly for MindUP children; peer-rated kind was not significant but in the expected direction (d = .36). [→ Schonert-Reichl 2015](#schonert-reichl-2015)

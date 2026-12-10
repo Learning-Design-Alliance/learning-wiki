@@ -54,3 +54,4 @@ Quasi-experimental classroom study with a non-equivalent control group: 413 lear
 - Paired sample t-test confirms significantly higher post-test scores for the experimental group — related
 - [A cooperative/cooperative-learning-and-projects intervention significantly improves primary students' overall academic performance in language and mathematics in vulnerable-context schools](cooperative-learning-intervention-improves-academic-performance.md) — related
 - [A nine-month MEP intervention produced significantly higher mathematics post-test scores in Jamaican grade one students after adjusting for pre-test scores, with a large effect (η² = 0.215)](mep-higher-post-test-scores-jamaican-grade-one.md) — related
+- [A 12-session school-based SRL training improved elementary students' overall academic performance at post-test (d = 0.25) and 3-month follow-up (d = 0.33)](rainbow-srl-training-overall-performance-gains.md) — related

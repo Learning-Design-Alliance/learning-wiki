@@ -54,3 +54,4 @@ In the OLS results (Table 4), emotional stability is significant only in the spe
 - [Perceived positive personality factors correlate positively with learning outcomes, strongest for conscientiousness and the dialogue-only model](trait-learning-correlations-dialogue-only-strongest.md) — related
 - [Extraversion, Openness to Experience, and Agreeableness show no generalizable validity for college grades](extraversion-openness-agreeableness-no-grades-validity.md) — possibly the same claim (merge candidate)
 - [Conscientiousness shows substantial, generalizable validity for university grades (corrected mean correlation .269)](conscientiousness-grades-meta-analytic-validity.md) — related
+- [Eight tested determinants, including cognitive ability, conscientiousness, gender, and performance-avoidance, show no significant meta-analytic effect on achievement](nonsignificant-determinants-personality-cognitive-ability.md) — related

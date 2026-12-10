@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r3` · `q4` · `i2` medium
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 Structured social-emotional learning (SEL) programs — sequenced curricula that explicitly teach self-awareness, self-management, social awareness, relationship skills, and responsible decision-making — improve students' social-emotional competencies.
 
@@ -141,3 +141,5 @@ A systematic review of experimental and quasi-experimental studies of universal 
 - [Universal school-based SEL programs produce statistically significant positive effects on social-emotional and related outcomes, per two comprehensive meta-analyses](sel-meta-analyses-significant-positive-effects.md) — a broader claim this one bears on
 - [Social-emotional skill impacts are smaller, on average, than cognitive skill impacts](se-impacts-smaller-than-cognitive.md) — related
 - [PROMEHS participation produced a significantly larger pre-to-post increase in social and emotional learning than control in a six-country quasi-experimental study](promehs-increases-sel-competence.md) — a narrower finding that bears on this claim
+- [At follow-up the intervention group showed significant negative effects on self-management, social awareness, and relationship skills relative to controls](s4l-negative-effects-t2-three-outcomes.md) — related
+- [The adapted Skills4Life program produced no overall effects on SEL competencies or psychosocial health at post-test or follow-up in low-achieving prevocational students](s4l-no-overall-effects-low-achieving.md) — a narrower finding that bears on this claim

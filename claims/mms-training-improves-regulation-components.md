@@ -50,3 +50,4 @@ Component-level ANCOVAs in the 31-student quasi-experiment showed significant ef
 - [MMS training significantly improves regulation of cognition, with a large effect](mms-training-improves-regulation-of-cognition.md) — a broader claim this one bears on
 - [FPBE students scored significantly higher on all five regulation-of-cognition aspects at post-test, with the largest gap in information management strategies](fpbe-regulation-subdomains-higher.md) — related
 - [MMS training effects are mixed across knowledge-of-cognition components: declarative and procedural knowledge improve significantly, conditional knowledge does not](mms-training-mixed-knowledge-components.md) — related
+- [CCMT gains were significant in knowledge of persons, knowledge of tasks, planning, monitoring, and evaluation, but not in debugging, prediction, or knowledge of strategies](ccmt-subdimension-gains-mixed.md) — related

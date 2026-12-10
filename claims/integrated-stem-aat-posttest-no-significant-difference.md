@@ -48,3 +48,4 @@ Quasi-experimental pre-test–post-test control-group study of 44 6th graders (2
 - [Integrated STEM education and constructivist teaching did not differ significantly on one-year academic achievement permanence, with higher means in the STEM group](integrated-stem-aat-permanence-no-significant-difference.md) — related
 - ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion — related
 - [Technology-supported teaching of global-education attainments produced higher post-test academic achievement than teacher-centered direct instruction in 6th-grade social studies](technology-supported-global-education-higher-posttest-achievement.md) — related
+- [A combination of learning approaches can significantly improve students' STEM learning and performance](combination-approach-improves-stem-learning.md) — related

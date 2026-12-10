@@ -75,3 +75,4 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [Experimental-group post-test scores were higher on each socioscientific decision-making aspect (describing, developing, evaluating) than the control group](pbl-module-per-aspect-posttest-higher.md) — related
 - [GIL students' posttest explanatory writing mean (71.14) exceeded the PBL group's (64.31)](gil-posttest-mean-exceeds-pbl-explanatory-writing.md) — related
 - [Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)](disney-nlp-gain-difference.md) — related
+- [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](online-pbl-higher-test-gains-chinese-engineering.md) — related

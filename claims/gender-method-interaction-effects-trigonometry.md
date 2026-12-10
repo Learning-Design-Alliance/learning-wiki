@@ -69,3 +69,4 @@ ANCOVA interaction analysis for the cooperative learning condition (Table 9): ge
 - [Under concept mapping instruction, male students achieved significantly better than female students in trigonometry](concept-mapping-gender-advantage-males-trigonometry.md) — reports the opposite
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — related
 - [Science-classroom studies of cooperative learning show mixed results, with several null or negative comparisons](cooperative-learning-science-studies-mixed.md) — related
+- [Gender did not significantly influence mathematics posttest achievement, and gender did not interact with teaching approach](no-gender-effect-mathematics-achievement.md) — related

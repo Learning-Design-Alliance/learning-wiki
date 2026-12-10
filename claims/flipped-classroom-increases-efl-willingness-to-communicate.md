@@ -50,3 +50,4 @@ Independent samples t-test on a researcher-developed 30-item WTC questionnaire (
 - [Iranian EFL learners in the flipped group held mostly positive attitudes toward flipped instruction](positive-efl-attitudes-toward-flipped-instruction.md) — related
 - [Flipped model of instruction has a significant positive effect on Iranian EFL learners' reading comprehension](flipped-instruction-improves-efl-reading-comprehension.md) — related
 - [The flipped classroom approach showed a large effect size (2.27) on English achievement compared with traditional teaching](flipped-classroom-large-effect-size-english.md) — related
+- [Flipped teaching significantly increases academic resilience of eleventh-grade female EFL students relative to traditional instruction](flipped-teaching-increases-efl-academic-resilience.md) — related

@@ -71,3 +71,5 @@ Subgroup analysis by teaching method (Figure 3B) across the 29 included RCTs; FC
 - [Students in flipped active-learning sections score significantly higher on common exam questions in general biology, with the gap widening across the semester](flipped-sections-higher-common-exam-questions.md) — related
 - [Flipped classroom improves experimental test scores over lecture-based learning in Chinese pharmacy education (MD = 6.62)](fc-improves-experimental-test-scores-chinese-pharmacy.md) — related
 - [Flipped classroom improves theoretical test scores over lecture-based learning in Chinese pharmacy education (SMD = 1.08)](fc-improves-theoretical-test-scores-chinese-pharmacy.md) — related
+- [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — a narrower finding that bears on this claim
+- [FC physiology teaching yields higher scores in diagnostics and internal medicine but not surgery pandect](fc-long-term-clinical-courses-mixed.md) — a narrower finding that bears on this claim

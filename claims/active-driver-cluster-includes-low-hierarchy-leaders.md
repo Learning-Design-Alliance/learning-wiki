@@ -50,3 +50,4 @@ The editors describe the surprising cluster-analysis result of the Rhem et al. s
 - [Mastery in a quasi-community is dynamically and relatively distributed rather than structured as stable core-periphery hierarchy](quasi-community-distributed-mastery.md) — related
 - [Student engagement in iHelp was not uniform: many lurkers read without contributing while a small minority sought helper status](ihelp-engagement-nonuniform-lurkers-helpers.md) — related
 - [In team-based collaborative courses, one or two team leaders mediate communication with the teacher, reducing teacher overload](team-leaders-mediate-teacher-communication.md) — related
+- [Leader replying behavior predicted member participation, while leader login and forum viewing negatively correlated with member test scores](leader-replying-predicts-member-participation.md) — related

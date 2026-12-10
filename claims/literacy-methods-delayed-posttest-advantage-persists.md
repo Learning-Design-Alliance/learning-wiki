@@ -47,3 +47,4 @@ Independent-samples t test on delayed posttest scores administered two weeks aft
 ## Related Claims
 - [Literacy-based teaching methods produced significantly higher posttest grammar and vocabulary scores than normal instruction in beginning Spanish classes](literacy-methods-higher-posttest-spanish-achievement.md) — related
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — related
+- [Song-based instruction significantly improved EFL learners' vocabulary retention on a delayed post-test three weeks later](songs-improve-vocabulary-retention-delayed.md) — related

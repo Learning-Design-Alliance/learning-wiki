@@ -60,3 +60,4 @@ Secondary analysis within the same ANCOVA of the three groups (n = 90 as printed
 - [Aislados produced a small significant improvement in adolescent health-related quality of life (d = 0.22)](aislados-increased-health-related-quality-of-life.md) — related
 - [Pretest (initial achievement) covariate significantly predicted posttest physics achievement](pretest-covariate-physics-achievement.md) — possibly the same claim (merge candidate)
 - [Pretest and posttest metacognitive scores correlated significantly (r = 0.359), supporting use of the pretest as covariate](pretest-posttest-correlation-metacognitive-covariate.md) — possibly the same claim (merge candidate)
+- [Posttest learning outcomes and religious character correlate with pretest scores, with the pretest covariate significant for both outcomes](pretest-covariate-significant-both-outcomes.md) — a narrower finding that bears on this claim

@@ -68,3 +68,4 @@ Interview finding on in-class discussion: "students with lower grades said that 
 - [Students most frequently reported active participation, student-teacher interaction, flexibility, repetitive watching, and peer interaction as advantages of the flipped classroom](flipped-classroom-perceived-advantages.md) — related
 - [Learners reported mostly positive attitudes toward flipped learning in the learner-generated-materials pronunciation course](positive-attitudes-flipped-pronunciation.md) — related
 - [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
+- [Students who experienced the flipped classroom mostly reported positive opinions, including reduced stress and flexible individual learning](flipped-classroom-positive-student-opinions.md) — related

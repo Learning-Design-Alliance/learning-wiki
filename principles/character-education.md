@@ -186,6 +186,7 @@ Behaviour, civic commitment, ethical reasoning, attitudes, achievement and what 
 - [AETCOM (Attitude, Ethics, and Communication) module](../products/aetcom-attitude-ethics-and-communication-module.md)
 - [Children's University social action modules within the out-of-school-hours programme](../designs/cu-social-action-modules.md)
 - [Adopt inquiry-based integrated thematic instruction and a supporting national curriculum to promote primary students' character values](../strategies/adopt-inquiry-integrated-thematic-for-character-values.md)
+- [Invite community professionals (clerics) into inquiry lessons to connect subject matter with religious character values](../strategies/invite-community-professionals-into-inquiry-lessons.md)
 
 ## Key Sources
 - Elkind, D., & Sweet, F. (2004). How to do character education. Retrieved from http://www.goodcharacter.com/Article_4.html

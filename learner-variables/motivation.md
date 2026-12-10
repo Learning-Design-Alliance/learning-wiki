@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 507 claims (321 show a difference, 130 mixed, 56 no difference) · 367 studies (144 associational, 115 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 96 of 367 report an effect size · 494 claims rest on one study
+> **Evidence** · 514 claims (324 show a difference, 134 mixed, 56 no difference) · 370 studies (144 associational, 117 causal, 47 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 97 of 370 report an effect size · 501 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -583,6 +583,13 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [Pretest individual interest positively predicted situational interest while early course performance did not](../claims/pretest-individual-interest-predicts-situational-interest.md) [+M] — learners who differ on it differ in outcomes
 - [The intervention effect interacted with pretest individual interest but not with experimental period](../claims/uvr-by-pretest-interest-interaction-tendency.md) [+M] — an instructional effect differs with it
 - [Utility-value reflections improved situational interest only for students with low pretest individual interest](../claims/uvr-gains-limited-to-low-pretest-interest.md) [~M] — an instructional effect differs with it
+- [A three-way interaction of disability type, teaching self-efficacy, and student/trainee status shapes perceived self-efficacy in inclusive education](../claims/three-way-interaction-disability-self-efficacy-status.md) [~W] — an instructional effect differs with it
+- [Fixed mindset predicts performance goals and growth mindset predicts mastery goals (Study 1)](../claims/mindset-predicts-goal-orientation-study1.md) [+M] — learners who differ on it differ in outcomes
+- [Growth-mindset learners who perform self-compassion perceive the task as more difficult (Study 2)](../claims/self-compassion-hurts-growth-mindset-perceived-difficulty.md) [~M] — an instructional effect differs with it
+- [Growth-mindset learners who self-reflect show the highest performance, with a marginally significant interaction (Study 2)](../claims/self-reflection-benefits-growth-mindset-performance.md) [~M] — an instructional effect differs with it
+- [Reading motivation plays a significant role in reading literacy, with intrinsic motivation positively and extrinsic motivation negatively related to later reading literacy](../claims/reading-motivation-role-in-reading-literacy.md) [+M] — learners who differ on it differ in outcomes
+- [Self-reflection lowers fear of negative evaluation for growth-mindset learners but raises it for fixed-mindset learners (Study 1)](../claims/self-reflection-mindset-fear-negative-evaluation-interaction.md) [~M] — an instructional effect differs with it
+- [Student and trainee teachers with high teaching self-efficacy report more perceived self-efficacy in and more positive attitudes toward inclusive education than those with low teaching self-efficacy](../claims/teaching-self-efficacy-main-effect-inclusive-attitudes.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

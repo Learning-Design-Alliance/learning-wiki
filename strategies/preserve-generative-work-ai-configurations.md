@@ -49,6 +49,7 @@ The article recommends concrete configurations that keep generative work with th
 - [Calibrate assistant support forms to preserve users' cognitive participation rather than making every interaction tutor-like](calibrate-llm-support-forms-for-cognitive-participation.md)
 - [Design AI learning assistants to make the implications of AI use visible rather than restricting assistance](make-ai-use-implications-visible-design-strategy.md)
 - [Configure AI teammates to preserve opportunities for human-human exchange](configure-ai-teammates-to-preserve-human-human-exchange.md)
+- [Use AI in BSGs as simulated competitors, targeted failure-feedback providers, and game-experience improvers](ai-intervention-ways-in-bsgs.md)
 
 ## Examples
 -

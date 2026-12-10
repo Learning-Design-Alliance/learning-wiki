@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r2` · `q4` · `i2` medium
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 Graphic organizers — visual displays such as concept maps, advance organizers, and structured diagrams that depict relationships among ideas — are claimed to help novice learners comprehend and retain new material by making structure explicit and reducing the burden of building a mental model unaided.
 

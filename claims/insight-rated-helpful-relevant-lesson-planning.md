@@ -56,3 +56,4 @@ Post-training descriptive ratings on a five-item scale (α = .83) in the pilot e
 - [Post-session survey responses indicated students found the session relevant and worthwhile, valuing database search skills and citation management software](post-session-survey-perceptions-positive.md) — related
 - [Students reported satisfaction with workshop content and facilitation and planned to use session materials to study for Step 1](workshop-satisfaction-and-step1-study-intent.md) — related
 - [Teachers rate the application as useful for lesson planning and class management, with a usefulness score of 4.40.](teacher-usefulness-score-440.md) — related
+- [Trainee primary teachers rate practical STEM workshops as useful for their training as future teachers](trainee-teachers-rate-stem-workshops-useful.md) — related

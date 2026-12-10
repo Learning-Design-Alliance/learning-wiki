@@ -50,3 +50,4 @@ Historical controlled trial with 68 undergraduate clinical students (PBL-online 
 - [Before the cardiac surgery internship, the PBL-online and traditional groups showed no significant differences in self-learning ability scale scores](pbl-online-no-pre-internship-difference.md) — related
 - [The two teaching modes showed no significant difference in shaping physicians' sense of professionalism after the cardiac surgery internship](pbl-online-no-professionalism-difference.md) — related
 - [PBL-plus-Tencent-Conference teaching produced higher post-internship mastery of cardiac surgical history taking and ancillary tests than traditional teaching, with no differences on overall satisfaction items](pbl-online-post-internship-skills.md) — related
+- [Online PBL students reported a stronger sense of class learning than traditional online students](online-pbl-learning-subscale-higher.md) — related

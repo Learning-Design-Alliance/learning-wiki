@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Learning scores improved massively from pretest to posttest after studying one video modeling example (no no-video control) (gp 2 = .807). [→ Vincent Hoogerheide 2016](#vincent-hoogerheide-2016)

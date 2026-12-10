@@ -49,6 +49,7 @@ The authors read their Generation Z precision finding as a training-sequencing r
 - [Integrate robotic surgery training into the education of young professionals](integrate-robotics-into-surgical-curriculum.md)
 - [Integrate ex vivo laparoscopic basic-skills simulation training at the beginning of surgical residency](ex-vivo-simulation-before-first-laparoscopic-procedure.md)
 - [Offer residents-as-teachers training as early as PGY-1, using interactive formats and supervised teaching opportunities](rat-training-early-pgy1-strategy.md)
+- [Start SEL programs in early adolescence and time internship modules to when students enter workplaces](start-sel-early-adolescence-timing-strategy.md)
 
 ## Examples
 -

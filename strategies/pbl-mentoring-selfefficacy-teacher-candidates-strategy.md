@@ -47,6 +47,7 @@ Based on the finding that deep approaches and strong support profiles accompany 
 - [Implement teaching-focused workplace-based peer teaching placements with mentorship, repetition, and role modeling](anatomy-ems-implementation-recommendations.md)
 - [University strategy of mentoring, training, and trial online exams to enrich the e-learning environment and foster engagement](elearning-training-mentoring-implications.md)
 - [Treat noncognitive domains (self-efficacy, personality, behavior problems) as plausible candidates for intervention to support educational achievement](noncognitive-domains-intervention-candidates.md)
+- [Implement self-efficacy-enhancing interventions and avoidance-reduction discussions to support high school achievement](self-efficacy-enhancing-interventions-strategy.md)
 
 ## Examples
 -

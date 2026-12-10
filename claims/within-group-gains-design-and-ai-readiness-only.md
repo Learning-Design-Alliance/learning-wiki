@@ -78,3 +78,4 @@ Paired-samples t-tests within the control group (n = 26) in the same quasi-exper
 - [Knowledge scores increased significantly from pretest to immediate posttest in both instruction-order groups](dramatization-pretest-posttest-gain-both-groups.md) — related
 - [Both groups gained in thinking ability pre-to-post, but CoBl and traditional instruction did not differ in thinking ability (p = .501)](cobl-thinking-ability-no-group-difference.md) — related
 - [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — related
+- [Knowledge, perceived learning competency, SRL competency, and learning flow increased significantly over time regardless of group, with no significant increase in academic stress](within-time-gains-regardless-of-group.md) — related

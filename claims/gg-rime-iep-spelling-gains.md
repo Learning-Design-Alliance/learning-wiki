@@ -64,3 +64,4 @@ Repeated measures ANOVAs (three 2×2 Group × Test and two 2×3 Group × Test Se
 - [Many children in the RCT played GG Rime far less than intended, motivating the top-half re-analysis on playing-density grounds](gg-rime-play-density-rationale.md) — related
 - [Real word reading progressed to an equivalent extent for the top-half GG Rime players and the business-as-usual control group](gg-rime-real-word-reading-equivalent-top-half.md) — related
 - [For children in schools rated as requiring improvement by OFSTED, GG Rime led to significantly greater gains in both real word reading and phonic decoding, with decoding gains maintained over the summer holidays](gg-rime-requiring-improvement-schools-gains.md) — related
+- [Spelling showed only a small differential effect, consistent with the authors' view that spelling is more challenging than reading](see-word-spelling-small-effect.md) — related

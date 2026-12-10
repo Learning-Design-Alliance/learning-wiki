@@ -54,3 +54,4 @@ Mediation analysis testing whether self-efficacy, outcome expectations, and know
 - [Simple, targeted mere exposure prompt (MEP) scripts show promise for promoting desirable learning behaviors in a fully online multiplayer role-play classroom](mep-scripts-socially-shared-regulation-role-play.md) — related
 - [Smartphone pervasiveness mediates a substantial share of the negative effect of early social media adoption on competences, while parental control explains little and well-being none](smartphone-pervasiveness-mediation-learning.md) — related
 - [The web-based risk reframing intervention increased mothers’ tolerance for risky play at both 1 week and 3 months after the intervention](web-based-risk-reframing-increases-trips-tolerance.md) — related
+- [Intention-to-treat analyses replicated the intervention effect on tolerance of risk in play](outsideplay-ece-itt-replication-risk-tolerance.md) — related

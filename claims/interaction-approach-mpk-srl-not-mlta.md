@@ -52,3 +52,4 @@ Two-way ANOVA on 70 students: MLTA model shows Learning Sig. 0.010, MPK Sig. 0.0
 - [Mathematical proof was the most difficult MLTA component for students in both teaching approaches](mathematical-proof-most-difficult-mlta-item.md) — related
 - [Students' mathematical prior knowledge strongly influences MLTA: the higher the MPK, the higher the MLTA and its N-gain in both teaching approaches](mpk-influences-mlta.md) — related
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
+- [No interaction between learning model and mathematical prior knowledge level on the increase in mathematical problem-solving ability](no-interaction-model-mpk-problem-solving.md) — related

@@ -51,6 +51,7 @@ Because attitude reductions in the trial faded within 1 month, the authors recom
 - [Sustain program effects through refresher sessions, peer support, and integration into routine clinical practice](sustain-ehealth-learning-refresher-peer-support-strategy.md)
 - [Schedule reinforcement follow-up when designing sepsis education interventions to sustain nurses' knowledge](reinforcement-follow-up-sustain-sepsis-knowledge.md)
 - [Add post-training support measures and competency-refresh strategies to sustain effects and enable real-world implementation of change-agent actions](post-training-support-measures-ca-role.md)
+- [Implement longer, interdisciplinary sustainability interventions in PE rather than short single-subject units](longer-interdisciplinary-esd-interventions.md)
 
 ## Examples
 -

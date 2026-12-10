@@ -55,6 +55,8 @@ The review recommends that medical and nursing faculties teach with "augmented r
 - [Develop next-generation virtual communication-training tools that integrate natural language processing, nonverbal cue detection, and conceptual and psychological fidelity](integrate-nlp-and-multifidelity-in-virtual-tools.md)
 - [Use case-based VR simulation as a complement to, not a replacement for, traditional pelvic trauma teaching, and improve it by enlarging the case database, widening disease coverage, and advancing ESP intelligence](vr-complement-traditional-teaching-improvement-strategy.md)
 - [Develop multi-scenario VR programs for rare obstetric emergencies, enhanced with artificial intelligence](vr-multi-scenario-obstetric-emergency-training-strategy.md)
+- [Integrate real-world tasks into escape rooms to link course knowledge with daily life](integrate-real-world-tasks-in-escape-rooms.md)
+- [Use virtual escape rooms as a low-cost synchronous alternative or complement to didactic lectures](virtual-escape-room-implementation-strategy.md)
 
 ## Examples
 -

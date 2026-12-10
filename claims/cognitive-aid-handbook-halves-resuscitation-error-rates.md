@@ -67,3 +67,4 @@ Descriptive results from the same trial: 84 simulations, 1260 key tasks scored o
 - [Error rates differed significantly across the four scenarios, with the ventricular tachycardia scenario showing the highest error rate and the smallest handbook benefit](scenario-type-affects-resuscitation-error-rates.md) — related
 - [The error-reducing effect of the handbook did not differ significantly across the four resuscitation scenarios (no handbook-by-scenario interaction)](handbook-effect-consistent-across-scenarios.md) — related
 - [Almost all participants (97%) reported they would want to use the cognitive aid during a real medical crisis](high-acceptance-of-resuscitation-cognitive-aid.md) — related
+- [Per-protocol MECA use yields a larger reduction in failure of critical process steps (17% absolute, 28% relative), significant for each scenario type](meca-per-protocol-risk-reduction.md) — related

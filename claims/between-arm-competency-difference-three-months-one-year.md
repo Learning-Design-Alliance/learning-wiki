@@ -51,3 +51,4 @@ Between-arm Wilcoxon rank sum comparison in the GLASS trial ITT analysis (Table 
 - [Simulation training improved trabeculectomy-specific skills most, while speed showed the lowest scores at every intervention-arm timeline](skill-specific-gains-suturing-versus-speed.md) — related
 - [Vascular simulation training residents score higher on theoretical knowledge tests than conventionally trained residents](st-higher-theoretical-scores-vascular-residents.md) — related
 - [Matched-pair analysis showed large within-person score gains in the intervention arm and score losses in most control participants over the eight-month interval](matched-pair-gains-intervention-arm.md) — related
+- [Skills acquired through simulation training were retained at 6–9 months, and intubation duration did not differ significantly between or within arms](skills-retained-6-9-months-duration-null.md) — related

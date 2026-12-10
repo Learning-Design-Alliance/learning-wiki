@@ -59,3 +59,4 @@ A review synthesising eleven studies of reading fluency practices for emergent b
 - Third-grade EFL students taught pronunciation with ASR software significantly outperformed peers taught with regular instruction — related
 - [Interventions produced large, significant effects on prosody in the three studies that measured it](fluency-interventions-prosody-large-effects.md) — related
 - [Repeated reading interventions with multiple features improve oral reading fluency of elementary students with reading difficulties, with widely varying effect sizes](repeated-reading-improves-orf-reading-difficulties.md) — related
+- [The contrasting pattern of significant speed fluency growth without lexical accuracy improvement lends some support to Skehan's Trade-off Hypothesis in ASR-enhanced task-based language learning](asr-tradeoff-hypothesis-support.md) — related

@@ -45,6 +45,7 @@ The article recommends that “Such trainings may be supported by supervisory pr
 
 - [Implement formal peer tutor training programs under faculty supervision within simulation curricula](formal-peer-tutor-training-faculty-supervision.md)
 - [CAE two-day workshops with microteaching to prepare instructors in active-learning strategies](cae-workshop-microteaching-preparation.md)
+- [Focus professional learning on teacher practices rather than teacher perceptions to support underserved gifted populations](professional-learning-focus-practices-not-perceptions.md)
 
 ## Examples
 -

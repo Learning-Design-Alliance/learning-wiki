@@ -51,3 +51,4 @@ Repeated-measures ANOVA on nine-item belief scales (α = 0.73 before, 0.75 after
 - [Providing key features during case comparison reduces learning time](key-features-reduce-learning-time.md)
 - [Timing of instructional input (before vs. after case comparison) did not significantly affect conceptual knowledge acquisition](input-timing-no-effect-knowledge-case-comparison.md)
 - [Higher germane load and lower extraneous load mediate the effect of instructional guidance on conceptual knowledge](cognitive-load-mediates-guidance-effect.md)
+- [Teachers' beliefs about the universality of abilities improved over time regardless of condition (main effect of time, no interaction)](universality-abilities-time-effect-no-interaction.md) — related

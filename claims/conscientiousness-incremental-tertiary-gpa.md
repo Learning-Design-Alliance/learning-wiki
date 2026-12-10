@@ -52,3 +52,4 @@ Incremental validity analysis using a meta-analytic secondary-tertiary GPA corre
 - [Cognitive ability is the strongest pretraining predictor of academic and military GPA](cognitive-ability-best-predictor-academic-military-gpa.md) — related
 - [Academic performance correlates significantly with the FFM dimensions Agreeableness, Conscientiousness and Openness, with Conscientiousness showing a medium-sized effect](ffm-personality-correlates-academic-performance.md) — related
 - [Agreement between academic-performance and work-performance personality correlations increases as academic level rises](personality-work-academic-similarity-rises-with-level.md) — related
+- [Eight tested determinants, including cognitive ability, conscientiousness, gender, and performance-avoidance, show no significant meta-analytic effect on achievement](nonsignificant-determinants-personality-cognitive-ability.md) — reports the opposite

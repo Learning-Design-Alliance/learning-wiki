@@ -45,7 +45,8 @@ The article calls for learning "capable of growing understanding and developing 
 - [Experimental-class students completed each scientific work stage, using simple tools from their surroundings within the open-ended experiment](../claims/students-completed-scientific-work-stages-simple-tools.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use problem-based learning with open-ended group problems in STEM](stem-problem-based-learning-strategy.md)
 
 ## Examples
 -

@@ -85,3 +85,6 @@ The same regression found no statistical difference in goal attainment for the i
 ## Related Claims
 - [The web-based risk reframing intervention increased mothers’ tolerance for risky play at both 1 week and 3 months after the intervention](web-based-risk-reframing-increases-trips-tolerance.md) — related
 - [The in-person workshop increased tolerance for risky play at 1 week but not at 3 months after the intervention](in-person-workshop-trips-increase-one-week-only.md) — related
+- [Goal attainment increased over time in both conditions from 1 week to 3 months](goal-attainment-increased-over-time-both-conditions.md) — related
+- [Intention-to-treat analyses replicated the intervention effect on tolerance of risk in play](outsideplay-ece-itt-replication-risk-tolerance.md) — related
+- [The intervention did not significantly increase goal attainment compared with control](outsideplay-ece-no-goal-attainment-effect.md) — reports the opposite

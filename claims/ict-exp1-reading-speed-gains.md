@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-10
 sources:
   - id: benso-f-2021
     title: Benso F 2021
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Reading speed on text, word and non-word tests rose from pre-test to post-test after 7 months of ICT in 20 children with dyslexia, in a single-group pre-post study, with large printed effect sizes (e.g., r = 0.56). [→ Benso F 2021](#benso-f-2021)
