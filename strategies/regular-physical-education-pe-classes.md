@@ -70,6 +70,7 @@ Consistent PE supports cognition and classroom behavior, with effects strongest 
 - [Embed brief HIIT-style vigorous activity bursts into regular PE lessons as a scalable school physical activity approach](hiit-style-vpa-bursts-in-pe-strategy.md)
 - [Add regular yoga classes at Kindergarten as a complement to social, emotional, and artisanal learning activities](kindergarten-yoga-classes-complement-strategy.md)
 - [Use twice-weekly coordinative exercise in school physical education as a candidate intervention to support adolescent cognitive skills relevant to academic achievement](twice-weekly-coordinative-exercise-school-strategy.md)
+- [Refine movement-competence pedagogies with specific MVPA-promoting practices (small-sided activity, verbal PA promotion, less management and knowledge time)](refine-pedagogies-for-mvpa-strategies.md)
 
 ## Examples
 - **SPARK (Sports, Play, and Active Recreation for Kids)** — an evidence-based PE curriculum with structured lesson plans and activity promotion, widely implemented in US elementary schools ([https://sparkpe.org](https://sparkpe.org))

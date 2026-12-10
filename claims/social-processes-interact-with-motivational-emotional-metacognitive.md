@@ -59,3 +59,4 @@ The review derives this hypothesis from prior empirical work it cites (e.g., Hom
 - [Emotional engagement positively influences active learning and mediates the effects of interactions and social presence](emotional-engagement-mediation-active-learning.md) — a narrower finding that bears on this claim
 - [Social presence positively influences active learning in social web-based collaborative learning](social-presence-positive-influence-active-learning-swbcl.md) — a narrower finding that bears on this claim
 - [Findings on social presence and parasocial interaction from instructor presence are inconclusive](instructor-presence-social-outcomes-inconclusive.md) — a narrower finding that bears on this claim
+- [Online reading activities affect digital reading literacy in both directions: information-seeking activities predict better literacy while social entertainment activities do not benefit it](online-reading-activities-dual-effect-digital-literacy.md) — related

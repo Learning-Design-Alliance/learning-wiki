@@ -31,7 +31,7 @@ sources:
 # Mentoring and Coaching
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 94 claims (53 for, 34 mixed, 7 against) · 73 studies (20 causal, 15 review, 12 associational, 12 qualitative, 7 design, 5 quant-synthesis, 2 theoretical), `q1`–`q4` · 7 of 73 report an effect size · 90 claims rest on one study
+> **Evidence** · 95 claims (54 for, 34 mixed, 7 against) · 74 studies (20 causal, 16 review, 12 associational, 12 qualitative, 7 design, 5 quant-synthesis, 2 theoretical), `q1`–`q4` · 7 of 74 report an effect size · 91 claims rest on one study
 
 ## Conditional relationship
 
@@ -171,6 +171,7 @@ Claims the earlier page cited that this model does not use, each with a note on 
 - [The authors' mentored projects show high competition placement rates and frequent publication](../claims/mentored-science-project-outcome-rates.md) [+W] — attached 2026-11-17 from Amy Courtney et al. (2013), which proposed "Pair student researchers with a knowledgeable mentor (qualified scientist)".
 - [IT entrepreneurs' desired mentoring support changes across the conception, start-up and growth phases of their entrepreneurial career](../claims/mentoring-support-needs-vary-by-entrepreneurial-phase.md) [+W] — attached 2026-11-18 from Jamshed Memon et al. (2014), which proposed "Match mentors to the entrepreneur's career phase and address problems individually rather than generically".
 - [Mentee experiences in the CNEP program are similar to those in the PMI's novice mentoring program](../claims/cnep-experiences-similar-to-novice-mentoring.md) [~W] — attached 2026-12-04 from Krishna L et al. (2020), which proposed "CNEP mentoring: a flexible, competency-based staged mentoring structure built around the research process".
+- [Peer mentoring for students with disabilities facilitates transition to higher education by reducing stress and supporting academic and social engagement for mentees](../claims/mentoring-transition-benefits-mentees-disabilities.md) [+W] — attached 2026-12-10 from Adriana Cardinot et al. (2022), which proposed "Match mentors and mentees using multiple strategies rather than disability status alone"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

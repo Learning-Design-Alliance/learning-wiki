@@ -54,3 +54,4 @@ Independent samples t-test comparing the two authentic-video groups (combined) w
 - [Authentic-video instruction produced significantly higher post-test prosodic ability than traditional instruction for Iranian intermediate EFL learners](authentic-videos-improve-prosodic-ability.md) — related
 - Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages — related
 - [Extrovert Iranian EFL learners learn vocabulary similarly from instructional and authentic video materials](no-video-type-difference-extroverts.md) — related
+- [Song-based instruction significantly improved intermediate EFL learners' vocabulary post-test scores compared with traditional instruction](songs-improve-efl-vocabulary-posttest.md) — related

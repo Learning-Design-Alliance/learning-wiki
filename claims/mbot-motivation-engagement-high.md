@@ -56,3 +56,4 @@ Dimension 3 used participant observation with an estimation scale (no control co
 - [Students rated the Eurogame escape room concept positively: 80% rated the room concept very important, EPs and the VP system good (80%), motivating (87%), and felt significantly challenged (76%)](eerp-acceptance-ratings.md) — related
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
 - [Classroom observation: collaborative TPS/m-Learning lessons showed more active students, presentation courage, and a fun learning atmosphere](observed-engagement-gains-tps-mlearning.md) — related
+- [The combined escape room significantly improved learning motivation overall and in the affect and executive volition dimensions, but not in value and expectation](escape-room-improves-learning-motivation-affect-volition.md) — related

@@ -46,3 +46,4 @@ Hierarchical multiple regression on the population cohort; the unadjusted model 
 
 ## Related Claims
 - [Children with EAL show fewer social, emotional, and behavioral difficulties than monolingual peers with comparable English language proficiency, with the advantage greatest at low proficiency](eal-fewer-difficulties-matched-proficiency.md) — related
+- [For the whole cohort, neurocognitive measures predict literacy gains over the school year, but receptive vocabulary predicts literacy only for children without English as an Additional Language](vocabulary-predicts-literacy-only-non-eal.md) — related

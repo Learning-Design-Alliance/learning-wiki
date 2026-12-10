@@ -70,3 +70,6 @@ Sign-test analysis of 66 Phase 1 follow-up respondents found pre-to-follow-up qu
 - [Concepts learned with the framework were retained after one week, with pass rates equal or better except a 4.2% drop on compilation](scratch-quantum-one-week-retention.md) — related
 - [Among the nine studies using objective measures, six reported significant grade improvement, two no noticeable difference, and one a slight drop](objective-measures-six-of-nine-grade-improvement.md) — related
 - [Knowledge gains from the KOP game were maintained over 4 weeks and matched the control group's performance immediately after its own game play](kop-knowledge-maintenance-4-weeks.md) — a broader claim this one bears on
+- [Executive function gains from the intervention were partially retained one month later despite significant reduction](ef-gains-partially-retained-one-month.md) — related
+- [Follow-up knowledge scores remained higher in the intervention groups than in the control groups 2 months after the intervention](fcnpe-followup-scores-still-higher.md) — related
+- [FC through NPE did not improve patient safety knowledge retention relative to conventional teaching over 2 months](fcnpe-no-retention-advantage.md) — related

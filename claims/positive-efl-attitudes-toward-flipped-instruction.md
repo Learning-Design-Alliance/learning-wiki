@@ -53,3 +53,4 @@ Frequency analysis of a 22-item Likert questionnaire (adapted from Elfatah and A
 - [Flipped classroom instruction increases Iranian eleventh-grade EFL students' willingness to communicate compared with traditional instruction](flipped-classroom-increases-efl-willingness-to-communicate.md) — related
 - [Experimental-group students held positive attitudes toward the flipped model across peers, teacher, ICT tools and motivation, with ICT tools rated highest](positive-attitudes-flipped-adt-four-dimensions.md) — related
 - [Sixth-grade students expressed positive attitudes towards the flipped classroom's effect on their science performance, with maximum agreement that it made learning easier and more motivating](grade6-students-positive-attitudes-flipped-classroom.md) — related
+- [Iranian EFL learners taught via Telegram held significantly positive attitudes toward using it for English learning](positive-attitudes-toward-telegram-efl.md) — related

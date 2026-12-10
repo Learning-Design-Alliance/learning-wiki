@@ -53,3 +53,4 @@ Pretest mean-similarity t-test (Table 2) comparing the two classes after normali
 - The three groups were equivalent on EPT pre-test scores before the intervention — related
 - [Groups were equivalent in mathematics achievement before the application](digital-storytelling-math-pretest-equivalence.md) — related
 - Initial physics ability differed between the two experimental groups before treatment — related
+- [The two comparison groups did not differ in initial chemistry ability before the intervention](no-initial-ability-difference-groups.md) — related

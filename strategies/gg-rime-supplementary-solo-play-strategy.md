@@ -50,6 +50,7 @@ The article recommends adding GraphoGame Rime as a low-cost supplement to existi
 
 - Graphogame Rime App
 - [Set up peer tutoring stations with audio prompting as a low-cost supplement to teacher-led instruction](peer-tutoring-stations-audio-prompting-supplement.md)
+- [Target supplementary GG Rime use at boys and accompany it with oral phonological awareness and executive function development](target-gg-rime-boys-with-pa-ef-support.md)
 
 ## Examples
 -

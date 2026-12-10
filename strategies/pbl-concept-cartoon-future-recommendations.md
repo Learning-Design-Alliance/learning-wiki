@@ -52,6 +52,7 @@ The article closes with three recommendations: future studies should "allow suff
 - [Develop challenging mathematics teaching materials that trigger cognitive conflict alongside PBL implementation](challenging-materials-trigger-cognitive-conflict.md)
 - [Design guidelines for future comics-based reading interventions: four-way analysis, class-specific materials, single trained teacher, longer programme](comics-future-research-guidelines.md)
 - [Design learning activities that develop empathy and emotional intelligence alongside environmental content, and allow time for attitude change](empathy-activities-environmental-attitudes-strategy.md)
+- [Implement longer, interdisciplinary sustainability interventions in PE rather than short single-subject units](longer-interdisciplinary-esd-interventions.md)
 
 ## Examples
 -

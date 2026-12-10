@@ -69,3 +69,4 @@ Direct-path coefficients (Table 4, paths c1–c3) from the path analysis of 261 
 - [Both intrinsic and extrinsic dimensions of academic motivation increased significantly in the flipped-jigsaw group (p = 0.003 and p = 0.031)](flipped-jigsaw-intrinsic-extrinsic-dimensions-increased.md) — related
 - [Learning motivation significantly and positively predicts the affection component of learning attitude](motivation-predicts-affection-component.md) — related
 - [Learning motivation significantly and positively predicts the cognition component of learning attitude](motivation-predicts-cognition-component.md) — related
+- [Reading motivation plays a significant role in reading literacy, with intrinsic motivation positively and extrinsic motivation negatively related to later reading literacy](reading-motivation-role-in-reading-literacy.md) — reports the opposite

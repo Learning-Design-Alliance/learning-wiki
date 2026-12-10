@@ -48,3 +48,4 @@ Randomized trial of 50 anesthesiology residents randomized after a common didact
 - [Only the mannequin-trained group showed significant improvement in scores from training to final assessment](only-mannequin-group-improved-training-to-final.md) — related
 - [Residents reported significantly higher overall satisfaction with mannequin-based than computer-based training](higher-satisfaction-mannequin-training.md) — related
 - [No significant difference between mannequin and computer training groups at the training assessment immediately after simulation](no-group-difference-training-assessment-mv.md) — related
+- [No significant difference in acquired or retained intubation skills between residents trained on high- versus low-fidelity mannequins at any assessment point](no-fidelity-difference-intubation-skills.md) — related

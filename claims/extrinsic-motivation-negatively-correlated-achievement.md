@@ -70,3 +70,4 @@ Correlational analysis of California Achievement Test scores in the first school
 - [Intrinsic motivation is positively correlated with both GPA and standardized test scores](intrinsic-motivation-positively-correlated-achievement.md) — related
 - [Student motivation declines across grade levels and motivation measures predict later academic performance (review-reported background)](motivation-declines-across-grades-review-reported.md) — related
 - [Extrinsic motivation was not significantly correlated with online learning outcomes in two of six studies](extrinsic-motivation-null-online.md) — related
+- [Reading motivation plays a significant role in reading literacy, with intrinsic motivation positively and extrinsic motivation negatively related to later reading literacy](reading-motivation-role-in-reading-literacy.md) — related

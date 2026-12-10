@@ -47,3 +47,4 @@ Quasi-experimental study of 240 junior secondary two students in three Nigerian 
 ## Related Claims
 - [Socio-economic status has no significant effect on junior secondary mathematics achievement when controlling for pretest](ses-no-significant-effect-math-achievement-jss.md) — related
 - [The three-way interaction of gender, socio-economic status, and treatment is statistically significant for mathematics achievement](gender-ses-treatment-three-way-interaction-significant-math-jss.md) — related
+- [Gender did not significantly influence mathematics posttest achievement, and gender did not interact with teaching approach](no-gender-effect-mathematics-achievement.md) — a broader claim this one bears on

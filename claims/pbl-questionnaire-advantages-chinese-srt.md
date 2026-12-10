@@ -110,3 +110,4 @@ Meta-analysis of questionnaire surveys (yes/no items, pooled as odds ratios) fro
 - [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](tbl-problem-solving-critical-thinking-divergent.md) — reports the opposite
 - [FC students held significantly more positive attitudes toward and satisfaction with the teaching model than LBL students on most measured attributes](fc-positive-attitudes-satisfaction.md) — related
 - [PBL was superior to conventional teaching on every measured lateral thinking factor](pbl-superior-on-all-four-lateral-factors.md) — related
+- [Students in the micro-video flipped classroom reported significantly higher satisfaction, learning interest, efficiency, and autonomous learning and problem-solving abilities than traditional-class students](micro-video-flipped-classroom-higher-student-satisfaction.md) — related

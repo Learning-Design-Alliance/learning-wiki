@@ -51,3 +51,4 @@ Same factorial 2x2 ANCOVA on 152 fifth-grade students; the interaction term was 
 - [Learning model and students' early mathematical ability (KAM) interact in increasing mathematical problem-solving ability](interaction-learning-kam-problem-solving.md) — related
 - [There is no interaction between learning (SMM vs PK) and early mathematical ability (KAM) in increasing mathematical reasoning ability](no-learning-kam-interaction-kpm.md) — reports the opposite
 - [There is an interaction between learning (SMM vs PK) and school rank in enhancing mathematical reasoning ability, with high-rank schools benefiting most from SMM](learning-school-rank-interaction-kpm.md) — related
+- [Learning model and assessment type interacted significantly on civic education learning outcomes](model-assessment-interaction-civic-outcomes.md) — a narrower finding that bears on this claim

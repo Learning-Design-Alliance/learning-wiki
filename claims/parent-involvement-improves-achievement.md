@@ -213,3 +213,4 @@ Most figures were read from the authors' accepted manuscript, which this wiki ca
 - [Parental homework help perceived as supportive positively predicts students' reading achievement and German grades after controlling for prior achievement and family background](supportive-homework-help-positively-predicts-achievement.md) — a narrower finding that bears on this claim
 - [Controlling, punitive or uninvolved parental styles relate to poorer achievement, while supportive autonomy-encouraging styles relate to better achievement, per the review's report](parental-control-versus-support-achievement.md) — related
 - [The home math environment is positively and statistically significantly correlated with children's math achievement (average weighted r = .13)](hme-math-achievement-correlation-r13.md) — related
+- [Parental involvement shows a positive, significant meta-analytic effect on high school achievement](parental-involvement-positive-achievement.md) — related

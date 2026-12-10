@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/stem-workshops-improve-trainee-teacher-knowledge.md
+---
+
+# Revision history: [claims/stem-workshops-improve-trainee-teacher-knowledge](../claims/stem-workshops-improve-trainee-teacher-knowledge.md)
+
+### 2026-12-10 · ingest · process:wiki-ingest
+Ingested from oa-w4283834330 (Cognitive and Emotional Development of STEM Skills in Primary School Teacher Training through Practical Work) via eval_harness.py + ingest_extractions.py

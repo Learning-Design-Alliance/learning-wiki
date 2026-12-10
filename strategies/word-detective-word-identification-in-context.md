@@ -60,8 +60,10 @@ Repeated, varied encounters with a word in meaningful contexts build the flexibl
 5. **Apply.** Learners use the word in their own sentence, drawing, or mini-text, converting receptive knowledge into productive use ([Application](../elements/application.md)).
 
 ## Related Strategies
+
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — pre-reading activation of known senses of the target word primes detection
 - [Act It Out](act_it_out.md) — enacting a detected word's meaning adds an embodied encoding channel
+- [Five-week song-based vocabulary teaching sequence moving from listening enjoyment to creative lyric production](song-based-vocabulary-teaching-sequence.md)
 
 ## Examples
 - **Bringing Words to Life (Beck, McKeown, & Kucan)** — the "contextualized, multiple-encounter" vocabulary routine in early-grade classrooms; word hunts through read-alouds are a core follow-up activity

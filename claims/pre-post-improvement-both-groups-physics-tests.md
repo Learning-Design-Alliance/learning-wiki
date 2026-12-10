@@ -56,3 +56,4 @@ Descriptive box-plot and mean comparison (Figure 3) of pre- and post-test marks 
 - Both traditional teaching and the OCRA approach significantly improved pre-test to post-test achievement, with a larger gain in the OCRA group — related
 - [Experimental-group students gained far more within-group achievement than control students (d = 1.215 vs d = .464)](mobile-vp-within-group-effect-sizes.md) — related
 - [The same pattern holds for momentum and impulse: students who could explain the physics meaning scored higher, though overall scores were lower than for force](momentum-impulse-meaning-explanation-linked-to-test-scores.md) — related
+- [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](online-pbl-higher-test-gains-chinese-engineering.md) — related

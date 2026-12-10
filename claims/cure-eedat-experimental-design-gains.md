@@ -69,3 +69,4 @@ Combined-semester E-EDAT descriptive comparison between matched groups: CURE Pre
 - [CURE students showed significantly greater Pre-to-Post gains in statistical reasoning on the SRBCI than matched traditional students](cure-srbci-statistical-reasoning-gains.md) — related
 - [CURE students reported greater Pre-to-Post gains in research confidence across 14 skills than matched traditional students](cure-research-confidence-gains.md) — related
 - [Most students in CURE laboratory sections met course learning objectives for experimental design and statistical reasoning on lab reports and exams](cure-lab-report-exam-proficiency.md) — related
+- [Students in externally collaborative CUREs (ec-CUREs) show greater gains in experimental design ability than students in single-institution CUREs or no-CURE courses](ec-cure-edat-experimental-design-gains.md) — related

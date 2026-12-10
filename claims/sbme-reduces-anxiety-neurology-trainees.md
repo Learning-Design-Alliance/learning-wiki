@@ -79,3 +79,4 @@ Table 3 reports per-item STAI-6 medians pre and post simulation; the total score
 - [Participants rated the cross-border simulation training more positively after attending than before](post-training-rating-more-positive.md) — a narrower finding that bears on this claim
 - [Individual anxiety items decrease after simulation, but not all significantly in both sessions](anxiety-item-level-changes-mixed.md) — related
 - [Control-group nursing students' anxiety scores increased significantly after the OSCE](osce-increased-control-group-anxiety.md) — related
+- [Perceived stress reduction from cognitive aids is higher among medical than perioperative residents](meca-stress-reduction-medical-vs-perioperative.md) — related

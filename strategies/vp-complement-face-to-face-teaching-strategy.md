@@ -50,6 +50,7 @@ The review recommends deploying virtual patient tools as a complement to existin
 - [Use virtual simulation games as a preliminary or complementary method to face-to-face simulation and clinical practice](vsg-as-preliminary-or-complementary-simulation.md)
 - [Integrate e-learning as a supplement to rather than replacement of traditional teaching (blended learning)](blend-elearning-as-supplement-to-traditional-teaching.md)
 - [Use virtual patients to replace passive instruction and train clinical reasoning before bedside learning, without diminishing bedside teaching hours](vp-replace-passive-before-bedside-strategy.md)
+- [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
 
 ## Examples
 -

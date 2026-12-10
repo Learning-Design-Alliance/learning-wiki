@@ -52,3 +52,4 @@ The authors report in the discussion that "the female students more increased th
 - Gender was not a significant factor in students' attitudes toward entrepreneurial skills acquisition after gardening instruction — related
 - [Male and female subjects responded differently, confounding interpretation](sex-differences-confound-attitude-change.md) — related
 - [No statistically significant gender difference in students' attitudes towards physics at pre- or post-test](no-gender-difference-physics-attitude.md) — related
+- [The depicted pupil's sex did not affect respondents' social distance or attitudes toward inclusive education](pupil-sex-no-effect-teacher-perceptions.md) — related

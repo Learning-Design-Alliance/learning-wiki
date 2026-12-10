@@ -74,3 +74,4 @@ Table 1 of the cluster-randomized trial reports baseline prerequisite (Human Ana
 - [Final examination performance did not differ between conditions, placing a boundary at the pathway from prompting skill to achievement](final-exam-null-difference.md) — reports the opposite
 - [Flipped classroom students scored significantly higher on hepatology exam items (d = 0.3) with no difference on non-hepatology items](flipped-classroom-higher-hepatology-exam-scores.md) — related
 - [Post-treatment progress in topic development did not differ significantly between simulation and control groups](topic-development-progress-non-significant.md) — related
+- [FC physiology teaching yields higher scores in follow-up basic medical courses (pathophysiology, pathology, pharmacology) one semester later](fc-long-term-basic-courses.md) — related

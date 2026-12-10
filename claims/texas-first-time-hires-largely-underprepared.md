@@ -50,3 +50,4 @@ Descriptive analysis of statewide hiring data in the Executive Summary. The repo
 - [Newly hired Texas teachers with standard or intern certificates declined sharply over the past decade while uncertified new hires became the largest category](texas-new-hire-certification-mix-shifted.md) — related
 - [Noncertified Texas teachers show the sharpest retention decline, with fewer than 40% still teaching after 5 years](noncertified-sharpest-retention-decline.md) — related
 - [Teachers who enter without completed preparation are typically less effective and have significantly higher turnover than prepared teachers](underprepared-teachers-less-effective-higher-turnover.md) — related
+- [Hired teachers obtain higher scores than appointed teachers in all six competency areas, with a large effect only in evaluation and feedback](hired-teachers-higher-all-areas.md) — related

@@ -73,3 +73,4 @@ Three-round e-Delphi study (March–May 2024) with an international expert panel
 - [The top 10 competencies found in this study show 80% congruency with a prior two-country ranking study and 90% with its German cohort](top10-competency-congruency-prior-ranking-study.md) — related
 - [The participatory development process yielded a nursing role profile structured into four competence areas focused on direct resident care](pepa-role-profile-four-competence-areas.md) — related
 - A Delphi expert panel finalized 72 clinical competencies for alcohol care teams, aligned to eight core service descriptors — related
+- [A two-round Delphi with 22 experts produced competency-based CPD curricula differentiated by professional title (primary, intermediate, senior)](delphi-competency-cpd-curriculum-military-nurses.md) — related

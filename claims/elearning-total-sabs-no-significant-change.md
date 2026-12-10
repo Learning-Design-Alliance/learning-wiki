@@ -50,3 +50,4 @@ Repeated measures ANOVA on total modified SABS scores (12–48 range) across the
 - [Modified Mini-CEX combined with SBAR teaching improves clinical skills scores but not theoretical exam scores](mini-cex-sbar-improves-clinical-skills-not-theory.md) — related
 - [Neither the group effect nor the group × time interaction on SABS scores was significant, indicating similar attitude change across the three simulation methods](no-group-or-interaction-effect-on-sabs-scores.md) — related
 - [SABS scores of nursing students decreased significantly after simulation-based sexual counseling education, with a significant time effect (F = 113.31, p < 0.001)](sabs-decreased-significantly-after-simulation-sexual-counseling-education.md) — related
+- [Social Skills did not change significantly after the program, despite being targeted as a secondary outcome](hami-no-significant-social-skills-change.md) — related

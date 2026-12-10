@@ -55,3 +55,4 @@ Prospective controlled experiment with 90 neurology residents randomised by numb
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical theoretical knowledge assessment scores than LBL alone in Chinese medical students](pbl-lbl-hybrid-better-theory-scores-china.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [ADDIE-based flipped classroom training improved neurology residents' self-directed learning ability scores significantly more than traditional teaching](addie-flipped-classroom-self-directed-learning-neurology-residents.md) — related
+- [Flipped classroom instruction yields higher faculty-rated clinical skills than online-only instruction, specifically neurologic examination skills and future housestaff potential](flipped-instruction-higher-clinical-skills.md) — related

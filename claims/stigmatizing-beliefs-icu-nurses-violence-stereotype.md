@@ -66,3 +66,4 @@ Attitudes subscale item (Table 4) in the survey of 502 ICU nurses; the article a
 
 ## Related Claims
 - [Jordanian ICU nurses report moderate self‐perceived knowledge, skills and attitudes toward mental health care (means 3.19–3.28 on a 5‐point scale)](jordanian-icu-nurses-moderate-self-reported-mental-health-competence.md) — related
+- [A digital escape room on severe mental illness reduces nursing students' stigmatizing attitudes more than transmissive lecture, with large effect sizes](escape-room-reduces-stigma-nursing-students.md) — related

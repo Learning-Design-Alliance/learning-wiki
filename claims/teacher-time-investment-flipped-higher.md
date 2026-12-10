@@ -49,3 +49,4 @@ Semi-structured, video-recorded interviews with 20 teachers, categorized by resp
 - [Pre-recording lectures added little production time once equipment was set up, but moving problem sets online increased grading workload](production-time-and-grading-workload-remote.md) — related
 - [Teachers viewed the flipped classroom favourably overall but raised workload and student-preparation concerns, with experienced flipped teachers more receptive](fc-teacher-perception-workload-resistance.md) — a broader claim this one bears on
 - [Integrating cognitive apprenticeship methods in a Web-based course required a significant and largely unbounded instructor time investment](web-based-ca-instructor-time-burden.md) — a broader claim this one bears on
+- [The micro-video flipped classroom model imposes substantially increased preparation time and pressure on both teachers and students](micro-video-flipped-classroom-preparation-burden.md) — a broader claim this one bears on

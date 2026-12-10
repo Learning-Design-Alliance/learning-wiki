@@ -57,3 +57,4 @@ Cross-sectional survey of training base representatives; Table 3 listed training
 - [Pharmacy students overwhelmingly endorse communication skills training and prefer role play as the learning method](students-endorse-cst-role-play-preferred.md) — related
 - [Role-play with simulated patients and feedback were the most frequently used instructional methods for communicative competencies](dach-sp-roleplay-feedback-instruction.md) — related
 - [Active strategies with role-play practice and structured feedback, and small-group interactive discussion over lectures, are effective for teaching physicians communication skills](active-strategies-role-play-teach-communication-skills.md) — related
+- [The most effective PSC programs are interactive, use role plays, and provide structured activities guiding students toward specific goals](interactive-structured-psc-programs-most-effective.md) — related

@@ -58,3 +58,5 @@ Cohort technical findings on speech detection, reported in Table 5. Projects suc
 - [Automated speech recognition tutoring supports early reading in three areas: word identification, attention to meaning, and motivation](asr-tutoring-supports-word-identification-attention-motivation.md) — reports the opposite
 - [Crowdsourced videos exhibit significant diversity in presentation format, language style, and pedagogical approach](crowdsourced-video-multidimensional-diversity.md) — related
 - [The voice recognition system in the VR module was highly accurate, with incorrect NLP interpretations affecting under 2% of scoring modifications](vr-voice-recognition-high-accuracy.md) — related
+- [AI-based speech recognition correction of oral tests is feasible, showing a small score gap versus teacher grading](ai-sr-oral-correction-feasible.md) — related
+- [ASR recognition accuracy is degraded by testing environment and network conditions, per learner reports](asr-recognition-environment-network-limits.md) — related

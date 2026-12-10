@@ -41,7 +41,8 @@ Based on the finding that pictorial stories significantly raised second-grade Ar
 - [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](../claims/short-stories-posttest-mean-difference.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Encourage early childhood and Arabic language teachers to implement the direct instruction routine in teaching reading skills](encourage-teachers-implement-direct-instruction-routine.md)
 
 ## Examples
 -

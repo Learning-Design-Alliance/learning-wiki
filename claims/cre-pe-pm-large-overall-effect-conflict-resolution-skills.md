@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-10
 sources:
   - id: fulya-turk-2017
     resource: "https://doi.org/10.5539/ies.v11n1p25"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Across 23 Turkish studies, the pooled random-effects Hedge's g for the effect of CRE, PE and PM programs on students' conflict resolution skills is 1.256, classified as a quite large effect. [→ Fulya Turk 2017](#fulya-turk-2017)
@@ -51,3 +52,4 @@ Meta-analysis of 23 Turkish experimental and semi-experimental studies meeting i
 - [Effect sizes do not differ significantly by duration of application, with 1-10 hours (g = 1.837) and 21-30 hours (g = 1.894) showing larger point estimates](no-significant-difference-by-application-duration.md) — related
 - [Effect sizes do not differ significantly by education level, though primary school applications showed the largest point estimate (g = 1.564)](no-significant-difference-by-education-level.md) — related
 - [Effect sizes do not differ significantly between selected-student and whole-class applications, with class-based applications slightly higher (g = 1.253 vs 1.245)](no-significant-difference-by-application-type.md) — related
+- [Students learning civic education with the conflict resolution learning model outperformed students taught with the conventional model](conflict-resolution-model-beats-conventional-civic-outcomes.md) — a narrower finding that bears on this claim

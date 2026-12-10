@@ -49,3 +49,4 @@ Hierarchical logistic regression predicting on-target Year 2 performance; the un
 - [As English proficiency decreases, children with EAL become more likely than monolingual peers with equivalent scores to exceed Year 2 curriculum targets](eal-exceed-targets-low-proficiency.md) — related
 - [Children with EAL who underachieve in reception are more likely than comparable monolingual peers to reach Year 2 targets](eal-greater-catchup-year2.md) — related
 - [Before language proficiency is considered, children with EAL show lower attainment than monolingual children, but all effects are small and progression is equal](raw-eal-attainment-gap-small.md) — reports the opposite
+- [For the whole cohort, neurocognitive measures predict literacy gains over the school year, but receptive vocabulary predicts literacy only for children without English as an Additional Language](vocabulary-predicts-literacy-only-non-eal.md) — related

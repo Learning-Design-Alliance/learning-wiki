@@ -67,3 +67,4 @@ Quasi-experimental comparison of immediate posttest scores: experimental group (
 - [Tutored problem-based learning through cognition-based tasks significantly increased Iranian intermediate EFL learners' speaking proficiency from pretest to posttest](pbl-cognition-tasks-increase-speaking-proficiency.md) — related
 - [Authentic video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](authentic-video-improves-efl-vocabulary.md) — related
 - [Instructional video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](instructional-video-improves-efl-vocabulary.md) — related
+- [Song-based instruction significantly improved intermediate EFL learners' vocabulary post-test scores compared with traditional instruction](songs-improve-efl-vocabulary-posttest.md) — related

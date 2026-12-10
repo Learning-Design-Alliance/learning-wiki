@@ -74,3 +74,4 @@ Two of the seven self-evaluation items showed no significant difference between 
 - [Online and face-to-face neurosurgery teaching produce no statistically significant difference in theory test scores](online-f2f-neurosurgery-theory-scores-no-difference.md) — related
 - [Online PBL is as effective as traditional face-to-face PBL, with no significant difference in knowledge outcomes or assignment grades](online-pbl-equivalent-to-face-to-face-pbl.md) — related
 - [CORE clinical reasoning scores do not differ by platform; CORE correlates with GPA but not with PBL scores](core-scores-platform-equivalent-gpa-correlation.md) — related
+- [Students in the FC physiology course report positive perceptions of its effect on learning, motivation and thinking skills](fc-student-positive-perceptions.md) — reports the opposite

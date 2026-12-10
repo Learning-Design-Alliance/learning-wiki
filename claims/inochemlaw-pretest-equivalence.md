@@ -55,3 +55,5 @@ Pre-test comparison in the same quasi-experiment (n=30 per class). The article r
 - [Experimental and control classes had equivalent pretest narrative writing scores before treatment](vak-study-pretest-equivalence-narrative-writing.md) — related
 - [Before treatment, the experimental and control groups showed no significant difference in overall language proficiency](portfolio-idiom-study-pretest-proficiency-homogeneity.md) — related
 - [High and low CT groups showed comparable prior coding knowledge before the AICA intervention](comparable-prior-knowledge-high-low-ct.md) — related
+- [The two comparison groups did not differ in initial chemistry ability before the intervention](no-initial-ability-difference-groups.md) — related
+- [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related

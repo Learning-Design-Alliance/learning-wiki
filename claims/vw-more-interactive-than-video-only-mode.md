@@ -57,3 +57,4 @@ Findings section of the qualitative study of 18 lecturers. The authors report th
 - [Using the online ICM with interactive Kahoot! components kept student interaction at the same high level as the classroom format](kahoot-interaction-maintained-online.md) — related
 - [The Blackboard-supported redesign produced a curriculum delivering consistent materials across campuses and a reusable template for flexible-mode computing courses](redesign-yields-cross-campus-consistency-and-reusable-template.md) — related
 - [Kahoot!-based formative assessment in a Romanian pre-university college fostered motivation and class participation during the pandemic](kahoot-formative-assessment-motivation-romania.md) — related
+- [Video-conferencing platforms make it difficult to observe and interact with other groups, isolating in-group from out-group online](online-inter-group-isolation-boundary.md) — related

@@ -72,3 +72,4 @@ Same survey, career-aspiration question: 40% of all students responded affirmati
 - [Informal student feedback was positive, with pupils reporting increased interest in astronomy and feeling like real astronomers](positive-informal-student-feedback-pilot.md) — related
 - [Indian students show gaps in connecting lunar festivals to astronomy, with resource-poor and female students outperforming on cultural-festival questions](india-students-lunar-festival-cultural-connection-gaps.md) — related
 - [Indian class IX students are highly interested in astronomy but a minority show proficiency in celestial sizes, distances and lunar phases](class-ix-high-interest-low-proficiency-astronomy-concepts.md) — a broader claim this one bears on
+- [Youth STEM interest, self-efficacy, and career aspirations explain a large portion of students' pathways to STEM careers](stem-interest-explains-career-pathways.md) — related

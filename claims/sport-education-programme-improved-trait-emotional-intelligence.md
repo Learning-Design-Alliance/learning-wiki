@@ -52,3 +52,4 @@ ANCOVA on post-test TEIQue-ASF scores in the quasi-experimental pre-test/post-te
 - [The experimental group scored significantly higher on trait emotional intelligence at pre-test, though not after Bonferroni correction](pre-test-trait-ei-difference-favoured-experimental-group.md) — related
 - [A sport education model physical education programme significantly reduced adolescents' negative affect, with a medium effect size](sport-education-programme-reduced-negative-affect.md) — related
 - [The sport education programme produced significant overall pre-test–post-test differences between conditions across the five outcome measures](sport-education-manicova-omnibus-effect.md) — a broader claim this one bears on
+- [An emotional education programme for teachers produced significant pre–post improvements in emotional intelligence factors in the experimental group, with no changes in the control group](emotional-education-programme-effective-teachers.md) — related

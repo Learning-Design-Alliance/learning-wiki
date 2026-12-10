@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 369 claims (233 show a difference, 67 mixed, 69 no difference) · 260 studies (105 causal, 65 associational, 38 quant-synthesis, 33 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 58 of 260 report an effect size · 357 claims rest on one study
+> **Evidence** · 370 claims (234 show a difference, 67 mixed, 69 no difference) · 261 studies (106 causal, 65 associational, 38 quant-synthesis, 33 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 58 of 261 report an effect size · 358 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -447,6 +447,7 @@ What a learner can read without effort, and whether the language of instruction 
 - [Teacher use of digital devices for practicing specific reading components is negatively related to student reading comprehension scores in both grades](../claims/naep2017-digital-component-drill-negative-comprehension.md) [+W] — measured as an outcome of the instruction studied
 - [Teacher use of digital devices for research for reading projects is positively related to student reading comprehension scores in both grades](../claims/naep2017-digital-reading-projects-positive-comprehension.md) [+W] — measured as an outcome of the instruction studied
 - [The type of language currently studied relates to perceived FLL outcomes, with significant mean differences between English, Russian and German learners in both groups](../claims/language-type-differences-perceived-outcomes.md) [+M] — learners who differ on it differ in outcomes
+- [The intervention was more beneficial for students with low reading comprehension than for students with high reading comprehension](../claims/srl-intervention-moderated-by-reading-comprehension.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

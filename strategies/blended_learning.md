@@ -108,6 +108,8 @@ Blended designs outperform either mode alone when the two components are deliber
 - [Combine theoretical explanation with Kahoot quizzes and practical exercises, as students overwhelmingly prefer](combine-explanation-kahoot-practical-exercises.md)
 - [Pair asynchronous online modules with synchronous recitations and monitored discussion forums to support interaction in blended training](recitations-and-discussion-forums-blended-support.md)
 - [Blend synchronous and asynchronous delivery and shift some face-to-face content online post-pandemic](blend-synchronous-asynchronous-delivery-strategy.md)
+- [Implement e-service learning with self-paced lessons, clear expectations, milestone breakdown, and attention to digital divides](esl-implementation-strategy-crisis-contexts.md)
+- [Use virtual training as a complement or alternative to in-person training for staff who cannot attend face-to-face courses](virtual-training-complement-for-non-attenders.md)
 
 ## Related Elements
 - [Lectures](../elements/lectures.md) — typically relocated to the online strand as recorded video

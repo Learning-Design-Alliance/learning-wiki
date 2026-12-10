@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 210 claims (161 show a difference, 35 mixed, 14 no difference) · 113 studies (50 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 27 of 113 report an effect size · 208 claims rest on one study
+> **Evidence** · 212 claims (161 show a difference, 37 mixed, 14 no difference) · 116 studies (53 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 29 of 116 report an effect size · 209 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -249,6 +249,8 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Learning model type had a significant effect on both critical thinking and creative thinking skills of Indonesian biology students](../claims/learning-model-effect-critical-creative-thinking-ancova.md) [+M] — measured as an outcome of the instruction studied
 - [POPBLSTAD integration produced higher creative thinking scores than STAD, POPBL, and conventional learning](../claims/popblstad-higher-creative-thinking-lsd.md) [+M] — measured as an outcome of the instruction studied
 - [POPBLSTAD showed high effect sizes for creative thinking versus STAD (0.66), POPBL (0.55), and conventional learning (0.83)](../claims/popblstad-creative-thinking-effect-sizes-high.md) [+M] — measured as an outcome of the instruction studied
+- [A digital–physical combined escape room significantly improved fifth graders' verbal creative thinking (overall, fluency, and flexibility) versus a control group, with no significant difference in originality](../claims/escape-room-improves-verbal-creative-thinking.md) [~M] — measured as an outcome of the instruction studied
+- [Motor creativity correlates weakly to moderately with motor coordination, creative thinking, and inhibition but not working memory, with correlations stronger in males](../claims/baseline-correlates-motor-creativity.md) [~S] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

@@ -72,3 +72,5 @@ Bonferroni post hoc within-group pairwise comparisons of knowledge scores in the
 - [Theoretical and OSCE scores declined at the 2-month follow-up in both instruction groups, with no significant time-by-instruction-type interaction](scores-declined-2-months-no-time-type-interaction.md) — related
 - [The program showed a delayed effect on perspective-taking at 6 months, with controls deteriorating while intervention students maintained empathy levels](doremifa-delayed-perspective-taking-effect.md) — related
 - [Knowledge gains from the KOP game were maintained over 4 weeks and matched the control group's performance immediately after its own game play](kop-knowledge-maintenance-4-weeks.md) — related
+- [Executive function gains from the intervention were partially retained one month later despite significant reduction](ef-gains-partially-retained-one-month.md) — related
+- [Follow-up knowledge scores remained higher in the intervention groups than in the control groups 2 months after the intervention](fcnpe-followup-scores-still-higher.md) — related

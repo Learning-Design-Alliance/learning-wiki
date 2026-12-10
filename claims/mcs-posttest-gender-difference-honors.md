@@ -55,3 +55,4 @@ ANOVA of MCS post-test scores for 95 honors calculus-based students (75 males, 2
 - [Calculus-based E&M shows no significant gender differences on any exam or in final letter grades](calc-em-no-gender-differences.md) — related
 - [Conceptual survey posttest scores correlate moderately with final exam scores in introductory physics](conceptual-survey-final-exam-moderate-correlation.md) — related
 - [Gendered performance differences appear under instructors of both genders, with fewer significant differences observed for female instructors](instructor-gender-fewer-differences-female-instructors.md) — a broader claim this one bears on
+- [Reading comprehension post-test scores differed by gender in favor of female third-grade students](gender-effect-favoring-females-third-grade-reading-comprehension.md) — reports the opposite

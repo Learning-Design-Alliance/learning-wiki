@@ -56,3 +56,4 @@ In the 2x2 between-subjects experiment, 177 high school students learned a pipet
 - [Embodied VR laboratory modules improved pre- to post-test scores on all three test questions in an engineering student trial](embodied-vle-pre-post-score-gains.md) — related
 - [Avatar choice and immersion level shape embodiment, agency, and physiological arousal in Envisioning Corals](avatar-embodiment-envisioning-corals.md) — related
 - [Whole-body embodied learning in an interactive digital environment yields higher performance, engagement and attitudes than desktop learning](whole-body-embodied-learning-outperforms-desktop.md) — related
+- [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — related

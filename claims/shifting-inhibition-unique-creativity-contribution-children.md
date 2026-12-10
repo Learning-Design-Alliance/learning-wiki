@@ -61,3 +61,4 @@ Correlational/regression analyses in a study of 209 children aged 8 to 13 admini
 - [The effect of crystallized intelligence on children's creativity is mediated by shifting](shifting-mediates-gc-creativity-children.md) — related
 - [Working memory and inhibition both contribute to spontaneous flexibility, whereas only inhibition contributes to reactive flexibility](wm-inhibition-differential-flexibility-contributions.md) — related
 - [Children's age, general intelligence, and divergent thinking positively predicted tool innovation performance, while executive function measures predicted only ideal manipulation](age-intelligence-divergent-thinking-predict-tool-innovation.md) — related
+- [Motor creativity correlates weakly to moderately with motor coordination, creative thinking, and inhibition but not working memory, with correlations stronger in males](baseline-correlates-motor-creativity.md) — related

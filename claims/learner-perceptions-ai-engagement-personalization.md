@@ -59,3 +59,4 @@ Qualitative thematic analysis of semi-structured interviews with 14 purposively 
 - [Students linked the group simulation assessment to self-awareness, personal accountability and lifelong learning](autonomous-learning-self-awareness-lifelong-growth.md) — related
 - [Students perceived improvements in academic reading, writing, presentation, collaboration, and digital literacy skills after the immersive flipped course](immersive-flipped-perceived-learning-outcomes.md) — related
 - [Explainable AI contributes to improved learning outcomes by helping educators identify student strengths and weaknesses and tailor interventions](explainable-ai-supports-tailored-learning-interventions.md) — related
+- [Interviewed learners reported flow signs of enjoyment, engagement, reduced self-consciousness, and intense concentration after the EI intervention](interview-flow-signs-enjoyment-engagement-concentration.md) — related

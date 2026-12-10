@@ -91,3 +91,4 @@ Anonymous three-point-scale questionnaires completed by both groups after the ob
 - [FC-EBM students scored significantly higher on every Fresno component, with the largest gap in clinical application](fresno-component-scores-clinical-application-largest-gap.md) — related
 - [Clinical departments with greater student involvement in clinical practice register increasing applicants](department-involvement-increasing-applicants.md) — related
 - [Students reported close-to-moderate perceived gains in problem-solving and knowledge-construction abilities](perceived-learning-gains-close-to-moderate.md) — related
+- [Flipped classroom instruction yields higher faculty-rated clinical skills than online-only instruction, specifically neurologic examination skills and future housestaff potential](flipped-instruction-higher-clinical-skills.md) — related

@@ -49,6 +49,7 @@ The article's practical implication is a dual approach: train teachers in suppor
 - [Strengthen teacher support, academic self-efficacy and positive academic emotions to raise university students' achievement](support-efficacy-emotions-enhancement-strategies.md)
 - [Build supportive classroom and home environments and use constructive feedback to strengthen self-efficacy and engagement](supportive-environment-feedback-self-efficacy-strategy.md)
 - [Enhance nursing master’s students’ academic achievement by strengthening teachers’ ethical training, teacher-student relationships, and growth mindset support](ethical-leadership-relationship-mindset-strategy.md)
+- [Implement self-efficacy-enhancing interventions and avoidance-reduction discussions to support high school achievement](self-efficacy-enhancing-interventions-strategy.md)
 
 ## Examples
 -

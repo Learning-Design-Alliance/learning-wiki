@@ -46,3 +46,4 @@ Between-subjects comparison of three equivalent, homogeneous groups of undergrad
 
 ## Related Claims
 - [Undergraduates using a hyper-realistic virtual optics laboratory outperformed both the schematic-simulation group (6.1 points) and the traditional-laboratory group (9.5 points)](hyper-realistic-virtual-lab-outperformed-schematic-and-traditional-lab.md) — possibly the same claim (merge candidate)
+- [Trainee teachers using hyper-realistic simulations and STEM experiences show no statistically significant short-term knowledge advantage over an academic-expository group immediately after instruction on light and color](stem-simulations-no-short-term-knowledge-difference-optics.md) — reports the opposite

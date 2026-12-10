@@ -45,6 +45,7 @@ Based on lessons learned, the article suggests nine guidelines for educators: pa
 - [Deliver escape room hints only after teams pass a self-assessed quiz on the subject matter](quiz-based-hint-delivery-strategy.md)
 - [Refine digital escape rooms with adaptive difficulty, clear feedback and instructions, and collaborative gameplay](escape-room-design-refinements-strategy.md)
 - [Facilitator roles in educational escape rooms: prebriefing, gamemastering, and debriefing](er-facilitator-three-functions-strategy.md)
+- [Use virtual escape rooms as a low-cost synchronous alternative or complement to didactic lectures](virtual-escape-room-implementation-strategy.md)
 
 ## Examples
 -

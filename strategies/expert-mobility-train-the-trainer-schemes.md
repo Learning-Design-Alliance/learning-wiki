@@ -55,6 +55,7 @@ The report recommends mobility schemes in which experts from industry, private c
 - [Integrate PhD and industry guest-speaker sessions to connect students with the global quantum ecosystem](phd-industry-guest-speaker-sessions.md)
 - [Support curriculum-industry links with invited industry speakers and extracurricular technology activities](industry-speakers-extracurricular-tech-activities.md)
 - [Support quantum career preparation by connecting coursework to experiential learning opportunities and professional networks](experiential-learning-quantum-career-preparation-strategy.md)
+- [Invite community professionals (clerics) into inquiry lessons to connect subject matter with religious character values](invite-community-professionals-into-inquiry-lessons.md)
 
 ## Examples
 -

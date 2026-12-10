@@ -76,3 +76,4 @@ Subtracted epistemic network (Figure 8) comparing midterm high- and low-performi
 - [Students do not effectively use self-paced digital tools without grade incentives and support, whether in flipped courses or optional self-study tutorials](student-engagement-needs-incentives-support.md) — related
 - [Neuroticism, rebelliousness, and sensation seeking show only a weak connection with procrastination](weak-predictors-neuroticism-rebelliousness-sensation-seeking.md) — related
 - [Goal-setting participation, word count, and GAP predict taking scheduled exams on time, suggesting reduced procrastination](goal-setting-predicts-taking-exams-on-time.md) — related
+- [Online-only instruction is associated with more self-directed learning behaviors and greater reported time on course activities than flipped instruction](online-only-more-self-directed-learning.md) — related

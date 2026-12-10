@@ -50,3 +50,4 @@ Case narrative from the phenomenological interviews: Mercy, a non-STEM participa
 - [Misrecognition experiences showed no statistically significant association with either STEM career aspirations or STEM identity, contrasting with prior research](misrecognition-not-significant-stem-outcomes.md) — reports the opposite
 - [Family recognition and support sometimes mitigated the negative impact of lack of recognition in formal schooling contexts](family-recognition-mitigates-formal-misrecognition.md) — related
 - [Public recognition of STEM accomplishments without personal interest in STEM may not meaningfully nurture STEM identity](recognition-without-interest-insufficient-for-stem-identity.md) — related
+- [Youth STEM interest, self-efficacy, and career aspirations explain a large portion of students' pathways to STEM careers](stem-interest-explains-career-pathways.md) — related

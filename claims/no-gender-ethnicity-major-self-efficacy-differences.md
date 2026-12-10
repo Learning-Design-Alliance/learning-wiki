@@ -72,3 +72,4 @@ A multiple linear regression with ethnicity, major, and gender predicting post s
 - [Demographic moderators (child gender, parent gender, ethnicity, sample type, socio-economic status) show limited moderating effects on the self-efficacy–partnership association](limited-demographic-moderators.md) — related
 - [No statistically significant post-test gender differences emerged on any psychological variable, with only small tendencies favoring females on some measures](no-posttest-gender-differences-psychological-variables.md) — related
 - [Significant gender gaps in physics self-efficacy favoring male students persist at the end of both physics 1 and physics 2, with moderate effect sizes](gender-gap-physics-self-efficacy-intro-sequence.md) — reports the opposite
+- [Age and gender are not significant factors in teachers' self-efficacy toward inclusive practices](age-gender-not-significant-inclusive-self-efficacy.md) — related

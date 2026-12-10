@@ -50,6 +50,7 @@ The Communicating with Mentors session prepares students for workplace communica
 - [Role Play](role-play.md)
 - [Five-slides-in-five-minutes early presentation to assess and build intern understanding](five-slides-in-five-minutes-early-presentation.md)
 - [Structured mentoring and professional-development sessions including Entering Research, Entering Mentoring, and Five slides in five minutes](entering-research-mentoring-five-slides-strategy.md)
+- [Start SEL programs in early adolescence and time internship modules to when students enter workplaces](start-sel-early-adolescence-timing-strategy.md)
 
 ## Examples
 -

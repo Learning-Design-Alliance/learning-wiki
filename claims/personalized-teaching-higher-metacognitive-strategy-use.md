@@ -56,3 +56,5 @@ Quasi-experimental study of 120 vocational college students in two intact classe
 - [Experimental-group students who received metacognitive strategy training outperformed control-group students on the post-training vocabulary test](metacognitive-training-vocabulary-posttest-gain.md) — related
 - [Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation](cirgi-mean-differences-all-metacognitive-indicators.md) — related
 - [CirGI students' metacognitive skills increased on all indicators, with the largest gain in evaluation and the smallest in planning](cirgi-metacognitive-gains-evaluation-highest-planning-lowest.md) — related
+- [CCMT gains were significant in knowledge of persons, knowledge of tasks, planning, monitoring, and evaluation, but not in debugging, prediction, or knowledge of strategies](ccmt-subdimension-gains-mixed.md) — related
+- [Formative assessment instruction raised students' metacognitive awareness ratings compared with conventional teaching](formative-assessment-raises-metacognitive-awareness.md) — related

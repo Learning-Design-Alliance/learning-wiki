@@ -54,3 +54,4 @@ Preliminary phenomenological analysis of the study's first five interviews with 
 - [Interviewed women reported belittling instructor comments, unequal praise of men, and contemplating leaving their majors because of negative physics course experiences](interviews-women-belittling-comments-unequal-praise.md) — related
 - [Four recognition experiences significantly predict STEM identity in a multiple linear regression model (R² = 0.1342)](recognition-experiences-predict-stem-identity.md) — related
 - [Underrepresented-group STEM role models motivate students regardless of demographic match, while majority-group models often fail to motivate underrepresented students](demographic-similarity-asymmetry-role-models.md) — related
+- [Youth STEM interest, self-efficacy, and career aspirations explain a large portion of students' pathways to STEM careers](stem-interest-explains-career-pathways.md) — related

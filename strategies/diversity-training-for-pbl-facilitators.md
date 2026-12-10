@@ -53,6 +53,7 @@ The study recommends that facilitators be made aware of students' expectations i
 - [Managing a PBL class: heterogeneous small groups, facilitator monitoring, and a closing debriefing to correct misconceptions](pbl-class-management-groups-debriefing.md)
 - [Use role-play with video recording and small group discussion to teach interprofessional conflict communication](roleplay-video-small-group-conflict-strategy.md)
 - [Compose heterogeneous PBL groups by the 'right mix' of academic ability and match facilitator expertise to group needs](right-mix-group-composition-strategy.md)
+- [Small-group sharing discussions in heterogeneous teams to build communication skills and confidence](small-group-sharing-discussion-strategy.md)
 
 ## Examples
 -

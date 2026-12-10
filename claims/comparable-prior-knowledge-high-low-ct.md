@@ -68,3 +68,4 @@ Independent samples t-test on pretest scores of both groups (Levene's test indic
 - [Prior knowledge of the law-related learning topic was low and did not differ between the four experimental groups](prior-knowledge-low-and-equivalent-across-groups.md) — related
 - [Students' posttest knowledge differed between groups despite equivalent pretests](students-posttest-difference-equivalent-pretest.md) — related
 - [Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test](inochemlaw-pretest-equivalence.md) — related
+- [The two comparison groups did not differ in initial chemistry ability before the intervention](no-initial-ability-difference-groups.md) — related

@@ -66,3 +66,6 @@ The same regression found no statistically significant difference between the in
 ## Related Claims
 - [The web-based risk reframing intervention increased mothers’ tolerance for risky play at both 1 week and 3 months after the intervention](web-based-risk-reframing-increases-trips-tolerance.md) — related
 - [Mothers in the web-based condition reported higher odds of goal attainment than controls, with no significant treatment-by-time difference for either intervention](goal-attainment-web-advantage-no-time-interaction.md) — related
+- [The OutsidePlay-ECE intervention increased early childhood educators' tolerance of risk in play at 1 week after intervention compared with control](outsideplay-ece-increased-risk-tolerance-1-week.md) — related
+- [Intention-to-treat analyses replicated the intervention effect on tolerance of risk in play](outsideplay-ece-itt-replication-risk-tolerance.md) — related
+- [The increase in tolerance of risk in play was sustained at 3 months after intervention](outsideplay-ece-risk-tolerance-sustained-3-months.md) — related

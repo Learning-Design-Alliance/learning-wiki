@@ -55,6 +55,7 @@ The article recommends that schools rearrange the educational process to benefit
 - [Implement sport education-based physical education programmes within a quality physical education and social and emotional learning framework to support adolescent psychological benefits](implement-sport-education-for-adolescent-wellbeing-strategy.md)
 - [Offer socially and emotionally rich activities in academically oriented schools and allocate more time to social and emotional skills](allocate-more-time-social-emotional-skills-academic-schools.md)
 - [Develop SEM-based physical education programs in school settings as effective socio-emotional learning and emotional education](sem-pe-emotional-education-pathway.md)
+- [Implement gamified emotional education programs in sports schools with trained trainers and complementary material](gamified-emotional-education-with-trained-trainers.md)
 
 ## Examples
 -

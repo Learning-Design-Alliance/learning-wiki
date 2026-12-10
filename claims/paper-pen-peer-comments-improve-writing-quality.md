@@ -62,3 +62,4 @@ Paired-sample t-test on the control group (n=40) in a 15-week quasi-experiment a
 - Providing corrective feedback via e-portfolio improves intermediate EFL students' overall writing performance more than traditional paper-and-pen portfolio — related
 - [Blogging and pen-and-paper groups show no significant difference in posttest overall essay writing performance](blogging-pen-paper-no-posttest-overall-difference.md) — related
 - [Both blogging and pen-and-paper groups improve significantly from pretest to posttest in overall writing performance and all five domains](both-groups-pre-post-writing-gains.md) — possibly the same claim (merge candidate)
+- [Scenario-based reading and writing education yields a small significant positive effect on VET students' text quality over one semester](scenario-based-reading-writing-improves-vet-text-quality.md) — related

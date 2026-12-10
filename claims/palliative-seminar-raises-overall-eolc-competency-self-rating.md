@@ -52,3 +52,4 @@ Before-after comparison within the KWBW vocational training programme: 219 atten
 - [Participants reported intending to provide better, more communicative end-of-life care and to avoid poor communication after training](teolc-practice-intention-themes.md) — related
 - [Shortening workshops from a week to two days increased attendance and retention, and 80-90% of attendees report they were glad they attended](two-day-workshops-retention-satisfaction.md) — related
 - [Satisfaction with the online palliative care training was high, with most intervention participants rating it good or very good](online-pc-training-high-satisfaction.md) — related
+- [Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme](military-nurse-cpd-100-percent-satisfaction.md) — related

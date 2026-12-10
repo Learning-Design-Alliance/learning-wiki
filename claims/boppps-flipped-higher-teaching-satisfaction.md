@@ -99,3 +99,4 @@ Table 4 proportions for three dimensions: 97.14% vs 54.29% for practical operati
 - [Student satisfaction slightly favours online eLearning: 4 of 29 studies showed higher satisfaction online, 20 showed no difference](online-elearning-satisfaction-mixed.md) — related
 - [MF + CBL students were more satisfied than LBL students with lecture content, teaching method and student self-efficacy](mf-cbl-satisfaction-three-dimensions.md) — related
 - [Satisfaction differed significantly between SPOC&TBL and conventionally taught students on five of seven survey dimensions](spoc-tbl-higher-satisfaction-five-dimensions.md) — related
+- [Trainee nurses in the CRISP flipped-classroom group reported significantly higher self-learning enthusiasm, understanding of teaching content, satisfaction with teaching mode and effectiveness, and interest in learning ECG than the LBL group](crisp-flipped-attitudes-higher.md) — related

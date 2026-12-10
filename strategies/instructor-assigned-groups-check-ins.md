@@ -44,6 +44,7 @@ The article recommends that instructors deliberately assign students to groups w
 ## Related Strategies
 
 - [Instructor practices to support women in physics: prevent isolation, recognize students, monitor social dynamics, and advocate for smaller classes and affinity groups](instructor-practices-support-women-physics-courses.md)
+- [Plan and monitor online group assignments to avoid overloading students](monitor-online-group-workload-strategy.md)
 
 ## Examples
 -

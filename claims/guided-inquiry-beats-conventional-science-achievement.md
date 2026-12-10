@@ -51,3 +51,4 @@ Hypothesis test by two-way ANOVA (SPSS 20.0) in a quasi-experimental 2×2 factor
 - [Multiple-intelligences-based science instruction produced significantly higher post-test achievement than traditional instruction in a quasi-experiment with fifth graders](mi-instruction-higher-science-achievement-quasi-experiment.md) — related
 - [Guided inquiry significantly outperformed conventional teaching among reflective-style students (simple effect)](guided-inquiry-favors-reflective-simple-effect.md) — a narrower finding that bears on this claim
 - [No significant difference between guided inquiry and conventional teaching among impulsive-style students](no-guided-inquiry-benefit-impulsive-students.md) — related
+- [The GIReSiMCo learning model had a significant effect on students' cognitive learning outcomes, outperforming guided inquiry, RMS, and conventional models](giresimco-significant-effect-cognitive-learning-outcomes.md) — related

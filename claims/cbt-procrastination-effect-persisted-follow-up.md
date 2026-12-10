@@ -70,3 +70,4 @@ Within-group repeated-measures t-test in the same study found no significant dif
 - [The program's effects on positive future expectations, trait anxiety, and anxiety of making mistakes persisted at four-week follow-up](cbt-skill-training-effects-persist-four-weeks.md) — related
 - [The REBT intervention's reduction of academic procrastination was sustained at follow-up, with a larger effect size (d = 0.877) than at posttreatment](rebt-procrastination-gains-sustained-followup.md) — related
 - [A 12-session REBT group intervention significantly reduces academic procrastination in in-school adolescents at posttreatment compared with a placebo counseling control group](rebt-reduces-academic-procrastination-posttreatment.md) — related
+- [The effect of critically reflective dialogue on learners' critically reflective talk wanes by a one-week follow-up session](critical-reflection-effect-wanes-one-week.md) — related

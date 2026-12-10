@@ -58,3 +58,6 @@ The review's narrative synthesis of game-based studies (Table 1 and Table 2) rep
 - [The intervention changed dietary behaviors for fruits, vegetables, meats and 'other' foods, but not for dairy or grains](constructivist-nutrition-education-behavior-changes.md) — related
 - [The PR:EPARe game, designed with LM-GM, showed positive outcomes in a cluster-randomized controlled trial of self-reported psychosocial preparedness for avoiding coercion](lm-gm-prerepare-rct-positive-outcomes.md) — related
 - [No between-group behavioral changes occurred, while physical activity decreased and dietary behavior improved over time in both groups](kop-no-behavioral-group-changes.md) — related
+- [The board game significantly increased awareness of healthy diet and self-efficacy but not willingness to adjust dietary behaviors](board-game-attitude-gains-partial.md) — a narrower finding that bears on this claim
+- [A 6-week nutrition board game intervention significantly increased grade-7 students' total nutrition knowledge scores](board-game-increased-nutrition-knowledge.md) — a narrower finding that bears on this claim
+- [Significant knowledge gains occurred in food-and-nutrients and food-pyramid dimensions but not in food safety and package](board-game-knowledge-dimension-gains-uneven.md) — a narrower finding that bears on this claim

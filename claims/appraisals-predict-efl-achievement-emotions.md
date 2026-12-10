@@ -58,3 +58,4 @@ Structural paths in the LSEM of 1103 Chinese college EFL learners. The article r
 - [English academic self-concept moderates the association of social support with foreign language enjoyment (positively) and foreign language anxiety (negatively)](self-concept-moderates-support-emotion-paths.md) — related
 - [Control appraisals strongly predict student teachers' emotions, whereas value appraisals show no significant relation](control-appraisals-predict-emotions.md) — reports the opposite
 - [Higher student writing assessment literacy is negatively associated with writing anxiety among Chinese EFL undergraduates](swal-negatively-predicts-writing-anxiety.md) — related
+- [A 13-week PERMA-based positive education intervention significantly reduced learning-related academic boredom among Chinese college students relative to a control group](perma-pe-intervention-reduces-learning-related-boredom.md) — related

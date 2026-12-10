@@ -63,6 +63,7 @@ The article recommends immersive VR simulation as a strategy for settings where 
 - [Incorporate virtual learning for communication training alongside face-to-face practice for added realism](mix-vl-with-face-to-face-practice.md)
 - [Use immersive VR headset training as a feasible, accessible option for robotic set-up training in resource-limited settings](ivr-resource-limited-robotic-setup-training-strategy.md)
 - [Use VR simulation as a supplement to, not a replacement for, traditional audiology training](vr-as-supplement-to-traditional-audiology-training.md)
+- [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Hierarchical linear regression (M2) from the same cross-sectional survey of 1977
 - [Medical students' academic adaptability positively predicts academic performance (Beta = 0.407, P<0.01)](adaptability-positively-predicts-academic-performance.md) — related
 - [Dual Empowerment positively predicts affective, motivational, and cognitive mediating processes](dual-empowerment-predicts-psychological-mediators.md) — related
 - [Chinese medical students report middle-level adaptability, immersion, and performance and low-level burnout](chinese-medical-students-descriptive-levels-adaptability-burnout.md) — related
+- [VR is positively and significantly correlated with immersion-based language teaching among Chinese English-major students](vr-correlated-immersion-language-teaching.md) — related

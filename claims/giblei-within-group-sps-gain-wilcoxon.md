@@ -56,3 +56,4 @@ Wilcoxon signed-rank test within the experimental group (N=46), applied because 
 - [Pre-test to post-test scores rose significantly on all three topics after pre-class assignments, in one single-group pre-post study](preclass-assignment-learning-gains.md) — related
 - [Science process skills of physics education students rose significantly from after three to after six guided inquiry practicum activities in a one-group pre-post comparison](guided-inquiry-practicum-improves-science-process-skills.md) — related
 - [Children moved to a higher norm class on LDT1 and WDT1 from pretest to posttest](norm-class-improvement-on-ldt1-and-wdt1.md) — related
+- [The GIReSiMCo learning model had a significant effect on students' science process skills, with the GIReSiMCo group scoring higher than guided inquiry, RMS, and conventional groups](giresimco-significant-effect-science-process-skills.md) — related

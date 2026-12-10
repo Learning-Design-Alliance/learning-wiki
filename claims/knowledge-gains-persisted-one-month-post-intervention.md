@@ -64,3 +64,5 @@ One-month follow-up in the 45-nurse trial showed between-group differences remai
 - [Retention differs by content: organ-system knowledge is better retained than general knowledge, and abnormal-process items improved while normal-process items declined](content-type-differences-retention.md) — related
 - [Despite decline from post-simulation levels, delayed procedural skill scores remain significantly above pre-simulation baseline](delayed-scores-above-baseline.md) — related
 - [TEE view-interpretation performance declined significantly from 1 week to 1 month after training in both groups](tee-retention-declines-week-to-month.md) — related
+- [Executive function gains from the intervention were partially retained one month later despite significant reduction](ef-gains-partially-retained-one-month.md) — related
+- [Follow-up knowledge scores remained higher in the intervention groups than in the control groups 2 months after the intervention](fcnpe-followup-scores-still-higher.md) — related

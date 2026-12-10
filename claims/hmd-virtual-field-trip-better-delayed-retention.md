@@ -67,3 +67,5 @@ Independent-samples t-test (Hypothesis 5) on the delayed posttest after the full
 - [Immersive VR conditions outperform 2D video on knowledge retention, and Game-VR yields the highest overall preparedness](game-vr-highest-preparedness.md) — related
 - [Children under 30 months learn significantly less from 2D screens than from real 3D models and struggle to transfer digital information to the real world](toddlers-under-30-months-2d-screens-learning-deficit.md) — related
 - [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — related
+- [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — related
+- [HMD-based VR simulation improves nursing students' post-intervention knowledge of Chemoport insertion surgery nursing more than handout self-learning](hmd-vrp-improves-nursing-knowledge-chemoport.md) — related

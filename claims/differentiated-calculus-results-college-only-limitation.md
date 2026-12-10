@@ -50,3 +50,4 @@ Stated limitation in section 4.3. The authors suggest future studies apply diffe
 - [Nearly 60% of surveyed college students said their summative assessment results matched other college-readiness information not very well or very little](students-report-misalignment-assessment-other-indicators.md) — related
 - [The corpus-tool production advantage is bounded: findings are limited to verb-noun collocations in one Turkish ELT setting](corpus-tool-collocation-findings-scope-limits.md) — related
 - [Online FMA-LE training is limited by unverifiable engagement and unequal lecture-review access, and results do not generalize beyond video-based scoring](online-fma-training-limitations-video-only.md) — related
+- [VRS effects for IV injection may not generalize beyond single-college convenience samples and students with prior practical IV injection experience](vrs-iv-injection-generalization-limits.md) — a narrower finding that bears on this claim

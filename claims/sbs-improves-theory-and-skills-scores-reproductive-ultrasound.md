@@ -53,3 +53,4 @@ Exploratory randomized comparison of 50 postgraduate reproductive medicine stude
 - [Modified Peyton’s four-step approach yields higher immediate post-training OSCE scores than traditional Peyton in resident clinical skills training](modified-peyton-higher-immediate-osce.md) — related
 - [Theoretical knowledge exam scores did not differ significantly between refined Peyton and traditional teaching groups one month after training](refined-peyton-no-theoretical-knowledge-difference.md) — related
 - [Peyton's four-step approach was superior to standard instruction in a controlled trial of technical skills training](peyton-four-step-superior-controlled-trial.md) — related
+- [Students taught with SB-VLS scored significantly higher on scientific lab reports than the video lab demonstration control group](sb-vls-better-lab-report-scores.md) — related

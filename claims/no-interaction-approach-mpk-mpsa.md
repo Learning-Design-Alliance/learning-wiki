@@ -70,3 +70,5 @@ Two-way ANOVA on enhancement of MPSA by MPK category (Table 3): interaction F = 
 - [Learning evolution under PEIM was similar across IQ categories, though higher-ability students scored slightly higher](peim-learning-evolution-similar-across-iq.md) — related
 - [Learning strategy and school system interact in their effect on students' Adversity Quotient](strategy-school-system-interaction-aq.md) — related
 - [Mathematical initial ability significantly distinguished critical thinking gains, with high-ability students improving more than intermediate- and low-ability students](initial-ability-distinguishes-critical-thinking-gains.md) — related
+- [Higher mathematical prior knowledge was associated with greater increases in problem-solving, communication, and self-proficiency within the TAI class](higher-mpk-greater-gains.md) — related
+- [No interaction between learning model and mathematical prior knowledge level on the increase in mathematical problem-solving ability](no-interaction-model-mpk-problem-solving.md) — possibly the same claim (merge candidate)

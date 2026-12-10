@@ -51,6 +51,7 @@ The authors argue that implementing cognitive aids in practice requires delibera
 - [Provide longer training and familiarization before deploying an interactive cognitive aid in simulated resuscitation](extended-familiarization-before-cognitive-aid-use.md)
 - [Incorporate the CPR app into the first aid course syllabus and have learners practise its operation during training](incorporate-cpr-app-into-first-aid-syllabus.md)
 - [Simulation Based Medical Training](simulation-based-medical-training.md)
+- [Train teams in cognitive-aid handling and team roles before emergencies to improve MECA utilization](train-teams-meca-handling-before-emergencies.md)
 
 ## Examples
 -

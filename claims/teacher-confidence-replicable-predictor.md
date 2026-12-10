@@ -50,3 +50,4 @@ Replication-of-significance analysis of class-level teacher predictors, isolatin
 ## Related Claims
 - [Teacher-judged science ability repeatedly predicts gain in understanding, while age does not and gender effects are weak and non-replicable](ability-predicts-gain-age-gender-do-not.md) — related
 - [The evolution teaching interventions significantly improved student understanding with effect sizes above the 0.40 implementation threshold in both tranches](evolution-sow-improve-understanding-large-effect.md) — related
+- [The didactic interventions on light and color produce a positive evolution in trainee teachers' teaching self-efficacy, with large increases in the percentage of students reporting competent levels](optics-interventions-increase-teacher-self-efficacy.md) — related

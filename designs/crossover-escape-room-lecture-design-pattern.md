@@ -1,0 +1,51 @@
+---
+type: design
+id: crossover-escape-room-lecture-design-pattern
+title: Crossover quasi-experimental design alternating escape room and lecture formats across two content blocks
+description: "The study used a within-session crossover structure: each program received both formats in one 90-minute session, with the formats swapped between content blocks so that \"residents from UCI participated in the escape..."
+status: review
+generated:
+  by: "process:settle-candidates"
+  at: 2026-12-10
+sources:
+  - id: dimeo-sp-2022
+    resource: "https://doi.org/10.5811/westjem.2021.12.54010"
+    title: "Dimeo SP, Astemborksi C, Smart J, Jones EL. (2022). A Virtual Escape Room versus Lecture on Infectious Disease Content: Effect on Resident Knowledge and Motivation. Western Journal of Emergency Medicine. https://doi.org/10.5811/westjem.2021.12.54010"
+    author: Dimeo SP, Astemborksi C, Smart J, Jones EL
+---
+
+# Crossover quasi-experimental design alternating escape room and lecture formats across two content blocks
+
+> **Design** · [All designs](index.md)
+> **Evidence** · no claims cited
+
+## Description
+The study used a within-session crossover structure: each program received both formats in one 90-minute session, with the formats swapped between content blocks so that "residents from UCI participated in the escape room format, whereas residents from Prisma received the same content in a lecture format" in the first half, and the reverse in the second half. Learning objectives were matched on Bloom's taxonomy level across formats, and time was equalized by a timekeeper. This pattern lets a single cohort compare two instructional formats on equivalent content within one session.
+
+## Design Implications
+
+### Context
+#### Requirements
+- Learning objectives held at the same Bloom's taxonomy level across formats
+- Equal activity time enforced by a timekeeper
+- Pre- and post-quizzes covering both content blocks
+#### Constraints
+- The pre- and post-quizzes were identical, so question recall may have affected results
+
+### Target Learners
+- residents in graduate medical education
+
+### Learning Goals
+- comparing knowledge gains and motivation across instructional formats
+
+### Claims
+- 
+
+## Related Designs
+- 
+
+## Examples
+-
+
+## Key Sources
+- Dimeo SP, Astemborksi C, Smart J, Jones EL. (2022). A Virtual Escape Room versus Lecture on Infectious Disease Content: Effect on Resident Knowledge and Motivation. Western Journal of Emergency Medicine. https://doi.org/10.5811/westjem.2021.12.54010

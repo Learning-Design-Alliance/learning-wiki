@@ -70,3 +70,4 @@ A teacher's observation reported in the interviews about speech tool limitations
 - [Four themes of difficulty in textbook listening activities emerge for both groups: speech rate, speaker's accent, word meaning, and time pressure](four-difficulty-themes-textbook-listening.md) — related
 - [Pre-deep-learning speech recognition was markedly less accurate on non-native speech, undermining automated oral feedback for learners, as the article reports citing prior studies](asr-accuracy-drop-non-native-learner-speech.md) — related
 - [The voice recognition system in the VR module was highly accurate, with incorrect NLP interpretations affecting under 2% of scoring modifications](vr-voice-recognition-high-accuracy.md) — related
+- [AI-based speech recognition correction of oral tests is feasible, showing a small score gap versus teacher grading](ai-sr-oral-correction-feasible.md) — related

@@ -70,3 +70,4 @@ Same ANOVA: between-group main effect on CAT with ηp²=0.157 and P=.06; the aut
 - [Within-group pre-to-post TFCS changes were not statistically significant in either group, though the experimental group's views developed positively and the control group's negatively](tfcs-prepost-nonsignificant-descriptive-divergence.md) — related
 - [The Group × Treatment interaction in the mixed 2×2 ANOVA was not statistically significant, despite significant Group and Treatment main effects](group-treatment-interaction-not-significant.md) — related
 - [URM students showed significant CAT gains, with a suggestive but non-significant trend toward larger gains than non-URM students](urm-students-cat-gain-trend.md) — related
+- [Simulation scenario and a scenario-by-group interaction influence overall performance, with no specific interaction surviving multi-testing correction](scenario-group-interaction-performance.md) — related

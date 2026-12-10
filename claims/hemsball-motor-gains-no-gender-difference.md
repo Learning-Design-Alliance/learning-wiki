@@ -71,3 +71,4 @@ Experimental-group pre-post comparisons by gender reached p<0.01 "both for girls
 - [The interaction between groups and time was not significant in the repeated-measures two-way ANOVA on motor proficiency](hemsball-group-time-interaction-not-significant.md) — related
 - [A 10-week hemsball shooting training program significantly improved fine motor precision, fine motor integration, and manual dexterity in hearing-impaired children aged 7-11](hemsball-training-improves-fine-motor-hearing-impaired.md) — a broader claim this one bears on
 - [The authors interpret the hemsball training program as improving manual dexterity more than fine motor precision and fine motor integration](hemsball-manual-dexterity-greatest-gain.md) — related
+- [The effect of martial arts teaching on preschool children's motor skills shows no gender differences](no-gender-difference-martial-arts-motor-skills.md) — related

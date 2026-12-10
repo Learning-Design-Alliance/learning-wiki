@@ -57,3 +57,5 @@ Fixed-effects meta-analysis of country-specific bivariate correlations from PISA
 - Age moderates the vocabulary-to-reading paths (effects increase with age) but not the fluency model or any SES paths — related
 - [Children's self-perceptions jointly and separately partially mediate the SES–reading achievement association, explaining additional ΔR² = 0.105](self-perceptions-partially-mediate-ses-reading-achievement.md) — related
 - [Across countries, the effect sizes of student SES and school SES on achievement are negatively correlated (r = −0.21 mathematics; r = −0.13 science)](student-school-ses-effect-negative-correlation.md) — related
+- [Country-level moderators (PISA, HDI, Education Index) do not significantly moderate the self-efficacy and SES effects on achievement](no-country-moderators-selfefficacy-ses.md) — related
+- [Socioeconomic status is a statistically significant positive predictor of high school academic achievement](ses-significant-predictor-high-school-achievement.md) — related

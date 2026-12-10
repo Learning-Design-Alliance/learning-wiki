@@ -50,3 +50,4 @@ Within-group pre–post comparison in the observation group (n = 204) using pair
 - [SBAR combined with mini-CEX improves mini-CEX-rated comprehensive clinical ability across all seven core competencies](sbar-minicex-comprehensive-ability-minicex.md) — a broader claim this one bears on
 - [SBAR combined with mini-CEX assessment yields significantly higher theoretical and operational assessment scores than traditional clinical nursing teaching in nursing interns](sbar-minicex-higher-theoretical-operational-scores.md) — related
 - [Most Mini-CEX students reported improved clinical skills and confidence and wanted the tool to continue](mini-cex-student-satisfaction-confidence.md) — related
+- [Clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course](within-group-competency-increase-both-groups.md) — related

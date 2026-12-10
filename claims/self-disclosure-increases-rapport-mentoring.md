@@ -68,3 +68,4 @@ Study 3 mixed linear model (REML) on rapport nested within 58 face-to-face inter
 - [Mentor rapport predicts more helpful feedback only in the cross-study meta-analysis, not in either mentor study alone](rapport-helpfulness-meta-only.md) — related
 - [Reduced mentee negative affect is the pathway through which self-disclosure improves mentee speech performance](reduced-mentee-negative-affect-mediation-performance.md) — related
 - [Mutual self-disclosure lowers negative affect in novel mentoring interactions, for both mentees and mentors](self-disclosure-reduces-negative-affect-mentoring.md) — related
+- [Mentoring programmes for students with disabilities face challenges including mentor rapport and boundary difficulties, limited disability-role-model availability, and weak evaluation designs](mentoring-challenges-disability-programmes.md) — related

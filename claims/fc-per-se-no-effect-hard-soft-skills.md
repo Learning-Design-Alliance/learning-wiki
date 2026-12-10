@@ -52,3 +52,4 @@ Quasi-experiment with 63 third-year Dual Degree IR and BA students split alphabe
 - [In the flipped group after the experiment, critical thinking correlated with final class grades](critical-thinking-grades-flipped-after.md) — related
 - [In the flipped group after the experiment, perception of learning correlated with final survey scores and final grades](perception-learning-grades-flipped-after.md) — related
 - [Flipped learning reduces but does not eradicate writer's block in ESP business students relative to traditional teaching](flipped-learning-reduces-writers-block-not-eradicated.md) — related
+- [Flipped classroom implementation improves grade 9 students' critical thinking skills relative to traditional instruction](fc-improves-grade9-critical-thinking.md) — reports the opposite

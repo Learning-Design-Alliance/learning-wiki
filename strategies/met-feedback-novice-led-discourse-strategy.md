@@ -56,6 +56,7 @@ The authors recommend MET video feedback sessions in which an instructor listens
 - [Guided reflection sessions built on video-recorded teaching with smart-ring arousal episodes (critical incident technique and stimulated recall)](arousal-episode-guided-reflection-strategy.md)
 - [Use video-recorded think-aloud case reports to diagnose knowledge gaps and tailor teaching strategies](video-transcription-diagnosis-strategy.md)
 - [Use transcript-based discourse measures to power automated teacher feedback and professional development improvements](transcript-measures-power-automated-feedback-strategy.md)
+- [Use video-recorded practical teaching episodes, selected by the pre-service teachers themselves, to stimulate reflection on inclusive teaching experiences and feelings](video-stimulated-reflection-inclusive-pe-practicum.md)
 
 ## Examples
 -

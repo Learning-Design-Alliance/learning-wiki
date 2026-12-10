@@ -70,3 +70,4 @@ Univariate meta-regressions (Table 2) tested sex, region, PSU assessment, achiev
 - [Sex, age, evolutive stage, geographical region and country showed no significant moderating role in the EI-performance meta-analytic models](age-sex-region-no-moderating-role-ei-performance.md) — related
 - [Gender does not moderate the link between implicit theories of intelligence and academic achievement](gender-does-not-moderate-iti-achievement.md) — related
 - [Educational level and world region moderated some of the relations between goal structures and achievement goals](educational-level-world-region-moderators.md) — related
+- [Country-level moderators (PISA, HDI, Education Index) do not significantly moderate the self-efficacy and SES effects on achievement](no-country-moderators-selfefficacy-ses.md) — related

@@ -86,3 +86,4 @@ Pre–post analysis of the experimental group: the total percentile score improv
 - [After the program, the intervention group scored significantly higher than the control group on aiming and catching, balance and total percentile score, but not on manual dexterity](specialist-pe-program-outperformed-regular-pe-mabc2.md) — reports the opposite
 - [Control-group children following regular PE classes improved significantly only in aiming and catching and total percentile score, with no significant change in balance](regular-pe-classes-improved-aiming-catching-only.md) — related
 - [The structured preschool intervention produced statistically significant motor-skill advantages at six months in two of four MABC-2 outcomes](mips-six-month-motor-skill-advantage.md) — related
+- [Martial arts sensory teaching (MAST) improves preschool children's manual dexterity more than traditional teaching and free activity](mast-improves-manual-dexterity.md) — related

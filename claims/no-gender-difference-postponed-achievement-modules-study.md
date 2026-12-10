@@ -56,3 +56,4 @@ ANCOVA of the postponed post-test by gender and teaching approach in the same qu
 - Treatment method significantly affected reading comprehension achievement and was not sex-biased — related
 - [In grade 10 expository-text classrooms, neither treatment, gender, nor school type significantly affected reading comprehension](grade10-expository-no-significant-effects.md) — related
 - Gender shows no significant difference in reading comprehension achievement between experimental and control groups in the Ekiti quasi-experiment — related
+- [No statistically significant interaction between teaching method and gender on third-grade reading comprehension scores](no-method-gender-interaction-reading-comprehension.md) — related

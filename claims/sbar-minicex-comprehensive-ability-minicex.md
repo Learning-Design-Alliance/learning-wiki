@@ -51,3 +51,4 @@ Between-group mini-CEX comparison in the RCT of 405 interns, evaluated by a blin
 - [SBAR combined with mini-CEX significantly improves clinical thinking ability, including critical, systematic and evidence-based thinking dimensions](sbar-minicex-clinical-thinking-improved.md) — a narrower finding that bears on this claim
 - [SBAR combined with mini-CEX assessment yields significantly higher theoretical and operational assessment scores than traditional clinical nursing teaching in nursing interns](sbar-minicex-higher-theoretical-operational-scores.md) — related
 - [Overall teaching satisfaction is higher under SBAR plus mini-CEX, but two satisfaction dimensions show no between-group difference](sbar-minicex-teaching-satisfaction-mixed.md) — related
+- [Mini-CEX evaluation produced significantly higher post-intervention clinical competency scores than portfolio evaluation in nursing students](mini-cex-higher-clinical-competency-than-portfolio.md) — related

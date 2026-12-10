@@ -50,3 +50,4 @@ Pairwise comparison of the two AVG variants in the RCT: reading accuracy improve
 - [Action video game training causally improves cognitive skills relative to active control training (small effect, g = 0.30)](avg-training-causal-improvement-g-030.md) — a broader claim this one bears on
 - [Video-game play and mind-brain training literatures suggest the possibility of training selective attention](video-game-and-mind-brain-training-selective-attention.md) — related
 - [Five hours of action video game training improves text reading accuracy in children with dyslexia compared with a treatment-as-usual comparison group](avg-training-improves-reading-accuracy-dyslexia.md) — related
+- [Scenario-based reading and writing education does not yield a differential improvement in VET students' reading comprehension relative to regular instruction](scenario-based-reading-writing-no-reading-effect.md) — related

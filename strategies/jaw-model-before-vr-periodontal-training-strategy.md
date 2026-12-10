@@ -50,6 +50,7 @@ The article recommends sequencing hands-on jaw-model practice before virtual sim
 
 - [Three-stage instructional sequence: theoretical instruction, virtual simulation training, then phantom-head practice](three-stage-vs-irrigation-instructional-framework.md)
 - [Combine a virtual simulation system with a jaw simulation model in preclinical implant training, teaching the virtual system first](combine-virtual-and-jaw-simulation-implant-training.md)
+- [Combine VR simulation with conventional IV arm simulator training rather than using either alone](combine-vrs-and-arm-simulator-training.md)
 
 ## Examples
 -

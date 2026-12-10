@@ -80,3 +80,4 @@ The review reports, citing Smith, Ghazizadeh and Shadmehr (2006), evidence from 
 - [Flashcard training focus did not differentially affect reading accuracy, and no speed-accuracy trade-off occurred](no-speed-accuracy-tradeoff-flashcard-focus.md) — related
 - [Difficulty during studying is a misleading sign that one is not learning](study-difficulty-misleading-sign-of-learning.md) — a broader claim this one bears on
 - [The slow learning module accounts for more than half of total adaptation by the end of the first learning block](slow-module-majority-short-term-adaptation.md) — related
+- [The contrasting pattern of significant speed fluency growth without lexical accuracy improvement lends some support to Skehan's Trade-off Hypothesis in ASR-enhanced task-based language learning](asr-tradeoff-hypothesis-support.md) — related

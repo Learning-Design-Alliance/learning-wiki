@@ -54,3 +54,4 @@ Qualitative interview study of 43 RJ experts conducted January-October 2014 usin
 - [CSTAG training shifts staff knowledge and beliefs, improving threat-assessment accuracy and reducing support for zero-tolerance policies](cstag-training-shifts-staff-knowledge-beliefs.md) — related
 - [Exclusionary discipline harms students and disproportionately affects students of color, so tracking suspension data can promote positive interventions](exclusionary-discipline-harms-and-disproportionality.md) — related
 - [Experts report there is neither a clear definition nor a widely accepted model of restorative justice in schools](no-clear-definition-or-accepted-model-of-school-rj.md) — related
+- [Most studies of Whole School Restorative Approaches report positive changes, especially in social and emotional skills and behavior](wsra-review-most-studies-positive-social-emotional-behavior.md) — related

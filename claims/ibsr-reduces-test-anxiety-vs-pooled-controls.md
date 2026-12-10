@@ -53,3 +53,4 @@ Path analysis (model 1) in a randomized 3-condition trial (N = 160 analyzed) wit
 - [IBSR is significantly more effective than reflecting on a worry thought in reducing thought-related test anxiety, with a medium effect size at follow-up](ibsr-more-effective-than-reflection.md) — related
 - [IBSR shows no statistically significant advantage over distraction from the worry thought](ibsr-no-significant-advantage-over-distraction.md) — reports the opposite
 - [Thought-related test anxiety decreased for all three groups at the 2-day online follow-up, indicating a systematic effect of time regardless of condition](universal-follow-up-anxiety-drop-all-groups.md) — related
+- [The effect of critically reflective dialogue on learners' critically reflective talk wanes by a one-week follow-up session](critical-reflection-effect-wanes-one-week.md) — related

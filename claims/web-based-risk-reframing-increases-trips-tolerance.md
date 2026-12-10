@@ -67,3 +67,6 @@ Intention-to-treat analysis using last-observation-carried-forward imputation re
 - [Mothers in the web-based condition reported higher odds of goal attainment than controls, with no significant treatment-by-time difference for either intervention](goal-attainment-web-advantage-no-time-interaction.md) — related
 - [The in-person workshop increased tolerance for risky play at 1 week but not at 3 months after the intervention](in-person-workshop-trips-increase-one-week-only.md) — related
 - [None of the hypothesized social cognitive theory mediators was associated with treatment exposure](sct-constructs-not-associated-with-treatment.md) — related
+- [The OutsidePlay-ECE intervention increased early childhood educators' tolerance of risk in play at 1 week after intervention compared with control](outsideplay-ece-increased-risk-tolerance-1-week.md) — related
+- [Intention-to-treat analyses replicated the intervention effect on tolerance of risk in play](outsideplay-ece-itt-replication-risk-tolerance.md) — related
+- [The increase in tolerance of risk in play was sustained at 3 months after intervention](outsideplay-ece-risk-tolerance-sustained-3-months.md) — possibly the same claim (merge candidate)

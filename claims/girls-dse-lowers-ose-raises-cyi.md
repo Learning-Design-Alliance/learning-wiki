@@ -74,3 +74,4 @@ Multiple-group SEM results for the male group (n = 265 male students per Table 3
 - [Adolescents' online learning self-efficacy during school suspension is negatively associated with their perceived worries after school resumption, for both girls and boys](ose-negative-worries-both-sexes.md) — related
 - [The negative association between online learning self-efficacy and later worries is significantly stronger for girls than for boys](ose-worries-stronger-for-girls.md) — related
 - [Suspension-period factors explained substantially more variance in girls' post-resumption worries (46.5%) than boys' (24.2%)](variance-explained-sex-difference.md) — related
+- [Online reading activities affect digital reading literacy in both directions: information-seeking activities predict better literacy while social entertainment activities do not benefit it](online-reading-activities-dual-effect-digital-literacy.md) — related

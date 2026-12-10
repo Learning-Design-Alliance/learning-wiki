@@ -70,3 +70,4 @@ One-way ANOVA on the emotional support dimension across the three profiles (N = 
 - [The four achievement goal profiles differ significantly in use of motivation regulation strategies (interest enhancement, motivational self-talk, emotional control)](goal-profiles-differ-motivation-regulation.md) — related
 - [The four achievement goal profiles differ significantly in all four dimensions of writing self-efficacy](goal-profiles-differ-writing-self-efficacy.md) — related
 - [The four profiles differ in academic self-efficacy, time/study management, and effort regulation, with HL highest, but not in help seeking](profiles-differ-in-self-regulatory-resources-except-help-seeking.md) — related
+- [At pre-measurement the three groups already differed significantly on all attitude subscales and on self-efficacy, with IG 2 highest](pre-measurement-group-differences-attitudes.md) — related

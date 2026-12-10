@@ -53,6 +53,7 @@ From the study's problems and conclusions, the article recommends that "students
 - [Use third-party video resources as preassignment work for flipped classrooms to lessen faculty burden](third-party-preassignment-strategy.md)
 - [Brief students on the flipped classroom model's intention and value before class to foster self-active study](brief-students-on-fc-intention-before-class.md)
 - [Provide offline alternatives and require out-of-class task completion to handle flipped-learning compliance and access problems](offline-alternatives-and-task-completion-strategy.md)
+- [Prepare flipped classroom implementation through teacher training, orientation, monitoring, and short video lessons](fc-implementation-preparation-strategy.md)
 
 ## Examples
 -

@@ -72,3 +72,4 @@ Authors' interpretation of the null: the program "does not specifically aim to t
 - [The Aislados program produced a statistically significant multivariate improvement across well-being and mental health outcomes relative to control](aislados-mancova-significant-multivariate-effect.md) — a broader claim this one bears on
 - [Aislados did not significantly improve satisfaction with life or reduce negative affect](aislados-no-swl-or-negative-affect-improvement.md) — related
 - [The sport education programme did not significantly improve health-related quality of life or positive affect, and did not reduce social anxiety](sport-education-no-effects-hrql-pa-social-anxiety.md) — related
+- [A 10-week emotional intelligence intervention significantly raised EFL learners' trait EI in online classes compared with ordinary online instruction](ei-intervention-raises-efl-trait-ei-online.md) — reports the opposite

@@ -58,3 +58,4 @@ Cronbach's α coefficients were calculated to assess reliability of the total qu
 - [The questionnaire's internal consistency is confirmed with a Cronbach's alpha of 0.84 and PCA reveals two distinct dimensions](questionnaire-reliability-cronbach-alpha-084-two-dimensions.md) — related
 - [MEAT subscales show excellent internal consistency (Charisma α = .98; Credibility α = .91)](meat-internal-consistency-alpha.md) — related
 - [The C-Scale-I shows acceptable internal consistency (α = 0.92, ω = 0.92) and two-week test-retest reliability (ICC = 0.74)](c-scale-i-reliability-icc-alpha.md) — related
+- [The ECAQ general factor shows excellent internal consistency and good one-month test-retest reliability](ecaq-reliability-omega-icc.md) — related

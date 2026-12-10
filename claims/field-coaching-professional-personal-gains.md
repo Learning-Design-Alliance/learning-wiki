@@ -48,3 +48,4 @@ Qualitative conventional content analysis (Hsieh and Shannon) of semi-structured
 - [Tutoring participation fostered tutors' metacognitive development, relational skills, empathy, and emerging professional identity](tutor-development-through-peer-tutoring.md) — related
 - [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing larger gains in a randomized trial](pd-coaching-expert-support-gains.md) — related
 - [During implementation, 83 nurse-led ACP cases were recorded, most completed independently by home nurses](nurse-led-acp-case-incidence.md) — related
+- [Qualitative interviews identified four themes in military nurses' CPD experience: motivation and barriers, professional growth, role models promoting career planning, and learning environment](four-themes-military-nurse-cpd-experience.md) — related

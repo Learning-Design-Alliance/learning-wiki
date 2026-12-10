@@ -48,6 +48,7 @@ The article details specific pictorial-aid techniques for oral practice, includi
 ## Related Strategies
 
 - [Retelling](retelling.md)
+- [Use oral narrative tasks with picture prompts meeting Egbert's flow preconditions to elicit flow in online EFL classes](oral-narrative-task-flow-preconditions-strategy.md)
 
 ## Examples
 -

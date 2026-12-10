@@ -47,3 +47,4 @@ Spearman rank-correlation analysis of learning time and scores in the same study
 ## Related Claims
 - [MetaRoundWorm participants achieved significantly higher immediate post-test scores than interactive-slides participants](vr-escape-room-higher-immediate-posttest-than-slides.md) — related
 - [Both instructional conditions showed significant immediate learning gains from pre-test to post-test, measured within each condition](both-conditions-significant-pre-post-gains.md) — related
+- [VR is positively and significantly correlated with learning outcome](vr-correlated-learning-outcome.md) — related

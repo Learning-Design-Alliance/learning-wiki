@@ -49,3 +49,4 @@ Descriptive analysis of Core5 program usage logs (date, login and logout time pe
 - [Students used their assigned ed-tech tools far below recommended levels, and usage declined over the summer](low-declining-summer-edtech-usage.md) — related
 - [In the reviewed RCT, students averaged 21.8 hours of DreamBox usage, below the developer's recommended 90 minutes per week](dreambox-usage-21-8-hours-below-recommended-dose.md) — related
 - [Gains were achieved with a relatively small tutoring dose: about 27 sessions averaging 25–45 minutes, roughly 15–19 hours across one school year](tutoring-dose-27-sessions-15-19-hours.md) — related
+- [Treatment students implemented Core5 at moderate fidelity, completing an average of 2.68 levels over 24.58 weeks, with most starting below grade level](core5-implementation-fidelity-usage.md) — related

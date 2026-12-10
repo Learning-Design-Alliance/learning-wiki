@@ -53,3 +53,5 @@ Group-randomized 6-month intervention in 460 children aged 5–10 comparing enri
 - [Enriched PE showed no differential effect on working memory updating or attention outcomes relative to traditional PE](no-differential-effect-working-memory-attention.md) — related
 - [A multisport enriched PE intervention improves fundamental motor skill competence in fifth graders while traditional PE shows deterioration](multisport-enriched-pe-improves-motor-competence-grade5.md) — related
 - [Multisport enriched PE produces no differential improvement in sport-specific basketball and soccer skills beyond a time effect in both groups](multisport-enriched-pe-no-sport-specific-skill-effects.md) — related
+- [Specialist-led enriched PE elicits more pronounced improvement in all motor creativity dimensions than generalist-led conventional PE in children aged 6–9](enriched-pe-improves-motor-creativity.md) — related
+- [Enriched PE improved aiming/catching skills and inhibition more than conventional PE, but groups did not differ at post-test](enriched-pe-secondary-motor-cognitive-outcomes.md) — related

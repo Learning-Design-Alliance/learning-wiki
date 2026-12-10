@@ -69,3 +69,4 @@ Review of 25 diverse after-school programs in the United States, as reported in 
 - Regular twice-weekly 40-minute physical education alone lacked sufficient intensity to enhance cardiovascular endurance — related
 - [Program activities were delivered as intended 80% of the time, but key messages were omitted in 40% of observed sessions](hl-fidelity-key-messages-suboptimal.md) — related
 - [The specialist PE intervention did not increase the odds of children meeting step-per-day or daily MVPA recommendations](specialist-pe-no-odds-meeting-recommendations-look.md) — related
+- [Only a small proportion of children (5.3%–14.4% across groups) spent at least 50% of PE lesson time in MVPA](few-children-meet-50-percent-mvpa-guideline.md) — a narrower finding that bears on this claim

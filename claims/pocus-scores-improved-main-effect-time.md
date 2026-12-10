@@ -71,3 +71,4 @@ Two-way mixed ANOVA (n = 31) on theoretical knowledge scores across the three ti
 - [Skills competency dropped in both arms at the three-month assessment after the immediate post-training peak](three-month-skills-drop-both-arms.md) — related
 - [Supervision training produced significant, sustained self-rated gains in confidence and knowledge from baseline to 3-month follow-up in all four delivery modes](significant-sustained-knowledge-confidence-gains-supervision-training.md) — related
 - [GPs' COPD management knowledge scores were significantly higher at 12 months than at baseline in the case method and traditional lecture CME arms, in within-arm pre-test–post-test comparisons](copd-cme-small-gains-both-methods.md) — related
+- [Overall intubation checklist scores rose significantly from baseline to post-training and 6–9-month follow-up within each training arm](overall-intubation-score-gains-within-arms.md) — related

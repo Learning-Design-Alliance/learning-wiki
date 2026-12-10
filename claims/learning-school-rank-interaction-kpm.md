@@ -74,3 +74,4 @@ Authors' interpretation of Figure 2: "students at the high school rankin gs give
 - [The SSML advantage in MPSA enhancement is significant for middle-MPK students but not for upper- and low-MPK students](ssml-advantage-significant-only-middle-mpk.md) — related
 - [Interaction between learning model and problem type on problem-solving ability](interaction-learning-model-problem-type.md) — related
 - [The benefit of simulation training over control is moderated by training level, with residents deriving the greatest benefit (significant interaction, p = 0.02)](simulation-benefit-moderated-by-education-status.md) — related
+- [No interaction between learning model and mathematical prior knowledge level on the increase in mathematical problem-solving ability](no-interaction-model-mpk-problem-solving.md) — related

@@ -87,6 +87,7 @@ The review recommends that immersive technologies like VR and AR be used as supp
 - [Use VS as a supplement to, not a replacement for, hands-on clinical practice, and keep VS learning voluntary](vs-supplement-not-replacement-voluntary.md)
 - [Use digital learning material within a blended learning approach in social studies learning](blended-learning-approach-for-digital-social-studies.md)
 - [New education technologies should mimic the key features of face-to-face teaching](mimic-face-to-face-features-in-emerging-technologies.md)
+- [Combine virtual simulation experimental teaching with real experiments so the two complement each other in experimental courses](combine-virtual-simulation-with-real-experiments.md)
 
 ## Examples
 -

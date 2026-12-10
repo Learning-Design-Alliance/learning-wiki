@@ -74,3 +74,4 @@ The review attributes this to prior meta-analytic work (Mammadov, 2022; Poropat,
 - [When secondary GPA is controlled, Conscientiousness adds as much to predicting tertiary GPA as intelligence does](conscientiousness-incremental-tertiary-gpa.md) — related
 - [EI explains additional variance in academic performance after controlling for intelligence and Big Five personality](ei-incremental-validity-over-intelligence-personality.md) — related
 - [Task aversiveness, task delay, self-efficacy, impulsiveness, and conscientiousness facets are strong and consistent predictors of procrastination](strong-predictors-of-procrastination-meta-analysis.md) — a narrower finding that bears on this claim
+- [Weight analysis identifies academic self-efficacy, conscientiousness, cognitive ability, SES, gender, and performance-avoidance as leading determinants of high school achievement](weight-analysis-leading-determinants.md) — related

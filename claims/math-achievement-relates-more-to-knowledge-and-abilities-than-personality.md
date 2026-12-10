@@ -123,3 +123,4 @@ The review compiles zero-order correlations from published meta-analyses (each w
 - [Math anxiety is negatively related to math achievement in both grade five and grade eight students](math-anxiety-negatively-related-math-achievement-grades-5-8.md) — a narrower finding that bears on this claim
 - [Teacher effects on math achievement correlate only weakly with teacher effects on students' attitudes and behaviors](weak-cross-outcome-teacher-effect-correlations.md) — related
 - [Most of the 40 included Indonesian studies report large correlations between self-efficacy and mathematics learning ability](self-efficacy-math-indonesia-40-study-corpus.md) — a narrower finding that bears on this claim
+- [Weight analysis identifies academic self-efficacy, conscientiousness, cognitive ability, SES, gender, and performance-avoidance as leading determinants of high school achievement](weight-analysis-leading-determinants.md) — related

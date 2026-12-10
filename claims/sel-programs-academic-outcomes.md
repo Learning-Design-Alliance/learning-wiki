@@ -61,3 +61,4 @@ Narrative review citing multiple meta-analytic studies of school-based SEL: the 
 - [Universal school intervention programs typically show small average effect sizes, with median effects between d = 0.07 and d = 0.16 per a cited review of 74 meta-analyses](universal-interventions-median-effect-sizes-small.md) — related
 - [Implementation fidelity in SEL programs is closely linked to positive program outcomes for teachers and students](sel-fidelity-linked-outcomes.md) — related
 - [Culture-based education positively impacts student social-emotional well-being and math and reading test scores](culture-based-education-wellbeing-and-scores.md) — a narrower finding that bears on this claim
+- [The adapted Skills4Life program produced no overall effects on SEL competencies or psychosocial health at post-test or follow-up in low-achieving prevocational students](s4l-no-overall-effects-low-achieving.md) — a narrower finding that bears on this claim

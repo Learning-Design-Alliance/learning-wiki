@@ -92,3 +92,4 @@ Closed-response survey question on whether students "worked in groups with other
 - [A fully open-inquiry, Arduino-based, flipped lab course continued through the COVID-19 campus closure with only minor instructional changes](maker-lab-pandemic-resilient-open-inquiry.md) — related
 - [Students' most common remote-lab challenges were not doing experiments with physical materials and not having a partner/group](student-challenges-remote-lab-materials-partners.md) — related
 - [The most common instructor-reported motivation for the shift from group work to individual work in remote labs was equity concerns](equity-concerns-drove-individual-work.md) — related
+- [Online groups transition more quickly to smaller-group or individual work with minimal discussion during integration, unlike face-to-face groups](online-task-sharing-smaller-units.md) — related

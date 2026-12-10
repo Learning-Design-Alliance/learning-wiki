@@ -52,3 +52,4 @@ Randomised controlled experimental trial in which 85 intervention students recei
 - [No significant difference between groups in self-confidence in learning or total satisfaction-and-confidence scores](no-self-confidence-difference-game-simulation.md) — reports the opposite
 - [A chatbot-based self-directed learning program raises nursing students' satisfaction with mechanical ventilation nursing education more than video lectures alone](chatbot-sdl-raises-education-satisfaction.md) — related
 - [A chatbot-based self-directed learning program raises nursing students' self-confidence in mechanical ventilation nursing more than video lectures alone](chatbot-sdl-raises-ventilation-self-confidence.md) — a narrower finding that bears on this claim
+- [The metaverse simulation program did not improve learning self-efficacy or learning satisfaction and confidence relative to an online lecture alone](metaverse-simulation-no-self-efficacy-satisfaction-gains.md) — related

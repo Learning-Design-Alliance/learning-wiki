@@ -55,3 +55,4 @@ Partial correlations controlling for year group in the 641-child sample show rea
 - [Children spell regular words more accurately than pseudowords and irregular words, and irregular word accuracy falls below pseudoword accuracy until Yr 5](regular-words-spelled-better-than-irregular-pseudowords.md) — related
 - [Results are not fully in line with current theories on the representation of orthographic knowledge](results-challenge-orthographic-knowledge-theories.md) — related
 - [Long-lasting improvements in word-reading fluency transferred to reading fluency for pseudowords, English words, texts, and to spelling](long-term-reading-fluency-gains-grade-6.md) — related
+- [Spelling showed only a small differential effect, consistent with the authors' view that spelling is more challenging than reading](see-word-spelling-small-effect.md) — related

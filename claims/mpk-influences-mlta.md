@@ -54,3 +54,4 @@ Two-way ANOVA (Table 7) shows a significant MPK effect on MLTA post-test (Sig. =
 - [Metacognitive teaching-learning improved students' self-regulated learning more than conventional teaching, overall and at high and medium MPK levels](mtl-improves-srl-overall.md) — related
 - [Overall, there was no significant difference in MLTA post-test achievement between the metacognitive and conventional classes](no-overall-mlta-difference-mtl-conventional.md) — related
 - [The SSML advantage in MPSA enhancement is significant for middle-MPK students but not for upper- and low-MPK students](ssml-advantage-significant-only-middle-mpk.md) — related
+- [Higher mathematical prior knowledge was associated with greater increases in problem-solving, communication, and self-proficiency within the TAI class](higher-mpk-greater-gains.md) — related

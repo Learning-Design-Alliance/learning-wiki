@@ -63,3 +63,4 @@ Independent-samples t-test (SPSS 13) on pretest listening scores of the experime
 - [Podcasting produced a statistically significant motivation difference between experimental and control group students in Greek secondary ESL classes](podcasting-motivation-eg-cg-significant-greek-secondary-esl.md) — related
 - [The experimental and control groups did not differ significantly in paragraph writing before the intervention](no-pretest-difference-between-groups.md) — related
 - [Multimodal and monomodal groups showed no significant baseline difference in English proficiency](multimodal-monomodal-equivalent-english-proficiency-baseline.md) — related
+- [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related

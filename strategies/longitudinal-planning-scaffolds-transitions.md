@@ -51,6 +51,7 @@ Because planning and implementation was both the weakest-rated domain and the st
 - [Embed VDT sessions throughout the anatomy curriculum rather than restricting them to isolated modules](embed-vdt-sessions-throughout-curriculum.md)
 - [Integrate mandatory, longitudinal mental health literacy, self-care and reflective practice curricula throughout medical education rather than as isolated end-of-programme options.](longitudinal-mental-health-curriculum-medical-education.md)
 - [Embed structured self-regulation and time management supports in higher education instruction, advising, and first-year curricula](embed-sr-tm-supports-higher-education.md)
+- [Embed critical pedagogy consistently, comprehensively, and longitudinally rather than as one-off brief experiences](embed-critical-pedagogy-longitudinally.md)
 
 ## Examples
 -

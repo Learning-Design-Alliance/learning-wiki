@@ -72,3 +72,4 @@ Comparing STEM vs. non-STEM students within the expository condition, effect siz
 - [Background knowledge has a greater impact on comprehension of expository texts than narrative texts for primary children](knowledge-impact-greater-expository-narrative.md) — related
 - [Text cohesion interacts with background knowledge: low-knowledge readers benefit from high cohesion, high-knowledge readers from low cohesion (reverse cohesion effect)](reverse-cohesion-effect-background-knowledge.md) — related
 - [Disciplinary background moderates ChatGPT effects on engagement: non-STEM students were more engaged without ChatGPT, STEM students showed no difference](chatgpt-discipline-interaction-engagement.md) — related
+- [Practical STEM workshops raise trainee primary teachers' teaching self-efficacy more than traditional expository teaching](stem-workshops-raise-trainee-teacher-self-efficacy.md) — related

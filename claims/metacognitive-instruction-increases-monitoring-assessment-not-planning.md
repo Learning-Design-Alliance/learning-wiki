@@ -62,3 +62,4 @@ Questionnaire data from the experimental group (n=24) using a 34-item metacognit
 - Explicit strategy instruction increased memory strategy use in EFL college learners, though not overall strategy use. — related
 - [A 16-week personalized teaching intervention was associated with significantly higher posttest metacognitive strategy use across planning, monitoring, and evaluation among vocational college students.](personalized-teaching-higher-metacognitive-strategy-use.md) — related
 - [After metacognitive strategy training, students' reported use of metacognitive strategies improved on all 28 questionnaire items except MO3, with planning strategies showing the largest gain](questionnaire-metacognitive-strategy-gains.md) — reports the opposite
+- [CCMT gains were significant in knowledge of persons, knowledge of tasks, planning, monitoring, and evaluation, but not in debugging, prediction, or knowledge of strategies](ccmt-subdimension-gains-mixed.md) — related

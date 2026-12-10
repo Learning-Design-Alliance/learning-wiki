@@ -67,6 +67,7 @@ Problem-based scenarios leverage [Active Learning](../principles/active-learning
 - [Project-Based Learning](project-based-learning-pbl.md) — shares authentic products and sustained inquiry, but centers on creating an artifact rather than solving a posed problem
 - [Role-Play](role-play.md) — the enactment technique that supplies the make-believe frame
 - [Culminate engineering learning tasks in action within real contexts through industry, government, and NGO partnerships](real-context-action-tasks-engineering.md)
+- [Use project-based learning with authentic real-world problems in STEM](stem-project-based-learning-strategy.md)
 
 ## Examples
 - **Problem-based medical education (McMaster, Maastricht)** — the canonical model: small groups diagnose simulated patients, identify learning needs, and research them between tutorials ([Hmelo-Silver, 2004](https://doi.org/10.1023/B:EDPR.0000034022.16470.f3)).

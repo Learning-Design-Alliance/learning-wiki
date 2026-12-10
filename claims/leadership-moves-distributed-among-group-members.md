@@ -75,3 +75,4 @@ Coding of 22 groups in a multi-touch classroom study. The article reports "1,377
 - [Debriefing analysis and application phases operate as distributed metacognition on the publicly shared account](distributed-metacognition-analysis-application.md) — related
 - Congress speakers advocate distributing lessons in early secondary years and concentrating them in higher lycee classes — related
 - [Distributing control of one computational agent across two sensors and two students fostered positive interdependence among elementary dyads](claim-distributed-control-positive-interdependence.md) — related
+- [Emerged and distributed leadership appeared alongside assigned leadership, taking the forms of substitution and distribution](emerged-distributed-leadership-substitution-distribution.md) — a narrower finding that bears on this claim

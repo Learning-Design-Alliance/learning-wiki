@@ -72,6 +72,7 @@ Retelling is a generative task: reconstructing a text from memory requires the l
 - [Use portraiture as a contemplative classroom technique in which learners create their own stories of life events](portraiture-contemplative-classroom-technique.md)
 - [Use short reading passages from supplementary books as springboards for integrated skills practice (retelling, summarizing, role play)](supplementary-passages-integrated-skills-practice.md)
 - [Use storytelling activities that include beat gestures to support preschool narrative development](beat-gesture-storytelling-activities-preschool.md)
+- [Use oral narrative tasks with picture prompts meeting Egbert's flow preconditions to elicit flow in online EFL classes](oral-narrative-task-flow-preconditions-strategy.md)
 
 ## Examples
 - **[Reading Recovery](../products/reading-recovery.md)** — each lesson ends with the child retelling a newly read book while the teacher records the retell on a running record, using omissions to select the next teaching point.

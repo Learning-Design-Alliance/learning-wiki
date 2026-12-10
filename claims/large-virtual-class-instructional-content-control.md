@@ -67,3 +67,4 @@ Interview theme on managing instructional delivery, illustrated by individual pa
 - [Breakout rooms succeeded when structured, incentivized, and supported, but failed when group members did not participate](breakout-room-structure-incentive-support.md) — related
 - [Remote collaboration tools enabled a successful hybrid camp edition and new teaching and mentoring opportunities](remote-tools-hybrid-camp-success.md) — related
 - [Online lectures with integrated assessment can produce results superior to the classroom for large courses, per some experimental evidence](online-integrated-assessment-superior-large-courses.md) — related
+- [Video-conferencing platforms make it difficult to observe and interact with other groups, isolating in-group from out-group online](online-inter-group-isolation-boundary.md) — related

@@ -69,3 +69,4 @@ Thirty-one experienced physics teachers (at least five years' experience) rated 
 - [The basic science process skills test used showed a Cronbach's Alpha of 0.876 across 10 items](basic-science-process-skills-test-reliability-0876.md) — related
 - Expert validators rated the Corel VideoStudio Pro X7-based media very valid (97.7% material expert, 76.5% media expert) and a limited trial group rated it 93.06% — related
 - [The European Prescribing Exam demonstrates adequate reliability and content validity in pilot administration](european-prescribing-exam-psychometric-quality.md) — related
+- [The study's religious character questionnaire and cognitive essay test were validated and found reliable (Cronbach's alpha 0.92 and 0.843)](validated-religious-character-and-cognitive-instruments.md) — related

@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 740 claims (398 show a difference, 195 mixed, 147 no difference) · 524 studies (296 associational, 141 causal, 29 review, 21 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 74 of 524 report an effect size · 731 claims rest on one study
+> **Evidence** · 745 claims (399 show a difference, 197 mixed, 149 no difference) · 528 studies (296 associational, 145 causal, 29 review, 21 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 75 of 528 report an effect size · 734 claims rest on one study
 
 ## How to read this page
 
@@ -872,6 +872,11 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [Girls in PATHS showed reduced anxiety/somatic symptoms relative to control girls](../claims/paths-girls-anxiety-reduction-moderation.md) [~W] — an instructional effect differs by group
 - [Female learners scored higher than male learners on all six self-regulated learning indicators](../claims/female-higher-srl-indicators.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [No statistically significant interaction between gender and self-esteem or between gender and total socio-emotional competence](../claims/no-gender-interaction-self-esteem-sec.md) [-M] — an instructional effect differs by group
+- [Boys in fixed classrooms report significantly fewer internalizing problems and emotional symptoms than boys in flexible classrooms](../claims/fixed-seating-better-boys-mental-health.md) [~M] — an instructional effect differs by group
+- [Gender did not significantly influence mathematics posttest achievement, and gender did not interact with teaching approach](../claims/no-gender-effect-mathematics-achievement.md) [-M] — an instructional effect differs by group
+- [Gender did not significantly influence metacognitive awareness posttest scores, and gender did not interact with teaching approach](../claims/no-gender-effect-metacognitive-awareness.md) [-M] — an instructional effect differs by group
+- [Girls in flexible classrooms report significantly higher wellbeing and fewer internalizing problems than girls in fixed classrooms](../claims/flexible-seating-better-girls-wellbeing.md) [~M] — an instructional effect differs by group
+- [Girls outperformed boys in overall academic achievement in the study sample](../claims/girls-outperformed-boys-overall-achievement.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

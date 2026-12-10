@@ -74,3 +74,4 @@ Quasi-experimental evaluation matching Kauffman students to a comparison group o
 - [Charter school entrants have similar or lower achievement than incumbents in all studied cities, suggesting no cream skimming](credo-cohort1-charter-no-cream-skimming.md) — related
 - [Magnet schools across the studied cities show strong positive impact on students' performance growth compared to state averages](credo-cohort1-magnet-strong-positive-growth.md) — related
 - [Schools partnering with City Year were more likely to improve ELA and math proficiency rates than non-partner schools](city-year-whole-school-whole-child-impact.md) — related
+- [Subject-level effects of the SRL training were significant only at follow-up, for science, Spanish language, and English language, but not mathematics](srl-training-subject-level-followup-effects.md) — related

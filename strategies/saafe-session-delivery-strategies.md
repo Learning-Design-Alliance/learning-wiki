@@ -58,6 +58,7 @@ This strategy bundles the article's per-principle recommendations into an implem
 
 - [Learning Strategy & Tool \"Fair\"](learning_strategy_&_tool_fair.md)
 - [Intensive Instruction/Active Engagement](intensive-instruction-active-engagement.md)
+- [Structure each positive education session in four stages with choice-based after-school activities](four-stage-pe-session-structure-strategy.md)
 
 ## Examples
 -

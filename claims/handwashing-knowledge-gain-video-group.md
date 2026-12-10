@@ -48,3 +48,4 @@ Brunner-Langer analysis of handwashing knowledge (Table 3): group p = 0.004, tim
 - [VP simulation training increases clinical self-efficacy but not more than video training](vp-simulation-increases-clinical-self-efficacy.md) — possibly the same claim (merge candidate)
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
 - [A 45-minute prompt-based programming lesson produced greater pre-to-post gains in Promptly problem solving than a code-tracing control, though not statistically significant](brief-prompting-lesson-modest-performance-gains.md) — related
+- [The control group performed better on the identifying a helper and reviewing the emergency plan step and the washing hands step](control-group-better-preparation-steps.md) — related

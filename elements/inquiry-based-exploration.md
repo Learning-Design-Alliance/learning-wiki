@@ -94,6 +94,7 @@ Inquiry can build deep conceptual understanding and durable engagement because l
 - [Use open-ended, modeling-focused collaborative tasks with embedded scaffolds to support group disciplinary engagement](../strategies/open-modeling-tasks-scaffold-gde.md)
 - [Phase-specific adaptivity: strong AI guidance during critical procedural phases and lighter guidance during open-ended exploration](../strategies/phase-specific-adaptivity-strategy.md)
 - [Implement creative problem-solving learning through open-ended experiments online for separation of mixtures](../strategies/cps-open-ended-online-experiment-strategy.md)
+- [Use problem-based learning with open-ended group problems in STEM](../strategies/stem-problem-based-learning-strategy.md)
 
 ## Key Sources
 - Hmelo-Silver, C. E., Duncan, R. G., & Chinn, C. A. (2007). Scaffolding and achievement in problem-based and inquiry learning: A response to Kirschner, Sweller, and Clark (2006). *Educational Psychologist, 42*(2), 99–107. [doi:10.1080/00461520701263368](https://doi.org/10.1080/00461520701263368)

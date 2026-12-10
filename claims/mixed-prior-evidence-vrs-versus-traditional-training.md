@@ -48,3 +48,4 @@ Narrative review attribution: the article reports, citing Scerbo et al. (2006), 
 - No significant difference was found between the traditional-method control group and the VRS experimental group on any of five phlebotomy performance metrics measured on actual patients — related
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
+- [VRS for IV injection did not significantly improve performance confidence compared with IV arm simulator training](vrs-iv-injection-no-confidence-difference.md) — related

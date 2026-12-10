@@ -40,6 +40,7 @@ The article prescribes matching named soft-skill values to lesson phases: "When 
 ## Related Strategies
 
 - [Organize process-based value education activities matched to each RBT process dimension](process-based-value-education-activities-per-rbt-dimension.md)
+- [Invite community professionals (clerics) into inquiry lessons to connect subject matter with religious character values](invite-community-professionals-into-inquiry-lessons.md)
 
 ## Examples
 -

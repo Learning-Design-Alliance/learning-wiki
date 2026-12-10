@@ -78,3 +78,4 @@ Within-group paired comparisons in the experimental group from T1 to T2 on STAI-
 - [Flipped-learning pre-simulation briefing did not lower anxiety relative to a general briefing](flipped-briefing-no-anxiety-reduction.md) — related
 - [Anxiety-state levels increased significantly in the experimental group — an unexpected, unfavorable result](happy-12-16-anxiety-state-increase.md) — reports the opposite
 - [Students' anxiety in error situations was not reduced by the training, and experimental-group students reported higher anxiety at post-test](pd-training-anxiety-not-reduced.md) — related
+- [Both breathing interventions lower self-reported stress and raise internal relaxation before simulated critical scenarios](breathing-lowers-stress-raises-relaxation.md) — related

@@ -73,3 +73,4 @@ Bootstrapping mediation analysis (10,000 subsamples, bias-corrected 95% CIs) in 
 - [Self-efficacy mediates the effects of both interaction types on learning achievement, with the model explaining 73.2% of achievement variance](self-efficacy-mediation-interaction-achievement.md) — related
 - [Motivation towards learning indirectly improves personal well-being via optimal best practice, social relationship, and self-efficacy](motivation-indirect-effects-well-being.md) — related
 - [Perceived usefulness of feedback was unexpectedly unrelated to self-efficacy and to achievement](usefulness-unrelated-to-self-efficacy-and-achievement.md) — related
+- [Student–content interaction affects learning satisfaction through simple mediations of task value and self-regulated learning and through their chain mediation](sc-mediation-task-value-srl.md) — related

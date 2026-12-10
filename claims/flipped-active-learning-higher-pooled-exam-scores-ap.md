@@ -65,3 +65,4 @@ Quasi-experimental comparison of pooled grades on three multiple-choice exams be
 - [Flipped classroom in dental materials science yields student satisfaction but no significant knowledge advantage over traditional lectures](flipped-classroom-dental-materials-satisfaction-no-knowledge-difference.md) — related
 - [Flipped classroom combined with a human anatomy web-based learning system produced higher post-quiz anatomy scores than traditional classroom teaching in medical freshmen](flipped-classroom-web-system-higher-anatomy-post-quiz.md) — related
 - [A hands-on Gram stain workshop yields significantly higher overall quiz scores than discussion or lecture in first-year medical students](gram-stain-workshop-higher-quiz-score.md) — a narrower finding that bears on this claim
+- [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — related

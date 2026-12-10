@@ -49,3 +49,4 @@ Logistic regression analysis of the same 1,134-respondent MSI survey found these
 - [Reporting at least one of three recognition experiences (being called upon, teacher recommendation, receiving awards) statistically significantly predicts STEM career aspirations among MSI undergraduates](recognition-experiences-predict-stem-career-aspirations.md) — related
 - [Misrecognition experiences showed no statistically significant association with either STEM career aspirations or STEM identity, contrasting with prior research](misrecognition-not-significant-stem-outcomes.md) — related
 - [Misrecognition in formal mathematics education was associated with a shift away from STEM career aspirations among interviewed non-STEM students](math-misrecognition-shift-away-from-stem.md) — related
+- [Youth STEM interest, self-efficacy, and career aspirations explain a large portion of students' pathways to STEM careers](stem-interest-explains-career-pathways.md) — related

@@ -56,3 +56,4 @@ Meta-analysis (validation generalization approach of Raju et al., 1991) of 41 co
 - [Extraversion, agreeableness and emotional stability show no significant association with GPA](other-big-five-traits-no-gpa-effect.md) — related
 - [Country of origin moderates the validity of Extraversion for college grades, with substantial positive validity only for East Asian studies](country-moderates-extraversion-grades-validity.md) — related
 - [Study period moderates the Agreeableness–grades relationship, with higher correlations for basic/Bachelor than main/Master studies](study-period-moderates-agreeableness-grades.md) — related
+- [Eight tested determinants, including cognitive ability, conscientiousness, gender, and performance-avoidance, show no significant meta-analytic effect on achievement](nonsignificant-determinants-personality-cognitive-ability.md) — reports the opposite

@@ -52,3 +52,4 @@ An anonymous questionnaire using a Likert 5-point scale (1–5) was distributed 
 - [SBS-trained students show higher non-technical skills (ANTS) overall, driven by teamwork and situation awareness but not task management or decision-making](sbs-higher-ants-teamwork-situation-awareness.md) — related
 - [Both SBS and VBT improve knowledge scores, but the score gain (delta) is significantly larger under SBS](sbs-larger-delta-score-gain-than-vbt.md) — related
 - [Overall training satisfaction is descriptively higher under step-by-step teaching (96.0% vs. 72.0%) but not statistically significant](sbs-overall-satisfaction-not-significant.md) — related
+- [Students taught with SB-VLS scored significantly higher on scientific lab reports than the video lab demonstration control group](sb-vls-better-lab-report-scores.md) — related

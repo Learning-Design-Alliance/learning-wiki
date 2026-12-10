@@ -78,6 +78,7 @@ Video replay works because it converts fleeting performance into a stable, revie
 - [Use instructional videos and involve students in creating video content to teach clinical communication](video-instruction-clinical-communication-strategy.md)
 - [Run video-feedback sessions in which a supervisor guides analysis of the player's own successful and unsuccessful decisions through open questioning](video-feedback-questioning-session-structure-strategy.md)
 - [Design digital learning environments to support timely (immediate) replay and scaffold transitions toward efficient strategies](support-timely-replay-scaffold-strategy-transitions.md)
+- [Use video-recorded practical teaching episodes, selected by the pre-service teachers themselves, to stimulate reflection on inclusive teaching experiences and feelings](video-stimulated-reflection-inclusive-pe-practicum.md)
 
 ## Related Elements
 - [Demonstration](../elements/demonstration.md) — expert recordings serve as comparison models for the learner's own replay

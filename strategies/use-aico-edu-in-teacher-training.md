@@ -45,6 +45,7 @@ The article recommends that school leaders and educators use the instrument in t
 
 - [Use the Romanian PSRBVBQ in school practice to identify teachers' bullying perceptions and reveal training needs for bullying prevention](use-psrbvbq-to-identify-teacher-training-needs.md)
 - [Use the CT–PCK Survey to identify professional learning needs and evaluate CT-integration professional development, not for teacher evaluation](use-ct-pck-survey-for-professional-learning-planning.md)
+- [Design teacher training plans responsive to teachers' real and particular digital competence needs](dtc-needs-based-training-plans.md)
 
 ## Examples
 -

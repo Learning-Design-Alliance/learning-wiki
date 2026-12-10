@@ -74,3 +74,5 @@ The Group × Gender row for Post_Academic_Achievement in the ANCOVA summary tabl
 - [AI-supported PBL students obtain significantly higher posttest academic achievement scores in robotics programming than traditional-lecture students when controlling pretest scores](ai-pbl-higher-posttest-academic-achievement.md) — related
 - [Pedagogical tool significantly moderates the CT gender gap, with programming and robots associated with male-favoring gaps and other tools (e.g., web-based) showing a negative significant effect](pedagogical-tool-moderates-ct-gender-gap.md) — related
 - [Continuous evaluation does not significantly moderate the relationship between gamification and course total score (Hypothesis 3 not supported)](continuous-evaluation-moderation-null-result.md) — related
+- [Gender did not significantly influence mathematics posttest achievement, and gender did not interact with teaching approach](no-gender-effect-mathematics-achievement.md) — related
+- [Gender did not significantly influence metacognitive awareness posttest scores, and gender did not interact with teaching approach](no-gender-effect-metacognitive-awareness.md) — related

@@ -53,3 +53,4 @@ In the RCT of 70 medical students, domain-level ANCOVA comparisons of interventi
 - [Item-level analysis found statistically significant score rises on 9 of 10 peer instruction questions from pre-test to post-test in one group with no comparison group, after Holm–Bonferroni correction.](pi-item-level-improvement-nine-of-ten.md) — related
 - [Integrated model improves all seven Mini-CEX domains, largest gain in physical examination](microskills-cptm-minicex-all-domains.md) — related
 - [SST residents achieve a higher total Mini-CEX score than controls, with advantages in all Mini-CEX items except 4-C and 6-A](sst-higher-mini-cex-scores.md) — related
+- [Mini-CEX evaluation produced significantly higher post-intervention clinical competency scores than portfolio evaluation in nursing students](mini-cex-higher-clinical-competency-than-portfolio.md) — related

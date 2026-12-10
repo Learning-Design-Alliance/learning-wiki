@@ -72,3 +72,4 @@ Descriptive examination of the three SEI-S sub-dimensions (optimism/mood regulat
 - [The largest descriptive emotional-intelligence increase occurred in Anatolian High School students and a notable decline occurred in Sports High School students](anatolian-gain-sports-high-school-decline.md) — related
 - [A 16-week TPSR-SEL program significantly raises students' emotional intelligence total scores relative to a control group](tpsr-sel-program-raises-emotional-intelligence.md) — related
 - [Descriptive gains in emotional intelligence are largest in Sports High School, medium in VTAS, and lowest in Anatolian High School](tpsr-sel-gains-largest-sports-high-school.md) — related
+- [A 10-week emotional intelligence intervention significantly raised EFL learners' trait EI in online classes compared with ordinary online instruction](ei-intervention-raises-efl-trait-ei-online.md) — related

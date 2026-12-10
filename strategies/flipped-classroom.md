@@ -80,6 +80,7 @@ The model aligns with [Active Learning](../principles/active-learning.md): class
 - [Deploy the module in full, partial, or flipped modes with a minute-by-minute 50-minute timing plan](superposition-module-deployment-modes.md)
 - [Use instructional multimedia as pre-class preparation to improve classroom efficiency in psychomotor skill courses](multimedia-preclass-preparation-efficiency-strategy.md)
 - [Implement flipped language classrooms with sufficient face-to-face time, learner pre-training, pre-class quizzes and practices, and first-language scaffolding for lower achievers](flipped-language-classroom-implementation-strategy.md)
+- [Assign ASR-assisted oral tasks as the pre-class self-study component of a flipped foreign language classroom](asr-oral-tasks-flipped-preclass-strategy.md)
 
 ## Examples
 - **[Flipped Learning](../principles/flipped-learning.md)** — the general pattern this strategy instantiates; see also [Flipped Classroom](../principles/flipped-learning.md).

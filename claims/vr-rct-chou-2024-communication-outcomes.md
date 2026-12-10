@@ -71,3 +71,6 @@ A pragmatic randomized controlled trial with 84 second-year nursing students (42
 - [Desktop VR and face-to-face simulation produce no significant difference in confidence levels for managing clinical deterioration](desktop-vr-similar-confidence-to-face-to-face-simulation.md) — related
 - [Desktop VR and face-to-face simulation produce no significant difference in clinical performance outcomes for assessing and managing clinical deterioration](desktop-vr-similar-performance-to-face-to-face-simulation.md) — related
 - [Desktop VR and face-to-face simulation with simulated patients produce no significant difference in psychological stress responses during team training for clinical deterioration](desktop-vr-similar-psychological-stress-to-face-to-face-simulation.md) — related
+- [HMD-based VR simulation improves nursing students' learning attitude more than handout self-learning](hmd-vrp-improves-learning-attitude.md) — related
+- [HMD-based VR simulation improves nursing students' post-intervention knowledge of Chemoport insertion surgery nursing more than handout self-learning](hmd-vrp-improves-nursing-knowledge-chemoport.md) — related
+- [HMD-based VR simulation increases nursing students' satisfaction with self-practice more than handout self-learning](hmd-vrp-increases-self-practice-satisfaction.md) — related

@@ -78,3 +78,6 @@ Wilcoxon signed-rank tests within each group (Tables 5-7); self-efficacy and per
 - [The STEAM approach showed no statistically significant effect on internal motivation, grade motivation, career motivation, self-efficacy, or teacher obedience](steam-no-effect-five-motivation-constructs.md) — related
 - [The training did not significantly affect students' learning orientation (use of errors for learning)](pd-training-no-effect-learning-orientation.md) — related
 - [Self-efficacy rose from pre to post in the experimental group but not in the control group, and post-intervention self-efficacy differed between groups](microlearning-raises-nursing-self-efficacy.md) — reports the opposite
+- [Neither intervention produced significant changes in stress perception or general teacher self-efficacy compared to control](no-significant-effects-stress-self-efficacy.md) — related
+- [Between-group effect sizes favoring SB-VLS over traditional lecture plus video lab demonstration were large for motivation, self-efficacy, and knowledge](sb-vls-between-group-large-effects-vs-vld.md) — related
+- [Intrinsic motivation, self-efficacy, and knowledge showed large pre-to-post increases in the SB-VLS group during a molecular cloning unit](sb-vls-large-within-group-gains-motivation-efficacy-knowledge.md) — reports the opposite

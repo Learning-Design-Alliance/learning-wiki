@@ -13,7 +13,7 @@ generated:
 # Flipped Classroom
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 91 claims (55 for, 30 mixed, 6 against) · 56 studies (36 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 16 of 56 report an effect size · 89 claims rest on one study
+> **Evidence** · 93 claims (56 for, 31 mixed, 6 against) · 58 studies (38 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 17 of 58 report an effect size · 91 claims rest on one study
 
 ## Description
 Flipped classroom is the element in which initial content exposure happens before class so in-class time can focus on application and feedback.
@@ -117,6 +117,8 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [Flipped classroom instruction had a medium effect on higher-education students' attitudes towards the English course compared with traditional instruction](../claims/flipped-classroom-medium-effect-attitudes-english-course.md) [+W] — attached 2026-12-02 from Duygu Saglam (2018), which proposed "Flipped classroom model for English grammar instruction in higher-education preparatory classes".
 - [Flipped-classroom ACLS instruction produces no statistically significant difference in simulation-based competency scores versus lecture-based instruction among senior medical students](../claims/flipped-classroom-acls-simulation-competency-null.md) [-W] — attached 2026-12-02 from Beom JH et al. (2018), which proposed "Flipped-classroom ACLS training protocol with pre-class recorded materials, error-finding video discussion, and simulation-based team assessment"; tests this page's relationship.
 - [Simulation practicum using flipped learning produced higher nursing competency, subcutaneous injection skill performance, self-efficacy, and learning satisfaction than simulation alone or lecture-based practicum immediately after intervention](../claims/flipped-simulation-highest-immediate-outcomes-nursing.md) [+W] — attached 2026-12-04 from Minkyung Gu et al. (2020), which proposed "Simulation practicum using flipped learning for hyperglycemic patient nursing care"; tests this page's relationship.
+- [Flipped classroom instruction reduces undergraduate students' assignment stress more than traditional instruction](../claims/flipped-classroom-reduces-assignment-stress.md) [+W] — attached 2026-12-10 from Betul Aydin et al. (2022), which proposed "EDpuzzle-supported interactive video delivery with embedded questions and viewing reports".
+- [FC through NPE did not improve patient safety knowledge retention relative to conventional teaching over 2 months](../claims/fcnpe-no-retention-advantage.md) [~W] — attached 2026-12-10 from Sima Poormahdi Golaki et al. (2022), which proposed "Flipped Classroom through Near Peer Education (FC through NPE) intervention for patient safety education".
 
 ## Examples
 

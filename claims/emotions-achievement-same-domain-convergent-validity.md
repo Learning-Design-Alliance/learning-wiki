@@ -66,3 +66,4 @@ Structural equation models including midterm grades as manifest achievement vari
 - [Mathematics achievement correlates more strongly with learners' knowledge, skills and cognitive abilities than with their personality traits, goals or emotions](math-achievement-relates-more-to-knowledge-and-abilities-than-personality.md) — related
 - [Achievement emotion regulation strategies are related to, but distinct from, general emotion regulation strategies](achievement-er-distinct-from-general-er.md) — related
 - [Academic emotions show weak between-domain relations: the same emotion in different school subjects is only weakly correlated, even for similar domains](academic-emotions-weak-between-domain-relations.md) — related
+- [The ECAQ total score correlates highly with related socioemotional measures and negatively with emotional lability, supporting convergent and discriminant validity](ecaq-convergent-discriminant-validity.md) — related

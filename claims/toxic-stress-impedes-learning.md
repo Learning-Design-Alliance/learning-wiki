@@ -77,3 +77,4 @@ Narrative synthesis in the "Environments Filled With Safety and Belonging" scien
 - [Instructors can incorporate the history of women's exclusion from physics into classrooms in varied ways, but should avoid teaching it immediately before an exam to avoid activating stereotype threat](teaching-womens-history-physics-classroom-strategy.md) — related
 - [Limited skill transfer is not explained by stress, stereotype threat, incentives, or hints](transfer-gap-not-explained-by-confounds.md) — related
 - [Perceived fixed-mindset teacher climates are associated with greater stereotype threat and mathematics anxiety](fixed-teacher-climate-stereotype-threat-math-anxiety.md) — a narrower finding that bears on this claim
+- [Learners perceive ASR scoring as more objective and fair than teacher assessment](asr-scoring-perceived-objectivity.md) — related

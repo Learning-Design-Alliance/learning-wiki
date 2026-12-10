@@ -69,3 +69,5 @@ Quasi-experimental comparison of 55 experimental and 48 control intermediate uni
 - [Multisensory language teaching improves post-test reading achievement in young English learners compared with mainstream coursebook instruction.](mslt-improves-post-test-reading-achievement.md) — related
 - [Ninth grade Thai EFL students' English reading scores rose significantly across a one-group time series of CAI based on the TLS method, with no comparison group](cai-tls-improves-english-reading-thai-efl.md) — related
 - [Explicit instruction of metacognitive reading strategies produced significantly higher post-test reading comprehension scores than traditional instruction among low-proficiency Jordanian EFL university students](metacognitive-strategy-instruction-raises-efl-reading-posttest.md) — related
+- [Telegram-mediated instruction increased Iranian EFL learners' foreign language motivation relative to traditional instruction](telegram-instruction-increased-efl-motivation.md) — related
+- [Telegram-mediated instruction reduced Iranian EFL learners' foreign language anxiety relative to traditional instruction](telegram-instruction-reduced-efl-anxiety.md) — related

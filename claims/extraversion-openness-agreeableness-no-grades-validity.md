@@ -56,3 +56,4 @@ Meta-analysis of the grades criterion (e.g., Extraversion k = 54, N = 12,424; Op
 - [Extraversion, agreeableness and emotional stability show no significant association with GPA](other-big-five-traits-no-gpa-effect.md) — possibly the same claim (merge candidate)
 - [Facet-level analyses show only openness to ideas among Openness facets, and four of six Neuroticism facets, have significant validity for grades](facet-level-validity-openness-neuroticism.md) — reports the opposite
 - [Study period moderates the Agreeableness–grades relationship, with higher correlations for basic/Bachelor than main/Master studies](study-period-moderates-agreeableness-grades.md) — related
+- [Eight tested determinants, including cognitive ability, conscientiousness, gender, and performance-avoidance, show no significant meta-analytic effect on achievement](nonsignificant-determinants-personality-cognitive-ability.md) — related

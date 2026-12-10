@@ -44,6 +44,7 @@ The report recommends that future research broaden scope to include detailed des
 - [Adopt more precise terminology such as digital personalized learning (DPL) or personalized adaptive learning, and pursue rigorous longitudinal research with younger learners](future-research-precise-pl-terminology-dpl.md)
 - [Future RSE research should standardise terminology, fully describe pedagogy, and use rigorous evaluation](rse-future-research-agenda.md)
 - [Future research agenda: detailed implementation data, qualitative study, and cross-setting comparison](future-research-life-wide-learning-agenda.md)
+- [Use a blended programme structure with regular meetings and social events, and evaluate with a longitudinal mixed-methods quasi-experimental design](blended-structure-mixed-methods-evaluation-strategy.md)
 
 ## Examples
 -

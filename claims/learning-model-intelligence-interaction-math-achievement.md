@@ -51,3 +51,4 @@ Omnibus two-way ANOVA interaction term in the 62-student 2x2 factorial quasi-exp
 - [Instructional model and spatial intelligence interact in their effect on mathematics learning outcomes after controlling for initial competence](model-spatial-intelligence-interaction-math-outcomes.md) — a narrower finding that bears on this claim
 - [Under the PBL model, mathematics achievement did not differ significantly between students with spatial intelligence and students with mathematical logic intelligence](pbl-equalizes-logic-and-spatial-achievement.md) — related
 - [Students with mathematical logic intelligence achieved significantly higher mathematics achievement than students with spatial intelligence](logic-intelligence-higher-math-achievement-than-spatial.md) — related
+- [Learning model and assessment type interacted significantly on civic education learning outcomes](model-assessment-interaction-civic-outcomes.md) — a narrower finding that bears on this claim

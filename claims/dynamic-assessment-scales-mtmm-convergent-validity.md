@@ -48,3 +48,4 @@ Multitrait-multimethod analysis linking dynamic assessment scale scores (posttes
 - [RTE scores correlate significantly with self-reported effort and person fit, though the measures may not be identical constructs](rte-convergent-validity-effort-measures.md) — related
 - [Kindergarten DIBELS subtests correlate significantly with early mathematics ability and with behavioral approaches to learning](dibels-convergent-math-learning-behaviors.md) — related
 - [C-Scale-I scores correlate positively with the Visual Analogue Confidence Scale (r = 0.61), supporting concurrent validity](c-scale-i-concurrent-validity-cvas.md) — related
+- [The ECAQ total score correlates highly with related socioemotional measures and negatively with emotional lability, supporting convergent and discriminant validity](ecaq-convergent-discriminant-validity.md) — related

@@ -47,3 +47,4 @@ Non-parametric Mann–Whitney tests compared resident and preceptor survey ratin
 ## Related Claims
 - [76% of ratings on the 11 teaching/learning contribution items fell under agree or strongly agree, indicating generally positive perceptions](majority-positive-ipad-teaching-learning-ratings.md) — a broader claim this one bears on
 - [Self-installed apps were found more useful than pre-loaded apps, with RxFiles most beneficial for residents and LexiComp most popular for preceptors](self-installed-apps-more-useful-than-preloaded.md) — related
+- [Assigned leadership did not enhance learning perception: no significant LEQ rating differences except one ownership item](assigned-leadership-no-perception-benefit.md) — related

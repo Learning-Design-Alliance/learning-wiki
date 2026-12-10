@@ -57,3 +57,4 @@ Randomized trial of 57 kindergarteners (Flex n = 29, Plain n = 28). The treatmen
 - [During COVID, a third-grade volume-of-reading strategy showed greater reading growth than a control group without the strategy](covid-volume-reading-growth-over-control.md) — related
 - [No individual alphabetics outcome reached statistical significance in the WWC analysis](voyager-alphabetics-null-significance.md) — related
 - [Child engagement during alphabet instruction was high in all four treatments](high-engagement-all-treatments.md) — related
+- [A supplementary iPad phonics program with picture-embedded cues produced greater growth in word reading and decoding than an active control in bilingual kindergarteners](see-word-reading-rct-literacy-gains.md) — related

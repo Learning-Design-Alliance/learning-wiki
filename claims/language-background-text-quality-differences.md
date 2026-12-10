@@ -50,3 +50,4 @@ Language covariate row from Table 3 of the three-level regression models: biling
 ## Related Claims
 - [School size statistically significantly predicted handwriting fluency but not the other two writing outcomes](school-size-predicts-handwriting-fluency.md) — related
 - [Girls scored significantly higher than boys on writing quality, handwriting fluency, and attitude toward writing](girls-outperform-boys-on-grade-2-writing-measures.md) — related
+- [The intervention effect on text quality occurs similarly across linguistic background groups (L1, 2L1, L2)](intervention-effect-independent-of-linguistic-background.md) — related

@@ -66,6 +66,8 @@ The article recommends using both delivery modes together rather than choosing o
 - [Deliver discipline-specific writing instruction in both online and classroom formats, as both are feasible for introducing discipline-specific writing](online-and-classroom-writing-instruction-strategy.md)
 - [Provide micro-learning videos through a virtual network as an addition to routine internship training in nursing units](microlearning-supplement-nursing-internships.md)
 - [Combine a web-based theory seminar with a VR BLS training when hands-on training is not possible](web-seminar-plus-vr-bls-training-strategy.md)
+- [Combine virtual simulation experimental teaching with real experiments so the two complement each other in experimental courses](combine-virtual-simulation-with-real-experiments.md)
+- [Use virtual training as a complement or alternative to in-person training for staff who cannot attend face-to-face courses](virtual-training-complement-for-non-attenders.md)
 
 ## Examples
 -

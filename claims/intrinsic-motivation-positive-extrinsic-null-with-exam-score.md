@@ -73,3 +73,4 @@ Spearman correlation analysis in the same 179-student pilot study relating motiv
 - [Autonomous extrinsic motivation correlated positively with intrinsic motivation and CBT, with a general positive attitude toward computer-based testing among Iranian paramedical students](autonomous-extrinsic-motivation-positive-cbt-attitude.md) — related
 - [Positive parental involvement predicted children's conscientiousness and intrinsic motivation](parental-involvement-predicts-conscientiousness-motivation.md) — related
 - [Extrinsic motivation was not significantly correlated with online learning outcomes in two of six studies](extrinsic-motivation-null-online.md) — related
+- [Reading motivation plays a significant role in reading literacy, with intrinsic motivation positively and extrinsic motivation negatively related to later reading literacy](reading-motivation-role-in-reading-literacy.md) — related

@@ -225,3 +225,4 @@ Open questions include the durability of achievement effects after programs end,
 - [Prior randomized evaluation of the 4Rs program found moderate to large positive impacts on teacher practices and small positive impacts on student outcomes](prior-4rs-rct-impacts.md) — a narrower finding that bears on this claim
 - [Cluster-randomized trials of self-regulation-targeting interventions provide a conservative experimental test of the causal role of socioemotional competence in academic achievement](cluster-randomized-trials-test-self-regulation-causality.md) — a narrower finding that bears on this claim
 - [Whole-school approaches with organizational elements improve reading outcomes; those without do not](whole-school-organizational-elements-reading.md) — related
+- [Universal school-based mental health promotion programs show varied positive outcomes in 27 of 29 reviewed studies](school-mental-health-promotion-varied-positive-outcomes.md) — related

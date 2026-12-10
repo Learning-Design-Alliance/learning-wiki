@@ -51,3 +51,4 @@ Non-equivalent control-group quasi-experiment with 42 experimental and 40 contro
 - [In CORE-model classes, mathematical communication, connection and disposition are significantly intercorrelated](core-class-communication-connection-disposition-correlations.md) — related
 - [The CORE learning model improves students' mathematical connection skills more than expository learning in grade X trigonometry](core-model-improves-mathematical-connection.md) — related
 - [Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching](tps-android-mlearning-trigonometry-understanding.md) — related
+- [Constructive alignment significantly improved students' academic performance in the MIS course](constructive-alignment-improves-academic-performance-mis.md) — related

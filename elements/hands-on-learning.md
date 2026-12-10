@@ -13,7 +13,7 @@ generated:
 # Hands-on Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 40 claims (35 for, 5 mixed) · 35 studies (15 causal, 12 design, 3 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 2 of 35 report an effect size · 39 claims rest on one study
+> **Evidence** · 44 claims (39 for, 5 mixed) · 37 studies (17 causal, 12 design, 3 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 2 of 37 report an effect size · 43 claims rest on one study
 
 ## Description
 Hands-on learning is the element in which learners manipulate materials, tools, or environments directly while applying ideas in practice. It is useful when understanding depends on doing, making, testing, or experiencing rather than only discussing.
@@ -80,6 +80,10 @@ Hands-on learning is the element in which learners manipulate materials, tools, 
 - [Manipulatives-based instruction produced significantly higher posttest mathematics achievement than traditional instruction in seventh-grade circle and sphere topics](../claims/manipulatives-posttest-achievement-advantage-grade7-circles.md) [+W] — attached 2026-12-02 from Kontaş (2016), which proposed "Circle and sphere manipulatives set for seventh-grade geometry"; tests this page's relationship.
 - [A hands-on Gram stain workshop yields significantly higher overall quiz scores than discussion or lecture in first-year medical students](../claims/gram-stain-workshop-higher-quiz-score.md) [+W] — attached 2026-12-02 from Delfiner MS et al. (2016), which proposed "Gram stain hands-on workshop intervention for first-year medical students"; tests this page's relationship.
 - [Green chemistry practicums produced significantly higher learning outcomes on chemical equilibrium shifts than traditional chemistry practicums](../claims/green-chemistry-practicum-higher-learning-outcomes.md) [~W] — attached 2026-12-10 from Redhana et al. (2021), which proposed "Green chemistry practicum materials and procedures for chemical equilibrium shifts".
+- [Sixth-grade primary students enjoyed building their own PE materials and most preferred playing with self-built rather than purchased materials](../claims/self-construction-student-enjoyment.md) [+W] — attached 2026-12-10 from Botella et al. (2022), which proposed "Self-construction of materials pedagogical model in Physical Education".
+- [Practical integrated STEM workshops favour STEM content learning of trainee primary teachers more than traditional expository teaching](../claims/stem-workshops-improve-trainee-teacher-knowledge.md) [+W] — attached 2026-12-10 from Guadalupe Martínez-Borreguero et al. (2022), which proposed "Integrated STEM workshop projects designed and built by trainee primary teachers"; tests this page's relationship.
+- [Practical STEM workshops raise trainee primary teachers' teaching self-efficacy more than traditional expository teaching](../claims/stem-workshops-raise-trainee-teacher-self-efficacy.md) [+W] — attached 2026-12-10 from Guadalupe Martínez-Borreguero et al. (2022), which proposed "Integrated STEM workshop projects designed and built by trainee primary teachers".
+- [Practical STEM workshops significantly increase positive emotions and decrease negative emotions towards STEM in trainee primary teachers](../claims/stem-workshops-improve-trainee-teacher-emotions.md) [+W] — attached 2026-12-10 from Guadalupe Martínez-Borreguero et al. (2022), which proposed "Integrated STEM workshop projects designed and built by trainee primary teachers".
 
 ## The evidence by question
 - *Does a concrete stage help at all over abstract symbols alone?* [Manipulatives Improve Math Learning](../claims/manipulatives-improve-math-learning.md) [+M]

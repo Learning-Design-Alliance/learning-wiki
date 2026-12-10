@@ -51,3 +51,4 @@ Chi-square comparisons on national assessment outcomes (Table 2): good level of 
 - [Children with EAL who underachieve in reception are more likely than comparable monolingual peers to reach Year 2 targets](eal-greater-catchup-year2.md) — reports the opposite
 - [Children with EAL are more likely than monolingual peers with comparable reception-year English proficiency to meet Year 2 curriculum targets](eal-more-likely-on-target-year2.md) — reports the opposite
 - [Multilingual learners show lower attainment at age 11 but reach higher attainment than monolinguals by age 16](ml-catchup-attainment-ages-11-16.md) — related
+- [For the whole cohort, neurocognitive measures predict literacy gains over the school year, but receptive vocabulary predicts literacy only for children without English as an Additional Language](vocabulary-predicts-literacy-only-non-eal.md) — related

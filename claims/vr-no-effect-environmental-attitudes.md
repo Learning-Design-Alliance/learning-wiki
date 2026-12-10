@@ -51,3 +51,4 @@ A 15-item subset of the Environmental Attitude Inventory (Cronbach's α = .83) m
 - [Neither the VR application nor the traditional lesson produced a significant positive change in pro-environmental attitudes](no-attitude-change-either-condition.md) — related
 - [School type significantly predicted change in environmental-protection attitudes, with academic-track students changing more than combined-school students](school-type-predicts-uss-attitude-change.md) — related
 - [All three conditions showed statistically significant pre-to-post gains on the Moon phases test](moon-phases-significant-prepost-gains-all-conditions.md) — related
+- [A four-week self-construction-of-materials PE intervention produced no significant change in primary students' pro-environmental attitudes](self-construction-pe-no-attitude-change.md) — related

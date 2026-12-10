@@ -50,3 +50,4 @@ Randomised controlled trial of 405 nursing interns (control n = 201, observation
 - [Within the observation group, clinical communication, clinical thinking and mini-CEX ratings rose from pre-test to post-test in a pre-post comparison](sbar-minicex-within-group-prepost-gains.md) — related
 - [Overall teaching satisfaction is higher under SBAR plus mini-CEX, but two satisfaction dimensions show no between-group difference](sbar-minicex-teaching-satisfaction-mixed.md) — related
 - [Operating room trainees assessed with the Mini-CEX score significantly higher than trainees assessed with the routine Logbook](mini-cex-higher-scores-than-logbook-operating-room-trainees.md) — related
+- [Mini-CEX evaluation produced significantly higher post-intervention clinical competency scores than portfolio evaluation in nursing students](mini-cex-higher-clinical-competency-than-portfolio.md) — related

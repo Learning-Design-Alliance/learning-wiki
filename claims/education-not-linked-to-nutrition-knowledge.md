@@ -61,3 +61,4 @@ Same multivariable regression (n = 88 complete cases). Because lower scores mean
 - [Genomic knowledge scores increase with level of academic preparation and differ by nursing role](genomic-knowledge-scores-education-gradient.md) — related
 - [Despite 90% of South Bangka teachers holding at least a Bachelor's degree, the average Teacher Competency Test (UKG) score is only 47](south-bangka-ukg-47-despite-90-percent-bachelors.md) — related
 - [Resistance differs by academic degree and by teaching level, highest among high school (baccalaureate) teachers](resistance-degree-teaching-level-differences.md) — related
+- [Socio-demographic characteristics show no significant association with post-intervention learning except that BSc-degree nurses improved more than Diploma holders in leadership and communication](bsc-nurses-greater-leadership-learning-gains.md) — reports the opposite

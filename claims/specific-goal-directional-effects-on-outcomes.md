@@ -93,3 +93,4 @@ In the SEM of Hypothesis 3, "teaching quality was posi- tively predicted by task
 - [Work avoidance and relational goals form goal classes distinct from all other achievement goal classes of university instructors.](work-avoidance-and-relational-goals-distinct-classes.md) — related
 - [Goal orientation affects children's help-seeking behaviour in Ecolab II](goal-orientation-affects-help-seeking-ecolab-ii.md) — related
 - [Performance-avoid goals negatively predict academic efficacy and positively predict avoiding help-seeking and test anxiety, but do not significantly predict self-regulated learning](performance-avoid-goals-predict-maladaptive-outcomes.md) — related
+- [Motivation, sleep habits, mastery avoidance, and work avoidance are significant promising predictors of high school achievement](promising-significant-predictors-motivation-sleep-avoidance.md) — related

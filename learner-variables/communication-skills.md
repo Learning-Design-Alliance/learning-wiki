@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 194 claims (136 show a difference, 33 mixed, 25 no difference) · 161 studies (55 causal, 27 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 21 of 161 report an effect size · 191 claims rest on one study
+> **Evidence** · 197 claims (139 show a difference, 33 mixed, 25 no difference) · 162 studies (56 causal, 27 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 21 of 162 report an effect size · 194 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -257,6 +257,9 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](../claims/bebs-child-language-gains.md) [~M] — measured as an outcome of the instruction studied
 - [Mathematical communication skills of 7th-grade algebra students taught with the PINTER model are better than those of students taught with traditional learning](../claims/pinter-communication-better-than-traditional.md) [+M] — measured as an outcome of the instruction studied
 - [PBL curricula instill more confidence in social and communication skills among undergraduate medical students](../claims/pbl-confidence-social-communication-skills.md) [+W] — measured as an outcome of the instruction studied
+- [Higher mathematical prior knowledge was associated with greater increases in problem-solving, communication, and self-proficiency within the TAI class](../claims/higher-mpk-greater-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Mathematical problem solving, communication, and self-proficiency were positively and significantly correlated](../claims/mps-mc-spr-positive-correlation.md) [+M] — learners who differ on it differ in outcomes
+- [TAI cooperative learning produced a greater increase in mathematical communication ability than conventional lecturing at all prior-knowledge levels](../claims/tai-improves-mathematical-communication.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

@@ -50,3 +50,4 @@ Non-randomized control group quasi-experiment with 41 students (22 experimental,
 - [Cartoon-supported problem-based learning improves fourth-grade students' achievement on two Science, Technology and Society outcomes in Social Studies](cartoon-pbl-improves-social-studies-achievement.md) — related
 - [Adding the PLAN A tabletop serious game to standard airway training does not produce a statistically significant between-group difference in total case-based assessment scores in novice trainees](plan-a-no-between-group-difference-total-score.md) — related
 - [PBL scored lower than non-PBL on stimulating students to carry on learning, though not statistically significantly](pbl-lower-stimulated-carry-on-learning-null.md) — related
+- [Constructive alignment significantly improved students' academic performance in the MIS course](constructive-alignment-improves-academic-performance-mis.md) — related

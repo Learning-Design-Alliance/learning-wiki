@@ -63,3 +63,4 @@ Pilot randomised controlled trial comparing SBS (n=42) and VBT (n=42) among four
 - [Simulator practice produces greater quiz-score improvement than video review after an identical didactic lecture](simulator-practice-beats-video-review-eom-quiz-gain.md) — related
 - [VR simulation training produces higher post-intervention knowledge scores than video-based training in a randomized trial of PROM management and cesarean section](vr-simulation-higher-knowledge-scores-than-video-cs-training.md) — related
 - [Students using a voluntary virtual patient module achieved significantly higher BLS-AED knowledge post-test scores than controls (ES = 0.73)](voluntary-vp-module-higher-bls-knowledge-posttest.md) — related
+- [Students taught with SB-VLS scored significantly higher on scientific lab reports than the video lab demonstration control group](sb-vls-better-lab-report-scores.md) — related

@@ -49,3 +49,4 @@ MANOVA of post-simulation clinical confidence ratings (four 10-point items adapt
 - [SP-based simulation produced significantly higher confidence in history-taking, physical examination, and interacting and communicating with patients than HFS and VR, which did not differ from each other](sp-higher-confidence-than-hfs-and-vr-three-skills-ajou.md) — a narrower finding that bears on this claim
 - [Simulation method showed a significant multivariate effect on engagement and its sub-factors, although no single engagement variable reached significance in univariate analyses](manova-multivariate-engagement-effect-sp-hfs-vr-ajou.md) — related
 - [Self-reported engagement, relevance, interest, and flow did not differ significantly across SP-, HFS-, and VR-based simulation modules](no-univariate-engagement-differences-sp-hfs-vr-ajou.md) — related
+- [VR is positively and significantly correlated with learning outcome](vr-correlated-learning-outcome.md) — related

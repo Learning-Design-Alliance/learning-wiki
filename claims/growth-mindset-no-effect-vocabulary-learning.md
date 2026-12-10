@@ -63,3 +63,5 @@ One-way ANCOVAs (baseline mindset covariate) comparing intervention (n = 72) and
 - [Adult learners show no statistically significant difference in recall performance across the four learning conditions](ai-synthetic-video-no-recall-difference.md) — related
 - [Perseverance benefits of a mindset intervention were significant only early in a challenging task and largest for students with pre-existing fixed mindsets](intervention-perseverance-benefits-limited-to-early-questions.md) — related
 - [The growth mindset intervention produced no change in intrinsic or extrinsic academic motivation](mindset-intervention-no-intrinsic-extrinsic-motivation-change.md) — related
+- [Growth-mindset learners who perform self-compassion perceive the task as more difficult (Study 2)](self-compassion-hurts-growth-mindset-perceived-difficulty.md) — related
+- [Self-reflection worsens performance and perceived self-competence for fixed-mindset learners in an experimental task (Study 2)](self-reflection-harms-fixed-mindset-performance.md) — related

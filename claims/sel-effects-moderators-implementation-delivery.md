@@ -82,3 +82,4 @@ Narrative summary of the Luo et al. meta-analysis of 33 preschool studies (ages 
 - [Implementation fidelity in SEL programs is closely linked to positive program outcomes for teachers and students](sel-fidelity-linked-outcomes.md) — possibly the same claim (merge candidate)
 - [The Summer 2015 in-person workshop showed anomalously low gain and effect size, attributed to its shorter one-week duration or improving program implementation](summer-2015-workshop-anomalous-low-gain.md) — related
 - [Evidence for the efficacy of preschool programs is stronger than evidence for their effectiveness when implemented at scale](preschool-efficacy-stronger-than-effectiveness-evidence.md) — related
+- [The adapted Skills4Life program produced no overall effects on SEL competencies or psychosocial health at post-test or follow-up in low-achieving prevocational students](s4l-no-overall-effects-low-achieving.md) — a narrower finding that bears on this claim

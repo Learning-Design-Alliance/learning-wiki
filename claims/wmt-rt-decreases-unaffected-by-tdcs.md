@@ -55,3 +55,4 @@ Mixed ANCOVAs on RTs of verbal 4- and 6-back tasks at Post1 and Post21, controll
 - [Fifty minutes of adaptive n-back training produced small but significant accuracy gains and response-time decreases with large individual differences](fifty-minute-nback-training-improves-accuracy-and-response-time.md) — related
 - [Both training groups improve equally in speeded character matching, with no training-type difference in accuracy or response time](character-matching-improves-equally-both-groups.md) — related
 - [The on-field perceptual-cognitive training shows no significant time-by-group effect for left-sided peripheral reaction time](no-left-sided-peripheral-reaction-training-effect.md) — related
+- [The group-play MVPA intervention produced faster decreases in reaction time on EF tasks than usual activity](group-play-mvpa-improves-ef-reaction-time.md) — related

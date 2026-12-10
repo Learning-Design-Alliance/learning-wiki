@@ -102,3 +102,5 @@ Descriptive statistics (Table 2) for the same quasi-experiment show the experime
 - [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](flipped-vs-nonflipped-grammar-posttest.md) — related
 - [Flipped instruction produces significantly higher paragraph writing posttest scores than non-flipped instruction among basic EFL users (small effect).](flipped-vs-nonflipped-writing-posttest.md) — related
 - [Flipped instruction produced significantly higher sixth-grade science post-test scores than traditional instruction in a UAE quasi-experimental pilot](flipped-instruction-higher-grade6-science-posttest.md) — related
+- [Flipped classroom implementation improves grade 9 students' Math achievement but not Science, English or IT achievement](fc-improves-math-not-other-subjects.md) — related
+- [Flipped classroom instruction improves undergraduate course success more than traditional instruction](flipped-classroom-improves-course-success.md) — related

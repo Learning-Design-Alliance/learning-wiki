@@ -13,7 +13,7 @@ generated:
 # Mini-CEX (Mini Clinical Evaluation Exercise)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 20 claims (17 for, 3 mixed) · 12 studies (7 causal, 2 associational, 1 review, 1 qualitative, 1 design), `q2`–`q3` · 1 of 12 report an effect size · 20 claims rest on one study
+> **Evidence** · 21 claims (18 for, 3 mixed) · 13 studies (8 causal, 2 associational, 1 review, 1 qualitative, 1 design), `q2`–`q3` · 1 of 13 report an effect size · 21 claims rest on one study
 
 ## Description
 A structured workplace-based clinical assessment tool developed for direct observation of real patient encounters and immediate formative feedback on learners’ clinical performance.
@@ -33,6 +33,7 @@ A structured workplace-based clinical assessment tool developed for direct obser
 - **Mini-CEX with structured three-component written feedback used for PGY1 workplace assessment**: The mini-clinical evaluation exercise is a workplace assessment in which "a single assessor observes the trainee conducting a focused history-taking and physical examination" before the trainee presents differential diagnoses or a management plan. Seven itemized clinical competencies are rated on a nine-point scale, and feedback includes "positive feedback (particular strengths), suggestions for development, and an agreed educational plan of action". In this study it was completed weekly during one-month ED rotations by 67 assessors evaluating 273 PGY1 residents. (Chang Yu-Che et al. (2016))
 - **Mini-CEX workplace-based assessment instrument with structured feedback fields**: The mini-Clinical Evaluation Exercise is a workplace-based assessment in which a trainee is observed performing a history or physical examination and then receives structured feedback. The form scores "six competencies and one overall score", each on a nine-point rating scale, plus one box for 'Especially Good' and one for 'Suggestions for Improvement'. In this trial it was used formatively, with a minimum of eight encounters per student across varied clinical problems and assessors. (Martinsen SSS et al. (2021))
 - **Mini-clinical evaluation exercise (mini-CEX): a single-encounter work-based assessment instrument**: The mini-CEX is a single-encounter work-based assessment instrument developed in 1995, with "principal characteristics are direct observation of real patient encounters, easy and instant use in day-to-day practice, applicability in a broad range of settings and immediate feedback to the learner after the encounter." It uses global assessment scales, narrative comments and a post-encounter feedback review session. (Pelgrim et al. (2011))
+- **Mini-CEX evaluation procedure with scenario-based checklists and immediate verbal feedback**: The Mini-CEX as implemented in this study is a multi-step test in which "The Mini-CEX is a test to assess students' clinical skills and provide feedback on their performance at the same time." Students performed three skills (patient mother-child education, IV therapy, medication) from ward scenarios and were scored on checklists; the evaluator then gave verbal feedback on strengths and weaknesses. Each test took 25 minutes, 15 for the student to respond and 10 for verbal feedback and checklist completion, and students could correct mistakes in later steps. (Motefakker S et al. (2022))
 
 ### Claims
 - [Mini-CEX intervention groups achieved significantly higher ward test scores than control groups (Cohen's d = 0.65)](../claims/mini-cex-higher-ward-test-scores.md) [+M]
@@ -55,6 +56,7 @@ A structured workplace-based clinical assessment tool developed for direct obser
 - [Formative mini-CEX assessments during clinical placement are feasible, with all intervention students completing the pre-planned minimum of eight assessments](../claims/mini-cex-feasible-undergraduate-clinical-placement.md) [+M]
 - [Most undergraduate medical students are positive about and find useful the mini-CEX as a formative assessment tool](../claims/mini-cex-positive-student-perceptions.md) [+M]
 - [Criterion validity of the mini-CEX and the clinical encounter card is supported by strong and significant correlations with other valid assessments](../claims/mini-cex-clinical-encounter-card-criterion-validity-correlations.md) [+M]
+- [Mini-CEX evaluation produced significantly higher post-intervention clinical competency scores than portfolio evaluation in nursing students](../claims/mini-cex-higher-clinical-competency-than-portfolio.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -72,3 +74,4 @@ A structured workplace-based clinical assessment tool developed for direct obser
 - Chang Yu-Che, Lee Ching-Hsing, Chen Chien-Kuang, Liao Chien-Hung, Ng Chip-Jin, Chen Jih-Chang, Chaou Chung-Hsien. (2016). Exploring the influence of gender, seniority and specialty on paper and computer-based feedback provision during mini-CEX assessments in a busy emergency department. Advances in Health Sciences Education. https://doi.org/10.1007/s10459-016-9682-9
 - Martinsen SSS, Espeland T, Berg EAR, Samstad E, Lillebo B, Slørdahl TS. (2021). Examining the educational impact of the mini-CEX: a randomised controlled study. BMC Medical Education. https://doi.org/10.1186/s12909-021-02670-3
 - Pelgrim, E. A. M., Kramer, A. W. M., Mokkink, H. G. A., van den Elsen, L., Grol, R. P. T. M., & van der Vleuten, C. P. M. (2011). In-training assessment using direct observation of single-patient encounters: a literature review. Advances in Health Sciences Education, 16, 131–142. https://doi.org/10.1007/s10459-010-9235-6
+- Motefakker S, Shirinabadi Farahani A, Nourian M, Nasiri M, Heydari F. (2022). The impact of the evaluations made by Mini-CEX on the clinical competency of nursing students. BMC Medical Education. https://doi.org/10.1186/s12909-022-03667-2

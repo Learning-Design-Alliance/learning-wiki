@@ -48,3 +48,4 @@ Separate meta-analysis of Cohen's d between special and regular education teache
 ## Related Claims
 - [Training and interventions improve teachers' cognitive appraisal (d = 0.63), emotional appraisal (d = 0.63), and self-efficacy toward inclusive practices (d = 0.93)](inclusion-training-improves-teacher-beliefs.md) — related
 - [Teachers' cognitive appraisals, emotional appraisals, and self-efficacy about inclusive education average in the mid-range of measurement scales, indicating room for growth](teacher-inclusion-beliefs-mid-range-meta-analysis.md) — related
+- [Training in special education is associated with significantly higher self-efficacy for inclusive practices on all three TEIP factors](special-education-training-higher-inclusive-self-efficacy.md) — related

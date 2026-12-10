@@ -53,3 +53,4 @@ Study 1 was a pilot with 86 9th graders in a Solomon four-group design; treatmen
 - [Both experimental and control groups improved significantly in French vocabulary over time, with no time-versus-group interaction attributable to the digital game treatment](pan-no-time-group-interaction-vocabulary.md) — related
 - [No significant pretest effects were observed on pre-service teachers' concept images of curriculum elements in the Solomon four-group design](no-significant-pretest-effects-solomon-gamification.md) — related
 - [Pre-testing produced no significant sensitization effect in either intervention or control groups (Solomon design)](solomon-no-pretest-sensitization.md) — related
+- [One-way ANOVA confirmed the post-test difference in overall critical thinking in favor of the interventional group](anova-confirms-posttest-difference.md) — related

@@ -55,3 +55,5 @@ Thematic synthesis of 108 quotes under social design found that "Some felt isola
 - [Lecturer presence was experienced positively by synchronous students while asynchronous students reported reduced social pressure despite missing the personal contact](lecturer-presence-social-pressure-theme.md) — related
 - [Participants reported mostly positive mental wellbeing online, with social isolation and lost peer contact as key barriers](mental-wellbeing-online-term-positive-with-isolation-barrier.md) — related
 - [Video lectures are rated significantly better than live lectures on learning atmosphere, concentration, presence of other students and acoustic intelligibility](video-rated-better-on-atmosphere-concentration-acoustics.md) — related
+- [Focus-group participants attributed online PBL's benefits to group interaction, mutual accountability and feelings of togetherness during quarantine](fgd-pbl-togetherness-interaction.md) — related
+- [Video-conferencing platforms make it difficult to observe and interact with other groups, isolating in-group from out-group online](online-inter-group-isolation-boundary.md) — related

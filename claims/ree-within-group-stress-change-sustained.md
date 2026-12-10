@@ -56,3 +56,4 @@ Within-group paired sample t tests (Table 3) in the treatment group of the rando
 - [Within the experimental group, stress-scale scores decreased significantly from pretest to posttest after the 8-week swimming training program](swimming-training-reduced-stress-experimental-group-11-13.md) — related
 - [Experimental-group mean stress continued to decrease from post-test to follow-up, indicating a sustained CTI effect](cti-posttest-to-followup-continued-decrease.md) — reports the opposite
 - [Within the experimental group, mean stress decreased significantly from pre-test to post-test and from pre-test to follow-up](cti-within-group-pre-post-stress-decrease.md) — related
+- [Escape-room gains in stigmatizing attitudes are maintained at 6 months, though post-test to follow-up change is very small in magnitude](escape-room-stigma-gains-maintained-six-months.md) — related

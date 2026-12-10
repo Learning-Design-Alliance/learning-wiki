@@ -15,7 +15,7 @@ grain_size: unit, course
 # Team Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 126 claims (83 for, 39 mixed, 4 against) · 68 studies (23 causal, 18 quant-synthesis, 8 review, 8 design, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 21 of 68 report an effect size · 116 claims rest on one study
+> **Evidence** · 127 claims (83 for, 40 mixed, 4 against) · 69 studies (24 causal, 18 quant-synthesis, 8 review, 8 design, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 21 of 69 report an effect size · 117 claims rest on one study
 
 ## Description and scope
 
@@ -141,6 +141,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [TBL produces significant results in favour of academic performance and skills development in nine of 12 reviewed studies in undergraduate nursing education](../claims/tbl-effective-learning-outcomes-nursing.md) [+W] — attached 2026-12-01 from Alberti et al. (2021), which proposed "Implement TBL in nursing education while commissioning more rigorous mixed-method studies"; tests this page's relationship.
 - [Evidence is not sufficiently strong to warrant that TBL is more effective than other teaching methods in undergraduate nursing education](../claims/tbl-not-proven-superior-other-methods-nursing.md) [~W] — attached 2026-12-01 from Alberti et al. (2021), which proposed "Implement TBL in nursing education while commissioning more rigorous mixed-method studies"; tests this page's relationship.
 - [Grading the individual readiness assurance test increases medical students' downloading of pre-class materials before team-based learning sessions](../claims/graded-irat-increases-pre-class-material-downloads.md) [+W] — attached 2026-12-02 from Koh Ying Yun Juliana et al. (2019), which proposed "Hold students individually accountable for pre-class preparation because lack of preparation hinders individual learning and team performance in TBL"; tests this page's relationship.
+- [Team-based learning and group discussions produced equivalent Berlin Questionnaire scores for critical appraisal in preclinical medical students, with no significant difference between the two formats](../claims/tbl-equivalent-to-group-discussions-critical-appraisal.md) [~W] — attached 2026-12-10 from Daou D et al. (2022), which proposed "TBL session sequence for critical appraisal: pre-reading, IRAT, GRAT, application exercise, and inter-group discussion"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

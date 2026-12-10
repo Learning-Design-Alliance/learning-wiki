@@ -81,3 +81,4 @@ Meta-analysis of 30 comparative studies involving 4119 participants reporting ex
 - [PBL effect sizes on examination scores increase with the methodological quality score of the included studies](pbl-effect-larger-higher-quality-studies.md) — related
 - [TBL produces significantly higher academic knowledge or clinical performance scores than LBL in nursing students across all seven trials reporting these outcomes](tbl-higher-academic-knowledge-clinical-performance-nursing.md) — related
 - [Senior medical students taught with the MF + CBL model scored higher on the aggregate final examination than students taught with LBL](mf-cbl-higher-final-exam-score.md) — related
+- [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](online-pbl-higher-test-gains-chinese-engineering.md) — a narrower finding that bears on this claim

@@ -53,3 +53,4 @@ SOFIT observation study of 96 Intervention and 97 Control PE lessons over four y
 - [Specialist PE teachers were more effective in improving anaerobic abilities than generalist teachers, while no difference in aerobic abilities was observed](specialist-pe-anaerobic-not-aerobic-advantage.md) — related
 - [Children taught PE by specialist PE teachers show significantly greater improvement in overall physical fitness (PFI) than children taught by generalist teachers](specialist-pe-teachers-greater-pfi-improvement.md) — related
 - [CLIL Physical Education lessons produce higher moderate-to-vigorous physical activity than non-CLIL lessons](clil-pe-higher-mvpa-than-non-clil.md) — related
+- [The individual teacher delivering PE explained a high proportion of variance in children's MVPA during lessons](teacher-explains-mvpa-variance.md) — related

@@ -70,3 +70,4 @@ Negative-response items from the same experimental-group attitude survey in Resu
 - [Most students held positive attitudes toward the virtual simulation system but found its operation training more difficult than jaw-model training](student-attitudes-virtual-simulation-system.md) — related
 - [Students reported the Korbit dialogue chat was at least as fun as learning alone and often helped them learn](korbit-chat-fun-and-learning-help-questionnaire.md) — related
 - [Students perceived the character-education simulation positively (mean 3.22)](students-perceive-character-simulation-positively.md) — related
+- [All experimental-group students reported the virtual simulation platform was very helpful for learning, and more than 90% liked the teaching method](virtual-simulation-pulpotomy-positive-student-feedback.md) — related

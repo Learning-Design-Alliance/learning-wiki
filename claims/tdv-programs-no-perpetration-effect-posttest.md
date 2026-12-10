@@ -50,3 +50,4 @@ Three-level random-effects meta-analysis of five studies contributing six perpet
 - [School-based teen dating violence prevention programs increase dating violence knowledge at posttest (g = 0.22)](tdv-programs-increase-knowledge-posttest.md) — related
 - Random versus nonrandom assignment moderates posttest effects for only one of five outcomes — related
 - [SWPBIS reduces the rate of increase in teacher-reported bullying perpetration over elementary school](swpbis-reduces-growth-teacher-reported-bullying.md) — related
+- [School-based PSC programs improve students' self-esteem, relationships, school performance and reduce stress, anxiety, depression, bullying and violence compared to controls](psc-programs-improve-mental-health-and-school-outcomes.md) — related

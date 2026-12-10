@@ -71,3 +71,4 @@ Qualitative thematic analysis of open-ended survey responses from both cohorts t
 - [Students report that interactive visualizations in class were motivating and aided understanding of core concepts](student-survey-interactive-visualizations-motivating.md) — related
 - [Qualitative student feedback attributed increased motivation, sustained attention, and easier comprehension to the immersive 3D presentation and interactive AI support](qualitative-feedback-motivation-immersive-3d-ai-support.md) — related
 - [Clinical-phase students report that the e-learning program's cases, visual images and stepped questions support learning during use (pure-learning effects)](ed-pure-learning-effects.md) — related
+- [Content analysis of participant messages found mostly appreciation, plus questions, requests for more interventions, and improvement feedback](whatsapp-content-analysis-participant-themes.md) — related

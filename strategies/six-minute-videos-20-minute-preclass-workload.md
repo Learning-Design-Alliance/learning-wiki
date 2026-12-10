@@ -55,6 +55,7 @@ To prevent disengagement and overload, the review recommends producing videos no
 - [Report video purpose, learner activity, context, outcomes and duration together, and design each video around a coherent learning unit rather than a minute limit](report-purpose-activity-context-duration-together.md)
 - [Future flipped-classroom research should address pre-class workload, video style, and longitudinal effects](fc-future-research-workload-video-style-longitudinal.md)
 - [Keep pre-recorded flipped-course video lessons as short as possible](limit-flipped-preview-videos-short.md)
+- [Plan and monitor online group assignments to avoid overloading students](monitor-online-group-workload-strategy.md)
 
 ## Examples
 -

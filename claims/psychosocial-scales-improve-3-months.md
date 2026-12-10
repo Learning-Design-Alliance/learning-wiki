@@ -49,3 +49,4 @@ Scale evaluation in the randomized study of 120 T2DM patients: the article repor
 - [Both peer support education and medical staff education significantly lower fasting blood glucose and HbA1c after 3 months in adults with type 2 diabetes](peer-and-staff-education-lower-glucose-3-months.md) — related
 - [Self-care agency correlates positively with disease-specific and overall quality of life in patients with coronary artery disease](scas-macnew-15d-positive-correlations-cad.md) — related
 - [Pre-post evaluations in reviewed SBLE studies report significant gains in EOL knowledge and attitudes, but not uniformly across studies](pre-post-sble-gains-mixed.md) — related
+- [The Proactive-only Whole School Approach produced more positive changes in happiness and school engagement than the Traditional Whole School Approach](proactive-only-vs-traditional-wsra-happiness-engagement.md) — related

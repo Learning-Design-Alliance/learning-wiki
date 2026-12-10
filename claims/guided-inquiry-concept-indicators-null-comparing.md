@@ -71,3 +71,4 @@ The comparing-indicator contrast in Table 4 was not significant (t = 1.948, Sig.
 - [Guided inquiry produces higher cognitive learning outcomes than conventional learning in chemistry](guided-inquiry-higher-cognitive-outcomes.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [In guided inquiry classes students designed their own observational activities under teacher supervision, whereas in conventional learning the observation activities were designed by the teacher](guided-inquiry-student-designed-observations.md) — related
+- [The GIReSiMCo learning model had a significant effect on students' cognitive learning outcomes, outperforming guided inquiry, RMS, and conventional models](giresimco-significant-effect-cognitive-learning-outcomes.md) — related

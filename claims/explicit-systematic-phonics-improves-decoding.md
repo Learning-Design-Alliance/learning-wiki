@@ -56,3 +56,4 @@ Narrative synthesis of the evidence base since the National Reading Panel and su
 - [Phoneme awareness is a stronger predictor of reading development than rhyme awareness](phoneme-awareness-stronger-predictor-than-rhyme.md) — related
 - [The multi-component intervention produced statistically significant advantages over business-as-usual on one decoding measure (ES = 0.58) and one fluency measure (ES = 0.46), but not on reading comprehension](intervention-gains-decoding-fluency-not-comprehension.md) — related
 - [Explicit GPC instruction boosts reading acquisition, but spelling-sound regularities can also be learned implicitly from text exposure](explicit-plus-implicit-gpc-learning.md) — related
+- [Tier 2 small-group teaching after 10 weeks of Tier 1 produced additional gains in phonological awareness, non-word reading and spelling](bsla-tier2-additional-benefit.md) — a narrower finding that bears on this claim

@@ -62,3 +62,4 @@ ANCOVA on the 48-student quasi-experiment tested the Group*Gender interaction on
 - No significant difference in mathematics achievement due to gender among third graders — related
 - No statistically significant interaction between teaching method and gender on post-achievement — related
 - No significant interaction between teaching strategy and gender on third-grade mathematics achievement — related
+- [No statistically significant interaction between teaching method and gender on third-grade reading comprehension scores](no-method-gender-interaction-reading-comprehension.md) — related

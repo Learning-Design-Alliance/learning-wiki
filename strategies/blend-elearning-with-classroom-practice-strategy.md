@@ -52,6 +52,7 @@ This strategy combines e-learning tools — computers, internet lessons, lecture
 - [Combine virtual and traditional teaching methods to facilitate knowledge transfer in competency-based nursing skills courses](combine-virtual-traditional-nursing-skills-teaching.md)
 - [Deliver theoretical content online and reserve face-to-face lessons for practice in blended communication courses](online-theory-face-to-face-practice-strategy.md)
 - [Use e-learning as structured preparation before a lecture and practical seminar (blended design for skills courses)](elearning-structured-preparation-before-lecture-seminar.md)
+- [Employ virtual classrooms in teaching practical education courses and train student teachers on electronic media via Blackboard](employ-virtual-classrooms-practical-education-strategy.md)
 
 ## Examples
 -

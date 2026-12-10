@@ -55,3 +55,4 @@ Synthesis section on self-efficacy drawing on 27 studies. In Ho et al. (2016), a
 - [Blended and didactic learning produce no significant difference in EBM competency on the ACE tool](bl-vs-dl-no-competency-difference-ace.md) — related
 - [Studies of OTPD report positive effects on students' learning performance, and no study reported lower effectiveness, lack of effects, or negative influences on student learning](otpd-student-learning-outcomes-positive.md) — related
 - [A single oTPD course can influence teacher knowledge but is unlikely to have a strong impact on student outcomes](single-otpd-course-teacher-knowledge-limited-student-impact.md) — related
+- [The didactic interventions on light and color produce a positive evolution in trainee teachers' teaching self-efficacy, with large increases in the percentage of students reporting competent levels](optics-interventions-increase-teacher-self-efficacy.md) — a narrower finding that bears on this claim

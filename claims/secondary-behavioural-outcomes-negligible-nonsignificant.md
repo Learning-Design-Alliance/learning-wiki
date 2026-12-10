@@ -56,3 +56,4 @@ The review's multilevel meta-analysis of secondary behavioural outcomes reports 
 - [Empathy's association with student outcomes, especially cognitive achievement, is weakest and largely non-significant](teacher-empathy-student-outcomes-weakest.md) — related
 - [School-only substance use interventions such as HeadOn and SUPEP improved knowledge and attitudes without corresponding behavioural change](school-only-interventions-knowledge-attitude-no-behaviour-change.md) — related
 - SPOKES showed no statistically significant effect on secondary social and behavioural outcomes at immediate post-test — a narrower finding that bears on this claim
+- [The Learning Together Intervention improves well-being and reduces bullying, police contact and substance use in secondary schools (SIGN grade A)](learning-together-intervention-secondary-wellbeing-bullying.md) — related

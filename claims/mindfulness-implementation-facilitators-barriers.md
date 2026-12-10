@@ -53,3 +53,4 @@ The review's implementation analysis of feasibility reports from included studie
 - [Implementation of the OMP was hindered mainly by lack of time and workload, and facilitated by alignment with existing practice, workplace atmosphere and laminated reminder cards](omp-implementation-barriers-facilitators.md) — related
 - [Strength of commitment was not significantly correlated with probability of realization, which participants attributed to workplace factors](commitment-strength-realization-null-correlation.md) — related
 - [Feedback from teachers, parents and students across MEU trials converged on five common parameters, including high engagement and program effectiveness](meu-stakeholder-feedback-five-parameters.md) — related
+- [Time was a key parental barrier to implementing physical literacy activities at home, with facilitators including simple, inclusive activities and minimal equipment](playshop-home-implementation-barriers-facilitators.md) — related

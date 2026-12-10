@@ -73,3 +73,4 @@ Anecdotal classroom report from a second-semester algebra-based physics class qu
 - [Students consider the electric field static, with 40% answering incorrectly that a new charge does not change a region's constant field, and 82% of those viewing the field as a property of the region](electric-field-viewed-static-property-region.md) — related
 - [The book argues fluent physics-style mathematical thinking consists of translating thoughts into equations rather than applying memorized formula templates](physicists-translate-thoughts-into-equations.md) — related
 - [Students can productively engage in seeking coherence between formal mathematics and conceptual reasoning](students-engage-coherence-seeking.md) — reports the opposite
+- [Untrained student teachers intuitively neglect important data points and use inconsistent strategies when predicting future learning progress from graphs](student-teachers-inconsistent-graph-prediction.md) — related

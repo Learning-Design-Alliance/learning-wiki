@@ -62,3 +62,4 @@ Randomised trial with 84 undergraduates at one Dutch university, in which all fo
 - [Daily automated feedback had no effect on trait-level self-reported SRL strategies measured pre to post](feedback-no-effect-trait-srl.md) — related
 - [The intervention group did not show greater improvement than controls on the metacognition index](aol-no-mi-differential-improvement.md) — related
 - [Goal setting did not affect self-efficacy in mathematics for elementary students over eight weeks](goal-setting-no-effect-elementary-math-self-efficacy.md) — related
+- [Five of six SRL subdomain scores were significantly higher at posttest than pretest in the measured sample, while goal-setting scores did not change significantly](srl-subdomains-improved-except-goal-setting.md) — a narrower finding that bears on this claim

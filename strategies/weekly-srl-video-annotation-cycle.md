@@ -43,6 +43,7 @@ The intervention iterated a five-day weekly schedule: students set one to two we
 ## Related Strategies
 
 - [Teach a detailed pre-exam Plan of Study with weekly intention setting and accountability check-ins](plan-of-study-intentions-accountability-strategy.md)
+- [Weekly coached Zoom sessions that explicitly teach and reinforce SRL strategies during self-regulated study](weekly-zoom-srl-coaching-strategy.md)
 
 ## Examples
 -

@@ -58,3 +58,4 @@ Null result on the inhibitory-control measure in the RCT: both groups improved w
 - [Control-group children became more selfish over time on a sharing task while the Kindness Curriculum group did not](kc-sharing-task-control-more-selfish.md) — related
 - [All five executive function measures improved significantly from pre-test to post-test across conditions, with small effect sizes except a medium one for inhibitory control](ef-measures-improved-pre-post-all-conditions.md) — related
 - [Executive functions improved from pretest to posttest in all conditions, with no greater improvement under ExeFun-Mat than under the control conditions](ef-gains-all-conditions-no-exefun-mat-advantage.md) — related
+- [The waiting-list control group improved most executive function measures after receiving the intervention, except Stroop accuracy and flanker speed](waitlist-control-improved-after-intervention.md) — related

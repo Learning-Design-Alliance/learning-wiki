@@ -41,7 +41,8 @@ The article's practical implications recommend designing intervention programs f
 - [Some students described confidence in programming that depended on AI being available](../claims/ai-dependent-confidence-expectancy.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Develop training programs for in-service teachers to build self-efficacy for inclusive practices](in-service-training-programs-inclusive-self-efficacy.md)
 
 ## Examples
 -

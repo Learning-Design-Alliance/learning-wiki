@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 94 claims (69 for, 20 mixed, 5 against) · 60 studies (38 causal, 8 review, 7 quant-synthesis, 4 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 16 of 60 report an effect size · 93 claims rest on one study
+> **Evidence** · 97 claims (71 for, 21 mixed, 5 against) · 63 studies (40 causal, 8 review, 7 quant-synthesis, 5 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 17 of 63 report an effect size · 96 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -123,6 +123,9 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Gamification had an overall positive effect on CS1 STEM students' behavioral outcomes and was not negative at any point in time](../claims/gamification-overall-positive-behavioral-outcomes.md) [+W] — attached 2026-12-10 from Rodrigues et al. (2022), which proposed "Codebench gamification design combining a medieval fantasy narrative with competitive-collaborative monster-fighting"; tests this page's relationship.
 - [After the intervention, the game-based virtual reality phone application group had higher mean compliance scores across all standard precautions domains than the traditional laboratory class group.](../claims/game-based-vr-app-higher-posttest-compliance-standard-precautions.md) [+W] — attached 2026-12-10 from AL-Mugheed K et al. (2022), which proposed "Game-based virtual reality phone application for standard precautions compliance training"; tests this page's relationship.
 - [Adding a competition element to LINE ChatBot conversation exercises did not significantly affect English speaking or listening performance](../claims/competition-no-effect-speaking-listening.md) [-W] — attached 2026-12-10 from Chien Y-C et al. (2022), which proposed "LINE ChatBot competition scoring mechanism based on correctness, speed, and peer-averaged speaking scores".
+- [The escape room intervention produced no significant difference in science academic achievement between groups, though both groups improved significantly](../claims/escape-room-no-achievement-difference.md) [~W] — attached 2026-12-10 from Hsu-Chan Kuo et al. (2022), which proposed "Digital–physical combined escape room intervention on the Holiyo platform for elementary science".
+- [In Fall 2020, most students completed the self-paced lessons and online activities, achieving high forum scores and an average participation grade of 83 under the Karma Participation system](../claims/esl-fall2020-engagement-kp-metrics.md) [+W] — attached 2026-12-10 from Marco Bardus et al. (2022), which proposed "Karma Participation (KP) point-based engagement system".
+- [Emergency medicine residents showed significant pre-to-post quiz gains on escape-room content but not on lecture content at both programs](../claims/virtual-escape-room-knowledge-gains-over-lecture.md) [+W] — attached 2026-12-10 from Dimeo SP et al. (2022), which proposed "Virtual escape room on infectious disease topics delivered via Zoom breakout rooms and Google Forms".
 
 ## Examples
 

@@ -61,3 +61,4 @@ Reliability and validity analysis in Sample 2 (N = 1226): Cronbach's alphas all 
 - [Internal consistency of the OCTQ five-factor solution exceeded 0.70, though Factors 4 and 5 were moderate](octq-internal-consistency-above-070.md) — related
 - [Convergent validity testing shows item-dimension correlations above 0.3 and dimension-total correlations above 0.7 for both sections](convergent-validity-correlations-questionnaire.md) — related
 - [The instrument differentiates students' digital literacy skills between low and high academic ability levels](instrument-discriminates-academic-ability.md) — related
+- [The ECAQ total score correlates highly with related socioemotional measures and negatively with emotional lability, supporting convergent and discriminant validity](ecaq-convergent-discriminant-validity.md) — related

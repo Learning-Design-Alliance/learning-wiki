@@ -18,7 +18,7 @@ sources:
 # Problem-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 33 claims (23 for, 9 mixed, 1 against) · 19 studies (13 causal, 4 quant-synthesis, 2 design), `q1`–`q3` · 8 of 19 report an effect size · 33 claims rest on one study
+> **Evidence** · 35 claims (25 for, 9 mixed, 1 against) · 20 studies (14 causal, 4 quant-synthesis, 2 design), `q1`–`q3` · 8 of 20 report an effect size · 35 claims rest on one study
 
 ## Description
 Problem-based learning, as an element, refers to the use of an authentic or ill-structured problem as the immediate driver of inquiry, information seeking, and solution development inside a larger design. This page serves as the canonical short-form target for element links that point to PBL-style problem framing.
@@ -80,6 +80,8 @@ Problem-based learning, as an element, refers to the use of an authentic or ill-
 - [A PBL-based biotechnology module with socioscientific cases produced significantly higher socioscientific decision-making skill scores than school biology textbooks in a quasi-experiment](../claims/pbl-biotech-module-higher-ssi-decision-scores.md) [~M] — attached 2026-12-02 from Luthfiana Nurtamara et al. (2020), which proposed "PBL-based biotechnology module with socioscientific cases (experimental instructional material)".
 - [Problem-based learning outperforms lecture-based learning in enhancing higher-order thinking skills of highly passive learners in a Financial Management class](../claims/pbl-outperforms-lecture-higher-order-thinking.md) [+W] — attached 2026-12-04 from Bambang Sugeng et al. (2018), which proposed "Problem-based learning implementation for a Financial Management class of highly passive learners".
 - [Problem-based learning received positive acceptance from the class of highly passive learners](../claims/pbl-positive-class-acceptance.md) [+W] — attached 2026-12-04 from Bambang Sugeng et al. (2018), which proposed "Problem-based learning implementation for a Financial Management class of highly passive learners".
+- [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](../claims/online-pbl-higher-test-gains-chinese-engineering.md) [+W] — attached 2026-12-10 from Xunqian Liu et al. (2022), which proposed "Online PBL tutorial design for practical Chinese in engineering (four projects with Moodle and WhatsApp support)".
+- [Online PBL students reported a stronger sense of connectedness than traditional online students on the Classroom Community Scale](../claims/online-pbl-connectedness-higher.md) [+W] — attached 2026-12-10 from Xunqian Liu et al. (2022), which proposed "Online PBL tutorial design for practical Chinese in engineering (four projects with Moodle and WhatsApp support)".
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)

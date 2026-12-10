@@ -67,3 +67,4 @@ Mixed-model analysis of discrimination feelings in the same sample. Model 2 show
 - [Traditional-uniform schools showed higher frequencies of frequent bullying and discrimination responses than sports-uniform schools in contingency tables](contingency-tables-lower-frequent-bullying-discrimination-su-schools.md) — reports the opposite
 - [Adolescents wearing traditional uniforms show no significant difference in academic achievement compared with those wearing sports uniforms](no-academic-achievement-difference-traditional-vs-sports-uniforms.md) — related
 - [Differences between uniform groups in educational and psychosocial outcomes were not affected by the school vulnerability index, contrary to the study hypothesis](school-vulnerability-index-did-not-modify-uniform-outcome-differences.md) — related
+- [Bullying differences between Happy Sport and control groups were significant at baseline but not at post-intervention](happy-sport-bullying-null-post.md) — related

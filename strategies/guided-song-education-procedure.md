@@ -50,6 +50,7 @@ The article's song education procedure pairs classroom and out-of-class work. In
 - [Carefully select songs for EFL teaching, since only carefully selected songs evidently support vocabulary and grammar acquisition](careful-song-selection-for-efl.md)
 - [Language Songs](language_songs.md)
 - [Singing](singing.md)
+- [Five-week song-based vocabulary teaching sequence moving from listening enjoyment to creative lyric production](song-based-vocabulary-teaching-sequence.md)
 
 ## Examples
 -

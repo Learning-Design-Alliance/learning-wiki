@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 595 claims (381 for, 189 mixed, 25 against) · 387 studies (177 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 66 of 387 report an effect size · 589 claims rest on one study
+> **Evidence** · 597 claims (382 for, 190 mixed, 25 against) · 388 studies (178 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 66 of 388 report an effect size · 591 claims rest on one study
 
 ## Conditional relationship
 
@@ -593,6 +593,8 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [After the intervention, the game-based virtual reality phone application group had higher mean compliance scores across all standard precautions domains than the traditional laboratory class group.](../claims/game-based-vr-app-higher-posttest-compliance-standard-precautions.md) [+W] — attached 2026-12-10 from AL-Mugheed K et al. (2022), which proposed "Integrate online education and game-based virtual reality phone applications into nursing education on standard precautions"; tests this page's relationship.
 - [Knowledge acquisition (pre-to-post test improvement) was statistically equivalent between the low-fidelity and high-fidelity simulation groups](../claims/knowledge-acquisition-equivalence-simulation-modalities.md) [~W] — attached 2026-12-10 from Offenbacher J et al. (2022), which proposed "Offer low-fidelity simulation where high-fidelity resources are unavailable, because medical knowledge outcomes are equivalent".
 - [Overall Gram stain skills improved significantly from baseline after VUMIE™ but not after the wetlab alone](../claims/gram-stain-skills-wetlab-nonsignificant-vumie-significant.md) [+W] — attached 2026-12-10 from Baumann-Birkbeck L et al. (2021), which proposed "Use virtual simulation to enable deliberate practice and mastery learning through repeatable activities".
+- [No significant difference in acquired or retained intubation skills between residents trained on high- versus low-fidelity mannequins at any assessment point](../claims/no-fidelity-difference-intubation-skills.md) [~W] — attached 2026-12-10 from Al-Wassia H et al. (2022), which proposed "Choose lower-fidelity simulators when fidelity level does not improve skill outcomes, since training either way improves skills".
+- [In separate one-group pre-test-to-post-test comparisons, a greater number of junior pediatric residents achieved the required neonatal intubation skills immediately after simulation-based training than at baseline in both the high- and low-fidelity mannequin arms](../claims/simulation-training-improves-neonatal-intubation-skills-both-fidelities.md) [+W] — attached 2026-12-10 from Al-Wassia H et al. (2022), which proposed "Choose lower-fidelity simulators when fidelity level does not improve skill outcomes, since training either way improves skills"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

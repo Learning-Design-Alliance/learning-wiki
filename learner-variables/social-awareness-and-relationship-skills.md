@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 332 claims (218 show a difference, 69 mixed, 45 no difference) · 231 studies (88 causal, 49 associational, 45 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 63 of 231 report an effect size · 322 claims rest on one study
+> **Evidence** · 336 claims (219 show a difference, 70 mixed, 47 no difference) · 234 studies (89 causal, 49 associational, 47 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 64 of 234 report an effect size · 326 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -387,6 +387,10 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [In the EG-PE group, pre-to-post differences were observed in motivation regulations, climate, prosocial behaviour, and the self-determination index, but not in all variables under study](../claims/tpsr-pe-only-limited-improvements.md) [~M] — measured as an outcome of the instruction studied
 - [PROMEHS participation produced a significantly larger pre-to-post increase in social and emotional learning than control in a six-country quasi-experimental study](../claims/promehs-increases-sel-competence.md) [+M] — measured as an outcome of the instruction studied
 - [PROMEHS significantly reduced teacher-rated internalising and externalising difficulties and increased prosocial behaviour relative to control](../claims/promehs-reduces-difficulties-increases-prosocial.md) [+M] — measured as an outcome of the instruction studied
+- [At follow-up the intervention group showed significant negative effects on self-management, social awareness, and relationship skills relative to controls](../claims/s4l-negative-effects-t2-three-outcomes.md) [-M] — measured as an outcome of the instruction studied
+- [Effects of adolescent SEL programs on self-regulation and interpersonal skills appear greater when evaluation occurs later after the intervention](../claims/sel-self-regulation-effects-greater-at-later-evaluation.md) [~M] — measured as an outcome of the instruction studied
+- [Non-western students exposed to the complete program including the internship module showed significant decreases in social awareness and relationship skills](../claims/s4l-full-program-dose-negative-non-western.md) [-W] — measured as an outcome of the instruction studied
+- [Serving as mentors benefits students, including normalising academic challenges and building relationships, communication skills, and commitment to university](../claims/mentoring-benefits-mentors-normalising-challenges.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

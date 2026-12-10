@@ -53,3 +53,4 @@ Regression analyses in the 691-student cross-sectional sample (gender controlled
 - [Performance-avoidance goals are negatively associated with grit and mathematics achievement, yielding a positive indirect pathway via their reduction](performance-avoidance-goals-negative-grit-math.md) — related
 - [Teachers' growth mindset is associated with mastery goal structures but not performance goal structures](teacher-growth-mindset-mastery-goal-structures.md) — related
 - [Moderators of teachers' growth mindset effects include publication year, world region, publication status, dimensionality, referent, content, and study quality](teacher-growth-mindset-moderators.md) — related
+- [Fixed mindset predicts performance goals and growth mindset predicts mastery goals (Study 1)](mindset-predicts-goal-orientation-study1.md) — related

@@ -42,7 +42,7 @@ sources:
 # Autonomy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 83 claims (43 for, 37 mixed, 3 against) · 73 studies (18 causal, 16 associational, 13 review, 10 theoretical, 6 qualitative, 6 design, 4 quant-synthesis), `q1`–`q4` · 10 of 73 report an effect size · 75 claims rest on one study
+> **Evidence** · 84 claims (44 for, 37 mixed, 3 against) · 74 studies (19 causal, 16 associational, 13 review, 10 theoretical, 6 qualitative, 6 design, 4 quant-synthesis), `q1`–`q4` · 10 of 74 report an effect size · 76 claims rest on one study
 
 ## Conditional relationship
 
@@ -176,6 +176,7 @@ Read against the model on 2026-10-19. Of the eighteen claims that had gathered h
 - [Perceived teacher autonomy support positively predicts university EFL students' agentic engagement, with mastery-approach goals as a mediator](../claims/autonomy-support-predicts-agentic-engagement-map-mediated.md) [+W] — attached 2026-11-25 from Jiang AL et al. (2021), which proposed "When fostering agentic engagement, teachers should consider students' achievement goal orientations and prior learning experience"; tests this page's relationship.
 - [Perceived controlling teaching negatively predicts university EFL students' agentic engagement despite a positive indirect path through performance-approach goals](../claims/controlling-teaching-negatively-predicts-agentic-engagement.md) [+W] — attached 2026-11-25 from Jiang AL et al. (2021), which proposed "When fostering agentic engagement, teachers should consider students' achievement goal orientations and prior learning experience"; tests this page's relationship.
 - [Adolescents experiencing a 'can't but should' mismatch in classroom decision making showed the largest declines in intrinsic interest in math](../claims/cant-but-should-mismatch-intrinsic-interest-decline.md) [+W] — attached 2026-11-29 from Eccles et al. (1993), which proposed "Design educational and family environments for early adolescents that better match their developing needs for autonomy and participation"; tests this page's relationship.
+- [The opportunity to choose during encoding enhances 24-hour declarative memory even when choices do not affect the memoranda](../claims/choice-opportunity-enhances-declarative-memory.md) [+W] — attached 2026-12-10 from Murty et al. (2015), which proposed "Build simple, content-independent opportunities to choose into learning experiences to enhance declarative memory".
 
 ## Objective and learner-valued goal
 

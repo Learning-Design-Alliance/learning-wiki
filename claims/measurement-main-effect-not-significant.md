@@ -52,3 +52,4 @@ Measurement primary effect from the two-way ANOVA for mixed measures; Table 10 p
 - [No significant difference between U-learning and E-learning groups in the referencing stage of formative research](no-difference-referencing-stage.md) — related
 - Within the experimental group, the modeling based science education program was followed by a statistically significant increase in critical thinking scores from pre-test to post-test — related
 - [The effect of the integrated approach on critical thinking differed between the two universities (three-way interaction)](integrated-approach-critical-thinking-school-interaction.md) — related
+- [One-way ANOVA confirmed the post-test difference in overall critical thinking in favor of the interventional group](anova-confirms-posttest-difference.md) — related

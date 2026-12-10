@@ -49,3 +49,4 @@ Subgroup analysis in the random-effects model (Table 5) of SEITLA studies. The m
 - [Project-based learning was the most frequently studied SEITLA approach but showed a modest significant effect (g = 0.44)](seitla-project-based-modest-effect.md) — related
 - [STEM education integrated with teaching-learning approaches shows a large overall mean effect on learning outcomes (g = 0.88) across 33 experimental studies](seitla-overall-large-effect-learning-outcomes.md) — a broader claim this one bears on
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — related
+- [A combination of learning approaches can significantly improve students' STEM learning and performance](combination-approach-improves-stem-learning.md) — a broader claim this one bears on

@@ -49,3 +49,4 @@ Comparative analysis of SEA-CURE survey means (n = 906) against SEA-PHAGES (n≤
 - [Students in the one-semester Phage Discovery course show significantly higher content-test scores after the course than before](phage-discovery-content-test-gains.md) — related
 - [Open-ended exit-survey responses show students experienced the one-semester course as an authentic research experience, dominated by thinking and working like a scientist](phage-discovery-authentic-experience-qualitative.md) — related
 - [In a pilot with randomly assigned sections, Phage Discovery students reported learning how scientists think and work more frequently than traditional-lab counterparts and more often recommended the lab](phage-discovery-pilot-survey-advantage.md) — related
+- [ec-CURE students self-report greater gains on projects where no one knows the outcome and in oral presentation ability than CURE and no-CURE students](ec-cure-self-reported-skill-gains.md) — related

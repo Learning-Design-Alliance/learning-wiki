@@ -52,3 +52,5 @@ Multilevel modeling on SCARED anxiety, CATS-N/P automatic thoughts, and RSES sel
 - [The DoReMiFa program produced immediate and sustained enhancement of primary students' mental health knowledge relative to a control group](doremifa-sustained-mental-health-knowledge-gains.md) — related
 - [The Web-based course produced no significant change in health care professionals' self-esteem](web-course-no-self-esteem-change.md) — related
 - [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related
+- [The BCLT program did not significantly improve youth participants' self-esteem compared to controls](bclt-self-esteem-not-significant.md) — related
+- [Effects of PSC programs persist between six months and four years after the intervention ends](psc-program-effects-persist-long-term.md) — related

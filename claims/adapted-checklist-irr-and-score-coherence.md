@@ -68,3 +68,4 @@ Reliability analysis within the same RCT: two trained raters scored each session
 - [The developed BLS assessment shows high overall inter-rater reliability (ICC = 0.84) across professional, student and peer assessors](bls-checklist-assessment-high-overall-icc-084.md) — related
 - [The 12-item BLS observation checklist showed high interrater reliability (ICC = 0.83)](bls-checklist-icc-083.md) — a narrower finding that bears on this claim
 - [Studies cited in the review found differences between on-site and remote examiner scores only when using the more subjective global rating scale](remote-versus-onsite-examiner-differences-global-rating-scale.md) — related
+- [Two blinded independent assessors showed satisfactory agreement when scoring suturing performances](suturing-assessment-interrater-agreement.md) — related

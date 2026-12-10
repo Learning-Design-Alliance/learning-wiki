@@ -119,3 +119,4 @@ Study-level frequency analysis across the 54 included studies identifies infrast
 - [The preliminary study found technology infrastructure present but no integrated interactive multimedia in CRE instruction](sahat-preliminary-infrastructure-use-divergence.md) — related
 - [EIA's mobile-technology scheme ignored contextual constraints: teachers could not charge devices due to insufficient electricity supply](eia-technology-electricity-mismatch.md) — a narrower finding that bears on this claim
 - [Barriers to web-based distance education in higher education cluster into personal, institutional, and pedagogical factors, with teachers' lack of computer skills the most frequently encountered barrier](ict-barriers-personal-institutional-pedagogical.md) — related
+- [Flipped classroom implementation faces challenges of insufficient training, technology access, and teacher motivation linked to salary cuts](fc-implementation-challenges-palestine.md) — related

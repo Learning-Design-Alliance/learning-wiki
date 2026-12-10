@@ -46,7 +46,8 @@ The instructional strategy pairs pictures whose differences are limited and noti
 - [Explicit pronunciation instruction improves controlled production of targeted sounds and prosody, with smaller and less certain gains in spontaneous speech](../claims/explicit-communicative-pronunciation-instruction-works.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Use oral narrative tasks with picture prompts meeting Egbert's flow preconditions to elicit flow in online EFL classes](oral-narrative-task-flow-preconditions-strategy.md)
 
 ## Examples
 -

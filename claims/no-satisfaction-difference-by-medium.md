@@ -50,3 +50,4 @@ Survey of 44 respondents (30 HMD, 8 Desktop mode, 6 YouTube) summarised in Figur
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
 - [Middle-school students taking a virtual field trip via a 3D HMD report higher interest than students taking the same trip as a 2D video](hmd-virtual-field-trip-higher-interest-than-2d-video.md) — reports the opposite
 - [Participants in a VRChat virtual ALMA Observatory tour very positively accepted the lecture and guided tour, and 40 respondents reported increased interest in astronomy](vrchat-alma-tour-positive-acceptance.md) — related
+- [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — reports the opposite

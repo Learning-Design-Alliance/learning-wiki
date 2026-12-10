@@ -52,3 +52,4 @@ Nonparametric comparison of the 2026 survey responses (n=20) between the human S
 - [Novices and experienced participants rated the simulator similarly with no significant differences in perceptions](similar-simulator-perceptions-novice-experienced.md) — related
 - [Student perceived-gain responses did not differ significantly between the community-engaged course and the simulated incubator capstone course](no-significant-difference-between-two-el-courses.md) — related
 - [Perceived correctness ratings did not differ significantly between students who received correct and incorrect feedback](perceived-correctness-uncorrelated-with-actual.md) — related
+- [Assigned leadership did not enhance learning perception: no significant LEQ rating differences except one ownership item](assigned-leadership-no-perception-benefit.md) — related

@@ -46,6 +46,7 @@ The review's future-directions section recommends concrete ways to enhance feedb
 - [Use self-directed simulator practice as an adjunct to early colonoscopy training, with future curricula adding targeted instructor feedback](self-directed-simulator-adjunct-colonoscopy-training.md)
 - [Add direct observation of the learner's simulated encounter before the coaching session](direct-observation-before-coaching-strategy.md)
 - [Use repeated observational competence assessments to target top-up training and give immediate structured feedback](enact-based-targeted-topup-training-and-feedback.md)
+- [Use AI in BSGs as simulated competitors, targeted failure-feedback providers, and game-experience improvers](ai-intervention-ways-in-bsgs.md)
 
 ## Examples
 -

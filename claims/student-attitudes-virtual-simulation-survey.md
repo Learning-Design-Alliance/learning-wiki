@@ -86,3 +86,4 @@ Descriptive results from the attitude items (A1–A5) of the cross-sectional que
 - [Learners wanted more simulation lessons in future (91.2% agreeing or strongly agreeing) and 78.1% reported no difficulty manipulating the simulation](learners-prefer-future-simulation-lessons-low-difficulty.md) — related
 - [Most PediSepsisAR participants reported enhanced awareness of patient blood flow, while a minority found the app distracting](pedisepsisar-enhanced-perfusion-awareness-and-distraction.md) — related
 - [Students' baseline technology acceptance toward the virtual microbiology tool was overwhelmingly positive](positive-technology-acceptance-vumie-baseline.md) — related
+- [All experimental-group students reported the virtual simulation platform was very helpful for learning, and more than 90% liked the teaching method](virtual-simulation-pulpotomy-positive-student-feedback.md) — related

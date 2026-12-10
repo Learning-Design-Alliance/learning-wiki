@@ -55,3 +55,4 @@ In the same randomized cluster trial with a wait-list control, ANCOVAs controlli
 - [The existential P4C intervention was feasible and positively received in elementary classrooms](p4c-feasibility-acceptability-elementary-classrooms.md) — related
 - [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](p4c-no-effect-competence-relatedness-need-satisfaction.md) — related
 - [The P4C intervention showed no significant effect on self-esteem or life satisfaction](p4c-no-effect-self-esteem-life-satisfaction.md) — related
+- [School-based PSC programs improve students' self-esteem, relationships, school performance and reduce stress, anxiety, depression, bullying and violence compared to controls](psc-programs-improve-mental-health-and-school-outcomes.md) — a broader claim this one bears on

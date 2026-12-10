@@ -49,3 +49,4 @@ Narrative review section 5.1.2 attributing findings to the cited studies: planne
 - [Strategic pre-task planning has a clear positive influence on the complexity of learners' task performance](strategic-planning-enhances-complexity.md) — related
 - [Planning effects on performance in test contexts are mixed, appearing for high-proficiency learners and high-load tasks but not overall](planning-in-test-contexts-mixed-effects.md) — related
 - Control-group combined planners also improved fluency, attributed to double planning time — related
+- [The contrasting pattern of significant speed fluency growth without lexical accuracy improvement lends some support to Skehan's Trade-off Hypothesis in ASR-enhanced task-based language learning](asr-tradeoff-hypothesis-support.md) — related

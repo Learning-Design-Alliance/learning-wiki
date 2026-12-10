@@ -46,6 +46,7 @@ The article recommends adopting computer-based simulations for chemistry instruc
 - [Design plugged CT experiences to be accessible and appealing to girls, and address technology-related anxiety through supportive, culturally relevant designs](girl-accessible-plugged-ct-design.md)
 - [Using virtual laboratories to enable otherwise impossible experimental work and dynamic submicroscopic visualization](virtual-laboratory-teaching-strategy-advantages.md)
 - [Pay particular attention to supporting female students' performance when using the demonstration method in agricultural science](support-female-students-demonstration-method.md)
+- [Adopt the flipped classroom approach to teach studio-based Visual Art subjects and supplement it with virtual simulations](adopt-fc-studio-visual-art-strategy.md)
 
 ## Examples
 -

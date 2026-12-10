@@ -44,6 +44,7 @@ During group inquiry the tutor shifts from lecturer to guide and catalyst, patro
 - [Maintain a difficulty-classified dynamic case bank and rotate group roles to counter implementation challenges](case-bank-role-rotation-strategies.md)
 - [Instructor as Facilitator](instructor_as_facilitator.md)
 - [Facilitating Learning](facilitating_learning.md)
+- [Teacher roles as motivator, facilitator, guide, and reflector during Networked-based Inquiry](nbi-teacher-roles-motivator-facilitator-guide-reflector.md)
 
 ## Examples
 -

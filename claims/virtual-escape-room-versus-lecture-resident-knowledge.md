@@ -67,3 +67,6 @@ In the same study, motivation measured by the Intrinsic Motivation Inventory dif
 - [An escape room group achieved higher declarative mental health knowledge than case-based learning, but elevated anxiety and motivation negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related
 - [A sepsis-themed educational escape room improved residents' knowledge scores with retention at three months](sepsis-escape-room-resident-knowledge-retention.md) — related
 - [An escape room intervention improved clinical reasoning and teamwork skills among fourth-year nursing students](escape-room-nursing-clinical-reasoning-teamwork.md) — related
+- [Prisma residents rated the escape room as significantly more attention-holding than the lecture, while UCI ratings did not differ](escape-room-attention-holding-prisma-only.md) — related
+- [Residents at Prisma reported higher motivation for the escape room than the lecture, while UCI residents rated the formats equivalently](escape-room-motivation-program-difference.md) — possibly the same claim (merge candidate)
+- [Emergency medicine residents showed significant pre-to-post quiz gains on escape-room content but not on lecture content at both programs](virtual-escape-room-knowledge-gains-over-lecture.md) — possibly the same claim (merge candidate)

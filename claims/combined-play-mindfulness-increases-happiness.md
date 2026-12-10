@@ -49,3 +49,4 @@ Quasi-experimental study with 42 kindergarten children aged four to six in two H
 - [Combined intervention significantly increased playfulness across all domains (extent, intensity, skill) with significant group, time, and group by time effects.](combined-play-mindfulness-increases-playfulness.md) — related
 - [No significant group differences were found for peer interaction following the combined intervention.](null-peer-interaction-combined-play-mindfulness.md) — related
 - [No significant differences in emotional manifestation scores were found between intervention and control groups.](null-emotion-scores-combined-play-mindfulness.md) — related
+- [Post-intervention expressive suppression scores were significantly higher in the Happy Sport group than the control group](happy-sport-expressive-suppression-post-difference.md) — related

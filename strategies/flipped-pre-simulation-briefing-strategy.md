@@ -57,6 +57,7 @@ The strategy uploads preparatory materials — protocols, a lecture video on the
 - [Use asynchronous instructional videos as preparatory scaffolding before simulation-based workshops to enable more efficient use of supervised training time.](asynchronous-videos-as-preparatory-scaffolding.md)
 - [Assign pre-session e-learning video viewing before hands-on procedural skills practice](pre-session-elearning-video-before-procedural-practice.md)
 - [Use pre-session readiness materials and MCQ self-assessment to shift content acquisition out of class time](cbcl-pre-session-readiness-strategy.md)
+- [Use mobile VR simulation as precourse preparation before in-person neonatal resuscitation training in low-resource settings](mobile-vr-precourse-preparation-strategy.md)
 
 ## Examples
 -

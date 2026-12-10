@@ -70,3 +70,4 @@ Descriptive finding from Table 2 of the TALIS 2013 analysis: the Netherlands sco
 - [Distributions of external control scores differ across school-function domains, with curriculum skewing toward internal control](control-score-distributions-vary-by-domain.md) — related
 - [A few countries follow relatively pure accountability logics, but most countries follow mixed forms](most-countries-follow-mixed-accountability-logics.md) — a broader claim this one bears on
 - [Accountability strengths lie in school climate and communication while stakeholder-involved vision evaluation scores lowest](accountability-indicator-strengths-weaknesses.md) — related
+- [Hired teachers obtain higher scores than appointed teachers in all six competency areas, with a large effect only in evaluation and feedback](hired-teachers-higher-all-areas.md) — related

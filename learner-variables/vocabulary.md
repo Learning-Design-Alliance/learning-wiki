@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 232 claims (168 show a difference, 32 mixed, 32 no difference) · 160 studies (95 causal, 32 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 38 of 160 report an effect size · 227 claims rest on one study
+> **Evidence** · 233 claims (168 show a difference, 33 mixed, 32 no difference) · 161 studies (95 causal, 33 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 39 of 161 report an effect size · 228 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -303,6 +303,7 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [After a semester of treatment, the three learning conditions differed significantly in receptive academic vocabulary knowledge, with very large effects on both measures](../claims/df-posttest-anova-large-effects.md) [+M] — measured as an outcome of the instruction studied
 - [Quizizz-supported outside-classroom vocabulary practice produced no significant overall vocabulary test advantage over paper-based study](../claims/quizizz-overall-vocabulary-no-significant-difference.md) [-W] — measured as an outcome of the instruction studied
 - [The digital flashcard group outperformed the paper flashcard and word-list groups, and paper flashcards outperformed the word list, on post-test academic vocabulary](../claims/df-outperform-paper-flashcards-word-lists.md) [+M] — measured as an outcome of the instruction studied
+- [For the whole cohort, neurocognitive measures predict literacy gains over the school year, but receptive vocabulary predicts literacy only for children without English as an Additional Language](../claims/vocabulary-predicts-literacy-only-non-eal.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

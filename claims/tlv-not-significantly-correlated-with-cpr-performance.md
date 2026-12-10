@@ -49,3 +49,4 @@ Correlational analysis (Table 5) within the same randomized simulator study. The
 - [CRM training for the team leader only does not significantly reduce no-flow time in simulated CPR compared with additional ALS training](crm-team-leader-training-no-significant-nft-difference.md) — related
 - [CRM-trained team leaders emit significantly higher proportions of all four coordination-oriented verbalization categories (direct orders, undirected orders, planning, task assignments) than ALS-only-trained leaders](crm-trained-leaders-higher-coordination-verbalizations.md) — related
 - [Team-leader non-technical skills correlate with team technical CPR performance only when external stressors are present](leader-non-technical-skills-technical-performance-only-under-stress.md) — related
+- [Leader behaviors and outcomes effectively predicted group assignment quality (all paired correlations r > 0.5)](leader-performance-predicts-group-assignment-quality.md) — related

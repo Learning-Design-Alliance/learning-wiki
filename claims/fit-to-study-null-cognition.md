@@ -72,3 +72,4 @@ ITT analysis of the cluster RCT's computer-based cognitive battery. The article 
 - [Acute exercise produces an overall small positive effect on cognition, with executive functions benefiting most and effects lasting up to two hours post-exercise](acute-exercise-small-positive-executive-cognition-effect.md) — related
 - [The escape room-based physical activity intervention significantly improves cognitive flexibility on the Stroop Task in adolescents](escape-room-pa-improves-stroop-cognitive-flexibility.md) — related
 - [The Fit to Study trial hypothesises that a one-year programme of vigorous physical activity delivered during PE lessons improves maths attainment in Year 8 pupils relative to control](fit-to-study-vpa-maths-attainment-hypothesis.md) — related
+- [The waiting-list control group improved most executive function measures after receiving the intervention, except Stroop accuracy and flanker speed](waitlist-control-improved-after-intervention.md) — related

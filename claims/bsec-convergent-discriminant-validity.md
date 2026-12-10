@@ -66,3 +66,4 @@ Discriminant validity assessed via the Fornell-Larcker method on the validation 
 ## Related Claims
 - [Convergent validity supported by CR and AVE values](hspncs-convergent-validity-cr-ave.md) — related
 - [The GAA-LS shows satisfactory-to-strong internal consistency and evidence of convergent and discriminant validity](gaa-ls-reliability-convergent-discriminant.md) — related
+- [The ECAQ total score correlates highly with related socioemotional measures and negatively with emotional lability, supporting convergent and discriminant validity](ecaq-convergent-discriminant-validity.md) — related

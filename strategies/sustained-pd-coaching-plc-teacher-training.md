@@ -95,6 +95,7 @@ The intervention's delivery strategy is multi-year, job-embedded teacher trainin
 - [Co-create physically active lessons with teachers and provide in-depth teacher training to support sustainable delivery](co-create-active-lessons-with-teachers-strategy.md)
 - [Structure professional development as a three-phase action-research cycle: goals and reality, help and action, deepening and embedding](three-phase-action-research-pdp-strategy.md)
 - [Two-phase leader training with weekly tips and motivational-interviewing support calls for afterschool physical literacy delivery](two-phase-leader-training-weekly-support-strategy.md)
+- [Deliver teacher emotional education online in weekly four-hour sessions combining guided work, self-guided work and an emotional diary](online-segmented-emotional-education-sessions.md)
 
 ## Examples
 -

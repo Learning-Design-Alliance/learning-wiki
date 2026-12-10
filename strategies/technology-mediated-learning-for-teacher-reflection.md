@@ -47,6 +47,7 @@ The article recommends computer-facilitated learning and activities to foster re
 - [Use technology to facilitate active participation rather than replace face-to-face learning, potentially creating greater synchronicity between modes](technology-facilitates-not-replaces-face-to-face.md)
 - [Focus staff development on the judgement work of AI integration rather than tool training](staff-development-judgement-work-of-ai-integration.md)
 - [Provide teachers with training periods on how, when, and where to use language-learning technologies](teacher-training-periods-for-language-technology.md)
+- [Train L2 teachers in social media and digital literacy through pre- and in-service teacher education](l2-teacher-social-media-digital-literacy-training.md)
 
 ## Examples
 -

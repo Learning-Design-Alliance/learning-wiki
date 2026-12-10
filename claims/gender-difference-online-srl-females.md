@@ -81,3 +81,4 @@ Mann–Whitney U test on age in the same survey found "a lack of substantial age
 - [No apparent patterns between gender and control or agreement scores in the preliminary subset](no-gender-pattern-dominance-scores-preliminary.md) — related
 - [Blended learning outcomes did not differ by gender among Thai EFL students](blended-learning-outcomes-no-gender-difference.md) — related
 - [Demographic composition of the trial sample: no significant gender difference, but significant differences in age and tribe](cti-trial-demographic-differences.md) — related
+- [Male teachers score slightly higher than female teachers in digital resources, digital pedagogy, and facilitating students' digital competence, with no differences in three other areas](sex-differences-three-dtc-areas.md) — related

@@ -68,3 +68,4 @@ Same necessity analysis. Relatedness need satisfaction passed the consistency th
 - [No barrier is necessary and no barrier configuration is sufficient for low AI readiness (fsQCA null result)](fsqca-no-necessary-or-sufficient-barrier-low-readiness.md) — related
 - [GAI use appears as a core condition only in a supplementary autonomy–relatedness configuration with low unique coverage](gai-core-only-supplementary-autonomy-configuration.md) — related
 - [A perspective piece argues that well-designed games can promote persistence in practice and high-quality engagement, and speculates that where basic needs are met, outsourcing cognitive effort to LLMs may become less tempting](well-designed-games-foster-practice-and-intrinsic-motivation.md) — related
+- [No single antecedent condition is necessary for improving entrepreneurial attitude in BSGs; improvement results from combinations of conditions](no-necessary-condition-attitude-improvement.md) — related

@@ -55,3 +55,4 @@ Post-hoc split of the experimental group (16 children younger than 10, 12 older)
 - [Phonological n-back working memory training improved fast word naming speed in Chinese children with dyslexia](phonological-wm-training-improved-fast-word-naming.md) — related
 - [Mindfulness training improves EFs most in 7–9 year-olds with initially poorer EFs, and yoga improves EFs where physical training alone does not](mindfulness-yoga-ef-gains-poorest-gain-most.md) — related
 - [Traditional Tae-Kwon-Do training produces greater gains than standard physical education on all studied dimensions of EFs, with gains greatest for older children and boys](taekwondo-greater-ef-gains-than-pe.md) — related
+- [BSLA Tier 1 teaching significantly improved phonological awareness at post-test, with the effect significant only for the younger age group](bsla-tier1-phonological-awareness-effect.md) — related

@@ -71,3 +71,4 @@ One experiment (Brewer & Klein 2003, 280 undergraduate business majors in triads
 - [Kindergarten triads sharing one computer with three mice and interdependent roles enhanced social skills](kindergarten-triads-shared-computer-social-skills.md) — related
 - [A dynamic adaptive reward mechanism in Comtella regulated online community contributions sustainably at an instructor-predefined level](comtella-adaptive-incentive-regulation.md) — related
 - [Learner–learner interaction was perceived as significantly more work than learner–content interaction in an online asynchronous undergraduate course](learner-learner-interaction-perceived-more-work-than-learner-content.md) — related
+- [Four themes affect social interdependence in online collaborative learning: communication, task-sharing process, perception of other groups, and working facilities](four-themes-social-interdependence-ocl.md) — related

@@ -13,7 +13,7 @@ generated:
 # Concept Mapping
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 31 claims (17 for, 11 mixed, 3 against) · 20 studies (8 causal, 4 associational, 3 quant-synthesis, 3 design, 1 review, 1 qualitative), `q1`–`q4` · 9 of 20 report an effect size · 28 claims rest on one study
+> **Evidence** · 32 claims (18 for, 11 mixed, 3 against) · 21 studies (9 causal, 4 associational, 3 quant-synthesis, 3 design, 1 review, 1 qualitative), `q1`–`q4` · 9 of 21 report an effect size · 29 claims rest on one study
 
 ## Description
 Concept mapping is the element in which learners represent concepts and their relationships visually, typically as nodes and labeled links. It is useful for organizing prior knowledge, identifying structure, and making connections visible before, during, or after learning.
@@ -72,6 +72,7 @@ Concept mapping is the element in which learners represent concepts and their re
 - [Postgraduate trainees unanimously found the Clinical Reasoning Map useful for understanding interconnected patient problems, pathogenesis, differential diagnosis and investigation selection](../claims/crm-postgraduates-unanimous-usefulness.md) [+W] — attached 2026-11-09 from Jayasinghe S (2016), which proposed "Clinical Reasoning Map (CRM): a bedside network diagram for complex clinical scenarios".
 - [A substantial proportion of students simplify their concept maps during the semester](../claims/students-simplify-concept-maps-over-semester.md) [~W] — attached 2026-11-09 from Dowd J.E. et al. (2015), which proposed "Concept map activity in the Writing in Biology thesis course".
 - [Structural complexity of concept maps shows no significant correlation with scientific reasoning in thesis writing after multiple-comparison correction](../claims/concept-map-structure-no-correlation-writing-reasoning.md) [-W] — attached 2026-11-09 from Dowd J.E. et al. (2015), which proposed "Concept map activity in the Writing in Biology thesis course".
+- [Expanding DCI and ICI maps significantly raised students' perceived self-efficacy in Life Science over an 18-month intervention](../claims/dci-ici-maps-raise-life-science-self-efficacy.md) [+W] — attached 2026-12-10 from Semilarski H et al. (2022), which proposed "Disciplinary and interdisciplinary core idea (DCI/ICI) maps as knowledge-visualization learning tools".
 
 ## The evidence by question
 

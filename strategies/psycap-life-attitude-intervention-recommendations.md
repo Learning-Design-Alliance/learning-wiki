@@ -54,6 +54,7 @@ The article's actionable recommendations for the high-pressure Chinese middle sc
 ## Related Strategies
 
 - [Cultivate EFL learners' PsyCap and alleviate academic boredom through goal-setting training, teacher support and varied instruction](cultivate-psycap-alleviate-boredom-efl.md)
+- [Implement self-efficacy-enhancing interventions and avoidance-reduction discussions to support high school achievement](self-efficacy-enhancing-interventions-strategy.md)
 
 ## Examples
 -

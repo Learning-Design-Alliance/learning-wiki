@@ -53,3 +53,4 @@ Independent samples t-test comparing the two instructional-video groups (combine
 - [Intermediate EFL learners taught vocabulary through online Wikipedia texts outperformed learners taught with printed Wikipedia handouts on a researcher-made vocabulary posttest](wikipedia-online-texts-improve-efl-vocabulary.md) — related
 - [Introvert Iranian EFL learners benefit more from authentic than from instructional video materials](introverts-benefit-more-from-authentic-video.md) — related
 - [Extrovert Iranian EFL learners learn vocabulary similarly from instructional and authentic video materials](no-video-type-difference-extroverts.md) — related
+- [Song-based instruction significantly improved intermediate EFL learners' vocabulary post-test scores compared with traditional instruction](songs-improve-efl-vocabulary-posttest.md) — related

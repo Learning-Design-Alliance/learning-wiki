@@ -53,3 +53,4 @@ Hierarchical multiple regression on the SIMCE global score of 15,234 Chilean eig
 - [Parenting style is more strongly associated with academic performance among high-SES students (Tc = 0.689) than low-SES students (Tc = 0.218)](parenting-performance-stronger-high-ses.md) — related
 - [Relative age shows a small but statistically significant negative effect on eighth-grade academic performance even after controlling for SES and school type](rae-small-significant-effect-eighth-grade.md) — related
 - [Sleep duration contributes more to variance in Chinese, mathematics, and science performance than to English and arts, but less than socioeconomic status in every subject](shapley-sleep-contribution-by-subject.md) — related
+- [Socioeconomic status is a statistically significant positive predictor of high school academic achievement](ses-significant-predictor-high-school-achievement.md) — related

@@ -47,3 +47,4 @@ Baseline gender comparison in the total sample of 152 children before the interv
 ## Related Claims
 - [After the intervention period, gender differences in MABC-2 scores decreased in all dimensions except aiming and catching, where boys outscored girls, in both the experimental and control groups](gender-gaps-narrowed-after-intervention-except-aiming-catching.md) — related
 - [Boys score higher on catching and throwing while girls score higher on static and dynamic balance](sex-differences-gmc-components-balance-object-control.md) — related
+- [The effect of martial arts teaching on preschool children's motor skills shows no gender differences](no-gender-difference-martial-arts-motor-skills.md) — related

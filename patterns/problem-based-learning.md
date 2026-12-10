@@ -29,7 +29,7 @@ grain_size: unit
 # Problem-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 205 claims (93 for, 97 mixed, 15 against) · 115 studies (43 causal, 33 quant-synthesis, 13 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 28 of 115 report an effect size · 200 claims rest on one study
+> **Evidence** · 206 claims (94 for, 97 mixed, 15 against) · 116 studies (44 causal, 33 quant-synthesis, 13 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 28 of 116 report an effect size · 201 claims rest on one study
 
 ## Description and scope
 
@@ -177,6 +177,7 @@ The twelve claims listed here before that wave were read against the model on 20
 - [Student satisfaction with PBL is generally high, though a minority of studies report neutral or negative satisfaction scores](../claims/pbl-high-student-satisfaction.md) [+W] — attached 2026-12-10 from Joan Carles Trullàs et al. (2022), which proposed "Implement PBL with small groups, realistic case scenarios and well-managed group dynamics, supported by tutor training and administrative support".
 - [Tutor satisfaction with PBL is more neutral or unfavorable than student satisfaction](../claims/pbl-tutor-satisfaction-neutral-unfavorable.md) [~W] — attached 2026-12-10 from Joan Carles Trullàs et al. (2022), which proposed "Implement PBL with small groups, realistic case scenarios and well-managed group dynamics, supported by tutor training and administrative support".
 - [A structured online PBL intervention through small group work produced statistically significant improvement in all SDLRS and PSI subscales for the intervention group compared with waitlist controls at the 8th week](../claims/online-pbl-intervention-improves-sdl-week8.md) [+W] — attached 2026-12-10 from Florence M. F. Wong et al. (2022), which proposed "Structured online PBL guideline for small group learning with fragmented case scenarios, explicit rules, and tutor facilitation"; tests this page's relationship.
+- [Online PBL students reported a stronger sense of class learning than traditional online students](../claims/online-pbl-learning-subscale-higher.md) [+M] — attached 2026-12-10 from Xunqian Liu et al. (2022), which proposed "Online PBL group projects as a social structure for isolated online learners"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

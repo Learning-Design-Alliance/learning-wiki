@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 132 claims (88 for, 41 mixed, 3 against) · 93 studies (48 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 24 of 93 report an effect size · 130 claims rest on one study
+> **Evidence** · 133 claims (89 for, 41 mixed, 3 against) · 94 studies (49 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 25 of 94 report an effect size · 131 claims rest on one study
 
 ## Description and scope
 
@@ -159,6 +159,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the hypertension-management module among rural Chinese primary health care workers](../claims/blended-beats-elearning-knowledge-hypertension-module.md) [+M] — attached 2026-12-02 from Zhan X et al. (2017), which proposed "Combine online theoretical learning with face-to-face case-study discussion when training rural health workers"; tests this page's relationship.
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](../claims/blended-higher-satisfaction-interest-interaction.md) [+W] — attached 2026-12-02 from Zhan X et al. (2017), which proposed "Combine online theoretical learning with face-to-face case-study discussion when training rural health workers"; tests this page's relationship.
 - [Basic wheelchair service provision knowledge scores rose significantly from pre-test to post-test after the Hybrid Course, in one uncontrolled pre-post study of six rehabilitation science graduate students](../claims/hybrid-course-increased-basic-wheelchair-knowledge.md) [+W] — attached 2026-12-02 from Burrola-Mendez Y et al. (2018), which proposed "Allocate theoretical course content to online modules and keep hands-on skills practice in the in-person component"; tests this page's relationship.
+- [Flipped classroom instruction yields higher faculty-rated clinical skills than online-only instruction, specifically neurologic examination skills and future housestaff potential](../claims/flipped-instruction-higher-clinical-skills.md) [+M] — attached 2026-12-10 from Paul Ashley et al. (2023), which proposed "Supplement bedside teaching with blended instruction that balances live skill development with vetted online resources"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 
