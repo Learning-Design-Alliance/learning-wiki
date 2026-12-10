@@ -7,7 +7,7 @@ canonical: true
 status: review
 generated:
   by: "process:article-ingest"
-  at: 2026-11-05
+  at: 2026-12-09
 ---
 
 # Age and Developmental Stage
@@ -34,6 +34,8 @@ Age and developmental stage cover a learner's chronological age, grade level, an
 <!-- Claims reporting findings about this variable, with evidence tags -->
 - [A practitioner digest asserts, without cited studies, that no research evidence suggests older adults cannot succeed in learning another language](../claims/no-evidence-older-adults-cannot-learn-language.md) [-W] — learners who differ on it differ in outcomes
 - [A relationship exists between students' relative age among their peers and their probability of disability classification](../claims/relative-age-relates-disability-classification.md) [+W] — learners who differ on it differ in outcomes
+- [Being among the youngest in a school grade lowers the chance of being on a university-preparatory track and of entering a four-year college](../claims/relative-age-lowers-university-track-and-college-entry.md) [+M] — learners who differ on it differ in outcomes
+- [Children who are among the youngest in their school grade score lower in mathematics and science at grades 4 and 8 across OECD countries, and the gap shrinks but persists](../claims/relative-age-lowers-maths-science-scores-grades-4-8.md) [+M] — learners who differ on it differ in outcomes
 - [Absenteeism severity varies by grade level, peaking in kindergarten, middle school, and 12th grade](../claims/absenteeism-severity-grade-level-pattern.md) [+M] — learners who differ on it differ in outcomes
 - [Academic and nonacademic skills developed in preschool and early elementary years are foundational to important longer-term outcomes](../claims/early-years-skills-foundational-longer-term-outcomes.md) [+W] — learners who differ on it differ in outcomes
 - [Achievement growth patterns between Catholic and public school students varied by age and subject](../claims/sector-growth-patterns-vary-age-and-subject.md) [~W] — an instructional effect differs with it

@@ -8,11 +8,11 @@ This wiki is written by language models, from published research, and checked by
 
 | | |
 |---|---|
-| Claims | 94,414, from 22,784 sources |
+| Claims | 94,416, from 22,785 sources |
 | Reviewed by a person | 0 |
 | Every evidence entry compared with its source by the faithfulness judge | 8,131 claims (9%) |
-| Claims citing at least one DOI | 86,607 claims (92%) |
-| Sources whose citations went through the Crossref identity gate | 21,950 of 22,784 |
+| Claims citing at least one DOI | 86,609 claims (92%) |
+| Sources whose citations went through the Crossref identity gate | 21,950 of 22,785 |
 | Sources read for impossible statistics and invented references | 6,251 of 7,135 (2026-10-25) |
 | Cited DOIs checked for retraction | 6,793 of 6,793 (2026-10-25) |
 | Retracted sources found and acted on | 13 |
@@ -27,7 +27,7 @@ Each source is screened against the published [inclusion criteria](https://githu
 
 **Cannot catch.** A source that is in scope and badly done. Inclusion is about what a source is, not how good it is.
 
-**Coverage.** 26,484 sources reviewed: 22,784 ingested, 3,700 refused (out-of-scope 3,138, no-ingestable-content 246, validation-error 237, already-covered 31, uncoded 22, opinion-piece 17, parse-error 5, no-contributions-extracted 4).
+**Coverage.** 26,485 sources reviewed: 22,785 ingested, 3,700 refused (out-of-scope 3,138, no-ingestable-content 246, validation-error 237, already-covered 31, uncoded 22, opinion-piece 17, parse-error 5, no-contributions-extracted 4).
 
 ### 2. Extraction and structural validation
 
@@ -43,7 +43,7 @@ Every DOI written on a page is resolved against Crossref (DataCite after a Cross
 
 **Cannot catch.** A citation with no DOI and no registry record; a correct citation to a study that is itself wrong.
 
-**Coverage.** 21,950 of 22,784 ingested sources passed the gate with the registry reachable; 602 DOIs removed as the wrong paper, 114 flagged for a person; 3 book citations verified by a person.
+**Coverage.** 21,950 of 22,785 ingested sources passed the gate with the registry reachable; 602 DOIs removed as the wrong paper, 114 flagged for a person; 3 book citations verified by a person.
 
 ### 4. A verifiable source for every claim
 
@@ -51,7 +51,7 @@ A claim whose evidence has no DOI after a Crossref and DataCite search is remove
 
 **Cannot catch.** Whether the DOI'd source is any good.
 
-**Coverage.** 86,607 of 94,414 claims (92%) cite a DOI; 7,434 claims removed for having none.
+**Coverage.** 86,609 of 94,416 claims (92%) cite a DOI; 7,434 claims removed for having none.
 
 ### 5. Faithfulness to the source
 
@@ -83,7 +83,7 @@ Each evidence entry carries a design tier (`q1`–`q4`), an impact code (`i0`–
 
 **Cannot catch.** Whether a study's conclusion is true. The codes describe how a study was done, not whether it was right.
 
-**Coverage.** 113,062 evidence entries; 14,210 rest on a printed effect size and 98,884 report none (`i?`); 106,219 carry a rigour rating.
+**Coverage.** 113,064 evidence entries; 14,211 rest on a printed effect size and 98,885 report none (`i?`); 106,221 carry a rigour rating.
 
 ### 9. Duplicates and merges
 

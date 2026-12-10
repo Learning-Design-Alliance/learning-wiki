@@ -10,6 +10,13 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 
 ---
 
+## 2026-12-09
+
+* **Content**: [claims/birth-month-predicts-retention-all-grades](claims/birth-month-predicts-retention-all-grades.md) — Linked claims from Bedard & Dhuey (2006), doi:10.1162/qjec.121.4.1437
+* **Content**: [claims/rae-small-significant-effect-eighth-grade](claims/rae-small-significant-effect-eighth-grade.md) — Linked claims from Bedard & Dhuey (2006), doi:10.1162/qjec.121.4.1437
+* **Content**: [learner-variables/age-and-developmental-stage](learner-variables/age-and-developmental-stage.md) — Linked claims from Bedard & Dhuey (2006), doi:10.1162/qjec.121.4.1437
+* **Ingest**: [claims/relative-age-lowers-university-track-and-college-entry](claims/relative-age-lowers-university-track-and-college-entry.md) — Bedard & Dhuey (2006), The persistence of early childhood maturity, QJE, doi:10.1162/qjec.121.4.1437
+* **Ingest**: [claims/relative-age-lowers-maths-science-scores-grades-4-8](claims/relative-age-lowers-maths-science-scores-grades-4-8.md) — Bedard & Dhuey (2006), The persistence of early childhood maturity, QJE, doi:10.1162/qjec.121.4.1437
 ## 2026-12-10
 
 * **Ingest**: [claims/quizizz-favorable-perception-means-above-3-5](claims/quizizz-favorable-perception-means-above-3-5.md) — Ingested from oa-w4312201740 (The Pedagogical Use of Gamification in English Vocabulary Training and Learning in Higher Education) via eval_harness.py + ingest_extractions.py

@@ -5,8 +5,8 @@ description: Relative age shows a small but statistically significant negative e
 id: rae-small-significant-effect-eighth-grade
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-11-09
+  by: "process:article-ingest"
+  at: 2026-12-09
 evidence_strength: moderate
 newest_evidence: 2015
 sources:
@@ -48,3 +48,4 @@ Hierarchical multiple regression on the SIMCE global academic performance score 
 - [The relative age effect decreases when SES and school type are controlled, consistent with sample heterogeneity moderating its size](rae-decreases-with-controlled-heterogeneity.md) — related
 - [The relative age effect is larger among low-performing eighth graders than among high performers](rae-larger-low-performing-students.md) — related
 - [Socioeconomic status is the strongest predictor of eighth-grade academic performance, explaining 19% of variance](ses-strongest-predictor-simce-performance.md) — related
+- [Children who are among the youngest in their school grade score lower in mathematics and science at grades 4 and 8 across OECD countries, and the gap shrinks but persists](relative-age-lowers-maths-science-scores-grades-4-8.md) — related

@@ -1,6 +1,6 @@
 {
 "counts":{
-"claim":94414,
+"claim":94416,
 "design":6357,
 "element":1057,
 "learner-variable":75,
@@ -72106,6 +72106,8 @@
 "relative-ability-goals-unrelated-adaptive-help-seeking":"relative-ability-goals-unrelated-adaptive-help-seeking",
 "relative-advantage-alone-insufficient-for-oer-adoption":"relative-advantage-alone-insufficient-for-oer-adoption",
 "relative-age-effect-talent-selection-bias":"relative-age-effect-talent-selection-bias",
+"relative-age-lowers-maths-science-scores-grades-4-8":"relative-age-lowers-maths-science-scores-grades-4-8",
+"relative-age-lowers-university-track-and-college-entry":"relative-age-lowers-university-track-and-college-entry",
 "relative-age-month-decreases-special-education-likelihood":"relative-age-month-decreases-special-education-likelihood",
 "relative-age-relates-disability-classification":"relative-age-relates-disability-classification",
 "relative-belonging-boys-reading-science":"relative-belonging-boys-reading-science",
