@@ -51,6 +51,7 @@ The article recommends that sleep-quality variation, often overlooked in the TMR
 ## Related Strategies
 
 - [Apply memory-weakening reactivation with sleep disruption soon after a traumatic experience, before a long delay intervenes](early-tmr-sd-for-weakening-unwanted-memories.md)
+- [Use reminders during sleep to target the reactivation and strengthening of individual memories](sleep-sound-reminders-target-memory-strengthening.md)
 
 ## Examples
 -

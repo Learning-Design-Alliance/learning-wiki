@@ -30,4 +30,4 @@ The article assembles six candidate estimators of the full-distribution gap from
 -
 
 ## Key Sources
-- Ho, Andrew D. and Sean F. Reardon. (2012). Estimating Achievement Gaps from Test Scores Reported in Ordinal "Proficiency" Categories. Journal of Educational and Behavioral Statistics 37(4):489-517. https://jeb.sagepub.com
+- Ho, Andrew D. and Sean F. Reardon. (2012). Estimating Achievement Gaps from Test Scores Reported in Ordinal "Proficiency" Categories. Journal of Educational and Behavioral Statistics 37(4):489-517. https://jeb.sagepub.com. [doi:10.3102/1076998611411918](https://doi.org/10.3102/1076998611411918)

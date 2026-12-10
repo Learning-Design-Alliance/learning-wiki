@@ -63,3 +63,4 @@ MANCOVA in the same randomized experiment (N = 91) using five enjoyment items fr
 - [Self-rated interest in VR for learning rose from pretest to posttest in the full sample while exploring an educational VR environment via HMD](vr-hmd-increases-situational-interest-in-vr-learning.md) — related
 - [Training with AR- and VR-based HMDs is perceived as salient, motivating, and engaging](hmd-training-perceived-motivating-engaging.md) — a broader claim this one bears on
 - [The Lego® simulation significantly increased situational interest-feeling (enjoyment) relative to the control condition, with a medium effect size](lego-simulation-increased-si-feeling.md) — related
+- [Meta-thematic analysis identified affective effects of immersive VR: sense of presence, motivation, excitement, satisfaction, interest, and increased self-confidence](immersive-vr-meta-thematic-affective-effects.md) — related

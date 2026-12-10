@@ -50,3 +50,5 @@ Agreement analysis comparing zero-shot LLaSA difficulty estimates against diffic
 - [Models with similar rank correlations differ substantially in estimating difficulty magnitude (RMSE and MAE)](llm-difficulty-magnitude-error-varies-across-models.md) — related
 - [IRT difficulty parameters can be estimated without student testing via simulated responses, reaching a Pearson correlation of 0.7791 with benchmark difficulty on unseen questions](synthetic-responses-irt-difficulty-estimation.md) — related
 - [Zero-shot difficulty-ranking performance plateaus with decreasing variance as the number of samples/comparisons K increases](zero-shot-performance-plateaus-with-k.md) — related
+- [Deep-IRT difficulty estimates correlate with item analysis and IRT difficulty estimates on a secondary mathematics dataset](deep-irt-difficulty-correlates-item-analysis-irt.md) — related
+- [Publisher difficulty ratings are only weakly correlated with Deep-IRT difficulty estimates](publisher-difficulty-weakly-correlated-deep-irt.md) — related

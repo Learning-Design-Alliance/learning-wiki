@@ -52,3 +52,4 @@ Evaluation of performance across history sizes from 50 to 400 prior interactions
 - [Existing KT methods fail to beat a majority-class baseline on the small CoMTA dialogue dataset but perform significantly better on the larger MathDial dataset.](existing-kt-methods-fail-on-small-comta-but-improve-with-more-data-on-mathdial.md) — related
 - [Hybrid approaches combining LLMs with traditional knowledge-tracing algorithms outperform either method alone for learner modelling](hybrid-llm-knowledge-tracing-outperforms-either-alone.md) — related
 - [Performance on MMLU, HellaSwag, and Winogrande remains relatively stable regardless of student or tutor response training](mmlu-hellaswag-winogrande-stable.md) — related
+- [Benefits of the cross-course contrastive objective grow with the length of the learning history](contrastive-objective-benefit-grows-with-history-length.md) — reports the opposite

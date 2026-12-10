@@ -140834,5 +140834,101 @@
  "media-design\timagery for text\tbetter learning strategies": {
   "label": "imagery for text vs better learning strategies",
   "treatment_is_a": true
+ },
+ "autonomy-support\tchoice condition\tfixed condition": {
+  "label": "choice/opportunity to choose vs fixed/instructed selection",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchoice condition objects\tnovel foil objects": {
+  "label": "choice-condition objects vs novel foil objects",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchoice condition with opportunity to choose\tfixed condition with instructed selection": {
+  "label": "choice/opportunity to choose vs fixed/instructed selection",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchoice cue\tfixed cue": {
+  "label": "choice cue vs fixed cue",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tfixed condition objects\tnovel foil objects": {
+  "label": "fixed-condition objects vs novel foil objects",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tleft striatal activation on choice cues\tleft striatal activation on fixed cues": {
+  "label": "choice-cue activation vs fixed-cue activation",
+  "treatment_is_a": true
+ },
+ "autonomy-support\topportunity to choose which occluder to remove\tinstructed selection of a specified occluder": {
+  "label": "choice/opportunity to choose vs fixed/instructed selection",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpost-learning instruction that one category was relevant for future testing\tpost-learning instruction that the other category was irrelevant": {
+  "label": "relevant-future-use instruction vs irrelevant-future-use instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpost-learning relevance instruction for relevant associations\tirrelevant associations": {
+  "label": "relevant-future-use instruction vs irrelevant-future-use instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\trelevant-future-use instruction\tirrelevant-future-use instruction": {
+  "label": "relevant-future-use instruction vs irrelevant-future-use instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tmathematics video-game instruction\ttraditional classroom instruction": {
+  "label": "video-game instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tmathematics video-game instruction\ttraditional non-video-game classroom instruction": {
+  "label": "video-game instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tmathematics video-game instruction\ttraditional, non-video game-based classroom instruction": {
+  "label": "video-game instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tmathematics video-gaming instruction\ttraditional, non-video game-based classroom instruction": {
+  "label": "video-game instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "learner-difference\t10% longer average Ramadan fasting hours\tshorter average Ramadan fasting hours": {
+  "label": "longer vs shorter Ramadan fasting hours",
+  "treatment_is_a": true
+ },
+ "learner-difference\t106-skill model\t1-skill model": {
+  "label": "more fine-grained vs less fine-grained skill model",
+  "treatment_is_a": true
+ },
+ "learner-difference\t106-skill model\tcoarser skill models": {
+  "label": "more fine-grained vs coarser skill model",
+  "treatment_is_a": true
+ },
+ "learner-difference\t2011 student cohort\t2000 student cohort": {
+  "label": "newer vs older student cohort",
+  "treatment_is_a": true
+ },
+ "learner-difference\t39-skill model\t1-, 5-, and 106-skill models": {
+  "label": "intermediate-grained vs other skill-model granularities",
+  "treatment_is_a": true
+ },
+ "learner-difference\t39-skill model\t106-skill model": {
+  "label": "more fine-grained vs less fine-grained skill model",
+  "treatment_is_a": false
+ },
+ "learner-difference\t7-year-old children\tolder age groups": {
+  "label": "younger vs older learners",
+  "treatment_is_a": true
+ },
+ "learner-difference\t8- to 9-year-old children\t19- to 27-year-old adults": {
+  "label": "children vs adults",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAbsences among low-income students\tAbsences among more affluent students": {
+  "label": "low-income vs more affluent learners",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAcademic/Physician group\tManager/Physician group": {
+  "label": "Academic/Physician occupational group vs Manager/Physician occupational group",
+  "treatment_is_a": true
  }
 }

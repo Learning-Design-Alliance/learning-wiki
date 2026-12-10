@@ -50,3 +50,5 @@ Same lab experiment; per-participant gamma correlations between initial confiden
 - [High-confidence errors are more likely than low-confidence errors to be corrected on a later test after feedback.](high-confidence-errors-improve-retention.md) — related
 - [The TMR-SD effect did not differ for objects with low versus high pre-nap spatial error, ruling out memory strength as the explanation](tmr-sd-effect-independent-of-prenap-accuracy.md) — related
 - [Participants hypercorrect high-confidence errors: feedback following high-confidence errors is remembered better than feedback following low-confidence errors across all five experiments](hypercorrection-effect-high-confidence-errors-true-feedback.md) — related
+- [High-confidence errors are more likely than low-confidence errors to be reproduced on a final test given 1 week later](high-confidence-errors-reproduced-after-delay.md) — possibly the same claim (merge candidate)
+- [The hypercorrection effect persists over a 1-week delay: higher-confidence errors are more likely to be corrected at both short and long retention intervals](hypercorrection-effect-persists-one-week.md) — related

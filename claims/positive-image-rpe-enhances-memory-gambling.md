@@ -50,3 +50,4 @@ Exploratory one-sample t-tests on memory performance for positive image RPE tria
 - [Feedback-stage reward prediction errors, signed or unsigned, do not modulate memory in either learning condition](feedback-rpe-no-memory-effect.md) — reports the opposite
 - [Choosing to gamble enhances both memory accuracy and memory strength in experiential and observational learning alike](gambling-enhances-memory-both-conditions.md) — related
 - [Recognition accuracy for incidentally encoded images does not significantly differ between experiential and observational learning conditions](recognition-accuracy-no-difference-el-ol.md) — related
+- [Larger absolute reward prediction errors enhance item recognition memory regardless of the sign of the error](absolute-prediction-errors-enhance-recognition-memory.md) — related

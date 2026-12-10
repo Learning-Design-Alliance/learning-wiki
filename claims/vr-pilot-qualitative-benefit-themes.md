@@ -103,3 +103,4 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
 - [Attendance in clinical simulations is associated with improved self-confidence in communicating with patients and team members](simulation-confidence-communication.md) — related
+- [Meta-thematic analysis identified general features of immersive VR environments: perception of reality, safe learning environment, removal of time-space limitation, interactivity, and learning by doing](immersive-vr-meta-thematic-general-features.md) — related

@@ -73,3 +73,4 @@ Postoperative probe tests in experiment 2 after ~90% hippocampal lesions made 48
 - [New information fitting an existing schema is consolidated into neocortex more rapidly](schema-based-prior-knowledge-rapid-consolidation.md) — possibly the same claim (merge candidate)
 - [In animal studies, hippocampal-system lesions within 24 hours of an experience produced chance-level performance, while later lesions produced much better performance](lesion-delay-animal-retrograde-gradients.md) — related
 - [Rapid hippocampus-independent neocortical learning without intervening sleep occurs via schema-based learning and fast mapping](rapid-neocortical-learning-schema-fast-mapping.md) — a broader claim this one bears on
+- [An acquired schema speeds systems consolidation of new paired associates in rats](schema-prior-knowledge-rapid-consolidation-tse.md) — possibly the same claim (merge candidate)

@@ -88,3 +88,4 @@ Focus-group findings (Further development theme, 11 codes). Teachers cited Wi-Fi
 - [Implementation challenges of K-12 flipped classrooms fall into three themes: student-related, faculty, and operational challenges](k12-flipped-challenges-three-themes.md) — related
 - [Technical issues and reduced teacher-student interaction are the factors the review identifies behind lower satisfaction with online anatomy teaching](technical-issues-interaction-drive-online-satisfaction.md) — related
 - [Students reported mostly positive experiences with video-based assignments, but technical issues posed a barrier to embracing this approach](vba-positive-experience-technical-barriers.md) — related
+- [Participants experienced technical problems, limited time, and health problems during immersive virtual reality environments](immersive-vr-problems-technical-time-health.md) — related

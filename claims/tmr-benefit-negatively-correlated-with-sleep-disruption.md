@@ -80,3 +80,4 @@ Secondary frequency-band analysis dividing the 0.38–20.35 Hz spectrum into six
 - [TMR effectiveness depends on cueing stage: significant for N2 and SWS, not for REM, unsupervised cueing, or wakefulness](tmr-cueing-stage-nrem-effective-rem-wake-not.md) — related
 - [Sleep TMR produces a small-to-moderate overall improvement in memory (Hedges' g=0.29)](tmr-overall-sleep-effect-g-029.md) — related
 - [TMR effects depend on outcome measure: significant for recall and behavioral performance, not for recognition, SCR, or subjective ratings](tmr-outcome-measure-moderator.md) — related
+- [Nap onset time was not associated with overall post-nap spatial recall accuracy or with the size of the cued-object memory advantage](nap-onset-time-unrelated-spatial-recall.md) — related

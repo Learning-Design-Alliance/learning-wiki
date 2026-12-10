@@ -1,0 +1,55 @@
+---
+type: claim
+title: "Meta-thematic analysis identified affective effects of immersive VR: sense of presence, motivation, excitement, satisfaction, interest, and increased self-confidence"
+description: "Meta-thematic analysis identified affective effects of immersive VR: sense of presence, motivation, excitement, satisfaction, interest, and increased self-confidence"
+id: immersive-vr-meta-thematic-affective-effects
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-10
+evidence_strength: weak
+newest_evidence: 2022
+sources:
+  - id: akgün-and-atıcı-2022
+    resource: "https://doi.org/10.17275/per.22.57.9.3"
+    title: "Muhterem Akgün & Bünyamin Atıcı. (2022). The Effects of Immersive Virtual Reality Environments on Students' Academic Achievement: A Meta-analytical and Meta-thematic Study. Participatory Educational Research, 9(3), 111-131. https://doi.org/10.17275/per.22.57.9.3"
+    author: "Muhterem Akgün & Bünyamin Atıcı"
+    q: 2
+    i: "?"
+    kind: quant-synthesis
+    rigour: 2
+---
+
+# Meta-thematic analysis identified affective effects of immersive VR: sense of presence, motivation, excitement, satisfaction, interest, and increased self-confidence
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · quant-synthesis `r2` · `q2`
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Affective-effect codes included sense of presence, motivating, exciting, satisfaction, interesting, and increasing self-confidence. [→ Akgün and & Atıcı 2022](#akgun-and-atc-2022)
+
+## Evidence
+
+### Akgün and & Atıcı 2022
+
+Muhterem Akgün & Bünyamin Atıcı. (2022). The Effects of Immersive Virtual Reality Environments on Students' Academic Achievement: A Meta-analytical and Meta-thematic Study. Participatory Educational Research, 9(3), 111-131. https://doi.org/10.17275/per.22.57.9.3
+
+`q2 · i?` · `quant-synthesis · r2`
+
+Meta-thematic content analysis of participant views in 8 studies; affective codes were created for 'sense of presence', 'motivating', 'exciting', 'satisfaction', 'interesting', and 'increasing self-confidence'.
+
+> "Regarding the affective effects of the immersive virtual reality environments obtained from the meta-thematic analysis, codes such as "sense of presence", "motivating", "exciting", "satisfaction", "interesting", and "increasing self-confidence" were created."
+
+## Discussion
+
+
+## Related Claims
+- [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
+- [Technological and scenic novelty sustained learners' situational interest across repeated VR lessons, contrary to the expectation that novelty fades](scenic-technological-novelty-sustains-interest.md) — related
+- [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) — a narrower finding that bears on this claim
+- [Perceived quality of the VR experience correlates positively with motivation (Attention, Relevance, Confidence, Satisfaction) and sense of virtual presence (p < 0.05)](vr-experience-quality-positive-motivation-correlations.md) — related
+- [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
+- [Medical students found curriculum-aligned digital escape rooms exciting, engaging, and motivating in a pilot implementation](escape-rooms-exciting-medical-students.md) — related
+- [Meta-thematic analysis identified general features of immersive VR environments: perception of reality, safe learning environment, removal of time-space limitation, interactivity, and learning by doing](immersive-vr-meta-thematic-general-features.md) — related
+- [Participants experienced technical problems, limited time, and health problems during immersive virtual reality environments](immersive-vr-problems-technical-time-health.md) — related

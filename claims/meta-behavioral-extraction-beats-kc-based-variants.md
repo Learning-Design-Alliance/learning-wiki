@@ -59,3 +59,4 @@ Ablation on ASSISTments2009 across six architectures (DKT, DKVMN, AKT, SAINT, Re
 - [The quantization layer is important to SBRKT: removing it (dense variant) underperforms significantly, and auxiliary KCs from quantized variants transfer better](quantization-layer-ablation.md) — related
 - [Learner-state conditioning is often weak: inferred states can show limited sensitivity to student errors and drift over sustained tutoring](learner-state-conditioning-weak-sensitivity-drift.md) — related
 - [KCQRL consistently improves AUC across 15 KT models on two math datasets and raises the state-of-the-art performance on both](kcqrl-consistent-auc-gains-across-15-kt-models.md) — related
+- [Under reduced behavioral data, semantic initialization improves test AUC at eight of nine nested sample sizes on ASSISTments 2017, with weak or unstable effects on 2009 and 2012](semantic-initialization-reduced-data-2017-gain.md) — related

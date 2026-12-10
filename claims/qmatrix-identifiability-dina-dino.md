@@ -71,3 +71,4 @@ Theoretical result for the DINO model with known slipping parameters; the articl
 - [Q-matrix identifiability weakens without a complete matrix or known guessing parameters, and some Q-matrices cannot be distinguished from alternatives](q-matrix-identifiability-weaker-conditions.md) — related
 - [Under conditions C1 and C2, the Q-matrix of restricted latent class models is identifiable from response data](q-matrix-identifiable-under-c1-c2.md) — related
 - [DINO fitting with an estimated Q-matrix to NESARC social anxiety disorder items recovers a three-attribute structure corresponding to public performance, close scrutiny, and interaction factors](social-anxiety-dino-estimated-qmatrix-structure.md) — related
+- [The identifiability of guessing parameters in latent trait models is raised and discussed as an open question.](guessing-parameter-identifiability-question.md) — related

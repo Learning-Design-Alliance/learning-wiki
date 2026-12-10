@@ -55,3 +55,4 @@ Moderator analysis categorizing tasks as declarative memory (k=153), skill learn
 - [Closed-loop TMR timed to the slow-oscillation up-state improves memory consolidation relative to down-state cueing, though direct up-vs-down comparisons yield mixed results](closed-loop-tmr-so-up-state-timing.md) — related
 - [Focal analyses: NREM TMR significantly benefits spatial memory, associative learning, language acquisition, skill learning, and cognitive bias modification, but not false memories or fear extinction](tmr-focal-analyses-nrem-domains.md) — related
 - [Full word-pair cues can promote rather than disrupt reactivation when delivered with sufficient spacing and during stable NREM sleep](full-pair-cues-effective-under-boundary-conditions.md) — related
+- [Odor cueing during learning and test alone, without cueing during sleep, did not improve performance — the cue effect required night-time cueing](odor-cue-without-sleep-cueing-no-effect.md) — related

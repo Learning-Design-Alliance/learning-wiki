@@ -69,3 +69,4 @@ Evaluation of machine learning models trained on a random 80% of labeled sentenc
 - [LLM-based grading of open-ended geometry explanations shows substantial agreement with teacher judgments (overall agreement 0.866, Cohen's κ = 0.737)](llm-grading-substantial-teacher-agreement-open-ended-geometry.md) — related
 - [The RED achieved an average interrater kappa of 0.9, and response coding reached saturation at 40 responses per assessment](red-reliability-kappa-0-9.md) — related
 - [ML analysis of clinical reasoning in written notes achieved acceptable psychometric properties, with one study reaching a kappa of 0.8 meeting the standard for high-stakes assessment](ml-scoring-clinical-reasoning-notes-kappa-08.md) — related
+- [Expert human evaluators judge most INSTRUCTKG nodes and triplets correct, with substantial inter-annotator agreement](instructkg-human-evaluation-node-triplet-accuracy.md) — related

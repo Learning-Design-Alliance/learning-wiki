@@ -18,7 +18,7 @@ sources:
 # Knowledge Tracing as a Learner-Modeling Task
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 mixed) · 2 studies (1 causal, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 7 claims (4 for, 3 mixed) · 4 studies (3 design, 1 causal), `q1`–`q2` · 0 of 4 report an effect size · 7 claims rest on one study
 
 ## Description
 The survey defines knowledge tracing (KT) as a learner-modeling task over sequences of exercise interactions: "knowledge tracing aims to monitor students’ evolving knowledge states during the learning process and predict their performance on future exercises." Each interaction pairs an exercise, its knowledge concepts, a correctness label and side information, and the traced states can then be used to individualize students' learning schemes.
@@ -41,6 +41,11 @@ The survey defines knowledge tracing (KT) as a learner-modeling task over sequen
 
 - [Standard knowledge tracing models in use do not allow individual learning rates or individualized initial knowledge](../claims/standard-knowledge-tracing-lacks-individualization.md) [~W]
 - [Feeding the entire response history without filtering sharply degrades concept-level deficiency prediction (Macro-F1 of only 5.43% for Llama-4 and 2.16% for o3-mini)](../claims/all-responses-degrades-deficiency-prediction.md) [~W] — attached 2026-11-21 from Yu-Chen Kang et al. (2026), which proposed "Concept-level deficiency prediction task formulation with three-step in-context reasoning".
+- [Lower-triangular sparse transition matrices let prerequisite relationships among concepts be extracted purely from learner response data](../claims/prerequisite-relationships-from-response-data.md) [+W] — attached 2026-12-10 from Lan et al. (2013), which proposed "Affine statistical model of learner knowledge state transitions induced by learning resources and forgetting".
+- [PSI-KT achieves robustly higher within-learner prediction accuracy than baselines on three online-learning datasets, except in the largest cohorts](../claims/psi-kt-superior-within-learner-prediction.md) [+W] — attached 2026-12-10 from Hanqi Zhou et al. (2024), which proposed "PSI-KT: a hierarchical generative state-space model of learning with cognitive traits and a prerequisite graph".
+- [PSI-KT's inferred cognitive traits forecast interpretable behavioral outcomes, personalizing the rate of forgetting and predicting initial performance on novel KCs](../claims/psi-kt-traits-forecast-behavioral-outcomes.md) [+W] — attached 2026-12-10 from Hanqi Zhou et al. (2024), which proposed "Four interpretable learner-specific cognitive traits govern knowledge dynamics".
+- [SPARFA-Trace outperforms knowledge tracing in predicting responses for new learners in an OpenStax Tutor computer engineering course](../claims/sparfa-trace-beats-kt-new-learners.md) [~M] — attached 2026-12-10 from Lan et al. (2013), which proposed "SPARFA-Trace: blind approximate Kalman filtering framework for joint time-varying learning and content analytics".
+- [In synthetic experiments, SPARFA-Trace concept knowledge state estimates become increasingly accurate over time and degrade as missing observations increase](../claims/sparfa-trace-synthetic-tracing-accuracy.md) [+W] — attached 2026-12-10 from Lan et al. (2013), which proposed "SPARFA-Trace: blind approximate Kalman filtering framework for joint time-varying learning and content analytics".
 
 ## Related Theories
 - Adaptive Learning

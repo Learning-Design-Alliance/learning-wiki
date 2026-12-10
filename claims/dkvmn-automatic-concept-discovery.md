@@ -71,3 +71,4 @@ Concept discovery on ASSISTments2009 (Figure 5), visualized via t-SNE projection
 - [A prerequisite score derived from HawkesKT's mutual excitation parameters automatically discovers skill prerequisite relationships consistent with expert annotations](prerequisite-score-skill-relation-discovery.md) — related
 - [The article studies the extent to which prerequisite relations between knowledge concepts in MOOCs can be inferred automatically.](mooc-prerequisite-relations-auto-inferable.md) — related
 - [DKT conditional-influence graphs recovered latent concept structure: perfect clustering of five synthetic concepts and a graph of eighth-grade Common Core concept relationships](dkt-influence-graphs-recover-concept-structure.md) — related
+- [Lower-triangular sparse transition matrices let prerequisite relationships among concepts be extracted purely from learner response data](prerequisite-relationships-from-response-data.md) — related

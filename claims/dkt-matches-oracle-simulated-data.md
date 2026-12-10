@@ -86,3 +86,4 @@ Setup of the simulated-data experiment in the datasets section: "we do not provi
 ## Related Claims
 - [DKT conditional-influence graphs recovered latent concept structure: perfect clustering of five synthetic concepts and a graph of eighth-grade Common Core concept relationships](dkt-influence-graphs-recover-concept-structure.md) — related
 - [LSTM-based Deep Knowledge Tracing reached AUC 0.85 on Khan Academy eighth-grade math data, a notable improvement over standard BKT's AUC 0.68](dkt-lstm-auc-0-85-khan-math.md) — related
+- [An LSTM-based DLKT model achieves an overall prediction accuracy of 0.75 on ASSISTment 2009–2010 answering records](lstm-dlkt-075-accuracy-assistment.md) — related

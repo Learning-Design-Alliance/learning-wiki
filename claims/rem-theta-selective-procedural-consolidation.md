@@ -86,3 +86,4 @@ The review cites a closed-loop optogenetic experiment as causal evidence that "i
 - [Hippocampal sharp-wave ripples during SWS and waking support memory consolidation and spatial task performance](swr-replay-supports-consolidation-and-spatial-memory.md) — related
 - [A biophysical LA model showed both auditory thalamic plasticity and intra-amygdala plasticity contribute to fear memory, with thalamic responsiveness essential during learning but dispensable after training](la-model-thalamic-and-intra-amygdala-plasticity.md) — related
 - [Selective REM sleep deprivation after training selectively impairs human procedural memory while declarative tasks are spared](rem-sleep-deprivation-impairs-procedural-memory.md) — related
+- [One meta-analysis found REM-rich sleep intervals increased memory performance specifically for emotional items](rem-rich-sleep-meta-analytic-benefit-emotional-items.md) — a narrower finding that bears on this claim

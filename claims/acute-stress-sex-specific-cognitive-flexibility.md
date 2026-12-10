@@ -57,3 +57,4 @@ Randomized mixed-model ANOVA with Sex and Condition as between-subjects factors 
 - [The TSST-G stress induction increased negative affect and cortisol relative to control](tsst-g-manipulation-check-affect-cortisol.md) — related
 - [Stress-exposed adolescents show impaired cognitive flexibility in reversal learning](early-stress-impaired-reversal-flexibility.md) — related
 - [Acute stress impairs working memory, cognitive flexibility and cognitive inhibition but enhances response inhibition](acute-stress-executive-functions-meta-analysis.md) — related
+- [The Trier Social Stress Test produced a larger cortisol increase than the Cold-Pressor Task and marginally larger than the SECPT, while the SECPT and CPT did not differ.](tsst-larger-cortisol-response-than-cpt-secpt.md) — related

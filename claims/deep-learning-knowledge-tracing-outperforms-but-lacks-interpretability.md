@@ -82,3 +82,4 @@ Narrative review summary of the fundamental models section, with no pooled compa
 - [The survey reports, citing Qiu et al., that BKT consistently overestimates the accuracy of students' answers when a day or more has elapsed since their previous responses.](bkt-overestimates-accuracy-after-a-day-elapses.md) — related
 - [COTUTOR outperforms BKT, DKT, and Code-DKT across all evaluation metrics on the EdNet KT1 benchmark](cotutor-outperforms-baselines-ednet-benchmark.md) — a narrower finding that bears on this claim
 - [SAINT achieved state-of-the-art knowledge tracing performance with a dramatic AUROC improvement when trained on EdNet-KT1](saint-sota-on-ednet-kt1.md) — related
+- [The authors assert that the lack of interpretability of DLKT models has painfully impeded their practical applications](dlkt-interpretability-impedes-practical-application.md) — related

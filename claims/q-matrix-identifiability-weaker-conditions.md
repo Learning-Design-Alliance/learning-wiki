@@ -69,3 +69,4 @@ Worked counterexample in the article's discussion of theoretical properties: the
 - [With partial Q-matrix information, items whose learned row requires more attributes are harder to estimate](partial-information-q-matrix-item-recovery.md) — related
 - [The Q-matrix is identifiable under the DINA and DINO diagnostic classification models under stated completeness, discrimination, and items-per-attribute conditions](qmatrix-identifiability-dina-dino.md) — related
 - [Under general RLCMs, each attribute being required by at least three items is necessary for generic identifiability of the Q-matrix and model parameters](general-rlcm-repetition-necessary-generic.md) — related
+- [The identifiability of guessing parameters in latent trait models is raised and discussed as an open question.](guessing-parameter-identifiability-question.md) — related

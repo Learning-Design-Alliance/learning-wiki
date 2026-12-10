@@ -71,3 +71,4 @@ Gain/loss analysis of the same night-wise design: cued words showed "4.18 ± 0.3
 - [Sleep-disturbance group moderates the effect of unsupervised home TMR: significant cueing × disturbance-group interaction on vocabulary memory](tmr-sleep-disturbance-group-interaction.md) — related
 - [TMR benefits on name recall are negatively correlated with post-cue sleep disruption and post-cue beta-band EEG power, suggesting reactivation depends on undisturbed sleep](tmr-benefit-negatively-correlated-with-sleep-disruption.md) — related
 - [Sleep TMR produces a small-to-moderate overall improvement in memory (Hedges' g=0.29)](tmr-overall-sleep-effect-g-029.md) — related
+- [Odor cues presented during vocabulary learning at home and continuously during seven nights of sleep improve school vocabulary test performance](odor-cue-learning-sleep-school-vocabulary.md) — related

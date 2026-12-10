@@ -74,3 +74,4 @@ Theme 1 of the interview study reports that haptic technology was the unanimous 
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [Current virtual reality simulators target skill acquisition and lack authenticity for workflow and teamwork learning](cl-vr-simulators-skill-acquisition-lack-workflow-authenticity.md) — related
 - [Haptic technology with force feedback efficiently trained hand-eye coordination and spatial reasoning in junior dental students](haptic-technology-force-feedback-dental-training.md) — reports the opposite
+- [Meta-thematic analysis identified psychomotor effects of immersive VR: improving technical skills, increasing mind-muscle coordination, and improving fitness](immersive-vr-meta-thematic-psychomotor-effects.md) — related

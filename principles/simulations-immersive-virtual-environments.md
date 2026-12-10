@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 591 claims (379 for, 187 mixed, 25 against) · 383 studies (174 causal, 82 review, 45 design, 41 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 66 of 383 report an effect size · 585 claims rest on one study
+> **Evidence** · 592 claims (379 for, 188 mixed, 25 against) · 384 studies (174 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 66 of 384 report an effect size · 586 claims rest on one study
 
 ## Conditional relationship
 
@@ -589,6 +589,7 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Simulation-based instruction produced no statistically significant difference from hands-on instruction in practical-skills test gains for 12–13 year olds studying light](../claims/simulations-no-difference-practical-skills-light.md) [~W] — attached 2026-12-02 from Benjamin K Wood et al. (2019), which proposed "Use physics simulations as a substitute for hands-on equipment when preparing students for practical-skills assessments in low-resource settings"; tests this page's relationship.
 - [Participants rate HFS debriefing as providing significantly better feedback than the VR module](../claims/hfs-feedback-better-than-vr.md) [~W] — attached 2026-12-02 from Katz D et al. (2020), which proposed "Use VR as an ACLS refresher or screening tool and reserve HFS for learners needing in-depth remediation".
 - [Groups whose education included HFS showed higher total performance scores than the vSim-only group in pediatric asthma care](../claims/hfs-groups-higher-performance-than-vsim-only.md) [+W] — attached 2026-12-04 from Kang et al. (2020), which proposed "Use vSim for repetitive self-practice before high-fidelity simulation rather than applying HFS alone".
+- [Participants experienced technical problems, limited time, and health problems during immersive virtual reality environments](../claims/immersive-vr-problems-technical-time-health.md) [~W] — attached 2026-12-10 from Muhterem Akgün et al. (2022), which proposed "Use immersive virtual reality environments more in learning environments, taking precautions against health and technical problems beforehand".
 
 ## Objective and learner-valued goal
 

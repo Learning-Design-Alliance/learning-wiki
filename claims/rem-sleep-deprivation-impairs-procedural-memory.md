@@ -69,3 +69,4 @@ Narrative review of the Karni et al. visual texture discrimination study: the re
 ## Related Claims
 - [Selective REM sleep deprivation mostly fails to impair retention of simple declarative materials](rem-deprivation-declarative-simple-materials-null.md) — related
 - [REM theta supports consolidation of select procedural memories such as emotional memory, but not skilled motor memory](rem-theta-selective-procedural-consolidation.md) — related
+- [One meta-analysis found REM-rich sleep intervals increased memory performance specifically for emotional items](rem-rich-sleep-meta-analytic-benefit-emotional-items.md) — related

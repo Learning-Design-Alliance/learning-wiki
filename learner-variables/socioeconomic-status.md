@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 292 claims (178 show a difference, 63 mixed, 51 no difference) · 218 studies (123 associational, 54 causal, 17 review, 14 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 29 of 218 report an effect size · 290 claims rest on one study
+> **Evidence** · 296 claims (180 show a difference, 64 mixed, 52 no difference) · 220 studies (125 associational, 54 causal, 17 review, 14 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 30 of 220 report an effect size · 294 claims rest on one study
 
 ## How to read this page
 
@@ -421,6 +421,10 @@ A learner's economic and social position: family income or poverty (often measur
 - [First-period tardies and absences decreased after the start-time delay at the economically disadvantaged school but not at the comparison school](../claims/later-start-attendance-improves-disadvantaged-school.md) [+M] — an instructional effect differs by group
 - [Low SES children aged 6 to 10 present significantly higher salivary cortisol levels than high SES children](../claims/low-ses-children-6-10-higher-cortisol.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [SES differences in basal cortisol disappear at school transition, with no SES differences observed during high school](../claims/ses-cortisol-difference-disappears-school-transition.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Blood Omega-3 LC-PUFA concentrations differed by sex and age in UK schoolchildren, with males higher than females on DHA and the Omega-3 Index and no difference by free school meal entitlement](../claims/dolab-fatty-acid-sex-age-differences.md) [-W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Family income is logarithmically associated with children's total cortical surface area, with the steepest gradient at the lower end of the income distribution](../claims/family-income-log-associated-cortical-surface-area.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Family income was borderline significantly associated with cortical thickness, whereas parental education was not associated with thickness](../claims/income-borderline-cortical-thickness-education-null.md) [~W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Family income, but not parental education, accounted for unique variance in cortical surface area when both socioeconomic factors were modeled together](../claims/income-unique-variance-surface-area.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

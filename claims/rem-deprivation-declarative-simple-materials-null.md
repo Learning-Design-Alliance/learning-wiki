@@ -51,3 +51,4 @@ Narrative review of human REM-deprivation studies: the review reports that "most
 ## Related Claims
 - [Selective REM sleep deprivation after training selectively impairs human procedural memory while declarative tasks are spared](rem-sleep-deprivation-impairs-procedural-memory.md) — related
 - [Retention of word pairs across sleep correlates positively with the percentage of NonREM sleep and negatively with the percentage of REM sleep](nonrem-positive-rem-negative-retention-correlations.md) — related
+- [One meta-analysis found REM-rich sleep intervals increased memory performance specifically for emotional items](rem-rich-sleep-meta-analytic-benefit-emotional-items.md) — related

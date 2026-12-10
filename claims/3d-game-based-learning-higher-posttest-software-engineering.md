@@ -71,3 +71,4 @@ Within-group pre-post comparison in the same quasi-experiment: the game-based gr
 - [University students' software engineering ethics knowledge scores rose from pre-test to post-test after playing the Ethics Game, in one uncontrolled pre-post study](ethics-game-improves-se-ethics-knowledge.md) — a narrower finding that bears on this claim
 - Reviewed Arab-world studies report statistically significant achievement differences favoring e-lab or computer-simulation groups over traditional-method groups — a broader claim this one bears on
 - [Omani students taught with the 3D-lab show statistically significant higher achievement than control-group students](3dl-achievement-favors-experimental-group-oman.md) — related
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — related

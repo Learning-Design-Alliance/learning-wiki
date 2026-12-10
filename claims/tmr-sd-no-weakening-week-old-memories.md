@@ -51,3 +51,7 @@ Within-subject nap experiment with 18 participants' data in primary analyses; cu
 - [The TMR-SD memory effect differed by post-learning delay: memory weakening occurred with a 1-hour delay but not with a 1-week delay](tmr-sd-effect-varies-with-post-learning-delay.md) — related
 - [TMR can be used to selectively weaken or promote forgetting of specific memories during sleep](tmr-promotes-selective-forgetting.md) — related
 - [Within- and between-subject TMR designs yield comparable effects, as do auditory verbal, auditory nonverbal, and olfactory cueing modalities](tmr-design-and-modality-comparable.md) — related
+- [Sounds associated with learned objects, replayed during non-REM sleep, improve later spatial recall of the cued objects' locations compared with uncued objects](auditory-cues-during-sleep-improve-spatial-recall.md) — related
+- [EEG responses to sleep-presented sound cues were larger for object locations with less forgetting, indexing sound-induced memory processing during sleep](erp-amplitude-sound-cues-less-forgetting.md) — related
+- [Participants were unaware of which sounds were presented during their sleep, performing near chance in a forced recognition test](participants-unaware-sleep-sound-cues.md) — related
+- [Cued objects showed a smaller decline in spatial accuracy from pre- to post-nap test, with the advantage evident in 10 of 12 participants](smaller-forgetting-decline-cued-objects-sleep.md) — related

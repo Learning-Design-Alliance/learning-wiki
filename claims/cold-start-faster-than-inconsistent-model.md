@@ -52,3 +52,4 @@ Simulation experiment using strategy 3 with cold-start initialization (LSp set t
 - [On the TIMSS dataset, InitialD reaches the same estimation error with fewer questions than random sampling or a traditional adaptive test](initiald-question-efficiency-timss.md) — related
 - [InitialD converges faster toward the final diagnosis only for small question counts; a standard CAT converges faster beyond about 14 questions](initiald-early-cat-late-convergence.md) — related
 - [On the TIMSS dataset, random sampling performs well compared to a normal adaptive test, possibly because the test is already balanced](random-competitive-with-cat-on-balanced-timss.md) — related
+- [SPARFA-M provably converges from any starting point to a critical point of its objective, and to a global optimum when initialized near one](sparfa-m-convergence-guarantees.md) — related

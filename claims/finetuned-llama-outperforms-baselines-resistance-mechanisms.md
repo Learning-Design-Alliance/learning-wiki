@@ -53,3 +53,4 @@ Five-fold cross-validated evaluation of the full-parameter fine-tuned Llama-3.1-
 - [A fine-tuned GPT-4o model outperforms GPTZero at detecting LLM-generated short answers in an online lesson, achieving 80% accuracy versus GPTZero's 70%](fine-tuned-gpt4o-outperforms-gptzero-short-answers.md) — related
 - [The best fine-tuned open-source model outperforms GPT-5-mini prompting by 2.1% macro F1 and trails GPT-5 by 1.9% macro F1 on unseen rubrics](fine-tuned-open-source-competitive-with-proprietary-llms.md) — related
 - [Fine-tuning substantially outperforms zero-shot prompting of the same open-source model for cross-rubric scoring, improving macro F1 from 0.222 to 0.353](fine-tuning-beats-zero-shot-prompting-same-model.md) — related
+- [Cloud-hosted GPT-5 reproduced expert misconception mappings with higher recall and F1 than local Llama-3.1-8B](cloud-gpt5-higher-expert-alignment-than-local-llama.md) — related

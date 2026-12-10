@@ -69,3 +69,4 @@ The reflexive thematic analysis of the observation and focus-group data identifi
 - [House officers attribute the effectiveness of psychiatric emergency simulation to realistic immersive scenarios, equipment practice, and peer learning in a safe environment](qualitative-realism-immersion-peer-learning-feedback.md) — related
 - [Simulation-based learning at the start of a psychiatric rotation increases house officers' self-reported confidence in managing a medical emergency in a psychiatric hospital](simulation-training-increases-house-officer-confidence-psychiatric-emergencies.md) — related
 - [Psychiatry specialization was associated with higher resource-subscale scores only, not total MHLS](psychiatry-residents-resource-subscale-advantage.md) — related
+- [Participants experienced technical problems, limited time, and health problems during immersive virtual reality environments](immersive-vr-problems-technical-time-health.md) — related

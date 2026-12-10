@@ -55,3 +55,4 @@ County-level analysis shown in Figure 8 of CALPADS enrollment data for 2022–23
 - [Socioeconomic disadvantage is more prevalent among California students designated as LTEL7 (89%) than other ever-ELs (80%)](ses-disadvantage-more-prevalent-ltel7.md) — related
 - [Special education needs are much more prevalent among California students designated as LTEL7 (28%) than other ever-EL peers (11%)](special-education-needs-more-prevalent-ltel7.md) — related
 - [Large performance gaps on grades 6–8 and grade 11 CAASPP ELA and math tests, with LTEL7 students performing at lower levels than other ever-ELs](ltel7-caaspp-performance-gaps.md) — related
+- [Differences between proportions carry different implications in absolute versus relative terms—a three-percentage-point reduction halves a 5% suspension rate but is modest against a 40% rate](proportion-differences-absolute-relative-terms.md) — related

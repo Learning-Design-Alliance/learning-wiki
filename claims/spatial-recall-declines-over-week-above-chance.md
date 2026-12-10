@@ -71,3 +71,5 @@ Comparison of observed pre-nap error against 1000 simulated participants placing
 - [Children retain trained word-object and letter-sound associations four to six months after the intervention](long-term-memory-trained-associations-4-6-months.md) — related
 - [Learning effects of the targeted training were sustained for at least 4 months only when sleep followed the training](sleep-following-targeted-training-sustains-literacy-gains.md) — related
 - [Recognition and cued recall of proper names and concepts decline over the first 36-48 months of retention and then stabilize at above-chance levels, with names declining more rapidly than concepts.](names-concepts-decline-then-stabilize-36-months.md) — related
+- [Sounds associated with learned objects, replayed during non-REM sleep, improve later spatial recall of the cued objects' locations compared with uncued objects](auditory-cues-during-sleep-improve-spatial-recall.md) — related
+- [Participants were unaware of which sounds were presented during their sleep, performing near chance in a forced recognition test](participants-unaware-sleep-sound-cues.md) — related

@@ -60,3 +60,4 @@ Moderator (sub-group) analysis dividing the 78 studies into four grade-level cat
 - [Classroom retrieval practice effect sizes vary by education level, largest in middle school and smallest at undergraduate level](education-level-moderator-middle-school-largest.md) — a narrower finding that bears on this claim
 - [The dynamic-over-static advantage declines with educational level: largest for elementary school, smallest for university students](educational-level-moderates-dynamic-static-effect.md) — related
 - [Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education](primary-education-largest-dgbl-effect.md) — reports the opposite
+- [The effect of immersive virtual reality on academic achievement was highest at secondary school (d = 0.617), university (d = 0.612) and high school (d = 0.502)](immersive-vr-effect-size-grade-level-moderator.md) — related

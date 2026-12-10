@@ -56,3 +56,4 @@ Behavioral analysis of the same preregistered within-subjects experiment (29 par
 - [Positive information prediction errors are associated with better memory for low-curiosity answers, more strongly at older ages](positive-ipe-memory-low-curiosity-answers-increase-with-age.md) — related
 - [High-curiosity states did not enhance recognition memory for incidental face images in children or adolescents](no-curiosity-spillover-incidental-faces-children.md) — related
 - [Generating a prediction before seeing the answer leads more facts to receive high-curiosity ratings than generating a relevant example](prediction-condition-more-high-curiosity-facts.md) — related
+- [Faces encoded during states of high curiosity are recognized better than faces encoded during low-curiosity states](curiosity-state-improves-incidental-face-recognition.md) — related
