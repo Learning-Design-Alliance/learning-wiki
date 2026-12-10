@@ -54,3 +54,4 @@ Cross-review synthesis in the umbrella review; Pettersson (2018) concludes schoo
 - An AI-enabled world demands a data-literate citizenry able to read, use, interpret, and communicate about data and participate in AI-related policy debates — related
 - Previous reviews of teachers' role in digitalizing education cluster into six main research themes, with digital literacy the most prominent (addressed in 14 of 23 reviews) — a broader claim this one bears on
 - [Digital instructional leadership is positively associated with comprehensive AI integration in schools](digital-instructional-leadership-ai-integration.md) — related
+- [Teacher training, with special emphasis on initial training, stands out as the determining variable to strengthen for classroom integration of digital technologies](teacher-training-determining-factor-dt-integration.md) — related

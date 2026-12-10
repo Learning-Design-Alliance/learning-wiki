@@ -13,7 +13,7 @@ generated:
 # Learning Disabilities and Developmental Differences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 214 claims (147 show a difference, 40 mixed, 27 no difference) · 119 studies (60 associational, 28 causal, 13 review, 9 quant-synthesis, 5 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 28 of 119 report an effect size · 212 claims rest on one study
+> **Evidence** · 216 claims (149 show a difference, 40 mixed, 27 no difference) · 121 studies (60 associational, 30 causal, 13 review, 9 quant-synthesis, 5 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 28 of 121 report an effect size · 214 claims rest on one study
 
 ## Description
 Identified differences in how a learner learns: specific learning disabilities such as dyslexia and dyscalculia, autism, intellectual disability, and the special educational needs (an IEP in the United States, an EHC plan in England) that formally record them. In the research it appears as a population a design targets, as a moderator (an approach that works differently for these learners), and as a predictor of outcomes. It is distinct from [access](access.md), which is about perceiving and operating the material (sensory and motor impairments, devices); a learner can need both. Attention-related differences such as ADHD sit on [attention](attention.md).
@@ -252,6 +252,8 @@ Identified differences in how a learner learns: specific learning disabilities s
 - [Phonological awareness, rapid automatized naming, and orthographic awareness are negatively associated with dyslexia in multivariate logistic regression](../claims/phonological-ran-orthographic-deficits-associated-dyslexia.md) [+M] — learners who differ on it differ in outcomes
 - [Extended time helped both students with and without learning disabilities across studies, leading Zuriff to conclude the maximum potential thesis is not empirically supported](../claims/zuriff-extended-time-maximum-potential-not-supported.md) [-M] — an instructional effect differs with it
 - [In a yoked repeated-measures experiment, students without disabilities given accommodations also made substantial score gains, though gains for students with disabilities were larger](../claims/schulte-accommodation-gains-both-groups.md) [+M] — an instructional effect differs with it
+- [TN-VPK participants were more likely than nonparticipants to have an IEP in 6th grade](../claims/tn-vpk-more-iep-sixth-grade.md) [+M] — measured as an outcome of the instruction studied
+- [Younger children and children with special educational needs reported greater feelings of loneliness in the trial](../claims/younger-children-send-greater-loneliness.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do learners with disabilities reach lower achievement, graduation and postsecondary outcomes than their peers, by how much, and does it differ by disability type?* [Students with disabilities attained postsecondary readiness and success outcomes at about one half to one third the rate of students without disabilities, the largest difference between any student group and its counterpart](../claims/disability-largest-postsecondary-outcome-gap.md) [+M]

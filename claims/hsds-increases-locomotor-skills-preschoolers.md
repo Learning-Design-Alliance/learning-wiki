@@ -52,3 +52,4 @@ Cluster randomized controlled trial of 61 childcare centres; adjusted mixed-effe
 - [A 16-week physical education program significantly raises preschoolers' locomotor skills compared with a control group](pep-improves-preschool-locomotor-skills.md) — related
 - [The intervention produces significantly greater overall gross motor quotient gains than no intervention in young children with ASD](motor-intervention-improves-gross-quotient-asd.md) — related
 - [The intervention produces significantly greater object control skill gains than no intervention in young children with ASD](motor-intervention-improves-object-control-asd.md) — related
+- [Across the 16-week CHAMP mastery-climate intervention, preschool children's posttest locomotor, ball skill, and total TGMD-3 scores were higher than pretest scores](champ-improves-tgmd-locomotor-ball-total.md) — related

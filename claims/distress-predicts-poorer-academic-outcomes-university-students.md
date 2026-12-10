@@ -85,3 +85,4 @@ The scoping review's thematic synthesis of empirical studies (RQ3) reports this 
 - [Higher mindfulness predicts lower odds of stress and depression in multiple logistic regression](mindfulness-predicts-lower-odds-stress-depression.md) — related
 - [Female medical students tend to experience higher assessment stress or anxiety, but the gender effect is inconsistent across studies](gender-effect-assessment-anxiety-inconsistent.md) — related
 - [Academic assessment invokes stress or anxiety among medical students](assessment-invokes-stress-anxiety-medical-students.md) — related
+- [Canadian postsecondary students report high rates of mental health conditions, and chronic distress reduces students' capacity to learn](canadian-student-mental-health-prevalence-impairs-learning.md) — a narrower finding that bears on this claim

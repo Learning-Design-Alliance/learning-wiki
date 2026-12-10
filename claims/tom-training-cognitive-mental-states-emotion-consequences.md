@@ -48,3 +48,4 @@ Post-test session following the eight-session ToM program for children with IDs;
 - [ToM training significantly improves affective and cognitive Theory of Mind abilities in children with intellectual disabilities](tom-training-improves-tom-children-ids.md) — possibly the same claim (merge candidate)
 - [Children with IDs who received ToM training are perceived as more socially adjusted by teachers at post-test](tom-training-social-adjustment-teacher-rated.md) — related
 - [Short-term ToM and SIP trainings produced differential improvements in pre-schoolers' social cognition, with gains in social problem-solving for both experimental groups](differential-effects-short-term-tom-sip-training-preschoolers.md) — related
+- [After a 12-week teacher mental state talk intervention, the experimental group significantly outperformed the control group on posttest theory of mind](teacher-mental-state-talk-posttest-tom-advantage.md) — related

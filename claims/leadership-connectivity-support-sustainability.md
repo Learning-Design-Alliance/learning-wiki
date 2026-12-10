@@ -76,3 +76,5 @@ The article asserts this in its discussion of the Organization loop, citing Howa
 - [Sustainability is a dimension and requirement of scalability](sustainability-prerequisite-of-scalability.md) — related
 - [The Unstructured Bureaucratic institutional type is the least enabling context for elearning, showing little evidence of either top-down or bottom-up change](unstructured-bureaucracy-least-enabling.md) — a narrower finding that bears on this claim
 - [Qualitative findings across four studies describe improved leadership knowledge, skills, beliefs, attitudes, and stakeholder engagement](qualitative-improvements-leadership-competencies.md) — a narrower finding that bears on this claim
+- [Low staff turnover and a supportive, open school culture support sustainability of educational innovations](staff-turnover-school-culture-sustainability.md) — related
+- [Individual stakeholder attitudes and trust among staff influence sustainability of educational innovations](teacher-attitudes-trust-sustainability.md) — related

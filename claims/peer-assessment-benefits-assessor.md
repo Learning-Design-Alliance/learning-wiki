@@ -132,3 +132,4 @@ The claim also sits within the wider evidence base on [collaborative learning im
 - [A gallery feedback activity significantly improved participants' course projects](gallery-poster-feedback-improved-projects.md) — a narrower finding that bears on this claim
 - [Peer reviewers inflate grades when they recognize the grade they are giving as final, so rubric-based training is needed for peer review to serve as assessment](peer-grade-inflation-final-assessment-video-project.md) — a narrower finding that bears on this claim
 - [Peer assessment procedure factors: group assessees and non-random matching lower agreement, while voluntary participation, non-anonymity, and scores-plus-comments raise it](peer-assessment-procedure-factors-agreement.md) — related
+- [Students who perceive high utility value in giving peer feedback may give better feedback (authors' expectancy-value interpretation)](utility-value-better-peer-feedback.md) — related

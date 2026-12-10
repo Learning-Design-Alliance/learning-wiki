@@ -53,3 +53,4 @@ Self-report survey of the same 86-paramedic cohort using Likert-scale items on c
 - [Only 20% of surveyed ground paramedics had ever attempted cricothyrotomy, and 76% of those who had were providers with greater than 10 years of experience](paramedics-rarely-attempt-cricothyrotomy-survey.md) — related
 - [Among surveyed paramedics with five or more years of experience, 56% reported only 0–1 hours per year of practical cricothyrotomy training in the past five years](paramedics-report-minimal-practical-cricothyrotomy-training-hours.md) — related
 - [No conclusive evidence exists to recommend one paramedic training method over another; most extended-skill studies combined theory and practical training](no-evidence-preferred-paramedic-training-method.md) — related
+- [Most survey respondents reported increased confidence and rated the cricothyrotomy SBML programme highly](sbml-cricothyrotomy-confidence-survey.md) — related

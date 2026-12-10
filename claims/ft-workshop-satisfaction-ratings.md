@@ -61,3 +61,4 @@ Post-workshop evaluation surveys from the phase-2 scale-up facilitator training 
 - [Student feedback on the Quantum Communications Lab workshop was assessed as very positive, with attendees of diverse profiles showing interest in different fundamentals of quantum communication](quantum-comm-lab-positive-student-feedback.md) — related
 - [Post-event evaluations show high satisfaction, with all survey ratings well over 4 out of 5 across the four rotating workshops](wac-evaluations-over-4-of-5.md) — related
 - [Participants rated the MEJC sessions positively, from good to excellent, across eight assessed aspects](mejc-high-satisfaction-ratings.md) — related
+- [Participants rated the virtual workshop series positively, with more than 90% rating organization, presentation and discussion quality, and relevance as Excellent/Good](virtual-rws-positive-participant-feedback.md) — related

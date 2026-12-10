@@ -53,3 +53,4 @@ Post-workshop online survey evaluation of two pilot iterations of the workshop (
 - [Participating veterinarians rated MI skills as highly relevant to their work and reported high satisfaction with the training programme](veterinarians-rate-mi-training-relevant-satisfying.md) — related
 - [Feedback-driven refinement across three workshops raised overall delegate ratings, which plateaued at a high level](workshop-ratings-improved-across-iterations-plateau.md) — related
 - [Facilitators and participants rate the simulation training highly in satisfaction surveys](simulation-training-high-satisfaction-ratings.md) — related
+- [Participants rated the virtual workshop series positively, with more than 90% rating organization, presentation and discussion quality, and relevance as Excellent/Good](virtual-rws-positive-participant-feedback.md) — related

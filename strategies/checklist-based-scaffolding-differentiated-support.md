@@ -40,6 +40,7 @@ Within Ladders to Literacy, teachers first use "the program's observational chec
 
 - [Scaffolded Questioning](scaffolded-questioning.md)
 - [Personalize and differentiate family text messages to each child's developmental level](personalize-family-texts-to-developmental-level.md)
+- [Determine children's ability level at program start and adaptively match instruction, for example via dynamic testing](adaptive-dynamic-testing-at-program-start.md)
 
 ## Examples
 -

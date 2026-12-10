@@ -48,6 +48,7 @@ The 2025 ETR recommends a broader, structured set of assessment tools to evaluat
 - [Combine Mini-CEX and DOPS workplace assessments with feedback at repeated time points during community outpatient training](minicex-dops-combined-repeated-feedback-strategy.md)
 - [Multi-component evaluation strategy combining trainee output metrics, summative surveys, and yearly formative semi-structured interviews](kt-training-multicomponent-evaluation-strategy.md)
 - [Use standardised, repeated tutor behavioural observations throughout training to assess professional behaviours](repeated-tutor-behavioural-observations.md)
+- [Support SEL formative-assessment toolkits with teacher training beyond 20 hours and 360-degree evaluation](sel-toolkit-extended-teacher-training-360-evaluation.md)
 
 ## Examples
 -

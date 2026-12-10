@@ -49,3 +49,4 @@ Documental data on research achievements collected from student administration r
 - [Following the retraining program, nurses show significant improvements in professional engagement indicators including publications, consultations, lectures, and leadership activities.](retraining-improves-professional-engagement-indicators.md) — related
 - [The flexible compulsory course did not add significant academic burden, psychological stress, or examination stress compared with the elective course](cdbrc-no-added-course-pressure.md) — related
 - [Respondents want trusted achievement records to store a diversity of documents, with educational certificates seen as essential](achievement-record-essential-contents.md) — related
+- [Cohort 1 scholars who elected mock NIH-like review were awarded funding at higher percentages than those who did not (20% vs. 16.7%; 60% vs. 16.7% among applicants)](mock-review-participation-associated-funding-awards.md) — related

@@ -56,3 +56,4 @@ Intention-to-treat hierarchical linear modeling of the two-year cluster RCT's te
 - [PATHS showed no statistically significant primary effects on child-rated SSIS social skills or teacher-rated pro-social behavior](paths-no-primary-effects-child-rated-sec.md) — related
 - [PATHS produced secondary effects increasing pro-social behavior and engagement among children classified as at-risk at baseline](paths-secondary-sel-gains-at-risk-children.md) — related
 - [Usual school provision outperformed PATHS on the primary outcomes of teacher-rated peer problems and emotional symptoms](paths-primary-effects-favoring-usual-provision.md) — related
+- [Two years of the PATHS curriculum significantly reduced loneliness in primary school children in a cluster randomized controlled trial](paths-rct-reduced-child-loneliness.md) — related

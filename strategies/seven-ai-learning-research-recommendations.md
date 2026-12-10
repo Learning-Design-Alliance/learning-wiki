@@ -45,6 +45,7 @@ The panel issued seven recommendations: investigate AI designs for an expanded r
 - [Use generative AI to make assessment systems more instructionally relevant, not to reify problematic practices](genai-for-instructionally-relevant-assessment.md)
 - [Cross-stakeholder policy, research, and practice actions for collaborative AI initiatives in education](cross-stakeholder-ai-education-action-recommendations.md)
 - [Broaden meaningful participation in AIEd system design to equitably serve diverse populations](broaden-participation-aied-design.md)
+- [Expand design education research with qualitative and quantitative student responses and more case types](expand-studio-research-student-responses-data.md)
 
 ## Examples
 -

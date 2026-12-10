@@ -52,3 +52,4 @@ Descriptive statistics from a nonequivalent pretest-posttest quasi-experiment wi
 - [The mentoring class showed a large post-test gain while the conventional class showed little gain.](mentoring-class-large-posttest-gain.md) — related
 - [Junior high students taught with Problem-Based Learning show higher problem-solving ability than students taught with Direct Instruction](pbl-higher-problem-solving-than-direct-instruction-social-studies.md) — related
 - [Scientific approach-based learning is followed by higher problem-solving scores in children aged 5-6 (one-group pretest-posttest)](scientific-approach-increases-problem-solving-early-childhood.md) — related
+- [Both approaches produced pronounced pre–post learning gains on most resources, but problem-solving skills showed small to no gains](resource-gains-pss-null.md) — related

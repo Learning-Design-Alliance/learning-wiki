@@ -53,3 +53,4 @@ Voluntary post-session survey of the 2026 cohort (20 of 24 students completed) c
 - [All respondents reported confidence in performing virtual consultations after the experiential learning phase](vc-module-practical-phase-confidence.md) — related
 - [90% of MOOC exit survey respondents agreed or strongly agreed that the virtual patient exercise was helpful to their learning](vp-mooc-90-percent-helpful.md) — related
 - [90% of surveyed students (18/20) identified the expert and non-expert interviews as helpful or very helpful methodological instruments](cds-90-percent-interviews-helpful.md) — related
+- [Critical thinking performance in the Kakuma intervention cohort showed a bimodal distribution on the oral exam's clinical application question](critical-thinking-bimodal-distribution-kakuma.md) — related

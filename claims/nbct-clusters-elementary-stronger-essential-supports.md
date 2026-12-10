@@ -74,3 +74,4 @@ Analysis of CCSR 2007 teacher survey data for 16 high schools with NBCT clusters
 - [Principal leadership, school orientation toward innovation, and teacher professional community promote professional development quality, with mutual reinforcement](school-supports-promote-pd-quality.md) — related
 - [High-trust schools are hypothesized to show greater teacher commitment, orientation to innovation, parent outreach, and collective responsibility](trust-linked-to-teacher-commitment-innovation-outreach.md) — related
 - [No significant differences in one-year learning gains between schools with NBCT clusters and similar schools](nbct-clusters-no-learning-gain-difference.md) — related
+- [Factors influencing sustainability of educational innovations cluster into four categories: school organization, innovation, individual, and context](four-factor-categories-sustainability-influences.md) — related

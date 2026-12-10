@@ -51,3 +51,4 @@ Synthesis of the seven TAM-based perception studies reported in the review's Dis
 - [Perceived ease of use positively influenced attitudes toward using the AVDS tool](peou-positive-impact-attitude-avds.md) — related
 - [Students' experience with technology is positively correlated with their acceptance of Zoom, and experience significantly predicts perceived usefulness](experience-positive-correlation-tam-zoom.md) — related
 - [Perceived usefulness of Zoom is strongly positively correlated with students' attitude toward it and their behavioral intention to use it in language learning](pu-strongly-correlated-attitude-behavioral-intention-zoom.md) — a narrower finding that bears on this claim
+- [Perceived usefulness and perceived ease of use are the key TAM factors for technology acceptance, with personal innovativeness raising both](tam-usefulness-ease-of-use-key-factors.md) — related

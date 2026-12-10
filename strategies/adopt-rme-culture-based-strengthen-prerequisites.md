@@ -47,7 +47,8 @@ The article recommends that realistic mathematics education culture-based "becom
 - [RME learning has a large positive overall effect on Indonesian students' mathematical literacy (g = 1.031)](../claims/rme-large-positive-effect-mathematical-literacy-indonesia.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Adopt learning models reported to raise self-efficacy: realistic mathematics education, Problem-Based Learning, or the ARCS model](rme-pbl-arcs-increase-math-self-efficacy.md)
 
 ## Examples
 -

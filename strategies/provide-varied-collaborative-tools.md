@@ -46,6 +46,7 @@ Provide students with a varied set of synchronous and asynchronous tools (e.g., 
 ## Related Strategies
 
 - [Facilitating Discourse (Online)](facilitating-discourse-online.md)
+- [Combine asynchronous and synchronous forums, social media, brainstorming, collaborative idealization, selfies and problem solving to develop self-regulation in feminist distance courses](feminist-methodological-strategies-distance-courses.md)
 
 ## Examples
 -

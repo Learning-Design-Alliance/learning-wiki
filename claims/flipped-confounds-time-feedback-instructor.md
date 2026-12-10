@@ -88,3 +88,6 @@ Confound analysis of instructor consistency: "it seems to not matter whether the
 - [Formative evaluation raised adult ESL learners' achievement scores over one semester while traditional teaching produced no noticeable change](formative-evaluation-raises-adult-esl-achievement.md) — related
 - [Flipped classroom shifts study time toward pre-class preparation and away from post-class review, with no difference in total studying time](fc-study-time-reallocation-total-equal.md) — related
 - [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
+- [The presence of active learning in the in-class sessions of flipped classrooms did not add to the effect on learning outcomes](active-learning-in-class-no-added-benefit.md) — related
+- [Giving students extra instructional time in the flipped condition was associated with higher effects (0.38) than comparing flipped and traditional conditions with equal in-class time (0.22)](flipped-extra-time-confound.md) — possibly the same claim (merge candidate)
+- [The presence or absence of formative assessment and feedback, and whether it was used to modify in-class experiences, showed no effects on learning in flipped learning implementations](formative-assessment-feedback-no-effect-flipped.md) — related

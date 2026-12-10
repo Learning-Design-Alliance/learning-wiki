@@ -65,3 +65,4 @@ Narrative review synthesis of computer-based training studies; the review report
 - [Cognitive training in preschoolers shows significant far-transfer effects to untrained executive processes, with no significant difference between near and far transfer](far-transfer-among-executive-processes-preschoolers.md) — reports the opposite
 - [Working-memory and executive-function training do not differ reliably in their effects, and gains do not vary with training time, adaptivity, or control type](no-moderator-effects-training-type-time-adaptivity.md) — related
 - [Teacher-delivered EF training did not improve response inhibition or working memory in preschoolers](ef-training-no-response-inhibition-wm-gains.md) — related
+- [Far transfer to untrained tasks and daily functioning defines cognitive stimulation effectiveness beyond near transfer, but far transfer is reported to a lesser degree](far-transfer-reported-to-lesser-degree.md) — related

@@ -54,3 +54,4 @@ Quasi-experiment with 192 tenth-graders in three groups (PBL+simulation n=68, PB
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — related
 - [Post-hoc comparisons show the PBL-with-simulation group outperformed both the PBL-only and conventional groups on posttest scores](pbl-simulation-posthoc-outperformed-both-groups.md) — possibly the same claim (merge candidate)
+- [POPBLSTAD integration produced higher creative thinking scores than STAD, POPBL, and conventional learning](popblstad-higher-creative-thinking-lsd.md) — related

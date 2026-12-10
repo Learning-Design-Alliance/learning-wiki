@@ -65,3 +65,4 @@ The brief asserts, citing prior work (endnote 2), that educator wellbeing contri
 - [Exposure to a social and emotional learning curriculum during the first semester at college may contribute to the development of social and emotional competence in students](sel-seminar-competence-growth-freshmen.md) — related
 - [Positive teacher–student relationships foster teacher occupational wellbeing, while student misbehaviour and difficulty regulating emotions are associated with stress](teacher-student-relationships-wellbeing.md) — related
 - [Primary school teachers report higher stress than secondary school teachers, who report moderate levels](primary-teachers-more-stressed-than-secondary.md) — related
+- [Expert teachers create positive, supportive learning environments and build close relationships marked by mutual respect and trust](expert-teachers-positive-relationships-trust.md) — related

@@ -68,3 +68,4 @@ Content analysis of open-ended questionnaire responses from the experimental gro
 - [Students and teachers hold positive views on flipped learning](flipped-learning-positive-views.md) — a broader claim this one bears on
 - [The authors attribute the CBL advantage partly to repetition, feedback, and higher student motivation](cbl-advantage-attributed-to-repetition-feedback-motivation.md) — related
 - [Most flipped-classroom electronics students reported positive views, and peer discussion helped both lower-graded and higher-graded students](flipped-electronics-student-perceptions.md) — related
+- [Active learning is reported to increase students' self-efficacy (review-attributed)](active-learning-increases-math-self-efficacy-indonesia.md) — related

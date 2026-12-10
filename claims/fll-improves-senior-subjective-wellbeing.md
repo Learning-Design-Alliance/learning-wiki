@@ -52,3 +52,5 @@ A standardized online questionnaire survey compared Czech seniors self-enrolled 
 - [Traditional hobbies of seniors without language courses bring enjoyment but no significant improvement in wellbeing compared with seniors learning a foreign language](senior-hobbies-no-wellbeing-gain-vs-fll.md) — a narrower finding that bears on this claim
 - [Senior learners attribute their satisfaction with foreign language learning to social contacts, a new activity, younger tutors, and a new environment](open-ended-reasons-senior-fll-satisfaction.md) — related
 - [Senior learners' subjective satisfaction with foreign language learning is very high despite very low objective L2 test outcomes](senior-l2-satisfaction-outcome-discrepancy.md) — related
+- [Older adults attending foreign language courses report high positive emotional and social well-being outcomes from FLL](fll-high-wellbeing-outcomes-seniors.md) — related
+- [Open-ended responses identify potential cognitive enhancement and improved social connections as the main reasons seniors study a foreign language](open-ended-reasons-senior-fll.md) — related

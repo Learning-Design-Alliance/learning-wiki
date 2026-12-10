@@ -74,3 +74,4 @@ Same satisfaction questionnaire. "No statistically significant difference" in te
 - [AI-assisted trainees rated learning engagement and responsiveness to questions significantly higher, but learning interest and satisfaction did not differ significantly](deepseek-assistant-satisfaction-engagement-higher-interest-not.md) — reports the opposite
 - [Teaching satisfaction is higher among interns taught with OBE-integrated PBL than with lectures](obe-pbl-teaching-satisfaction-psychiatry.md) — related
 - [Resident satisfaction was significantly higher in the PBL+LBL group (96%) than in the LBL-only group (80%)](pbl-lbl-higher-resident-satisfaction-ultrasound.md) — related
+- [Student satisfaction with PBL is generally high, though a minority of studies report neutral or negative satisfaction scores](pbl-high-student-satisfaction.md) — related

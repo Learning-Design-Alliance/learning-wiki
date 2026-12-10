@@ -48,3 +48,5 @@ Nine-item Likert questionnaire (Cronbach's α=0.95) administered at post-test in
 - [Most live-CCD students favour routine curriculum implementation, far fewer video or paper students do](ccd-curriculum-implementation-preferences.md) — related
 - [Two weeks after the course, live and video CCD formats no longer differ but both outperform printed cases on clinical reasoning](delayed-post-test-live-video-beat-paper.md) — related
 - [Live clinical case discussions outperform video-recorded and printed case formats on an immediate clinical reasoning post-test](live-ccd-beats-video-and-paper-immediate-post-test.md) — related
+- [The relationship between motivation (IMMS) and clinical reasoning exercise grades is not significant in either presentation format](motivation-grade-correlation-non-significant-both-formats.md) — related
+- [Grades on the clinical reasoning case exercise do not differ significantly between video and paper case formats](no-grade-difference-video-paper-case-formats.md) — related

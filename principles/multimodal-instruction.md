@@ -31,7 +31,7 @@ sources:
 # Multimodal Instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 72 claims (39 for, 29 mixed, 4 against) · 65 studies (36 causal, 13 review, 7 quant-synthesis, 3 associational, 3 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 14 of 65 report an effect size · 66 claims rest on one study
+> **Evidence** · 73 claims (40 for, 29 mixed, 4 against) · 66 studies (36 causal, 13 review, 7 quant-synthesis, 3 associational, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 14 of 66 report an effect size · 67 claims rest on one study
 
 ## Conditional relationship
 
@@ -149,6 +149,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [The multirepresentational exercise relating centered and conventional unit vectors achieves superior outcomes for interpreting centered unit vector representations](../claims/multirepresentational-exercise-superior-centered-vectors.md) [+M] — attached 2026-11-20 from Christoph Hoyer (2024), which proposed "Teach vector representations by contrasting centered and conventional unit vectors and explaining how to translate between them"; tests this page's relationship.
 - [Students perceived the game and simulation as serving distinct but complementary roles in their learning](../claims/game-simulation-complementary-roles.md) [+W] — attached 2026-11-21 from Koushiki Pohit et al. (2016), which proposed "Game-then-simulation or simulation-then-game integration: one modality primes deeper engagement with the other".
 - [No significant difference in learning outcomes between the high and medium n-coding groups (MANOVA p=0.740)](../claims/no-difference-high-versus-medium-n-coding-groups.md) [~W] — attached 2026-11-22 from N. Lasry et al. (2006), which proposed "Require n-coding (multi-modal processing) in the task solution rather than simulating elaborate life-like environments"; tests this page's relationship.
+- [Multimedia based on multiple representations of Hess' Law produced a statistically significant increase from pre-test to post-test scores](../claims/hess-law-multimedia-significant-pre-post-gain.md) [+W] — attached 2026-12-10 from Syahri et al. (2021), which proposed "Use multimedia built on multiple representations so that learning abstract chemistry becomes more effective, efficient, motivating, and independent".
 
 ## Objective and learner-valued goal
 

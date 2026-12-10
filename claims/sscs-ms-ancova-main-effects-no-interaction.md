@@ -58,3 +58,4 @@ Two-way ANCOVA on creative thinking scores printed in Table 2: Model F=115.503, 
 - [Ethnicity (Dayak vs Malay) does not significantly affect students' science process skills](ethnicity-no-effect-science-process-skills.md) — related
 - [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — related
 - [The CITP learning model affects class X students' creative thinking skills on Ecosystem material compared with conventional learning](citp-affects-creative-thinking-skills.md) — related
+- [Learning model type had a significant effect on both critical thinking and creative thinking skills of Indonesian biology students](learning-model-effect-critical-creative-thinking-ancova.md) — a broader claim this one bears on

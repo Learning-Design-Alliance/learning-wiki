@@ -48,3 +48,5 @@ Single-centre RCT with 90 medical students randomised to Live-CCD (n=30), Video-
 - [Two weeks after the course, live and video CCD formats no longer differ but both outperform printed cases on clinical reasoning](delayed-post-test-live-video-beat-paper.md) — related
 - [Live case-based discussion outperformed paper cases on clinical reasoning performance at posttest and follow-up](live-ccd-outperforms-paper-cases-clinical-reasoning.md) — related
 - [Students rate the live CCD format best among the three formats on subjective learning outcomes](live-ccd-best-subjective-learning-outcomes.md) — related
+- [The relationship between motivation (IMMS) and clinical reasoning exercise grades is not significant in either presentation format](motivation-grade-correlation-non-significant-both-formats.md) — related
+- [Grades on the clinical reasoning case exercise do not differ significantly between video and paper case formats](no-grade-difference-video-paper-case-formats.md) — related

@@ -75,3 +75,4 @@ Authors' interpretation in the Interpretive Summary section, not a tested result
 - [Voluntary facilitator recruitment raised concerns about sustainability, fairness, and encroachment on research and promotion time](voluntary-cbl-recruitment-sustainability-concerns.md) — related
 - [Sustained PAL implementation depends on whole-school buy-in, senior leadership support and is shaped by external policy and parent factors](whole-school-leadership-external-factors-pal.md) — related
 - [Project-based funding for OER risks the resource becoming obsolete when the funding duration runs out](oer-project-funding-obsolescence.md) — related
+- [Low staff turnover and a supportive, open school culture support sustainability of educational innovations](staff-turnover-school-culture-sustainability.md) — related

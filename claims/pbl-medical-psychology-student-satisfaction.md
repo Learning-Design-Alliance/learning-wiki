@@ -49,3 +49,4 @@ Descriptive synthesis of study characteristics across the nine included studies,
 - [For method satisfaction degree in TACE teaching, PBL combined with CBL was the most satisfied among students, followed by PBL alone](pbl-cbl-most-satisfied-tace-students.md) — related
 - [Residents report greater satisfaction with PBL-based teaching than with LBL in Chinese standardized residency training](pbl-higher-teaching-satisfaction-chinese-srt.md) — related
 - [Students report generally high satisfaction with AI-powered PBL/CBL](ai-pbl-cbl-high-satisfaction.md) — related
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — related

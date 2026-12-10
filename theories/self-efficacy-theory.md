@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 183 claims (118 for, 60 mixed, 5 against) · 137 studies (60 associational, 41 causal, 23 review, 6 design, 4 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q3` · 34 of 137 report an effect size · 181 claims rest on one study
+> **Evidence** · 185 claims (120 for, 60 mixed, 5 against) · 139 studies (60 associational, 42 causal, 23 review, 6 design, 5 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q4` · 35 of 139 report an effect size · 183 claims rest on one study
 
 ## Description
 Self-efficacy is "people's beliefs in their ability to perform a course of action required to achieve a specific task" ([Bandura, 1977](https://doi.org/10.1037/0033-295x.84.2.191)). The theory's central claim is specificity: self-efficacy is not a general trait like self-confidence or self-concept, and it is not the same as documented ability. A learner's self-efficacy for "correctly subtracting fractions" is a distinct belief from their self-efficacy for "writing a persuasive essay," even though both might contribute to a broader (and much less predictive) sense of being "good at school" ([Seifert & Sutton, 2018](https://edtechbooks.org/lidtfoundations/motivation_theories_on_learning)). Because self-efficacy beliefs are self-constructed rather than measured, they can diverge from true capability in either direction; the most functional level is at or slightly above actual capacity (Bandura, 1997).
@@ -231,6 +231,8 @@ High self-efficacy for a task produces three effects, each with an upside and a 
 - [Writing self-efficacy correlates with paper and final grades only when measured proximal to performance (T3), not at earlier time points](../claims/wse-grades-correlate-only-proximal-t3.md) [~W] — attached 2026-12-02 from Mitchell KM et al. (2017), which proposed "Writing self-efficacy as a context-dependent belief that influences writing performance, anxiety and help-seeking"; tests this page's relationship.
 - [Academic self-efficacy correlates with academic performance in online learning settings in four of six reviewed studies](../claims/ase-correlates-online-performance-four-of-six.md) [+W] — attached 2026-12-02 from Yokoyama S (2019), which proposed "Bandura's self-efficacy concept as belief in one's ability to succeed in a specific situation".
 - [Interactive video cases in preparatory lectures significantly increased medical students' self-efficacy in patient-centredness during a psychiatry clerkship](../claims/video-cases-increase-patient-centredness-self-efficacy.md) [+W] — attached 2026-12-02 from Pedersen Kamilla et al. (2019), which proposed "Bandura's self-efficacy account of video-case exposure to feared clinical situations".
+- [Self-efficacy shows a strong positive pooled correlation with students' mathematics learning ability in Indonesia (M* = 0.65)](../claims/self-efficacy-math-ability-indonesia-pooled-r065.md) [+M] — attached 2026-12-10 from Muhtadi et al. (2022), which proposed "Mathematical self-efficacy as a malleable belief in one's capability to organize and perform actions".
+- [A game-based simulation workshop significantly increased radiology residents' self-efficacy for knowledge assessment and hands-on skills](../claims/se-gains-after-game-based-simulation-radiology.md) [+W] — attached 2026-12-10 from Maria Fatima Ali et al. (2021), which proposed "Bandura's self-efficacy as an outcome measure for simulation-based education".
 
 ## The evidence by question
 

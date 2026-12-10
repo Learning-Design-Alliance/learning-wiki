@@ -50,6 +50,7 @@ The authors recommend that future intervention publications provide more precise
 - [Develop a checklist to facilitate detailed description of health-education interventions and promote replicability](checklist-intervention-reporting-replicability.md)
 - [Future PjBL research should use active control groups, random assignment, blinding, validated measures, and report replication details and intervention fidelity](future-pjbl-research-design-recommendations.md)
 - [Intervention researchers should report comprehensive study and intervention descriptions to enable moderator analysis](ilst-comprehensive-reporting-strategy.md)
+- [Future evaluations of universal school mental health programmes should use randomised designs, multi-informant measures, robust academic measures, longer implementation and dosage monitoring](promehs-evaluation-recommendations.md)
 
 ## Examples
 -

@@ -51,6 +51,7 @@ The review's concluding recommendation is that embedding Goals of Patient Care c
 
 - [Design CPD programs with hands-on skill development, ongoing reinforcement, and integration into workplace protocols](cpd-hands-on-skills-reinforcement-protocol-integration.md)
 - [Provide ongoing processes for reflection and support as clinicians' serious illness communication skills develop](ongoing-reflection-support-sic-training.md)
+- [Integrate IPV communication training transversally and as an ongoing initiative rather than a single session](ongoing-transversal-ipv-curriculum-integration.md)
 
 ## Examples
 -

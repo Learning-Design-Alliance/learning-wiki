@@ -62,3 +62,4 @@ A 2x8 mixed ANOVA on post-Kahoot enjoyment ratings (LC n = 18, HC n = 27) found 
 - [83% of students preferred simulation-driven classroom teaching over non-simulation-driven teaching](students-prefer-simulation-driven-teaching.md) — related
 - [Weekly leaderboard competitions in week 3 produced a clear peak in engagement, suggesting competitive elements can reignite student interest](weekly-leaderboard-competition-engagement-peak.md) — related
 - [Students prefer Kahoot questionnaires at the end of sessions, of 5–15 minutes' length, and combined with theoretical explanation and practical exercises](kahoot-format-preferences-end-of-session.md) — related
+- [Individual interest remained stable from pretest to posttest across the semester](individual-interest-stable-pre-to-post.md) — related

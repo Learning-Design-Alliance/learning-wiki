@@ -50,3 +50,4 @@ ANCOVA on the no-fear-of-errors scale in the same quasi-experimental pre-post st
 - Homework solutions showed experimental students using multiple strategies correctly while control students made additive errors — related
 - Strategy teaching increased students' use of problem-solving strategies and reduced error types in ratio problems — related
 - [Trained teachers appeared more error friendly and used more error handling strategies in plenary feedback discussions after the training](trained-teachers-more-error-friendly.md) — related
+- [Experimental-group students reported that error analysis-based learning reduced their fear of making errors and improved their attitudes toward learning mathematics](error-analysis-reduced-error-fear.md) — related

@@ -49,3 +49,4 @@ Follow-up moderator-style analysis by outcome type within the group design meta-
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — related
 - [Family-implemented literacy interventions produce a positive, significant average effect on combined literacy outcomes for school-aged children in group design studies (g = 0.36)](family-literacy-interventions-group-design-g-036.md) — a broader claim this one bears on
 - [Vocabulary and comprehension interventions show larger mean effects than other intervention types, though vocabulary effects rest on older studies](intervention-type-moderator-effects.md) — related
+- [Effects of K-3 reading interventions are smaller for meaning-focused skills than for code-focused skills](meaning-focused-outcomes-smaller-effects.md) — reports the opposite

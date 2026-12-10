@@ -74,3 +74,4 @@ Material experts' judgement with three validators. Scores of 3.16, 3.04 and 3.64
 - [Two-stage expert validation raised the NGSS-oriented lesson plan assessment from 3.65 to 3.82, deeming it feasible](ngss-lesson-plan-two-stage-validation.md) — related
 - Outside experts judged that learners' knowledge structure integrity improved after participating in the SMM approach — related
 - [The learning-style database classroom-management application is rated very feasible on technical and content aspects in beta testing.](learning-style-dbms-app-very-feasible.md) — related
+- [Quality ratings placed the Hess' Law multiple-representation multimedia in the good criterion in both small-group and field trials](hess-law-multimedia-quality-good-ratings.md) — a narrower finding that bears on this claim

@@ -57,3 +57,4 @@ Baseline comparison of the 84 treatment and 75 control children in inner-city sc
 - [The two groups were comparable in gender, age, and educational background before instruction](3d-visualization-pbl-groups-comparable-baseline.md) — related
 - [The intervention did not improve letter knowledge relative to the treated control](living-letters-letter-knowledge-null.md) — related
 - [The three classrooms entered the trial with no statistically significant differences in letter-sound knowledge](pretest-letter-sound-equivalence-three-groups.md) — related
+- [The CBAET and waitlist control groups showed no significant baseline differences in test construction skills or in demographic composition](cbaet-groups-baseline-equivalence.md) — related

@@ -57,3 +57,6 @@ Randomized experiment in which 47 pre-schoolers were allocated to a ToM training
 - [After 18 sessions, the Incredible Years Child Training Program produced significant differences in behavioral problems and social problem-solving scores between participating and non-participating children](iy-child-program-improves-behavior-and-problem-solving.md) — related
 - [After ToM training, children with IDs showed better understanding of cognitive mental states and of consequences of emotions](tom-training-cognitive-mental-states-emotion-consequences.md) — related
 - [ToM training significantly improves affective and cognitive Theory of Mind abilities in children with intellectual disabilities](tom-training-improves-tom-children-ids.md) — related
+- [The mental state talk intervention produced significantly larger ToM gain scores in the experimental group than in the control group](mental-state-talk-intervention-gain-scores.md) — related
+- [After a 12-week teacher mental state talk intervention, the experimental group significantly outperformed the control group on posttest theory of mind](teacher-mental-state-talk-posttest-tom-advantage.md) — related
+- [Before the intervention, the experimental and control groups showed no significant differences in pretest theory of mind scores](teacher-mental-state-talk-pretest-equivalence.md) — related

@@ -52,3 +52,4 @@ Prospective pre/post cohort study of hospitalists at a large urban academic medi
 - [Self-reported procedural confidence rises immediately after SBML then declines without returning fully to baseline](procedural-confidence-rise-then-decline.md) — related
 - [Most final-year medical students fail to retain minimum passing standards on multiple simulation-taught clinical skills 12–24 months after initial training](skills-decay-unannounced-retest-12-24-months.md) — related
 - [Retention at performance benchmarks is mixed: about 85% of participants maintained benchmarks at 12 months in two studies, while only 54.5% did in another](benchmark-retention-mixed-at-12-months.md) — related
+- [All 37 surgeons reached the minimum passing standard at posttest after SBML, compared with one at pretest, in one group with no comparison group](sbml-cricothyrotomy-mastery-standard-attainment.md) — related

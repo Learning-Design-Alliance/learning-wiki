@@ -52,6 +52,7 @@ The authors' forward-looking recommendation for instructors choosing between tea
 - [Blended-learning sequencing: learn concrete conversation techniques online first, then deepen non-verbal and emotional aspects in physical SP units](blended-sp-techniques-online-first-physical-second.md)
 - [Design recommendations for immersive flipped learning courses](immersive-flipped-design-recommendations.md)
 - [Provide instructors a suitable curriculum and sufficient preparation time, and give students information and time for pre-class self-directed learning before adopting TBL](tbl-adoption-support-strategy.md)
+- [Instructional design suggestions for MIM- and AOD-supported discussion activities](mim-aod-instructional-design-suggestions.md)
 
 ## Examples
 -

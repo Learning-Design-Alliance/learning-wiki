@@ -70,3 +70,4 @@ Participant narrative on anthropometry (evaluation) in CSE; public recording of 
 - [Participants' emotional trajectories shifted progressively from predominantly positive emotions in primary PE to more negative, intense and frequent emotions in secondary PE](negative-emotional-shift-cpe-to-cse.md) — related
 - [Adolescent girls with obesity report weight-related teasing and exclusion particularly in Physical Education](weight-teasing-pe-adolescent-girls-obesity.md) — related
 - [Fear sources before physics lessons shifted: fear of written tests decreased while examination-related fears dominated](physics-lesson-fear-sources-shift.md) — related
+- [Captains and non-captain group members showed no differences in any study variable after the program](no-captain-role-differences-jigsaw-groups.md) — related

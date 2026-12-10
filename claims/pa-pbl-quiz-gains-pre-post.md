@@ -55,3 +55,4 @@ Within-group pre-post comparison using the Wilcoxon signed-rank test on identica
 - [Peer tutors and non-tutor participants in PA-PBL showed no statistically significant difference in examination performance](pa-pbl-tutor-nontutor-no-difference.md) — related
 - [Post-session quiz scores were significantly higher than pre-session quiz scores in all five analyzed anatomy workshops](anatomy-workshops-raise-post-quiz-scores.md) — related
 - [Five-day-per-week PBL problem-finding sessions structured around scenarios were the core activity across the experimental units](pbl-session-scenario-structure-element.md) — related
+- [Medical students' quiz scores rose from pre-test to post-test across all five peer-taught virtual research workshops, with the greatest gain in Data Collection, Entry and Analysis, in one uncontrolled pre-post study](virtual-rw-quiz-score-improvement-all-five.md) — related

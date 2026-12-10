@@ -53,3 +53,4 @@ Multiple regression analysis for research question 2, part one, with post-master
 - [Self-efficacy did not significantly moderate the mediation of the value-to-mastery relation through SRL](no-efficacy-moderation-value-path.md) — related
 - [Self-efficacy moderates the mediating role of SRL between school belonging and mastery, with the strongest mediation for low-efficacy students](moderated-mediation-belonging-srl-efficacy.md) — related
 - [The interaction of academic self-efficacy and condition had no effect on reading comprehension test scores](self-efficacy-condition-interaction-no-test-effect.md) — related
+- [MPOWER did not significantly change mastery goal orientation](mpower-no-effect-mastery-orientation.md) — related

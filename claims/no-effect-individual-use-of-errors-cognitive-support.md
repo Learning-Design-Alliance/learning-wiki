@@ -47,3 +47,4 @@ ANCOVAs on the individual-use-of-errors and cognitive-teacher-support scales in 
 ## Related Claims
 - [Error-tolerant classroom culture training reduces students' fear of making errors in mathematics lessons](error-tolerant-culture-reduces-fear-of-errors.md) — related
 - [Adding error-analysis strategy instruction to error-tolerant culture training yields no additional benefit over culture training alone](no-differential-benefit-strategy-instruction.md) — related
+- [Experimental-group students reported that error analysis-based learning reduced their fear of making errors and improved their attitudes toward learning mathematics](error-analysis-reduced-error-fear.md) — related

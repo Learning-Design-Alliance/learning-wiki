@@ -69,3 +69,5 @@ Survey of all 72 students with a 100% response rate, rated on five-point Likert 
 - [Trainees who assessed peer performance during simulation training were more satisfied with the training format than those who did not](peer-assessment-raises-training-satisfaction.md) — related
 - [The RPG group reported more positive engagement and perceived effectiveness than the control group across all survey measures](rpg-higher-engagement-survey-ratings.md) — related
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](blended-higher-satisfaction-interest-interaction.md) — related
+- [Interns rated the BOPPPS model higher than traditional teaching on course satisfaction, student–teacher interaction, and four self-evaluated abilities](boppps-higher-questionnaire-ratings-thoracic-surgery.md) — related
+- [Survey measures of peer interaction, student–teacher interaction, and course satisfaction showed no statistically significant difference between the MIM and AOD groups](mim-aod-no-survey-emotional-difference.md) — related

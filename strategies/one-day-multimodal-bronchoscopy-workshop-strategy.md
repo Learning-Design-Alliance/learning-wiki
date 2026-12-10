@@ -55,6 +55,7 @@ The article describes a workshop combining "didactic lectures, small group skill
 - [Offer bronchoscopy simulation training in flexible formats—single-day, self-driven, in pairs, and with modeling examples](flexible-bronchoscopy-simulation-training-formats.md)
 - [Use short one-day lecture-plus-practice workshops as a continuing education strategy to build physicians' PA assessment, counseling and prescription skills](one-day-pa-prescription-workshop-strategy.md)
 - [Run a half-year online design workshop combining 3D construction input, detector lectures, virtual visits and masterclasses, culminating in an in-person collaborative build](half-year-online-design-workshop-strategy.md)
+- [Structure game-based simulation training as interactive lectures followed by timed competitive rounds with debriefing](competitive-game-based-simulation-strategy.md)
 
 ## Examples
 -

@@ -78,3 +78,5 @@ Thematic analysis of interviews across the pilot districts identified four barri
 - [Leadership is reported as a crucial factor in both barriers to and enablers of ED simulation programmes](leadership-crucial-ed-sbt.md) — related
 - [Sustained PAL implementation depends on whole-school buy-in, senior leadership support and is shaped by external policy and parent factors](whole-school-leadership-external-factors-pal.md) — related
 - [Lack of staff time was the most significant barrier to implementing the e-learning and care-planning intervention](staff-time-barrier-implementation.md) — related
+- [Factors influencing sustainability of educational innovations cluster into four categories: school organization, innovation, individual, and context](four-factor-categories-sustainability-influences.md) — related
+- [Low staff turnover and a supportive, open school culture support sustainability of educational innovations](staff-turnover-school-culture-sustainability.md) — possibly the same claim (merge candidate)

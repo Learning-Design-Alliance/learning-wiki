@@ -53,3 +53,4 @@ Safaa Mohammad Al-Hebaishi. (2017). The Effect of Peer Instruction Method on Pre
 - [Learners rated the circuit-measuring cooperative system positively on a five-point Likert questionnaire](likert-questionnaire-positive-circuit-measuring-system.md) — related
 - [Students held positive attitudes toward using a Facebook page as a learning method](positive-student-attitudes-facebook-learning.md) — related
 - [Pre-service English language teachers report generally positive perceptions of a flipped statistics classroom](flipped-classroom-positive-perceptions-pre-service-english-teachers.md) — related
+- [Teachers’ resistance to methodological change is relatively low, with a mean of 2.54 on a five-point scale](teachers-low-resistance-methodological-change.md) — related

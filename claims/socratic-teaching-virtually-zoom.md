@@ -48,3 +48,4 @@ The author's first-person experiential report from OMS education during the pand
 - [Social and physical isolationism during COVID-19 is disadvantageous to educational engagement in OMS](social-distancing-harms-educational-engagement.md) — related
 - [Educators delivered online teaching via multi-device video conferencing tools, educational portals and social media apps, modifying learning objectives for online sessions](online-tools-and-modified-objectives-optometry.md) — related
 - [Asynchronous video communication and feedback enhance social presence and helped sustain engagement and connections between socially isolated faculty and students during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — related
+- [During the COVID-19 pandemic, most universities providing web-based distance education used a combination of synchronous and asynchronous teaching](covid-universities-synchronous-asynchronous-web-learning.md) — related

@@ -50,3 +50,4 @@ Chi-square comparison of Bloom's cognitive levels in pre- versus post-training i
 - [Well-constructed context-rich multiple-choice items can assess five of Bloom's six cognitive levels, so the question's phrasing rather than the response format determines the cognitive level tested](context-rich-mcq-higher-order.md) — related
 - [Faculty members cannot reliably assign a cognitive level to multiple-choice items, agreeing with consensus ratings on only 57% of items (κ = 0.33)](low-agreement-cognitive-level-classification.md) — related
 - [Item writing flaws in MCQ examinations dropped roughly tenfold after faculty development training](fdp-reduces-item-writing-flaws.md) — related
+- [Scenario-based K2 questions rose from 30% to 45.5% of SAQs, while K1 questions fell from 70% to 54.5% from pre-workshop to post-workshop in one group with no comparison group](fdp-workshop-shifts-saqs-toward-k2-scenario-questions.md) — related

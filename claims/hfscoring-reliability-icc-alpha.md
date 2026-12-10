@@ -99,3 +99,4 @@ Reliability analysis of simulation scoring reported in Results (Table 3), based 
 - [The 12-item BLS observation checklist showed high interrater reliability (ICC = 0.83)](bls-checklist-icc-083.md) — a narrower finding that bears on this claim
 - [The Liverpool Communication Skills Assessment Scale showed high internal consistency (α = 0.83) when completed by simulated patients and faculty across four OSCE stations](lcsas-reliability-local-context.md) — related
 - [Acceptable reliability of single-encounter work-based assessment instruments can be achieved with a sample of 10 encounters, but assessor sampling matters](mini-cex-reliability-ten-encounters-assessor-sampling.md) — related
+- [Blinded dual assessment of shoulder examination performance showed strong inter-rater agreement (κ = .839)](strong-inter-rater-reliability-blinded-shoulder-assessment.md) — a narrower finding that bears on this claim

@@ -47,6 +47,7 @@ Given teachers' unique predictive power, the article recommends "more comprehens
 
 - [Tailor SEL assessment and intervention programmes to the cultural context of Arab communities in Israel](culturally-tailored-sel-arab-communities.md)
 - [Design training videos that utilize experts' ways of seeing and thinking to develop novices' professional vision](expert-viewpoint-training-videos-professional-vision.md)
+- [Support SEL formative-assessment toolkits with teacher training beyond 20 hours and 360-degree evaluation](sel-toolkit-extended-teacher-training-360-evaluation.md)
 
 ## Examples
 -

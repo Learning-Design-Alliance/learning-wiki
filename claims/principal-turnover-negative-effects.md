@@ -54,3 +54,4 @@ The playbook's research summary on turnover states that "Principal turnover ofte
 - [Principals' instructional leadership practices are linked to improved student outcomes, largely through their support for teachers](instructional-leadership-linked-student-outcomes.md) — related
 - [Positive school climate, which principals shape, improves attendance, behavior, graduation, and achievement and buffers poverty effects](positive-school-climate-improves-attendance-achievement.md) — related
 - No study of principal burnout employed a causal framework or linked burnout to actual turnover — related
+- [Low staff turnover and a supportive, open school culture support sustainability of educational innovations](staff-turnover-school-culture-sustainability.md) — related

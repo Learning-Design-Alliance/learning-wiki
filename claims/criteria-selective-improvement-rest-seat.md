@@ -54,3 +54,4 @@ Mixed-effects models of the six component scores in the same 80-student study sh
 - [No significant group differences emerge in cavity outline, floor, internal line angles, marginal ridge, retention form, or cavity width after short-term simulation training](no-differences-other-cavity-parameters.md) — related
 - [Accuracy of incision length rose significantly from before to after training, but accuracy of angle did not, in one single-group pre-post study](length-accuracy-improved-angle-not.md) — related
 - [A 30-minute sandwich-mode MLE simulation course significantly improved mean incision length, angle and distance parameters across 82 perinatal care providers](mle-simulation-improves-three-parameters.md) — related
+- [CPSES assessment revealed significant improvements in multiple cavity preparation dimensions for the social media–assisted group compared with the control group](cpses-dimension-improvements-wechat-cbl.md) — related

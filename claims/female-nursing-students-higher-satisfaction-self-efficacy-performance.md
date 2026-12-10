@@ -65,3 +65,5 @@ Independent samples t-test comparing male (n=73) and female (n=90) nursing stude
 - [Male physicians report higher achalasia knowledge and diagnostic recognition, while female physicians report more self-perceived deficiencies](gender-differences-achalasia-knowledge-turkiye.md) — reports the opposite
 - [Male and female learners do not differ in their enjoyment or anxiety within technology-based learning settings](tble-gender-null-enjoyment-anxiety.md) — related
 - [Gender, interest in nursing, satisfaction and learning difficulties were associated with metacognition alongside the intervention](demographic-factors-metacognition-nursing.md) — related
+- [Male residents reported larger hands-on skill self-efficacy gains than female residents across all three stations](gender-difference-se-gains-hands-on-stations.md) — related
+- [Male residents reported larger self-efficacy gains than female residents for professionalism and general knowledge](gender-difference-se-gains-knowledge-assessment.md) — related

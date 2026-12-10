@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 220 claims (171 show a difference, 33 mixed, 16 no difference) · 186 studies (65 causal, 31 review, 27 qualitative, 22 associational, 20 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 22 of 186 report an effect size · 220 claims rest on one study
+> **Evidence** · 221 claims (171 show a difference, 33 mixed, 17 no difference) · 187 studies (66 causal, 31 review, 27 qualitative, 22 associational, 20 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 22 of 187 report an effect size · 221 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -276,6 +276,7 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [Team size affects social-skill development: students working in groups of four improved self-assertion skills the most](../claims/team-size-four-favors-self-assertion.md) [+M] — measured as an outcome of the instruction studied
 - [Working in stable formal groups versus changing informal groups shows no significant difference in social-skill development](../claims/formal-informal-grouping-no-effect.md) [-M] — measured as an outcome of the instruction studied
 - [The vocabulary wiki failed to enhance collaborative learning, with the collaboration axis significantly below standard](../claims/wiki-vocabulary-collaboration-low.md) [-M] — measured as an outcome of the instruction studied
+- [No differences in Clinical Teamwork Scale (CTS) scores between the first and last simulation sessions](../claims/no-teamwork-change-clinical-teamwork-scale.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

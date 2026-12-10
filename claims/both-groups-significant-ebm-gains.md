@@ -71,3 +71,4 @@ Paired t-tests within each group showed significant pre-to-post gains. In the in
 - [Both e-learning and lecture-based EBM courses improve basic EBM knowledge from pre- to post-course](both-formats-improve-ebm-knowledge-post-course.md) — related
 - [Both computer-based and lecture-based EBM sessions significantly improve postgraduate knowledge scores immediately after teaching](both-formats-improve-ebm-knowledge-scores.md) — related
 - [Playing the KOP serious game increased primary-outcome knowledge more in the intervention group than in the control group (adjusted contrast P<.001, η²=0.235)](kop-knowledge-gain-cluster-rct.md) — related
+- [Both the control and experimental groups showed statistically significant pre-to-post gains in clinical learning scores](both-groups-pre-post-learning-gains.md) — possibly the same claim (merge candidate)

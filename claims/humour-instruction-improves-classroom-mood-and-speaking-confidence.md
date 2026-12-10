@@ -48,3 +48,4 @@ This is the authors' observational interpretation of the experimental group's cl
 - [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) — related
 - [Interviewed students reported reduced anxiety, more active participation, and improved listening and oral skills under CL](cl-interviews-anxiety-participation.md) — related
 - [Teaching English grammar with humorous activities produced more correct quiz answers than traditional instruction in a small classroom experiment](humour-teaching-improves-grammar-quiz-results.md) — related
+- [The authors interpret Duolingo users' confident speaking as reflecting reduced anxiety from becoming accustomed to speaking English with natives](duolingo-anxiety-reduction-confidence.md) — related

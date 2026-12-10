@@ -54,3 +54,4 @@ Wilcoxon comparison of ten-step checklist scores for the same learners at the in
 - [Self-reported procedural confidence rises immediately after SBML then declines without returning fully to baseline](procedural-confidence-rise-then-decline.md) — related
 - [LP simulation training significantly improves fifth-year medical students' self-assessed theoretical knowledge and confidence in performing LP](lp-simulation-improves-knowledge-confidence.md) — related
 - [Procedural skill performance declines significantly from immediately after simulation to 3 months after training](skill-decay-3-months-after-simulation.md) — reports the opposite
+- [Medical technical skills did not improve significantly overall; only the provision of drugs improved statistically significantly](technical-skills-only-drug-provision-improved.md) — reports the opposite

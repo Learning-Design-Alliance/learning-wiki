@@ -72,3 +72,4 @@ MANOVA on standard score gains by free school meal status in the same trial was 
 - [The null effect of chess instruction held across pre-specified sub-groups (gender, FSM eligibility) and across the attainment distribution](chess-effect-null-across-subgroups-and-distribution.md) — related
 - [Mathematics Mastery showed a similar small non-significant effect for FSM-eligible pupils (+0.07)](maths-mastery-secondary-fsm-subgroup-effect.md) — related
 - [Hispanic children scored significantly lower than non-Hispanic children on post-intervention 12-skills, while boys and girls were not differentially impacted](all4kids-ethnicity-gap-no-sex-difference.md) — related
+- [No evidence that gender, free school meal eligibility, or predominant language moderate the effect of implementation support on children's mathematics outcomes](safmeds-outcome-no-demographic-moderation.md) — related

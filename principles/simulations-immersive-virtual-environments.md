@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 592 claims (379 for, 188 mixed, 25 against) · 384 studies (174 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 66 of 384 report an effect size · 586 claims rest on one study
+> **Evidence** · 595 claims (381 for, 189 mixed, 25 against) · 387 studies (177 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 66 of 387 report an effect size · 589 claims rest on one study
 
 ## Conditional relationship
 
@@ -590,6 +590,9 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Participants rate HFS debriefing as providing significantly better feedback than the VR module](../claims/hfs-feedback-better-than-vr.md) [~W] — attached 2026-12-02 from Katz D et al. (2020), which proposed "Use VR as an ACLS refresher or screening tool and reserve HFS for learners needing in-depth remediation".
 - [Groups whose education included HFS showed higher total performance scores than the vSim-only group in pediatric asthma care](../claims/hfs-groups-higher-performance-than-vsim-only.md) [+W] — attached 2026-12-04 from Kang et al. (2020), which proposed "Use vSim for repetitive self-practice before high-fidelity simulation rather than applying HFS alone".
 - [Participants experienced technical problems, limited time, and health problems during immersive virtual reality environments](../claims/immersive-vr-problems-technical-time-health.md) [~W] — attached 2026-12-10 from Muhterem Akgün et al. (2022), which proposed "Use immersive virtual reality environments more in learning environments, taking precautions against health and technical problems beforehand".
+- [After the intervention, the game-based virtual reality phone application group had higher mean compliance scores across all standard precautions domains than the traditional laboratory class group.](../claims/game-based-vr-app-higher-posttest-compliance-standard-precautions.md) [+W] — attached 2026-12-10 from AL-Mugheed K et al. (2022), which proposed "Integrate online education and game-based virtual reality phone applications into nursing education on standard precautions"; tests this page's relationship.
+- [Knowledge acquisition (pre-to-post test improvement) was statistically equivalent between the low-fidelity and high-fidelity simulation groups](../claims/knowledge-acquisition-equivalence-simulation-modalities.md) [~W] — attached 2026-12-10 from Offenbacher J et al. (2022), which proposed "Offer low-fidelity simulation where high-fidelity resources are unavailable, because medical knowledge outcomes are equivalent".
+- [Overall Gram stain skills improved significantly from baseline after VUMIE™ but not after the wetlab alone](../claims/gram-stain-skills-wetlab-nonsignificant-vumie-significant.md) [+W] — attached 2026-12-10 from Baumann-Birkbeck L et al. (2021), which proposed "Use virtual simulation to enable deliberate practice and mastery learning through repeatable activities".
 
 ## Objective and learner-valued goal
 

@@ -48,6 +48,7 @@ The review describes combining online lectures with virtual role-play or simulat
 - [Combine an in-person didactic lecture, a virtual simulation experience, and a debrief to teach students to respond to racism](didactic-plus-virtual-simulation-debrief-anti-racism.md)
 - [Add a four-stage experiential learning session two weeks after volunteer training to sustain motivation and boost activity involvement](post-training-experiential-session-strategy.md)
 - [Pair each take-home simulation kit with an online module and virtual debriefing with senior residents and attendings](kit-online-module-virtual-debrief-strategy.md)
+- [VIP train-the-trainer: a webinar followed by small-group video-call skills practice with supplies shipped to participants' homes](vip-webinar-plus-shipped-supplies-train-the-trainer.md)
 
 ## Examples
 -

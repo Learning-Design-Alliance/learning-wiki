@@ -13,7 +13,7 @@ generated:
 # Interest
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 331 claims (241 show a difference, 51 mixed, 39 no difference) · 231 studies (98 causal, 64 associational, 23 review, 21 design, 12 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 56 of 231 report an effect size · 325 claims rest on one study
+> **Evidence** · 337 claims (243 show a difference, 53 mixed, 41 no difference) · 232 studies (99 causal, 64 associational, 23 review, 21 design, 12 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 56 of 232 report an effect size · 331 claims rest on one study
 
 ## Description
 Interest is a learner's attraction to a topic. Research separates individual interest, a lasting disposition a learner brings, from situational interest, which material or activity sparks in the moment and which can grow into individual interest over time. Interest is measured by self-report, choice and persistence. It predicts attention, depth of processing and course choice, it moderates the effect of materials (seductive details catch interest without helping learning), and it is an outcome of designs that show relevance or give learners choice. It is a narrower case of [motivation](motivation.md).
@@ -376,6 +376,12 @@ Interest is a learner's attraction to a topic. Research separates individual int
 - [Curiosity ratings linearly increase anticipatory activity in the nucleus accumbens and SN/VTA](../claims/curiosity-linearly-increases-accumbens-snvta-activity.md) [+M] — learners who differ on it differ in outcomes
 - [Curiosity-driven recall benefits for trivia answers persist over a one-day retention interval](../claims/curiosity-memory-benefits-persist-one-day.md) [+M] — learners who differ on it differ in outcomes
 - [Faces encoded during states of high curiosity are recognized better than faces encoded during low-curiosity states](../claims/curiosity-state-improves-incidental-face-recognition.md) [+M] — learners who differ on it differ in outcomes
+- [Brief written utility-value reflections tended to improve situational interest in introductory animal science students](../claims/uvr-tended-improve-situational-interest.md) [+M] — measured as an outcome of the instruction studied
+- [Individual interest remained stable from pretest to posttest across the semester](../claims/individual-interest-stable-pre-to-post.md) [-M] — measured as an outcome of the instruction studied
+- [Neither interest variables nor the intervention predicted course performance in the introductory animal science course](../claims/no-interest-intervention-effect-on-course-performance.md) [-M] — learners who differ on it differ in outcomes
+- [Pretest individual interest positively predicted situational interest while early course performance did not](../claims/pretest-individual-interest-predicts-situational-interest.md) [+M] — learners who differ on it differ in outcomes
+- [The intervention effect interacted with pretest individual interest but not with experimental period](../claims/uvr-by-pretest-interest-interaction-tendency.md) [~M] — an instructional effect differs with it
+- [Utility-value reflections improved situational interest only for students with low pretest individual interest](../claims/uvr-gains-limited-to-low-pretest-interest.md) [~M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]

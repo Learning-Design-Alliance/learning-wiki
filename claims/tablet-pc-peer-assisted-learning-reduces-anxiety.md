@@ -93,3 +93,4 @@ The review reports Chen's (2013) examination of Tablet PC use for informal Engli
 - [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](pbl-improves-efl-language-skills.md) — related
 - [Technology affordances such as synchronous discussion, video assessment, and mobile or blog support enhance peer feedback outcomes](technology-affordances-enhance-peer-feedback-outcomes.md) — related
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — related
+- [The authors interpret Duolingo users' confident speaking as reflecting reduced anxiety from becoming accustomed to speaking English with natives](duolingo-anxiety-reduction-confidence.md) — related

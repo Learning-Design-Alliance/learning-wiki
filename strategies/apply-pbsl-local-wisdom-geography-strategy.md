@@ -50,6 +50,7 @@ The article recommends that "teachers, lecturers and practitioners of geography 
 - [Lecturers apply collaborative, innovative, local wisdom-based learning models to develop students' 21st century skills](apply-collaborative-local-wisdom-models-strategy.md)
 - [Geography teachers should use the earthcomm learning model to internalize environmental awareness](recommend-geography-teachers-use-earthcomm.md)
 - [Use the Research-Based Geography Learning Model (PGBR) to direct learning syntax toward scientific article writing](pgbr-research-based-geography-learning-strategy.md)
+- [Prepare an LMS-based version of the PBL with local wisdom model so students can access learning anywhere](pbl-local-wisdom-lms-remote-access-strategy.md)
 
 ## Examples
 -

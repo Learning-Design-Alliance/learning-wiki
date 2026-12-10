@@ -81,3 +81,4 @@ Quasi-experimental baseline check comparing the two intact classes on previous-s
 - [No statistically significant difference existed between the blended and control groups on the pretest (p=0.7)](no-pretest-difference-dermatology-groups.md) — related
 - [The intervention's benefit on composite scores was consistent across baseline classes two, three and four](stripes-effect-consistent-across-classes.md) — related
 - [Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test](inochemlaw-pretest-equivalence.md) — related
+- [The CBAET and waitlist control groups showed no significant baseline differences in test construction skills or in demographic composition](cbaet-groups-baseline-equivalence.md) — related

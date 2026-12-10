@@ -49,3 +49,4 @@ Descriptive analysis of the 10-question Kahoot! quiz (n = 116); mean correct ans
 - [U.S. pediatric cardiologists answered most knowledge questions about Chagas cardiac presentations incorrectly](pediatric-cardiologists-chagas-knowledge-gaps.md) — related
 - [Greek technology-oriented undergraduates show low correct-response rates on most radiation and nuclear knowledge questions](greek-students-low-radiation-knowledge.md) — related
 - [Knowledge gaps concentrate in technically demanding veneer topics: preparation classification (45.5%) and cement thickness effects on shade selection (28.4%)](knowledge-gaps-technical-veneer-topics.md) — related
+- [Percentages of right answers on content Kahoots were significantly higher after students viewed the video tutorials, with the lowest item rising above 60%](kahoot-item-accuracy-improvement-after-videos.md) — related

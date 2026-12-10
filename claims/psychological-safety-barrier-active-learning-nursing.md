@@ -76,3 +76,4 @@ Student focus group data (Theme 3, Subtheme 3.1.3). Participants reported fear o
 - [User experience is a major intervening condition: positive experiences increase GenAI usage while poor experiences decrease it](user-experience-intervening-condition-genai-usage.md) — related
 - [Students in the physics-agreement class described conditions of psychological safety supporting continuous, collective learning](physics-agreement-psychological-safety.md) — related
 - [PhD candidates reported strongly negative emotional reactions such as distress when receiving critical feedback](emotional-responses-critical-feedback-phd-candidates.md) — related
+- [Experimental-group students reported that error analysis-based learning reduced their fear of making errors and improved their attitudes toward learning mathematics](error-analysis-reduced-error-fear.md) — related

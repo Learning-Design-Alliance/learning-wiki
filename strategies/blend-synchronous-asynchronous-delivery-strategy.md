@@ -51,6 +51,7 @@ Based on the finding that about half of students preferred a combination of deli
 - [Blend asynchronous and synchronous sessions with technical support and virtual simulations when delivering flipped classrooms remotely](blend-async-sync-tech-support-virtual-simulations-remote-flipped.md)
 - [Examine learners' attitudes toward CALL and blend synchronous with face-to-face speaking tasks](examine-call-attitudes-blend-synchronous-face-to-face.md)
 - [Blended Learning](blended_learning.md)
+- [Implement PBL through e-learning with asynchronous preparation, synchronous discussion, and monitored group work](pbl-elearning-async-sync-implementation-strategy.md)
 
 ## Examples
 -

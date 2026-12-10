@@ -58,3 +58,4 @@ A study of 21 emergency care professionals, which its authors call quasi-experim
 - [Near-peer-led and instructor-led documentation workshops produced equivalent H&P and OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
 - [The advantage of the 4C/ID-based environment over conventional instruction was much larger on learning transfer than on knowledge reproduction](4cid-transfer-advantage-exceeds-reproduction-advantage.md) — related
 - [A companion quasi-experimental study attributed greater performance and lower perceived mental effort to the 4C/ID digital environment, especially on transfer](melo-miranda-2015-efficiency-findings-attributed.md) — related
+- [Case-based small-group emergency education with practical training increased care workers' emergency performance more than lecture-based education](cbl-program-increased-emergency-performance.md) — related

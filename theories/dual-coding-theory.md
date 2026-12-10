@@ -13,7 +13,7 @@ generated:
 # Dual Coding Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 31 claims (28 for, 3 mixed) · 25 studies (16 causal, 5 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 2 of 25 report an effect size · 31 claims rest on one study
+> **Evidence** · 32 claims (28 for, 3 mixed, 1 against) · 26 studies (17 causal, 5 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 3 of 26 report an effect size · 32 claims rest on one study
 
 ## Description
 Dual Coding Theory proposes that verbal and nonverbal information can be processed in partly distinct but connected representational systems. Learning can improve when instruction coordinates language with meaningful imagery or other visual representation.
@@ -57,6 +57,7 @@ Dual Coding Theory proposes that verbal and nonverbal information can be process
 - [Visual causal model (dual-mode) presentations yield larger immediate knowledge gains than auditory-only presentations of GAD explanations](../claims/visual-causal-models-improve-immediate-gad-learning.md) [+W] — attached 2026-11-10 from Kim et al. (2013), which proposed "Multimodal theory and visual causal models as a framework for clinical explanation"; tests this page's relationship.
 - [Picto-textual glosses beat pictorial glosses, which beat textual glosses, with all three pairwise differences significant](../claims/picto-textual-pictorial-textual-gloss-ordering.md) [+W] — attached 2026-12-01 from Babaie Shalmani et al. (2010), which proposed "Paivio's Dual Coding Theory as the article's explanatory account for picto-textual gloss effects"; tests this page's relationship.
 - [Gestures accompanying speech have a moderate, beneficial effect on comprehension of verbal information, whether produced or observed by a learner.](../claims/gesture-accompanying-speech-moderately-improves-comprehension.md) [+W] — attached 2026-12-01 from Dargue et al. (2019), which proposed "Gesture-as-external-support-to-speech account of verbal comprehension"; tests this page's relationship.
+- [Multimodal input showed no significant advantage over monomodal input on the immediate vocabulary meaning post-test](../claims/multimodal-no-advantage-immediate-vocabulary-posttest.md) [-W] — attached 2026-12-10 from Li W et al. (2022), which proposed "Dual coding theory account: multimodal input supplies two retrieving cues via separate verbal and visual representation systems".
 
 ## Related Theories
 

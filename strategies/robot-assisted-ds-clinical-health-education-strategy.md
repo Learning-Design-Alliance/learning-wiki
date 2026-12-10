@@ -49,6 +49,7 @@ The article recommends that educators and researchers use robot-assisted digital
 ## Related Strategies
 
 - [Share health education content across robots via a shared platform and collect materials in advance to reduce preparation burden](shared-robot-platform-content-collection-strategy.md)
+- [Train rural sociologists, counselors, language and communication experts, child educators, and public-health professionals in EDSI procedures](train-professionals-edsi-procedures.md)
 
 ## Examples
 -

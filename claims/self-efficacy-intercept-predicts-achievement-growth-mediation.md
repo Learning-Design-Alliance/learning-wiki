@@ -66,3 +66,4 @@ Indirect-effect decomposition in the math model (Question 3), significant at the
 - [Initial language competence negatively predicted language progress on both the OPT and the self-assessment scale](initial-competence-negative-predictor-progress.md) — related
 - [Within-language predictions are stronger than between-language predictions for ELL literacy skills](within-language-predictions-stronger.md) — related
 - [Perceived usefulness of feedback was unexpectedly unrelated to self-efficacy and to achievement](usefulness-unrelated-to-self-efficacy-and-achievement.md) — related
+- [Reading self-efficacy shows the strongest positive covariate relation, and disability, low SES, and ELL status large negative relations, with NAEP reading comprehension scores](naep2017-self-efficacy-and-status-covariate-relations.md) — related

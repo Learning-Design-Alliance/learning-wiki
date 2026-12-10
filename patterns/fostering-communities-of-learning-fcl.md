@@ -21,7 +21,7 @@ sources:
 # Fostering Communities of Learning (FCL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 49 claims (32 for, 16 mixed, 1 against) · 56 studies (20 causal, 13 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 13 of 56 report an effect size · 37 claims rest on one study
+> **Evidence** · 50 claims (32 for, 17 mixed, 1 against) · 57 studies (21 causal, 13 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 13 of 57 report an effect size · 38 claims rest on one study
 
 ## Description and scope
 
@@ -129,6 +129,7 @@ Read against the model on 2026-10-19. Of the eleven claims listed here then, ten
 - [Jigsaw-plus-SRL instruction improves nursing students' learning engagement, especially vitality and dedication, but not concentration](../claims/jigsaw-srl-raises-learning-engagement.md) [+M] — attached 2026-11-06 from Chen Yiwen et al. (2025), which proposed "Three-phase jigsaw-SRL instructional cycle: forethought, performance, self-reflection".
 - [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no baseline difference between groups](../claims/jigsaw-tutorial-academic-motivation-postintervention.md) [+M] — attached 2026-11-06 from Haider Ambreen Khurshid et al. (2025), which proposed "Use the jigsaw method in settings with restricted faculty and resources because it requires fewer facilitators than tutorials".
 - [Most undergraduate dental students in the jigsaw group reported that the method enhanced their understanding, provided adequate discussion time, and allowed effective contribution](../claims/jigsaw-student-feedback-dental.md) [+M] — attached 2026-11-06 from Haider Ambreen Khurshid et al. (2025), which proposed "Use the jigsaw method in settings with restricted faculty and resources because it requires fewer facilitators than tutorials".
+- [A jigsaw and digitally supported task program produced significant pre-to-post increases in all measured psychological and motivational variables](../claims/jigsaw-digital-program-prepost-psychological-gains.md) [~W] — attached 2026-12-10 from Vaquero-Cristóbal et al. (2021), which proposed "Jigsaw technique with digitally supported tasks: a phased cooperative procedure for university subjects".
 
 ## Illustrative design instance and observation record
 

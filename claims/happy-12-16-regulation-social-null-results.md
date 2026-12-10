@@ -68,3 +68,4 @@ Quasi-experimental GLM analysis of the QDE-SEC total score in 903 students; Tabl
 - [The Happy 12–16 gamified program significantly improved emotional awareness in experimental versus control students](happy-12-16-emotional-awareness-gains.md) — related
 - [The article claims constant use of the interactive tool enhances student motivation and the learning process](happy-12-16-motivation-learning-claim.md) — related
 - [PATHS showed no statistically significant primary effects on child-rated SSIS social skills or teacher-rated pro-social behavior](paths-no-primary-effects-child-rated-sec.md) — related
+- [No statistically significant improvement in total socio-emotional competence after the L2B intervention](l2b-no-total-sec-improvement.md) — related

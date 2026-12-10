@@ -51,3 +51,5 @@ In the same 32-intern single-group study, junctional skill scores (max 12) rose 
 - Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — related
 - [Social skills scores did not change from post-test to follow-up in the experimental group, with no statistically significant post-to-follow-up differences](social-skills-gains-maintained-follow-up.md) — related
 - [Clinical Application scores increased from Post-test to one-month Follow-up in all three groups](application-scores-increased-at-follow-up.md) — related
+- [Successful tourniquet application among high school teachers rose from 68% before to 96% after VIP skills training](vip-training-tourniquet-success-68-to-96-percent.md) — related
+- [Mean tourniquet application time decreased from 42 seconds to 29 seconds after VIP training](vip-training-tourniquet-time-decrease.md) — related

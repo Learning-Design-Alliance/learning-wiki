@@ -57,3 +57,4 @@ Null result on the inhibitory-control measure in the RCT: both groups improved w
 - [Baseline social competence and executive functioning moderated treatment effects, with lower-baseline KC children showing larger social competence gains](kc-baseline-functioning-moderates-gains.md) — related
 - [Control-group children became more selfish over time on a sharing task while the Kindness Curriculum group did not](kc-sharing-task-control-more-selfish.md) — related
 - [All five executive function measures improved significantly from pre-test to post-test across conditions, with small effect sizes except a medium one for inhibitory control](ef-measures-improved-pre-post-all-conditions.md) — related
+- [Executive functions improved from pretest to posttest in all conditions, with no greater improvement under ExeFun-Mat than under the control conditions](ef-gains-all-conditions-no-exefun-mat-advantage.md) — related

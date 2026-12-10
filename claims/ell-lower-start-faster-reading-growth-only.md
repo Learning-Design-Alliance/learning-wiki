@@ -80,3 +80,4 @@ Self-efficacy growth results from the same SEMs (Question 2, Figure 3). The arti
 - [Daily exposure to a non-English language is associated with higher Calculation and Math Fluency scores, with early gaps narrowing by around Grade 4](non-english-exposure-math-fluency-calculation.md) — related
 - [Leb Lango learners started lower but improved faster week-to-week than English and Hybrid learners on practice tasks and weekly tests](local-language-faster-learning-trajectories.md) — related
 - [Within-language predictions are stronger than between-language predictions for ELL literacy skills](within-language-predictions-stronger.md) — related
+- [Reading self-efficacy shows the strongest positive covariate relation, and disability, low SES, and ELL status large negative relations, with NAEP reading comprehension scores](naep2017-self-efficacy-and-status-covariate-relations.md) — related

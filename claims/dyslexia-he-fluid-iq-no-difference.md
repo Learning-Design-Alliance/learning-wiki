@@ -63,3 +63,4 @@ KAIT crystallized-intelligence results (Definitions, Famous People subtests) com
 - [Cognitive subdomains differ in association strength with SiN perception, from r = .18 (crystallized IQ, nonsignificant) to r = .39 (processing speed)](subdomain-associations-range-18-39.md) — related
 - [Fluid abilities (Gf) significantly predicted the rate of learning, whereas crystallized abilities (Gc) significantly predicted final learning performance in a one-week instructional process](gf-rate-gc-final-level-learning.md) — related
 - [Fluid intelligence predicts paired-associate word learning, but crystallized intelligence does not once associative thinking is controlled](fluid-not-crystallized-intelligence-predicts-word-learning.md) — related
+- [Reading-speed improvement after ICT was not associated with IQ in children with dyslexia](ict-exp1-iq-speed-increase-null.md) — related

@@ -47,3 +47,4 @@ Post-course standardized vocabulary and grammar tests of the senior experimental
 ## Related Claims
 - [Older adults engaged in foreign language learning report higher subjective wellbeing and happiness than both younger adult language learners and seniors without language courses](fll-improves-senior-subjective-wellbeing.md) — related
 - [Senior learners attribute their satisfaction with foreign language learning to social contacts, a new activity, younger tutors, and a new environment](open-ended-reasons-senior-fll-satisfaction.md) — related
+- [Older adults attending foreign language courses report high positive emotional and social well-being outcomes from FLL](fll-high-wellbeing-outcomes-seniors.md) — related

@@ -1,0 +1,70 @@
+---
+type: claim
+title: "Authors' observations during implementation indicated each PjBFC syntax supported critical thinking development in the MPPG course"
+description: "Authors' observations during implementation indicated each PjBFC syntax supported critical thinking development in the MPPG course"
+id: cl-pjbfc-syntax-observations-ct
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-10
+evidence_strength: weak
+newest_evidence: 2022
+sources:
+  - id: listiqowati-2022
+    resource: "https://doi.org/10.29333/iji.2022.15346a"
+    title: "Listiqowati, I., Budijanto., Sumarmi., & Ruja, I. N. (2022). The impact of project-based flipped classroom (PjBFC) on critical thinking skills. International Journal of Instruction, 15(3), 853-868. https://doi.org/10.29333/iji.2022.15346a"
+    author: "Listiqowati, I., Budijanto., Sumarmi., & Ruja, I. N."
+    q: 1
+    i: "?"
+    kind: causal
+    rigour: 2
+  - id: listiqowati-2022-2
+    resource: "https://doi.org/10.29333/iji.2022.15346a"
+    title: "Listiqowati, I., Budijanto., Sumarmi., & Ruja, I. N. (2022). The impact of project-based flipped classroom (PjBFC) on critical thinking skills. International Journal of Instruction, 15(3), 853-868. https://doi.org/10.29333/iji.2022.15346a"
+    author: "Listiqowati, I., Budijanto., Sumarmi., & Ruja, I. N."
+    q: 1
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# Authors' observations during implementation indicated each PjBFC syntax supported critical thinking development in the MPPG course
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q1`
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q1 i?` Observation of the pre-class syntax indicated increased motivation and student independence. [→ Listiqowati 2022](#listiqowati-2022)
+`q1 i?` Based on observations across the syntaxes, the authors concluded the PjBFC model can develop critical thinking in the MPPG course. [→ Listiqowati 2022 (2)](#listiqowati-2022-2)
+
+## Evidence
+
+### Listiqowati 2022
+
+Listiqowati, I., Budijanto., Sumarmi., & Ruja, I. N. (2022). The impact of project-based flipped classroom (PjBFC) on critical thinking skills. International Journal of Instruction, 15(3), 853-868. https://doi.org/10.29333/iji.2022.15346a
+
+`q1 · i?` · `causal · r2`
+
+Authors' observational report from implementing PjBFC in the MPPG course; the pre-class syntax was judged to "increase motivation, student independence, and preparing for synchronous classes". No quantitative measure accompanies this observation.
+
+> "in pre-class syntax, the implementation could increase motivation, student independence, and preparing for synchronous classes"
+
+### Listiqowati 2022 (2)
+
+Listiqowati, I., Budijanto., Sumarmi., & Ruja, I. N. (2022). The impact of project-based flipped classroom (PjBFC) on critical thinking skills. International Journal of Instruction, 15(3), 853-868. https://doi.org/10.29333/iji.2022.15346a
+
+`q1 · i?` · `causal · r1`
+
+Authors' interpretive conclusion drawn from observations of each PjBFC syntax during the online implementation, "based on these observations", not from a statistical test of syntax-level effects.
+
+> "Therefore, based on these observations, the PjBFC model in the MPPG course can develop critical thinking."
+
+## Discussion
+
+
+## Related Claims
+- [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
+- [Post-test critical thinking qualifications reached the top categories far more often in the PjBFC group than in the PjBL group](cl-pjbfc-posttest-top-qualification-distribution.md) — related
+- [Observed implementation of the model was practical: learning-activity elements averaged in the good category and 85.7% of students responded positively](cmtl-model-practicality-observations.md) — related
+- [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related

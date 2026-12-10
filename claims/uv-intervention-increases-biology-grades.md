@@ -51,3 +51,4 @@ Randomized double-blind experiment with 577 students in three sections of introd
 - [Timing of a single UV essay is moderated by prior performance: early UV essays help low performers, late UV essays help high performers](uv-timing-moderated-by-prior-gpa.md) — related
 - [A utility-value writing intervention reduced the FG-URM achievement gap in biology course grades by 61% via a significant three-way UV × URM × FG interaction](uv-intervention-cuts-fg-urm-grade-gap-61-percent.md) — a narrower finding that bears on this claim
 - [The utility-value intervention produced a small significant improvement in course grade for all students on average (d = 0.06)](uv-intervention-small-main-effect-course-grade.md) — possibly the same claim (merge candidate)
+- [Brief written utility-value reflections tended to improve situational interest in introductory animal science students](uvr-tended-improve-situational-interest.md) — related

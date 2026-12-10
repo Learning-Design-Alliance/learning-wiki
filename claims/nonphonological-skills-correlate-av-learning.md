@@ -52,3 +52,4 @@ Correlational analyses of time-taken-to-learn against cognitive measures (Figure
 - [Children with dyslexia performed lower than both control groups on reading, reading-related and cognitive skills except nonverbal reasoning and syntactic comprehension](dd-lower-cognitive-reading-profile.md) — related
 - [Phonological awareness does not correlate with non-linguistic audio-visual learning in any group of children](phonological-awareness-not-correlated-av-learning.md) — related
 - [Children with developmental dyslexia reach lower asymptotic accuracy in non-linguistic audio-visual associative learning than age-matched and reading-matched typically-developing peers](dd-lower-asymptotic-accuracy-nonlinguistic-av-learning.md) — related
+- [Non-linguistic cognitive training could be expected to boost language learning and linguistic skills](cognitive-training-could-boost-language-learning.md) — related

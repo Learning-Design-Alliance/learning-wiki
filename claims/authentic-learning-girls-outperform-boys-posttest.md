@@ -80,3 +80,4 @@ Mixed between-within ANOVA on experimental-group scores with time and gender as 
 - [Learning achievement under CGBI does not differ significantly between boys and girls](no-gender-achievement-difference-cgbi.md) — related
 - [Gender effect is not statistically significant in Social Studies achievement in this study](gender-effect-not-significant-social-studies.md) — related
 - [Gender effects were limited: girls scored higher on comprehension and intelligence pre-tests, but boys made greater comprehension gains](gender-effects-limited-comprehension-gains.md) — related
+- [Boys had a higher mean inquiry-skill gain than girls, a statistically significant difference without practical importance (η2 = 0.004)](gender-gap-inquiry-gain-without-practical-importance.md) — related

@@ -51,3 +51,4 @@ Descriptive results from the stratified random sample of 289 KSU medical student
 - [Low physical activity and psychological distress are highly prevalent among Saudi physical therapy students](high-prevalence-low-activity-distress-saudi-pt-students.md) — related
 - [During the COVID-19 pandemic, most surveyed Chinese medical postgraduates had no or mild anxiety or depression symptoms and none had severe depression](covid19-medical-postgraduates-mild-mental-health-symptoms.md) — related
 - [High rates of academic stress, sleep disturbance, and depressive symptoms were reported: 79.6% poor sleep quality and 60.2% high depressive symptoms](high-prevalence-sleep-disturbance-depressive-symptoms.md) — related
+- [Canadian postsecondary students report high rates of mental health conditions, and chronic distress reduces students' capacity to learn](canadian-student-mental-health-prevalence-impairs-learning.md) — related

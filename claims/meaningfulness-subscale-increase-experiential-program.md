@@ -50,3 +50,4 @@ Wilcoxon signed-rank tests on SOC-13J subscales (comprehensibility, manageabilit
 - [Dementia knowledge increased after training in both groups, but at three months only the intervention group's knowledge gain remained significant](knowledge-gain-fades-in-control-group.md) — related
 - [Nursing students score higher on SOC meaningfulness than medical students; male students score higher on meaningfulness than female students](meaningfulness-subscale-group-differences.md) — related
 - [The experiential learning program improves patient health engagement at the immediate posttest, but the difference is no longer significant 3 months later](elt-ehealth-program-patient-engagement-mixed.md) — related
+- [MPOWER did not significantly change composite purpose, purpose meaningfulness, or purpose engagement](mpower-no-effect-composite-purpose-subscales.md) — related

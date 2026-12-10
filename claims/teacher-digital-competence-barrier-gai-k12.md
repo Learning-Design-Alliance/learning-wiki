@@ -54,3 +54,4 @@ Narrative review section attributing this finding to Alferez-Pastor (2023): teac
 - [Digital competence development is the most frequently reported advantage (76.1%) of digitally supported teacher education strategies](digital-competence-development-most-frequent-advantage.md) — related
 - Only 44% of teachers believe they have proper training to use ICT in teaching practice, and only 14.8% believe their peers are trained properly for the Escuela 2.0 program. — related
 - [Teachers' self-reported confidence in using digital tools (68%) exceeds their regular classroom integration of digital tools (45%)](teacher-confidence-integration-gap-digital-tools.md) — related
+- [TPACK-framed studies report teacher concerns, beliefs, attitudes and training effectiveness as factors, and curriculum, infrastructure and ineffective professional development as barriers, to ICT integration](tpack-studies-factors-barriers-ict-integration.md) — related

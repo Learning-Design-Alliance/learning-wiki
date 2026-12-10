@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 207 claims (123 show a difference, 41 mixed, 43 no difference) · 130 studies (45 associational, 42 causal, 20 review, 17 quant-synthesis, 5 theoretical, 1 design), `q1`–`q4` · 36 of 130 report an effect size · 202 claims rest on one study
+> **Evidence** · 208 claims (124 show a difference, 41 mixed, 43 no difference) · 131 studies (45 associational, 42 causal, 20 review, 17 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 36 of 131 report an effect size · 203 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -245,6 +245,7 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [All five executive function measures improved significantly from pre-test to post-test across conditions, with small effect sizes except a medium one for inhibitory control](../claims/ef-measures-improved-pre-post-all-conditions.md) [+M] — measured as an outcome of the instruction studied
 - [Child-led sociodramatic play improved children's inhibitory control more than Adult-led play, Free play, and a story-listening control group](../claims/child-led-play-inhibitory-control-gains.md) [+M] — measured as an outcome of the instruction studied
 - [No significant effects of play condition on children's gains in cognitive flexibility or working memory were registered](../claims/no-condition-effect-cognitive-flexibility-working-memory.md) [-W] — measured as an outcome of the instruction studied
+- [Executive functions and language acquisition and processing are closely interrelated](../claims/executive-functions-language-interrelated.md) [+W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

@@ -72,3 +72,4 @@ Program outcome data reported in the Outcomes section; retention is defined as s
 - [The Fisk-Vanderbilt master's-to-PhD bridge program, using a 30-minute interview instead of a GRE cutoff, achieved over 80% retention of women and minorities toward the PhD](fisk-vanderbilt-bridge-program-retention.md) — related
 - [APS Bridge Program retention of 92% compares favourably to the national physics average of 59%](aps-bridge-retention-92-percent.md) — related
 - [Bridge students earn competitive national fellowships at over twice the rate of traditional PhD-track students](bridge-students-fellowship-rate-double.md) — related
+- [The Journeys bridging program at Dawson College more than doubled retention to 75% for First Nations, Inuit, and Métis students](dawson-journeys-75-percent-retention.md) — related

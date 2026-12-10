@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 502 claims (319 show a difference, 127 mixed, 56 no difference) · 364 studies (144 associational, 112 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 96 of 364 report an effect size · 489 claims rest on one study
+> **Evidence** · 507 claims (321 show a difference, 130 mixed, 56 no difference) · 367 studies (144 associational, 115 causal, 46 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 96 of 367 report an effect size · 494 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -578,6 +578,11 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [Adult-led sociodramatic play improved motor persistence more than the control condition, while motor persistence declined in the Free play and Control groups](../claims/adult-led-play-motor-persistence-gains.md) [~W] — measured as an outcome of the instruction studied
 - [The hybrid TPSR–gamification program did not significantly improve intrinsic motivation, extrinsic motivation or amotivation](../claims/no-motivation-change-hybrid-tpsr-gamification.md) [-M] — measured as an outcome of the instruction studied
 - [The hypothesis test on the motivation factor rejected H0B, indicating motivation does not have the same effect on learning outcomes (FB = 11.315 > Ftable = 3.988)](../claims/motivation-factor-f-test-rejected-h0b.md) [+M] — learners who differ on it differ in outcomes
+- [Having choice (autonomy support) promotes self-reliance persistence but not help-seeking persistence in online problem-solving](../claims/choice-promotes-self-reliance-persistence-online.md) [~M] — measured as an outcome of the instruction studied
+- [Integrating explicit self-efficacy support with calculation strategy training improved math self-efficacy among low-performing children with initially low math self-efficacy (large effect size)](../claims/integrated-se-intervention-boosts-math-se-low-se-children.md) [~M] — measured as an outcome of the instruction studied
+- [Pretest individual interest positively predicted situational interest while early course performance did not](../claims/pretest-individual-interest-predicts-situational-interest.md) [+M] — learners who differ on it differ in outcomes
+- [The intervention effect interacted with pretest individual interest but not with experimental period](../claims/uvr-by-pretest-interest-interaction-tendency.md) [+M] — an instructional effect differs with it
+- [Utility-value reflections improved situational interest only for students with low pretest individual interest](../claims/uvr-gains-limited-to-low-pretest-interest.md) [~M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

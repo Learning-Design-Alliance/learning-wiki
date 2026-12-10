@@ -1,0 +1,53 @@
+---
+type: claim
+title: "A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning"
+description: "A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning"
+id: srl-problem-solving-metacognitive-effect
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-10
+evidence_strength: moderate
+newest_evidence: 2022
+sources:
+  - id: winarti-2022
+    resource: "https://doi.org/10.29333/iji.2022.1528a"
+    title: "Winarti., Ambaryani, S. E., & Putranta, H. (2022). Improving learners' metacognitive skills with self-regulated learning based problem-solving. International Journal of Instruction, 15(1), 139-154. https://doi.org/10.29333/iji.2022.1528a"
+    author: "Winarti., Ambaryani, S. E., & Putranta, H."
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` The post-test hypothesis test showed the problem-solving based SRL strategy influenced learners' metacognitive skills and learning outcomes. [→ Winarti. 2022](#winarti-2022)
+
+## Evidence
+
+### Winarti. 2022
+
+Winarti., Ambaryani, S. E., & Putranta, H. (2022). Improving learners' metacognitive skills with self-regulated learning based problem-solving. International Journal of Instruction, 15(1), 139-154. https://doi.org/10.29333/iji.2022.1528a
+
+`q2 · i?` · `causal · r1`
+
+Quasi-experimental study with a pre-test and post-test control group design at SMAN 5 Yogyakarta; the experimental class used problem-solving based SRL and the control class used Discovery Learning. The Mann-Whitney post-test comparison found "a higher Z-count score than the Z-table score (-3.677 > -1.96)" with two-tailed significance 0.001.
+
+> "The hypothesis test results of both groups' posttests obtained a higher Z-count score than the Z-table score (-3.677 > -1.96) with a sig score of 2-tailed, 0.001, lesser than 0.05."
+
+## Discussion
+
+
+## Related Claims
+- [Fifth graders receiving metacognitive instruction significantly outperformed control peers on post-test math word problem solving](metacognitive-instruction-fifth-grade-posttest-advantage.md) — a broader claim this one bears on
+- [Metacognitive teaching-learning produced higher MLTA post-test scores and N-gain than conventional teaching among medium-MPK students, but not among low-MPK students or the total sample](mtl-better-mlta-medium-mpk-only.md) — related
+- [Self-regulated learning ability significantly moderates Gen-AI's effect on HOT: high-SRL students show ES = 0.863 versus ES = 0.284 for low-SRL students](genai-srl-moderator.md) — related
+- [When SRL is measured at a coarse grain size (global self-regulation), students are relatively well able to report on their strategy use](coarse-grained-srl-self-reports-relatively-calibrated.md) — related
+- [Self-regulation based reading education significantly increases 5th graders' use of reading strategies relative to the current program](srl-reading-education-improves-reading-strategies.md) — a broader claim this one bears on
+- [Tenth-graders show few signs of global task awareness when selecting text fragments, rarely rereading or deeply processing task instructions](few-signs-global-task-awareness-selection.md) — related

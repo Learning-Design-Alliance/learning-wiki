@@ -63,3 +63,4 @@ Partial correlation analysis in the same 713-adolescent cross-sectional sample, 
 - [Poorer cognitive flexibility and working memory performance correlate moderately with poorer academic progress (r = −.33 to −.35)](ant-flexibility-working-memory-correlate-academic-progress.md) — reports the opposite
 - [Academic achievement was positively correlated with all three executive function domains in both boys and girls](executive-function-categories-higher-academic-grades.md) — reports the opposite
 - [Age effects on executive function–achievement relations are unclear or absent](executive-function-age-effect-unclear.md) — related
+- [Only a few executive functions correlated with math school results, with design fluency the sole significant posttest correlate in the experimental condition](few-ef-correlates-math-results-design-fluency-roma.md) — related

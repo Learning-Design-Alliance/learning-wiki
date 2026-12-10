@@ -49,3 +49,4 @@ Randomized 2×2 factorial trial (drip vs bolus, push vs pull) with 780 of 1,267 
 - [Long-term improvements did not differ by curriculum delivery strategy](hds-delivery-strategy-no-effect-long-term.md) — a narrower finding that bears on this claim
 - [Completing the 40-module e-curriculum significantly improved clinicians' confidence (53.8 to 64.3) and communication practices (1.67 to 2.0 on a 10-point scale), with statistically significant knowledge gains](e-curriculum-hds-improves-knowledge-confidence-communication.md) — related
 - [Push (email) delivery generated more hits to curriculum links than pull (website) delivery, and hit rates declined over the course](push-delivery-higher-link-hit-rates-than-pull.md) — related
+- [Push-communication recruitment through targeted emails and outreach was judged more effective than pull-communication via the NRMN website and broad announcements](push-communication-outperformed-pull-recruitment.md) — related

@@ -188,6 +188,7 @@ A related developmental mechanism is **private speech**: children's habit of tal
 - [Leverage naturally occurring knowledge differences in the classroom to elicit socio-cognitive conflict through collaborative argumentation tasks](../strategies/peer-argumentation-leveraging-classroom-knowledge-differences.md)
 - [Multidisciplinary conceptual framework of child development, intercultural communication, and culturally sustaining pedagogy for robot-mediated interaction](../designs/multidisciplinary-framework-robot-mediated-interaction.md)
 - [Use group interaction, peer evaluation and shared productions in task-based grammar teaching](../strategies/group-interaction-peer-evaluation-task-based-grammar.md)
+- [Seven-task dynamic-norms intervention combining reading and writing tasks to scaffold parents' internalization of sportspersonship norms](../strategies/seven-task-dynamic-norms-intervention.md)
 
 ## Key Sources
 - Vygotsky, L. S. (1978). *Mind in society: The development of higher psychological processes*. Harvard University Press.

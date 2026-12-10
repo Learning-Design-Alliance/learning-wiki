@@ -45,6 +45,7 @@ This recommendation advises districts to embed tutoring within the regular schoo
 - [Embed integration elements in the robot's persona and background so multicultural inclusion is addressed within regular activities](embed-integration-elements-robot-persona.md)
 - [Schedule the supplemental active session as part of the normal class week rather than out of class](in-class-supplemental-day-strategy.md)
 - [Integrate peer-to-peer Puzzle activities into the regular academic schedule to maximize participation](integrate-puzzle-regular-academic-schedule.md)
+- [Integrate low-effort reading racetracks with peer tutoring into inclusive classroom instruction and train teachers in their use](integrate-reading-racetracks-inclusive-classrooms.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Paired t-tests comparing first and second measurements in the cohort. The SDLRS 
 - [LASSI-performance correlations differ by measurement point: only Test Strategies correlated with Year I performance, while five subscales correlated with Year II performance](lassi-correlations-vary-by-measurement-point.md) — related
 - [The second-year LASSI measure is a statistically significant predictor of medical students' Year II academic performance (R2 = .188)](second-lassi-predicts-year-two-performance.md) — related
 - [The SDLRS does not predict medical students' academic performance](sdlrs-not-predictive-of-performance.md) — related
+- [Repeated-measures ANOVA showed statistically significant change over time in the SDLRS and PSI subscales across the study periods (p < 0.001)](repeated-measures-anova-sdlrs-psi-significant.md) — related

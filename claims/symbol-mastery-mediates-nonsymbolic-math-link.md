@@ -54,3 +54,4 @@ Three hierarchical regression analyses were performed on Experiment 2 data. In m
 - [ANS acuity correlates with later number sets fluency but does not emerge as a unique predictor once symbolic knowledge is controlled](ans-acuity-not-unique-predictor-of-number-sets.md) — a broader claim this one bears on
 - [Non-verbal test materials add little to predicting achievement beyond verbal tests and mental age](non-verbal-tests-add-little.md) — related
 - [The hypothesized mediation of the IPS-arithmetic association by symbolic number processing was not tested because no IPS-mathematics association was found](ips-mediation-by-symbolic-number-not-conducted.md) — related
+- [Prior math performance no longer predicted posttest arithmetical performance for the trained and active-control children](prior-performance-no-longer-predicts-posttest-trained-groups.md) — related

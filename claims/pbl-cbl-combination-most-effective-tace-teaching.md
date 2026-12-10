@@ -55,3 +55,4 @@ Bayesian network meta-analysis of 7 studies (five RCTs and two observational stu
 - [For method satisfaction degree in TACE teaching, PBL combined with CBL was the most satisfied among students, followed by PBL alone](pbl-cbl-most-satisfied-tace-students.md) — a narrower finding that bears on this claim
 - [For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone](pbl-tbl-best-practical-skills-scores-tace.md) — related
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — related
