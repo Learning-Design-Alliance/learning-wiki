@@ -18,7 +18,7 @@ sources:
 # Deep Learning Knowledge Tracing Models
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 16 claims (7 for, 8 mixed, 1 against) · 13 studies (10 design, 1 causal, 1 review, 1 associational), `q1`–`q2` · 0 of 13 report an effect size · 15 claims rest on one study
+> **Evidence** · 19 claims (10 for, 8 mixed, 1 against) · 14 studies (11 design, 1 causal, 1 review, 1 associational), `q1`–`q2` · 0 of 14 report an effect size · 18 claims rest on one study
 
 ## Description
 The survey reviews deep learning KT in four sub-categories: deep knowledge tracing with recurrent networks, memory-aware tracing such as DKVMN with key and value matrices, attentive tracing such as SAKT, SAINT and AKT built on self-attention, and graph-based tracing over knowledge-concept graphs. It argues deep learning is suited to "modeling complex learning processes, particularly when a significant amount of learning interaction data" is available.
@@ -57,6 +57,9 @@ The survey reviews deep learning KT in four sub-categories: deep knowledge traci
 - [Fine-tuned LLaMA NTKT models outperform deep learning KT baselines on the Eedi dataset, exceeding 10 percentage points in AUC over the best baseline](../claims/ntkt-outperforms-kt-baselines-edi.md) [+W] — attached 2026-11-21 from Max Norris et al. (2026), which proposed "NTKT framework: knowledge tracing reformulated as causal next-token prediction over text-serialised student histories".
 - [DKVMN consistently outperforms BKT, DKT and a MANN baseline in knowledge-tracing prediction AUC across four datasets](../claims/dkvmn-outperforms-dkt-mann-bkt-auc.md) [+W] — attached 2026-11-26 from Jiani Zhang et al. (2017), which proposed "DKVMN: a key-value memory architecture separating concept representations (static key matrix) from evolving mastery states (dynamic value matrix)".
 - [DKVMN's correlation weights automatically discover underlying concepts of exercises without expert annotation](../claims/dkvmn-automatic-concept-discovery.md) [+W] — attached 2026-11-26 from Jiani Zhang et al. (2017), which proposed "DKVMN: a key-value memory architecture separating concept representations (static key matrix) from evolving mastery states (dynamic value matrix)".
+- [LSTM-based Deep Knowledge Tracing reached AUC 0.85 on Khan Academy eighth-grade math data, a notable improvement over standard BKT's AUC 0.68](../claims/dkt-lstm-auc-0-85-khan-math.md) [+W] — attached 2026-12-10 from Chris Piech et al. (2015), which proposed "Deep Knowledge Tracing: RNN/LSTM models of latent student knowledge state"; tests this page's relationship.
+- [DKT achieved a 25% AUC gain over the previous best reported result on the Assistments benchmark (AUC 0.86 vs 0.69)](../claims/dkt-25-percent-auc-gain-assistments.md) [+W] — attached 2026-12-10 from Chris Piech et al. (2015), which proposed "Deep Knowledge Tracing: RNN/LSTM models of latent student knowledge state"; tests this page's relationship.
+- [On simulated students, RNN and LSTM knowledge tracing matched an oracle with perfect knowledge of model parameters without concept labels, while BKT prediction degraded as hidden concepts increased](../claims/dkt-matches-oracle-simulated-data.md) [+W] — attached 2026-12-10 from Chris Piech et al. (2015), which proposed "Deep Knowledge Tracing: RNN/LSTM models of latent student knowledge state"; tests this page's relationship.
 
 ## The evidence by question
 

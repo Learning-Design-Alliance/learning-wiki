@@ -20,6 +20,7 @@ A lognormal model for response times built so that 'it is important to be able t
 ## Accounts
 <!-- How each source describes or uses the method -->
 - **Lognormal response-time model separating test-taker speed from item time requirements**: A lognormal model for response times built so that 'it is important to be able to separate the speed at which the test taker operates from the time the items require.' The article uses this model, 'with this feature,' to derive a Bayesian procedure for detecting aberrant response times on educational and psychological tests. (Wim J. van der Linden et al. (2008))
+- **Separate test-taker speed from item time requirements when identifying aberrant response-time patterns**: Design principle for test security monitoring: before response times can flag aberrant behavior, the analysis must 'separate the speed at which the test taker operates from the time the items require.' The article operationalizes this with a lognormal response-time model and derives Bayesian detection procedures from it. (Wim J. van der Linden et al. (2008))
 
 ### Claims
 - [A Bayesian procedure for detecting aberrant response times was derived from a lognormal response-time model](../claims/bayesian-procedure-aberrant-response-times.md) [+W]

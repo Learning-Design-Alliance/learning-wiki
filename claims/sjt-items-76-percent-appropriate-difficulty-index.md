@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 recheck_by: 2027
 sources:
   - id: obi-uche-shalom-2024
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` In the pilot administration to 303 trainees, the item values in Table 3 put 36 of the 50 SJT items (72%) between 0.30 and 0.80, 10 (20%) below 0.30 (too difficult) and 4 (8%) above 0.80 (too easy); the text reports 76%, which with its own 20% and 8% sums to 104%. [→ Obi Uche Shalom 2024](#obi-uche-shalom-2024)

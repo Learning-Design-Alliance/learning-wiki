@@ -74,3 +74,4 @@ The review's abstract-level summary of strengths and limitations across the 12 i
 - [The customized ChatGPT can accurately process graphical information when images are submitted directly through the interface](custom-gpt-direct-image-submission-accurate.md) — reports the opposite
 - [ChatGPT-3.5's performance was largely unaffected by question format, but it did poorly on critical-thinking questions](chatgpt-performance-unaffected-question-format.md) — related
 - [ChatGPT showed moderate accuracy in determining appropriate imaging steps in breast cancer screening and evaluation of breast pain, but could provide justification for incorrect decisions](chatgpt-radiology-moderate-accuracy.md) — related
+- [LLMs show a critical lack of introspection, failing to predict their own limitations](llm-lack-of-introspection-own-limitations.md) — related

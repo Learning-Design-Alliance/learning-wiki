@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 recheck_by: 2030
 sources:
   - id: liu-fengqiong-2025
@@ -34,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-07 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2030: baselines and conditions change
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person · recheck by 2030: baselines and conditions change
 
 ## Subclaims
 `q2 i?` In a survey of 441 undergraduates, average self-rated performance was 3 on a 5-point scale for intellectual competences (courses and disciplines; standards and regulations) and practical competences (field investigation; information management; epidemic situation judgment). [→ Liu Fengqiong 2025](#liu-fengqiong-2025)

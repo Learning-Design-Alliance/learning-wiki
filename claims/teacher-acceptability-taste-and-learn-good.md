@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: poelman-a-a-m-2021
     resource: "https://doi.org/10.3390/nu13051648"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Teachers rated the vegetable education program positively, with item scores ranging from 3.0 to 4.2 and all but one item having a rounded average or median score of 4. [→ Poelman A. A. M. 2021](#poelman-a-a-m-2021)

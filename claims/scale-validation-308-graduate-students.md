@@ -48,3 +48,4 @@ Quantitative validation study reported in the abstract: a questionnaire survey o
 - Reliability of the thinking styles scale ranges from .722 to .913 across its five dimensions — related
 - [Exploratory factor analysis supports a five-factor GAA-LS structure explaining 67.82% of variance](gaa-ls-five-factor-efa-structure.md) — related
 - [The GAA-LS shows satisfactory-to-strong internal consistency and evidence of convergent and discriminant validity](gaa-ls-reliability-convergent-discriminant.md) — related
+- [Epistemic beliefs are differentiated into general, domain-specific, and topic-specific levels in a vocational education sample](three-level-structure-of-epistemic-beliefs-vet.md) — related

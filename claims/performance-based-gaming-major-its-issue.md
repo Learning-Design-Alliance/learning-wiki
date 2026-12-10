@@ -54,3 +54,4 @@ Framing statement from the article's abstract, offered without data in the avail
 - [Students who gamed the system more frequently also talked on-task with the teacher or other students more frequently (r = 0.37).](gaming-frequency-on-task-conversation-correlation.md) — related
 - [Harmful gaming the system is correlated with disliking computers and disliking the tutor](harmful-gaming-linked-disliking-computers-tutor.md) — related
 - [The 2004 cohort gamed 88% more frequently than the 2003 cohort, but a lower proportion of its gaming students had poor learning](cohort-gaming-frequency-difference.md) — related
+- [Off-task behavior in Cognitive Tutor is associated with disliking computers, disliking mathematics, passive-aggressiveness, and marginally with low educational self-drive.](offtask-associated-negative-attitudes-computers-math.md) — a narrower finding that bears on this claim

@@ -22,7 +22,7 @@ sources:
 # Mnemonic Device
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 15 claims (8 for, 5 mixed, 2 against) · 24 studies (8 causal, 8 quant-synthesis, 8 review), `q2`–`q4` · 10 of 24 report an effect size · 10 claims rest on one study
+> **Evidence** · 17 claims (9 for, 5 mixed, 3 against) · 25 studies (9 quant-synthesis, 8 causal, 8 review), `q2`–`q4` · 11 of 25 report an effect size · 12 claims rest on one study
 
 ## Conditional relationship
 
@@ -117,6 +117,8 @@ Learners, outcomes and comparisons differ across these claims (students with dis
 - [The keyword method group significantly outperformed the traditional group on a delayed recall posttest three weeks later](../claims/keyword-method-delayed-recall-advantage.md) [+W] — attached 2026-11-01 from Davoudi et al. (2016), which proposed "Educators should apply mnemonic vocabulary training techniques, especially the keyword method, to support L2 word retention"; tests this page's relationship.
 - [Turkish 6th graders taught English vocabulary by phonetic association learned words faster than a control group taught conventionally in the first week](../claims/phonetic-association-faster-initial-vocabulary-learning.md) [+W] — attached 2026-11-02 from Ebubekir Bozavlı (2017), which proposed "Use phonetic association as a supportive technique alongside other vocabulary methods, not as a standalone method"; tests this page's relationship.
 - [Vocabulary learned by phonetic association was retained better in the second week than vocabulary learned conventionally](../claims/phonetic-association-better-retention-week-two.md) [+W] — attached 2026-11-02 from Ebubekir Bozavlı (2017), which proposed "Use phonetic association as a supportive technique alongside other vocabulary methods, not as a standalone method"; tests this page's relationship.
+- [The method of loci shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88)](../claims/mol-large-effect-immediate-serial-recall-adults.md) [+W] — attached 2026-12-10 from Ondřej (2025), which proposed "Use the method of loci to enhance adult learners' recall of ordered or list-like material"; tests this page's relationship.
+- [About 89.2% of experiments on MoL effectiveness in young adults have a high risk of bias, and GRADE rates this evidence very low certainty](../claims/mol-young-adults-high-risk-of-bias.md) [-W] — attached 2026-12-10 from Ondřej (2025), which proposed "Use the method of loci to enhance adult learners' recall of ordered or list-like material".
 
 ## Objective and learner-valued goal
 
@@ -150,6 +152,8 @@ Recall with the cue, recall without it, delayed recall, use in a task and unders
 - **Formula or sequence reminders**: A mnemonic cue helps retrieve an ordered set of steps once the underlying process is understood.
 - Strategy pages that carry these out: [Keyword Mnemonic](../strategies/keyword-mnemonic.md), [Acronyms and Acrostics](../strategies/acronyms_and_acrostics.md), [Letter Strategy](../strategies/letter_strategy.md), [Pegword Strategy](../strategies/pegword_strategy.md), [Method of Loci](../strategies/method-of-loci-memory-palace.md).
 - [Use a mnemonic phrase and colour-coded planet tokens to help young students memorize planet names and order](../strategies/mnemonic-colour-tokens-planet-order.md)
+- [Teach the method of loci as a four-step procedure: select a space with distinct locations, create vivid images, link them to locations, and retrieve by mental navigation](../strategies/method-of-loci-four-step-procedure.md)
+- [Use insights from neuroimaging of mnemonic techniques to broaden memory improvement for the general population and the memory-impaired](../strategies/mnemonic-technique-neuroimaging-memory-improvement-scope.md)
 
 ## Key Sources
 - Carney, R. N., & Levin, J. R. (2003). Promoting higher-order learning benefits by building lower-order mnemonic connections. *Applied Cognitive Psychology, 17*(5), 563-575. [https://doi.org/10.1002/acp.889](https://doi.org/10.1002/acp.889)

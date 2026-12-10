@@ -50,3 +50,4 @@ Controlled ablation experiment (RQ2, Table 2) comparing three input conditions: 
 - [NTKT maintains stable performance on unseen cold-start questions while baselines show a significant drop between seen and unseen questions](ntkt-question-cold-start-stability.md) — related
 - [Both BERT content embeddings and flashcard-level study features contribute to KAR3L's prediction accuracy and calibration](kar3l-ablation-content-and-history-both-help.md) — related
 - [Removing any single modality degrades CF–KG only moderately, with text removal causing the largest drop (NDCG 0.625 to 0.593)](cfkg-robust-modality-removal.md) — related
+- [The best textual encoder depends on text granularity: BERT for short concept texts, Vicuna when question descriptions are available](sinkt-encoder-choice-text-granularity.md) — related

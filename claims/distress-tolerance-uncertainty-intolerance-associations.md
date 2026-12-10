@@ -62,3 +62,6 @@ Narrative review attribution: the article reports that empirical studies have "c
 - CALM improved positive affect and distress tolerance — related
 - [Higher extracurricular physical activity correlates with lower psychological distress, better cognitive ability, and better academic performance at follow-up](correlations-activity-distress-cognition-academics.md) — related
 - [Graduate students report notably higher rates of depression and anxiety symptoms than the general population, and many who seek help feel unsupported](grad-mental-health-unsupported-counseling-need.md) — related
+- [Lower tolerance of ambiguity or uncertainty is associated with reduced psychological well-being in medical students and doctors](ambiguity-intolerance-wellbeing-association.md) — a narrower finding that bears on this claim
+- [Different components of intolerance of uncertainty are linked to burnout in different physician populations](pru-components-burnout-vary.md) — a narrower finding that bears on this claim
+- [Medical students with psychological distress show higher intolerance of uncertainty but no difference in tolerance of ambiguity](student-distress-uncertainty-not-ambiguity.md) — related

@@ -54,3 +54,4 @@ The Childhood and Beyond cohort-sequential study measured children yearly from f
 - [Math self-concept and math self-efficacy are distinct constructs with different measurement and predictive profiles](self-concept-versus-self-efficacy-distinct-constructs.md) — related
 - [High school students' academic motivation is more differentiated across subjects than middle school students'](motivation-differentiation-increases-with-age.md) — related
 - [Self-efficacy, task-value, and achievement goal orientations are subject-specific among middle and high school students](subject-specificity-academic-motivation-bong-2000.md) — a narrower finding that bears on this claim
+- [Epistemic beliefs are differentiated into general, domain-specific, and topic-specific levels in a vocational education sample](three-level-structure-of-epistemic-beliefs-vet.md) — related

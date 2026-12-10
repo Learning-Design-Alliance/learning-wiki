@@ -47,3 +47,4 @@ Path analysis with LISREL 8.7 on the 440-student survey tested mediation; the in
 ## Related Claims
 - [Academic achievement showed no relationship with religious practice or healthy lifestyle behavior](no-relationship-achievement-religiosity-health-behavior.md) — related
 - [Religious practice is positively and significantly correlated with healthy lifestyle behavior among university students](religious-practice-correlates-healthy-lifestyle-behavior.md) — related
+- [Evidence is mixed on whether religiosity is associated with better standardized test scores](religiosity-standardized-test-scores-mixed.md) — related

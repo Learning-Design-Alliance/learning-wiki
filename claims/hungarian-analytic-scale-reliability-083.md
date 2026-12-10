@@ -48,3 +48,4 @@ The study employed the analytic scoring scale of the Hungarian School-Leaving En
 ## Related Claims
 - [Cronbach's alpha equals the reliability of the scale score under classical test theory, domain sampling, and generalizability theory, and should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — related
 - [OSCE designs with 5-10 stations achieve good internal consistency (Cronbach's alpha = 0.83), outperforming designs with fewer than 5 or more than 10 stations](osce-5-10-stations-optimal-reliability.md) — related
+- [A count of stations passed has lower reliability than a total test score, so the MNSP is best treated as a secondary hurdle employed only if reliable enough to add information](stations-passed-lower-reliability.md) — reports the opposite

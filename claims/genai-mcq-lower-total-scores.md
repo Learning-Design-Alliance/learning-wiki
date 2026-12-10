@@ -53,3 +53,4 @@ Blinded within-participant psychometric evaluation in Singapore: 73 postgraduate
 - [Students scored significantly higher on the AI-generated examination than on the human-designed examination, with a narrower score range](ai-exam-higher-total-scores.md) — reports the opposite
 - [AI-generated X-type questions were easier than human-designed X-type questions (difficulty 0.77 vs. 0.62)](ai-x-type-questions-easier.md) — related
 - [AI-generated questions showed significantly lower discrimination indices than traditional board examination questions despite similar difficulty](ai-exam-lower-discrimination.md) — related
+- [Immunology examination true/false items were easier, more discriminating, and more reliable than Microbiology examination items](immunology-tf-items-easier-more-discriminating.md) — related

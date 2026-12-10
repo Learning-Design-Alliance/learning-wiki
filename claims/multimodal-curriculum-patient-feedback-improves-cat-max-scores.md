@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: dubosh-nm-2020
     resource: "https://doi.org/10.5811/westjem.2018.11.44318"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Dubosh NM 2020: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-08)
 
 ## Subclaims

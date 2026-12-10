@@ -53,3 +53,4 @@ Human evaluation with twenty experts (five students, eight educational data mini
 - [Frontier-model choice affects LecturaAgents performance, with Gemini 3 Pro ranking first at 80.4% AAR](lecturaagents-frontier-model-evaluation-aar.md) — related
 - [Teacher-agent comparisons show backbone-dependent patterns consistent with ZPD-informed adaptation](teacher-agent-backbone-dependent-zpd-patterns.md) — related
 - [Hierarchical Acceptance Rate aligns with expert acceptance decisions better than single-dimension and holistic LLM judges](har-outperforms-llm-judge-acceptance-alignment.md) — related
+- [Expert evaluation rates Graphusion's concept entity extraction higher than relation recognition, with GPT-4o best on both](graphusion-expert-eval-relation-harder.md) — related

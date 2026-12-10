@@ -22,7 +22,7 @@ sources:
 # Cognitive Disequilibrium
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 36 claims (20 for, 12 mixed, 4 against) · 34 studies (15 causal, 5 quant-synthesis, 5 review, 4 theoretical, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 9 of 34 report an effect size · 31 claims rest on one study
+> **Evidence** · 38 claims (21 for, 13 mixed, 4 against) · 35 studies (15 causal, 5 quant-synthesis, 5 review, 5 theoretical, 2 qualitative, 2 design, 1 associational), `q1`–`q4` · 9 of 35 report an effect size · 33 claims rest on one study
 
 ## Conditional relationship
 
@@ -118,6 +118,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [In year 8, inducing cognitive dissonance outperformed the p-prim approach on the whole post-test, with a medium-to-high effect size](../claims/year8-cognitive-dissonance-outperforms-pprim-whole-test.md) [+M] — attached 2026-11-19 from Athanasopoulos (2022), which proposed "Use cognitive dissonance for topics with deep-rooted misconceptions, but only once students are familiar with the terms and ideas involved"; tests this page's relationship.
 - [In year 9, cognitive dissonance instruction outperformed the p-prim approach on the whole test, and only the cognitive dissonance group showed deep-learning gains](../claims/year9-cognitive-dissonance-outperforms-pprim-and-deep-learning.md) [+W] — attached 2026-11-19 from Athanasopoulos (2022), which proposed "Use cognitive dissonance for topics with deep-rooted misconceptions, but only once students are familiar with the terms and ideas involved"; tests this page's relationship.
 - [Cognitive conflict — a situation that cannot be accounted for within existing preconceptions — is a process that triggers conceptual change](../claims/cognitive-conflict-triggers-conceptual-change.md) [+W] — attached 2026-11-22 from Nathaniel Lasry et al. (2004), which proposed "Design demonstrations as magic tricks by making a preconception explicit and then violating it, producing an unexpected observation that triggers cognitive conflict"; tests this page's relationship.
+- [Students frequently reject anomalous data on methodological grounds even when the data are correct](../claims/students-reject-anomalous-data-methodological-error.md) [~M] — attached 2026-12-10 from Chinn et al. (1993), which proposed "Use anomalous data to spur theory change, but design instruction to make discrediting of the data less likely"; tests this page's relationship.
+- [Instructional interventions using anomalous data have produced core theory change within a single session](../claims/anomalous-data-instruction-single-session-theory-change.md) [+M] — attached 2026-12-10 from Chinn et al. (1993), which proposed "Use anomalous data to spur theory change, but design instruction to make discrediting of the data less likely"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

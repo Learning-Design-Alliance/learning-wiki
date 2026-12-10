@@ -50,3 +50,4 @@ Numerical result shown in Figure 1: all-MiniLM-L6-v2 embeddings with pairwise co
 - [Cluster membership showed a strong multivariate effect on standard text-similarity metrics (Pillai's trace = 0.85, F(12, 248) = 15.31, p < 0.001)](manova-cluster-effect-text-metrics.md) — related
 - [Gemini-1.5-flash and Coral were the most semantically consistent across repeated prompts, and ChatGPT4.0 the most lexically consistent by cosine similarity](llm-response-similarity-measures.md) — related
 - [Pairwise semantic distance between embedded responses can audit previously human-coded datasets, flagging near-identical responses that received different codes](embedding-audit-coding-inconsistencies.md) — related
+- [Divergence between BERTScore and semantic similarity suggests some LLMs rely on surface-level lexical matching rather than conceptual understanding of prerequisites](bertscore-semantic-similarity-divergence-llm-prereq.md) — related

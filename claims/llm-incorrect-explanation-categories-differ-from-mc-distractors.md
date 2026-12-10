@@ -72,3 +72,4 @@ For Q16 and Q23, whose MC answer choices were restricted to identifying which pr
 - [TAs consistently overestimated how novice-like introductory students' thinking would be, expecting more novice-like errors than students actually made](tas-overestimate-novice-like-student-thinking.md) — related
 - [A student's choice of incorrect answer on a diagnostic question reveals information about the nature of their misconception](wrong-answer-choice-reveals-misconception.md) — related
 - [The most frequent incorrect responses differ between open-ended and multiple-choice formats, with open-ended categories lacking equivalent FCI choices](incorrect-response-distribution-varies-by-format.md) — related
+- [Generative and real students show overlapping hard and easy questions and considerable overlap in frequently picked wrong options](generative-students-hard-question-overlap.md) — related

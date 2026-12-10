@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 318 claims (187 show a difference, 80 mixed, 51 no difference) · 214 studies (116 causal, 44 review, 19 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 65 of 214 report an effect size · 307 claims rest on one study
+> **Evidence** · 319 claims (188 show a difference, 80 mixed, 51 no difference) · 215 studies (117 causal, 44 review, 19 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 66 of 215 report an effect size · 308 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.
@@ -368,6 +368,7 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [Selective REM sleep deprivation after training selectively impairs human procedural memory while declarative tasks are spared](../claims/rem-sleep-deprivation-impairs-procedural-memory.md) [+M] — measured as an outcome of the instruction studied
 - [Selective REM sleep deprivation mostly fails to impair retention of simple declarative materials](../claims/rem-deprivation-declarative-simple-materials-null.md) [-M] — measured as an outcome of the instruction studied
 - [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](../claims/sleep-after-learning-reduces-forgetting.md) [+M] — measured as an outcome of the instruction studied
+- [Six weeks of method-of-loci training improves 24-hour delayed free recall more than active and passive control conditions](../claims/mnemonic-training-improves-24h-recall.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

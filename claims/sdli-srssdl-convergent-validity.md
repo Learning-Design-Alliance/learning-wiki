@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 recheck_by: 2020
 sources:
   - id: cadorin-l-2017
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3` · `i3` large
-> **Currency** · newest study 2017 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2020**: tool and model accuracy changes quickly
+> **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2020**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i3` Concurrent validity between the SDLI and the SRSSDL was high (r = 0.815, p < 0.001), suggesting a similar latent concept is measured. [→ Cadorin L 2017](#cadorin-l-2017)

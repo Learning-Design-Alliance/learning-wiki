@@ -40,7 +40,8 @@ Among the challenges the review poses to the item difficulty prediction communit
 
 
 ## Related Strategies
-- 
+
+- [Outlining opportunities for further research in question difficulty estimation from text](qdet-future-research-opportunities.md)
 
 ## Examples
 -

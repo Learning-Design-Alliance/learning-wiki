@@ -63,3 +63,4 @@ Test of R2DE's discrimination estimation on the same held-out question set, comp
 - [R2DE's relative difficulty-estimation error (8.23%) is smaller than that of recent NLP difficulty-prediction works, though this does not assure better performance across datasets](r2de-difficulty-error-smaller-than-prior-work.md) — related
 - [A Random Forest regressor with question_only text encoding performed best for estimating both IRT latent traits in cross-validated model choice](r2de-random-forest-question-only-best.md) — related
 - [Latent traits estimated by R2DE from question text yield performance prediction close to IRT-estimated traits and generally outperform majority prediction](r2de-performance-prediction-accuracy.md) — related
+- [Multiple approaches to question difficulty estimation from text have been proposed in recent years, according to the survey](recent-approaches-qdet-proposed.md) — a broader claim this one bears on

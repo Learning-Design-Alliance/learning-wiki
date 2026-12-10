@@ -56,3 +56,4 @@ In the observational study, combined off-task frequency correlated with post-tes
 - [Harmful gaming the system is negatively correlated with post-test score controlling for pre-test, replicating poorer learning](harmful-gaming-negatively-correlated-learning-replication.md) — related
 - [Gaming the system divides into two differentiable types of behavior, only one of which is associated with poorer learning](gaming-two-types-harmful-and-nonharmful.md) — related
 - [Performance-based gaming is a major off-task behavior issue in intelligent tutoring systems](performance-based-gaming-major-its-issue.md) — a broader claim this one bears on
+- [Harmful gaming and off-task behavior are negatively correlated despite similar associated attitudes and motivations.](offtask-gaming-negative-correlation-similar-attitudes.md) — related

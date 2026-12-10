@@ -86,3 +86,4 @@ Both entries are one review chapter's summaries of its author's own earlier expe
 - [Retrieval practice produced greater meaningful learning than elaborative concept mapping, including on inference and concept-map final tests (review-reported)](retrieval-practice-beats-concept-mapping.md) — possibly the same claim (merge candidate)
 - [Bolding keywords directs attention and modestly benefits retention in extended study, but testing provides a larger benefit](bolding-directs-attention-modest-benefit.md) — a narrower finding that bears on this claim
 - [Retrieval practice's advantage over alternative learning strategies in classrooms is unresolved, with studies using stronger controls less conclusive](retrieval-practice-vs-alternative-strategies-unresolved.md) — related
+- [Six weeks of method-of-loci training improves 20-minute free recall more than active and passive control conditions](mnemonic-training-improves-20min-recall.md) — related

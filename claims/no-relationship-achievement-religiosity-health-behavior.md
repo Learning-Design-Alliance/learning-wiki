@@ -48,3 +48,4 @@ Correlation analysis in the 440-student survey found CGPA unrelated to composite
 - [Healthy lifestyle behavior did not mediate the relationship between religious practice and academic achievement](no-mediation-healthy-lifestyle-religiosity-achievement.md) — related
 - [Religious practice is positively and significantly correlated with healthy lifestyle behavior among university students](religious-practice-correlates-healthy-lifestyle-behavior.md) — related
 - [The association between impaired mental health and poor academic performance disappears in students with low lifestyle-behavior risk scores](healthy-lifestyle-behaviors-buffer-mental-health-academic-risk.md) — related
+- [Evidence is mixed on whether religiosity is associated with better standardized test scores](religiosity-standardized-test-scores-mixed.md) — related

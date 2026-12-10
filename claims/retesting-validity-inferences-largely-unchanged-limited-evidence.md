@@ -48,3 +48,4 @@ Narrative review attributing this to Lievens et al. (2005): first versus second 
 - [Scores on tests of cognitive ability increase across retest administrations, improving about one-quarter of a standard deviation from first to second test](practice-effects-cognitive-ability-retesting-quarter-sd.md) — related
 - [Regression to the mean accounts for only a small portion (less than 10%) of practice effects in the two studies with usable data](regression-to-mean-small-portion-practice-effects.md) — related
 - [Retest reliability may be more appropriate than alpha for knowledge tests, but requires a testing interval without learning](retest-reliability-knowledge-tests.md) — related
+- [Indirect checks support instrument validity: ACT scores are balanced across first-year jobs and a test statistic of .949 does not reject the null](job-assignment-instrument-validity-berea.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-05
+source_checked: 2026-12-10
 sources:
   - id: skariah-tisha-ann-2025
     resource: "https://doi.org/10.3946/kjme.2025.355"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 96.59% of surveyed RT leaders endorsed a global CBE framework for RT programs, and 97.57% supported CBE to standardize existing practices. [→ Skariah Tisha Ann 2025](#skariah-tisha-ann-2025)

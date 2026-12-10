@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-02
 sources:
   - id: hooshang-khoshsima-2016
     resource: "https://doi.org/10.7575/aiac.alls.v.7n.2p.192"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental (virtual) group scored significantly higher than the control group on the writing posttest (p = 0.000, t = 4.855). [→ Hooshang Khoshsima 2016](#hooshang-khoshsima-2016)

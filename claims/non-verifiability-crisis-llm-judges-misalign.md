@@ -62,3 +62,4 @@ The review reports, citing Zhao et al. (2025), a broader non-verifiability crisi
 - [DeepTutor improves overall first-person interactive tutoring quality by 10.76% over a Naive Tutor baseline on TutorBench](deeptutor-improves-interactive-tutoring-quality-10-76.md) — related
 - [Human teachers' preferences for LM-generated worksheets correlate significantly with evaluator LM judgments (r = 0.661), but teachers sometimes cannot distinguish worksheets the LM perceives as different](lm-judgments-align-with-teacher-preferences.md) — related
 - [LLM quality metrics do not predict human learning outcomes from explanations](llm-quality-metrics-do-not-predict-human-learning.md) — a narrower finding that bears on this claim
+- [LLM difficulty estimates are systematically misaligned with human judgments, and instead of aligning with humans, models converge toward a shared machine consensus](llm-difficulty-misalignment-machine-consensus.md) — related

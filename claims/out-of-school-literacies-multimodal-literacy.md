@@ -9,7 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-01
+source_checked: 2026-12-10
 sources:
   - id: ørevik-2023
     resource: "https://doi.org/10.16993/dfl.216"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Findings from the two interventions indicate that out-of-school literacies feed into teenagers' multimodal literacy, shown in students' readiness and potential to identify and assess transformation of signs in their peers' multimodal communication. [→ Ørevik 2023](#revik-2023)

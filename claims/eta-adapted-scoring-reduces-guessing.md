@@ -51,3 +51,4 @@ Regression models for non-doubt answers (adjusted R² = 0.444 Paediatrics, 0.512
 - [Elimination testing with adapted scoring reduces the number of blank answers compared with negative marking](eta-adapted-scoring-reduces-blank-answers.md) — related
 - [Students prefer elimination testing with adapted scoring over negative marking](eta-adapted-scoring-student-preference.md) — related
 - [Fear that reducing MCQ options increases correct answers by guessing is unfounded, because examinees engage in educated rather than blind guessing](mcq-option-reduction-guessing-concern-unfounded.md) — related
+- [A high course grade average is associated with more correct and fewer blank answers in both examinations](course-grade-average-correct-blank-answers.md) — related

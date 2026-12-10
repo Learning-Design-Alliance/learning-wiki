@@ -49,3 +49,4 @@ Psychometric reliability analysis comparing pretest responses of the two first-y
 - [Learning gains differed by class: significant posttest improvement in three of five classes, with first-year coordinated highest (c-average 23.8%)](bedci-class-level-gain-variation.md) — related
 - [Pooled students showed significant positive learning changes on BEDCI from pretest to posttest (average normalized change 11.5%)](bedci-pooled-significant-learning-gain.md) — related
 - [BEDCI scores discriminated between student cohorts, but third-year laboratory students scored unexpectedly low](bedci-cohort-discrimination-third-year-low.md) — related
+- [Generative students' per-question scores correlate highly with real students' (Pearson's r=0.72), while random students' scores do not (r=-0.16)](generative-students-real-response-correlation.md) — related

@@ -50,3 +50,4 @@ Theoretical argument in the Background, illustrating the warning attributed to C
 - [Compound decision rules combining an average-score hurdle with a no-low-score rule make pass/fail decisions highly fallible under measurement error](compound-decision-rules-highly-fallible.md) — a broader claim this one bears on
 - [Allowing multiple attempts to pass raises passing rates but misclassifies more true non-masters as masters](retest-opportunities-accuracy-tradeoff.md) — related
 - [Adding more tests moves overall passing rates in opposite directions depending on the decision rule](more-tests-passing-rates-vary-by-rule.md) — related
+- [A count of stations passed has lower reliability than a total test score, so the MNSP is best treated as a secondary hurdle employed only if reliable enough to add information](stations-passed-lower-reliability.md) — related
