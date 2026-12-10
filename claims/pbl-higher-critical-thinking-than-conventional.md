@@ -53,3 +53,4 @@ Only-posttest static-group comparison of 140 grade-ten students (70 PBL, 70 CL) 
 - [In the high-level school (SMAN 1 Singaraja), students taught with the local culture-based 7E learning cycle scored higher in critical thinking than discovery-learning students (70.0 vs 58.4).](culture-based-7e-higher-critical-thinking-high-level-school.md) — related
 - [Problem-based learning produces significantly higher lateral thinking skill gains than conventional instruction in high school biology](pbl-higher-lateral-thinking-gains-biology.md) — related
 - [PBL combined with computer simulation significantly improves students’ creative thinking skills compared with PBL only and conventional instruction](pbl-simulation-improves-creative-thinking-physics.md) — related
+- [The RANDAI learning model has a statistically significant effect on pre-service biology teachers' critical thinking skills.](randai-ancova-effect-critical-thinking.md) — related

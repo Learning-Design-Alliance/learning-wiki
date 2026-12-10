@@ -56,3 +56,4 @@ Multivariate repeated-measures analysis of the three basic psychological needs i
 - [Competence is the only SDT need that ChatGPT learning activities satisfy across all three SRL phases; relatedness and autonomy are not adequately satisfied at every phase.](competence-only-need-satisfied-all-srl-phases.md) — related
 - [Satisfaction of basic psychological needs is positively associated with autonomous motivation, with competence the strongest predictor](basic-needs-satisfaction-autonomous-motivation.md) — related
 - [Cooperative games increase students' feeling of social relatedness in physical education class](cooperative-games-increase-social-relatedness.md) — related
+- [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](p4c-no-effect-competence-relatedness-need-satisfaction.md) — related

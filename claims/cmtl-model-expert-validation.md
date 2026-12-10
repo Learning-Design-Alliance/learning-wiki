@@ -47,3 +47,4 @@ Expert validation in the model development phase using validation sheets rated o
 ## Related Claims
 - [Observed implementation of the model was practical: learning-activity elements averaged in the good category and 85.7% of students responded positively](cmtl-model-practicality-observations.md) — related
 - [The TEFA-T model and its supporting products are rated Very Practical by instructors and students](tefa-t-very-practical-rating.md) — related
+- [Worksheet performance in the data collection syntax reached good-to-very-good categories, while stimulation and problem identification syntaxes were difficult to achieve](cdl-later-syntaxes-good-very-good-performance.md) — related

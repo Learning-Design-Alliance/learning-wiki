@@ -103,3 +103,4 @@ Reliability analysis of the four questionnaire domains (perceived learning effec
 - [Both CSBT and TSBT groups report high satisfaction with simulation-based training usefulness, realism, and teaching quality](high-satisfaction-both-csbt-and-tsbt-groups.md) — related
 - [Participants were highly satisfied with the Web-based simulation and rated its quality positively](web-simulation-high-satisfaction-ratings.md) — related
 - [Nurses rated the dynamic scenario-based module significantly higher than the static module on all five engagement and satisfaction domains](dynamic-education-module-higher-nurse-satisfaction.md) — related
+- [Learners' satisfaction with the e-Writing instructional design program averaged 4.34, an excellent level](ewriting-satisfaction-rated-excellent-434.md) — related

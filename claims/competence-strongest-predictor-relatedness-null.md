@@ -67,3 +67,4 @@ PLS-SEM structural model with the three psychological needs, measured after the 
 - [Self-determination theory needs of competence, relatedness, and autonomy drive participants' motivation to engage in DBER](sdt-needs-drive-dber-motivation.md) — related
 - [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](need-supports-relate-to-need-satisfaction-and-frustration.md) — related
 - [The SRL narrative intervention did not produce group differences in perceived autonomy or perceived relatedness](srl-intervention-no-autonomy-relatedness-gains.md) — related
+- [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](p4c-no-effect-competence-relatedness-need-satisfaction.md) — related

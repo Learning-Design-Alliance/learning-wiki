@@ -53,3 +53,4 @@ Quasi-experiment with 60 fifth-grade female students randomly assigned to contro
 - [Blended learning develops fifth graders' verbal creative thinking more than traditional instruction](blended-learning-develops-verbal-creative-thinking.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related
 - [Elementary EFL learners taught through web-based instruction significantly outperform traditionally taught learners in reading comprehension](web-based-instruction-outperforms-traditional-reading.md) — related
+- [Vocational high school students taught with flipped teaching scored higher on the electronics post-test than traditionally taught controls (49.14 vs 29.67)](flipped-electronics-posttest-effectiveness.md) — related

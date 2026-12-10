@@ -45,7 +45,8 @@ In Youth COMPASS, each participant had a personally assigned coach — an accept
 - [Per-protocol completion of the Youth COMPASS program produces a small but statistically significant decrease in overall stress relative to control](../claims/youth-compass-per-protocol-stress-decrease.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Deliver ACT as four weekly 30-45 minute group sessions with experiential exercises, homework and weekly phone feedback](act-four-session-group-training-ice-hockey.md)
 
 ## Examples
 -

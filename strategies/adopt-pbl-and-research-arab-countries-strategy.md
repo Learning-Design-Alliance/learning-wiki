@@ -48,6 +48,7 @@ Based on their results, the authors recommend that educators adopt project-based
 
 - [Rigorously compare PBL with traditional methods before broad PGME implementation, using larger samples, controls, and follow-up](compare-pbl-traditional-methods-before-pgme-implementation.md)
 - [Try the PBL approach in more Chinese courses to verify the meta-analytic results](try-pbl-in-more-chinese-courses.md)
+- [Verify S-PBL effectiveness across health profession courses using ARCS motivational strategies and lecture comparisons](verify-spbl-effects-arcs-motivational-strategies.md)
 
 ## Examples
 -

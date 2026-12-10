@@ -62,3 +62,4 @@ Five-question views questionnaire given only at the end of the programme (Table 
 - [Students in focus groups wanted more interactive activities like SPARC while valuing teachers' foundational instruction](sparc-focus-groups-teacher-complement.md) — related
 - [Student feedback on extra-credit creative physics projects was overwhelmingly positive, with students reporting enjoyment and deeper physics thinking](positive-feedback-extra-credit-physics-humanities-projects.md) — related
 - [About half of students still reported disliking science and not wanting to read science after the course](persistent-student-dislike-of-science-after-course.md) — related
+- [Most experimental-group third graders found the IBL temperature project interesting and half wanted more experiments](third-graders-positive-perceptions-ibl-temperature.md) — related

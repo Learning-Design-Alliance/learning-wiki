@@ -52,3 +52,4 @@ Meeting report summarizes Rowland and colleagues (2012), who compared student ou
 - [CURE students give higher overall LCAS total ratings than traditional lab students](lcas-total-score-cures-higher.md) — related
 - [Some CURE students experience the discovery nature of CUREs as a struggle that undermines their sense of scientific capability](some-cure-students-struggle-with-discovery-uncertainty.md) — related
 - [Undergraduate research from the CURE fed into peer-reviewed publications from the XENON, CMS, and Zwicky Transient Facility cohorts](cure-student-research-led-to-publications.md) — related
+- [CURE students reported greater Pre-to-Post gains in research confidence across 14 skills than matched traditional students](cure-research-confidence-gains.md) — reports the opposite

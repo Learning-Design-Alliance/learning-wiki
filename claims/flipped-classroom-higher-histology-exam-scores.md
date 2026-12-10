@@ -73,3 +73,4 @@ Randomized educational trial (permuted block randomization, CONSORT) with 120 me
 - [Flipped classroom produced higher ECG interpretation test scores than lecture-based learning in junior medical undergraduates](flipped-ecg-interpretation-scores-higher.md) — a narrower finding that bears on this claim
 - [Students in a MOOC-based flipped classroom achieved significantly higher post-test scores than students in a traditional classroom in an undergraduate inorganic chemistry course](mbfl-higher-posttest-than-traditional-classroom.md) — related
 - [Fifth-year medical students taught with the SPOC&TBL blended model scored significantly higher on comprehensive analysis questions than conventionally taught peers](spoc-tbl-higher-comprehensive-analysis-scores.md) — related
+- [Flipped-teaching students outperformed controls in retained learning effectiveness on national model exams taken after the course ended](flipped-electronics-retained-effectiveness.md) — related

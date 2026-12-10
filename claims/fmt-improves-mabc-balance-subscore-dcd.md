@@ -50,3 +50,4 @@ In the same randomised controlled trial, the Movement Assessment Battery for Chi
 - [FMT reduces unilateral stance centre of pressure sway velocity relative to no training in children with DCD at 3 and 6 months](fmt-reduces-ust-sway-velocity-dcd.md) — related
 - [Both FMPT and FMT improved overall standing balance (composite equilibrium score) within groups, with no significant between-group differences](fmpt-fmt-improve-composite-equilibrium-score-dcd.md) — related
 - [FMT does not improve vestibular or visual contributions to postural control in children with DCD](fmt-no-vestibular-visual-ratio-change-dcd.md) — related
+- [The direction of intervention effect on MABC-2 favored the intervention group at 6 months, was mixed at 18 months, and favored the control group at 30 months](mips-motor-skill-advantage-reversal-30-months.md) — related

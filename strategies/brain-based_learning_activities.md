@@ -68,6 +68,7 @@ The defensible core of this strategy is dual-channel encoding: presenting verbal
 - [Use colourful, attractive, and purposeful multisensory materials at the pre-reading phase to draw students' attention to the reading text.](multisensory-materials-pre-reading-phase.md)
 - [Multi-channel activation of students before and during class](oamas-multi-channel-activation-strategy.md)
 - [Pre-distribute all lecture materials with a Book of Diagrams of tactile diagrams before class sessions](pre-distributed-lecture-materials-tactile-diagrams.md)
+- [Explain PE exercises by imitation, using visual instruction, when teaching children with ASD](visual-imitation-instruction-asd-pe.md)
 
 ## Examples
 - **[Gallery Walk](gallery-walk.md)** — learners post work on walls, circulate in small groups, and leave written feedback; combines movement, visual encoding, and peer critique

@@ -71,3 +71,4 @@ The same section reports the 'clinical encounter card' showed "signiﬁcant posi
 - [The researcher-made Mini-CEX and Logbook checklists showed high inter-rater consistency (average measure ICC = 0.990)](mini-cex-logbook-checklist-icc-0-990.md) — related
 - [AI scores correlated significantly with Mini-CEX scores (r = 0.579, p < 0.001)](ai-scores-correlate-minicex-r-0579.md) — related
 - [End-of-rotation OSCE total score correlated moderately with FCB-CHOPS (r = 0.61) and mini-CEX (r = 0.48), indicating overlapping but non-identical constructs](osce-correlates-fcb-chops-mini-cex.md) — related
+- [Integrative achievement test scores correlated at roughly 0.90 with exam scores, indicating high validity of both context-based and traditional test formats](cbt-traditional-test-validity-correlations.md) — related

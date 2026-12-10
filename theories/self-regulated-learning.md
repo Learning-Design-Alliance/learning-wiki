@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 331 claims (159 for, 157 mixed, 15 against) · 247 studies (75 associational, 73 causal, 32 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 59 of 247 report an effect size · 312 claims rest on one study
+> **Evidence** · 332 claims (160 for, 157 mixed, 15 against) · 249 studies (75 causal, 75 associational, 32 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 59 of 249 report an effect size · 312 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -379,6 +379,7 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Under a flipped learning strategy, university students with internal locus of control scored significantly higher on self-regulated learning skills than students with external locus of control](../claims/flipped-srl-internal-outperforms-external.md) [~W] — attached 2026-12-06 from Al Mulhim (2021), which proposed "Magno's seven self-regulation strategies as the framework for measuring self-regulated learning skills".
 - [GeoGebra based teaching produces greater increases in students' self-regulated learning than conventional learning](../claims/geogebra-teaching-increases-self-regulated.md) [+W] — attached 2026-12-06 from Zetriuslita et al. (2021), which proposed "Self-efficacy and self-regulated learning as measurable constructs with dimensions and indicators".
 - [The increase in self-regulation after online learning is not statistically significant](../claims/online-learning-self-regulation-non-significant-increase.md) [~W] — attached 2026-12-06 from Kim Sook-Young et al. (2021), which proposed "Self-regulation and learning flow as critical success factors for effective online learning".
+- [Formative self- and peer-assessment interventions improved sixth graders' self-regulation at posttest, and the gains persisted after the transition to secondary education](../claims/formative-assessment-self-regulation-gains-persist-transition.md) [+M] — attached 2026-12-10 from Beekman K et al. (2021), which proposed "Formative assessment as five key strategies that encapsulate self-regulated learning".
 
 ## The evidence by question
 

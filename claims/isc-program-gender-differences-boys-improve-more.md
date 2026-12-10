@@ -72,3 +72,4 @@ Authors' reported teacher perception in the discussion, attributed to the progra
 ## Related Claims
 - [A school-based social-emotional skills program produced significant pre-post gains in interpersonal relationships and defining goals, while a waiting-list group showed no significant change](isc-program-improves-interpersonal-relationships-and-goal-definition.md) — related
 - [The program affected both genders similarly, except boys improved significantly more in emotional attention, clarity, and assertive strategies](ei-program-gender-differential-effect.md) — related
+- [Moral-emotion gains from the intervention appeared in girls but not in boys](cpbl-moral-emotion-gains-girls-not-boys.md) — related

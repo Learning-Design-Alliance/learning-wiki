@@ -51,3 +51,4 @@ Descriptive statistics from Table 1 (N=20 each group): experimental SA total mea
 - [Digital storytelling instruction produced no statistically significant posttest achievement difference versus direct instruction, though experimental-group means were higher](digital-storytelling-math-posttest-no-significant-difference.md) — related
 - [Low achievers taught through activity based learning significantly outscored low achievers taught traditionally on the speaking post-test](abl-low-achievers-speaking-posttest.md) — related
 - [Both groups reached 'very good' average achievement levels, with Laban group means of 4.37–4.57 per section](both-groups-very-good-levels.md) — related
+- [More experimental-class students reached the very good category for scientific work (72%) than control-class students (53%)](scientific-work-very-good-72-versus-53.md) — related

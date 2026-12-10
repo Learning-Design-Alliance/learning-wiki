@@ -50,3 +50,4 @@ Within-group paired t-tests on summarizing achievement from pretest to follow-up
 - [Cognitive training gains are maintained or further enhanced at two-month follow-up](act-cognitive-gains-sustained-follow-up.md) — related
 - [Within the experimental group, patience scores rose significantly from pre-test to post-test while control-group scores did not change](experimental-group-prepost-patience-increase.md) — related
 - [Teacher-led summarizing training raised 4th graders' summarizing achievement immediately after the intervention, with a small effect size](summarizing-training-posttest-advantage.md) — related
+- [The experimental group's average post-test score was approximately 24% higher than the control group's](eg-posttest-24-percent-higher-than-cg.md) — related

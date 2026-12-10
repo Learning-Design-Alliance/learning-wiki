@@ -53,3 +53,4 @@ Supplementary post-training satisfaction questions completed by the 32 attending
 - [Students reported high satisfaction with the practice tool (M = 4.1/5 ease of use), and 76.3% said they would use it again, validated by a 76% voluntary adoption rate](high-satisfaction-voluntary-adoption-practice-tool.md) — related
 - [Most simulator-access students reported the program improved their code management ability and said they would use it again](simulator-users-positive-subjective-satisfaction.md) — related
 - [Parents in both groups found the intervention acceptable, valuing the activity booklets, QR-code videos, adapted equipment, and text messages](fit-families-parent-acceptability-qualitative.md) — related
+- [Physicians reported satisfaction and self-anticipated practice change after the gamified case series](physicians-self-report-practice-change-and-satisfaction.md) — related

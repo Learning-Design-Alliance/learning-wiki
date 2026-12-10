@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 296 claims (180 show a difference, 64 mixed, 52 no difference) · 220 studies (125 associational, 54 causal, 17 review, 14 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 30 of 220 report an effect size · 294 claims rest on one study
+> **Evidence** · 297 claims (181 show a difference, 64 mixed, 52 no difference) · 221 studies (125 associational, 55 causal, 17 review, 14 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 30 of 221 report an effect size · 295 claims rest on one study
 
 ## How to read this page
 
@@ -425,6 +425,7 @@ A learner's economic and social position: family income or poverty (often measur
 - [Family income is logarithmically associated with children's total cortical surface area, with the steepest gradient at the lower end of the income distribution](../claims/family-income-log-associated-cortical-surface-area.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Family income was borderline significantly associated with cortical thickness, whereas parental education was not associated with thickness](../claims/income-borderline-cortical-thickness-education-null.md) [~W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Family income, but not parental education, accounted for unique variance in cortical surface area when both socioeconomic factors were modeled together](../claims/income-unique-variance-surface-area.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Family income interacted positively with the SPELL and SPELL+HOME conditions for second-grade word decoding](../claims/spell-family-income-moderation-decoding.md) [+M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

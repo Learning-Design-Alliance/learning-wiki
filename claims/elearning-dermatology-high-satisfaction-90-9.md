@@ -56,3 +56,4 @@ End-of-course satisfaction questionnaire administered to the online-group studen
 - [Interns evaluate the 5-day intensive curriculum very positively, with most endorsing continuation and expansion](bootcamp-positive-evaluation-feedback.md) — related
 - [Participants rated the modelling course highly, with over 90% rating sessions highly for satisfaction, engagement, and applicability](high-engagement-feedback-modelling-onboarding-course.md) — related
 - [A difference-score analysis indicated a significant training effect of the dermatology e-module in the interventional group relative to the conventional group](dermatology-e-module-training-effect-difference-score.md) — related
+- [Learners' satisfaction with the e-Writing instructional design program averaged 4.34, an excellent level](ewriting-satisfaction-rated-excellent-434.md) — related

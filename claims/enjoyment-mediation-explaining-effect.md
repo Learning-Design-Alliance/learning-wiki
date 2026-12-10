@@ -50,3 +50,4 @@ Explorative bootstrapping mediation analysis (1,000 simulations, Hayes approach)
 ## Related Claims
 - [For the low-difficult text, oral explaining, written explaining, and retrieval practice yield comparable learning outcomes](low-difficult-text-no-modality-differences.md) — related
 - [Mediation hypotheses via extraneous cognitive load and mental effort are unsupported](humour-mediation-cognitive-load-unsupported.md) — related
+- [None of the hypothesized social cognitive theory mediators was associated with treatment exposure](sct-constructs-not-associated-with-treatment.md) — related

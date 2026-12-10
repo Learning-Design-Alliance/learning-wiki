@@ -13,7 +13,7 @@ generated:
 # Usage-Based Second Language Acquisition
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 12 claims (7 for, 5 mixed) · 9 studies (4 review, 2 quant-synthesis, 1 causal, 1 associational, 1 theoretical), `q2`–`q3` · 2 of 9 report an effect size · 11 claims rest on one study
+> **Evidence** · 13 claims (8 for, 5 mixed) · 10 studies (4 review, 2 causal, 2 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q3` · 3 of 10 report an effect size · 12 claims rest on one study
 <!-- Hub page (2026-09-30). The Description is compiled from the fetched articles that discuss this
 theory: eric-ej1266918, eric-ej1176947, eric-ej1435677, eric-ed600054 (the last is about first-language lexical organisation and does not use the term "usage-based"; it is used only for its argument about frequency). The primary works in Key Sources were verified against Crossref but not read. -->
 
@@ -52,6 +52,7 @@ The fetched sources do not agree on what "experience" should count. Usage-based 
 - [Constructions typically emerge developmentally from formula, through low-scope pattern, to construction](../claims/emergence-route-formula-low-scope-pattern-construction.md) [+W]
 - [The frequency effect was significant for the picture identification test but not for the L1 meaning-matching test](../claims/frequency-effect-picture-identification-only.md) [~W]
 - [Preschool classrooms provide few exemplars of advanced linguistic content and constrained math and science instruction, limiting learning opportunities](../claims/preschool-language-math-science-content-constrained.md) [~W]
+- [Six-encounter groups (E6 and E6 + TV) significantly outperformed three-encounter groups (E3 and E3 + TV) for spoken form recall at the immediate posttest](../claims/six-encounters-better-spoken-form-recall.md) [+W] — attached 2026-12-10 from Uchihara et al. (2022), which proposed "Two-step process of L2 spoken word acquisition: form-meaning connection followed by phonological refinement"; tests this page's relationship.
 
 ## The evidence by question
 

@@ -82,3 +82,4 @@ Ratio gain (number age gain divided by chronological age gain) analysis in the s
 
 ## Related Claims
 - [Initial scores negatively predict gains in the same domain across numeracy, reading, and comprehension](initial-score-negative-predictor-of-same-domain-gain.md) — related
+- [Number Race training produced more substantial gains in overall basic numeracy (BIN) in the experimental group than in the active control group](number-race-bin-numeracy-gain-ds.md) — related

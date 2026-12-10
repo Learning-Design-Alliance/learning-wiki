@@ -48,6 +48,7 @@ The article distills design and implementation experiences into recommendations 
 ## Related Strategies
 
 - [Implement large-scale team training through local ownership with ongoing central support and multi-level backing](national-local-ownership-team-training-implementation.md)
+- [Support implementation with a coordinator network and substantial staff competency training](mips-coordinator-network-competency-implementation.md)
 
 ## Examples
 -

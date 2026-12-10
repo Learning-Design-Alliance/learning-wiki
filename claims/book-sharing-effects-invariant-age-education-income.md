@@ -61,3 +61,4 @@ Pre-specified subgroup meta-regression analyses across the included RCTs, with a
 - [Cognitive control mechanisms do not moderate the beneficial effects of book exposure on early literacy outcomes](cognitive-control-does-not-moderate-book-exposure.md)
 - [The bullying-achievement and mediation associations are moderated by design, assessment method, country, age and bullying type](moderators-of-bullying-achievement-association.md)
 - [Level of implementation moderates Dialogic Reading's effects on children's oral language](implementation-level-moderates-dialogic-reading-effects.md) — related
+- [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](bebs-child-language-gains.md) — related

@@ -55,3 +55,4 @@ Pretest–posttest ANCOVAs comparing experimental boys (n = 37 at pretest per Ta
 - [Boys and girls in both groups developed fitness similarly, showing no significant gender differences in pre-to-post developmental slopes on any component](tgfu-fitness-gender-similar-slopes.md) — related
 - [A social skills training program reduced post-intervention disruptive behaviors for girls but not boys in child care centers](minipally-reduced-disruptive-behaviors-girls-only.md) — related
 - [The emoTIC programme did not significantly improve adolescents' emotional intelligence (attention, clarity, repair).](emotic-no-significant-emotional-intelligence-change.md) — related
+- [Moral-emotion gains from the intervention appeared in girls but not in boys](cpbl-moral-emotion-gains-girls-not-boys.md) — related

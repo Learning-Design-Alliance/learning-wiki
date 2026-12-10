@@ -54,3 +54,4 @@ Case study of N=123 express-pure physics students in three classes, each co-taug
 - [Teachers reported improved mathematical and graphical understanding of motion and judged video modeling suitable for active and deep learning](teachers-report-improved-understanding-video-modeling.md) — related
 - [Among 273 Secondary Three students doing the Tracker performance task, only the best class registered a significant positive pre-post change in affective perceptions of physics](tracker-pt-survey-only-best-class-significant-affective-change.md) — related
 - [Constructing timelike geodesics on a spacetime sector model shows that free-fall geodesics produce the expected up-and-down motion in space](sector-model-timelike-geodesics-free-fall.md) — related
+- [Realistic video of free fall in a vacuum reduced misconception, raising understanding by around 33% from pretest scores](realistic-video-vacuum-misconception-reduction.md) — related

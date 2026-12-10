@@ -56,3 +56,4 @@ Cross-sectional online survey of 524 clinical nurses in a tertiary hospital in H
 - [Knowledge influences frailty-management practice both directly and indirectly through attitude, which mediates 20.03% of the total effect](attitude-partially-mediates-knowledge-to-practice-frailty.md) — related
 - [Only 17.7% of nurses had good patient safety practice before training, rising to 79.6% after the intervention](low-baseline-practice-rises-after-training.md) — related
 - [Nurse educators showed better research knowledge and skills than clinical nurses (89.6% vs 58.9% with better knowledge)](educator-clinician-ebp-knowledge-gap-ghana.md) — related
+- [Attitude was the weakest KAP dimension after the intervention, with the lowest scores on whether infectious patients should be treated only in specialist centres](attitude-weakest-kap-dimension-haic.md) — related

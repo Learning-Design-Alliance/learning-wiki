@@ -1,0 +1,53 @@
+---
+type: claim
+title: Flipped classroom produced higher individual readiness assurance test (IRAT) scores than the lecture format in dental education
+description: Flipped classroom produced higher individual readiness assurance test (IRAT) scores than the lecture format in dental education
+id: flipped-classroom-higher-irat-scores-dental-rct
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-10
+evidence_strength: moderate
+newest_evidence: 2021
+sources:
+  - id: wang-z-2021
+    title: Wang Z 2021
+    q: 3
+    i: 2
+    kind: causal
+    rigour: 2
+---
+
+# Flipped classroom produced higher individual readiness assurance test (IRAT) scores than the lecture format in dental education
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i2` In a 3-year randomized controlled trial in introductory prosthodontics, the flipped classroom group achieved significantly higher IRAT scores than the lecture group (effect size 0.58, p < .001). [→ Wang Z 2021](#wang-z-2021)
+
+## Evidence
+
+### Wang Z 2021
+
+Wang Z, Kohno EY, Fueki K, Ueno T, Inamochi Y, Takada K, Wakabayashi N. (2021) Multilevel factor analysis of flipped classroom in dental education: A 3-year randomized controlled trial. PLoS ONE 16(9): e0257208. https://doi.org/10.1371/journal.pone.0257208
+
+`q3 · i2` · `causal · r2`
+
+Test-score comparison in a 3-year randomized controlled trial comparing flipped and lecture formats in an introductory prosthodontics course; an independent t-test found higher IRAT scores in the flipped group, with "effect size [ES] 0.58, p < .001".
+
+> "The average IRAT score was significantly higher (t-test) in the flipped than in the lecture group (Table 1, effect size [ES] 0.58, p < .001)."
+
+## Discussion
+
+
+## Related Claims
+- [Lecture group showed larger IRAT-to-TRAT score gains (98% vs 65%) while the total TRAT difference between formats was not statistically significant](trat-gains-lecture-group-98-percent.md) — related
+- [In both TBL formats, tRAT and iSAT scores significantly improve over preceding iRAT scores](tbl-trat-isat-improve-over-irat.md) — related
+- [TBL improves team readiness assurance test scores compared to individual tests](tbl-grat-outperforms-irat.md) — related
+- [Both course sections show the same team-over-individual RAT trend despite a significant difference in scores between the sections](rat-section-difference-same-trend.md) — related
+- [Students perform significantly higher on the team portion of the Readiness Assessment Test than on the individual portion in a TBL laboratory module](team-rat-scores-higher-than-individual-rat.md) — related
+- [Grading the iRAT improves iRAT performance in team-based learning, even after controlling for cohort effects](graded-irat-improves-irat-performance.md) — related
+- [Team readiness assurance test (TRAT) scores are significantly higher than individual readiness assurance test (IRAT) scores in an interprofessional TBL session](tbl-trat-scores-significantly-higher-than-irat.md) — related
+- [TBL in medical ethics education improves knowledge retention compared to lectures](tbl-improves-ethics-knowledge-retention.md) — related

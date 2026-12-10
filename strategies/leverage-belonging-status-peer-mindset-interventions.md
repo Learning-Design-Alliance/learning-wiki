@@ -58,6 +58,7 @@ The review recommends making growth mindset behaviors socially rewarded rather t
 - [Use brief social-psychological classroom interventions (e.g., belonging and mindset interventions) to raise women's belonging, self-efficacy, confidence and interest in physics](brief-belonging-mindset-interventions-physics.md)
 - [Focus mindset interventions on supporting specific growth-oriented habits and behaviors rather than on influencing overarching beliefs](behavior-focused-mindset-interventions-strategy.md)
 - [Communicate growth mindset norms and use open-ended, challenging mathematics tasks](growth-mindset-classroom-norms-open-ended-tasks.md)
+- [Design growth mindset interventions that both promote students' mindsets and foster supportive learning environments matched to school context](foster-supportive-school-environments-with-mindset-interventions.md)
 
 ## Examples
 -

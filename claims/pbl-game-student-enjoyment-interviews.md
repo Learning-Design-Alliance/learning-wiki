@@ -92,3 +92,4 @@ Qualitative interviews with experimental-group participants. Student C said "The
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
 - [Participants rated the educational board game extremely positively on satisfaction, enjoyment, usefulness and willingness to recommend it.](board-game-high-satisfaction-ratings.md) — related
 - [Pupils' negative attitudes towards physics were attributed mainly to the lack of practical examples during traditional learning and boredom during classes](negative-physics-attitudes-lack-practical-examples.md) — related
+- [Most experimental-group third graders found the IBL temperature project interesting and half wanted more experiments](third-graders-positive-perceptions-ibl-temperature.md) — related

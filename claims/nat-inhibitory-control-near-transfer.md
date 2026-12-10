@@ -54,3 +54,4 @@ Computerized Go/No-Go task (distinct from training tasks) administered at pre-, 
 - [Better response inhibition (complex No-Go accuracy) is associated with longer reaction times on counterintuitive misconception trials, not better performance](response-inhibition-predicts-longer-misconception-rt.md) — related
 - [Go-trial response times are slower during the stop-signal task than the no-tone task, with no diagnostic group difference](stop-signal-slows-mean-reaction-time-equally.md) — related
 - [Smaller response-time differences between incongruent and congruent trials (better inhibition) correlate with higher mathematics scores](rt-congruency-difference-correlates-with-math.md) — related
+- [All five executive function measures improved significantly from pre-test to post-test across conditions, with small effect sizes except a medium one for inhibitory control](ef-measures-improved-pre-post-all-conditions.md) — related

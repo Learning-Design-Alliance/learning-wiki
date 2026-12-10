@@ -51,3 +51,4 @@ Randomized within-subjects experiment in the 2024 SELF course at Leiden Universi
 - [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) — related
 - [Initial pooled analysis shows no statistically significant difference between VSAQ and MCQ scores but with extreme heterogeneity](vsaq-mcq-initial-pooled-no-difference-high-heterogeneity.md) — related
 - [Most students (68.9%) found the practice tests beneficial for learning, with no perceived difference between VSAQ- and MCQ-practiced content](students-rate-practice-tests-beneficial.md) — related
+- [No significant main effect of learning format or format-by-competitiveness interaction on test performance](no-format-or-interaction-effect-on-test-performance.md) — related

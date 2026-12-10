@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 84 claims (56 for, 23 mixed, 5 against) · 83 studies (38 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 27 of 83 report an effect size · 70 claims rest on one study
+> **Evidence** · 86 claims (58 for, 23 mixed, 5 against) · 84 studies (39 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 28 of 84 report an effect size · 72 claims rest on one study
 
 ## Description and scope
 
@@ -152,6 +152,8 @@ Claims this page cited before the 2026-10-05 rewrite, or that bear on it, which 
 - [The intervention group showed significantly greater improvement in behavioral regulation (BRI) than controls, contrary to the authors' hypothesis](../claims/aol-greater-bri-improvement.md) [+M] — attached 2026-12-02 from Andersen PN et al. (2019), which proposed "Use arts-rich, globally targeted school programs to support behavioral self-regulation in young children"; tests this page's relationship.
 - [Students taught through the social and emotional learning (RULER) approach showed significantly higher post-test social-emotional competence than students taught through the traditional teaching approach](../claims/ruler-sel-improved-sec-quasi-experiment.md) [+W] — attached 2026-12-02 from Ahmed et al. (2020), which proposed "Integrate the social and emotional learning approach into the secondary school curriculum"; tests this page's relationship.
 - [A Social-Emotional Skills Training Program delivered in physical education classes significantly improved the social-emotional skills of youth school students (significant Group × Time interaction, η2 p = 0.33)](../claims/sel-training-pe-youth-schools-significant-interaction.md) [+W] — attached 2026-12-06 from Malinauskas R et al. (2021), which proposed "Five-stage in-class training sequence: description, demonstration, practice, feedback, reinforcement"; tests this page's relationship.
+- [The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving](../claims/ac1-trained-skills-improvement.md) [+M] — attached 2026-12-10 from Justicia-Arráez et al. (2021), which proposed "Deliver social-emotional learning universally in preschool as prevention of behavioral problems"; tests this page's relationship.
+- [AC1 reduced externalizing problems in the experimental group, with a small between-group effect (d = 0.24)](../claims/ac1-externalizing-problems-reduction.md) [+W] — attached 2026-12-10 from Justicia-Arráez et al. (2021), which proposed "Deliver social-emotional learning universally in preschool as prevention of behavioral problems"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

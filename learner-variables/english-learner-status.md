@@ -13,7 +13,7 @@ generated:
 # English-Learner Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 124 claims (68 show a difference, 30 mixed, 26 no difference) · 87 studies (33 associational, 25 causal, 11 review, 8 quant-synthesis, 4 qualitative, 4 design, 2 theoretical), `q1`–`q4` · 15 of 87 report an effect size · 123 claims rest on one study
+> **Evidence** · 125 claims (69 show a difference, 30 mixed, 26 no difference) · 88 studies (33 associational, 26 causal, 11 review, 8 quant-synthesis, 4 qualitative, 4 design, 2 theoretical), `q1`–`q4` · 15 of 88 report an effect size · 124 claims rest on one study
 
 ## Description
 English-learner (EL) status marks a learner who is acquiring the language of instruction while learning content in it. Schools classify learners on a proficiency test and reclassify them once they reach a threshold, so the EL group changes composition over time: the learners who succeed leave it. In the research the status appears as a predictor of outcomes, as a moderator of instructional effects (language supports that help ELs more), and as the target of programmes such as bilingual and dual-language models. It is narrower than [reading and language](reading-and-language.md), which covers reading and language skill in every learner.
@@ -163,6 +163,7 @@ English-learner (EL) status marks a learner who is acquiring the language of ins
 - [Extra time accommodation shows no statistically significant effect on ELLs' test performance](../claims/extra-time-accommodation-null-effect-ells.md) [-W] — an instructional effect differs with it
 - [Simplified English accommodation shows no statistically significant effect on ELLs' test performance](../claims/simplified-english-accommodation-null-effect.md) [-M] — an instructional effect differs with it
 - [Test accommodations for ELLs show no statistically significant overall effect on performance across large-scale assessments](../claims/ell-test-accommodations-overall-ineffective.md) [-M] — an instructional effect differs with it
+- [A conservative Bayesian causal forest analysis supported the moderation by nonnative English speaker status](../claims/bcf-robustness-moderation-nonnative-speakers.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Do learners classified as English learners reach lower achievement and attainment than their peers, and does the gap hold for those who reach proficiency?* [ELs lag behind peers in achievement and attainment partly due to limited exposure to academic content](../claims/el-lag-limited-academic-content-exposure.md) [+M]

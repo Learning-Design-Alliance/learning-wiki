@@ -54,3 +54,4 @@ Independent samples t-test of follow-up scores collected three months after the 
 - [The attitude advantage of out-of-school learning environments persists three months after the intervention ends](out-of-school-attitude-gain-persists-three-months.md) — related
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [The effects on math self-efficacy, math utility value and STEM vocational interest do not persist at the 6-month follow-up](srl-intervention-followup-nonpersistence-utility-interest.md) — reports the opposite
+- [The intervention group's advantage in answering intra- and intertextual inferential questions was maintained at follow-up two months after the intervention ended](inferential-question-advantage-maintained-two-month-followup.md) — related

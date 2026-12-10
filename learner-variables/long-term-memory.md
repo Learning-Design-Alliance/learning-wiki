@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 337 claims (193 show a difference, 88 mixed, 56 no difference) · 221 studies (120 causal, 46 review, 20 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 67 of 221 report an effect size · 326 claims rest on one study
+> **Evidence** · 338 claims (193 show a difference, 88 mixed, 57 no difference) · 222 studies (121 causal, 46 review, 20 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 68 of 222 report an effect size · 327 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.
@@ -387,6 +387,7 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [The opportunity to choose during encoding enhances 24-hour declarative memory even when choices do not affect the memoranda](../claims/choice-opportunity-enhances-declarative-memory.md) [+M] — measured as an outcome of the instruction studied
 - [Time spent asleep in the SLEEP group correlated positively with retention of relevant associations, but not with overall or irrelevant retention](../claims/sleep-duration-correlates-relevant-retention.md) [~M] — measured as an outcome of the instruction studied
 - [Trial-by-trial coupling between cue-evoked striatal activity and hippocampal encoding predicts successful memory encoding in the choice condition](../claims/striatal-hippocampal-coupling-choice-encoding.md) [+M] — measured as an outcome of the instruction studied
+- [No significant differences among the four groups remained at the delayed posttest for spoken form recall or stress placement accuracy](../claims/no-delayed-group-differences-recall-stress.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

@@ -51,3 +51,6 @@ Control group (n=30) did 10 minutes of physical activity every morning, 5 days a
 - [On average, preschool children performed better on motor competence tests and were more physically active at one-year follow-up than at baseline](preschool-mc-pa-improve-over-one-year.md) — related
 - [Vertical jump improved after SSV training but without significant differences between groups](ssv-cmj-no-group-difference.md) — related
 - [After-school small-sided volleyball produces significant group×time interaction effects on physical aggression, verbal aggression, anger, medicine ball throw, and YYIRT1 in 14–16-year-olds](ssv-interaction-aggression-fitness-total-sample.md) — related
+- [Control-group children significantly improved balance beam, 10-m turnback run, and standing long jump performance after traditional physical courses](cl-control-group-motor-skill-gains.md) — related
+- [Experimental-group children significantly improved balance beam, 10-m turnback run, and standing long jump performance after the innovative course](cl-experimental-group-motor-skill-gains.md) — related
+- [The innovative course produced significantly larger motor skill gains than traditional teaching on balance beam, 10-m turnback run, and standing long jump](cl-innovative-course-superior-motor-change.md) — related

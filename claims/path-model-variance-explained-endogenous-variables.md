@@ -48,3 +48,4 @@ Reported model fit results for the path model in Figure 1; the article also prin
 - [The serial mediation model explains 32.5–37.0% of variance in AI-TPACK, self-efficacy, and AI integration intention](model-explained-variance-ai-integration-outcomes.md) — related
 - [The structural model explains about half the variance in critical thinking and technical problem-solving and about a third in metacognitive self-regulation](sem-variance-explained-outcomes.md) — related
 - [Self-regulation is directly predicted by self-efficacy, critical thinking, and intrinsic motivation](self-regulation-predicted-by-efficacy-thinking-motivation.md) — related
+- [Educator self-efficacy at baseline significantly predicted perceived self-regulation program effectiveness and perceived competence to implement the PRSIST program](educator-self-efficacy-predicts-program-perceptions.md) — related

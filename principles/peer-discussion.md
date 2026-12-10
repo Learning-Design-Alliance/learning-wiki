@@ -22,7 +22,7 @@ sources:
 # Peer Discussion
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (13 for, 16 mixed, 1 against) · 38 studies (15 causal, 9 review, 8 quant-synthesis, 3 associational, 2 theoretical, 1 qualitative), `q1`–`q4` · 10 of 38 report an effect size · 21 claims rest on one study
+> **Evidence** · 32 claims (14 for, 17 mixed, 1 against) · 39 studies (16 causal, 9 review, 8 quant-synthesis, 3 associational, 2 theoretical, 1 qualitative), `q1`–`q4` · 11 of 39 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 
@@ -93,6 +93,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Co-construction rates varied from 0% to 71% and peaked for questions about half of students answered correctly individually](../claims/qm-co-construction-peaks-half-correct.md) [+W] — attached 2026-11-20 from Mary Jane Brundage et al. (2024), which proposed "Use unguided, instructor-free peer collaboration on individually attempted questions, with incentives for out-of-class use".
 - [First- and second-grade nonconservers paired to discuss and agree on conflicting conservation items scored significantly higher on conservation posttests than children given the same conflicting information by modeling, pretense, physical demonstration, or no treatment](../claims/peer-social-conflict-promotes-conservation.md) [+W] — attached 2026-12-05 from Ames et al. (1982), which proposed "Pair learners who hold conflicting judgments to discuss and agree on one answer, because peer social conflict can stimulate cognitive growth"; tests this page's relationship.
 - [Among social interaction children, exposure to at least one spontaneously generated conservation assertion during peer discussion predicted significantly higher conservation posttest scores](../claims/spontaneous-conservation-assertions-predict-gains.md) [+W] — attached 2026-12-05 from Ames et al. (1982), which proposed "Pair learners who hold conflicting judgments to discuss and agree on one answer, because peer social conflict can stimulate cognitive growth"; tests this page's relationship.
+- [Discussion group size has a significant effect on individual learning gain in a tablet-based biology exercise, with the largest gains in four-member groups](../claims/four-member-group-size-effect-learning-gain.md) [+M] — attached 2026-12-10 from Corrégé J-B et al. (2021), which proposed "Organize peer discussion in groups of four students to improve individual learning gain".
+- [Gender moderated the effect of discussion group size on learning gain: the benefit of four-member groups appeared among female students only](../claims/gender-moderates-group-size-learning-gain.md) [~M] — attached 2026-12-10 from Corrégé J-B et al. (2021), which proposed "Organize peer discussion in groups of four students to improve individual learning gain".
 
 ## Objective and learner-valued goal
 

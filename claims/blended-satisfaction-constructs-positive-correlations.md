@@ -54,3 +54,4 @@ Descriptive and correlational analysis (Table 3) of the 110-student questionnair
 - [Emotional experience, social belonging, and higher-order thinking serially mediate technology acceptance and blended learning satisfaction](serial-mediation-emotion-belonging-higher-order-thinking.md) — related
 - [Technology acceptance of the LMS is directly and positively related to blended learning satisfaction among university students](tech-acceptance-direct-positive-learning-satisfaction.md) — a narrower finding that bears on this claim
 - [Higher-order thinking independently mediates the relationship between technology acceptance and blended learning satisfaction](higher-order-thinking-mediates-tech-acceptance-satisfaction.md) — related
+- [Self-confidence, learner satisfaction, and critical thinking were positively intercorrelated, with the strongest association between learner satisfaction and critical thinking](pap-smear-outcome-correlations.md) — related

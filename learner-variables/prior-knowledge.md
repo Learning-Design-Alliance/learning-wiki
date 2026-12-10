@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 333 claims (199 show a difference, 89 mixed, 45 no difference) · 265 studies (88 causal, 56 associational, 41 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 43 of 265 report an effect size · 315 claims rest on one study
+> **Evidence** · 336 claims (201 show a difference, 90 mixed, 45 no difference) · 266 studies (89 causal, 56 associational, 41 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 44 of 266 report an effect size · 318 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -403,6 +403,9 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [Experiment 2 replicated the expertise reversal pattern with the Light topic: Year 6 students were disadvantaged by the dual-mode presentation on transfer questions](../claims/exp2-light-year6-auditory-advantage-replication.md) [+M] — an instructional effect differs with it
 - [For novices learning to read a bus timetable, study instructions were superior in Phase 1 but imagination instructions were superior in Phase 2, reversing the effect as expertise increased.](../claims/imagination-study-reversal-exp1-bus-timetable.md) [~M] — an instructional effect differs with it
 - [In textbook kinematics problems, experts solve in less than one-quarter the time novices require and with fewer errors](../claims/expert-faster-fewer-errors-kinematics.md) [+W] — learners who differ on it differ in outcomes
+- [At posttest, indirect effects of background knowledge and vocabulary on comprehension via strategies were significant](../claims/posttest-indirect-effects-via-strategies.md) [+W] — learners who differ on it differ in outcomes
+- [Background knowledge and vocabulary affected inferencing indirectly via strategies in Grades 4 and 5](../claims/indirect-effects-strategies-inferencing-mediation.md) [+W] — learners who differ on it differ in outcomes
+- [Intervention conditions altered relations between component skills and posttest comprehension: word reading mattered only in BAU, vocabulary in TX1, and inferencing and background knowledge in TX2](../claims/intervention-alters-dime-structure-posttest.md) [~M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

@@ -54,3 +54,4 @@ Descriptive statistics (Table 4) from the pre-experimental pre-test/post-test st
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [A digital game-based AR marine education program for primary learners produced confidence, goal attainment, and efficiency gains](ar-game-based-marine-education-outcomes.md) — related
 - [Flipped learning significantly improves motivation and autonomy in physical education in both educational stages, with a medium-low association](flipped-pe-motivation-autonomy-significant.md) — related
+- [Sixth-grade students expressed positive attitudes towards the flipped classroom's effect on their science performance, with maximum agreement that it made learning easier and more motivating](grade6-students-positive-attitudes-flipped-classroom.md) — related

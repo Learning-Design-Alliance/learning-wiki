@@ -138,3 +138,4 @@ Table 6 summary of the author's lab's experimental tests reports the immersion p
 - [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — reports the opposite
 - [Technology-based interventions generally improve math self-efficacy but show limited transfer to math outcomes](technology-interventions-raise-self-efficacy-limited-outcome-transfer.md) — related
 - [University students learn equally well from a desktop virtual reality science simulation completed at home as from the same simulation completed in a supervised classroom](simulation-learning-equivalent-home-classroom.md) — related
+- [Live 3D demonstration outperformed 2D learning with parental joint media engagement in 2-year-olds](live-3d-beats-2d-jme-toddler-recall.md) — a narrower finding that bears on this claim

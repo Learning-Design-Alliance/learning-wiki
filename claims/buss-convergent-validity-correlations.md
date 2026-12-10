@@ -47,3 +47,4 @@ Convergent validity analysis in Study 2 (n=340), correlating BUSS tenacity and s
 
 ## Related Claims
 - [BUSS shows three-week test-retest reliability of .70 for Tenacity and .77 for Self-composure](buss-test-retest-reliability.md) — related
+- [Reflective goal-setting produced no significant growth in self-regulated learning, grit, resilience, engagement, or well-being, and did not mediate the performance effects](no-mediation-srl-grit-resilience-engagement.md) — related

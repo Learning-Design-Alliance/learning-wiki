@@ -55,3 +55,5 @@ Within the highest-achieving 25% of schools the enrolment increase was 4 percent
 - [Cross-school variability in the GPA treatment effect was significant while variability in the mindset treatment effect was not](heterogeneous-gpa-effects-homogeneous-mindset-effects.md) — related
 - [A values-aligned growth mindset-supportive teaching intervention in a multi-arm RCT raised course pass rates by four percentage points overall and six to eleven points in lower-SES classrooms](values-aligned-teacher-intervention-pass-rates.md) — related
 - [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
+- [The growth mindset intervention did not significantly increase non-low achievers' GPA across schools](no-gpa-effect-non-low-achievers.md) — related
+- [The growth mindset intervention significantly increased low-achieving 9th graders' GPA by 0.213 grade points in the population of schools, with significant between-school variation in the impact](nslm-gpa-gain-low-achievers-0-213.md) — related

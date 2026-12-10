@@ -51,3 +51,4 @@ Single-choice survey item asking the 91 respondents in which TP environment they
 - [Competition was a constant source of enjoyment for math circle participants, with evaluation focused on the task rather than the individual](competition-enjoyment-task-focused-evaluation.md) — related
 - [Students strongly oppose preassigned teams and value autonomy in review game participation](review-game-team-autonomy.md) — related
 - [Students strongly preferred anonymous clicker polling and valued it as a positive break, with over 80% agreement on the first three Likert statements](clicker-anonymity-and-break-likert-results.md) — related
+- [Learning format and competitiveness of game-based learning interacted on the autonomy and goal clarity flow dimensions](format-competitiveness-interaction-autonomy-goal-clarity.md) — related

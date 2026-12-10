@@ -53,3 +53,4 @@ Sub-scale paired t-tests in the same pre/post study of 45 students; Table 1 prin
 - [Empathic tendency scores changed over time across all groups, rising after simulation and returning near baseline during counseling](empathy-changed-over-time-all-groups.md) — related
 - [Self-assessed empathy (JSPE and IRI subscales) does not differ significantly between students trained with a simulated, incognito, or real patient](no-self-assessed-empathy-difference-sp-ip-rp.md) — related
 - [Role-playing empathy training significantly raises all three Jefferson Scale dimensions — perspective-taking, compassionate care, and standing in patient's shoes — versus control](empathy-training-raises-all-jse-dimensions.md) — related
+- [Perspective taking, empathic concern, and personal distress did not change significantly after simulation problem-based learning](no-significant-empathy-subscale-change-after-spbl.md) — a broader claim this one bears on

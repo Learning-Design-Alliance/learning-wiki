@@ -60,3 +60,4 @@ Ozgonul (2017) compared TBL and lecture-based instruction in a medical ethics cl
 - [Flipped learning, PBL, group discussion, and TBL were the most frequently evaluated active learning strategies, each showing superiority to lectures in direct-measure studies](flipped-pbl-discussion-tbl-most-evaluated-dental.md) — a broader claim this one bears on
 - [Active learning and team-based learning interventions have not consistently improved shelf exam scores](active-learning-no-consistent-shelf-improvement.md) — related
 - [Flipped classroom students reported significantly higher understanding of humanistic goals and medical ethics than lecture students](flipped-classroom-humanistic-ethics-understanding-gains.md) — related
+- [Flipped classroom produced higher individual readiness assurance test (IRAT) scores than the lecture format in dental education](flipped-classroom-higher-irat-scores-dental-rct.md) — related

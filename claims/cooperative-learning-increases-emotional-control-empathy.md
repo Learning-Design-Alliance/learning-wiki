@@ -73,3 +73,4 @@ Table 2 of the same Wilcoxon analysis prints emotional recognition at 4.12 ± 0.
 - [Self-reported emotion regulation and social adaptability scores rose significantly within all three swimming teaching groups over 16 weeks, with significant time × group interaction effects](swimming-intervention-omnibus-time-group-interaction.md) — related
 - [Facial emotion recognition performance is positively associated with cognitive empathy in adolescents, but not with global or affective empathy.](fer-cognitive-empathy-association.md) — related
 - [An 8-week cooperative learning intervention in physical education significantly increased primary students' self-approach goals (d = 0.32)](cooperative-learning-increases-self-approach-goals.md) — related
+- [Online empathy did not change significantly after the Cooperative Project-Based Learning intervention](cpbl-no-online-empathy-change.md) — related

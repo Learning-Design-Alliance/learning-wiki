@@ -54,3 +54,4 @@ Quasi-experimental pretest-posttest nonequivalent control group study of 136 ele
 - [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
 - [RICOSRE yields larger pretest-to-posttest critical thinking gains than conventional learning in both ability groups](ricosre-larger-gains-both-ability-groups.md) — a narrower finding that bears on this claim
 - [A Generative Learning-based biology module improves students' analytical thinking skills more than a conventional module](generative-learning-module-improves-analytical-thinking.md) — related
+- [The RANDAI learning model has a statistically significant effect on pre-service biology teachers' critical thinking skills.](randai-ancova-effect-critical-thinking.md) — related

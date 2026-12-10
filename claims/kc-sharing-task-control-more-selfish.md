@@ -50,3 +50,4 @@ Behavioral sharing task in the same classroom-randomized RCT: children distribut
 - [Effect sizes favored the Kindness Curriculum group on delay of gratification and post-switch cognitive flexibility despite non-significant omnibus tests](kc-effect-sizes-delay-gratification-cognitive-flexibility.md) — related
 - [Baseline social competence and executive functioning moderated treatment effects, with lower-baseline KC children showing larger social competence gains](kc-baseline-functioning-moderates-gains.md) — related
 - [Kindness Curriculum children earned higher end-of-year grades in Approaches to Learning, Health and Physical Development, and Social and Emotional Development, but not in Cognition or Language](kc-higher-grades-three-domains.md) — related
+- [Preschool PATHS increased observer-rated prosocial skills during play relative to wait-list control](paths-preschool-prosocial-play-gain.md) — related

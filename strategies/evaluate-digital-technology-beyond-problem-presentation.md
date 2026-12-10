@@ -46,7 +46,8 @@ The review recommends that future research extend digital technology beyond the 
 - [DPBL may slightly improve postintervention skills compared with traditional PBL](../claims/dpbl-skills-versus-traditional-pbl.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Verify S-PBL effectiveness across health profession courses using ARCS motivational strategies and lecture comparisons](verify-spbl-effects-arcs-motivational-strategies.md)
 
 ## Examples
 -

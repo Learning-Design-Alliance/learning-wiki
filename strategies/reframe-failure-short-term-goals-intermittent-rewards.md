@@ -47,6 +47,7 @@ This strategy package leverages the dopamine system to sustain motivation throug
 ## Related Strategies
 
 - [Provide Opportunities for Success](provide_opportunities_for_success.md)
+- [Future iterations of the intervention should encourage users to set a more realistic and actionable behavior change goal](realistic-actionable-goal-setting-strategy.md)
 
 ## Examples
 -

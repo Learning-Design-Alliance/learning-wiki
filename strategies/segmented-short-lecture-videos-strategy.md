@@ -53,6 +53,7 @@ Based on student feedback criticizing long recordings, the article recommends th
 - [Divide pre-recorded lecture videos into concise recordings of at most 15 minutes to increase viewing and retention](short-pre-recorded-lecture-videos-max-15-min.md)
 - [Keep guideline e-learning concise and integrate text with images and videos](concise-multimedia-guideline-e-learning-strategy.md)
 - [Build active engagement into MOOCs through frequent prompts to answer, comment, and interact](active-engagement-in-mooc-design.md)
+- [Keep pre-recorded flipped-course video lessons as short as possible](limit-flipped-preview-videos-short.md)
 
 ## Examples
 -

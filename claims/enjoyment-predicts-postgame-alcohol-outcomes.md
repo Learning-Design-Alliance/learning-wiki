@@ -54,3 +54,4 @@ SEM analysis (N=550) using an autoregression approach in which paths from pregam
 - [Game enjoyment mediates the effects of game time and risky alcohol decisions on intention to drink less and drinking refusal self-efficacy](enjoyment-medies-in-game-factors.md) — a broader claim this one bears on
 - [After playing the serious game, intention to drink less increased and 5 of 7 drinking refusal self-efficacy items improved from pregame to postgame](one-shot-prepost-improvements-intention-self-efficacy.md) — related
 - [In a serious game, longer game time was associated with greater self-reported enjoyment while risky alcohol decisions were associated with lower self-reported enjoyment in a one-group pre-post study](game-time-and-risky-decisions-predict-enjoyment.md) — related
+- [None of the hypothesized social cognitive theory mediators was associated with treatment exposure](sct-constructs-not-associated-with-treatment.md) — related

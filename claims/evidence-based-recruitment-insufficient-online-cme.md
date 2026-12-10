@@ -51,3 +51,4 @@ The authors' discussion of the trial's recruitment experience reports that evide
 - [Only 23.3% of rural GPs enrolled and 5.5% completed an online diabetes learning module despite evidence-based recruitment strategies](rural-gps-low-uptake-online-diabetes-alm.md) — possibly the same claim (merge candidate)
 - [Only 2% of invited GPs accessed an online OSA education module and four completed it over four months](gp-online-osa-module-uptake-2-percent.md) — related
 - [Completers of the online OSA module were mainly motivated by interest in OSA rather than by professional development points](gp-module-completion-motivations.md) — related
+- [CME availability did not affect recruitment or case performance but increased completion among enrolled physicians](cme-credit-no-recruitment-or-performance-effect.md) — related

@@ -31,7 +31,7 @@ sources:
 # Community-Based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (18 for, 10 mixed) · 25 studies (6 qualitative, 5 review, 4 causal, 4 associational, 2 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 3 of 25 report an effect size · 26 claims rest on one study
+> **Evidence** · 30 claims (19 for, 11 mixed) · 26 studies (6 qualitative, 5 causal, 5 review, 4 associational, 2 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 3 of 26 report an effect size · 28 claims rest on one study
 
 ## Conditional relationship
 
@@ -118,6 +118,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Service-learning has a statistically significant positive effect on student learning outcomes (d = .332)](../claims/service-learning-positive-effect-learning-outcomes.md) [+W] — attached 2026-10-31 from Jami L. Warren (2012), which proposed "Service-learning as a pedagogical strategy with four success criteria"; tests this page's relationship.
 - [Service-learning placements with ELLs heighten preservice teachers' awareness of diverse learners](../claims/sl-with-ells-heightens-pst-awareness.md) [+W] — attached 2026-11-03 from Toronyi (2020), which proposed "Combine service-learning placements with methods courses that teach L2 theoretical foundations and structured reflection".
 - [SL placements shift PSTs away from deficit-model thinking about ELLs](../claims/sl-shifts-psts-away-from-deficit-thinking.md) [+W] — attached 2026-11-03 from Toronyi (2020), which proposed "Combine service-learning placements with methods courses that teach L2 theoretical foundations and structured reflection".
+- [Significant social entrepreneurship competency gains from pre-test to post-test in both intervention groups of PETE students, in a pre-post study without a comparison group](../claims/sl-sec-significant-prepost-gains-both-groups.md) [+W] — attached 2026-12-10 from Capella-Peris C et al. (2021), which proposed "Use service-learning in physical education teacher education to develop student teachers' social entrepreneurship competency"; tests this page's relationship.
+- [Post-test SEC results did not differ significantly between the two service-learning intervention modalities despite EGI's higher descriptive results](../claims/sl-sec-no-posttest-difference-between-modalities.md) [~W] — attached 2026-12-10 from Capella-Peris C et al. (2021), which proposed "Use service-learning in physical education teacher education to develop student teachers' social entrepreneurship competency".
 
 ## Objective and learner-valued goal
 

@@ -70,3 +70,5 @@ Table 2 between-group results: prosocial behavior F = .24, partial eta-squared .
 - [After the waiting-list classes received Quiet Time, their emotional and behavioral difficulties stabilized or improved despite end-of-year exam stress](qt-waiting-list-crossover-stabilization.md) — related
 - [The karate intervention produced no significant benefits on total psychosocial difficulties or most SDQ subscales](karate-intervention-no-psychosocial-benefits.md) — related
 - [B2S was associated with significant improvements in emotional, behavioral symptoms and in youth and parent self-efficacy, with mixed results across SDQ subscales](b2s-symptom-and-self-efficacy-improvements.md) — related
+- [The Roundies program reduced teacher-rated SDQ total difficulties in children compared to a control group](roundies-sdq-total-difficulties-reduction.md) — related
+- [Repeated-measures analysis yielded p < 0.001 group differences in autonomy, PMI, teacher and school climate, prosocial behaviours, and general climate, with eta-squared effects up to 0.073](tpsr-between-group-prepost-differences.md) — related

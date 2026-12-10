@@ -56,3 +56,4 @@ Quasi-experimental pretest–posttest study (Hsiao et al. 2024, Northern Taiwan)
 - [VR-based disaster simulation education increases learning immersion more than written case simulation](vr-simulation-learning-immersion-gain.md) — related
 - [A web-based PFA simulation program raised nurses' self-reported disaster response competence more than e-book self-learning (medium effect)](web-pfa-sim-raises-disaster-competencies.md) — related
 - [Students' averaged number of correct physics answers was statistically significantly higher at posttest than pretest after completing the Eurogame escape room in physics, in one uncontrolled pre-post study](eerp-significant-knowledge-increase.md) — related
+- [Postgraduate nurses trained with MAES© showed different and greater changing trends in surgical safety competence over time than those trained with traditional theoretical–practical workshops](maes-time-group-interaction-surgical-safety-competence.md) — related

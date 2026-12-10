@@ -51,3 +51,4 @@ Within-group pre-to-post comparison in the randomized trial, in which all reside
 - [Random probe movements for ante/retroflexion fell from Test 1 to Test 2, while probe rotation showed a non-significant trend overall and fell in selected views, in one single-group pre-post study](tee-simulator-training-reduces-random-probe-movements.md) — related
 - [Simulation training's advantage is concentrated in the technically demanding views 5–11, with no significant difference on the first four basic mid-esophageal views](simulation-advantage-limited-to-demanding-views-5-11.md) — related
 - [Students with more prior ultrasound experience show larger confidence gains from TEE simulator training](prior-ultrasound-experience-moderates-tee-confidence-gains.md) — related
+- [A 90-min theoretical lecture significantly improved TEE view-interpretation performance in both training groups](tee-lecture-improves-both-groups.md) — a narrower finding that bears on this claim

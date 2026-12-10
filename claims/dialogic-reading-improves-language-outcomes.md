@@ -137,3 +137,4 @@ A meta-analysis of 31 experiments and quasi-experiments (2,049 children) in whic
 - [Using everyday activities as sources of child learning opportunities yields child and parent benefits superior to embedding traditional intervention practices in everyday activities](everyday-activities-superior-to-embedded-traditional-practices.md) — related
 - [Dialogic teaching interventions show positive but variable effects on mathematics attainment, from minimal to substantial](dialogic-teaching-variable-math-effects.md) — related
 - [A 6-week shared book-reading intervention produces a significant effect on infants' TADI language scores compared to controls](shared-reading-intervention-tadi-language-effect.md) — related
+- [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](bebs-child-language-gains.md) — related

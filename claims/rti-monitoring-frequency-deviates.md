@@ -48,3 +48,4 @@ Systematic review analysis of monitoring practices (§3.1.2, Table 2). The revie
 - [Teachers reported insufficient time to deliver PATHS at the recommended frequency, with on average only half of lessons delivered](paths-dosage-shortfall-time.md) — related
 - [Most Oakland secondary students receiving LLI fell short of the recommended minimum number of sessions](lli-students-fell-short-recommended-sessions.md) — related
 - [Studies intensified Tier 3 interventions in varied ways: duration most often (66.7%), group size reduction (58.3%), session length (50%), frequency (33%), and instructor expertise or data-based decision making (25% each)](tier3-intensification-methods-variability.md) — related
+- [Standard deviations on follow-up reading measures were smaller in the RtI group than in the comparison group](smaller-sd-rti-group-followup.md) — related

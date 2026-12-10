@@ -54,3 +54,4 @@ Modified Poisson regression among 226 providers assessing factors associated wit
 - [The cluster dominated by in-person education and male students had the lowest final exam scores despite relatively high baseline knowledge and skills](in-person-cluster-lowest-performance-despite-good-baseline.md) — related
 - [77% of healthcare providers retained simulated neonatal resuscitation skills one year after in situ low-dose high-frequency simulation training](ldhf-simulation-one-year-skills-retention-77-percent.md) — related
 - [Female sex, baseline reading skills, and baseline medical terminology each predicted final exam scores, while writing, speaking, and listening skills did not](sex-reading-terminology-predict-final-exam-scores.md) — related
+- [QualityIQ scores differed by sex, specialty, practice type, region, and number of participation rounds](qualityiq-score-subgroup-and-dose-differences.md) — related

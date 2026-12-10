@@ -55,3 +55,4 @@ Subgroup regression of 1067 non-UK graduates registered with the GMC, mostly BME
 - [UK female medical graduates had 1.18 times the odds of passing PACES at first attempt compared with male UK graduates](uk-graduates-female-advantage-or-1-18.md) — related
 - [Male UK medical students are more likely to hold leadership roles and deliver oral presentations, but gender differences are absent in publication rates](gender-leadership-presentations-not-publications-uk-medical-students.md) — related
 - [The intervention effect did not differ across sex, province, language, or urban/rural location of centres](hsds-no-subgroup-interaction-differences.md) — related
+- [QualityIQ scores differed by sex, specialty, practice type, region, and number of participation rounds](qualityiq-score-subgroup-and-dose-differences.md) — related

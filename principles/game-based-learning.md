@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 140 claims (83 for, 54 mixed, 3 against) · 106 studies (52 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 28 of 106 report an effect size · 134 claims rest on one study
+> **Evidence** · 141 claims (84 for, 54 mixed, 3 against) · 107 studies (53 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 29 of 107 report an effect size · 135 claims rest on one study
 
 ## Conditional relationship
 
@@ -203,6 +203,7 @@ Claims read against this model that do not change it. Each says what it is and w
 - [Game enjoyment mediates the effects of game time and risky alcohol decisions on intention to drink less and drinking refusal self-efficacy](../claims/enjoyment-medies-in-game-factors.md) [+W] — attached 2026-12-06 from Hong T et al. (2020), which proposed "Integrate entertainment content and appeals into serious game design so enjoyment can mediate learning and health outcomes".
 - [After the intervention, the experimental group significantly outperformed the control group on tennis skill tests, with the forehand and backhand drive differences most significant](../claims/sports-gamification-better-tennis-skills.md) [+W] — attached 2026-12-06 from Liu Taofeng (2021), which proposed "Three-type sports game structure for skill lessons: warm-up games, skill-practice games, and relaxing games"; tests this page's relationship.
 - [Within the experimental group, all four motivation evaluation variables improved significantly from pre- to post-test, with vitality interest and active input very significant (p < 0.01)](../claims/eg-motivation-prepost-increase.md) [+W] — attached 2026-12-06 from Liu Taofeng (2021), which proposed "Three-type sports game structure for skill lessons: warm-up games, skill-practice games, and relaxing games".
+- [Group-based game-based learning produced higher feedback, goal clarity, and social interaction flow than individual format](../claims/group-format-higher-feedback-goal-clarity-social-interaction.md) [+W] — attached 2026-12-10 from Chan K et al. (2021), which proposed "Optimize knowledge-oriented game-based learning by targeting cognitive flow dimensions, performance monitoring, and social learning in Asian tertiary contexts".
 
 ## Objective and learner-valued goal
 

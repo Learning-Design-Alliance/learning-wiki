@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 737 claims (397 show a difference, 194 mixed, 146 no difference) · 521 studies (295 associational, 139 causal, 29 review, 21 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 72 of 521 report an effect size · 728 claims rest on one study
+> **Evidence** · 738 claims (397 show a difference, 195 mixed, 146 no difference) · 522 studies (295 associational, 140 causal, 29 review, 21 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 73 of 522 report an effect size · 729 claims rest on one study
 
 ## How to read this page
 
@@ -869,6 +869,7 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [Boys were more likely than girls to experience corporal punishment at school](../claims/boys-more-likely-school-cp-than-girls.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Female students benefited comparably to males in fewer subject failings and improved attitudes towards time-management attributes despite no academic-performance improvement](../claims/female-students-benefit-fewer-failings-attitudes.md) [-M] — an instructional effect differs by group
 - [Girls outperformed boys on the ANS task overall, a gender difference the authors note stands in contrast to prior meta-analytic work](../claims/girls-outperform-boys-ans-overall.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Girls in PATHS showed reduced anxiety/somatic symptoms relative to control girls](../claims/paths-girls-anxiety-reduction-moderation.md) [~W] — an instructional effect differs by group
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

@@ -47,3 +47,4 @@ ICAP coding of training sessions showed category 3 + 4 time near 40% in all coll
 ## Related Claims
 - [Time spent on non-learning and passive activities increased with group size, with tetrads differing from all other groups](passive-nonlearning-time-increases-group-size.md) — related
 - [Group size (one to four trainees) did not significantly affect transfer test performance on OSAUS or GRS scores after simulation-based ultrasound training](group-size-no-effect-skills-transfer.md) — related
+- [Students discussing in four-member groups improved their learning more than students in dyads or working alone, but did not diﬀer signiﬁcantly from triads](four-member-outperformed-dyads-alone-not-triads.md) — related

@@ -147,3 +147,4 @@ Gain-score comparison in the same quasi-experiment: experimental group mean gain
 - [Post-test scores of the project-based INTe-L experimental group were significantly better than those of the traditionally taught control group in 9th-grade physics](intel-project-posttest-significantly-higher.md) — related
 - [Home related science activities enhanced junior secondary students' basic science performance better than utilizing only school science or classroom activities](home-related-science-activities-improve-basic-science-performance.md) — related
 - [In Experiment 1, the teacher who best applied constructivist principles (teacher 3) had students with the highest mathematics scores](constructivist-practice-level-relates-to-student-performance.md) — related
+- [Higher-order thinking skills of 7th-grade algebra students taught with the PINTER model are better than those of students taught with traditional learning](pinter-hots-better-than-traditional.md) — related

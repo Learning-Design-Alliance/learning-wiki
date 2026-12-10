@@ -58,3 +58,4 @@ Study introducing practical life exercises into conventional kindergarten classe
 - [Aerobic exercise improves executive functioning, most notably inhibitory control, in typically developing children, though evidence is tentative and one week-long study found no main effect](aerobic-exercise-improves-executive-function-children.md) — related
 - Boys outperformed girls on physics post-tests in both the practical-work and conventional groups, and the experimental group's improvement was larger for boys — related
 - [Prior intervention studies of gender moderation conflict, with one trial finding greater academic gains for boys and another finding benefits only for girls](conflicting-gender-moderation-prior-studies.md) — a broader claim this one bears on
+- [Girls in the diverse exercise class scored significantly higher than boys on post-test Object Assembly and Coding](girls-higher-posttest-object-assembly-coding.md) — related

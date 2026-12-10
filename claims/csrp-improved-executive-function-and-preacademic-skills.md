@@ -74,3 +74,4 @@ Direct assessments of vocabulary, letter-naming, and math showed significant CSR
 - [CSRP assignment produced a marginally significant long-term improvement in adolescent executive function (H&F mixed-trial accuracy) once baseline covariates were included](csrp-long-term-executive-function-gain.md) — related
 - [Cross-lagged analyses support the direction of effects from EF to pre-math rather than the reverse](ef-premath-direction-crosslagged.md) — related
 - [SSEL participation directly increased preschool spring executive functioning relative to control in both SEM models](ssel-increased-preschool-executive-functioning.md) — related
+- [With both child and classroom covariates, Brain Games showed positive impacts on global EFs, prosocial behavior, and attention control and impulsivity](bg-model4-positive-impacts.md) — related

@@ -54,3 +54,4 @@ Path analysis (JASP) of self-report questionnaire data from 250 Greek undergradu
 - [AI Prompting Literacy significantly positively predicts Perceived Competence, Intrinsic Motivation, and Psychological Safety among Chinese university EFL learners](apl-predicts-psychological-needs-satisfaction.md) — related
 - [Personal resolve and social relationship, but not self-efficacy, directly predict optimal best practice](psychological-agencies-predict-optimal-best.md) — related
 - [Interactive learning raised extrinsic and general motivation but left intrinsic motivation unaffected](interactive-motivation-extrinsic-up-intrinsic-null.md) — related
+- [Self-regulation, intrinsic motivation, and self-efficacy were significantly positively correlated at the follow-up measurement](self-regulation-motivation-self-efficacy-correlated-follow-up.md) — related

@@ -49,3 +49,4 @@ Descriptive exploratory analysis of learner analytics (slides visited, time per 
 - [Training satisfaction was significantly higher for the workshop, though the majority of iBeST users were still satisfied](workshop-higher-satisfaction-ibest-acceptable.md) — related
 - [iBeST trainees reported lower self-efficacy for the individual assessment session but similar self-efficacy for the group sessions](ibest-self-efficacy-individual-lower-group-similar.md) — related
 - [Face-to-face workshop produced a significantly greater reduction in biomedical attitudes to low back pain than iBeST](workshop-greater-biomedical-attitude-change.md) — related
+- [Educator attitudes and self-efficacy significantly predicted whether educators instigated engagement with the intervention's online professional development](educator-attitudes-self-efficacy-predict-instigation-engagement.md) — related

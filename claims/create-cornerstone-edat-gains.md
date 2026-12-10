@@ -50,3 +50,4 @@ Pre/post EDAT scored with a 10-point rubric in both Fall and Spring Biology 1005
 - [Community college students in first-time CREATE courses made significant gains on the Experimental Design Ability Test, with nonmajors but not majors gaining significantly](cc-create-edat-gains-nonmajors.md) — related
 - [CREATE Cornerstone freshmen reported significant gains in all six self-rated skills and attitudes categories, with large effect sizes in five](create-cornerstone-saab-skills-gains.md) — related
 - [Completing UED significantly improves students' experimental design skills on an independent MV-EDAT transfer task](ued-improves-mv-edat-transfer.md) — related
+- [E-EDAT experimental design improvements were significantly greater for CURE students in Fall 2017 and the combined semesters but not in Spring 2018](cure-eedat-experimental-design-gains.md) — related

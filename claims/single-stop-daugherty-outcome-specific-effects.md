@@ -44,3 +44,4 @@ Table 4 reports WWC calculations for the Daugherty et al. (2016) matched sample 
 ## Related Claims
 - [Single Stop has potentially positive effects on progressing in college among first-time community college students](single-stop-potentially-positive-progressing-college.md) — related
 - [Single Stop has potentially positive effects on academic achievement of first-time community college students](single-stop-potentially-positive-academic-achievement.md) — related
+- [A reflective goal-setting intervention increased first-year students' course credits after one semester and after one year, with small effect sizes](reflective-goal-setting-increases-course-credits.md) — related

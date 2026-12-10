@@ -49,3 +49,6 @@ Implementation-of-intervention monitoring in the randomized controlled trial: se
 - [Individual self-practice of the ABCDE approach in an immersive and interactive VR application is non-inferior to individual self-practice with traditional equipment for first-year medical and nursing students](vr-self-practice-abcde-non-inferior.md) — related
 - [Students practicing the ABCDE approach in VR liked the way they practiced and rated it a better way to learn more often than students practicing with traditional equipment](vr-abcde-practice-satisfaction-superior.md) — related
 - [VR students more often correctly observed respiratory frequency than traditional-practice students, while other individual ABCDE observations were similar](vr-respiratory-frequency-observation-advantage.md) — related
+- [Among students not completing all eight observations, traditional-practice students more often documented them in the correct ABCDE order](tp-better-abcde-order-incomplete-observations.md) — related
+- [Traditional-practice students reported completing the full ABCDE examination more often during the 20-min self-practice session](tp-more-full-abcde-repetitions.md) — reports the opposite
+- [VR students less often reported receiving enough training and enough practice time in the teaching session](vr-less-adequate-practice-time-and-training.md) — related

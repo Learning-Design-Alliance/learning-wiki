@@ -46,3 +46,4 @@ Posttest ANCOVA on GW4 peer nominations in the randomized trial found "no signi�
 - [Sem Improves Cooperator Nominations Social Acceptance Index](sem-improves-cooperator-nominations-social-acceptance-index.md)
 - [The SEM-based intervention produced no significant improvements over direct instruction in cognitive reappraisal or normative adjustment](sem-no-gains-cognitive-reappraisal-normative-adjustment.md) — related
 - [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related
+- [Post-test self-demand perfectionist efforts differed significantly between SEM-based MooN and TM-DI groups (d = 0.39), though the authors state Hypothesis 3 was not confirmed](sem-moon-self-demand-perfectionist-efforts-difference.md) — related

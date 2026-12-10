@@ -56,3 +56,4 @@ Whole-cohort quantitative analysis of 96 Year 2 medical students in the Immunity
 - [The voluntary survey subgroup (n = 25) also showed a significant knowledge gain from IRAT to TRAT (r = .85)](tbl-sbl-clinic-knowledge-gain-subgroup.md) — a narrower finding that bears on this claim
 - [Team readiness assurance test (TRAT) scores are significantly higher than individual readiness assurance test (IRAT) scores in an interprofessional TBL session](tbl-trat-scores-significantly-higher-than-irat.md) — a broader claim this one bears on
 - [iRAT performance appears to affect end-of-year examination performance in team-based learning](irat-performance-relates-to-examination-scores.md) — related
+- [Instructional style was positively correlated with team readiness assurance test (TRAT) scores after adjustment](instructional-style-positively-correlated-trat.md) — related

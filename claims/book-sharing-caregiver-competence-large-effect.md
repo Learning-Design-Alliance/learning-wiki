@@ -53,3 +53,5 @@ Robust variance estimation meta-analysis of six studies providing 15 effect size
 - [Child age, caregiver education and country income level do not moderate book-sharing intervention effects on child language](book-sharing-effects-invariant-age-education-income.md) — related
 - [Joint Book Reading Predicts Literacy Success](joint-book-reading-predicts-literacy-success.md) — related
 - [Group-based delivery is associated with more improvement in child language than individually delivered interventions](book-sharing-group-delivery-better-than-individual.md) — related
+- [Book-sharing training produced large gains in observed caregiver sensitivity and reciprocity during book-sharing and smaller gains extending to free play](bebs-caregiver-sensitivity-reciprocity-gains.md) — a narrower finding that bears on this claim
+- [Book-sharing training produced a substantial increase in caregivers' observed complex cognitive talk at post-intervention](bebs-complex-cognitive-talk-gains.md) — related

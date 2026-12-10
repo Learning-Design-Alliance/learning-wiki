@@ -47,6 +47,7 @@ Because knowledge gains from CBT plus HFS faded by 90 days, the authors recommen
 - [Schedule deliberate practice with repetitive reinforcement sessions to sustain NTS knowledge and behaviors over time](deliberate-practice-reinforcement-nts-retention.md)
 - [Sustain tutoring participation, schedule it close to testing windows, and align content with classroom instruction to preserve gains](sustain-timing-alignment-tutoring-implementation.md)
 - [Provide periodic contacts with older adults via service learning activities to sustain attitude change toward older adults](periodic-older-adult-contacts-sustain-attitudes.md)
+- [Schedule a personalized follow-up conversation one period after the goal-setting intervention to help students internalize their goals](personalized-follow-up-goal-setting-intervention.md)
 
 ## Examples
 -

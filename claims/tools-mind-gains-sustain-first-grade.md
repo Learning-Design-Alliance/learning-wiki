@@ -63,3 +63,4 @@ Three-level growth model across fall kindergarten, spring kindergarten, and fall
 - [Tools of the Mind curriculum effects are mixed across evaluations: null in prekindergarten, substantial in high-poverty kindergarten schools](tools-of-the-mind-mixed-evaluation-results.md) — related
 - [Tools of the Mind improves kindergarten mathematics in the full sample, with vocabulary and fluid-reasoning gains specific to high-poverty schools](tools-mind-kindergarten-academic-gains.md) — related
 - [By May, kindergarten children in Tools of the Mind classrooms made significantly greater reading progress than children in control classrooms, with three times as many reading at Grade 1 level or higher](tools-rct-greater-reading-progress.md) — reports the opposite
+- [First grade schooling does not uniquely accelerate reading growth relative to kindergarten schooling](first-grade-schooling-no-reading-growth-effect.md) — related

@@ -66,3 +66,4 @@ Reading moderation results showed the same directional pattern as math but with 
 ## Related Claims
 - [Higher emotion knowledge at the end of pre-K predicts higher math and reading achievement in kindergarten and second grade among children of color in historically disinvested neighborhoods](prek-ek-predicts-math-reading-achievement-children-of-color.md) — a broader claim this one bears on
 - [Effects of parental education, neighborhood socioeconomic status, and parental mental disorders on school performance were smaller among second-generation immigrant than non-immigrant children (diminished returns)](diminished-returns-second-generation-school-performance.md) — related
+- [Children with immigrant status benefited more than ethnic Danish children from SPELL+PD on second-grade language comprehension](spell-immigrant-status-spell-pd-moderation.md) — related

@@ -86,3 +86,4 @@ Evaluating-solutions stage: experimental N-gain 0.51 (medium) versus control 0.1
 - [Inquiry learning combined with an advance organizer improves high-school students' physics problem-solving skills more than inquiry alone](inquiry-advance-organizer-improves-problem-solving.md) — a broader claim this one bears on
 - [SCT-Exploration gains were medium category on understanding problems, planning and solving, but low on the looking-back aspect, though still above the other two conditions](sct-looking-back-aspect-low.md) — related
 - [The clearest AI-assisted advantages appeared on the stakeholder engagement, alternatives, implementation, and monitoring decision-making steps](ai-advantages-stakeholder-alternatives-implementation-monitoring.md) — related
+- [N-Gain for understanding was higher in the experimental class than the control class on the scientific work indicators](n-gain-higher-scientific-work-indicators.md) — related

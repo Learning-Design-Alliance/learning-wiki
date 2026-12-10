@@ -13,7 +13,7 @@ generated:
 # Mathematical Flexibility
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 33 claims (21 show a difference, 9 mixed, 3 no difference) · 29 studies (15 causal, 8 associational, 4 qualitative, 1 quant-synthesis, 1 review), `q1`–`q4` · 9 of 29 report an effect size · 30 claims rest on one study
+> **Evidence** · 34 claims (22 show a difference, 9 mixed, 3 no difference) · 30 studies (16 causal, 8 associational, 4 qualitative, 1 quant-synthesis, 1 review), `q1`–`q4` · 9 of 30 report an effect size · 31 claims rest on one study
 
 ## Description
 Mathematical flexibility is the ability to keep several representations of a number in mind (a fraction as a shaded region, a decimal, a point on a line) and several ways of solving a problem, and to move among them adaptively, choosing the strategy that suits the problem rather than always using the same one. The Learner Variability Navigator says it helps learners understand concepts more deeply and find solutions more efficiently. It is measured with tasks that test knowledge of multiple strategies for solving equations and judgement of which is most efficient.
@@ -71,6 +71,7 @@ LVN follows it from preschool to grade 10. Its general counterpart is cognitive 
 - [The comparison manipulation changed intervention activity: compare students' explanations referenced multiple strategies and made more explicit comparisons, and comparison frequency predicted flexibility gains](../claims/comparison-manipulation-check-explanations.md) [+S] — measured as an outcome of the instruction studied
 - [Watching worked examples fosters narrow pattern-matching schemas rather than flexible ones](../claims/worked-examples-foster-pattern-matching-schemas.md) [+W] — measured as an outcome of the instruction studied
 - [The working-with-real-problems stage with guidance, networking, and gradation principles supported multiple correct solution paths](../claims/working-problems-stage-flexibility-finding.md) [+M] — measured as an outcome of the instruction studied
+- [After PINTER instruction, students produced multiple procedurally different solutions to the same algebra word problem](../claims/pinter-students-multiple-solution-procedures.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Flexibility in problem solving** (Star & Rittle-Johnson, 2008): Measures students' knowledge of multiple strategies and strategy efficiency in equation solving.

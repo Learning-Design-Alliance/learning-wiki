@@ -51,3 +51,4 @@ Rasch rating scale model analysis of field test data (n=353) examined residual c
 - [Pilot testing removed or revised 16 SMCI items due to low discrimination, high interitem correlations, or participant feedback](smci-pilot-item-reduction.md) — related
 - [Field-tested SMCI scales show acceptable reliability for most scales, with Facilitating Conditions and Social Influence below the .70 alpha cutoff](smci-reliability-field-test.md) — related
 - [Rasch local independence largely holds for QCCS v2.2, with two item pairs showing adjusted Q3 statistics above 0.2 in absolute value, both judged acceptable](qccs-rasch-local-independence-q3.md) — related
+- [Rasch analysis of baseline TRiPS data dropped one item due to local dependence, and the remaining 30 items showed the reported model fit](rasch-analysis-trips-30-item-fit.md) — related

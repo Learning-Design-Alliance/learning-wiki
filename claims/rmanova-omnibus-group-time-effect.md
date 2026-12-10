@@ -54,3 +54,4 @@ Omnibus repeated-measures MANOVA over Lower-Level Cognition, Higher-Level Cognit
 - [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related
 - [No significant multivariate time or group×time interaction effects on student outcomes over the intervention](no-significant-student-multivariate-time-effects.md) — reports the opposite
 - [The intervention produces a significant multivariate group x time interaction effect on classroom engagement overall](srl-intervention-multivariate-engagement-interaction.md) — related
+- [Cognitive outcomes changed differently between the abacus and control groups over time, shown by a significant DV × Time × Group interaction](abacus-dv-time-group-interaction.md) — a narrower finding that bears on this claim

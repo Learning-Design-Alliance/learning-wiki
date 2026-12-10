@@ -48,3 +48,4 @@ Post-test comparison in the pedagogical experiment (155 ninth-grade pupils; EG 8
 - [After project-based INTe-L teaching, experimental-group pupils were more interested in physics and its everyday applications than control-group pupils](intel-eg-increased-interest-physics.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
+- [The experimental group's average post-test score was approximately 24% higher than the control group's](eg-posttest-24-percent-higher-than-cg.md) — related

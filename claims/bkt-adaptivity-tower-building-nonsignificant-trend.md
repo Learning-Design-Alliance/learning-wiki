@@ -50,3 +50,4 @@ Tower-building transfer measure scored on height, symmetry, and center of mass p
 - [BKT adaptivity in a mixed-reality Intelligent Science Station improves children's post-test learning of scientific principles compared to random task selection](bkt-adaptivity-mixed-reality-improves-science-learning.md) — related
 - [A non-significant trend favored expansive framing on transfer-of-learning of facts (36% vs. 13%, p = .09)](transfer-of-learning-facts-trend-expansive.md) — related
 - [Expansive framing increased transfer-after-exposure of facts (d = .94)](expansive-framing-boosts-transfer-after-exposure-facts.md) — related
+- [Self-reported non-violent and psychologically violent discipline showed nonsignificant trends favoring the intervention group](bebs-self-reported-discipline-trends.md) — related

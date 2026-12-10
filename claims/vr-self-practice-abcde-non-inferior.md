@@ -53,3 +53,7 @@ Non-inferiority parallel group randomized controlled trial with 289 first-year m
 - [3D virtual-reality lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [Eight basic ABCDE observations were selected for the VR application based on UK resuscitation guidelines and expert input](eight-abcde-observations-selected.md) — related
 - [A planned multi-centre, non-inferiority educational interventional study with historical controls will evaluate whether fully remote, unsupervised VR training is non-inferior to traditional tracheostomy training](vr-tracheostomy-non-inferiority-protocol-69-participants.md) — related
+- [System Usability Scale scores were similar for group practice in VR and with physical equipment](sus-similar-vr-tp-group-practice.md) — related
+- [Traditional-practice students more often observed respiratory frequency correctly on the practical test than VR students](tp-better-respiratory-frequency-reporting.md) — related
+- [Fourth-year nursing students who received VR COVID-19 simulation education reported significantly higher learning satisfaction than lecture-educated controls](vr-covid19-simulation-higher-learning-satisfaction.md) — related
+- [Group self-practice of the ABCDE approach in a multiplayer, immersive, interactive VR application was non-inferior to practice with physical equipment on correct-order documentation](vr-group-abcde-practice-noninferior-physical.md) — related

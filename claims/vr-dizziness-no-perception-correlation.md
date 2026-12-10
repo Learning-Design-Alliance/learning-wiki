@@ -47,3 +47,4 @@ Perception questionnaire item 18, asked only of the 22 VR-group students in the 
 ## Related Claims
 - [After the interventions, post-test Scrum knowledge did not differ significantly between the VR and LEGO groups](post-test-no-significant-group-difference.md) — related
 - [Students' Scrum knowledge scores rose significantly from pre-test to post-test, with a large effect size, after playing the ScrumVR virtual reality serious game](vr-serious-game-large-gain-scrum.md) — related
+- [No overall difference between groups in intention to change use of specific personal protective equipment items](no-difference-ppe-use-intention.md) — related
