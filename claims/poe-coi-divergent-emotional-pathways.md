@@ -9,7 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 sources:
   - id: weng-tsung-han-and-peng-jinchang-2026
     resource: "https://doi.org/10.1186/s40359-026-04312-z"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1`–`r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the SEM path model, POE was strongly positively associated with FLE and negatively with FLB, whereas COI was non-significantly related to FLE and positively related to FLB. [→ Weng Tsung-han and Peng Jinchang 2026](#weng-tsung-han-and-peng-jinchang-2026)

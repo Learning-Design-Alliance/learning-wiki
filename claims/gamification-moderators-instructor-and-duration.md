@@ -9,7 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: liuyufeng-li-2024
     resource: "https://doi.org/10.1007/s11423-023-10337-7"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-02 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Instructor equivalence significantly moderated effect sizes (Q = 12.596, p = 0.002): identical-instructor studies averaged g = 0.613 versus g = −0.143 for different instructors. [→ Liuyufeng Li 2024](#liuyufeng-li-2024)

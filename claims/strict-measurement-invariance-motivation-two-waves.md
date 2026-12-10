@@ -50,3 +50,4 @@ Method/preliminary analysis in which four nested LCFA models (configural, metric
 - [SFAILQ shows scalar measurement invariance across adolescents, young adults, and middle-aged adults](sfailq-scalar-invariance-age-groups.md) — related
 - [MAP tests show metric invariance across grades for all studied tests except Michigan Mathematics tests](map-cat-metric-invariance-across-grades.md) — related
 - [Trust and intrinsic motivation means rose across the semester while extrinsic motivation stayed relatively stable, and longitudinal measurement invariance held across waves](trust-intrinsic-motivation-rose-across-waves-invariance-held.md) — related
+- [Strict factorial invariance is required for fairness in employment/admissions testing and salary equity to exist](strict-factorial-invariance-required-for-fairness.md) — related

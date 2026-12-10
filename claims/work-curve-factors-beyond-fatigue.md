@@ -65,3 +65,4 @@ The review summarizes Offner's analysis of factors other than fatigue that condi
 - [Second console times were slower on average by the end of the intensive simulation protocol, potentially due to fatigue](fatigue-slows-second-console-times.md) — a narrower finding that bears on this claim
 - [A warm-up effect exists in unspeeded testing: response times are longest at the first item positions and rise again at the end (cool-down)](warm-up-effect-unspeeded-testing.md) — a narrower finding that bears on this claim
 - [Students in philosophy for children sessions showed few signs of reluctance or fatigue and were eager to continue discussion](p4c-sessions-showed-high-engagement-low-fatigue.md) — a narrower finding that bears on this claim
+- [Self-rated subjective fatigue rose from pre-test to post-test as time-on-task increased within each test-length condition in one uncontrolled pre-post study](subjective-fatigue-increased-within-each-session.md) — related

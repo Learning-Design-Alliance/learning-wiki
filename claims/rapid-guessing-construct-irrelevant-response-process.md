@@ -64,3 +64,4 @@ The authors summarize evidence from their data analyses and previous research fi
 - [Slow test-takers perform as well as fast ones when given the time they need, and may perform better on difficult items](slow-test-takers-perform-as-well-as-fast-ones.md) — related
 - [OLM-based assessment can detect diverse student strategies that distort measurement, an advantage over conventional paper-and-pencil tests](olm-strategy-detection-advantage.md) — a narrower finding that bears on this claim
 - [Examinee effort can change abruptly during a test session, switching from solution behavior to rapid guessing partway through](effort-switches-mid-test-rapid-guessing.md) — related
+- [Item or test bias probably depends on latent variables irrelevant to the test constructor's primary goal](test-bias-depends-on-irrelevant-latent-variables.md) — related

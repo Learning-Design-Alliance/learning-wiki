@@ -9,7 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-07
+source_checked: 2026-12-10
 recheck_by: 2028
 sources:
   - id: stanford-martinez-2025
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-07 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Across both EyeLink and Tobii datasets, classifiers using the proposed encoded features showed performance gains over traditional features of 6.9% (AUC), 7.11% (accuracy), 9.14% (F1-score), 9.59% (sensitivity), and 5.61% (specificity). [→ Stanford Martinez 2025](#stanford-martinez-2025)

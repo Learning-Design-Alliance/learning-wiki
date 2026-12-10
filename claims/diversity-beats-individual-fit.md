@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 sources:
   - id: schelfhout-stijn-2019
     resource: "https://doi.org/10.1371/journal.pone.0214618"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In multilevel GPA models, individual PE fit (D COR) explained only 0.6% of variance in study results while program interest diversity (AD COR) explained 17% at the program level and 1% in the full model. [→ Schelfhout Stijn 2019](#schelfhout-stijn-2019)

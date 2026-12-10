@@ -50,3 +50,4 @@ Samples were split into 8- to 10-year-olds and 11- to 13-year-olds in both studi
 - [Processing speed is linked to working memory in both studies, but its link to short-term memory is inconsistent across studies](processing-speed-links-wm-consistent-stm-inconsistent.md) — related
 - [Cowan's three-factor embedded processes model fit young children's working memory data slightly better than Baddeley and Hitch's three-factor model and decisively better than Baddeley's four-factor episodic buffer model](cowan-embedded-processes-model-best-fit-young-children.md) — related
 - [Same-construct memory task correlations exceed different-construct correlations](within-construct-span-correlations-larger.md) — related
+- [From 6 years onward, working memory performance is fit by three distinct but correlated factors corresponding to the Baddeley and Hitch working memory model](three-factor-wm-structure-from-age-6.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-11-21
+source_checked: 2026-12-10
 sources:
   - id: fontes-2024
     resource: "https://doi.org/10.59727/fne.v22i1.136"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-11-21 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students improved communication skills within groups, exercised creativity facing an unknown problem, and assumed responsibility for developing the activity. [→ FONTES 2024](#fontes-2024)

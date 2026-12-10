@@ -9,7 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 recheck_by: 2028
 sources:
   - id: laurent-m-2025
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` In the validation phase, overall clinical parameters of all simulated patients had a median rating of 5 (absolutely realistic; IQR 4-5), and 96% of individual clinical parameters had a median rating of 5. [→ Laurent M 2025](#laurent-m-2025)

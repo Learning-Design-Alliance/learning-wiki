@@ -9,6 +9,7 @@ generated:
   at: 2026-11-16
 evidence_strength: weak
 newest_evidence: 2009
+source_checked: 2026-12-10
 sources:
   - id: georgi-georgiev-and-thomas-slavkovsky-2009
     resource: "https://doi.org/10.48550/arXiv.1009.1332"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The authors report that a Stokes-analysis polymer lab taught for several years was completed by general physics students, most of whom are not physics majors, within the allocated time and with a positive response. [→ Georgi Georgiev and Thomas Slavkovsky 2009](#georgi-georgiev-and-thomas-slavkovsky-2009)

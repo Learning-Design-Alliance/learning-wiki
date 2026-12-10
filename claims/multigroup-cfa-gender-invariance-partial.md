@@ -51,3 +51,4 @@ Multigroup confirmatory factor analysis examining measurement invariance across 
 - [SSE scale shows partial measurement invariance across Slovak- and English-program students, with Items 9 and 12 non-invariant](sse-partial-measurement-invariance-items-9-12.md) — related
 - [The factor structure of the Spanish ARS is invariant with respect to gender at the measurement-weight level](spanish-ars-gender-invariance.md) — related
 - [Only metric invariance of the TSES measure could be achieved across the 32 TALIS countries for both ESEM and CFA](only-metric-invariance-tses-32-countries.md) — related
+- [Strict factorial invariance is required for fairness in employment/admissions testing and salary equity to exist](strict-factorial-invariance-required-for-fairness.md) — related

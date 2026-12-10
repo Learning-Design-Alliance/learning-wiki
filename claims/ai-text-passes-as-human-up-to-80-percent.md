@@ -54,3 +54,4 @@ The article reports, citing Cotton et al. (2023), Eke (2023), Elkhatat et al. (2
 - [AI-content detection tools achieve only marginally higher success than human reviewers, around 80% versus 78.4%](ai-detection-only-marginally-better-than-humans.md) — related
 - [Neither humans nor machines reliably detect machine-generated text; humans detect it at chance level](ai-text-detection-at-chance-level.md) — related
 - [Assessment setting is a foundational criterion for AI vulnerability because unobserved AI use cannot be reliably detected](assessment-setting-primary-ai-vulnerability-criterion.md) — a broader claim this one bears on
+- [Detection tools for AI-generated text are neither accurate nor reliable, with all tested tools scoring below 80% accuracy](ai-text-detectors-below-80-percent-accuracy.md) — related

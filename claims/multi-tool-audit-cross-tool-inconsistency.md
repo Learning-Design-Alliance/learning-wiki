@@ -75,3 +75,8 @@ The author's documented exploratory audit of one manuscript (4,613–4,727 words
 - [GPTZero misclassified 8 of 50 human-written essays as AI, a 16% false positive rate](gptzero-false-positives-human-essays-16-percent.md) — related
 - [AI-text detectors are unreliable: none of 14 tested tools reached 80% accuracy, and OpenAI shut down its own classifier over a 26% true positive rate](ai-detectors-unreliable-bias-nonnative-writers.md) — related
 - [Markers cannot reliably distinguish AI-produced student work from student-authored work, even with authentic assessment formats](markers-cannot-detect-genai-assessments.md) — related
+- [False accusation risk varies widely across detection tools, from zero for half the tools to half of all positive classifications for GPT Zero](ai-detector-false-accusation-risk.md) — related
+- [Nearly all tested tools misclassify unmodified AI-generated text as human-written, and none detects all obfuscated AI-generated text](ai-detector-false-negatives-undetected-cases.md) — related
+- [Detection tools return inconsistent results for the same document across repeated submissions](ai-detector-result-inconsistency.md) — related
+- [Detection tools for AI-generated text are neither accurate nor reliable, with all tested tools scoring below 80% accuracy](ai-text-detectors-below-80-percent-accuracy.md) — related
+- [Machine translation of human-written text lowers detection accuracy relative to original human-written text](machine-translation-reduces-ai-detector-accuracy.md) — related

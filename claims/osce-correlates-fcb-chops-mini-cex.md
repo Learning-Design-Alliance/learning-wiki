@@ -59,3 +59,5 @@ Exploratory correlation analysis within the intervention cohort relating end-of-
 - [Written and OSCE/practical examinations largely assess the same construct, with a disattenuated correlation of 0.998](written-osce-same-construct.md) — related
 - [MPI total scores show moderate correlations with first-year OSCE performance (r = 0.24 physical examination, r = 0.33 communication, r = 0.30 total), supporting the extrapolation inference](mpi-predictive-validity-first-year-osce.md) — related
 - [Mini-CEX intervention shows no statistically significant advantage on OSCE or written test performance, though observed means are marginally higher](mini-cex-no-significant-summative-test-effect.md) — related
+- [Some instruments show construct-validity indications from ratings increasing over time, but for most instruments validity evidence remains to be provided](construct-validity-inferred-from-ratings-increasing-over-time.md) — related
+- [Criterion validity of the mini-CEX and the clinical encounter card is supported by strong and significant correlations with other valid assessments](mini-cex-clinical-encounter-card-criterion-validity-correlations.md) — related

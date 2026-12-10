@@ -9,7 +9,7 @@ generated:
   at: 2026-11-23
 evidence_strength: moderate
 newest_evidence: 2009
-source_checked: 2026-11-23
+source_checked: 2026-12-10
 sources:
   - id: fuchs-2009
     resource: "https://doi.org/10.1037/a0014701"
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium · n=133
-> **Currency** · newest study 2009 · checked against its sources 2026-11-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` The study reports that Pirate Math tutoring enhanced word-problem skill and also improved fluency with NCs, procedural computation, and algebra. [→ Fuchs 2009](#fuchs-2009)

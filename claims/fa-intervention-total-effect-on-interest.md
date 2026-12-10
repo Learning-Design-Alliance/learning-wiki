@@ -9,7 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
+source_checked: 2026-12-10
 sources:
   - id: rakoczy-2019
     resource: "https://doi.org/10.1016/j.learninstruc.2018.01.004"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Intervention students showed a marginally larger change in interest (β = 0.193, p = .062), and the total effect on interest change was statistically significant (β = 0.517, p = .011). [→ Rakoczy 2019](#rakoczy-2019)

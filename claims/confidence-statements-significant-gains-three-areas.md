@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 sources:
   - id: manning-joseph-c-2017
     resource: "https://doi.org/10.1136/bmjopen-2016-014750"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
-> **Currency** · newest study 2017 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i1` Postintervention, agreement increased on six of seven confidence statements, reaching statistical significance on three: ability to care for a child (49% to 78%, p = 0.000), communicate with parents (64% to 86%, p = 0.02), and not make things worse (45% to 68%, p = 0.04). [→ Manning Joseph C 2017](#manning-joseph-c-2017)

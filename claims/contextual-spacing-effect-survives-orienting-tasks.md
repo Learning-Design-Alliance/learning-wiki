@@ -66,3 +66,4 @@ The review reports that Maskarinec and Thompson (1976, Experiment 2) and Shaughn
 - [Cognitive science provides evidence for the spacing effect: distributing the same study time over several sessions beats massing it](distributed-practice-beats-cramming-principle.md) — a broader claim this one bears on
 - [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](distributed-beats-clustered-and-massed.md) — related
 - [The lag effect is similar in magnitude across ages from 5-year-olds to adults, with recall increasing with lag between repetitions](lag-effect-similar-across-ages.md) — related
+- [Nonassociative encoding at input yields larger environmental context effects than associative interitem processing](nonassociative-encoding-larger-context-effects.md) — related

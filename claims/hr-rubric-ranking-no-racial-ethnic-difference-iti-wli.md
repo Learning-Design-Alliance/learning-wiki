@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-11-22
+source_checked: 2026-12-10
 sources:
   - id: eikenberry-megan-pt-2025
     resource: "https://doi.org/10.1097/JTE.0000000000000413"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` When the qualified applicant pool was ranked by holistic rubric score in the 2021–2022 cycle, racial/ethnic distributions did not differ significantly between ITI and WLI groups. [→ Eikenberry Megan PT 2025](#eikenberry-megan-pt-2025)

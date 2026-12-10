@@ -63,3 +63,5 @@ Reliability analysis in SPSS-25 of the Delphi- and face-to-face-validated checkl
 - [GREET checklist shows good criterion validity (ICC 0.73) and almost perfect inter-rater reliability (ICC 0.96) in psychometric testing with 31 health professional students](greet-psychometric-icc-validity-reliability.md) — related
 - [The error-focused checklist shows lower internal consistency than the conventional checklist despite high inter-rater reliability for both](error-focused-checklist-low-internal-consistency.md) — related
 - [Blind human validation establishes near-perfect inter-rater reliability and 98–99% accuracy of the grounded competency extraction](grounded-extraction-blind-validation-accuracy.md) — related
+- [A 9-point mini-CEX rating scale showed better agreement with established competence levels than a 5-point scale, with similar inter-rater reliability](9-point-vs-5-point-mini-cex-scale-agreement.md) — related
+- [Criterion validity of the mini-CEX and the clinical encounter card is supported by strong and significant correlations with other valid assessments](mini-cex-clinical-encounter-card-criterion-validity-correlations.md) — related

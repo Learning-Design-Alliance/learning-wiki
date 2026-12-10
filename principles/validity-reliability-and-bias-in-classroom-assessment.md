@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 544 claims (299 for, 216 mixed, 29 against) · 408 studies (128 associational, 102 design, 74 causal, 49 review, 33 theoretical, 16 quant-synthesis, 6 qualitative), `q1`–`q3` · 40 of 408 report an effect size · 533 claims rest on one study
+> **Evidence** · 547 claims (301 for, 217 mixed, 29 against) · 412 studies (129 associational, 103 design, 75 causal, 49 review, 34 theoretical, 16 quant-synthesis, 6 qualitative), `q1`–`q3` · 40 of 412 report an effect size · 535 claims rest on one study
 
 ## Conditional relationship
 
@@ -388,6 +388,9 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [Test takers with higher ability tended to have smaller item-position effects](../claims/position-effect-smaller-higher-ability.md) [+M] — attached 2026-12-10 from Debeer et al. (2013), which proposed "Randomly order harder and easier items within a single test administration to avoid position-effect bias".
 - [Agreement between true and observed decisions changes in opposite directions for different rules and different agreement measures](../claims/agreement-patterns-vary-by-rule-and-measure.md) [+W] — attached 2026-12-10 from Douglas et al. (2008), which proposed "Use simulation methods to investigate decision rules and maximize classification accuracy before implementing or changing high-stakes policies"; tests this page's relationship.
 - [Allowing multiple attempts to pass raises passing rates but misclassifies more true non-masters as masters](../claims/retest-opportunities-accuracy-tradeoff.md) [+W] — attached 2026-12-10 from Douglas et al. (2008), which proposed "Use simulation methods to investigate decision rules and maximize classification accuracy before implementing or changing high-stakes policies"; tests this page's relationship.
+- [The gaming detector distinguishes GAMED-HURT from non-gaming students at A’ = 0.80 on its training set and does not simply detect students who learn poorly](../claims/gaming-detector-training-set-accuracy.md) [+W] — attached 2026-12-10 from Ryan S.J.d. Baker et al. (2007), which proposed "Use fail-soft interventions when detector-driven responses to gaming are imperfect"; tests this page's relationship.
+- [Multiple category scoring is substantially more precise than dichotomous scoring for subjects of less than median ability, and about equally precise above the median](../claims/multiple-scoring-more-precise-below-median-ability.md) [~W] — attached 2026-12-10 from R. Darrell Bock (1972), which proposed "Score multiple choice items in two or more nominal categories to recover information from wrong responses when estimating ability"; tests this page's relationship.
+- [False accusation risk varies widely across detection tools, from zero for half the tools to half of all positive classifications for GPT Zero](../claims/ai-detector-false-accusation-risk.md) [+W] — attached 2026-12-10 from Weber-Wulff et al. (2023), which proposed "Do not accuse students of unauthorised content generation on the basis of AI-detection tool output alone"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

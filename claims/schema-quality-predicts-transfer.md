@@ -58,3 +58,4 @@ In Experiment 2's analysis of schema quality and transfer, "Only 20% of the part
 - [Learning from examples depends on the explaining mode: prompting principle-based self-explanations and guided comparison of examples improves transfer](examples-facilitate-explaining.md) — related
 - [Increasing the degree of comparison support increases the rate of transfer in a face-to-face dynamic negotiation exercise](comparison-support-dose-response-transfer.md) — related
 - [Two prior analogs lead subjects to derive a problem schema as an incidental product of comparing them, and induced-schema quality predicts transfer](two-analogs-induce-schema-predicting-transfer.md) — possibly the same claim (merge candidate)
+- [Comparing multiple remote analogs under questions highlighting abstract structural commonalities enables spontaneous analogical transfer after a one-week delay](schema-induction-facilitates-remote-transfer.md) — related

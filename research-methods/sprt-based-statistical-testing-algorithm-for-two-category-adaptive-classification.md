@@ -27,4 +27,4 @@ A statistical testing algorithm for adaptive classification with one cutting poi
 -
 
 ## Key Sources
-- Eggen, T.J.H.M. (1998). Item Selection in Adaptive Testing with the Sequential Probability Ratio Test. Measurement and Research Department Reports 98-1. Arnhem: Cito. https://www.cito.nl
+- Eggen, T.J.H.M. (1998). Item Selection in Adaptive Testing with the Sequential Probability Ratio Test. Measurement and Research Department Reports 98-1. Arnhem: Cito. https://www.cito.nl. [doi:10.1177/01466219922031365](https://doi.org/10.1177/01466219922031365)

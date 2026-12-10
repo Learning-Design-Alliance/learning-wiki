@@ -55,3 +55,4 @@ Two sequential demonstration settings: an in-depth activity with pre-service tea
 - [The chatbot often provided more scaffold types than requested, and supplying classified question scope to the chatbot raised scaffold precision above .60](chatbot-over-helping-scaffold-precision.md) — related
 - [A role-engineered Gemini Gem engages students in Socratic dialogue where a standard, non-customized Gemini model provides the complete solution directly](role-engineered-gem-socratic-vs-standard-gemini.md) — related
 - [Informal student observations suggest withholding standard formulas shifted attention to graphical structure, but the article reports no controlled learning-outcome evidence](rc-black-box-informal-student-observations.md) — related
+- [Some students found being forced to do scaffolding in the Assistment system sometimes frustrating](forced-scaffolding-sometimes-frustrating.md) — related

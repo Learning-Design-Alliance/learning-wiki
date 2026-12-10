@@ -70,3 +70,4 @@ In the same meta-analysis reported by the chapter, the effect at "tion intervals
 - [The testing effect is largest at a retention interval of 1–6 days (g = 0.82) and robust across all intervals](retention-interval-one-to-six-days-largest.md) — related
 - Retrieval interval length may moderate the testing effect in mathematics: restricting to intervals over one day raises the effect to g = 0.378 (exploratory). — related
 - [Classroom retrieval practice benefits are larger at shorter delays (1-3 days) than end-of-semester delays, opposite to laboratory findings](classroom-delay-shorter-larger-benefit.md) — reports the opposite
+- [Environmental context effects are larger after retention intervals of one day to one week than after shorter intervals](long-retention-interval-larger-context-effects.md) — related

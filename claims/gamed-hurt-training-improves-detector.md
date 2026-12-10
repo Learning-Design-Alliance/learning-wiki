@@ -53,3 +53,4 @@ Cross-validated detector performance within the original 2003 cohort and lesson.
 - [GAMED-HURT students' predicted gaming concentrates on difficult skills while GAMED-NOT-HURT students' does not differ by difficulty](gamed-hurt-game-on-difficult-skills.md) — related
 - [A cross-validated machine-learned classifier significantly better than chance detects GAMED-HURT students, with high hits and low false positives](lrm-detects-gamed-hurt-students.md) — related
 - [The same classifier is not significantly better than chance at detecting GAMED-NOT-HURT students](lrm-not-detect-gamed-not-hurt.md) — related
+- [The gaming detector distinguishes GAMED-HURT from non-gaming students at A’ = 0.80 on its training set and does not simply detect students who learn poorly](gaming-detector-training-set-accuracy.md) — related

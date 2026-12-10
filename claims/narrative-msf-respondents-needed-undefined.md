@@ -49,3 +49,4 @@ Iterative readings of all assessments by four authors; respondents per trainee v
 - [Quality of written MSF feedback comments varies widely, with a substantial portion lacking actionable information and global judgements predominating](msf-written-comments-quality-varies-actionability-limited.md) — related
 - [Experienced supervisors can discriminate between trainees based on narrative MSF reports, with reports of concerning trainees containing significantly more negative and constructive comments](narrative-msf-discriminating-capacity.md) — related
 - [More specific and actionable (relevant) feedback is weakly negatively associated with quantitative ratings (β = −0.09)](feedback-relevance-negative-rating-association.md) — related
+- [Acceptable reliability of single-encounter work-based assessment instruments can be achieved with a sample of 10 encounters, but assessor sampling matters](mini-cex-reliability-ten-encounters-assessor-sampling.md) — related

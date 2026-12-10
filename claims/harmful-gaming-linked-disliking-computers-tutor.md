@@ -53,3 +53,4 @@ Analysis of questionnaire attitudes versus gaming-detector classifications for 1
 - [Students' propensity to game the system is negatively associated with algebraic learning outcomes](gaming-propensity-negative-outcome-association.md) — related
 - [Students who gamed the system more frequently also talked on-task with the teacher or other students more frequently (r = 0.37).](gaming-frequency-on-task-conversation-correlation.md) — related
 - [Students are more likely to engage in Processing Information and Realizing Errors during gaming clips than during non-gaming clips](more-processing-and-error-realization-during-gaming.md) — related
+- [Performance-based gaming is a major off-task behavior issue in intelligent tutoring systems](performance-based-gaming-major-its-issue.md) — related

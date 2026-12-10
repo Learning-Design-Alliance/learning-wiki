@@ -94,3 +94,4 @@ Open questions include how much scaffolding invention tasks should provide, how 
 - [Procedure instruction yields highest learning rates but limited far transfer, while analogy instruction yields lower learning rates but broader transfer](procedure-analogy-learning-transfer-tradeoff.md) — related
 - [Analyzing contrasting cases before a lecture prepared college students to learn memory concepts from it, but cases without the lecture did not](contrasting-cases-prepared-lecture-learning.md) — related
 - [Connectional sense-making support must precede connectional fluency-building support for students to benefit from the fluency support](sense-making-support-first-prerequisite.md) — related
+- [Analyzing contrasting cases before a lecture improved later transfer on a memory prediction task, but contrasting cases without the lecture did not](contrasting-cases-prepare-lecture-learning.md) — a narrower finding that bears on this claim

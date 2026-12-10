@@ -46,3 +46,4 @@ Multigroup MACS analyses within SEM tested hierarchical invariance models (confi
 ## Related Claims
 - [CPS is empirically best modeled as two distinct processes, knowledge acquisition and knowledge application, in high school students](cps-two-dimensional-knowledge-acquisition-application.md) — related
 - [Latent mean comparisons show only partial grade-level development in CPS, with Grade 9 students performing worst on both dimensions](cps-grade-development-grade-9-deviation.md) — related
+- [Strict factorial invariance is required for fairness in employment/admissions testing and salary equity to exist](strict-factorial-invariance-required-for-fairness.md) — related

@@ -66,3 +66,4 @@ The review attributes this to Bahrick, Bahrick, Bahrick and Phelps (1993), descr
 - [The model captures Bahrick's crossover interaction between spacing and 30-day retention in Spanish–English vocabulary data](model-captures-bahrick-crossover.md) — related
 - [MAVL with spaced repetition supports long-term retention over 3- and 6-month periods (review citing Xodabande and Atai, 2022; Boroughani et al., 2023)](mavl-long-term-retention-three-six-months.md) — related
 - [One-week spaced learning produces superior 5-week vocabulary recall compared with massed learning in fifth-grade classrooms](one-week-spacing-improves-classroom-vocabulary-recall.md) — related
+- [Reassessment and relearning information improves assessment of student long-term knowledge in mathematics](reassessment-relearning-improves-long-term-assessment.md) — a narrower finding that bears on this claim

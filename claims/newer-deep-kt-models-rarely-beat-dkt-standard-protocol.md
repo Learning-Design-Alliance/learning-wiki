@@ -73,3 +73,4 @@ The benchmark compares models from the deep learning family only; it does not in
 - [HawkesKT trains faster with fewer parameters than state-of-the-art baselines, making it applicable to large-scale educational settings](hawkeskt-training-efficiency-advantage.md) — related
 - [Models integrating both question and KC representations outperform KC-only models on XES3G5M, with IEKT achieving the best AUC and accuracy](iekt-best-auc-xes3g5m-benchmark.md) — related
 - [Temporal features like timestamps improve knowledge tracing: DKT-F outperforms DKT on XES3G5M](timestamps-improve-kt-dktf-vs-dkt.md) — related
+- [A Knowledge Tracing model using partial credit input (KTPC) outperforms the original Knowledge Tracing model (OKT) reliably on real data](ktpc-outperforms-okt.md) — related

@@ -50,3 +50,4 @@ The review's account of Gick and Holyoak's radiation-problem studies: "most trai
 - [Diagrams paired with a story analog do not aid spontaneous transfer, and diagram information presented alone is applied only after a hint](diagrams-alone-never-spontaneously-noticed.md) — related
 - [Adding an explicit verbal principle to a single story analog does not increase analogical transfer, though the principle alone supports solution generation](verbal-principle-added-to-analog-no-transfer-benefit.md) — related
 - [A metacognitive hint that two problems are similar raises solution rates but leaves most solvers unable to proceed](metacognitive-hint-improves-but-insufficient.md) — related
+- [Source analogs from the same domain as the cue are retrieved far more readily than remote-domain analogs, and access difficulty is dissociable from post-access transfer](domain-similar-analogs-retrieved-more-readily.md) — related

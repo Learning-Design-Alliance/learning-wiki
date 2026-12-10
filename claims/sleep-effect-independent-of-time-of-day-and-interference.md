@@ -53,3 +53,4 @@ Across the two vocabulary-learning experiments with high school students, the ar
 - [Time spent awake between encoding and sleep significantly reduces the beneficial effect of sleep on retention](wake-delay-reduces-sleep-benefit.md) — reports the opposite
 - [Retention over 24 h is significantly better when sleep follows learning directly (sleep–wake) than when sleep is delayed by a day of waking (wake–sleep)](sleep-wake-order-24h-retention.md) — reports the opposite
 - [Sleep shortly after learning stabilizes declarative memories, slowing the rate of forgetting during subsequent wakefulness](sleep-stabilizes-memories-against-wake.md) — reports the opposite
+- [Sleep occurring shortly after learning benefits retention more than sleep delayed by many hours](sleep-timing-after-learning-affects-retention.md) — related

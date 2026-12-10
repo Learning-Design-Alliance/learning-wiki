@@ -9,7 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-11-08
+source_checked: 2026-12-10
 sources:
   - id: hamamoto-filho-pt-2021
     resource: "https://doi.org/10.1371/journal.pone.0257293"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-11-08 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the pooled analysis of 17 basic sciences items, 2019 first-year students performed significantly better than 2013–2018 first-year students (OR = 1.172, p = 0.043). [→ Hamamoto Filho PT 2021](#hamamoto-filho-pt-2021)

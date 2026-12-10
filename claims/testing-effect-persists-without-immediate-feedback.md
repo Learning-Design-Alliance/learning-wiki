@@ -61,3 +61,4 @@ Authors' interpretation of the main retention result in light of the feedback de
 - Testing enhances learning even without feedback, and delayed feedback yields the best retention of the tested conditions — a broader claim this one bears on
 - [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related
 - [Secondary classes with weekly quizzes scored better on final exams than classes with only one or two quizzes](rosenshine-weekly-quizzes-better-final-exams.md) — related
+- [Testing effects are strongest at long retention delays of several days to weeks](testing-effects-strongest-long-delays.md) — related

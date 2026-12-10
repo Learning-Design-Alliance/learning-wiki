@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
 sources:
   - id: solimani-2019
     resource: "https://doi.org/10.29333/iji.2019.12328a"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Posttest paper-based scores differed significantly across groups (χ2 = 37.047, p < .001), with FCM (M = 2.87) above UCM (M = 2.60) and control (M = 2.46). [→ Solimani 2019](#solimani-2019)

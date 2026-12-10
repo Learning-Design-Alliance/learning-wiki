@@ -47,3 +47,4 @@ The abstract presents the model proposal: the DGM is proposed to identify cheate
 
 ## Related Claims
 - [Applied to a real data set, the DGM illustrates identifying examinees having pre-knowledge on the exposed items](dgm-real-data-preknowledge-illustration.md) — possibly the same claim (merge candidate)
+- [Item security problems in high-stakes CAT exceeded expectations, creating a need for methods to control item exposure and detect compromised items](item-security-exposure-control-cat.md) — related

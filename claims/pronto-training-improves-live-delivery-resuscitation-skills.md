@@ -9,7 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-11-09
+source_checked: 2026-12-10
 sources:
   - id: vail-brennan-2018
     resource: "https://doi.org/10.1186/s12887-018-1254-0"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` From weeks 1–3 to weeks 4–8, the percentage of live deliveries in which identification of non-vigorous neonates, suctioning, and PPV 'went well' increased by 20.7, 25.4, and 22.7 percentage-points respectively (all p < 0.01). [→ Vail Brennan 2018](#vail-brennan-2018)

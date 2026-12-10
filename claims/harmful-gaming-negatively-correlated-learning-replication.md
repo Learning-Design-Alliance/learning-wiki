@@ -52,3 +52,4 @@ Pre-test/post-test analysis (nearly isomorphic two-problem tests scored by corre
 - [Frequency of on-task conversation with the teacher or another student was significantly negatively correlated with post-test score (r = -0.24).](on-task-conversation-negative-posttest-correlation.md) — related
 - [Students who gamed the system more frequently also talked on-task with the teacher or other students more frequently (r = 0.37).](gaming-frequency-on-task-conversation-correlation.md) — related
 - [Students who gamed the system had lower prior knowledge and achievement, but gaming frequency was unrelated to other off-task behavior, arguing against lack of interest as the cause.](gaming-correlates-low-prior-knowledge-not-other-offtask.md) — related
+- [Gaming the system divides into two differentiable types of behavior, only one of which is associated with poorer learning](gaming-two-types-harmful-and-nonharmful.md) — related

@@ -72,3 +72,4 @@ Omnibus interaction test from the ANOVAs in Experiments 1 and 2, in which cued r
 - [Classroom retrieval practice benefits are larger at shorter delays (1-3 days) than end-of-semester delays, opposite to laboratory findings](classroom-delay-shorter-larger-benefit.md) — related
 - [No evidence of forgetting was found over the 10-day retention interval compared with the 10-min interval](ci-no-forgetting-ten-day-interval.md) — related
 - [Expanding retrieval schedules benefit short-delay retention, whereas equal-interval schedules benefit long-delay retention](expanding-vs-equal-interval-retrieval-schedules.md) — related
+- [Testing effects are strongest at long retention delays of several days to weeks](testing-effects-strongest-long-delays.md) — reports the opposite

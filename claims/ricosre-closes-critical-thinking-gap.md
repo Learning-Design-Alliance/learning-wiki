@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-02
 sources:
   - id: mahanal-2019
     resource: "https://doi.org/10.29333/iji.2019.12227a"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The LSD test found no significant difference between the RICOSRE-AA low group (adjusted score 78.86) and the Conventional-AA high group (80.41), while the RICOSRE-AA low group significantly outperformed the Conventional-AA low group (66.41). [→ Mahanal 2019](#mahanal-2019)

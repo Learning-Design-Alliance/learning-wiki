@@ -9,7 +9,6 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-09
 sources:
   - id: van-den-berg-v-2017
     resource: "https://doi.org/10.3390/ijerph14101160"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-11-09 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Teachers and principals agreed additional PA must be of short duration (1–5, maximum 10 minutes), implemented by the classroom teacher in the classroom, and use materials requiring little or no preparation time. [→ van den Berg V. 2017](#van-den-berg-v-2017)

@@ -9,7 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-11-10
+source_checked: 2026-12-10
 sources:
   - id: wu-bian-2014
     resource: "https://doi.org/10.3402/meo.v19.25940"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Paired-sample t-test showed no significant difference between pretest and posttest scores, despite a slight mean increase (0.24 to 0.29, p=0.136). [→ Wu Bian 2014](#wu-bian-2014)

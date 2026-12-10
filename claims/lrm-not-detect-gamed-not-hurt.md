@@ -49,3 +49,4 @@ Cross-validated evaluation of the same classifier on students observed gaming wi
 - [The gaming classifier is not simply identifying students with low post-test scores or low learning](gaming-detector-not-low-learning-classifier.md) — related
 - [A cross-validated machine-learned classifier significantly better than chance detects GAMED-HURT students, with high hits and low false positives](lrm-detects-gamed-hurt-students.md) — related
 - [Training the detector to target only GAMED-HURT students and adding asymptotic-skill features significantly improved detection within the original cohort](gamed-hurt-training-improves-detector.md) — related
+- [The gaming detector distinguishes GAMED-HURT from non-gaming students at A’ = 0.80 on its training set and does not simply detect students who learn poorly](gaming-detector-training-set-accuracy.md) — related

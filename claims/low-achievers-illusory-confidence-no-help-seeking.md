@@ -9,6 +9,7 @@ generated:
   at: 2026-12-05
 evidence_strength: weak
 newest_evidence: 1998
+source_checked: 2026-12-10
 sources:
   - id: puustinen-1998
     resource: "https://www.jstor.org/stable/23420179"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 1998 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1998 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Some low-achieving 2nd-graders showed illusory confidence, overestimating their abilities and underestimating their need for help, so they did not always seek help even when they objectively needed it. [→ Puustinen 1998](#puustinen-1998)

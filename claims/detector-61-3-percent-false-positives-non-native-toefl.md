@@ -3,6 +3,7 @@ type: claim
 title: "AI-text detectors misclassify authentic TOEFL essays by non-native English speakers at a mean false-positive rate of 61.3% across seven detectors, far more often than native-speaker essays"
 description: "AI-text detectors misclassify authentic TOEFL essays by non-native English speakers at a mean false-positive rate of 61.3% across seven detectors, far more often than native-speaker essays"
 id: detector-61-3-percent-false-positives-non-native-toefl
+aliases: [gpt-detectors-mislabel-toefl-essays-as-ai-generated]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -19,16 +20,29 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: liang-weixin-2023
+    resource: "https://doi.org/10.1016/j.patter.2023.100779"
+    title: "Liang Weixin, Yuksekgonul Mert, Mao Yining, Wu Eric, Zou James. (2023). GPT detectors are biased against non-native English writers. Patterns. https://doi.org/10.1016/j.patter.2023.100779"
+    author: Liang Weixin, Yuksekgonul Mert, Mao Yining, Wu Eric, Zou James
+    q: 3
+    i: "?"
+    kind: associational
+    rigour: 1
 ---
 
 # AI-text detectors misclassify authentic TOEFL essays by non-native English speakers at a mean false-positive rate of 61.3% across seven detectors, far more often than native-speaker essays
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Evidence** · 2 studies · 1 review `r3`, 1 associational `r1` · `q3`
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
+
 `q3 i?` Across seven detectors, authentic TOEFL essays by non-native English speakers were misclassified as AI-generated at a mean false-positive rate of 61.3%, while native-speaker comparator essays were recognised far more reliably. [→ Victor Angelier 2026](#victor-angelier-2026)
+
+`q3 i?` GPT detectors incorrectly labeled more than half of TOEFL essays by non-native English speakers as AI-generated, at an average false-positive rate of 61.3%, while accurately classifying US student essays. [→ Liang Weixin 2023](#liang-weixin-2023)
+
+`q3 i?` All detectors unanimously identified 19.8% of human-written TOEFL essays as AI authored, and at least one detector flagged 97.8% of TOEFL essays as AI generated. [→ Liang Weixin 2023 (2)](#liang-weixin-2023)
 
 ## Evidence
 
@@ -42,10 +56,22 @@ The review reports Liang et al.'s controlled benchmark of seven detectors on aut
 
 > "Across seven detectors, authentic TOEFL essays written by non-native English speakers were misclassified at a mean false-positive rate of 61.3%, whereas native-speaker comparator essays were recognised far more reliably."
 
+### Liang Weixin 2023
+
+Liang Weixin, Yuksekgonul Mert, Mao Yining, Wu Eric, Zou James. (2023). GPT detectors are biased against non-native English writers. Patterns. https://doi.org/10.1016/j.patter.2023.100779
+
+`q3 · i?` · `associational · r1`
+
+Evaluation of GPT detectors on essays by non-native and native English writers: detectors "incorrectly labeled more than half of the TOEFL essays" as AI-generated, at an "average false-positive rate: 61.3%", while accurately classifying US student essays.
+
+> "While the detectors accurately classified the US student essays, they incorrectly labeled more than half of the TOEFL essays as "AI-generated" (average false-positive rate: 61.3%)."
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [A detector can achieve high aggregate accuracy while producing materially different over-detection rates across author groups](aggregate-accuracy-group-fairness-detectors.md) — a broader claim this one bears on
 - [Applicants who submitted AI-written essays were admitted at lower rates than comparable non-users, with an estimated penalty of about 1.5 percentage points per AI-written essay](ai-essay-use-penalized-in-admissions.md) — related
 - GPT detectors frequently misclassify non-native English writing as AI-generated, raising fairness concerns for AI policy — a broader claim this one bears on
@@ -73,3 +99,6 @@ The review reports Liang et al.'s controlled benchmark of seven detectors on aut
 - [The AI text classifier flagged more ChatGPT-group essays as likely AI-generated, but also produced false positives in the control group](ai-classifier-flags-more-gpt-essays-false-positives.md) — a narrower finding that bears on this claim
 - [GPTZero misclassified 8 of 50 human-written essays as AI, a 16% false positive rate](gptzero-false-positives-human-essays-16-percent.md) — related
 - [Markers cannot reliably distinguish AI-produced student work from student-authored work, even with authentic assessment formats](markers-cannot-detect-genai-assessments.md) — related
+- [ICLR 2023 papers by first authors from countries whose native language is not English showed lower text perplexity than native English-speaking counterparts](non-native-first-author-papers-lower-text-perplexity.md) — related
+- [TOEFL essays unanimously identified as AI-generated exhibited significantly lower text perplexity](unanimously-identified-toefl-essays-lower-text-perplexity.md) — related
+- [TOEFL essay GPT detector misclassification fell from pre-test to post-test after ChatGPT vocabulary enhancement, while US eighth-grade essay GPT detector misclassification rose from pre-test to post-test after vocabulary simplification, in single-group pre-post studies](vocabulary-enhancement-reduces-detector-misclassification.md) — related

@@ -27,4 +27,4 @@ A 250-item mathematics assessment calibrated with the 2-PL model for placing adu
 -
 
 ## Key Sources
-- Eggen, T.J.H.M. (1998). Item Selection in Adaptive Testing with the Sequential Probability Ratio Test. Measurement and Research Department Reports 98-1. Arnhem: Cito. https://www.cito.nl
+- Eggen, T.J.H.M. (1998). Item Selection in Adaptive Testing with the Sequential Probability Ratio Test. Measurement and Research Department Reports 98-1. Arnhem: Cito. https://www.cito.nl. [doi:10.1177/01466219922031365](https://doi.org/10.1177/01466219922031365)

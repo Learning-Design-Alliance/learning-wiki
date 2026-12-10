@@ -63,3 +63,5 @@ Cross-sectional ANCOVA of 136 adolescents in six age groups (12–17), controlli
 - [Under high support and practice, reflective judgment shows developmental spurts between ages 18-20 and 23-25/26, but the hypothesized 14-15 spurt appears only in stage-specific and highest-stage data](prji-developmental-spurts-18-20-23-25.md) — related
 - [Performance patterns in a lifespan moral-judgment sample support a discontinuous, spurt-and-plateau characterization of conceptual development](shape-of-development-spurts-plateaus.md) — related
 - [Participant age significantly moderates sex differences in visual-spatial working memory, which first appear in the 13-17 years age group](age-moderator-differences-appear-13-17.md) — related
+- [Performance on working memory measures follows broadly similar linear functions of age between 4 and 15 years](linear-age-functions-wm-measures-4-15.md) — related
+- [The basic modular structure of working memory is present from 6 years of age and possibly earlier, with each component undergoing sizable expansion in functional capacity through the school years to adolescence](wm-modular-structure-from-6-capacity-expansion.md) — related

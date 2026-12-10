@@ -57,3 +57,4 @@ Decay-inference analysis comparing the second half of the wake–sleep interval 
 - [In the Wake-Sleep condition, recall did not increase significantly over the wake interval but rose significantly after the subsequent sleep interval](wake-sleep-condition-recall-gain-after-delayed-sleep.md) — related
 - [Sleep shortly after learning stabilizes declarative memories, slowing the rate of forgetting during subsequent wakefulness](sleep-stabilizes-memories-against-wake.md) — related
 - [The sleep effect on declarative vocabulary memory is independent of time of day and of interference during retention](sleep-effect-independent-of-time-of-day-and-interference.md) — reports the opposite
+- [Sleep occurring shortly after learning benefits retention more than sleep delayed by many hours](sleep-timing-after-learning-affects-retention.md) — related

@@ -63,3 +63,4 @@ Mean grade distance between each participant's two gradings of the duplicated su
 - [Instructor-confirmed grading errors occurred at roughly 0.02–0.04% of rubric line items across the term](lata-instructor-confirmed-error-rate.md) — related
 - [Human-graded short-answer questions draw more student regrade requests than AI-graded ones](ai-graded-saqs-fewer-regrade-requests.md) — related
 - [Groups of four graders showed low inter-rater reliability when grading the same CS1 programming submissions](low-inter-rater-reliability-grading-cs1.md) — related
+- [Detection tools return inconsistent results for the same document across repeated submissions](ai-detector-result-inconsistency.md) — related

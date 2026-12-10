@@ -9,7 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-06
+source_checked: 2026-12-10
 recheck_by: 2029
 sources:
   - id: julian-bernado-2026
@@ -26,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-06 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` On the TalkMoves Teacher TalkMoves task, the best EduBehaviors configuration (Claude Opus 5 as annotator) attains 0.764 macro-F1 and 0.756 Cohen's kappa, and every LLM annotator tested outperforms the direct-prompting baseline (macro-F1 0.61, kappa 0.58); the MPNet encoders without per-call charges are competitive on macro-F1 (0.590) and higher on kappa (0.636). [→ Julian Bernado 2026](#julian-bernado-2026)

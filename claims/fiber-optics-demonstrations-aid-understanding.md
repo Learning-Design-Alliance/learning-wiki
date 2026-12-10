@@ -9,7 +9,7 @@ generated:
   at: 2026-11-22
 evidence_strength: weak
 newest_evidence: 2004
-source_checked: 2026-11-22
+source_checked: 2026-12-10
 sources:
   - id: r-ya-kezerashvili-2004
     resource: "https://doi.org/10.48550/arXiv.physics/0405053"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2004 · checked against its sources 2026-11-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2004 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Demonstrations performed right before lectures bring out curiosity, help students focus, and non-science majors gain better understanding with their help. [→ R. Ya. Kezerashvili 2004](#r-ya-kezerashvili-2004)

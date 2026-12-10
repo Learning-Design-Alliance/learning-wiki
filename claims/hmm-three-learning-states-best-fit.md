@@ -51,3 +51,5 @@ Model comparison of 20 HMMs (one to five states, four within-state speedup optio
 - [The exponential functional form of the BKT Markov chain calls into question the popular practice of fitting that model form to student data](bkt-hmm-exponential-form-questions-fitting-practice.md) — related
 - [The HMM form of BKT, solved analytically, is a three-parameter exponential in opportunity number](bkt-hmm-form-is-three-parameter-exponential.md) — related
 - [The three HMM learning states differ substantially in latency, accuracy, and reported strategy use](three-states-differ-latency-accuracy-strategy.md) — related
+- [A confirmatory and an exploratory application demonstrate the practical value of the hidden Markov IRT modeling approach](hmm-irt-applications-practical-value.md) — related
+- [Fit indices distinguish between different hidden Markov IRT models in simulation](hmm-irt-fit-indices-model-selection.md) — related

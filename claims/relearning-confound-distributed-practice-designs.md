@@ -69,3 +69,4 @@ Methodological argument, not a tested result: the authors identify criterion-tra
 - [Distributing 10 mathematics practice problems across two sessions sharply outperforms massing the same 10 problems at a four-week retention interval](spacing-effect-non-rote-math-four-week-retention.md) — related
 - [Retrieval practice with longer intervals between retrievals yields better retention, and five to seven successful retrievals seem optimal in that paradigm](retrieval-interval-and-count-conditions-pyc-rawson.md) — related
 - [Hits at first relearning differed significantly across retention intervals while false alarms did not](hits-significant-false-alarms-null-relearning.md) — related
+- [Reassessment and relearning information improves assessment of student long-term knowledge in mathematics](reassessment-relearning-improves-long-term-assessment.md) — related

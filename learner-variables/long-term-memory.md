@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 313 claims (183 show a difference, 80 mixed, 50 no difference) · 211 studies (116 causal, 43 review, 18 quant-synthesis, 15 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 65 of 211 report an effect size · 302 claims rest on one study
+> **Evidence** · 318 claims (187 show a difference, 80 mixed, 51 no difference) · 214 studies (116 causal, 44 review, 19 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 65 of 214 report an effect size · 307 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.
@@ -363,6 +363,11 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [PB-ARS shows no statistically significant effect on long-term (10-week) retention of orthodontic knowledge](../claims/pb-ars-no-significant-long-term-retention.md) [-M] — measured as an outcome of the instruction studied
 - [Amnesic patient H. M. showed essentially the same long-term decay rate as normal subjects, with the deficit localized to initial degree of learning](../claims/hm-amnesic-decay-rate-normal-acquisition-deficit.md) [~M] — learners who differ on it differ in outcomes
 - [Prior memory performance does not uniformly predict later retention; deviations are systematic across four retention periods](../claims/prior-performance-fails-to-predict-later-memory-across-periods.md) [~M] — learners who differ on it differ in outcomes
+- [Environmental context effects are larger after retention intervals of one day to one week than after shorter intervals](../claims/long-retention-interval-larger-context-effects.md) [+W] — measured as an outcome of the instruction studied
+- [Retrieval practice produces neural changes paralleling offline consolidation: hippocampal-vmPFC connectivity increases after retrieval practice but not restudy, and rodent reactivations yield hippocampus-independent traces](../claims/retrieval-practice-increases-hippocampal-vmpfc-connectivity.md) [+M] — measured as an outcome of the instruction studied
+- [Selective REM sleep deprivation after training selectively impairs human procedural memory while declarative tasks are spared](../claims/rem-sleep-deprivation-impairs-procedural-memory.md) [+M] — measured as an outcome of the instruction studied
+- [Selective REM sleep deprivation mostly fails to impair retention of simple declarative materials](../claims/rem-deprivation-declarative-simple-materials-null.md) [-M] — measured as an outcome of the instruction studied
+- [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](../claims/sleep-after-learning-reduces-forgetting.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.
