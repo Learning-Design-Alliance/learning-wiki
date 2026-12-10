@@ -49,3 +49,4 @@ Quasi-experimental survey study using ANOVA with 54 general education elementary
 - [Demonstration and comparable school teachers show no significant difference in self-reported RTI implementation success rates](rti-implementation-success-rates-no-difference.md) — related
 - [Effective skill training combines theory presentation, demonstration, practice with feedback, and coaching for transfer (review attribution)](skill-training-effective-techniques.md) — related
 - [ePortfolio produced more powerful outcomes when faculty and staff received extended intensive professional development than brief training or none](intensive-professional-development-stronger-epportfolio-outcomes.md) — related
+- [Teachers largely appreciated the RtI model, citing early identification and collaboration, while noting it was resource-intensive and inflexible](teachers-appreciated-rti-model-swedish.md) — related

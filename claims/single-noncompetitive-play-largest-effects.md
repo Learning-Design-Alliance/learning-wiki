@@ -50,3 +50,4 @@ Meta-regression moderator analysis of player grouping in media comparisons (Tabl
 - [Multi-session game conditions outperform nongame conditions while single-session games do not, though total play duration shows no association with effect size](multiple-sessions-benefit-single-session-null.md) — related
 - [Single noncollaborative, noncompetitive play shows the largest learning effects, significantly larger than single competitive play](single-noncompetitive-play-largest-media-effects.md) — possibly the same claim (merge candidate)
 - [Digital game-based ICT was associated with significantly smaller effects on writing quality, but the finding rests on a single study](digital-games-smaller-writing-effects-single-study.md) — related
+- [Non-competitive game-based learning yielded higher quiz scores than competitive game-based learning](non-competitive-gbl-higher-test-scores-than-competitive.md) — related

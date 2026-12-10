@@ -48,3 +48,4 @@ Experimental evaluation (Best Foot Forward) with 433 teachers across four U.S. s
 ## Related Claims
 - [Working conditions shape educator retention and also influence recruitment decisions and the effectiveness of collaborative evaluation and induction](working-conditions-shape-retention-and-recruitment.md) — related
 - [Clear role assignment, training resources, and advisory support facilitated CA-supported continuous improvement and reduced faculty workload perceptions](clear-roles-and-training-support-ca-implementation.md) — related
+- [The review identifies the audience effect from social facilitation theory as a potential but empirically untested influence on student performance when an examiner is substituted with a camera](audience-effect-moderator-teleosce-performance.md) — related

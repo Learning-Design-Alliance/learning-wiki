@@ -85,3 +85,4 @@ Impact analysis across the 11 reading measures in the same program-level randomi
 - [Adult struggling readers taught morpho-phonemic analysis make greater gains on standardized word attack and word recognition than those taught whole word study](mpa-greater-word-reading-gains-adults.md) — related
 - [Morpho-phonemic and whole word instruction groups did not differ significantly on standardized vocabulary, spelling, or comprehension measures](no-group-differences-vocab-spelling-comprehension.md) — related
 - [Baseline group differences favored controls: Grade 1 controls read non-words better and Grade 2 controls spelled and knew more vocabulary than experimental groups](baseline-advantage-favored-control-groups.md) — related
+- [In the original SPELL trial, all three intervention conditions significantly improved children's literacy skills on a three-task composite, with ds of 0.22, 0.27, and 0.21](spell-short-term-literacy-effects.md) — related

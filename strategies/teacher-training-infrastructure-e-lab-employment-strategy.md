@@ -45,6 +45,7 @@ The article's prospective field-work steps operationalize e-lab employment: cont
 
 - [Pair technology access with targeted investments in infrastructure, staffing, and support, and pilot initiatives with dedicated budgets](pair-access-with-infrastructure-investment.md)
 - [Provide teacher-centered implementation support: training, clear student instructions, and inclusive materials](teacher-centered-implementation-support-strategy.md)
+- [Equip schools with technology infrastructure and provide professional development before implementing flipped classroom instruction](flipped-classroom-technology-and-pd-recommendations.md)
 
 ## Examples
 -

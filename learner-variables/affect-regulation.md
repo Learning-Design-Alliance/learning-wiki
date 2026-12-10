@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 395 claims (272 show a difference, 76 mixed, 47 no difference) · 261 studies (105 associational, 71 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 63 of 261 report an effect size · 383 claims rest on one study
+> **Evidence** · 397 claims (273 show a difference, 76 mixed, 48 no difference) · 263 studies (105 associational, 73 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 63 of 263 report an effect size · 385 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -453,6 +453,8 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Skipping confusion when transitioning from engaged concentration (to frustration or boredom) is associated with lower positive activity, while sustained engaged concentration is positively correlated](../claims/skipping-confusion-lower-positive-behavior.md) [~M] — learners who differ on it differ in outcomes
 - [Students shifting from engaged concentration to frustration make fewer actions in Reasoning Mind, with the strongest negative correlations of the study](../claims/eng-to-frustration-fewer-actions.md) [+M] — learners who differ on it differ in outcomes
 - [Students' anxiety in error situations was not reduced by the training, and experimental-group students reported higher anxiety at post-test](../claims/pd-training-anxiety-not-reduced.md) [-M] — measured as an outcome of the instruction studied
+- [Group×time interactions were significant in emotion regulation, communication skills, sharing personal belongings, and solving problems, with emotion regulation and sharing personal belongings improving only in the experimental group](../claims/ac1-group-time-interaction-program-outcomes.md) [+M] — measured as an outcome of the instruction studied
+- [The formative assessment intervention did not affect students' external regulation after the transition to secondary education](../claims/formative-assessment-no-effect-external-regulation.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

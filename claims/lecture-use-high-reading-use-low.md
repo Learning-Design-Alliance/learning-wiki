@@ -69,3 +69,4 @@ Supplement 1 reasons for incomplete preparedness; additionally, 85 (36%) unprepa
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
 - [In the first inverted Higher Mathematics session, most students had watched all videos beforehand and could reproduce key points from them](icm-pilot-most-students-watched-videos.md) — related
 - [All interviewed students found the pre-class videos beneficial, mainly because they could repeat them, but some found scheduling time for them difficult](pre-class-videos-beneficial-interview-flipped-efl.md) — related
+- [Flipped group accessed preparation materials more often while session attendance was similar between groups](flipped-group-more-online-accesses-similar-attendance.md) — related

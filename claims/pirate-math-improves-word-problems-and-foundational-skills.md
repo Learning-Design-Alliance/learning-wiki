@@ -54,3 +54,4 @@ A randomized control trial with 133 third graders with mathematics difficulties 
 - [Both Math Flash (NC) tutoring and Pirate Math (WP) tutoring outperform no tutoring on number-combination fluency, and the two tutoring groups do not differ](nc-and-wp-tutoring-improve-nc-fluency.md) — related
 - [Both tutoring conditions improve procedural calculation relative to no tutoring, with no difference between them](tutoring-improves-procedural-calculation.md) — related
 - [Arithmetic and algebra fundamentals must be over-learned to automaticity for well-structured science problem solving, and calculator-free computational fluency predicts general chemistry success](computation-automaticity-overlearning-required-science-problem-solving.md) — a broader claim this one bears on
+- [After PINTER instruction, students produced multiple procedurally different solutions to the same algebra word problem](pinter-students-multiple-solution-procedures.md) — related

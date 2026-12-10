@@ -19,7 +19,7 @@ sources:
 # Conceptual framework for data-driven decision making in education
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 quant-synthesis, 1 design), `q1`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A Mathematica-developed framework, commissioned by the Gates Foundation, that organizes how education systems use data for strategic decision making and learning capacity.
@@ -27,17 +27,19 @@ A Mathematica-developed framework, commissioned by the Gates Foundation, that or
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **Conceptual framework for data-driven decision making (DDDM) in education**: The article presents a conceptual framework for data-driven decision making (DDDM) in education, developed by Mathematica at the request of the Gates Foundation. It states the framework "aims to provide a comprehensive picture of the DDDM process in education." The framework draws on Mathematica's own evaluations of strategic data use initiatives and on existing education data-use literature. (Brian Gill et al. (2014))
+- **Data-based decision-making (DBDM) as a framework for differentiating instruction in heterogeneous classrooms**: The article presents DBDM as "a general theoretical framework for providing teachers with an approach to successfully manage the large heterogeneity of student reading ability and to adapt instruction to students' needs." The process is "defined as repeated systematic collection and analysis of data" used to guide instructional decisions and improve the success of students and schools. In the six studies it was operationalized through the LPA tool, alone or with the RS materials. (Peters M. T. et al. (2021))
 
 ### Claims
 - [A pilot initiative partnered Mathematica and Catalyst:Ed with the Gates Foundation and nine K-12 education grantees to build strategic learning capacity from May 2020 to September 2021](../claims/cbsl-pilot-nine-grantees-partnership.md) [+W]
+- [Learning progress assessment alone produced no significant reading or motivation gains for low-performing readers, with only small nonsignificant positive trends](../claims/lpa-null-effect-low-performing-readers-meta.md) [~M]
 
 ## Related Products and Programmes
 -
 
 ## Key Sources
 - Brian Gill, Brandon Coffee-Borden, Kristin Hallgren. (2014). A Conceptual Framework for Data-Driven Decision Making. Princeton, NJ: Mathematica Policy Research. https://www.mathematica.org/publications/a-conceptual-framework-for-data-driven-decision-making
-
 <!-- merged 2026-10-10 from theories/dddm-conceptual-framework-education ("Conceptual framework for data-driven decision making (DDDM) in education"), misfiled as a theorie and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
+- Peters M. T., Förster N., Hebbecker K., Forthmann B., Souvignier E. (2021). Effects of Data-Based Decision-Making on Low-Performing Readers in General Education Classrooms: Cumulative Evidence From Six Intervention Studies. Journal of Learning Disabilities, 54(5). https://doi.org/10.1177/00222194211011580
 
 # Conceptual framework for data-driven decision making (DDDM) in education
 

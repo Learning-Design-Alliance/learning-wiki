@@ -78,3 +78,4 @@ Qualitative inductive content analysis of participants' open-ended responses in 
 - [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
 - [Students reported mostly positive experiences with video-based assignments, but technical issues posed a barrier to embracing this approach](vba-positive-experience-technical-barriers.md) — related
 - [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and engagement — linked to the escape-room experience](escape-room-qualitative-motivation-cohesion-engagement.md) — related
+- [Adolescents in both conditions felt the game lacked activity variety, was visually unattractive, had technical problems, took too long to play, and lacked social interaction](exergame-improvement-themes-adolescents.md) — related

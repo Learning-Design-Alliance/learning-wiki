@@ -49,6 +49,7 @@ The report describes teacher and school staff teams that meet regularly around s
 - [Use a monthly school attendance team to review data and problem-solve](monthly-attendance-data-team-review.md)
 - [Professional Learning Communities](professional-learning-communities.md)
 - [Establish precursor conditions — school vision, collaboration, equity focus, and supportive culture — to nurture a data-use culture](precursor-conditions-data-culture.md)
+- [Support implementation with a coordinator network and substantial staff competency training](mips-coordinator-network-competency-implementation.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Exploratory mediation analysis (Table 2) using matching estimators with school t
 - [Years of social media exposure by grade 8 are negatively associated with Italian and mathematics competence scores in descriptive regressions](exposure-years-negative-association-grade8.md) — related
 - [Early social media use shows no detectable effect on English competence, possibly due to incidental exposure to English-language content](no-english-competence-effect-early-social-media.md) — related
 - [In this cohort, smartphone ownership and social media adoption cluster in lower-secondary school, with most students adopting before the legal minimum age](technology-adoption-timing-lombardy-cohort.md) — related
+- [None of the hypothesized social cognitive theory mediators was associated with treatment exposure](sct-constructs-not-associated-with-treatment.md) — related

@@ -105,3 +105,4 @@ Single cross-sectional simulation study (Silva et al. 2011) comparing a six-stat
 - [All P1–P6 exam question scores correlated positively and relatively strongly with the overall CSR exercise grade](pearson-correlations-question-exercise-grade.md) — related
 - [MPI total scores show moderate correlations with first-year OSCE performance (r = 0.24 physical examination, r = 0.33 communication, r = 0.30 total), supporting the extrapolation inference](mpi-predictive-validity-first-year-osce.md) — related
 - [Criterion validity of the mini-CEX and the clinical encounter card is supported by strong and significant correlations with other valid assessments](mini-cex-clinical-encounter-card-criterion-validity-correlations.md) — related
+- [Integrative achievement test scores correlated at roughly 0.90 with exam scores, indicating high validity of both context-based and traditional test formats](cbt-traditional-test-validity-correlations.md) — related

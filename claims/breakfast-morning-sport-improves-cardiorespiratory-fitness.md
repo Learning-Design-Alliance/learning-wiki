@@ -53,3 +53,4 @@ Repeated-measures ANOVA (Group × Time) in the 16-week quasi-experimental study.
 - [Random Forest Regression identifies cardiorespiratory fitness (shuttle-run rounds) as the most important predictor of ninth-grade academic achievement, with modest predictive power](rfr-shuttle-count-top-predictor-modest-oob.md) — related
 - [The SSV group showed better physical fitness results (medicine ball throw, YYIRT1) than the control group](ssv-improves-adolescent-fitness.md) — related
 - [No significant group-by-time interaction effects were found for the 20 m sprint, the 20 m shuttle run, or the medicine ball throw](no-interaction-sprint-shuttle-mbt.md) — reports the opposite
+- [From pre-test to post-test, the experimental group improved significantly in all physical fitness variables, afterschool physical activity and sedentary time](eg-prepost-gains-fitness-pa-sedentary.md) — related

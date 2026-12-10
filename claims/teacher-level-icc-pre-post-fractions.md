@@ -59,3 +59,4 @@ Intraclass correlation analysis of the multilevel data structure: "0.117 and 0.4
 - [Course-level features explain 29% of variance in student physics performance, student-level features 71%](course-features-explain-29-percent-variance.md) — related
 - [Group membership and pre-test score were the only substantial predictors of post-test achievement in simultaneous regression models](group-and-pretest-only-substantial-predictors.md) — related
 - [About 10% of the variance in students' work avoidance goals lies between classes](between-class-variance-in-work-avoidance-goals.md) — related
+- [Differences among teachers accounted for 40 percent of the variance in children's prosocial post-test scores](teacher-level-variance-prosocial-posttest.md) — possibly the same claim (merge candidate)

@@ -67,3 +67,4 @@ Content analysis of open-ended questionnaire responses from the experimental gro
 - [In secondary education, flipped learning significantly improves use of session time and interaction with didactic content, but with little association](flipped-pe-secondary-class-time-content-small.md) — related
 - [Students and teachers hold positive views on flipped learning](flipped-learning-positive-views.md) — a broader claim this one bears on
 - [The authors attribute the CBL advantage partly to repetition, feedback, and higher student motivation](cbl-advantage-attributed-to-repetition-feedback-motivation.md) — related
+- [Most flipped-classroom electronics students reported positive views, and peer discussion helped both lower-graded and higher-graded students](flipped-electronics-student-perceptions.md) — related

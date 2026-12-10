@@ -49,3 +49,4 @@ Intervention-group survey (n = 36): mean perceived usefulness 7.67/10 as a learn
 - [Learning motivation, confidence in practice, and class satisfaction are strongly positively intercorrelated after mobile video learning](motivation-confidence-satisfaction-strong-correlations.md) — related
 - [Catheterization knowledge and skill performance were not significantly correlated with motivation, confidence, or satisfaction](knowledge-skill-uncorrelated-with-affective-outcomes.md) — related
 - [Number of video viewings correlates with confidence and satisfaction; device type does not relate to outcomes](viewing-frequency-correlates-confidence-satisfaction.md) — related
+- [Self-confidence, learner satisfaction, and critical thinking were positively intercorrelated, with the strongest association between learner satisfaction and critical thinking](pap-smear-outcome-correlations.md) — related

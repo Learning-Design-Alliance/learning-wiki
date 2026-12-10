@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 43 claims (29 for, 12 mixed, 2 against) · 35 studies (22 causal, 9 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q3` · 9 of 35 report an effect size · 41 claims rest on one study
+> **Evidence** · 46 claims (31 for, 13 mixed, 2 against) · 36 studies (23 causal, 9 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q3` · 10 of 36 report an effect size · 44 claims rest on one study
 
 ## Description
 Cooperative learning organizes instruction so that small groups of learners work interdependently toward a shared goal, with each member responsible for both their own learning and their teammates' learning. It is distinguished from mere group work by deliberate structuring: positive interdependence, individual accountability, promotive interaction, social skills, and group processing (Johnson & Johnson's five elements).
@@ -96,6 +96,9 @@ Cooperative learning reliably improves achievement when group goals and individu
 - [An eight-week Greek traditional dance program taught with the team-cooperative method significantly reduced hostile social skills in elementary pupils compared with order-style teaching](../claims/traditional-dance-cooperative-reduces-hostile-skills.md) [+W] — attached 2026-12-02 from Masadis et al. (2019), which proposed "Interdisciplinary Greek traditional dance social-skills program with team-cooperative grouping"; tests this page's relationship.
 - [A 15-week cooperative learning intervention significantly improved grade-5 students' overall mathematical problem-solving and problem-solving in geometry, but not multiplication/division or proportionality](../claims/cl-intervention-improves-total-and-geometry-problem-solving.md) [+W] — attached 2026-12-06 from Klang N et al. (2021), which proposed "CL-based problem-solving intervention with educational materials in three mathematical areas"; tests this page's relationship.
 - [Free (self-chosen) cooperative grouping signiﬁcantly improves overall basketball skills, passing and dribbling, but not shooting](../claims/free-grouping-improves-basketball-skills-not-shooting.md) [~W] — attached 2026-12-06 from Yang C et al. (2021), which proposed "STAD and TGT cooperative learning methods in the basketball unit"; tests this page's relationship.
+- [A year-long Cooperative Project-Based Learning intervention significantly increased moral emotions in Primary Education students compared to a control group](../claims/cpbl-intervention-increased-moral-emotions.md) [+M] — attached 2026-12-10 from Antonio L. González-Gómez et al. (2021), which proposed "Cooperative Project-Based Learning intervention creating prosocial-values stories in literacy lessons".
+- [The Cooperative Project-Based Learning intervention significantly increased anger management compared to control, with a very small printed effect size](../claims/cpbl-intervention-increased-anger-management.md) [+W] — attached 2026-12-10 from Antonio L. González-Gómez et al. (2021), which proposed "Cooperative Project-Based Learning intervention creating prosocial-values stories in literacy lessons".
+- [Online empathy did not change significantly after the Cooperative Project-Based Learning intervention](../claims/cpbl-no-online-empathy-change.md) [~W] — attached 2026-12-10 from Antonio L. González-Gómez et al. (2021), which proposed "Cooperative Project-Based Learning intervention creating prosocial-values stories in literacy lessons".
 
 ## Related Elements
 - [Coaching](coaching.md) — the teacher's role shifts to monitoring groups and intervening at the process level

@@ -49,3 +49,4 @@ Group-randomized trial comparing self-administered ten-point Likert self-confide
 - [Transfer to a new scenario after the clerkship is significant in the role-play group (d = 0.62) but not in the SP group (d = 0.41)](post-clerkship-transfer-significant-role-play-only.md) — related
 - [Post-intervention OSCE scores and smoking-knowledge scores do not differ significantly between the SP module and the peer role-play module](no-difference-between-sp-and-role-play-osce-knowledge.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — related
+- [Simulated-patient and role-playing simulations were neither superior to one another on OSCE-LBP outcomes](sp-and-rp-simulation-equivalent-osce-lbp.md) — related

@@ -66,3 +66,4 @@ Same RSiena analysis: gender similarity effect b = 0.50 (odds = 1.65); selection
 - [Depressed adolescents gave help less often and were avoided as helpers by low-depressed peers](depressed-adolescents-less-help-given.md) — related
 - [Prosocial behavior, aggression, and peer relationships are stratified along gender, ethnoracial, and socioeconomic lines](citizenship-behavior-sociodemographic-stratification.md) — related
 - [Low- and high-popular adolescents less often helped each other, and high-popular adolescents did not help each other](popularity-dissimilarity-helping.md) — related
+- [Boys showed lower prosocial behaviors than girls at post-test after accounting for pre-test scores](roundies-prosocial-gender-difference.md) — related

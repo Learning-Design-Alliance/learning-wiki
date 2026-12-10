@@ -53,3 +53,4 @@ This is the authors' interpretation of their single trial's recruitment experien
 - [Completers of the online OSA module were mainly motivated by interest in OSA rather than by professional development points](gp-module-completion-motivations.md) — related
 - [Only 2% of invited GPs accessed an online OSA education module and four completed it over four months](gp-online-osa-module-uptake-2-percent.md) — a narrower finding that bears on this claim
 - [Recent referral of a patient for diagnostic investigation of OSA did not significantly influence GPs' uptake of the online module](recent-osa-referral-no-uptake-effect.md) — related
+- [CME availability did not affect recruitment or case performance but increased completion among enrolled physicians](cme-credit-no-recruitment-or-performance-effect.md) — related

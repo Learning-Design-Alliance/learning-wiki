@@ -51,3 +51,4 @@ Internal structure evidence: two faculty members independently rated 10% of case
 - [Blinded dual-rater scoring of the modified Welling Scale shows substantial inter‐rater reliability (overall ICC 0.822)](welling-scale-dual-rater-relicability-icc-0822.md) — related
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related
 - [Trained SPs achieved moderate-to-substantial inter-rater reliability across history-taking subscales, with lowest agreement for Professionalism & Communication](sp-inter-rater-reliability-kappa.md) — related
+- [Inter-rater agreement on the criterion-referenced sociolinguistic competence test was moderate, with a Cohen Kappa coefficient of .721](sociolinguistic-test-cohen-kappa-moderate.md) — related

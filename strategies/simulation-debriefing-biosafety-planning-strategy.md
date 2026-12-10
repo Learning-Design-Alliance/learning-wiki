@@ -59,6 +59,7 @@ The authors recommend that nurse educators incorporate simulation activities com
 - [Incorporate practical gerontological nursing teaching early in the curriculum, using situational simulation and case-based teaching](early-practical-gerontological-teaching-strategy.md)
 - [Use simulation debriefing with Crisis Resource Management, effective communication methods, and teamwork improvement to reduce communication-related errors](crm-communication-teamwork-simulation-strategy.md)
 - [Four facilitation strategies for safe intergroup discussions](facilitation-strategies-intergroup-discussions.md)
+- [Provide cues and sufficient time for the reflecting phase and develop scenarios strengthening reflecting and emotional care](cues-and-time-for-reflecting-phase.md)
 
 ## Examples
 -

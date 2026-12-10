@@ -50,3 +50,4 @@ This is the article's summary of individual-differences research on complex span
 - [Extensive Chinese logographic literacy training is associated with higher visuospatial short-term storage that does not generalize to phonological storage](chinese-training-visuospatial-storage-domain-specific.md) — related
 - [Visuo-spatial WM measures (Span board forward and back) showed the largest improvements after training, while verbal measures improved less](visuo-spatial-wm-measures-largest-training-gains.md) — related
 - [The domain of the storage component matters: math process-plus-storage measures predict comprehension better when paired with verbal storage (.37) than math storage (.25)](storage-domain-matters-math-span.md) — related
+- [WM task complexity (simple vs. complex span) does not significantly moderate the WM–L2 reading correlation](wm-task-complexity-does-not-moderate-l2-reading.md) — related

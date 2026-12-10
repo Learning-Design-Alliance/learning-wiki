@@ -93,3 +93,4 @@ Combined analysis across Experiments 1 and 2 (144 subjects, 36 per retrieval con
 - [In Experiment 4, piloted question selection and shorter texts narrowed but did not eliminate the initial retrieval success gap between multiple-choice and short-answer formats](exp4-pilot-equated-initial-success.md) — related
 - [Retrieval during short-answer questions is more difficult (slower response times) than during multiple-choice questions, yet difficulty did not predict greater delayed retention](short-answer-more-difficult-by-response-time.md) — a narrower finding that bears on this claim
 - [Prior knowledge did not predict delayed comprehension performance and did not moderate the learning-strategy effect](prior-knowledge-did-not-predict-comprehension.md) — related
+- [No significant main effect of learning format or format-by-competitiveness interaction on test performance](no-format-or-interaction-effect-on-test-performance.md) — related

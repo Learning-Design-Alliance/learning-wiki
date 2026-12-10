@@ -60,3 +60,4 @@ The article's gender comparison under analytic phonics reports that "the boys pe
 - [Instruction that includes systematic phonics leads to better spelling and reading outcomes than instruction that does not](systematic-phonics-benefits-spelling-and-reading.md) — related
 - [Under authentic learning, girls outperformed boys at posttest although both genders improved](authentic-learning-girls-outperform-boys-posttest.md) — related
 - [Girls outperformed boys on the ANS task overall, a gender difference the authors note stands in contrast to prior meta-analytic work](girls-outperform-boys-ans-overall.md) — related
+- [In SPELL+HOME, boys benefited more than girls on second-grade text comprehension](spell-gender-moderation-spell-home-text-comprehension.md) — related

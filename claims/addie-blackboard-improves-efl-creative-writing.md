@@ -53,3 +53,4 @@ Quasi-experimental pretest–posttest control group study with 60 randomly selec
 - [ADDIE-designed e-learning improves self-expression in EFL creative writing more than traditional instruction](addie-elearning-self-expression-efl.md) — a narrower finding that bears on this claim
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — related
+- [EFL university students taught sociolinguistics through e-learning-based instruction scored significantly higher on the post-test than students taught face-to-face](el-sociolinguistic-posttest-beats-face-to-face.md) — related

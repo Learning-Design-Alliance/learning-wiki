@@ -51,3 +51,4 @@ A moderation analysis with averaged early Kahoot scores predicting quiz 1 (trans
 - [Absolute monitoring accuracy showed a mixed, inconsistent group-by-time interaction rather than a stable competitiveness difference](inconsistent-absolute-accuracy-competitiveness.md) — related
 - [Metacognitive monitoring bias during competitive Kahoots did not differ by competitive preference, though bias shifted across time](no-competitiveness-difference-monitoring-bias.md) — related
 - [Monitoring accuracy score does not moderate the effort–monitoring correlation](monitoring-accuracy-no-moderation.md) — related
+- [Non-competitive game-based learning yielded higher quiz scores than competitive game-based learning](non-competitive-gbl-higher-test-scores-than-competitive.md) — related

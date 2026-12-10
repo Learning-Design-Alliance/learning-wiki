@@ -52,3 +52,4 @@ Authors' interpretation (e) in the Discussion: applying Pekrun's achievement emo
 - [Emotions measured early in the semester longitudinally predict cumulative grades and exam scores, with negative deactivating emotions (hopelessness, boredom) showing stronger coefficients than activating negative emotions](emotions-longitudinally-predict-achievement.md) — related
 - [Teacher-centred students reported cognitive difficulties including inefficient, transient, superficial and rote learning](tcbio-inefficient-transient-superficial-rote-learning.md) — related
 - [Negative emotions are not uniformly detrimental; differentiation by valence, arousal, and object focus is needed](negative-emotions-not-uniformly-detrimental.md) — related
+- [Students' emotional sides were neglected when mathematics teachers relied on cognitive mathematics tasks, and students reported boredom](cognitive-task-focus-neglects-student-emotion.md) — related

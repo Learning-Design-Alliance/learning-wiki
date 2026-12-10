@@ -50,3 +50,4 @@ Pearson correlation analysis across the three outcome measures in the cohort of 
 - [Nursing interns randomised to PBL combined with comparative nursing rounds scored higher on a health education ability questionnaire than traditionally taught interns (P = 0.003)](pbl-higher-health-education-ability-nursing-interns.md) — related
 - [Self-directed learning competence is positively associated with core competence among infectious disease nurses](self-directed-learning-competence-core-competence-infectious-disease-nurses.md) — related
 - [Self-reflection and critical thinking scores were significantly positively correlated in first-year nursing students](self-reflection-critical-thinking-positive-correlation-nursing.md) — related
+- [Self-confidence, learner satisfaction, and critical thinking were positively intercorrelated, with the strongest association between learner satisfaction and critical thinking](pap-smear-outcome-correlations.md) — related

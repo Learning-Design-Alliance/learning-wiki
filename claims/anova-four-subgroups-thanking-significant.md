@@ -55,3 +55,4 @@ One-way ANOVA on the posttest DCT scores of the same 30 learners grouped as expe
 - [Gender moderates the retention benefit of text production: significant for female learners at 24 hours only, not for male learners](gender-moderates-text-production-retention-benefit.md) — related
 - Gender does not moderate the effect of intertextuality-aware instruction on EFL reading comprehension — related
 - [Each customized learning group differed significantly from the control group on final-test scores (t-tests and one-way ANOVA)](customized-groups-significant-vs-control.md) — related
+- [Gender moderated the effect of discussion group size on learning gain: the benefit of four-member groups appeared among female students only](gender-moderates-group-size-learning-gain.md) — related

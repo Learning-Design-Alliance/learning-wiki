@@ -49,6 +49,7 @@ The article recommends that schools implement health education and promotion pro
 
 - [Integrate a healthy diet, physically active lifestyle, and adequate sleep to support brain development and learning in school-age children](integrate-diet-activity-sleep-learning-support.md)
 - [Systematically evaluate the degree of implementation of health promotion programs in HPS and review accreditation requirements](systematically-evaluate-hps-implementation.md)
+- [Introduce active and emerging programs in physical education to generate a motivational state and healthier lifestyles](introduce-active-emerging-pe-programs.md)
 
 ## Examples
 -

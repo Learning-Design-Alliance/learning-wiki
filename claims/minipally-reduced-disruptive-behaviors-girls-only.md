@@ -52,3 +52,5 @@ Cluster-randomized controlled trial in 19 child care centers (n = 361 children);
 - [In the early intervention sample, boys increased more in aggression than girls, but intervention effects did not differ by gender](gender-aggression-increase-no-treatment-difference.md) — reports the opposite
 - [The program affected both genders similarly, except boys improved significantly more in emotional attention, clarity, and assertive strategies](ei-program-gender-differential-effect.md) — related
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](iy-tcm-reduced-emotional-dysregulation.md) — related
+- [The intervention did not improve caregiver-reported aggression, prosocial behavior, or observed defiance, but intervention children used fewer dysregulative strategies in the barrier task at follow-up](bebs-child-behavior-nulls-dysregulation-exception.md) — related
+- [Moral-emotion gains from the intervention appeared in girls but not in boys](cpbl-moral-emotion-gains-girls-not-boys.md) — related

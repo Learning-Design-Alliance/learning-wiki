@@ -51,3 +51,4 @@ t-test comparison of male vs female fitness and activity measures in the Results
 - [Boys and girls showed no significant differences in GPA or any motor competence or fitness measure](no-gender-differences-gpa-motor-fitness.md) — reports the opposite
 - [Simple fitness, body composition, and physical activity show little correlation with academic achievement in fourth graders](simple-fitness-body-composition-uncorrelated-academics.md) — related
 - [Multi-predictor regression models of total grade scores explain 30.5% of variance in females but only 4.3% in males](regression-fitness-academics-gender-variance.md) — related
+- [Gender was a significant between-subjects factor for several physical activity and fitness outcomes in the hybrid program trial](gender-differences-pe-health-outcomes.md) — related

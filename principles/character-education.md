@@ -35,7 +35,7 @@ sources:
 # Character Education
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (21 for, 8 mixed, 1 against) · 16 studies (5 theoretical, 4 quant-synthesis, 3 causal, 2 associational, 1 review, 1 qualitative), `q1`–`q4` · 5 of 16 report an effect size · 29 claims rest on one study
+> **Evidence** · 33 claims (23 for, 9 mixed, 1 against) · 18 studies (5 causal, 5 theoretical, 4 quant-synthesis, 2 associational, 1 review, 1 qualitative), `q1`–`q4` · 6 of 18 report an effect size · 32 claims rest on one study
 
 ## Conditional relationship
 
@@ -136,6 +136,9 @@ Learners, programmes and outcomes differ across these claims (US elementary scho
 - [Dewey grounds morality in everyday problems, making administrative practice chiefly an ethical undertaking resolved by reflective appraisal of competing values](../claims/dewey-morality-in-everyday-problems.md) [+W]
 - [The sex-education conference's most conspicuous point of agreement was that sex education should be embedded in the whole purpose of education and life, as character education rather than a special form of education](../claims/sex-education-embedded-character-education.md) [+W] — attached 2026-10-25 from New Publications (1920), which proposed "Embed sex education within the whole purpose of education and of life, treating it as character education rather than a segregated special subject".
 - [DR-TA through tales of virtue produced significantly higher ethical awareness than the traditional approach](../claims/dr-ta-higher-ethical-awareness-than-traditional.md) [+W] — attached 2026-11-03 from Chaemsai et al. (2016), which proposed "Combine a thinking-focused reading method with morally rich texts to raise reading comprehension and ethical awareness together"; tests this page's relationship.
+- [Students taught with CDL showed higher academic honesty scores than students taught without CDL](../claims/cdl-higher-honesty-scores-than-control.md) [+W] — attached 2026-12-10 from Sugiarti et al. (2021), which proposed "Integrate character values such as academic honesty into subject matter connected with students' real-life contexts"; tests this page's relationship.
+- [Doing own tasks and drawing conclusions reached sufficient categories under CDL, but exam-related honesty behaviors remained poor in all classes](../claims/exam-honesty-behaviors-remained-poor.md) [~W] — attached 2026-12-10 from Sugiarti et al. (2021), which proposed "Integrate character values such as academic honesty into subject matter connected with students' real-life contexts"; tests this page's relationship.
+- [Secondary students taught with TPSR across at least 60% of subjects showed a moderate-to-high pre-to-post improvement in social responsibility and small-to-moderate improvements in other variables](../claims/tpsr-global-education-improves-responsibility.md) [+M] — attached 2026-12-10 from Manzano-S├Īnchez D. et al. (2021), which proposed "Apply the TPSR model across the whole educational context rather than only in Physical Education to optimise student outcomes".
 
 ## Objective and learner-valued goal
 

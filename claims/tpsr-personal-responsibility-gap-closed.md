@@ -53,3 +53,4 @@ Repeated-measures MANOVA estimates of the group × time contrast in a quasi-expe
 - [Observed-violence perceptions differed in favour of the TPSR experimental group at post-test](tpsr-observed-violence-posttest-advantage.md) — related
 - [A 16-lesson TPSR leadership program significantly improved personal and social responsibility scores of sports high school students compared with a control group](tpsr-program-improves-responsibility-scores.md) — related
 - [Students in the TPSR leadership program reported gains in self-confidence, taking responsibility, cooperation, and leading behaviors in post-program interviews](student-interviews-report-leadership-gains.md) — related
+- [In the EG-PE group, pre-to-post differences were observed in motivation regulations, climate, prosocial behaviour, and the self-determination index, but not in all variables under study](tpsr-pe-only-limited-improvements.md) — related

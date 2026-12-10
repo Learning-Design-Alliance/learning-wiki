@@ -75,3 +75,4 @@ Descriptive posttest results in the same study: the experimental-class mean of 8
 - [Gain score was higher in the experimental class (0.66) than the existing class (0.51), both in the medium category, with gains in every critical-thinking aspect](stim-hots-gain-score-066-vs-051-medium.md) — related
 - [The gamified class achieved a higher average final grade (61% vs 53%), with correlation to gamification unconfirmed](gamification-higher-final-grades-python-course.md) — related
 - [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — related
+- [More experimental-class students reached the very good category for scientific work (72%) than control-class students (53%)](scientific-work-very-good-72-versus-53.md) — related

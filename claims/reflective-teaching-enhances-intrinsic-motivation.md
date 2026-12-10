@@ -51,3 +51,4 @@ Independent samples t-test on post-treatment intrinsic motivation: experimental 
 - Weekly journal writing as a self-assessment technique significantly increased Iranian EFL learners' intrinsic motivation over a semester — related
 - [Reflective teaching significantly enhances learner autonomy of Iranian upper-intermediate female EFL learners](reflective-teaching-enhances-learner-autonomy.md) — related
 - [Reflectivity does not have a statistically significant effect on reading comprehension of Iranian EFL learners](reflectivity-no-effect-reading-comprehension-iranian-efl.md) — related
+- [The hypothesis test on the motivation factor rejected H0B, indicating motivation does not have the same effect on learning outcomes (FB = 11.315 > Ftable = 3.988)](motivation-factor-f-test-rejected-h0b.md) — related

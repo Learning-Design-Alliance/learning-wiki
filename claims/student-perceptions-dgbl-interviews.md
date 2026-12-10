@@ -48,3 +48,4 @@ Semi-structured interviews after the experiment with EG1 and EG2 students, using
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
 - [Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.](peer-competition-focus-top-engagement-aspects.md) — related
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
+- [Group-based game-based learning produced higher feedback, goal clarity, and social interaction flow than individual format](group-format-higher-feedback-goal-clarity-social-interaction.md) — related

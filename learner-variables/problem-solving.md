@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 247 claims (180 show a difference, 27 mixed, 40 no difference) · 200 studies (107 causal, 26 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 37 of 200 report an effect size · 240 claims rest on one study
+> **Evidence** · 250 claims (183 show a difference, 27 mixed, 40 no difference) · 201 studies (108 causal, 26 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 37 of 201 report an effect size · 243 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -304,6 +304,9 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Students’ problem-solving skills and creative thinking skills are strongly positively correlated](../claims/problem-solving-creative-thinking-strong-correlation.md) [+M] — learners who differ on it differ in outcomes
 - [The working-with-real-problems stage with guidance, networking, and gradation principles supported multiple correct solution paths](../claims/working-problems-stage-flexibility-finding.md) [+W] — measured as an outcome of the instruction studied
 - [Self-explanation during practice improves transfer to novel problems, with one experiment showing threefold better final test performance](../claims/self-explanation-improves-transfer-performance.md) [+M] — measured as an outcome of the instruction studied
+- [After the 1.5-year intervention, the experimental group's perceived self-efficacy was significantly higher than the non-experimental group's in cognitive and problem-solving skills, critical thinking and mindset for scientific research](../claims/experimental-group-higher-self-efficacy-than-non-experimental-three-factors.md) [+M] — measured as an outcome of the instruction studied
+- [After the intervention, students' perceived self-efficacy was significantly higher than before in three factors: cognitive and problem-solving skills, critical thinking and mindset for scientific research](../claims/three-factors-significantly-higher-post-intervention.md) [+M] — measured as an outcome of the instruction studied
+- [In the Vaccination scenario, involving a core idea related to genetic variation, students' perceived self-efficacy towards cognitive and problem-solving skills was significantly higher after the intervention](../claims/vaccination-scenario-boosted-problem-solving-self-efficacy.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

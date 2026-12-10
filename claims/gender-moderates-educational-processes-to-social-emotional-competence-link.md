@@ -83,3 +83,4 @@ Simple slope tests probing the gender interaction. The association between educa
 - [Mindfulness-based SEL effects on preschool mental health are larger for boys, older children, and children with low baseline mental health](mindfulness-sel-heterogeneous-mental-health-effects.md) — related
 - [No significant differences were found in parents' and educators' interactive behavior with boys versus girls](no-significant-differences-by-child-gender.md) — related
 - [Among boys, low family SES was associated with a negative home environment and had a direct negative impact on mental health, which was associated with misbehaviour](low-ses-pathways-boys-home-environment-mental-health.md) — related
+- [Gender moderated PATHS effects on emotional knowledge: girls benefited, boys did not](paths-girls-emotional-knowledge-moderation.md) — a narrower finding that bears on this claim

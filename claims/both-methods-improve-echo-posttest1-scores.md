@@ -52,3 +52,4 @@ Pilot randomized controlled trial at West China School of Medicine with 18 first
 - [OUCAT operational skill scores rose significantly from pre-test to post-test after a 4-hour modular simulation course among inexperienced and experienced obstetric ultrasound residents, and gain scores did not differ significantly between groups in a pre-test–post-test study](obstetric-sim-oucat-score-gains.md) — related
 - [Both traditional and VR training significantly improved post-training test scores over pre-test](both-training-modes-significantly-improve-scores.md) — related
 - [Both intervention and control groups improved significantly from pre-test to post-test, with larger absolute and relative gains in the crossword group](crossword-group-larger-learning-gain.md) — related
+- [Both VR and lecture groups improved clinical reasoning capacity pre-to-post, with no significant difference between groups](vr-covid19-clinical-reasoning-gains-no-group-difference.md) — related

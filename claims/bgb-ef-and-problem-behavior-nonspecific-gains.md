@@ -69,3 +69,4 @@ Repeated measures MANOVA on ODD/CD scales, PedsQL Psychosocial Health, and HSQ s
 - [Behavioral functioning improves significantly across all intervention groups in similar magnitude](behavioral-improvement-equivalent-across-groups.md) — a broader claim this one bears on
 - [Inhibitory performance improved more in the partially-active condition than in the placebo condition, but this difference was not significant after Bonferroni correction](bgb-partially-active-stoptask-gain-mixed.md) — related
 - [Across the seven EF performance tasks, the omnibus MANOVA showed a large main effect of Time but no main effect of Treatment condition and only a non-significant trend toward a Treatment x Time interaction](bgb-performance-omnibus-time-effect.md) — related
+- [Teacher-rated executive functioning improved across both groups over the four weeks, a trend the authors attribute to the schoolwide social skills curriculum](ef-main-effect-time-both-groups.md) — related

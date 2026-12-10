@@ -52,3 +52,4 @@ In the same classroom intervention (N = 221), the failure-driven scaffolding con
 - [Guidance during initial problem solving does not translate into better learning from subsequent instruction](initial-guidance-does-not-improve-learning-from-instruction.md) — related
 - [Differential scaffold benefits were more salient for the more difficult learning concept](scaffold-benefits-more-salient-for-difficult-concept.md) — related
 - [Exposing young children to early math concepts supports reasoning, problem solving, and later success in and out of school](early-math-exposure-supports-reasoning-and-later-success.md) — related
+- [Unscaffolded Productive Failure yielded higher attempt-2 solution quantity than both scaffolded conditions, and success-driven scaffolding yielded higher quantity than failure-driven scaffolding](productive-failure-highest-attempt2-solution-quantity.md) — related

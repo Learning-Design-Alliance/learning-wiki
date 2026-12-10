@@ -102,3 +102,4 @@ Bayesian repeated measures ANOVA on subtraction in the reduced sample of childre
 - [Finger gnosia is associated with arithmetic skills in some studies but not others, with age and cognitive profile moderating the relation](finger-gnosia-arithmetic-mixed-evidence.md) — related
 - [Fine motor skills training improves children's arithmetic skills in some trials but not others](fine-motor-training-arithmetic-mixed.md) — related
 - [Number knowledge and numerosity discrimination are unique longitudinal predictors of arithmetic development over the first year of formal education](number-knowledge-numerosity-unique-predictors-arithmetic-growth.md) — related
+- [The reading-training control group improved syllable reading from pre-test to post-test and follow-up, while the Number Race group's reading gains were mainly anecdotal](number-race-control-group-reading-gain.md) — related

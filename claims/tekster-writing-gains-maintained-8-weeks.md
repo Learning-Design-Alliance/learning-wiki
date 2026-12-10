@@ -53,3 +53,4 @@ Specific contrast analysis of Group 1 students, who completed Tekster in the fir
 - [The effect of Tekster does not depend on students' initial writing proficiency](tekster-effect-independent-of-writing-proficiency.md) — related
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — related
 - [Holistic writing gains from first-grade planning-strategy instruction persist at 7-week follow-up](planning-instruction-gains-sustained-follow-up.md) — related
+- [Delayed posttests 10 weeks after the interventions showed participants maintained their listening and vocabulary ability](delayed-posttests-retention-10-weeks.md) — related

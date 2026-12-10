@@ -53,3 +53,5 @@ Classroom intervention study (N = 221) comparing explicit failure-driven versus 
 - [Guidance during initial problem solving does not translate into better learning from subsequent instruction](initial-guidance-does-not-improve-learning-from-instruction.md) — related
 - [Differential scaffold benefits were more salient for the more difficult learning concept](scaffold-benefits-more-salient-for-difficult-concept.md) — related
 - [Metacognitive and strategic scaffold-use subgroups solved more problems correctly than moderate and low-use subgroups](scaffold-use-subgroups-problem-solving.md) — related
+- [No significant differences in problem-solving solution quality across scaffolding conditions, with untested descriptive attempt-1 trends favoring Productive Failure and Success-driven over Failure-driven](no-significant-solution-quality-differences.md) — related
+- [Unscaffolded Productive Failure yielded higher attempt-2 solution quantity than both scaffolded conditions, and success-driven scaffolding yielded higher quantity than failure-driven scaffolding](productive-failure-highest-attempt2-solution-quantity.md) — related

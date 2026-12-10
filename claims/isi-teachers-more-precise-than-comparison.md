@@ -55,3 +55,4 @@ HLM comparison of observed versus A2i-recommended amounts in the cluster-randomi
 - [Precision of instruction predicted outcomes regardless of condition, and teacher qualifications and school characteristics did not predict precision or outcomes](precision-effect-invariant-teacher-factors-null.md) — related
 - [Total amounts of instruction did not predict literacy growth, with the exception of teacher/child-managed meaning-focused instruction](total-instruction-amounts-not-predictive.md) — related
 - [Children sharing the same classroom received very different amounts and types of literacy instruction](within-classroom-instruction-varies-by-child.md) — related
+- [Teachers trained to use assessment to individualize literacy instruction (A2i) rated students' academic competence more in line with literacy and mathematics test scores than control teachers](a2i-teachers-ratings-correlate-more-strongly-with-assessments.md) — related

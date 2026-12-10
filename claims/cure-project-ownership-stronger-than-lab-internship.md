@@ -70,3 +70,4 @@ The same linguistic-analysis study, as reported in this meeting report: CURE stu
 - [CURE students give higher overall LCAS total ratings than traditional lab students](lcas-total-score-cures-higher.md) — related
 - [Only CURE students showed progress in views of science as creative and process based](cure-only-gains-creative-process-views-nature-of-science.md) — related
 - [Students' sense of ownership can entail their own new knowledge about the nature of science](ownership-entails-nature-of-science-knowledge.md) — related
+- [In end-of-semester reflections, CURE students reported increased understanding of the process of science, named statistics, lab reports, and designing experiments as difficult, and expressed more positive views of labs than traditional students](cure-reflections-engagement-difficulty.md) — related

@@ -54,3 +54,4 @@ Descriptive survey of the Winter Term 2014/15 course participants. Both sub-samp
 - [95% of surveyed students agreed the module's technical ILOs were met, while project-planning ILOs needed further attention](tdps-ilo-attainment-survey.md) — related
 - [Among the ten faculty who taught revised courses in Fall 2021, 91% of reported outcomes went as well as or better than expected](fall-2021-outcomes-met-or-exceeded-expectations.md) — related
 - [Giving best service was the character aspect with the only bad ratings after the simulation, in one group with no comparison group](best-service-least-developed-aspect.md) — related
+- [Participation in service-learning significantly improves students' perception of the connection between the studied subject and real life](sl-eg-improved-subject-real-life-connection.md) — related

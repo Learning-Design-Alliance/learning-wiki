@@ -18,7 +18,7 @@ sources:
 # Goal Setting
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (3 for, 3 mixed) · 5 studies (2 design, 1 review, 1 qualitative, 1 theoretical), `q1`–`q2` · 0 of 5 report an effect size · 5 claims rest on one study
+> **Evidence** · 8 claims (5 for, 3 mixed) · 6 studies (2 design, 1 causal, 1 review, 1 qualitative, 1 theoretical), `q1`–`q3` · 0 of 6 report an effect size · 7 claims rest on one study
 
 ## Description
 Goal setting is the element in which learners or instructors establish clear targets for performance, progress, or improvement. It is useful when visible goals help focus effort, strategy choice, and persistence.
@@ -47,6 +47,8 @@ Goal setting is the element in which learners or instructors establish clear tar
 - [Strength of commitment was not significantly correlated with probability of realization, which participants attributed to workplace factors](../claims/commitment-strength-realization-null-correlation.md) [~W] — attached 2026-11-09 from Eisenmann D et al. (2018), which proposed "Commitment-to-Change (C2C) survey as a tool to promote and assess workplace behavior change after training".
 - [In daily physiotherapy practice, the PSG method's steps were almost always performed, but the 'setting goals' and 'planning treatment' steps were not performed in detail](../claims/psg-steps-performed-but-goal-setting-planning-lack-detail.md) [~W] — attached 2026-11-09 from Stevens A et al. (2017), which proposed "Patient-Specific Goal-setting method (PSG): a six-step method embedded across the physiotherapy process".
 - [Physiotherapy patients reported high satisfaction with the PSG conversation and majority-level involvement in goals and treatment planning](../claims/psg-patient-satisfaction-and-involvement-high.md) [+W] — attached 2026-11-09 from Stevens A et al. (2017), which proposed "Patient-Specific Goal-setting method (PSG): a six-step method embedded across the physiotherapy process"; tests this page's relationship.
+- [A reflective goal-setting intervention increased first-year students' course credits after one semester and after one year, with small effect sizes](../claims/reflective-goal-setting-increases-course-credits.md) [+W] — attached 2026-12-10 from Dekker et al. (2020), which proposed "Two-part reflective goal-setting writing intervention completed in surveilled computer classrooms"; tests this page's relationship.
+- [Reflective goal-setting reduced first-year drop-out: 33% in the treatment group versus 39% in the control group](../claims/reflective-goal-setting-reduces-first-year-drop-out.md) [+W] — attached 2026-12-10 from Dekker et al. (2020), which proposed "Two-part reflective goal-setting writing intervention completed in surveilled computer classrooms"; tests this page's relationship.
 
 ## Related Elements
 - [Learning Outcomes](learning-outcomes.md)

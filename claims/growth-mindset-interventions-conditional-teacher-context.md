@@ -91,3 +91,4 @@ The review reports that meta-analyses find benefits concentrated among "economic
 - [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
 - [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — possibly the same claim (merge candidate)
 - [The growth mindset intervention did not improve students' GPA compared to control](mindset-intervention-no-gpa-improvement.md) — related
+- [The growth mindset intervention significantly increased low-achieving 9th graders' GPA by 0.213 grade points in the population of schools, with significant between-school variation in the impact](nslm-gpa-gain-low-achievers-0-213.md) — related

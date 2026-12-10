@@ -68,3 +68,4 @@ ANOVA on perceived recitation effectiveness across duration-of-studies groups am
 - [First-year students rate perceived learning achievement lowest, and first-year students rate lab experimental skills lower than second-year students](first-year-students-rate-perceived-achievement-lowest-covid.md) — related
 - [Perceived learning achievement during COVID-19 online physics study is positively correlated with self-organization skills and communication abilities](communication-self-organization-correlate-with-perceived-achievement.md) — related
 - [Students' attitudes towards online learning are negatively correlated with their perceived learning achievement during COVID-19](attitudes-toward-online-learning-negatively-correlated-achievement.md) — related
+- [Self-perceived technical skills correlated strongly with bouldering ability levels](technical-skills-ability-correlation.md) — related

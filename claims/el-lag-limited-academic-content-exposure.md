@@ -86,3 +86,4 @@ The abstract states this as framing: ELs "lag behind their peers in academic ach
 - [Pre-test diagnosis showed most grade-3 students had not attained writing and reading competencies in English after grade 2](pretest-diagnosis-writing-reading-deficiencies.md) — a narrower finding that bears on this claim
 - [Daily exposure to a non-English language is associated with higher Calculation and Math Fluency scores, with early gaps narrowing by around Grade 4](non-english-exposure-math-fluency-calculation.md) — related
 - [ELLs score substantially below native English speakers on unaccommodated large-scale math and science assessments](ell-native-speaker-achievement-gap-math-science.md) — possibly the same claim (merge candidate)
+- [The combined purpose intervention and note closed the writing performance gap between nonnative and native English speakers](combined-purpose-interventions-closed-nonnative-achievement-gap.md) — related

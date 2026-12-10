@@ -50,3 +50,4 @@ Matched-group comparison of 50 randomly selected CME participants with 50 demogr
 - [CME participants rated patient nonadherence to smoking cessation recommendations as a more severe barrier to optimal COPD care than nonparticipants did](cme-copd-smoking-cessation-barrier-rating.md) — related
 - [CME participants reported lower spirometry familiarity and rated spirometry barriers as more severe than nonparticipants, which the authors interpret as a training-induced reality check rather than a failure](cme-copd-spirometry-familiarity-paradox.md) — related
 - [Higher CME course attendance, more weekly medical reading and higher job satisfaction were associated with doctors' self-reported ability to obtain sufficient information](cme-reading-job-satisfaction-associated-coping.md) — related
+- [CME availability did not affect recruitment or case performance but increased completion among enrolled physicians](cme-credit-no-recruitment-or-performance-effect.md) — related

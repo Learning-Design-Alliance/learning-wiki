@@ -82,3 +82,5 @@ Same ITT HLM analysis of the CSRP cluster-randomized trial: the treatment-contro
 - [CSRP showed no long-run effects on adolescent internalizing or externalizing behavioral problems](csrp-no-long-term-behavior-effects.md) — related
 - [SSEL participation directly increased preschool spring executive functioning relative to control in both SEM models](ssel-increased-preschool-executive-functioning.md) — related
 - [By Spring, children in Tools classrooms showed better real-world self-regulation than control children: they got back to work after breaks and could work unsupervised far longer](tools-rct-real-world-self-regulation.md) — related
+- [With both child and classroom covariates, Brain Games showed positive impacts on global EFs, prosocial behavior, and attention control and impulsivity](bg-model4-positive-impacts.md) — related
+- [Educator attitudes at baseline significantly predicted children's end-of-year self-regulation and change in self-regulation in control-group (routine practice) classrooms](educator-attitudes-predict-child-self-regulation-control.md) — related

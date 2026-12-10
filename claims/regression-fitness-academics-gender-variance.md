@@ -70,3 +70,4 @@ Best-subsets automatic linear modeling for the male subsample; soda pop hand sco
 - [Simple fitness, body composition, and physical activity show little correlation with academic achievement in fourth graders](simple-fitness-body-composition-uncorrelated-academics.md) — reports the opposite
 - [Psychological safety and simulation design features remain significant predictors of satisfaction within both gender subgroups, with predictors explaining more variance among male students](subgroup-predictors-consistent-across-genders.md) — related
 - [Regression models combining demographics, lifestyle, and fitness explain 23.7% to 58.0% of variance in academic performance](regression-models-variance-academic-performance.md) — a broader claim this one bears on
+- [Gender was a significant between-subjects factor for several physical activity and fitness outcomes in the hybrid program trial](gender-differences-pe-health-outcomes.md) — related

@@ -56,3 +56,4 @@ Theme 2 of the interview study (subthemes: manpower resources, leadership, teamw
 - [Mentors' improvement proposals concentrate on training, safety culture and climate, and individual attitudes](mentor-proposals-training-culture-attitudes-dominant.md) — related
 - [Patient safety activities correlate positively with most culture subdomains and all competency subdomains among clinical nurses](activities-correlations-culture-competency-subdomains.md) — related
 - [Teamwork within patient safety culture is positively associated with nurses' patient safety activities](teamwork-culture-associated-safety-activities.md) — related
+- [The authors interpret that after the clinical practice period, control-group scores increased while experimental-group scores decreased, mainly in communication, leadership, teamwork, and safety-culture competencies](post-practice-score-divergence-control-up-maes-down.md) — related

@@ -57,3 +57,4 @@ Descriptive statistics from a multicenter cross-sectional online survey of 610 v
 - [Among 524 Chinese clinical nurses, only 37.2% were rated good in frailty-management KAP, with good knowledge (10.3%) and practice (13.4%) far less common than good attitudes (65.3%)](nurses-frailty-kap-knowledge-practice-lag-attitudes.md) — related
 - [Nurses' frailty-management knowledge, attitudes, and practices show weak positive correlations with one another](weak-positive-kap-correlations-frailty-nurses.md) — related
 - [The weakest frailty-management practices were assessing frailty in geriatric patients and promptly reporting frailty status to physicians](weakest-practices-frailty-assessment-physician-reporting.md) — a narrower finding that bears on this claim
+- [Attitude was the weakest KAP dimension after the intervention, with the lowest scores on whether infectious patients should be treated only in specialist centres](attitude-weakest-kap-dimension-haic.md) — related

@@ -63,3 +63,4 @@ Pre-specified subgroup meta-regression on expressive and receptive language outc
 - Even schools with high LRS usage showed insufficient evidence of a positive effect — related
 - [Simulation training effects on board communication were smaller than typical simulation effects in clinical settings, possibly due to self-assessed outcomes and brief dosage](simulation-effect-smaller-than-clinical-meta-analyses.md) — related
 - [High treatment dosage predicted positive outcomes for children across a wide age range, challenging the perception that only young children benefit from intensive ABA](high-dosage-benefits-wide-age-range.md) — related
+- [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](bebs-child-language-gains.md) — related

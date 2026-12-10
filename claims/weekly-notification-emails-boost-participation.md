@@ -49,3 +49,4 @@ Observational comparison of daily question counts and user counts the day before
 - [Residents answered a gamified medical knowledge competition heavily outside scheduled hours, with 28.8% of questions completed on weekends and 53.1% between 17:00 and 08:00.](kaizen-im-off-hours-engagement.md) — related
 - [Adding weekly follow-up emails with case studies did not improve diagnostic accuracy beyond the GBL session alone](gbl-followup-emails-no-benefit.md) — related
 - [Lower question completion, PGY3 class and non-daily play predicted longitudinal attrition in a gamified knowledge competition.](attrition-predictors-completion-class-play-style.md) — related
+- [Completed cases in the intervention group increased on the weekly alert day and the following day, while control participants were most likely to complete cases on Sunday](case-completion-increased-on-alert-days-intervention-sunday-control.md) — possibly the same claim (merge candidate)

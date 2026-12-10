@@ -52,3 +52,4 @@ Authors' interpretation in the Discussion of the interpretation-task results fro
 - [The authors interpret their results as showing that explicit metapragmatic instruction provides input enhancement that facilitates interlanguage pragmatic development](input-enhancement-facilitates-pragmatic-development.md) — related
 - [The authors attribute the v.2 improvement to the two instructional changes made — greater student activity and task specificity via rubrics — since all else remained equal](student-activity-and-rubric-specificity-drive-improvement.md) — related
 - Replication studies attribute PI's effects mainly to structured input activities rather than to explicit information or explicit feedback — reports the opposite
+- [All four programs improved argumentative synthesis integration equally over time, but the DD + EI program reached a higher final integration level than the other conditions](integration-learning-gains-dd-ei-highest.md) — related

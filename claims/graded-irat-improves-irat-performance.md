@@ -49,3 +49,4 @@ Quasi-experimental study of medical students (N = 220) from three cohorts under 
 - [iRAT performance appears to affect end-of-year examination performance in team-based learning](irat-performance-relates-to-examination-scores.md) — related
 - [Dental students in a revised TBL format and medical students in the original format performed similarly on iRAT and tRAT sessions, in a non-randomised comparison of two cohorts](tbl-formats-similar-irat-trat-performance.md) — related
 - [Analytics-informed bespoke interventions among the bottom 50 students increased semester performance by 20%, improved summative exam marks by 5%, and reduced exam failure rate by 41% without inflating whole-cohort attainment.](tbl-analytics-bespoke-intervention-improves-performance.md) — related
+- [Flipped classroom produced higher individual readiness assurance test (IRAT) scores than the lecture format in dental education](flipped-classroom-higher-irat-scores-dental-rct.md) — related

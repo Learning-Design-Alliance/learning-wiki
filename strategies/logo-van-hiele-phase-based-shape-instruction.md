@@ -49,6 +49,8 @@ The article's instructional approach integrates Logo programming activities with
 - [Shape Search](shape_search.md)
 - [Use a teacher's guide structured on the van Hiele model to plan school geometry lessons](van-hiele-teacher-guide-for-lesson-planning.md)
 - [Use van Hiele-based modules, with dynamic geometry software where available, to help elementary students progress through van Hiele levels](vanhiele-modules-with-geometry-software-strategy.md)
+- [Design hyperbola lessons as analogy transfer from ellipse properties via video models and guided inquiries](ellipse-to-hyperbola-analogy-transfer-strategy.md)
+- [Integrate metacognition, geometry thinking levels, and van Hiele learning phases into the geometry learning strategy](integrate-metacognition-van-hiele-geometry-strategy.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Pre-post LAS comparison for the 17-child control group taught by the traditional
 - [The experimental Mind Maps group showed a significantly greater reduction in lack of attention than the control group](mind-maps-outperform-traditional-las-modification.md) — related
 - [The control group instructed through the traditional method showed no statistically significant improvement in writing from pre-test to post-test](traditional-method-no-significant-writing-gain.md) — related
 - [The traditional lecture-only method's pre-to-post gain was small and its significance is inconsistently reported](control-group-small-pre-post-gain.md) — related
+- [Control-group children showed no significant improvement in attention, preference, or willingness to participate after traditional physical courses](cl-control-group-no-mentality-gains.md) — reports the opposite

@@ -13,7 +13,7 @@ generated:
 # Inferencing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 57 claims (43 show a difference, 8 mixed, 6 no difference) · 38 studies (21 causal, 6 associational, 4 review, 3 design, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 9 of 38 report an effect size · 56 claims rest on one study
+> **Evidence** · 62 claims (47 show a difference, 9 mixed, 6 no difference) · 41 studies (24 causal, 6 associational, 4 review, 3 design, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 9 of 41 report an effect size · 61 claims rest on one study
 
 ## Description
 Inferencing is the work a reader does to supply meaning a text does not state outright: linking one sentence to another, connecting the text to what the reader already knows or has experienced, and adding what is learned to existing knowledge. It supports reading comprehension, and the Learner Variability Navigator notes that it develops with age, moving from inferences drawn from within the text towards deeper inferences that draw on the reader's own knowledge. It is usually assessed through comprehension questions that ask for information the text implies rather than states; LVN lists no dedicated measure for it.
@@ -96,6 +96,11 @@ It matters most in middle and high school, where subject-specific texts assume b
 - [Integrated worked examples elicited more correct inferences and more solution-linked rereads than split-source examples](../claims/integrated-examples-inference-making-rereads.md) [+M] — measured as an outcome of the instruction studied
 - [The screen disadvantage in reading performance holds for both literal (g = .33) and inferential (g = .26) measures](../claims/literal-inferential-both-screen-disadvantage.md) [+W] — measured as an outcome of the instruction studied
 - [Neither embedded Q&A teaching nor embedded EF activities significantly improves preschoolers' inferential comprehension relative to read-aloud alone](../claims/embedded-read-aloud-no-inferential-comprehension-gain.md) [-M] — measured as an outcome of the instruction studied
+- [After the questioning–answering intervention, eighth-grade students in the intervention group were significantly better than control-group students at answering intra- and intertextual inferential questions](../claims/ig-significantly-better-inferential-questions-postintervention.md) [+M] — measured as an outcome of the instruction studied
+- [Better decoding and reading comprehension are associated with greater use of morphological cues in lexical inferencing](../claims/decoding-and-comprehension-moderate-morphological-cue-use.md) [+M] — learners who differ on it differ in outcomes
+- [Better reading comprehension is associated with greater use of contextual cues in lexical inferencing](../claims/reading-comprehension-moderates-contextual-cue-use.md) [+M] — learners who differ on it differ in outcomes
+- [Inferencing predicted reading comprehension in Grades 4 and 5, with a larger path in Grade 5 than Grade 4](../claims/inferencing-comprehension-predicts-grades-4-5.md) [+M] — learners who differ on it differ in outcomes
+- [Intervention conditions altered relations between component skills and posttest comprehension: word reading mattered only in BAU, vocabulary in TX1, and inferencing and background knowledge in TX2](../claims/intervention-alters-dime-structure-posttest.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 <!-- The Learner Variability Navigator lists no measures for this factor. -->

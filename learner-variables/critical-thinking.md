@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 235 claims (173 show a difference, 37 mixed, 25 no difference) · 165 studies (81 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 7 qualitative), `q1`–`q3` · 33 of 165 report an effect size · 233 claims rest on one study
+> **Evidence** · 236 claims (174 show a difference, 37 mixed, 25 no difference) · 166 studies (82 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 7 qualitative), `q1`–`q3` · 33 of 166 report an effect size · 234 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -293,6 +293,7 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [Academic procrastination level does not significantly affect students' critical thinking skills in chemistry learning](../claims/procrastination-no-effect-critical-thinking.md) [-M] — learners who differ on it differ in outcomes
 - [Students learning chemistry with project-based e-learning show higher critical thinking skills than students learning with direct e-learning](../claims/pjbel-higher-critical-thinking-than-del.md) [+M] — measured as an outcome of the instruction studied
 - [Students' argumentation quality toward SSIs varied by topic: acid rain scored highest (mean 1.687 of 2) and glass cleaner lowest (mean 1.218)](../claims/argumentation-quality-varies-by-ssi-topic.md) [~M] — measured as an outcome of the instruction studied
+- [The RANDAI learning model has a statistically significant effect on pre-service biology teachers' critical thinking skills.](../claims/randai-ancova-effect-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

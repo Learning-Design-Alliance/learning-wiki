@@ -13,7 +13,7 @@ generated:
 # Algebraic Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 110 claims (65 show a difference, 30 mixed, 15 no difference) · 77 studies (40 causal, 12 qualitative, 10 associational, 6 theoretical, 5 review, 3 design, 1 quant-synthesis), `q1`–`q4` · 15 of 77 report an effect size · 106 claims rest on one study
+> **Evidence** · 111 claims (66 show a difference, 30 mixed, 15 no difference) · 78 studies (41 causal, 12 qualitative, 10 associational, 6 theoretical, 5 review, 3 design, 1 quant-synthesis), `q1`–`q4` · 15 of 78 report an effect size · 107 claims rest on one study
 
 ## Description
 Algebraic thinking is the ability to generalise, represent, justify and reason with abstract mathematical structures and relationships: noticing that a pattern holds for all numbers, writing it with symbols, and arguing why it holds. The Learner Variability Navigator stresses that it is not only a secondary-school subject: in the primary grades it deepens understanding of arithmetic, for example by making the properties of operations explicit, and it helps students connect separate parts of their early mathematics. It is assessed with written early-algebra assessments and with researcher-designed measures that separate conceptual knowledge, procedural knowledge and flexibility in solving equations.
@@ -165,6 +165,7 @@ LVN follows it from grade 3 to grade 10. It links forward to [geometric reasonin
 - [Physical versus pictorial representation of the balance model did not differentially affect students' algebraic reasoning development](../claims/physical-vs-pictorial-balance-model-no-reasoning-difference.md) [-M] — measured as an outcome of the instruction studied
 - [Students who worked with the physical balance model more often used the model's representation or advanced algebraic strategies than students who worked with the pictorial model](../claims/physical-balance-model-more-model-use-and-advanced-strategies.md) [+M] — measured as an outcome of the instruction studied
 - [The intervention effect on algebraic reasoning weakened slightly on delayed measurements](../claims/balance-model-intervention-effect-weakening.md) [~M] — measured as an outcome of the instruction studied
+- [After PINTER instruction, students produced multiple procedurally different solutions to the same algebra word problem](../claims/pinter-students-multiple-solution-procedures.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Early algebra assessment** (Blanton et al., 2015): Written assessment to measure students' understanding of core algebraic concepts and practices.

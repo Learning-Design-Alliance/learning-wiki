@@ -51,3 +51,4 @@ MMA rubric scoring of pretest and posttest answers (Table 8) for the EDI group (
 - [Ninth-grade students in a Productive Failure design scored significantly higher than Direct Instruction students on complex systems explanatory knowledge about climate](pf-beats-di-complex-systems-explanatory-knowledge.md) — related
 - [PBLCCS shows no significant advantage over EDI for mathematical curiosity attitude gains](pblccs-no-mca-advantage-over-edi.md) — related
 - [PjBL groups moved from very low to low qualification while DI groups remained very poor](pjbl-groups-gained-di-groups-stagnated-descriptives.md) — related
+- [Normalized gain was low in both the e-learning and face-to-face groups, with <g> = .116 for the experimental group and .043 for the control group](el-sociolinguistic-normalized-gain-low.md) — related

@@ -50,3 +50,4 @@ Sensitivity analysis of the matched observational study using the Hosman et al. 
 - [Mediation analysis estimates that hint availability lowers the CTA1 treatment effect, with an average indirect effect of -0.04 standard deviations](mediation-indirect-hint-effect-negative.md) — related
 - [In a matched observational study within the CTA1 trial, being a high hint user is associated with posttest scores around 0.15 standard deviations lower](high-hint-users-lower-posttest-observational.md) — related
 - [AI-generated hint use was equitable across gender and race/ethnicity groups, with most students trying at least one hint](ai-hints-use-equitable-across-groups.md) — related
+- [The intervention's ITT effect estimate was almost unchanged after removing the largest plausible bias from an unmeasured pretreatment confounder](itt-estimate-insensitive-unmeasured-confounding.md) — related

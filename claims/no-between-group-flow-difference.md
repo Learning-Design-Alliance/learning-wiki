@@ -51,3 +51,4 @@ Mann–Whitney U comparison of all flow dimensions between the game-based group 
 - [A gamified exergaming intervention improves the time transformation and autotelic experience flow dimensions, but not overall dispositional flow](gamified-exergaming-flow-dimensions-time-transformation-autotelic.md) — related
 - [Learning outcomes and usability did not differ between supervised in-person and remote take-home study modalities](scratch-quantum-modalities-no-difference.md) — related
 - [Cooperative games show no specific effect on autonomy, flow, or recovery in physical education](cooperative-games-no-autonomy-flow-recovery-effect.md) — related
+- [Affective flow dimensions of challenge and immersion did not reach significance in the trivia-format game-based learning study](affective-flow-dimensions-not-significant-trivia-gbl.md) — related

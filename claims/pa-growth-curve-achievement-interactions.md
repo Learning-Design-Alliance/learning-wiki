@@ -51,3 +51,4 @@ Random-intercept growth curve models fitted to all waves of school-level archiva
 - [Positive Action schools showed marginally fewer suspensions at posttest and significantly fewer at one-year post trial in matched paired t-tests](pa-suspensions-ttest.md) — related
 - [In the Hawaii randomized trial, Positive Action showed no statistically significant effects on state standardized test scores in reading and math](positive-action-no-significant-effect-state-test-scores.md) — reports the opposite
 - [Effect sizes for all examined school-level outcomes were moderate to large, with larger effects at one-year post trial](pa-moderate-large-effect-sizes.md) — a broader claim this one bears on
+- [Academic year was significantly correlated with all learning outcomes as a random effect](academic-year-random-effect-learning-outcomes.md) — related

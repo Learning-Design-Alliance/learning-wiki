@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-10
 sources:
   - id: canever-bruna-pedroso-de-oliveira-saionara-nunes-peiter-caroline-cechinel-suplici-samara-eliane-rabelo-gomes-diana-coelho-bellaguarda-maria-lígia-dos-reis-da-costa-diovane-ghignatti-magalhães-aline-lima-pestana-de-oliveira-fernanda-marques-2026
     resource: "https://doi.org/10.1590/1980-220X-REEUSP-2025-0116en"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students emphasized observing peers and the debriefing session as opportunities to notice overlooked actions and develop clinical reasoning. [→ Canever Bruna Pedroso; de Oliveira Saionara Nunes; Peiter Caroline Cechinel; Suplici Samara Eliane Rabelo; Gomes Diana Coelho; Bellaguarda Maria Lígia dos Reis; da Costa Diovane Ghignatti; Magalhães Aline Lima Pestana; de Oliveira Fernanda Marques 2026](#canever-bruna-pedroso-de-oliveira-saionara-nunes-peiter-caroline-cechinel-suplici-samara-eliane-rabelo-gomes-diana-coelho-bellaguarda-maria-ligia-dos-reis-da-costa-diovane-ghignatti-magalhaes-aline-lima-pestana-de-oliveira-fernanda-marques-2026)

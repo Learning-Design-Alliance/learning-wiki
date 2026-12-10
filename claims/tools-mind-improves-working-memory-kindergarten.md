@@ -44,3 +44,4 @@ Cluster randomized controlled trial of 29 schools and 759 children; multilevel m
 
 ## Related Claims
 - [Tools of the Mind improves kindergarten mathematics in the full sample, with vocabulary and fluid-reasoning gains specific to high-poverty schools](tools-mind-kindergarten-academic-gains.md) — related
+- [Preschool PATHS improved 4–5-year-olds' working memory relative to wait-list control in a Swedish cluster randomized trial](paths-preschool-working-memory-gain.md) — related

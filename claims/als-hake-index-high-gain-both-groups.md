@@ -50,3 +50,4 @@ Intrinsic gain analysis comparing pre-test and post-test percentages of correct 
 - [Active student engagement during class significantly improves conceptual understanding and problem solving over traditional passive lectures](active-engagement-beats-passive-lecture-hake.md) — related
 - [A median class normalized gain of 0.25 is adopted as the holistic threshold of an effective course, following Hake (1998)](median-normalized-gain-025-effective-course-threshold.md) — related
 - [Score-based pre-post gain analysis blends distinct learning issues and limits instructional diagnosis](score-based-gain-limits-diagnosis.md) — related
+- [Normalized gain was low in both the e-learning and face-to-face groups, with <g> = .116 for the experimental group and .043 for the control group](el-sociolinguistic-normalized-gain-low.md) — reports the opposite

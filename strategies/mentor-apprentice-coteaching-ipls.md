@@ -45,6 +45,7 @@ Each first-time instructor (the apprentice) is paired with an experienced co-ins
 - [Implement a systematic faculty development program combining interdisciplinary team formation, structured training, peer observation, and weekly collaborative lesson preparation.](pbl-bridge-faculty-development-program.md)
 - [Weekly TA/LA training meetings using situated apprenticeship: modelling authentic student difficulties and practicing Socratic-style questioning](situated-apprenticeship-weekly-ta-la-training.md)
 - [Experienced faculty can gain agency in restrictive contexts by mentoring newer instructors within the same local context](experienced-faculty-mentor-new-instructors-restrictive-context.md)
+- [Co-plan Eduball PE lessons weekly with the classroom teacher so activities match current classroom topics](coplan-eduball-pe-lessons-classroom-teacher.md)
 
 ## Examples
 -

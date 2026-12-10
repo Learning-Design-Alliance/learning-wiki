@@ -51,3 +51,4 @@ Descriptive pre/post statistics (Fig. 3, Table V) from surveys in both semesters
 - [Post-semester self-efficacy, scientist identity, and career commitment rose significantly in both inquiry and pre-inquiry semesters](post-semester-gains-self-efficacy-identity-commitment.md) — related
 - [No statistically significant difference between inquiry and pre-inquiry semesters on survey constructs, with only two inquiry activities among 18 labs](no-semester-difference-inquiry-survey-outcomes.md) — related
 - [PLIC is not a single-construct assessment: PCA requires six components and Cronbach's α is low](plic-multidimensional-structure.md) — related
+- [CURE students showed significantly greater Pre-to-Post gains in statistical reasoning on the SRBCI than matched traditional students](cure-srbci-statistical-reasoning-gains.md) — related

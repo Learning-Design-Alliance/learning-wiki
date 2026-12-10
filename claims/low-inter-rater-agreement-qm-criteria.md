@@ -62,3 +62,4 @@ Reliability analysis of the human expert ratings: the article reports Fleiss' κ
 - [Post-training inter-reader reliability of PD-L1 high versus low/negative classification was moderately reliable at all three cut-offs (Fleiss' Kappa 0.581, 0.556, 0.535)](fleiss-kappa-moderate-all-cut-offs.md) — related
 - [Inter-rater agreement among PBL tutors is low for most groups, with only three groups reaching moderate agreement](low-icc-agreement-pbl-tutor-ratings.md) — possibly the same claim (merge candidate)
 - [Including effort as a criterion is associated with poorer staff-student agreement](effort-as-criterion-worsens-self-teacher-agreement.md) — related
+- [Inter-rater agreement on the criterion-referenced sociolinguistic competence test was moderate, with a Cohen Kappa coefficient of .721](sociolinguistic-test-cohen-kappa-moderate.md) — related

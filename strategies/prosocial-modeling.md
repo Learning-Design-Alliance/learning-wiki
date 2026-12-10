@@ -46,6 +46,7 @@ Bandura's observational-learning research showed that model consequences shape i
 
 - [Conditioning Natural Reinforcers](conditioning-natural-reinforcers.md) — both rely on the target behavior eventually carrying its own reinforcing consequence, whether observed vicariously (modeling) or experienced directly (natural reinforcement)
 - [Show both good and bad economic behavior in the simulation so students see consequences of bad ways](show-good-and-bad-economic-behavior-strategy.md)
+- [Explain PE exercises by imitation, using visual instruction, when teaching children with ASD](visual-imitation-instruction-asd-pe.md)
 
 ## Examples
 - A parent who wants a child to read keeps books visibly present at home, is seen reading regularly, and talks about favorite books, rather than only telling the child to read.
