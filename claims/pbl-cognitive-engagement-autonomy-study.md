@@ -50,3 +50,4 @@ The introduction attributes to the second study by Rotgans and Schmidt an empiri
 - [A special-issue study proposed and tested a model of how collaborative group work and independent self-study interact and build on each other across PBL phases](pbl-cumulative-learning-phase-model-study.md) — related
 - [A special-issue study devised an item-level causal model testing how individual problem characteristics influence student learning and achievement in PBL](problem-characteristics-item-level-causal-model-study.md) — related
 - [A special-issue study correlated content-analyzed reflection-journal concept frequencies with PBL students' academic achievement](reflection-journal-concept-frequency-achievement-study.md) — related
+- [Students reported a higher level of self-confidence in autonomous learning after online PBL in 2019–2020](pbl-increased-self-confidence-autonomous-learning.md) — related

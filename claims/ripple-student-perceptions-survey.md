@@ -84,3 +84,4 @@ Survey items on platform effectiveness from the same survey; most students also 
 
 ## Related Claims
 - [About 63% of responding first-year students agreed the CRE course contributed to their ability to demonstrate initiative and self-direction in learning](cre-satisfaction-self-direction-agreement.md) — related
+- [Most students reported increased reading comprehension and motivation after using Lëttëra](lettera-satisfaction-motivation-perceptions.md) — related

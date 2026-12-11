@@ -46,3 +46,4 @@ Independent-samples T test on the 30-item researcher-built English achievement t
 
 ## Related Claims
 - [Brainstorming instruction raised 10th-grade students' total creative-thinking posttest scores in English relative to conventional teaching](brainstorming-improves-creative-thinking-posttest-english.md) — related
+- [Students agreed they could do well on the English test using the game (item mean 4.17)](gbl-english-test-self-efficacy-item-mean.md) — related

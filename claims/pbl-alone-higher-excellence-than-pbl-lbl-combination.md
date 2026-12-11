@@ -48,3 +48,4 @@ Subgroup meta-analysis of excellence rates by teaching pattern. The PBL vs LBL s
 - [Combining PBL with LBL does not produce superior teaching effectiveness compared with exclusive PBL application](pbl-lbl-combination-not-superior-to-exclusive-pbl.md) — related
 - [PBL yields higher course examination excellence rates than LBL in introductory Chinese undergraduate medical courses](pbl-higher-excellence-rates-chinese-medical-courses.md) — related
 - [PBL+LBL combination does not produce a significantly higher pass rate than LBL alone](pbl-lbl-combination-no-significant-pass-rate-gain.md) — related
+- [Combining PBL with traditional teaching was associated with significantly higher excellent rates and pass rates on the Immunochemistry final exam than the traditional expository model alone](pbl-combination-higher-excellent-pass-rates-immunochemistry.md) — related

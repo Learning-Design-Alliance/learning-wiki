@@ -9,7 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-10-26
+source_checked: 2026-12-11
 sources:
   - id: shin-2019
     resource: "https://doi.org/10.1007/s10648-019-09497-x"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-10-26 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The review argues that repeated cycles of curiosity resolution construct elaborative knowledge and value, potentially developing into individual interest. [→ Shin 2019](#shin-2019)

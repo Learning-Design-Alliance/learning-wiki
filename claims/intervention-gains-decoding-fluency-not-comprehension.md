@@ -77,3 +77,5 @@ Outcome results from the Vaughn et al. (2019) RCT on which this sample was based
 - [In the original SPELL trial, all three intervention conditions significantly improved children's literacy skills on a three-task composite, with ds of 0.22, 0.27, and 0.21](spell-short-term-literacy-effects.md) — related
 - [Writing and spelling instruction improve reading outcomes, including for students with reading difficulties](writing-spelling-instruction-reading-outcomes.md) — related
 - [Core5 supplementation produced no significant difference in oral reading fluency relative to business-as-usual supplemental instruction](core5-null-oral-reading-fluency.md) — related
+- [A two-year reading-promotion intervention improved reading competence significantly more than the regular curriculum (d = 0.58)](reading-intervention-reading-competence-d058.md) — related
+- [The Tier-2 intervention produced a small improvement in reading fluency relative to delayed intervention control in Grade 3 at-risk readers](tier2-intervention-small-reading-fluency-gain-grade3.md) — related

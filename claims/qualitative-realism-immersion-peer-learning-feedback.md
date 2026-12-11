@@ -87,3 +87,4 @@ Qualitative arm: written responses to open questions after training were coded a
 - [Workshop observations documented strong collaboration, enthusiasm, and increasing comfort with technical vocabulary](roboblimp-qualitative-engagement-teamwork.md) — related
 - [Simulation-based medical education is an experiential-learning method that builds pediatric trainees' technical and non-technical skills through realistic, well-controlled scenarios with corrective feedback](sbme-experiential-learning-pediatrics.md) — a broader claim this one bears on
 - [Students perceived the clinical simulation training as a safe environment to focus on and accept feelings](simulation-safe-environment-perception-ipv.md) — related
+- [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related

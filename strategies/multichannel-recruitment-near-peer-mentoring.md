@@ -40,7 +40,8 @@ The guide recommends combining recruitment methods — email listservs, physical
 - recruitment of future student leaders and organizers
 
 ## Related Strategies
-- 
+
+- [Recruit students to voluntary SI sessions with short, targeted multi-media messages](multimedia-targeted-si-recruitment.md)
 
 ## Examples
 -

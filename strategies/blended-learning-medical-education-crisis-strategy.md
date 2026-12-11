@@ -48,6 +48,7 @@ The article's practical recommendation is that "policymakers in higher education
 - [Adopt a blended model combining online modules with in-class learning rather than online modules alone](blended-model-over-modules-alone-pharmacy.md)
 - [Blend online theoretical learning with concentrated offline simulation delivery for full-time working RN-BSN students](hybrid-online-offline-delivery-rnbsn-simulation.md)
 - [Implement blended learning in clinical biochemistry practical courses by combining online modules with offline case discussions](blended-learning-clinical-biochemistry-recommendation.md)
+- [Promote combined online, offline, intracurricular and extracurricular teaching modes rather than fully replacing offline education](promote-combined-online-offline-teaching-modes.md)
 
 ## Examples
 -

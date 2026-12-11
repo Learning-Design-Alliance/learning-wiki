@@ -51,3 +51,4 @@ Randomized quasi-experiment in which 17 PBL classes (N = 241) were assigned to w
 - [Multi-agent scaffolding showed no significant difference from the structured control in binary diagnostic accuracy or worksheet completion](no-diagnostic-accuracy-difference.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
 - [First-year medical students completing an 8-week critical appraisal worksheet intervention showed an average 4% improvement in Berlin questionnaire correct answers](caw-pbl-4-percent-berlin-improvement.md) — related
+- [Modified directed self-learning with pre-SGD worksheets produced significantly higher median theme assessment scores than traditional directed self-learning in second-year medical students](mdsl-median-theme-assessment-higher-than-tdsl.md) — reports the opposite

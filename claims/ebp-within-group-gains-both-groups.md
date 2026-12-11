@@ -54,3 +54,4 @@ Repeated measures ANOVAs in the cluster RCT (n = 74 per group) tested change fro
 - [Students' reading and writing scores improved significantly from pre-test to post-tests in all three classes](cle-peer-teaching-reading-writing-gains.md) — related
 - [Communication self-confidence improved significantly over time in both groups, with a significant group-by-time interaction favoring the experimental group](communication-confidence-time-effect-and-interaction.md) — related
 - Both autonomy supportive and controlling teaching units produce significant pre-to-post learning gains — related
+- [Both experimental and control groups improved significantly from pre-test to post-test](eds-prepost-gains-both-groups.md) — related

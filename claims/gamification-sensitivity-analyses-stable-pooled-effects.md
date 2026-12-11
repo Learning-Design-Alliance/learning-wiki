@@ -57,3 +57,4 @@ Sensitivity analyses accompanying the review's meta-analyses: exclusion of the t
 - [The pooled PBL effect is robust to exclusion of any single study, and no publication bias is detected](pbl-pooled-effect-robust-no-publication-bias.md) — related
 - [Exercise-level indicators are robust to the session-gap threshold: exercise ordering is essentially unchanged across 10, 15, 20, and 30 minute caps with a fixed 15-minute closure tail.](session-gap-threshold-sensitivity-robust-ordering.md) — a narrower finding that bears on this claim
 - [Including FASD diagnosis as a covariate did not change the pattern of intervention results](fasd-covariate-sensitivity-consistent.md) — related
+- [Controlling for peer ability levels leaves the treatment effect estimates and teacher rank results unchanged](peer-ability-controls-no-change-teacher-rank-results.md) — a narrower finding that bears on this claim

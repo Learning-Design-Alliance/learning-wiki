@@ -75,3 +75,4 @@ Paired t-test within the DF group (n = 26) studying with Quizlet and Cram over 1
 - [Over the semester, the digital flashcard group learned around 126 more items, reaching around 68% mastery (35% improvement) of the 361 target words](df-semester-68-percent-mastery-gains.md) — related
 - [Digital flashcard instruction improved Thai primary school students' receptive word form (spelling) more than traditional teaching](digital-flashcards-improve-receptive-word-form-thai-primary.md) — related
 - [Digital flashcard instruction improved Thai primary school students' receptive word meaning more than traditional teaching](digital-flashcards-improve-receptive-word-meaning-thai-primary.md) — related
+- [Multimodal teaching produced a significant within-group receptive vocabulary gain for Thai primary EFL students (effect size 0.56) but no significant between-group advantage over regular teaching](multimodal-receptive-vocabulary-gains-thai-primary.md) — related

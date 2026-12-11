@@ -105,3 +105,4 @@ Descriptive statistics (Table 2) for the same quasi-experiment show the experime
 - [Flipped classroom implementation improves grade 9 students' Math achievement but not Science, English or IT achievement](fc-improves-math-not-other-subjects.md) — related
 - [Flipped classroom instruction improves undergraduate course success more than traditional instruction](flipped-classroom-improves-course-success.md) — related
 - [WeChat Public Platform-based instruction yields significantly higher Business English Writing post-test scores than traditional instruction for Chinese EFL undergraduates](wechat-wpp-improves-bew-posttest-performance.md) — related
+- [Flipped classroom produced a statistically significant improvement in EFL listening comprehension where the non-flipped active-learning strategy did not](flipped-efl-listening-significant-gain.md) — related

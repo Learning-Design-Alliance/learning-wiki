@@ -53,6 +53,7 @@ The review distills the retention literature into four key design issues: "make 
 - [Spaced Repetition Scheduling](spaced-repetition-scheduling.md)
 - [Spaced Retrieval Practice](spaced-retrieval-practice.md)
 - [Distributed Practice](distributed-practice.md)
+- [Implement an Ebbinghaus-based repeated-listening schedule: four listens per episode with spaced follow-up practice](ebbinghaus-four-listening-repetition-schedule.md)
 
 ## Examples
 -

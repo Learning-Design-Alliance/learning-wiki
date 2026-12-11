@@ -55,3 +55,4 @@ The commentary reports Olsen et al. (2019) as evidence for the importance of the
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — related
 - [Students in the mixed condition had higher learning gains than those in the collaborative-only or individual-only conditions](mixed-condition-higher-learning-gains-than-either-alone.md) — possibly the same claim (merge candidate)
 - [Elementary students using a collaborative ITS and those using it individually show equivalent learning gains on conceptual fraction test items](collaborative-its-equal-conceptual-gains-elementary.md) — related
+- [Students paired with either an unfamiliar or a familiar peer showed significantly better transfer from a video lecture than students who learned alone](paired-peer-better-transfer-video-lectures.md) — related

@@ -59,6 +59,7 @@ The article recommends that educators using VR resources on sensitive topics pre
 - [Pre-semester training sessions plus continuous on-demand technical support throughout the semester](training-and-continuous-technical-support-blended-teaching.md)
 - [Update teacher pedagogical training to include gamified processes in the science classroom](teacher-training-gamified-assessment-strategy.md)
 - [Equip schools with technology infrastructure and provide professional development before implementing flipped classroom instruction](flipped-classroom-technology-and-pd-recommendations.md)
+- [Staffing, equipment and software recommendations for implementing VR in BLS–AED training](vr-bls-implementation-recommendations.md)
 
 ## Examples
 -

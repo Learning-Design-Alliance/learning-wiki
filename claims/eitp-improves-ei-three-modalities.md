@@ -52,3 +52,4 @@ Randomized quasi-experimental study with control group of 192 university student
 - [Control-group students showed no improvement in emotional competence over the seven-week period](control-group-no-ei-improvement.md) — related
 - [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related
 - [A 10-week emotional intelligence intervention significantly raised EFL learners' trait EI in online classes compared with ordinary online instruction](ei-intervention-raises-efl-trait-ei-online.md) — a narrower finding that bears on this claim
+- [No significant sex differences in reading competence or emotional intelligence across groups and evaluations](no-significant-sex-differences-rc-ei.md) — related

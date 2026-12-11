@@ -73,3 +73,4 @@ Stated limitation: the pooled state samples were heterogeneous by gender and eth
 - [The time model has group invariance, so it captures problem difficulty without the selection bias that biases mean solving times](group-invariance-time-model-difficulty.md) — related
 - The WATS efficacy estimate is qualified by high instructor attrition, and replication with a second cohort is underway — related
 - [Self-report bias is a stated limitation for younger students' usage data](self-report-bias-younger-students-limitation.md) — related
+- [Time Management was the lowest-rated SRL construct in the longitudinal sample, which the authors attribute to teacher interference during the lockdown](time-management-lowest-srl-construct-lockdown.md) — related

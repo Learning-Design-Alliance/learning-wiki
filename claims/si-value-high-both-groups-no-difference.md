@@ -58,3 +58,4 @@ Independent-sample t test on SI-V total scale scores in the randomized experimen
 - [Italian paediatric residents show very high interest in SBMT and perceive benefits for decision-making, technical skills and non-technical skills](residents-high-interest-perceived-sbmt-benefits.md) — related
 - [Both physicians and nurses expressed high interest in participating in an interprofessional course on pediatric emergencies](high-interest-interprofessional-emergency-course.md) — related
 - [Qualitative responses indicated all participants had positive experiences, perceiving the simulation as realistic, and several reported feeling present in the scenario.](360-video-realism-presence-qualitative.md) — related
+- [Situational interest (SI) factors were mainly influenced by the activity context rather than by II, with exceptions in the PE test sequences](si-context-over-individual-interest-regressions.md) — related

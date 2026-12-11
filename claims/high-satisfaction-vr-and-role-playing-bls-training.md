@@ -50,3 +50,4 @@ Post-training satisfaction questionnaire in the same randomised trial: "the inte
 - [First-year medical students rated the VR BLS module highly usable, with 96% wanting to use it more frequently](vr-bls-high-system-usability.md) — related
 - [Students reported very high satisfaction with the standardised patient interactions, valuing realism, SP feedback and debrief sessions](sp-workshop-high-satisfaction.md) — related
 - [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
+- [Satisfaction with BLS–AED training was similarly high in both groups, and VR students rated the tool very positively](bls-vr-satisfaction-comparable-positive-perceptions.md) — related

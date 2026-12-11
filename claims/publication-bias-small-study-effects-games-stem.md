@@ -57,3 +57,4 @@ Publication-bias analysis using Egger's regression test and Duval & Tweedie's tr
 - [Publication bias and sensitivity checks do not overturn the positive effect of refutation text, though trim-and-fill lowers the estimate](refutation-text-publication-bias-minimal.md) — related
 - [Game-based learning in STEM education has a moderately positive effect on cognition, motivation, and behaviour, with stronger outcomes for primary school students](game-based-learning-moderate-effect-stem.md) — related
 - [Trim-and-fill correction leaves the overall effect of psychological skills training for archery players largely unchanged (adjusted ES = 0.398)](pst-archery-publication-bias-trim-fill.md) — related
+- [Controlling for peer ability levels leaves the treatment effect estimates and teacher rank results unchanged](peer-ability-controls-no-change-teacher-rank-results.md) — related

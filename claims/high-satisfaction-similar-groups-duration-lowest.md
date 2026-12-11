@@ -53,3 +53,4 @@ Satisfaction measured with a 15-item questionnaire (14 items rated 0–10) compl
 - [Perceptions of VR training do not differ significantly between preclinical and clinical dental students](vr-perception-similar-across-cohorts.md) — related
 - [No significant difference between e-learning and video groups in satisfaction, perceived duration, or perceived difficulty](no-difference-satisfaction-duration-difficulty.md) — related
 - [Perceived course difficulty and duration do not differ significantly between e-learning and video groups](nihss-e-learning-video-no-difficulty-duration-difference.md) — related
+- [Satisfaction with BLS–AED training was similarly high in both groups, and VR students rated the tool very positively](bls-vr-satisfaction-comparable-positive-perceptions.md) — related

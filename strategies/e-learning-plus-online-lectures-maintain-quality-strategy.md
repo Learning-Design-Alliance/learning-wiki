@@ -46,6 +46,7 @@ During the COVID-19 pandemic, the department moved lectures and seminars entirel
 ## Related Strategies
 
 - [Reshape the anatomy curriculum toward a blended form by retaining digital modalities introduced during the pandemic](blended-retention-of-pandemic-digital-modalities.md)
+- [Promote combined online, offline, intracurricular and extracurricular teaching modes rather than fully replacing offline education](promote-combined-online-offline-teaching-modes.md)
 
 ## Examples
 -

@@ -48,3 +48,4 @@ Panel data regression on time-stamped homework submissions from weeks 5–8 of a
 - [Email reminder messages do not significantly change how early students start homework relative to the deadline](email-reminders-no-significant-start-time-effect.md) — related
 - [Recommendation and advice email conditions significantly increase homework attempt rate relative to control](recommendation-advice-conditions-increase-attempt-rate.md) — related
 - [Four homework reminder email versions showed no statistically significant difference in click rate over three weeks](homework-email-versions-no-click-rate-difference.md) — related
+- [Personalized email reminders raised the probability of being on time with online coursework by an estimated 14 percentage points (95% CI 3%-25%) compared with general reminders among adult professionals](personalized-reminders-increase-ontime-probability.md) — related

@@ -55,3 +55,4 @@ Motor tests (countermovement jump, 15m straight sprint, modified agility T-test)
 - [Vertical jump improved after SSV training but without significant differences between groups](ssv-cmj-no-group-difference.md) — related
 - [Post-test between-group comparisons showed significant differences for the experimental group in weekend afterschool physical activity, sedentary time and speed–agility](post-test-group-differences-apa-sedentary-speed-agility.md) — related
 - [Twelve weeks of pom cheerleading training improves preschool children's speed and agility more than routine exercise](pom-cheerleading-improves-speed-agility-preschool.md) — related
+- [In a TPSR-SEM hybridization quasi-experiment, control-group students improved significantly in standing long jump and speed-agility while the experimental group did not, and large baseline between-group differences diminished by post-test](hybridized-tpsr-sem-control-group-fitness-gains.md) — related

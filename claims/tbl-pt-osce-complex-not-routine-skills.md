@@ -76,3 +76,5 @@ Null results in the Results section for two routinely practiced skills ("no sign
 - Surveyed Italian residents show high volume and near-universal confidence in low-complexity procedures such as uterine curettage and low-degree tear sutures — related
 - [New-curriculum students scored significantly higher on the OSCE than old-curriculum students](pbl-higher-osce-scores-psychiatry.md) — related
 - [Training on standardized patients yields a small but statistically significant improvement in OSCE scores compared with traditional seminars](standardized-patients-small-osce-improvement.md) — related
+- [Students taught fractional curettage via online video reported greater confidence in performing the procedure than traditionally taught students](confidence-higher-online-video-fractional-curettage.md) — related
+- [Online video-assisted teaching produced higher OSCE scores than traditional class for learning fractional curettage in fourth-year medical students](osce-higher-online-video-fractional-curettage.md) — related

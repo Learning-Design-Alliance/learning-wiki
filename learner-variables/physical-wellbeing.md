@@ -13,7 +13,7 @@ generated:
 # Physical Well-Being
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 276 claims (172 show a difference, 60 mixed, 44 no difference) · 150 studies (58 associational, 45 causal, 19 review, 18 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 40 of 150 report an effect size · 272 claims rest on one study
+> **Evidence** · 277 claims (173 show a difference, 60 mixed, 44 no difference) · 153 studies (58 associational, 48 causal, 19 review, 18 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 40 of 153 report an effect size · 272 claims rest on one study
 
 ## Description
 Physical well-being covers a learner's overall physical health: nutrition, regular physical activity and fitness, and good sleep. The LVN's case for it is that the benefits reach beyond the body: learners in good health benefit in cognitive skills, focus and mood, which can support academic performance, and in the early years it frames the same idea as physical fitness, with regular exercise strengthening cognitive skills. Exercise is described as particularly helpful for learners with ADHD. Physical activity tends to fall during adolescence, and for adults, education can itself improve health as health literacy grows and learners become better able to advocate for their needs. Body mass index is the one measure the LVN lists. It overlaps with [sleep](sleep.md), which is one of its components, and with [attention](attention.md) and [executive function](executive-function.md), which are among the outcomes exercise is linked to.
@@ -322,6 +322,7 @@ Physical well-being covers a learner's overall physical health: nutrition, regul
 - [Both sports groups increased physical activity and aerobic fitness, with sport-specific gains in 10 × 5 m sprint and HGS (handball) and SLJ (athletics)](../claims/sport-specific-fitness-gains-handball-athletics.md) [+M] — measured as an outcome of the instruction studied
 - [Physical exercise can improve preschool children's executive function both directly and indirectly through physical fitness](../claims/exercise-improves-ef-directly-and-via-fitness.md) [+M] — learners who differ on it differ in outcomes
 - [The active-break program improved the physical competence domain of physical literacy except the plank test](../claims/active-breaks-improve-physical-competence-not-plank.md) [~M] — measured as an outcome of the instruction studied
+- [Teaching physical skills produces significant physical changes in preschoolers compared with no physical skills teaching](../claims/physical-skills-teaching-significant-physical-changes.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Body Mass Index (BMI)**: a measure of body fat calculated from height and weight.

@@ -52,3 +52,4 @@ Kruskal–Wallis analysis of eye-tracking dwell time on the avatar in the 54-par
 - [Moderate adaptivity significantly reduces exploratory head movement compared with a non-adaptive baseline](moderate-adaptivity-reduces-head-movement.md) — related
 - [Adaptivity condition shows no significant association with optional verbal interaction with the AI tutor](adaptivity-no-effect-verbal-interaction.md) — related
 - [Adding redundant onscreen text shifts visual attention from animation to text, and higher-germane-load students dwell longer on the animation](dwell-time-on-animation-sensitive-to-ecl-and-gcl.md) — related
+- [Peer presence did not change students' percentage dwell time on the video lecture, generation, or peer areas during video-lecture learning](peer-presence-no-attention-effect-video-lectures.md) — related

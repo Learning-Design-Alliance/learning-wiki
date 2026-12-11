@@ -79,3 +79,4 @@ In the same ANCOVA, initial essay quality was a significant covariate, F(1, 64) 
 - [MPOIS-coded student essays show speculative and motivational sentences declining after feedback while inference statements do not increase](mpois-essay-coding-shifts-speculation-down-inference-flat.md) — related
 - [Students did not show evidence of self-revising when asked to write short first drafts without a forced paired revision assignment](no-self-revision-without-forced-paired-assignment.md) — reports the opposite
 - [Peer feedback training improves writing outcomes but not always assessment knowledge](peer-feedback-training-improves-writing.md) — related
+- [The written peer feedback condition produced higher argumentative essay quality than the unwritten and managed conditions](written-peer-feedback-condition-superior-essay-quality.md) — reports the opposite

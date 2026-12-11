@@ -91,6 +91,7 @@ Free play supports holistic development — physical, social, cognitive, and cre
 - [Use outdoor experiential activities engaging the five senses to activate adult learners' affective domain in environmental education](outdoor-five-senses-experiential-activities-adults.md)
 - [Future research and intervention design should examine what type of physical activity supports motor skill development in early childhood](examine-pa-type-for-motor-development-strategy.md)
 - [Enrich PE with progressive manipulation of environmental and task constraints plus cognitive stimulation to foster children's motor creativity](constraints-led-cognitive-stimulation-pe-strategy.md)
+- [Implement outdoor loose parts play in early learning settings to support all domains of physical literacy, staggering new materials to sustain engagement](implement-olpp-early-learning-settings.md)
 
 ## Examples
 - **Anji Play (China)** — a published approach in which children engage in extended outdoor self-directed play with large, open materials (ladders, barrels, planks) while teachers observe and document; teachers later discuss play stories with children ([https://www.anjiplay.com](https://www.anjiplay.com))

@@ -46,3 +46,4 @@ Model 2 of the standard multiple linear regression analysis (Table 5) used grade
 - [The three-predictor regression model including physical science explains slightly more variance (R2 = 0.397) than the two-predictor model (R2 = 0.381)](three-predictor-model-variance-nursing-science.md) — related
 - [Grade 12 physical science is not a significant predictor of first-year nursing science module performance despite a significant bivariate correlation](physical-science-not-significant-predictor-nursing-science.md) — related
 - [Grade 12 physical science, life science and mathematics grades each correlate positively and significantly with first-year nursing science module grades](grade12-science-correlate-first-year-nursing-science.md) — related
+- [Mathematics prior knowledge significantly predicted students' physics problem-solving competency](math-prior-knowledge-predicts-physics-problem-solving.md) — related

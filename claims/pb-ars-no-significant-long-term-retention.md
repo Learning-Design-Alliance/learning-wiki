@@ -54,3 +54,4 @@ Analysis of summative exam performance assessed long-term retention; five random
 - [Medical students and residents show no significant difference in long-term knowledge retention (Test 2, after at least two months) between Virtual Patient training and a video-recorded lecture](vp-vs-lecture-similar-long-term-retention.md) — related
 - [Knowledge retention over 10 weeks did not differ significantly between didactic and asynchronous instruction](similar-retention-didactic-asynchronous.md) — related
 - [Long-term knowledge gain did not differ between groups, and neither group showed significant knowledge loss after the study period](no-kt2-difference-no-knowledge-loss-copd-zambia.md) — related
+- [No statistically significant differences between the four teaching methods at the five-to-seven-week long-term memory test](no-long-term-memory-differences-four-methods.md) — related

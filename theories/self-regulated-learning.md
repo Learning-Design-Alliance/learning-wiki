@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 334 claims (160 for, 159 mixed, 15 against) · 250 studies (76 causal, 75 associational, 32 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 59 of 250 report an effect size · 314 claims rest on one study
+> **Evidence** · 335 claims (161 for, 159 mixed, 15 against) · 251 studies (77 causal, 75 associational, 32 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 59 of 251 report an effect size · 315 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -382,6 +382,7 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Formative self- and peer-assessment interventions improved sixth graders' self-regulation at posttest, and the gains persisted after the transition to secondary education](../claims/formative-assessment-self-regulation-gains-persist-transition.md) [+M] — attached 2026-12-10 from Beekman K et al. (2021), which proposed "Formative assessment as five key strategies that encapsulate self-regulated learning".
 - [Training with SRL-supports without a supervisor was non-inferior to supervised training on near transfer and PFL outcomes of simulated intubation](../claims/srl-supports-non-inferior-to-supervision.md) [~W] — attached 2026-12-10 from Julian C. Manzone et al. (2021), which proposed "Educational supports for SRL: resources linking learning strategies to underlying knowledge, categorized as content-related, practice-schedule, and core-process supports".
 - [Training without supervision or SRL-supports was non-inferior on near transfer, but its PFL disadvantage versus both supported groups was inconclusive](../claims/unsupported-training-pfl-inconclusive.md) [~W] — attached 2026-12-10 from Julian C. Manzone et al. (2021), which proposed "Educational supports for SRL: resources linking learning strategies to underlying knowledge, categorized as content-related, practice-schedule, and core-process supports".
+- [Among Ethiopian grade 12 students, SLI-SRL laboratory instruction produced significantly higher post-test conceptual understanding of acid–base and solution chemistry than regular instruction.](../claims/sli-srl-higher-posttest-conceptual-understanding.md) [+W] — attached 2026-12-11 from Mirtachew T. Ali et al. (2023), which proposed "Zimmerman's three-phase cyclical SRL model as the design framework for supervised laboratory instruction".
 
 ## The evidence by question
 

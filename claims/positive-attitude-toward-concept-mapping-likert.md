@@ -50,3 +50,4 @@ A 14-item five-point Likert questionnaire administered to the 35 experimental-gr
 - Student-based instruction enhanced students' attitudes toward probability relative to teacher-based instruction — related
 - [Treatment-group pre-service teachers held positive attitudes toward peer instruction, with questionnaire item means ranging from 3.4000 to 4.5500](positive-attitudes-toward-peer-instruction-treatment-group.md) — related
 - [Nursing students held positive attitudes toward mind mapping as a teaching method (average survey score 4.13 ± 0.73)](positive-attitudes-mind-mapping-teaching-nursing.md) — related
+- [Both treatment groups held favorable attitudes toward graphic organizers after the intervention](favorable-attitude-graphic-organizers-treatment-groups.md) — related

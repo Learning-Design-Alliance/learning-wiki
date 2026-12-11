@@ -49,3 +49,5 @@ Post-hoc effect-size reporting from the same randomised MANCOVA: the authors pri
 - [A 15-session socio-emotional competencies program significantly reduced school violence among third-grade primary students relative to a regular-curriculum control group](socio-emotional-program-reduced-school-violence-third-grade.md) — related
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — related
 - [No statistically significant interaction between gender and self-esteem or between gender and total socio-emotional competence](no-gender-interaction-self-esteem-sec.md) — related
+- [Social self-esteem improved within the experimental group relative to baseline after the programme, but not relative to the control group](social-self-esteem-within-group-gain-only.md) — related
+- [A socio-emotional competences program significantly increases self-esteem in male inmates relative to a waiting-list control group](socio-emotional-program-increases-self-esteem-inmates.md) — related

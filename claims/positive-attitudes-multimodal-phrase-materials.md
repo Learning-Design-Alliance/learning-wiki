@@ -48,3 +48,4 @@ Post-treatment questionnaire (Cronbach's alpha = 0.942) completed by the 33 EG p
 - [Junior high EFL students held both positive and negative attitudes toward multimodal input in vocabulary learning](efl-students-mixed-attitudes-multimodal-input.md) — related
 - [College EFL learners hold positive attitudes and high satisfaction toward ASR-based oral English training apps](positive-perceptions-asr-oral-training-apps.md) — related
 - [Thai grade-six EFL students held very positive attitudes toward using digital flashcards for vocabulary learning](thai-primary-students-positive-attitudes-digital-flashcards.md) — related
+- [Thai primary school students reported positive attitudes toward multimodal vocabulary teaching, with an overall questionnaire mean of 3.76 and highest item means of 4.27](positive-attitudes-multimodal-thai-primary.md) — related

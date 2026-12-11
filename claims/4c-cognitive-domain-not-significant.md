@@ -48,3 +48,4 @@ The abstract reports two-way ANOVA significance values by domain: "The value of 
 - [The 4C learning model influenced students' psychomotor and affective learning outcomes](4c-influences-psychomotor-affective-outcomes.md) — reports the opposite
 - [The 4C learning model produces higher critical thinking skill scores than lecture-and-presentation teaching in a philosophy of science course](4c-model-higher-critical-thinking-philosophy-of-science.md) — related
 - [Students' academic capability did not influence learning outcomes, and did not interact with the 4C model](academic-capability-no-effect-no-interaction.md) — related
+- [The scientific-approach instructional book influenced psychomotor and affective learning outcomes but not cognitive outcomes](domain-effects-scientific-approach-book.md) — related

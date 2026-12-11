@@ -52,3 +52,4 @@ Teacher feedback questionnaire administered to the 12 participating teachers aft
 - [In the experimental group, 88.9% of residents strongly agreed the case database mode improved image interpretation skills and learning interest, and 81.5% were very willing to adopt it in other departments](resident-questionnaire-favorable-toward-case-database-mode.md) — related
 - [The OSP-TCM group outperformed the TT group on formative medical interview scores, with no significant FSP–OSP difference](osp-tcm-medical-interview-formative-advantage.md) — related
 - [Teachers hold a positive view of VSP-TCM as a cost-effective adjunct that should be built around syndromes rather than diseases](teachers-positive-vsp-tcm-perspective.md) — related
+- [Experimental-group teachers reported high social validity for the brief praise training programme](high-social-validity-brief-praise-training.md) — related

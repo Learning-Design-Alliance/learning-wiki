@@ -203,3 +203,5 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - [First-year students reported learning about relativity and increased interest from the Real Time Relativity simulation laboratory](rtr-students-reported-learning-and-interest.md) — related
 - [Classroom observation: collaborative TPS/m-Learning lessons showed more active students, presentation courage, and a fun learning atmosphere](observed-engagement-gains-tps-mlearning.md) — related
 - [Students showed high engagement and positive learning experiences during the board game lessons, including students with special needs](board-gbl-high-engagement-positive-experiences.md) — related
+- [Experimental-group participants regarded the gamified activity as fun, peer-interactive, hands-on, and supportive of content learning](gamified-activity-fun-peer-interactive-feedback.md) — related
+- [Cognitive scaffolding from interactive innovations improved student understanding of and engagement with troublesome pharmacology content](scaffolding-troublesome-pharmacology-knowledge-cmo.md) — a narrower finding that bears on this claim

@@ -51,3 +51,4 @@ Hierarchical linear modelling of test scores in the repeated-measures study foun
 - [Students use scratch paper more in paper-based tests, and scratch paper use during computer-based tests decreases as question difficulty increases](scratch-paper-use-testing-mode.md) — related
 - [Testing mode effects on test score become nonsignificant when controlling for working memory capacity, but the mode*difficulty interaction remains significant](wmc-covariate-mode-effects.md) — related
 - [Secondary students score higher on difficult paper-based questions than on equivalent difficult computer-based questions](pbt-outperforms-cbt-difficult-questions.md) — a narrower finding that bears on this claim
+- [The exam-score advantage of the blended model appeared on medium and difficult questions but not on easy questions](wechat-tbl-flipped-exam-difficulty-levels.md) — related

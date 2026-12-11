@@ -56,6 +56,7 @@ Based on the study findings, the authors recommend that the PlaSurIn game could 
 - [Incorporate VR-based simulation training into spine surgery residency curricula as an adjunct to traditional methods](incorporate-vr-training-into-residency-curricula-strategy.md)
 - [Formally integrate intensive simulation-based surgical education into ophthalmology residency programmes as a complement to conventional teaching](formal-integration-sbse-ophthalmology-residency.md)
 - [Use the online CABG puzzle game as a low-cost complementary tool for pre-clinical surgical technology training](puzzle-game-complementary-cabg-training.md)
+- [Use the Surgical Instrument Arrangement Game as an alternative or supplement to traditional training](surgical-instrument-game-alternative-supplement-training.md)
 
 ## Examples
 -

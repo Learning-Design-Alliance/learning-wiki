@@ -52,3 +52,4 @@ Within-group paired t tests in the quasi‐experimental study, 23 students per g
 - [Fourth-year medical students' OSCE tobacco-cessation counseling scores rose significantly from baseline to post-intervention within both the SP and peer role-play groups](sp-and-role-play-modules-increase-osce-counseling-scores.md) — related
 - [Role playing outperformed lecture on START triage priority, positioning and consciousness level components](role-playing-start-component-gains-significant.md) — related
 - [Knowledge and attitude gains from START triage training showed no significant difference between role playing and lecture groups](triage-knowledge-attitude-gains-no-between-group-difference.md) — related
+- [Learning scores increased significantly within both the lecture and the concept map groups after puerperal sepsis training](within-group-learning-gains-both-methods.md) — related

@@ -72,3 +72,4 @@ In this single-center RCT, 60 residents were randomized 1:1 after a pre-course t
 - [The combination of PBL with 3D visualization improved clinical trainee performance, learning efficiency, interest and clinical thinking in spinal surgery](pbl-3dv-overall-benefit-spinal-surgery-teaching.md) — related
 - [3D reconstructed images improved PGY1 surgical residents' imaging-reasoning accuracy versus 2D CT in a randomized controlled trial](3d-images-improve-pgy1-imaging-reasoning.md) — related
 - [The experimental group expressed higher satisfaction than the control group across five learning outcomes, with statistically significant differences](experimental-group-higher-satisfaction-five-outcomes.md) — related
+- [DPC group rated clinical thinking, satisfaction, and other questionnaire items higher than the traditional group](dpc-higher-self-evaluation-satisfaction.md) — related

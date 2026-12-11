@@ -51,3 +51,4 @@ Anonymous surveys conducted at the end of one of the EPFL courses using OSSCAR n
 - [Students strongly endorse online anatomical image repositories and quizzes as learning aids](student-satisfaction-anatomical-image-repository.md) — related
 - [Students perceived that producing visual material outputs helped them understand and explain abstract anatomical course content](sglm-perceived-visual-learning.md) — related
 - [The authors attribute the CBL advantage partly to repetition, feedback, and higher student motivation](cbl-advantage-attributed-to-repetition-feedback-motivation.md) — related
+- [Cognitive scaffolding from interactive innovations improved student understanding of and engagement with troublesome pharmacology content](scaffolding-troublesome-pharmacology-knowledge-cmo.md) — a narrower finding that bears on this claim

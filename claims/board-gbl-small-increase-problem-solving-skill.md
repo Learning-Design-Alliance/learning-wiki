@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-11
 sources:
   - id: assapun-2023
     resource: "https://doi.org/10.29333/iji.2023.16228a"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Problem-solving skill scores rose only a little from pre-test to post-test after each lesson, in one group with no comparison group. [→ Assapun 2023](#assapun-2023)

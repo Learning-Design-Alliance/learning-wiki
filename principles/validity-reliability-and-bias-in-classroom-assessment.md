@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 550 claims (303 for, 218 mixed, 29 against) · 414 studies (130 associational, 103 design, 75 causal, 49 review, 35 theoretical, 16 quant-synthesis, 6 qualitative), `q1`–`q3` · 41 of 414 report an effect size · 538 claims rest on one study
+> **Evidence** · 551 claims (303 for, 219 mixed, 29 against) · 415 studies (131 associational, 103 design, 75 causal, 49 review, 35 theoretical, 16 quant-synthesis, 6 qualitative), `q1`–`q3` · 41 of 415 report an effect size · 539 claims rest on one study
 
 ## Conditional relationship
 
@@ -394,6 +394,7 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [School-level test scores are quite imprecise measures of school performance because the median elementary school contains only 69 children per grade level](../claims/school-level-test-scores-imprecise-small-grade-cohorts.md) [+W] — attached 2026-12-10 from Kane et al. (2002), which proposed "School accountability design should anticipate the imprecision of school-level test scores"; tests this page's relationship.
 - [Unproctored online exam scores showed a strongly positive correlation (r = 0.59) with in-person exam scores during Spring 2020](../claims/online-inperson-exam-correlation-r059.md) [+W] — attached 2026-12-11 from Chan et al. (2023), which proposed "Judge exam-mode equivalence by within-subject score correlation across individuals, not by comparing group means"; tests this page's relationship.
 - [The Spring 2020 online-in-person correlation was significantly lower than the first-to-second-half correlation of fully in-person semesters, but not significantly so for the nine same-instructor courses](../claims/s2020-correlation-lower-than-inperson-semesters.md) [~W] — attached 2026-12-11 from Chan et al. (2023), which proposed "Judge exam-mode equivalence by within-subject score correlation across individuals, not by comparing group means"; tests this page's relationship.
+- [Program directors report no preferential selection between residency applicants from tiered and pass/fail core clerkship grading systems](../claims/no-pd-selection-preference-tiered-vs-pf-applicants.md) [~W] — attached 2026-12-11 from Wang A et al. (2023), which proposed "Institutions should examine the feasibility of adopting pass/fail grading for core clerkships, using the pandemic-era disruption as an opening".
 
 ## Objective and learner-valued goal
 

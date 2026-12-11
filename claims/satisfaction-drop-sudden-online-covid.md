@@ -66,3 +66,4 @@ National random-sample survey of 1,008 undergraduates whose in-person courses mo
 - [Most sixth-year medical students gave a positive evaluation of fully online virtual reality training during the COVID-19 pandemic](positive-evaluation-online-vr-training-covid.md) — reports the opposite
 - [During the COVID-19 shift to fully virtual learning, students' affinity for astronomy dropped, perceived competence decreased, and perceived difficulty increased, while mindset beliefs changed negligibly](covid-virtual-shift-changed-attitudes-not-mindset.md) — a narrower finding that bears on this claim
 - [Student satisfaction slightly favours online eLearning: 4 of 29 studies showed higher satisfaction online, 20 showed no difference](online-elearning-satisfaction-mixed.md) — related
+- [FUS teachers reported satisfied implementation of the 40 writing activities despite COVID-19 disruption](fus-teacher-fidelity-satisfaction-covid.md) — related

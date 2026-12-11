@@ -53,3 +53,4 @@ Pretest equivalence check in the 40-participant quasi-experiment; participants w
 - Classroom and online students did not differ significantly on the first course quiz taken before the instructional design could take effect — related
 - [The two test forms used as pre- and post-tests were statistically equivalent, with mean pre-test scores of 44% ±9.2% and 43% ±12%](equivalent-test-forms-pretest-scores.md) — related
 - [Students' posttest knowledge differed between groups despite equivalent pretests](students-posttest-difference-equivalent-pretest.md) — related
+- [Groups did not differ significantly in general pedagogical knowledge, classroom management knowledge items, self-efficacy, or practical experience](group-comparability-null-gpk-cm-knowledge.md) — related

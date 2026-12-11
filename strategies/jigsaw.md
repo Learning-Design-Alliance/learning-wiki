@@ -67,6 +67,7 @@ Jigsaw operationalizes positive interdependence and individual accountability â€
 - [Implementation prerequisites for jigsaw: teacher preparation, student briefing, target setting, and active observation](jigsaw-implementation-prerequisites-strategy.md)
 - [Use trained facilitator support and contingency planning to mitigate jigsaw's coverage and participation risks](facilitator-support-contingency-jigsaw.md)
 - [Implement jigsaw learning through the article's eight-step sequence of home groups, expert jigsaw groups, peer teaching, and whole-class presentation](eight-step-jigsaw-implementation-sequence.md)
+- [Sequence Jigsaw first, then Group Investigation, to train explanation and dispositions before evaluation and synthesis](jigsaw-then-group-investigation-sequence.md)
 
 ## Related Elements
 - [Collaboration](../elements/collaboration.md) â€” the interdependent group structure that makes jigsaw work

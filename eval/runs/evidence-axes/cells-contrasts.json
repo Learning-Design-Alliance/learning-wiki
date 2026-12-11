@@ -143138,5 +143138,761 @@
  "media-design\tpicture book depicting a protagonist using distraction while waiting\tunrelated picture book": {
   "label": "distraction-strategy picture book vs unrelated picture book",
   "treatment_is_a": true
+ },
+ "active-learning\tBeing offered weekly peer-led Supplemental Instruction sessions for a specific course\tControl condition without access to SI during the quarter": {
+  "label": "Supplemental Instruction vs no Supplemental Instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tBlackboard Collaborate breakout groups\tonline lectures without breakout groups": {
+  "label": "Breakout groups vs lectures without breakout groups",
+  "treatment_is_a": true
+ },
+ "active-learning\tCollaborative group work facilitated by the teacher, with video solutions after class\tTeacher explains the problem-set solutions in class": {
+  "label": "Collaborative group work with teacher facilitation and video solutions vs teacher-led problem-set explanation",
+  "treatment_is_a": true
+ },
+ "active-learning\tCollaborative group work with teacher facilitation and video solutions\tTeacher-led explanation of problem-set solutions": {
+  "label": "Collaborative group work with teacher facilitation and video solutions vs teacher-led problem-set explanation",
+  "treatment_is_a": true
+ },
+ "active-learning\tFlipped-classroom tutorial format\tTraditional tutorial format": {
+  "label": "Flipped tutorial format vs traditional tutorial format",
+  "treatment_is_a": true
+ },
+ "active-learning\tGroup Investigation cooperative learning\tLecture": {
+  "label": "Group Investigation cooperative learning vs lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tGroup Investigation cooperative learning\tLecture control": {
+  "label": "Group Investigation cooperative learning vs lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tGroup Investigation cooperative learning\tpretest": {
+  "label": "Group Investigation cooperative learning vs pretest",
+  "treatment_is_a": true
+ },
+ "active-learning\tGroup Investigation cooperative learning\tpretest baseline": {
+  "label": "Group Investigation cooperative learning vs pretest baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tGroup Investigation cooperative learning\tpretest before Group Investigation": {
+  "label": "Group Investigation cooperative learning vs pretest",
+  "treatment_is_a": true
+ },
+ "active-learning\tJigsaw cooperative learning\tJigsaw pretest": {
+  "label": "Jigsaw cooperative learning vs Jigsaw pretest",
+  "treatment_is_a": true
+ },
+ "active-learning\tJigsaw cooperative learning\tLecture control": {
+  "label": "Jigsaw cooperative learning vs lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tJigsaw cooperative learning\tpretest baseline": {
+  "label": "Jigsaw cooperative learning vs pretest baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tJigsaw cooperative learning\tpretest before Jigsaw": {
+  "label": "Jigsaw cooperative learning vs pretest",
+  "treatment_is_a": true
+ },
+ "active-learning\tLecture course instruction\tpretest before lecture": {
+  "label": "Lecture course instruction vs pretest",
+  "treatment_is_a": true
+ },
+ "active-learning\tModified directed self-learning with pre-SGD worksheets\tTraditional directed self-learning": {
+  "label": "Modified directed self-learning with pre-SGD worksheets vs traditional directed self-learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL case analysis, reports, and group discussion\ttraditional expository model": {
+  "label": "Problem-based learning vs traditional expository teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL combined with traditional teaching\tnot reported for the questionnaire": {
+  "label": "PBL combined with traditional teaching vs not reported",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL combined with traditional teaching\ttraditional expository model": {
+  "label": "PBL combined with traditional teaching vs traditional expository teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL combined with traditional teaching\ttraditional expository teaching": {
+  "label": "PBL combined with traditional teaching vs traditional expository teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL combined with traditional teaching, Grade 2019\ttraditional expository model, Grade 2018": {
+  "label": "PBL combined with traditional teaching vs traditional expository teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL combined with traditional teaching, Grade 2019\ttraditional expository teaching, Grade 2018": {
+  "label": "PBL combined with traditional teaching vs traditional expository teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL combined with traditional teaching, Grade 2020\ttraditional expository model, Grade 2018": {
+  "label": "PBL combined with traditional teaching vs traditional expository teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL combined with traditional teaching, Grade 2020\ttraditional expository teaching, Grade 2018": {
+  "label": "PBL combined with traditional teaching vs traditional expository teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tPLAM with learning attitude, participation, and interpersonal relationship factors\tPLAM with lower levels of these factors": {
+  "label": "PLAM with higher learning-attitude, participation, and interpersonal-relationship factors vs lower levels of those factors",
+  "treatment_is_a": true
+ },
+ "active-learning\tSLI-SRL laboratory instruction with group discussion, scaffolding and reflection\tregular teacher-led direct instruction": {
+  "label": "SLI-SRL active laboratory instruction vs teacher-led direct instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tSLI-SRL laboratory instruction with hands-on activities, group discussion and reflection\tregular teacher-led direct instruction": {
+  "label": "SLI-SRL active laboratory instruction vs teacher-led direct instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tSLI-based experiments connecting chemistry theory to everyday contexts\tregular instruction": {
+  "label": "SLI-based contextualized experiments vs regular instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive maths lessons programme\ttraditional sedentary lessons": {
+  "label": "Active maths lessons vs traditional sedentary lessons",
+  "treatment_is_a": true
+ },
+ "active-learning\tblended flipped classroom with roleplay\tlive broadcast teaching": {
+  "label": "Blended flipped classroom with roleplay vs live broadcast teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative group work with teacher as facilitator and video solutions\tteacher explains problem-set solutions in class": {
+  "label": "Collaborative group work with teacher facilitation and video solutions vs teacher-led problem-set explanation",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative group work with teacher facilitation and video solutions\tteacher explains problem-set solutions in class": {
+  "label": "Collaborative group work with teacher facilitation and video solutions vs teacher-led problem-set explanation",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative group work with teacher facilitation and video solutions\tteacher-led explanation of the problem set and no video solutions": {
+  "label": "Collaborative group work with teacher facilitation and video solutions vs teacher-led problem-set explanation without video solutions",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative group work with teacher facilitation and video solutions\ttraditional teacher explanation of problem-set solutions": {
+  "label": "Collaborative group work with teacher facilitation and video solutions vs teacher-led problem-set explanation",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative peer feedback\tother or prior assessment methods": {
+  "label": "Collaborative peer feedback vs other or prior assessment methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning with Think Pair Share\tconventional learning model or expository lecture": {
+  "label": "Think-Pair-Share cooperative learning vs conventional or expository learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning with Think Pair Share\tconventional lecture learning": {
+  "label": "Think-Pair-Share cooperative learning vs conventional lecture learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tdidactic stations\ttraditional classroom instruction": {
+  "label": "Didactic stations vs traditional classroom instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tdidactic stations\ttraditional instruction": {
+  "label": "Didactic stations vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tdidactic stations added to course activities\ttraditional course using mathematical demonstrations and simulation analysis": {
+  "label": "Didactic stations vs mathematical demonstrations and simulation analysis",
+  "treatment_is_a": true
+ },
+ "active-learning\tdidactic stations added to theory and simulation activities\tmathematical demonstrations and simulation analysis only": {
+  "label": "Didactic stations vs mathematical demonstrations and simulation analysis",
+  "treatment_is_a": true
+ },
+ "active-learning\tdidactic stations plus simulation activities\ttraditional mathematical demonstrations and simulation analysis": {
+  "label": "Didactic stations plus simulation activities vs mathematical demonstrations and simulation analysis",
+  "treatment_is_a": true
+ },
+ "active-learning\tdidactic stations plus simulation and theory\ttraditional theory and simulation without stations": {
+  "label": "Didactic stations plus theory and simulation vs theory and simulation without stations",
+  "treatment_is_a": true
+ },
+ "active-learning\tdidactic stations used alongside mathematical demonstrations and simulation analysis\tmathematical demonstrations and simulation analysis only": {
+  "label": "Didactic stations vs mathematical demonstrations and simulation analysis",
+  "treatment_is_a": true
+ },
+ "active-learning\tdidactic stations used to implement and evaluate controllers\ttraditional classroom using mathematical demonstrations and simulation analyses": {
+  "label": "Didactic stations for implementing and evaluating controllers vs mathematical demonstrations and simulation analysis",
+  "treatment_is_a": true
+ },
+ "active-learning\tdidactic stations with practical control-system activities\ttraditional course with mathematical demonstrations and simulation analysis": {
+  "label": "Didactic stations with practical control-system activities vs mathematical demonstrations and simulation analysis",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom format\ttraditional classroom format": {
+  "label": "Flipped classroom format vs traditional classroom format",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom intervention\ttraditional class": {
+  "label": "Flipped classroom vs traditional class",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped tutorial classes\ttraditional tutorial classes": {
+  "label": "Flipped tutorial classes vs traditional tutorial classes",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped tutorial classes with attendance included as a mediator\ttraditional tutorial classes": {
+  "label": "Flipped tutorial classes vs traditional tutorial classes",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped tutorial classes with group problem-solving and online preparation\ttraditional tutorial classes with independent problem-solving and in-class solution presentation": {
+  "label": "Flipped tutorial with online preparation and collaborative group problem-solving vs traditional tutorial with individual problem-solving and in-class solution presentation",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped tutorial classes with online preparation and in-class collaborative problem-solving\ttraditional tutorial classes with independent problem-solving and in-class solution presentation": {
+  "label": "Flipped tutorial with online preparation and collaborative group problem-solving vs traditional tutorial with individual problem-solving and in-class solution presentation",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped, group-work tutorial with teacher facilitation\ttraditional tutorial with teacher explaining solutions": {
+  "label": "Flipped group-work tutorial with teacher facilitation vs traditional tutorial with teacher explanation",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped, group-work tutorials\ttraditional, teacher-led tutorials": {
+  "label": "Flipped group-work tutorials vs traditional teacher-led tutorials",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped, student-centered collaborative group work with teacher facilitation\ttraditional, teacher-centered explanation of problem-set solutions": {
+  "label": "Flipped student-centered collaborative group work with teacher facilitation vs traditional teacher-centered explanation",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped, student-centered tutorial format\ttraditional, teacher-centered tutorial format": {
+  "label": "Flipped student-centered tutorial format vs traditional teacher-centered tutorial format",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped-classroom tutorial with group problem-solving and online preparation\ttraditional tutorial with independent problem-solving and in-class solution presentation": {
+  "label": "Flipped tutorial with online preparation and collaborative group problem-solving vs traditional tutorial with individual problem-solving and in-class solution presentation",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped-classroom-inspired format, estimated separately by teacher\ttraditional teacher-led format for the same teacher": {
+  "label": "Flipped-classroom-inspired format vs traditional teacher-led format",
+  "treatment_is_a": true
+ },
+ "active-learning\thybrid elective course on critical thinking\tcontrol group without the elective course": {
+  "label": "Hybrid critical-thinking elective course vs no elective course",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated active lessons based on playful maths games\tusual sedentary lessons": {
+  "label": "Active maths lessons using playful games vs usual sedentary lessons",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated active lessons through playful maths games\ttraditional sedentary lessons": {
+  "label": "Active maths lessons using playful games vs traditional sedentary lessons",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated active lessons through playful maths games\tusual sedentary lessons": {
+  "label": "Active maths lessons using playful games vs usual sedentary lessons",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated active lessons with playful maths games\tusual sedentary lessons": {
+  "label": "Active maths lessons using playful games vs usual sedentary lessons",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive and active learning\ttraditional teacher-centered or didactic teaching": {
+  "label": "Interactive and active learning vs traditional teacher-centered or didactic teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive and active participation\tdidactic or passive instruction": {
+  "label": "Interactive and active participation vs didactic or passive instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive learning with enjoyment and motivation\ttraditional or passive learning formats": {
+  "label": "Interactive learning with enjoyment and motivation vs traditional or passive learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive simulation\tnoninteractive video simulation": {
+  "label": "Interactive simulation vs noninteractive video simulation",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive video simulation\tnoninteractive video simulation": {
+  "label": "Interactive video simulation vs noninteractive video simulation",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive video simulation\tpassive simulation video": {
+  "label": "Interactive video simulation vs passive simulation video",
+  "treatment_is_a": true
+ },
+ "active-learning\tlow-cost DIY didactic stations\ttraditional classroom instruction": {
+  "label": "Low-cost DIY didactic stations vs traditional classroom instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tlow-cost do-it-yourself didactic stations\ttraditional instruction using mathematical demonstrations and simulations": {
+  "label": "Low-cost DIY didactic stations vs mathematical demonstrations and simulations",
+  "treatment_is_a": true
+ },
+ "active-learning\tmodified directed self-learning with pre-SGD worksheets\ttraditional directed self-learning": {
+  "label": "Modified directed self-learning with pre-SGD worksheets vs traditional directed self-learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline blended flipped classroom with case studies\tlive broadcast teaching": {
+  "label": "Online blended flipped classroom with case studies vs live broadcast teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\topen-ended socio-technical design challenge\tlectures": {
+  "label": "Open-ended socio-technical design challenge vs lectures",
+  "treatment_is_a": true
+ },
+ "active-learning\tpaired learning with a familiar peer\tindividual learning": {
+  "label": "Paired learning with a familiar peer vs individual learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tpaired learning with an unfamiliar peer\tindividual learning": {
+  "label": "Paired learning with an unfamiliar peer vs individual learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tpaired-learning with a familiar peer\tindividual-learning": {
+  "label": "Paired learning with a familiar peer vs individual learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tpaired-learning with an unfamiliar peer\tindividual-learning": {
+  "label": "Paired learning with an unfamiliar peer vs individual learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer feedback\tother methods known or used": {
+  "label": "Peer feedback vs other assessment methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer feedback during clinical training\tother or prior assessment methods": {
+  "label": "Peer feedback during clinical training vs other or prior assessment methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer feedback model\tother or prior assessment methods": {
+  "label": "Peer feedback vs other or prior assessment methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer learning and assessment model (PLAM)\tno PLAM; scale midpoint": {
+  "label": "Peer learning and assessment model vs no PLAM or scale midpoint",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer learning and assessment model (PLAM)\ttraditional teacher-only evaluation": {
+  "label": "Peer learning and assessment model vs traditional teacher-only evaluation",
+  "treatment_is_a": true
+ },
+ "active-learning\tsemi-flipped classes with online pre-class study and offline interaction\ttraditional teaching method": {
+  "label": "Semi-flipped classes with online pre-class study and offline interaction vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tsemi-flipped classes with online pre-class study and offline teacher-guided interaction\ttraditional teaching method": {
+  "label": "Semi-flipped classes with online pre-class study and teacher-guided offline interaction vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tsemi-flipped classroom with online pre-class video learning and in-class interaction\ttraditional offline classroom teaching": {
+  "label": "Semi-flipped classroom with online pre-class video learning and in-class interaction vs traditional offline classroom teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudent-centered collaborative group work with teacher facilitation and video solutions\tteacher-led explanation of problem-set solutions": {
+  "label": "Collaborative group work with teacher facilitation and video solutions vs teacher-led problem-set explanation",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tself-directed or team-based spiral activities\tmandatory in-class spiral sessions": {
+  "label": "autonomy-supportive activities vs mandatory in-class sessions",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t21-hour teacher training program promoting self-regulated learning\tno training": {
+  "label": "self-regulated-learning training vs no training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t30-min feedback plus 90-min classroom-management training\t30-min feedback session only": {
+  "label": "classroom-management training plus feedback vs feedback only",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t30-minute feedback session plus 90-minute PowerPoint training\t30-minute feedback session only": {
+  "label": "PowerPoint training plus feedback vs feedback only",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t90-minute PowerPoint training on proactive classroom-management strategies\t30-minute feedback session only": {
+  "label": "PowerPoint training vs feedback only",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tLecture posttest\tLecture pretest": {
+  "label": "post-instruction lecture assessment vs pre-instruction lecture assessment",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tclassroom management training\tno classroom management training": {
+  "label": "classroom-management training vs no classroom-management training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tclassroom management training and prompting\tno classroom management training": {
+  "label": "classroom-management training plus prompting vs no classroom-management training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tclassroom management training only\tno classroom management training": {
+  "label": "classroom-management training vs no classroom-management training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfeedback plus a 90-minute classroom-management presentation\tfeedback session only": {
+  "label": "classroom-management training plus feedback vs feedback only",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmanaged/supervised online peer feedback with instructions\tunwritten online peer feedback without instructional support": {
+  "label": "instructed and supervised peer feedback vs unsupported peer feedback",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tonline lecture\tpre-intervention subjective task values": {
+  "label": "post-instruction assessment vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttransfer of mathematics knowledge model with explicit modeling and practice\tconventional model": {
+  "label": "explicit modeling and practice vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttransfer of mathematics knowledge model with metacognitive strategies\tconventional model": {
+  "label": "metacognitive-strategy instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tF2F-feedback intervention\tpre-learning baseline": {
+  "label": "feedback vs no feedback/baseline",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tVDO-feedback intervention\tpre-learning baseline": {
+  "label": "feedback vs no feedback/baseline",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tactive teaching presence with facilitation, direction, and timely feedback\tpassive instructor presence without active facilitation and direction": {
+  "label": "active vs passive teaching presence",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tessay revision after online peer feedback\tinitial essay draft before peer feedback": {
+  "label": "feedback vs no feedback/baseline",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tperformance after feedback at OSCE\tpost-learning performance before feedback": {
+  "label": "feedback vs no feedback/baseline",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tteaching presence in the gamified online course\tgamified online course with less active teaching presence": {
+  "label": "active vs passive teaching presence",
+  "treatment_is_a": true
+ },
+ "feedback-type\tPersonalized email reminders with current and expected page progress\tGeneral email reminders with expected page progress only": {
+  "label": "personalized progress reminders vs general progress reminders",
+  "treatment_is_a": true
+ },
+ "feedback-type\tasynchronous electronic-written feedback after video observation\tverbal face-to-face feedback after direct observation": {
+  "label": "electronic-written feedback after video-recorded practice vs verbal face-to-face feedback after direct observation",
+  "treatment_is_a": true
+ },
+ "feedback-type\tasynchronous electronic-written feedback after video-recorded practice\tsynchronous verbal face-to-face feedback after direct observation": {
+  "label": "electronic-written feedback after video-recorded practice vs verbal face-to-face feedback after direct observation",
+  "treatment_is_a": true
+ },
+ "feedback-type\tcriticism frequency decreased\toften criticized in both waves": {
+  "label": "decreased criticism vs consistently frequent criticism",
+  "treatment_is_a": true
+ },
+ "feedback-type\tface-to-face verbal feedback\tvideo-recorded practice with electronic written feedback": {
+  "label": "electronic-written feedback after video-recorded practice vs verbal face-to-face feedback after direct observation",
+  "treatment_is_a": false
+ },
+ "feedback-type\tfeedback indicating a high social position among university peers\tfeedback indicating a low social position among university peers": {
+  "label": "high vs low social-position feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfrequent head teacher criticism\tinfrequent head teacher criticism": {
+  "label": "frequent criticism vs infrequent criticism",
+  "treatment_is_a": true
+ },
+ "feedback-type\thead teacher often criticizes the adolescent\thead teacher rarely criticizes the adolescent": {
+  "label": "frequent criticism vs infrequent criticism",
+  "treatment_is_a": true
+ },
+ "feedback-type\thead teacher often praises the adolescent\thead teacher does not often praise the adolescent": {
+  "label": "frequent praise vs infrequent praise",
+  "treatment_is_a": true
+ },
+ "feedback-type\thead teacher regularly criticizes the adolescent\thead teacher does not regularly criticize the adolescent": {
+  "label": "frequent criticism vs infrequent criticism",
+  "treatment_is_a": true
+ },
+ "feedback-type\thead-teacher criticism increased between waves\tmatched adolescents whose criticism stayed rare": {
+  "label": "increased criticism vs persistently rare criticism",
+  "treatment_is_a": true
+ },
+ "feedback-type\thigh social position feedback\tlow social position feedback": {
+  "label": "high vs low social-position feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thigh social position feedback (top 5% of peers)\tlow social position feedback (bottom 5% of peers)": {
+  "label": "high vs low social-position feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thigh university position feedback\tlow university position feedback": {
+  "label": "high vs low university-position feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thigh university position feedback (university ranked second of 12)\tlow university position feedback (university ranked eleventh of 12)": {
+  "label": "high vs low university-position feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tpersonalized email reminders with current and expected page\tgeneral email reminders with expected page only": {
+  "label": "personalized progress reminders vs general progress reminders",
+  "treatment_is_a": true
+ },
+ "feedback-type\tpersonalized progress reminders\tgeneral pace reminders": {
+  "label": "personalized progress reminders vs general progress reminders",
+  "treatment_is_a": true
+ },
+ "feedback-type\tvideo-recorded practice with electronic written feedback\tdirectly observed practice with verbal face-to-face feedback": {
+  "label": "electronic-written feedback after video-recorded practice vs verbal face-to-face feedback after direct observation",
+  "treatment_is_a": true
+ },
+ "feedback-type\twritten online peer feedback\tmanaged online peer feedback": {
+  "label": "written peer feedback vs managed peer feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\twritten online peer feedback\tunwritten and managed online peer feedback": {
+  "label": "written peer feedback vs unwritten managed peer feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\twritten online peer feedback\tunwritten online peer feedback": {
+  "label": "written peer feedback vs unwritten peer feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\twritten peer feedback\tmanaged peer feedback": {
+  "label": "written peer feedback vs managed peer feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tdynamic assessment\tconventional communicative language teaching": {
+  "label": "dynamic assessment vs conventional communicative language teaching",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tdynamic assessment with feedback\tconventional communicative language teaching": {
+  "label": "dynamic assessment vs conventional communicative language teaching",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tflexible categorization with optional comments\tfixed 50% success threshold": {
+  "label": "flexible categorization with optional comments vs fixed 50% success threshold",
+  "treatment_is_a": true
+ },
+ "gamification\t10-week integrated active lessons through playful maths games\texperimental-group pre-intervention baseline": {
+  "label": "Playful maths games vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tCSLS-based gamified learning activity\tpretest baseline": {
+  "label": "CSLS-based gamified learning vs pretest baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tCSLS-based newspaper terminology bingo activity\tordinary lecture-based classes": {
+  "label": "Newspaper terminology bingo vs lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tCSLS-based newspaper terminology bingo activity\ttraditional lecture-based instruction": {
+  "label": "Newspaper terminology bingo vs lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tCSLS-based newspaper terminology bingo game\ttraditional lecture-based instruction": {
+  "label": "Newspaper terminology bingo vs lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tGBL RPG assessment tool\tGoogle Forms online test": {
+  "label": "GBL RPG assessment tool vs Google Forms online test",
+  "treatment_is_a": true
+ },
+ "gamification\tGBL RPG assessment tool\tno comparison; association analyzed within the experimental group": {
+  "label": "GBL RPG assessment tool vs no comparison",
+  "treatment_is_a": true
+ },
+ "gamification\tGBL assessment tool\tno manipulated comparison in the correlation analysis": {
+  "label": "GBL assessment tool vs no comparison",
+  "treatment_is_a": true
+ },
+ "gamification\tGBL assessment tool\ttraditional online Google Forms test": {
+  "label": "GBL RPG assessment tool vs Google Forms online test",
+  "treatment_is_a": true
+ },
+ "gamification\tHistoRM game\tscript-based handouts": {
+  "label": "HistoRM game vs script-based handouts",
+  "treatment_is_a": true
+ },
+ "gamification\tHistoRM game first\tpre-test before intervention": {
+  "label": "HistoRM game vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tHistoRM game first\tscript-based handouts first": {
+  "label": "HistoRM game first vs handouts first",
+  "treatment_is_a": true
+ },
+ "gamification\tHistoRM game first followed by handouts\thandouts first followed by HistoRM game": {
+  "label": "HistoRM game first vs handouts first",
+  "treatment_is_a": true
+ },
+ "gamification\tHistoRM game first then handouts, group B\thandouts first then HistoRM game, group A": {
+  "label": "HistoRM game first vs handouts first",
+  "treatment_is_a": true
+ },
+ "gamification\tHistoRM game first, followed by script-based handouts\tscript-based handouts first, followed by HistoRM game": {
+  "label": "HistoRM game first vs handouts first",
+  "treatment_is_a": true
+ },
+ "gamification\tHistoRM serious game\tbaseline pre-test": {
+  "label": "HistoRM serious game vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tLëttëra game-based learning activities\tActivities before using Lëttëra": {
+  "label": "Lëttëra game-based learning vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tLëttëra game-based learning platform\tbefore using the platform": {
+  "label": "Lëttëra game-based learning platform vs pre-platform baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tLëttëra game-based learning platform\tpre-intervention Planea test": {
+  "label": "Lëttëra game-based learning platform vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tLëttëra game-based reading activities\tactivities without the Lëttëra intervention": {
+  "label": "Lëttëra game-based reading activities vs activities without the intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tLëttëra game-based reading platform\tPlanea 2017 pre-intervention administration": {
+  "label": "Lëttëra game-based reading platform vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tLëttëra game-based web platform\tpre-platform Planea assessment": {
+  "label": "Lëttëra game-based web platform vs pre-platform baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tLëttëra game-based web platform\tpre-platform activities or baseline motivation": {
+  "label": "Lëttëra game-based web platform vs pre-platform baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tLëttëra platform use\tpre-intervention Planea assessment": {
+  "label": "Lëttëra platform use vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tLëttëra platform use\tpre-intervention Planea test": {
+  "label": "Lëttëra platform use vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tLëttëra platform use\tpre-intervention motivation": {
+  "label": "Lëttëra platform use vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tTeam of Animals token-based game\tmath exercises as usual": {
+  "label": "Token-based classroom game vs usual math exercises",
+  "treatment_is_a": true
+ },
+ "gamification\tTeam of Animals token-based game during math lessons\tpre-intervention baseline": {
+  "label": "Token-based classroom game vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tThe Me and the Us of Emotions program with serious games\tno comparator reported": {
+  "label": "Serious-games emotions program vs no comparator",
+  "treatment_is_a": true
+ },
+ "gamification\tactive playful maths games\tusual sedentary lessons": {
+  "label": "Playful maths games vs usual sedentary lessons",
+  "treatment_is_a": true
+ },
+ "gamification\tcooperative and competitive board-game GBL workshop\tcontrol tutoring activities: videos, reading assignments, and homework": {
+  "label": "Cooperative and competitive board-game learning vs control tutoring",
+  "treatment_is_a": true
+ },
+ "gamification\tcooperative and competitive board-game program\tcontrol tutoring activities": {
+  "label": "Cooperative and competitive board-game learning vs control tutoring",
+  "treatment_is_a": true
+ },
+ "gamification\tcooperative and competitive games group\tcontrol group": {
+  "label": "Cooperative and competitive games vs control group",
+  "treatment_is_a": true
+ },
+ "gamification\tcooperative board-game GBL workshop\tcontrol tutoring activities: videos, reading assignments, and homework": {
+  "label": "Cooperative board-game learning vs control tutoring",
+  "treatment_is_a": true
+ },
+ "gamification\tcooperative board-game program\tcontrol tutoring activities": {
+  "label": "Cooperative board-game learning vs control tutoring",
+  "treatment_is_a": true
+ },
+ "gamification\tcooperative games group\tcontrol group": {
+  "label": "Cooperative games vs control group",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-based surgical-set instruction\ttraditional surgical-set instruction": {
+  "label": "Game-based surgical-set instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-based surgical-set training\ttraditional surgical-set teaching": {
+  "label": "Game-based surgical-set instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified ORDER anatomy program\tconventional non-ORDER, non-gamified anatomy program": {
+  "label": "Gamified ORDER anatomy vs conventional non-gamified anatomy",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified ORDER anatomy program\tnon-ORDER and non-gamified anatomy program": {
+  "label": "Gamified ORDER anatomy vs conventional non-gamified anatomy",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified ORDER anatomy program\tnon-ORDER, non-gamified anatomy program": {
+  "label": "Gamified ORDER anatomy vs conventional non-gamified anatomy",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified ORDER anatomy program\tnon-ORDER, non-gamified conventional anatomy program": {
+  "label": "Gamified ORDER anatomy vs conventional non-gamified anatomy",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified ORDER anatomy program with drawing and gamification\tnon-ORDER, non-gamified conventional anatomy program": {
+  "label": "Gamified ORDER anatomy vs conventional non-gamified anatomy",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified surgical instrument arrangement game\ttraditional teaching": {
+  "label": "Gamified surgical-instrument game vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tintegrated active lessons through playful maths games\ttraditional sedentary lessons": {
+  "label": "Playful maths games vs usual sedentary lessons",
+  "treatment_is_a": true
+ },
+ "gamification\tscript-based handouts first, group A\tHistoRM game first, group B": {
+  "label": "HistoRM game first vs handouts first",
+  "treatment_is_a": false
+ },
+ "gamification\ttoken-based classroom game with random card exchanges\tmath exercises as usual": {
+  "label": "Token-based game with random card exchanges vs usual math exercises",
+  "treatment_is_a": true
+ },
+ "gamification\ttoken-based classroom game with random reward exchanges\tmath exercises as usual": {
+  "label": "Token-based game with random reward exchanges vs usual math exercises",
+  "treatment_is_a": true
+ },
+ "gamification\ttoken-based classroom game with random-reward card exchanges\tusual math exercises": {
+  "label": "Token-based game with random-reward card exchanges vs usual math exercises",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tself-guided robotics activity\tpre-intervention": {
+  "label": "guided discovery vs pre-intervention",
+  "treatment_is_a": true
+ },
+ "media-design\tPinyin-spaced text\tunspaced, word-spaced, and non-word-spaced text": {
+  "label": "Pinyin-spaced text vs unspaced text",
+  "treatment_is_a": true
+ },
+ "media-design\tmultimodal teaching\tcontrol instruction": {
+  "label": "Multimodal teaching vs control instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tmultimodal teaching\tcontrol-group instruction": {
+  "label": "Multimodal teaching vs control instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tmultimodal teaching\tcontrol-group teaching": {
+  "label": "Multimodal teaching vs control instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tmultimodal teaching\texperimental-group pretest": {
+  "label": "Multimodal teaching vs experimental-group pretest",
+  "treatment_is_a": true
+ },
+ "media-design\tword-spaced Chinese text\tnonword-spaced Chinese text": {
+  "label": "Word-spaced Chinese text vs nonword-spaced Chinese text",
+  "treatment_is_a": true
+ },
+ "media-design\tword-spaced Chinese text\tnormal unspaced Chinese text": {
+  "label": "Word-spaced Chinese text vs unspaced Chinese text",
+  "treatment_is_a": true
  }
 }

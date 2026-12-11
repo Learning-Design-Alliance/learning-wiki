@@ -66,3 +66,5 @@ Paired pre-post t-tests within each group of 30 teachers showed significant impr
 - [Within-group knowledge, confidence, and skills improve significantly after the blended training in each group when it receives the intervention](within-group-pivc-gains-after-training.md) — related
 - [Project-based learning produces statistically significant post-test gains in student-teacher self-efficacy in favor of the experimental group](pbl-raises-student-teacher-self-efficacy.md) — related
 - [Both study arms showed large learning gains of about 30% above pretest scores from using the LIFE app](large-learning-gain-both-arms-life-app.md) — related
+- [PACE physical activity levels rose descriptively in both groups, significantly only in the control group for punctual activity, with no between-group differences](pace-physical-activity-control-significant-experimental-null.md) — related
+- [Knowledge scores increased significantly from pre- to post-test within each of the three study groups](within-group-knowledge-gains-all-three-groups.md) — related

@@ -67,3 +67,4 @@ Same two-way ANOVA (Table 2): the Level Schools source printed Sum of Squares 10
 - [There is no interaction between learning approach (SSML vs CL) and school level (high vs middle) on enhancement of MPSA](no-interaction-approach-school-level-mpsa.md) — related
 - [No interaction was found between learning approach and students' prior mathematical ability on critical thinking (with inconsistent printed F values)](no-interaction-learning-pma.md) — related
 - [Prior mathematical ability had a significant main effect on mathematics critical thinking ability](pma-significant-main-effect-critical-thinking.md) — related
+- [The two-way ANOVA corrected model accounts for 45.2% of variance in critical thinking scores, which the authors attribute to the treatment](controversial-issues-45-percent-variance-critical-thinking.md) — related

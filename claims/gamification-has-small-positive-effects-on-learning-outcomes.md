@@ -181,3 +181,4 @@ gamified vocabulary practice.
 - [The Among us-based gamification group obtained significantly better post-test linguistic competence means than the transmission-model control group](amonglish-gamification-linguistic-competence-posttest.md) — a narrower finding that bears on this claim
 - [Students using the gamified interactive e-book in a flipped classroom reported higher learning motivation than students in a traditional flipped classroom and a traditional teaching classroom](giefc-higher-learning-motivation.md) — a narrower finding that bears on this claim
 - [Added game-design elements enhance STEM learning over base game versions with a small-to-medium pooled effect (g = 0.301)](meta2-added-design-elements-enhancement-effect.md) — related
+- [The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching](gamified-order-raises-competence-satisfaction.md) — a narrower finding that bears on this claim

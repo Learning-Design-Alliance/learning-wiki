@@ -55,3 +55,4 @@ Mann–Whitney U comparison of final exam scores (Rating = Hits × 0.25, identic
 - [Quiz-and-reflection and extended-quiz conditions show no significant difference in final exam performance after controlling for prior exam scores](quiz-reflection-vs-extended-quiz-final-exam-no-difference.md) — related
 - [The Among us-based gamification group obtained significantly better post-test linguistic competence means than the transmission-model control group](amonglish-gamification-linguistic-competence-posttest.md) — related
 - [The writing skill showed the only significant post-test skill-level difference, favouring the gamified group](amonglish-writing-skill-significant-gain.md) — related
+- [A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction](csls-gamified-bingo-improves-news-english-performance.md) — related

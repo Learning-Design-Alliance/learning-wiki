@@ -54,3 +54,4 @@ Repeated-measures ANOVA examining effects of Time, Group, and their interaction 
 - [OSCE skill levels declined over time in both groups, while the intervention group maintained comparatively higher skill levels at 6 months](osce-skills-declined-over-time-both-groups.md) — related
 - [In the BLS E-learning experiment, knowledge score changes were significantly influenced by time, number of sessions, and their interactive effect](repeated-measures-anova-time-sessions-interaction-bls.md) — related
 - [The anxiety coping program improved final OSCE exam results relative to midterm results in the intervention group](coping-program-improved-final-exam-results.md) — related
+- [Performance test scores differed significantly among the post-learning, OSCE and retention timepoints (repeated-measures ANOVA)](repeated-measures-anova-performance-timepoints.md) — related

@@ -76,3 +76,4 @@ The review reports national chronic absenteeism prevalence, citing U.S. Departme
 - [Course grades are more predictive than standardized test scores of high school and college success](grades-more-predictive-than-test-scores.md) — related
 - [Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups](gpa-most-predictive-attainment-english-learners.md) — related
 - [Combining GPA or course failure rates with attendance provides the best prediction of high school graduation for most EL groups, while GPA plus test scores best predicts college degree attainment](indicator-combinations-best-prediction-el.md) — related
+- [Selective tutorial class attendance does not appear to be a main factor driving the observed teacher rank changes](selective-attendance-not-driving-teacher-rank-changes.md) — related

@@ -53,3 +53,5 @@ Paired t-tests compared scores before and four weeks after intervention in each 
 - [Both e-lecturing and eHistoLab instruction significantly improved histology knowledge from pre-test to post-test](both-methods-improved-histology-knowledge.md) — related
 - [All four teaching methods were followed by significant pre-to-post gains in learning, satisfaction and self-efficacy](all-methods-pre-post-gains.md) — related
 - [Gamified instruction improved standardized test scores among high school students](gamified-instruction-improved-standardized-test-scores.md) — related
+- [A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction](csls-gamified-bingo-improves-news-english-performance.md) — related
+- [In a crossover study, first-year dental students' oral histology cognitive skills scores rose significantly from pre-test to post-test on both topics, with changes measured within study groups](historm-improved-oral-histology-cognitive-skills.md) — related

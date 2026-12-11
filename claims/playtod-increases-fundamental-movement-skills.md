@@ -67,3 +67,4 @@ Same regression analysis as for boys; the intervention effect on girls' fundamen
 ## Related Claims
 - [At retention observations ±1.5 years after PLAYTOD, teacher activating role, activities, movement skills, and intensity were slightly lower than immediately after PLAYTOD but higher than before PLAYTOD in one group with no comparison group](playtod-effects-retained-at-1-5-years.md) — related
 - [PLAYTOD increases the number of different physical activities on preschool playgrounds](playtod-increases-playground-activity-variety.md) — related
+- [No intervention effect on preschoolers' fundamental movement skills assessed with the TGMD-3, with all skills increasing over time in both groups](olpp-no-fms-effect.md) — related

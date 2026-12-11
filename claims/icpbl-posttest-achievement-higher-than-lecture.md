@@ -54,3 +54,4 @@ Post-test comparison in the quasi-experiment's findings: students taught with In
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — related
 - [Entrepreneurship Learning Model based on Construction Building Project produces significantly better vocational achievement than lecture method](construction-project-model-achievement-beats-lecture.md) — related
+- [Indonesian instructional books with a scientific approach produced higher posttest scientific-writing scores than lecturing-method books in first-year university students](scientific-approach-book-improves-scientific-writing.md) — related

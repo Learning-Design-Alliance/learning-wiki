@@ -14,7 +14,7 @@ grain_size: unit
 # Practice with Simulated People
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 313 claims (175 for, 118 mixed, 20 against) · 179 studies (66 causal, 37 review, 26 design, 21 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 34 of 179 report an effect size · 304 claims rest on one study
+> **Evidence** · 316 claims (178 for, 118 mixed, 20 against) · 180 studies (67 causal, 37 review, 26 design, 21 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 35 of 180 report an effect size · 307 claims rest on one study
 
 ## Description and scope
 
@@ -241,6 +241,9 @@ Read against the model on 2026-10-19; these bear on the page but do not change a
 - [Biochemistry multiple-choice exam results do not differ between students who role-played with peers and those who role-played with standardised patients](../claims/no-exam-difference-peer-vs-sp.md) [~M] — attached 2026-12-11 from Schneider Achim et al. (2022), which proposed "Use standardised patients when realism and motivation matter, and peer role plays when cost efficiency and taking the patient's perspective matter".
 - [Role-play instruction improved dialogue skills from pre-administration to post-administration among advanced-level learners of Arabic as a second language](../claims/role-play-improved-dialogue-skills-prepost.md) [+W] — attached 2026-12-11 from Ayman Sabry Daif-Allah et al. (2023), which proposed "Expand the use of the role-play strategy in teaching the basic skills of Arabic to non-native speakers"; tests this page's relationship.
 - [Post-administration dialogue skills scores of the role-play group exceeded those of the traditionally taught control group](../claims/role-play-posttest-scores-exceeded-control.md) [+W] — attached 2026-12-11 from Ayman Sabry Daif-Allah et al. (2023), which proposed "Expand the use of the role-play strategy in teaching the basic skills of Arabic to non-native speakers"; tests this page's relationship.
+- [Standardised patient simulation improved SE‐12 communication self-efficacy, maintained at 6 months](../claims/sp-simulation-self-efficacy-improved-maintained-6-months.md) [+W] — attached 2026-12-11 from Cabañero‐Martínez et al. (2023), which proposed "Use protocolised standardised patient simulation to train communication skills in undergraduate nursing".
+- [After standardised patient simulation, HP‐CSS perceived communication skills rose from pre-test to post-test and remained higher at 6 months in nursing students in a single-group pre-post study](../claims/sp-simulation-communication-skills-improved-maintained.md) [+W] — attached 2026-12-11 from Cabañero‐Martínez et al. (2023), which proposed "Use protocolised standardised patient simulation to train communication skills in undergraduate nursing".
+- [Students reported moderate-to-high transfer of simulation-learned communication skills to clinical practice at 6 months](../claims/sp-simulation-skills-transfer-clinical-practice-8-17.md) [+W] — attached 2026-12-11 from Cabañero‐Martínez et al. (2023), which proposed "Use protocolised standardised patient simulation to train communication skills in undergraduate nursing"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

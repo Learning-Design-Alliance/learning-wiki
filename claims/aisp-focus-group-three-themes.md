@@ -73,3 +73,4 @@ Descriptive thematic analysis of focus group discussions conducted after the pos
 - [Qualitative feedback identified challenge, realism, clinical value, educator value, absence of context and physical environment as themes, with the virtual patient seen as more challenging but yielding similar benefit](qualitative-themes-placement-experience.md) — related
 - [Facilitated post-scenario debrief was the key agent supporting both clinical and non-clinical skill learning in the simulation programme](debrief-key-behaviour-change-agent.md) — related
 - [Focus group participants valued decision making as integral to science and none took a positivist position](focus-groups-decision-making-integral.md) — related
+- [Focus groups identified three themes on IVR refresher training: enjoyable way to refresh clinical knowledge, learning outside classroom, and limitations in maneuver](fgd-themes-ivr-refresher-nurses.md) — related

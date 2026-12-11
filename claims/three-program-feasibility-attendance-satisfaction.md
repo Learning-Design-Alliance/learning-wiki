@@ -51,3 +51,4 @@ ANOVAs on attendance and satisfaction in the randomized trial found no overall a
 - [The STP was highly acceptable and satisfying: the online format was rated 9.12/10 and 69.2% of participants were very satisfied](stp-high-satisfaction-acceptability.md) — related
 - [Parents rated the XtraMath math training as more generally feasible than the Cogmed control training (d = 0.56)](xtramath-higher-parent-rated-feasibility.md) — related
 - [Participants rated all three training programs favorably on feasibility, acceptability, and adoption, with appropriateness ranked lowest](satisfaction-ratings-favorable-appropriateness-lowest.md) — related
+- [The Me and the Us of Emotions program was feasible in the school context, with high adherence, attendance, and participant responsiveness](me-us-program-feasible-high-adherence-attendance.md) — related

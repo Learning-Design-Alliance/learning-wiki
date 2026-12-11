@@ -51,3 +51,4 @@ Results section of the same non-randomized controlled trial; the article reports
 - [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](boppps-rain-classroom-higher-nephrology-exam-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related
+- [Semi-flipped classroom students achieved significantly higher weighted final-exam scores than traditional-course controls](sfc-improved-final-exam-scores-oral-medicine.md) — related

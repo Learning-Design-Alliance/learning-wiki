@@ -55,3 +55,4 @@ In his editorial summary, Stahl summarises Song and Looi's fine-grained comparat
 - [Tensions between teachers' and pupils' perspectives during collaborative learning do not take the form of antagonistic struggles](teacher-pupil-tensions-not-antagonistic.md) — related
 - [Pupils often neglected the caption box although they were aware of it, displaying a divergent orientation to the teacher's aims](pupil-divergent-orientation-caption-box.md) — related
 - [Instructor roles shift from exclusive information source toward orchestrating and regulating AI-mediated learning activities](instructor-role-shift-orchestrating-genai.md) — related
+- [First-generation community-perspective proposals are oriented towards three areas: promotion of natural supporting networks, work or support groups among teachers or schools, and orchestration of learning from a collaborative perspective](first-generation-three-proposal-areas.md) — related

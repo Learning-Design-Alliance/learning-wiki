@@ -60,3 +60,4 @@ Anonymous paper questionnaire (modified course evaluation questionnaire, Kirkpat
 - [Interns and trainees rated the disease-teaching application positively, with overall scores above 4 of 5 across satisfaction, efficiency, learning, usability and scientific-educational domains](positive-student-evaluation-med-app-five-domains.md) — related
 - Experimental-group students rated the simulation course as improving enthusiasm, practical operation ability, and teamwork, with weaker gains in doctor-patient communication — related
 - [Clinical thinking improvement and learning pressure showed no significant difference between the SBS & CBL and LBL & CBL groups](clinical-thinking-no-group-difference.md) — related
+- [DPC group rated clinical thinking, satisfaction, and other questionnaire items higher than the traditional group](dpc-higher-self-evaluation-satisfaction.md) — related

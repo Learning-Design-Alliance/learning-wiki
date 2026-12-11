@@ -77,3 +77,4 @@ From the same interview-based thematic analysis of tutors' experiences and profe
 - [Physicians' lifelong learning attention focuses on medical knowledge and clinical/procedural skills, with less articulation of interpersonal, emotional, and professionalism domains](clinical-skills-dominate-lifelong-learning-content.md) — related
 - [Peer contact and tutor role-model experiences constitute the dominant social learning benefits reported by international tutees](peer-exam-prep-social-learning-benefits.md) — related
 - [A multicenter narrative study examines contextual mediation and reflective meaning-making in professional identity formation during clinical medical education](multicenter-narrative-pif-contextual-mediation.md) — related
+- [Peer feedback contributed positively to nursing students' construction of professional identity, a finding the article reports as new](peer-feedback-professional-identity-nursing-students.md) — related

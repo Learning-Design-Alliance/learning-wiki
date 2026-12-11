@@ -68,3 +68,4 @@ Same regression analysis; the article reports R square showing disposition expla
 - [Math anxiety predicts mathematics achievement in linear regression (R2=.357)](math-anxiety-predicts-achievement-regression.md) — related
 - [Regression analysis indicates a significant positive effect of the scientific approach on problem-solving ability](regression-positive-effect-scientific-approach-problem-solving.md) — related
 - [Mathematical resilience influences students' mathematical problem-solving ability, with the article reporting the magnitude of the effect as 0.798 or 79.8%](mathematical-resilience-influences-problem-solving-798.md) — related
+- [Mathematics prior knowledge significantly predicted students' physics problem-solving competency](math-prior-knowledge-predicts-physics-problem-solving.md) — related

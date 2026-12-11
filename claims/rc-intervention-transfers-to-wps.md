@@ -50,3 +50,5 @@ In the multilevel main effects models, RC.INT-versus-CON slopes on WP outcomes w
 - [WPS text-structure intervention improves word-problem solving among second graders with comorbid RC and WPS difficulty (acquisition effects)](wps-text-structure-intervention-acquisition-wps-comorbid.md) — related
 - [RC text-structure intervention improves reading comprehension among second graders with comorbid RC and WPS difficulty (acquisition effects)](rc-text-structure-intervention-acquisition-rc-comorbid.md) — related
 - [Text-structure knowledge in passages and word problems mediates acquisition and cross-domain transfer effects](text-structure-knowledge-mediates-transfer.md) — related
+- [Intervention effects on reading comprehension and word-problem outcomes were not moderated by intervention delivery mode (in-person vs. hybrid remote)](delivery-mode-did-not-moderate-intervention-effects.md) — related
+- [Structured RC and WPS interventions produced large acquisition effects and medium-to-large transfer effects across delivery modes](large-rc-wps-intervention-effects-across-delivery-modes.md) — a broader claim this one bears on

@@ -46,3 +46,4 @@ The article reports, citing Wang, a computer-aided training implementation in ph
 
 ## Related Claims
 - The article reports that prior Turkish studies found computer-aided and simulation-supported instruction more effective than traditional methods — related
+- [Cognitive scaffolding from interactive innovations improved student understanding of and engagement with troublesome pharmacology content](scaffolding-troublesome-pharmacology-knowledge-cmo.md) — a broader claim this one bears on

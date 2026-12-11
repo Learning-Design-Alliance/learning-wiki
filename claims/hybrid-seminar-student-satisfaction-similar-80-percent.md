@@ -54,3 +54,4 @@ An anonymous 5-point Likert satisfaction questionnaire was sent 24 hours after t
 - [The hybrid group reported higher motivation toward instructional materials than the conventional group, while the digital-only group did not](hybrid-model-higher-imms-motivation-than-conventional.md) — related
 - [Personal instructor messages and reflective assignments showed the largest individual associations with online course satisfaction, and personal messages with fewer motivation problems](personal-messages-largest-satisfaction-effect.md) — related
 - [Satisfaction was higher for the In-person course than the Hybrid course (difference 0.23, p = 0.0021)](in-person-higher-satisfaction-than-hybrid.md) — reports the opposite
+- [FUS teachers reported satisfied implementation of the 40 writing activities despite COVID-19 disruption](fus-teacher-fidelity-satisfaction-covid.md) — related

@@ -53,3 +53,4 @@ Authors' stated limitation in the conclusion section, not an empirical result. T
 - [The article reports that FL implementation success depends on pre-class material quality, student readiness, and instructor facilitation ability](fl-success-depends-on-materials-readiness-facilitation.md) — related
 - [Students used the online lectures far more than the assigned readings, citing lack of time as the main barrier](lecture-use-high-reading-use-low.md) — related
 - [K-12 flipped classrooms combine instructional videos with varied pre-class activities (reading, note-taking, online exercises) and in-class activities (brief review, individual practice, small-group work, presentations)](k12-flipped-learning-activities-inventory.md) — related
+- [Flipped-classroom students used online materials sparingly and did not compensate for their lower in-class attendance with increased online participation](fc-limited-online-participation-no-compensation.md) — related

@@ -51,3 +51,4 @@ Random-effects meta-analysis of seven studies comparing synchronous with asynchr
 - [Non-random assignment studies show larger synchronous learning effects than random-assignment studies](student-equivalence-moderates-sol-effects.md) — related
 - [Interactive lessons yield larger synchronous-versus-asynchronous affective effects than lectures (Q = 10.756, p = .001)](instructional-method-moderates-sol-affective.md) — related
 - [Synchronous online learning does not statistically significantly improve cognitive outcomes compared with face-to-face learning (g = -0.20, p = .48)](sol-f2f-cognitive-null.md) — related
+- [Face-to-face and synchronous online teaching show no statistically significant difference in learning outcomes in a 725-student randomized controlled experiment](no-significant-difference-face-to-face-synchronous-online-outcomes.md) — related

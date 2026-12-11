@@ -51,3 +51,4 @@ Post-class anonymous questionnaire with 11 items rated 1–5, plus a chi-square 
 - [Students perceived peer instruction and group discussion as motivating and helpful in the flipped statistics class](flipped-peer-instruction-group-discussion-perceived-positive.md) — related
 - [The AI-supported group rated all six perception metrics more positively, but no difference was significant after multiple-comparison correction](perception-advantage-non-significant.md) — reports the opposite
 - [Flipped learning students rated significantly higher than lecture-centered peers on all six learning-performance sub-dimensions across Bloom's three domains](flipped-learning-significant-all-six-subdimensions.md) — related
+- [Students rated the semi-flipped chapters as helping them distinguish clinical features and extend textbook knowledge](sfc-chapter-ratings-oral-medicine.md) — related

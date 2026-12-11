@@ -19,7 +19,7 @@ sources:
 # Pirate Math
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q3` · 2 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Pirate Math is a one-to-one mathematics tutoring programme for third-grade students with calculation and word-problem difficulties, delivered through structured sessions using counting-up and missing-number strategies with a treasure-map reward system.
@@ -31,9 +31,11 @@ Pirate Math is a one-to-one mathematics tutoring programme for third-grade stude
 - **Deliver supplemental math tutoring one-to-one outside ordinary math periods, staffed by teachers or trained paraprofessionals**: Pirate Math delivers tutoring one-to-one, with tutors who may be teachers or paraprofessionals working with students outside of ordinary math periods. This staffing and scheduling model allows struggling third graders to receive intensive individual support without displacing their regular math instruction. (Pirate Math (2021))
 - **Pirate Math word-problem tutoring protocol**: Pirate Math is a 16-week, three-sessions-per-week scripted tutoring protocol (48 lessons of 20–30 min) remediating word-problem deficits in third graders with mathematics difficulty. Its 48 lessons are divided into four units: an introductory unit on foundational skills (counting-up NC strategy, double-digit computation, solving for X, checking work) followed by three units on the Total, Difference, and Change problem types with mixed cumulative review. Lessons include flash card warm-up, conceptual and strategic instruction, word-problem sorting by type, paper-pencil review, and a reinforcement program. (Fuchs et al. (2009))
 - **Schema-broadening instruction (SBI) for word-problem skill**: Schema-broadening instruction is the article's word-problem tutoring framework built on schema theory, in which a schema is "a category that encompasses similar problems; it is a problem type." SBI combines four instructional components: teaching the underlying mathematical structure of problem types, recognizing the problem type, solving the problem type, and explicitly teaching transfer, including "irrelevant information or novel questions that require an extra step." The article used SBI as the basis of the Pirate Math tutoring protocol addressing Total, Difference, and Change problem types. (Fuchs et al. (2009))
+- **Pirate Math-based schema-based tutoring program with parallel RC and WPS conditions**: A 1:1 tutoring program delivered in parallel reading comprehension and word-problem solving conditions. "Each intervention condition included 45 lessons, organized in five units, with three 30-minute lessons per week for 15 weeks." This version was "based on Vanderbilt Pirate Math (Fuchs et al., 2019), which is validated at second grade." Each condition combined schema-based instruction on cause-effect and compare-contrast structures, embedded vocabulary instruction, foundational skill practice, a pirate theme, and a behavior management system, with diagrams faded as students no longer required them. (Fuchs et al. (2023))
 
 ### Claims
 - [Pirate Math word-problem tutoring enhances word-problem skill along with number-combination fluency, procedural computation, and algebra](../claims/pirate-math-improves-word-problems-and-foundational-skills.md) [+M]
+- [Structured RC and WPS interventions produced large acquisition effects and medium-to-large transfer effects across delivery modes](../claims/large-rc-wps-intervention-effects-across-delivery-modes.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -44,6 +46,7 @@ Pirate Math is a one-to-one mathematics tutoring programme for third-grade stude
 <!-- merged 2026-10-10 from elements/pirate-math-program-element ("Pirate Math one-to-one tutoring program for third-grade calculation and word-problem difficulties"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 - Pirate Math. (2021). Evidence for Learning program summary. https://www.evidenceforlearning.org.au
 - Fuchs, L. S., Powell, S. R., Seethaler, P. M., Cirino, P. T., Fletcher, J. M., Fuchs, D., Hamlett, C. L., & Zumeta, R. O. (2009). Remediating Number Combination and Word Problem Deficits Among Students With Mathematics Difficulties: A Randomized Control Trial. Journal of Educational Psychology, 101(3), 561-576. https://doi.org/10.1037/a0014701
+- Fuchs, L. S., Seethaler, P. M., Fuchs, D., & Espinas, D. (2023). Severe Pandemic Learning Loss and the Promise of Remotely Delivered Intervention in Students With Comorbid Reading and Mathematics Learning Difficulty. Journal of Learning Disabilities, 56(4), 278–294. https://doi.org/10.1177/00222194231170313
 
 # Pirate Math one-to-one tutoring program for third-grade calculation and word-problem difficulties
 

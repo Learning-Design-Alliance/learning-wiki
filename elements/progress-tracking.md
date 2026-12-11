@@ -18,7 +18,7 @@ sources:
 # Progress Tracking
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (5 for, 9 mixed, 1 against) · 12 studies (4 review, 3 causal, 3 theoretical, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 0 of 12 report an effect size · 15 claims rest on one study
+> **Evidence** · 16 claims (6 for, 9 mixed, 1 against) · 13 studies (4 review, 3 causal, 3 theoretical, 2 qualitative, 1 quant-synthesis), `q1`–`q3` · 0 of 13 report an effect size · 16 claims rest on one study
 
 ## Description
 Progress tracking is the element in which learners or instructors monitor advancement through goals, tasks, competencies, or milestones over time. It is useful when visibility into progress supports planning, motivation, and coordination.
@@ -56,6 +56,7 @@ Progress tracking is the element in which learners or instructors monitor advanc
 - [Different dashboard designs produce different learning outcome impacts, as predictive and descriptive dashboards diverge](../claims/lad-design-type-moderates-outcomes.md) [~M]
 - [Comparing LAD users and non-users confounds the dashboard effect with student engagement levels](../claims/lad-user-nonuser-confound-engagement.md) [-W]
 - [Interview data show students valued progress tracking and freedom, while a minority missed grades and found the procedures demanding](../claims/afl-interview-qualitative-responses.md) [+W]
+- [Teachers co-creating reading progress-monitoring tools share needs for perceived usefulness, flexibility, and limited workload](../claims/teachers-shared-needs-progress-monitoring-tools.md) [+W] — attached 2026-12-11 from Francotte E et al. (2023), which proposed "Four co-created tools for monitoring first-graders' reading progress".
 
 ## Examples
 

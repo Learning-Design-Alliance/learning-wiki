@@ -94,3 +94,4 @@ Mann-Whitney U tests comparing process assessment and final examination scores b
 - [Sandwich teaching did not significantly improve final exam scores compared with traditional lecture teaching](sandwich-teaching-no-significant-exam-gain.md) — related
 - [Postassessment theoretical knowledge, clinical skill and total scores were significantly higher in the hybrid BOPPPS group than in the traditional-teaching control group](boppps-gyn-postassessment-scores-higher.md) — related
 - [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](fc-higher-final-exam-score-physiology.md) — related
+- [Online blended flipped case-study teaching achieved significantly higher academic performance than live broadcast teaching, while blended roleplay teaching did not differ significantly](online-blended-case-studies-outperform-live-broadcast-performance.md) — related

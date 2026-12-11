@@ -49,3 +49,4 @@ Quasi-experiment with randomized pretest-posttest control group design; 28 stude
 - [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
 - [Creative problem-solving learning through open-ended experiments improved vocational students' understanding of separation of mixtures more than conventional learning](cps-open-ended-experiment-improved-understanding.md) — related
+- [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related

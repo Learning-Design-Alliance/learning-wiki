@@ -13,7 +13,7 @@ generated:
 # Interest
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 345 claims (249 show a difference, 53 mixed, 43 no difference) · 238 studies (104 causal, 64 associational, 23 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 59 of 238 report an effect size · 338 claims rest on one study
+> **Evidence** · 346 claims (249 show a difference, 54 mixed, 43 no difference) · 239 studies (105 causal, 64 associational, 23 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 60 of 239 report an effect size · 339 claims rest on one study
 
 ## Description
 Interest is a learner's attraction to a topic. Research separates individual interest, a lasting disposition a learner brings, from situational interest, which material or activity sparks in the moment and which can grow into individual interest over time. Interest is measured by self-report, choice and persistence. It predicts attention, depth of processing and course choice, it moderates the effect of materials (seductive details catch interest without helping learning), and it is an outcome of designs that show relevance or give learners choice. It is a narrower case of [motivation](motivation.md).
@@ -390,6 +390,7 @@ Interest is a learner's attraction to a topic. Research separates individual int
 - [Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components](../claims/tgfu-se-better-sport-enjoyment-tgfu.md) [+M] — measured as an outcome of the instruction studied
 - [Students attributed their enjoyment of the reading programme chiefly to interesting storybooks and the freedom to choose books](../claims/storybook-enjoyment-interest-and-choice.md) [+M] — measured as an outcome of the instruction studied
 - [Interview themes indicated PBL produced deeper and more meaningful learning, increased specialty knowledge, and provided more enjoyable and active learning](../claims/pbl-deeper-meaningful-enjoyable-learning-interviews.md) [+M] — measured as an outcome of the instruction studied
+- [Situational interest (SI) factors were mainly influenced by the activity context rather than by II, with exceptions in the PE test sequences](../claims/si-context-over-individual-interest-regressions.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]

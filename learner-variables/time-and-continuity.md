@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 287 claims (182 show a difference, 71 mixed, 34 no difference) · 240 studies (102 causal, 61 associational, 26 review, 20 quant-synthesis, 15 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 45 of 240 report an effect size · 282 claims rest on one study
+> **Evidence** · 288 claims (182 show a difference, 72 mixed, 34 no difference) · 241 studies (103 causal, 61 associational, 26 review, 20 quant-synthesis, 15 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 46 of 241 report an effect size · 283 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -377,6 +377,7 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Longer interruptions impair resumption of a sequential task, lengthening resumption times and raising post-interruption sequence errors](../claims/longer-interruptions-worse-resumption-sequence-errors.md) [+M] — learners who differ on it differ in outcomes
 - [Sequence errors shift from skipping steps in uninterrupted trials to repeating steps after interruptions](../claims/error-type-shift-skip-repeat-interruption.md) [+M] — learners who differ on it differ in outcomes
 - [Giving students extra instructional time in the flipped condition was associated with higher effects (0.38) than comparing flipped and traditional conditions with equal in-class time (0.22)](../claims/flipped-extra-time-confound.md) [~M] — an instructional effect differs with it
+- [Controlling for student attendance, flipped classroom had a significant positive direct effect on achievement (0.163 SDs, p = 0.023), while the indirect effect through attendance was negative](../claims/fc-attendance-mediation-direct-effect-0-163-sd.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

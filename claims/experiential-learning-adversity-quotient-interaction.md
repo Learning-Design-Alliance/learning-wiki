@@ -54,3 +54,4 @@ Two-way ANOVA (2x2 factorial) on the 120-student quasi-experiment; the interacti
 - [There is no interaction between learning approach (SSML vs CL) and school level (high vs middle) on enhancement of MPSA](no-interaction-approach-school-level-mpsa.md) — related
 - [Learning approach and KAM show a significant interaction effect on teachers' mathematical questioning ability, though the article's text is internally inconsistent about it](learning-kam-interaction-questioning-ability.md) — related
 - [Learning strategy and school system interact in their effect on students' Adversity Quotient](strategy-school-system-interaction-aq.md) — related
+- [A six-month service learning programme improved Chinese undergraduates' adversity quotient on all four CO2RE domains relative to a comparison group of non-participants](sl-improves-adversity-quotient-co2re.md) — related

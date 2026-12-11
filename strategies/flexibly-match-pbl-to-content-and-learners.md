@@ -42,6 +42,7 @@ The article recommends that, given diversified teaching modes, teachers "can fle
 - [Apply PBL selectively in Chinese radiology education, balancing its benefits against time and resource costs](pbl-selective-application-chinese-context.md)
 - [Adopt TBL preferentially for theoretical knowledge outcomes in medical education, applied flexibly by context](adopt-tbl-for-theoretical-outcomes-medical-education.md)
 - [Integrate TBL with other teaching methods and modern educational technologies](tbl-integration-with-other-methods.md)
+- [Promote combined online, offline, intracurricular and extracurricular teaching modes rather than fully replacing offline education](promote-combined-online-offline-teaching-modes.md)
 
 ## Examples
 -

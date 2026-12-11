@@ -49,3 +49,4 @@ PEM analysis of MIS and FFMQ subscales for seven participants in the single-case
 - [All table tennis participants improved their adherence to individually defined foci of attention during the MFP intervention](mfp-improves-adherence-to-attentional-foci.md) — related
 - [A six-week MFP programme improved free-throw performance during training in national-level basketball players compared with a waitlist group](mfp-improves-free-throw-performance-basketball.md) — related
 - [MFP improved sport-specific mindfulness skills (awareness, acceptance, refocusing) relative to waitlist, with gains retained six weeks post-intervention](mfp-improves-mis-mindfulness-skills-basketball.md) — related
+- [A 7-week MAIC mindfulness training program raises mindfulness (FFMQ) in male college basketball athletes, with significant between-group, within-group, and time-by-group interaction effects](mindfulness-training-raises-ffmq-mindfulness-college-basketball.md) — related

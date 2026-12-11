@@ -50,6 +50,7 @@ The article recommends that EFL teachers introduce podcasts as listening materia
 
 - [Use podcasts on mobile phones for extensive out-of-class listening practice](podcast-mobile-extensive-listening-strategy.md)
 - [Use WhatsApp-mediated flipped pre-class podcast summarization with in-class collaborative discussion](whatsapp-podcast-flipped-preclass-strategy.md)
+- [Seven literature-based solutions for difficulties in podcast-based listening training](podcast-listening-difficulty-solutions.md)
 
 ## Examples
 -

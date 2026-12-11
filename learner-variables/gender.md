@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 747 claims (399 show a difference, 198 mixed, 150 no difference) · 530 studies (297 associational, 146 causal, 29 review, 21 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 75 of 530 report an effect size · 736 claims rest on one study
+> **Evidence** · 750 claims (399 show a difference, 198 mixed, 153 no difference) · 533 studies (297 associational, 149 causal, 29 review, 21 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 75 of 533 report an effect size · 739 claims rest on one study
 
 ## How to read this page
 
@@ -879,6 +879,9 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [Girls outperformed boys in overall academic achievement in the study sample](../claims/girls-outperformed-boys-overall-achievement.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [No sex differences in the effect of the gamification program on class flow or academic gains](../claims/no-sex-differences-gamification-flow-achievement.md) [-M] — an instructional effect differs by group
 - [Self-perceived digital pedagogy competence differed significantly with the interaction between sex and academic profile](../claims/sex-academic-profile-interaction-digital-pedagogy-utm.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [No significant gender differences in News English learning performance were found in either group at pretest or post-test](../claims/no-gender-difference-in-news-english-performance.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [No significant sex differences in reading competence or emotional intelligence across groups and evaluations](../claims/no-significant-sex-differences-rc-ei.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Post-test Y Balance Test reach distances did not differ significantly between boys and girls, although all descriptive averages favored girls](../claims/no-significant-gender-difference-ybt-girls-descriptively-higher.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

@@ -56,3 +56,4 @@ Statistical discourse analysis combined with content analysis and discourse anal
 - [Computer-based metacognitive scaffolding shows limited evidence of long-term retention or transfer of the scaffolded skills](limited-evidence-long-term-metacognitive-retention.md) — related
 - [The KnowCat computer-supported collaborative learning environment was evaluated for its impact on metacognitive knowledge development](knowcat-collaborative-environment-metacognitive-knowledge.md) — related
 - [The interactive training program did not develop planning, locus of control, or self-confidence, which the authors attribute to prior knowledge and insufficient activities](program-failed-planning-locus-self-confidence.md) — related
+- [Collaborative learning is student-centered while cooperative learning is teacher-centered, though both build on student interaction](collaborative-vs-cooperative-learning-distinction.md) — related

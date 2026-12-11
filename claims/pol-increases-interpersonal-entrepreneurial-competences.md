@@ -45,3 +45,4 @@ Pre-test/post-test analysis of the interpersonal dimension in the same sample: t
 ## Related Claims
 - [POL is followed by significant increases in self-perceived intrapersonal entrepreneurial competences (self-awareness, self-reliance, achievement orientation, proactivity)](pol-increases-intrapersonal-entrepreneurial-competences.md) — related
 - [First-year students' self-perceived development of transversal competences associated with entrepreneurship rose from pre-test to post-test after working with the POL methodology, in one single-group pre-post study with no comparison group](pol-increases-transversal-entrepreneurial-competences.md) — a broader claim this one bears on
+- [First-year engineering students reported self-perceived entrepreneurial mindset skill growth across all three 3C areas after an open-ended socio-technical design challenge](fye-sociotechnical-challenge-em-growth-all-3c.md) — related

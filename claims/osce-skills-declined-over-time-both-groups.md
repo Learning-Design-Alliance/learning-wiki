@@ -50,3 +50,4 @@ Results section on OSCE comparisons notes that despite the intervention group's 
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — a broader claim this one bears on
 - [Neither training modality produced measurable improvement beyond the initial workshop; both groups showed a small comparable decline in modified OSAUS performance](no-improvement-beyond-workshop-both-modalities.md) — related
 - [Self-monitoring accuracy for a complex clinical skill improved over a six-month retention interval](self-monitoring-accuracy-improves-over-six-months.md) — related
+- [Game-based learning showed no significant OSCE 2 to OSCE 3 decline while traditional-group scores declined significantly](game-based-retention-osce2-osce3-no-decline.md) — related

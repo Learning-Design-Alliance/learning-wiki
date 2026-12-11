@@ -57,3 +57,4 @@ The article reports, citing Mnguni et al. (2024b), that zero-order associations 
 - [Contextual and moderating variables (instructor guidance, prior experience, instructor endorsement) show significant but weaker effects on GenAI acceptance than student-centered perceptual factors](contextual-moderators-weaker-than-perceptual-factors.md) — related
 - [Changes in attitude, social norms, and intention were not significantly associated with changes in academic achievement](attitude-norms-intention-change-null-achievement.md) — related
 - [Among the extended TPB's additional measures, only past behaviour correlated significantly with intention; social pressure and modelling did not](social-pressure-modelling-no-intention-correlation.md) — related
+- [Perceived power/control beliefs and behavioral intention are the most central dimensions in the network of integrative-qualitative intentional behavior](network-centrality-control-beliefs-intention.md) — related

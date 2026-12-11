@@ -49,3 +49,4 @@ Self-report motivation was measured with a five-point Likert Learning Behavior E
 - [Students taught with the 5E+AI model reported significantly higher learning interest, self-perceived communication competence, and course satisfaction](5e-ai-model-improved-self-report-questionnaire-dimensions.md) — related
 - [VSE students retained more theoretical knowledge than traditionally taught students, both immediately and two weeks after the course](vse-knowledge-retention-advantage.md) — related
 - [Students taught via CAS-based computer modeling showed increased motivation and higher self-estimated knowledge](cas-modeling-motivation-self-attestation.md) — related
+- [Students taught fractional curettage via online video reported greater confidence in performing the procedure than traditionally taught students](confidence-higher-online-video-fractional-curettage.md) — related

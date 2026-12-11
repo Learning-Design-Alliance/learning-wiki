@@ -54,3 +54,4 @@ Observational comparison of examination grades by attendance profile among the 2
 - [Attendance at online case-based tutorials was higher among students with less prior clinical experience (Groups 1 and 2) than among Group 3 students](online-tutorial-attendance-higher-less-experienced-groups.md) — related
 - [Students were initially hesitant about student-led interactive sessions, with tutorial attendance 5% lower than traditional lecture delivery before engagement rose](initial-student-hesitancy-pbl-sessions.md) — related
 - [Drop-in one-to-one tutorial attendees improved P1X-to-P1Y marks while the class average declined](drop-in-tutorials-improve-p1y-marks.md) — related
+- [Selective tutorial class attendance does not appear to be a main factor driving the observed teacher rank changes](selective-attendance-not-driving-teacher-rank-changes.md) — related

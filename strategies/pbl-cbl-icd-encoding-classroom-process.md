@@ -50,6 +50,7 @@ The article's implementable recipe for each PBL-CBL lesson: before class teacher
 - [Run online PBL by uploading micro clinical cases 3 days before class, having students present via video conferencing, and quizzing after each class](wechat-pbl-case-upload-and-quiz-strategy.md)
 - [Pre-class case distribution plus in-class group reporting within a flipped classroom](pre-class-case-distribution-group-reporting-strategy.md)
 - [Run the MF + CBL course as a two-period sequence: teacher-led CBL discussion first, student micro-film presentations with expert comments second](two-period-cbl-then-micro-film-presentation.md)
+- [Upload more concise pre-class materials and provide presentation tutorial guidance when running the WeChat flipped-TBL blended model](wechat-blended-concise-materials-presentation-guidance.md)
 
 ## Examples
 -

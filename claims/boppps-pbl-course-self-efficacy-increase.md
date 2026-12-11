@@ -64,3 +64,4 @@ Paired-samples t-test on the same 60-nurse single-group pilot, using a locally m
 - [Students' preference for collaborative learning increased significantly after the tool-assisted course, while preference for general learning did not change significantly](collaborative-learning-preference-increased-kbdex-course.md) — related
 - [BOPPPS teaching model improves self-learning ability scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-self-learning-ability-scores.md) — related
 - [Simulation problem-based learning significantly increased health profession undergraduates' team efficacy](spbl-increased-team-efficacy.md) — related
+- [Higher education students' academic self-efficacy scores rose from pre-test to post-test after a collaborative intervention with a professor, in one single-group pre-post study](collaborative-teacher-intervention-raises-academic-self-efficacy.md) — related

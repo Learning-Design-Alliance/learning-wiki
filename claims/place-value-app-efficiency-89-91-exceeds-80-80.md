@@ -53,3 +53,4 @@ Efficiency evaluation under the 80/80 standard using the E1/E2 formula with the 
 - Descriptive gains show the experimental group's attitude change exceeded the control group's, and pretesting had no effect on the intervention — related
 - [Pratomsuksa 1 students learning place value with the developed mobile application scored higher on the post-lesson test than the pre-lesson test](place-value-app-post-higher-than-pre.md) — related
 - [STEM education lesson plans for an undergraduate research course achieved an efficiency of 87.12/74.17, meeting the set 75/75 criteria](stem-lesson-plans-efficiency-87-12-74-17.md) — related
+- [In one single-group pre-post study, the reported E1 and E2 efficiency scores were 88.51 and 86.59, respectively, exceeding the predefined 80/80 efficiency criterion](podcast-repetition-efficiency-exceeds-80-80.md) — related

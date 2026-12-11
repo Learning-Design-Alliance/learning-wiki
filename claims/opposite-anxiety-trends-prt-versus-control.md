@@ -46,3 +46,4 @@ Longitudinal descriptive analysis of CSAI-2 trends in the PRT (n = 14) and contr
 - [PRT produced no significant between-group differences in somatic state anxiety at any time point](prt-no-significant-somatic-anxiety-differences.md) — related
 - [PRT produced no significant between-group differences in cognitive state anxiety at any time point](prt-no-significant-cognitive-anxiety-differences.md) — related
 - [PRT increased precompetition state self-confidence among collegiate track and field athletes at one and two weeks after intervention initiation](prt-increases-precompetition-self-confidence-early-weeks.md) — related
+- [Stressful-constraints training showed a nearly significant protective interaction for precompetitive anxiety, with no significant time effect in the experimental group](stressful-constraints-anxiety-nearly-significant.md) — related

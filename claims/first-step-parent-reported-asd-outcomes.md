@@ -55,3 +55,5 @@ Parent-report outcomes from the covariate-adjusted regression models in the rand
 - [The ASD-risk subsample differed from the non-identified sample on all parent-reported baseline outcomes but on only one teacher-reported measure (SSiS Empathy)](asd-risk-subsample-baseline-differences.md) — related
 - [Parents of children at risk of ASD reported significantly greater reductions in autism symptoms and improved empathy after First Step, with non-significant medium effects on communication and cooperation](first-step-parent-reported-outcomes-asd-risk.md) — possibly the same claim (merge candidate)
 - [Tertiary First Step improves parenting efficacy but not parental distress within the intervention group](tertiary-first-step-parenting-outcomes-mixed.md) — related
+- [Only parent-rated empathy showed a significant between-group improvement after OUT to IN, with a small effect size](out-to-in-parent-rated-empathy-small-effect.md) — related
+- [Preschool-teacher-rated empathy, cooperation and sociability improved significantly more in the OUT to IN group than in controls, with small to large effect sizes](out-to-in-teacher-rated-relationship-skills-improve.md) — related

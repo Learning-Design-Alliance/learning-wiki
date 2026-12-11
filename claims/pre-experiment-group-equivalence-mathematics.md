@@ -49,3 +49,4 @@ Pre-experiment comparison of the two groups (105 each) using final marks from th
 - [Students successful in fine art (previous-year mark of 5) who received art-integrated mathematics instruction outperformed equally successful fine art students taught traditionally on all four tests](fine-art-successful-students-benefit-most.md) — related
 - The experimental and control groups did not differ significantly on the pre test — related
 - Experimental and control groups were statistically equivalent in mathematics self-efficacy perceptions before the intervention — related
+- [Easy- and medium-level marking of the same mathematics tasks did not significantly change students’ self-efficacy](no-effect-easy-medium-marking-math-self-efficacy.md) — related

@@ -50,3 +50,4 @@ A 25-question questionnaire across five domains (satisfaction, efficiency, learn
 - [Teachers rate LearnLens positively across usability, relevance, and accuracy, with all nine Likert items averaging at least 4.1/5](learnlens-teacher-satisfaction-4-1-of-5.md) — related
 - [Subjects reported high satisfaction with the computer-based mapping training](high-satisfaction-concept-map-training.md) — related
 - [Students in the CBL multimodal imaging group reported higher learning interest, study ability, clinical thinking and case analysis ability than traditional-group students](cbl-multimodal-higher-subjective-evaluations.md) — related
+- [Students positively perceived MDSL on acceptance, effectiveness, and comparison with TDSL, with mean Likert scores above 4](mdsl-positive-student-perceptions.md) — related

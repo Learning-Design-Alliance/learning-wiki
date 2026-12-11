@@ -57,3 +57,4 @@ Non-inferiority parallel group randomized controlled trial with 289 first-year m
 - [Traditional-practice students more often observed respiratory frequency correctly on the practical test than VR students](tp-better-respiratory-frequency-reporting.md) — related
 - [Fourth-year nursing students who received VR COVID-19 simulation education reported significantly higher learning satisfaction than lecture-educated controls](vr-covid19-simulation-higher-learning-satisfaction.md) — related
 - [Group self-practice of the ABCDE approach in a multiplayer, immersive, interactive VR application was non-inferior to practice with physical equipment on correct-order documentation](vr-group-abcde-practice-noninferior-physical.md) — related
+- [Self-practicing ISBAR in desktop VR produced a superior learning outcome on sorting patient information compared with traditional paper-based simulation](desktop-vr-isbar-superior-sorting-outcome.md) — related

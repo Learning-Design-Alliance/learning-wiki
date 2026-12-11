@@ -77,3 +77,4 @@ Randomized educational trial (permuted block randomization, CONSORT) with 120 me
 - [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — related
 - [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](fc-higher-final-exam-score-physiology.md) — possibly the same claim (merge candidate)
 - [A flipped cohort with repeated review outperformed a lecture cohort without review in retrospective comparison](flipped-cohort-review-outperformed-lecture-cohort.md) — related
+- [Online blended flipped case-study teaching achieved significantly higher academic performance than live broadcast teaching, while blended roleplay teaching did not differ significantly](online-blended-case-studies-outperform-live-broadcast-performance.md) — related

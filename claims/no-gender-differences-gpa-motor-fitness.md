@@ -55,3 +55,4 @@ Null-result t-test comparisons between boys (N = 51) and girls (N = 79) reported
 - [Sex was the second most important RFR predictor for Slovak language, and girls showed higher Slovak-language performance than boys](sex-second-predictor-slovak-girls-advantage.md) — reports the opposite
 - [Baseline scores, older age, and male gender predicted post-intervention motor competence](baseline-age-gender-predict-post-motor-competence.md) — reports the opposite
 - [Boys and girls in both groups developed fitness similarly, showing no significant gender differences in pre-to-post developmental slopes on any component](tgfu-fitness-gender-similar-slopes.md) — related
+- [No significant between-group differences emerged after intervention in the 20 m shuttle run test or the sit-and-reach test](no-between-group-differences-20m-shuttle-sit-reach.md) — related

@@ -62,3 +62,4 @@ The brief's summary of its comparison of spring 2021 MAP Growth achievement for 
 - [Average fall 2021 reading scores in Grades 3–8 were .09–.18 SD lower than same-grade peers' fall 2019 scores](covid-reading-decline-009-018-sd-grades-3-8.md) — related
 - [Students showed lower math growth in fall 2020 across grades 3-8 relative to peers in the previous, more typical year](fall-2020-lower-math-growth-grades-3-8.md) — related
 - [Odds of a first-class STEM degree rose from 2015/16 and peaked in 2020/21 during COVID-19, while mean Tariff scores declined, suggesting possible grade inflation](first-class-odds-rose-peak-2020-21-grade-inflation.md) — related
+- [Mathematics declines were larger than reading declines in this subgroup, reaching −0.48 to −0.77 SDs below pre-pandemic performance by fall 2021](pandemic-math-loss-larger-than-reading-comorbid.md) — a narrower finding that bears on this claim

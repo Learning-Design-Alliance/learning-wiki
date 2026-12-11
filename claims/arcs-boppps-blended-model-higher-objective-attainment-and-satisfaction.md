@@ -56,3 +56,4 @@ A multi-dimensional evaluation system assessed three-dimensional teaching object
 - [Nurses report very high satisfaction with the BOPPPS-plus-simulation training course, with objectives and assessment criteria rated lowest](high-satisfaction-boppps-simulation-training.md) — related
 - [Blended GC-plus-traditional teaching produced non-inferior learning satisfaction and academic achievement compared with traditional teaching, with no significant between-group differences in progress](blended-gc-non-inferior-outcomes.md) — related
 - [Student satisfaction with teaching effectiveness is 89% in BOPPPS groups](boppps-89-percent-teaching-satisfaction.md) — related
+- [Students in the blended teaching group reported higher overall teaching satisfaction than the traditional teaching group](wechat-tbl-flipped-teaching-satisfaction.md) — related

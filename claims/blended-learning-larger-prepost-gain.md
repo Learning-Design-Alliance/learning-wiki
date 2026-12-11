@@ -49,3 +49,4 @@ Paired-samples t-tests (df = 34 per group) on overall writing scores: control pr
 - [Both groups improved significantly from pre- to post-test, with a larger within-group gain in the flipped classroom group (d = 1.87 vs. d = 0.86)](within-group-gains-larger-flipped-group.md) — related
 - [Both groups improved stoma care knowledge after training, with larger gains in the experimental group](within-group-knowledge-gains-both-groups.md) — related
 - [Within the experimental group, organization, vocabulary, and language-use scores rose significantly from pre-test to post-test, while content and mechanics scores did not significantly change](blended-writing-components-improved-except-mechanics.md) — related
+- [Both the blended learning and traditional groups improved significantly from pre-test to post-test, with a substantially larger effect size for the blended learning group](significant-prepost-gains-both-groups-larger-blended.md) — related

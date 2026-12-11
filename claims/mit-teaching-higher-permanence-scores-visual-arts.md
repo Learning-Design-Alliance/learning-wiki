@@ -59,3 +59,4 @@ Delayed posttest: the same success test was reapplied three weeks after instruct
 - Simulation-based teaching produced significantly higher retention scores in DNA replication than conventional lecture teaching — related
 - [Undergraduates using an exploratory wave simulation outperformed a traditional-laboratory control group on retention of the medium-speed relationship eleven weeks later](exploratory-simulation-retention-outperforms-traditional-lab.md) — related
 - [Jigsaw cooperative learning produces greater knowledge retention than lecture-based teaching in delayed testing](jigsaw-greater-retention-vietnam-mae.md) — related
+- [Simulation Group students retained knowledge significantly better than Lecture Group students on a delayed retention test three weeks after the intervention](simulation-better-delayed-retention.md) — related

@@ -49,6 +49,7 @@ The article recommends that civic education lecturers "consider the use of confl
 ## Related Strategies
 
 - [Teach conflict resolution experientially over an extended period with opportunities to practice skills](extended-experiential-conflict-training-strategy.md)
+- [Administer programs that strengthen school coexistence and social skills and teach conflict resolution through dialogue](administer-coexistence-social-skills-strengthening-programs.md)
 
 ## Examples
 -

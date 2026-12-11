@@ -54,3 +54,4 @@ Quasi-experimental pretest–posttest design with non-equivalent control groups 
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — related
 - [Students taught with the task-based robotics methodology formed cross-professional competences at a statistically higher level than students taught traditionally](robotics-task-approach-experiment.md) — related
 - [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — related
+- [The graphic-organizer treatment group improved significantly from pretest to posttest while the traditional-method control group did not](go-treatment-significant-prepost-gain-fractions.md) — related

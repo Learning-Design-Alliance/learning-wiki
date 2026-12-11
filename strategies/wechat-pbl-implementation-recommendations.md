@@ -58,6 +58,7 @@ The authors' recommendations for implementing WeChat-based PBL, drawn from their
 - [Implementation recipe for a graduate PBL course: administration support, facilitator buy-in, group continuity, curricular coordination, and recognized effort](pbl-graduate-course-implementation-strategy.md)
 - [Refine hybrid BOPPPS structures by stressing course interconnections, clearer online instructions, and students-led summary while reducing self-learning burden](hboppps-refinement-strategy.md)
 - [Allocate at least double the session time and favor oral questions and peer instruction](double-time-oral-questions-peer-instruction.md)
+- [Promote PBL in small classes with a shift from passive learner to learning master and reasonable allocation of teaching resources](pbl-small-class-implementation-strategy.md)
 
 ## Examples
 -

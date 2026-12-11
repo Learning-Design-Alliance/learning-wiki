@@ -54,3 +54,4 @@ Primary effect test from the two-way ANOVA for mixed measures comparing the conc
 - [Cartoon-supported problem-based learning improves fourth-grade students' perceptions of their problem-solving skills](cartoon-pbl-improves-problem-solving-perceptions.md) — related
 - [Cooperative learning, with or without concept maps, produced significantly greater critical and creative thinking gains than lecturing over one semester in higher education](cl-greater-cct-gains-than-lecture.md) — related
 - [A training program based on mathematical problem-solving strategies produced significantly higher overall critical thinking post-test scores among seventh-grade male students](anova-confirms-posttest-difference.md) — related
+- [Implementing controversial religious issues in learning improves students' critical thinking skills in higher education](controversial-religious-issues-improve-critical-thinking.md) — related

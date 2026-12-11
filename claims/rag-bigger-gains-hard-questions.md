@@ -49,3 +49,4 @@ Question-difficulty analysis of RAG with slide text on SciEx (question-level sco
 - [Active-learning flipped instruction improved correct answers at all three Bloom difficulty levels, with the largest gains on medium and difficult questions](active-learning-gains-across-bloom-difficulty-levels.md) — related
 - [Success rates decrease monotonically from easy to medium to hard difficulty levels across all models](monotonic-difficulty-decline-turtleai.md) — related
 - [RAG with slide text improves exam-question performance across all tested LLMs, with the smallest model showing the least improvement](rag-slide-text-improves-all-llm-performance.md) — related
+- [The exam-score advantage of the blended model appeared on medium and difficult questions but not on easy questions](wechat-tbl-flipped-exam-difficulty-levels.md) — related

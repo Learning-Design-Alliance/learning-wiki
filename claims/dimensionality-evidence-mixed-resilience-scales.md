@@ -82,3 +82,4 @@ Exploratory Welch tests comparing reported global fit indices by dimensionality 
 - [MIRT fit statistics alone do not clearly identify the optimal number of FCI factors, with different criteria suggesting between 3 and 9 factors](fci-factor-number-criteria-conflict.md) — related
 - [Quality of self-explanations is a multidimensional construct rather than a unidimensional one](self-explanation-quality-multidimensional.md) — related
 - [Existing belonging instruments lack a gold standard and focus on social belonging and state-like snapshots](belonging-measurement-no-gold-standard.md) — related
+- [Cognitive dispositions of adaptive intervention competence for teaching simulations and mathematical modelling with digital tools are described better by a two-dimensional than a one-dimensional Rasch model.](two-dimensional-rasch-model-adaptive-intervention-competence.md) — related

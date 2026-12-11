@@ -49,3 +49,4 @@ Results-section mixed ANOVA of the primary standing long jump outcome in the qua
 - [The PLUS intervention showed no significant effects on musculoskeletal fitness (standing long jump and grip strength)](plus-no-musculoskeletal-fitness-effect.md) — related
 - [The multisport group had significantly larger gains in sit-ups, bent-arm hang, and 4 × 10 m shuttle run performance than the control group](muscular-endurance-agility-larger-gains-msg.md) — related
 - [The innovative course produced significantly larger motor skill gains than traditional teaching on balance beam, 10-m turnback run, and standing long jump](cl-innovative-course-superior-motor-change.md) — related
+- [In a TPSR-SEM hybridization quasi-experiment, control-group students improved significantly in standing long jump and speed-agility while the experimental group did not, and large baseline between-group differences diminished by post-test](hybridized-tpsr-sem-control-group-fitness-gains.md) — related

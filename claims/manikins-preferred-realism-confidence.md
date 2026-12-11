@@ -58,3 +58,4 @@ Descriptive survey results from the 229-student comparison section: 79.9% (n=183
 - [Stakeholders desire open-skills simulators with high fidelity, haptic feedback, realistic tissue behaviour and complex inbuilt scenarios](desired-open-skills-simulator-features-fidelity-haptics.md) — related
 - [The authors conclude that clinical simulation helps nursing students increase their confidence and satisfaction for facing real clinical scenarios](simulation-increases-confidence-satisfaction-authors-conclusion.md) — related
 - [High-quality manikins and bespoke surgical models engaged all disciplines, including surgeons, in in situ simulations](high-fidelity-models-engage-all-disciplines.md) — related
+- [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related

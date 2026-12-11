@@ -47,3 +47,4 @@ Between-subjects effect for Condition in the repeated-measures MANOVA, F(2, 234)
 ## Related Claims
 - [Lecture only, lecture plus seeing peer BSDS responses, and lecture plus the BSDS activity were equally effective at shifting student attitudes](three-teaching-methods-equally-effective.md) — reports the opposite
 - [Students' BSDS attitudes toward marginalized target groups become more positive from pretest to posttest and remain stable at a delayed posttest](bsd-scores-improve-and-stable-over-time.md) — related
+- [Students held positive opinions of the online peer feedback system, with condition differences only in perceived learning outcomes](student-opinions-online-peer-feedback-conditions.md) — related

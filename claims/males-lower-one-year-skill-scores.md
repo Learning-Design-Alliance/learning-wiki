@@ -68,3 +68,4 @@ Random intercept linear mixed effects model (adjusting for within-facility depen
 - [Male residents reported larger hands-on skill self-efficacy gains than female residents across all three stations](gender-difference-se-gains-hands-on-stations.md) — related
 - [Male residents reported larger self-efficacy gains than female residents for professionalism and general knowledge](gender-difference-se-gains-knowledge-assessment.md) — related
 - [Deterioration of neonatal resuscitation knowledge and skills was not associated with health workers' background characteristics after adjustment](resuscitation-decay-not-linked-to-worker-characteristics.md) — related
+- [Male students scored significantly lower than female students on assignment scores](male-students-lower-assignment-scores.md) — related

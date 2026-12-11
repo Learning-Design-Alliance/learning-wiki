@@ -13,7 +13,7 @@ generated:
 # Academic Self-Concept
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 254 claims (172 show a difference, 57 mixed, 25 no difference) · 132 studies (67 associational, 38 causal, 13 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 34 of 132 report an effect size · 251 claims rest on one study
+> **Evidence** · 255 claims (173 show a difference, 57 mixed, 25 no difference) · 133 studies (67 associational, 39 causal, 13 review, 7 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 35 of 133 report an effect size · 252 claims rest on one study
 
 ## Description
 Academic self-concept is a learner's self-perception of ability in a domain ("I am good at maths"). It is domain-specific: mathematics self-concept and verbal self-concept are only weakly related, because learners compare their own subjects with one another as well as with other learners (the internal/external frame of reference model). It is formed partly by comparison with classmates, so the same learner may report a lower self-concept in a high-achieving class (the big-fish-little-pond effect). Self-concept and achievement affect each other over time. It is related to but distinct from [self-efficacy](self-efficacy.md), which is confidence about succeeding at specific tasks.
@@ -292,6 +292,7 @@ Academic self-concept is a learner's self-perception of ability in a domain ("I 
 - [The programme produced no significant experimental-group changes in the academic, emotional, or physical self-concept dimensions](../claims/programme-no-academic-emotional-physical-selfconcept-change.md) [-M] — measured as an outcome of the instruction studied
 - [Treatment and academic self-concept interacted significantly in influencing chemistry achievement when taught with and without cultural resources](../claims/treatment-self-concept-interaction-achievement.md) [~M] — an instructional effect differs with it
 - [Most flipped-classroom students perceived improved knowledge acquisition and learning abilities after the physiology course](../claims/fc-student-perceived-gains-physiology.md) [+W] — measured as an outcome of the instruction studied
+- [A 10-week integrated active lessons programme based on playful maths games improved self-concept in preschool children compared with a control group, in both boys and girls](../claims/playful-maths-games-self-concept-improvement.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

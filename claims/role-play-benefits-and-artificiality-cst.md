@@ -86,3 +86,4 @@ The review's narrative synthesis of role play studies with medical and nursing s
 - [Providing constructive feedback and role-playing opportunities is reported to have a significant and positive impact on students' confidence and self-esteem](feedback-role-playing-confidence-self-esteem.md) — related
 - [Students perceive video cases as more realistic and more informative about non-verbal communication, context and empathy than paper reports](video-case-perceived-nonverbal-context-advantages.md) — related
 - [Students rate role plays with standardised patients as more realistic, more motivating and more beneficial than role plays with peers](sp-role-play-rated-more-realistic-motivating.md) — related
+- [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related

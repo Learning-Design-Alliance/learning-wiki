@@ -48,3 +48,4 @@ Between-subjects MANOVA on 21-item four-point Likert motivation questionnaires i
 - [The multivariate group effect of EBMA on the combined reading achievement and motivation outcomes was statistically significant](ebma-omnibus-manova-significant.md) — a broader claim this one bears on
 - [Eighth-grade EFL students taught reading with an Englishgame-based mobile application achieved higher reading post-test scores than students taught conventionally](ebma-improves-reading-achievement-jhs.md) — related
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
+- [One-way ANOVA showed the motivation decrease differed significantly between the teaching-presence and control groups (F = 61.500, sig. .000)](omnibus-anova-tp-motivation-decrease-groups.md) — related

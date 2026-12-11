@@ -56,3 +56,4 @@ Independent samples t-tests on post-test scores of a true-experimental pretest-p
 - [Case-study-based teaching in 6th-grade social studies produces higher post-test environmental attitudes than existing-curriculum teaching](case-study-teaching-higher-environmental-attitudes.md) — related
 - Web-assisted instruction with emotional intelligence content produced higher post-test academic achievement, environmental attitudes and emotional intelligence than traditional lecture in 8th-grade energy-saving instruction — related
 - [Outdoor learning furthers deeper learning and demonstrates the practicality of taught skills, per the Rickinson et al. review](outdoor-classroom-deeper-learning.md) — a broader claim this one bears on
+- [Environmental attitude N-gain after Ethno-STEM learning does not differ significantly between any pair of achievement groups, and all groups' N-gain is low](ethno-stem-environmental-attitude-n-gain-group-null.md) — related

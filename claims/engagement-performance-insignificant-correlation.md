@@ -48,3 +48,4 @@ Correlational analysis in the quantitative results of the case study, with ten s
 - [Post-game competence, effort, and deep-learning strategy use correlate significantly with pre-game measures, but interest does not](pre-post-motivation-correlations-stability.md) — related
 - [No significant correlations between contextual emotion differences and overall game score after Holm-Bonferroni correction](no-significant-emotion-game-score-correlations.md) — related
 - [Tutor interaction parameters show mixed or statistically insignificant correlations with performance, and small cohesive groups with limited tutor role tended to perform better](tutor-interaction-parameters-mixed-correlation.md) — related
+- [Completing all 15 game missions was positively correlated with higher day-7 post-test scores](mission-completion-correlated-day7-score.md) — related

@@ -185,6 +185,7 @@ Fewer disruptions, more engaged time, learning gains, lasting self-control and f
 - [CW-FIT: a class-wide group-contingency classroom management program with team points, skill lessons, praise, and rewards](../products/cw-fit.md)
 - [Repairing Harm](../strategies/repairing_harm.md) — a restorative practice built specifically around logical, repair-oriented consequences rather than punishment
 - [Teacher Effectiveness Training / Conflict Resolution](../strategies/teacher-effectiveness-training-conflict-resolution.md) — for misbehavior persistent enough that a single consequence doesn't resolve it, this strategy's negotiation step picks up where natural/logical consequences leave off
+- [Combine classroom management training with cognitive prompts to activate knowledge during teaching](../strategies/cm-training-cognitive-prompting-activation.md)
 
 ## Key Sources
 - Ginott, H. G. (1972). *Teacher and child: A book for parents and teachers*. Macmillan.

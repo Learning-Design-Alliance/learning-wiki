@@ -51,6 +51,7 @@ The article's implementable recipe: select short, engaging video clips (10–15 
 - [Deliver video-based listening exercises through a structured online platform with limited replay attempts](moodle-video-listening-exercises.md)
 - [Audio + Structured Activity](audio-structured-activity.md)
 - [Use micro-modules pairing short audio lessons with reflection texts and interactive quizzes for adult ELL mobile learning](cell-ed-micro-module-recipe.md)
+- [Seven literature-based solutions for difficulties in podcast-based listening training](podcast-listening-difficulty-solutions.md)
 
 ## Examples
 -

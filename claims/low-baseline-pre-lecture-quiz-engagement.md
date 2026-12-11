@@ -52,3 +52,4 @@ Observational analysis of Moodle activity logs for the level 1 statistics course
 - [Viewing of the personalized AI videos declined sharply across the quarter, with views of the first week-9 video set suggesting fewer than 10% of the course population was watching voluntarily by the end of the course](video-views-declined-across-quarter.md) — related
 - [Module usage declined over the semester, and the four modules without review quizzes had markedly low usage](module-usage-decline-no-quiz-modules.md) — related
 - [Quiz grades stayed similar after gamification, suggesting students engaged meaningfully rather than gaming the leaderboard](meaningful-engagement-quiz-grades-similar.md) — related
+- [Attendance declined over the semester in both groups, and the decline was steeper for flipped-classroom treatment students](fc-treatment-steeper-attendance-decline.md) — related

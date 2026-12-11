@@ -76,3 +76,4 @@ Independent-samples t-test on post-test scores of the male and female Telegram e
 - [Blended learning outcomes did not differ by gender among Thai EFL students](blended-learning-outcomes-no-gender-difference.md) — related
 - [Female EFL learners outperform male peers in vocabulary learning, with a significant gender effect (F(1,168)=28.40, partial η²=.145)](female-learners-outperform-males-vocabulary-gain.md) — reports the opposite
 - [In the e-textbook control group, neither gender showed a significant pre-to-post improvement and post-test scores did not differ by gender](etextbook-gender-differences-non-significant.md) — related
+- [No statistically significant gender main effect on EFL reading comprehension post-test scores in the Libyan blended learning study](no-gender-main-effect-reading-posttest-libya.md) — related

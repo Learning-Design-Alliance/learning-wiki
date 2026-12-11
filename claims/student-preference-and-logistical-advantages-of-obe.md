@@ -62,3 +62,4 @@ Discussion-section assertion of the review, attributed to prior literature (Stow
 - [Preparing for a hybrid take-home/in-class exam increased self-reported mastery of physics more than preparing for a traditional exam (pMW = 0.031)](hybrid-exam-preparation-mastery.md) — related
 - [The hybrid exam did not induce significantly more preparation stress than traditional testing (pMW = 0.492)](hybrid-exam-preparation-stress-null.md) — a narrower finding that bears on this claim
 - [Open-book assessment was reported by most participants as less stressful than closed-book assessment](open-book-assessment-less-stressful.md) — related
+- [Test anxiety did not differ significantly between in-person closed-book exams and online open-book exams in the 2021 dental cohort](cbe-obe-no-anxiety-difference-dental.md) — related

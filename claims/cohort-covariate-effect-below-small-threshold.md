@@ -53,3 +53,4 @@ Three-level random-intercept regression models (lme4 in R) compared R2 with and 
 - [Cohort effects on activity emotions are minimal across fourteen years, with cohort accounting for only 0.2% to 1.2% of variance in mean emotion scores](cohort-effects-minimal-activity-emotions.md) — related
 - [No statistically significant difference in total scores was found among the seven cohorts, with cohort membership explaining less than 1% of variance in scores.](pbl-bridge-course-no-cohort-differences.md) — related
 - [Effect sizes for all activity predictors were about 30% or less of Cohen's threshold for a small effect](effect-sizes-below-small-threshold.md) — related
+- [Writing quality showed the strongest within-school clustering, and its full model explained just over 20% of outcome variance](mlm-clustering-and-variance-writing-outcomes.md) — related

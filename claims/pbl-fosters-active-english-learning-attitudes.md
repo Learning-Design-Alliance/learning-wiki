@@ -70,3 +70,4 @@ Subscale t tests from Table 5: MI (t = 2.299, p = .025), DLE (t = 2.335, p = .02
 - [The review finds flipped learning, PBL, gamification, and collaborative learning adapted to digital environments produced positive effects on motivation, participation, and transversal competences](flipped-pbl-gamification-collaborative-digital-effects.md) — a broader claim this one bears on
 - [ICM students reported higher active participation and motivation, but frontal-teaching students scored higher on deepening content outside class](icm-active-participation-mixed-outside-class.md) — related
 - [Medical students' attitudes toward PBL do not differ significantly by platform, except the group-work subscale where f2f scores are significantly higher](e-pbl-attitudes-group-work-f2f-higher.md) — related
+- [Most students reported increased reading comprehension and motivation after using Lëttëra](lettera-satisfaction-motivation-perceptions.md) — related

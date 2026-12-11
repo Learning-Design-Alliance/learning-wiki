@@ -52,3 +52,4 @@ HLM analysis of z-scored, GPA-controlled exam scores from the three retake class
 - [The zero gender gap in retake classes is not explained by women being more likely to take retakes: men and women retook exams at similar rates](retake-uptake-no-gender-difference.md) — related
 - [Optional exam retakes significantly improved student exam scores in all three courses](retakes-improve-scores.md) — related
 - [Controlling for incoming GPA does not significantly change the gender gap in either retake or non-retake classes](gpa-control-does-not-explain-gender-gap.md) — related
+- [Fall-semester GPA positively and significantly predicts macroeconomics exam performance, while taking the microeconomics retake exam reduces the likelihood of passing](fall-gpa-predicts-macro-exam-retake-reduces-pass.md) — related

@@ -1,0 +1,54 @@
+---
+type: claim
+title: A 7-week MAIC mindfulness training program did not significantly reduce sport competition anxiety (SCAT) in male college basketball athletes
+description: A 7-week MAIC mindfulness training program did not significantly reduce sport competition anxiety (SCAT) in male college basketball athletes
+id: mindfulness-training-no-scat-anxiety-reduction-college-basketball
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2023
+sources:
+  - id: yan-wang-2023
+    resource: "https://doi.org/10.3390/ijerph20032339"
+    title: "Yan Wang, Si-Man Lei, Chi-Chong Wu (2023). The Effect of Mindfulness Intervention on the Psychological Skills and Shooting Performances in Male Collegiate Basketball Athletes in Macau: A Quasi-Experimental Study. Int. J. Environ. Res. Public Health 20, 2339. https://doi.org/10.3390/ijerph20032339"
+    author: Yan Wang, Si-Man Lei, Chi-Chong Wu
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# A 7-week MAIC mindfulness training program did not significantly reduce sport competition anxiety (SCAT) in male college basketball athletes
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` The mindfulness intervention did not significantly relieve sport competition anxiety compared with the control condition; equivalence was not tested. [→ Yan Wang 2023](#yan-wang-2023)
+
+## Evidence
+
+### Yan Wang 2023
+
+Yan Wang, Si-Man Lei, Chi-Chong Wu (2023). The Effect of Mindfulness Intervention on the Psychological Skills and Shooting Performances in Male Collegiate Basketball Athletes in Macau: A Quasi-Experimental Study. Int. J. Environ. Res. Public Health 20, 2339. https://doi.org/10.3390/ijerph20032339
+
+`q2 · i?` · `causal · r1`
+
+Post-test comparison of SCAT competitive trait anxiety between the intervention and control groups showed no significant difference, and the article prints no effect size for this contrast; the authors attribute the null to a "floor effect".
+
+> "Unexpectedly, the present study did not provide evidence that mindfulness intervention significantly relieved the sport performance anxiety level among collegiate basketball athletes."
+
+## Discussion
+
+
+## Related Claims
+- [A 7-week MAIC mindfulness training program improves free-throw shooting performance in male college basketball athletes](mindfulness-training-improves-free-throw-shooting-college-basketball.md) — related
+- [A 7-week MAIC mindfulness training program improves three-point shooting performance in male college basketball athletes](mindfulness-training-improves-three-point-shooting-college-basketball.md) — related
+- [A 7-week MAIC mindfulness training program did not significantly improve mid-range shot performance in male college basketball athletes](mindfulness-training-no-mid-range-shot-improvement-college-basketball.md) — related
+- [A 7-week MAIC mindfulness training program raises mindfulness (FFMQ) in male college basketball athletes, with significant between-group, within-group, and time-by-group interaction effects](mindfulness-training-raises-ffmq-mindfulness-college-basketball.md) — related
+- [A 7-week MAIC mindfulness training program raises attention (MAAS) in male college basketball athletes](mindfulness-training-raises-attention-college-basketball.md) — related
+- [A 7-week MAIC mindfulness training program improves acceptance (lower AAQ-II psychological inflexibility) in male college basketball athletes](mindfulness-training-raises-acceptance-college-basketball.md) — related
+- [A six-week PST program produced no significant reduction in youth basketball players' anxiety levels](pst-no-anxiety-effect-youth-basketball.md) — related

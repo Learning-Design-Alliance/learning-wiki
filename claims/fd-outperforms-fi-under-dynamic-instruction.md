@@ -52,3 +52,4 @@ Tukey HSD comparisons among the four subgroups of the randomized controlled stud
 - Vocabulary instruction type and cognitive style interacted in ESP reading comprehension, with FI students highest overall — related
 - [Field independent students outperform field dependent students on trigonometry concept understanding in both conditions](fi-outperform-fd-trigonometry-understanding.md) — related
 - [No interaction between collaborative TPS/m-Learning instruction and cognitive style on trigonometry concept understanding](no-interaction-tps-mlearning-cognitive-style.md) — related
+- [Among learners receiving dynamic assessment, field-dependent learners significantly outperformed field-independent learners on the speaking posttest](fd-outperformed-fi-under-dynamic-assessment.md) — possibly the same claim (merge candidate)

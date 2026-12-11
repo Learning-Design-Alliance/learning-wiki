@@ -52,3 +52,4 @@ Quasi-experimental non-equivalent control group study with 23 experimental and 2
 - Web-assisted conceptual change texts reduced 8th graders' conceptual errors in water chemistry more than classic conceptual change texts (65% vs. 14% error reduction) — related
 - 8th and 9th graders held multiple persistent conceptual errors about water chemistry despite prior instruction — related
 - Web-assisted conceptual change texts produced significantly higher three-stage post-test scores than classic conceptual change texts (U = 103, p = 0.038) — related
+- [The post-test advantage of the SLI-SRL group over the control group in conceptual understanding remained significant after controlling for pre-test scores.](sli-srl-ancova-posttest-advantage.md) — related

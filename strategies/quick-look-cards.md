@@ -58,8 +58,10 @@ Quick Look Cards function as performance support: they offload routine or easily
 5. Fade availability as learners gain fluency — move cards from the desk to a drawer, or from always-visible to on-demand — so steps become automatized rather than permanently externally supported.
 
 ## Related Strategies
+
 - [Advance Organizers](../elements/advance-organizers.md) — both provide structured support before/during learning, but organizers prepare for instruction while Quick Look Cards support performance at the moment of need
 - [Hint Systems](../elements/hints.md) — digital, on-demand variant of the same just-in-time support function
+- [Provide on-demand micro-videos that students consult while performing clinical tasks](on-demand-microvideo-consultation-during-tasks.md)
 
 ## Examples
 - **Writing process cards in elementary classrooms** — laminated cards at each desk listing the steps of the writing cycle (plan → draft → revise → edit) with one revision prompt per card, letting students self-check without teacher intervention.

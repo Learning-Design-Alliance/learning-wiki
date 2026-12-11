@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 514 claims (324 show a difference, 134 mixed, 56 no difference) · 370 studies (144 associational, 117 causal, 47 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 97 of 370 report an effect size · 501 claims rest on one study
+> **Evidence** · 515 claims (325 show a difference, 134 mixed, 56 no difference) · 371 studies (144 associational, 118 causal, 47 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 97 of 371 report an effect size · 502 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -590,6 +590,7 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [Reading motivation plays a significant role in reading literacy, with intrinsic motivation positively and extrinsic motivation negatively related to later reading literacy](../claims/reading-motivation-role-in-reading-literacy.md) [+M] — learners who differ on it differ in outcomes
 - [Self-reflection lowers fear of negative evaluation for growth-mindset learners but raises it for fixed-mindset learners (Study 1)](../claims/self-reflection-mindset-fear-negative-evaluation-interaction.md) [~M] — an instructional effect differs with it
 - [Student and trainee teachers with high teaching self-efficacy report more perceived self-efficacy in and more positive attitudes toward inclusive education than those with low teaching self-efficacy](../claims/teaching-self-efficacy-main-effect-inclusive-attitudes.md) [+M] — learners who differ on it differ in outcomes
+- [In one single-group pre-post study with no comparison group, left-behind children's self-rated academic self-efficacy, self-esteem, and general self-efficacy scores rose significantly from pre-test to post-test after the Latino Dance intervention](../claims/cl-latino-dance-increases-lbc-self-efficacy.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

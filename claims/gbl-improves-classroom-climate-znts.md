@@ -1,0 +1,69 @@
+---
+type: claim
+title: "A 12-session game-based learning program improves secondary students' perception of classroom climate in socially deprived communities, with post-test differences favoring both experimental groups over the control group"
+description: "A 12-session game-based learning program improves secondary students' perception of classroom climate in socially deprived communities, with post-test differences favoring both experimental groups over the control group"
+id: gbl-improves-classroom-climate-znts
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2023
+sources:
+  - id: rodríguez-ferrer-jm-2023
+    resource: "https://doi.org/10.3389/fpsyg.2023.1163441"
+    title: "Rodríguez-Ferrer JM, Manzano-León A, Fernández-Jiménez C, Luque de la Rosa A, Fernández-Campoy JM and Aguilar-Parra JM (2023). Shall we play together? Game-based learning for engagement and classroom climate in Spanish socially deprived communities. Front. Psychol. 14:11634441. https://doi.org/10.3389/fpsyg.2023.1163441"
+    author: Rodríguez-Ferrer JM, Manzano-León A, Fernández-Jiménez C, Luque de la Rosa A, Fernández-Campoy JM and Aguilar-Parra JM
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+  - id: rodríguez-ferrer-jm-2023-2
+    resource: "https://doi.org/10.3389/fpsyg.2023.1163441"
+    title: "Rodríguez-Ferrer JM, Manzano-León A, Fernández-Jiménez C, Luque de la Rosa A, Fernández-Campoy JM and Aguilar-Parra JM (2023). Shall we play together? Game-based learning for engagement and classroom climate in Spanish socially deprived communities. Front. Psychol. 14:11634441. https://doi.org/10.3389/fpsyg.2023.1163441"
+    author: Rodríguez-Ferrer JM, Manzano-León A, Fernández-Jiménez C, Luque de la Rosa A, Fernández-Campoy JM and Aguilar-Parra JM
+    q: 2
+    i: 2
+    kind: causal
+    rigour: 2
+---
+
+# A 12-session game-based learning program improves secondary students' perception of classroom climate in socially deprived communities, with post-test differences favoring both experimental groups over the control group
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` After the GBL program, post-test ANOVA yielded statistically significant differences between the control group and the experimental groups in all classroom climate variables, in favor of the experimental groups. [→ Rodríguez-Ferrer JM 2023](#rodriguez-ferrer-jm-2023)
+`q2 i2` Partial eta squared effect sizes for the classroom climate differences ranged from moderate (0.02–0.09) to strong (>0.09). [→ Rodríguez-Ferrer JM 2023 (2)](#rodriguez-ferrer-jm-2023-2)
+
+## Evidence
+
+### Rodríguez-Ferrer JM 2023
+
+Rodríguez-Ferrer JM, Manzano-León A, Fernández-Jiménez C, Luque de la Rosa A, Fernández-Campoy JM and Aguilar-Parra JM (2023). Shall we play together? Game-based learning for engagement and classroom climate in Spanish socially deprived communities. Front. Psychol. 14:11634441. https://doi.org/10.3389/fpsyg.2023.1163441
+
+`q2 · i?` · `causal · r2`
+
+Post-intervention ANOVA in a quasi-experimental pre-post study with a control group and two GBL groups in Spanish ZNTS secondary schools; the tests "yielded statistically signiﬁcant diﬀerences (p < 0.05) between the control group and the experimental groups in all study variables."
+
+> "The analysis of the ﬁrst research question regarding the students' perception of classroom climate shows that ANOVA tests performed with the scores obtained after the intervention was completed yielded statistically signiﬁcant diﬀerences (p < 0.05) between the control group and the experimental groups in all study variables."
+
+### Rodríguez-Ferrer JM 2023 (2)
+
+Rodríguez-Ferrer JM, Manzano-León A, Fernández-Jiménez C, Luque de la Rosa A, Fernández-Campoy JM and Aguilar-Parra JM (2023). Shall we play together? Game-based learning for engagement and classroom climate in Spanish socially deprived communities. Front. Psychol. 14:11634441. https://doi.org/10.3389/fpsyg.2023.1163441
+
+`q2 · i2` · `causal · r2`
+
+Same post-intervention ANOVA analysis; the article reports partial eta squared effect sizes that "ranged from moderate (0.02–0.09) to strong sizes (>0.09)" for the classroom climate differences favoring the experimental groups.
+
+> "Another way to reinforce this statement is to observe the eﬀect sizes found in the statistical analysis, reported by partial eta squared (η2 p), which ranged from moderate (0.02–0.09) to strong sizes (>0.09)."
+
+## Discussion
+
+
+## Related Claims
+- [Cooperative-only versus mixed cooperative-and-competitive game mechanics showed no statistically significant difference in classroom climate or engagement outcomes](game-mechanics-no-differential-effect.md) — related
+- [A 12-session game-based learning program improves secondary students' engagement, including reducing disengagement, in socially deprived communities](gbl-improves-engagement-znts.md) — related
+- [Classroom climate significantly improved for treatment classrooms and decreased in control classrooms according to both teachers and students.](rd-program-improved-classroom-climate.md) — related

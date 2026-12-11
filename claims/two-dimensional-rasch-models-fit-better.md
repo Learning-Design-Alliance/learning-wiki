@@ -53,3 +53,4 @@ Likelihood-ratio model comparison in ConQuest on the 128-item competence test (1
 - [Exploratory factor analysis supports the unidimensionality of the simulation-based assessment rubric, with all 14 items loading 0.60–0.81 on a single procedural competence factor](efa-unidimensional-simulation-rubric-procedural-competence.md) — related
 - [Rasch analysis did not support unidimensionality of the LBCS knowledge and skills dimension](lbcs-rasch-unidimensionality-not-supported.md) — related
 - [Deviance is preferable to Pearson's X² for assessing goodness of fit after maximum-likelihood parameter estimation](deviance-preferred-over-pearson-chi-square.md) — related
+- [Cognitive dispositions of adaptive intervention competence for teaching simulations and mathematical modelling with digital tools are described better by a two-dimensional than a one-dimensional Rasch model.](two-dimensional-rasch-model-adaptive-intervention-competence.md) — related

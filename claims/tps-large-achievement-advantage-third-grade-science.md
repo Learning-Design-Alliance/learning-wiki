@@ -59,3 +59,4 @@ Semi-experimental post-measure study of 120 third graders in two Irbid schools, 
 - [Think-Pair-Share instruction produces significantly higher eleventh-grade EFL speaking performance than conventional teacher-centered instruction in this study context](tps-improves-efl-speaking-performance-sman5-palu.md) — related
 - [A Generative Learning-based biology module improves students' analytical thinking skills more than a conventional module](generative-learning-module-improves-analytical-thinking.md) — related
 - [Technology-oriented differentiated instruction raises third-graders' motivation to learn science more than regular instruction](technology-oriented-di-raises-third-grade-science-motivation.md) — related
+- [The authors attribute the TPS speaking-skill effect to direct paired speaking practice, vocabulary exchange, and student-centered facilitation](tps-speaking-gains-attributed-peer-practice.md) — related

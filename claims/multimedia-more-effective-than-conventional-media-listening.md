@@ -70,3 +70,4 @@ Quasi-experimental classroom study with three experimental and three control cla
 - [Grade 12 students using InoChemLaW achieved higher post-test learning achievement than students using ConChemLaW, with a significant difference](inochemlaw-higher-cognitive-achievement.md) — a narrower finding that bears on this claim
 - [Students taught Arabic with multimedia presentation reported higher learning motivation than students taught with conventional media](multimedia-presentation-higher-arabic-motivation.md) — related
 - [One semester of human-computer interaction English teaching improved overall class performance, with significant gains among low-scoring students but no significant improvement for high-scoring students](hci-english-teaching-improved-overall-performance.md) — related
+- [Conventional media produced no significant pretest-post-test learning outcome gain in the control class](control-class-no-significant-outcome-gain-conventional-media.md) — related

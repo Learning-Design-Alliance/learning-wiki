@@ -55,3 +55,4 @@ Multiple regression across all participants (deaf and hearing combined) predicti
 - [Hearing children significantly outscored the deaf group as a whole on Spatial Span Backward and Odd One Out](hearing-outscore-deaf-executive-loaded-nvwm.md) — related
 - [All three groups differed significantly on expressive vocabulary, with non-native signers scoring lowest](vocabulary-group-differences-three-groups.md) — related
 - [Vocabulary is the covariate uniquely associated with reading speed and time-restricted reading comprehension after controlling for cognitive skills and parental education](vocabulary-unique-predictor-reading-speed-comprehension.md) — related
+- [Cognitive measures showed no significant pandemic-status effects, in contrast to the academic declines, with smaller effect sizes](no-pandemic-decline-cognitive-measures-comorbid.md) — related

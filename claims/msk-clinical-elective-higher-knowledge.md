@@ -48,3 +48,4 @@ Within the first-year-exposed cohort, students with a musculoskeletal-focused cl
 - [Students first exposed to musculoskeletal medicine in their second year scored higher on the Freedman and Bernstein knowledge survey than students first exposed in their first year](msk-second-year-exposure-higher-fb-scores.md) — related
 - [Fewer students exposed to musculoskeletal medicine in their first year reached the 70% proficiency standard than students exposed in their second year](msk-proficiency-12-vs-27-percent.md) — related
 - [The knowledge advantage of second-year exposure grew with time elapsed since the course, appearing only after more than one year out](msk-retention-gap-two-years-out.md) — related
+- [Students with a history of failed courses rated the usefulness of participation in ground rounds and the utility of early clinical exposure significantly lower than students without such a history](ece-attitude-differences-by-failed-course-history.md) — related

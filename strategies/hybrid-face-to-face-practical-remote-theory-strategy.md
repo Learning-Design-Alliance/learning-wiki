@@ -50,6 +50,7 @@ The article recommends combining traditional teaching with computer-assisted lea
 - [Introduce global health through e-learning in conjunction with face-to-face small group teaching](e-learning-combined-with-face-to-face-global-health-teaching.md)
 - [Combine VR training with hands-on haptic skills training in hybrid BLS lessons](hybrid-vr-haptic-bls-lesson-strategy.md)
 - [Combine a web-based theory seminar with a VR BLS training when hands-on training is not possible](web-seminar-plus-vr-bls-training-strategy.md)
+- [Adopt blended learning in Libyan public schools with comprehensive e-learning tools and teacher training in blended methods and technology use](libyan-public-school-blended-learning-adoption-strategy.md)
 
 ## Examples
 -

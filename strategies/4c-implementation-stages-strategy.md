@@ -52,6 +52,7 @@ The article describes a concrete implementation sequence for the 4C model: organ
 
 - [Teach critical thinking explicitly through sequenced problem-solving stages with reading, questioning, and solution review](explicit-critical-thinking-via-pbl-stages.md)
 - [Implement CIRC through heterogeneous four-member groups reading, discussing, presenting and summarizing a shared text](circ-group-reading-discussion-presentation-strategy.md)
+- [Form heterogeneous collaborative groups of five students with varied academic skills during scientific-approach learning](heterogeneous-academic-skill-groups-of-five.md)
 
 ## Examples
 -

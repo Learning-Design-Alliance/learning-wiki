@@ -17,7 +17,7 @@ sources:
 # Advertise SI with short, targeted multi-media messages based on student input to increase attendance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q4` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 To raise session attendance, the authors advertised SI "with a series of short, targeted messages delivered to students via multiple media", including hallway posters with student testimonials and subtitled interview videos on hallway and coffee-machine televisions. Message content was developed in brainstorm sessions with students to verify the right tone of voice, following the findings and advice of Allen et al. (2019).
@@ -41,7 +41,8 @@ To raise session attendance, the authors advertised SI "with a series of short, 
 - [Attendance at offered SI sessions is low and highly variable: on average 2.3 of 7 sessions, with 29% never attending](../claims/si-attendance-low-variable.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Recruit students to voluntary SI sessions with short, targeted multi-media messages](multimedia-targeted-si-recruitment.md)
 
 ## Examples
 -

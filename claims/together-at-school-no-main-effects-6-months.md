@@ -50,3 +50,4 @@ Cluster RCT with 79 Finnish primary schools (40 intervention, 39 control) and 3,
 - [Among third-grade boys, the intervention showed a marginally significant positive effect on cooperation skills](together-at-school-third-grade-boys-cooperation.md) — a narrower finding that bears on this claim
 - [Intervention implemented below the intended intensity showed no effects on any outcome](together-at-school-below-intended-intensity-null.md) — related
 - [A 15-session socio-emotional competencies program significantly reduced school violence among third-grade primary students relative to a regular-curriculum control group](socio-emotional-program-reduced-school-violence-third-grade.md) — related
+- [Self-reported cooperation increased from pre-intervention to 6-month follow-up in both the intervention and control groups](me-us-cooperation-increased-both-groups.md) — related

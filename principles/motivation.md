@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 167 claims (105 for, 60 mixed, 2 against) · 146 studies (45 causal, 31 review, 28 associational, 13 theoretical, 12 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 28 of 146 report an effect size · 152 claims rest on one study
+> **Evidence** · 170 claims (107 for, 61 mixed, 2 against) · 148 studies (47 causal, 31 review, 28 associational, 13 theoretical, 12 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 28 of 148 report an effect size · 155 claims rest on one study
 
 ## Conditional relationship
 
@@ -248,6 +248,9 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [White/Asian males, who fully match the gifted prototype, anticipated higher belonging in the fixed-excellence organization than in the malleable-excellence organization](../claims/white-asian-males-higher-belonging-fixed-excellence.md) [~M] — attached 2026-12-10 from Bauer C et al. (2021), which proposed "Use malleable, effort-based excellence messages in selective organizations' recruitment materials to support underrepresented students' anticipated belonging".
 - [A future identity course activity increased the likelihood of completing the course and enrolling in the next term (Study 1)](../claims/future-identity-activity-study1-higher-persistence.md) [+W] — attached 2026-12-11 from Destin M et al. (2022), which proposed "Engage students' future identities to support college motivation and success"; tests this page's relationship.
 - [A purpose lay theory intervention improved writing performance only when paired with a purpose-affording teacher note](../claims/purpose-intervention-note-interaction-writing-scores.md) [+W] — attached 2026-12-11 from Reeves et al. (2020), which proposed "Pair lay theory interventions with contextual cues that afford the theory"; tests this page's relationship.
+- [Marking mathematics tasks as difficult lowers lower secondary students’ self-efficacy for the same tasks](../claims/difficult-marking-lowers-math-self-efficacy.md) [+W] — attached 2026-12-11 from Herset M et al. (2023), which proposed "Exercise caution when using difficult-level-marked tasks as a differentiation initiative in mathematics".
+- [Easy- and medium-level marking of the same mathematics tasks did not significantly change students’ self-efficacy](../claims/no-effect-easy-medium-marking-math-self-efficacy.md) [~W] — attached 2026-12-11 from Herset M et al. (2023), which proposed "Exercise caution when using difficult-level-marked tasks as a differentiation initiative in mathematics".
+- [Social position feedback produces divergent task interest development: a decrease under low social position and an increase under high social position](../claims/social-position-effect-task-interest-development.md) [+W] — attached 2026-12-11 from Bosch J et al. (2023), which proposed "Scrutinize social-comparative performance feedback practices because they benefit high performers while worsening motivational development for low performers".
 
 ## Objective and learner-valued goal
 

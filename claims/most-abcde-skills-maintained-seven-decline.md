@@ -60,3 +60,4 @@ Wilcoxon signed-rank analyses of 40 separate skills and competences across the t
 - [The knowledge advantage of adaptive training persists at 6-week follow-up with no detectable decay](adaptive-training-knowledge-advantage-persists-six-weeks.md) — related
 - [Knowledge gains from the KOP game were maintained over 4 weeks and matched the control group's performance immediately after its own game play](kop-knowledge-maintenance-4-weeks.md) — related
 - [Knowledge scores relapsed significantly from immediately after the intervention to one-month follow-up in both groups, with a significantly greater reduction in the lecture group.](knowledge-relapse-t2-to-t3-greater-in-lecture-group.md) — related
+- [The lecture-only control group's cognitive achievement declined significantly one month after online lecturing ended](control-group-lecture-only-decline-one-month.md) — related

@@ -54,3 +54,4 @@ Quasi-experimental comparison of two course sections (intervention n=26, control
 - [Total academic performance favored the blended AI-integrated curriculum group but the difference was not statistically significant](total-performance-nonsignificant-trend-blended-ai-curriculum.md) — related
 - [Blended learning raises student engagement and satisfaction with electronic contents without reducing satisfaction with the face-to-face lecture](blended-engagement-satisfaction-gains.md) — related
 - [Overall course satisfaction did not differ significantly between the intervention and control groups](no-difference-overall-satisfaction-ultrasound-teaching.md) — reports the opposite
+- [Students in the blended teaching group reported higher overall teaching satisfaction than the traditional teaching group](wechat-tbl-flipped-teaching-satisfaction.md) — related

@@ -63,3 +63,4 @@ Theme 2 of the hybrid thematic analysis of five focus groups. Staff reported mar
 - [Australian universities show an escalating trend toward contingent academic appointments and a declining trend in continuing teaching-and-research staff](contingent-academic-employment-trend-australia.md) — related
 - [Educators experienced unrecognised workload and institutional pressure when designing digital teaching resources, undermining maintenance of high standards](educator-workload-unrecognised-digital-resource-design.md) — related
 - [A literature survey indicates limited or no adoption of GenAI by universities, reflecting stakeholder uncertainty](genai-literature-limited-university-adoption.md) — related
+- [Teachers co-creating reading progress-monitoring tools share needs for perceived usefulness, flexibility, and limited workload](teachers-shared-needs-progress-monitoring-tools.md) — related

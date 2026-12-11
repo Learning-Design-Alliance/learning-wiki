@@ -56,3 +56,5 @@ Quasi-experimental study with 90 NICU nurses. Repeated measures ANOVA across thr
 - [Both groups improved from pre- to post-intervention, with a larger within-group effect in the intervention group](ebp-within-group-gains-both-groups.md) — related
 - [Scores rose significantly from pretest to posttest across all four conditions in the decimals game, in a study with no comparison group](pretest-posttest-improvement-all-conditions.md) — a narrower finding that bears on this claim
 - [One-way ANOVA confirmed the post-test difference in overall critical thinking in favor of the interventional group](anova-confirms-posttest-difference.md) — related
+- [Both experimental and control groups improved significantly from pre-test to post-test](eds-prepost-gains-both-groups.md) — related
+- [Performance test scores differed significantly among the post-learning, OSCE and retention timepoints (repeated-measures ANOVA)](repeated-measures-anova-performance-timepoints.md) — related

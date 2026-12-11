@@ -49,3 +49,4 @@ Gender comparison via Mann-Whitney U in the 204-student sample. Three difference
 - [Cultural competence constructs intercorrelate as expected, supporting the battery as a cohesive but multidimensional measure](construct-intercorrelations-support-cultural-competence-battery.md) — related
 - [Non-White PA students report higher ethnic identity, multicultural experiences, and ethnocultural empathy, and lower colorblindness, than White students](ethnic-group-differences-cultural-competence-pa-students.md) — related
 - [Men show significantly lower autonomous regulation than women among adult learners](gender-difference-autonomous-regulation-adults.md) — related
+- [No significant gender differences in post-test intrapersonal competences after the mentoring program](ufv-mentoring-no-gender-differences.md) — related

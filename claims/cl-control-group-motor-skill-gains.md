@@ -50,3 +50,4 @@ Paired pre-post analysis of the control group found "the average difference in b
 - [Daily physical activity alone improved pre-school children's running, long jump and vertical jump but not stopping, throwing or catching](daily-physical-activity-limited-motor-gains.md) — related
 - [Control-group children showed no significant improvement in attention, preference, or willingness to participate after traditional physical courses](cl-control-group-no-mentality-gains.md) — related
 - [Intervention advantages on specific motor skills emerged at different times: 10-m running and balance beam by midtest, throwing and skip jump only at posttest](motor-skill-gains-timing-differ-by-test.md) — related
+- [Standing long jump improved significantly more in the multiple activities group than in every other group after intervention](ma-standing-long-jump-exceeds-all-groups.md) — related

@@ -55,3 +55,4 @@ Repeated-measures ANOVA on VLT scores at T1, T2, and T3 in the four-group quasi-
 - [The additional practice group showed better short-term retention of COVID-19 protective measures, with the advantage disappearing over time](additional-practice-short-term-protective-equipment-retention.md) — related
 - [Retention patterns over time differed significantly by teaching method (time × method interaction)](time-method-interaction-retention-patterns.md) — reports the opposite
 - [Nursing students who practiced with Termbot scored significantly higher on a medical terminology posttest than students using traditional learning methods](termbot-posttest-outperformed-traditional.md) — related
+- [Performance test scores differed significantly among the post-learning, OSCE and retention timepoints (repeated-measures ANOVA)](repeated-measures-anova-performance-timepoints.md) — related

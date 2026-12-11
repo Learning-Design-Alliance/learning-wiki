@@ -55,3 +55,4 @@ Paired-samples t-tests in the 30-student control group: males averaged 79.54 pre
 - [In one uncontrolled pre-post study, learning gains in photosynthesis did not differ between male and female students after the Go-LAB inquiry intervention](golab-photosynthesis-gains-gender-independent.md) — related
 - [Geometry achievement and retention showed no significant gender differences in either the GSP or the traditional teaching group](no-gender-difference-geometry-achievement-retention.md) — related
 - [In the e-textbook control group, the low-score subgroup improved significantly while the average/high-score subgroup did not](etextbook-low-score-subgroup-significant-gain.md) — related
+- [WLEIS and ARP scores did not differ significantly by gender, years of study or age in either group](no-demographic-differences-ei-aq-scores.md) — related

@@ -69,3 +69,4 @@ Post-intervention Spearman correlations in the total sample: self-efficacy with 
 - [Self-efficacy is positively correlated with expressiveness and preciseness and negatively with emotionality, at both pre- and post-test, in health personnel](self-efficacy-correlated-expressiveness-preciseness-positive-emotionality-negative.md) — related
 - [SBL is associated with wider clinical performance benefits including self-confidence, self-efficacy, clinical reasoning and teamwork](sbl-wider-clinical-performance-benefits.md) — a broader claim this one bears on
 - [Self-efficacy did not change significantly after the simulation training programme](als-simulation-self-efficacy-change-not-significant.md) — related
+- [GBL assessment tool use showed a strong positive correlation with experimental-group students' self-efficacy](gbl-assessment-self-efficacy-correlation.md) — related

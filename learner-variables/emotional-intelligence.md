@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 199 claims (134 show a difference, 39 mixed, 26 no difference) · 122 studies (53 causal, 29 associational, 17 review, 16 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 41 of 122 report an effect size · 193 claims rest on one study
+> **Evidence** · 202 claims (137 show a difference, 39 mixed, 26 no difference) · 125 studies (56 causal, 29 associational, 17 review, 16 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 42 of 125 report an effect size · 196 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -243,6 +243,9 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [SEL programs significantly improve SE skills, attitudes toward self and others, positive social behavior, conduct problems, and emotional problems (ES = 0.20–0.31) at post-intervention among Japanese children](../claims/japanese-sel-five-outcome-category-effects.md) [+M] — measured as an outcome of the instruction studied
 - [The relaxation program increased parent-rated emotion recognition in preschoolers, with a significant omnibus test but no surviving pairwise differences](../claims/relaxation-increase-emotion-recognition-parents.md) [~M] — measured as an outcome of the instruction studied
 - [VRG training improved self- and socio-emotional awareness in people with ASD across eight reviewed studies](../claims/vrg-asd-socio-emotional-awareness-gains.md) [+W] — measured as an outcome of the instruction studied
+- [A six-month service learning programme improved Chinese undergraduates' trait emotional intelligence on all four WLEIS dimensions relative to a comparison group of non-participants](../claims/sl-improves-trait-ei-wleis-dimensions.md) [+M] — measured as an outcome of the instruction studied
+- [A socio-emotional competences program significantly increases perceived emotional intelligence in male inmates, mainly on the clarity dimension](../claims/socio-emotional-program-increases-emotional-intelligence-inmates.md) [+M] — measured as an outcome of the instruction studied
+- [The reading-promotion intervention also improved emotional intelligence, with the omega group gaining 1.08 points of a maximum of seven](../claims/reading-intervention-emotional-intelligence-gain.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

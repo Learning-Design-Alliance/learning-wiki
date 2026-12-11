@@ -51,3 +51,4 @@ Mann–Whitney comparison of the ten-dimension questionnaire in the RCT found "n
 - [Students in the 3D-PBL-annotation group report higher self-rated mastery of spinal endoscopic steps, anatomy, MSU classification, nerve-root manifestations, and differential diagnosis](3d-pbl-annotation-higher-self-rated-mastery.md) — related
 - [Self-rated mastery of translation skills differed little between the flipped and traditional classes](flipped-translation-skills-mastery-small-difference.md) — related
 - [Flipped learning students rated significantly higher than lecture-centered peers on all six learning-performance sub-dimensions across Bloom's three domains](flipped-learning-significant-all-six-subdimensions.md) — related
+- [No significant difference between DPC and traditional groups in basic knowledge mastery ratings](dpc-basic-knowledge-mastery-no-difference.md) — related

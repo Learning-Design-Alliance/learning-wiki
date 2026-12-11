@@ -14,7 +14,7 @@ moved_from: [principle/behaviorism, principle/reinforcement-theory]
 # Behaviorism
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 28 claims (14 for, 10 mixed, 4 against) · 30 studies (14 causal, 7 review, 4 quant-synthesis, 4 theoretical, 1 design), `q1`–`q4` · 4 of 30 report an effect size · 24 claims rest on one study
+> **Evidence** · 29 claims (15 for, 10 mixed, 4 against) · 31 studies (15 causal, 7 review, 4 quant-synthesis, 4 theoretical, 1 design), `q1`–`q4` · 4 of 31 report an effect size · 25 claims rest on one study
 
 ## Description
 Behaviorism is a learning theory that defines learning as a change in observable behavior produced by environmental stimuli and reinforcement contingencies. Associated with Watson, Thorndike, and Skinner, behaviorism holds that the internal workings of the mind are not directly accessible and therefore not the proper object of scientific study — what matters is the measurable relationship between stimulus and response ("conclusions about human development should be based on observation of overt behavior rather than speculation about subconscious motives or latent cognitive processes," Shaffer, 2000). Learning occurs when a desired behavior is reliably elicited and strengthened through reinforcement or extinguished through removal of reinforcement.
@@ -90,6 +90,7 @@ Behaviorism is criticized as overly deterministic and as denying free will; by t
 - [Undergraduate students achieved a higher mean number of correct answers in the simulator than experienced health workers](../claims/students-higher-correct-answers-than-workers.md) [~W] — attached 2026-11-08 from Souza-Junior Valtuir Duarte De et al. (2020), which proposed "Operant conditioning as the theoretical framework for simulator-based reinforcement".
 - [Simulation-based education with frequency building and precision teaching produced behavioural fluency in lumbar puncture among paediatric trainees in a mean of five trials and about 95 minutes of training](../claims/fluency-lumbar-puncture-five-trials-95-minutes.md) [+W] — attached 2026-11-09 from Lydon Sinéad et al. (2019), which proposed "Precision teaching as an educational framework for establishing behavioural fluency in procedural skills".
 - [A Hull-type incremental threshold theory can accommodate the data Estes et al. (1960) offered for one-trial learning](../claims/hull-threshold-theory-accommodates-estes-data.md) [+W] — attached 2026-11-25 from Underwood et al. (1962), which proposed "One-trial versus incremental associative learning, evaluated across three testable phases".
+- [A non-digital token-based classroom game increased engagement (completed math exercises) in third-grade intervention students over 2 weeks, while the control group showed no significant change](../claims/token-game-increased-engagement-elementary-math.md) [+W] — attached 2026-12-11 from Eckert M et al. (2023), which proposed "Reward prediction error account: dopamine neurons fire to rewards that exceed expectations, not to predicted rewards"; tests this page's relationship.
 
 ## The evidence by question
 - *Does reinforcing a target behaviour with rewards, praise or planned consequences raise learners' performance?* Planned contingency-of-reinforcement designs can raise academic achievement above normal classroom levels across a wide range of children [+M]

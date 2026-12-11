@@ -47,3 +47,4 @@ Analysis of completion of the nine optional supplemental assignments among the 1
 ## Related Claims
 - [Flipped ESL/EFL students completed about 77.75% of out-of-class assignments on average, with completion dipping mid-semester and higher in Macau than the US](flipped-assignment-completion-buy-in.md) — related
 - [Viewing of the personalized AI videos declined sharply across the quarter, with views of the first week-9 video set suggesting fewer than 10% of the course population was watching voluntarily by the end of the course](video-views-declined-across-quarter.md) — related
+- [Attendance declined over the semester in both groups, and the decline was steeper for flipped-classroom treatment students](fc-treatment-steeper-attendance-decline.md) — related

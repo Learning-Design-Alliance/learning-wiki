@@ -43,6 +43,7 @@ Based on the limitations it identifies, the review recommends that teachers not 
 ## Related Strategies
 
 - [Implement classroom videogame interventions with teacher training, curriculum alignment, extended schedules, and administrative support](videogame-classroom-implementation-recommendations.md)
+- [Recommendations for teachers applying GBL as an assessment tool in foreign language teaching](gbl-assessment-teacher-recommendations.md)
 
 ## Examples
 -

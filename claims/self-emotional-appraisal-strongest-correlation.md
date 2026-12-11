@@ -52,3 +52,4 @@ Dimension-level Pearson correlation reported in the discussion of the 236-reside
 - [Residents' emotional intelligence is positively correlated with their humanistic care competence (r = 0.400)](ei-positive-correlation-resident-humanistic-care.md) — a broader claim this one bears on
 - [Residents' humanistic care competence scores are low while emotional intelligence is at a medium level](low-humanistic-care-medium-ei-residents.md) — related
 - [Self-emotional appraisal, appraisal of others, emotional control, emotional use and school community work experience independently predict humanistic care competence](regression-predictors-resident-humanistic-care.md) — related
+- [A six-month service learning programme improved Chinese undergraduates' trait emotional intelligence on all four WLEIS dimensions relative to a comparison group of non-participants](sl-improves-trait-ei-wleis-dimensions.md) — related

@@ -75,3 +75,4 @@ Comparative analysis over one academic year: 36 fifth-year students per group, a
 - [Sandwich teaching did not significantly improve final exam scores compared with traditional lecture teaching](sandwich-teaching-no-significant-exam-gain.md) — related
 - [One semester of human-computer interaction English teaching improved overall class performance, with significant gains among low-scoring students but no significant improvement for high-scoring students](hci-english-teaching-improved-overall-performance.md) — related
 - [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](fc-higher-final-exam-score-physiology.md) — related
+- [Semi-flipped classroom students achieved significantly higher weighted final-exam scores than traditional-course controls](sfc-improved-final-exam-scores-oral-medicine.md) — related

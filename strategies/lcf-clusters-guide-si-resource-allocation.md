@@ -43,6 +43,7 @@ The article recommends using LCF-identified risk subgroups to decide which stude
 - [Use early-session timing signals, interpreted relative to proficiency, to identify students needing adaptive support](early-session-timing-signals-target-adaptive-support.md)
 - [Choose TBL over PBL when faculty resources are constrained](tbl-resource-efficient-faculty-shortages.md)
 - [Address voluntary-recruitment failure through mandatory or risk-based enrollment structures, while weighing the risk of reducing students' self-recognized need for remediation](risk-based-recruitment-for-supplemental-instruction.md)
+- [Recruit students to voluntary SI sessions with short, targeted multi-media messages](multimedia-targeted-si-recruitment.md)
 
 ## Examples
 -

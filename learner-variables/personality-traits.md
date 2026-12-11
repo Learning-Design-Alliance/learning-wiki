@@ -13,7 +13,7 @@ generated:
 # Personality Traits
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 203 claims (132 show a difference, 44 mixed, 27 no difference) · 97 studies (53 associational, 18 review, 11 causal, 10 quant-synthesis, 5 theoretical), `q1`–`q4` · 34 of 97 report an effect size · 203 claims rest on one study
+> **Evidence** · 208 claims (135 show a difference, 46 mixed, 27 no difference) · 98 studies (53 associational, 18 review, 12 causal, 10 quant-synthesis, 5 theoretical), `q1`–`q4` · 34 of 98 report an effect size · 208 claims rest on one study
 
 ## Description
 Personality traits are relatively stable individual differences, most often measured on the Big Five dimensions. For learning, conscientiousness (being organised, persistent and self-controlled) is the trait most consistently associated with achievement, and openness (curiosity, breadth of interests) the second; agreeableness, extraversion and neuroticism show little association. Traits correlate with other variables here, such as [self-regulation](self-regulation.md) and [need for cognition](need-for-cognition.md).
@@ -241,6 +241,11 @@ Personality traits are relatively stable individual differences, most often meas
 - [Individual factors — Big Five personality traits and coping strategies — differentially moderate burnout](../claims/individual-factors-moderate-burnout.md) [~W] — an instructional effect differs with it
 - [Among high-GPA students, the short-term amotivation reduction was driven by low-Grit students, whose amotivation dropped by almost 40% at the first post-test](../claims/low-grit-students-drove-short-term-amotivation-drop.md) [+M] — an instructional effect differs with it
 - [Eight tested determinants, including cognitive ability, conscientiousness, gender, and performance-avoidance, show no significant meta-analytic effect on achievement](../claims/nonsignificant-determinants-personality-cognitive-ability.md) [-W] — learners who differ on it differ in outcomes
+- [Changes in head teacher criticism frequency have two-sided PSM-DID effects: increases raise extraversion, agreeableness, and neuroticism, while decreases lower openness](../claims/psmdid-criticism-frequency-change-non-cognitive-skills.md) [~M] — measured as an outcome of the instruction studied
+- [Head teacher criticism has two-sided effects on Chinese adolescents' non-cognitive skills: higher extraversion and openness but higher neuroticism and lower conscientiousness](../claims/head-teacher-criticism-bifacial-adolescent-non-cognitive-skills.md) [~M] — measured as an outcome of the instruction studied
+- [Head teacher praise is associated with better non-cognitive skills among Chinese adolescents, raising extraversion, agreeableness, openness, and conscientiousness and lowering neuroticism](../claims/head-teacher-praise-improves-adolescent-non-cognitive-skills.md) [+M] — measured as an outcome of the instruction studied
+- [PSM-DID estimates show that an increase in head teacher praise improves adolescent non-cognitive skills while a decrease represses them](../claims/psmdid-praise-frequency-change-non-cognitive-skills.md) [+M] — measured as an outcome of the instruction studied
+- [Simulated raise of rural head teacher praise frequency to the urban level is estimated to narrow urban–rural gaps in adolescent non-cognitive skills](../claims/raising-rural-praise-to-urban-level-narrows-gaps.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 145 claims (88 for, 54 mixed, 3 against) · 111 studies (57 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 31 of 111 report an effect size · 138 claims rest on one study
+> **Evidence** · 147 claims (90 for, 54 mixed, 3 against) · 112 studies (58 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 32 of 112 report an effect size · 140 claims rest on one study
 
 ## Conditional relationship
 
@@ -208,6 +208,8 @@ Claims read against this model that do not change it. Each says what it is and w
 - [Higher motivation to engage in GBL, measured by the ALMAS, is associated with and prognostic of higher attainment of learning outcomes among game-based learners](../claims/almas-motivation-predicts-attainment.md) [+M] — attached 2026-12-10 from Dabbous et al. (2022), which proposed "Implement game-based learning in pharmacy practice experience courses, with activities and questions mapped to the course's intended learning outcomes".
 - [Four configurations of five antecedent conditions (teacher participation, failure, participation, flow experience, operating performance) are sufficient for improving entrepreneurial attitude in BSGs](../claims/four-fsqca-configurations-attitude-promotion.md) [+W] — attached 2026-12-10 from Chen J et al. (2022), which proposed "Design BSG courses to actively cultivate flow experience, because good flow alone can effectively improve entrepreneurial attitude even when other conditions are unfavourable".
 - [A four-week cognitively challenging physical activity game intervention improved children's design fluency performance more than regular physical education](../claims/cognitively-challenging-pa-games-improve-design-fluency.md) [+W] — attached 2026-12-10 from Kolovelonis et al. (2022), which proposed "Physical educators should systematically include cognitively challenging physical activity games in their programs to enhance children's executive functions"; tests this page's relationship.
+- [A 12-session game-based learning program improves secondary students' perception of classroom climate in socially deprived communities, with post-test differences favoring both experimental groups over the control group](../claims/gbl-improves-classroom-climate-znts.md) [+M] — attached 2026-12-11 from Rodríguez-Ferrer JM et al. (2023), which proposed "Use board games in tutoring periods to improve classroom climate through cooperation, communication, and conflict resolution".
+- [A 12-session game-based learning program improves secondary students' engagement, including reducing disengagement, in socially deprived communities](../claims/gbl-improves-engagement-znts.md) [+W] — attached 2026-12-11 from Rodríguez-Ferrer JM et al. (2023), which proposed "Use board games in tutoring periods to improve classroom climate through cooperation, communication, and conflict resolution".
 
 ## Objective and learner-valued goal
 

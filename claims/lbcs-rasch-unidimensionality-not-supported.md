@@ -51,3 +51,4 @@ Dichotomous Rasch analysis of the knowledge and skills dimension (N = 197). Nine
 - [The six-process structure of inductive reasoning fits fifth graders' figurative-test data better than a unidimensional model](six-process-model-fits-better-than-unidimensional.md) — related
 - [Playful study design is measured as a two-dimensional construct of designing fun and designing competition, supported by exploratory and confirmatory factor analyses](psd-two-factor-structure.md) — related
 - [The AIMS three-subscale measurement structure fits the data and yields reliable Rasch measures for middle school students](aims-three-subscale-structure-validated.md) — related
+- [Cognitive dispositions of adaptive intervention competence for teaching simulations and mathematical modelling with digital tools are described better by a two-dimensional than a one-dimensional Rasch model.](two-dimensional-rasch-model-adaptive-intervention-competence.md) — related

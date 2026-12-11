@@ -77,6 +77,7 @@ Cooperative learning reliably improves achievement when — and largely only whe
 - [Individualise team marks proportionally to the average peer assessment mark each student receives](../strategies/proportional-mark-individualisation-strategy.md)
 - [Use matrix grading on team assignments to penalize free-riding and reward carrying the team](../strategies/matrix-grading-team-assignments.md)
 - [Refine group work by adding individual accountability: individual member work, re-implemented roles and rules, self or peer grading, and separated per-meeting tasks](../strategies/group-work-individual-accountability-refinements.md)
+- [Adjust PLAM implementation: right-size groups, assign specific tasks, prevent free-riding, and train evaluation skills](../strategies/plam-implementation-adjustment-strategy.md)
 
 ## Key Sources
 - Johnson, D. W., & Johnson, R. T. (2009). An educational psychology success story: Social interdependence theory and cooperative learning. *Educational Researcher, 38*(5), 365–379. [doi:10.3102/0013189X09339057](https://doi.org/10.3102/0013189X09339057)

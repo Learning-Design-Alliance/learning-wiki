@@ -50,3 +50,4 @@ ANCOVA on post-test scores with pre-test as covariate for both groups (Table 2).
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
 - Paired sample t-test confirms significantly higher post-test scores for the experimental group — related
 - [Knowledge advantage of e-learning at 4 weeks is not significant after multiple-testing adjustment, and no difference remains at 12 weeks](elearning-knowledge-advantage-not-retained.md) — related
+- [The post-test advantage of the SLI-SRL group over the control group in conceptual understanding remained significant after controlling for pre-test scores.](sli-srl-ancova-posttest-advantage.md) — a narrower finding that bears on this claim

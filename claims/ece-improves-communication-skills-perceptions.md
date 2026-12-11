@@ -53,3 +53,4 @@ Systematic review with narrative synthesis of 15 studies of early clinical expos
 - [Students perceive that early clinical exposure improves problem-solving and confidence, and many redefine their understanding of professionalism](ece-perceived-problem-solving-professionalism-confidence.md) — related
 - [All three ECE modalities show significant positive effects, with real clinical interactions showing the largest pooled effect](ece-types-subgroup-effects.md) — related
 - [Early clinical exposure increases medical knowledge test scores and motivates learning](ece-improves-knowledge-motivation.md) — related
+- [Undergraduate medical students reported that the early clinical exposure program familiarized them with the clinical role of basic sciences and motivated them toward learning more](ece-familiarized-basic-sciences-role-and-motivated-learning.md) — related

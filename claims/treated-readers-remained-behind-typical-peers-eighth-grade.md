@@ -50,3 +50,4 @@ Descriptive multigroup growth-model trajectory estimates; the treated-versus-typ
 - [Despite intervention gains, roughly half of students in both conditions remained below a standard score of 85 in reading at posttest](students-remain-below-grade-level-posttest.md) — related
 - [Neither treatment nor typical-practice students with severe reading difficulties demonstrated significant standard-score growth over the 13-week study](no-significant-growth-severe-adolescent-readers-either-condition.md) — related
 - [Only one of 38 severely struggling middle school readers met a standard-score benchmark of 93 for adequate response to intervention after the study](benchmark-93-adequate-response-met-by-one-student.md) — related
+- [The intervention narrowed the word reading accuracy gap between at-risk readers and typically reading peers](tier2-intervention-accuracy-gap-narrowed-typical-readers.md) — related

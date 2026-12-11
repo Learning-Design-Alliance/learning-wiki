@@ -57,3 +57,4 @@ Large-scale observational analysis of test scores from 5.4 million U.S. students
 - [PISA mathematics scores declined by an average of 12 points (14.2% of a standard deviation, about 7 months of learning) after COVID-19 school closures](pisa-math-decline-14-percent-sd-covid.md) — related
 - [The COVID-19 switch to remote schooling was accompanied by significant declines in math and science scores on a UAE digital learning platform](covid-remote-learning-score-declines-uae-platform.md) — related
 - [The COVID-19 school closures in the Netherlands produced declines in learning gains in reading, spelling and math for almost 300,000 primary students](covid-dutch-primary-learning-gain-declines-three-domains.md) — related
+- [Mathematics declines were larger than reading declines in this subgroup, reaching −0.48 to −0.77 SDs below pre-pandemic performance by fall 2021](pandemic-math-loss-larger-than-reading-comorbid.md) — related

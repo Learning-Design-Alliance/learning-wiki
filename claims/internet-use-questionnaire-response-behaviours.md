@@ -85,3 +85,4 @@ OLS regression on the non-consistency indicator (151,092 students, balanced repe
 
 ## Related Claims
 - [Both low and high 15-year-old internet users have lower baseline accuracy on PISA reading items than moderate users (inverted-U association)](internet-use-inverted-u-baseline-reading-accuracy.md) — related
+- [Very high item means (4.5 or higher on a 1–5 range) limit the IQIB-ECEC scale's ability to differentiate groups of respondents](iqib-ecec-high-means-limitation.md) — related

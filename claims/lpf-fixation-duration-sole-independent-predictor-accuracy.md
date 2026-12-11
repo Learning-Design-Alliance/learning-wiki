@@ -50,3 +50,4 @@ Multivariate analysis in the same 100-CT eye-tracking study. The regression esti
 - [Training increases students' focus on LPF main object targets and HPF cytoplasm](training-increases-focus-on-target-aois.md) — related
 - [High response confidence is associated with shorter visit durations on both item questions and options](high-confidence-shorter-visit-durations.md) — related
 - [No statistically significant differences in mean fixation duration across areas of interest, despite large differences in total fixation duration](no-mean-fixation-duration-differences-aois.md) — related
+- [No significant group differences in global noticing of students (fixation and visit count and duration)](global-noticing-no-group-differences.md) — related

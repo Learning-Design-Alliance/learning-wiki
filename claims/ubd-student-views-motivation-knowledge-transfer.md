@@ -55,3 +55,4 @@ Content analysis of two focus group interviews with 10 students, coded by three 
 - [Focus group interviews found the e-learning material's effectiveness was influenced by its story and characters and by consistency with interviewees' daily interests](ebm-elearning-effectiveness-story-characters-daily-interests.md) — related
 - [Instructors identified clarity of verbal instruction, loss of non-verbal cues and student motivation as key moderators of virtual skills teaching](instructor-themes-clarity-motivation-virtual-teaching.md) — related
 - [Working with ready-made computer models aids clarity and motivation but is largely reproductive](ready-made-models-reproductive-limitation.md) — related
+- [Grade 12 students who experienced SLI reported that the approach increased their motivation for learning chemistry.](sli-increases-student-motivation-chemistry.md) — related

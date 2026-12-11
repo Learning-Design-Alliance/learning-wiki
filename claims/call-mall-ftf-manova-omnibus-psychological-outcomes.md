@@ -49,3 +49,4 @@ One-way MANOVA on posttest scores of three randomized instruction groups (CALL, 
 - [No statistically significant difference between the CALL group and the MALL group on motivation, anxiety, or self-efficacy](no-call-mall-difference-psychological-gains.md) — related
 - [CALL- and MALL-based instruction yielded significantly higher posttest self-efficacy than face-to-face instruction](call-mall-higher-self-efficacy-than-ftf.md) — related
 - [Wilks' Lambda MANOVA showed significant posttest differences among the three groups with a large multivariate effect size (η² = .53)](wilks-lambda-manova-group-differences-vocabulary.md) — related
+- [The three teaching groups differed significantly overall on the combined achievement and anxiety measures](ctca-omnibus-mancova-group-difference.md) — related

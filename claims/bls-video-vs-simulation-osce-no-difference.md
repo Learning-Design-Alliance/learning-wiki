@@ -64,3 +64,4 @@ Prospective randomized controlled trial; 121 fourth-year medical students random
 - [The OSCE advantage from standardized-patient training does not transfer to an unrelated resuscitation (ACLS) scenario](standardized-patients-no-acls-transfer.md) — related
 - [Training on standardized patients yields a small but statistically significant improvement in OSCE scores compared with traditional seminars](standardized-patients-small-osce-improvement.md) — related
 - [Post-workshop knowledge scores did not differ significantly between simulation-based and traditional case-based CME workshops](simulation-vs-traditional-cme-no-knowledge-difference.md) — related
+- [Instructor-evaluated BLS–AED skills after training were statistically better in the traditional group, mainly influenced by the Safe Discharge item](bls-instructor-scored-skills-better-traditional-post-course.md) — related

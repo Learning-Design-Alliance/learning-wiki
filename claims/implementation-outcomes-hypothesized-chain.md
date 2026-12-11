@@ -65,3 +65,4 @@ Authors' hypothesis displayed in Figure 3 (Implementation Supports to Curriculum
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related
 - [Implementation fidelity in SEL programs is closely linked to positive program outcomes for teachers and students](sel-fidelity-linked-outcomes.md) — a broader claim this one bears on
 - [Hypothesized effects: PPC strengthens social-emotional competence and career readiness, with trauma as a stated boundary condition](ep4c-hypotheses-and-trauma-boundary.md) — related
+- [The Me and the Us of Emotions program was feasible in the school context, with high adherence, attendance, and participant responsiveness](me-us-program-feasible-high-adherence-attendance.md) — a narrower finding that bears on this claim

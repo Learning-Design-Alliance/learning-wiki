@@ -81,3 +81,4 @@ The review reports, citing Yu (2023), a mixed-methods study of university studen
 - [The study cannot confirm or rule out higher teacher professional satisfaction with gamified examinations](gamified-exams-teacher-satisfaction-inconclusive.md) — related
 - [The researcher observed greater interaction, motivation and satisfaction among role playing students](role-playing-student-motivation-satisfaction-observation.md) — related
 - [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — a broader claim this one bears on
+- [A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction](csls-gamified-bingo-improves-news-english-performance.md) — related

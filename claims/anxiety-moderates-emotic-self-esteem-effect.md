@@ -54,3 +54,4 @@ Moderation analysis using the PROCESS Macro for SPSS, with experimental conditio
 - [Female adolescent students in the leadership training programme showed significant improvements in both self-esteem and self-efficacy compared with female controls](leadership-programme-female-students-significant-gains.md) — related
 - [A substance-specific life skills program was associated with a middle-term increase in adolescent self-esteem, while an untreated control group showed no change](life-skills-intervention-increased-adolescent-self-esteem.md) — related
 - [Experimental condition predicted change from T1 to T2 in self-esteem, affect balance, emotional problems, and hyperactivity after controlling for baseline levels.](emotic-regression-condition-predicts-change.md) — related
+- [Social self-esteem improved within the experimental group relative to baseline after the programme, but not relative to the control group](social-self-esteem-within-group-gain-only.md) — related

@@ -77,3 +77,4 @@ Mixed-design ANOVA on pre/post English achievement tests (grammar, vocabulary, r
 - [Simulation-based flipped instruction produced significantly greater progress in EFL written production than traditional instruction, regardless of pre-treatment level](simulation-instruction-greater-writing-progress.md) — related
 - [Fourth-grade EFL students taught with a Power Point game show significantly higher learning motivation than students taught with visualization through pictures](powerpoint-game-higher-learning-motivation.md) — related
 - [University EFL students perceived that the Papua app improved oral competences more than other competences and dimensions of learning English](papua-improved-oral-competences-most.md) — related
+- [A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction](csls-gamified-bingo-improves-news-english-performance.md) — related

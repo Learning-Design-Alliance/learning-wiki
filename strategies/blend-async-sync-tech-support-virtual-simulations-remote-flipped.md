@@ -73,6 +73,7 @@ The article recommends that institutions delivering remote education mix asynchr
 - [Implement PBL through e-learning with asynchronous preparation, synchronous discussion, and monitored group work](pbl-elearning-async-sync-implementation-strategy.md)
 - [Add synchronous in-person-like interactions to web-based continuing education](add-synchronous-interaction-web-based-continuing-education.md)
 - [Combine asynchronous individual sessions with synchronous facilitated group sessions, with human support available on demand, in online competency programs](combine-async-sync-human-support-online-programs.md)
+- [Post-pandemic teaching recommendations: recorded videos, online flexibility for part-time students, weighted continuous assessment, and small interactive face-to-face classes](post-pandemic-teaching-recommendations-statistics.md)
 
 ## Examples
 -

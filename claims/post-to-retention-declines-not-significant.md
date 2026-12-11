@@ -59,3 +59,4 @@ McNemar tests comparing post-test and retention-test benchmark attainment in the
 - [Newly acquired ECG interpretation skills decline significantly between post-test and retention-test at every follow-up interval](ecg-skills-decline-after-tutorial.md) — related
 - [Training gains were not maintained at three-month follow-up, with no significant carry-forward differences between groups and deterioration in many outcome scores](no-carry-forward-effect-three-months.md) — related
 - [TEE view-interpretation performance declined significantly from 1 week to 1 month after training in both groups](tee-retention-declines-week-to-month.md) — related
+- [Score gains after Lëttëra use were statistically significant in only two of six student groups, while four groups showed non-significant decreases](lettera-score-gains-limited-two-groups.md) — related

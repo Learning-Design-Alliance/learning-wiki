@@ -56,3 +56,4 @@ Independent t-test comparing grammatical competence posttest scores of the flipp
 - [TBLT produced higher grammar posttest scores than traditional instruction among 80 female pre-intermediate EFL students at one Iranian junior high school](tblt-improves-grammar-achievement-iranian-junior-high.md) — related
 - [Flipped writing instruction produced significantly higher overall quality of argumentative essays than traditional instruction among Iranian EFL learners](flipped-classroom-better-argumentative-essay-quality.md) — related
 - [Flipped teaching significantly increases learner autonomy of female high school EFL students](flipped-teaching-increases-efl-learner-autonomy.md) — related
+- [Flipped classroom produced a statistically significant improvement in EFL listening comprehension where the non-flipped active-learning strategy did not](flipped-efl-listening-significant-gain.md) — related

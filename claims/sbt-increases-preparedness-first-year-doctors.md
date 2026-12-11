@@ -50,3 +50,4 @@ Qualitative interview study of 20 first-year doctors interviewed 6 months after 
 - [On-call simulation improves self-reported confidence and preparedness for on-call tasks immediately after the activity in medical student and newly qualified doctor cohorts](on-call-simulation-improves-self-reported-confidence.md) — related
 - [Application of algorithms and non-technical skills in clinical practice is more difficult when the surrounding clinical staff are unfamiliar with these tools](staff-unfamiliarity-impedes-transfer.md) — related
 - [VR simulation training fostered active engagement and a greater sense of preparedness for clinical practice among medical students](vr-training-fostered-engagement-preparedness.md) — related
+- [Students reported moderate-to-high transfer of simulation-learned communication skills to clinical practice at 6 months](sp-simulation-skills-transfer-clinical-practice-8-17.md) — related

@@ -51,3 +51,4 @@ One-group pre-test post-test experimental study of 20 third-grade science teache
 - [Inquiry-based instruction significantly improved pre-service science teachers' laboratory usage self-efficacy perceptions from pretest to post-test](inquiry-instruction-improved-lusps-pre-post.md) — related
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ teacher self efficacy belief](metacognitive-strategies-increased-teacher-self-efficacy-belief.md) — related
 - [The largest self-efficacy gains align with experimental design material covered in first-year course work, particularly hypotheses and controls](self-efficacy-gains-aligned-with-coursework.md) — reports the opposite
+- [No statistically significant pre-test–post-test differences in Motivational Beliefs and Self-Regulation Strategies construct means during the 2019–2020 emergency remote teaching semester](pbl-prepost-srl-constructs-no-difference-2020.md) — related

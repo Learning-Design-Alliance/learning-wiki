@@ -58,3 +58,4 @@ Parameter estimates from the fitted mutualism LCS model in the Results section o
 - [A parallel-process implementation validates cross-domain (not within-domain) coupling, disfavoring a Matthew-effect account](parallel-process-validates-cross-domain-coupling.md) — related
 - [Higher vocabulary predicts larger subsequent gains in reasoning, replicating the relative dominance of vocabulary in driving reasoning development](vocabulary-drives-reasoning-gains.md) — possibly the same claim (merge candidate)
 - [In the mutualism model, individual differences in cognitive performance are predicted by the weighted sum of resource parameters K rather than by a common factor](mutualism-individual-differences-weighted-sum-of-k.md) — related
+- [Cognitive measures showed no significant pandemic-status effects, in contrast to the academic declines, with smaller effect sizes](no-pandemic-decline-cognitive-measures-comorbid.md) — related

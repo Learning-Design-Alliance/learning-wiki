@@ -69,3 +69,4 @@ Paired-samples t-tests on the pre- and post-test means of the directive-teaching
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [No sex differences in the effect of the gamification program on class flow or academic gains](no-sex-differences-gamification-flow-achievement.md) — related
 - [The gamified group's motivation increased significantly from pretest to post-test while the control group's did not](amonglish-motivation-significant-increase-experimental.md) — related
+- [Both lower-achieving and higher-achieving students in the gamified group improved their News English performance significantly](gamification-benefits-lower-and-higher-achievers.md) — a narrower finding that bears on this claim

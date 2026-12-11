@@ -68,3 +68,4 @@ Bonferroni-adjusted pairwise comparisons of GRs Listening posttest means: "the L
 - [Both RWL and LBRWL practice produced statistically significant within-group gains in listening and vocabulary over a 16-week term](rwl-lbrwl-within-group-gains-listening-vocabulary.md) — related
 - [No statistically significant among-group differences emerged on the general KET Listening and GRs Vocabulary tests after pretest adjustment](no-among-group-difference-general-tests-ket-grs-vocab.md) — related
 - [Participants held positive attitudes toward both listening practices, with LBRWL attitudes relatively stronger than RWL attitudes](positive-attitudes-lbrwl-stronger.md) — related
+- [Participation in the specifically designed course is a significant positive predictor of posttest knowledge in both dimensions when pretest results are held constant.](course-participation-predicts-posttest-knowledge.md) — related

@@ -52,3 +52,5 @@ Secondary analyses of the PLTL leader group controlling demographic co-variables
 - [Gender, ethnicity, and introductory course type do not improve prediction of centrality in the PLC network](gender-ethnicity-not-predictors-of-plc-centrality.md) — related
 - [Participation in the PLC learning community is equitably distributed across gender and ethnicity](plc-participation-equitably-distributed.md) — related
 - [Two-way ANOVA found no statistically significant interaction between gender and undergraduate/science educator status](no-gender-status-interaction-effect.md) — related
+- [Gender differences do not affect students' critical thinking abilities in controversial religious issues learning](gender-no-effect-critical-thinking-controversial-issues.md) — related
+- [Student evaluations did not differ significantly by gender, prior peer evaluation experience, group leader role, after-class study approach, or learning style](plam-evaluation-null-across-student-characteristics.md) — related

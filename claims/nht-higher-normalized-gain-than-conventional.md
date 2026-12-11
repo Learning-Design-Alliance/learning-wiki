@@ -50,3 +50,4 @@ Analysis of normalized gain scores in the quasi-experimental study found the NHT
 ## Related Claims
 - [NHT outperforms conventional learning on creative thinking gains at both high and medium school ranks](nht-gains-across-school-ranks.md) — a broader claim this one bears on
 - [Students taught with the Numbered Heads Together model show greater improvement in mathematical creative thinking ability than students taught with conventional learning](nht-improves-mathematical-creative-thinking.md) — possibly the same claim (merge candidate)
+- [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related

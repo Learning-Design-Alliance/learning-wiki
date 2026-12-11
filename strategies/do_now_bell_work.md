@@ -66,6 +66,7 @@ Do Nows serve two functions at once: a classroom-management routine that establi
 - [Spaced Retrieval](spaced-retrieval-practice.md) — Do Nows are the most practical daily vehicle for distributing retrieval across lessons
 - [Use short variable tests as a pre-lecture attentiveness and attendance check](short-pre-lecture-attentiveness-attendance-test.md)
 - [Three-component strategy for enhancing necessary topic-specific prior knowledge at the start of each topic](three-component-prior-knowledge-enhancement-strategy.md)
+- [Open each class with a prior-knowledge survey followed by individual and shared reading with instructed strategies](prior-knowledge-survey-then-individual-shared-reading.md)
 
 ## Examples
 - **Retrieval Do Now (secondary math)**: Two problems from last week and one from three weeks ago on the board; students solve in notebooks while the teacher takes attendance, then pairs compare solutions.

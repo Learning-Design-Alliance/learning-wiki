@@ -62,3 +62,5 @@ Prospective quasi-experimental study of 71 undergraduates: experimental group (n
 - [Safety engineering students taught with the virtual simulation platform scored significantly higher on the post-test than students taught by traditional teaching](virtual-simulation-platform-higher-post-test-scores.md) — related
 - [Students taught with the flipped classroom plus Icourse/DingTalk and virtual simulation mode scored significantly higher on the clinical biochemistry practical course theory examination than traditionally taught controls](flipped-virtual-simulation-higher-theory-exam-scores.md) — related
 - [The gamified AIER group scored significantly higher learning achievement than the traditional instruction group in a laboratory safety course](gaier-higher-achievement-lab-safety.md) — related
+- [DPC group outperformed the traditional group on the post-quiz (P < 0.01)](dpc-postclass-quiz-outperformed-traditional.md) — related
+- [Game-based instruction outperformed traditional teaching on OSCE surgical-set performance](game-based-outperformed-traditional-osce-performance.md) — related

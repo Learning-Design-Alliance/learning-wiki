@@ -48,3 +48,4 @@ Post-intervention questionnaires utilized a 5-point Likert scale to gauge user s
 - [Gamification-based learning increased Hijaiyah letter mastery scores by 107% in a 4-week study with 50 elementary school students](gamification-hijaiyah-107-percent-score-gain.md) — related
 - [Students rated the virtual simulation system highly across learning effectiveness, usability, instructional value, and satisfaction (means above 4.2/5; Cronbach's α > 0.80)](vs-irrigation-questionnaire-high-acceptability.md) — related
 - [Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale](mhw-tbl-mean-likert-4.md) — related
+- [Students positively perceived MDSL on acceptance, effectiveness, and comparison with TDSL, with mean Likert scores above 4](mdsl-positive-student-perceptions.md) — related

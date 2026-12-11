@@ -48,3 +48,4 @@ Paired-sample t-test on the 25 experimental-group students' teacher-made technic
 - [Thai undergraduates' business vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group](mangomon-rpg-gamification-improves-business-vocabulary.md) — related
 - [Experimental-group learners' vocabulary knowledge rose significantly from pretest to posttest after storytelling instruction, measured within the experimental group](storytelling-experimental-group-prepost-vocabulary-gain.md) — related
 - [Experimental group showed significant pre-to-post gains on vocabulary test score](experimental-group-pre-post-vocabulary-gains.md) — related
+- [Learning scores increased significantly within both the lecture and the concept map groups after puerperal sepsis training](within-group-learning-gains-both-methods.md) — related

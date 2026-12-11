@@ -67,3 +67,4 @@ Single-factor repeated-measures ANOVA for the 32 experimental-group students; me
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ teacher self efficacy belief](metacognitive-strategies-increased-teacher-self-efficacy-belief.md) — related
 - [The control group showed no significant self-efficacy differences across any test comparison](trails-control-group-no-significant-self-efficacy-change.md) — related
 - [Experimental science teachers showed significantly greater self-efficacy gains than control science teachers across all test comparisons](trails-science-experimental-vs-control-self-efficacy-differences.md) — related
+- [PACE physical activity levels rose descriptively in both groups, significantly only in the control group for punctual activity, with no between-group differences](pace-physical-activity-control-significant-experimental-null.md) — related

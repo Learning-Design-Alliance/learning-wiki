@@ -71,3 +71,4 @@ A secondary non-parametric correlation analysis in the same study testing whethe
 - [Barriers graduate nurses face in dementia care are similar to those of experienced nurses, with supportive colleagues and early exposure as facilitators](graduate-nurse-dementia-care-barriers-facilitators.md) — related
 - [Chatbot self-assessed confidence correlated weakly and positively with the population's exam results but was an unreliable difficulty indicator](chatbot-self-confidence-weakly-tracks-question-difficulty.md) — related
 - [Clinicians' self-rated self-efficacy in delivering dementia diagnoses rose from pre-workshop to post-workshop and again at follow-up in one uncontrolled pre-post study](workshop-improves-clinician-self-efficacy-dementia-diagnosis.md) — related
+- [GBL assessment tool use showed a strong positive correlation with experimental-group students' self-efficacy](gbl-assessment-self-efficacy-correlation.md) — related

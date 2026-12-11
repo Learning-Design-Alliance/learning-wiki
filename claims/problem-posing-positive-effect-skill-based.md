@@ -51,3 +51,4 @@ Meta-analysis of five skill-based weighted effect sizes from experimental and qu
 - [Problem posing interventions show a large positive effect on attitudes and beliefs toward mathematics (mean Hedges' g = 0.76)](problem-posing-positive-effect-attitude-beliefs.md) — related
 - [Collaborative problem-solving improves attitudinal tendency (ES = 1.17) more than cognitive skills (ES = 0.70)](cps-attitudinal-tendency-stronger-than-cognitive-skills.md) — related
 - [Problem-solving teaching shows a moderately high effect size of ES = 0.61, specifically linked to math skill performance](problem-solving-teaching-moderate-high-effect.md) — related
+- [The metacognitive strategy-transfer of learning model's effectiveness was in the high category for mathematics knowledge understanding (ES= 0.86) and physics problem-solving competency (ES= 0.83)](high-effect-sizes-transfer-math-model.md) — related

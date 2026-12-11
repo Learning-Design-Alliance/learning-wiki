@@ -68,3 +68,4 @@ Table 3 reports problem-focused coping means by self-regulation level (low 2.80,
 - [Self-regulation and regulatory teaching show two independent main effects on coping strategies, with no significant SR × RT interaction](no-sr-rt-interaction-coping.md) — related
 - [Regulatory teaching level significantly affects coping strategies, with higher regulatory teaching associated with more problem-focused coping](rt-level-affects-coping-strategies.md) — related
 - [High-proficiency EFL learners use more metacognitive strategies, effort regulation, and coping with problems than low-proficiency learners](high-proficiency-learners-use-more-strategies.md) — related
+- [Stress-coping and planning social skills dimension means improved from pre-test to post-test](stress-coping-planning-skills-gains-program.md) — related

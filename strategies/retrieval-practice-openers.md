@@ -67,6 +67,7 @@ Retrieval practice is one of the most robust findings in learning science: attem
 - [Use seminar quizzes as low-stakes formative tools for readiness, feedback and identifying struggling students](seminar-quiz-formative-feedback-strategy.md)
 - [Use low-stakes introductory seminar activities (asking about figures, news stories, prepared questions) before reading full papers](low-stakes-introductory-seminar-activities.md)
 - [Three-component strategy for enhancing necessary topic-specific prior knowledge at the start of each topic](three-component-prior-knowledge-enhancement-strategy.md)
+- [Open each class with a prior-knowledge survey followed by individual and shared reading with instructed strategies](prior-knowledge-survey-then-individual-shared-reading.md)
 
 ## Examples
 - A high-school biology teacher opens each class with a four-question "Do Now" quiz mixing last week's and last month's content; students self-grade from a projected key before the new topic begins.

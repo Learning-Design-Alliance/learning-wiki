@@ -68,3 +68,4 @@ Appendix D trend and Table 6 show completion declining during weeks 6, 7, and 8 
 - Pre-service teachers reported coming to class prepared and completing assignments in class as the flipped classroom's main positive aspects — related
 - [Teacher feedback identified software difficulty and lengthy instructions as barriers, with mid-course attendance dips recovering after weekly reminders](teacher-feedback-software-difficulty-attendance-dip.md) — related
 - [Assignment completion declined over the semester, but post-test completers largely completed all assignments, so low participation does not explain the null result](assignment-completion-declined-but-completers-did-all.md) — related
+- [Attendance declined over the semester in both groups, and the decline was steeper for flipped-classroom treatment students](fc-treatment-steeper-attendance-decline.md) — related

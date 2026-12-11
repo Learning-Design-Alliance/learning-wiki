@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-11
 sources:
   - id: khorammakan-2023
     resource: "https://doi.org/10.1186/s12909-023-04156-w"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After playing the CABG surgery puzzle game, students' cognitive function scores were significantly higher than before the intervention. [→ Khorammakan 2023](#khorammakan-2023)

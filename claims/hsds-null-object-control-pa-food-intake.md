@@ -66,3 +66,4 @@ Cluster RCT food-intake outcome measured by weighed plate waste with digital pho
 ## Related Claims
 - [The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres](hsds-increases-locomotor-skills-preschoolers.md) — related
 - [Enhanced curriculum approaches alone show minimal effect on reducing food consumption or energy intake (Md = 0.12) but improve nutritional knowledge (Md = 0.75) and FV consumption or preference (Md = 0.45)](curriculum-approaches-effects-vary-by-outcome.md) — related
+- [No intervention effect on preschoolers' fundamental movement skills assessed with the TGMD-3, with all skills increasing over time in both groups](olpp-no-fms-effect.md) — related

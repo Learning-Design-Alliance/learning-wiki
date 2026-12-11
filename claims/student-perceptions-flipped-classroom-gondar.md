@@ -64,3 +64,4 @@ Descriptive survey of the 50 flipped classroom students using a validated 5-poin
 - [Experimental-group students reported that the flipped classroom advanced self-efficacy and supported learner engagement](fc-students-report-engagement-self-efficacy.md) — related
 - [More students in the video-preparation group strongly agreed the pre-session material was easy to understand, and all of them reported reviewing the preparatory material in full](video-group-material-easier-and-fully-reviewed.md) — related
 - [Most flipped-classroom students perceived improved knowledge acquisition and learning abilities after the physiology course](fc-student-perceived-gains-physiology.md) — related
+- [Students reported positive perceptions of HistoRM across the learning content, game, and learning experience domains](historm-positive-student-perceptions.md) — related

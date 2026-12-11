@@ -13,7 +13,7 @@ generated:
 # Multimedia Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 102 claims (57 for, 41 mixed, 4 against) · 88 studies (61 causal, 10 quant-synthesis, 9 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 21 of 88 report an effect size · 96 claims rest on one study
+> **Evidence** · 103 claims (58 for, 41 mixed, 4 against) · 89 studies (62 causal, 10 quant-synthesis, 9 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 22 of 89 report an effect size · 97 claims rest on one study
 
 ## Description
 Multimedia instruction is the element in which teaching combines spoken or written language with visuals, diagrams, animation, or other media in a coordinated instructional sequence. It is useful when multiple representations clarify explanation and support comprehension.
@@ -157,6 +157,7 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [Caregivers trained with a video-enhanced NGT feeding package performed more steps correctly at their first hands-on practice attempt than caregivers receiving standard education](../claims/video-enhanced-training-more-correct-steps-first-attempt.md) [+W] — attached 2026-12-11 from Kwok et al. (2023), which proposed "Video-enhanced NGT feeding education package for caregivers"; tests this page's relationship.
 - [Video-enhanced training did not significantly reduce the median number of practice sessions to competency, but lowered the 75th percentile from 9.3 to 6.0 sessions](../claims/video-training-75th-percentile-sessions-reduction.md) [~W] — attached 2026-12-11 from Kwok et al. (2023), which proposed "Video-enhanced NGT feeding education package for caregivers"; tests this page's relationship.
 - [Post-training knowledge improvement was larger in the video-enhanced group (median 1.0 vs 0.5 points) but not statistically significant](../claims/video-training-knowledge-gain-not-significant.md) [~W] — attached 2026-12-11 from Kwok et al. (2023), which proposed "Video-enhanced NGT feeding education package for caregivers"; tests this page's relationship.
+- [Experimental digital storytelling group reached a higher average success rate in the post-test than the control group, with a very small interaction effect](../claims/eds-higher-posttest-mean-economics.md) [+W] — attached 2026-12-11 from Jana Nunvarova et al. (2023), which proposed "Digital story "How Vojta sold shoes" — a seven-minute EDS intervention on supply, demand and price elasticity"; tests this page's relationship.
 
 ## The evidence by question
 - *Do words with a relevant picture beat words alone?* [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+S]
@@ -185,6 +186,7 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [Create a narrated expert video library of specific surgical techniques coupled with existing workshops and lectures](../strategies/narrated-expert-video-library-surgical-curriculum.md)
 - [Build online modules from existing lecture slides with narration, animations, and embedded formative review quizzes](../strategies/reuse-lecture-slides-interactive-modules-strategy.md)
 - [Use parallel, standardized interactive computer presentations with multimodal demonstrations for technique-skill training](../strategies/parallel-standardized-computer-presentations-strategy.md)
+- [Integrate videos, visual materials, and technology into engaging interactive vocabulary lessons](../strategies/integrate-videos-visuals-technology-vocabulary-lessons.md)
 
 ## Key Sources
 - Mayer, R. E. (2009). *Multimedia learning* (2nd ed.). Cambridge University Press. [doi:10.1017/cbo9780511811678](https://doi.org/10.1017/cbo9780511811678)

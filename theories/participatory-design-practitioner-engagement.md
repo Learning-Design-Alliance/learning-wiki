@@ -53,6 +53,7 @@ Participatory design is presented as a relatively discrete way to work with prac
 - [Run conversational office hours in which practitioners and researchers co-design research questions with platform representatives](../strategies/office-hours-co-design-research-questions.md)
 - [Fund collaborative participatory teams and broaden dissemination to bridge edtech design and research for MLLs](../strategies/participatory-collaborative-funding-bridge-mll-design-research.md)
 - [Engage teachers, families, and designers in participatory, iterative co-design of CT learning activities rather than adopting packaged solutions](../strategies/participatory-iterative-co-design-ct.md)
+- [Iterative teacher–researcher focus-group co-design of progress-monitoring tools](../strategies/iterative-teacher-researcher-focus-group-co-design.md)
 
 ## Key Sources
 - Pautz Stephenson, S., Banks, R., & Pakhira D. (2022, December). Practitioners at the center: Catalyzing research on problems of practice in realistic settings. Digital Promise. https://doi.org/10.51388/20.500.12265/164

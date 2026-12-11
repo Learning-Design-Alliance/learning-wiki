@@ -52,3 +52,4 @@ Null finding from the same paired t test analysis of pre-post self-efficacy surv
 - [Seven of ten self-reported CSAS subscale scores showed no significant pre–post change after service-learning in one group with no comparison group](seven-csas-subscales-no-change-ceiling.md) — related
 - [No statistically significant difference between trained and untrained providers in comfort with or teaching of uterine balloon tamponade](sbt-no-ubt-comfort-difference.md) — related
 - [Resource limitations and lack of practice hinder uptake of uterine balloon tamponade despite simulation training](ubt-uptake-resource-barriers.md) — related
+- [Within the Simulation Group only the Importance subscale reached significance, with Interest and Usefulness non-significant, probably due to a ceiling effect](simulation-importance-subscale-significant-ceiling.md) — related

@@ -19,7 +19,7 @@ moved_from: [principle/situated-learning]
 # Situated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 32 claims (25 for, 5 mixed, 2 against) · 32 studies (12 qualitative, 8 causal, 5 review, 2 associational, 2 design, 2 theoretical, 1 quant-synthesis), `q1`–`q4` · 3 of 32 report an effect size · 30 claims rest on one study
+> **Evidence** · 33 claims (26 for, 5 mixed, 2 against) · 33 studies (12 qualitative, 8 causal, 5 review, 3 design, 2 associational, 2 theoretical, 1 quant-synthesis), `q1`–`q4` · 3 of 33 report an effect size · 31 claims rest on one study
 
 ## Description
 Situated learning holds that knowledge is inseparable from the social, material, and cultural contexts in which it is used. Learning is strengthened when it happens through participation in authentic practices rather than only through abstract decontextualized instruction.
@@ -64,6 +64,7 @@ Situated learning holds that knowledge is inseparable from the social, material,
 - [Students’ drawings of an IPLS studio community of practice are dominated by practice-related elements, with goals fewer and sparsely connected](../claims/ipls-drawings-practice-dominated-goals-sparse.md) [+W] — attached 2026-11-21 from W. Brian Lane et al. (2025), which proposed "Communities of Practice framework applied to introductory labs, with student COP models as internal representations".
 - [Discussing analogies for electric circuits led student F to recognize his faulty model of batteries in series and develop a more expert-like model for voltage addition, though his knowledge remained tied to that context](../claims/analogy-discussion-f-voltage-addition-shift.md) [+W] — attached 2026-11-22 from N. Finkelstein (2004), which proposed "A three-frame model of context for physics learning: task, situation, and idioculture, combining container and weaving-together conceptions".
 - [Apprenticeship teaches professional vision as a mode of practice through talk, gesture, and a shared perceptual field, not through definitions](../claims/apprenticeship-mode-of-practice-talk-gesture.md) [+W] — attached 2026-11-23 from Goodwin (1994), which proposed "Professional vision: socially organized ways of seeing shaped by discursive practices".
+- [Undergraduate medical students reported that the early clinical exposure program familiarized them with the clinical role of basic sciences and motivated them toward learning more](../claims/ece-familiarized-basic-sciences-role-and-motivated-learning.md) [+W] — attached 2026-12-11 from AkbariRad et al. (2023), which proposed "Early clinical exposure (ECE) as authentic human contact in the preclinical years".
 
 ## The evidence by question
 - *Does instruction built around authentic tasks and contexts produce better learning and transfer than abstract, decontextualized instruction?* [Chicago classrooms with high-quality authentic intellectual assignments showed greater one-year ITBS gains than classrooms with low-quality assignments](../claims/authentic-assignments-greater-itbs-gains.md) [+M]

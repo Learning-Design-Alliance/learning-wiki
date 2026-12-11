@@ -13,7 +13,7 @@ generated:
 # Adverse Experiences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 81 claims (61 show a difference, 14 mixed, 6 no difference) · 49 studies (22 associational, 15 review, 5 causal, 3 theoretical, 2 quant-synthesis, 2 design), `q1`–`q3` · 5 of 49 report an effect size · 81 claims rest on one study
+> **Evidence** · 82 claims (62 show a difference, 14 mixed, 6 no difference) · 50 studies (22 associational, 15 review, 6 causal, 3 theoretical, 2 quant-synthesis, 2 design), `q1`–`q3` · 5 of 50 report an effect size · 82 claims rest on one study
 
 ## Description
 Adverse experiences are events that can be traumatic: physical, sexual or emotional abuse and neglect, witnessing violence at home or in the community, family instability, and discrimination experienced as racial trauma. The concern for learning is the stress response they set off. Repeated or prolonged stress releases stress hormones that can change how the body and brain develop, and childhood is a sensitive period for this, so effects on cognition, health, emotional well-being and achievement can carry into adulthood. Exposure is usually measured with self-report or parent-report trauma checklists. The LVN treats it as relevant at every age it covers, from pre-kindergarten to adult education: for children it bears on learning to read, write and do mathematics, and for adults it includes earlier negative experiences of school that make returning to learning harder. The summaries are equally clear that harm is not fixed: children's brains are plastic enough to recover, evidence-based interventions exist, and protective factors such as [social supports](social-supports.md), a [sense of belonging](belonging.md) and a positive [identity](identity.md) can buffer the effects. It overlaps with [affect regulation](affect-regulation.md), which covers the emotional side, and with [safety](safety.md).
@@ -117,6 +117,7 @@ Adverse experiences are events that can be traumatic: physical, sexual or emotio
 - [Experiential learning and adversity quotient interact significantly, though weakly, on problem-solving ability](../claims/experiential-learning-adversity-quotient-interaction.md) [~W] — an instructional effect differs with it
 - [Students with high adversity quotient show better problem-solving ability than students with low adversity quotient](../claims/high-adversity-quotient-better-problem-solving.md) [+W] — learners who differ on it differ in outcomes
 - [The treatment eliminated the negative daily association between adversity and feelings of social and academic fit among disadvantaged students in the days after intervention.](../claims/belonging-treatment-decouples-daily-adversity-fit.md) [~M] — an instructional effect differs with it
+- [A six-month service learning programme improved Chinese undergraduates' adversity quotient on all four CO2RE domains relative to a comparison group of non-participants](../claims/sl-improves-adversity-quotient-co2re.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Brief Trauma Questionnaire** (Schnurr et al., 2002): self-report of lifetime exposure to traumatic events such as accidents, combat, illness, abuse and disasters.

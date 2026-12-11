@@ -54,3 +54,4 @@ Paired t-test on the human-graded sample (N=50) found no growth in MSP, with a p
 - [The study was affected by a ceiling effect despite control measures aimed at avoiding it](msf-ceiling-effect-despite-controls.md) — related
 - [The CGI secondary measure showed no significant change from baseline in either group](cgi-no-significant-change.md) — related
 - [Learning Assistants showed no significant increase in CTSR scores, which the authors attribute to ceiling effects from selective recruitment](la-ctsr-no-significant-increase.md) — related
+- [Within the Simulation Group only the Importance subscale reached significance, with Interest and Usefulness non-significant, probably due to a ceiling effect](simulation-importance-subscale-significant-ceiling.md) — related

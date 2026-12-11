@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 105 claims (79 for, 21 mixed, 5 against) · 67 studies (44 causal, 8 review, 7 quant-synthesis, 5 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 19 of 67 report an effect size · 104 claims rest on one study
+> **Evidence** · 109 claims (80 for, 24 mixed, 5 against) · 69 studies (46 causal, 8 review, 7 quant-synthesis, 5 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 20 of 69 report an effect size · 108 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -134,6 +134,10 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [The gamified group's motivation increased significantly from pretest to post-test while the control group's did not](../claims/amonglish-motivation-significant-increase-experimental.md) [+W] — attached 2026-12-11 from Casanova-Mata (2023), which proposed "Amonglish us: an eight-session Among us-based gamified English intervention programme"; tests this page's relationship.
 - [The gamified AIER group scored significantly higher learning achievement than the traditional instruction group in a laboratory safety course](../claims/gaier-higher-achievement-lab-safety.md) [+M] — attached 2026-12-11 from Qi-Fan Yang et al. (2023), which proposed "Gamified AIER system for laboratory safety learning".
 - [Only the gamified AIER group exhibited significant competition, feedback-checking, and emotional behavior sequences during learning](../claims/gaier-unique-competition-feedback-emotion-behaviors.md) [+W] — attached 2026-12-11 from Qi-Fan Yang et al. (2023), which proposed "Gamified AIER system for laboratory safety learning".
+- [A gamified ORDER anatomy program produced higher overall basic psychological needs satisfaction than a non-ORDER, non-gamified program among first-year sport sciences students](../claims/gamified-order-raises-bpns-sport-sciences.md) [~W] — attached 2026-12-11 from Latre-Navarro et al. (2023), which proposed "Gamified ORDER anatomy program: Observe–Reflect–Draw–Edit–Repeat with ClassDojo points and Quizizz quizzes".
+- [The gamified ORDER anatomy program produced higher autonomy need satisfaction than conventional anatomy teaching](../claims/gamified-order-raises-autonomy-satisfaction.md) [~M] — attached 2026-12-11 from Latre-Navarro et al. (2023), which proposed "Gamified ORDER anatomy program: Observe–Reflect–Draw–Edit–Repeat with ClassDojo points and Quizizz quizzes".
+- [The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching](../claims/gamified-order-raises-competence-satisfaction.md) [~M] — attached 2026-12-11 from Latre-Navarro et al. (2023), which proposed "Gamified ORDER anatomy program: Observe–Reflect–Draw–Edit–Repeat with ClassDojo points and Quizizz quizzes".
+- [A non-digital token-based classroom game increased engagement (completed math exercises) in third-grade intervention students over 2 weeks, while the control group showed no significant change](../claims/token-game-increased-engagement-elementary-math.md) [+W] — attached 2026-12-11 from Eckert M et al. (2023), which proposed "Team of Animals: a non-digital, group-based token game for elementary math lessons"; tests this page's relationship.
 
 ## Examples
 

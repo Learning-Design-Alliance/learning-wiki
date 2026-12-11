@@ -20,6 +20,7 @@ The paper organizes its analysis into distinct types of teacher intervention dur
 ## Accounts
 <!-- How each source describes or uses the method -->
 - **Taxonomy of teacher intervention types during 'making rounds' in computer-based collaborative learning**: The paper organizes its analysis into distinct types of teacher intervention during rounds: ratifying pupils' work, reminding pupils of neglected task aspects, making suggestions, maintaining classroom control, and making whole-class announcements. Through "a close analysis of different types of teacher interventions into pupils working in pairs with a storyboarding tool", each type is illustrated with transcribed video fragments. The taxonomy describes what teachers actually do, not what they are supposed to do. (Christian Greiffenhagen (2011))
+- **Taxonomy of teacher intervention types with a focus on general-strategic support**: The taxonomy distinguishes five types of teacher interventions — 'motivational help, feedback-help, strategic help, content-oriented help and content-related help' — differing in the extent of content and strategic support. The article focuses on (general-)strategic support, 'the most abstract level of support', specified for digital settings as operating, problem-solving and reflection strategies, the latter encouraging students 'to question the digitally generated result and the significance of the result'. (Gerber S et al. (2023))
 
 ### Claims
 
@@ -34,3 +35,4 @@ The paper organizes its analysis into distinct types of teacher intervention dur
 
 ## Key Sources
 - Christian Greiffenhagen. (2011). Making Rounds: the routine work of the teacher during collaborative learning with computers. International Journal of Computer-Supported Collaborative Learning (forthcoming). https://dspace.lboro.ac.uk/
+- Gerber S, Quarder J, Greefrath G and Siller H-S (2023) Promoting adaptive intervention competence for teaching simulations and mathematical modelling with digital tools: theoretical background and empirical analysis of a university course in teacher education. Front. Educ. 8:1141063. https://doi.org/10.3389/feduc.2023.1141063

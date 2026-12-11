@@ -58,3 +58,4 @@ t-test comparisons of CTAT scores by gender within each pathway in the main stud
 - Gender has no significant main effect on senior secondary students' achievement in mathematics — related
 - [Male students showed a larger descriptive effect size (ES = +0.36) than female students (ES = +0.22), but the difference was not statistically significant](air-reading-gender-difference-not-significant.md) — related
 - [Male students report slightly higher classroom engagement than female students in the sample](gender-gap-engagement-boys-higher.md) — related
+- [Female students' mean test anxiety was slightly higher than male students', though format-related anxiety did not significantly differ by gender](test-anxiety-gender-descriptive-difference.md) — related

@@ -1,0 +1,72 @@
+---
+type: claim
+title: "A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction"
+description: "A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction"
+id: csls-gamified-bingo-improves-news-english-performance
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2023
+sources:
+  - id: wang-2023
+    resource: "https://doi.org/10.3390/educsci13010090"
+    title: "Wang, Y.-C. (2023). Gamification in a News English Course. Educ. Sci. 13(1), 90. https://doi.org/10.3390/educsci13010090"
+    author: Wang, Y.-C.
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+  - id: wang-2023-2
+    resource: "https://doi.org/10.3390/educsci13010090"
+    title: "Wang, Y.-C. (2023). Gamification in a News English Course. Educ. Sci. 13(1), 90. https://doi.org/10.3390/educsci13010090"
+    author: Wang, Y.-C.
+    q: 2
+    i: 1
+    kind: causal
+    rigour: 1
+---
+
+# A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i1` small
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` A significant interaction effect between group and testing time indicated the two groups' pretest-to-post-test score changes differed. [→ Wang 2023](#wang-2023)
+`q2 i1` At post-test the gamified experimental group significantly outperformed the lecture-based control group with a moderate effect size (Cohen's d = 0.372). [→ Wang 2023 (2)](#wang-2023-2)
+
+## Evidence
+
+### Wang 2023
+
+Wang, Y.-C. (2023). Gamification in a News English Course. Educ. Sci. 13(1), 90. https://doi.org/10.3390/educsci13010090
+
+`q2 · i?` · `causal · r2`
+
+Two-way ANOVA on pretest and post-test scores in the quasi-experimental two-group study found a significant group × testing-session interaction, "indicating a significant difference in the pretest and post-test scores between the two groups" (F = 23.088, p = 0.000).
+
+> "A significant interaction effect was identified between the groups and the testing times (F = 23.088, p = 0.000), indicating a significant difference in the pretest and post-test scores between the two groups"
+
+### Wang 2023 (2)
+
+Wang, Y.-C. (2023). Gamification in a News English Course. Educ. Sci. 13(1), 90. https://doi.org/10.3390/educsci13010090
+
+`q2 · i1` · `causal · r1`
+
+Independent-samples t tests between the two groups at each testing time found "a significant difference with moderate effect size was found for the post-test" (Cohen's d = 0.372) but not for the pretest, followed by post hoc comparison.
+
+> "In addition, a significant difference with moderate effect size was found for the post-test (t = −5.861, p = 0.000, Cohen's d = 0.372) but not for the pretest (t = −1.607, p = 0.112)."
+
+## Discussion
+
+
+## Related Claims
+- [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related
+- [Knowledge and performance scores rose significantly from pre-test to post-test in both gamified and lecture groups; the gamified group's knowledge gain was more than 2.5 times the lecture group's, and its performance gain was three times the lecture group's](within-group-gains-gamified-versus-lecture-over-time.md) — related
+- [Gamified group achieved significantly better final-exam performance than the control group](gamification-better-final-exam-performance-university-pe.md) — related
+- [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
+- [Both lower-achieving and higher-achieving students in the gamified group improved their News English performance significantly](gamification-benefits-lower-and-higher-achievers.md) — a narrower finding that bears on this claim
+- [Lecture-based instruction alone produced no significant pretest-to-post-test gain in News English learning performance](lecture-only-no-significant-news-english-gain.md) — reports the opposite

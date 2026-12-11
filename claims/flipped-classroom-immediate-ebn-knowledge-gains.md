@@ -56,3 +56,4 @@ Quasi-experimental pretest-posttest nonequivalent control group study with 151 n
 - [The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-self-efficacy.md) — related
 - [Flipped classroom instruction improves undergraduate course success more than traditional instruction](flipped-classroom-improves-course-success.md) — related
 - [Students using a gamified interactive e-book in a flipped classroom achieved higher Chinese character learning achievement than students in a traditional flipped classroom and a traditional teaching classroom](giefc-higher-chinese-character-achievement.md) — related
+- [Online blended flipped case-study teaching achieved significantly higher academic performance than live broadcast teaching, while blended roleplay teaching did not differ significantly](online-blended-case-studies-outperform-live-broadcast-performance.md) — related

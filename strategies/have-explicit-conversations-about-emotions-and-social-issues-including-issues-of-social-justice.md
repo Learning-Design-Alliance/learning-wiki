@@ -102,6 +102,7 @@ The social-issues half rests on a different and less settled base. Jagers and co
 - [Socratic Seminar](socratic-seminar.md) — text-anchored discussion with defined roles
 - [Norm Setting](norm_setting.md) — the precondition for all of the above
 - [Make social justice issues explicit by assigning critical literature and guiding questions alongside experiential activities in teacher education](make-social-justice-issues-explicit-strategy.md)
+- [Encourage lecturers to implement controversial religious issues learning without gender discrimination](implement-controversial-religious-issues-learning-recommendation.md)
 
 ## Examples
 

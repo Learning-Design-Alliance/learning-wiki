@@ -58,3 +58,4 @@ Linear mixed models of parent and teacher BASC-2 externalizing scores in the ran
 - [Parent-rated EF behavior and general problem behavior improved significantly over time in all conditions, without differing between treatment conditions](bgb-ef-and-problem-behavior-nonspecific-gains.md) — a narrower finding that bears on this claim
 - [Youth in both school-nurse-delivered conditions showed statistically significant improvements over time in anxiety severity, somatic symptoms, maladaptive thoughts, and avoidant behavior](school-nurse-calm-within-group-anxiety-improvement.md) — related
 - [B2S was associated with significant improvements in emotional, behavioral symptoms and in youth and parent self-efficacy, with mixed results across SDQ subscales](b2s-symptom-and-self-efficacy-improvements.md) — related
+- [OUT to IN did not effectively decrease preschoolers' externalizing behaviors](out-to-in-no-externalizing-behavior-reduction.md) — related

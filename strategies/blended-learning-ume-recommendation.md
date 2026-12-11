@@ -55,6 +55,7 @@ The review recommends blending online and offline methods to avoid the potential
 - [Combine learning approaches, orientations, and instruction duration to maximize STEM education effectiveness](combine-approaches-duration-stem-effectiveness.md)
 - [Use digital learning material within a blended learning approach in social studies learning](blended-learning-approach-for-digital-social-studies.md)
 - [Blend online theoretical learning with concentrated offline simulation delivery for full-time working RN-BSN students](hybrid-online-offline-delivery-rnbsn-simulation.md)
+- [Promote combined online, offline, intracurricular and extracurricular teaching modes rather than fully replacing offline education](promote-combined-online-offline-teaching-modes.md)
 
 ## Examples
 -

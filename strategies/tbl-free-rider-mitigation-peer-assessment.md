@@ -53,6 +53,7 @@ The authors identify the "free-rider" phenomenon in teams as a threat to TBL lea
 - [Promote student accountability for team answers through simultaneous report and individual random call](simultaneous-report-and-random-call-accountability-strategy.md)
 - [Use structured online peer evaluation to reduce free-riding in cooperative group work](peer-evaluation-reduce-free-riding-strategy.md)
 - [Use matrix grading on team assignments to penalize free-riding and reward carrying the team](matrix-grading-team-assignments.md)
+- [Adjust PLAM implementation: right-size groups, assign specific tasks, prevent free-riding, and train evaluation skills](plam-implementation-adjustment-strategy.md)
 
 ## Examples
 -

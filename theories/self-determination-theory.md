@@ -19,7 +19,7 @@ moved_from: [principle/self-determination-theory]
 # Self-Determination Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 176 claims (134 for, 39 mixed, 3 against) · 118 studies (51 associational, 22 causal, 14 review, 11 qualitative, 10 quant-synthesis, 6 theoretical, 4 design), `q1`–`q4` · 28 of 118 report an effect size · 169 claims rest on one study
+> **Evidence** · 177 claims (135 for, 39 mixed, 3 against) · 119 studies (51 associational, 23 causal, 14 review, 11 qualitative, 10 quant-synthesis, 6 theoretical, 4 design), `q1`–`q4` · 29 of 119 report an effect size · 170 claims rest on one study
 
 ## Description
 Self-Determination Theory (SDT) explains motivation in terms of the degree to which behavior is experienced as autonomous, competent, and socially connected. Developed by Edward Deci and Richard Ryan, the theory argues that learners are more likely to engage deeply and persist when three basic psychological needs are supported: autonomy, competence, and relatedness.
@@ -233,6 +233,7 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [The effect of cooperative games on enjoyment is partly mediated by social relatedness and by perceived competence](../claims/relatedness-competence-mediate-enjoyment.md) [+W] — attached 2026-12-02 from Engels ES (2020), which proposed "Self-determination theory account of enjoyment in physical education".
 - [Cooperative games show no specific effect on autonomy, flow, or recovery in physical education](../claims/cooperative-games-no-autonomy-flow-recovery-effect.md) [~W] — attached 2026-12-02 from Engels ES (2020), which proposed "Self-determination theory account of enjoyment in physical education".
 - [Students’ enjoyment of writing was enhanced by creative freedom, autonomy, ownership and imagination, and detracted from by non-fiction, prescribed tasks and inflexible routines](../claims/writing-enjoyment-enhancers-detractors.md) [+W] — attached 2026-12-11 from Myhill D et al. (2023), which proposed "A four-theme interdisciplinary framework of writing motivation spanning self-efficacy, autonomy and choice, writing as social practice, and the classroom environment".
+- [A gamified ORDER anatomy program produced higher overall basic psychological needs satisfaction than a non-ORDER, non-gamified program among first-year sport sciences students](../claims/gamified-order-raises-bpns-sport-sciences.md) [+W] — attached 2026-12-11 from Latre-Navarro et al. (2023), which proposed "Basic Psychological Needs Theory: competence, autonomy, and relatedness as innate needs for optimal motivation and learning".
 
 ## The evidence by question
 

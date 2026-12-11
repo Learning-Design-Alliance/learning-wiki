@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 749 claims (523 for, 199 mixed, 27 against) · 485 studies (228 causal, 94 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 67 of 485 report an effect size · 736 claims rest on one study
+> **Evidence** · 752 claims (526 for, 199 mixed, 27 against) · 487 studies (230 causal, 94 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 68 of 487 report an effect size · 739 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -816,6 +816,9 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Five MASK-ED™ simulation tutorials produced no significant improvement in physiotherapy students' clinical performance (APP) during work-integrated learning compared with role-play with peers](../claims/masked-ed-no-effect-app-clinical-performance.md) [~W] — attached 2026-12-11 from Ryall T et al. (2022), which proposed "MASK-ED™ (KRS) simulation".
 - [Most students found the teaching mode combining virtual simulation experiments with Icourse useful, though a small number experienced discomfort](../claims/virtual-simulation-acceptance-clinical-biochemistry.md) [+M] — attached 2026-12-11 from Sun L et al. (2023), which proposed "Web-based virtual simulation laboratory for clinical biochemistry practical experiments".
 - [Semi-structured interviews identified time and energy demands, lack of realism in simulated scenes, and network connectivity issues as drawbacks of the blended teaching mode](../claims/interview-identified-blended-mode-limitations.md) [~W] — attached 2026-12-11 from Sun L et al. (2023), which proposed "Web-based virtual simulation laboratory for clinical biochemistry practical experiments".
+- [Standardised patient simulation improved SE‐12 communication self-efficacy, maintained at 6 months](../claims/sp-simulation-self-efficacy-improved-maintained-6-months.md) [+W] — attached 2026-12-11 from Cabañero‐Martínez et al. (2023), which proposed "Standardised patient simulation programme with trained professional actors for complex care scenarios"; tests this page's relationship.
+- [After standardised patient simulation, HP‐CSS perceived communication skills rose from pre-test to post-test and remained higher at 6 months in nursing students in a single-group pre-post study](../claims/sp-simulation-communication-skills-improved-maintained.md) [+W] — attached 2026-12-11 from Cabañero‐Martínez et al. (2023), which proposed "Standardised patient simulation programme with trained professional actors for complex care scenarios"; tests this page's relationship.
+- [Self-practicing ISBAR in desktop VR produced a superior learning outcome on sorting patient information compared with traditional paper-based simulation](../claims/desktop-vr-isbar-superior-sorting-outcome.md) [+W] — attached 2026-12-11 from Eva Mari Andreasen et al. (2023), which proposed "Preoperative ISBAR Desktop VR Application"; tests this page's relationship.
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

@@ -54,6 +54,7 @@ The article's discussion offers concrete implementation recommendations: upload 
 - [Embed a relativity simulation in laboratory sessions with pre-work, collaborative exploration and assessed visual log books](rtr-laboratory-implementation-strategy.md)
 - [Provide pre-class materials (videos, slides, modules, worksheets) with assessment, then use class time for interactive individual and group activities with the teacher as facilitator](fcp-preclass-materials-inclass-interactive-activities.md)
 - [Implement the EBM obesity session using a presession meta-analysis reading, ARS questions, group whiteboard presentations, and debate](ebm-obesity-session-implementation-strategy.md)
+- [Upload more concise pre-class materials and provide presentation tutorial guidance when running the WeChat flipped-TBL blended model](wechat-blended-concise-materials-presentation-guidance.md)
 
 ## Examples
 -

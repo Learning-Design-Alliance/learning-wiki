@@ -51,3 +51,4 @@ Wilcoxon matched-pairs comparisons within each group in the same parallel-group 
 - [Mean clinical decision-making scores increased pre to post in both groups, with the intervention group scoring higher at posttest (52.24 vs 48.09).](atls-simulation-prepost-score-gains-intervention-vs-control.md) — related
 - [After traditional training, subsequent VR training further improved scores, which then no longer differed significantly from the VR-only group](vr-after-traditional-further-improves-scores.md) — related
 - [VR training produced a significantly larger post-test improvement than traditional training in first-year audiology students](vr-audiometry-training-larger-gains-than-traditional.md) — related
+- [Medical students using the schistosomiasis VR simulation gained significantly more knowledge than lecture students on the immediate post-intervention test](simulation-higher-post-intervention-knowledge.md) — possibly the same claim (merge candidate)

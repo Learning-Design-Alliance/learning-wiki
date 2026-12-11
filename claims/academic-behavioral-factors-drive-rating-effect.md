@@ -51,3 +51,4 @@ Decomposition analysis within the same Chicago Public Schools teacher-fixed comp
 - Replacing classroom peer characteristics with teacher-level averages and allowing demographics to influence the lagged-achievement relationship have smaller practical consequences than other specification choices — related
 - [In one quasi-experimental study of Chicago teachers, a classroom one SD higher on a quality index raised the same teacher's observation scores by 0.07 SD and student survey ratings by 0.13 SD](classroom-composition-affects-teacher-ratings.md) — a broader claim this one bears on
 - [Attendance and effort, more than test scores or demographics, drive course grades, GPA, course failure, graduation, and college readiness](attendance-effort-drive-grades-graduation.md) — related
+- [Selective tutorial class attendance does not appear to be a main factor driving the observed teacher rank changes](selective-attendance-not-driving-teacher-rank-changes.md) — related

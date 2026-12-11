@@ -72,3 +72,4 @@ Same before-after quasi-experiment, domain-level results from Table 1 of the 10-
 - [Faculty development in Bhutan faces major challenges from lack of stakeholder support and the absence of a medical education centre to sustain and monitor gains.](fdp-challenges-stakeholder-support-bhutan.md) — related
 - [Item writing flaws in MCQ examinations dropped roughly tenfold after faculty development training](fdp-reduces-item-writing-flaws.md) — related
 - [Faculty self-rated attitudes toward the formative function and overall clinical supervision rose from pre-test to post-test, while normative and restorative attitude scores rose without statistically significant gains, in one uncontrolled pre-post study](formative-attitude-gain-significant-restorative-not.md) — related
+- [The training program significantly improved teacher self-efficacy for instructional strategies across all faculties](instructional-strategies-efficacy-all-faculties.md) — related

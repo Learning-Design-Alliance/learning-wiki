@@ -52,3 +52,4 @@ Quasi-experimental pretest-posttest control group study with 62 students (35 exp
 - Both groups improved significantly from pre-test to post-test, but the blended learning group's average gain (16.11) was roughly twice the control group's gain (9.62) — related
 - [Interactive learning technologies produced greater gains in foreign language communicative competence than traditional instruction in a 54-student quasi-experiment](interactive-technologies-greater-flcc-gains-kfu.md) — related
 - [Students in the online communication training reported a significantly larger pre/post gain in self-assessed communication skills than the face-to-face group](online-group-double-self-assessed-gain.md) — related
+- [Both the blended learning and traditional groups improved significantly from pre-test to post-test, with a substantially larger effect size for the blended learning group](significant-prepost-gains-both-groups-larger-blended.md) — related

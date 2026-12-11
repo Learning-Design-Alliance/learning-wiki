@@ -18,7 +18,7 @@ sources:
 # Procedural Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 82 claims (56 for, 24 mixed, 2 against) · 91 studies (53 causal, 14 review, 9 quant-synthesis, 7 theoretical, 5 associational, 2 design, 1 qualitative), `q1`–`q4` · 13 of 91 report an effect size · 72 claims rest on one study
+> **Evidence** · 84 claims (57 for, 25 mixed, 2 against) · 92 studies (54 causal, 14 review, 9 quant-synthesis, 7 theoretical, 5 associational, 2 design, 1 qualitative), `q1`–`q4` · 13 of 92 report an effect size · 74 claims rest on one study
 
 ## Conditional relationship
 
@@ -168,6 +168,8 @@ Claims that bear on procedural learning but are not part of the model above, eac
 - [Low-volume and high-volume endoscopists learned at a similar rate, with low-volume endoscopists' early-case outcomes equivalent to high-volume endoscopists' over the first eight cases](../claims/similar-learning-rate-low-high-volume-endoscopists.md) [~W] — attached 2026-11-23 from Markar Sheraz R et al. (2016), which proposed "Concentrate complex procedural learning-dependent practice in high-volume practitioners and specialist centres, because outcomes depend on position along the proficiency gain curve".
 - [All three feedback modalities (DEF, IVF, UVF) significantly improve interdental ligature performance from pre-test to post-test with no significant between-group differences at post-test](../claims/feedback-modalities-improve-interdental-ligature-performance.md) [~W] — attached 2026-12-06 from Lukas B. Seifert et al. (2020), which proposed "Use individualized or unsupervised video feedback as an alternative or adjunct to direct expert feedback when teaching procedural skills"; tests this page's relationship.
 - [All three feedback groups significantly improve venous catheter performance from pre-test to post-test, with DEF showing the largest effect size (dDEF = 2.75)](../claims/feedback-modalities-improve-venous-catheter-performance.md) [+W] — attached 2026-12-06 from Lukas B. Seifert et al. (2020), which proposed "Use individualized or unsupervised video feedback as an alternative or adjunct to direct expert feedback when teaching procedural skills"; tests this page's relationship.
+- [Both face-to-face and video-recorded feedback significantly improved suturing skill after in-class small-group learning](../claims/feedback-improves-suturing-skill-after-small-group-learning.md) [+W] — attached 2026-12-11 from Kasaya Tantiphlachiva et al. (2023), which proposed "Use asynchronous video-recorded feedback as an alternative to face-to-face feedback when simultaneous teacher-student meetings are limited".
+- [Both feedback groups retained suturing skill, with no significant score difference between retention and OSCE timepoints](../claims/feedback-groups-retain-suturing-skill-at-retention.md) [~W] — attached 2026-12-11 from Kasaya Tantiphlachiva et al. (2023), which proposed "Use asynchronous video-recorded feedback as an alternative to face-to-face feedback when simultaneous teacher-student meetings are limited".
 
 ## Objective and learner-valued goal
 

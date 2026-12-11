@@ -47,3 +47,5 @@ Secondary-outcome mixed ANOVAs in the Results section of the preschool quasi-exp
 ## Related Claims
 - [A nine-month structured multisport program produced significant group-by-time interaction effects for the 4 × 10 m shuttle run, standing long jump, sit-ups, bent-arm hang, grip strength, and sit and reach tests in preschool children](multisport-program-fitness-interaction-effects-preschool.md) — a broader claim this one bears on
 - [The multisport group showed a significantly larger increase in standing long jump performance than the control group over nine months](standing-long-jump-greater-increase-msg.md) — related
+- [In a TPSR-SEM hybridization quasi-experiment, control-group students improved significantly in standing long jump and speed-agility while the experimental group did not, and large baseline between-group differences diminished by post-test](hybridized-tpsr-sem-control-group-fitness-gains.md) — related
+- [Teaching physical skills produces significant physical changes in preschoolers compared with no physical skills teaching](physical-skills-teaching-significant-physical-changes.md) — related

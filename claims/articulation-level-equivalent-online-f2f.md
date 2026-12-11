@@ -51,3 +51,4 @@ Primary-endpoint analysis of the validation study: demonstrators rated whether d
 - [Students rated the virtual surgical skills session highly, with a mean overall rating of 8.85 out of 10](virtual-session-high-satisfaction-rating.md) — related
 - [Breakout groups developed unique, differing teaching plans rather than converging on one approach](breakout-groups-developed-unique-teaching-plans.md) — related
 - [E-learning was largely equivalent to face-to-face teaching in OT education, though one workshop study favored face-to-face for satisfaction](e-learning-ot-equivalent-f2f-outcomes.md) — related
+- [Both face-to-face and video-recorded feedback significantly improved suturing skill after in-class small-group learning](feedback-improves-suturing-skill-after-small-group-learning.md) — related

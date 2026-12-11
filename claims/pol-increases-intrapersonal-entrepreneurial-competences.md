@@ -45,3 +45,5 @@ Pre-test/post-test analysis of the intrapersonal dimension of the QTC in the sam
 ## Related Claims
 - [Among first-year university students in Madrid, self-rated interpersonal entrepreneurial competence scores rose from pre-test to post-test after POL, in a single-group pre-test/post-test study with no comparison group](pol-increases-interpersonal-entrepreneurial-competences.md) — related
 - [First-year students' self-perceived development of transversal competences associated with entrepreneurship rose from pre-test to post-test after working with the POL methodology, in one single-group pre-post study with no comparison group](pol-increases-transversal-entrepreneurial-competences.md) — related
+- [First-year engineering students reported self-perceived entrepreneurial mindset skill growth across all three 3C areas after an open-ended socio-technical design challenge](fye-sociotechnical-challenge-em-growth-all-3c.md) — related
+- [A year of curricular individual mentoring significantly improved first-year students' intrapersonal competences from pre-test to post-test](ufv-mentoring-improved-intrapersonal-competences-prepost.md) — related

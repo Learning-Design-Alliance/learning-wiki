@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-11
 sources:
   - id: ali-waad-hasan-2025
     resource: "https://doi.org/10.1186/s12909-025-07836-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` All eight interviewed students reported that pre-class assignments helped them come to class prepared and better understand the lecture content. [→ Ali Waad Hasan 2025](#ali-waad-hasan-2025)
@@ -58,3 +59,4 @@ Qualitative content analysis of semi-structured interviews with eight third-year
 - [Flipped-course students reported increased confidence in understanding material and in applying critical thinking outside class, with no decline in course enthusiasm](attitudinal-benefits-flipped-active-learning.md) — related
 - [The module proved appropriate as a standalone resource when senior students self-taught chosen topics in a flipped classroom format](qc-module-standalone-flipped-classroom.md) — related
 - [Teachers perceive flipped classroom implementation as beneficial for engagement, interaction and student-centered learning](fc-teacher-perceived-benefits.md) — related
+- [Interviewed students reported that CTCA pre-lesson indigenous-knowledge and video tasks gave them courage and aided understanding](students-perceive-ctca-prelesson-tasks-helpful.md) — related

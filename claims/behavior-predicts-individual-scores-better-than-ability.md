@@ -47,3 +47,4 @@ Multiple regression analysis for the whole sample (N = 53) reported in Table 3, 
 
 ## Related Claims
 - [Group allocation was the only significant predictor of post-test performance, with neither academic ability nor study time predictive in the regression model](group-allocation-only-predictor-post-test-leukaemia.md) — related
+- [Higher pretest scores predict significantly better performance on all five assessment measures](pretest-scores-predict-assessment-performance.md) — related

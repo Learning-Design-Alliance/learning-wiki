@@ -66,3 +66,4 @@ Univariate Analysis of Variance comparing post achievement test scores of the co
 - [Direct instruction strategy improves basic mathematics achievement of 4th- and 5th-grade students with learning difficulties compared with traditional teaching](direct-instruction-improves-math-achievement-learning-difficulties.md) — related
 - [Summative academic performance in the AI-supported Reproduction module does not significantly differ from traditionally taught modules](no-significant-summative-performance-difference-ai-module.md) — related
 - [Fourth-grade pupils taught geometry and mathematics through an integrated physical-activity program improved significantly from pre- to post-test, while the traditionally taught control group did not](integrated-pa-geometry-improvement-pre-post.md) — related
+- [DPC group outperformed the traditional group on the post-quiz (P < 0.01)](dpc-postclass-quiz-outperformed-traditional.md) — related
