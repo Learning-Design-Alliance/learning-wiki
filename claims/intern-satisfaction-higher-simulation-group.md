@@ -51,3 +51,4 @@ Self-report satisfaction questionnaire on a 5-point scale administered to both r
 - [Experimental-group students rated satisfaction, learning enthusiasm, comprehension, interaction, and interest in nephrology more favorably than control students](boppps-rain-classroom-favorable-student-evaluations.md) — related
 - [Case-based learning combined with multidisciplinary team teaching yields significantly higher satisfaction rates across learning interest, clinical thinking, team collaboration, and communication skills dimensions.](cbl-mdt-higher-satisfaction-rates-competency-domains.md) — related
 - [M-learning group rates learning process items more positively than control group](m-learning-group-higher-process-ratings.md) — related
+- [Most hybrid BOPPPS trainees reported improved self-study ability and stimulated interest in learning](boppps-gyn-interest-selfstudy-satisfaction.md) — related

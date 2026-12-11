@@ -81,3 +81,4 @@ Same RCT analysis sample of 74 students. Appendix A3.1 shows effect sizes of 0.0
 - [The multi-component intervention produced statistically significant advantages over business-as-usual on one decoding measure (ES = 0.58) and one fluency measure (ES = 0.46), but not on reading comprehension](intervention-gains-decoding-fluency-not-comprehension.md) — related
 - [Speechreading training shows no consistent benefit for phonological awareness, letter-sound knowledge, or word reading](speechreading-training-no-reading-phonological-benefit.md) — related
 - [Medium value-added effect sizes favor ABRA intervention over control teaching on three of five early literacy outcome measures](abra-value-added-effect-sizes-three-of-five.md) — related
+- [Decoding training produced a significantly greater improvement in phonological awareness (sound isolation) over time](dec-training-greater-sound-isolation-improvement.md) — related

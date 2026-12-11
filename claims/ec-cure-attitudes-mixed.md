@@ -67,3 +67,5 @@ The same ANCOVA series on the six-item negative attitudes scale (alpha 0.65 pret
 - [Students in ec-CUREs rate course benefits higher than students in CUREs or no-CURE courses, especially in communication and independent-scientist skills](ec-cure-course-benefits-higher.md) — related
 - [ec-CURE students report higher STEM importance than no-CURE students, while STEM support and career interest differences are not significant](ec-cure-stem-importance-higher.md) — related
 - [External collaboration in CUREs did not improve scientific literacy skills (TOSLS) relative to single-institution CUREs or no-CURE courses](ec-cure-tosls-no-difference.md) — related
+- [Module CURE students report the lowest positive attitudes toward science, while negative attitudes do not differ between conditions](mcure-lowest-positive-attitudes.md) — related
+- [CURE duration shows no significant effect on scientific literacy, self-reported learning gains, one-year GPA, or one-year retention](cure-duration-null-learning-outcomes.md) — related

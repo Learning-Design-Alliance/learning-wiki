@@ -45,6 +45,7 @@ The article describes using Transformer AI as a tool for creative writing: the s
 ## Related Strategies
 
 - [Incorporate AI-generated text into teaching: students critique AI essays and write better versions](critique-ai-generated-essays-activity.md)
+- [Integrate generative AI platforms into writing instruction while leaving space for human creativity](genai-balance-assistance-human-creativity-strategy.md)
 
 ## Examples
 -

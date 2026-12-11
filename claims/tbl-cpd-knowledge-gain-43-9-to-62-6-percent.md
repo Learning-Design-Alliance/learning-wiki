@@ -56,3 +56,4 @@ Pre- and post-course knowledge test of ten identical MC questions answered via a
 - [A web-based CBL intervention with virtual patient cases improved diabetes care processes, with a decline in hemoglobin A1C in the software-only group](cbl-diabetes-care-patient-outcomes.md) — related
 - [The six-month SRCC significantly improved diabetes-related knowledge (MCQ) among Malaysian primary care physicians and nurses](srcc-improved-diabetes-knowledge-mcq.md) — related
 - [Participation in an interdisciplinary science-and-technology course produces significant short-term and long-term content knowledge gains, while a non-participating baseline group shows no significant change](interdisciplinary-course-significant-ck-gains.md) — related
+- [Reviewed pre/post studies reported statistically significant knowledge gains after online CBL, with mixed results at topic level in one study](cl-002-online-cbl-prepost-knowledge-gains.md) — related

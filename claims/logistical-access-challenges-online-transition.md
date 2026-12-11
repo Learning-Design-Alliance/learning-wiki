@@ -51,3 +51,4 @@ Fig. 2 reports percentages of faculty and student survey respondents indicating 
 - [Infrastructure and access constraints were reported in 18 of 54 studies (33%) as the second higher-order technical limitation category](infrastructure-access-constraints-ai-efl.md) — a broader claim this one bears on
 - [Immediately after closure, New York charter students lacked adequate devices (44.4% on average) more often than adequate internet access (27.0%), while teachers were almost universally equipped](device-access-gap-internet.md) — related
 - [Internet connectivity and electricity problems were the most frequently reported technical barrier, affecting 82% of first-time online learners](connectivity-electricity-top-barrier-82-percent.md) — related
+- [Barriers to e-learning were both technical (devices, platform, internet) and individual (limited e-learning experience)](technical-individual-barriers-elearning-zambia.md) — a broader claim this one bears on

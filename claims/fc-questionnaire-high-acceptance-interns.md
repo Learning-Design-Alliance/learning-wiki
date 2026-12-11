@@ -85,3 +85,4 @@ Same FC questionnaire, offline-course items: 90.5% liked teacher-student interac
 - [Students responded positively to MS-PDCA learning, with 93% reporting the learning phases helped them understand the topic](ms-pdca-positive-student-responses.md) — related
 - [Most flipped-classroom electronics students reported positive views, and peer discussion helped both lower-graded and higher-graded students](flipped-electronics-student-perceptions.md) — related
 - [Teachers perceive flipped classroom implementation as beneficial for engagement, interaction and student-centered learning](fc-teacher-perceived-benefits.md) — related
+- [Most experimental-group students accepted and preferred the flipped classroom teaching mode in the theoretical part of the practical course](flipped-classroom-acceptance-clinical-biochemistry.md) — related

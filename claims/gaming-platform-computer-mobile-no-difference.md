@@ -52,3 +52,4 @@ Subgroup analysis of gaming platforms under the random-effects model found "no s
 - [Interventions shorter than one week showed the largest effect size (ES = 0.953), with no significant difference among intervention durations overall](short-intervention-duration-largest-effect.md) — related
 - [The effect of digital technology-assisted STEM education on academic achievement differs significantly by education level, largest at high school and smallest at primary school](stem-digital-effect-varies-by-education-level.md) — related
 - [mCSCL outperforms individual learning and non-mobile collaborative learning, but shows no significant advantage over desktop CSCL](mcscl-vs-control-group-types.md) — related
+- [Digital game-based STEM learning outperforms traditional STEM learning with a larger-than-medium pooled effect (g = 0.624)](meta1-dgbl-stem-medium-large-general-effect.md) — related

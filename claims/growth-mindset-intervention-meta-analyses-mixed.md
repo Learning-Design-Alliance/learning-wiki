@@ -70,6 +70,6 @@ The article reports, citing Macnamara and Burgoyne, that this meta-analysis of 7
 - [Mindset interventions have only a weak effect on later academic achievement](mindset-interventions-weak-effect.md) — related
 - [Prior evidence on PowerPoint's effect on cognitive learning is equivocal, with a non-significant pooled effect](powerpoint-meta-analysis-null-pooled-effect.md) — related
 - [Mean effect sizes across the 13 reviewed meta-analyses ranged from -.11 to .57](mean-effect-sizes-range-negative-11-to-57.md) — related
-- [Across all growth mindset intervention studies, the meta-analytic effect on academic achievement is small (d = 0.05) and non-significant after correcting for potential publication bias](growth-mindset-interventions-small-effect-d005.md) — related
+- [Across all growth mindset intervention studies, the meta-analytic effect on academic achievement is small (d = 0.05) and non-significant after correcting for potential publication bias](growth-mindset-interventions-small-effect-nonsignificant-after-bias-correction.md) — related
 - [In the highest-quality evidence (six studies meeting at least 60% of best-practices criteria), the effect of growth mindset interventions on achievement is non-significant (d = 0.02)](highest-quality-studies-null-effect.md) — related
-- [Across all growth mindset intervention studies, the meta-analytic effect on academic achievement is small and non-significant after correcting for publication bias](growth-mindset-interventions-small-effect-nonsignificant-after-bias-correction.md) — related
+- [Achievement effects of growth mindset interventions were non-significant among studies demonstrating the intervention influenced students' mindsets as intended](manipulation-check-subset-null-effect.md) — related

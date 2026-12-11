@@ -52,3 +52,4 @@ Hypothesis test by two-way ANOVA (SPSS 20.0) in a quasi-experimental 2×2 factor
 - [Guided inquiry significantly outperformed conventional teaching among reflective-style students (simple effect)](guided-inquiry-favors-reflective-simple-effect.md) — a narrower finding that bears on this claim
 - [No significant difference between guided inquiry and conventional teaching among impulsive-style students](no-guided-inquiry-benefit-impulsive-students.md) — related
 - [The GIReSiMCo learning model had a significant effect on students' cognitive learning outcomes, outperforming guided inquiry, RMS, and conventional models](giresimco-significant-effect-cognitive-learning-outcomes.md) — related
+- [Teaching science using the A-5E-STEM model yielded higher learning achievements than 5E-STEM and conventional didactic methods](a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) — related

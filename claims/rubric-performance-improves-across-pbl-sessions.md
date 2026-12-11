@@ -48,3 +48,4 @@ Tutor-assessed 5-dimension rubric (each dimension on a 10-point scale) applied d
 - [Community-oriented PBL with real-patient videos: medical students' comprehension test scores rose significantly from pre-test to post-test in one uncontrolled pre-post study (r=0.528)](community-pbl-videos-improve-comprehension-scores.md) — related
 - [Median procedural performance rubric scores improved from 16 to 26.5 after simulation-based mastery learning training (p < 0.001)](sbml-probing-rubric-score-improvement.md) — related
 - [Self-assessment correlates medium-to-strongly with self-regulated learning (MSLQ) in the PBL tutorial context](self-assessment-correlates-srl-pbl.md) — related
+- [After S-PBL, all post-test clinical reasoning scores were in the higher range of the achieving level (25 to < 35 points)](spbl-posttests-achieving-level.md) — related

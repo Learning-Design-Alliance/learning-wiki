@@ -42,6 +42,7 @@ The tutorial's design framework combines Vygotsky's zone of proximal development
 ## Related Designs
 
 - [Flipped learning as a social-constructivist, student-centred model grounded in Vygotsky's zone of proximal development](flipped-learning-social-constructivist-zpd-framework.md)
+- [Preparation for Future Learning (PFL) as the transfer framework underlying the Swarthmore IPLS course](pfl-transfer-framework-ipls-swarthmore.md)
 
 ## Examples
 -

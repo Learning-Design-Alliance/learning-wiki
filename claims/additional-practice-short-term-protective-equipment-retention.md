@@ -71,3 +71,4 @@ Comparison of all three skill retention assessments (Table 5): the between-group
 - [Retention of the target medical terms declined significantly over the month across all teaching methods](retention-declines-over-time-all-groups.md) — related
 - [Improved one-year ratings cannot be attributed to SBPT retention because superimposed clinical training likely masked skill decay](delayed-gains-confounded-by-clerkship-training.md) — related
 - [The retention-versus-transfer performance difference between learner groups is stable across exams after the first exam](transfer-advantage-stable-across-exams-after-exam-one.md) — related
+- [The short-term knowledge advantage of VR-based BLS training disappears at six-month follow-up](vr-bls-knowledge-advantage-disappears-six-months.md) — a narrower finding that bears on this claim

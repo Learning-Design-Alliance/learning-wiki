@@ -52,3 +52,4 @@ Post-course 8-dimension Likert questionnaire (n=64) compared between groups with
 - [Differences among the six novel teaching strategies are minor, and in pairwise meta-analysis only BOPPPS and SBL significantly beat LBL on all three outcomes](minor-differences-among-novel-strategies-pairwise.md) — a broader claim this one bears on
 - [BOPPPS-CBL students rate teaching qualities significantly higher than traditionally taught students](boppps-cbl-higher-teaching-quality-ratings.md) — related
 - [Students rated BOPPPS higher than LBL on enthusiasm, language proficiency, diagnostic reasoning/interpretation and interaction after Bonferroni correction](boppps-higher-questionnaire-ratings-bonferroni.md) — related
+- [BOPPPS-CBL students reported significantly higher self-learning enthusiasm, understanding, interaction, satisfaction, self-confidence and interest than LBL students](boppps-cbl-higher-student-attitudes.md) — related

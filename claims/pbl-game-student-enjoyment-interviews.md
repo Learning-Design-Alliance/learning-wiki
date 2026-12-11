@@ -94,3 +94,6 @@ Qualitative interviews with experimental-group participants. Student C said "The
 - [Pupils' negative attitudes towards physics were attributed mainly to the lack of practical examples during traditional learning and boredom during classes](negative-physics-attitudes-lack-practical-examples.md) — related
 - [Most experimental-group third graders found the IBL temperature project interesting and half wanted more experiments](third-graders-positive-perceptions-ibl-temperature.md) — related
 - [Sixth-grade primary students enjoyed building their own PE materials and most preferred playing with self-built rather than purchased materials](self-construction-student-enjoyment.md) — related
+- [Students in the games group reported positive attitudes toward gamification's benefit, motivation, and engagement](positive-student-attitudes-gamification-ppe.md) — related
+- [Students showed high engagement and positive learning experiences during the board game lessons, including students with special needs](board-gbl-high-engagement-positive-experiences.md) — related
+- [Experimental-group students found presentation the most challenging phase but enjoyed group work and the learning experience](icpbl-presentation-anxiety-groupwork-enjoyment.md) — related

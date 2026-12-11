@@ -57,3 +57,4 @@ Authors' interpretation of student feedback from the intervention group, reporte
 - [Drawing physical terms helps students develop deeper understanding of the concepts behind the terms](drawing-terms-deepens-physics-concept-understanding.md) — related
 - [Flipped classroom freed class time for guiding students through more advanced and engaging materials](flipped-classroom-time-for-advanced-materials.md) — related
 - [Technology-enhanced pre-instructional peer assessment helps students prepare for new content acquisition in the following lesson, per students' perceptions](pre-instructional-peer-assessment-prepares-content-acquisition.md) — related
+- [Most flipped-classroom students perceived improved knowledge acquisition and learning abilities after the physiology course](fc-student-perceived-gains-physiology.md) — related

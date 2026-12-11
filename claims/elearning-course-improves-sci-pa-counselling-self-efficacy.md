@@ -48,3 +48,4 @@ Same RCT; baseline-adjusted ANCOVA on the 10-item self-efficacy scale (0–10) s
 - [Completing the e-learning course significantly improves tested knowledge of SCI physical activity counselling best practices compared with wait-list control](elearning-course-improves-sci-pa-counselling-knowledge.md) — related
 - [Most potential end-users want to improve SCI physical activity counselling skills, cite time and reimbursement barriers, and are interested in online training](end-users-want-online-sci-counselling-training.md) — a broader claim this one bears on
 - [Nearly all counselors wanted to improve their SCI physical activity counseling knowledge and skills and would use online training outlining the best practices](counselors-want-improvement-and-online-training.md) — related
+- [Online group career counseling increased self-efficacy in university students](ogcc-training-increased-self-efficacy.md) — related

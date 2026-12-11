@@ -58,3 +58,4 @@ Prototype development phase of a developmental research study. Authors report th
 - [LLM-powered virtual patients generate authentic patient-clinician dialogues rated favorably by blinded physician raters](llm-vp-authentic-dialogues.md) — related
 - [Students judged the virtual patient platform realistic for clinical assessment, diagnostic activity and treatment management](virtual-platform-realism-ratings.md) — related
 - [Most interviewed clinicians judged the virtual patient usable as an examination tool across competence levels because it standardizes the encounter](vp-standardized-examination-tool-bias-reduction.md) — related
+- [Students rated the final VP application purpose-appropriate and user-friendly but expected a higher level of AI-supported application](vp-validation-user-friendly-purpose-appropriate.md) — related

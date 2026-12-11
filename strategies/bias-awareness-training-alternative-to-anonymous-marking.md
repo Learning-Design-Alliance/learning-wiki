@@ -46,6 +46,7 @@ Based on the finding that anonymous marking had negligible effects on group diff
 
 - [Increase assessor awareness of stereotype bias and provide bias training for simulated patients and examiners](bias-awareness-training-for-sps-and-examiners.md)
 - [Awareness of Implicit Biases](awareness_of_implicit_biases.md)
+- [Use open forums and discussion to make students aware of their evaluation biases](open-forums-discussion-bias-awareness.md)
 
 ## Examples
 -

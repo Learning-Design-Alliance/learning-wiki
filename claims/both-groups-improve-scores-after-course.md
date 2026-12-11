@@ -62,3 +62,4 @@ Pre- and post-class comparisons in the quasi-experimental study showed "both the
 - [Within the conventional CBL group, practical skills scores did not improve significantly from pre-course to post-course, while theory and total scores improved in both groups](cbl-group-practical-no-pre-post-difference.md) — related
 - [Both PRI-E and LBL groups significantly improved from entrance to final examination](both-groups-significant-score-gains.md) — related
 - [FC+CBL students scored lower on the final exam than traditional-method students in Introduction to Environmental Health Science](fc-cbl-lower-final-exam-score-mph.md) — related
+- [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](pbl-higher-achievement-research-methods-quasiexperiment.md) — related

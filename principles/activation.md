@@ -142,6 +142,7 @@ The present evidence does not establish an optimal activation format or duration
 - [Learning-theory-based evaluation checklist of instructional strategies and techniques for textbook analysis](../elements/learning-theory-evaluation-checklist-elt-textbooks.md)
 - [Present a problem for small-group explanation discussion before assigning the relevant expository text](../strategies/pre-text-small-group-explanation-discussion.md)
 - [Open the lesson by eliciting prior knowledge and experiences about spaceflight, then orient toward the Saturn V](../strategies/prior-knowledge-elicitation-spaceflight-introduction.md)
+- [Three-component strategy for enhancing necessary topic-specific prior knowledge at the start of each topic](../strategies/three-component-prior-knowledge-enhancement-strategy.md)
 
 ### Illustrative
 

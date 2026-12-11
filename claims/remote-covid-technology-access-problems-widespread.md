@@ -176,3 +176,4 @@ Structured-response survey item on hardware/software problem frequency; ten perc
 - [A minority of students preferred the offline task over the online task because of poor internet access](quarter-preferred-offline-due-poor-internet.md) — related
 - [EIA's mobile-technology scheme ignored contextual constraints: teachers could not charge devices due to insufficient electricity supply](eia-technology-electricity-mismatch.md) — related
 - [Digital training was hampered by technical challenges including poor connectivity, app loading failures, and navigation difficulty](technical-challenges-digital-training-pilot.md) — related
+- [Barriers to e-learning were both technical (devices, platform, internet) and individual (limited e-learning experience)](technical-individual-barriers-elearning-zambia.md) — a broader claim this one bears on

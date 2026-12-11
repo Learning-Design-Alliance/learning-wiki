@@ -55,3 +55,4 @@ Semi-structured interviews with the 17 participants were coded for positive, neg
 - [Trainees found text-to-speech websites user-friendly and useful and expressed intent to use them again](tts-reflections-user-friendly-useful.md) — related
 - [Interview participants experienced the e-portfolio as simple, accessible and user-friendly, improving on the paper portfolio.](eportfolio-experienced-simple-and-accessible.md) — related
 - [Learners perceive ASR scoring as more objective and fair than teacher assessment](asr-scoring-perceived-objectivity.md) — related
+- [Chinese EFL undergraduates perceived WeChat as user-friendly for collaborative writing and reported improved confidence, vocabulary and grammar](efl-student-perceptions-wechat-collaborative-writing.md) — related

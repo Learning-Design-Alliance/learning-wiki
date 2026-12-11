@@ -29,7 +29,7 @@ grain_size: unit
 # Problem-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 206 claims (94 for, 97 mixed, 15 against) · 116 studies (44 causal, 33 quant-synthesis, 13 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 29 of 116 report an effect size · 201 claims rest on one study
+> **Evidence** · 211 claims (99 for, 97 mixed, 15 against) · 118 studies (46 causal, 33 quant-synthesis, 13 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 29 of 118 report an effect size · 206 claims rest on one study
 
 ## Description and scope
 
@@ -178,6 +178,11 @@ The twelve claims listed here before that wave were read against the model on 20
 - [Tutor satisfaction with PBL is more neutral or unfavorable than student satisfaction](../claims/pbl-tutor-satisfaction-neutral-unfavorable.md) [~W] — attached 2026-12-10 from Joan Carles Trullàs et al. (2022), which proposed "Implement PBL with small groups, realistic case scenarios and well-managed group dynamics, supported by tutor training and administrative support".
 - [A structured online PBL intervention through small group work produced statistically significant improvement in all SDLRS and PSI subscales for the intervention group compared with waitlist controls at the 8th week](../claims/online-pbl-intervention-improves-sdl-week8.md) [+W] — attached 2026-12-10 from Florence M. F. Wong et al. (2022), which proposed "Structured online PBL guideline for small group learning with fragmented case scenarios, explicit rules, and tutor facilitation"; tests this page's relationship.
 - [Online PBL students reported a stronger sense of class learning than traditional online students](../claims/online-pbl-learning-subscale-higher.md) [+M] — attached 2026-12-10 from Xunqian Liu et al. (2022), which proposed "Online PBL group projects as a social structure for isolated online learners"; tests this page's relationship.
+- [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](../claims/pbl-higher-achievement-research-methods-quasiexperiment.md) [+W] — attached 2026-12-11 from Kaeedi et al. (2023), which proposed "Teach postgraduate research methods through problem-based learning rather than lecture-based instruction"; tests this page's relationship.
+- [Interview themes indicated PBL produced deeper and more meaningful learning, increased specialty knowledge, and provided more enjoyable and active learning](../claims/pbl-deeper-meaningful-enjoyable-learning-interviews.md) [+W] — attached 2026-12-11 from Kaeedi et al. (2023), which proposed "Teach postgraduate research methods through problem-based learning rather than lecture-based instruction".
+- [Interview themes indicated PBL increased students' thesis-project skills, enhanced their autonomy and independence, and promoted their dignity and status](../claims/pbl-thesis-skills-autonomy-dignity-interviews.md) [+W] — attached 2026-12-11 from Kaeedi et al. (2023), which proposed "Teach postgraduate research methods through problem-based learning rather than lecture-based instruction".
+- [A 15-week PBL geometry course significantly improved problem-solving skills compared with traditional instruction](../claims/pbl-improves-problem-solving-geometric-construction.md) [+W] — attached 2026-12-11 from Tursynkulova E et al. (2023), which proposed "Four-stage PBL cycle for geometric construction problems: problem identification, research and analysis, problem-solving, reflection and evaluation"; tests this page's relationship.
+- [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](../claims/pbl-improves-creativity-geometric-construction.md) [+W] — attached 2026-12-11 from Tursynkulova E et al. (2023), which proposed "Four-stage PBL cycle for geometric construction problems: problem identification, research and analysis, problem-solving, reflection and evaluation".
 
 ## Illustrative design instance and observation record
 

@@ -55,3 +55,4 @@ Course-evaluation item comparison between flipped (N=42) and traditional (N=34) 
 - [Students expressed no clear preference between the flipped classroom and traditional methodology, with ease of concentration scoring lowest](no-clear-preference-fc-vs-traditional.md) — related
 - [An ARS creates a more interactive, positive learning atmosphere even when it does not raise exam scores](ars-positive-learning-atmosphere.md) — reports the opposite
 - [Despite an English-medium design, most group-work conversations in the immersive flipped course took place in Japanese](immersive-flipped-l2-use-challenge.md) — related
+- [Students in the flipped section reported higher satisfaction and perceived learning despite equivalent exam grades](flipped-section-higher-perceived-learning-satisfaction.md) — reports the opposite

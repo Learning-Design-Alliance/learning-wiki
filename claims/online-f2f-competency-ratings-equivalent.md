@@ -51,3 +51,4 @@ Validation study comparing a skills-matched online breakout-room cohort (64 dele
 - [Overall teaching quality is equivalent across online and face-to-face formats, and delegates show no preference shift between formats](overall-teaching-quality-equivalent-formats.md) — related
 - [Students rated the virtual surgical skills session highly, with a mean overall rating of 8.85 out of 10](virtual-session-high-satisfaction-rating.md) — related
 - [Comparative studies of delivery formats show mixed results: one found higher competency gains online-only, others found no format differences or f2f-driven gains](otpd-format-comparison-mixed-findings.md) — a broader claim this one bears on
+- [E-learning was largely equivalent to face-to-face teaching in OT education, though one workshop study favored face-to-face for satisfaction](e-learning-ot-equivalent-f2f-outcomes.md) — related

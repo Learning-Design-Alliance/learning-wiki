@@ -71,3 +71,4 @@ Same two-level HLM on the cluster-randomized trial; the standardized estimate "e
 - [Head Start shows no discernible effects on social-emotional development for 3- and 4-year-old children](head-start-no-discernible-social-emotional-effects.md) — related
 - [The REDI intervention improves classroom management, especially proactive-preventive strategies.](redi-improves-classroom-management.md) — related
 - [The REDI intervention improves positive emotional climate in Head Start classrooms.](redi-improves-positive-emotional-climate.md) — related
+- [SEL program effects persist at follow-up (ES = 0.27), but conduct problems show no significant follow-up effect](japanese-sel-follow-up-effects.md) — related

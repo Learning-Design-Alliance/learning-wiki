@@ -53,3 +53,4 @@ Observation-sheet analysis of the inquiry syntax implementation (problem orienta
 - [Blinded dual-rater scoring of the modified Welling Scale shows substantial inter‐rater reliability (overall ICC 0.822)](welling-scale-dual-rater-relicability-icc-0822.md) — related
 - [The study's assessment forms for US-guided thoracocentesis and pericardiocentesis show strong inter-rater reliability and good internal consistency](assessment-forms-reliability-us-procedures.md) — related
 - [Remote OSCE double scoring shows high rater agreement and total-score consistency (weighted Cohen's Kappa 0.97; Pearson correlation 0.9; Cronbach's alpha 0.66)](remote-osce-double-scoring-high-agreement-kappa-097.md) — related
+- [Interrater reliability of the EnTPACK rubric across all three datasets reached a Cohen's Kappa of 0.704.](entpack-rubric-kappa-0704-three-datasets.md) — related

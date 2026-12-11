@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 241 claims (179 show a difference, 37 mixed, 25 no difference) · 169 studies (85 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 7 qualitative), `q1`–`q3` · 34 of 169 report an effect size · 239 claims rest on one study
+> **Evidence** · 243 claims (180 show a difference, 37 mixed, 26 no difference) · 171 studies (87 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 7 qualitative), `q1`–`q3` · 34 of 171 report an effect size · 241 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -299,6 +299,8 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [POPBLSTAD showed high effect sizes for critical thinking versus STAD (0.68), POPBL (0.65), and conventional learning (0.82)](../claims/popblstad-critical-thinking-effect-sizes-high.md) [+M] — measured as an outcome of the instruction studied
 - [Flipped classroom implementation improves grade 9 students' critical thinking skills relative to traditional instruction](../claims/fc-improves-grade9-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
 - [Sandwich teaching significantly improved nursing students' total critical thinking disposition, with significant gains in systematization ability and cognitive maturity](../claims/sandwich-teaching-improved-critical-thinking-nursing.md) [+W] — measured as an outcome of the instruction studied
+- [A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency](../claims/a5e-stem-greater-higher-order-thinking-skills.md) [+M] — measured as an outcome of the instruction studied
+- [The authors conclude that students' critical thinking skills do not affect student learning outcomes](../claims/academic-ability-no-effect-learning-outcomes.md) [-W] — learners who differ on it differ in outcomes
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

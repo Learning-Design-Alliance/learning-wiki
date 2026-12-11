@@ -46,7 +46,8 @@ The ec-CURE is a course-based undergraduate research experience in which student
 - [Ec Cure Course Benefits Higher](../claims/ec-cure-course-benefits-higher.md) [+M]
 
 ## Related Designs
-- 
+
+- [Malate dehydrogenase CUREs Community (MCC) model of modular and full-semester protein-focused CUREs](mcc-mdh-cure-community-model.md)
 
 ## Examples
 -

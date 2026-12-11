@@ -88,3 +88,5 @@ Moderated mediation analysis (Hayes Model 12) of UV → essay length → course 
 - [The UVI showed no significant main effect on two-year persistence and did not differentially increase persistence for FG or URM students](uvi-no-main-effect-two-year-persistence.md) — related
 - [Utility-value essays contained more personal, social, and cognitively engaged language than control essays, with FG-URM students' UV essays especially high in social and family words](uv-essays-personal-social-cognitive-liwc-content.md) — related
 - [The utility value short intervention (essay writing) added no effect beyond reading examples of the usefulness of educational sciences](utility-value-essay-intervention-no-additional-effect.md) — related
+- [Prosocial utility value is argued to be more personally meaningful and motivationally powerful for first-generation and URM students](prosocial-value-more-powerful-for-fg-urm-students-argument.md) — related
+- [Utility-value assignments produce longer, less analytic, and more personally focused writing than summary-only control assignments](uvi-writing-longer-less-analytic-more-personal-than-control.md) — related

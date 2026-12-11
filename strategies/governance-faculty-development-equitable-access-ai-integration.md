@@ -48,6 +48,7 @@ The review concludes that despite advantages of AI-based technologies, "Successf
 ## Related Strategies
 
 - [Future directions for equitable AI-driven education: privacy, digital divide, and adoption through training and support](equitable-aied-future-directions-strategy.md)
+- [Institutional recommendations: continuous teacher training, robust technology infrastructure and digital literacy as a priority](continuous-teacher-digital-training-recommendations-unasam.md)
 
 ## Examples
 -

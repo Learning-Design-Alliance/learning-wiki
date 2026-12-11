@@ -110,3 +110,4 @@ ANOVA-like moderator analysis comparing studies completed in the United States w
 - [Flipped learning effects are moderated by education level, country development, and intervention length](flipped-learning-effect-moderators-level-country-length.md) — reports the opposite
 - [Meta-regression finds intervention methods, duration, and participant type do not explain the heterogeneity in TBL effects](meta-regression-variables-fail-explain-heterogeneity.md) — related
 - [No instruction characteristic (dosage, program availability, literacy domain) significantly moderated effects, though phonics and spelling instruction approached significance descriptively favoring treatments that included them](no-instruction-moderators-phonics-spelling-marginal.md) — related
+- [Game time, game realism, and participants' educational level were not statistically significant moderators of game-based STEM learning effects](meta1-nonsignificant-moderators-time-realism-level.md) — related

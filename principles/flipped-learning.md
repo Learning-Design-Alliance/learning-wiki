@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 235 claims (148 for, 81 mixed, 6 against) · 154 studies (96 causal, 22 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 42 of 154 report an effect size · 225 claims rest on one study
+> **Evidence** · 236 claims (149 for, 81 mixed, 6 against) · 155 studies (97 causal, 22 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 42 of 155 report an effect size · 225 claims rest on one study
 
 ## Conditional relationship
 
@@ -276,6 +276,7 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [FC physiology teaching yields higher scores in diagnostics and internal medicine but not surgery pandect](../claims/fc-long-term-clinical-courses-mixed.md) [~W] — attached 2026-12-10 from Ji M et al. (2022), which proposed "Use flipped classroom teaching in foundational, logic-intensive basic science courses to support both current and subsequent course learning"; tests this page's relationship.
 - [Flipped classroom based on micro-video class produced significantly higher pharmacology theory test scores than traditional teaching](../claims/micro-video-flipped-classroom-higher-pharmacology-test-scores.md) [+W] — attached 2026-12-10 from Wu Y-Y et al. (2022), which proposed "Micro-video flipped classroom session structure: pre-class online videos, in-class review, group case discussion, and in-class quiz"; tests this page's relationship.
 - [Students found the flipped classroom and DST technique difficult due to non-availability of tech gadgets and limited understanding of technology, and group work proved difficult](../claims/dst-flipped-implementation-difficulties.md) [~W] — attached 2026-12-11 from Lashari et al. (2022), which proposed "Combine digital storytelling pedagogies with flipped classroom environments to overcome physics learning difficulties".
+- [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](../claims/fc-higher-final-exam-score-physiology.md) [+W] — attached 2026-12-11 from Lu C et al. (2023), which proposed "Whole-course student-centered flipped classroom pattern for physiology: pre-class self-study, in-class group discussion, after-class assignments"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

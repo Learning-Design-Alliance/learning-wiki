@@ -48,3 +48,4 @@ Simulation study augmenting real HOPP academic performance data with a nonlinear
 ## Related Claims
 - [Single-mean imputation improved machine learning performance for academic performance prediction but not enough to outperform regression](imputation-improves-ml-not-enough.md) — related
 - [ChatGPT's simulated lab data is heteroscedastic and unrealistic because noise scales with the magnitude of the measured value](chatgpt-simulated-data-heteroscedastic-unrealistic.md) — related
+- [A mega-analysis found no nonlinear relationship between in-person and online exam scores beyond a robust linear association](no-curvilinear-online-exam-cheating-pattern.md) — related

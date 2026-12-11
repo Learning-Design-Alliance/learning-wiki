@@ -41,7 +41,8 @@ An instructional package combining classroom teaching with computerized lessons 
 ### Claims
 
 ## Related Designs
-- 
+
+- [Technology-oriented differentiated instructional plan for two third-grade science units](technology-oriented-di-instructional-plan-grade3-science.md)
 
 ## Examples
 -

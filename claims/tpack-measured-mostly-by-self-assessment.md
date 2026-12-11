@@ -46,3 +46,4 @@ Thematic synthesis of the eight TPACK reviews; the survey instrument developed a
 
 ## Related Claims
 - The 32 included studies were predominantly quantitative and cross-sectional, with questionnaire sample sizes ranging from 17 to 815 students — related
+- [Reviewed enacted-TPACK instruments were mostly journal-published, rarely structured around particular TPACK facets, and tested for reliability more often than for validity.](reviewed-enacted-tpack-instruments-structure-validation-gaps.md) — related

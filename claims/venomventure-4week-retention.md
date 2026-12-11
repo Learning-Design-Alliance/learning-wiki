@@ -73,3 +73,4 @@ Sign-test analysis of 66 Phase 1 follow-up respondents found pre-to-follow-up qu
 - [Executive function gains from the intervention were partially retained one month later despite significant reduction](ef-gains-partially-retained-one-month.md) — related
 - [Follow-up knowledge scores remained higher in the intervention groups than in the control groups 2 months after the intervention](fcnpe-followup-scores-still-higher.md) — related
 - [FC through NPE did not improve patient safety knowledge retention relative to conventional teaching over 2 months](fcnpe-no-retention-advantage.md) — related
+- [Mathematics gains largely did not persist six weeks after training; only Hands-On place value improvement remained](math-gains-not-durable-at-follow-up.md) — related

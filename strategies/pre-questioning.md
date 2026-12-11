@@ -73,6 +73,7 @@ Pre questioning works through two complementary mechanisms: it functions as a [p
 - [Open each learning chapter with challenging questions before presenting key material to stimulate curiosity](chapter-opening-questions-stimulate-curiosity.md)
 - [Use short variable tests as a pre-lecture attentiveness and attendance check](short-pre-lecture-attentiveness-attendance-test.md)
 - [Require learners to attempt the task and answer pretest questions before granting access to ChatGPT](struggle-first-prompt-later-strategy.md)
+- [Three-component strategy for enhancing necessary topic-specific prior knowledge at the start of each topic](three-component-prior-knowledge-enhancement-strategy.md)
 
 ## Examples
 - **Prelecture quizzes in large STEM courses** — instructors assign 3–5 multiple-choice prequestions before each lecture (common in flipped and peer-instruction courses); lecture time then resolves the questions.

@@ -51,3 +51,4 @@ A three-cohort comparison of final examination scores among 1576 clinical medici
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on
 - [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](boppps-higher-overall-course-scores.md) — a broader claim this one bears on
 - [Most students in the HBOPPPS cohort were satisfied, perceived improved learning ability, and preferred HBOPPPS over offline or online-only teaching](hboppps-student-satisfaction-and-preference.md) — related
+- [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](fc-higher-final-exam-score-physiology.md) — related

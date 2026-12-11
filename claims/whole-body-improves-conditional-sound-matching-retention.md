@@ -55,3 +55,4 @@ Letter-Sound Matching multiple-choice subscore (max 15) from the RCT's mixed-mod
 - [Low baseline word-reading performers in the embodied learning group improve letter-sound knowledge and spelling more than low performers in regular teaching](low-performers-benefit-embodied-letter-sound-spelling.md) — related
 - [Teacher-delivered whole-class ABRA instruction yields significantly greater letter-sound knowledge at post-test than regular teaching in a cluster RCT](abra-cluster-rct-letter-sound-gain.md) — related
 - [Whole-body and hand motor interventions improved letter-sound knowledge with long-term retention for whole-body movement, but no immediate word-reading gains (review reports Damsgaard et al., 2022)](motor-movement-letter-sound-knowledge-gains.md) — related
+- [LSK training showed a significant interaction with time for letter-sound knowledge at p < .05, but the overall model was not significant](lsk-training-lsk-improvement-qualified.md) — related

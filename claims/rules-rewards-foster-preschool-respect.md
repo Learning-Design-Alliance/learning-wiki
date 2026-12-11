@@ -50,3 +50,4 @@ Qualitative findings from the TPSR-based program theme, drawn from the reflexive
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](rewards-undermine-intrinsic-motivation.md) — reports the opposite
 - [A weekly \"responsibility card\" involving parents was a key strategy for fostering transference of responsibility goals in preschool](responsibility-card-parent-transfer-strategy.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — reports the opposite
+- [Effort, self-direction and respect each showed significant pre-test to post-test differences in the TPSR intervention group](tpsr-first-order-effort-selfdirection-respect-gains.md) — related

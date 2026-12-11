@@ -50,3 +50,4 @@ Mutual-control quasi-experiment comparing 171 experimental-group and 159 control
 - [The 7E instructional model improved positive attitudes toward communication skills but did not significantly change negative attitudes](7e-model-positive-communication-attitudes.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [Nurse anesthesia students taught with the BOPPPS model outperform traditionally taught peers on post-test knowledge and clinical skills in pre-anesthesia care](boppps-posttest-knowledge-skills-superiority.md) — related
+- [The experimental group scored significantly higher than the control group on the practical course operation examination](flipped-virtual-simulation-higher-operation-exam-scores.md) — related

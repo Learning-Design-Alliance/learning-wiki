@@ -51,3 +51,4 @@ Cell means from the 2x2 ANOVA design (A1 CBI, A2 PBL, B1 high creativity, B2 low
 - [Problem-Based Learning was reported as more effective than Content-Based Instruction for EFL learners with low creativity](pbl-better-for-low-creativity-learners.md) — related
 - [Empirical patterns of the expertise reversal effect fit those found in Aptitude Treatment Interaction studies initiated in the mid-60s](expertise-reversal-fits-ati-patterns.md) — a broader claim this one bears on
 - [Grasping virtual objects benefits low language aptitude learners but not high language aptitude learners relative to audiovisual baseline](grasping-benefits-low-aptitude-not-high-aptitude-learners.md) — related
+- [High-involvement students reached their highest outcomes under IBL while low-involvement students reached theirs under PBL](ibl-best-for-high-involvement-pbl-for-low.md) — related

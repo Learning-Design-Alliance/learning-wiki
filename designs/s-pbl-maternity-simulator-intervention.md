@@ -45,7 +45,8 @@ Simulation problem-based learning in which small groups of three to four nursing
 - [S Pbl No Metacognition Effect Short Term](../claims/s-pbl-no-metacognition-effect-short-term.md) [~M]
 
 ## Related Designs
-- 
+
+- [S-PBL program: three 3-hour simulation with problem-based learning sessions using high-risk obstetrics-gynecology scenarios](spbl-high-risk-obgyn-program.md)
 
 ## Examples
 -

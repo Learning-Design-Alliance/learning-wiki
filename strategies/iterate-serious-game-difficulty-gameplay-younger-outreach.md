@@ -51,6 +51,7 @@ Based on survey feedback, the authors recommend two forward-looking actions: fut
 - [Provide more direct instructions and adapt game difficulty and content to the setting and audience](setting-specific-game-instructions-and-difficulty.md)
 - [Integrate chatbot interactions deeply into the gaming narrative to blend entertainment with learning](chatbot-integrated-game-progression-strategy.md)
 - [Introduce simplified game versions to younger learners with rules added gradually alongside the physics](gradual-rule-introduction-simplified-card-game.md)
+- [Extend chatbot serious games with open questions and broader course coverage](expand-chatbot-games-open-questions-strategy.md)
 
 ## Examples
 -

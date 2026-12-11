@@ -49,3 +49,4 @@ Sex-stratified sub-analysis (Table 2) of the same school cohort: girls (n = 570;
 - [Elite athletes attain lower grades than controls in all general subjects and in most specific subjects](elite-athletes-lower-grades-most-subjects.md) — related
 - [Academic performance of elite athletes does not differ by type of sport across multiple sport classifications](no-sport-type-difference-elite-academic-performance.md) — related
 - [Elite sports students score higher than general students on novelty seeking, reward dependence, persistence, self-directedness, and self-transcendence](elite-sports-students-higher-tci-scores.md) — related
+- [Students attending an Elite Sport School achieved worse English test development than non-student-athletes at comprehensive schools](ess-students-worse-english-development-than-comprehensive.md) — related

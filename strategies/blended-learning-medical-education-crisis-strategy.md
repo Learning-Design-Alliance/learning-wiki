@@ -47,6 +47,7 @@ The article's practical recommendation is that "policymakers in higher education
 - [Adopt a mixed mode combining classroom and e-learning for post-graduate health-professions education](mixed-mode-classroom-elearning-postgraduate-strategy.md)
 - [Adopt a blended model combining online modules with in-class learning rather than online modules alone](blended-model-over-modules-alone-pharmacy.md)
 - [Blend online theoretical learning with concentrated offline simulation delivery for full-time working RN-BSN students](hybrid-online-offline-delivery-rnbsn-simulation.md)
+- [Implement blended learning in clinical biochemistry practical courses by combining online modules with offline case discussions](blended-learning-clinical-biochemistry-recommendation.md)
 
 ## Examples
 -

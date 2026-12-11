@@ -47,3 +47,5 @@ Quasi-experiment with two intact classes of 50 students each, pre-test (College 
 ## Related Claims
 - [In one uncontrolled pre-post study, tertiary students' argumentative essay writing scores in EFL writing classes rose significantly from pre-test to post-test after reflective blogfolios](reflective-blogfolios-improved-argumentative-writing.md) — related
 - [Blended Blackboard CMC instruction using discussion boards, blogs and wikis significantly improves integrated reading/writing performance in EFL college students](blackboard-cmc-improves-integrated-reading-writing.md) — related
+- [Blog-based writing instruction significantly outperforms traditional instruction on post-test IELTS writing performance of Chinese EFL learners after pre-test adjustment](blog-instruction-boosts-ielts-writing-chinese-efl.md) — related
+- [Blog-based writing instruction significantly enhances L2 writing motivation of Chinese EFL learners relative to traditional instruction after pre-test adjustment](blog-instruction-boosts-l2-writing-motivation-chinese-efl.md) — related

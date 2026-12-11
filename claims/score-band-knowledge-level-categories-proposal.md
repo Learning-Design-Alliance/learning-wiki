@@ -47,3 +47,5 @@ Definitional description from the learning-evaluation section. The text states "
 ## Related Claims
 - [Nursing students' overall CPR knowledge averaged 64.62±17.84 out of 100 points, with good knowledge of CPR's importance but average knowledge of its indications and effectiveness](nursing-students-cpr-knowledge-mean-score-64-62.md) — related
 - [AEEGS and human raters produced similarly shaped score distributions, with most students' scores clustered around the mean in the 'good' band](aeegs-human-score-distributions-similar.md) — related
+- [Final simple house design products are rated very good by both industry and teachers](simple-house-final-product-very-good-ratings.md) — related
+- [Simple house design planning quality is rated good by both industry and teachers](simple-house-design-planning-good-ratings.md) — related

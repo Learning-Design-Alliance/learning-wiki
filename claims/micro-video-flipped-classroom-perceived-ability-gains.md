@@ -46,3 +46,4 @@ Descriptive questionnaire percentages from the experimental group (n = 69 for Ta
 - [Students in the micro-video flipped classroom reported significantly higher satisfaction, learning interest, efficiency, and autonomous learning and problem-solving abilities than traditional-class students](micro-video-flipped-classroom-higher-student-satisfaction.md) — related
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](boppps-rain-classroom-supplementary-questionnaire-perceptions.md) — related
 - [Over 98% of students in the video feedback group were satisfied with the smartphone-based video feedback teaching method](high-student-satisfaction-smartphone-video-feedback.md) — related
+- [Most hybrid BOPPPS trainees reported improved self-study ability and stimulated interest in learning](boppps-gyn-interest-selfstudy-satisfaction.md) — related

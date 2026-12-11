@@ -56,6 +56,7 @@ An implementable recipe the authors describe for FC+CBL: send classic cases to s
 - [Organise computational modelling classes as small-team exploratory workshops with PDF activities, embedded video guidance and an online platform](modellus-workshop-class-organization-strategy.md)
 - [Assign pre-class draft answers with attempt credit to ensure preparation for in-class problem solving](attempt-credit-flipped-classroom-preparation.md)
 - [Run participatory learning as group case discussion with representative answers and teacher commentary](boppps-participatory-group-case-discussion.md)
+- [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
 
 ## Examples
 -

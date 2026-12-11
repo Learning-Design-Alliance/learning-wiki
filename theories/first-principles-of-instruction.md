@@ -79,6 +79,7 @@ The **problem-centered** principle further restructures the typical topic-by-top
 - [Introduce each geoscience topic through a real-world applied context before presenting supporting science](../strategies/applied-context-first-geoscience-teaching.md)
 - [Seven-step in-class flipped classroom procedure for nursing skills lab courses](../designs/seven-step-in-class-flipped-procedure.md)
 - [Implement PjBL through its five-step project cycle](../strategies/pjbl-five-step-implementation-cycle.md)
+- [Student-centered STEM learning sequence of four activities integrating science, mathematics, technology, and engineering around electrical circuits](../designs/student-centered-stem-learning-sequence-electrical-circuits.md)
 
 ## Key Sources
 - Merrill, M. D. (2002). First principles of instruction. *Educational Technology Research and Development, 50*(3), 43–59. [doi:10.1007/bf02505024](https://doi.org/10.1007/bf02505024)

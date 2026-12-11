@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-11
 sources:
   - id: bluteau-j-2022
     title: Bluteau J 2022
@@ -28,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Girls in the flexible group had significantly higher wellbeing scores than girls in the fixed group (p = 0.003). [→ Bluteau J 2022](#bluteau-j-2022)

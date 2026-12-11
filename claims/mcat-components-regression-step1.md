@@ -50,3 +50,4 @@ Multiple linear regression on records of students matriculating 2007–2011 (N=1
 - [Institutional mean GPA and MCAT strongly predict institutional mean USMLE Step 1 (adjusted R² 72%) and Step 2 CK (adjusted R² 41%) scores](gpa-mcat-predict-institutional-usmse-performance.md) — related
 - [MCAT components explain 12.0% of variance in USMLE Step 2 CK scores, where VR is more predictive than PS](mcat-components-regression-step2ck.md) — related
 - [MCAT Verbal Reasoning top scorers were not significantly associated with USMLE Step 1 top scorers](vr-top-group-step1-not-significant.md) — related
+- [Step 1 and Step 2 CK predict Step 3 overall score far better than its CCS case simulation component](step-scores-predict-step3-knowledge-not-ccs.md) — related

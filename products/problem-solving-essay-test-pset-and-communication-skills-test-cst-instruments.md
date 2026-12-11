@@ -26,7 +26,8 @@ Fadli et al.'s validated assessment pair comprising a four-item Polya-aligned pr
 - [Posttest communication skills were significantly higher for the LWB-ELSII experimental group than the control group in all subskills](../claims/lwb-elsii-posttest-communication-advantage.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Four-item problem-solving essay test and 40-statement mathematical resilience questionnaire](four-item-problem-solving-essay-test-and-40-statement-mathematical-resilience-questionnair.md)
 
 ## Key Sources
 - Fadli, A., & Irwanto. (2020). The Effect of Local Wisdom-Based ELSII Learning Model on the Problem Solving and Communication Skills of Pre-Service Islamic Teachers. International Journal of Instruction, 13(1), 731-746. https://doi.org/10.29333/iji.2020.13147a

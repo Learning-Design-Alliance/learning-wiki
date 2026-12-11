@@ -76,3 +76,4 @@ Tutor interview data in the communication skills subtheme; tutors reported impro
 - [Staff and students reported that PBL developed critical thinking, academic writing, communication and problem-solving skills, including IUHPE competencies](pbl-develops-critical-thinking-communication-iuhpe-competencies.md) — related
 - [Peer review in the course served a dual role: improving writing and acting as a method for learning and understanding the material](peer-review-dual-role-writing-and-understanding.md) — related
 - [Long program timescale lets students get stuck and teaches patience and perseverance, and supports mentor development](srmp-long-timescale-benefit.md) — related
+- [A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency](a5e-stem-greater-higher-order-thinking-skills.md) — related

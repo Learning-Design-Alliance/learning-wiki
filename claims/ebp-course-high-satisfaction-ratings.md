@@ -96,3 +96,4 @@ Course evaluation survey using a researcher-designed five-point Likert scale adm
 - [Teachers rated the RP training as predominantly relevant but used the RP methods only to a small extent](teachers-rate-rp-training-relevant-low-use.md) — related
 - [Participants rated the virtual workshop series positively, with more than 90% rating organization, presentation and discussion quality, and relevance as Excellent/Good](virtual-rws-positive-participant-feedback.md) — related
 - [Trainees reported 100% overall satisfaction with the redesigned competency-based CPD programme](military-nurse-cpd-100-percent-satisfaction.md) — related
+- [Implementation of the model is rated good by students and very good by teachers](construction-project-model-implementation-ratings.md) — related

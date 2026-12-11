@@ -95,3 +95,4 @@ Post-survey questionnaire results from the think-aloud study. Participants repor
 - [The mobile game prototype received a high subjective usability score on the System Usability Scale](mobile-game-high-sus-usability-score.md) — related
 - [Metabook enables novice users to create 3D books with high usability, and usability and time satisfaction are uncorrelated with education level and waiting time](metabook-high-usability-novice-creation.md) — related
 - [Counselors rate AI feedback highly for awareness, direction, and confidence in interviews](counselor-interview-ratings-ai-feedback.md) — related
+- [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related

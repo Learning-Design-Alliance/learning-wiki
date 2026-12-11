@@ -52,3 +52,4 @@ Bonferroni follow-up comparisons after repeated measures ANOVA in the 36-student
 - [Trainees' suture ligation times fell across three remote training sessions in a single-group pre-post study](suture-time-improves-across-sessions.md) — related
 - [Overall SARMS-rated anastomosis quality improved significantly across sessions, with the motion and speed categories showing the strongest significant gains](sarms-quality-improves-motion-speed-significant.md) — related
 - [Most trainees who repeated the pediatric suturing task improved: 71.0% improved their summed score, 16.1% decreased, and first and second trial scores correlated R = 0.89](second-trial-improvement-pediatric-suturing.md) — related
+- [Third-year nursing students' clinical reasoning ability scores rose significantly and gradually across three S-PBL sessions, from pre-test to post-test in one uncontrolled pre-post study](spbl-increased-clinical-reasoning-scores.md) — related

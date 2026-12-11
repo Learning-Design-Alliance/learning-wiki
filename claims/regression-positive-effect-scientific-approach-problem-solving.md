@@ -53,3 +53,4 @@ Simple linear regression on the one-group pretest-posttest data (N = 32). The pr
 - [Problem solving strategy is more effective than the scientific approach for students' ability to solve mathematical problems](problem-solving-strategy-more-effective-problem-solving.md) — related
 - [Problem solving strategy is more effective than the scientific approach for students' mathematical creativity](problem-solving-strategy-more-effective-creativity.md) — related
 - [Mathematical disposition significantly and linearly predicts mathematical power ability in 8th-grade students (Y = 37.106 + 0.567X)](disposition-predicts-mathematical-power-regression.md) — related
+- [Mathematical resilience influences students' mathematical problem-solving ability, with the article reporting the magnitude of the effect as 0.798 or 79.8%](mathematical-resilience-influences-problem-solving-798.md) — related

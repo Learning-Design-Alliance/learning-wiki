@@ -49,3 +49,4 @@ Same robust ANCOVA on 35 students with midterm scores as covariate. The article 
 - [Feedback source does not significantly affect revised essay quality once initial draft quality is controlled](feedback-source-no-effect-on-revision-outcomes.md) — related
 - [Objective learning gains did not differ significantly by condition in the primary ANCOVA, but KBD showed a significant positive effect on learning gains in exploratory regressions accounting for learner covariates](kbd-objective-learning-gains-ancova-null-exploratory-positive.md) — related
 - [The post-test advantage of generative AI-supported instruction persists after controlling for pre-test performance (ANCOVA)](genai-geometry-ancova-group-effect.md) — related
+- [Pre-intervention examination scores did not differ significantly between the randomised groups](pre-intervention-scores-no-significant-group-difference.md) — related

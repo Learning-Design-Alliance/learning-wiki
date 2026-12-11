@@ -54,3 +54,4 @@ Item-level GLMM analysis of the RCT's naturalistic SIN comprehension task (conve
 - [ACT does not change speech-in-noise intelligibility, subjective hearing, or listening effort, dissociating low-level fidelity from higher-order comprehension](act-no-change-intelligibility-subjective-hearing.md) — related
 - [Baseline cognitive abilities do not significantly predict the size of ACT-related speech-in-noise improvement](baseline-cognition-does-not-predict-act-benefit.md) — related
 - [On-training cognitive performance improves across all four trained domains after ACT, with large effect sizes](act-on-training-gains-four-domains.md) — related
+- [Both the gamified and control groups improved attention significantly from pretest to post-test, with no significant between-group difference](amonglish-attention-prepost-improvement-both-groups.md) — related

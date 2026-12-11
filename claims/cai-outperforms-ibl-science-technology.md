@@ -51,3 +51,4 @@ Multilevel random intercept modelling of 509 middle-school students in 48 classe
 - [Middle school students in inquiry-based computer-based learning environments gain more conceptual understanding of force and energy than peers in regular inquiry-based classrooms](computer-based-ibl-greater-conceptual-understanding-gains.md) — reports the opposite
 - Secondary students exposed to CAI in either individualised or cooperative settings outperformed students taught biology by conventional classroom instruction — related
 - [SCC-IBL significantly improves students' cognitive learning outcomes compared to conventional cooperative learning, with a posttest margin of 17 points](scc-ibl-improves-learning-outcomes.md) — related
+- [No statistically significant pairwise differences between IBL and traditional, PBL and traditional, or IBL and PBL learning outcomes](no-pairwise-differences-ibl-pbl-traditional.md) — reports the opposite

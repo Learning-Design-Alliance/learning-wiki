@@ -76,3 +76,4 @@ Authors' interpretation of focus group and questionnaire data: junior trainees f
 - [Virtual patients provide a safe environment that allows learners to make and learn from errors without threatening patient safety](vp-safe-environment-for-error-learning.md) — possibly the same claim (merge candidate)
 - [Grounded theory analysis identifies a core phenomenon 'learning from the VP' with four categories: VP Construction, External Preconditions, Student–VP Interaction and Consequences](vp-learning-core-phenomenon-four-categories.md) — related
 - Virtual environments make it possible to capture and record the key variables of human behavior in fires and analyze decision-making from the moment the alarm sounds, safely — related
+- [Students named repetitive practice the VP's most important feature but wanted dual conversation with the virtual patient](vp-repetitive-practice-valued-dual-conversation-wanted.md) — related

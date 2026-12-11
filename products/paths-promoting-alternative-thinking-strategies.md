@@ -51,7 +51,8 @@ The Promoting Alternative THinking Strategies (PATHS) curriculum is a classroom-
 - [PATHS produced a primary effect increasing teacher-rated change in children's social–emotional competence (d = 0.47)](../claims/paths-primary-effect-teacher-rated-secchi.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Calmamente (Calmly – Learning to Learn Yourself)](calmamente-calmly-learning-to-learn-yourself.md)
 
 ## Key Sources
 - Fast Track: Elementary School. (2014). WWC Intervention Report, U.S. Department of Education, What Works Clearinghouse. https://ies.ed.gov/ncee/wwc/InterventionReport/628

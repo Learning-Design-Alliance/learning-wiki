@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 338 claims (219 show a difference, 70 mixed, 49 no difference) · 236 studies (91 causal, 49 associational, 47 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 64 of 236 report an effect size · 328 claims rest on one study
+> **Evidence** · 340 claims (220 show a difference, 70 mixed, 50 no difference) · 237 studies (92 causal, 49 associational, 47 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 64 of 237 report an effect size · 330 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -393,6 +393,8 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [Serving as mentors benefits students, including normalising academic challenges and building relationships, communication skills, and commitment to university](../claims/mentoring-benefits-mentors-normalising-challenges.md) [+M] — measured as an outcome of the instruction studied
 - [Awareness of age-related change and general age stereotypes did not change after wearing an age simulation suit](../claims/ass-no-change-aarc-age-stereotypes.md) [-M] — measured as an outcome of the instruction studied
 - [Interpersonal relations of experimental students were not enhanced despite cooperative learning embedded in the programs](../claims/gift-interpersonal-relations-not-enhanced.md) [-W] — measured as an outcome of the instruction studied
+- [Formative evaluation improved self-directed learning ability overall and in four SRSSDL dimensions, with no significant difference in interpersonal skills](../claims/formative-evaluation-ed-intern-self-directed-learning.md) [-M] — measured as an outcome of the instruction studied
+- [Treatment teachers reported higher social perspective taking confidence (exploratory)](../claims/spt-confidence-exploratory-increase.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

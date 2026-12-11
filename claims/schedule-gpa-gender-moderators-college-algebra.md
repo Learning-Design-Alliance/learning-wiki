@@ -93,3 +93,4 @@ In the posttest GLM, high school GPA (estimate 4.04, p = 0.0006) and SAT Math (0
 - [Female students earn lower grades than equivalently prepared male counterparts in most courses studied (β −0.021 to −0.133; up to 0.303 grade points lower)](gender-gap-upper-level-life-science-courses.md) — related
 - [Students in the reformed section had a statistically significantly lower average high school GPA (3.58 vs 3.69, p = 0.008), with no significant differences on other entrance measures](reformed-section-lower-high-school-gpa-p-0008.md) — related
 - [High-GPA elementary students cooperate more strategically, sending more cooperation to friends than low-GPA students](high-gpa-strategic-cooperation.md) — related
+- [Higher GPA is associated with higher total posttest course average (Beta = 10.949)](gpa-associated-posttest-average-ppe.md) — related

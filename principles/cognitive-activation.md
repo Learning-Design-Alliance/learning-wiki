@@ -30,7 +30,7 @@ sources:
 # Cognitive Activation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (26 for, 17 mixed, 2 against) · 50 studies (24 causal, 6 qualitative, 5 review, 5 theoretical, 4 quant-synthesis, 4 associational, 2 design), `q1`–`q4` · 11 of 50 report an effect size · 39 claims rest on one study
+> **Evidence** · 46 claims (27 for, 17 mixed, 2 against) · 51 studies (25 causal, 6 qualitative, 5 review, 5 theoretical, 4 quant-synthesis, 4 associational, 2 design), `q1`–`q4` · 11 of 51 report an effect size · 40 claims rest on one study
 
 ## Conditional relationship
 
@@ -144,6 +144,7 @@ Re-read 2026-10-19: every claim listed here before that date was read against th
 - [Over the long term, both high- and low-level tasks are similarly effective, with belief of understanding aligning with knowledge at follow-up only in the task groups](../claims/long-term-both-task-types-similarly-effective.md) [~M] — attached 2026-11-21 from Madeleine Hörnlein et al. (2024), which proposed "Explainer videos should not be used in isolation but combined with cognitively demanding follow-up activities"; tests this page's relationship.
 - [Most students felt the HOTS reading-response tasks required analyzing and evaluating skills](../claims/hots-tasks-required-analyzing-evaluating-skills.md) [+W] — attached 2026-12-02 from Soo Kum Yoke et al. (2015), which proposed "Successful HOTS implementation in ESL reading classrooms requires teacher preparation, planning, positive attitude and creativity".
 - [Students are more discerning when comparing two experimental studies side-by-side than when evaluating each study individually](../claims/more-discerning-when-comparing-two-studies.md) [+W] — attached 2026-12-11 from Heim AB et al. (2022), which proposed "Use compare-and-contrast questions about experimental design to elicit critical thinking efficiently"; tests this page's relationship.
+- [Problem-construction practice was associated with a positive change in overall Complete Success Rate (Δ CSR 0.04) while traditional practice was associated with a decline (Δ CSR −0.07)](../claims/problem-construction-higher-delta-csr-than-traditional-practice.md) [+W] — attached 2026-12-11 from Ozcan Gulacar et al. (2022), which proposed "Use problem construction (reverse engineering) in homework and as an intervention, especially for lower-performing students"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

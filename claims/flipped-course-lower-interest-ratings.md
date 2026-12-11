@@ -51,3 +51,4 @@ Comparison of course-evaluation item responses (1-5 scale) between flipped (N=42
 - [Students in flipped college algebra rated the course overall significantly lower than lecture-based students (p = .04)](flipped-course-lower-overall-rating.md) — related
 - Students in flipped courses report modestly but consistently higher satisfaction than traditional-course students, with significantly higher perceived instructor availability. — reports the opposite
 - [Mannequin and combined simulation groups report higher interest than the computer simulation group, with no differences on other satisfaction items](simulation-mode-interest-satisfaction-item.md) — related
+- [Students in the flipped section reported higher satisfaction and perceived learning despite equivalent exam grades](flipped-section-higher-perceived-learning-satisfaction.md) — reports the opposite

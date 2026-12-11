@@ -64,3 +64,4 @@ Same three-level physiology model: alpha amylase increased over the session in b
 - [Poverty predicts children's cortisol and executive function, partially mediated by parental sensitive caregiving](poverty-cortisol-executive-function-mediation.md) — related
 - [Tools of the Mind curriculum effects are mixed across evaluations: null in prekindergarten, substantial in high-poverty kindergarten schools](tools-of-the-mind-mixed-evaluation-results.md) — related
 - [Hormone-based stress monitoring showed no statistically significant changes in several reviewed studies despite being the second most used physiological method](hormone-monitoring-null-changes-acute-stress.md) — related
+- [Loose parts play reduced salivary cortisol acutely during the 24th session, with no overall pre–post or between-group differences](lpp-acute-cortisol-decrease-24th-session.md) — related

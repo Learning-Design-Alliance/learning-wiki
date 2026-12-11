@@ -59,6 +59,7 @@ Because the study found marked skill decay within three months, the article reco
 - [Sustain resuscitation skills with daily practice, equipment checks, supportive supervision, and periodic refresher training](hbb-ongoing-practice-and-refresher-strategy.md)
 - [Counter skill decay with repeated training and periodic formative assessments](repeated-training-formative-assessments-skill-retention.md)
 - [Use retention data to design frequent, shorter refresher courses for high-stakes, low-frequency clinical skills](retention-informed-refresher-courses-strategy.md)
+- [Reconsider BLS recertification frequency in light of six-month knowledge decay](reconsider-bls-recertification-frequency.md)
 
 ## Examples
 -

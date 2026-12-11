@@ -60,3 +60,4 @@ Section II.C qualitative findings from facilitator interviews and youth focus gr
 - [School designs supporting caring, continuous student-teacher relationships better address trauma and strengthen achievement than traditional factory-model schools](relationship-centered-designs-beat-factory-model.md) — related
 - [Compass Care participants reported increased student self-advocacy and confidence in asking for help](compass-care-student-self-advocacy.md) — related
 - [Compass Care participants reported trusting relationships with staff that improved students' comfort, safety, and emotional expression at school](compass-care-trusting-relationships-wellbeing.md) — related
+- [Students welcomed the professional writers’ specialist expertise, encouragement and help with idea generation in co-taught lessons](professional-writers-expertise-welcomed-students.md) — related

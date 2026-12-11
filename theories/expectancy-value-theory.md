@@ -13,7 +13,7 @@ generated:
 # Expectancy-Value Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 75 claims (46 for, 28 mixed, 1 against) · 57 studies (25 causal, 16 associational, 6 review, 4 qualitative, 3 quant-synthesis, 2 theoretical, 1 design), `q1`–`q4` · 18 of 57 report an effect size · 74 claims rest on one study
+> **Evidence** · 76 claims (47 for, 28 mixed, 1 against) · 58 studies (26 causal, 16 associational, 6 review, 4 qualitative, 3 quant-synthesis, 2 theoretical, 1 design), `q1`–`q4` · 18 of 58 report an effect size · 75 claims rest on one study
 
 ## Description
 Expectancy-Value Theory (Wigfield & Eccles, 2000) proposes that achievement behavior is most immediately predicted by two beliefs: **expectancy for success** (whether the learner believes they will do well on an upcoming task) and **task value** (why the learner believes the task is worth doing). Expectancy for success is conceptually distinct from present-tense **ability beliefs** — expectancy is about future potential, ability belief is about current competence — though the two are closely related in practice.
@@ -135,6 +135,7 @@ The theory is explicitly integrative — it is often used as the organizing fram
 - [Test-taking importance decreased in both task orders, more strongly when the mock exam came first than when the cognitive ability test came first](../claims/importance-declines-both-orders-eg2-stronger.md) [+W] — attached 2026-12-05 from Wolgast A et al. (2020), which proposed "Expectancy-value account of test-taking motivation with effort and importance as within-test changing components".
 - [Utility-value reflection prompts elicited themes spanning utility, intrinsic, and attainment value](../claims/uvr-prompts-elicited-multiple-task-value-components.md) [+W] — attached 2026-12-10 from Erickson et al. (2021), which proposed "Expectancy-value theory task-value framework: attainment, intrinsic, utility, and cost components".
 - [Engaging with texts about the usefulness of educational sciences raises student teachers' perceived utility value of educational sciences, regardless of variant](../claims/treatment-raises-perceived-utility-value-educational-sciences.md) [~W] — attached 2026-12-11 from Rochnia M et al. (2022), which proposed "Utility value intervention logic: two-step induction via communicated example plus self-generated personal connections".
+- [Prosocial utility value is argued to be more personally meaningful and motivationally powerful for first-generation and URM students](../claims/prosocial-value-more-powerful-for-fg-urm-students-argument.md) [+W] — attached 2026-12-11 from Harackiewicz et al. (2023), which proposed "Prosocial utility value: a situational task-value construct within expectancy-value theory".
 
 ## Related Theories
 

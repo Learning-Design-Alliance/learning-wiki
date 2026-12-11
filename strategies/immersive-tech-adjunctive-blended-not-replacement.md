@@ -100,6 +100,7 @@ The review recommends a measured adoption strategy: immersive technologies and v
 - [Deploy VR scenarios for clinical skills that are uncommon, unavailable, or unrepeatable with real patients](vr-scenarios-for-unavailable-clinical-skills.md)
 - [Adopt the flipped classroom approach to teach studio-based Visual Art subjects and supplement it with virtual simulations](adopt-fc-studio-visual-art-strategy.md)
 - [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
+- [Deploy VR self-training for BLS where trainees are dispersed or traditional formats are unavailable, such as pandemics](vr-bls-self-training-dispersed-regions-pandemics.md)
 
 ## Examples
 -

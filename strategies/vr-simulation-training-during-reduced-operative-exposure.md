@@ -55,6 +55,7 @@ The article recommends VR simulators as a substitute training venue when residen
 - [Use simulation technologies and skills labs to accelerate learning when operative exposure is reduced](simulation-skills-labs-reduced-operative-exposure.md)
 - [Use VR resectoscopic simulation to measure and improve novice technical skills before operating on patients](vr-simulation-before-operating-on-patients-strategy.md)
 - [Adopt HMD VR simulation to expand surgical training access for institutions without bioskills labs](hmd-vr-institutional-simulation-access-strategy.md)
+- [Deploy VR self-training for BLS where trainees are dispersed or traditional formats are unavailable, such as pandemics](vr-bls-self-training-dispersed-regions-pandemics.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Correlational analysis in the COVID-year cohort of students meeting 80% attendan
 - [Correlations between different OSCE station scores are weak, with a pooled Pearson correlation of 0.27](pt-osce-station-station-correlation-weak.md) — related
 - [Student satisfaction with the competitive experience correlates weakly but significantly with academic improvement (r = 0.292)](weak-correlation-satisfaction-improvement-competition.md) — possibly the same claim (merge candidate)
 - [Online formative test scores correlated positively and significantly with summative scores in the online group (r2 = +0.328, p = 0.008)](online-formative-summative-correlation.md) — a narrower finding that bears on this claim
+- [Usual performance correlated with final exam scores in the flipped classroom but not in the traditional teaching group](fc-online-final-exam-correlation-physiology.md) — related

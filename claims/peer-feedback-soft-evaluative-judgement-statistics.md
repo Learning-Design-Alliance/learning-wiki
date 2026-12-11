@@ -89,3 +89,4 @@ Interview response from Viki, a peer feedback participant, coded under limited c
 - [Group-size format shapes PAL dynamics: mentoring offers an intimate setting while didactic teaching limits feedback and interaction](pal-group-size-format-dynamics.md) — related
 - [Peer leaders attribute critical thinking change to interacting with others, utilizing different approaches to learning, and problem solving](peer-leaders-attributed-ct-factors-three-themes.md) — related
 - [Semester-extension interns were selected by scored factors of mentor input, peer and expert feedback on final presentations, and lecture attendance](semester-extension-selection-scored-factors.md) — related
+- [Students perceived the knowledge graph-based assessment and feedback approach as improving group performance, promoting knowledge elaboration, and facilitating socially shared regulation](kg-feedback-student-perceptions.md) — related

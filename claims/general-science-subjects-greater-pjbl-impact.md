@@ -51,3 +51,5 @@ Moderator analysis of subject area (QB significant, p = 0.019). The general scie
 - [Informal STEM project-based learning shows a small-to-moderate positive effect on students' learning gains compared to traditional classroom settings (d = 0.248)](informal-pjbl-moderate-effect-learning-gains.md) — a broader claim this one bears on
 - [Educational level and study location do not significantly moderate the effectiveness of informal PjBL](level-and-location-no-moderating-effect.md) — related
 - [Triangulation assessment methods yield significantly greater informal PjBL effects than indirect-only or direct-and-indirect assessment](triangulation-assessment-greater-pjbl-effect.md) — related
+- [STEM subject area significantly moderates game-based learning effects: very large for computer courses (g = 1.077), small for mathematics (g = 0.179) and engineering (g = 0.271)](moderator-subject-area-meta1.md) — related
+- [Malaysian and Korean students taught with the integrated STEM-PjBL physics module showed statistically significant increases in beliefs about physics and learning physics from pre-survey to post-survey](stem-pjbl-beliefs-increase-pre-post.md) — related

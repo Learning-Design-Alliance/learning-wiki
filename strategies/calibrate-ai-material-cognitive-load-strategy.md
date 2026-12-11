@@ -46,6 +46,7 @@ The article's lessons-learned section recommends that educators using teacher-pr
 
 - [Pair erroneous examples with prompts that require learners to identify, explain, correct, or reflect on errors, while monitoring complexity to avoid overload](prompt-identify-explain-correct-reflect-errors.md)
 - [Engineer generative-AI video prompts with positive constraints and negative prompts to exclude seductive details](ai-prompt-constraints-exclude-seductive-details.md)
+- [Scaffold student-generated explainer video projects across the three areas of extraneous cognitive load: technology use, video design, and task organization](sgeva-scaffolding-three-extraneous-load-areas.md)
 
 ## Examples
 -

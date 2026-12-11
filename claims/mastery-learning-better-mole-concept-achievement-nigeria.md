@@ -50,3 +50,5 @@ Independent sample t-test analysis (Table 1) in respect of research question 1, 
 - [Gender did not significantly influence the achievement of Nigerian SS1 students taught the mole concept with mastery learning instructional strategy.](mastery-learning-gender-no-significant-effect-mole-concept.md) — related
 - [Mastery learning approach significantly improves senior school students' achievement in circle geometry compared with conventional teaching](mastery-learning-improves-circle-geometry-achievement.md) — related
 - [The literary sociology learning model with CSQ approach yields higher post-test achievement than the conventional learning model](csq-model-more-effective-than-conventional.md) — related
+- [The control group improved its Percent Yield and Mole Concept ASR more than the experimental group, with Percent Yield showing the greatest between-group difference](control-group-greater-py-mc-asr-gains-than-experimental.md) — related
+- [SS1 students taught refractive indices with the culturo-techno-contextual approach significantly outperformed students taught with the lecture method](ctca-outperformed-lecture-refractive-indices.md) — related

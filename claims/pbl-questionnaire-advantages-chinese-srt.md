@@ -111,3 +111,5 @@ Meta-analysis of questionnaire surveys (yes/no items, pooled as odds ratios) fro
 - [FC students held significantly more positive attitudes toward and satisfaction with the teaching model than LBL students on most measured attributes](fc-positive-attitudes-satisfaction.md) — related
 - [PBL was superior to conventional teaching on every measured lateral thinking factor](pbl-superior-on-all-four-lateral-factors.md) — related
 - [Students in the micro-video flipped classroom reported significantly higher satisfaction, learning interest, efficiency, and autonomous learning and problem-solving abilities than traditional-class students](micro-video-flipped-classroom-higher-student-satisfaction.md) — related
+- [The experimental group expressed higher satisfaction than the control group across five learning outcomes, with statistically significant differences](experimental-group-higher-satisfaction-five-outcomes.md) — related
+- [PBL-CBL teaching raised knowledge sharing, storage, application and innovation ability and total questionnaire scores relative to LBL](pbl-cbl-higher-knowledge-processing-ability-scores.md) — related

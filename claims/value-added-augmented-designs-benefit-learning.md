@@ -100,3 +100,4 @@ Value-added meta-analysis of 40 effect sizes from 20 studies comparing augmented
 - [Multi-session game conditions outperform nongame conditions while single-session games do not, though total play duration shows no association with effect size](multiple-sessions-benefit-single-session-null.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
 - [Game design, not learner age or linguistic background, determines DGBL effectiveness; adventure games outperform non-adventure games](game-design-moderates-dgbl-effectiveness.md) — related
+- [Added game-design elements enhance STEM learning over base game versions with a small-to-medium pooled effect (g = 0.301)](meta2-added-design-elements-enhancement-effect.md) — possibly the same claim (merge candidate)

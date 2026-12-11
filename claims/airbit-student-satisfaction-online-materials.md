@@ -55,3 +55,4 @@ Student survey (90 responses). 94% used the online materials while building and 
 - [Students self-report increased knowledge of programming, electronics and the scientific method after the air:bit project](airbit-student-self-assessed-knowledge-gains.md) — related
 - [Most 2024/2025 students rated the project very helpful for collaborative learning (95.8%)](survey-collaborative-learning-very-helpful-95-8.md) — related
 - [Both groups were satisfied with the usability and usefulness of the learning materials, and 76.8% of the intervention group found combining DNAT recommendations with reading materials useful](dnat-acceptable-and-useful-to-learners.md) — related
+- [Most students in one uncontrolled pre-post study reported that the trial was helpful or very helpful for their reading skills](students-perceived-reading-skill-gains.md) — related

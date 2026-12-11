@@ -62,6 +62,7 @@ KWL operationalizes [Activation](../principles/activation.md) by requiring learn
 - [Use the K-W-L strategy (What I know, What I want to learn, What I learned) to activate prior knowledge before reading](kwl-prior-knowledge-activation-strategy.md)
 - [Progressively answer three questions while reading: what problem, how addressed, what was found](three-question-paper-reading-scaffold.md)
 - [Integrative reconciliation closing activities to strengthen cognitive structure](integrative-reconciliation-closing-activities.md)
+- [Three-component strategy for enhancing necessary topic-specific prior knowledge at the start of each topic](three-component-prior-knowledge-enhancement-strategy.md)
 
 ## Examples
 - **Ogle's original protocol (1986)** — fifth-grade science and social studies teachers using wall charts with K/W/L columns before and after expository reading, with whole-class discussion at each phase

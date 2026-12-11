@@ -73,3 +73,4 @@ Cross-sectional perception-based survey of 398 business-school students in India
 - [Internalization of an activity occurs when it fulfills competence, autonomy, and relatedness needs](sdt-basic-needs-internalization.md) — related
 - [The relationship of perceived social relatedness to agentic engagement is fully mediated by both mastery-approach and performance-approach goals](social-relatedness-fully-mediated-agentic-engagement.md) — related
 - [Players' perceived justice, collective efficacy and satisfaction with the coach showed no significant group-by-time change, while perceived autonomy and competence need-support rose over time in both groups](player-justice-collective-efficacy-no-change.md) — related
+- [No intervention effect on perceived autonomy or relatedness; both groups increased perceived autonomy over time](no-intervention-effect-autonomy-relatedness.md) — related

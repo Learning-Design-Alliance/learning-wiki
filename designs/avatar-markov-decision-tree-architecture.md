@@ -41,7 +41,8 @@ The avatar software has three essential parts: "The brain of the avatar is the e
 - 
 
 ## Related Designs
-- 
+
+- [Photorealistic 3D avatar lecture videos for controlled gender-bias experiments](3d-avatar-lecture-videos-gender-bias-experiment.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ ANCOVA comparing the groups' post-test Problem Solving Inventory scores adjusted
 - [Traditional teacher-centered instruction and assessment produced no statistically significant change in prospective teachers' problem-solving self-perception](traditional-instruction-no-problem-solving-change.md) — related
 - [Before the intervention, the experimental and control groups did not differ significantly in problem-solving self-perception](authentic-assessment-pretest-equivalence-groups.md) — related
 - [Project-based learning produces statistically significant post-test gains in student-teacher self-efficacy in favor of the experimental group](pbl-raises-student-teacher-self-efficacy.md) — related
+- [Baccalaureate students taught with a historical-thinking unit plan reported higher post-test perceptions of effectiveness and transfer of learning than control-group students taught traditionally](historical-thinking-unit-posttest-perception-advantage.md) — related

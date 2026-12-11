@@ -72,3 +72,4 @@ Main-effect tests from the same repeated measures ANOVA models in Group 1. Publi
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related
 - [Knowledge score differs significantly by number of night shifts, but practice score does not differ by gender or age](night-shifts-knowledge-score-significant.md) — related
 - [Higher education level, experience with the health condition, fewer household duties and income dependence were associated with better CHW performance, while gender, residence, age, marital status and social class had mixed effects](chw-characteristics-performance-associations.md) — related
+- [Child characteristics and group did not influence verbal comprehension change comparisons in regression models](no-covariate-effects-verbal-comprehension-gains.md) — related

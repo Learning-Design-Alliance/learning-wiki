@@ -52,3 +52,5 @@ Correlation analysis of survey cognitive-load items against course scores in the
 - [Material modality significantly affects subjective cognitive load, with text materials inducing higher NASA-TLX scores than video-based materials](text-materials-highest-subjective-cognitive-load.md) — related
 - [Subjective cognitive load is negatively correlated with achievement scores in nursing digital learning](negative-correlation-cognitive-load-achievement.md) — a broader claim this one bears on
 - [Lower-performing students independently adopted homework feedback materials as remedial scaffolds, showing a strong negative correlation with CA1 scores](remedial-scaffold-homework-materials-ca1.md) — related
+- [Cognitive load negatively predicts enhancement of academic self-confidence in a blended flipped course](cognitive-load-negatively-predicts-academic-self-confidence-blended.md) — related
+- [Academic self-efficacy negatively predicts cognitive load in a blended flipped research-methods course](academic-self-efficacy-negatively-predicts-cognitive-load-blended-flipped.md) — related

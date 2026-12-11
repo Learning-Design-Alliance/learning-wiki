@@ -46,3 +46,4 @@ Question 10 of the end-of-year anonymous questionnaire (117 respondents, Likert 
 
 ## Related Claims
 - [The intervention group reported significantly higher perceived learning burden (Cohen's d = 1.90)](boppps-cbl-higher-perceived-learning-burden.md) — related
+- [The majority of BOPPPS-CBL students reported an increase in study load](boppps-cbl-increased-study-load.md) — related

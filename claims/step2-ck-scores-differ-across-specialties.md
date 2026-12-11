@@ -53,3 +53,4 @@ Univariate ANOVA on Step 2 CK scores in the same retrospective dataset (N = 1054
 - [Mean licensing exam scores differ substantially between students matching into high- versus low-competitiveness specialties](exam-score-gaps-high-vs-low-competitiveness.md) — related
 - [The authors interpret the specialty-score pattern as maintained by self-selection and admission pressure](self-selection-interpretation-of-specialty-score-pattern.md) — related
 - [Non-USIMGs had higher Step 2 CK scores and slightly higher patient volume than USIMGs](non-usimgs-higher-step2-scores.md) — related
+- [Neither Step 1 nor Step 2 CK correlates with ACGME competency-domain resident assessments](step-scores-no-association-acgme-competency-domains.md) — related

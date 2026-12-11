@@ -75,3 +75,5 @@ Randomized educational trial (permuted block randomization, CONSORT) with 120 me
 - [Fifth-year medical students taught with the SPOC&TBL blended model scored significantly higher on comprehensive analysis questions than conventionally taught peers](spoc-tbl-higher-comprehensive-analysis-scores.md) — related
 - [Flipped-teaching students outperformed controls in retained learning effectiveness on national model exams taken after the course ended](flipped-electronics-retained-effectiveness.md) — related
 - [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — related
+- [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](fc-higher-final-exam-score-physiology.md) — possibly the same claim (merge candidate)
+- [A flipped cohort with repeated review outperformed a lecture cohort without review in retrospective comparison](flipped-cohort-review-outperformed-lecture-cohort.md) — related

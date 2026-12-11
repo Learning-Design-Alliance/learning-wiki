@@ -45,6 +45,7 @@ Based on the survey finding that nearly half of nurses had no relevant training 
 ## Related Strategies
 
 - [Use the validated Korean HLC instrument for competency assessment, CPD gap identification, and pre–post training evaluation](hlc-assessment-cpd-training-strategy.md)
+- [Professional development programs focused on digital collaboration and assessment methodologies](pd-programs-digital-collaboration-and-assessment.md)
 
 ## Examples
 -

@@ -53,6 +53,7 @@ The article's implementable recipe for WeChat-PBL: micro clinical cases with rel
 - [Implementation strategies for flipped clinical reasoning courses: manage pre-learning load, simplify quizzes, orient thoroughly, and use reflective journals for assessment](flipped-reasoning-implementation-strategies.md)
 - [Use telephone video-conferencing for interim monitoring of structured surgical training programs](video-conferencing-interim-curriculum-monitoring.md)
 - [Run participatory learning as group case discussion with representative answers and teacher commentary](boppps-participatory-group-case-discussion.md)
+- [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
 
 ## Examples
 -

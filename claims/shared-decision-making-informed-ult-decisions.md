@@ -51,3 +51,4 @@ Interview theme 4: participants shared preferences, goals and values while nurse
 - [Hispanic adults preferred clear, friendly, direct, and nonjudgmental communication for lung cancer screening shared decision-making](hispanic-adults-prefer-clear-friendly-sdm-communication.md) — related
 - [Treatment uncertainty and concerns about long-term medication use led one participant to discontinue ULT and another to halve the dose](treatment-uncertainty-led-discontinuation-dose-reduction.md) — related
 - [Intervention physicians engaged in better shared decision-making with standardized patients despite no between-group difference in shared decision-making knowledge](shared-decision-making-behavior-better-web-group.md) — related
+- [The authors report that role-play helped learners develop self-confidence, decision-making, and persistence during dialogue sessions](role-play-observed-self-confidence-decision-persistence.md) — related

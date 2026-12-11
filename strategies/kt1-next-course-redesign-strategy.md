@@ -48,6 +48,7 @@ The article's forward-looking plan for the next KT1 course: a written examinatio
 - [Let students sketch a voluntary research proposal in small groups and present it for bonus exam points](voluntary-research-proposal-sketch-bonus-points.md)
 - [Adapt the grading system to rate explanation quality and detected errors, exchanging two unassisted problems for four worked examples](grade-worked-example-explanations-and-error-detection.md)
 - [Adapt Public Exams to physics by heavily emphasizing the procedural aspects of problems, e.g. fully revealed questions with changed values or figures on the actual exam](reveal-full-problems-change-values-physics-public-exams.md)
+- [Pivot online assessment from memorization-based questions toward reasoning and application, leveraging online delivery advantages](pivot-online-assessment-reasoning-application.md)
 
 ## Examples
 -

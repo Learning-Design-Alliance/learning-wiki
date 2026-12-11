@@ -104,3 +104,4 @@ Descriptive statistics (Table 2) for the same quasi-experiment show the experime
 - [Flipped instruction produced significantly higher sixth-grade science post-test scores than traditional instruction in a UAE quasi-experimental pilot](flipped-instruction-higher-grade6-science-posttest.md) — related
 - [Flipped classroom implementation improves grade 9 students' Math achievement but not Science, English or IT achievement](fc-improves-math-not-other-subjects.md) — related
 - [Flipped classroom instruction improves undergraduate course success more than traditional instruction](flipped-classroom-improves-course-success.md) — related
+- [WeChat Public Platform-based instruction yields significantly higher Business English Writing post-test scores than traditional instruction for Chinese EFL undergraduates](wechat-wpp-improves-bew-posttest-performance.md) — related

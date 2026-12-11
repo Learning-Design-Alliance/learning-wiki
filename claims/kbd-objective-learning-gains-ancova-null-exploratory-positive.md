@@ -100,3 +100,4 @@ In the same exploratory regressions, "Only learning preference had a significant
 - [Group (AR vs non-AR) had no significant impact on math post-test scores when pre-test was the covariate](ancova-group-no-significant-impact-math-posttest.md) — related
 - [Adult learners show no statistically significant difference in recall performance across the four learning conditions](ai-synthetic-video-no-recall-difference.md) — related
 - [Agent pedagogical role does not significantly affect objective learning outcomes: post-test scores did not differ across Tutee, Peer, Challenger, and Control conditions](no-role-effect-objective-posttest.md) — related
+- [Pre-intervention examination scores did not differ significantly between the randomised groups](pre-intervention-scores-no-significant-group-difference.md) — related

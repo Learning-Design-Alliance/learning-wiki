@@ -50,3 +50,4 @@ Student survey (627 respondents, Qualtrics, July 27-August 12) on challenges dur
 - [Few New York charter teachers reported technology challenges during the remote transition (66% of schools said under a quarter of teachers did), with attention and engagement the more common difficulties](teacher-remote-challenges-attention-not-technology.md) — related
 - [Students reported that long recorded lectures impeded focus, and one student appreciated an instructor's choice to break lectures into shorter videos](long-recorded-lectures-impeded-focus.md) — related
 - [Students in courses with guided note-taking and other active learning activities reported less difficulty with motivation and engagement after the shift online](guided-note-taking-supported-remote-engagement.md) — related
+- [Students expressed positive motivation for e-learning despite access challenges, while noting it lacked teacher interaction](positive-motivation-elearning-zambia-students.md) — related

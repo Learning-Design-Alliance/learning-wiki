@@ -61,3 +61,4 @@ This is the article's own concluding statement about its course-based study of A
 - [Project-based and experiential learning approaches are reported as most effective for AI literacy education, and early exposure enhances learners' self-efficacy](early-exposure-enhances-ai-self-efficacy.md) — related
 - [AI literacy is strongly associated with students' critical AI evaluation in generative-AI-supported learning](ai-literacy-enhances-critical-ai-evaluation.md) — related
 - [Faculty observed that students engage shallowly with AI-generated content without structure, concluding productive use must be modeled](shallow-engagement-ai-generated-content.md) — related
+- [The authors conclude that students' critical thinking skills do not affect student learning outcomes](academic-ability-no-effect-learning-outcomes.md) — reports the opposite

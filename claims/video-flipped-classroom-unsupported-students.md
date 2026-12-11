@@ -48,3 +48,4 @@ SOLE survey and exam-mark analysis of the 2012 cohort taught via recorded videos
 - [Remote flipped classrooms give pharmacy students time flexibility to engage with recorded lectures and revisit content at their convenience](remote-flipped-flexibility-recorded-lectures.md) — related
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
 - [Students most frequently reported active participation, student-teacher interaction, flexibility, repetitive watching, and peer interaction as advantages of the flipped classroom](flipped-classroom-perceived-advantages.md) — related
+- [Students in the flipped section reported higher satisfaction and perceived learning despite equivalent exam grades](flipped-section-higher-perceived-learning-satisfaction.md) — related

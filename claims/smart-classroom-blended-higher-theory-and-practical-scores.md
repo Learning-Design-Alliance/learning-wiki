@@ -77,3 +77,4 @@ Table 1 prints theoretical-assessment means of "82.54 ± 8.08" versus "77.58 ± 
 - [A practical exam assessing experimental skills yields usually good scores for first-year students](practical-exam-good-scores-first-year-optics.md) — related
 - [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](blended-semester-higher-exam-performance.md) — related
 - [Interaction and cognitive engagement-based blended teaching produced higher OB-GYN nursing course exam scores than usual teaching](blended-teaching-higher-obgyn-exam-scores.md) — related
+- [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](fc-higher-final-exam-score-physiology.md) — related

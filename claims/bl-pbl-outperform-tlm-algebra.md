@@ -55,3 +55,4 @@ Bonferroni post-hoc comparison of treatment groups' adjusted mean scores on the 
 - Small-group problem-based instruction (PBIS) produced the highest adjusted mathematics achievement among the four treatment conditions — related
 - [Critique scores did not differ significantly between the blended AI-integrated curriculum group and the traditional lecture group](critique-score-no-significant-difference-blended-ai-curriculum.md) — related
 - [Blended PBL produces greater knowledge gain between pre-test and post-test than original PBL in Japanese medical students](bpbl-greater-knowledge-gain.md) — related
+- [Students taught with blended learning differ significantly in mathematical problem-solving ability from those taught with problem-based learning when mathematical resilience is considered](blended-vs-pbl-problem-solving-difference-by-resilience.md) — related

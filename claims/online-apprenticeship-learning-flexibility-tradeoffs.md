@@ -59,3 +59,4 @@ A key takeaway from the virtual discussion groups with state apprenticeship admi
 - [Some learners found aspects of remote and hybrid instruction during the COVID-19 pandemic more inclusive and accessible than traditional in-person modes](remote-hybrid-more-accessible-some-learners.md) — related
 - [Post-test performance was comparable between online and in-person implementations despite reduced peer discussion online](comparable-posttest-online-in-person.md) — related
 - [Qualitative feedback indicated instructor guidance and flexibility benefits of e-service learning, alongside reported challenges with workload, online interactivity, and remote communication for some students](esl-qualitative-feedback-benefits-challenges.md) — a narrower finding that bears on this claim
+- [Students expressed positive motivation for e-learning despite access challenges, while noting it lacked teacher interaction](positive-motivation-elearning-zambia-students.md) — related

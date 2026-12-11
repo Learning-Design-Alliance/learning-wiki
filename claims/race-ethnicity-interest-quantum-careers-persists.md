@@ -68,3 +68,4 @@ Repeating the t-test for computer science and physical science majors only, hist
 - [Societal stereotypes, strongest in physics, contribute to lower sense of belonging for women and ERM students in physics](stereotypes-lower-belonging-women-erm-physics.md) — related
 - [Educators report that siloed disciplinary preparation in the interdisciplinary QIST field can undermine students' sense of belonging, especially for historically marginalized groups](siloed-preparation-belonging-qist.md) — related
 - [The interviewed experts unanimously encourage students to pursue QIST-related courses, degrees, and careers](experts-encourage-qist-pursuit.md) — related
+- [URM students report greater learning gains, STEM career interest and importance, and iteration than White/Asian students regardless of course condition](urm-greater-gains-across-conditions.md) — reports the opposite

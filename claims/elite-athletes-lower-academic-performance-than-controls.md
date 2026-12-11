@@ -51,3 +51,4 @@ Retrospective analysis of all last-Baccalaureate students of the Spanish Elite S
 - [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related
 - [Psychological skill training is suggested by preliminary evidence as a possible way to improve academic performance in young athletes, but more evidence is needed](psychological-skill-training-young-athletes-preliminary.md) — related
 - [Elite sports students score higher than general students on novelty seeking, reward dependence, persistence, self-directedness, and self-transcendence](elite-sports-students-higher-tci-scores.md) — related
+- [Students attending an Elite Sport School achieved worse English test development than non-student-athletes at comprehensive schools](ess-students-worse-english-development-than-comprehensive.md) — related

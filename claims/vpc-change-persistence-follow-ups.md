@@ -80,3 +80,4 @@ The review reports, citing Stieger et al. (2020a, b), a two-week digital coachin
 - [The training effect on academic procrastination persisted at a four-week follow-up](cbt-procrastination-effect-persisted-follow-up.md) — related
 - [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](fadeout-both-skill-types-larger-effects-fade-more.md) — reports the opposite
 - [Some intensive environmental and clinical interventions produce persistent effects, in contrast to the ubiquity of fadeout in skill-targeted interventions](persistence-in-intensive-environmental-and-clinical-interventions.md) — related
+- [Mathematics gains largely did not persist six weeks after training; only Hands-On place value improvement remained](math-gains-not-durable-at-follow-up.md) — related

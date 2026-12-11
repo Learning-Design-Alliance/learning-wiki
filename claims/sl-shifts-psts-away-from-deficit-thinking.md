@@ -52,3 +52,4 @@ Synthesis of Wu and Guerra's (2017) and Wall's (2016) studies within the meta-sy
 - [Service-learning placements with ELLs heighten preservice teachers' awareness of diverse learners](sl-with-ells-heightens-pst-awareness.md) — related
 - [Post-course survey respondents reported the most growth on rethinking ideas about disability, with 27 of 33 noting definite growth and 17 describing a shift away from deficit thinking](survey-definite-growth-rethinking-disability.md) — related
 - [An initial PD design that did not distinguish equity conceptions reified deficit perspectives of multilingual learners](initial-pd-reified-deficit-perspectives-of-mls.md) — related
+- [Half of the preservice teachers reported that service learning changed their perceptions of stereotypes and personal values](sl-changed-stereotype-perceptions-half.md) — related

@@ -50,3 +50,4 @@ Meta-synthesis of 12 studies; the author reports that in all but one study, PSTs
 - [SL experiences enable PSTs to recognize ELLs' cultural capital as an educational resource](sl-recognition-of-cultural-capital.md) — related
 - [SL placements shift PSTs away from deficit-model thinking about ELLs](sl-shifts-psts-away-from-deficit-thinking.md) — related
 - [Reciprocity in SL requires meaningful relationships and hearing the voices of those served](sl-reciprocity-voices-of-served.md) — a broader claim this one bears on
+- [Half of the preservice teachers reported that service learning changed their perceptions of stereotypes and personal values](sl-changed-stereotype-perceptions-half.md) — related

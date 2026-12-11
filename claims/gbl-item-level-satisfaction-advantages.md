@@ -50,3 +50,4 @@ Item-level t-tests on the 18-item satisfaction questionnaire in the randomized c
 - Blog-assisted life education instruction significantly enhances students' information literacy and competence and course satisfaction — related
 - [PBE-trained teachers report significantly higher satisfaction with teaching materials and methods than control teachers (effect size 1.09)](pbe-teachers-more-satisfied-materials-methods.md) — related
 - [No statistically significant difference in test scores or satisfaction between GBL and CBL groups](no-significant-gbl-cbl-difference.md) — reports the opposite
+- [Teachers implemented the GBL model by following its learning process and were satisfied with the instruction and student engagement](teachers-followed-gbl-learning-process.md) — related

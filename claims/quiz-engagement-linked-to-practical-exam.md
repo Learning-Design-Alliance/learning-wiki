@@ -59,3 +59,5 @@ Observational comparison of quiz participants (both quizzes n=45; at least one n
 - [Students who completed the AMES mathematics quizzes before the first in-class exam show a different, higher grade distribution on that exam than students who did not](ames-completion-first-exam-grade-distribution.md) — related
 - [Use of frequent low-stakes quizzes in real classes is moderately associated with students' academic performance in those classes (d = .42)](low-stakes-quizzes-associated-with-class-performance.md) — related
 - [Performance on quizzes is strongly correlated with later academic performance (r = .57)](quiz-performance-predicts-exam-performance.md) — related
+- [Kahoot! scores correlate positively with theory test, image exam and final grade in neuroanatomy](kahoot-score-positive-correlation-neuroanatomy-exam-components.md) — related
+- [Human histology grades were significantly higher in the Kahoot! year than the traditional-methodology year, except for the practical exam](kahoot-year-higher-histology-grades-than-traditional-year.md) — related

@@ -42,7 +42,8 @@ The article describes a four-phase intervention design for teaching ISBAR-struct
 - [Isbar Simulation Improves Handover Confidence](../claims/isbar-simulation-improves-handover-confidence.md) [+M]
 
 ## Related Designs
-- 
+
+- [Four-stage S-PBL session pattern: task performance plans, persona modeling and group discussion, role-play or simulation, and reflection journals](spbl-four-stage-session-structure.md)
 
 ## Examples
 -

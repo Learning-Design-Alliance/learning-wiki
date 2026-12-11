@@ -19,7 +19,7 @@ sources:
 # Preschool PATHS® Curriculum
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 5 studies (3 causal, 1 quant-synthesis, 1 review), `q3`–`q4` · 3 of 5 report an effect size · 5 claims rest on one study
+> **Evidence** · 9 claims (9 for) · 6 studies (4 causal, 1 quant-synthesis, 1 review), `q3`–`q4` · 3 of 6 report an effect size · 8 claims rest on one study
 
 ## Description
 A social-emotional learning curriculum used within the REDI programme to develop preschoolers’ self-regulation, self-awareness, social problem-solving, and emotional control.
@@ -27,6 +27,7 @@ A social-emotional learning curriculum used within the REDI programme to develop
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **Preschool PATHS Curriculum promoting self-regulation and emotional control**: The Preschool PATHS® Curriculum is the social-emotional learning component REDI provides to students. It "promotes social-emotional learning, which has an emphasis on self-regulation, self-awareness, social problem-solving, and emotional control." It is embedded within the broader REDI program rather than delivered alone. (REDI (Research Based (2024))
+- **Offer PATHS as an SEL intervention in early childhood education and care settings to help reduce disparities among children in key outcomes**: The article concludes that universal social-emotional learning programming in preschool can serve equity goals: "Offering PATHS as an SEL intervention in early childhood education and care settings could help to reduce disparities among children in a number of key outcomes." The preschool PATHS edition is a 33-lesson curriculum of interactive 10–15 minute circle-time activities such as self-calming techniques and giving and receiving compliments, implemented weekly or bi-weekly across the school year by trained classroom teachers and integrated into everyday practice. In this trial, moderation analyses showed unique intervention benefits for children attending preschool in economically disadvantaged neighborhoods on social withdrawal, anxiety and inattention. (Kapetanovic S et al. (2022))
 
 ### Claims
 - [Social-emotional learning benefits persist at follow-up](../claims/sel-benefits-persist-follow-up.md) [+M]
@@ -35,6 +36,9 @@ A social-emotional learning curriculum used within the REDI programme to develop
 - [Preschool PATHS improved children's emotional knowledge relative to wait-list control in a Swedish cluster randomized trial](../claims/paths-preschool-emotional-knowledge-gain.md) [+M]
 - [Preschool PATHS improved 4–5-year-olds' working memory relative to wait-list control in a Swedish cluster randomized trial](../claims/paths-preschool-working-memory-gain.md) [+M]
 - [Preschool PATHS increased observer-rated prosocial skills during play relative to wait-list control](../claims/paths-preschool-prosocial-play-gain.md) [+M]
+- [Neighborhood income moderated PATHS effects on teacher-rated social withdrawal, with intervention benefits for children attending preschool in economically disadvantaged neighborhoods](../claims/paths-moderation-social-withdrawal-low-income.md) [+M]
+- [Neighborhood income moderated PATHS effects on teacher-rated anxiety, with intervention benefits for children attending preschool in economically disadvantaged neighborhoods](../claims/paths-moderation-anxiety-low-income.md) [+M]
+- [Neighborhood income moderated PATHS effects on teacher-rated inattention, with intervention benefits for children attending preschool in economically disadvantaged neighborhoods](../claims/paths-moderation-inattention-low-income.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -44,6 +48,7 @@ A social-emotional learning curriculum used within the REDI programme to develop
 <!-- merged 2026-10-10 from elements/preschool-paths-curriculum-sel-self-regulation ("Preschool PATHS Curriculum promoting self-regulation and emotional control"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 - Domitrovich, C. E., Cortes, R. C., & Greenberg, M. T. (2007). Improving Young Children's Social and Emotional Competence: A Randomized Trial of the Preschool "PATHS" Curriculum. Journal of Primary Prevention, 28, 67–91. https://doi.org/10.1007/s10935-007-0081-0
 - Eninger L, Ferrer-Wreder L, Eichas K, Olsson TM, Hau HG, Allodi MW, Smedler A-C, Sedem M, Gull IC and Herkner B (2021) A Cluster Randomized Trial of Promoting Alternative Thinking Strategies (PATHS®) With Swedish Preschool Children. Front. Psychol. 12:695288. https://doi.org/10.3389/fpsyg.2021.695288
+- Kapetanovic S, Ginner Hau H, Eichas K, Olsson TM, Ferrer-Wreder L and Eninger L (2022) Does attending preschool in an economically advantaged or disadvantaged neighborhood moderate the effects of the preschool edition of Promoting Alternative Thinking Strategies? Front. Educ. 7:978662. https://doi.org/10.3389/feduc.2022.978662
 
 # Preschool PATHS Curriculum promoting self-regulation and emotional control
 

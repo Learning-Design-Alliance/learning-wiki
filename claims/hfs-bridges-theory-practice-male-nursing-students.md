@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-11
 sources:
   - id: murad-amal-a-2025
     resource: "https://doi.org/10.1186/s12909-025-07436-9"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students described simulation-based training with mannequins as a key factor connecting classroom theory with hands-on practice, including structured scenarios, step-by-step instructions, and debriefing sessions. [→ Murad Amal A. 2025](#murad-amal-a-2025)

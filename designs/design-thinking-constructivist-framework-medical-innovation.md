@@ -42,7 +42,8 @@ The model rests on design thinking principles and constructivist learning theory
 - [Needs Analysis Supports Imaginative Model Medical Innovation](../claims/needs-analysis-supports-imaginative-model-medical-innovation.md) [+M]
 
 ## Related Designs
-- 
+
+- [Theoretical framework of the WPP-based Business English Writing mode: constructivism, mobile learning, input-output and interaction theories](wpp-bew-mode-theoretical-framework.md)
 
 ## Examples
 -

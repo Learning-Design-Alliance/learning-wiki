@@ -49,3 +49,4 @@ Post-hoc four-subgroup analysis (control n = 100, extra PE n = 111, active math 
 - [An 8-week basketball mathematics intervention improves fraction performance more than control conditions in 11–13-year-olds](basketball-mathematics-improves-fraction-performance.md) — related
 - [Single-component interventions (teacher training alone) appeared more promising for academic performance than combined or multicomponent PE interventions](single-intervention-strategies-more-effective.md) — reports the opposite
 - [Diet quality and physical activity effects on academic performance are independent, with no additive interaction](no-additive-interaction-diet-pa-academic.md) — related
+- [The pretest gap between students attending extra-curricular English classes and those not attending decreased considerably after the intervention](gamification-balanced-extracurricular-english-inequality.md) — related

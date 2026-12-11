@@ -54,3 +54,5 @@ Repeated-measures MANOVA estimates of the group × time contrast in a quasi-expe
 - [A 16-lesson TPSR leadership program significantly improved personal and social responsibility scores of sports high school students compared with a control group](tpsr-program-improves-responsibility-scores.md) — related
 - [Students in the TPSR leadership program reported gains in self-confidence, taking responsibility, cooperation, and leading behaviors in post-program interviews](student-interviews-report-leadership-gains.md) — related
 - [In the EG-PE group, pre-to-post differences were observed in motivation regulations, climate, prosocial behaviour, and the self-determination index, but not in all variables under study](tpsr-pe-only-limited-improvements.md) — related
+- [Effort, self-direction and respect each showed significant pre-test to post-test differences in the TPSR intervention group](tpsr-first-order-effort-selfdirection-respect-gains.md) — related
+- [Personal responsibility improved significantly from pre- to post-test in the TPSR intervention group (t = 0.85, p = 0.04)](tpsr-pr-dimension-significant-gain.md) — related

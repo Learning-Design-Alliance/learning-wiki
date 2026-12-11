@@ -19,7 +19,7 @@ sources:
 # CASEL 5
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 4 studies (3 quant-synthesis, 1 associational), `q3`–`q4` · 2 of 4 report an effect size · 2 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 5 studies (4 quant-synthesis, 1 associational), `q3`–`q4` · 3 of 5 report an effect size · 3 claims rest on one study
 
 ## Description
 A framework developed by the Collaborative for Academic, Social, and Emotional Learning (CASEL) that organizes social and emotional competence into five interrelated areas: self-awareness, self-management, social awareness, relationship skills, and responsible decision-making.
@@ -35,11 +35,13 @@ A framework developed by the Collaborative for Academic, Social, and Emotional L
 - **Five-component taxonomy of social-emotional competence**: The article organizes social-emotional competence into five components: "self -awareness ( identifying and recognizing emotions, self -efficacy), self -management (impulse control and stress management, help seeking), social awareness (empathy, respect for others), relationship management (communication, relationship building), and responsible dec ision making (problem solving, personal, social, and ethical responsibility)". The study used these five components as the outcome structure measured by the SECQ in the RULER experiment. (Ahmed et al. (2020))
 - **CASEL framework of five core social-emotional competencies**: The CASEL framework defines SEL as the process through which children acquire and apply knowledge, skills, and attitudes needed to manage their own emotions, build positive relationships, and make responsible choices. The article reports that "an effective SEL program aims to foster the early development of a core set of five competencies that provide a foundation for optimal growth": self-awareness, self-regulation, social awareness, relationship skills, and responsible decision making. The Roundies curriculum's six themes are organized around these five competencies. (Ali Moazami-Goodarzi et al. (2021))
 - **Five-component social and emotional learning framework with self-regulation as central to social-emotional performance**: The article organizes social and emotional learning as the development of five components: self-awareness; self-management, "that is, self-regulatory capacity linked to emotions, impulse control, delay of gratification, stress management and goal attainment"; social awareness (empathy, social perspective-taking, understanding of social norms); relationship skills; and responsible decision-making. It argues self-regulation strategies are central because the person must plan, supervise, and adjust behavior in changing social and emotional circumstances, citing a positive association between self-regulation and social skills and a negative relationship with externalizing problems. The framework motivates the AC1 program's focus on social-emotional competence as prevention of behavioral problems. (Justicia-Arráez et al. (2021))
+- **Framework of five social-emotional competencies taught through structured SEL lessons in Japanese schools**: The article organizes universal school-based SEL around five competencies. SEL programs involve "providing structured lessons that help students develop SE skills", spanning self-awareness, self-management, social awareness, relationship skills, and responsible decision-making. In Japan these competencies are delivered through program families such as social skills training, group CBT programs, and stress management education, typically by school staff. (Takizawa Y et al. (2023))
 
 ### Claims
 - [SEL programs improve social emotional skills](../claims/sel-programs-improve-social-emotional-skills.md) [+M]
 - [At domain level, teachers' responsible decision-making shows the largest observed relationship with students' SEC, and students' relationship skills the strongest with teachers' SEC](../claims/sec-domain-specific-associations-casel.md) [+M]
 - [Year 6 Self-Management is significantly and meaningfully associated with Year 7 reading and numeracy achievement in bivariate multi-level models](../claims/self-management-predicts-year7-reading-numeracy-bivariate.md) [+M]
+- [Universal school-based SEL programs show a small significant overall effect (ES = 0.26) at post-intervention among Japanese children](../claims/japanese-sel-small-overall-post-intervention-effect.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -56,6 +58,7 @@ A framework developed by the Collaborative for Academic, Social, and Emotional L
 - Ahmed, I., Hamzah, A. B., & Abdullah, M. N. L. Y. B. (2020). Effect of Social and Emotional Learning Approach on Students’ Social-Emotional Competence. International Journal of Instruction, 13(4), 663-676. https://doi.org/10.29333/iji.2020.13441a
 - Ali Moazami-Goodarzi, Maryam Zarra-Nezhad, Maija Hytti, Nina Heiskanen and Nina Sajaniemi. (2021). Training Early Childhood Teachers to Support Children's Social and Emotional Learning: A Preliminary Evaluation of Roundies Program. Int. J. Environ. Res. Public Health. https://doi.org/10.3390/ijerph182010679
 - Justicia-Arráez, A.; Pichardo, M.C.; Romero-López, M.; Alba, G. (2021). Can We Manage Behavioral Problems through the Development of Children's Social-Emotional Regulated Behavior? Longitudinal Study of a Preschool Program. Int. J. Environ. Res. Public Health, 18(16), 8447. https://doi.org/10.3390/ijerph18168447
+- Takizawa Y, Bambling M, Matsumoto Y, Ishimoto Y and Edirippulige S (2023) Effectiveness of universal school-based social-emotional learning programs in promoting social-emotional skills, attitudes towards self and others, positive social behaviors, and improving emotional and conduct problems among Japanese children: a meta-analytic review. Front. Educ. 8:1228269. https://doi.org/10.3389/feduc.2023.1228269
 
 # The CASEL 5: five interrelated areas of social and emotional competence
 

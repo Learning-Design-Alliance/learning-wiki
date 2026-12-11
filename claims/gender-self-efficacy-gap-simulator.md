@@ -51,3 +51,4 @@ Quantitative comparison of self-efficacy item 3 between male and female students
 - [A pretest gender gap in self-efficacy (males higher) was no longer significant after hybrid simulation-based training](hybrid-sbt-closes-pretest-gender-gap-in-self-efficacy.md) — related
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — related
 - [Male and female engineering students differ in self-efficacy and perceived difficulty despite equivalent exam performance](gender-belief-gap-without-performance-gap-engineering-cs1.md) — related
+- [Theoretical knowledge scores rose significantly after the hybrid BOPPPS internship, and the pre-internship gender difference was no longer present afterwards](boppps-gyn-prepost-gain-gender-gap-closed.md) — related

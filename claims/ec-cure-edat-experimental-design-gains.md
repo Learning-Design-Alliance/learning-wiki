@@ -69,3 +69,5 @@ The mixed-factorial analysis of EDAT pre-post scores found a significant time-by
 - [E-EDAT experimental design improvements were significantly greater for CURE students in Fall 2017 and the combined semesters but not in Spring 2018](cure-eedat-experimental-design-gains.md) — related
 - [Freshmen in the CREATE Cornerstone course had significantly higher experimental design ability scores on the EDAT post-test than pre-test in one uncontrolled pre-post study, with a large reported effect size (0.91)](create-cornerstone-edat-gains.md) — related
 - [ec-CURE students report higher STEM importance than no-CURE students, while STEM support and career interest differences are not significant](ec-cure-stem-importance-higher.md) — related
+- [Full-semester CURE students score higher on experimental design than control students, while module CURE students do not differ significantly from either group](ccure-edat-experimental-design-advantage.md) — related
+- [CURE duration shows no significant effect on scientific literacy, self-reported learning gains, one-year GPA, or one-year retention](cure-duration-null-learning-outcomes.md) — related

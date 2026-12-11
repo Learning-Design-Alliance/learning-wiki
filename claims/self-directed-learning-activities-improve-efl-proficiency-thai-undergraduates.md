@@ -67,3 +67,4 @@ Dependent-samples t-test for the 40-student CA group in the same 12-week interve
 - [CA students in all four learning styles had significantly higher self-rated self-directed learning ability at post-test than at pre-test in one uncontrolled pre-post study](ca-all-learning-styles-improved-sdl-ability.md) — related
 - [Communication Arts students significantly outperform Business Administration students on post-intervention English proficiency](ca-students-outperform-ba-on-posttest-proficiency.md) — related
 - [English proficiency gains from self-directed learning activities occur across all four Honey-and-Mumford learning styles in both BA and CA groups](proficiency-gains-across-all-learning-styles.md) — a narrower finding that bears on this claim
+- [The experimental group's Business English Writing performance improved significantly from pre-test to post-test under WPP-based instruction](wpp-experimental-group-significant-writing-gain.md) — related

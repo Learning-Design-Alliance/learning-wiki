@@ -70,3 +70,4 @@ Group-level LSA of behavioral transitions (Figures 7a and 7b) found more signifi
 - [Regulatory sequencing in synchronous CSCL: cognitive interactions initiate cycles, co-regulation iterates with task execution, and SSRL follows socio-emotional interactions](regulation-sequencing-pattern-synchronous-cscl.md) — related
 - [Interaction frequency of co-regulatory network engagement positively relates to students' self-reported regulation proficiency](crl-network-frequency-relates-srl-proficiency.md) — related
 - [Active completers split into two interaction subprofiles: active questioners dominated by questioning and negotiation, and responsive navigators dominated by responding and regulatory behaviors](questioners-versus-navigators-subclusters.md) — related
+- [Only the gamified AIER group exhibited significant competition, feedback-checking, and emotional behavior sequences during learning](gaier-unique-competition-feedback-emotion-behaviors.md) — related

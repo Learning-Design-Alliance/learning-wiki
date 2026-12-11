@@ -35,7 +35,8 @@ A supplemental kindergarten literacy curriculum developed by Notari-Syverson, Oâ
 - [Segmentation is the only alphabetics outcome the WWC confirmed statistically significant across multiple studies](../claims/segmentation-only-consistently-confirmed-outcome.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [Preschool Early Literacy Indicators (PELI)](preschool-early-literacy-indicators-peli.md)
 
 ## Key Sources
 - What Works Clearinghouse, U.S. Department of Education. (2007). Ladders to Literacy for Kindergarten Students. WWC Intervention Report. https://ies.ed.gov/ncee/wwc/InterventionReport/259

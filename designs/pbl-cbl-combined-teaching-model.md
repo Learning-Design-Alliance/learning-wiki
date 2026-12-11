@@ -47,7 +47,8 @@ The article describes a hybrid pedagogy that "combin[es] the structured clinical
 - [Pbl Cbl No Difference Basic Knowledge Skills Scores](../claims/pbl-cbl-no-difference-basic-knowledge-skills-scores.md) [~M]
 
 ## Related Designs
-- 
+
+- [Teach ICD encoding with PBL combined with CBL rather than lecture-based teaching](pbl-cbl-combined-mode-icd-encoding.md)
 
 ## Examples
 -

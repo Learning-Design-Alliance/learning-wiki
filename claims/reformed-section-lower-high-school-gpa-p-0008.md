@@ -50,3 +50,4 @@ External evaluator's comparison of section demographics (McGrath, 2015): an inde
 - [Class schedule, gender, and prior achievement moderated outcomes: TTH sections and higher high school GPA predicted better results, with gender effects differing by measure](schedule-gpa-gender-moderators-college-algebra.md) — related
 - Entrance measures confirmed the nonequivalence of underprepared and college-ready groups — related
 - [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related
+- [Higher GPA is associated with higher total posttest course average (Beta = 10.949)](gpa-associated-posttest-average-ppe.md) — related

@@ -50,3 +50,4 @@ Quasi-experimental comparison of means (Student's t-test for independent samples
 - [Motivation to join a MOOC significantly predicted MOOC completion and participation, explaining 50% of its variance](motivation-predicts-mooc-engagement.md) — related
 - [Empathy scores increased significantly from pre to post after MOOC participation in health sciences undergraduates](mooc-prepost-empathy-increase.md) — related
 - [Of 19,236 MOOC enrollees, 2317 completed the stress virtual patient and 1640 the sleep virtual patient, with 740 earning certificates](vp-mooc-participation-rates.md) — related
+- [MOOC integration in OT education improved cognitive and affective empathy (d = 0.86) and academic performance versus control](mooc-ot-empathy-academic-performance-gains.md) — a broader claim this one bears on

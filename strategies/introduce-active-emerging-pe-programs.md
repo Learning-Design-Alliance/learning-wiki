@@ -51,6 +51,7 @@ A forward-looking recommendation from the article's conclusions: education leade
 - [PE teachers should design programs that develop emotional recognition, relationships and interpersonal communication alongside physical skills](pe-programs-emotion-focused-design.md)
 - [Promote physical activity within academic settings through institutional policies, flexible scheduling, and active breaks](physical-activity-promotion-academic-settings-strategy.md)
 - [Schools and sports organizations should create active lifestyles and facilitate access to physical practice for children and adolescents](schools-facilitate-access-physical-practice.md)
+- [Integrate the sport education model into physical education courses to promote healthy lifestyles](strategy-integrate-sport-education-pe-courses.md)
 
 ## Examples
 -

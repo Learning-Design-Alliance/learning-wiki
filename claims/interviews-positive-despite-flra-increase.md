@@ -68,3 +68,4 @@ Interviewee Seda's criticism of the academic texts echoes Saito et al.'s (1999) 
 
 ## Related Claims
 - [Reading strategy training was followed by a statistically significant increase in FLRA levels in the experiment group, while the control group's change was not significant](strategy-training-increased-flra-experiment-group.md) — related
+- [Interviewed participants reported that their way of thinking changed after the program, while citing time shortage, topic difficulty, and changing thinking habits as challenges](interview-reported-thinking-change-and-challenges.md) — related

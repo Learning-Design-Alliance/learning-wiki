@@ -45,7 +45,8 @@ The article structures its blended teaching as a before/in/after-class sequence 
 - [Mooc Blended Higher Final Grades Nursing](../claims/mooc-blended-higher-final-grades-nursing.md) [+M]
 
 ## Related Designs
-- 
+
+- [Self-created physiology online course resource on Xueyin Online with Chaoxing Group task lists](physiology-online-course-resources-hmu.md)
 
 ## Examples
 -

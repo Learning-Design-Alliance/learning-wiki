@@ -56,3 +56,4 @@ Descriptive self-report ratings on the 12-item Teaching Effectiveness Evaluation
 - [Pre-reform survey found high flipped-classroom awareness but minimal BOPPPS familiarity and limited willingness to participate](pre-survey-awareness-boppps-flipped-dentistry.md) — related
 - [Students reported high satisfaction with the BOPPPS-flipped classroom model in pediatric dentistry](boppps-flipped-high-student-satisfaction.md) — related
 - [Students in the PBL-ChatGPT group gave highly positive satisfaction feedback, with no dissatisfied responses reported](high-student-satisfaction-pbl-chatgpt-teaching.md) — related
+- [Nursing students reported high learning satisfaction after participating in the S-PBL sessions](spbl-high-learning-satisfaction.md) — related

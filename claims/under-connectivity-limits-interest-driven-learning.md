@@ -53,3 +53,4 @@ The chapter reports, citing Rideout and Katz (2016), a survey of low- and modera
 - [Roughly 30 percent of U.S. students (15 to 16 million) lacked adequate internet or device access in late 2020, with rural, Native American, Black, and Latino students disproportionately affected](homework-gap-scale-2020.md) — related
 - [Resource inequalities disadvantaged low-achieving students during virtual learning](resource-inequalities-la-students.md) — related
 - [DFOT survey found most teachers used laptops or desktops while most students attended on smartphones, with nearly 40% of students disconnected during classes](dfot-survey-device-and-connectivity-divide.md) — related
+- [All video adjunct participants accessed the video at least once, mostly on desktop devices](video-access-analytics-full-viewing-desktop.md) — related

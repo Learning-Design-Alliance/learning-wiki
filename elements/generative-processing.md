@@ -87,6 +87,7 @@ Learning improves when learners are prompted to generate content-relevant cognit
 
 **[Recall and self-explanation prompts in science curricula](https://www.serpinstitute.org)** — SERP Institute materials embed prediction and explanation prompts before and during reading to force generative engagement with science texts.
 - [Use elaboration, reactivation of prior knowledge, and desirable difficulty during encoding to build connected, detailed memories](../strategies/encoding-elaboration-reactivation-strategy.md)
+- [Scaffold student-generated explainer video projects across the three areas of extraneous cognitive load: technology use, video design, and task organization](../strategies/sgeva-scaffolding-three-extraneous-load-areas.md)
 
 ## Key Sources
 - Wittrock, M. C. (1989). Generative processes of comprehension. *Educational Psychologist, 24*(4), 345–376. [doi:10.1207/s15326985ep2404_2](https://doi.org/10.1207/s15326985ep2404_2)

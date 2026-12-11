@@ -66,3 +66,4 @@ Same exploratory model: a "positive interaction between the UV intervention and 
 ## Related Claims
 - [A utility-value writing intervention reduced the FG-URM achievement gap in biology course grades by 61% via a significant three-way UV × URM × FG interaction](uv-intervention-cuts-fg-urm-grade-gap-61-percent.md) — related
 - [The UVI influenced short-term performance through engagement and long-term persistence through personal focus, two distinct motivational processes](uvi-two-distinct-motivational-processes.md) — related
+- [Prosocial utility value is argued to be more personally meaningful and motivationally powerful for first-generation and URM students](prosocial-value-more-powerful-for-fg-urm-students-argument.md) — related

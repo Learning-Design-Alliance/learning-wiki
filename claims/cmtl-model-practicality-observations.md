@@ -68,3 +68,4 @@ Observation of students' activities and a student response questionnaire during 
 - [The TEFA-T model and its supporting products are rated Very Practical by instructors and students](tefa-t-very-practical-rating.md) — related
 - [Worksheet performance in the data collection syntax reached good-to-very-good categories, while stimulation and problem identification syntaxes were difficult to achieve](cdl-later-syntaxes-good-very-good-performance.md) — related
 - [Authors' observations during implementation indicated each PjBFC syntax supported critical thinking development in the MPPG course](cl-pjbfc-syntax-observations-ct.md) — related
+- [Observed student changes across the model's ten sub-indicators show movement from difficulty to active, confident, market-aligned work](student-changes-barrow-syntax-observation.md) — related

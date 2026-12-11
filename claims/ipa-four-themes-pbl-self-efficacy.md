@@ -52,3 +52,4 @@ Interpretative Phenomenological Analysis of semi-structured, in-depth interviews
 - [Introverted students reported PBL collaboration as both their main difficulty and a valued training ground for expressing opinions](introvert-students-pbl-collaboration-growth.md) — a narrower finding that bears on this claim
 - [PBL group pre-service teachers report challenging, creative, cognitive, affective, and group-related positive learning keys](pbl-positive-learning-keys-qualitative.md) — related
 - [Phenomenological analysis of eight physics teachers' interview data yields four themes about diagnosing physics misconceptions](four-themes-physics-teacher-diagnostic-assessment.md) — related
+- [Post-intervention, students made significantly more comments about perceived progress, attributing improvement to the teacher intervention rather than general progress over time](post-intervention-increase-perceived-progress-comments.md) — related

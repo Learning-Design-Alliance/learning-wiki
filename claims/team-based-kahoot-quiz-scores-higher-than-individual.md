@@ -57,3 +57,4 @@ Quasi-experimental study randomly dividing 215 first-year medical and dental stu
 - [Kahoot!-based formative assessment in a Romanian pre-university college fostered motivation and class participation during the pandemic](kahoot-formative-assessment-motivation-romania.md) — related
 - [Introducing Kahoot into theoretical sessions produced a significant time-of-assessment by group interaction on examination scores (η² = 0.105)](kahoot-repeated-measures-interaction-effect.md) — related
 - [In Kahoot! quizzes, higher scores were observed for questions with lower response time (P<0.001)](kahoot-response-time-score-relation.md) — related
+- [Human histology grades were significantly higher in the Kahoot! year than the traditional-methodology year, except for the practical exam](kahoot-year-higher-histology-grades-than-traditional-year.md) — related

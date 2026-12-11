@@ -142,3 +142,5 @@ Observational and interview study of four after-school sites; educators reported
 - [Lack of learning (wheel-spinning) is connected to negative student behaviors such as gaming and disengagement](wheel-spinning-linked-gaming-disengagement.md) — related
 - [Participants experienced technical problems, limited time, and health problems during immersive virtual reality environments](immersive-vr-problems-technical-time-health.md) — related
 - [Barriers to web-based distance education in higher education cluster into personal, institutional, and pedagogical factors, with teachers' lack of computer skills the most frequently encountered barrier](ict-barriers-personal-institutional-pedagogical.md) — related
+- [Negative perceptions of online CBL centered on technology issues, and in one comparison study most facilitators and half of students rated online CBL much worse than in-person](cl-005-online-cbl-negative-perceptions.md) — related
+- [Barriers to e-learning were both technical (devices, platform, internet) and individual (limited e-learning experience)](technical-individual-barriers-elearning-zambia.md) — a broader claim this one bears on

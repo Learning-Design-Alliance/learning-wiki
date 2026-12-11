@@ -45,6 +45,7 @@ The article describes a reusable one-month curriculum in which trainees are grou
 - [Four-phase simulation-with-CBL session design for CPR training](four-phase-simulation-cbl-session-design-cpr.md)
 - [Small-group simulation with peer-assisted learning for delineation training](small-group-pal-simulation-delineation.md)
 - [Four-week progressive scaffolded case-based curriculum: foundations, planning, simulation, then evaluation](four-week-scaffolded-cbd-curriculum.md)
+- [Four-stage S-PBL session pattern: task performance plans, persona modeling and group discussion, role-play or simulation, and reflection journals](spbl-four-stage-session-structure.md)
 
 ## Examples
 -

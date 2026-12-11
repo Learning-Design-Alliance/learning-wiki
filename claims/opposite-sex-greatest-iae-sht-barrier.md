@@ -50,3 +50,4 @@ Barrier ratings from the same 234-student survey. The article reports the opposi
 - [Gender divide in intimate examination exposure is pronounced, with males far more likely to have performed male genitalia and prostate examinations and females breast examinations](intimate-examination-gender-divide-jordan.md) — related
 - [Students rated real patients, videos, and manikins as the teaching methods that most improved IAE and SHT skills](real-patients-videos-manikins-rated-effective.md) — related
 - [42.3% of students had never taken any sexual history, with Qassim students far less experienced than KSU students](sht-never-taken-ksu-qu-gap.md) — related
+- [Patient acceptance of trainee-doctor history taking and examination reportedly increased under the new model, without statistical analysis](boppps-gyn-patient-acceptance-increase.md) — related

@@ -55,3 +55,4 @@ Meta-analytic sub-group analyses across publication type (article, master thesis
 - [Publication type, course type, educational level, and experimental duration did not significantly moderate the effect of context-based learning on academic achievement](cbl-achievement-non-significant-moderators.md) — related
 - [Gains from the 7E model were significant for low- and average-intelligence students but not for high-intelligence students, with gain magnitude decreasing across intelligence levels](7e-gains-vary-by-intelligence-level.md) — related
 - [Educational level and study location do not significantly moderate the effectiveness of informal PjBL](level-and-location-no-moderating-effect.md) — related
+- [The online-in-person exam score correlation did not vary significantly by question type, field of study, course level, exam duration, or enrollment, and score inflation did not reduce it](online-exam-correlation-moderators-null.md) — related

@@ -79,3 +79,4 @@ Secondary correlational analysis within both the experimental and control groups
 - [Students rated both game-based interventions very positively on motivation, learning usefulness, and organization, with only one significant between-group perception difference](positive-perceptions-both-interventions.md) — related
 - [A significant multivariate group effect emerged on post-test cognitive and affective variables after groups were confirmed equivalent at pre-test](manova-multivariate-group-effect-post-test-support-conditions.md) — related
 - [Creative thinking and in-game creative performance were positively and very strongly correlated at pre-test, with the correlation decreasing by post-test](creative-thinking-game-creativity-correlation.md) — related
+- [Instruction method had a significant multivariate effect on creative thinking across the four TTCT metrics](stem-treatment-omnibus-manova-creative-thinking.md) — related

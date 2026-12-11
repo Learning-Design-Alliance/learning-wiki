@@ -45,7 +45,8 @@ The 5E+AI model uses the 5E instructional model (Engage, Explore, Explain, Elabo
 - [5E Ai Model Improved Self Report Questionnaire Dimensions](../claims/5e-ai-model-improved-self-report-questionnaire-dimensions.md) [+M]
 
 ## Related Designs
-- 
+
+- [The A-5E-STEM model: the 5E instructional cycle for integrated STEM supported by Toulmin's argumentation model](a5e-stem-model.md)
 
 ## Examples
 -

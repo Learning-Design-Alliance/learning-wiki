@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: weak
 newest_evidence: 2019
+source_checked: 2026-12-11
 sources:
   - id: tweed-m-2019
     resource: "https://doi.org/10.1186/s12909-019-1583-1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The article argues that awareness of biases in combining assessment information, and ways to address them, could improve the robustness of progression decisions, by analogy with metacognition in clinical decision-making. [→ Tweed M 2019](#tweed-m-2019)

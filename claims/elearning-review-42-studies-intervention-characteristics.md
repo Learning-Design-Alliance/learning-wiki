@@ -47,3 +47,4 @@ Systematic review (PRISMA) of e-learning interventions in undergraduate clinical
 ## Related Claims
 - [Interactive online modules and videos are the most commonly used enabling technologies in asynchronous e-learning for clinical nurses](interactive-modules-videos-most-common-enabling-technologies-nurses.md) — related
 - [Usability evaluations of e-learning interventions in undergraduate clinical medicine uniformly reported positive feedback, with simple intuitive interactive design identified as key](elearning-usability-evaluations-all-positive.md) — related
+- [The most common positive perceptions of online CBL concerned accessibility to advanced multimedia content with interactive activities and developing analytical and critical thinking](cl-006-online-cbl-positive-perceptions.md) — related

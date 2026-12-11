@@ -19,7 +19,7 @@ moved_from: [principle/self-determination-theory]
 # Self-Determination Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 175 claims (133 for, 39 mixed, 3 against) · 116 studies (51 associational, 22 causal, 14 review, 10 quant-synthesis, 9 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 28 of 116 report an effect size · 169 claims rest on one study
+> **Evidence** · 176 claims (134 for, 39 mixed, 3 against) · 118 studies (51 associational, 22 causal, 14 review, 11 qualitative, 10 quant-synthesis, 6 theoretical, 4 design), `q1`–`q4` · 28 of 118 report an effect size · 169 claims rest on one study
 
 ## Description
 Self-Determination Theory (SDT) explains motivation in terms of the degree to which behavior is experienced as autonomous, competent, and socially connected. Developed by Edward Deci and Richard Ryan, the theory argues that learners are more likely to engage deeply and persist when three basic psychological needs are supported: autonomy, competence, and relatedness.
@@ -232,6 +232,7 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [Gamification improves student intrinsic motivation in the majority of reviewed studies](../claims/gamification-improves-intrinsic-motivation-review.md) [+W] — attached 2026-12-02 from Joy Xu et al. (2021), which proposed "Gamification theory: implementing video game elements in non-gaming settings to improve engagement, grounded in self-determination theory".
 - [The effect of cooperative games on enjoyment is partly mediated by social relatedness and by perceived competence](../claims/relatedness-competence-mediate-enjoyment.md) [+W] — attached 2026-12-02 from Engels ES (2020), which proposed "Self-determination theory account of enjoyment in physical education".
 - [Cooperative games show no specific effect on autonomy, flow, or recovery in physical education](../claims/cooperative-games-no-autonomy-flow-recovery-effect.md) [~W] — attached 2026-12-02 from Engels ES (2020), which proposed "Self-determination theory account of enjoyment in physical education".
+- [Students’ enjoyment of writing was enhanced by creative freedom, autonomy, ownership and imagination, and detracted from by non-fiction, prescribed tasks and inflexible routines](../claims/writing-enjoyment-enhancers-detractors.md) [+W] — attached 2026-12-11 from Myhill D et al. (2023), which proposed "A four-theme interdisciplinary framework of writing motivation spanning self-efficacy, autonomy and choice, writing as social practice, and the classroom environment".
 
 ## The evidence by question
 
@@ -281,6 +282,7 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [Use autonomy-supportive intervention behaviors in physical education to foster a self-determined motivational climate](../strategies/autonomy-supportive-pe-intervention-behaviors.md)
 - [Precede non-obligatory e-learning with face-to-face education that explains the subject's importance to enhance autonomous motivation and participation](../strategies/face-to-face-rationale-before-elearning.md)
 - [Design an embodied pedagogical agent students can form personal attachment to, and game-like autonomy rewards, to support engagement](../strategies/genie-agent-attachment-and-autonomy-rewards-strategy.md)
+- [Apply motivation theory in practical courses by providing choices, setting challenging goals, and emphasizing career relevance](../strategies/motivation-theory-strategies-practical-courses.md)
 
 ## Key Sources
 - Deci, E. L., & Ryan, R. M. (2000). The "what" and "why" of goal pursuits: Human needs and the self-determination of behavior. *Psychological Inquiry, 11*(4), 227-268. [https://doi.org/10.1207/S15327965PLI1104_01](https://doi.org/10.1207/S15327965PLI1104_01)

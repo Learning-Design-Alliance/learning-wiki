@@ -75,3 +75,4 @@ Meta-analytic path analysis reported in the path-analytic findings section (Figu
 - [Academic self-attributions and self-concepts are content-specific: attributions in verbal areas do not generalize to math outcomes](content-specificity-attributions-self-concepts.md) — related
 - [Dimensional comparisons: achievement–self-concept paths are positive in similar subjects but negative in dissimilar subjects](moller-2020-dimensional-comparisons-path-coefficients.md) — a broader claim this one bears on
 - [Achievement in one subject has significantly negative paths to self-concept in the other, dissimilar subject (dimensional comparison contrast effects)](dimensional-comparison-negative-paths-math-l1.md) — related
+- [Reading and mathematics achievement measures are significantly correlated, with an overall meta-analytic relation of r = 0.52 and specific-measure correlations from 0.23 to 0.61](reading-math-achievement-correlation-meta-analytic.md) — related

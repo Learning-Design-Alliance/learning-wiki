@@ -58,6 +58,7 @@ The authors recommend that in clinical teaching settings educators employ case-b
 - [Use case-based learning as a basis for developing curricula to improve cognitive, social and affective skills](cbl-as-curriculum-basis-strategy.md)
 - [Use combined PBL-CBL teaching in clinical settings where direct patient exposure is limited](pbl-cbl-for-limited-patient-exposure-settings.md)
 - [Integrate case-based learning with problem-based learning in clinical nursing teaching](integrate-cbl-with-pbl-nursing.md)
+- [Tailor PBL integration to the specific cognitive skills a course aims to develop](tailor-pbl-to-targeted-cognitive-skills.md)
 
 ## Examples
 -

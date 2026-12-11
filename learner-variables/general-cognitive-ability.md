@@ -13,7 +13,7 @@ generated:
 # General Cognitive Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 279 claims (177 show a difference, 58 mixed, 44 no difference) · 187 studies (71 associational, 67 causal, 23 quant-synthesis, 17 review, 5 theoretical, 4 design), `q1`–`q4` · 44 of 187 report an effect size · 276 claims rest on one study
+> **Evidence** · 282 claims (179 show a difference, 58 mixed, 45 no difference) · 189 studies (71 associational, 69 causal, 23 quant-synthesis, 17 review, 5 theoretical, 4 design), `q1`–`q4` · 45 of 189 report an effect size · 279 claims rest on one study
 
 ## Description
 General cognitive ability is what intelligence and reasoning tests measure: fluid reasoning, crystallised knowledge and processing speed. It is a strong predictor of achievement, and research uses it as a covariate and as a moderator: some designs, such as highly structured instruction, help lower-ability learners more, while discovery-based designs can favour higher-ability learners (aptitude-treatment interactions). It overlaps with [prior knowledge](prior-knowledge.md) and [working memory](working-memory.md), and studies often cannot separate them.
@@ -335,6 +335,9 @@ General cognitive ability is what intelligence and reasoning tests measure: flui
 - [Mathematical initial ability significantly distinguished critical thinking gains, with high-ability students improving more than intermediate- and low-ability students](../claims/initial-ability-distinguishes-critical-thinking-gains.md) [+M] — learners who differ on it differ in outcomes
 - [Reading-speed improvement after ICT was not associated with IQ in children with dyslexia](../claims/ict-exp1-iq-speed-increase-null.md) [-M] — learners who differ on it differ in outcomes
 - [Intelligence predicts verbal and visual working memory at pre- and post-test, but not metacognitive knowledge, in potentially gifted children](../claims/intelligence-predicts-wm-not-metacognition-gifted.md) [~W] — learners who differ on it differ in outcomes
+- [Generative AI story-creation platforms raised undergraduate narrative intelligence overall compared with conventional platforms](../claims/genai-platforms-narrative-intelligence-overall-gain.md) [+M] — measured as an outcome of the instruction studied
+- [Thematization showed the largest narrative intelligence gain (Cohen’s d = 0.93) under generative AI platforms](../claims/genai-thematization-largest-narrative-gain.md) [+M] — measured as an outcome of the instruction studied
+- [In one single-group pre-post study, clinical reasoning ability as the main outcome did not differ by general characteristics (p > .05)](../claims/general-characteristics-no-confounding-effects.md) [-M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a learner's general cognitive ability predict how well they achieve, and how much of achievement does it explain?* [Secondary academic performance is predicted by cognitive ability more strongly than by curiosity](../claims/cognitive-ability-predicts-secondary-gpa-more-than-curiosity.md) [+M]

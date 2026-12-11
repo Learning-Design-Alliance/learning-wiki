@@ -56,3 +56,4 @@ Single-factor analysis (paired t-tests and one-way ANOVA) of 501 nurses' score g
 - [Student leadership experience and number of communication skills training sessions, but not other demographics, associate with communication competence subscales](leadership-and-training-associated-communication-competence.md) — related
 - [Professional well-being and pedagogical competence differ by age and teaching experience, but not by gender or training participation](demographic-differences-teacher-wellbeing-competence.md) — related
 - [Younger teachers (under 35) score higher in professional commitment and digital resources, with no age differences in the other four areas](age-differences-two-areas.md) — related
+- [Self-perceived digital pedagogy competence differed significantly with the interaction between sex and academic profile](sex-academic-profile-interaction-digital-pedagogy-utm.md) — related

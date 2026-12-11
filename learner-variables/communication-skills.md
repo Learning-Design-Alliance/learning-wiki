@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 202 claims (144 show a difference, 33 mixed, 25 no difference) · 164 studies (58 causal, 27 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 22 of 164 report an effect size · 199 claims rest on one study
+> **Evidence** · 203 claims (145 show a difference, 33 mixed, 25 no difference) · 165 studies (59 causal, 27 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 23 of 165 report an effect size · 200 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -265,6 +265,7 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [Experimental group's expressive language disorder scores declined from pretest through follow-up while control groups' scores intensified](../claims/cbpt-group-decline-control-increase-trajectory.md) [+M] — measured as an outcome of the instruction studied
 - [Students reported that ASSC developed leadership and communication skills, which they saw as built on earlier collaboration skills](../claims/assc-leadership-communication-skill.md) [+M] — measured as an outcome of the instruction studied
 - [The time × group interaction accounts for 17.5% of variance in expressive language disorder scores](../claims/cbpt-time-group-interaction-eta-squared.md) [+M] — measured as an outcome of the instruction studied
+- [RULER-associated early literacy growth was mostly due to growth in Vocabulary/Oral Language and Phonological Awareness](../claims/ruler-growth-vocabulary-phonological-awareness.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

@@ -53,3 +53,4 @@ Quasi-experimental comparison of first-year pharmacy students randomly assigned 
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — related
 - [Students taught with WSDC debate significantly outperformed control students on both critical thinking and speaking posttests](debate-outperforms-control-ct-and-speaking.md) — related
 - [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
+- [The experimental (digital book) group's effectiveness test results were higher than the control group's, which the authors read as the local wisdom digital book improving short story writing results](digital-book-effectiveness-higher-than-control.md) — related

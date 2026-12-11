@@ -70,3 +70,5 @@ Subgroup analysis of subject discipline under the random-effects model: science 
 - [Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education](primary-education-largest-dgbl-effect.md) — related
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — related
 - [Digital technology-assisted STEM education shows a significantly larger effect on science achievement (d=2.838) than on mathematics achievement (d=1.255)](stem-digital-effect-science-larger-than-math.md) — related
+- [Digital game-based STEM learning outperforms traditional STEM learning with a larger-than-medium pooled effect (g = 0.624)](meta1-dgbl-stem-medium-large-general-effect.md) — related
+- [STEM subject area significantly moderates game-based learning effects: very large for computer courses (g = 1.077), small for mathematics (g = 0.179) and engineering (g = 0.271)](moderator-subject-area-meta1.md) — reports the opposite

@@ -72,3 +72,4 @@ Cortisol reactivity analysis comparing the stress group with a randomly-selected
 - [Changes in cortisol did not predict perseverative errors in any sex](cortisol-change-not-predict-flexibility.md) — related
 - [Outdoor learning in nature reduces student stress (cortisol decline), but stress-restoration findings are mixed by measure and age](outdoor-learning-reduces-student-stress-cortisol.md) — related
 - [Women report significantly higher stress impact, anxiety and psychological support use than men during high-stakes examination preparation.](gender-differences-stress-anxiety-medical-students.md) — related
+- [Loose parts play reduced salivary cortisol acutely during the 24th session, with no overall pre–post or between-group differences](lpp-acute-cortisol-decrease-24th-session.md) — related

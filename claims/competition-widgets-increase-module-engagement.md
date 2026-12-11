@@ -50,3 +50,4 @@ RCT training-period comparison (Table 2): mean hours in module 12.7 vs 11.3 (p<0
 - [Competition-widget users report significantly higher motivation and stronger competitive drive, with equal enjoyment and relevance ratings](competition-widgets-higher-motivation-ratings.md) — related
 - [Quiz-module learning gains show diminishing returns after about 17 tests, with no obvious difference between competition and non-competition groups before that point](quiz-diminishing-returns-after-17-tests.md) — related
 - [The competitive Game Show increased students' tutoring engagement relative to baseline](game-show-increases-tutoring-engagement.md) — related
+- [Students invested minimal weekly time in the competitive quiz game](mc-duell-minimal-time-investment.md) — related

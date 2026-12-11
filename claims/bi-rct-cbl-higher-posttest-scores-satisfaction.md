@@ -105,3 +105,5 @@ Randomised controlled trial (Bi et al., 2019) in which 80 first-year postgraduat
 - [A clinically integrated e-learning EBM course produces knowledge gains not statistically different from an equivalent lecture-based course among postgraduate trainees](elearning-ebm-knowledge-gain-not-significant-vs-lectures.md) — related
 - [CBL showed higher scores than lecture-based learning only on higher-order SOLO taxonomy questions in a dental course](cbl-solo-taxonomy-deeper-learning.md) — related
 - [Students prefer case-based learning to traditional didactic lecturing (review-reported)](students-prefer-cbl-over-didactic-lecturing.md) — related
+- [Reviewed pre/post studies reported statistically significant knowledge gains after online CBL, with mixed results at topic level in one study](cl-002-online-cbl-prepost-knowledge-gains.md) — related
+- [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](pbl-higher-achievement-research-methods-quasiexperiment.md) — related

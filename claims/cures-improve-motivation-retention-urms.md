@@ -48,3 +48,4 @@ Second-hand literature summary attributed by the article to prior research studi
 - [Undergraduate research participation benefits STEM students in learning retention, graduation rates, and graduate program entry](ugr-benefits-retention-graduation-graduate-entry.md) — a broader claim this one bears on
 - [The UVI showed no significant main effect on two-year persistence and did not differentially increase persistence for FG or URM students](uvi-no-main-effect-two-year-persistence.md) — reports the opposite
 - [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) — related
+- [URM students in module CUREs are more likely than White/Asian classmates to plan future research, a difference absent in control and full-semester CURE conditions](urm-mcure-plans-future-research-advantage.md) — a narrower finding that bears on this claim

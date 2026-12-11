@@ -50,3 +50,4 @@ Questionnaire of student perceptions (N=29) using a four-point Likert scale, ana
 - [Students perceived simulator-based cardiovascular physiology practicals very positively](positive-student-perception-simulator-practicals.md) — related
 - [Participants rate the multidisciplinary neurology simulation course very positively and report high confidence in identifying and managing acute neurological scenarios](sbme-neurology-high-satisfaction-confidence.md) — related
 - [Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful](positive-student-attitudes-smart-classroom-design.md) — related
+- [Implementation of the model is rated good by students and very good by teachers](construction-project-model-implementation-ratings.md) — related

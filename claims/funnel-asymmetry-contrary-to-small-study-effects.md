@@ -73,3 +73,4 @@ Publication-bias analyses using multilevel Egger's regression and power-enhanced
 - [Estimated effects of game-based learning on motivation and engagement are sensitive to study duration and sample size](motivation-engagement-effects-sensitive-study-characteristics.md) — possibly the same claim (merge candidate)
 - [The enactment literature shows funnel-plot asymmetry consistent with publication bias, but bias-corrected estimates remain robust and positive](enactment-publication-bias-corrected-estimates-remain.md) — related
 - [Publication bias inflates flipped learning effects: smaller studies report larger effects](flipped-learning-publication-bias-overestimation.md) — related
+- [A funnel-plot analysis found no study selection bias inflating the online-in-person exam correlation](funnel-plot-no-selection-bias-online-exams.md) — related

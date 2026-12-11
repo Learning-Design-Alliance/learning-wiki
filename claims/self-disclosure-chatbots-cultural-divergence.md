@@ -55,3 +55,4 @@ Multi-group SEM comparison (US N = 1276; HK N = 747); a significant ΔCFI = 0.01
 - [US and HK adolescents differ in conversation-topic preferences: HK adolescents more often prefer instrumental help-seeking and self-disclosure, while US adolescents more often report nothing to say to chatbots](chatbot-topic-preference-regional-differences.md)
 - [Cross-cultural measurement problems may bias psychosocial instruments translated across cultures](cross-cultural-measurement-bias-in-translated-psychosocial-instruments.md) — related
 - [Positive coping styles show larger coefficients than negative coping styles, suggesting improving positive coping strategies may be more beneficial than minimising negative ones](positive-coping-coefficients-larger-than-negative.md) — related
+- [Growth mindset related to less maladaptive and humor coping and more acceptance coping, but not to active coping](growth-mindset-coping-style-correlations.md) — related

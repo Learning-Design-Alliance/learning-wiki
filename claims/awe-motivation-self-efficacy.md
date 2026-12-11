@@ -48,3 +48,4 @@ Review synthesis of Wilson and Czik (2016) and Wilson and Roscoe (2020), quasi-e
 - [AWE effects on writing quality proper are mixed: several systems improved text quality, but PEG Writing showed no significant quality gains](awe-writing-quality-mixed.md) — related
 - [None of the moderator subgroup comparisons (sample, intervention, outcome characteristics) reached statistical significance](awe-moderator-comparisons-non-significant.md) — related
 - [Students and teachers perceive AWE systems as useful, motivating, and confidence-building, with caveats for struggling writers](awe-user-perceptions.md) — a broader claim this one bears on
+- [The teachers-as-writers intervention changed teachers’ identities and classroom practice and improved students’ motivation and confidence, but did not improve student writing quality](writing-residential-motivation-gain-no-quality-gain.md) — related

@@ -72,6 +72,7 @@ The article's intervention model combines weekly scenario simulation courses wit
 - [Structure each in situ simulation session as short interprofessional scenario practice followed by extended structured debriefing](interprofessional-sbt-with-structured-debriefing-strategy.md)
 - [Combine pre-learning, lectures, skill stations and simulated multi-disciplinary scenarios with structured debriefing for trauma team training](ttrrt-session-structure-strategy.md)
 - [Structure the internship with a simple and progressive weekly learning task list of technical operations and teaching hours](progressive-weekly-internship-task-list.md)
+- [Use small-group role-play sessions with observer note-taking and instructor feedback to develop dialogue skills](role-play-dialogue-corner-group-procedure.md)
 
 ## Examples
 -

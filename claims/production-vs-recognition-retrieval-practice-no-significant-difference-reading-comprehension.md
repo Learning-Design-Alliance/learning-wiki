@@ -73,3 +73,4 @@ Classroom experiment with 100 first-year Cognitive Psychology undergraduates in 
 - [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — related
 - [Multiple-choice tests are at least as effective as short-answer tests in classroom comparisons, with one study showing an advantage for multiple-choice](multiple-choice-at-least-as-effective-short-answer.md) — related
 - [Multiple-choice retrieval practice benefited learning in all seven reviewed classroom studies, across young adults and children](multiple-choice-tests-beneficial-classroom.md) — related
+- [Positive cueing occurred more often per student in groups that answered VSAQs before MCQs](positive-cueing-vsaqfirst-groups.md) — related

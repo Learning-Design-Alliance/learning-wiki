@@ -57,3 +57,4 @@ Observational institution-level regression across 89 US allopathic medical schoo
 - [MCAT BS, PS and VR components together explain 17.7% of variance in USMLE Step 1 scores, with BS most predictive](mcat-components-regression-step1.md) — related
 - [MCAT components explain 12.0% of variance in USMLE Step 2 CK scores, where VR is more predictive than PS](mcat-components-regression-step2ck.md) — a narrower finding that bears on this claim
 - [MCAT composite scores correlate positively but fairly weakly with USMLE Step 1 (r=0.39) and Step 2 CK (r=0.31) scores](mcat-composite-correlates-usle-step1-step2ck.md) — related
+- [Step 1 and Step 2 CK predict Step 3 overall score far better than its CCS case simulation component](step-scores-predict-step3-knowledge-not-ccs.md) — related

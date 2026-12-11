@@ -75,3 +75,4 @@ The authors' own hedge in the Discussion: their data do not show self-control is
 - [Older two- and three-year-olds have lower odds of failing delay-of-gratification tasks](age-predicts-toddler-delay-task-success.md) — related
 - [Environmental factors such as social support modulate classic individual-difference findings, including delay of gratification and heritability estimates](environmental-factors-modulate-individual-difference-findings.md) — related
 - [In a mega-analysis of four studies, math-own gender beliefs, child gender, and task condition interacted to predict 3–6-year-olds' ANS accuracy](math-gender-beliefs-gender-condition-three-way-ans.md) — related
+- [In Experiment 1, picture book content (distraction-modelling vs. unrelated) did not significantly change 3-year-olds' distraction from the first to the second waiting situation](exp1-no-significant-picture-book-effect-distraction.md) — a narrower finding that bears on this claim

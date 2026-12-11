@@ -92,3 +92,5 @@ Mann-Whitney U tests comparing process assessment and final examination scores b
 - [Students in a MOOC-based flipped classroom achieved significantly higher post-test scores than students in a traditional classroom in an undergraduate inorganic chemistry course](mbfl-higher-posttest-than-traditional-classroom.md) — related
 - [The integrated teaching methodology outperforms traditional academic lectures in large size classes, though the effect was negligible in the more difficult year](itm-beats-traditional-lectures-lsc.md) — related
 - [Sandwich teaching did not significantly improve final exam scores compared with traditional lecture teaching](sandwich-teaching-no-significant-exam-gain.md) — related
+- [Postassessment theoretical knowledge, clinical skill and total scores were significantly higher in the hybrid BOPPPS group than in the traditional-teaching control group](boppps-gyn-postassessment-scores-higher.md) — related
+- [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](fc-higher-final-exam-score-physiology.md) — related

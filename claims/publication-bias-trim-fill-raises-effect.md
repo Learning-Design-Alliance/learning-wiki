@@ -66,3 +66,4 @@ Publication bias analyses (funnel plot, Egger's regression, trim-and-fill) withi
 - [Publication bias analysis suggests the overall intelligence–DT correlation is slightly underestimated (r = .27 after trim-and-fill)](publication-bias-dt-intelligence-underestimate.md) — related
 - [Effect sizes in the grade-retention literature are heterogeneous across studies, and the funnel plot and Q statistic indicate a lack of publication bias](retention-effect-sizes-heterogeneous-no-publication-bias.md) — related
 - [Funnel-plot and trim-and-fill checks indicated the pooled empathy training effect was not overestimated by publication bias](empathy-training-publication-bias-check.md) — reports the opposite
+- [A funnel-plot analysis found no study selection bias inflating the online-in-person exam correlation](funnel-plot-no-selection-bias-online-exams.md) — related

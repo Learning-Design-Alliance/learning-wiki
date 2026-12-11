@@ -45,3 +45,4 @@ MANCOVA on lexical errors per AS-unit in the same quasi-experiment. Descriptivel
 ## Related Claims
 - [The contrasting pattern of significant speed fluency growth without lexical accuracy improvement lends some support to Skehan's Trade-off Hypothesis in ASR-enhanced task-based language learning](asr-tradeoff-hypothesis-support.md) — related
 - [The ASR experimental group significantly outperformed the control group on speed fluency at post-intervention and showed significant within-subjects improvement, while the control group did not](asr-flipped-speed-fluency.md) — related
+- [The control group improved its Percent Yield and Mole Concept ASR more than the experimental group, with Percent Yield showing the greatest between-group difference](control-group-greater-py-mc-asr-gains-than-experimental.md) — related

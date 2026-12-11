@@ -57,3 +57,4 @@ Cross-sectional survey of 127 faculty at a large Southern U.S. public research u
 - [Chinese MTES show medium-level AI-TPACK overall, with AI-TK the lowest-scoring component and teaching beliefs the highest, indicating a basic, preliminary stage](mtes-aick-tk-lowest-medium-level-basic-stage.md) — related
 - Teacher candidates perceive their preparation to integrate technology as comparable to general program preparation but lower than their teaching efficacy and TAP indicator preparation — related
 - [Lesson plans scored M = 3.29 (SD = .91) on the modified TPACK-based rubric, with significantly lower scores for ChatGPT function selection than instructional strategies](tiar-scores-chatgpt-function-selection-weaker.md) — related
+- [Faculty at the Technical University of Manabí self-perceive their digital teaching competence predominantly in the intermediate Integrator and Expert categories](utm-faculty-self-perceive-dtc-integrator-expert.md) — related

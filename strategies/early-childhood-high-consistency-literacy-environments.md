@@ -49,6 +49,7 @@ The article's pedagogical recommendation is to provide "rich linguistic environm
 ## Related Strategies
 
 - [Support parents in providing a rich home literacy environment during the early years to foster emergent reading skills](support-parents-rich-home-literacy-environment.md)
+- [Cultivate early statistical learning skills and embed statistical regularities of oral and written materials into instruction](embed-statistical-regularities-in-instruction.md)
 
 ## Examples
 -

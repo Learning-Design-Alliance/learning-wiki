@@ -46,6 +46,7 @@ The authors recommend that future preschool social skills interventions be of hi
 - [Engage parents through home-learning packets with videos, tips, and activity suggestions](redi-parent-home-learning-packets.md)
 - [Cost-effective, home-based parent-delivered early stimulation for infants](cost-effective-home-based-parent-infant-stimulation.md)
 - [Non-intensive Home Numeracy Environment (HNE) Intervention Program](non-intensive-home-numeracy-environment-hne-intervention-program.md)
+- [Integrate digital parental screen time education into primary health care and preschool wellness programs](stop-and-play-integration-primary-care-preschools.md)
 
 ## Examples
 -

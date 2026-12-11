@@ -1,0 +1,73 @@
+---
+type: claim
+title: Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components
+description: Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components
+id: tgfu-se-better-sport-enjoyment-tgfu
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2023
+source_checked: 2026-12-11
+sources:
+  - id: pan-y-h-2023
+    title: Pan Y-H 2023
+    q: 2
+    i: 2
+    kind: causal
+    rigour: 2
+  - id: pan-y-h-2023-2
+    title: Pan Y-H 2023 (2)
+    q: 2
+    i: 2
+    kind: causal
+    rigour: 2
+---
+
+# Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i2` medium
+> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+
+## Subclaims
+`q2 i2` TGfU-SE students reported higher sport enjoyment than TGfU students on achievement – intrinsic (η² = 0.05), non-achievement – intrinsic (η² = 0.06) and non-achievement – extrinsic (η² = 0.07). [→ Pan Y-H 2023](#pan-y-h-2023)
+`q2 i2` TGfU-SE students made significantly more progress than TGfU students on achievement – extrinsic enjoyment (d = 0.55). [→ Pan Y-H 2023 (2)](#pan-y-h-2023-2)
+
+## Evidence
+
+### Pan Y-H 2023
+
+Pan Y-H, Huang C-H and Hsu W-T (2023) A comparison of the learning effects between TGfU-SE and TGfU on learning motivation, sport enjoyment, responsibility, and game performance in physical education. Front. Psychol. 14:1165064. https://doi.org/10.3389/fpsyg.2023.1165064
+
+`q2 · i2` · `causal · r2`
+
+Univariate ANCOVA on three sport enjoyment components whose regression coefficients were homogeneous. Differences favoured TGfU-SE, "with the TGfU-SE group showing better results than the TGfU group"; printed effect sizes were small to medium.
+
+> "indicating differences between the two teaching models regarding achievement – intrinsic (F (1,85) = 3.97, p < 0.05) and non-achievement – intrinsic for interest (F (1,86) = 5.66, p < 0.05) and non-achievement – extrinsic (F (1,87) = 6.29, p < 0.05) for sport enjoyment, with the TGfU-SE group showing better results than the TGfU group. The effect size of achievement – intrinsic was small (η2 = 0.05), that of non-achievement – intrinsic was medium (η2 = 0.06) and that of non-achievement – extrinsic was medium (η2 = 0.07)."
+
+### Pan Y-H 2023 (2)
+
+Pan Y-H, Huang C-H and Hsu W-T (2023) A comparison of the learning effects between TGfU-SE and TGfU on learning motivation, sport enjoyment, responsibility, and game performance in physical education. Front. Psychol. 14:1165064. https://doi.org/10.3389/fpsyg.2023.1165064
+
+`q2 · i2` · `causal · r2`
+
+Independent t-test on progress scores for achievement – extrinsic enjoyment, whose within-group regression coefficients were heterogeneous. The TGfU-SE group "made more significant progress than the TGfU control group" with a medium effect size.
+
+> "the statistical analysis results indicated that the TGfU-SE experimental group made more significant progress than the TGfU control group in achievement – extrinsic (t (88) = 2.70, p < 0.05) with a medium effect size (d = 0.55)."
+
+## Discussion
+
+
+## Learner Variables
+- [Achievement Emotions](../learner-variables/achievement-emotions.md) — outcome: measured as an outcome of the instruction studied
+- [Interest](../learner-variables/interest.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [Hybrid TGfU-SE improved learning motivation more than TGfU alone in junior high physical education](tgfu-se-better-learning-motivation-tgfu.md) — related
+- [TGfU studies generally report positive results for game performance and understanding, but reveal weaknesses in the social domain relative to other models](tgfu-positive-results-with-social-domain-weakness.md) — related
+- [Video-based fidelity checks indicated both teachers implemented TGfU and TGfU-SE with all fit means above 0.80](tgfu-se-model-fidelity-checks.md) — related
+- [TGfU-SE improved responsibility more than TGfU on effort, self-direction, helping others and following class rules, but not on respect for others or cooperation](tgfu-se-responsibility-mixed-components.md) — related
+- [TGfU-SE improved game performance only in decision-making, while skill execution and support showed no significant difference from TGfU](tgfu-se-game-performance-decision-making-only.md) — related
+- [In the under-18 primary network, Hybrid TGfU-SE, Nonlinear, and Functional games are the only nodes whose estimates versus Control exclude zero, led by Hybrid TGfU-SE (SMD 1.35)](tgfu-se-nonlinear-functional-games-beat-control-under18.md) — related

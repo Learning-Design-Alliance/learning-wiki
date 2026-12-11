@@ -47,3 +47,4 @@ Quasi-experimental pre-post study of two non-equivalent groups (control n = 55, 
 - [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](sl-improves-professional-learning-pete.md) — related
 - [Control-group improvement was limited to compliance with social norms, so that gain cannot be attributed to service learning](control-group-only-social-norms-improved.md) — related
 - [Service-learning produces a small but statistically significant global improvement in PETE students' Effective Personality](sl-global-ep-improvement.md) — related
+- [The service-learning experience positively influenced collaboration among fellow students for 82.6% of respondents](sl-positive-collaboration-fellow-students.md) — related

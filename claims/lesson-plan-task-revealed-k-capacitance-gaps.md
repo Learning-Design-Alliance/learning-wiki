@@ -49,3 +49,4 @@ Case analysis from instructor reflections and audio-taped class discussion in th
 - [Discussing analogies for electric circuits led student F to recognize his faulty model of batteries in series and develop a more expert-like model for voltage addition, though his knowledge remained tied to that context](analogy-discussion-f-voltage-addition-shift.md) — related
 - [Agnes shifted to an exotopic position, viewing the problem from outside, which expanded collaboration](exotopic-position-shift-expands-collaboration.md) — related
 - [A teacher reported that using a learning map improved her fraction-multiplication instruction and struggling students' retention](teacher-reflection-learning-map-fractions.md) — related
+- [Learning with ChatGPT produced a feeling of knowing that overestimated actual knowledge, which external expert assessment later revealed](overestimated-knowledge-feeling-of-knowing-chatgpt.md) — related

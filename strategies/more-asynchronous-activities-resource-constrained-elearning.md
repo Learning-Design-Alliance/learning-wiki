@@ -45,6 +45,7 @@ The article's conclusion recommends that faculty designing e-learning in resourc
 ## Related Strategies
 
 - [Train students on the e-learning platform before teaching and strengthen institutional readiness and support](platform-orientation-and-institutional-support-elearning.md)
+- [Minimize technical barriers to e-learning before evaluating interactive e-learning in LMICs](minimize-technical-barriers-elearning-lmics.md)
 
 ## Examples
 -

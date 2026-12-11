@@ -54,6 +54,7 @@ The article recommends an integrated, staged approach leveraging both modalities
 - [Structure robotic surgery curricula as a stepwise progression in which training modalities complement rather than replace each other](stepwise-complementary-robotic-training-curriculum.md)
 - [Three-stage instructional sequence: theoretical instruction, virtual simulation training, then phantom-head practice](three-stage-vs-irrigation-instructional-framework.md)
 - [Sequence CS+X courses carefully in the curriculum: not too early, not too late](sequence-cs-x-courses-timing-strategy.md)
+- [Blend AI-powered VRS, human-controlled VRS with medical students, and face-to-face simulation in a sequenced interprofessional sepsis training approach](blended-ai-human-vrs-face-to-face-sepsis-sequence.md)
 
 ## Examples
 -

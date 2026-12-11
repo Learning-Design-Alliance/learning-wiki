@@ -50,3 +50,4 @@ MANOVA assessing the influence of sex on the intervention benefits in the quasi-
 ## Related Claims
 - [Gamified cooperative learning produced statistically significant improvement over directive teaching on all study variables (the nine classroom flow factors), with big effect sizes](gamification-improves-classroom-flow-znts.md) — related
 - [Gamified group improved significantly from pre to post on all variables with medium-to-large effects, while the control group showed no significant changes](gamification-within-group-flow-gains-control-unchanged.md) — related
+- [Playful service-learning with game design increased flow more than directive teaching in teacher education students](playful-sl-gbl-increased-flow-teacher-trainees.md) — related

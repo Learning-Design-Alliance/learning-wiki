@@ -57,3 +57,4 @@ The review reports two recent within-person experimental studies (citing Breitwi
 - [In two studies of children aged 10–12 and 9–13, students were more likely to study vocabulary on days they received a mobile-app study reminder than on days they did not](reminder-days-boost-same-day-study-probability.md) — related
 - [The short-term effect of study reminders on same-day studying increased over the study period](reminder-effect-increases-over-time.md) — a narrower finding that bears on this claim
 - [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction with the study day, and adherence to time schedule over 36 days](daily-feedback-improves-daily-srl-processes.md) — related
+- [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction, and adherence to their time schedule](daily-feedback-improves-process-srl.md) — related

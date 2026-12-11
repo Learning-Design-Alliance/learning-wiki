@@ -41,6 +41,7 @@ Based on the shortcomings identified in the reviewed literature, the review reco
 
 - [Design future serious gaming/gamification studies as theory-driven, adequately powered RCTs with validated outcome tools, including low- and middle-income settings](future-serious-gaming-research-recommendations.md)
 - [Design future PA-performance research with adequate control groups and sample size, valid and reliable measurement instruments, compliance measurement, and appropriate data analysis](pa-research-recommendations-design.md)
+- [Combine gamification with traditional methodology over the long term and select games according to students' feelings](gamification-future-two-methodology-combination.md)
 
 ## Examples
 -

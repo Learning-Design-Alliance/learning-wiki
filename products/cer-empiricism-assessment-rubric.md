@@ -24,7 +24,8 @@ A reviewer-applied rubric developed to assess the completeness of empirical repo
 ### Claims
 
 ## Related Products and Programmes
--
+
+- [EnTPACK rubric](entpack-rubric.md)
 
 ## Key Sources
 - Sarah Heckman, Jeffrey C. Carver, Mark Sherriff, and Ahmed Al-Zubidy. 2021. A Systematic Literature Review of Empiricism and Norms of Reporting in Computing Education Research Literature. ACM Trans. Comput. Educ. 1, 1 (July 2021), 47 pages. https://arxiv.org/abs/2107.01984

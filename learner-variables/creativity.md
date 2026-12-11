@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 212 claims (161 show a difference, 37 mixed, 14 no difference) · 116 studies (53 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 29 of 116 report an effect size · 209 claims rest on one study
+> **Evidence** · 214 claims (162 show a difference, 37 mixed, 15 no difference) · 117 studies (54 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 30 of 117 report an effect size · 211 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -251,6 +251,8 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [POPBLSTAD showed high effect sizes for creative thinking versus STAD (0.66), POPBL (0.55), and conventional learning (0.83)](../claims/popblstad-creative-thinking-effect-sizes-high.md) [+M] — measured as an outcome of the instruction studied
 - [A digital–physical combined escape room significantly improved fifth graders' verbal creative thinking (overall, fluency, and flexibility) versus a control group, with no significant difference in originality](../claims/escape-room-improves-verbal-creative-thinking.md) [~M] — measured as an outcome of the instruction studied
 - [Motor creativity correlates weakly to moderately with motor coordination, creative thinking, and inhibition but not working memory, with correlations stronger in males](../claims/baseline-correlates-motor-creativity.md) [~S] — learners who differ on it differ in outcomes
+- [Instruction method had a significant multivariate effect on creative thinking across the four TTCT metrics](../claims/stem-treatment-omnibus-manova-creative-thinking.md) [+M] — measured as an outcome of the instruction studied
+- [Student gender had no significant impact on any of the four TTCT creative-thinking measures](../claims/no-gender-effect-creative-thinking-stem.md) [-M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

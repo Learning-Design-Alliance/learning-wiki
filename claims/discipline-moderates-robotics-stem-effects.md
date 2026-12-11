@@ -63,3 +63,4 @@ Omnibus moderator analysis across 30 effect sizes in the multilevel model. Disci
 - [Interventions conducted in the USA within STEM subjects are more effective than those in other continents](usa-stem-mr-interventions-more-effective.md) — related
 - [The effect of embodied learning is greater in the humanities than in other disciplines, with no significant effect in computing](embodied-learning-discipline-moderator.md) — related
 - [Informal PjBL has a significantly greater impact for general science subjects than for engineering, mathematics, or STEM](general-science-subjects-greater-pjbl-impact.md) — reports the opposite
+- [STEM subject area significantly moderates game-based learning effects: very large for computer courses (g = 1.077), small for mathematics (g = 0.179) and engineering (g = 0.271)](moderator-subject-area-meta1.md) — related

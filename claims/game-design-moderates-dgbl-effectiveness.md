@@ -69,3 +69,4 @@ The review reports, citing Chen et al. (2018), that game design rather than lear
 - [Grade 10 students who constructed game adventures with ScriptEase scored in the mid-range (14-17) of the Video Game Cognitive Variability Scale, indicating the activity stimulates higher order thinking skills.](game-construction-higher-order-thinking-midrange.md) — related
 - [Digital game based learning should be analyzed at the micro level of learning and game mechanics rather than at the macro level of the game as a whole](micro-level-mechanics-analysis-dgbl.md) — related
 - [DGBL research in mathematics education shows mixed findings, with some studies reporting positive effects and others no advantage over standard teaching](dgbl-mixed-findings-math.md) — related
+- [Added game-design elements enhance STEM learning over base game versions with a small-to-medium pooled effect (g = 0.301)](meta2-added-design-elements-enhancement-effect.md) — related

@@ -53,3 +53,4 @@ Theme from thematic analysis of focus groups with 21 postgraduate nursing studen
 - [The study identifies well-structured project design, adequate teacher support, and cultivated self-directed learning awareness as core elements for effective PBL implementation](pbl-core-elements-postgraduate-implementation.md) — related
 - [Postgraduate nursing students in a PBL course experience external stressors from time pressure and task complexity that exceed current competencies](pbl-postgraduate-nursing-external-stressors.md) — related
 - [Self-directed learning in postgraduate PBL develops along a trajectory from initially triggered motivation to sustained reinforcement through reflection](pbl-self-directed-learning-trajectory.md) — related
+- [Flipped classroom designs in OT education yielded equal learning outcomes and professional reasoning skills, with positive peer interaction](flipped-classroom-ot-equal-outcomes-peer-interaction.md) — reports the opposite

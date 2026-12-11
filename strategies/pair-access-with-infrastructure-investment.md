@@ -61,6 +61,7 @@ The report recommends treating infrastructure investment as inseparable from tec
 - [Implement blended simulation and e-learning through faculty development, infrastructure investment, and CBME alignment](blended-simulation-elearning-implementation-strategy.md)
 - [Employ trained teachers with adequate infrastructure to integrate e-labs into science lessons](teacher-training-infrastructure-e-lab-employment-strategy.md)
 - [Equip schools with technology infrastructure and provide professional development before implementing flipped classroom instruction](flipped-classroom-technology-and-pd-recommendations.md)
+- [Institutional recommendations: continuous teacher training, robust technology infrastructure and digital literacy as a priority](continuous-teacher-digital-training-recommendations-unasam.md)
 
 ## Examples
 -

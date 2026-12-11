@@ -46,7 +46,8 @@ The article's FC implementation transfers first exposure of content to pre-class
 - [Fc Long Term Basic Courses](../claims/fc-long-term-basic-courses.md) [+M]
 
 ## Related Designs
-- 
+
+- [Self-created physiology online course resource on Xueyin Online with Chaoxing Group task lists](physiology-online-course-resources-hmu.md)
 
 ## Examples
 -

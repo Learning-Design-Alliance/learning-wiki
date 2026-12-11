@@ -181,3 +181,4 @@ Correlational evidence cited in the overview (Simpkins and Davis-Kean 2005; Upde
 - [Boys and girls differ in mean levels of self-concepts, intrinsic values, and grades, consistent with gender stereotypes](gender-mean-differences-self-concept-third-grade.md) — related
 - [Evidence was insufficient to evaluate whether demographic similarity matters more for students already identified with STEM](insufficient-evidence-stem-identification-moderator.md) — related
 - [Girls' mathematics self-concept was significantly lower than boys' and the gap persisted throughout the intervention](girls-math-self-concept-lower-persisted.md) — a narrower finding that bears on this claim
+- [Students' recognition of the human-computer interaction teaching mode improved after the experiment, and boys showed higher recognition than girls](hci-teaching-recognition-gender-difference.md) — a narrower finding that bears on this claim

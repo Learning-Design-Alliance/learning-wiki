@@ -45,3 +45,4 @@ MANCOVA with placement test score as covariate in a 14-week pre-and-post quasi-e
 ## Related Claims
 - [Within-subjects, the ASR experimental group improved significantly on all three lexical diversity metrics over the semester, while the control group improved significantly only on G-index](asr-flipped-lexical-diversity-within-subjects.md) — related
 - [The ASR experimental group significantly outperformed the control group on speed fluency at post-intervention and showed significant within-subjects improvement, while the control group did not](asr-flipped-speed-fluency.md) — related
+- [The control group improved its Percent Yield and Mole Concept ASR more than the experimental group, with Percent Yield showing the greatest between-group difference](control-group-greater-py-mc-asr-gains-than-experimental.md) — related

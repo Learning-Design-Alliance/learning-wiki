@@ -105,6 +105,7 @@ Growth mindset interventions have produced measurable gains in achievement for s
 - [Attribution retraining in teacher feedback and classroom practices to promote internal, controllable attributions](attribution-retraining-teacher-feedback-strategy.md)
 - [Communicate growth mindset norms and use open-ended, challenging mathematics tasks](growth-mindset-classroom-norms-open-ended-tasks.md)
 - [Infuse mindset messages into mathematics content rather than delivering mindset interventions separately from subject teaching](infuse-mindset-messages-into-math-content.md)
+- [Provide non-routine problems, alongside an active learning model and positive resilience, to improve mathematical problem-solving ability](non-routine-problems-build-problem-solving-strategy.md)
 
 ## Examples
 - **[Youcubed](https://www.youcubed.org)** (Jo Boaler, Stanford) — mathematical mindset lessons and teacher resources built around the claim that everyone can learn math to high levels; includes error-normalization routines and "low floor, high ceiling" tasks.

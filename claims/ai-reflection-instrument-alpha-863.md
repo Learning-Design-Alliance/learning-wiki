@@ -102,3 +102,4 @@ Psychometric analysis of the study's 12-item, 5-point Likert reflection instrume
 - [The adapted eViP questionnaire showed high internal consistency (Cronbach alpha .88) in this nursing student sample](evip-questionnaire-alpha-088-nursing-sample.md) — related
 - [The virtual case-based assessment scale has high internal consistency (Cronbach's alpha 0.848)](virtual-case-tool-alpha-0848.md) — related
 - [The argumentation post-test instrument showed item correlations of 0.709 and 0.770 and Cronbach's Alpha of 0.782](argumentation-test-validity-reliability-0782.md) — related
+- [The DigCompEdu Check-In instrument showed high internal consistency in this sample, with a Cronbach's alpha of 0.949 across the 22 items](digcompedu-checkin-high-reliability-utm-sample.md) — related

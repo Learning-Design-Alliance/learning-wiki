@@ -74,3 +74,4 @@ Wilcoxon rank-sum tests comparing median domain scores by gender; the printed me
 - [Male physicians report higher achalasia knowledge and diagnostic recognition, while female physicians report more self-perceived deficiencies](gender-differences-achalasia-knowledge-turkiye.md) — related
 - [Female physicians scored higher than male physicians on ASD general knowledge and all three knowledge categories](female-physicians-higher-asd-knowledge.md) — related
 - [Critical appraisal knowledge of the medical education literature rose significantly from before to after a medical education journal club in a single-group pre-post study](mejc-increases-critical-appraisal-knowledge.md) — related
+- [No significant gender differences in perceived knowledge gain, focus, and presentation items, and only a non-significant trend on the facilitating-learning subscale total](no-gender-difference-knowledge-presentation-ratings.md) — related

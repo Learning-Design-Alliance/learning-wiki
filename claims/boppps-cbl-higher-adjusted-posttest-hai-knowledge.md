@@ -66,3 +66,5 @@ Multi-cohort quasi-experiment with historical control (2023 LBL n=21; 2024/2025 
 - [Primary care physicians' knowledge of when to refer perinatal patients to a psychiatrist rose from mean 1.90 pre-test to 3.13 post-test after training, in one uncontrolled pre-post study.](pmh-training-improves-referral-knowledge.md) — related
 - [Pre-class test scores did not differ between BOPPPS-CBL and LBL groups at baseline](boppps-cbl-lbl-equal-pre-class-scores.md) — related
 - [No significant difference among CBL, lecture, and reflection groups in patient safety knowledge after the intervention](no-between-group-knowledge-difference-patient-safety.md) — related
+- [BOPPPS-CBL group's theoretical knowledge score was significantly lower than the LBL group's six months after training](boppps-cbl-lower-theoretical-score-six-months.md) — reports the opposite
+- [BOPPPS-CBL retention advantage at six months: higher total and application scores than LBL, while the LBL group's application score showed no significant gain over baseline](boppps-cbl-retention-advantage-six-months.md) — related

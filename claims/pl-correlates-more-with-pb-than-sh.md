@@ -46,3 +46,4 @@ Spearman correlation analysis at post-test in the experimental group (n = 49, Ta
 - [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](sl-improves-professional-learning-pete.md) — related
 - [Service learning showed no significant improvement in help and collaboration, social responsibility, pedagogical value, or professional development](sl-null-results-help-collaboration-social-responsibility.md) — related
 - [Service learning had a limited influence on PETE students' subjective happiness, with significant improvement only on the item comparing happiness with peers](sl-limited-effect-subjective-happiness-pete.md) — related
+- [The service-learning experience positively influenced collaboration among fellow students for 82.6% of respondents](sl-positive-collaboration-fellow-students.md) — related

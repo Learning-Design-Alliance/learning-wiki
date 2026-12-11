@@ -68,3 +68,4 @@ Post-interaction usability assessment in the validation experiment: 26 adults we
 - [The scale is quickly completed, averaging 4 min, which the authors report as good acceptability](gp-depression-scale-acceptability-4-min-completion.md) — related
 - [Learners rated the e-GAL reference implementation Acceptable and Good with a median and mean SUS score of 75](sus-75-acceptable-gesture-platform.md) — related
 - [The storytelling feature received the highest agreement among the system components evaluated](storytelling-feature-highest-agreement.md) — related
+- [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related

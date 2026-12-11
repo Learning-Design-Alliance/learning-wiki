@@ -13,7 +13,7 @@ generated:
 # Mindset
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 134 claims (73 show a difference, 48 mixed, 13 no difference) · 60 studies (29 associational, 14 causal, 8 review, 5 quant-synthesis, 4 theoretical), `q1`–`q4` · 20 of 60 report an effect size · 132 claims rest on one study
+> **Evidence** · 138 claims (76 show a difference, 49 mixed, 13 no difference) · 61 studies (29 associational, 15 causal, 8 review, 5 quant-synthesis, 4 theoretical), `q1`–`q4` · 21 of 61 report an effect size · 136 claims rest on one study
 
 ## Description
 Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset holds that ability is set, a growth mindset that it can be developed. It is measured with short self-report scales. Research tests it as a predictor of achievement, as a moderator, and above all as an outcome of brief growth-mindset interventions. Large preregistered trials and meta-analyses find that the average effect of those interventions on achievement is small and concentrated in lower-achieving students in supportive settings, and that the correlation between mindset and achievement is weak.
@@ -168,6 +168,10 @@ Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset h
 - [Self-compassion helps fixed-mindset learners cope with failure and increases intention to review errors (Study 2)](../claims/self-compassion-helps-fixed-mindset-coping.md) [+M] — an instructional effect differs with it
 - [Self-reflection lowers fear of negative evaluation for growth-mindset learners but raises it for fixed-mindset learners (Study 1)](../claims/self-reflection-mindset-fear-negative-evaluation-interaction.md) [+M] — an instructional effect differs with it
 - [Self-reflection worsens performance and perceived self-competence for fixed-mindset learners in an experimental task (Study 2)](../claims/self-reflection-harms-fixed-mindset-performance.md) [+M] — an instructional effect differs with it
+- [Acceptance coping completely mediated the relation between growth mindset and school-related resilience in the total sample](../claims/acceptance-coping-mediation-mindset-resilience.md) [+M] — learners who differ on it differ in outcomes
+- [Adolescents who more strongly endorsed a growth mindset demonstrated higher school-related resilience during the COVID-19 pandemic](../claims/growth-mindset-school-resilience-covid.md) [+M] — learners who differ on it differ in outcomes
+- [Maladaptive coping completely mediated the relation between growth mindset and school-related resilience in the total sample](../claims/maladaptive-coping-mediation-mindset-resilience.md) [+M] — learners who differ on it differ in outcomes
+- [Maladaptive coping mediated the mindset–resilience relation only in the growth mindset intervention group, not the control group (exploratory)](../claims/maladaptive-coping-mediation-growth-mindset-group-only.md) [~M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do growth-mindset interventions raise achievement, and for which learners and in which settings?* [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](../claims/growth-mindset-improves-achievement.md) [+S]

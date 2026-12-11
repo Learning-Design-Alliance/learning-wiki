@@ -53,3 +53,4 @@ Descriptive post-test result from the same quasi-experiment (N = 164) using the 
 - [PA-PBL participants rated all four feedback questionnaire domains above 4.7 on a 5-point scale](pa-pbl-high-satisfaction-reaction-level.md) — related
 - [Students rated all student-facing design principles positively, with formative assessment and learning content rated highest (above 6 on a 7-point scale)](design-principles-rated-positively-survey.md) — related
 - [Course satisfaction for the hybrid genomics series was comparable to or above school-wide averages, with the fundamentals course rated lowest](hybrid-genomics-course-satisfaction-comparable-to-school-average.md) — related
+- [Nursing students reported high learning satisfaction after participating in the S-PBL sessions](spbl-high-learning-satisfaction.md) — related

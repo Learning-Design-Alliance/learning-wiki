@@ -126,3 +126,4 @@ Participant quotation (FG 10, P 4) illustrating the emotional risk common to bot
 - [Groups with higher levels of psychological safety tend to have higher levels of trust, and psychologically safe environments encourage authenticity and risk-taking](psychological-safety-higher-group-trust.md) — related
 - [Initial stress about the electronic test dissipated over time, with some students finding the computer-lab environment reduced test anxiety](electronic-test-stress-dissipates.md) — related
 - [Students reported feeling less stressed and more involved in the assisted active learning sequence, and suggested complementing it with regular instruction](student-interviews-less-stress-more-involved.md) — related
+- [Some students found the greater freedom and reduced teacher direction unhelpful, preferring structure, planning time or their own judgement](some-students-found-greater-writing-freedom-unhelpful.md) — related

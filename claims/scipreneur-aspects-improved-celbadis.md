@@ -51,3 +51,4 @@ The article's overall conclusion from the quasi-experimental SEM-PLS analysis; t
 ## Related Claims
 - [The CEL-BaDiS Up learning model significantly and positively affects university students' SciPreneur skills on food biotechnology materials](celbadis-up-improves-scipreneur-skills.md) — a broader claim this one bears on
 - [Project-based learning showed no significant effect on empowering SciPreneur skills in the control class](pjbl-no-significant-scipreneur-effect.md) — related
+- [The authors conclude that students' critical thinking skills do not affect student learning outcomes](academic-ability-no-effect-learning-outcomes.md) — reports the opposite

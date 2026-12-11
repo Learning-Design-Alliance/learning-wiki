@@ -48,3 +48,6 @@ Multilevel analysis of daily diary data from a randomized field experiment (LDF 
 ## Related Claims
 - [Confirmative and transformative feedback predicted better next-day SRL, whereas informative feedback largely did not](feedback-type-differential-next-day-effects.md) — related
 - [Within-person reminders of implementation intentions improve students' short-term study behaviour](within-person-reminders-improve-study-behaviour.md) — related
+- [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction, and adherence to their time schedule](daily-feedback-improves-process-srl.md) — possibly the same claim (merge candidate)
+- [Daily automated feedback did not affect intrinsic motivation, effort, or procrastination](daily-feedback-no-effect-motivation-effort-procrastination.md) — related
+- [Transformative feedback on planning improved next-day planning in exploratory analyses](transformative-planning-feedback-next-day-planning.md) — related

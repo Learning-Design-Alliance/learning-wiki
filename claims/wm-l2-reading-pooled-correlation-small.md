@@ -54,3 +54,4 @@ Random-effects meta-analysis with robust variance estimation pooling correlation
 - [WM task complexity (simple vs. complex span) does not significantly moderate the WM–L2 reading correlation](wm-task-complexity-does-not-moderate-l2-reading.md) — related
 - [WM task content (verbal vs. nonverbal) does not significantly moderate the WM–L2 reading correlation](wm-task-content-does-not-moderate-l2-reading.md) — related
 - [Learner proficiency level does not significantly moderate the WM–L2 reading correlation](proficiency-level-does-not-moderate-wm-l2-reading.md) — related
+- [Statistical learning shows a moderate, significant positive correlation with reading-related outcomes (r = 0.239)](sl-reading-correlation-moderate-r0239.md) — related

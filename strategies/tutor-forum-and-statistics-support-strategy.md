@@ -51,6 +51,7 @@ Based on participant feedback and the authors' discussion of this course evaluat
 - [Iteratively refine hybrid genomics courses using student feedback: add synchronous video sessions, moderate discussion boards, and add a genomics policy advocacy assignment](iterative-refinement-hybrid-genomics-courses-strategy.md)
 - [Supplement large active-learning modules with breakout/tutorial sessions, interactive online activities and peer assessment](supplement-active-learning-breakouts-peer-assessment.md)
 - [Add a website forum to a virtual course so students can interact with peers and the mentor](website-forum-compensate-group-discussion.md)
+- [Embed retained home-lab activities in face-to-face tutor group sessions with tutor and mentor contact points](embed-home-labs-tutor-group-sessions.md)
 
 ## Examples
 -

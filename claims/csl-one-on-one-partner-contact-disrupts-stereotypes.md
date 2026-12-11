@@ -53,3 +53,4 @@ Autoethnographic narrative from the community partner describing direct email an
 - [Committee members hold that driving systems-level change requires actively and directly engaging local communities rather than passively asking for feedback](active-community-engagement-over-passive-feedback.md) — related
 - [Intergroup contact in diverse schools reduces prejudice and increases positive cross-racial relationships, alongside improved critical thinking and civic outcomes](diverse-schools-social-and-civic-benefits.md) — related
 - [Students reported that SP simulation practice helped them see patients as people and validated their feelings, supporting rapport building](sp-simulation-supports-rapport-and-patient-personhood.md) — related
+- [Half of the preservice teachers reported that service learning changed their perceptions of stereotypes and personal values](sl-changed-stereotype-perceptions-half.md) — related

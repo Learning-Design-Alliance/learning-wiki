@@ -62,3 +62,4 @@ Correlation analysis between frequency of question repetitions and average quiz 
 - [Unique learning opportunities produce significantly better knowledge generalization to unseen items than repeated questions](unique-questions-better-generalization-than-repeated.md) — related
 - [Repeating a mechanics course does not change students' most frequent Newtonian-mechanics misconceptions: first-attempt and third-or-more-attempt students show similar dominant incorrect answers](course-repetition-no-change-fci-misconceptions.md) — related
 - [Preschoolers' recall of repeated items exceeds the maximum predicted by encoding variability theories assuming independent encodings](preschoolers-recall-exceeds-encoding-variability-prediction.md) — related
+- [Repeated review raised exam scores by about a letter grade, with an exception on the first exam](repeated-review-raises-exam-scores-letter-grade.md) — related

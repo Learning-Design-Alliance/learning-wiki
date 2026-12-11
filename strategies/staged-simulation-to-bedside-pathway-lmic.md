@@ -63,6 +63,7 @@ The authors propose a pragmatic reform model in which simulation is an "on-ramp"
 - [Use the simulator as the first step toward a BG-PDT simulation-based training program with multimodal competency assessment](bg-pdt-simulation-training-program-strategy.md)
 - [Milestones for implementing a longitudinal undergraduate US curriculum](us-curriculum-implementation-milestones.md)
 - [Use a staged approach to simulated patient practice: start with peer role-play for comfort and feedback, then progress to standardised patients](staged-peer-then-sp-practice-strategy.md)
+- [Supervisors should entrust and empower trainees through a back-stage approach to clinical oversight](entrust-empower-back-stage-oversight-strategy.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 401 claims (275 show a difference, 77 mixed, 49 no difference) · 266 studies (105 associational, 76 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 64 of 266 report an effect size · 389 claims rest on one study
+> **Evidence** · 405 claims (277 show a difference, 79 mixed, 49 no difference) · 267 studies (105 associational, 77 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 64 of 267 report an effect size · 393 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -459,6 +459,10 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [The authors interpret the gender-divergent seating effects as reflecting differences in coping skills such as self-control and problem-solving](../claims/coping-skills-explain-gender-seating-divergence.md) [~W] — an instructional effect differs with it
 - [No significant between-group difference in test anxiety scores was observed between the simulation video and control groups before or after the intervention](../claims/no-between-group-anxiety-difference-osce-video.md) [-M] — measured as an outcome of the instruction studied
 - [Test anxiety scores significantly decreased within the OSCE simulation video group after the intervention, while the control group showed no significant change](../claims/osce-simulation-video-within-group-anxiety-decrease.md) [+M] — measured as an outcome of the instruction studied
+- [Acceptance coping completely mediated the relation between growth mindset and school-related resilience in the total sample](../claims/acceptance-coping-mediation-mindset-resilience.md) [+M] — learners who differ on it differ in outcomes
+- [Growth mindset related to less maladaptive and humor coping and more acceptance coping, but not to active coping](../claims/growth-mindset-coping-style-correlations.md) [~M] — measured as an outcome of the instruction studied
+- [Maladaptive coping completely mediated the relation between growth mindset and school-related resilience in the total sample](../claims/maladaptive-coping-mediation-mindset-resilience.md) [+M] — learners who differ on it differ in outcomes
+- [Maladaptive coping mediated the mindset–resilience relation only in the growth mindset intervention group, not the control group (exploratory)](../claims/maladaptive-coping-mediation-growth-mindset-group-only.md) [~M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

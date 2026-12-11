@@ -49,3 +49,5 @@ Descriptive analysis of VKT pre-/post-test data reported in the discussion: the 
 - [After a semester of treatment, the three learning conditions differed significantly in receptive academic vocabulary knowledge, with very large effects on both measures](df-posttest-anova-large-effects.md) — related
 - [The digital flashcard group outperformed the paper flashcard and word-list groups, and paper flashcards outperformed the word list, on post-test academic vocabulary](df-outperform-paper-flashcards-word-lists.md) — related
 - [Receptive vocabulary scores rose significantly from pre-test to post-test within both paper-flashcard and digital-flashcard groups over 12 weeks](pf-df-significant-rv-gains.md) — related
+- [University students learning academic vocabulary with Quizlet digital flashcards outperformed wordlist learners on the academic vocabulary post-test](quizlet-flashcards-outperform-wordlists-academic-vocabulary-posttest.md) — related
+- [Both flashcard and wordlist groups significantly improved academic vocabulary knowledge from pre-test to post-test](both-groups-academic-vocabulary-gains-semester.md) — related

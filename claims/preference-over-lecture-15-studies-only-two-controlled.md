@@ -90,3 +90,4 @@ Review synthesis of preference data across the 22 included studies; the preferen
 - [Students and faculty at two medical schools preferred CBL over PBL after a curricular shift, citing fewer unfocused tangents and less busywork](cbl-preferred-over-pbl-two-schools.md) — a narrower finding that bears on this claim
 - [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — reports the opposite
 - [Interviewed deaf students confirmed the quantitative findings and reported preferring video-based learning over traditional face-to-face instruction](interviews-confirm-video-preference-deaf.md) — a narrower finding that bears on this claim
+- [Reviewed studies measuring grades or scores concluded online CBL is either equivalent to or superior to traditional face-to-face delivery](cl-001-online-cbl-outcomes-equivalent-or-superior.md) — related

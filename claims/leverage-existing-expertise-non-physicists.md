@@ -48,3 +48,4 @@ Professor Lyric described co-editing a theme issue introducing materials scienti
 - [Expert educators stress knowing interdisciplinary students' prior knowledge, and suggest background polling can help monitor progress in QIST courses](know-audience-prior-knowledge-qist.md) — related
 - [Educators recommend developing discipline-specific educational pathways and tailored courses so non-physicists can enter QIST](tailored-pathways-non-physicists-qist.md) — related
 - [Educators found that interdisciplinary student collaboration leveraged complementary strengths, with physicists more comfortable in quantum mechanics and engineers faster at Python programming](interdisciplinary-peer-strengths-complementary.md) — related
+- [Students welcomed the professional writers’ specialist expertise, encouragement and help with idea generation in co-taught lessons](professional-writers-expertise-welcomed-students.md) — related

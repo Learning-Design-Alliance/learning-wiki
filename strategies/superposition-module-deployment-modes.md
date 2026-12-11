@@ -48,6 +48,7 @@ The article specifies a 50-minute implementation: 5-minute prediction-first warm
 - [Standard Inverted Classroom](standard_inverted_classroom.md)
 - [Flipped Learning](flipped-learning.md)
 - [Three deployment modes for a single-meeting quantum module: full, compressed, and flipped](three-deployment-modes-quantum-module.md)
+- [Have teachers master the game's rules and co-plan lessons before deploying game-based learning](teacher-game-familiarity-lesson-planning-gbl.md)
 
 ## Examples
 -

@@ -47,3 +47,4 @@ Chi-square/Fisher's exact tests of cluster membership against demographic variab
 ## Related Claims
 - [Teachers' SRL competence profiles do not differ by gender, age, or teaching experience](srl-profiles-no-demographic-differences.md) — related
 - [Cluster membership is significantly associated with grade level but not gender](cluster-membership-grade-association.md) — related
+- [Chi-square tests show demographic variables relate selectively to specific competence areas rather than uniformly](demographic-competence-chi-square-associations-utm.md) — related

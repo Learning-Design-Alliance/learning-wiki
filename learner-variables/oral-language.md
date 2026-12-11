@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 220 claims (142 show a difference, 41 mixed, 37 no difference) · 151 studies (68 causal, 32 associational, 23 quant-synthesis, 23 review, 3 theoretical, 2 design), `q1`–`q4` · 45 of 151 report an effect size · 217 claims rest on one study
+> **Evidence** · 222 claims (144 show a difference, 41 mixed, 37 no difference) · 153 studies (70 causal, 32 associational, 23 quant-synthesis, 23 review, 3 theoretical, 2 design), `q1`–`q4` · 46 of 153 report an effect size · 219 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -300,6 +300,8 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [Control group children's expressive language disorders are significantly more intense than the experimental group's when time is taken into account](../claims/cbpt-control-more-intense-than-experimental.md) [+M] — measured as an outcome of the instruction studied
 - [Experimental group's expressive language disorder scores declined from pretest through follow-up while control groups' scores intensified](../claims/cbpt-group-decline-control-increase-trajectory.md) [+M] — measured as an outcome of the instruction studied
 - [The time × group interaction accounts for 17.5% of variance in expressive language disorder scores](../claims/cbpt-time-group-interaction-eta-squared.md) [+M] — measured as an outcome of the instruction studied
+- [Generative AI story-creation platforms raised undergraduate narrative intelligence overall compared with conventional platforms](../claims/genai-platforms-narrative-intelligence-overall-gain.md) [+W] — measured as an outcome of the instruction studied
+- [RULER-associated early literacy growth was mostly due to growth in Vocabulary/Oral Language and Phonological Awareness](../claims/ruler-growth-vocabulary-phonological-awareness.md) [+W] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

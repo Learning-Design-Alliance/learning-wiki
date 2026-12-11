@@ -43,7 +43,8 @@ The Guided Inquiry Learning model, as applied in this study, lets students disco
 - [Gil Pbl Prepost Significant Improvement Explanatory Writing](../claims/gil-pbl-prepost-significant-improvement-explanatory-writing.md) [+M]
 
 ## Related Designs
-- 
+
+- [Unit-level enactment sequence for Inquiry Collaboration Project Based Learning: from problem formulation to communicating results](icpbl-problem-to-product-enactment-sequence.md)
 
 ## Examples
 -

@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 137 claims (92 for, 42 mixed, 3 against) · 96 studies (51 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 26 of 96 report an effect size · 135 claims rest on one study
+> **Evidence** · 138 claims (93 for, 42 mixed, 3 against) · 97 studies (52 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 26 of 97 report an effect size · 136 claims rest on one study
 
 ## Description and scope
 
@@ -164,6 +164,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Adding face-to-face Peyton's four-step teaching to a gamified e-learning module increased correct PPE doffing sequences in student paramedics](../claims/blended-peyton-higher-correct-doffing-paramedics.md) [+W] — attached 2026-12-11 from Currat et al. (2022), which proposed "Teaching complex procedures such as PPE doffing requires blended learning including at least a practical skill station"; tests this page's relationship.
 - [Student paramedics who followed blended learning made fewer PPE doffing errors, and faster doffing correlated with more errors](../claims/blended-peyton-fewer-doffing-errors.md) [+M] — attached 2026-12-11 from Currat et al. (2022), which proposed "Teaching complex procedures such as PPE doffing requires blended learning including at least a practical skill station"; tests this page's relationship.
 - [No between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](../claims/no-acquisition-difference-doffing-elearning-vs-blended.md) [~M] — attached 2026-12-11 from Currat et al. (2022), which proposed "Teaching complex procedures such as PPE doffing requires blended learning including at least a practical skill station"; tests this page's relationship.
+- [After one semester, blended teaching produced significant differences from traditional didactic teaching in all six SDL ability factors of medical students (p < 0.05)](../claims/blended-teaching-improves-all-six-sdl-factors.md) [+W] — attached 2026-12-11 from Si Ying Lu et al. (2023), which proposed "Design systematic blended teaching with thinking and discussion activities to cultivate medical students' SDL ability"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

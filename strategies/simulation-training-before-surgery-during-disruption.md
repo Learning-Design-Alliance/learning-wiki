@@ -50,6 +50,7 @@ The article recommends simulation training before actual surgery in circumstance
 - [Provide remote surgical feedback and virtual didactics when in-person training is restricted](remote-surgical-feedback-virtual-didactics-strategy.md)
 - [Deploy the Anatomage Table through an online platform to sustain anatomy and surgical training during emergencies](anatomage-online-platform-pandemic-training-strategy.md)
 - [Use external observational training before mental practice of an unfamiliar procedure](external-observational-training-before-imagery.md)
+- [Deploy VR self-training for BLS where trainees are dispersed or traditional formats are unavailable, such as pandemics](vr-bls-self-training-dispersed-regions-pandemics.md)
 
 ## Examples
 -

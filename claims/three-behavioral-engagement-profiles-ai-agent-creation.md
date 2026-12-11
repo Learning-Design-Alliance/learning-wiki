@@ -59,3 +59,4 @@ Hierarchical clustering (Ward's linkage, squared Euclidean distance) on seven st
 - [K-means clustering of LMS log data identified two distinct SRL profiles (high and low) among online students](two-srl-profiles-from-lms-log-clustering.md) — related
 - [The three LMS-derived engagement states (Active, Average, Disengaged) differed significantly on all eight LMS activity indicators](three-engagement-states-differ-lms-indicators.md) — related
 - [Students' problem-creation submissions showed high engagement and notable creativity, with many reflecting on pedagogical value in expert-like terms](problem-project-engagement-creativity.md) — related
+- [K-means clustering of platform-recorded learning behavior data classified students into comprehensive, interactive, and passive types with distinct behavior profiles](kmeans-three-learning-behavior-types.md) — related

@@ -204,3 +204,4 @@ Barrier subtheme from manager and trainee interviews; participants also cited eq
 - [Leaders providing individualized support and facilitation (time, money, resources) enhances sustainability of educational innovations](leader-individualized-support-facilitation-sustainability.md) — related
 - [Flipped classroom implementation faces challenges of insufficient training, technology access, and teacher motivation linked to salary cuts](fc-implementation-challenges-palestine.md) — related
 - [Staff interviews identified preference for face-to-face training and lack of protected time during work hours as barriers to uptake of the online modules](barriers-protected-time-face-to-face-preference.md) — related
+- [Teachers' choice of teaching method, inadequate learning materials, and lack of opportunities to learn top the factors influencing students' perception of physics difficulty](factors-physics-difficulty-perception-teaching-method.md) — related

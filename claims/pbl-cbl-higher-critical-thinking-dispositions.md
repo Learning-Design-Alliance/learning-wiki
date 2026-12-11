@@ -74,3 +74,4 @@ Anonymous questionnaire based on the California Critical Thinking Disposition In
 - [S-PBL significantly improved nursing students' critical thinking, while the control group's critical thinking did not change](s-pbl-improves-critical-thinking-nursing.md) — related
 - [Simulation problem-based learning produced significantly greater post-intervention gains in self-confidence, learner satisfaction, and critical thinking than demonstration among nursing students](spbl-greater-gains-than-demonstration-pap-smear.md) — related
 - [Sandwich teaching significantly improved nursing students' total critical thinking disposition, with significant gains in systematization ability and cognitive maturity](sandwich-teaching-improved-critical-thinking-nursing.md) — related
+- [PBL-CBL teaching raised knowledge sharing, storage, application and innovation ability and total questionnaire scores relative to LBL](pbl-cbl-higher-knowledge-processing-ability-scores.md) — related

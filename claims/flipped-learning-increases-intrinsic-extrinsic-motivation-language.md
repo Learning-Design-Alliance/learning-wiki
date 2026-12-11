@@ -46,3 +46,5 @@ Differential analysis (ANOVA) of the experimental study with 386 Taiwanese high 
 ## Related Claims
 - [Both intrinsic and extrinsic dimensions of academic motivation increased significantly in the flipped-jigsaw group (p = 0.003 and p = 0.031)](flipped-jigsaw-intrinsic-extrinsic-dimensions-increased.md) — related
 - [Learning with a ChatGPT-based flipped learning guiding approach significantly improves students’ performance, self-efficacy, learning attitudes, intrinsic motivation and creative thinking in a courseware project](chatgpt-flga-improves-performance-and-perceptions.md) — related
+- [The gamified e-book flipped group scored higher on both intrinsic and extrinsic motivation, while the traditional flipped group exceeded only the traditional group on extrinsic motivation](giefc-higher-intrinsic-extrinsic-motivation.md) — related
+- [Students using the gamified interactive e-book in a flipped classroom reported higher learning motivation than students in a traditional flipped classroom and a traditional teaching classroom](giefc-higher-learning-motivation.md) — related

@@ -53,3 +53,4 @@ Analysis of summative exam performance assessed long-term retention; five random
 - [Long-term learning at eight months did not differ significantly between flipped classroom and lecture-based groups](flipped-classroom-no-long-term-learning-difference.md) — related
 - [Medical students and residents show no significant difference in long-term knowledge retention (Test 2, after at least two months) between Virtual Patient training and a video-recorded lecture](vp-vs-lecture-similar-long-term-retention.md) — related
 - [Knowledge retention over 10 weeks did not differ significantly between didactic and asynchronous instruction](similar-retention-didactic-asynchronous.md) — related
+- [Long-term knowledge gain did not differ between groups, and neither group showed significant knowledge loss after the study period](no-kt2-difference-no-knowledge-loss-copd-zambia.md) — related

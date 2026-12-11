@@ -61,3 +61,4 @@ Self-rated 15-item 5-point Likert Satisfaction Evaluation Form completed by the 
 - [A massive online e-learning course for clinical study investigators achieved high user satisfaction, with a mean overall rating of 4.56/5 among 1067 feedback respondents](imagine-elearning-high-satisfaction-4-56.md) — related
 - [Students were highly satisfied with SBE as a learning strategy, with 78.6% very satisfied, but rated promotion of self-directed learning lowest](student-satisfaction-sbe-paediatric-physiotherapy.md) — related
 - [Participants rated all three training programs favorably on feasibility, acceptability, and adoption, with appropriateness ranked lowest](satisfaction-ratings-favorable-appropriateness-lowest.md) — related
+- [Nursing students reported high learning satisfaction after participating in the S-PBL sessions](spbl-high-learning-satisfaction.md) — related

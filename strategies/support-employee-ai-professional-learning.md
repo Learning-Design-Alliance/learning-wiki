@@ -45,6 +45,7 @@ The brief recommends that employers support workers' professional learning amid 
 - [Four strategic recommendations for supporting AI literacy across settings](strategic-recommendations-ai-literacy-across-settings.md)
 - [Co-designed recommendations for employers: equitable hiring practices, inclusive work culture, and continued upskilling support](employer-codesigned-tech-pathway-supports.md)
 - [Use updated occupational education and retraining programs, including cooperative on-the-job instruction, to re-employ workers displaced by technological change](cooperative-retraining-programs-displaced-workers.md)
+- [Institutional recommendations: continuous teacher training, robust technology infrastructure and digital literacy as a priority](continuous-teacher-digital-training-recommendations-unasam.md)
 
 ## Examples
 -

@@ -55,3 +55,4 @@ Kruskal-Wallis H tests on post-test scores of the remaining five SMTML dimension
 - Relaxation training produced a significant pre-to-post reduction in test anxiety among third-grade students in the experimental group — related
 - [Questionnaire results show no statistically significant differences between groups across all five domains](online-pbl-cbl-questionnaire-no-significant-differences.md) — related
 - [The experimental group improved significantly on all five motivation subdomains while the control group showed no significant change](fsmpa-within-group-all-domains.md) — related
+- [The four groups differed in pre-test mathematical competency scores, with Group 3 showing a deficiency relative to Groups 1 and 2](prepatec-pretest-group-differences.md) — related

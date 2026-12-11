@@ -60,6 +60,7 @@ The review's challenges section recommends that institutions implementing gamifi
 - [Provide teacher-centered implementation support: training, clear student instructions, and inclusive materials](teacher-centered-implementation-support-strategy.md)
 - [Maximize Power Point game as an alternative teaching and learning strategy for young learners](powerpoint-game-teaching-young-learners-strategy.md)
 - [Equip schools with technology infrastructure and provide professional development before implementing flipped classroom instruction](flipped-classroom-technology-and-pd-recommendations.md)
+- [Evaluate students' technology knowledge and provide training before implementing blog-based instruction](assess-tech-knowledge-train-before-blog-instruction.md)
 
 ## Examples
 -

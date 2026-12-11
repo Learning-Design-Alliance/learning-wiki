@@ -51,3 +51,4 @@ Returning qualitative discovery reported on the informative dimension in the Dis
 - [Players of RPGs engage in ethical decision making as part of their game play, and games under the right conditions have the potential to foster critical ethical reasoning](rpg-players-engage-ethical-decision-making.md) — related
 - Imparting simple facts of sex is insufficient; instruction must be given in a vital, dynamic way by teachers who understand childhood and youth — related
 - [Knowledge is not easily transferred; understanding must be discovered independently by each learner](knowledge-taught-understanding-discovered.md) — related
+- [The authors report that role-play helped learners develop self-confidence, decision-making, and persistence during dialogue sessions](role-play-observed-self-confidence-decision-persistence.md) — related

@@ -43,7 +43,8 @@ An integrated STEM implementation delivered within the 6th-grade science program
 - [Integrated Stem Aat Permanence No Significant Difference](../claims/integrated-stem-aat-permanence-no-significant-difference.md) [+M]
 
 ## Related Designs
-- 
+
+- [Student-centered STEM learning sequence of four activities integrating science, mathematics, technology, and engineering around electrical circuits](student-centered-stem-learning-sequence-electrical-circuits.md)
 
 ## Examples
 -

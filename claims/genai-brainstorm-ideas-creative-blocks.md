@@ -54,3 +54,4 @@ Thematic analysis of semi-structured interviews with 13 instructional designers 
 - [Theorists use analogies to generate new project ideas and to overcome conceptual challenges](theorists-analogies-generate-ideas-overcome-challenges.md) — related
 - [Eight students' common purpose for prompting was overcoming writer's block or generating new ideas when stuck](overcoming-writers-block-theme.md) — related
 - [EFL students prompt generative-AI tools for three main purposes during story writing: unawareness of rules, overcoming writer's block, and developing, expanding and improving the story](three-themes-efl-prompting-purposes.md) — related
+- [Students welcomed the professional writers’ specialist expertise, encouragement and help with idea generation in co-taught lessons](professional-writers-expertise-welcomed-students.md) — related

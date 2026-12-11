@@ -68,3 +68,4 @@ Paired-samples t-tests on the pre- and post-test means of the directive-teaching
 - [Gamified exergaming shows no intrinsic-motivation harm: intrinsic motivation and amotivation changed adversely only in the control group, and external regulation fell only in the experimental group](gamified-exergaming-motivation-sdt-outcomes.md) — reports the opposite
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [No sex differences in the effect of the gamification program on class flow or academic gains](no-sex-differences-gamification-flow-achievement.md) — related
+- [The gamified group's motivation increased significantly from pretest to post-test while the control group's did not](amonglish-motivation-significant-increase-experimental.md) — related

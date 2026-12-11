@@ -44,6 +44,7 @@ The article recommends that teachers, trainers and adult educators use the guidi
 
 - [Engage trainees in focused observation tasks, collaborative learning tasks, and peer communities of practice to develop reflective practitioners](observation-tasks-collaborative-tasks-peer-community.md)
 - [Prepare-participate-reflect sequence with a mediation log for AI use in education abroad](prepare-participate-reflect-mediation-log.md)
+- [Three-stage 50-hour professional development program preparing teachers to plan, implement, and reflect on STEM activities](three-stage-stem-teacher-pd-strategy.md)
 
 ## Examples
 -

@@ -64,6 +64,7 @@ The strategy treats academic language as a learnable object rather than an assum
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — front-loads the conceptual grounding that makes new language structures meaningful
 - [Offer generative formulaic expressions instead of rigid sentence starters](generative-formulaic-expressions-not-sentence-starters.md)
 - [Support English learners with sentence frames, graphic organizers, and word walls—but supplement frames with level-appropriate strategies because frames can limit the range of student responses](sentence-frames-organizers-word-walls-with-limits.md)
+- [Scaffold student-generated explainer video projects across the three areas of extraneous cognitive load: technology use, video design, and task organization](sgeva-scaffolding-three-extraneous-load-areas.md)
 
 ## Related Elements
 - [Advance Organizers](../elements/advance-organizers.md) — preview the project's language demands before students encounter them

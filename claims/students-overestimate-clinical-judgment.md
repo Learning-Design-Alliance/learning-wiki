@@ -57,3 +57,4 @@ Comparative study (Høegh-Larsen et al., BMC Nursing, cited in review) comparing
 - [Among nursing students, 30 of 39 scored themselves lower than faculty on clinical competence in an OSCE evaluation](students-underestimate-competence-versus-faculty-osce.md) — reports the opposite
 - [Managers' self‐assessments may overestimate competence relative to staff experiences](self-assessment-may-overestimate-competence.md) — related
 - [Students overestimate their skill performance under both feedback types, with significantly greater overestimation under positive feedback.](self-assessment-overestimation-both-feedback-types.md) — related
+- [Students who overestimated their abilities tended to have lower CE-assessed scores at mid-term](overestimators-lower-midterm-ce-scores.md) — a narrower finding that bears on this claim

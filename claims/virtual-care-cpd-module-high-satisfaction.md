@@ -51,3 +51,4 @@ In the same single-group pre-post quasi-experimental study, satisfaction was mea
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [Student teachers report high satisfaction with virtual exchange](student-teachers-satisfied-with-virtual-exchange.md) — related
 - [Evidence about the impact of CPD on healthcare outcomes is limited and rarely goes beyond satisfaction measures.](cpd-impact-evidence-limited.md) — a broader claim this one bears on
+- [Teacher satisfaction with asynchronous virtual learning system training at UNASAM increased from 51.5% at pre-test to 74.4% at post-test](vls-training-satisfaction-increase-unasam.md) — related

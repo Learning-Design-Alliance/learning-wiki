@@ -1,0 +1,71 @@
+---
+type: claim
+title: A-5E-STEM teaching produced greater learning attention than 5E-STEM, which exceeded conventional didactic methods
+description: A-5E-STEM teaching produced greater learning attention than 5E-STEM, which exceeded conventional didactic methods
+id: a5e-stem-greater-learning-attention
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2023
+sources:
+  - id: vu-thi-ha-2023
+    resource: "https://doi.org/10.3390/educsci13030247"
+    title: "Vu Thi Ha, Le Hong Chung, Nguyen Van Hanh and Bui Minh Hai. (2023). Teaching Science Using Argumentation-Supported 5E-STEM, 5E-STEM, and Conventional Didactic Methods: Differences in the Learning Outcomes of Middle School Students. Educ. Sci. 13(3), 247. https://doi.org/10.3390/educsci13030247"
+    author: Vu Thi Ha, Le Hong Chung, Nguyen Van Hanh and Bui Minh Hai
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+  - id: vu-thi-ha-2023-2
+    resource: "https://doi.org/10.3390/educsci13030247"
+    title: "Vu Thi Ha, Le Hong Chung, Nguyen Van Hanh and Bui Minh Hai. (2023). Teaching Science Using Argumentation-Supported 5E-STEM, 5E-STEM, and Conventional Didactic Methods: Differences in the Learning Outcomes of Middle School Students. Educ. Sci. 13(3), 247. https://doi.org/10.3390/educsci13030247"
+    author: Vu Thi Ha, Le Hong Chung, Nguyen Van Hanh and Bui Minh Hai
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# A-5E-STEM teaching produced greater learning attention than 5E-STEM, which exceeded conventional didactic methods
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` 5E-STEM significantly increased learning attention means over conventional didactic teaching. [→ Vu Thi Ha 2023](#vu-thi-ha-2023)
+`q2 i?` A-5E-STEM further increased learning attention means over 5E-STEM. [→ Vu Thi Ha 2023 (2)](#vu-thi-ha-2023-2)
+
+## Evidence
+
+### Vu Thi Ha 2023
+
+Vu Thi Ha, Le Hong Chung, Nguyen Van Hanh and Bui Minh Hai. (2023). Teaching Science Using Argumentation-Supported 5E-STEM, 5E-STEM, and Conventional Didactic Methods: Differences in the Learning Outcomes of Middle School Students. Educ. Sci. 13(3), 247. https://doi.org/10.3390/educsci13030247
+
+`q2 · i?` · `causal · r1`
+
+LSD post-hoc comparison of the attention sub-scale of the ARCS motivation questionnaire between the 5E-STEM class (6A4) and the conventional class (6A11), 40 students each. The article reports a "mean difference = 2.125, p = 0.002 [<0.05]"; no standardised effect size is printed.
+
+> "More specifically, teaching science using the 5E-STEM model significantly increased the students' learning attention means when compared to teaching using conventional didactic methods (mean difference = 2.125, p = 0.002 [<0.05]; 95% CI = 0.823 ÷ 3.427)."
+
+### Vu Thi Ha 2023 (2)
+
+Vu Thi Ha, Le Hong Chung, Nguyen Van Hanh and Bui Minh Hai. (2023). Teaching Science Using Argumentation-Supported 5E-STEM, 5E-STEM, and Conventional Didactic Methods: Differences in the Learning Outcomes of Middle School Students. Educ. Sci. 13(3), 247. https://doi.org/10.3390/educsci13030247
+
+`q2 · i?` · `causal · r1`
+
+LSD post-hoc comparison of learning attention between the A-5E-STEM class (6A3) and the 5E-STEM class (6A4). The article reports a "mean difference = 3.030, p = 0.00 [<0.05]" favouring A-5E-STEM; no standardised effect size is printed.
+
+> "When the argumentation model was combined with the 5E-STEM model, a new model "A-5E-STEM" further increased students' learning attention means when compared to teaching using 5E-STEM (mean difference = 3.030, p = 0.00 [<0.05]; 95% CI = 1.728 ÷ 4.332)."
+
+## Discussion
+
+
+## Related Claims
+- [Teaching science using the A-5E-STEM model yielded higher learning achievements than 5E-STEM and conventional didactic methods](a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) — related
+- [A-5E-STEM teaching produced greater learning interest than 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity](a5e-stem-greater-learning-interest.md) — related
+- [A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency](a5e-stem-greater-higher-order-thinking-skills.md) — related
+- [A-5E-STEM raised learning relevance, confidence, and satisfaction, whereas 5E-STEM did not differ from conventional didactic methods](a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) — related
+- [The neurocognitive-based model (5P) produced significantly better attention accuracy than the conventional model (5E) in Grade 9 students](5p-model-improves-attention-accuracy.md) — related

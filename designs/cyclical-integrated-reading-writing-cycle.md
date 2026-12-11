@@ -40,7 +40,8 @@ The article describes a recurring instructional cycle in which the tutor introdu
 - [Blackboard Cmc Improves Integrated Reading Writing](../claims/blackboard-cmc-improves-integrated-reading-writing.md) [+M]
 
 ## Related Designs
-- 
+
+- [Blog-mediated writing cycle of regular posting, peer commenting, and teacher monitoring](blog-posting-peer-commenting-cycle.md)
 
 ## Examples
 -

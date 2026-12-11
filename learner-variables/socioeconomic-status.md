@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 301 claims (183 show a difference, 65 mixed, 53 no difference) · 224 studies (125 associational, 57 causal, 17 review, 15 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 31 of 224 report an effect size · 299 claims rest on one study
+> **Evidence** · 305 claims (184 show a difference, 68 mixed, 53 no difference) · 225 studies (125 associational, 58 causal, 17 review, 15 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 31 of 225 report an effect size · 303 claims rest on one study
 
 ## How to read this page
 
@@ -430,6 +430,10 @@ A learner's economic and social position: family income or poverty (often measur
 - [PROMEHS was effective for both disadvantaged and non-disadvantaged students, with only a marginal indication of larger benefit for disadvantaged students and no compensatory levelling of post-test gaps](../claims/promehs-disadvantaged-benefit-no-compensation.md) [~M] — an instructional effect differs by group
 - [Within the experimental group, SEL scores were higher for primary and lower secondary students, non-disadvantaged students and female students](../claims/promehs-sel-moderators-school-gender-disadvantage.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Socioeconomic status is a statistically significant positive predictor of high school academic achievement](../claims/ses-significant-predictor-high-school-achievement.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [At baseline, children attending preschool in economically disadvantaged neighborhoods showed greater teacher-rated inattention than children in advantaged neighborhoods](../claims/paths-baseline-inattention-higher-disadvantaged-neighborhoods.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Neighborhood income moderated PATHS effects on teacher-rated anxiety, with intervention benefits for children attending preschool in economically disadvantaged neighborhoods](../claims/paths-moderation-anxiety-low-income.md) [~M] — an instructional effect differs by group
+- [Neighborhood income moderated PATHS effects on teacher-rated inattention, with intervention benefits for children attending preschool in economically disadvantaged neighborhoods](../claims/paths-moderation-inattention-low-income.md) [~M] — an instructional effect differs by group
+- [Neighborhood income moderated PATHS effects on teacher-rated social withdrawal, with intervention benefits for children attending preschool in economically disadvantaged neighborhoods](../claims/paths-moderation-social-withdrawal-low-income.md) [~M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

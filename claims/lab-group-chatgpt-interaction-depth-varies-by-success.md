@@ -54,3 +54,4 @@ Video and chat-log analysis of seven lab groups found struggling groups "did lit
 - [DI students relied on notes rather than exploring the agent-based models, while PF classes showed lively collaborative exploration and questioning](di-passive-note-reliance-vs-pf-exploration.md) — related
 - [Students without prior ChatGPT experience in physics stated they would use such tools after the lab for short, simple explanations](novice-students-adopt-chatgpt-for-simple-explanations.md) — related
 - [Structured CRISPE-framework prompts elicited more complete and in-depth ChatGPT answers than free-style unstructured prompts](crispe-prompts-beat-freestyle.md) — related
+- [Instant replies from ChatGPT 3.5 contributed to a flow experience and sustained motivation during learning](instant-replies-flow-learning-chatgpt.md) — related

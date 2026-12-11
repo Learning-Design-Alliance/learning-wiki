@@ -70,3 +70,4 @@ Cluster profiles from the discussion: cluster 1 (four senior professors) assigne
 - [Experts rank Curriculum System and Content Design as the highest-priority dimension for AI certificate program evaluation, with Cross-Cultural Adaptability lowest](expert-priority-hierarchy-ai-certificate-dimensions.md)
 - [Perceptions of middle-manager competencies differ by hierarchical level: senior managers emphasize strategic traits while frontline managers emphasize interaction and communication](hierarchical-level-differences-in-middle-manager-competency-perceptions.md) — related
 - [An expert panel prioritized nine of 23 improvement actions, grouped into program competitiveness, prebriefing, and debriefing categories](expert-panel-nine-prioritized-actions.md) — related
+- [Assisted clustering grouped the professors into three clusters strongly influenced by the pedagogical factor](utm-three-teacher-clusters-dtc.md) — related

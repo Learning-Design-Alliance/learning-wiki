@@ -52,3 +52,4 @@ Repeated-measures ANOVA on the three-group quasi-experiment; Table 1 prints the 
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related
 - [The teaching-method effect on achievement was statistically alike across groups despite a significant main effect](achievement-interaction-not-significant.md) — related
 - [Cooperative learning and self-assessment produced posttest changes in self-motivation with a significant main effect of teaching method](teaching-method-main-effect-self-motivation.md) — related
+- [A short mediation phase within dynamic assessment produced a significant Treatment X Time interaction on the STI-R self-regulation, planning and efficiency measures](sti-r-treatment-time-interaction.md) — related

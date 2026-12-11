@@ -54,3 +54,4 @@ Paired samples t-tests comparing post-test and retention-test means in both grou
 - [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [EMME-guided and unguided video groups did not differ significantly on post-test knowledge scores](emme-no-posttest-knowledge-difference.md) — related
 - [Viewing either learning material produced statistically significant knowledge gains from pretest to post-test, and knowledge was retained at one-week delay without significant loss](learning-material-significant-pretest-posttest-gain-retained-at-delay.md) — related
+- [Long-term knowledge gain did not differ between groups, and neither group showed significant knowledge loss after the study period](no-kt2-difference-no-knowledge-loss-copd-zambia.md) — related

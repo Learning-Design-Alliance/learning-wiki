@@ -30,7 +30,8 @@ A 29-item Likert-scale instrument developed by Kartal et al. to measure adults' 
 ### Claims
 
 ## Related Products and Programmes
--
+
+- [Science learning motivation scale (29 items, four dimensions, teacher-answered)](science-learning-motivation-scale-29-items-four-dimensions-teacher-answered.md)
 
 ## Key Sources
 - Kartal, O. Y., Yazgan, A. D., & Avci, E. (2018). An Investigation into the Relationship between Adults' Levels of Education-Related Epistemic Freedom and Epistemic Violence. International Education Studies, 11(10). https://doi.org/10.5539/ies.v11n10p96

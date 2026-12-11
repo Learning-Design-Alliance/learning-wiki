@@ -59,3 +59,4 @@ Chi-square analysis of cluster membership against the two demographic variables 
 - [Course type is statistically associated with PLIC profile membership at both timepoints, but the effect is small (Cramér's V ≈ 0.10)](course-type-small-effect-plic-profiles.md) — related
 - [Gender, ethnicity, international student status, and first-generation status are not associated with depressive symptom trajectory group membership among first-year students](sociodemographics-not-associated-trajectory-groups.md) — related
 - [Learning strategy (cluster membership) is independent of experimental representation condition, suggesting pre-existing learner profiles.](strategy-independent-of-condition.md) — related
+- [Chi-square tests show demographic variables relate selectively to specific competence areas rather than uniformly](demographic-competence-chi-square-associations-utm.md) — related

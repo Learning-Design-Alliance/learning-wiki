@@ -71,3 +71,4 @@ The article's concluding synthesis, an authors' interpretation connecting proces
 - [Song-based instruction is consistently associated with increased affective engagement in EFL listening classrooms](song-based-instruction-affective-engagement.md) — related
 - Pair interaction reportedly reduces anxiety and increases confidence and motivation — related
 - [Three approaches to writing—Communication, WTL, and WAP—are argued to be simultaneously necessary for writing in science](three-writing-approaches-necessary-simultaneously.md) — related
+- [The teachers-as-writers intervention changed teachers’ identities and classroom practice and improved students’ motivation and confidence, but did not improve student writing quality](writing-residential-motivation-gain-no-quality-gain.md) — related

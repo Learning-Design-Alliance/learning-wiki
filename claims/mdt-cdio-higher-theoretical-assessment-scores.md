@@ -57,3 +57,4 @@ Prospective randomized controlled study of 60 orthopedic interns randomized 1:1 
 - [Breast surgery interns taught with combined sandwich-case teaching scored higher on theoretical, practical, and comprehensive assessments than interns taught with traditional teaching](sandwich-case-teaching-higher-assessment-scores-breast-surgery.md) — related
 - [OBE-integrated PBL teaching yields higher theoretical assessment scores than lecture-based teaching in psychiatric clinical practice](obe-pbl-higher-theoretical-assessment-psychiatry.md) — related
 - [PBL combined with SP yields higher practical exam and overall scores than LBL combined with SP in orthopedic resident training](pbl-sp-higher-practical-overall-exam-scores-orthopedic-residents.md) — related
+- [PBL combined with CBL yielded higher ICD encoding examination scores than traditional lecture-based teaching](pbl-cbl-higher-icd-encoding-exam-scores.md) — related

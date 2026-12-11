@@ -46,6 +46,7 @@ Rather than having researchers teach students directly, the authors recruited 11
 - [Involve local domain-unit staff for the full workshop day rather than as an end-of-day panel](local-domain-staff-full-day-workshop-involvement.md)
 - [Educator Ambassador model: master teachers train other educators in mission-linked professional development](educator-ambassador-master-teacher-model.md)
 - [Pair-of-teachers co-teaching with professional learning community preparation for new technology lessons](teacher-pairing-plc-strategy-new-tech-lessons.md)
+- [Have teachers master the game's rules and co-plan lessons before deploying game-based learning](teacher-game-familiarity-lesson-planning-gbl.md)
 
 ## Examples
 -

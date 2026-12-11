@@ -54,3 +54,4 @@ Repeated-measures ANOVA on VLT scores at T1, T2, and T3 in the four-group quasi-
 - [Mobile learning shows better one-month knowledge retention than face-to-face training for NICU nurses' positioning performance](mlearning-better-one-month-retention.md) — related
 - [The additional practice group showed better short-term retention of COVID-19 protective measures, with the advantage disappearing over time](additional-practice-short-term-protective-equipment-retention.md) — related
 - [Retention patterns over time differed significantly by teaching method (time × method interaction)](time-method-interaction-retention-patterns.md) — reports the opposite
+- [Nursing students who practiced with Termbot scored significantly higher on a medical terminology posttest than students using traditional learning methods](termbot-posttest-outperformed-traditional.md) — related

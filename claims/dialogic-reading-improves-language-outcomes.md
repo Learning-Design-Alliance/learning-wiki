@@ -138,3 +138,5 @@ A meta-analysis of 31 experiments and quasi-experiments (2,049 children) in whic
 - [Dialogic teaching interventions show positive but variable effects on mathematics attainment, from minimal to substantial](dialogic-teaching-variable-math-effects.md) — related
 - [A 6-week shared book-reading intervention produces a significant effect on infants' TADI language scores compared to controls](shared-reading-intervention-tadi-language-effect.md) — related
 - [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](bebs-child-language-gains.md) — related
+- [Dialogic reading style was associated with better understanding of book content but not with applying the content, per the authors' interpretation of control-question performance](dialogic-reading-facilitates-understanding-not-application.md) — related
+- [Children assessed with the 4–5-year-old PELI book version scored significantly higher, by 41.26 points, than children administered the 3–4-year-old version](older-book-version-higher-peli-scores.md) — related

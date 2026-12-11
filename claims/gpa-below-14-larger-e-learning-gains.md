@@ -65,3 +65,4 @@ Post hoc analysis following the significant GPA-category difference; Tukey's HSD
 
 ## Related Claims
 - [Lower-GPA ('Satisfactory') students performed worse in the live lecture setting, with trends favoring flipped formats for lower-GPA subgroups](satisfactory-gpa-students-worse-live-lecture.md) — related
+- [Post-hoc analysis suggested a trend towards better Communication scores with MASK-ED™ among low-GPA students (p = 0.09), which the authors state is not a definitive finding](masked-ed-low-gpa-communication-trend-post-hoc.md) — related

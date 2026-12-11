@@ -50,3 +50,4 @@ ANCOVA on posttest TOSLS scores controlling for pretest with 1115 students compl
 - [Effects on science attitudes were mixed: ec-CURE and no-CURE students unexpectedly reported more positive attitudes toward science than CURE students](ec-cure-attitudes-mixed.md) — related
 - [ec-CURE students report higher STEM importance than no-CURE students, while STEM support and career interest differences are not significant](ec-cure-stem-importance-higher.md) — related
 - [ec-CURE students self-report greater gains on projects where no one knows the outcome and in oral presentation ability than CURE and no-CURE students](ec-cure-self-reported-skill-gains.md) — related
+- [CURE duration shows no significant effect on scientific literacy, self-reported learning gains, one-year GPA, or one-year retention](cure-duration-null-learning-outcomes.md) — related

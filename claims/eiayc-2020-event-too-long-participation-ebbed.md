@@ -47,3 +47,4 @@ Organisers' retrospective assessment of the 16 June to 30 August 2020 online cam
 ## Related Claims
 - [After the PSC Summer Camp, 85% of participants reported increased understanding and competency, with 80% feeling part of a team](psc-summer-camp-understanding-gains.md) — related
 - [After the Capstone event, most student participants believed they were part of a community of scientists (93%) and advancing science (97%)](psc-capstone-community-of-scientists-beliefs.md) — related
+- [Microscopy competitions received few entries (12 across four competitions) while the online celebration event was well attended by approximately a quarter of the cohort](microscopy-competition-low-entries-celebration-attended.md) — related

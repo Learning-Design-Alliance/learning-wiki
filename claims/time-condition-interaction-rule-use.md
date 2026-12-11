@@ -53,3 +53,4 @@ Multivariate repeated-measures MANOVA (condition x gender x age group x time) on
 - [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related
 - [No significant multivariate time or group×time interaction effects on student outcomes over the intervention](no-significant-student-multivariate-time-effects.md) — reports the opposite
 - [The intervention produces a significant multivariate group x time interaction effect on classroom engagement overall](srl-intervention-multivariate-engagement-interaction.md) — related
+- [A short mediation phase within dynamic assessment produced a significant Treatment X Time interaction on the STI-R self-regulation, planning and efficiency measures](sti-r-treatment-time-interaction.md) — related

@@ -96,3 +96,4 @@ Paired sample t-tests on pre/post CPS scores for both groups (n = 30 each). The 
 - [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
 - Pupils taught with the learning technologies reached a higher complex assessment of educational skills than control pupils (63.4% vs 50.4% of maximum) — related
 - [Groups using MIRACLE produce significantly higher-quality collaborative artifacts than groups using a general GPT assistant](miracle-higher-quality-collaborative-artifacts.md) — related
+- [Generative AI story-creation platforms raised undergraduate narrative intelligence overall compared with conventional platforms](genai-platforms-narrative-intelligence-overall-gain.md) — related

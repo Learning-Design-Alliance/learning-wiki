@@ -59,3 +59,6 @@ Omnibus MANCOVA on the nine study variables in the randomized trial "did not rev
 - [An SEM-based physical education program (MooN) improves intrapersonal competence in preadolescents more than a TM-DI active control (d = 0.44)](sem-moon-intrapersonal-competence-gain.md) — related
 - [Post-test self-demand perfectionist efforts differed significantly between SEM-based MooN and TM-DI groups (d = 0.39), though the authors state Hypothesis 3 was not confirmed](sem-moon-self-demand-perfectionist-efforts-difference.md) — related
 - [Math performance improved from pretest to posttest in all conditions, with no condition differences in progression](math-gains-all-conditions-no-condition-differences.md) — related
+- [The sport education model produced higher adjusted interpersonal interaction scores than direct instruction in university badminton students](cl-sport-education-interpersonal-interaction-gain.md) — related
+- [The sport education model produced higher adjusted life satisfaction scores than direct instruction in university badminton students](cl-sport-education-life-satisfaction-gain.md) — related
+- [The sport education model produced higher adjusted overall healthy lifestyle scores than direct instruction in university badminton students](cl-sport-education-overall-healthy-lifestyle-ancova.md) — related

@@ -69,3 +69,4 @@ Proprioception subscale of the sensory integration scale in the same RCT: signif
 ## Related Claims
 - [Martial arts sensory teaching (MAST) improves preschool children's manual dexterity more than traditional teaching and free activity](mast-improves-manual-dexterity.md) — related
 - [MAST improves total motor skills scores relative to free activity, with no significant difference between MAST and MATT](mast-improves-total-motor-skills.md) — related
+- [VRG training outperformed standard occupational therapy on motor proficiency and sensory-integrative functions in children with Down syndrome](vrg-down-syndrome-motor-outperformed-ot.md) — related

@@ -76,3 +76,4 @@ The brief asserts that community trauma, including "grief and collective hardshi
 - [The COVID-19 pandemic was accompanied by increased depression and anxiety and diminished mental wellness among students and faculty](pandemic-increased-depression-anxiety-diminished-wellness.md) — related
 - [Transversal competencies—establishing a safe learning environment, accessibility, and empathy for students' situations—were emphasized as crucial during the pandemic](transversal-competencies-crucial-during-got.md) — related
 - [Teachers experienced both stress (attributed to the pandemic) and pride (attributed to active involvement) during the co-design process](pal-codesign-teacher-emotions-pride-stress.md) — related
+- [COVID-related stress exposure was associated with more school burnout symptoms during the pandemic, controlling for pre-pandemic burnout](covid-stress-exposure-school-burnout.md) — related

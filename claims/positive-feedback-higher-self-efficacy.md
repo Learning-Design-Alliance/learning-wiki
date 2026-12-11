@@ -52,3 +52,4 @@ Between-group comparison in the same quasi-experimental posttest study, using an
 - [In one uncontrolled pre-post study, student motivation rose from pre-test to post-test after self-assessment implementation, while cognitive strategies, resource management and total MSLQ scores did not change significantly](self-assessment-increases-motivation-not-total-mslq.md) — related
 - [Motivation item scores differ significantly across academic performance groups in e-learning medical technology students](mslq-item-differences-across-performance-groups.md) — related
 - [Positive feedback elicits stronger positive emotional responses than negative feedback.](positive-feedback-stronger-positive-emotions.md) — related
+- [Postgraduate students using the Bashayer chatbot reported higher task value and self-efficacy for learning and performance than control-group peers in traditional instruction](bashayer-higher-task-value-self-efficacy.md) — related

@@ -25,7 +25,8 @@ A measurement element combining steady-state visual evoked potentials with Relia
 - [First SSVEP demonstration of the word frequency effect: high-frequency words versus pseudowords elicited larger 4 Hz responses than medium-frequency words versus pseudowords](../claims/ssvep-word-frequency-effect-4hz.md) [+M]
 
 ## Related Research Methods
--
+
+- [Fast periodic visual stimulation (FPVS)–MEG oddball paradigm](fast-periodic-visual-stimulation-fpvsmeg-oddball-paradigm.md)
 
 ## Key Sources
 - Fang Wang, Elizabeth Y. Toomarian, Radhika S. Gosavi, Blair Kaneshiro, Anthony M. Norcia & Bruce D. McCandliss. (2025). Steady-state EEG captures how elementary classroom instruction drives plasticity for novel visual words. npj Science of Learning. https://doi.org/10.1038/s41539-025-00371-w

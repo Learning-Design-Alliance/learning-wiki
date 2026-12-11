@@ -57,3 +57,4 @@ Satisfaction questionnaire administered to all 48 students before scores were re
 - [A higher proportion of SPOC+PBL students scored 91–100 points on the neurology unit test than LBL students](spoc-pbl-more-top-band-unit-test-scores.md) — related
 - [No between-group difference in satisfaction with teachers or in demand for more SPOC&TBL training](no-satisfaction-difference-teachers-training-demand.md) — related
 - [Satisfaction differed significantly between SPOC&TBL and conventionally taught students on five of seven survey dimensions](spoc-tbl-higher-satisfaction-five-dimensions.md) — related
+- [BOPPPS-CBL students reported significantly higher self-learning enthusiasm, understanding, interaction, satisfaction, self-confidence and interest than LBL students](boppps-cbl-higher-student-attitudes.md) — related

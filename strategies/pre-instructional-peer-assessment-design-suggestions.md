@@ -46,6 +46,7 @@ Based on the findings, the author proposes a set of suggestions for designing an
 
 - [Support students at the peer-evaluation stage with training and tutoring so all can participate and benefit](training-support-peer-evaluation-stage.md)
 - [Provide pre-instructional activities and appropriately timed task design before DGE implementation](pre-instructional-preparation-before-dge-strategy.md)
+- [Evaluate students' technology knowledge and provide training before implementing blog-based instruction](assess-tech-knowledge-train-before-blog-instruction.md)
 
 ## Examples
 -

@@ -55,3 +55,4 @@ Analysis of the first interaction session, in which the simulated student asked 
 - [Bing Chat reached an incorrect conclusion in the ball-speed problem by assuming the time to reach half the maximum height is half the time to reach maximum height.](bing-chat-incorrect-half-height-assumption.md) — related
 - [ChatGPT-4 outperformed Bing Chat in response quality, context understanding, subject comprehension, and overall performance in Physics problem dialogues.](chatgpt4-outperformed-bing-chat-physics-responses.md) — related
 - [Effectiveness of different AI models varies across studies, with performance disparities among chatbots addressing subject-related problems](ai-model-performance-variability-science.md) — a broader claim this one bears on
+- [ChatGPT 3.5 generated contradictory and non-reproducible answers to identical questions during learning conversations](chatgpt-35-inconsistent-contradictory-answers.md) — related

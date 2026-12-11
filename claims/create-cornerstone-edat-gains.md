@@ -52,3 +52,4 @@ Pre/post EDAT scored with a 10-point rubric in both Fall and Spring Biology 1005
 - [Completing UED significantly improves students' experimental design skills on an independent MV-EDAT transfer task](ued-improves-mv-edat-transfer.md) — related
 - [E-EDAT experimental design improvements were significantly greater for CURE students in Fall 2017 and the combined semesters but not in Spring 2018](cure-eedat-experimental-design-gains.md) — related
 - [Students in externally collaborative CUREs (ec-CUREs) show greater gains in experimental design ability than students in single-institution CUREs or no-CURE courses](ec-cure-edat-experimental-design-gains.md) — related
+- [Full-semester CURE students score higher on experimental design than control students, while module CURE students do not differ significantly from either group](ccure-edat-experimental-design-advantage.md) — related

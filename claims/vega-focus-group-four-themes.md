@@ -63,3 +63,5 @@ Inductive content analysis of four online focus group interviews, each about 60 
 - [Focus group analysis of simulation participants yields four themes — learning (32.6%), self-efficacy (29%), simulation method (21.3%), and development (16.5%)](focus-group-four-themes-als-simulation.md) — related
 - [Grounded theory analysis identifies a core phenomenon 'learning from the VP' with four categories: VP Construction, External Preconditions, Student–VP Interaction and Consequences](vp-learning-core-phenomenon-four-categories.md) — related
 - [Focus group participants valued decision making as integral to science and none took a positivist position](focus-groups-decision-making-integral.md) — related
+- [Focus groups identified drug administration, patient identification, infection transmission and fall prevention as necessary knowledge and skills prior to clinical preceptorship](focus-group-patient-safety-preceptorship-needs.md) — related
+- [Students rated the final VP application purpose-appropriate and user-friendly but expected a higher level of AI-supported application](vp-validation-user-friendly-purpose-appropriate.md) — related

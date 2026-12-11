@@ -57,3 +57,4 @@ Homogeneity check on CELT scores before the intervention; the Levene statistic w
 - [The three groups were homogeneous in general proficiency and collocation knowledge before treatment](groups-homogeneous-at-pretest.md) — related
 - [Paper-based and weblog-based electronic portfolios produce no significant difference in writing achievement among limited English proficiency students](paper-vs-weblog-portfolio-writing-achievement-no-difference.md) — related
 - [Experimental and control intact classes were comparable in English level before treatment, with no significant OPT difference](opt-comparability-no-significant-difference.md) — related
+- [Blog and control groups showed no significant difference in general English proficiency on the DIALANG test before the intervention](dialang-homogeneity-blog-control-chinese-efl.md) — related

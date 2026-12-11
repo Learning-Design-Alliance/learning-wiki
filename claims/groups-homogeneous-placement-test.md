@@ -81,3 +81,4 @@ Homogeneity check using the Oxford/Cambridge placement test before instruction; 
 - [Experimental and control intact classes were comparable in English level before treatment, with no significant OPT difference](opt-comparability-no-significant-difference.md) — related
 - [No statistically significant among-group differences emerged on the general KET Listening and GRs Vocabulary tests after pretest adjustment](no-among-group-difference-general-tests-ket-grs-vocab.md) — related
 - [Before treatment, the three groups did not differ significantly in receptive knowledge of the 361 target academic words](pretest-equivalence-three-vocabulary-groups.md) — related
+- [Blog and control groups showed no significant difference in general English proficiency on the DIALANG test before the intervention](dialang-homogeneity-blog-control-chinese-efl.md) — possibly the same claim (merge candidate)

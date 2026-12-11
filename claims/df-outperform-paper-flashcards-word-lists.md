@@ -74,3 +74,5 @@ Tukey pairwise comparisons in the same experiment showed the paper flashcard gro
 - [Digital flashcard instruction improved Thai primary school students' productive word form (spelling) more than traditional teaching](digital-flashcards-improve-productive-word-form-thai-primary.md) — related
 - [Digital flashcard instruction improved Thai primary school students' productive word meaning more than traditional teaching](digital-flashcards-improve-productive-word-meaning-thai-primary.md) — related
 - [Digital flashcard instruction improved Thai primary school students' receptive word form (spelling) more than traditional teaching](digital-flashcards-improve-receptive-word-form-thai-primary.md) — related
+- [University students learning academic vocabulary with Quizlet digital flashcards outperformed wordlist learners on the academic vocabulary post-test](quizlet-flashcards-outperform-wordlists-academic-vocabulary-posttest.md) — related
+- [Both flashcard and wordlist groups significantly improved academic vocabulary knowledge from pre-test to post-test](both-groups-academic-vocabulary-gains-semester.md) — related

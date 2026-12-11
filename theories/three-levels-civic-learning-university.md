@@ -56,6 +56,7 @@ The article proposes that universities can foster civic competence through three
 - [Methodological orientations and strategies for professors to promote integrated learning of civic competence](../strategies/il-methodological-orientations-strategies.md)
 - [Promote civic competence at the formal level through a character education approach grounded in virtue development](../principles/character-education.md)
 - [Teachers foster citizenship through everyday practices: modeling, feedback, and social referencing](../strategies/teacher-everyday-practices-foster-citizenship.md)
+- [Service-Learning as a methodology combining academic learning with training for active citizenship](../designs/service-learning-active-citizenship-methodology.md)
 
 ## Key Sources
 - Naval, C.; Villacís, J.L.; Ibarrola-García, S. (2022). The Transversality of Civic Learning as the Basis for Development in the University. Educ. Sci. 2022, 12, 240. https://doi.org/10.3390/educsci12040240

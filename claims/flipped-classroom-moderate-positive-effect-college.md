@@ -71,3 +71,4 @@ Meta-analysis of 20 experimental/quasi-experimental studies (28 datasets) of fli
 - [Flipped classroom approaches are associated with improved learning outcomes and critical thinking in health professions and higher education students](flipped-classroom-improves-critical-thinking-health-professions.md) — a broader claim this one bears on
 - [Flipped classroom benefits both undergraduate and 3-year junior-college pharmacy students](fc-benefits-undergraduate-and-junior-college-students.md) — a narrower finding that bears on this claim
 - [Flipped classroom instruction improves undergraduate course success more than traditional instruction](flipped-classroom-improves-course-success.md) — a narrower finding that bears on this claim
+- [Academic self-efficacy positively predicts learning engagement in a blended flipped research-methods course](academic-self-efficacy-positively-predicts-learning-engagement-blended-flipped.md) — related

@@ -51,3 +51,4 @@ Within-group pre-post comparison of the 42-student experimental group over the t
 - [Supplementary exercises targeting outlining, coherence, and unity developed experimental-group students' writing skills to some extent in a controlled pre/post-test experiment](supplementary-exercises-improve-organized-efl-writing.md) — related
 - The experimental group's text production improved significantly from pre-test to post-test — related
 - [Writing performance improved significantly from pre-test to post-test across the writing-instruction groups](pretest-posttest-writing-gain-significant.md) — related
+- [Short story writing scores differed significantly from pre-test to post-test in both the control and experimental groups (paired samples t-test p = 0.003 and p = 0.011)](significant-prepost-difference-both-groups-short-story.md) — a broader claim this one bears on

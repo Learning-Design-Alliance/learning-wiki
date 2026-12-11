@@ -75,3 +75,5 @@ Two of the seven self-evaluation items showed no significant difference between 
 - [Online PBL is as effective as traditional face-to-face PBL, with no significant difference in knowledge outcomes or assignment grades](online-pbl-equivalent-to-face-to-face-pbl.md) — related
 - [CORE clinical reasoning scores do not differ by platform; CORE correlates with GPA but not with PBL scores](core-scores-platform-equivalent-gpa-correlation.md) — related
 - [Students in the FC physiology course report positive perceptions of its effect on learning, motivation and thinking skills](fc-student-positive-perceptions.md) — reports the opposite
+- [E-learning was largely equivalent to face-to-face teaching in OT education, though one workshop study favored face-to-face for satisfaction](e-learning-ot-equivalent-f2f-outcomes.md) — reports the opposite
+- [Reviewed studies measuring grades or scores concluded online CBL is either equivalent to or superior to traditional face-to-face delivery](cl-001-online-cbl-outcomes-equivalent-or-superior.md) — related

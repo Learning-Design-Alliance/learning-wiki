@@ -77,3 +77,4 @@ Qualitative t-SNE visualization of student-level vectors from a modified model w
 - [In an online introductory statistics course, the model automatically identified four distinct learner profiles without a prespecified cluster count](four-learner-profiles-coursekata-statistics.md) — related
 - [In simulation, the MFM prior recovered the true number of latent learner clusters without pre-specification in 90% of replications](mfm-prior-cluster-enumeration-recovery.md) — related
 - [Multimodal data and learning indicators relate one-to-one, many-to-one, and one-to-many](mmla-data-indicator-relationship-types.md) — related
+- [K-means clustering of platform-recorded learning behavior data classified students into comprehensive, interactive, and passive types with distinct behavior profiles](kmeans-three-learning-behavior-types.md) — related

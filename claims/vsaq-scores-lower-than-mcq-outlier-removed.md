@@ -49,3 +49,4 @@ Pre-specified sensitivity analysis of the score meta-analysis removing the Dhok 
 - [VSAQ assessments demonstrate strong discriminatory power between high- and low-performing students](vsaq-strong-discrimination-pooled-fishers-z-1-45.md) — related
 - [Clinical analysis skills effect size is unstable and sensitive to two studies, dropping to d = 0.50 after their exclusion](clinical-analysis-skills-effect-unstable-sensitive-to-two-studies.md) — related
 - [Final test question format has a significant main effect: students score lower on VSAQ-formatted final test questions than MCQ-formatted ones](final-test-format-main-effect-vsaq-lower.md) — a narrower finding that bears on this claim
+- [Students scored lower on VSAQs than on parallel MCQs in both courses](vsaq-lower-scores-than-mcq.md) — a narrower finding that bears on this claim

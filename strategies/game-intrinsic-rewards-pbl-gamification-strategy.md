@@ -44,6 +44,7 @@ The authors' practical implications: gamified implementations from an MDA (Mecha
 ## Related Strategies
 
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
+- [Five-phase design process for gamified AIER instruction](five-phase-gamified-aier-design-process.md)
 
 ## Examples
 -

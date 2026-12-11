@@ -57,3 +57,6 @@ Multivariate repeated-measures analysis of the three basic psychological needs i
 - [Satisfaction of basic psychological needs is positively associated with autonomous motivation, with competence the strongest predictor](basic-needs-satisfaction-autonomous-motivation.md) — related
 - [Cooperative games increase students' feeling of social relatedness in physical education class](cooperative-games-increase-social-relatedness.md) — related
 - [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](p4c-no-effect-competence-relatedness-need-satisfaction.md) — related
+- [No intervention effect on perceived autonomy or relatedness; both groups increased perceived autonomy over time](no-intervention-effect-autonomy-relatedness.md) — possibly the same claim (merge candidate)
+- [Teacher-implemented SRL intervention produced a significant multivariate group × time interaction on classroom engagement](srl-intervention-multivariate-engagement-interaction.md) — related
+- [Teacher-implemented SRL intervention increased fourth-graders' perceived competence relative to the comparison group](srl-intervention-increased-perceived-competence.md) — related

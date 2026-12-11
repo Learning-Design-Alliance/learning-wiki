@@ -13,7 +13,7 @@ generated:
 # Case Studies
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (2 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (2 qualitative, 1 causal), `q1`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 Case studies are the element in which learners analyze a concrete scenario, incident, or example in order to reason about concepts, decisions, or consequences. They are useful when learning benefits from applying ideas to situated complexity.
@@ -38,6 +38,7 @@ Case studies are the element in which learners analyze a concrete scenario, inci
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 - [In a qualitative pilot with 10 speech-language pathology graduate students, most felt the Simucase assessment cases lacked authenticity because they included too few behavioral modifications](../claims/simucase-lacks-behavioral-authenticity.md) [~W]
+- [PBL combined with CBL yielded higher ICD encoding examination scores than traditional lecture-based teaching](../claims/pbl-cbl-higher-icd-encoding-exam-scores.md) [+W] — attached 2026-12-11 from Wanjun Yang et al. (2023), which proposed "Standardized ICD-10 teaching case base with act-divided clinical cases".
 
 ## Related Elements
 - [Case Study](case-study.md)

@@ -50,3 +50,4 @@ Same regression analysis. The study reports that "we find that the coefficient o
 - [Over a full term, aggregated lecture time decreases linearly while independent study time follows a negative quadratic trajectory, rising until the end of the lecture period and then declining](lecture-time-linear-decrease-independent-study-quadratic-trend.md) — related
 - [The relation of autonomous motivation to grades is curvilinear, with grades accelerating at higher autonomous motivation](curvilinear-autonomous-motivation-grades.md) — related
 - [Time spent on adaptive assignments is negatively associated with test performance](adaptive-time-spent-negative-performance.md) — related
+- [A mega-analysis found no nonlinear relationship between in-person and online exam scores beyond a robust linear association](no-curvilinear-online-exam-cheating-pattern.md) — related

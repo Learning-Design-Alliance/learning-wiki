@@ -51,3 +51,5 @@ Course-evaluation item comparison between flipped (N=43) and traditional (N=32) 
 - [Students in flipped college algebra rated 'Overall, the instructor effectively facilitated my learning' significantly lower despite higher exam achievement (p = .04)](flipped-lower-facilitation-rating-despite-higher-achievement.md) — related
 - Students in flipped courses report modestly but consistently higher satisfaction than traditional-course students, with significantly higher perceived instructor availability. — reports the opposite
 - [2013 NextGenU/flipped classroom students rated their overall course experience more highly (4.7/5) than students in prior lecture-based years (3.7–4.3)](flipped-course-ratings-higher-than-lecture-years.md) — reports the opposite
+- [Students in the flipped section reported higher satisfaction and perceived learning despite equivalent exam grades](flipped-section-higher-perceived-learning-satisfaction.md) — reports the opposite
+- [Perceived learning and course ratings were similar between cohorts despite a large exam-score gap](cohort-perceptions-similar-despite-score-gap.md) — reports the opposite

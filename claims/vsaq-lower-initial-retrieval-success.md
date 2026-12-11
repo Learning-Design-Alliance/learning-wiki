@@ -51,3 +51,4 @@ Descriptive analysis of practice and final test answers in the within-subjects s
 - [Short-answer (production) and multiple-choice (recognition) retrieval practice produce no statistically significant difference in undergraduates' reading comprehension on a final MCQ test](production-vs-recognition-retrieval-practice-no-significant-difference-reading-comprehension.md) — related
 - [Over-reliance on trigger words drove erroneous pattern recognition on the thumb pain question, answered incorrectly by 39.5% of students](error-over-reliance-trigger-words.md) — a narrower finding that bears on this claim
 - [In Experiment 4, piloted question selection and shorter texts narrowed but did not eliminate the initial retrieval success gap between multiple-choice and short-answer formats](exp4-pilot-equated-initial-success.md) — related
+- [Positive cueing occurred more often per student in groups that answered VSAQs before MCQs](positive-cueing-vsaqfirst-groups.md) — related

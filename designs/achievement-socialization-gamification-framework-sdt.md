@@ -42,7 +42,8 @@ The article's gamification is an external system delivering achievement- and soc
 - [Ict Gamified Course Faster Material Opening](../claims/ict-gamified-course-faster-material-opening.md) [+M]
 
 ## Related Designs
-- 
+
+- [The GAFCC model: a theory-driven gamification design model with goals, access, feedback, challenge, and collaboration](gafcc-gamification-design-model-lab-safety.md)
 
 ## Examples
 -

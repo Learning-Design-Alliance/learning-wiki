@@ -44,7 +44,8 @@ A curricular model in which multiple upper-division CURE laboratory courses in d
 - Neuro Rnai Screen Phenotype Correlations [+M]
 
 ## Related Designs
-- 
+
+- [Malate dehydrogenase CUREs Community (MCC) model of modular and full-semester protein-focused CUREs](mcc-mdh-cure-community-model.md)
 
 ## Examples
 -

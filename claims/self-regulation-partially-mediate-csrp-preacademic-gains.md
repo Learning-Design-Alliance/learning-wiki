@@ -75,3 +75,4 @@ Same post hoc mediation analysis of the CSRP trial: the effortful control pathwa
 - [Curriculum add-ons PATHS and CSRP improve children's EFs and related outcomes in regular classrooms, with CSRP's academic gains mediated largely via EF improvement](paths-csrp-addon-ef-improvement.md) — related
 - [Cross-lagged analyses support the direction of effects from EF to pre-math rather than the reverse](ef-premath-direction-crosslagged.md) — related
 - [With both child and classroom covariates, Brain Games showed positive impacts on global EFs, prosocial behavior, and attention control and impulsivity](bg-model4-positive-impacts.md) — related
+- [Mediation shifted children across the four clinical subgroups, with control-group impulsive children most likely to remain impulsive](sti-r-clinical-subgroup-shifts.md) — related

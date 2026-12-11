@@ -69,3 +69,4 @@ SEM path analysis in the same 533-student sample showed cognitive offloading ten
 - [Open collaboration involved more prompts, greater text incorporation, less self-generated text, and deeper idea and reasoning offloading than bounded support](open-collaboration-process-intensity-profile.md) — related
 - [All metacognitive strategy factors and critical thinking subfactors were significantly and positively correlated with each other and with academic writing](metacognition-critical-thinking-writing-correlations.md) — related
 - [Cognitive load is negatively associated with critical thinking and with self-regulated learning](cognitive-load-negatively-associated-critical-thinking.md) — related
+- [SEM showed significant positive interrelationships among the five cognitive skills, including a positive effect of creativity on problem-solving](sem-paths-among-cognitive-skills-pbl.md) — related

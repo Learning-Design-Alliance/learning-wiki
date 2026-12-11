@@ -59,3 +59,4 @@ Preregistered online survey experiment (study 1) with 1,094 US adolescents in gr
 - [A single student's interview dialogue can contain both fixed-mindset-aligned and growth-mindset-aligned descriptions of physics challenge, so student talk does not neatly fit one mindset category](mixed-mindset-dialogue-within-interviews.md) — related
 - [Developing comfort with failure emerged inductively and extends Campbell et al.'s growth mindset practice framework](comfort-with-failure-extends-campbell-framework.md) — related
 - [Self-reflection worsens performance and perceived self-competence for fixed-mindset learners in an experimental task (Study 2)](self-reflection-harms-fixed-mindset-performance.md) — related
+- [Students given a fixed mindset message plus effort encouragement performed as well as students given only effort encouragement](fixed-mindset-message-effort-encouragement-performed-as-well.md) — related

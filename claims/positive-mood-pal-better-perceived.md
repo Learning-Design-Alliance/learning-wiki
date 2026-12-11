@@ -52,3 +52,4 @@ The review reports, citing Kim (2004), a controlled experiment with 142 male and
 - [Learners perceived male PALs more positively and recalled more with them than with female PALs, reflecting gender stereotypes](male-pal-favored-over-female-pal.md)
 - [Agent benefits vary by learner characteristics: females and marginalized learners favor agent-based environments more](agent-benefits-learner-characteristics.md) — related
 - [Learners feel a stronger social connection with positive instructors than with negative instructors.](positive-instructors-social-connection-video.md) — related
+- [Male avatar instructors are rated significantly more expressive, enthusiastic, and entertaining than female avatar instructors, and more engaging on the engagement subscale total](male-avatars-rated-more-expressive-enthusiastic-engaging.md) — related

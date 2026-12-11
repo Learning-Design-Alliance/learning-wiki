@@ -43,6 +43,7 @@ The prototype's Virtual Teacher avatar was manually authored rather than sourced
 ## Related Designs
 
 - [CrewScaler: an end-to-end five-stage AI-accelerated upskilling pipeline](crewscaler-five-stage-ai-upskilling-pipeline.md)
+- [Photorealistic 3D avatar lecture videos for controlled gender-bias experiments](3d-avatar-lecture-videos-gender-bias-experiment.md)
 
 ## Examples
 -

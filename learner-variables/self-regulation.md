@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 295 claims (208 show a difference, 52 mixed, 35 no difference) · 217 studies (81 causal, 51 associational, 41 review, 18 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 41 of 217 report an effect size · 285 claims rest on one study
+> **Evidence** · 297 claims (209 show a difference, 53 mixed, 35 no difference) · 219 studies (83 causal, 51 associational, 41 review, 18 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 43 of 219 report an effect size · 287 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -354,6 +354,8 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [A three-month Anji Play-based Circling Curriculum for Metacognition Training (CCMT) produced higher post-test metacognition totals than routine teaching in 5-6 year old children](../claims/ccmt-posttest-metacognition-advantage.md) [+M] — measured as an outcome of the instruction studied
 - [Five of six SRL subdomain scores were significantly higher at posttest than pretest in the measured sample, while goal-setting scores did not change significantly](../claims/srl-subdomains-improved-except-goal-setting.md) [~M] — measured as an outcome of the instruction studied
 - [The program improved planning but not verbal fluency, partially confirming the executive-function hypothesis](../claims/active-values-improved-planning-not-fluency.md) [+M] — measured as an outcome of the instruction studied
+- [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction, and adherence to their time schedule](../claims/daily-feedback-improves-process-srl.md) [+M] — measured as an outcome of the instruction studied
+- [Self-regulation moderated math gains — only low-self-regulation children improved after mediation — and insertion count significantly predicted math scores while measurements did not](../claims/nins-predicts-math-low-sr-gains.md) [~W] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

@@ -73,3 +73,5 @@ Comparative analysis over one academic year: 36 fifth-year students per group, a
 - [Students in the experimental classes scored significantly higher on the final history content exam than the control class](embedding-evaluation-skills-higher-history-exam.md) — related
 - [Fifth-year medical students taught with the SPOC&TBL blended model scored significantly higher on comprehensive analysis questions than conventionally taught peers](spoc-tbl-higher-comprehensive-analysis-scores.md) — related
 - [Sandwich teaching did not significantly improve final exam scores compared with traditional lecture teaching](sandwich-teaching-no-significant-exam-gain.md) — related
+- [One semester of human-computer interaction English teaching improved overall class performance, with significant gains among low-scoring students but no significant improvement for high-scoring students](hci-english-teaching-improved-overall-performance.md) — related
+- [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](fc-higher-final-exam-score-physiology.md) — related

@@ -48,3 +48,4 @@ The article's conclusion states "the 4C learning model influenced the students' 
 - [The 4C model's influence on cognitive-domain outcomes was not statistically significant](4c-cognitive-domain-not-significant.md) — reports the opposite
 - [The 4C learning model produces higher critical thinking skill scores than lecture-and-presentation teaching in a philosophy of science course](4c-model-higher-critical-thinking-philosophy-of-science.md) — related
 - [Students' academic capability did not influence learning outcomes, and did not interact with the 4C model](academic-capability-no-effect-no-interaction.md) — related
+- [The authors conclude that students' critical thinking skills do not affect student learning outcomes](academic-ability-no-effect-learning-outcomes.md) — related

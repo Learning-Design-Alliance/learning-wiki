@@ -51,3 +51,7 @@ Mann-Whitney U test of post-implementation attitudes in a 12-week quasi-experime
 - [No significant difference between the models in perceived option or pressure/tension dimensions](sem-no-difference-perceived-option-pressure-tension.md) — related
 - [In a randomised experiment, AI access raised students' enjoyment of learning (p = 0.063) with no statistically detectable effect on self-assessed knowledge or felt effectiveness](genai-raises-learning-enjoyment.md) — related
 - [Perceived choice and enjoying catching Mangomon were the lowest-rated motivation items, which the authors read as its RPG mechanics not yet fully serving learner autonomy](rpg-mechanics-not-yet-serve-autonomy.md) — related
+- [The sport education model produced higher adjusted health promotion scores than direct instruction in university badminton students](cl-sport-education-health-promotion-gain.md) — related
+- [The sport education model produced higher adjusted interpersonal interaction scores than direct instruction in university badminton students](cl-sport-education-interpersonal-interaction-gain.md) — related
+- [The sport education model produced higher adjusted life satisfaction scores than direct instruction in university badminton students](cl-sport-education-life-satisfaction-gain.md) — related
+- [The sport education model produced higher adjusted overall healthy lifestyle scores than direct instruction in university badminton students](cl-sport-education-overall-healthy-lifestyle-ancova.md) — related

@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 86 claims (58 for, 23 mixed, 5 against) · 84 studies (39 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 28 of 84 report an effect size · 72 claims rest on one study
+> **Evidence** · 87 claims (59 for, 23 mixed, 5 against) · 85 studies (40 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 29 of 85 report an effect size · 73 claims rest on one study
 
 ## Description and scope
 
@@ -154,6 +154,7 @@ Claims this page cited before the 2026-10-05 rewrite, or that bear on it, which 
 - [A Social-Emotional Skills Training Program delivered in physical education classes significantly improved the social-emotional skills of youth school students (significant Group × Time interaction, η2 p = 0.33)](../claims/sel-training-pe-youth-schools-significant-interaction.md) [+W] — attached 2026-12-06 from Malinauskas R et al. (2021), which proposed "Five-stage in-class training sequence: description, demonstration, practice, feedback, reinforcement"; tests this page's relationship.
 - [The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving](../claims/ac1-trained-skills-improvement.md) [+M] — attached 2026-12-10 from Justicia-Arráez et al. (2021), which proposed "Deliver social-emotional learning universally in preschool as prevention of behavioral problems"; tests this page's relationship.
 - [AC1 reduced externalizing problems in the experimental group, with a small between-group effect (d = 0.24)](../claims/ac1-externalizing-problems-reduction.md) [+W] — attached 2026-12-10 from Justicia-Arráez et al. (2021), which proposed "Deliver social-emotional learning universally in preschool as prevention of behavioral problems"; tests this page's relationship.
+- [The Calmamente SEL program improved family-reported assertiveness in the overall elementary sample](../claims/calmamente-family-reported-assertiveness-gain.md) [+W] — attached 2026-12-11 from Coelho V et al. (2023), which proposed "Embed SEL into the curriculum and daily classroom practices when strengthening SEL in elementary school settings"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 
@@ -240,6 +241,7 @@ This pattern is scoped to sustained, explicit teaching and reinforcement of name
 - [Tailor SEL programming to developmental level, from preschool skill practice through adolescent status-and-respect opportunities](../strategies/developmentally-tailored-sel-programs.md)
 - [Embed whole-class computerized SEL activities as a universal, cost-effective supplement to PSHE provision](../strategies/whole-class-computerized-sel-universal-provision.md)
 - [Whole-school generalization of socio-emotional learning through the full teaching team, teacher training, and family involvement](../strategies/whole-school-generalization-socio-emotional-program.md)
+- [Calmamente (Calmly – Learning to Learn Yourself)](../products/calmamente-calmly-learning-to-learn-yourself.md)
 
 ## Key Sources
 - Durlak, J. A., Weissberg, R. P., Dymnicki, A. B., Taylor, R. D., & Schellinger, K. B. (2011). The impact of enhancing students' social and emotional learning: A meta-analysis of school-based universal interventions. *Child Development, 82*(1), 405–432. [doi:10.1111/j.1467-8624.2010.01564.x](https://doi.org/10.1111/j.1467-8624.2010.01564.x)

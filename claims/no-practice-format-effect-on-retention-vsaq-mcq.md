@@ -52,3 +52,5 @@ Randomized within-subjects experiment in the 2024 SELF course at Leiden Universi
 - [Initial pooled analysis shows no statistically significant difference between VSAQ and MCQ scores but with extreme heterogeneity](vsaq-mcq-initial-pooled-no-difference-high-heterogeneity.md) — related
 - [Most students (68.9%) found the practice tests beneficial for learning, with no perceived difference between VSAQ- and MCQ-practiced content](students-rate-practice-tests-beneficial.md) — related
 - [No significant main effect of learning format or format-by-competitiveness interaction on test performance](no-format-or-interaction-effect-on-test-performance.md) — related
+- [Positive cueing occurred more often per student in groups that answered VSAQs before MCQs](positive-cueing-vsaqfirst-groups.md) — related
+- [Students scored lower on VSAQs than on parallel MCQs in both courses](vsaq-lower-scores-than-mcq.md) — related

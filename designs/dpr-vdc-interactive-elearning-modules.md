@@ -44,6 +44,7 @@ The article developed two e-learning modules using the ADDIE model, built in Art
 ## Related Designs
 
 - [CLINIC E-LEARNING: a Moodle-based learning management system for a 9-hour clinical research module](clinic-elearning-moodle-clinical-research-module.md)
+- [Interactive COPD e-learning module with virtual patient, quizzes, and interactive interfaces (iSpring Suite on Moodle)](interactive-copd-elearning-module-ispring-lmmu.md)
 
 ## Examples
 -

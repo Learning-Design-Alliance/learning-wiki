@@ -81,3 +81,4 @@ Within-group paired-samples analyses reported descriptively in the same study. T
 - [ESP university students taught with the 6+1 trait writing model had a higher critical thinking post-test mean than control-group peers, with no between-group test reported](six-plus-one-trait-model-critical-thinking-posttest-advantage.md) — related
 - Experimental-class students rated their own knowledge and discussion abilities significantly higher on a 12-question self-assessment — related
 - [Traditionally taught elementary EFL learners significantly outperform web-based learners in structural knowledge](traditional-instruction-outperforms-web-based-structure.md) — related
+- [Baccalaureate students taught with a historical-thinking unit plan reported higher post-test perceptions of effectiveness and transfer of learning than control-group students taught traditionally](historical-thinking-unit-posttest-perception-advantage.md) — related

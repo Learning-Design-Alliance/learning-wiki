@@ -68,3 +68,4 @@ Author argument on resilience, citing protective factors such as problem solving
 - [Intrinsic motivation, resilience, emotional intelligence, and perceived social support show mostly positive associations with academic performance in medical students](protective-psychosocial-factors-positive-association-medical-students.md) — related
 - [Response competency is a multidimensional construct combining technical skills with psychological resilience, collaboration, leadership, communication, and professional identity](response-competency-multidimensional-construct.md) — related
 - [Strategic competence compensates for limitations in linguistic, operational, and social competence](strategic-competence-compensatory-strategies-aac.md) — related
+- [Mathematical resilience influences students' mathematical problem-solving ability, with the article reporting the magnitude of the effect as 0.798 or 79.8%](mathematical-resilience-influences-problem-solving-798.md) — related

@@ -48,3 +48,4 @@ The article's own summary of the three-study project: detector-triggered self-ef
 - [GIFT supports the full affect-sensitivity research workflow from detector development data collection through embedding models and running intervention experiments](gift-testbed-affect-sensitivity-workflow.md) — a broader claim this one bears on
 - [Automated gaming-the-system detectors built with XGBoost reliably recognize gaming in both problem-solving and self-explanation steps](xgboost-gaming-detectors-decimal-point.md) — related
 - [Generalizable detectors of students' affective states in DLPs remain an unsolved problem](no-generalizable-affective-detectors.md) — related
+- [Effects of board game-based learning on problem-solving self-efficacy were mixed, rising after one game and falling after the other two](board-gbl-mixed-self-efficacy-effects.md) — related

@@ -50,3 +50,4 @@ Teacher-rated hyperactivity-inattention modeled across four waves showed slope m
 - [Tools of the Mind produced greater gains on a behavioral executive function measure than YMCA Playing to Learn, significant only for children initially high in parent-rated hyperactivity/inattention](tools-ef-gains-moderated-by-hyperactivity.md) — related
 - [Self-reported internalizing symptoms decreased over two years among children in La classe enchantée while remaining stable in control classmates](la-classe-enchantee-internalizing-decrease.md) — related
 - [Student-rated positive school experiences remained stable among La classe enchantée participants but decreased among control classmates](la-classe-enchantee-positive-experiences-stability.md) — related
+- [Mediation shifted children across the four clinical subgroups, with control-group impulsive children most likely to remain impulsive](sti-r-clinical-subgroup-shifts.md) — related

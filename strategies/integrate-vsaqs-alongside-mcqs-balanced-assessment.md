@@ -47,7 +47,8 @@ The article recommends a balanced assessment strategy: "Evidence from this revie
 - [Short-answer (production) and multiple-choice (recognition) retrieval practice produce no statistically significant difference in undergraduates' reading comprehension on a final MCQ test](../claims/production-vs-recognition-retrieval-practice-no-significant-difference-reading-comprehension.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Prepare teachers with a VSAQ writing workshop and written instructions, and give students practice with VSAQs before assessment](vsaq-teacher-workshop-student-practice-strategy.md)
 
 ## Examples
 -

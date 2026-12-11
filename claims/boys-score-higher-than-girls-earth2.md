@@ -49,3 +49,4 @@ Main experiment ANCOVA and Mann-Whitney tests for gender effects on the EARTH-2.
 - [Older children give more consistent responses about the earth, supporting the fragmentation account's quantitative-growth view](earth2-age-predicts-consistency.md) — related
 - [Children scored equally high and consistent on a recall interview as on a recognition test of earth knowledge, and the two measures correlated only moderately](earth-recognition-recall-equivalent.md) — related
 - [Older children show more scientifically correct knowledge of the earth on the EARTH-2](earth2-age-predicts-knowledge-score.md) — related
+- [Students' recognition of the human-computer interaction teaching mode improved after the experiment, and boys showed higher recognition than girls](hci-teaching-recognition-gender-difference.md) — related

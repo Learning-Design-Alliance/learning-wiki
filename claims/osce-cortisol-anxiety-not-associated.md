@@ -52,3 +52,4 @@ Salivary cortisol collected ~30 minutes before the OSCE from eligible students; 
 - [Only self-reported, not physiological, indices of math-related state anxiety correlate with both math anxiety and math performance](self-report-not-physiological-state-anxiety-predicts.md) — a broader claim this one bears on
 - [State anxiety, salivary cortisol, and pulse rate rose significantly from basal to preexamination in both study groups in within-group pre-post analyses](academic-exam-stress-increases-anxiety-cortisol-pulse.md) — related
 - [Examination periods are associated with elevated physiological stress and self-reported anxiety](exam-periods-elevated-physiological-stress-anxiety.md) — related
+- [Loose parts play reduced salivary cortisol acutely during the 24th session, with no overall pre–post or between-group differences](lpp-acute-cortisol-decrease-24th-session.md) — related

@@ -55,6 +55,7 @@ Based on the study findings, the authors recommend that the PlaSurIn game could 
 - [Use virtual simulation games as a preliminary or complementary method to face-to-face simulation and clinical practice](vsg-as-preliminary-or-complementary-simulation.md)
 - [Incorporate VR-based simulation training into spine surgery residency curricula as an adjunct to traditional methods](incorporate-vr-training-into-residency-curricula-strategy.md)
 - [Formally integrate intensive simulation-based surgical education into ophthalmology residency programmes as a complement to conventional teaching](formal-integration-sbse-ophthalmology-residency.md)
+- [Use the online CABG puzzle game as a low-cost complementary tool for pre-clinical surgical technology training](puzzle-game-complementary-cabg-training.md)
 
 ## Examples
 -

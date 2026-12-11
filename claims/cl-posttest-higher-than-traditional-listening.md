@@ -56,3 +56,4 @@ Independent-samples t-test on posttest scores of two intact classes (CG N=53, me
 - [Peer cooperative self-access listening materials adaptation improves EFL learners' listening comprehension performance more than teacher-selected materials](cooperative-materials-adaptation-improves-listening-comprehension.md) — related
 - [Cooperative learning improves course exam achievement more than lecture teaching in college Comprehensive English classes](cooperative-learning-improves-course-exam-achievement-college.md) — related
 - [Cooperative learning does not significantly improve overall English competency test scores compared with lecture teaching](cooperative-learning-no-competency-gain.md) — related
+- [One semester of human-computer interaction English teaching improved overall class performance, with significant gains among low-scoring students but no significant improvement for high-scoring students](hci-english-teaching-improved-overall-performance.md) — related

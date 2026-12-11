@@ -47,3 +47,4 @@ Pre-post analysis of perceived professional learning in the SL group (n = 49, Ta
 - [Service learning showed no significant improvement in help and collaboration, social responsibility, pedagogical value, or professional development](sl-null-results-help-collaboration-social-responsibility.md) — related
 - [Service learning had a limited influence on PETE students' subjective happiness, with significant improvement only on the item comparing happiness with peers](sl-limited-effect-subjective-happiness-pete.md) — related
 - [Service-learning does not produce statistically significant changes in PETE students' academic self-efficacy](sl-academic-self-efficacy-no-significant-change.md) — related
+- [The service-learning experience positively influenced collaboration among fellow students for 82.6% of respondents](sl-positive-collaboration-fellow-students.md) — related

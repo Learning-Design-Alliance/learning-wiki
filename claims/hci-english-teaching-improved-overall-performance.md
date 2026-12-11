@@ -1,0 +1,74 @@
+---
+type: claim
+title: One semester of human-computer interaction English teaching improved overall class performance, with significant gains among low-scoring students but no significant improvement for high-scoring students
+description: One semester of human-computer interaction English teaching improved overall class performance, with significant gains among low-scoring students but no significant improvement for high-scoring students
+id: hci-english-teaching-improved-overall-performance
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: mixed
+newest_evidence: 2022
+sources:
+  - id: yan-2022
+    resource: "https://doi.org/10.3389/fpsyg.2022.888543"
+    title: "Yan, Q. (2022). Human-Computer Interactive English Learning From the Perspective of Social Cognition in the Age of Intelligence. Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2022.888543"
+    author: Yan, Q.
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+  - id: yan-2022-2
+    resource: "https://doi.org/10.3389/fpsyg.2022.888543"
+    title: "Yan, Q. (2022). Human-Computer Interactive English Learning From the Perspective of Social Cognition in the Age of Intelligence. Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2022.888543"
+    author: Yan, Q.
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# One semester of human-computer interaction English teaching improved overall class performance, with significant gains among low-scoring students but no significant improvement for high-scoring students
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` After one semester of human-computer interaction teaching, the experimental class's overall academic performance improved. [→ Yan 2022](#yan-2022)
+`q2 i?` In the experimental class, the proportion of low-grade students decreased significantly and the excellent rate increased significantly, while the proportion of high-grade students did not increase significantly. [→ Yan 2022 (2)](#yan-2022-2)
+
+## Evidence
+
+### Yan 2022
+
+Yan, Q. (2022). Human-Computer Interactive English Learning From the Perspective of Social Cognition in the Age of Intelligence. Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2022.888543
+
+`q2 · i?` · `causal · r1`
+
+A one-semester controlled experiment in two classes of about 40 students each (average age 16), with the experimental class taught by human-computer interaction and the control class taught traditionally, tested before and after. The article reports that 'the overall academic performance of students has improved'.
+
+> "after a semester of human-computer interaction teaching, the overall academic performance of students has improved"
+
+### Yan 2022 (2)
+
+Yan, Q. (2022). Human-Computer Interactive English Learning From the Perspective of Social Cognition in the Age of Intelligence. Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2022.888543
+
+`q2 · i?` · `causal · r1`
+
+Score distributions before and after the semester (Figures 7 and 8) show the experimental class's low-grade proportion decreased and excellent rate increased significantly, while 'the proportion of students in high grades has not increased significantly'. No test statistics or effect sizes are printed for these comparisons.
+
+> "The proportion of students in low grades has decreased significantly, and the excellent rate has increased significantly, but the proportion of students in high grades has not increased significantly"
+
+## Discussion
+
+
+## Related Claims
+- [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
+- [A project-based flipped learning model raised translation competence test scores in a Business English Translation course over one 16-week semester](flipped-translation-competence-posttest-gain.md) — related
+- [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](boppps-rain-classroom-higher-nephrology-exam-scores.md) — related
+- [Multimedia application is more effective than conventional media for sixth-semester students' listening comprehension, per a t-test comparison](multimedia-more-effective-than-conventional-media-listening.md) — related
+- [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
+- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — related
+- [The experimental class taught with OTIL lessons in Moodle scored significantly higher on the listening post-test than the control class](otil-moodle-significant-posttest-advantage.md) — related

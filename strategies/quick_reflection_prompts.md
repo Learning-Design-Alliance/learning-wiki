@@ -65,6 +65,7 @@ Brief written reflection converts passive reception into generative processing, 
 - [Think-Pair-Share](../patterns/think-pair-share.md) — adds peer elaboration before individual reflection
 - [Use an open-ended take-away question after simulation to prompt reflection and gather qualitative evidence on valued learning](take-away-reflection-question-after-simulation.md)
 - [Brief 10-minute written utility-value reflection essays during class or laboratory sessions](brief-written-utility-value-reflection-essays.md)
+- [Written reflection homework discussed in the group at the next session](written-reflection-homework-group-discussion.md)
 
 ## Related Elements
 - [Check-In](../elements/check-in.md) — the individual articulation move that the prompt elicits

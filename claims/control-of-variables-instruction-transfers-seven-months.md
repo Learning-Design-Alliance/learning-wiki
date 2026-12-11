@@ -54,3 +54,4 @@ Chen and Klahr gave second-, third-, and fourth-graders explicit instruction on 
 - [Older elementary school children outperformed younger children in using the control of variables strategy.](cvs-use-increases-with-grade.md) — related
 - [Children trained with explicit instruction and probes became good experimenters at transfer more often than untrained children (44% vs. 22% and 13%).](cvs-training-produces-good-experimenters.md) — related
 - [High-then-high guidance produced stronger understanding of CVS than low-then-low guidance in third graders, including on a 5-month post-test](hh-guidance-beats-ll-cvs-children.md) — related
+- [Mediated children made significantly fewer impulsive insertions and showed higher efficiency than practice-only controls at post-teaching and transfer](sti-r-nins-effin-improvement.md) — related

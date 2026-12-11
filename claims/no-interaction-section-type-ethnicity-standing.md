@@ -47,3 +47,4 @@ Omnibus interaction tests in the univariate general linear model of final scores
 ## Related Claims
 - [Only sophomores showed a significant between-section performance difference; a significant main effect of class standing reflected freshmen performing less well in both sections](class-standing-main-effect-hybrid-traditional.md) — related
 - [The exam playbook intervention showed no statistically significant treatment-effect differences by gender, race, class standing, or prior performance](exam-playbook-no-subgroup-treatment-differences.md) — a broader claim this one bears on
+- [No significant interaction between class format and repeated review on exam scores](no-format-review-interaction-exam-scores.md) — related

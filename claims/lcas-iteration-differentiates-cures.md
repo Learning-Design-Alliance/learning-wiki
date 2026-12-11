@@ -54,3 +54,4 @@ Same Welch-corrected known-groups comparison (iteration scale n = 134: 72 CURE, 
 - [CURE students report stronger project ownership than students in traditional lab courses or research internships](cure-project-ownership-stronger-than-lab-internship.md) — related
 - [Students report similar lab-skill confidence gains from CURE/ALLURE and traditional laboratory courses](similar-lab-skill-confidence-gains-cure-traditional-lab.md) — related
 - [In end-of-semester reflections, CURE students reported increased understanding of the process of science, named statistics, lab reports, and designing experiments as difficult, and expressed more positive views of labs than traditional students](cure-reflections-engagement-difficulty.md) — related
+- [Students perceive more CURE elements as CURE duration increases, with collaboration perceived significantly more only in full-semester CUREs](ccure-lcas-elements-scale-with-duration.md) — related

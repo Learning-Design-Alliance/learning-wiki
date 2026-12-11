@@ -69,3 +69,4 @@ Length analysis for the Getting Students to Relate construct, where "correct rea
 - [Correct LLM annotations are marked by higher density of causal connectors in their reasoning, while syntactic complexity (Differentiation) does not distinguish correct from incorrect reasoning](causal-logic-marks-correct-llm-reasoning.md) — related
 - [Post-instruction, students who improved on a free-text FCI item gave shorter, more concise answers, while students with persistent difficulties gave longer answers](ftr-word-count-tracks-understanding-nmq34.md) — related
 - Correct responses are shorter than incorrect ones in both reasoning modes, with incorrect answers often containing more verbose or repetitive content — related
+- [Correct Kahoot! answers came faster than incorrect ones, except on very easy or very hard questions](kahoot-response-time-shorter-for-correct-answers-with-boundary.md) — related

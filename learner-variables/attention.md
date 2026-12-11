@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 265 claims (168 show a difference, 59 mixed, 38 no difference) · 197 studies (75 causal, 44 associational, 34 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 41 of 197 report an effect size · 256 claims rest on one study
+> **Evidence** · 272 claims (170 show a difference, 61 mixed, 41 no difference) · 201 studies (78 causal, 44 associational, 35 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 43 of 201 report an effect size · 261 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -312,6 +312,13 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Control-group children showed no significant improvement in attention, preference, or willingness to participate after traditional physical courses](../claims/cl-control-group-no-mentality-gains.md) [-M] — measured as an outcome of the instruction studied
 - [With both child and classroom covariates, Brain Games showed positive impacts on global EFs, prosocial behavior, and attention control and impulsivity](../claims/bg-model4-positive-impacts.md) [+M] — measured as an outcome of the instruction studied
 - [With child covariates, Brain Games showed marginal positive impacts on regulation-related behaviors and attention control and impulsivity, but negative effects on global EF and marginal increases in discipline problems](../claims/bg-model2-mixed-classroom-impacts.md) [~M] — measured as an outcome of the instruction studied
+- [Both the gamified and control groups improved attention significantly from pretest to post-test, with no significant between-group difference](../claims/amonglish-attention-prepost-improvement-both-groups.md) [~W] — measured as an outcome of the instruction studied
+- [Children's daily picture book reading time moderated the relationship between distraction in the two waiting situations (exploratory analysis)](../claims/daily-reading-time-moderates-distraction-change.md) [~M] — an instructional effect differs with it
+- [Dialogic picture book reading did not produce larger increases in distraction than simple text reading in 3-year-olds](../claims/dialogic-reading-no-differential-distraction-effect.md) [-M] — measured as an outcome of the instruction studied
+- [In Experiment 1, picture book content (distraction-modelling vs. unrelated) did not significantly change 3-year-olds' distraction from the first to the second waiting situation](../claims/exp1-no-significant-picture-book-effect-distraction.md) [-M] — measured as an outcome of the instruction studied
+- [The age of the book protagonist (child vs. adult) did not significantly affect 3-year-olds' distraction behavior in Experiment 1](../claims/protagonist-age-no-significant-distraction-effect.md) [-M] — measured as an outcome of the instruction studied
+- [VRG training improved attention control, learning performance, and motivation in people with specific learning difficulties across four reviewed studies](../claims/vrg-sld-attention-learning-gains.md) [+W] — measured as an outcome of the instruction studied
+- [When controlling for picture book experience, 3-year-olds who read a book modelling distraction showed increased distraction compared to children who read an unrelated control book](../claims/picture-book-distraction-increase-controlled-book-experience.md) [+S] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

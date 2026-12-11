@@ -53,3 +53,4 @@ Follow‐up assessment in the same RCT after sample loss (n = 22 IVR, n = 23 con
 - [In one group measured before and after a single virtual patient session, knowledge scores were higher at the follow-up test several weeks later than at baseline, but the difference was not statistically significant](vp-knowledge-gain-not-sustained.md) — related
 - [In Physics Playground's classroom deployment, IVR and control retained more factual knowledge at two weeks than DVR](ivr-retention-advantage-physics-playground.md) — related
 - [Knowledge gains from the KOP game were maintained over 4 weeks and matched the control group's performance immediately after its own game play](kop-knowledge-maintenance-4-weeks.md) — related
+- [Long-term knowledge gain did not differ between groups, and neither group showed significant knowledge loss after the study period](no-kt2-difference-no-knowledge-loss-copd-zambia.md) — related

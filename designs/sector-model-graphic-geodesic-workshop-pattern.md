@@ -49,6 +49,7 @@ This lesson-level pattern replaces solving the geodesic equation with hands-on g
 ## Related Designs
 
 - [Model-based general relativity course structure: step-by-step introduction from sphere to spacetime sector models](model-based-gr-course-progression.md)
+- [Circle-and-line geometric construction problem solved by the method of geometric places](geometric-construction-circle-line-locus-task.md)
 
 ## Examples
 -

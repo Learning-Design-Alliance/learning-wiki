@@ -80,6 +80,7 @@ The authors recommend a "scaffolded integration of these methods": utilizing "Ca
 - [Adopt TBL over lecture-based learning to develop clinical reasoning and engagement in health-professions education](adopt-tbl-for-clinical-reasoning-strategy.md)
 - [Adopt a hybrid TBL-PBL approach that extends TBL duration and adds clinical reasoning prompts](hybrid-tbl-pbl-implementation-strategy.md)
 - [Integrate case-based learning with problem-based learning in clinical nursing teaching](integrate-cbl-with-pbl-nursing.md)
+- [Tailor PBL integration to the specific cognitive skills a course aims to develop](tailor-pbl-to-targeted-cognitive-skills.md)
 
 ## Examples
 -

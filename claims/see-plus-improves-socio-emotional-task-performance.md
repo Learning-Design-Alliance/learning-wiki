@@ -56,3 +56,4 @@ Mixed model repeated measures ANOVA in a large-scale RCT (analysed n = 5585; Yea
 - [An SEL program with mindfulness training (MindUP) improved diurnal cortisol slopes and social-emotional, self-concept, and math outcomes versus an active control](mindup-cortisol-randomized-trial.md) — related
 - [Across populations, children's positive emotional expressions selectively during collaboration predicted their Theory of Mind skills](affect-during-collaboration-predicts-theory-of-mind.md) — related
 - [The Mind Reading software with in vivo rehearsal improved emotion recognition, encoding and decoding in children with high-functioning ASD](mind-reading-software-improved-emotion-skills-hfasd.md) — related
+- [VRG training improved self- and socio-emotional awareness in people with ASD across eight reviewed studies](vrg-asd-socio-emotional-awareness-gains.md) — related

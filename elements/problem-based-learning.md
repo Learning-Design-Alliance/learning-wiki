@@ -18,7 +18,7 @@ sources:
 # Problem-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (25 for, 9 mixed, 1 against) · 20 studies (14 causal, 4 quant-synthesis, 2 design), `q1`–`q3` · 8 of 20 report an effect size · 35 claims rest on one study
+> **Evidence** · 37 claims (27 for, 9 mixed, 1 against) · 21 studies (15 causal, 4 quant-synthesis, 2 design), `q1`–`q3` · 8 of 21 report an effect size · 37 claims rest on one study
 
 ## Description
 Problem-based learning, as an element, refers to the use of an authentic or ill-structured problem as the immediate driver of inquiry, information seeking, and solution development inside a larger design. This page serves as the canonical short-form target for element links that point to PBL-style problem framing.
@@ -82,6 +82,8 @@ Problem-based learning, as an element, refers to the use of an authentic or ill-
 - [Problem-based learning received positive acceptance from the class of highly passive learners](../claims/pbl-positive-class-acceptance.md) [+W] — attached 2026-12-04 from Bambang Sugeng et al. (2018), which proposed "Problem-based learning implementation for a Financial Management class of highly passive learners".
 - [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](../claims/online-pbl-higher-test-gains-chinese-engineering.md) [+W] — attached 2026-12-10 from Xunqian Liu et al. (2022), which proposed "Online PBL tutorial design for practical Chinese in engineering (four projects with Moodle and WhatsApp support)".
 - [Online PBL students reported a stronger sense of connectedness than traditional online students on the Classroom Community Scale](../claims/online-pbl-connectedness-higher.md) [+W] — attached 2026-12-10 from Xunqian Liu et al. (2022), which proposed "Online PBL tutorial design for practical Chinese in engineering (four projects with Moodle and WhatsApp support)".
+- [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](../claims/pbl-higher-achievement-research-methods-quasiexperiment.md) [+W] — attached 2026-12-11 from Kaeedi et al. (2023), which proposed "Problem-based learning treatment for a postgraduate research methods course".
+- [Interview themes indicated PBL produced deeper and more meaningful learning, increased specialty knowledge, and provided more enjoyable and active learning](../claims/pbl-deeper-meaningful-enjoyable-learning-interviews.md) [+W] — attached 2026-12-11 from Kaeedi et al. (2023), which proposed "Problem-based learning treatment for a postgraduate research methods course".
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)

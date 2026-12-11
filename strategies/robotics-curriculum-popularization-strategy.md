@@ -49,7 +49,8 @@ The article recommends incorporating intelligent-robot education into school cur
 - [Robotics education has a significant positive above-moderate effect on student creativity (SMD = 0.576)](../claims/robotics-education-above-moderate-creativity-effect.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Schools should increase investment in human-computer interaction equipment and train teachers in the interaction teaching mode](school-investment-hci-equipment-teacher-training.md)
 
 ## Examples
 -

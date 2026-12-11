@@ -58,3 +58,4 @@ Bootstrapping mediation analysis (Hayes' PROCESS, 5,000 samples) in the randomiz
 - [In Biology, elementary education majors earned grades similar to STEM majors, lower than business majors, and higher than all other major types](eled-biology-grades-similar-to-stem.md) — related
 - [College Two showed indirect evidence of improved retention, with 60% of students continuing from AS to A2 Physics versus an average of 50% in prior years](outreach-indirect-retention-evidence.md) — related
 - [The utility-value intervention produced a small significant improvement in course grade for all students on average (d = 0.06)](uv-intervention-small-main-effect-course-grade.md) — related
+- [A Fall-semester adverse-outcome check revealed a negative effect of the prosocial-combined UVI on course grades for URM students in introductory chemistry](prosocial-combined-uvi-negative-grades-urm-students.md) — related

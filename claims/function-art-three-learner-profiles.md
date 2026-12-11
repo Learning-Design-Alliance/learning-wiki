@@ -65,3 +65,4 @@ Cluster analysis of 400 artworks using HCPC (PCA, Ward's linkage, k-means refine
 - Hepatitis medical care coordinators can be classified into four activity-based groups via hierarchical cluster analysis of 13 activity items — a narrower finding that bears on this claim
 - [The EM classification stabilizes early: about 63% of the log data (roughly 60 problems, about two days of instruction) suffices to classify three quarters of students into their final profile.](em-profile-stabilizes-early.md) — related
 - [Hierarchical clustering identifies three in-service teacher response groups with distinct training-need priorities](three-teacher-response-profiles-clustering.md) — related
+- [K-means clustering of platform-recorded learning behavior data classified students into comprehensive, interactive, and passive types with distinct behavior profiles](kmeans-three-learning-behavior-types.md) — related

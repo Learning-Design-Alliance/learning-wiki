@@ -47,3 +47,4 @@ Zero-order correlation analysis of the same 66 students' scores across assessmen
 ## Related Claims
 - [VP exam grades correlate only minimally with bedside oral exam grades (r = 0.101), suggesting the two modalities assess different skills](vp-oral-exam-grade-correlation-minimal.md) — related
 - [Students' post-presentation spotter scores were significantly higher than pre-presentation spotter scores in one single-group pre-post study of creative muscle presentations](post-presentation-spotter-scores-significantly-higher.md) — related
+- [Mid-term agreement between student self-assessment and CE assessment was non-significant in the intervention group](midterm-self-ce-agreement-nonsignificant.md) — related
