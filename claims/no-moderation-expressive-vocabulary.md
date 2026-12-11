@@ -55,3 +55,4 @@ In the moderation HLM model for kindergarten expressive vocabulary (Table 5), th
 - [The amount of language growth children made during the preschool intervention year did not predict kindergarten outcomes and did not alter the moderated treatment effects](language-gain-score-not-significant-predictor.md) — related
 - UBC produced no significant effects on children's language, literacy, or socioemotional skills after two years — related
 - [The effect of Tools of the Mind did not vary with children's initial language skills](tools-effect-not-moderated-by-initial-language.md) — related
+- [The AEL intervention improved preschoolers' expressive vocabulary (d = 0.24)](ael-expressive-vocabulary-improvement.md) — related

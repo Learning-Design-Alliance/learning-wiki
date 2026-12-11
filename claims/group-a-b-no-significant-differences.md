@@ -53,3 +53,4 @@ Independent-sample t-test comparison of the two randomly assigned presentation b
 - [Students' post-presentation spotter scores were significantly higher than pre-presentation spotter scores in one single-group pre-post study of creative muscle presentations](post-presentation-spotter-scores-significantly-higher.md) — related
 - [Randomly assigned and friendship-based working groups show no significant difference in physics performance](random-versus-friendship-grouping-no-difference.md) — related
 - [The experimental and control groups did not differ significantly in paragraph writing before the intervention](no-pretest-difference-between-groups.md) — related
+- [The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills](prior-knowledge-equivalent-overall-component-differences.md) — related

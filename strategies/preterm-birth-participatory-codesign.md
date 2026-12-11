@@ -47,6 +47,7 @@ The resource was developed using a participatory methodology in which 26 key sta
 - [Co-design process practices for national-scale projects: shared goals, panel-set timelines, sub-group co-leadership, and adequate resourcing](national-scale-codesign-process-practices.md)
 - [Engage teachers, families, and designers in participatory, iterative co-design of CT learning activities rather than adopting packaged solutions](participatory-iterative-co-design-ct.md)
 - [Iterative teacher–researcher focus-group co-design of progress-monitoring tools](iterative-teacher-researcher-focus-group-co-design.md)
+- [Use an R&D methodology to incorporate internet-sourced perspectives into an innovative educational program for teacher learning](internet-sourced-perspectives-r-and-d-program-development.md)
 
 ## Examples
 -

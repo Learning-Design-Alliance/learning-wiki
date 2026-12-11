@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 214 claims (128 show a difference, 43 mixed, 43 no difference) · 134 studies (45 causal, 45 associational, 20 review, 17 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 38 of 134 report an effect size · 209 claims rest on one study
+> **Evidence** · 216 claims (130 show a difference, 43 mixed, 43 no difference) · 135 studies (46 causal, 45 associational, 20 review, 17 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 39 of 135 report an effect size · 211 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -252,6 +252,8 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [Speed quality partially mediates the effect of pom cheerleading training on preschool children's inhibitory control](../claims/speed-partially-mediates-cheerleading-inhibitory-control.md) [+W] — measured as an outcome of the instruction studied
 - [The program improved planning but not verbal fluency, partially confirming the executive-function hypothesis](../claims/active-values-improved-planning-not-fluency.md) [~W] — measured as an outcome of the instruction studied
 - [Twelve weeks of pom cheerleading training improves preschool children's inhibitory control and working memory but not cognitive flexibility](../claims/pom-cheerleading-improves-inhibitory-control-working-memory.md) [~M] — measured as an outcome of the instruction studied
+- [Faster object control skill growth predicted higher initial status and faster growth of executive function](../claims/faster-object-control-growth-predicts-executive-function-growth.md) [+M] — measured as an outcome of the instruction studied
+- [The same motor skills intervention accelerated the development of executive function in young children](../claims/motor-intervention-accelerates-executive-function-growth.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

@@ -48,3 +48,4 @@ In the same randomized case-control comparison, time to perform puncture cricoth
 - [Prior gaming experience did not significantly affect cricothyrotomy time or total score](gaming-experience-no-effect-cricothyrotomy-performance.md) — related
 - [Medical students trained with a gamified VR cricothyrotomy simulation achieved significantly higher total procedural-step scores than students who watched an educational video](vr-cricothyrotomy-higher-procedural-score.md) — related
 - [Simulation-trained students performed lumbar punctures faster than bedside-trained students, though the difference was not statistically significant](ar-simulation-shorter-procedure-duration.md) — related
+- [ANOVA showed a significant difference in learning effectiveness among the VR, face-to-face, and video training methods](anova-ppe-training-effectiveness-difference.md) — related

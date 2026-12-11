@@ -46,6 +46,7 @@ A forward-looking recommendation from the authors' discussion: because the singl
 - [Investigate repeated VR exposure to support students without frequent video game experience](repeated-vr-exposure-future-work.md)
 - [Provide nursing students with repeated exposures to HFPS sessions to build self-efficacy and self-confidence over time](repeated-hfps-exposures-self-efficacy-confidence.md)
 - [Schedule repeated virtual patient training sessions to achieve sustainable knowledge effects](repeated-vp-sessions-sustainability.md)
+- [Combine the ECMO VR simulation program with classroom lectures and HPS simulation, and investigate the effect of repeated training sessions](combine-vr-with-lectures-hps-repeated-sessions.md)
 
 ## Examples
 -

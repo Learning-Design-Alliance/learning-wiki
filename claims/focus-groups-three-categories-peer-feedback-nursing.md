@@ -47,3 +47,4 @@ Focus-group data from teachers and students across both study stages were coded 
 ## Related Claims
 - [Qualitative interviews and focus groups with students yielded three engagement themes: value of the group activity, personal effort, and instructor contribution](student-generated-engagement-themes-three-categories.md) — related
 - [The article organizes freshman medical students' interpersonal behaviors in team-based learning into three categories and seven subcategories](interpersonal-formation-three-categories-taxonomy.md) — related
+- [Qualitative analysis of student interviews revealed 12 subcategories across specialized skill, scientific research ability, and comprehensive qualities](qualitative-student-outcomes-three-domains.md) — related

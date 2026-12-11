@@ -27,7 +27,7 @@ sources:
 # Scaffolding
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 99 claims (32 for, 56 mixed, 11 against) · 73 studies (39 causal, 11 review, 7 design, 6 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative), `q1`–`q4` · 22 of 73 report an effect size · 92 claims rest on one study
+> **Evidence** · 100 claims (33 for, 56 mixed, 11 against) · 74 studies (40 causal, 11 review, 7 design, 6 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative), `q1`–`q4` · 22 of 74 report an effect size · 93 claims rest on one study
 
 ## Conditional relationship
 
@@ -147,6 +147,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Intervention 2 (solve the target problem first, then learn from the analogical solved problem) was among the most effective scaffolds in both courses, while intervention 1 was among the least effective](../claims/intervention-2-most-effective-scaffold.md) [+W] — attached 2026-11-17 from Shih-Yin Lin et al. (2017), which proposed "Match scaffolding support to students' prior knowledge and skills, providing direct support to examine and repair alternative conceptions rather than analogy alone"; tests this page's relationship.
 - [In prior work, both structuring and problematizing LLM scaffolding supported diagnostic-reasoning learning, with clear tendencies that different diagnostic strategies benefited from different forms of scaffolding](../claims/structuring-problematizing-llm-scaffolding-strategy-tendencies.md) [+W] — attached 2026-11-21 from Güres et al. (2026), which proposed "Strategy-aligned scaffolding: matching scaffold form to the cognitive role of each diagnostic strategy".
 - [Students given scaffolding questions performed better than students given hints that told the same information on a set of 4 items, though the results were not always statistically significant](../claims/scaffolds-outperform-tell-hints-assistment.md) [~W] — attached 2026-12-10 from Razzaq et al. (2006), which proposed "When a student answers incorrectly, present scaffolding questions that ask for the information rather than hints that tell it"; tests this page's relationship.
+- [Tailored scaffolding lowered cognitive load in the nonadaptive group (exploratory)](../claims/tailored-scaffolding-lowered-cognitive-load-abcdesim.md) [+W] — attached 2026-12-11 from Faber et al. (2024), which proposed "Educators, researchers and developers should collaborate from the outset when designing adaptive scaffolding in game-based learning".
 
 ## Objective and learner-valued goal
 

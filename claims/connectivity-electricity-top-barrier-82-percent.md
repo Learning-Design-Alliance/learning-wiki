@@ -57,3 +57,4 @@ Descriptive survey result on barriers to online learning among 824 pre-clinical 
 - [Difficulty accessing technology and internet connection issues are barriers to completing MOOCs, especially in developing countries](mooc-technology-access-barrier.md) — related
 - [Substantial minorities of faculty and students lacked access to hardware, software and reliable internet during the Spring 2020 online transition](logistical-access-challenges-online-transition.md) — related
 - [Daily access to electricity, internet, and the learning hub were the main obstacles reported by Kakuma students](electricity-internet-hub-access-barriers.md) — related
+- [Technical issues were among the most common barriers to remote facilitation, and technical problems declined after the first session](technical-issues-barrier-remote-facilitation.md) — related

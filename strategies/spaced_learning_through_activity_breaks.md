@@ -64,6 +64,7 @@ Spacing exploits the fact that memory strengthens when retrieval is required aft
 - [Active Recess](active-recess.md) — structured physical movement that can serve as the break component in classroom implementations
 - [Graded-difficulty probe tests interspersed in a fixed work period to locate the difficulty level a fatigued performer can still manage](graded-difficulty-probe-tests-fatigue.md)
 - [Investigate optimal integration of periodic breaks, interspersed test questions, spaced learning intervals, and video length in video-based e-learning](optimize-breaks-questions-spacing-video-length-elearning.md)
+- [Future spaced-learning research should examine interval duration and number and the retention measurement gap](future-spaced-learning-research-parameters.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — retrieval practice at spaced intervals is what drives the retention benefit

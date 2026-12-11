@@ -43,6 +43,7 @@ Students in the blended group proposed improvements to the model in the final in
 - [Implementation strategies for flipped clinical reasoning courses: manage pre-learning load, simplify quizzes, orient thoroughly, and use reflective journals for assessment](flipped-reasoning-implementation-strategies.md)
 - [Provide adaptive online support and targeted guidance for students with weaker self-study motivation in blended flipped courses](adaptive-online-support-varied-self-study-strategy.md)
 - [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
+- [Run a blended practical course with MOOC pre-class preview, post-class online tests, and a WeChat interaction group](mooc-preclass-postclass-wechat-recipe.md)
 
 ## Examples
 -

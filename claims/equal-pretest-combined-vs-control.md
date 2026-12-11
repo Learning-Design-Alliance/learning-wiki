@@ -56,3 +56,4 @@ Independent-samples t-test of overall pre-test scores of the experimental and co
 - [Before teaching, the two departments showed equivalent mathematical performance on a written pre-test](pre-test-equivalent-departments.md) — related
 - Pretest scores showed the two groups were statistically equivalent before the intervention — related
 - [No statistically significant difference in mathematics achievement between objectivist-based and constructivist-based teaching strategies](no-significant-difference-objectivist-constructivist-online-math.md) — related
+- [No significant pre-intervention difference in creative thinking scores between the experimental and control groups](pjbl-tps-pretest-no-significant-difference.md) — related

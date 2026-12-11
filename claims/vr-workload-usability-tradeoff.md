@@ -50,3 +50,4 @@ Within-subjects study (N=11) using UMUX-LITE after each modality and NASA-TLX fo
 - [The Bloom classification UI shows low perceived workload and high usability in a 50-participant user study](bloom-ui-low-workload-high-usability.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
+- [The authors argue immersive 360° VR may offer equivalent or superior learning effectiveness to game-style VR for cost and fine-motor reasons](immersive-360-vr-may-surpass-game-style-vr.md) — related

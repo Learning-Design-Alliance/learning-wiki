@@ -51,3 +51,4 @@ Random-effects meta-analysis (CMA software, DerSimonian-Laird) of 26 peer-review
 - [Course durations within one week yield significantly greater informal PjBL effects than longer durations](within-a-week-duration-greater-pjbl-effect.md) — related
 - [Triangulation assessment methods yield significantly greater informal PjBL effects than indirect-only or direct-and-indirect assessment](triangulation-assessment-greater-pjbl-effect.md) — related
 - [Problem-based, project-based, and case-based learning do not differ in their effects on students' motivation](no-difference-pbl-pjbl-cbl-motivation.md) — related
+- [Project-based learning has a moderate positive overall effect on English language proficiency (d = 0.75)](pjbl-moderate-overall-effect-english-proficiency.md) — related

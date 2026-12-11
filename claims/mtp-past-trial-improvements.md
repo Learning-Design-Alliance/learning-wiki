@@ -47,3 +47,4 @@ Background finding the abstract attributes to Pianta et al. (2008): past MTP tri
 
 ## Related Claims
 - [Video-based self-observation of teaching was among the most powerful parts of the coaching process for teachers](video-self-observation-powerful-coaching-component.md) — related
+- [In the 4Rs + MTP trial, teachers with high compliance propensity showed higher classroom emotional support and lower children's school absences than their control counterparts](4rs-mtp-high-compliance-higher-emotional-support-lower-absences.md) — a narrower finding that bears on this claim

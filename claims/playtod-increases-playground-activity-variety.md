@@ -51,3 +51,4 @@ Linear regression on averaged post-program observations in the PLAYTOD randomize
 - [At retention observations ±1.5 years after PLAYTOD, teacher activating role, activities, movement skills, and intensity were slightly lower than immediately after PLAYTOD but higher than before PLAYTOD in one group with no comparison group](playtod-effects-retained-at-1-5-years.md) — related
 - [Girls in Playworks schools were less likely to be sedentary and more likely to engage in jumping, tag, and playground games during recess](playworks-girls-recess-activity-types.md) — related
 - [Playworks showed significant impact on some measures of girls' physical activity but no significant impact on measures of boys' physical activity](playworks-gender-differential-impact.md) — related
+- [Fixed playground equipment restricts children’s freedom to explore, making playgrounds less effective for STEM-related play](fixed-playground-equipment-restricts-stem-play.md) — related

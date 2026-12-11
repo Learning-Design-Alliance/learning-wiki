@@ -117,3 +117,5 @@ Longitudinal multilevel analysis (HLM) of weekly self-reports from 194 universit
 - [Choice condition did not significantly affect college students' real-time joy or anxiety during online tasks](choice-no-effect-online-emotions-joy-anxiety.md) — related
 - [Students with higher self-perceived persistence experience more intense joy during online problem-solving](self-perceived-persistence-predicts-joy-intensity.md) — related
 - [Online reading activities affect digital reading literacy in both directions: information-seeking activities predict better literacy while social entertainment activities do not benefit it](online-reading-activities-dual-effect-digital-literacy.md) — related
+- [Self-regulation in study behavior correlates positively with academic self-efficacy, satisfaction with studies, and intention to persist](self-regulation-correlations-efficacy-satisfaction-intention.md) — related
+- [Perceived stress correlates negatively with self-regulation in study behavior among first-year psychology students](stress-negative-correlation-self-regulation.md) — related

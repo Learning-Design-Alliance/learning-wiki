@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/grade11-pretest-vocabulary-equivalence.md
+---
+
+# Revision history: [claims/grade11-pretest-vocabulary-equivalence](../claims/grade11-pretest-vocabulary-equivalence.md)
+
+### 2026-12-11 · ingest · process:wiki-ingest
+Ingested from oa-w4402015815 (Effect of vocabulary learning strategies on students’ vocabulary knowledge achievement and motivation: the case of grade 11 high school students) via eval_harness.py + ingest_extractions.py

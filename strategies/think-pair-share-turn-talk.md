@@ -67,6 +67,7 @@ TPS operationalizes [Active Learning](../principles/active-learning.md) by repla
 - [Implement think-talk-write as a three-phase cooperative sequence: think, talk, write](think-talk-write-three-phase-strategy.md)
 - [Assign a random pair member as reporter in think-pair-share to broaden verbal participation](random-reporter-think-pair-share-strategy.md)
 - [Group cooperative think-aloud teams by both academic ability and communication activeness, and use a reminder code to keep students talking](think-aloud-grouping-and-reminder-code-strategy.md)
+- [Implementation considerations for effective Think–Pair–Share](tps-effective-implementation-considerations.md)
 
 ## Examples
 - **Open-ended discussion prompts in large lectures** — instructors at the University of Michigan's Center for Research on Learning and Teaching popularized TPS in courses of 200+ students, using pair discussion before whole-class debrief ([crlt.umich.edu](https://crlt.umich.edu))

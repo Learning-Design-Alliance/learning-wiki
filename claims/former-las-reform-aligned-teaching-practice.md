@@ -66,3 +66,4 @@ Scoop Notebook assessment of middle and high school science and math teachers, m
 ## Related Claims
 - [Participation in the FIRST IV professional development program predicts higher learner-centered teaching practices years later](first-iv-participation-predicts-rtop.md) — related
 - [Greater percent teaching time allocation is associated with lower learner-centered teaching practices](teaching-time-allocation-negative-rtop.md) — related
+- [PBL-trained teachers reformed their teaching across RTOP items in the 3.78–3.97 range while control-group teachers scored below 2 except items 6 and 8](rtop-item-scores-pbl-versus-control.md) — related

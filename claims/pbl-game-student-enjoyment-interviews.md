@@ -97,3 +97,4 @@ Qualitative interviews with experimental-group participants. Student C said "The
 - [Students in the games group reported positive attitudes toward gamification's benefit, motivation, and engagement](positive-student-attitudes-gamification-ppe.md) — related
 - [Students showed high engagement and positive learning experiences during the board game lessons, including students with special needs](board-gbl-high-engagement-positive-experiences.md) — related
 - [Experimental-group students found presentation the most challenging phase but enjoyed group work and the learning experience](icpbl-presentation-anxiety-groupwork-enjoyment.md) — related
+- [Students enjoyed both card-based and digital game-based mathematics tasks](enjoyment-both-game-modalities.md) — related

@@ -56,3 +56,4 @@ Hierarchical backward-entry regression in the sample of 39 children ages 8–13 
 - [The integration of visual perception and motor coordination is uniquely associated with math skills but not with reading or written language](vmi-integration-uniquely-math.md) — related
 - [Girls with ADHD were rated as having more severe ADHD symptoms than boys with ADHD in this sample](adhd-girls-higher-parent-rated-symptom-severity.md) — related
 - [Visual-motor integration is a predictor of orthographic skills in children](visual-motor-integration-predicts-orthographic-skills.md) — related
+- [Among students with high listening times, audio-learning mitigated the negative effect of ADHD symptom severity on exam grades](audio-learning-mitigates-adhd-effect-high-listening.md) — related

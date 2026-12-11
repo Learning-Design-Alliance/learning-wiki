@@ -48,6 +48,7 @@ A recommendation from the study's suggestions: incorporate social network sites 
 - [Future SNA e-learning studies should examine two-mode networks and additional communication channels such as chat rooms, wikis, blogs and microblogs](sna-elearning-future-two-mode-networks-channels.md)
 - [Visual-axis interactive instructional guidance via wireless AR/MR video-conferencing with educator-inserted 3D visual cues](visual-axis-interactive-instructional-guidance-strategy.md)
 - [Link SNS applications with the LMS used in universities](link-sns-applications-with-university-lms.md)
+- [Extend clinical teaching interaction to any time or place outside the outpatient clinic using a WeChat group](wechat-extend-clinical-teaching-beyond-clinic.md)
 
 ## Examples
 -

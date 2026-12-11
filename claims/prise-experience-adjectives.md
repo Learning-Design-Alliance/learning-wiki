@@ -48,3 +48,4 @@ Free-response question asking students (n = 135) for adjectives describing their
 - [Students and teachers overwhelmingly rate their overall PRiSE experience as positive](prise-students-teachers-positive-experience.md) — related
 - [Most participants found first VR engagement exciting and easy to use, though a minority reported discomfort and initial difficulty](vtracs-excitement-with-minority-adverse-experiences.md) — related
 - [Students found argumentation-based activities fun and instructive, with experimenting the most-liked part](student-views-argumentation-activities-fun-instructive.md) — related
+- [Students experienced the serious game as fun, interesting, and educational](students-experienced-health-claims-game-as-educational-and-fun.md) — related

@@ -79,3 +79,4 @@ Expert validation study using a researcher-developed Likert-type questionnaire o
 - [Iterative revision produced a 20-item PIQL whose final version meets reliability and item-quality thresholds (Cronbach's α = 0.80 on v2.2)](piql-final-version-reliable-alpha-080.md) — related
 - [The developed competency profiles and referral pathway tool had good face validity and were seen as potentially useful by subject matter experts](diabetes-pa-tools-face-validity-usefulness.md) — related
 - [Expert review panels for judging alignment need at least five members with content expertise, and substantial training to produce valid findings](expert-review-panel-minimum-five-members.md) — a broader claim this one bears on
+- [Expert judges rated all 12 evaluation questions on the gamified platform at the High level, with content and instructional-quality items scoring highest](expert-judgment-high-validation-gamified-platform.md) — related

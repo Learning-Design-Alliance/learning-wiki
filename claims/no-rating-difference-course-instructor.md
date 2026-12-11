@@ -48,3 +48,4 @@ Linear regression on two closed-ended school-wide evaluation items (5-point cour
 - [Blended GC-plus-traditional teaching produced non-inferior learning satisfaction and academic achievement compared with traditional teaching, with no significant between-group differences in progress](blended-gc-non-inferior-outcomes.md) — related
 - [Student satisfaction remained high in the blended format, with teaching evaluation scores above the program average in both groups](blended-teq-above-program-average.md) — related
 - [Students in the blended model reported uniformly high satisfaction across course content, teaching effectiveness, and course application dimensions](high-satisfaction-blended-surgical-model.md) — related
+- [Instructors reported significantly higher satisfaction teaching the blended approach than the traditional 4-step approach](blended-approach-higher-instructor-satisfaction.md) — related

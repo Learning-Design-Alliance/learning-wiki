@@ -53,3 +53,4 @@ Theoretical interpretation in the Discussion, not a separate test. The authors r
 - [An AI-supported reading progress tool produced large effect sizes for speed and accuracy but not significant prosody gains for third-grade EFL learners](ai-reading-progress-speed-accuracy-large-effects-prosody-null.md) — related
 - [Automatic word recognition frees resources for comprehension](automatic-word-recognition-frees-resources-for-comprehension.md) — a broader claim this one bears on
 - [Flashcard training focus did not differentially affect reading accuracy, and no speed-accuracy trade-off occurred](no-speed-accuracy-tradeoff-flashcard-focus.md) — related
+- [No speed–comprehension trade-off: comprehension was not lower on the passages where students read fastest](no-speed-comprehension-tradeoff-children.md) — related

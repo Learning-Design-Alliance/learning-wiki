@@ -48,3 +48,4 @@ Meta-analysis of migration-background gaps (ESMig) across German large-scale ass
 ## Related Claims
 - [Performance gaps between demographic student groups vary substantially across Germany's 16 federal states (e.g., reading gender gaps 0.15 in Bremen to 0.33 in Lower Saxony; migration gaps 0.19 to 0.78)](german-demographic-gaps-vary-across-federal-states.md) — related
 - [Socioeconomically advantaged German students consistently outperformed disadvantaged students across all domains and grade levels, with gaps smaller in upper secondary (.13–.18) than elementary (.29–.40) education](german-ses-gaps-smaller-upper-secondary.md) — related
+- [Students without migration background outperformed students with migration background across outcome domains in Germany, with gaps varying widely across outcomes and smaller in upper secondary education](german-migration-background-achievement-gaps.md) — possibly the same claim (merge candidate)

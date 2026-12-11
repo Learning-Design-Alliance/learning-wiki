@@ -48,3 +48,4 @@ Randomized subgroup comparison within the 2023 cohort: 39 participants stratifie
 ## Related Claims
 - [Satisfaction did not differ significantly between pre-class and post-class groups, except a marginal advantage for the pre-class group on one item](pre-post-satisfaction-no-significant-differences.md) — related
 - [Dental students who train on a VR haptic simulator before artificial-teeth practice score higher on preclinical access cavity preparation and self-assessment than students who practice on artificial teeth first](vr-first-higher-preclinical-dexterity-scores.md) — related
+- [Classes that did both pre-and post-test statistically performed significantly more than those who only performed post-test](pretest-posttest-classes-outperformed-posttest-only-rtop.md) — related

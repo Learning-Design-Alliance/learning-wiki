@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 202 claims (137 show a difference, 39 mixed, 26 no difference) · 125 studies (56 causal, 29 associational, 17 review, 16 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 42 of 125 report an effect size · 196 claims rest on one study
+> **Evidence** · 204 claims (139 show a difference, 39 mixed, 26 no difference) · 127 studies (58 causal, 29 associational, 17 review, 16 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 43 of 127 report an effect size · 198 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -246,6 +246,8 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [A six-month service learning programme improved Chinese undergraduates' trait emotional intelligence on all four WLEIS dimensions relative to a comparison group of non-participants](../claims/sl-improves-trait-ei-wleis-dimensions.md) [+M] — measured as an outcome of the instruction studied
 - [A socio-emotional competences program significantly increases perceived emotional intelligence in male inmates, mainly on the clarity dimension](../claims/socio-emotional-program-increases-emotional-intelligence-inmates.md) [+M] — measured as an outcome of the instruction studied
 - [The reading-promotion intervention also improved emotional intelligence, with the omega group gaining 1.08 points of a maximum of seven](../claims/reading-intervention-emotional-intelligence-gain.md) [+M] — measured as an outcome of the instruction studied
+- [A 10-week SEL-oriented emotional intelligence training program significantly increased pre-service primary teachers' emotional intelligence scores relative to the existing program, with a large effect size](../claims/eq-training-sel-ancova-large-effect.md) [+M] — measured as an outcome of the instruction studied
+- [Gamified virtual dance produces higher posttest emotional competences than face-to-face dance in Covid-19-infected university students](../claims/gamified-dance-emotional-competences-posttest-gains.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

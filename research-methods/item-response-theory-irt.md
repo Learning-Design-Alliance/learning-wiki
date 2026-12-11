@@ -12,7 +12,7 @@ generated:
 # Item Response Theory (IRT)
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 23 claims (21 for, 2 mixed) · 13 studies (6 associational, 5 theoretical, 1 causal, 1 design), `q1`–`q3` · 1 of 13 report an effect size · 23 claims rest on one study
+> **Evidence** · 24 claims (22 for, 2 mixed) · 14 studies (6 associational, 5 theoretical, 2 causal, 1 design), `q1`–`q3` · 1 of 14 report an effect size · 24 claims rest on one study
 
 ## Description
 The article frames computerized adaptive testing on plain Item Response Theory, which "uses mathematical models to estimate the underlying ability level ('theta') of the test-taker based on their responses to different items", with each item characterized by difficulty and discrimination parameters. This contrasts with Classical Test Theory, the basis of the conventional fixed linear PT, which assumes the observed total score equals true ability with identical measurement error for all scores, potentially yielding less precise ability estimates.
@@ -35,6 +35,7 @@ The article frames computerized adaptive testing on plain Item Response Theory, 
 - **Nested logit item response models for multiple-choice data**: The article presents a family of nested logit item response models for multiple-choice test data. The models are built for a response process in which "the application of a solution strategy precedes consideration of response options," and they treat distractor categories as collapsible. The models are estimated by marginal maximum likelihood and are examined with simulation and real data analyses. (Youngsuk Suh et al. (2010))
 - **The Partial Credit model: a unidimensional latent trait model for responses scored in two or more ordered categories**: The Partial Credit model is a unidimensional latent trait model developed in this article for "responses scored in two or more ordered categories". The article places it in the Rasch family of latent trait models sharing parameter separability, and describes it as an extension of Andrich's Rating Scale model to items whose ordered response alternatives differ in number and structure. (Geoff N. Masters (1982))
 - **Item response theory equating methods under various designs**: Chapter 6 presents item response theory equating methods under various designs, covering "scaling person and item parameters, IRT true and observed score equating methods, equating using item pools, and equating using polytomous IRT models." Treated topics include transformations of IRT scales, true score equating through test characteristic curves, observed score equating, and robustness to violations of the unidimensionality assumption. (Michael J. Kolen et al. (2014))
+- **Three-parameter logistic (3-PL) model as the adaptive assessment mechanism of the AML system**: The Three-Parameter Logistic model is a dichotomous item-response model giving the probability that a learner with existing knowledge level θ answers an item correctly, using item discrimination (ai), difficulty (bi) and a guessing coefficient (ci). The AML system uses it to "select appropriate quiz items matching the learner's proficiency, thereby minimizing unnecessary cognitive load and enhancing learning adaptability." (Zhu et al. (2024))
 
 ### Claims
 - [CA-PT test performance correlates strongly with conventional progress test performance (parallel-forms reliability r = 0.834)](../claims/ca-pt-strong-correlation-conventional-pt.md) [+M]
@@ -60,6 +61,7 @@ The article frames computerized adaptive testing on plain Item Response Theory, 
 - [Nested logit models are presented for multiple-choice items in which the application of a solution strategy precedes consideration of response options](../claims/nested-logit-strategy-precedes-options-items.md) [+W]
 - [The nested logit models accommodate collapsibility across all distractor categories, allowing distractor-information decisions item by item without altering the correct response curves](../claims/distractor-collapsibility-item-by-item.md) [+W]
 - [The Partial Credit model permits specifically objective comparisons of persons and items through parameter separability](../claims/partial-credit-parameter-separability.md) [+W]
+- [In-service personnel using an adaptive microlearning system reported significantly lower cognitive load than those using a conventional microlearning system](../claims/aml-lower-cognitive-load-than-cml.md) [+W]
 
 ## Related Research Methods
 -
@@ -81,3 +83,4 @@ The article frames computerized adaptive testing on plain Item Response Theory, 
 - Youngsuk Suh and Daniel M. Bolt. (2010). Nested Logit Models for Multiple-Choice Item Response Data. Psychometrika, Volume 75, Issue 3, September 2010, pp. 454-473. https://doi.org/10.1007/s11336-010-9163-7
 - Geoff N. Masters. (1982). A Rasch Model for Partial Credit Scoring. Psychometrika. https://doi.org/10.1007/BF02296272
 - Michael J. Kolen and Robert L. Brennan. (2014). Test Equating, Scaling, and Linking: Methods and Practices (Third Edition). Springer. https://doi.org/10.1007/978-1-4939-0317-7
+- Zhu, B., Chau, K. T., & Mokmin, N. A. M. (2024). Optimizing cognitive load and learning adaptability with adaptive microlearning for in-service personnel. Scientific Reports. https://doi.org/10.1038/s41598-024-77122-1

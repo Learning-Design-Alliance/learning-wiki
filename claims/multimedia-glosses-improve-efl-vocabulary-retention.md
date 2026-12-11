@@ -87,3 +87,4 @@ Delayed measurement two weeks after the posttest with the same 45 participants; 
 - [Multimedia glosses of all three types improved EFL learners' reading comprehension from pre-test to post-test](multimedia-glosses-improve-efl-reading-comprehension.md) — related
 - [Multimodal input showed no significant advantage over monomodal input on the one-week delayed vocabulary post-test](multimodal-no-advantage-delayed-vocabulary-posttest.md) — reports the opposite
 - [Song-based instruction significantly improved EFL learners' vocabulary retention on a delayed post-test three weeks later](songs-improve-vocabulary-retention-delayed.md) — related
+- [Metaverse-based vocabulary lessons showed significantly higher delayed retention than traditional instruction on a test taken 25 days after the post-test](mblt-vocabulary-retention-advantage.md) — related

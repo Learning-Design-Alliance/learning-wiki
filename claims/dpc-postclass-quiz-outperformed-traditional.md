@@ -54,3 +54,4 @@ Randomized comparison of fourth-year clinical medicine students at Anhui Medical
 - [Undergraduates trained on a VR cataract simulation platform scored significantly higher total scores than traditionally trained peers in both traditional and VR assessments](vr-cataract-simulation-higher-total-scores.md) — related
 - [Students taught with the animation model significantly outperformed traditionally taught control students on the ATP generation post-test](animation-outperformed-traditional-instruction-atp-achievement.md) — related
 - [PBL-DeepSeek students achieve higher theoretical examination scores than traditionally taught students in a glaucoma clerkship](deepseek-pbl-higher-theory-scores-glaucoma.md) — related
+- [Review reports PBL learners outperformed peers in traditional classes by a margin of 8% in two Lucas-funded university studies](lucas-funded-pbl-studies-8-percent-margin.md) — related

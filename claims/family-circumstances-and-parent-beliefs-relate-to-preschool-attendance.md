@@ -73,3 +73,4 @@ Survey-based analysis linking parent beliefs about the importance of preschool a
 - Punitive responses to absence do not improve attendance and can worsen it — related
 - [Chronic absenteeism is extremely common among preschool students and declines substantially when children enter kindergarten](preschool-chronic-absenteeism-extremely-high-declines-in-kindergarten.md) — related
 - Attendance mailings corrected guardians' miscalibrated beliefs about their students' absences but did not change beliefs about the importance of attendance — related
+- [UBC schools that prioritized attendance showed an initial upward shift then a sustained downward shift in monthly absences on SPC charts](ubc-attendance-priority-spc-absence-shift.md) — related

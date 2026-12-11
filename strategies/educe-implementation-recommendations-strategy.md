@@ -55,6 +55,7 @@ Based on EDUCE experience, the authors recommend that modular data science progr
 - [Design cocurricular data science activities to be accessible in cost, content, and schedule and coordinated with course modules rather than stand-alone](educe-coordinated-cocurricular-activities-strategy.md)
 - [Schools adopting learning sciences research should start small, be explicit with students, track progress with classroom data, and share learnings](nmsa-five-implementation-recommendations.md)
 - [Adopt the flipped classroom gradually: start small, front-load video preparation, gather student feedback, and scale up as comfort grows](gradual-flipped-classroom-adoption-strategy.md)
+- [Implement PBL gradually, from prescriptive approaches in early courses to open-ended projects in later courses](gradual-pbl-implementation-prescriptive-to-open-ended.md)
 
 ## Examples
 -

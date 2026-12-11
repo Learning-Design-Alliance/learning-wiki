@@ -50,3 +50,4 @@ The commentary's Limitations and constraints section, citing Comas-Quinn (2011),
 - [Few countries have defined teacher AI competencies or national AI training programmes for teachers](few-countries-define-teacher-ai-competencies.md) — related
 - [The pandemic made professional learning about online and blended learning immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — related
 - [The Philipsen et al. framework of TPD components for online and blended learning is biased toward higher education settings](philipsen-framework-higher-education-bias.md) — related
+- [Teachers who had been involved with the Online Self-Training Program evaluated it as effective in accordance with the established criteria](online-self-training-program-rated-effective-by-teachers.md) — related

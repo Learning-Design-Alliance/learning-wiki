@@ -52,3 +52,4 @@ The article's review of online instructional design reports "a shift from teache
 - [Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review](peer-assessment-structured-criteria-improve-learning.md) — related
 - [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — related
 - [Student assessors led the pilot assessment of the Centering Students' Diverse Lived Experiences badge, shifting evaluation power toward student voice](student-assessors-led-csdle-pilot-assessment.md) — related
+- [Combining multiple assessment methods has been shown to substantially improve students' outcomes (review-reported)](multiple-assessment-methods-improve-student-outcomes.md) — related

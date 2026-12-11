@@ -53,3 +53,4 @@ Quasi-experimental single-blind study with control group; students in the interv
 - [SBAR combined with mini-CEX assessment yields significantly higher theoretical and operational assessment scores than traditional clinical nursing teaching in nursing interns](sbar-minicex-higher-theoretical-operational-scores.md) — related
 - [Portfolio evaluation did not affect the clinical competency of nursing students in this study, unlike in prior studies against conventional evaluation](portfolio-no-effect-this-study.md) — related
 - [Clinical competence measured by Mini-CEX did not differ significantly between AI-PBL and traditional PBL groups despite numerically higher scores in the AI-PBL group](mini-cex-no-significant-group-difference.md) — related
+- [Repeated mini-CEX formative assessment improved nurse anesthesia students' clinical skills more than conventional evaluation](mini-cex-improves-nurse-anesthesia-clinical-skills.md) — related

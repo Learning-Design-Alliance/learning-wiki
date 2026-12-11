@@ -53,3 +53,5 @@ Quasi-experimental pretest-posttest study with 98 7th graders in three intact cl
 - [Post-test ANOVA on epistemological beliefs showed a statistically significant overall difference among the three groups (F(2,95)=3.593, p=.031)](anova-omnibus-ebs-posttest-significant.md) — related
 - [The authors interpret the six-week intervention length as insufficient for a significant TAM-versus-EETAM difference in epistemological beliefs](six-weeks-insufficient-tam-eetam-difference.md) — related
 - [Interviews found epistemological belief change themes only in the EETAM group (certain knowledge, omniscient authority, innate ability), with no epistemological findings in the TAM group](qualitative-eetam-belief-change-tam-none.md) — related
+- [Relativist students showed lower argument ability and lower pair interaction scores than the other epistemic groups](relativist-lower-argument-interaction-ability.md) — related
+- [SIWI PD did not significantly change teachers' attitudes toward writing, and innate, expert, and certain epistemological beliefs showed no notable group differences](siwi-pd-no-change-attitude-most-epistemological-beliefs.md) — related

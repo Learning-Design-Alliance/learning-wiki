@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/rtop-item-scores-pbl-versus-control.md
+---
+
+# Revision history: [claims/rtop-item-scores-pbl-versus-control](../claims/rtop-item-scores-pbl-versus-control.md)
+
+### 2026-12-11 · ingest · process:wiki-ingest
+Ingested from oa-w4323309774 (Effect of problem-based learning on Ugandan secondary school physics classroom practices: an observational study) via eval_harness.py + ingest_extractions.py

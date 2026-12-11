@@ -57,3 +57,5 @@ One-sample t-test on a 17-item satisfaction questionnaire (Cronbach's alpha = 0.
 - [Students in an immersive flipped online course reported high engagement, with all 25 survey items rated significantly above the scale midpoint](immersive-flipped-course-high-engagement-survey.md) — related
 - [Learners' satisfaction with the e-Writing instructional design program averaged 4.34, an excellent level](ewriting-satisfaction-rated-excellent-434.md) — related
 - [Students' model effect evaluation exceeded the scale midpoint, indicating perceived improvement in learning under PLAM](plam-effect-evaluation-above-scale-midpoint.md) — related
+- [OFC students felt it was harder to determine what standard of work was expected than traditional delivery students](ofc-harder-standard-of-work.md) — related
+- [Online flipped classroom students reported the approach did not motivate students to do their best or provide adequate feedback, compared to traditional delivery students](ofc-lower-staff-motivation-feedback-satisfaction.md) — reports the opposite

@@ -77,3 +77,4 @@ satisfaction 40.86±2.71 50.17±7.34 6.51 0.001"
 - [Satisfaction is the one IMMS dimension without a statistically significant difference between video and paper case formats](satisfaction-not-significantly-different-case-format.md) — related
 - [HMD-based VR does not improve total learning motivation but raises the attention and relevance sub-domains versus handout self-learning](hmd-vrp-motivation-attention-relevance.md) — related
 - [Satisfaction and confidence in using PPE were significantly higher after blended learning](blended-higher-satisfaction-confidence-ppe.md) — related
+- [Intervention type and measurement time interacted for all five learning engagement dimensions](steam-shaolin-engagement-interaction.md) — related

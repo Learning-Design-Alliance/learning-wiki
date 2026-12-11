@@ -55,3 +55,4 @@ Post-course Likert questionnaire of the 60 experimental-group students only (Cro
 - [Students rated the virtual surgical skills session highly, with a mean overall rating of 8.85 out of 10](virtual-session-high-satisfaction-rating.md) — related
 - [In the first course offering, students rated overall course quality 6.05/7.00 and instructor quality 6.89/7.00, and all open-ended comments were positive](mathematica-course-high-satisfaction-ratings.md) — related
 - [Closed-ended student ratings of the course and of the instructor did not differ between the traditional and blended semesters](no-rating-difference-course-instructor.md) — related
+- [Instructors reported significantly higher satisfaction teaching the blended approach than the traditional 4-step approach](blended-approach-higher-instructor-satisfaction.md) — related

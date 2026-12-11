@@ -50,3 +50,4 @@ Meta-analysis of performance gaps from major German national and international l
 ## Related Claims
 - [Performance gaps between demographic student groups vary substantially across Germany's 16 federal states (e.g., reading gender gaps 0.15 in Bremen to 0.33 in Lower Saxony; migration gaps 0.19 to 0.78)](german-demographic-gaps-vary-across-federal-states.md) — related
 - [Male students verbally participate more than female students in life sciences courses, with 32% of males versus 22% of females participating at least once per class](males-participate-more-than-females-life-sciences.md) — related
+- [Female students outperformed male students in verbal skills and ICT in lower secondary education in Germany, while gender differences increased in favor of male students in upper secondary mathematics, ICT, and science](german-gender-achievement-gaps-domain-and-stage-patterns.md) — possibly the same claim (merge candidate)

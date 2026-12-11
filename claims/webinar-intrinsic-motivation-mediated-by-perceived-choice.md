@@ -78,3 +78,4 @@ Mediation analysis across the whole sample (PROCESS macro, OLS regression with b
 - [Intrinsic motivation one week after training does not differ between in situ and off-site simulation participants](iss-oss-motivation-no-difference.md) — related
 - [Real-time, online-controlled observing sessions foster team-building and synchronous collaborative working among distance learners](real-time-observing-team-building.md) — related
 - [Life-threatening bleeding knowledge (SBEAT) scores improved significantly after the webinar, from 2.09 to 2.55](vip-training-sbeat-score-improvement.md) — related
+- [The SDT-based course concept gave students a greater sense of choice after the course](sdt-course-increased-perceived-choice.md) — related

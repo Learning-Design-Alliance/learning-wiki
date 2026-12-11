@@ -90,3 +90,4 @@ Both entries are one review chapter's summaries of its author's own earlier expe
 - [Keyword-mediated retrieval was more effective than other retrieval routes for correct recall (Experiment 2)](keyword-mediated-retrieval-more-effective.md) — related
 - [Students with LD and EBD remembered more new vocabulary definitions under an imposed (teacher-provided) keyword mnemonic, and creating their own keywords was challenging](keyword-mnemonic-imposed-vs-induced.md) — related
 - [Mnemonic instruction improves recall of science facts in students with learning disabilities compared with questioning, free-study, and non-mnemonic instruction](mnemonic-instruction-science-facts-recall-ld.md) — related
+- [Experimental group students' use of semantic mapping and the keyword method increased from low use before training to medium use after training](semantic-mapping-keyword-use-increase-after-training.md) — related

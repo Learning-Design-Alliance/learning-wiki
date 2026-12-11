@@ -64,3 +64,4 @@ Quasi-experimental comparison of the two training groups with dual-mode assessme
 - [Just over half of experimental evaluations report that virtual patient tools significantly improve undergraduate medical students’ clinical reasoning skills](vp-tools-positive-effect-reasoning-majority.md) — related
 - [The experimental group scored significantly higher than the control group on the virtual platform's experimental (test mode) assessment](virtual-simulation-pulpotomy-higher-experimental-assessment-scores.md) — a narrower finding that bears on this claim
 - [Game-based instruction outperformed traditional teaching on OSCE surgical-set performance](game-based-outperformed-traditional-osce-performance.md) — related
+- [The experimental group earned significantly higher grades in all four clinical skills tested in the OSCE than the control group](formative-assessment-osce-score-advantage.md) — related

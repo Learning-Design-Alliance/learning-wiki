@@ -48,6 +48,7 @@ The authors recommend community-based interventions that transform everyday neig
 ## Related Strategies
 
 - [Connect home and school learning through a family guide linking playful everyday science activities to classroom instruction](family-guide-connecting-home-and-school-science.md)
+- [Adapt STEAM-activity-supportive settings to transform mundane playgrounds into affordance-rich outdoor learning landscapes](adapt-steam-supportive-settings-playground-redesign.md)
 
 ## Examples
 -

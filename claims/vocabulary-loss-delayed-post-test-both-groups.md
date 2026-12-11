@@ -72,3 +72,4 @@ Paired sample t-test comparing post- and delayed-test results for the experiment
 - [From post-test to delayed post-test the CI group showed further DCT gains while the SI group showed losses](dct-delayed-trends-ci-gains-si-losses.md) — related
 - [The RPG condition showed 21–27% higher one-week vocabulary retention than the control, whose retention declined](rpg-higher-one-week-retention-slang.md) — related
 - [Delayed post-test scores were slightly lower but statistically significant, indicating vocabulary gains may be lost without reinforcement](delayed-posttest-gains-loss-without-reinforcement.md) — related
+- [No statistically significant difference between the immediate post-test and the 15-day post-test (0.394 points); equivalence was not tested](no-significant-difference-immediate-post-15-day-post.md) — related

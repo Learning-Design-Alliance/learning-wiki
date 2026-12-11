@@ -69,3 +69,4 @@ Content analysis of spontaneously mentioned qualitative reasons in the satisfact
 - [Final knowledge scores 3 to 5 weeks after intervention did not differ between the Hygie game group and the article-reading group](hygie-final-knowledge-score-no-difference.md) — related
 - [A significantly greater proportion of GPs in the Hygie group reported using the learned knowledge in their practice compared with the reading group](hygie-transfer-to-practice-odds-ratio-2-9.md) — related
 - [GPs spent an average of 43 minutes on the Hygie game over the access week, with self-reported time more than twice that of the reading group](hygie-time-spent-43-minutes-engaging.md) — related
+- [Students experienced the serious game as fun, interesting, and educational](students-experienced-health-claims-game-as-educational-and-fun.md) — related

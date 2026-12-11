@@ -66,3 +66,4 @@ Results section reports descriptive Module II means: "the DE group had grade a p
 ## Related Claims
 - [Health professionals in face-to-face and distance-education modalities of the same Family Health course completed it with similar academic performance](similar-academic-performance-ftf-de-family-health-course.md) — related
 - [Both modality groups increased Family Health knowledge from baseline to course end, though the differences were not statistically significant](knowledge-gains-both-modalities-not-significant.md) — related
+- [Diagnostic-test grade means were 41 out of 50 for the face-to-face group and 33.5 out of 50 for the distance learning group](grade-means-41-vs-33-5-diagnostic-test.md) — related

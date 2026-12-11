@@ -42,6 +42,7 @@ Because the coordinator role is new and singular on each campus, the report reco
 - [Provide sustainable, dedicated funding for community school coordinators plus technical assistance and capacity-building](sustainable-coordinator-funding-and-technical-assistance-strategy.md)
 - [District strategies for sustaining and supporting community schools initiatives](district-strategies-sustaining-community-schools.md)
 - [Foster inter-professional cooperation and expand activity opportunities to support coordinator role development](foster-coordinator-cooperation-and-opportunities-strategy.md)
+- [Peer coach model for building educator capacity to deliver a center-based physical activity program](ael-peer-coach-model.md)
 
 ## Examples
 -

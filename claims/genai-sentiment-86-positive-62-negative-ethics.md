@@ -58,3 +58,4 @@ Sentiment analysis component of the mixed-methods study of 112 student reflectio
 - [Most surveyed students reported a positive or neutral impact of ChatGPT use on their motivation and active participation in the physics course](chatgpt-positive-motivation-participation-survey.md) — related
 - [First-year computing students were overwhelmingly positive about generating recursion analogies with ChatGPT, with only 5.3% of coded reflections purely or partly negative](students-positive-sentiment-llm-analogy-activity.md) — related
 - [A systematic literature review of 71 studies found that the majority reported positive findings for GenAI use in computing education](slr-71-genai-studies-majority-positive.md) — related
+- [Students trained with formative assessment reported positive course experiences, with 81.4% of open-ended responses expressing positive sentiment](positive-student-satisfaction-formative-assessment-course.md) — related

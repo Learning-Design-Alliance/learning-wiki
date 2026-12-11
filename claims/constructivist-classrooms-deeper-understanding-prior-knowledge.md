@@ -49,3 +49,4 @@ Narrative review finding with hedged wording ("tend to demonstrate"). The review
 - [Struggling to encode, retrieve, and reorganize information produces deeper comprehension and retention, and AI-supplied ready-made solutions short-circuit these processes](ai-removing-struggle-short-circuits-desirable-difficulties.md) — related
 - [Students who transferred prior-domain knowledge tended to offer correct explanations in the other domain](transfer-associated-with-correct-cross-domain-explanations.md) — related
 - [Collingwood's ideas about how historical knowledge is produced offer teachers sound reasons for using constructivist approaches in their classrooms](collingwood-supports-constructivist-history-teaching.md) — related
+- [Some constructivist-classroom students struggled to formulate questions for peers and needed time to adjust to the new approach](peer-question-formulation-difficulty-constructivist.md) — related

@@ -69,3 +69,5 @@ Independent samples t-test on pretest scores of both groups (Levene's test indic
 - [Students' posttest knowledge differed between groups despite equivalent pretests](students-posttest-difference-equivalent-pretest.md) — related
 - [Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test](inochemlaw-pretest-equivalence.md) — related
 - [The two comparison groups did not differ in initial chemistry ability before the intervention](no-initial-ability-difference-groups.md) — related
+- [Prior knowledge did not differ significantly between the AML and CML groups before the intervention](aml-cml-pretest-homogeneity-null.md) — related
+- [No significant pre-intervention difference in creative thinking scores between the experimental and control groups](pjbl-tps-pretest-no-significant-difference.md) — related

@@ -78,3 +78,4 @@ The discussion section synthesizes survey and focus group findings, reporting th
 - [Exploration of diversity is associated with all civic competence outcomes in community-based learning courses](diversity-enhances-all-civic-competence-outcomes.md) — related
 - [The course produced no measurable increase in civic engagement or political action, and scores on both were low](sis-course-no-civic-engagement-effect.md) — related
 - [Serving as mentors benefits students, including normalising academic challenges and building relationships, communication skills, and commitment to university](mentoring-benefits-mentors-normalising-challenges.md) — related
+- [Service-Learning in higher education is reported to foster pro-social attitudes, civic engagement, well-being, and competences beyond mastery of a body of knowledge](sl-pathways-attitudes-competences-wellbeing.md) — a broader claim this one bears on

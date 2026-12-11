@@ -61,6 +61,7 @@ This strategy engages a diverse group of end-users and experts as partners acros
 - [Integrate human expertise at each AIG stage in a human-in-the-loop approach](human-in-the-loop-aig-expertise.md)
 - [Participatory, stakeholder-involved design of sexual health games adapted to socio-cultural norms](participatory-stakeholder-design-sexual-health-games.md)
 - [A principled methodology for resolving stakeholder design conflicts in educational technology development](stakeholder-conflict-resolution-methodology-edtech.md)
+- [Involve target users across concept, development, implementation, and evaluation phases when developing serious games for critical thinking about claims](user-informed-four-phase-serious-game-development.md)
 
 ## Examples
 -

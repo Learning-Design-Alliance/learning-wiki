@@ -55,6 +55,7 @@ The article's implementable recipe for educational prompting: "a prompt was craf
 - [Constrain LLM feedback prompts to physics content with a rubric and ideal-answer example](llm-feedback-prompt-constraints-strategy.md)
 - [Decomposed coding with a GPT-polished few-shot prompt for reliable LLM text classification](polished-few-shot-decomposed-coding-strategy.md)
 - [Prompt LLMs to simulate knowledge-deficient students by providing example MCQs, role-playing a predicting teacher, and leaving some rules unknown](prompt-engineering-simulating-knowledge-deficient-students.md)
+- [Give students a starter pack of topic-specific guiding questions plus a prompting guide with role assignment before pre-class ChatGPT use](chatgpt-starter-pack-guiding-questions-prompting-guide.md)
 
 ## Examples
 -

@@ -55,6 +55,7 @@ The article concludes that students need to be taught how to use genAI tools eff
 - [Universities should provide vivid guidelines and education on how and where ChatGPT may be used for learning](university-guidelines-education-chatgpt-use.md)
 - [Teach productive genAI use, keep teaching staff available, and restrict genAI access for foundational skill development](teach-productive-genai-use-keep-tas-restrict-access.md)
 - [Seven-step amalgamated prompt engineering procedure for teaching and applying GenAI in coursework](seven-step-prompt-engineering-procedure.md)
+- [Higher education institutions should improve curricula to leverage AI benefits, build AI literacy, and foster responsible ChatGPT use](hei-curriculum-ai-literacy-chatgpt.md)
 
 ## Examples
 -

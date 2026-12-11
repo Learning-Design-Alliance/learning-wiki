@@ -50,3 +50,4 @@ Linear mixed-effects models on basketball skill outcomes with the three groups r
 - [In-session autonomy, competence and intrinsic motivation are higher during basketball mathematics than during classroom mathematics](higher-in-session-motivation-during-basketball-mathematics.md) — related
 - [The intervention effects on mathematics are robust across model specifications and did not differ between RCT and COVID-affected implementation contexts](math-effects-robust-across-rct-and-covid-contexts.md) — related
 - [Basketball-math integration increased perceived autonomy, competence, and intrinsic motivation for mathematics (review reports Wienecke et al., 2021)](basketball-math-motivation-gains.md) — related
+- [Blended learning produced greater effect sizes than traditional learning in set shots and half-court dribbling and shooting over 16 weeks](blended-learning-greater-basketball-skill-gains.md) — related

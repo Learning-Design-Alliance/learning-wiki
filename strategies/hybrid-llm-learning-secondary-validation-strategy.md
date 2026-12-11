@@ -50,6 +50,7 @@ The article recommends that LLMs be embedded in medical education and clinical w
 - [Use AI chatbots as supportive, non-autonomous supplements in dental education and practice, with expert oversight](ai-as-supplementary-non-autonomous-dental-tool.md)
 - [Institutional governance should establish practical conditions supporting AI literacy, learner agency, and critical evaluation rather than relying on prohibition and detection](governance-beyond-prohibition-detection.md)
 - [Integrate AI literacy and critical appraisal skills into dental curricula alongside discipline-specific AI validation](ai-literacy-critical-appraisal-dental-curricula-strategy.md)
+- [Use AI in healthcare training through educational applications, personalized learning activities, automated assessment, and decision-support tools](ai-recommendations-healthcare-training.md)
 
 ## Examples
 -

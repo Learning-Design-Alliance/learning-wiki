@@ -53,3 +53,4 @@ Author interpretation in the 'Improved learning enthusiasm' section; no measurem
 - [Poor continuity of network access limits the WeChat–PBL model where Wi-Fi is not ubiquitous](wechat-pbl-poor-network-continuity-limitation.md) — related
 - [Long-term WeChat communication may erode face-to-face social skills relevant to doctor–patient relationships](wechat-pbl-poor-social-skills-caution.md) — related
 - [The article claims the WeChat–PBL model resolves PBL's time-consuming problem by allowing small fragments of time to be used in learning](wechat-pbl-resolves-time-consuming-pbl.md) — related
+- [The authors interpret multi-way WeChat group interaction as improving the smoothness of relationships among teachers, students, doctors and patients](wechat-group-multiway-interaction-relationship-smoothness.md) — related

@@ -13,7 +13,7 @@ generated:
 # Digital Tools
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 174 claims (98 for, 65 mixed, 11 against) · 146 studies (60 causal, 25 review, 18 design, 16 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 17 of 146 report an effect size · 173 claims rest on one study
+> **Evidence** · 176 claims (100 for, 65 mixed, 11 against) · 147 studies (61 causal, 25 review, 18 design, 16 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 18 of 147 report an effect size · 175 claims rest on one study
 
 ## Description
 Digital tools are the element in which learners use software, platforms, or digital applications to create, collaborate, practice, or receive feedback. They are useful when a tool meaningfully extends what learners can do.
@@ -215,6 +215,8 @@ Digital tools are the element in which learners use software, platforms, or digi
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](../claims/reduced-anxiety-voice-chat-rooms.md) [+W] — attached 2026-12-02 from Amir Abdalla Minalla (2018), which proposed "WhatsApp voice-message chat group as an out-of-class verbal practice platform".
 - [Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching](../claims/tps-android-mlearning-trigonometry-understanding.md) [+W] — attached 2026-12-02 from Jelatu et al. (2019), which proposed "Android-based trigonometry m-Learning application for STKIP Santu Paulus Ruteng".
 - [The smartphone application group's knowledge improvement did not differ significantly from the conventional CME group's (difference 0.84, 95% CI −0.35 to 2.02).](../claims/smartphone-not-superior-knowledge.md) [~W] — attached 2026-12-02 from M. Bonabi et al. (2019), which proposed "Evidence-based pediatric oral health smartphone application for physician CME".
+- [Wearing Xiaomi 8 smart bracelets during physical education classes improved 50-meter sprint performance in college freshmen (SMD = 0.24)](../claims/wearable-iot-sprint-speed-improvement.md) [+W] — attached 2026-12-11 from Xu et al. (2024), which proposed "Xiaomi 8 smart bracelet worn during physical education classes for real-time physiological feedback".
+- [Wearing Xiaomi 8 smart bracelets during physical education classes improved aerobic endurance in college freshmen (SMD 0.19 for the male 1000-meter run; 0.16 for the female 800-meter run)](../claims/wearable-iot-aerobic-endurance-improvement.md) [+W] — attached 2026-12-11 from Xu et al. (2024), which proposed "Xiaomi 8 smart bracelet worn during physical education classes for real-time physiological feedback".
 
 ## The evidence by question
 - *Does putting instruction on a digital medium change learning by itself, or only through the method, time and teaching it carries?* [Media comparison studies produce uninterpretable "no significant difference" findings.](../claims/media-comparison-studies-produce-uninterpretable-results.md) [+M]

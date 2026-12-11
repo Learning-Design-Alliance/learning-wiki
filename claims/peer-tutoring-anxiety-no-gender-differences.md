@@ -51,3 +51,4 @@ Gender t-tests on experimental-group pretest and posttest scores (e.g., posttest
 - [Female students obtain higher academic achievement in most models, but sex shows no significant differences in mathematics](sex-female-advantage-not-mathematics.md) — related
 - [Reciprocal peer tutoring reduces mathematics evaluation anxiety with a moderate effect (Hedges' g = 0.42)](peer-tutoring-evaluation-anxiety-moderate-effect.md) — related
 - [Reciprocal peer tutoring reduces middle school students' mathematics learning anxiety with a large effect (Hedges' g = 0.84)](peer-tutoring-learning-anxiety-large-effect.md) — related
+- [No significant interaction between teaching group and gender on either HOTS or mathematics learning motivation](kara-no-group-gender-interaction-hots-motivation.md) — related

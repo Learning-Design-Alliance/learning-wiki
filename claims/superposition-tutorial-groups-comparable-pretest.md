@@ -50,3 +50,4 @@ t-test comparing tutorial and comparison sections on the pre-test administered a
 - [After traditional lecture-based instruction, upper-level undergraduate QM students performed poorly on all pretest questions about the free electron gas](poor-pretest-performance-free-electron-gas-traditional-instruction.md) — related
 - [Tutorial-based active instruction on URM graphical interpretation left performance low and unchanged across 10 sections with high heterogeneity](tug-urm-tutorial-low-unchanged-performance.md) — related
 - [Pretest-to-posttest performance differences after the inquiry-based tutorial reflect learning beyond traditional lecture alone](pretest-posttest-gains-moi-tutorial.md) — related
+- [Introductory students who engaged with a guided-inquiry tutorial on charging conductors and insulators greatly outperformed peers receiving traditional lecture-based instruction on the post-test](tutorial-outperformed-lecture-post-test.md) — related

@@ -57,3 +57,4 @@ Complex Samples Analyses (General Linear Model) in an RCT of 110 at-risk kinderg
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — a broader claim this one bears on
 - [Invented writing group spelled more orthographically challenging words correctly at the follow-up test](invented-writing-orthographic-spelling-followup.md) — related
 - [Spelling showed only a small differential effect, consistent with the authors' view that spelling is more challenging than reading](see-word-spelling-small-effect.md) — related
+- [Intervention children showed large fall-to-spring gains in emergent writing, alphabet knowledge, and phonological awareness, assessed in the intervention group only](intervention-only-gains-emergent-writing-alphabet-phonological.md) — related

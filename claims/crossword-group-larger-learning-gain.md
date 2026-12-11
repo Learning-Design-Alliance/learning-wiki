@@ -54,3 +54,4 @@ Pre-test/post-test comparison using Student's paired t-test in both groups of th
 - [Both technology groups improved significantly on the 15-point kinematics graph assessment, with the LiDAR Motion group gaining 1.32 points and the ultrasonic group 0.53 points after matched pretest scores](both-technologies-significant-gains-lidar-larger.md) — related
 - [Both lecture and VRBSG instruction produced significant pretest-to-posttest knowledge gains about the approach to coma](both-methods-significant-prepost-gains-coma.md) — related
 - [Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)](disney-nlp-gain-difference.md) — related
+- [The metaverse intervention produced significantly larger L2 vocabulary learning gains than traditional technology-based instruction, with a large effect size](mblt-larger-vocabulary-learning-gains.md) — related

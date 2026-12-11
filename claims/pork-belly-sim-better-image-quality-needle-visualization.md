@@ -56,3 +56,4 @@ In the trial's post-training standardized feedback scores, the simulation group 
 - [Simulation-based training yields higher resident satisfaction and self-confidence ratings](simulation-training-higher-satisfaction-neonatal-residents.md) — related
 - [AEDS training produces larger confidence gains than traditional training of equal duration](aeds-confidence-gains-exceed-traditional-training.md) — related
 - [Student satisfaction was higher after simulator-based teaching than after traditional teaching](simulator-teaching-higher-student-satisfaction.md) — related
+- [A simulation workshop with a pork-based model improved anaesthesiology residents' self-perceived competency and confidence in ultrasound-guided central venous catheterization](ultrasound-cvc-workshop-confidence-competency-gains.md) — related

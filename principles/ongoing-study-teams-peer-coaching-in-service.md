@@ -227,6 +227,7 @@ Observed practice, student achievement, teacher satisfaction and maintenance aft
 - [Keep the same subject teacher with a cohort for all three years and use freed third-term time for meaningful certified teacher training](../strategies/teacher-cohort-continuity-retraining-term.md)
 - [Future practice-team training projects should offer more skills training, less theoretical content and more intensive on-site coaching](../strategies/more-skills-training-less-theory-strategy.md)
 - [Three-stage 50-hour professional development program preparing teachers to plan, implement, and reflect on STEM activities](../strategies/three-stage-stem-teacher-pd-strategy.md)
+- [Two-hour facilitated peer support session scheduled mid-way through team teaching](../strategies/mid-way-facilitated-team-teaching-support-session.md)
 
 ## Key Sources
 - Ferraro, Joan M. (2000). Reflective Practice and Professional Development. ERIC Digest. https://eric.ed.gov/?id=ED449120

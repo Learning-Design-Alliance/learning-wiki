@@ -51,6 +51,7 @@ The program's implementation model is a two-part virtual professional developmen
 - [Replace labor-intensive in-person coaching with a virtual professional learning community to scale professional development](vplc-replaces-in-person-coaching-for-scale.md)
 - [Implement continuous virtual professional development programs for faculty](continuous-virtual-faculty-professional-development.md)
 - [Sustained university–school partnership PD with material provision and peer support to shift teachers toward open-ended labs](ipass-partnership-cop-pd-program.md)
+- [Peer coach model for building educator capacity to deliver a center-based physical activity program](ael-peer-coach-model.md)
 
 ## Examples
 -

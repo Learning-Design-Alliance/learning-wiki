@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 229 claims (175 show a difference, 36 mixed, 18 no difference) · 196 studies (74 causal, 31 review, 27 qualitative, 22 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 23 of 196 report an effect size · 228 claims rest on one study
+> **Evidence** · 230 claims (176 show a difference, 36 mixed, 18 no difference) · 198 studies (76 causal, 31 review, 27 qualitative, 22 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 198 report an effect size · 228 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -285,6 +285,7 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [Students attending ASSC reported collaboration and teamwork, including leading collaborative activities, as a dominant acquired skill](../claims/assc-collaboration-teamwork-skill.md) [+M] — measured as an outcome of the instruction studied
 - [Teachers rated peer feedback's contribution to competence development highest for teamwork (M = 4.9), followed by critical reflective thinking and communication (M = 4.80)](../claims/peer-feedback-highest-agreement-teamwork-nursing-teachers.md) [+W] — measured as an outcome of the instruction studied
 - [Teaching physical skills produces obvious mental-state changes in preschoolers' interest, self-confidence, cooperation awareness, and patience](../claims/physical-skills-teaching-mental-state-changes.md) [+M] — measured as an outcome of the instruction studied
+- [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' cooperation ability more than traditional classroom teaching.](../claims/mooc-flipped-cooperation-ability.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

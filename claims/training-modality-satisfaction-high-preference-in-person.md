@@ -71,3 +71,4 @@ Questionnaire item on preferred training modality. Despite comparable satisfacti
 - [Surgical residents rate laparoscopic procedures on Fix4Life cadavers as Good or Very Good for face validity](residents-rate-fix4life-good-face-validity.md) — related
 - [Most participants in both groups preferred the instruction-then-discovery sequence](students-prefer-instruction-first.md) — related
 - [Residents prefer to practice certain procedures on simulation models first, especially in endourology and laparoscopy](residents-prefer-simulation-first-endourology.md) — related
+- [The vast majority of module participants consider the module effective, especially for digital skills](educator-satisfaction-competency-module.md) — related

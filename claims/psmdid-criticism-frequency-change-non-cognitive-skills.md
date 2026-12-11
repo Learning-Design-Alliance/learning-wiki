@@ -72,3 +72,4 @@ PSM-DID estimate for adolescents whose criticism frequency decreased versus matc
 - [PSM-DID estimates show that an increase in head teacher praise improves adolescent non-cognitive skills while a decrease represses them](psmdid-praise-frequency-change-non-cognitive-skills.md) — related
 - [Simulated raise of rural head teacher praise frequency to the urban level is estimated to narrow urban–rural gaps in adolescent non-cognitive skills](raising-rural-praise-to-urban-level-narrows-gaps.md) — related
 - [Rural Chinese adolescents lag urban peers in non-cognitive skills and receive less head teacher praise and more criticism](rural-adolescents-lag-non-cognitive-skills-less-praised.md) — related
+- [Higher extraversion, agreeableness and conscientiousness, and lower neuroticism, are associated with high life skills among trainees](big-five-traits-associated-life-skills-lstcp.md) — related

@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 272 claims (170 show a difference, 61 mixed, 41 no difference) · 201 studies (78 causal, 44 associational, 35 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 43 of 201 report an effect size · 261 claims rest on one study
+> **Evidence** · 273 claims (171 show a difference, 61 mixed, 41 no difference) · 202 studies (79 causal, 44 associational, 35 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 43 of 202 report an effect size · 262 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -319,6 +319,7 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [The age of the book protagonist (child vs. adult) did not significantly affect 3-year-olds' distraction behavior in Experiment 1](../claims/protagonist-age-no-significant-distraction-effect.md) [-M] — measured as an outcome of the instruction studied
 - [VRG training improved attention control, learning performance, and motivation in people with specific learning difficulties across four reviewed studies](../claims/vrg-sld-attention-learning-gains.md) [+W] — measured as an outcome of the instruction studied
 - [When controlling for picture book experience, 3-year-olds who read a book modelling distraction showed increased distraction compared to children who read an unrelated control book](../claims/picture-book-distraction-increase-controlled-book-experience.md) [+S] — measured as an outcome of the instruction studied
+- [Selective attention and total attention scores rose from pre-test to post-test within the group of second-year Physiotherapy students using Kahoot! more than 60 min daily](../claims/kahoot-over-60-min-improves-attention.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

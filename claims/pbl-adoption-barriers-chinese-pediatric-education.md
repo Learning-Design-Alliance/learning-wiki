@@ -57,3 +57,4 @@ Authors' discussion of implementation barriers: they state "a majority of univer
 - [Barriers to improving CAM knowledge were financial cost, time constraints, scarce credible psychology-aware educators, and limited institutional support](cam-education-barriers-cost-time-credibility.md) — related
 - [The author identifies five barriers to teaching climate change: knowledge pollution, inter/transdisciplinarity, psychological barriers, onto-epistemological barriers, and faculty/institutional barriers](five-barriers-climate-pedagogy.md) — related
 - [Majorities of flipped-classroom students reported increased workload and fragmented knowledge delivery](flipped-workload-fragmented-concerns.md) — related
+- [PBL implementation challenges include increased workload, larger-than-recommended group sizes, and need for specialized training (review-reported)](pbl-implementation-challenges-workload-group-size.md) — related

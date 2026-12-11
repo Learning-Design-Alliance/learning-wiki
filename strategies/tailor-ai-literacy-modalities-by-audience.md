@@ -54,6 +54,7 @@ The article recommends matching learning modalities, goals, and instructional me
 - [Differentiated, profile-matched university AI-readiness and career-education support instead of uniform AI-literacy programs](profile-differentiated-ai-career-education-support.md)
 - [Share discipline-specific GenAI examples aligned with instructional needs to improve teacher adoption](discipline-specific-genai-examples-strategy.md)
 - [Tailor feedback resources: full feedback devices for healthcare professionals, simpler tools and instructional design for lay persons](tailor-cpr-feedback-to-trainee-population.md)
+- [Use AI in healthcare training through educational applications, personalized learning activities, automated assessment, and decision-support tools](ai-recommendations-healthcare-training.md)
 
 ## Examples
 -

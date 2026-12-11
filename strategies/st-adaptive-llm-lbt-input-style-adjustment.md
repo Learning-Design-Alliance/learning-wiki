@@ -49,6 +49,7 @@ As a forward-looking design recommendation, the authors propose that 'Future wor
 - [Design adaptive LLM tutors that detect help-seeking situation and state and select response strategies accordingly](adaptive-context-sensitive-response-selection-strategy.md)
 - [Use learner preferences as inputs for engagement optimization in adaptive systems, rather than as static styles for improving grades](preferences-as-engagement-optimization-inputs.md)
 - [Future LCS should be dynamic, real-time adaptive systems with expanded taxonomies and ethical safeguards](dynamic-adaptive-generative-ai-lcs-directions.md)
+- [Refine educational toys to adapt to individual learning styles through adjustable difficulty levels and personalized sensory outputs](personalize-sensory-outputs-adjustable-difficulty-strategy.md)
 
 ## Examples
 -

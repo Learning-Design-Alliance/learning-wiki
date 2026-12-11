@@ -52,3 +52,4 @@ ANCOVA of the one-year experiment comparing the combined Eduball groups against 
 - [Eduball-based PE caused no deterioration in gross motor development, and locomotor skills did not differ between groups at post-test](eduball-no-gross-motor-deterioration.md) — reports the opposite
 - [Eduball-based physical education stimulates greater non-native (English) language learning than traditional PE in second-grade children](eduball-pe-improves-l2-more-than-traditional-pe.md) — related
 - [Object control skills worsened in the non-Eduball control group while remaining stable in the Eduball group](object-control-worsened-non-eduball-group.md) — related
+- [Exercise training yields a large pooled effect on locomotor skills compared with free play or PE curriculum in preschool children](exercise-training-locomotor-large-effect.md) — related

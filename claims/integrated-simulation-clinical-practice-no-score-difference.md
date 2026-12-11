@@ -68,3 +68,4 @@ Quasi-experimental comparison of 42 observation-group and 38 control-group third
 - [Skills lab training improves medical students' OSCE examination performance compared with classic bedside training alone](skills-lab-training-improves-osce-performance.md) — reports the opposite
 - [Final-year medical students trained with computer-based simulation performed more correct medical approaches across five emergency cases than traditionally trained students](cb-simulation-more-correct-approaches-emergency-cases.md) — related
 - [Blended learning showed no benefit for practical clinical examination skills: OSCE scores did not differ between NESTOR users and non-users](osce-no-difference-nestor-users-nonusers.md) — related
+- [The experimental group earned significantly higher grades in all four clinical skills tested in the OSCE than the control group](formative-assessment-osce-score-advantage.md) — related

@@ -49,3 +49,4 @@ Reporting of skepticism in the qualitative coding of the full corpus of written 
 - [A majority of students reported that the contemplative practices produced feelings of somatic relaxation and mental stillness](contemplative-practices-somatic-relaxation-mental-stillness.md) — related
 - [Carrying out the contemplative practices made undergraduate physics students highly aware of the applicability of formal physics principles to their observations and embodied experience](contemplative-practices-awareness-of-formal-theory-applicability.md) — related
 - [Most students expressed appreciation for the somatic, affective, and cognitive effects of the practice, while a minority reported initial skepticism](em-practice-appreciation-skepticism.md) — related
+- [No significant difference in doubting awareness emerged between the 2 groups, with both tending to seek validation from teachers and experts](doubting-awareness-no-group-difference.md) — related

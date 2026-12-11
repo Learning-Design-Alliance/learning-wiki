@@ -55,6 +55,7 @@ The authors' forward-looking recommendation from their conclusions: online educa
 - [Adopt blended learning combining e-learning with traditional classrooms for medical education amid crises](blended-learning-medical-education-crisis-strategy.md)
 - [Combine an e-learning application with online lectures and artificial-teeth practice to maintain clinical course quality when face-to-face teaching is disrupted](e-learning-plus-online-lectures-maintain-quality-strategy.md)
 - [Educators should flexibly use PBL alone or combined with other methods, matched to teaching content and the learning situation, rather than adopting one mode universally](flexibly-match-pbl-to-content-and-learners.md)
+- [Use blended designs to optimize classroom time in practical courses by delivering theory through self-paced online modules](blended-pe-classroom-time-optimization.md)
 
 ## Examples
 -

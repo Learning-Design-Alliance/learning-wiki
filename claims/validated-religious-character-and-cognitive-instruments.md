@@ -48,3 +48,4 @@ Instrument validation reported in the Findings section: face and content validit
 ## Related Claims
 - [SCC-IBL significantly strengthens students' religious character compared to conventional cooperative learning in Indonesian high-school biology](scc-ibl-strengthens-religious-character.md) — related
 - [Expert panels and 31 experienced physics teachers rated the software favourably, with reliability of Cronbach's alpha .843 across 24 items](expert-evaluation-motion-vector-software-reliability.md) — related
+- [The pre-test/post-test instrument was validated through expert consultation and reliability coefficients on the expanded 22-question test](validated-22-question-nlg-instrument.md) — related

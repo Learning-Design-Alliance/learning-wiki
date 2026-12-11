@@ -70,3 +70,4 @@ Narrative synthesis in the same results subsection, attributing the finding to t
 - [Physicians' teaching-related self-efficacy did not correlate significantly with emotional exhaustion](teaching-self-efficacy-emotional-exhaustion-null.md) — related
 - [ER difficulties are positively associated with each burnout dimension: cynicism, emotional exhaustion, and lack of efficacy](er-difficulties-burnout-dimensions.md) — related
 - [Teacher wellbeing is positively correlated with desirable outcomes across the entire spectrum of potential outcomes, and negatively with unwanted outcomes](teacher-wellbeing-correlated-desirable-outcomes.md) — a broader claim this one bears on
+- [More experienced teachers with low levels of professional burnout had high propensity to comply with high quality of implementation](experienced-low-burnout-teachers-high-compliance-propensity.md) — related

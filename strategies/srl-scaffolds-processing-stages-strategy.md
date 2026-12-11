@@ -46,7 +46,8 @@ The authors recommend that tutoring software provide additional scaffolds guidin
 - [Correctness rises the farther students are into an ongoing SRL cycle, and longer average cycles relate to higher correctness](../claims/srl-cycle-position-correctness.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Provide supportive information as a static scaffold to improve self-monitoring when adaptive scaffolding is not feasible](static-supportive-scaffold-self-monitoring.md)
 
 ## Examples
 -

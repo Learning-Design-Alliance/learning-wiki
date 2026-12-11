@@ -50,3 +50,4 @@ The abstract of this peer-reviewed Springer chapter reports the track record of 
 - [A three-state knowledge-tracing model with non-ideal, non-transferable programming rules eliminates over-prediction of posttest performance and more accurately predicts individual differences among students](three-state-model-eliminates-overprediction.md) — related
 - [KT predicts much worse performance after a failure than PFA, with observed data falling between the two but much closer to PFA](kt-overestimates-failure-impact.md) — related
 - [LLMs show a systematic optimism bias in knowledge tracing, predicting far more accurately for students who answer correctly than for those who answer incorrectly](llm-optimism-bias-knowledge-tracing.md) — related
+- [Adjusting free-label and pile-sorting accuracy for a high number of response alternatives systematically overestimates accuracy](free-label-guessing-correction-overestimates-accuracy.md) — related

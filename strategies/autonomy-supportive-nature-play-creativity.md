@@ -54,6 +54,7 @@ Across the reviewed kindergarten and nature-school studies, an important factor 
 - [Guided Play](guided-play.md)
 - [Combine technology-based programs with outdoor activities to strengthen students’ link to nature](combine-technology-with-outdoor-activities.md)
 - [Check terrain safety and prefer outdoor play for the game](quark-wars-terrain-safety-outdoor-play-strategy.md)
+- [Adapt STEAM-activity-supportive settings to transform mundane playgrounds into affordance-rich outdoor learning landscapes](adapt-steam-supportive-settings-playground-redesign.md)
 
 ## Examples
 -

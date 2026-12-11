@@ -51,3 +51,4 @@ Response-pattern analysis of Item 13 (Conditionals-FKSA1) in the main study, whi
 - [Students have difficulty distinguishing between for loops and while loops](students-struggle-for-while-loop-distinction.md)
 - [Taking initial multiple-choice tests without feedback can lead students to later produce the incorrect lure answers they selected, even when an overall retrieval practice benefit occurs](multiple-choice-lures-can-be-learned-as-false-knowledge.md) — related
 - [For the Q12-derived operator items, most students identified a false statement but few selected all correct reasoning options, and multi-correct items showed undesirable difficulty](q12-operator-items-multicorrect-difficulty.md) — related
+- [Young schoolchildren reasoned rigidly and strictly in sequence on the propositional logic puzzle](rigid-sequential-reasoning-logic-puzzle.md) — related

@@ -95,3 +95,4 @@ Randomized controlled trial in 12 Florida full-day preschools (188 children with
 - [Headsprout Early Reading has a statistically significant positive effect on the oral language of at-risk preschool children](headsprout-positive-oral-language-preschool.md) — related
 - [Headsprout Early Reading has a statistically significant positive effect on the print knowledge of at-risk preschool children](headsprout-positive-print-knowledge-preschool.md) — related
 - [Pre-K Mathematics with DLM Early Childhood Express Math shows no discernible effects on preschool oral language](prek-mathematics-no-oral-language-effects.md) — related
+- [The AEL intervention improved preschoolers' expressive vocabulary (d = 0.24)](ael-expressive-vocabulary-improvement.md) — related

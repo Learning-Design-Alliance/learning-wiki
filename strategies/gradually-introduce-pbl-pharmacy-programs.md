@@ -51,6 +51,7 @@ The review concludes that directors and teachers of pharmacy graduate and underg
 - [Introduce and promote PBL pedagogy in undergraduate pharmacology education](promote-pbl-undergraduate-pharmacology.md)
 - [Exercise caution when selecting a single teaching method; consider disciplinary characteristics and student demographics, and weigh combined approaches](caution-single-method-selection-neurology.md)
 - [Scaffold method choice by student progression: CBL early, transitioning to PBL and TBL](scaffold-cbl-early-transition-pbl-tbl.md)
+- [Implement PBL gradually, from prescriptive approaches in early courses to open-ended projects in later courses](gradual-pbl-implementation-prescriptive-to-open-ended.md)
 
 ## Examples
 -

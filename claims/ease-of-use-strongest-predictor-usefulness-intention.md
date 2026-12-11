@@ -57,3 +57,4 @@ Multiple regression on pooled data from 17 students; VIF values for both predict
 - [Perceived ease of use of Zoom is positively correlated with perceived usefulness, attitude and behavioral intention](peu-positive-correlation-tam-zoom.md) — related
 - [Perceived ease of use strongly influences perceived usefulness and enjoyment, and exerts significant indirect effects on attitude and usage intention](peu-indirect-effects-attitude-intention.md) — related
 - [Attitude and enjoyment are the most important factors influencing students' usage intention of online mathematical assessments, while perceived usefulness has no direct effect on intention](attitude-enjoyment-predict-usage-intention-maths-eassessment.md) — related
+- [Ease of use, perceived importance, and interest positively predict students' intention to use ChatGPT frequently](ease-of-use-importance-interest-predict-chatgpt-intention.md) — a narrower finding that bears on this claim

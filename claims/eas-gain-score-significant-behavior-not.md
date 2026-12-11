@@ -71,3 +71,4 @@ Same gain-score analysis on the behavior sub-scale. The article reports "no sign
 - The experimental and control groups were equivalent on all four environmental literacy dimensions at pre-test — related
 - Within the experimental group, AAT, EIS and EAS scores rose significantly from pre-test to post-test — related
 - [Four of five attitude dimensions rose significantly from pre-test to post-test, but the responsibility dimension did not change significantly, in one single-group pre-test–post-test study](responsibility-attitude-dimension-unchanged.md) — related
+- [Exercise attitudes did not differ significantly between the two models for behavior habit (p = 0.809, d = 0.06)](blended-learning-no-behavior-habit-difference.md) — related

@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 109 claims (80 for, 24 mixed, 5 against) · 69 studies (46 causal, 8 review, 7 quant-synthesis, 5 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 20 of 69 report an effect size · 108 claims rest on one study
+> **Evidence** · 110 claims (80 for, 25 mixed, 5 against) · 70 studies (46 causal, 8 review, 7 quant-synthesis, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 20 of 70 report an effect size · 109 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -138,6 +138,7 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [The gamified ORDER anatomy program produced higher autonomy need satisfaction than conventional anatomy teaching](../claims/gamified-order-raises-autonomy-satisfaction.md) [~M] — attached 2026-12-11 from Latre-Navarro et al. (2023), which proposed "Gamified ORDER anatomy program: Observe–Reflect–Draw–Edit–Repeat with ClassDojo points and Quizizz quizzes".
 - [The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching](../claims/gamified-order-raises-competence-satisfaction.md) [~M] — attached 2026-12-11 from Latre-Navarro et al. (2023), which proposed "Gamified ORDER anatomy program: Observe–Reflect–Draw–Edit–Repeat with ClassDojo points and Quizizz quizzes".
 - [A non-digital token-based classroom game increased engagement (completed math exercises) in third-grade intervention students over 2 weeks, while the control group showed no significant change](../claims/token-game-increased-engagement-elementary-math.md) [+W] — attached 2026-12-11 from Eckert M et al. (2023), which proposed "Team of Animals: a non-digital, group-based token game for elementary math lessons"; tests this page's relationship.
+- [87% of student players earned at least 4 of 5 stars, which may indicate the difficulty was somewhat low](../claims/most-students-earned-four-stars-low-difficulty.md) [~W] — attached 2026-12-11 from Mavragani Amaryllis et al. (2023), which proposed "Behind the headlines serious game application on dietary supplements".
 
 ## Examples
 

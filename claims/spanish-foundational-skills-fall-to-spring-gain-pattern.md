@@ -61,3 +61,4 @@ Descriptive statistics of test scores in the norming sample by school year, grad
 - [Annual mathematics learning gains from Kindergarten to Grade 1 in Germany are considerably larger (ESGrowth = 1.16) than from Grade 1 to 2 (ESGrowth = 0.68)](german-math-gains-kindergarten-grade1-largest.md) — a narrower finding that bears on this claim
 - [Kindergarten schooling has a unique causal impact on children's fall-to-spring reading growth](kindergarten-schooling-causal-reading-growth.md) — a narrower finding that bears on this claim
 - [Schooling is unrelated to fall-to-spring math growth in both kindergarten and first grade](schooling-unrelated-math-growth-school-cutoff.md) — related
+- [Students' annual academic growth in Germany decreased in all achievement domains from Kindergarten to Grade 12](annual-growth-decreased-kindergarten-to-grade-12-germany.md) — related

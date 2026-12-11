@@ -43,6 +43,7 @@ The article's implementation guidance for managing the workload of a gamified co
 ## Related Strategies
 
 - [Reuse a well-designed remote escape room across courses and successive course editions to amortize its high creation effort](escape-room-reuse-across-editions.md)
+- [Sequence course quests and gamified GamiChallenges through the planning, composition, and revision phases of scientific writing](quest-gamichallenge-writing-sequence.md)
 
 ## Examples
 -

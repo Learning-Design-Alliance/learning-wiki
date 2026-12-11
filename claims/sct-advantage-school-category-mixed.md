@@ -50,3 +50,4 @@ Post hoc tests by school category in the quasi-experiment. In the lower category
 - [No significant interaction between learning method and initial ability category on mathematical analogical gain](no-method-ability-interaction-analogical-gain.md) — reports the opposite
 - [SCT-Exploration gains were medium category on understanding problems, planning and solving, but low on the looking-back aspect, though still above the other two conditions](sct-looking-back-aspect-low.md) — related
 - [Within SCT-Exploration learning, middle category school students gained significantly more than top and lower category students, with no significant difference between top and lower](sct-middle-category-best-gain.md) — related
+- [Mathematics ability differed across initial-ability groups, with lower and middle groups differing from the upper group but not from each other](initial-ability-group-differences-online-math.md) — related

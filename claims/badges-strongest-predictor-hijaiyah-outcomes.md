@@ -57,3 +57,4 @@ A multiple linear regression analysis was performed to isolate the impact of spe
 - [Points, leaderboards, and badges were the most commonly implemented motivational affordances among ten affordance categories identified in the reviewed studies](points-leaderboards-badges-most-common-affordances.md) — related
 - [Points, badges, and leaderboards are the most prevalent and most effective gamification elements for intrinsic motivation](points-badges-leaderboards-most-effective.md) — related
 - [Gamified practice tests produced an initial total-point advantage at the start of the semester that diminished over time and eventually turned over](ba-gamified-practice-test-initial-point-advantage-faded.md) — related
+- [Number of replays correlated with total points achieved in the health claims game (r=0.77)](replay-count-correlates-with-game-points-r77.md) — related

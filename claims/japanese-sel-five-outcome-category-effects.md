@@ -54,3 +54,4 @@ Per-category pooled effect sizes from the same 85-study random-effects meta-anal
 - [SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges](sel-interventions-improve-school-outcomes.md) — a broader claim this one bears on
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related
 - [SEL programs reduce disruptive behavior problems and emotional distress and foster prosocial behavior](sel-programs-reduce-behavior-problems-distress.md) — a broader claim this one bears on
+- [The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category](sel-intervention-no-positive-identity-gain.md) — reports the opposite

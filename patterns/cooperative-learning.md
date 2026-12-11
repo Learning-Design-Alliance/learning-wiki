@@ -30,7 +30,7 @@ sources:
 # Cooperative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 102 claims (67 for, 34 mixed, 1 against) · 84 studies (45 causal, 19 quant-synthesis, 7 review, 6 design, 4 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 27 of 84 report an effect size · 93 claims rest on one study
+> **Evidence** · 104 claims (69 for, 34 mixed, 1 against) · 85 studies (46 causal, 19 quant-synthesis, 7 review, 6 design, 4 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 28 of 85 report an effect size · 95 claims rest on one study
 
 ## Description and scope
 
@@ -142,6 +142,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Structured cooperative learning raises university students' learning goals relative to traditional group work](../claims/cooperative-learning-raises-learning-goals.md) [+W] — attached 2026-12-10 from Mendo-Lázaro S et al. (2022), which proposed "Structured cooperative learning programme: small heterogeneous teams, high-interdependence techniques and active teacher monitoring".
 - [Traditional group work without structured interdependence was followed by falling learning and achievement goals and rising social reinforcement goals](../claims/unstructured-group-work-shifts-goals-social-reinforcement.md) [+W] — attached 2026-12-10 from Mendo-Lázaro S et al. (2022), which proposed "Structured cooperative learning programme: small heterogeneous teams, high-interdependence techniques and active teacher monitoring".
 - [Within the cooperative learning group, learning goals increased significantly from pretest to posttest](../claims/cooperative-learning-within-group-learning-goals-increase.md) [+M] — attached 2026-12-10 from Mendo-Lázaro S et al. (2022), which proposed "Use structured cooperative learning techniques in university classrooms to foster learning goals"; tests this page's relationship.
+- [In the Management course, students in CL intervention groups reported significantly greater active and cooperative learning than lecture-based control students (d = 0.70)](../claims/cl-higher-active-cooperative-learning-management-ethiopia.md) [+W] — attached 2026-12-11 from Tadesse et al. (2024), which proposed "Five cooperative learning variants for structuring classroom engagement".
+- [In the Management course, students in CL intervention groups reported significantly higher personal and social development outcomes than lecture-based control students (d = 0.52)](../claims/cl-higher-personal-social-development-management-ethiopia.md) [+W] — attached 2026-12-11 from Tadesse et al. (2024), which proposed "Five cooperative learning variants for structuring classroom engagement".
 
 ## Illustrative design instance and observation record
 

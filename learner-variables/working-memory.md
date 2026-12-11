@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 199 claims (115 show a difference, 54 mixed, 30 no difference) · 165 studies (68 causal, 37 associational, 27 review, 17 quant-synthesis, 9 theoretical, 4 qualitative, 2 design), `q1`–`q4` · 34 of 165 report an effect size · 190 claims rest on one study
+> **Evidence** · 200 claims (115 show a difference, 54 mixed, 31 no difference) · 166 studies (69 causal, 37 associational, 27 review, 17 quant-synthesis, 9 theoretical, 4 qualitative, 2 design), `q1`–`q4` · 35 of 166 report an effect size · 191 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -245,6 +245,7 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [Students taught with the virtual simulation platform reported significantly lower cognitive load than students taught by traditional teaching](../claims/virtual-simulation-platform-lower-cognitive-load.md) [+M] — measured as an outcome of the instruction studied
 - [Working memory training raises working memory scores of students with dyscalculia](../claims/wm-training-raises-working-memory-scores.md) [+M] — measured as an outcome of the instruction studied
 - [Working memory updating is positively related to text comprehension in seventh graders](../claims/working-memory-updating-positively-related-comprehension.md) [+M] — learners who differ on it differ in outcomes
+- [The AEL intervention showed no effect on visual–spatial working memory (d < 0.01, p = .827)](../claims/ael-working-memory-null-effect.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

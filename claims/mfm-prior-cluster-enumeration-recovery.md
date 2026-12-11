@@ -51,3 +51,4 @@ Monte Carlo simulation study with 100 independent replications per condition, da
 - [Latent Class Analysis identifies six provisional manager typologies with heterogeneous readiness and barrier profiles](six-provisional-manager-typologies-lca.md) — related
 - [K-Means++ clustering of self-reported behavioral proxies yields six distinct, stable learner profiles (k = 6, Silhouette = 0.62)](six-behavioral-learner-profiles-kmeans-plus.md) — related
 - [Latent representations cluster into interpretable behavior types at question level, with less distinguishable task-switching clusters at student level](process-bert-representations-cluster-behavior-types.md) — related
+- [In simulation, the CMSE recovers the generating model at better-than-chance levels, with accuracies ranging from .72 to .95](cmse-simulation-recovers-generating-model.md) — related

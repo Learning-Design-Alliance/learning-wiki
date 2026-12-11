@@ -130,3 +130,4 @@ Thematic analysis of open-ended greatest-challenge responses found motivation, m
 - [Video-conferencing platforms make it difficult to observe and interact with other groups, isolating in-group from out-group online](online-inter-group-isolation-boundary.md) — related
 - [Students perceived instructor facilitation, direction, and feedback as the most important factors keeping them active and motivated](instructor-facilitation-perceived-most-important.md) — related
 - [Students rated traditional offline courses more effective than online live-streaming courses for interaction, review efficiency, information access and class management](students-rated-offline-superior-online-oral-medicine.md) — related
+- [Learner preferences shifted from favouring on-site facilitation before COVID-19 to satisfaction with remote facilitation afterwards](remote-facilitation-preferences-shifted-after-covid.md) — related

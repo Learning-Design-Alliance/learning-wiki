@@ -59,3 +59,4 @@ Post-hoc comparison within the developmental sample of 225 participants in the f
 - [Mind wandering detection is more accurate for female than male learners, with the gender gap larger for temporal models](gender-bias-favoring-female-mind-wandering-detection.md) — related
 - [Female students outperformed males in non-linear PBL in one of five years, with no difference in the other four](gender-differences-non-linear-pbl-one-year-only.md) — related
 - [Within the VSE group, female students outperformed male students on several skill dimensions, though the cause cannot be attributed to VSE](vse-gender-skill-differences.md) — related
+- [No evidence that child sex, sample size, or most stimulus features moderate overall emotion recognition accuracy](no-sex-samplesize-stimulus-moderators-overall-accuracy.md) — reports the opposite

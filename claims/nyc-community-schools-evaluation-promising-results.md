@@ -55,3 +55,4 @@ The report cites an evaluation of the New York City initiative, the largest in t
 - [Asthma linked to poor indoor air quality is a causal chain from facilities to chronic absenteeism and lower achievement](asthma-iaq-absenteeism-causal-chain.md) — related
 - [Profiled New Mexico community schools showed improvement across attendance, graduation, achievement, climate, health access, and family engagement indicators](nm-community-schools-improved-outcomes-three-sites.md) — related
 - [Students experiencing homelessness show substantially lower achievement and graduation than housed peers (reported from a New York City study)](homeless-students-lower-achievement-graduation-nyc.md) — related
+- [Interrupted time series analyses suggest absence reductions in UBC attendance-priority schools can be attributed to UBC participation](its-attributes-absence-reductions-to-ubc.md) — related

@@ -103,6 +103,7 @@ The article recommends that effective institutional governance extend beyond pro
 - [Integrate Generative AI literacy into curricula, including query formulation workshops and critical evaluation exercises](generative-ai-literacy-curriculum-integration.md)
 - [Provide university-level GenAI guidance for students, such as a GenAI policy and workshops, since students explicitly request structured guidance on AI use](university-level-student-genai-guidance-workshops.md)
 - [Provide practical GenAI guidance while designing assessment that makes student reasoning visible](practical-genai-guidance-and-visible-reasoning-strategy.md)
+- [Higher education institutions should improve curricula to leverage AI benefits, build AI literacy, and foster responsible ChatGPT use](hei-curriculum-ai-literacy-chatgpt.md)
 
 ## Examples
 -

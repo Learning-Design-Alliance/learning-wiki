@@ -49,3 +49,4 @@ Correlation analysis in the results section of the 348-student survey, using sel
 - [ADHD symptom prevalence is higher in the gaming disorder group (35.7%) than in the non-GD group (23.3%)](adhd-prevalence-higher-in-gd-group.md) — related
 - [ADHD symptoms and depressive symptoms are the only variables remaining significantly correlated with APS after correction across all 26 comparisons](adhd-depression-survive-correction-aps.md) — related
 - [GD severity correlates with gaming hours (stronger on non-university days) and negatively with sleep hours, with frequent nocturnal awakenings to game in the GD group](gd-gaming-hours-sleep-correlations.md) — related
+- [Among students with high listening times, audio-learning mitigated the negative effect of ADHD symptom severity on exam grades](audio-learning-mitigates-adhd-effect-high-listening.md) — related

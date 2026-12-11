@@ -53,3 +53,4 @@ Sentiment analysis of trigrams extracted from free-response SALG questions, with
 - [Public sentiment toward AI in education on Twitter was predominantly positive (81.65% of tweets) across 2019–2024](twitter-aied-discourse-predominantly-positive-sentiment.md) — related
 - [Teachers who engaged with EducaSim generally viewed it as a positive experience](educasim-positive-teacher-sentiment-254-sessions.md) — related
 - [Open feedback on Ethics Quarter content is overwhelmingly positive (99% of 71 responses)](ethics-quarter-open-feedback-99-percent-positive.md) — related
+- [Students trained with formative assessment reported positive course experiences, with 81.4% of open-ended responses expressing positive sentiment](positive-student-satisfaction-formative-assessment-course.md) — related

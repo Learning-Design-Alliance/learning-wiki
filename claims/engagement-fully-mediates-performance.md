@@ -53,3 +53,5 @@ SEM bootstrap mediation analysis (AMOS); indirect effects significant, e.g., tec
 - [Teaching presence was positively related to cognitive presence but had no direct relationship with learning engagement; cognitive presence fully mediated the teaching presence–engagement relationship](teaching-presence-cognitive-mediation-engagement.md) — related
 - [In a cross-sectional model, attention problems relate to both non-verbal and verbal math performance only indirectly, through working memory (and, for MR, reading)](attention-problems-mediated-by-working-memory-math.md) — related
 - [Cognitive and behavioral engagement fully mediate the relationship between students' academic self-perceptions and academic achievement](engagement-mediation-academic-self-perceptions-achievement.md) — related
+- [Learning input and learning support mediated the online teaching intervention's effect on LPCFL](mediation-learning-input-support-lpcfl.md) — related
+- [Teacher performance fully mediates the effect of instructional leadership on student achievement](tp-fully-mediates-il-student-achievement.md) — related

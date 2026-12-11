@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 170 claims (107 for, 61 mixed, 2 against) · 148 studies (47 causal, 31 review, 28 associational, 13 theoretical, 12 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 28 of 148 report an effect size · 155 claims rest on one study
+> **Evidence** · 171 claims (108 for, 61 mixed, 2 against) · 149 studies (47 causal, 31 review, 28 associational, 13 quant-synthesis, 13 theoretical, 10 qualitative, 7 design), `q1`–`q4` · 29 of 149 report an effect size · 156 claims rest on one study
 
 ## Conditional relationship
 
@@ -251,6 +251,7 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [Marking mathematics tasks as difficult lowers lower secondary students’ self-efficacy for the same tasks](../claims/difficult-marking-lowers-math-self-efficacy.md) [+W] — attached 2026-12-11 from Herset M et al. (2023), which proposed "Exercise caution when using difficult-level-marked tasks as a differentiation initiative in mathematics".
 - [Easy- and medium-level marking of the same mathematics tasks did not significantly change students’ self-efficacy](../claims/no-effect-easy-medium-marking-math-self-efficacy.md) [~W] — attached 2026-12-11 from Herset M et al. (2023), which proposed "Exercise caution when using difficult-level-marked tasks as a differentiation initiative in mathematics".
 - [Social position feedback produces divergent task interest development: a decrease under low social position and an increase under high social position](../claims/social-position-effect-task-interest-development.md) [+W] — attached 2026-12-11 from Bosch J et al. (2023), which proposed "Scrutinize social-comparative performance feedback practices because they benefit high performers while worsening motivational development for low performers".
+- [Academic self-efficacy has a moderate positive pooled association with academic engagement (d = 0.54)](../claims/se-academic-engagement-moderate-pooled-effect.md) [+M] — attached 2026-12-11 from Fatimah et al. (2024), which proposed "Incorporate self-efficacy building activities into the curriculum where the SE-AE effect is weak"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

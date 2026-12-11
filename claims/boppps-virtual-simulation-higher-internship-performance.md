@@ -64,3 +64,4 @@ Quasi-experiment with 120 nursing interns (60 per group) comparing BOPPPS plus v
 - [Blended learning produced higher learning satisfaction than traditional lecture in the evidence-based medicine course](blended-learning-higher-satisfaction-ebm.md) — related
 - [BOPPPS teaching model improves practice scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-practice-scores-fundamentals-nursing.md) — related
 - [BOPPPS teaching model improves self-learning ability scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-self-learning-ability-scores.md) — related
+- [BOPPPS combined with a virtual simulation platform produced significantly higher experimental report total and individual experiment scores than traditional teaching in preventive medicine undergraduates](boppps-virtual-simulation-higher-experimental-report-scores.md) — related

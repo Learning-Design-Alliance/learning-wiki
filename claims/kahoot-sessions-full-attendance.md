@@ -51,3 +51,4 @@ Observational attendance record for the two Kahoot! sessions in the cardiovascul
 - [Participation in the voluntary gamified quizzes was very high, with 93% of students taking part](high-voluntary-participation-kahoot-quizzes.md) — related
 - [Student participation at the virtual NAC conference was notably higher for Sunday sessions than throughout the rest of the conference](higher-sunday-session-participation-virtual-conference.md) — related
 - [Kahoot! quizzes during synchronous online lessons engaged nearly the whole class, including shy students](kahoot-engagement-whole-class-online-lessons.md) — related
+- [Kahoot-integrated sessions produced notably higher student engagement, with no significant differences in perceived impact across ages, genders, and social backgrounds](kahoot-engagement-demographic-invariance-almusharraf.md) — related

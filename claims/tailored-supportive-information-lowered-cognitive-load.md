@@ -50,3 +50,5 @@ Exploratory multilevel regression on 110 cognitive-load sessions in the nonadapt
 - [No differences between adaptive and nonadaptive conditions in transfer test performance or game engagement](no-transfer-engagement-differences-adaptive-scaffolding.md) — related
 - [Tailored supportive information decreased self-monitoring and tailored procedural information decreased help-seeking, while the mere presence of the extended checklist increased self-monitoring](tailored-scaffolding-self-regulation-effects.md) — related
 - [Exploratory analyses suggest tailored scaffolding shortened scenario completion time and time to vital interventions, with mixed effects by scaffolding type](tailored-scaffolding-speed-exploratory.md) — related
+- [Adaptive scaffolding did not significantly change accuracy, scenario completion time, systematicity, cognitive load, self-monitoring, or help-seeking during gameplay](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) — related
+- [Tailored scaffolding lowered cognitive load in the nonadaptive group (exploratory)](tailored-scaffolding-lowered-cognitive-load-abcdesim.md) — possibly the same claim (merge candidate)

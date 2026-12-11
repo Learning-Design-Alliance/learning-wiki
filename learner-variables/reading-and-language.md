@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 374 claims (236 show a difference, 69 mixed, 69 no difference) · 264 studies (108 causal, 65 associational, 39 quant-synthesis, 33 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 60 of 264 report an effect size · 362 claims rest on one study
+> **Evidence** · 376 claims (237 show a difference, 70 mixed, 69 no difference) · 266 studies (109 causal, 65 associational, 40 quant-synthesis, 33 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 60 of 266 report an effect size · 364 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -452,6 +452,8 @@ What a learner can read without effort, and whether the language of instruction 
 - [Age, the writing system of the language, and SL paradigm moderate the strength of the SL–reading association](../claims/sl-reading-moderators-age-writing-system-paradigm.md) [~M] — an instructional effect differs with it
 - [Both flashcard and wordlist groups significantly improved academic vocabulary knowledge from pre-test to post-test](../claims/both-groups-academic-vocabulary-gains-semester.md) [+M] — measured as an outcome of the instruction studied
 - [Significant time-by-group interactions indicate the two conditions produced different development in vocabulary knowledge and self-regulatory capacity](../claims/time-group-interaction-vocabulary-and-self-regulation.md) [~M] — measured as an outcome of the instruction studied
+- [After three weeks of vocabulary learning strategy training, the Grade 11 experimental group significantly outperformed the control group on vocabulary knowledge achievement at posttest](../claims/vls-training-posttest-achievement-advantage-grade11.md) [+M] — measured as an outcome of the instruction studied
+- [The effect of project-based learning on English proficiency differs by type of language proficiency (reading, speaking, writing)](../claims/pjbl-effect-moderated-by-language-skill-type.md) [~M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

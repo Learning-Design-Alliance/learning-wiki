@@ -44,6 +44,7 @@ The article describes a multi-phase R&D process used to prepare the National Stu
 - [Design Thinking](design-thinking.md)
 - [Use agile UX methodology with early-stage pilot evaluation to guide iterative VR development](agile-ux-iterative-vr-development-strategy.md)
 - [Involve potential end users in focus groups at the design phase of a health app to align content and features with user-elicited preferences](user-centered-focus-groups-app-design.md)
+- [Involve target users across concept, development, implementation, and evaluation phases when developing serious games for critical thinking about claims](user-informed-four-phase-serious-game-development.md)
 
 ## Examples
 -

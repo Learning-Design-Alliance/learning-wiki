@@ -51,3 +51,4 @@ A null result from the multivariate DAG analysis: teacher moves inviting questio
 ## Related Claims
 - [Non-scaffolding teacher utterances offering affirmation and positive feedback (T:NS) trigger student curiosity](non-scaffolding-affirming-utterances-trigger-curiosity.md) — related
 - [Teacher utterances conveying information (T:GI) predict student curiosity in both second and third grade KB classrooms](teacher-information-utterances-trigger-curiosity.md) — related
+- [Some constructivist-classroom students struggled to formulate questions for peers and needed time to adjust to the new approach](peer-question-formulation-difficulty-constructivist.md) — related

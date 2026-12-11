@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 229 claims (159 show a difference, 48 mixed, 22 no difference) · 161 studies (38 causal, 35 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 17 of 161 report an effect size · 223 claims rest on one study
+> **Evidence** · 230 claims (160 show a difference, 48 mixed, 22 no difference) · 162 studies (39 causal, 35 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 18 of 162 report an effect size · 224 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].
@@ -270,6 +270,7 @@ Whether a learner expects to be treated as a full participant here — and how m
 - [No intervention effect on perceived autonomy or relatedness; both groups increased perceived autonomy over time](../claims/no-intervention-effect-autonomy-relatedness.md) [-W] — measured as an outcome of the instruction studied
 - [Being offered supplemental instruction did not significantly change sense of belonging](../claims/si-offer-no-belonging-effect.md) [-M] — measured as an outcome of the instruction studied
 - [Relatedness satisfaction declined over time in the control group but showed no significant treatment or interaction effect](../claims/relatedness-declines-control-no-treatment-effect.md) [~M] — measured as an outcome of the instruction studied
+- [Metaverse-based instruction raised connectedness, feeling of learning, and overall classroom community feeling relative to traditional instruction](../claims/mblt-community-feeling-connectedness-learning.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]

@@ -31,7 +31,7 @@ sources:
 # Community-Based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (19 for, 11 mixed) · 26 studies (6 qualitative, 5 causal, 5 review, 4 associational, 2 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 3 of 26 report an effect size · 28 claims rest on one study
+> **Evidence** · 31 claims (20 for, 11 mixed) · 27 studies (6 causal, 6 qualitative, 5 review, 4 associational, 2 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 3 of 27 report an effect size · 29 claims rest on one study
 
 ## Conditional relationship
 
@@ -120,6 +120,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [SL placements shift PSTs away from deficit-model thinking about ELLs](../claims/sl-shifts-psts-away-from-deficit-thinking.md) [+W] — attached 2026-11-03 from Toronyi (2020), which proposed "Combine service-learning placements with methods courses that teach L2 theoretical foundations and structured reflection".
 - [Significant social entrepreneurship competency gains from pre-test to post-test in both intervention groups of PETE students, in a pre-post study without a comparison group](../claims/sl-sec-significant-prepost-gains-both-groups.md) [+W] — attached 2026-12-10 from Capella-Peris C et al. (2021), which proposed "Use service-learning in physical education teacher education to develop student teachers' social entrepreneurship competency"; tests this page's relationship.
 - [Post-test SEC results did not differ significantly between the two service-learning intervention modalities despite EGI's higher descriptive results](../claims/sl-sec-no-posttest-difference-between-modalities.md) [~W] — attached 2026-12-10 from Capella-Peris C et al. (2021), which proposed "Use service-learning in physical education teacher education to develop student teachers' social entrepreneurship competency".
+- [Postgraduate nursing students in the service-learning project scored significantly higher than matched controls on problem-awareness dimensions, with substantial effect sizes for all variables except doubting awareness](../claims/slp-coihps-higher-scientific-awareness.md) [+W] — attached 2026-12-11 from Sun Ting et al. (2023), which proposed "Service learning based on intelligent health should link to reality, provide web-based coaching, enable mistake avoidance, and expand knowledge"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

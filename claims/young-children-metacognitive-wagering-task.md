@@ -73,3 +73,4 @@ Metacognitive sensitivity measured via phi, gamma, and A'ROC exceeded chance for
 - [Metacognitive sensitivity increases with age between 5 and 8 years, similarly across number and emotion domains](metacognitive-sensitivity-increases-age-5-to-8.md) — related
 - [Numerical metacognition, but not emotion metacognition, predicts children's standardized mathematics achievement](numerical-metacognition-predicts-math-achievement.md) — related
 - [Young children maintain correct responses more easily than they withdraw incorrect responses on an L2 vocabulary task](withdrawal-harder-than-maintenance-l2-metacognitive-control.md) — related
+- [Children's overall emotion recognition accuracy is significantly above chance, with a pooled estimate of 88% correct](child-emotion-recognition-pooled-accuracy-88-percent.md) — related

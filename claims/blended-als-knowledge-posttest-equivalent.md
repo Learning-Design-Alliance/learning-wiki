@@ -56,3 +56,4 @@ Quasi-experimental pre-test–post-test study with non-equivalent control group;
 - [Repeated testing added to a blended learning course significantly improves risk estimation and communication achievement in medical students (d = .94)](repeated-testing-improves-re-c-achievement-blended.md) — related
 - [Blended learning with online discussion seminars yields higher posttest scores in dermatology than face-to-face teaching alone for second-year medical students](blended-elearning-higher-posttest-dermatology.md) — reports the opposite
 - [Reviewed studies measuring grades or scores concluded online CBL is either equivalent to or superior to traditional face-to-face delivery](cl-001-online-cbl-outcomes-equivalent-or-superior.md) — related
+- [Blended learning and face-to-face groups show no significant difference in foundational ECG knowledge scores](bl-ecg-no-foundational-knowledge-difference.md) — related

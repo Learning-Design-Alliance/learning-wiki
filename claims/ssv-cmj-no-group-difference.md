@@ -50,3 +50,4 @@ Null finding from the randomized trial's countermovement jump measure: the artic
 - [Twelve weeks of structured game education significantly improved pre-school children's running, ball throwing, ball catching, long jump and vertical jump, but not stopping](game-education-improves-preschool-motor-skills.md) — related
 - [In girls, SSV produced significant interactions for physical aggression, verbal aggression, and anger](ssv-girls-significant-interactions.md) — related
 - [Adolescents in the SSV group reported significantly greater enjoyment of activity than the PE-only control group](ssv-greater-enjoyment-than-pe.md) — related
+- [Countermovement jump showed no group×time interaction, a result the authors describe as discrepant with previous studies in similar populations](cmj-no-group-time-interaction.md) — possibly the same claim (merge candidate)

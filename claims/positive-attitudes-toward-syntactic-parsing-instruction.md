@@ -78,3 +78,4 @@ Thematic analysis of interview responses on perceived benefits. Three of 10 part
 - ESL learners trained in metacognitive strategies hold more positive views of the strategies' effectiveness than untrained peers — related
 - [Students held uniformly positive attitudes toward learning programming early, and these views persisted or improved after instruction](positive-attitudes-programming-persist.md) — related
 - [Eleven of twelve interviewed students expressed unequivocal confidence they could succeed at their degree and finding a job, and both programs produced positive affective outcomes](positive-self-efficacy-both-quantum-programs.md) — related
+- [Students reported increased motivation toward vocabulary learning and strategy training after the intervention](vls-training-motivation-interview-findings.md) — related

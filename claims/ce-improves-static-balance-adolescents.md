@@ -66,3 +66,4 @@ Follow-up Mann–Whitney between-group analysis after the Kruskal–Wallis H tes
 ## Related Claims
 - [Within the ASD group, statistically significant pre-test to post-test differences were observed in static balance, dynamic balance, coordination and flexibility after 16 weeks of gymnastics training combined with music](asd-gains-gymnastics-music-16-weeks.md) — related
 - [In children with Down syndrome, dynamic balance and flexibility scores rose from pre-test to post-test, while static balance and coordination scores did not change, in within-group pre-test/post-test comparisons](ds-selective-gains-gymnastics-music.md) — related
+- [Twelve-year-olds in the play-based after-school program improved Flamingo balance test performance relative to regular physical education (group×time interaction, F(1,46) = 9.16, p < 0.01)](play-based-program-improved-flamingo-balance.md) — related

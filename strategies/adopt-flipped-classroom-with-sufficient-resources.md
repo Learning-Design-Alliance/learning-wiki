@@ -54,6 +54,7 @@ The authors' forward-looking recommendation for instructors choosing between tea
 - [Provide instructors a suitable curriculum and sufficient preparation time, and give students information and time for pre-class self-directed learning before adopting TBL](tbl-adoption-support-strategy.md)
 - [Instructional design suggestions for MIM- and AOD-supported discussion activities](mim-aod-instructional-design-suggestions.md)
 - [Adopt online blended flipped case-study teaching when distance delivery is required](online-flipped-case-study-blended-recommendation-pandemic.md)
+- [Use blended designs to optimize classroom time in practical courses by delivering theory through self-paced online modules](blended-pe-classroom-time-optimization.md)
 
 ## Examples
 -

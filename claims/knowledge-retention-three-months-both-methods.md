@@ -54,3 +54,4 @@ Longitudinal model estimates in the RCT (41 students scored at both post-interve
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — related
 - [Provider knowledge declines significantly in the months after SCL-aHIT training](knowledge-loss-after-scl-ahit.md) — related
 - [Qualitative trends point to cognitive and metacognitive gains supported by peer teaching under the Jigsaw method](jigsaw-qualitative-metacognitive-gains.md) — related
+- [STI knowledge scores rose by 3.846 points from pre-test to post-test 2 at the 15-day follow-up in one group with no comparison group (p < 0.001)](previna-sti-knowledge-gain-retained-15-days.md) — related

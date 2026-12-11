@@ -53,3 +53,4 @@ Single RCT of a distance learning design using an interactive course website (CA
 - [Websites improve practical skills performance in physiotherapy education](websites-improve-practical-skills-physiotherapy.md) — related
 - [Procedural skill (DOPS) scores of digitally-CBL-trained novices do not differ significantly from traditionally trained specialists](digital-cbl-dops-scores-comparable.md) — related
 - [Distance simulation of technical skills achieves skill outcomes comparable to traditional on-site training in most comparative studies](distance-simulation-comparable-to-onsite-technical-skills.md) — related
+- [Diagnostic-test grade means were 41 out of 50 for the face-to-face group and 33.5 out of 50 for the distance learning group](grade-means-41-vs-33-5-diagnostic-test.md) — related

@@ -61,3 +61,4 @@ Indirect-effect estimates (Table 4) from the path analysis of 261 nursing studen
 - [Stress mediates the negative paths from psychological distress and workload to academic performance, with motivation buffering the workload path](stress-mediation-motivation-moderation-blended.md) — related
 - [SWB is associated with better academic performance only indirectly, through health behaviors and depression, consistent with full mediation](swb-indirect-gpa-full-mediation.md) — related
 - [A serial (visual-then-verbal) mediation model fits the strategy-outcome data better than a parallel model](serial-mediation-model-better-fit-strategies.md) — related
+- [Motivation did not mediate the effect of audio-learning on exam grades](motivation-does-not-mediate-exam-grade-effect.md) — related

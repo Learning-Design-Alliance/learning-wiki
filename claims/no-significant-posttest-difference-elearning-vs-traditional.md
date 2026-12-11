@@ -54,3 +54,4 @@ Independent t-test comparing post-test scores of 9 control and 12 intervention G
 - Intervention and control groups did not differ significantly in attitudes towards statistics at pre-test — related
 - The control and experimental groups did not differ significantly on the pre-test — related
 - [First-year medical students taught respiratory physiology with simulation-based education showed significantly greater knowledge gain than students receiving traditional small group teaching](sbe-greater-knowledge-gain-than-tsgt-first-year-physiology.md) — related
+- [Pre-training first aid test scores showed no statistically significant difference between the metaverse and traditional teaching groups (P = 0.134)](pretraining-first-aid-scores-equivalent-groups.md) — related

@@ -72,3 +72,4 @@ Questionnaire administered to all 102 students after the intervention with 100% 
 - [Compared to students in traditional lecture-based courses, HoS students changed in the opposite direction on all four attitude dimensions (significant group × time interactions)](hos-versus-lecture-opposite-attitude-change.md) — related
 - [Experimental evaluations of educational chatbots primarily point to improved learning and subjective satisfaction](chatbot-experiments-improved-learning.md) — a broader claim this one bears on
 - [Experimental-group students rated classroom satisfaction, content acceptance, examination satisfaction, and method effectiveness higher than control-group students](experimental-group-higher-course-evaluation-ratings.md) — related
+- [Instructors reported significantly higher satisfaction teaching the blended approach than the traditional 4-step approach](blended-approach-higher-instructor-satisfaction.md) — related

@@ -60,3 +60,4 @@ Post hoc LSD comparison of the nine learning-model-by-ability combination groups
 - [Among the four model-by-ability groups, open inquiry with high academic ability scored highest and conventional with low ability lowest](open-inquiry-high-group-highest-metacognitive.md) — related
 - [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — related
 - [The Generative Learning module with high-motivation students yields the highest analytical thinking scores, and lifts low-motivation students to the level of high-motivation conventional-module students](gl-module-hrm-highest-lrm-matches-hrm-conventional.md) — related
+- [Mathematics ability differed across initial-ability groups, with lower and middle groups differing from the upper group but not from each other](initial-ability-group-differences-online-math.md) — related

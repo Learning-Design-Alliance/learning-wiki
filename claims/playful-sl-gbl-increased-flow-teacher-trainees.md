@@ -49,3 +49,4 @@ Quasi-experimental between-group pre/post comparison of playful service-learning
 - [Disengagement decreased after playful service-learning and increased after the traditional methodology](playful-sl-reduced-disengagement-versus-traditional.md) — related
 - [The intervention produces a significant multivariate group x time interaction effect on classroom engagement overall](srl-intervention-multivariate-engagement-interaction.md) — related
 - [No sex differences in the effect of the gamification program on class flow or academic gains](no-sex-differences-gamification-flow-achievement.md) — related
+- [MANCOVA confirmed significant multivariate effects of daily game minutes on skills, with no confounding by sex or a minutes-by-sex interaction](kahoot-mancova-daily-minutes-significant.md) — related

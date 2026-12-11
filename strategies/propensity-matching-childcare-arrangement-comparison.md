@@ -47,6 +47,7 @@ The article compares formal vs informal childcare by matching treated (formal) w
 - [Use propensity-score matching to minimize selection bias when randomized control groups are unavailable](propensity-score-matching-selection-bias.md)
 - [Use linked longitudinal administrative data with nuanced CSC-contact categorisation and appropriate control groups to study educational outcomes of children in contact with social care](longitudinal-linked-admin-data-csc-research.md)
 - [Six-step procedure for applying inverse probability of treatment weighting to reduce selection bias in survey data](iptw-six-step-procedure.md)
+- [Estimate teacher compliance propensity from baseline covariates across experimental groups](compliance-propensity-estimation-baseline-covariates-strategy.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ SEM mediation analysis (AMOS, Model 4 PROCESS, 5,000 bootstrap resamples) on the
 - [Positive academic emotions mediate most of the association between autonomy-supportive teaching and agentic engagement](pae-mediate-ast-agentic-engagement.md) — related
 - [Academic emotions mediate the relationship between teacher support and academic achievement](academic-emotions-mediation-teacher-support-achievement.md) — related
 - [Academic grit is positively associated with positive high- and low-arousal academic emotions and with academic achievement](academic-grit-predicts-emotions-achievement.md) — related
+- [Learning input and learning support mediated the online teaching intervention's effect on LPCFL](mediation-learning-input-support-lpcfl.md) — related

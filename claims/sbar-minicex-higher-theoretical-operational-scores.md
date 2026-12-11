@@ -51,3 +51,5 @@ Randomised controlled trial of 405 nursing interns (control n = 201, observation
 - [Overall teaching satisfaction is higher under SBAR plus mini-CEX, but two satisfaction dimensions show no between-group difference](sbar-minicex-teaching-satisfaction-mixed.md) — related
 - [Operating room trainees assessed with the Mini-CEX score significantly higher than trainees assessed with the routine Logbook](mini-cex-higher-scores-than-logbook-operating-room-trainees.md) — related
 - [Mini-CEX evaluation produced significantly higher post-intervention clinical competency scores than portfolio evaluation in nursing students](mini-cex-higher-clinical-competency-than-portfolio.md) — related
+- [Nurse anesthesia students reported high satisfaction with mini-CEX formative assessment (76.3 out of 95)](high-satisfaction-minicex-nurse-anesthesia.md) — related
+- [Repeated mini-CEX formative assessment improved nurse anesthesia students' clinical skills more than conventional evaluation](mini-cex-improves-nurse-anesthesia-clinical-skills.md) — related

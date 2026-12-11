@@ -49,3 +49,4 @@ Quasi-experimental pre-test–post-test control-group study of 44 6th graders (2
 - ICT-supported short narratives produced higher post-test achievement than regular curriculum instruction in 6th-grade Force and Motion — related
 - [Technology-supported teaching of global-education attainments produced higher post-test academic achievement than teacher-centered direct instruction in 6th-grade social studies](technology-supported-global-education-higher-posttest-achievement.md) — related
 - [A combination of learning approaches can significantly improve students' STEM learning and performance](combination-approach-improves-stem-learning.md) — related
+- [Both constructivist and teacher-centered groups improved significantly from pre-test to post-test, with a larger mean gain under the constructivist approach](both-groups-significant-gains-critical-reading.md) — related

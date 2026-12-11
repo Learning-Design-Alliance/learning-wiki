@@ -53,3 +53,4 @@ Two-way ANOVA on normalized gain across the same 72-student quasi-experiment; th
 - [No significant interaction between learning method and initial ability category on mathematical analogical gain](no-method-ability-interaction-analogical-gain.md) — related
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
 - [Mathematical initial ability significantly distinguished critical thinking gains, with high-ability students improving more than intermediate- and low-ability students](initial-ability-distinguishes-critical-thinking-gains.md) — related
+- [A significant group-by-ability interaction on mathematics learning motivation, with high-ability students reporting higher motivation than medium-ability students](kara-module-motivation-group-ability-interaction.md) — related

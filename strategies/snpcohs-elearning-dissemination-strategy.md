@@ -51,6 +51,7 @@ The authors recommend disseminating and supporting the SNPCOHS program as an e-l
 - [Use pragmatic implementation and dissemination strategies to boost e-learning usage and sustainability](pragmatic-rlo-implementation-strategies.md)
 - [Disseminate PICC maintenance knowledge through multiple channels and target education by dimension-specific performance](targeted-multichannel-picc-education-strategy.md)
 - [Future dissemination of START should secure management buy-in, ensure practitioners and supervisors are available, and consider alternative delivery modes](start-future-dissemination-requirements-strategy.md)
+- [Disseminate the evaluated program to teachers and to undergraduate teaching majors in Thai, English, and Social Studies at both university campuses](disseminate-program-to-teacher-education-students.md)
 
 ## Examples
 -

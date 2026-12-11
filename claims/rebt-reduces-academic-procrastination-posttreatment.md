@@ -48,3 +48,5 @@ Repeated measures ANOVA in a quasi-experimental pretest-posttest nonequivalent c
 - [The REBT intervention's reduction of academic procrastination was sustained at follow-up, with a larger effect size (d = 0.877) than at posttreatment](rebt-procrastination-gains-sustained-followup.md) — related
 - [The training effect on academic procrastination persisted at a four-week follow-up](cbt-procrastination-effect-persisted-follow-up.md) — related
 - [Academic procrastination correlates positively with irrational beliefs at pretest, posttest, and follow-up](procrastination-irrational-belief-correlation.md) — related
+- [Use of AI-empowered educational applications significantly reduces EFL learners' academic procrastination after controlling for pretest scores](ai-apps-procrastination-multivariate-reduction.md) — related
+- [AI-application use significantly reduces procrastination on writing term assignments](ai-apps-writing-procrastination-reduction.md) — related

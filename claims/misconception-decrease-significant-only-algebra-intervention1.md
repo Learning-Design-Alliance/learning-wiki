@@ -48,3 +48,4 @@ Secondary analysis of students' problem-solving approach categories in Tables 1 
 - [Only intervention 2 in the algebra-based course significantly reduced use of the fs = μsFN alternative-conception approach; in intervention 1 and algebra-based intervention 3 its use remained similar to the comparison group](alternative-conception-approach-reduction-limited.md) — reports the opposite
 - [Intervention 3 (solved analogical problem plus explaining the meaning of the static-friction inequality) worked better for calculus-based students than for algebra-based students](intervention-3-course-type-moderation.md) — related
 - [Providing the solved problem only after students attempt the quiz problem on their own was the most beneficial scaffolding in both course types](solved-example-after-self-attempt-most-beneficial.md) — related
+- [No significant decrease in students' misconceptions after the argumentation intervention](no-significant-misconception-decrease.md) — related

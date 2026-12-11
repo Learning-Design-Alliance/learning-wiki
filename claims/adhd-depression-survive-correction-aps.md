@@ -51,3 +51,4 @@ Spearman rank correlations between 26 study variables and the APS total score (n
 - [Screen time correlates negatively with assessment scores and depression correlates negatively with academic integrity](screen-time-depression-correlate-academic-outcomes-ghana.md) — related
 - [Both gaming disorder and ADHD symptoms correlate negatively with academic performance (r = -.18 each)](gd-adhd-negative-correlation-academic-performance.md) — related
 - [Higher SES and lower depressive symptoms are associated with higher total A-Level scores](ses-depression-a-level-scores.md) — related
+- [Among students with high listening times, audio-learning mitigated the negative effect of ADHD symptom severity on exam grades](audio-learning-mitigates-adhd-effect-high-listening.md) — related

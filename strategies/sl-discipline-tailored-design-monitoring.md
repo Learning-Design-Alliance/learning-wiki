@@ -41,6 +41,7 @@ The authors recommend adapting service-learning implementation to disciplinary c
 
 - [Treat post-course mentoring and institutional supports as a core implementation requirement when running innovation courses for novice nurses](post-course-mentoring-core-implementation-requirement.md)
 - [Assess organisational readiness at the start of an adaptive learning implementation project by selecting context-relevant determinants from the framework](assess-organisational-readiness-determinants-selection.md)
+- [Strengthen SL impact through motivated teachers, transdisciplinary local problem projects, community involvement, and inter-institutional collaboration](sl-impact-drivers-motivated-teachers-local-projects.md)
 
 ## Examples
 -

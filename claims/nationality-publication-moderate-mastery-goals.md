@@ -93,3 +93,4 @@ Simple regressions of age and sex on the four goal–performance correlations (T
 - [Participant sex proportion and elapsed time since publication do not moderate the self-efficacy–performance relationship](sex-and-cohort-null-moderators.md) — related
 - [The negative math anxiety-performance link is strongest in studies with Asian samples and weakest in studies with European samples](geographic-region-moderates-math-anxiety-performance.md) — related
 - [Educational level and world region moderated some of the relations between goal structures and achievement goals](educational-level-world-region-moderators.md) — related
+- [Geographical region significantly moderates the association between self-efficacy and academic engagement](geographic-region-moderates-se-engagement.md) — related

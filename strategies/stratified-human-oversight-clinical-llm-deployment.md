@@ -55,6 +55,7 @@ Based on the error analysis, the authors recommend a risk-stratified oversight f
 - [Use medical simulation to evaluate new AI clinical decision support systems before deployment](simulation-evaluation-ai-cdss-strategy.md)
 - [Establish certifying oversight for quantum education materials to combat misinformation and ensure quality](quantum-education-quality-certification-strategy.md)
 - [Design AI tutoring copilots with human oversight, hallucination mitigation, and privacy safeguards](cotutor-human-oversight-hallucination-mitigation-strategy.md)
+- [Use AI in healthcare training through educational applications, personalized learning activities, automated assessment, and decision-support tools](ai-recommendations-healthcare-training.md)
 
 ## Examples
 -

@@ -110,3 +110,4 @@ Homogeneity check on TOEFL pretest scores of the 15-member control and 15-member
 - [Before treatment, the three groups did not differ significantly in receptive knowledge of the 361 target academic words](pretest-equivalence-three-vocabulary-groups.md) — related
 - [The two comparison groups did not differ in initial chemistry ability before the intervention](no-initial-ability-difference-groups.md) — related
 - [Blog and control groups showed no significant difference in general English proficiency on the DIALANG test before the intervention](dialang-homogeneity-blog-control-chinese-efl.md) — related
+- [The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills](prior-knowledge-equivalent-overall-component-differences.md) — a narrower finding that bears on this claim

@@ -105,3 +105,5 @@ Reliability analysis of the four questionnaire domains (perceived learning effec
 - [Nurses rated the dynamic scenario-based module significantly higher than the static module on all five engagement and satisfaction domains](dynamic-education-module-higher-nurse-satisfaction.md) — related
 - [Learners' satisfaction with the e-Writing instructional design program averaged 4.34, an excellent level](ewriting-satisfaction-rated-excellent-434.md) — related
 - [Students positively perceived MDSL on acceptance, effectiveness, and comparison with TDSL, with mean Likert scores above 4](mdsl-positive-student-perceptions.md) — related
+- [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related
+- [Experimental-group students expressed satisfaction with the gamified platform, with CSUQ item means ranging from 5.28 to 6.16 and similar factor means](csuq-satisfaction-gamified-writing-platform.md) — related

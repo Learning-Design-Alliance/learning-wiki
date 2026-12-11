@@ -70,6 +70,7 @@ Nature exposure functions as a low-cost lever on the attentional resources that 
 - [Incorporate outdoor school ground lessons into primary science teaching and curriculum as an additional instructional method](outdoor-school-ground-lessons-in-science-curriculum.md)
 - [Combine technology-based programs with outdoor activities to strengthen students’ link to nature](combine-technology-with-outdoor-activities.md)
 - [Use natural environments in educational activities as a feasible intervention for reducing children's stress](natural-environments-school-stress-reduction-strategy.md)
+- [Adapt STEAM-activity-supportive settings to transform mundane playgrounds into affordance-rich outdoor learning landscapes](adapt-steam-supportive-settings-playground-redesign.md)
 
 ## Examples
 - **Li & Sullivan classroom window study (2016)**: high school students in classrooms with views of greenery showed significantly better attention test scores and stress recovery than peers facing built views or windowless walls

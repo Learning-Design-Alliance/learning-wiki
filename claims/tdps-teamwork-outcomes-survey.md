@@ -50,3 +50,4 @@ Section 3 of the week-16 online survey (68 respondents) addressed teamwork. The 
 - [Students report positive interprofessional attitudes after the TBL session, with majorities agreeing that viewpoints were respected and shared learning helps teamwork](ip-tbl-students-value-interprofessional-learning.md) — related
 - [Questionnaire surveys in most included studies indicate positive PBL effects on learning interest, scope of knowledge, team spirit, and oral expression](pbl-questionnaire-positive-outcomes-radiology.md) — a broader claim this one bears on
 - [Undergraduate engineering students on a hybrid PBL+TBL module largely agreed it was a valuable component of their degree programme](tdps-valuable-component-degree-programme.md) — related
+- [PBL improves technical competencies and engineer-essential skills such as teamwork and communication in engineering students (review-reported)](review-pbl-improves-engineering-competencies.md) — related

@@ -129,3 +129,5 @@ Over several years, two cohorts of young adolescents argued about social issues 
 - [Argumentative scaffolding did not provoke more disagreement or evidence provision](argumentative-scaffolding-did-not-provoke-more-debates.md) — related
 - [Argumentative scaffolding increased self-reported comprehensive understanding of the topic](argumentative-scaffolding-increased-self-reported-comprehensive-understanding.md) — a narrower finding that bears on this claim
 - [A preliminary study of 30 prospective teachers found low mathematical argumentation ability, with 40% able to express some statements but unable to argue](preliminary-study-low-argumentation-30-students.md) — related
+- [Explaining scientific argumentation criteria made experimental students use more thought experiments, more alternative ideas, and produce more qualified arguments](argument-criteria-instruction-improves-argument-quality.md) — a narrower finding that bears on this claim
+- [Digital game mechanics in a blended Edmodo setting enhanced on-topic contributions but may not improve argumentative writing skill](gamification-boosts-engagement-not-writing-skills-lam.md) — related

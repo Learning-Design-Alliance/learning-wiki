@@ -55,3 +55,4 @@ Cluster randomized controlled trial (meets WWC standards without reservations) o
 - [World of Words has positive effects on the language outcome domain for prekindergarten children, with an average effect size of 0.43 across four studies](world-of-words-positive-language-effects.md) — a broader claim this one bears on
 - [Computer assisted vocabulary instruction produces a statistically significant vocabulary gain in preschool EFL children](cavi-significant-vocabulary-gain-preschool.md) — related
 - [The personalized teaching intervention was associated with significantly greater vocabulary depth gains than conventional instruction (d = 0.69).](personalized-teaching-vocabulary-depth-gains.md) — related
+- [The AEL intervention improved preschoolers' expressive vocabulary (d = 0.24)](ael-expressive-vocabulary-improvement.md) — related

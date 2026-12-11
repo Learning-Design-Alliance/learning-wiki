@@ -182,3 +182,4 @@ gamified vocabulary practice.
 - [Students using the gamified interactive e-book in a flipped classroom reported higher learning motivation than students in a traditional flipped classroom and a traditional teaching classroom](giefc-higher-learning-motivation.md) — a narrower finding that bears on this claim
 - [Added game-design elements enhance STEM learning over base game versions with a small-to-medium pooled effect (g = 0.301)](meta2-added-design-elements-enhancement-effect.md) — related
 - [The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching](gamified-order-raises-competence-satisfaction.md) — a narrower finding that bears on this claim
+- [Gamification augments student engagement and motivation in EFL/ESL learning and diminishes English learning anxiety, per the review's synthesis](gamification-augments-engagement-motivation-efl-esl.md) — a narrower finding that bears on this claim

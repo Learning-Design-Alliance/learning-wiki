@@ -50,3 +50,4 @@ Raw-score linear regression in the same cross-sectional sample of 309 students. 
 - [Frequency and intensity dimensions show no significant adjusted association with GPA, unlike regulatory difficulty](frequency-intensity-no-significant-gpa-association.md) — related
 - [The GPA association persists after excluding academic-overlap items (β = −0.186)](gpa-association-persists-excluding-academic-overlap-items.md) — related
 - [Affective reactivity can override adolescents' regulatory intentions for digital engagement](affective-reactivity-overrides-digital-regulation-intentions.md) — related
+- [Self-regulation in study behavior correlates positively with academic self-efficacy, satisfaction with studies, and intention to persist](self-regulation-correlations-efficacy-satisfaction-intention.md) — related

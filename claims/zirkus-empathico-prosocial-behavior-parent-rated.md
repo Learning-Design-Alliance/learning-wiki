@@ -51,3 +51,4 @@ ITT ANCOVA on SDQ parent-rated prosocial behavior change scores in the pre-regis
 - [Zirkus Empathico reduced parent-rated behavioral problems in preschoolers](zirkus-empathico-reduced-behavioral-problems.md) — related
 - [The Tips by Text intervention did not produce significant improvements in children's socioemotional outcomes (SDQ) relative to control](tips-by-text-no-socioemotional-improvement.md) — related
 - [Exploratory 3-month follow-up suggested a sleeper effect on parent-rated empathy, but no maintained gains in other outcomes](zirkus-empathico-followup-sleeper-empathy.md) — related
+- [Parents' own ratings of their children's prosocial behavior show no significant change from before to after the training](parent-ratings-prosocial-no-prepost-change.md) — reports the opposite

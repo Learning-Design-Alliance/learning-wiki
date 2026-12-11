@@ -61,3 +61,5 @@ Three-way ANOVA with one repeated measure on pretest/posttest critical thinking 
 - [A Generative Learning-based biology module improves students' analytical thinking skills more than a conventional module](generative-learning-module-improves-analytical-thinking.md) — related
 - [Structured inquiry improves students' analyzing competence more than conventional teaching](structured-inquiry-improves-analyzing-competence.md) — related
 - [POPBLSTAD integration produced higher creative thinking scores than STAD, POPBL, and conventional learning](popblstad-higher-creative-thinking-lsd.md) — related
+- [Critical thinking skills differed significantly among the inquiry, inquiry-creative, and traditional teaching groups (ANOVA)](anova-significant-ct-difference-three-groups.md) — related
+- [Inquiry-creative learning produced substantially higher critical thinking skills than inquiry learning and traditional teaching among prospective STEM teachers](inquiry-creative-outperforms-inquiry-traditional-ct.md) — related

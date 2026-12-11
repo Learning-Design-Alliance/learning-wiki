@@ -87,3 +87,4 @@ Between-group posttest comparison on the civic and social competence scale: "no 
 - [Within the SL group, women appraise the subject–real-life connection, pro-social behavior, intercultural competence and teamwork more positively than men](sl-gender-differences-within-eg.md) — related
 - [Service-learning within integrated projects is associated with improvements in students' self-efﬁcacy, self-esteem, social responsibility, and community participation](service-learning-improves-civic-and-personal-outcomes.md) — related
 - [The course produced no measurable increase in civic engagement or political action, and scores on both were low](sis-course-no-civic-engagement-effect.md) — related
+- [Service-Learning in higher education is reported to foster pro-social attitudes, civic engagement, well-being, and competences beyond mastery of a body of knowledge](sl-pathways-attitudes-competences-wellbeing.md) — related

@@ -54,3 +54,4 @@ Post-class feedback questionnaire (Ramsden's CEQ and Biggs's research process qu
 - [FC-TBL students reported greater perceived gains in independent learning, teamwork, thinking, communication and problem-solving than LBL students](fc-tbl-perceived-competency-gains.md) — a broader claim this one bears on
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related
 - [Teachers rated the FC-TCLEBL class more favorably than the LBC class on student understanding, enjoyment, and expectations](fc-tclebl-teacher-feedback-favorable.md) — related
+- [Faculty perceived the OFC approach supported improvements in student problem solving skills, analytic skills and ability to tackle unfamiliar problems](faculty-perceived-ofc-skill-improvements.md) — related

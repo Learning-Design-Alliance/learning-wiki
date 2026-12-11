@@ -51,3 +51,4 @@ Qualitative interview and WhatsApp-discussion study of 15 Heads of Departments a
 - [Equity commitments in technology adoption face ongoing constraints from infrastructure, funding, and organizational capacity](equity-commitments-constrained-infrastructure-capacity.md) — related
 - [An institutional vision of digital technology use, supported by group commitment and professional learning, is needed to train teachers for the future of educational technology](institutional-vision-group-commitment-digital-technology.md) — related
 - [Teaching in the post-professional era confronts a paradox of preserving pedagogical tradition while facing a challenging educational future](post-professional-era-paradox-teacher-tradition-future.md) — related
+- [Insufficient educator capacity, funding difficulties, and educator attitudes are the major challenges obstructing SL implementation in higher education](sl-obstructors-capacity-funding-attitudes.md) — related

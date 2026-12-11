@@ -47,6 +47,7 @@ A delivery recommendation drawn from the discussion: because a single VR exposur
 - [Schedule repeated simulation sessions across the psychiatric attachment and extend the program to other clinicians](repeated-psychiatric-simulation-sessions-strategy.md)
 - [Schedule repeated virtual patient training sessions to achieve sustainable knowledge effects](repeated-vp-sessions-sustainability.md)
 - [Provide repeated VR learning sessions rather than a single session when targeting procedural knowledge in VR education](repeat-vr-sessions-procedural-knowledge-strategy.md)
+- [Combine the ECMO VR simulation program with classroom lectures and HPS simulation, and investigate the effect of repeated training sessions](combine-vr-with-lectures-hps-repeated-sessions.md)
 
 ## Examples
 -

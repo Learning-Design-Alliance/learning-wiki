@@ -59,3 +59,4 @@ Log data from 63 participants showed the experimental group spent on average 48 
 - [Self-reported time spent on experimental tasks does not significantly differ from time spent on programming tasks](exp-pro-time-on-task-no-difference.md) — related
 - [Per-problem exam results show the misoriented IC problem was hardest for both groups, with the experimental group faster on the misoriented IC and floating body problems and higher success rates on the misoriented IC and 10x probe problems](per-problem-debugging-exam-results.md) — reports the opposite
 - [Students with performance goals answer tutor steps more slowly and make fewer errors, completing the same number of steps](performance-goals-slow-fewer-errors.md) — related
+- [The experimental group was more significant in adopting answers to the dropped-objects problem](experimental-group-adopted-dropped-object-answers.md) — related

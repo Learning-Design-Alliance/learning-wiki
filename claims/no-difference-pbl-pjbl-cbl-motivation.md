@@ -49,3 +49,4 @@ Moderator analysis of instructional method type in the three-level and CHE model
 - [Creating products as part of problem-driven learning does not change its effect on motivation](product-creation-no-motivation-difference.md) — related
 - [Problem-driven learning shows significantly smaller effects on students' reasons for studying than on other motivation constructs](reasons-for-studying-smaller-effect.md) — related
 - [Informal STEM project-based learning shows a small-to-moderate positive effect on students' learning gains compared to traditional classroom settings (d = 0.248)](informal-pjbl-moderate-effect-learning-gains.md) — related
+- [Project-based learning has a moderate positive overall effect on English language proficiency (d = 0.75)](pjbl-moderate-overall-effect-english-proficiency.md) — related

@@ -81,6 +81,7 @@ The article conceptualizes asynchronous videos not merely as supplementary resou
 - [Implement flipped learning via pre-class audiovisual content, in-class practical activities, and post-class digital reinforcement](flipped-learning-three-phase-implementation-strategy.md)
 - [Provide sufficient pre-briefing time and question-and-answer feedback sessions to maximize learning transfer in simulation and demonstration](sufficient-prebriefing-qa-feedback-learning-transfer.md)
 - [Use pre-class procedure videos with repeated viewing to build clinical skill and self-efficacy](preclass-procedure-videos-repeated-viewing-strategy.md)
+- [Nursing educators should build their own online micro-video resources matched to their teaching content and learners](educator-built-online-microvideo-resources.md)
 
 ## Examples
 -

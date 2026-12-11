@@ -57,6 +57,7 @@ An implementable recipe the authors describe for FC+CBL: send classic cases to s
 - [Assign pre-class draft answers with attempt credit to ensure preparation for in-class problem solving](attempt-credit-flipped-classroom-preparation.md)
 - [Run participatory learning as group case discussion with representative answers and teacher commentary](boppps-participatory-group-case-discussion.md)
 - [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
+- [Flipped-classroom session structure: platform questions, group case discussion, problem-solving consolidation, and a brief self-administered test](micro-course-fc-classroom-session-structure.md)
 
 ## Examples
 -

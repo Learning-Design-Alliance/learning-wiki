@@ -55,3 +55,4 @@ Cross-study comparison within the scoping review. The review reports that "susta
 - [Short-duration supervision training can produce negative outcomes when new skills are not reinforced or preceptors lack protected supervision time](short-training-negative-outcomes-no-reinforcement-no-protected-time.md) — a narrower finding that bears on this claim
 - [Multi-week Einsteinian interventions produce substantially larger conceptual gains than one-day interventions](longer-interventions-more-effective.md) — a narrower finding that bears on this claim
 - [The implicit-measure-change literature consists mostly of brief, single-session manipulations producing short-term changes](brief-single-session-manipulations-dominant.md) — related
+- [Gamification's short-term performance advantages over control groups do not necessarily translate into sustained improvements in final learning outcomes](short-term-gains-not-sustained-outcomes-gamification.md) — related

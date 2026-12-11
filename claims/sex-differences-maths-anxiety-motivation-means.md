@@ -91,3 +91,4 @@ Univariate ANOVAs across TEDS continuous variables; the article reports sex expl
 - [Gender differences in real-time motivation and engagement: males significantly lower in self-efficacy, higher in failure avoidance, and higher in planning behavior](gender-differences-real-time-me-year7.md) — reports the opposite
 - [Within the experimental group, SEL scores were higher for primary and lower secondary students, non-disadvantaged students and female students](promehs-sel-moderators-school-gender-disadvantage.md) — related
 - [Female students' mean test anxiety was slightly higher than male students', though format-related anxiety did not significantly differ by gender](test-anxiety-gender-descriptive-difference.md) — related
+- [Male and female students differed significantly in mathematics learning motivation but not in HOTS](kara-gender-motivation-difference.md) — related

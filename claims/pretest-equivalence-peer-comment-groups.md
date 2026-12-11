@@ -80,3 +80,4 @@ Baseline comparison of the two intact classes before treatment: control M=5.730 
 - [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related
 - [Before training, the experimental and control groups did not differ significantly on the baseline theoretical examination](virtual-simulation-pulpotomy-baseline-equivalence.md) — related
 - [The Moodle and Facebook groups were statistically comparable in writing accuracy and fluency before the intervention](pre-test-comparability-moodle-facebook-groups.md) — related
+- [No significant pre-intervention difference in creative thinking scores between the experimental and control groups](pjbl-tps-pretest-no-significant-difference.md) — related

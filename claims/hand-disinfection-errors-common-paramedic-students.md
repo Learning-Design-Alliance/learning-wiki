@@ -48,3 +48,4 @@ Hand disinfection, not specifically taught in either arm, was added as a seconda
 ## Related Claims
 - [Glove use was not significantly affected by the olfactory intervention](olfactory-cue-no-effect-glove-use.md) — related
 - [Student paramedics who followed blended learning made fewer PPE doffing errors, and faster doffing correlated with more errors](blended-peyton-fewer-doffing-errors.md) — related
+- [Video training produced significantly lower accuracy than VR and face-to-face training on four doffing steps](video-group-inferior-doffing-accuracy.md) — related

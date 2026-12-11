@@ -50,3 +50,4 @@ Secondary analysis of the same repeated-measures academic assessments (n = 29), 
 - [Gains in patient-centered communication competence are retained at 6-week follow-up regardless of teaching method](pcc-gains-retained-six-week-follow-up.md) — related
 - [Learning gains from remote inquiry with virtual and video experiments remain relatively stable from post-test to eight-week follow-up, with a slight decline](remote-inquiry-gains-stable-at-follow-up.md) — related
 - [Children's time on task is about 10 percentage points higher during PAL lessons (97%) than NAL lessons (87%)](pal-raises-time-on-task.md) — related
+- [STI knowledge scores rose by 3.846 points from pre-test to post-test 2 at the 15-day follow-up in one group with no comparison group (p < 0.001)](previna-sti-knowledge-gain-retained-15-days.md) — related

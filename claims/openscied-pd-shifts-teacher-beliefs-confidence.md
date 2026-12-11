@@ -105,3 +105,4 @@ Same longitudinal survey analysis (Lowell, 2022); the review notes confidence in
 - [Prior evaluation found Teaching and Learning Physics increased student mastery of physics, teaching proficiency, and shifted views from transmissionist to constructivist perspectives](tlp-ucsd-evaluation-outcomes.md) — related
 - [Reflective techniques in healthcare education are associated with learning, changed attitudes, and organisational-level impact](reflective-techniques-associated-with-learning.md) — related
 - [Extended teacher preparation programs show no discernible advantage over traditional bachelor's programs and a negative effect on career-satisfaction attitudes](extended-teacher-preparation-programs-no-advantage.md) — related
+- [Professional development increased teachers' self-reported emergent writing practices but did not change their beliefs about emergent writing](pd-increased-teacher-reported-writing-practices-not-beliefs.md) — related

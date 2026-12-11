@@ -48,3 +48,4 @@ Two-factor repeated-measures ANOVA on three-stage test scores of the same quasi-
 - [Students receiving RG-UClass-based blended teaching consistently outperform traditionally taught peers on pre-course, in-class, and post-course tests](rg-uclass-blended-teaching-higher-stage-test-scores.md) — related
 - [Knowledge transferred from trained managerial employees to non-managerial employees was insufficient, and the managerial–non-managerial knowledge gap widened after training](trainer-transfer-knowledge-gap-widened.md) — related
 - [Blended instruction produced higher course achievement than face-to-face instruction in a university elective music course](blended-music-course-higher-achievement-than-ftf.md) — related
+- [An organized online teaching intervention significantly improved college students' foreign language learning performance (LPCFL)](did-online-teaching-intervention-improved-lpcfl.md) — related

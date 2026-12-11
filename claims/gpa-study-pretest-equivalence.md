@@ -62,3 +62,4 @@ One-way ANOVA on the 15-item achievement pretest administered before the five-we
 - [Baseline academic achievement was homogeneous between the flipped and semi-traditional groups before the experiment](baseline-gpa-homogeneous-groups.md) — related
 - [Post-knowledge test scores did not differ significantly between the E-learning group and the traditional teaching group](no-significant-posttest-difference-elearning-vs-traditional.md) — related
 - [Pretest prior-knowledge scores did not differ significantly between the green chemistry and traditional practicum groups](pretest-equivalence-green-traditional-practicum-groups.md) — related
+- [Pre-training first aid test scores showed no statistically significant difference between the metaverse and traditional teaching groups (P = 0.134)](pretraining-first-aid-scores-equivalent-groups.md) — related

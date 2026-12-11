@@ -64,3 +64,4 @@ Zero-order correlation analysis of growth model parameters in the 358-child samp
 - [Reading and math both show fan-spread growth in academically at-risk children, with negative proportional change indicating attenuated growth over grades](fan-spread-growth-reading-math-at-risk.md) — reports the opposite
 - [Children with less initial fraction knowledge showed greater pretest-to-posttest gains, reversing the typical Matthew effect](lower-initial-knowledge-greater-gains.md) — possibly the same claim (merge candidate)
 - [Preschools whose children started with lower early literacy scores tended to grow more over the year (r = −0.71)](lower-baseline-preschools-grew-more.md) — related
+- [Children with higher initial object control or executive function status showed slower subsequent growth rates](higher-initial-status-slower-skill-growth.md) — a narrower finding that bears on this claim

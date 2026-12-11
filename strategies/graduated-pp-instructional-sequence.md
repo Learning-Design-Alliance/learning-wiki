@@ -56,6 +56,7 @@ The article's implementation sequence for the PP approach with at-risk students:
 - [Simple-to-Difficult Examples](simple-to-difficult_examples.md)
 - [Schema-Based Instruction](schema-based-instruction.md)
 - [Structured/Segmented Instruction](structured-segmented-instruction.md)
+- [Teach LP word problems through the active learning heuristic problem-solving cycle with graphs and software](alhps-polya-heuristic-intervention-strategy.md)
 
 ## Examples
 -

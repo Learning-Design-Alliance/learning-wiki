@@ -20,6 +20,7 @@ A dataset created by Gombert et al. containing 698 German-language student essay
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **A novel German-language dataset for analytic essay content scoring**: A novel German-language corpus for analytic essay scoring collected from two cohorts of teacher students completing a compulsory educational psychology assignment; the article states it "is a novel one and was collected from two cohorts of students", totalling N = 698 essays. Sentence-to-tip coding covered 434 essays and yielded 22,581 sentences; joining same-tip sentences produced 6789 segments labelled with ten topic codes each for multilabel classification. (Gombert et al. (2024))
 
 ### Claims
 

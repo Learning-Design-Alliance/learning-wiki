@@ -53,3 +53,4 @@ Pre-test/post-test control-group study of 60 pre-school children; the experiment
 - [Experimental-group children significantly improved balance beam, 10-m turnback run, and standing long jump performance after the innovative course](cl-experimental-group-motor-skill-gains.md) — related
 - [The innovative course produced significantly larger motor skill gains than traditional teaching on balance beam, 10-m turnback run, and standing long jump](cl-innovative-course-superior-motor-change.md) — related
 - [The group-play MVPA intervention improved overall motor skills more than usual preschool activity, with significant interactions for four of six motor skill indexes](group-play-mvpa-improves-motor-skills.md) — related
+- [Twelve-year-olds in the play-based after-school program improved standing long jump performance relative to regular physical education (group×time interaction, F(1,46) = 5.30, p = 0.03)](play-based-program-improved-standing-long-jump.md) — related

@@ -57,3 +57,4 @@ First-stage growth curve models of the four language measures (TELD-3, PPVT-III,
 - [Dual language narrative intervention produced a large English vocabulary gain (d = .98) but only a small Spanish vocabulary gain (d = .34)](english-vocabulary-large-effect-spanish-small.md) — related
 - [Head Start teachers' education and book-reading practices are associated with children's vocabulary growth over the school year](head-start-teacher-education-book-reading-vocabulary-growth.md) — related
 - [Early-start L2 programs with standard instruction do not in themselves guarantee first-year vocabulary development](early-start-alone-no-guarantee-vocabulary.md) — reports the opposite
+- [No intervention-control difference in receptive vocabulary (PPVT) gains over the school year](no-group-difference-receptive-vocabulary-ppvt-gains.md) — related

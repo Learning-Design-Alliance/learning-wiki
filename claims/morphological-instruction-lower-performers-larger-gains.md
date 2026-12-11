@@ -73,3 +73,4 @@ Second multilevel model of the correct-spelling posttest; the interaction did no
 - [The grade 2 spelling advantage of the standalone intervention was larger among students with low baseline spelling scores (0.27 standard deviation)](standalone-spelling-advantage-low-baseline-grade2.md) — related
 - [The standalone intervention significantly improved grade 2 FRA Sentence Comprehension only among cohort 1 students with a low vocabulary baseline (0.38 standard deviation)](grade2-sentence-comprehension-low-vocabulary-cohort1.md) — related
 - [Low-achieving children showed much stronger learning gains when using the math apps, though this observation is weakly secured](low-achievers-stronger-gains-math-apps-weak-observation.md) — related
+- [The spelling benefit of the transcription component was moderated by pretest spelling, emerging only among students with pretest scores of 12.38 or below](srsd-transcription-spelling-weakest-spellers.md) — related

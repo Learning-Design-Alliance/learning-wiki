@@ -154,3 +154,4 @@ A meta-analysis of 54 control-group studies (141 effect sizes; the abstract's fi
 - [Formative self-assessment is positively associated with student achievement, including self-grading effects on test performance and writing quality](formative-self-assessment-achievement-association.md) — related
 - [Student perceptions of self-assessment are more positive when it is formative, with higher-education students finding it useful for revision, responsibility, and self-regulation](student-perceptions-formative-self-assessment.md) — related
 - [Self-assessment alone may not significantly impact academic performance; effects depend on integration into a broader formative framework](sa-alone-insufficient-for-performance.md) — related
+- [Students' trust in the other as an assessor was positively correlated with their performance gain on the 'relevance of the situation' criterion](trust-other-correlated-relevance-grade-gain.md) — a narrower finding that bears on this claim

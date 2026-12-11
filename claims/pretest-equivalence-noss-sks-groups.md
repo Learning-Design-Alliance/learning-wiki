@@ -100,3 +100,4 @@ Independent samples t-test on pre-test scores in the quasi-experimental study (n
 - [Post-treatment progress in topic development did not differ significantly between simulation and control groups](topic-development-progress-non-significant.md) — related
 - [Treatment and control groups differed significantly in ability at both pre-unit and post-unit tests, despite the non-significant difference-in-differences](baseline-ability-difference-treatment-control.md) — reports the opposite
 - [Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test](inochemlaw-pretest-equivalence.md) — related
+- [Prior knowledge did not differ significantly between the AML and CML groups before the intervention](aml-cml-pretest-homogeneity-null.md) — related

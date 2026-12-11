@@ -50,3 +50,4 @@ One-way ANCOVA on post-test critical thinking scores of eleventh-grade biology s
 ## Related Claims
 - [LoIRQA produced significantly higher critical thinking scores than LoI or RQA in Indonesian eleventh-grade biology classes](loirqa-higher-critical-thinking-than-loi-rqa.md) — a narrower finding that bears on this claim
 - [The LoIRQA learning model had a statistically significant overall effect on eleventh graders' creative thinking skills](loirqa-significant-overall-effect-creative-thinking.md) — related
+- [Critical thinking skills differed significantly among the inquiry, inquiry-creative, and traditional teaching groups (ANOVA)](anova-significant-ct-difference-three-groups.md) — related

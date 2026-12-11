@@ -60,3 +60,5 @@ Controlled two-group comparison after equal practice: two initially equal groups
 - [Course grades are marginally higher for afternoon-only courses than morning-only courses, a difference the authors consider probably not meaningful](afternoon-course-grades-marginally-higher.md) — related
 - [Students with morning classes on more days of the week have a lower grade point average](more-morning-class-days-lower-gpa.md) — related
 - [Adult talk to children is higher during structured morning center time, while peer and child talk are higher during unstructured afternoon free play](classroom-task-shapes-cds-source.md) — related
+- [Game comprehension after studying basketball game actions is higher in the morning than in the late afternoon for all three visualization formats](cl-morning-superiority-game-comprehension.md) — related
+- [Game performance after studying basketball game actions is higher in the morning than in the late afternoon for all three visualization formats](cl-morning-superiority-game-performance.md) — related

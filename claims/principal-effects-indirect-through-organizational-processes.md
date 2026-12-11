@@ -61,3 +61,4 @@ The chapter's overview states, based on a longitudinal multi-method study of hun
 - [Program content focused on instruction, collegial organizations, and data use is associated with positive school outcomes](principal-program-content-instruction-collegial-data.md) — related
 - [Within schools, principal leadership shows a negative direct relationship with classroom academic demands net of mediating factors](within-school-direct-negative-leadership-academic-demand.md) — a narrower finding that bears on this claim
 - [Student–teacher relationship processes may be one proximal mechanism through which school-level moderation of genetic associations with achievement operates, though this was not tested directly](school-level-moderation-hypothesis.md) — related
+- [Teacher performance partially mediates the effect of transformational leadership on student achievement, with the direct effect larger](tp-partially-mediates-tl-student-achievement.md) — reports the opposite

@@ -53,6 +53,7 @@ The article's implementable recipe: replace early lectures with self-study using
 ## Related Strategies
 
 - [Online-only flipped-classroom surgical curriculum combining video preparation, pre-tutorial exam, and supervised online tutorial](online-only-flipped-surgical-curriculum-strategy.md)
+- [Flipped-classroom session structure: platform questions, group case discussion, problem-solving consolidation, and a brief self-administered test](micro-course-fc-classroom-session-structure.md)
 
 ## Examples
 -

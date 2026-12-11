@@ -69,3 +69,4 @@ Ten-minute psychomotor vigilance task at 10:15 and 16:30, collapsed across the t
 - [Splitting sleep with an afternoon nap does not impair morning learning in sleep-restricted adolescents despite reduced nocturnal sleep](split-sleep-no-morning-learning-cost.md) — related
 - [Adolescents on a split sleep schedule remember more educationally realistic factual material learned in the afternoon than peers given the same total sleep opportunity as continuous nocturnal sleep](split-sleep-afternoon-factual-memory.md) — related
 - [Sleep deprivation is associated with reduced psychomotor vigilance, impaired reaction time, and greater perceived workload and stress in astronauts](sleep-deprivation-impairst-astronaut-performance.md) — related
+- [Afternoon sessions show higher oral temperature and more disturbed mood states than morning sessions across all three treatments](cl-afternoon-mood-disturbance-higher-oral-temperature.md) — related

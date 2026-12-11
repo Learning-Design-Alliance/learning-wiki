@@ -51,3 +51,4 @@ Logistic prediction of the latent compliance variable in the trial's CACE models
 - [CACE estimation reveals a small sleeper effect of the Good Behavior Game on reading attainment among moderate compliers at 1-year follow-up](gbg-cace-sleeper-effect-moderate-compliers.md) — related
 - [No CACE intervention effects on reading at immediate post-test for either moderate or high compliance levels](gbg-no-cace-effect-post-test.md) — related
 - [No intervention effect among high compliers at follow-up, suggesting an optimal dosage range of 1030–1347 minutes over two years](gbg-no-high-complier-effect-optimal-dosage.md) — related
+- [School-level student poverty (FARMS eligibility) is associated with more PAX GBG games played](school-farms-percent-more-pax-gbg-games.md) — related

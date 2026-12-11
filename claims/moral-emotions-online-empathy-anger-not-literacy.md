@@ -93,3 +93,4 @@ Same analysis: "Moral emotions, online empathy, and anger management did not sig
 - [Online empathy did not change significantly after the Cooperative Project-Based Learning intervention](cpbl-no-online-empathy-change.md) — related
 - [The Cooperative Project-Based Learning intervention significantly increased anger management compared to control, with a very small printed effect size](cpbl-intervention-increased-anger-management.md) — related
 - [Children showing high levels of negative externalizing emotions during the challenge task are rated as less socially competent, more hyperactive, and with poorer interpersonal and self-regulatory skills](negative-externalizing-emotions-predict-poorer-readiness.md) — related
+- [Post-intervention qualitative evaluation suggested the intervention promoted social competencies and positive identity, plus anger management, family communication and assertiveness](qualitative-evaluation-sel-positive-effects.md) — related

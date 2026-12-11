@@ -48,3 +48,4 @@ Baseline checks in Tables 1 and 2: general information (e.g., age t = 1.843, p =
 ## Related Claims
 - [Post-training clinical comprehensive abilities (critical, systemic, and evidence-based thinking) are higher in interns trained with peer-assisted scenario simulation than in traditionally trained interns](pal-scenario-clinical-thinking-domains-higher.md) — related
 - [A three-month CPOAL pre-training program before standardized training yields significantly higher post-training scores in cooperative ability, resilience, and good character than standardized training alone](cpoal-pretraining-raises-cooperation-resilience-character.md) — related
+- [Pre-training first aid test scores showed no statistically significant difference between the metaverse and traditional teaching groups (P = 0.134)](pretraining-first-aid-scores-equivalent-groups.md) — related

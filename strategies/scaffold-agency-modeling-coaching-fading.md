@@ -50,6 +50,7 @@ The article recommends supporting students to make their own decisions in open-e
 - [I Do, We Do, You Do](i_do_we_do_you_do.md)
 - [Adapt open-endedness to learner skill level and scaffold exploration with graduated guidance](adapt-open-endedness-to-skill-level.md)
 - [Phase-specific adaptivity: strong AI guidance during critical procedural phases and lighter guidance during open-ended exploration](phase-specific-adaptivity-strategy.md)
+- [Implement PBL gradually, from prescriptive approaches in early courses to open-ended projects in later courses](gradual-pbl-implementation-prescriptive-to-open-ended.md)
 
 ## Examples
 -

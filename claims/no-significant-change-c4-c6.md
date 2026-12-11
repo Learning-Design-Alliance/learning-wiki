@@ -48,3 +48,4 @@ Same GPT-4o-scored comparison of 900 first- and last-term reports. "while C4 (P 
 - [Improvement in resident reporting skills varies widely across individuals, with larger first-term revision rates predicting greater gains](individual-variation-resident-improvement.md) — related
 - [First-year radiology residents significantly improve in adding missing positive findings, deleting findings, and adding negative findings between first and last terms](resident-report-improvement-c1-c3.md) — related
 - [Confirmation bias shows a negative association with the ability to make a correct diagnosis](confirmation-bias-negative-association-correct-diagnosis.md) — related
+- [Conventional-learning outcome gains were better on formula application (C3) and very low on analysis, evaluation and creation (C4-C6)](conventional-learning-n-gain-best-c3-low-c4-c6.md) — related

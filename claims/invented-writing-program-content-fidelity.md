@@ -49,3 +49,4 @@ Teacher logs with a content checklist assessed each intervention session's deliv
 - [Implementation fidelity of the programme was high, with a global fidelity index of 98% across one third of sessions observed](program-fidelity-index-98-percent.md) — related
 - [The 93-hour PD was implemented with high fidelity, and treatment teachers received 95 more hours of math-related PD than controls](pd-implemented-with-high-fidelity-95-hour-contrast.md) — related
 - [Post-training adherence to EAT elements varied, with most checklist domains falling short of the 80% high-fidelity benchmark](eat-adherence-varied-below-benchmark.md) — related
+- [CICO was implemented with 100% fidelity by coordinators and teachers, with parent DRC use averaging 80% of sessions](cico-implementation-fidelity-100-percent.md) — related

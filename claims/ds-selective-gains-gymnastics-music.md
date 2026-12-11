@@ -49,3 +49,4 @@ Within-group pre/post comparison of the 15 children with Down syndrome (Table 4)
 - [Post-training balance, coordination and flexibility were significantly better in the ASD group than in the DS group](asd-outperformed-ds-post-training.md) — related
 - [Gymnastics training combined with music improved balance, loco-motor level, coordination and flexibility in children with DS and ASD overall](gymnastics-music-effective-both-groups.md) — a broader claim this one bears on
 - [Coordinative exercise training improved static balance in adolescents, who performed significantly better than the CVE and control groups after the intervention](ce-improves-static-balance-adolescents.md) — related
+- [Twelve-year-olds in the play-based after-school program improved Flamingo balance test performance relative to regular physical education (group×time interaction, F(1,46) = 9.16, p < 0.01)](play-based-program-improved-flamingo-balance.md) — related

@@ -50,3 +50,4 @@ The brief lists among its key findings "The importance of the home environment i
 - [Parents play an important role in young children's math development](parents-role-early-math-development.md) — related
 - [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
 - [Exposing young children to early math concepts supports reasoning, problem solving, and later success in and out of school](early-math-exposure-supports-reasoning-and-later-success.md) — related
+- [Teachers and caregivers play the most important moderator role in nature-based early STEAM concept formation, and misconceptions about nature limit its inclusion](teachers-moderate-nature-based-steam-learning.md) — related

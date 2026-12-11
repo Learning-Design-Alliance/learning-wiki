@@ -48,3 +48,4 @@ Observational comparison of Moodle log data from 1315 fourth-year medical studen
 - [Earlier quiz access and less time spent on the first attempt are associated with better final ECG examination performance](earlier-faster-quiz-access-better-final-exam.md) — related
 - [Male students show a trend toward more quiz attempts, and time spent per attempt decreases with each new attempt](males-trend-more-quiz-attempts.md) — related
 - [ECG quiz scores and final ECG examination scores do not differ between female and male medical students](no-gender-difference-ecg-quiz-final-scores.md) — related
+- [Blended learning students spend significantly longer studying ECG than face-to-face students](bl-ecg-longer-study-time.md) — related

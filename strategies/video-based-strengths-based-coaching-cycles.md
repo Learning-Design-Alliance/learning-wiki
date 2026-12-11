@@ -50,6 +50,7 @@ During implementation, "teachers participated in up to four video-based coaching
 - [Peer Coaching](peer_coaching.md)
 - [Build Time for Self-Reflection](build_time_for_self-reflection.md)
 - [Video-based consultant coaching cycle with prompted teacher reflection and phone conferences](video-consultant-coaching-cycle-strategy.md)
+- [MyTeachingPartner video-based coaching cycle for supporting curriculum implementation](mtp-video-based-coaching-cycle-strategy.md)
 
 ## Examples
 -

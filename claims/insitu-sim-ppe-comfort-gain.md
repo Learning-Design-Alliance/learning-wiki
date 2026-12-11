@@ -51,3 +51,4 @@ Retrospective pre/post survey of physician participants in in-situ simulation se
 - [Simulation-based training improved PPE donning/doffing performance and reduced cognitive load from pre-test to post-test](simulation-ppe-donning-doffing-pre-post-gains.md) — related
 - [JIT in situ simulation produced statistically significant improvements in perioperative staff's perceived knowledge of and comfort with new COVID-19 workflows](jit-in-situ-simulation-improves-knowledge-comfort-covid-workflows.md) — related
 - [Observed safety threats during simulated COVID-19 intubation clustered in six domains: PPE donning/doffing, intubation preparation, circuit setup, environmental protection, communication, and drug/equipment access](simulation-safety-threat-domains-covid-intubation.md) — related
+- [VR training was noninferior to face-to-face training on PPE donning and doffing practical skills test scores](vr-noninferior-face-to-face-ppe-skills.md) — related

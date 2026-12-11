@@ -47,6 +47,7 @@ Before both the pilot and main assessments, evaluators attended a two-session wo
 
 - [Two-session evaluator workshop with video scoring and consensus discussion to establish inter-rater reliability](evaluator-workshop-consensus-video-scoring-strategy.md)
 - [Train raters in the use of the SHORT (e.g., via webinars, e-learning with videos, or live-debriefing ratings) before implementation](short-rater-training-before-implementation.md)
+- [Brief all evaluators with short meetings and a completed example form before mini-CEX observations](evaluator-briefing-standardize-minicex.md)
 
 ## Examples
 -

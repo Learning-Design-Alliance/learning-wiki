@@ -51,3 +51,4 @@ Sex covariate from the three-level HLM on imputed SEPA-math post scores (Table 5
 - [Female students had higher high school GPA but lower physics 1 and 2 grades than male students, with small effect sizes](gender-grade-patterns-intro-physics-hs-gpa.md) — related
 - [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](pisa-sex-differences-math-small-reading-three-times-larger.md) — a broader claim this one bears on
 - [Intersectional demographic differences predict physics pretest scores, with White male students highest and Black female students lowest, and gender gaps 2.62 percentage points smaller on the FMCE than the FCI](intersectional-pretest-differences-college-physics.md) — related
+- [Male and female students differed significantly in mathematics learning motivation but not in HOTS](kara-gender-motivation-difference.md) — related

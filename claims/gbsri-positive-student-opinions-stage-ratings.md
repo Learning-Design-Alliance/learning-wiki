@@ -54,3 +54,4 @@ Four-point Likert questionnaire administered after the treatment; descriptive st
 - [Students rated their opinions of learning with the CoBl model at the high agreed level (overall mean 4.23)](cobl-student-opinions-high.md) — related
 - [All three teachers expressed positive opinions about the CLE and reciprocal peer teaching treatment](cle-peer-teaching-positive-teacher-opinions.md) — related
 - [Learners' autonomous learning after the e-Writing program averaged 4.40, an excellent level](ewriting-autonomy-rated-excellent-440.md) — related
+- [Six of the 10 writing treatments tested in four or more independent comparisons improved students' writing performance](six-of-ten-writing-treatments-effective-grades-6-12.md) — related

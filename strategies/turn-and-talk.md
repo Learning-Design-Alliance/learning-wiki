@@ -87,6 +87,7 @@ Turn-and-talk works because verbalizing forces retrieval and elaboration: learne
 - [Think-Pair-Share three-phase cooperative discussion strategy](think-pair-share-three-phase-strategy.md)
 - [Enlarge lab groups and add structured communication tasks to foster peer communication](enlarged-group-work-communication-tasks.md)
 - [Implement Think-Pair-Share with small pairs, sufficient time per stage, and communicative speaking prompts relevant to students' contexts](tps-implementation-small-pairs-time-prompts.md)
+- [Implementation considerations for effective Think–Pair–Share](tps-effective-implementation-considerations.md)
 
 ## Related Elements
 - [Collaboration](../elements/collaboration.md) — turn-and-talk is the smallest unit of collaborative learning

@@ -87,3 +87,4 @@ Focus group participants described accessing high-fidelity simulation from home 
 - [AI-supported tutoring and simulation environments develop nursing students' clinical self-efficacy by providing psychologically safe, risk-free practice settings](ai-learning-environments-build-self-efficacy.md) — related
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
 - [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related
+- [Learner confidence and comfort improved after remotely facilitated simulation without significant differences between facilitation types](remote-facilitation-confidence-improves.md) — related

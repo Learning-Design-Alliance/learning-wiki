@@ -54,3 +54,4 @@ Randomized controlled trial in which 60 students (14–15 years) were assigned t
 - [Game-based digital interventions significantly improve visuospatial working memory in children and adolescents with ADHD](game-based-interventions-improve-visuospatial-working-memory-adhd.md) — related
 - [ER-Lab training showed no significant effects on Forward/Backward Corsi Block Tapping or Pippo Says](er-lab-no-effect-corsi-pippo-says.md) — related
 - [Only one identified study found improved visuospatial working memory after music training](music-training-visuospatial-working-memory-single-study.md) — related
+- [The AEL intervention showed no effect on visual–spatial working memory (d < 0.01, p = .827)](ael-working-memory-null-effect.md) — related

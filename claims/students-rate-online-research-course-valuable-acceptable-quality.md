@@ -50,3 +50,4 @@ End-of-course evaluation questionnaire ratings on a 0–10 value scale and a 0�
 - [Learners rated RCDP-based simulations highly acceptable and educationally valuable, with most reporting positive impact on task ability, rotation objectives, and comfort managing deteriorating patients](rcdp-high-acceptability-perceived-impact.md) — related
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related
 - [Medical students rated the obesity management module positively on value, confidence, and navigability](positive-student-evaluation-obesity-module.md) — related
+- [The vast majority of module participants consider the module effective, especially for digital skills](educator-satisfaction-competency-module.md) — a narrower finding that bears on this claim

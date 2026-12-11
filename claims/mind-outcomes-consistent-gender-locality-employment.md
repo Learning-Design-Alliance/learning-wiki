@@ -47,3 +47,4 @@ Within the 32-participant experimental group, change scores (post-test minus pre
 ## Related Claims
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — a broader claim this one bears on
 - [Male and female experimental groups did not differ significantly in reading comprehension at post-test after Telegram instruction](no-gender-difference-telegram-reading-posttest.md) — related
+- [No significant gender difference in posttest scores within the virtual laboratory group](vlabs-gender-null-virtual-group.md) — related

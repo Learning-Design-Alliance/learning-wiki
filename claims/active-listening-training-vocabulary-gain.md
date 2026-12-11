@@ -55,3 +55,4 @@ Two-Way ANOVA for mixed measures on pre-test–post-test Vocabulary Test scores 
 - Metacognitive strategy instruction improves EFL student-teachers' listening comprehension relative to traditional instruction — related
 - [Training active listening as a stand-alone component before other interpreting skills contributes more to selective listening development than training it as a built-in part](standalone-active-listening-mode-contributes-more.md) — related
 - [Repeated 5-minute reversed-classroom workshops produced significantly greater ECG interpretation score gains than a single 2-hour lecture course over 5 weeks](reversed-classroom-workshops-beat-lecture-ecg.md) — related
+- [The metaverse intervention produced significantly larger L2 vocabulary learning gains than traditional technology-based instruction, with a large effect size](mblt-larger-vocabulary-learning-gains.md) — related

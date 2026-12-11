@@ -51,3 +51,4 @@ Spearman correlation in the 468-student survey (Table 1); the mediation model's 
 - [Cheating tendency significantly predicts AI-assisted academic dishonesty, and the association is stronger at higher levels of AI use](cheating-tendency-predicts-ai-dishonesty-moderated-by-ai-use.md) — related
 - [Information risk perception is negatively associated with psychological and emotional support, daily life, and leisure and entertainment benefits](information-risk-negative-emotional-daily-leisure.md) — related
 - [Academic dishonesty in credentialed professions risks the unfounded illusion of professional competence and undermines expected expertise and trust](cheating-undermines-professional-competence-trust.md) — related
+- [Perceived risk and boredom negatively predict students' intention to use ChatGPT frequently](risk-boredom-negatively-predict-chatgpt-intention.md) — related

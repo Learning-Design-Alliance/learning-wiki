@@ -53,3 +53,4 @@ Omnibus one-way ANOVA on epistemological belief scale post-test scores for the 9
 - [The authors interpret the six-week intervention length as insufficient for a significant TAM-versus-EETAM difference in epistemological beliefs](six-weeks-insufficient-tam-eetam-difference.md) — related
 - [Interviews found epistemological belief change themes only in the EETAM group (certain knowledge, omniscient authority, innate ability), with no epistemological findings in the TAM group](qualitative-eetam-belief-change-tam-none.md) — related
 - One-way ANOVA on posttest scores showed a statistically significant difference among the subtitle, no-subtitle, and control groups (F = 84.161, Sig. = .000) — related
+- [Relativist students showed lower argument ability and lower pair interaction scores than the other epistemic groups](relativist-lower-argument-interaction-ability.md) — related

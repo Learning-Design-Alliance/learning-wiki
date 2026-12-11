@@ -56,3 +56,4 @@ The article reports this gender comparison in its abstract without printing test
 - [Female students showed stronger motivation toward e-learning resources and training than male students](female-students-stronger-elearning-motivation.md) — related
 - [No gender gap appeared on the multiple-choice final exam, which included both conceptual and quantitative questions on similar topics](no-gender-gap-final-exam.md) — related
 - [In the vector calculus workshop, the female participants' persistence index was 100.6% higher than the male participants'](wvc1-female-persistence-index-higher.md) — related
+- [Male and female students differed significantly in mathematics learning motivation but not in HOTS](kara-gender-motivation-difference.md) — related

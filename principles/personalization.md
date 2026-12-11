@@ -27,7 +27,7 @@ sources:
 # Personalization
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 127 claims (74 for, 43 mixed, 10 against) · 128 studies (38 causal, 34 review, 13 theoretical, 12 qualitative, 11 associational, 11 design, 9 quant-synthesis), `q1`–`q4` · 10 of 128 report an effect size · 121 claims rest on one study
+> **Evidence** · 129 claims (76 for, 43 mixed, 10 against) · 129 studies (39 causal, 34 review, 13 theoretical, 12 qualitative, 11 associational, 11 design, 9 quant-synthesis), `q1`–`q4` · 10 of 129 report an effect size · 123 claims rest on one study
 
 ## Conditional relationship
 
@@ -193,6 +193,8 @@ Claims this page cited that were re-read against the model (on 2026-10-15, and a
 - [Catch Up Numeracy produced significantly greater numeracy gains than business-as-usual teaching but not than matched-time individualized teaching](../claims/catch-up-numeracy-beats-business-as-usual-not-matched-time.md) [~M] — attached 2026-12-02 from Dowker A (2016), which proposed "Structured individualized one-to-one numeracy teaching can produce significant improvement without high intensity"; tests this page's relationship.
 - [Instructional model interacts with interpersonal intelligence in affecting social studies learning outcomes](../claims/instruction-model-interpersonal-intelligence-interaction.md) [+W] — attached 2026-12-02 from Abas et al. (2019), which proposed "Match the instructional model to students' interpersonal intelligence when designing social studies learning"; tests this page's relationship.
 - [Learning-style-matched teaching strategies during a 4-week nursing graduation internship significantly improved holistic clinical competence (total score 114.35 ± 13.54 before vs 133.23 ± 20.54 after)](../claims/learning-style-matched-internship-strategies-improve-holistic-clinical-competence.md) [+W] — attached 2026-12-11 from Cong Li et al. (2022), which proposed "Match clinical internship teaching strategies to each student's Kolb experiential learning style".
+- [Individual students read significantly faster in their best fitting font than their font clash (101 WPM difference), and no font was more likely to be an individual fit or clash](../claims/individual-font-fit-clash-speed-gains.md) [+W] — attached 2026-12-11 from Day et al. (2024), which proposed "Individuate format readability in digital learning environments rather than applying one-size-fits-all text formatting"; tests this page's relationship.
+- [No spacing variation was universally optimal at the group level, but individual students read significantly faster in their spacing fit than clash (82 WPM difference), and no spacing was more likely a fit or clash](../claims/no-universal-spacing-individual-spacing-gains.md) [+W] — attached 2026-12-11 from Day et al. (2024), which proposed "Individuate format readability in digital learning environments rather than applying one-size-fits-all text formatting"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -104,3 +104,4 @@ The review attributes longitudinal findings to named recent investigations: Baug
 - [Long-term effects of peer-teaching during medical school remain poorly understood due to short follow-up durations](peer-teaching-long-term-effects-unknown.md) — related
 - [Reflective writing interventions significantly changed student empathy in all analysed studies](reflective-writing-empathy-change.md) — related
 - [No significant differences in emotional manifestation scores were found between intervention and control groups.](null-emotion-scores-combined-play-mindfulness.md) — related
+- [Gamification's short-term performance advantages over control groups do not necessarily translate into sustained improvements in final learning outcomes](short-term-gains-not-sustained-outcomes-gamification.md) — a narrower finding that bears on this claim

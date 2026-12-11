@@ -94,6 +94,7 @@ Effective PE instruction sequences observation, guided practice, and application
 - [Use TGfU-based PE units not only for cognitive and psychological aims but also to develop overall physical fitness in primary school pupils](../strategies/tgfu-units-for-fitness-development-strategy.md)
 - [Supplement motor-skill learning for hearing-impaired students with captioned educational videos in inclusive health and physical education classes](../strategies/captioned-videos-inclusive-pe-motor-skills.md)
 - [GROW-model structured questioning (goal, reality, options, will/way forward) during game play](../strategies/grow-questioning-four-steps.md)
+- [Use expert video modeling to communicate tactical skills, scheduled particularly in the morning](../strategies/str-morning-video-modeling-tactical-skills.md)
 
 ## Key Sources
 - Bunker, D., & Thorpe, R. (1982). A model for the teaching of games in secondary schools. *Bulletin of Physical Education, 18*(1), 5–8.

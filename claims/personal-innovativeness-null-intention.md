@@ -50,3 +50,5 @@ PLS-SEM structural result (Table 8) from the 842-student Lesotho survey; the hyp
 - [Hedonic motivation and habit were the strongest predictors of behavioral intention, and habit also substantially predicted use behavior](hedonic-motivation-habit-strongest-intention-predictors.md) — related
 - [Perceived risk negatively predicts use behavior and operates as a stage-sensitive deterrent, activated at submission and evaluation rather than initial exploration](perceived-risk-stage-sensitive-deterrent.md) — related
 - [Effort expectancy is associated with AI use only indirectly through competence, whereas hedonic motivation shows a direct positive association](effort-expectancy-mediated-hedonic-motivation-direct.md) — related
+- [Acceptance and positive emotions are the strongest positive predictors of students' intention to use ChatGPT frequently](acceptance-positive-emotions-predict-chatgpt-use-intention.md) — related
+- [Perceived opportunity, perceived usefulness, and negative emotions do not significantly predict students' intention to use ChatGPT frequently](opportunity-usefulness-negative-emotions-null-chatgpt-intention.md) — related

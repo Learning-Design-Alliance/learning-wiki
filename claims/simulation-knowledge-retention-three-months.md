@@ -57,3 +57,4 @@ Follow-up assessment of the same quasi-experimental cohort: 36 of 43 students (8
 - [Confidence scores continued to increase from immediately after the course to long-term follow-up](hds-e-curriculum-confidence-gains-long-term.md) — a narrower finding that bears on this claim
 - [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — related
 - [Students who completed at least half the Web-based modules showed greater immediate gains in mental health knowledge and positive automatic thoughts than low completers, with no sustained difference at 6 months](doremifa-high-completion-immediate-gains.md) — related
+- [STI knowledge scores rose by 3.846 points from pre-test to post-test 2 at the 15-day follow-up in one group with no comparison group (p < 0.001)](previna-sti-knowledge-gain-retained-15-days.md) — related

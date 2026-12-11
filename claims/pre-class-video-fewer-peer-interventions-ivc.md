@@ -69,3 +69,4 @@ Kendall's tau-b correlations between interventions received and performance scor
 - [Medical students who watched the bag mask ventilation demonstration video before class achieved higher BMV performance scores than those who did not](pre-class-video-higher-bmv-performance.md) — related
 - [Most students preferred the flipped peer-assisted approach, and perceived superiority correlated with perceived usefulness of the coach, monitor and role-rotation roles](student-preference-flipped-pal-approach.md) — related
 - [Nursing students who watched a refresher video performed better on a technique assessment than students who received written information](video-refresher-beats-written-refresher-nursing-technique.md) — related
+- [Classes that did both pre-and post-test statistically performed significantly more than those who only performed post-test](pretest-posttest-classes-outperformed-posttest-only-rtop.md) — related

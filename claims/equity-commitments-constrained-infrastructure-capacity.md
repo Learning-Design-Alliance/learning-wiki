@@ -74,3 +74,4 @@ Focus group finding: virtually every participant stressed equity, but campuses l
 - [Course implementation faced four challenge types, each addressed with targeted pedagogical solutions](implementation-challenges-heterogeneous-backgrounds-resources.md) — related
 - [Incorporating space science and technology into university-level curricula serves a dual purpose of exploiting technology benefits and revitalizing educational systems to build national capacity](space-science-curricula-dual-purpose-national-capacity.md) — related
 - [Successful AI feedback adoption is conditional on teacher preparedness, institutional support and governance, pedagogical fit, and infrastructure](conditional-ai-feedback-implementation-conditions.md) — related
+- [Insufficient educator capacity, funding difficulties, and educator attitudes are the major challenges obstructing SL implementation in higher education](sl-obstructors-capacity-funding-attitudes.md) — related

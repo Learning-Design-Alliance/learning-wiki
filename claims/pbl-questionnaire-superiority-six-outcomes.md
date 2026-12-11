@@ -59,3 +59,4 @@ Questionnaire surveys administered after PBL teaching in the included studies, r
 - [PBL group work on the module exhibited development of leadership, communication, and independent learning skills](pbl-groupwork-develops-leadership-communication-independent-learning.md) — related
 - [The article claims the WeChat–PBL model increases learning enthusiasm and works for students with poor self-motivation](wechat-pbl-learning-enthusiasm.md) — related
 - [Students in the PBL cohorts reported improved logical thinking, self-expression, independent problem-solving, enriched knowledge structure and enhanced teamwork in the teaching-evaluation questionnaire](pbl-questionnaire-ability-improvements-immunochemistry.md) — related
+- [PBL improves technical competencies and engineer-essential skills such as teamwork and communication in engineering students (review-reported)](review-pbl-improves-engineering-competencies.md) — possibly the same claim (merge candidate)

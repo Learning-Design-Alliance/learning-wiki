@@ -64,3 +64,4 @@ Gross weekly comparison of Groups A (morning) and B (afternoon) from Table II. I
 - [Course grades are marginally higher for afternoon-only courses than morning-only courses, a difference the authors consider probably not meaningful](afternoon-course-grades-marginally-higher.md) — related
 - [Students with morning classes on more days of the week have a lower grade point average](more-morning-class-days-lower-gpa.md) — related
 - [Adult talk to children is higher during structured morning center time, while peer and child talk are higher during unstructured afternoon free play](classroom-task-shapes-cds-source.md) — related
+- [Afternoon sessions show higher oral temperature and more disturbed mood states than morning sessions across all three treatments](cl-afternoon-mood-disturbance-higher-oral-temperature.md) — related

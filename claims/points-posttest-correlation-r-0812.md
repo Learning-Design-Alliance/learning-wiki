@@ -48,3 +48,4 @@ A Pearson correlation test was conducted to understand the relationship between 
 - [Gamification-based learning increased Hijaiyah letter mastery scores by 107% in a 4-week study with 50 elementary school students](gamification-hijaiyah-107-percent-score-gain.md) — related
 - [Badges were the strongest predictor of learning outcomes among gamification elements (β = 0.54)](badges-strongest-predictor-hijaiyah-outcomes.md) — related
 - [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](gamification-all-elements-learning-performance-gain.md) — related
+- [Number of replays correlated with total points achieved in the health claims game (r=0.77)](replay-count-correlates-with-game-points-r77.md) — related

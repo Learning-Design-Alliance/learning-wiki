@@ -61,3 +61,4 @@ Treatment fidelity check on peer tutoring sessions: the first and fourth authors
 - [Students across repeatedly taught groups reported no significant differences in clarity of explanations and tutor preparedness](pre-session-planning-consistent-clarity-preparedness.md) — related
 - [Implementation fidelity of the programme was high, with a global fidelity index of 98% across one third of sessions observed](program-fidelity-index-98-percent.md) — related
 - [Intervention sessions were delivered with high content fidelity (98% as planned) alongside some deviancies](invented-writing-program-content-fidelity.md) — related
+- [CICO was implemented with 100% fidelity by coordinators and teachers, with parent DRC use averaging 80% of sessions](cico-implementation-fidelity-100-percent.md) — related

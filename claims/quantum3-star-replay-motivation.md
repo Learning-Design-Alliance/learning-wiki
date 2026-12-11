@@ -48,3 +48,4 @@ Observation during playtesting, reported without numbers or measures, that "kids
 ## Related Claims
 - [Playtesting showed Quantum 3 players learned baryon composition passively, predicting how to form baryons they had not previously seen](quantum3-passive-baryon-learning-playtests.md) — related
 - [A post-practice feedback pop-up board with three-star scoring was developed after players spontaneously requested feedback](feedback-pop-up-board-three-stars.md) — related
+- [87% of student players earned at least 4 of 5 stars, which may indicate the difficulty was somewhat low](most-students-earned-four-stars-low-difficulty.md) — related

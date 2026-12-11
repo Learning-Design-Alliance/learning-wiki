@@ -51,3 +51,4 @@ Descriptive statistics from the combined dataset of 44 students across both inst
 - [First-year nursing students reported moderate-to-high readiness for clinical practice, highest for recognition of the practice area](readiness-moderate-high-recognition-area-highest.md) — related
 - [Nurse interns feel most ready in clinical problem solving and least ready in trials and tribulations](readiness-domain-profile-clinical-problem-solving-highest.md) — related
 - [Team-based learning and simulation receive the highest mean preference ratings among preclinical instructional methods](tbl-simulation-highest-rated-preclinical-methods.md) — related
+- [Learning new vocabulary was the highest-rated perception item and improving recognition and recall the lowest-rated item](perception-item-ranking-audio-visual-input.md) — related

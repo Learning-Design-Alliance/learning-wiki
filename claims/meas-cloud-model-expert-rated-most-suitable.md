@@ -47,3 +47,4 @@ Expert assessment of the proposed learning model's suitability, reported in Tabl
 ## Related Claims
 - [Experts rate the model's individual elements as appropriate at the highest level overall (Mean = 4.65, S.D. = 0.27), with learning achievement output rated High](cilm-individual-elements-assessment.md) — related
 - [Undergraduate students' mathematical problem-solving ability after learning with the MEAs-cloud model significantly exceeded the 50% criterion at the .05 level](meas-cloud-problem-solving-exceeds-50-criterion.md) — related
+- [An expert panel rated the PjBL-TPS course model as well designed, with IOC scores from 0.8 to 1](pjbl-tps-expert-ioc-validation.md) — related

@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 167 claims (107 show a difference, 30 mixed, 30 no difference) · 102 studies (55 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 29 of 102 report an effect size · 165 claims rest on one study
+> **Evidence** · 172 claims (112 show a difference, 30 mixed, 30 no difference) · 104 studies (57 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 31 of 104 report an effect size · 167 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -219,6 +219,11 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Reading accuracy and fluency did not change significantly during the no-intervention waiting period in control classes](../claims/no-intervention-period-no-reading-gains.md) [-M] — measured as an outcome of the instruction studied
 - [Students starting at the frustration level of reading accuracy showed greater accuracy gains from peer tutoring than higher-performing students](../claims/frustration-level-students-greater-accuracy-gains.md) [+M] — an instructional effect differs with it
 - [Among at-risk readers, gains in reading fluency correlated with gains in word reading accuracy, and motivational gains correlated with each other](../claims/gains-reading-fluency-correlate-gains-word-reading-accuracy.md) [+M] — learners who differ on it differ in outcomes
+- [At-risk students in Readable English outperformed typical-practice peers on WRMT-3 Oral Reading Fluency, with similar growth across grades 3-5](../claims/readable-english-wrmt3-orf-gains.md) [+S] — measured as an outcome of the instruction studied
+- [Improvements in reading rate and accuracy accounted for 14% of the improvement in EasyCBM reading comprehension scores](../claims/fluency-gains-account-comprehension-improvement.md) [+W] — learners who differ on it differ in outcomes
+- [Readable English students gained more WCPM reading rate than typical-practice peers on EasyCBM Passage Reading Fluency](../claims/readable-english-wcpm-reading-rate-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Readable English students grew about ten months in oral reading fluency and nine months in comprehension grade equivalents, versus five and three months for typical practice](../claims/readable-english-grade-equivalent-growth.md) [+W] — measured as an outcome of the instruction studied
+- [Readable English students improved reading accuracy more than typical-practice peers on EasyCBM Passage Reading Fluency](../claims/readable-english-reading-accuracy-gains.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

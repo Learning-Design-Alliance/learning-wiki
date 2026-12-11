@@ -55,3 +55,4 @@ Chi-square association analysis (with Yates' correction) in the prospective pilo
 - [Low extraversion is associated with higher odds of a better National Residency Exam score among Romanian medical graduates](low-extraversion-associated-with-higher-residency-exam-odds.md) — related
 - [Among Romanian medical graduates, students with low openness scores have higher odds of a better National Residency Exam score than students with higher openness](low-openness-associated-with-higher-residency-exam-odds.md) — related
 - [Exam length cannot be set fairly by treatment or opportunity: a short test penalizes conscientious students and a long exam penalizes fast ones](exam-length-tradeoff-speed-conscientiousness.md) — related
+- [Students' learning independence correlates positively with science learning outcomes (r = 0.563 school A; r = 0.717 school B)](independence-outcomes-positive-correlation-grade-viii-medan.md) — related

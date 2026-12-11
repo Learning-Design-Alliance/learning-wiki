@@ -64,3 +64,4 @@ Thematic analysis of the 20 follow-up interviews distinguished evaluation-orient
 - [Perceived independence did not mediate a significant indirect effect of layered AI feedback on learning performance](positive-affective-path-encouragement-mediation.md) — related
 - [Exploratory multi-group analyses suggest competence-related paths differ by educational level and gender, with heterogeneity concentrated downstream of intention](mg-sem-competence-paths-subgroups.md) — related
 - [Personal innovativeness did not significantly influence behavioral intention to use ChatGPT](personal-innovativeness-null-intention.md) — related
+- [Perceived risk and boredom negatively predict students' intention to use ChatGPT frequently](risk-boredom-negatively-predict-chatgpt-intention.md) — related

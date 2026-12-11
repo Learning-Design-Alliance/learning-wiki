@@ -50,3 +50,4 @@ Descriptive statistics from Questionnaire I (80 participants, Likert-scale frequ
 - [Dictionary type used is significantly associated with lexical proficiency in writing among upper-intermediate Iranian EFL learners](dictionary-type-associated-lexical-proficiency-writing.md) — related
 - [Learners most commonly consult dictionaries to find word meanings during reading and writing, and least before listening](dictionary-habits-meaning-lookup-reading.md) — related
 - [Learners' ordering of dictionary usefulness for lexical proficiency: monolingual users appeared to benefit most, though the type–proficiency link does not rank dictionary types](monolingual-users-lexical-gain-qualification.md) — related
+- [Before training, Grade 11 students relied heavily on dictionary use while guessing from context saw little use](dictionary-dominance-pre-training-vls-profile.md) — related

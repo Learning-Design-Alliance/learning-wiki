@@ -83,6 +83,7 @@ TWPS converts passive question-and-answer routines into structured [active learn
 - [Use two-stage (group) exams and Calibrated Peer Review to make talking, writing, and collaboration manageable in large courses](two-stage-exams-and-calibrated-peer-review.md)
 - [Add a peer instruction (think–pair–share) component after the initial clicker poll to build student connection](peer-instruction-after-clicker-poll.md)
 - [Implement Think-Pair-Share with small pairs, sufficient time per stage, and communicative speaking prompts relevant to students' contexts](tps-implementation-small-pairs-time-prompts.md)
+- [Implementation considerations for effective Think–Pair–Share](tps-effective-implementation-considerations.md)
 
 ## Examples
 - **Writing Across the Curriculum (WAC) programs** — many university WAC guides (e.g., [Colorado State's WAC Clearinghouse](https://wac.colostate.edu)) recommend short in-class writes followed by pair exchange as a standard discussion-starter routine.

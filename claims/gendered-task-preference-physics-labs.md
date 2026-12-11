@@ -51,3 +51,4 @@ Post-lab survey in which students ranked four core tasks; chi-square test of ind
 - [Women and men report different lab activity role preferences at semester start, with women preferring notes and managing and men preferring equipment and analysis](gendered-lab-role-preferences-survey.md) — possibly the same claim (merge candidate)
 - [In mixed-gender introductory physics lab groups, the Tinkerer role tends to be taken by men and the Secretary (note-taking/data) role by women](secretary-tinkerer-gendered-task-division.md) — related
 - [Male and female students show no statistically significant difference in overall participation time in introductory physics lab activities](no-gender-difference-overall-lab-participation.md) — related
+- [Female teachers' physics classroom practices scored statistically significantly higher than male teachers' practices](female-teachers-higher-rtop-scores-uganda-physics.md) — related

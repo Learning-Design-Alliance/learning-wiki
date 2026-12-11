@@ -51,3 +51,4 @@ Averaged linear model of mean RTOP scores for 64 faculty (35 FIRST IV, 29 compar
 - [Stronger intentions toward knowledge transmission are associated with lower learner-centered teaching practices](knowledge-transmission-intentions-negative-rtop.md) — related
 - [Greater percent teaching time allocation is associated with lower learner-centered teaching practices](teaching-time-allocation-negative-rtop.md) — related
 - [Former LAs who become K-12 teachers show more reform-aligned teaching practice than non-LA teachers](former-las-reform-aligned-teaching-practice.md) — related
+- [PBL-trained teachers reformed their teaching across RTOP items in the 3.78–3.97 range while control-group teachers scored below 2 except items 6 and 8](rtop-item-scores-pbl-versus-control.md) — related

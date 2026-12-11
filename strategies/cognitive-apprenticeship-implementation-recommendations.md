@@ -43,7 +43,8 @@ Based on the formative evaluation of the quasi-experiment, the authors propose t
 - [Cognitive Apprenticeship Hybrid Model Six Strategies](../theories/cognitive-apprenticeship-hybrid-model-six-strategies.md)
 
 ## Related Strategies
-- 
+
+- [Extend STEM-based learning to technical vocational learning requiring practice and daily-life problem solving](stem-learning-technical-vocational-extension.md)
 
 ## Examples
 -

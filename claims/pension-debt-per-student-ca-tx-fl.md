@@ -48,3 +48,4 @@ Descriptive calculation in the brief using FY 2021 pension debt data from Equabl
 ## Related Claims
 - [Texas's current funding system is progressive for several need factors, but the additional spending may not be enough for equal opportunity](progressive-but-insufficient-funding.md) — related
 - California would need roughly $4,000 more per pupil—an additional $26.5 billion annually—to meet its K–12 education goals — related
+- [Schools withdrew 93.00% of the available additional financial resources, spending them mainly on further training and teaching materials](additional-funding-93-percent-withdrawn-training-materials.md) — related

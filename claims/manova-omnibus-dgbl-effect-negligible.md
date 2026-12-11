@@ -53,3 +53,4 @@ MANOVA on the two dependent variables (SHME and SME scores) in the quasi-experim
 - [Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education](primary-education-largest-dgbl-effect.md) — related
 - [No significant multivariate time or group×time interaction effects on student outcomes over the intervention](no-significant-student-multivariate-time-effects.md) — related
 - [Power Point game has a significant simultaneous effect on students' learning motivation and English achievement in MANOVA](powerpoint-game-simultaneous-effect-manova.md) — related
+- [The time-of-day × treatment interaction on game performance is non-significant, indicating the format and time-of-day effects operated independently](cl-tod-treatment-interaction-non-significant.md) — related

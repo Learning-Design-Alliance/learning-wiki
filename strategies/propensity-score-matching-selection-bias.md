@@ -47,6 +47,7 @@ Propensity-score matching is a type of nonrandomized study that can minimize sel
 - [Use propensity score matching with ATT estimation to reduce selection bias when comparing childcare arrangements in longitudinal administrative data](propensity-matching-childcare-arrangement-comparison.md)
 - [Match statistical control methods to variable structure and measurement quality, preferring stratification, covariate adjustment, matching, or regression discontinuity accordingly](statistical-control-method-selection-strategy.md)
 - [Use prospective longitudinal designs with propensity score equating on comprehensive baseline covariates to estimate causal effects of early grade retention](prospective-propensity-design-retention-effects.md)
+- [Estimate teacher compliance propensity from baseline covariates across experimental groups](compliance-propensity-estimation-baseline-covariates-strategy.md)
 
 ## Examples
 -

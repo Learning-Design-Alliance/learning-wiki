@@ -69,3 +69,4 @@ Within-study subgroup contrast in S13 (Crova et al., 2014): although the overall
 - [Motor skill interventions show medium-to-large effects versus no treatment or academic instruction and small effects versus aerobic PA, with one comparison favoring traditional PE](motor-skill-interventions-effects-by-comparator.md) — related
 - [Curricular physical education programs benefit mathematics, reading, and composite scores; integrated or extracurricular PA benefits mathematics](curricular-pe-benefits-academic-areas.md) — related
 - [Benefits of PA programs for children with overweight or obesity are at least as great as for normal-weight children](pa-benefits-overweight-children-at-least-equal.md) — related
+- [Exercise training yields a large pooled effect on locomotor skills compared with free play or PE curriculum in preschool children](exercise-training-locomotor-large-effect.md) — related

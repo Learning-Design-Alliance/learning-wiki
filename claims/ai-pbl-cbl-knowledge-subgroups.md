@@ -79,3 +79,4 @@ Subgroup meta-analysis pooling two RCTs (IIAS-supported CBL and WFO-integrated C
 - [Blended PbL students report course satisfaction, CbL attitudes and ILIAS familiarity comparable to conventional PbL students](bpbl-comparable-course-evaluation.md) — related
 - [Blended learning designs show no significant pooled effect on students' perceptions of learning, though most individual studies favour interventions](blended-learning-student-perceptions-mixed.md) — related
 - [Distance learning shows no significant difference in knowledge acquisition compared to traditional classroom teaching](distance-learning-knowledge-null-physiotherapy.md) — related
+- [Review reports PBL learners outperformed peers in traditional classes by a margin of 8% in two Lucas-funded university studies](lucas-funded-pbl-studies-8-percent-margin.md) — related

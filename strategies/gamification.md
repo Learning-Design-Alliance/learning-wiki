@@ -77,6 +77,7 @@ Gamification reliably increases short-term engagement and activity completion, b
 - [Design virtual gamified learning apps with points coupled to grouped leaderboards and publicly shareable badges](virtual-app-points-grouped-leaderboards-badges-strategy.md)
 - [Extend gamified POCUS training research using digital game elements and broader populations and assessment](future-digital-gamified-pocus-populations.md)
 - [Design an embodied pedagogical agent students can form personal attachment to, and game-like autonomy rewards, to support engagement](genie-agent-attachment-and-autonomy-rewards-strategy.md)
+- [Design gamified EFL/ESL environments around an accumulative points-based or stratified levels system with feedback, progress indicators, and rewards for demonstrated knowledge](points-levels-reward-paradigm-gamified-efl-design.md)
 
 ## Related Elements
 - [Provide feedback](../elements/provide-feedback.md) — points and badges are feedback delivery mechanisms; their instructional value depends on informational content

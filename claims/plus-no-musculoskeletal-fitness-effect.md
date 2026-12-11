@@ -47,3 +47,4 @@ Null result from the same quasi-experimental pilot's musculoskeletal fitness mea
 ## Related Claims
 - [A nine-month structured multisport program produced significant group-by-time interaction effects for the 4 × 10 m shuttle run, standing long jump, sit-ups, bent-arm hang, grip strength, and sit and reach tests in preschool children](multisport-program-fitness-interaction-effects-preschool.md) — reports the opposite
 - [The multisport group showed a significantly larger increase in standing long jump performance than the control group over nine months](standing-long-jump-greater-increase-msg.md) — related
+- [Wearable IoT device use showed minimal effects on explosive leg strength and small effects on upper-body and core strength measures in college freshmen](wearable-iot-strength-measures-minimal-effects.md) — related

@@ -52,3 +52,4 @@ Exploratory RCT of 35 physiotherapists randomised to iBeST (n=15 with follow-up 
 - [Training satisfaction was significantly higher for the workshop, though the majority of iBeST users were still satisfied](workshop-higher-satisfaction-ibest-acceptable.md) — related
 - [iBeST trainees reported lower self-efficacy for the individual assessment session but similar self-efficacy for the group sessions](ibest-self-efficacy-individual-lower-group-similar.md) — related
 - [Interviewed physiotherapists were initially sceptical of online training but found iBeST acceptable, reporting external and internal barriers and facilitators](interviews-scepticism-to-acceptability-barriers.md) — related
+- [In an exploratory interview study, 70% of primary teachers reported a knowledge gap between the two learning modes, and 60% judged face-to-face more effective for mathematics concepts](teachers-report-knowledge-gap-between-modes.md) — related

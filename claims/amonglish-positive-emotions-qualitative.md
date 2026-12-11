@@ -50,3 +50,4 @@ Semi-structured emotions interview, adapted from the Achievement Emotions Questi
 - [Students in the games group reported positive attitudes toward gamification's benefit, motivation, and engagement](positive-student-attitudes-gamification-ppe.md) — related
 - [Participants in the experimental group held positive attitudes toward contemplative and transformative L2 instruction](positive-attitudes-contemplative-instruction.md) — related
 - [Interviewed experimental students overwhelmingly reported liking formative evaluation and improved learning, and no longer feared tests](interviews-students-favor-formative-evaluation.md) — related
+- [Students reported increased motivation toward vocabulary learning and strategy training after the intervention](vls-training-motivation-interview-findings.md) — related

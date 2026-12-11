@@ -59,3 +59,4 @@ Expert assessment of the model's individual elements on a five-level rating scal
 - Expert audit rated the developed model good to very good across appropriateness, possibility, correctness, usefulness and innovation — related
 - [Five content specialists rated the application's quality at the highest level overall (4.73, S.D. 0.47)](place-value-app-specialist-quality-highest-level.md) — related
 - [Experts rated the MEAs using cloud technology learning model as most suitable overall, with the highest scores for supporting tools and flexibility in application](meas-cloud-model-expert-rated-most-suitable.md) — related
+- [Expert judges rated all 12 evaluation questions on the gamified platform at the High level, with content and instructional-quality items scoring highest](expert-judgment-high-validation-gamified-platform.md) — related

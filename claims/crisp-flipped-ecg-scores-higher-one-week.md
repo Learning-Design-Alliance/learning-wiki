@@ -50,3 +50,4 @@ Randomized controlled trial of 120 trainee nurses randomly assigned to flipped c
 - [Trainee nurses in the CRISP flipped-classroom group reported increased study load and a lack of systematization of teaching content compared with the LBL group](crisp-flipped-study-load-systematization-drawbacks.md) — related
 - [Flipped classroom produced higher ECG interpretation test scores than lecture-based learning in junior medical undergraduates](flipped-ecg-interpretation-scores-higher.md) — related
 - [First-year nursing students taught with a flipped classroom scored significantly higher on knowledge post-test and persistence tests than students taught by traditional lecture](fcm-higher-knowledge-posttest-persistence-nursing.md) — related
+- [A blended learning ECG programme produces higher ECG interpretation and total knowledge scores than face-to-face lectures in undergraduate nursing education](bl-ecg-higher-interpretation-total-score.md) — related

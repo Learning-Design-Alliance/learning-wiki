@@ -47,6 +47,7 @@ Based on the attitudinal and knowledge findings, the review recommends that "Fut
 
 - [Free Play](free-play.md)
 - [Design creative and challenging motor tasks during sensitive periods to support confidence, memory, and anticipation](creative-challenging-motor-tasks-sensitive-periods.md)
+- [Optimize preschool motor interventions through daily targeted physical activity and a co-teaching model](daily-sessions-and-co-teaching-optimization.md)
 
 ## Examples
 -

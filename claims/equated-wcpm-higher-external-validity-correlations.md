@@ -51,3 +51,4 @@ Convergent validity analysis using only students who took both MAP Reading Fluen
 - [Equated WCPM scores from non-reference passages show smaller residuals against reference-passage scores than raw scores, with one passage exception](equated-wcpm-smaller-residuals-one-exception.md) — related
 - [Equated WCPM scores show much less within-student variance than raw WCPM scores, indicating reduced passage-difficulty fluctuations](equated-wcpm-less-within-student-variance.md) — related
 - [Linear regression outperformed equipercentile and mean-sigma equating for predicting ARM scores and was selected as the final linking model](linear-regression-selected-linking-model.md) — related
+- [Readable English students gained more WCPM reading rate than typical-practice peers on EasyCBM Passage Reading Fluency](readable-english-wcpm-reading-rate-gains.md) — related

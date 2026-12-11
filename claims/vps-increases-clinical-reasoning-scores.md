@@ -51,3 +51,4 @@ Single-center pre-post study of 169 fourth-year medical students completing a tw
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
 - [Knowledge item scores rose slightly and statistically significantly from pre-test to post-test after VPS in one single-group pre-post study, with the median unchanged](vps-small-knowledge-score-increase.md) — related
 - [Interactive video cases in preparatory lectures significantly increased medical students' self-efficacy in patient-centredness during a psychiatry clerkship](video-cases-increase-patient-centredness-self-efficacy.md) — related
+- [13 of the 32 instrument items showed statistically significant mean increases across the three measurements, all relative to the pre-test](13-of-32-sti-knowledge-items-significant-increase.md) — related

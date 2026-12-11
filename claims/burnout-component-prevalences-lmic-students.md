@@ -70,3 +70,4 @@ Random-effects meta-analysis of cynicism/negativism prevalence across 28 studies
 - [Burnout prevalence is higher among postgraduate than undergraduate students, and similar between medical and non-medical students](burnout-higher-postgraduate-similar-medical-nonmedical.md) — related
 - [Pooled prevalence of burnout differs by country income level, with lower-middle-income countries highest at 42.9%](burnout-prevalence-by-country-income-level.md) — related
 - [The pooled prevalence of burnout among university students in low- and middle-income countries is 12.1%](lmic-university-student-burnout-pooled-prevalence-12-1.md) — related
+- [More experienced teachers with low levels of professional burnout had high propensity to comply with high quality of implementation](experienced-low-burnout-teachers-high-compliance-propensity.md) — related

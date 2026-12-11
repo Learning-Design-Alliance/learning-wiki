@@ -44,6 +44,7 @@ The authors' forward-looking recommendation is that, because current EOtC opport
 ## Related Strategies
 
 - [Future studies of physical activity and adolescent cognition should measure activity objectively and routinely analyze sex as a moderator](future-pa-cognition-studies-objective-measurement-sex-moderation.md)
+- [Optimize preschool motor interventions through daily targeted physical activity and a co-teaching model](daily-sessions-and-co-teaching-optimization.md)
 
 ## Examples
 -

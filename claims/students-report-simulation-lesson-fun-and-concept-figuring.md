@@ -205,3 +205,5 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - [Students showed high engagement and positive learning experiences during the board game lessons, including students with special needs](board-gbl-high-engagement-positive-experiences.md) — related
 - [Experimental-group participants regarded the gamified activity as fun, peer-interactive, hands-on, and supportive of content learning](gamified-activity-fun-peer-interactive-feedback.md) — related
 - [Cognitive scaffolding from interactive innovations improved student understanding of and engagement with troublesome pharmacology content](scaffolding-troublesome-pharmacology-knowledge-cmo.md) — a narrower finding that bears on this claim
+- [Students reported in open-ended responses that the platform helps improve their scientific writing through real-article examples and a structured approach](open-ended-perceived-writing-improvement-platform.md) — related
+- [Students infected with Covid-19 report positive affection toward folkloric gamified dance, describing it as fun, connective and supportive](student-affection-toward-folkloric-gamified-dance.md) — related

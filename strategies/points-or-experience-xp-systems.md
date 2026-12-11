@@ -64,6 +64,7 @@ XP systems are a form of [gamification](../theories/behaviorism.md) that applies
 - Badging — badges are typically XP milestones made visible; the two are usually layered
 - Leaderboards — a common XP companion that adds social comparison, with mixed motivational effects
 - [Use design interventions that make the levels system visible and prompt continuation to encourage learners to level up](prompt-learners-to-continue-leveling-up.md)
+- [Design gamified EFL/ESL environments around an accumulative points-based or stratified levels system with feedback, progress indicators, and rewards for demonstrated knowledge](points-levels-reward-paradigm-gamified-efl-design.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — the primary activity XP should reward; points on practice encourage volume and [distributed practice](../claims/spaced-practice-improves-retention.md) [+S]
