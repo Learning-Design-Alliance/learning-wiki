@@ -50,6 +50,7 @@ Based on their findings, the authors recommend that educational institutions in 
 - [Promote physical activity within academic settings through institutional policies, flexible scheduling, and active breaks](physical-activity-promotion-academic-settings-strategy.md)
 - [Universities promote physical activity both in leisure time and as short breaks during the learning process](universities-promote-ltpa-and-pa-breaks.md)
 - [University educators can introduce classroom movement breaks or physically active learning into classes to improve student health and wellbeing](introduce-cmb-pal-university-classes.md)
+- [Extend gamification research with long-term interventions in university physical-activity settings](long-term-gamified-intervention-research.md)
 
 ## Examples
 -

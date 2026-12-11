@@ -51,3 +51,4 @@ Bootstrap mediation test in the same SEM of 1460 Chinese secondary EFL learners;
 - [Behavioral engagement mediates the relationship between perceived peer support and academic achievement](behavioral-engagement-mediation-peer-support-achievement.md) — related
 - [EFL PsyCap is negatively associated with academic boredom and positively with behavioural engagement, and boredom negatively predicts engagement and achievement](psycap-boredom-engagement-paths.md) — related
 - [Academic emotions mediate the relationship between teacher support and academic achievement](academic-emotions-mediation-teacher-support-achievement.md) — related
+- [Behavioral engagement (time on feedback page) mediates the effect of individual performance feedback on writing performance improvement](behavioral-engagement-mediates-feedback-effect-writing.md) — related

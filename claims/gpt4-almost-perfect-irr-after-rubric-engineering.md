@@ -75,3 +75,4 @@ Results of the three-iteration scoring study at ZSOM and UCSF, where faculty sco
 - [ChatGPT's grading consistency does not improve with increased prompt specificity in essay evaluation](chatgpt-grading-consistency-not-improved-by-prompt-specificity.md) — reports the opposite
 - [An LLM grader using a four-level explanation-quality rubric achieved substantial agreement with human consensus scores (quadratic-weighted κ=0.78).](llm-grader-substantial-agreement-human-consensus.md) — related
 - [The GPT-4o mini event classifier agrees with domain experts at almost-perfect pairwise levels (κ = 0.841–0.855), reducing multi-rater Fleiss κ only marginally (0.682 to 0.624)](llm-event-classifier-expert-agreement.md) — related
+- [Most peer reviewing quality measures show moderate to substantial or perfect reliability across reviews, except Improvement](peer-reviewing-measures-reliable-across-reviews.md) — related

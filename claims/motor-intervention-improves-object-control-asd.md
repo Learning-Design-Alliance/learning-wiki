@@ -52,3 +52,4 @@ Same repeated-measures ANCOVA of the 8-week intervention (n = 11 experimental, n
 - [The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres](hsds-increases-locomotor-skills-preschoolers.md) — related
 - [All three gross motor outcomes show high heterogeneity across included intervention studies](high-heterogeneity-gross-motor-outcomes.md) — related
 - [The motor skills intervention produced no significant effects on locomotor skills, social behaviours, or socioemotional competence](no-motor-intervention-effect-locomotor-social-outcomes.md) — reports the opposite
+- [The I-MovE motor intervention significantly increased gross motor (locomotor) skills in children aged 13–43 months, with similar gains for indoor and outdoor delivery](i-move-motor-gains-level2.md) — related

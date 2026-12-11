@@ -65,3 +65,4 @@ Pre-test homogeneity check on the Longman TOEFL reading comprehension test (30 q
 - [Pre-treatment reading comprehension of the two groups was statistically equivalent (Levene sig. 0.247; F = 3.959, sig. 0.051)](circ-pretest-groups-equivalent-homogeneity.md) — related
 - Gender does not moderate the effect of intertextuality-aware instruction on EFL reading comprehension — related
 - [Female students scored significantly higher than males on several post-test competency domains despite no pre-test gender differences](sbl-gender-differences-post-test-females-higher.md) — related
+- [Reading comprehension gains differed across course-gender groups, with flipped-course females outperforming all other groups](cl-rc-gender-course-interaction.md) — related

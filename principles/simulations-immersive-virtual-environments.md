@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 611 claims (394 for, 192 mixed, 25 against) · 395 studies (185 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 67 of 395 report an effect size · 605 claims rest on one study
+> **Evidence** · 615 claims (397 for, 193 mixed, 25 against) · 398 studies (188 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 67 of 398 report an effect size · 609 claims rest on one study
 
 ## Conditional relationship
 
@@ -609,6 +609,10 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Metaverse immersive teaching produced higher scores than traditional simulation-based teaching at all four OSCE stations, with statistically significant differences](../claims/metaverse-osce-outperforms-traditional-simulation.md) [+W] — attached 2026-12-11 from Huang H et al. (2024), which proposed "Produce immersive VR teaching content with free open-source software and inexpensive consumer hardware to keep costs far below commercial simulation systems".
 - [VR training was noninferior to face-to-face training on PPE donning and doffing practical skills test scores](../claims/vr-noninferior-face-to-face-ppe-skills.md) [~W] — attached 2026-12-11 from Tsukada Keisuke MD PhD et al. (2024), which proposed "Offer immersive 360° VR as a resource-conserving alternative for PPE donning and doffing training".
 - [VR and face-to-face training each significantly outperformed video training on practical skills test scores](../claims/vr-face-to-face-outperform-video-ppe-score.md) [+W] — attached 2026-12-11 from Tsukada Keisuke MD PhD et al. (2024), which proposed "Offer immersive 360° VR as a resource-conserving alternative for PPE donning and doffing training"; tests this page's relationship.
+- [Team-based mixed reality CPR simulation increased nurses' motivation of learning transfer compared with written CPR materials](../claims/mr-team-cpr-simulation-learning-transfer-motivation.md) [+W] — attached 2026-12-11 from Choi M-J (2024), which proposed "Expand simulation education using MR as an effective strategy for emergency nursing education".
+- [Dental students trained on a tooth extraction model felt significantly more prepared for their first clinical tooth extraction than untrained students](../claims/tem-training-feeling-ready-first-extraction.md) [+W] — attached 2026-12-11 from Aysegul Erten Taysi et al. (2024), which proposed "Students who have not yet seen patients benefit from increased practice with training models before their first clinical tooth extraction"; tests this page's relationship.
+- [Thematic analysis of student free-text comments yields four themes, with the TEM's unrealistic tooth-bone attachment the most reported difficulty](../claims/tem-fidelity-and-four-comment-themes.md) [~W] — attached 2026-12-11 from Aysegul Erten Taysi et al. (2024), which proposed "Students who have not yet seen patients benefit from increased practice with training models before their first clinical tooth extraction"; tests this page's relationship.
+- [Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).](../claims/gvdc-knowledge-gains-both-groups.md) [+W] — attached 2026-12-11 from Peanchitlertkajorn et al. (2024), which proposed "Use technology-enhanced learning as a flexible alternative or supplement when real-life practice settings are restricted".
 
 ## Objective and learner-valued goal
 

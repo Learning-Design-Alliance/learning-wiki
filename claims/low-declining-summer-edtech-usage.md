@@ -77,3 +77,4 @@ Elizabeth Forward Amplify usage data shown in Figure 8; the report states these 
 - Mean new vocabulary learned per hour declined as students increased difficulty level, so time spent was not the primary determinant of learning — related
 - Implementation of the LRS was variable, with many teachers not meeting weekly usage targets — related
 - [Children in this sample averaged more than 3 hours of screen time per day, about three times recommended limits](children-exceed-3-hours-daily-screen-time.md) — related
+- [Treatment children sustained high engagement with the app across the 16-week study, averaging 101 minutes and 61 unique activities per week.](abcmouse-english-16-week-engagement.md) — related

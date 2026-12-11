@@ -50,3 +50,4 @@ The study describes its own implementation structure: a 12-week flipped classroo
 - In the experimental stage, FCM was implemented with 64 teacher candidates in a pretest–posttest control-group quasi-experimental design — related
 - [The AI-enhanced flipped classroom improves comprehensive assessment and pre-class preparation/PPT quality over the flipped classroom, but not in-class presentation performance or professional knowledge mastery](ai-flipped-boundary-deep-mastery.md) — related
 - Where schools implemented changes after engaging with the interventions, this occurred through in-school collaboration, further enquiry, trying out and embedding approaches, often driven by a research champion — related
+- [Teachers and students reported that the flipped classroom's out-of-class eLearning component eased implementation and supported strategy learning](elearning-component-eased-implementation.md) — related

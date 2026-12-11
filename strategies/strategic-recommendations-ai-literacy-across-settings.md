@@ -60,6 +60,7 @@ The briefs issue four strategic recommendations for leaders: "Build AI literacy 
 - [Align AI guidelines with broader institutional policies while addressing discipline-specific learning objectives and workforce demands](align-ai-guidelines-discipline-objectives-workforce.md)
 - [Support employee professional learning about AI through onboarding, transparency, direct tool access, and job-embedded training](support-employee-ai-professional-learning.md)
 - [Specify directions for strategic investments in research and development to support learning](hpl-ii-strategic-rd-investment-directions.md)
+- [Close the digital divide through multi-stakeholder partnerships for affordable technology, internet access, and digital literacy](multi-stakeholder-partnerships-digital-access.md)
 
 ## Examples
 -

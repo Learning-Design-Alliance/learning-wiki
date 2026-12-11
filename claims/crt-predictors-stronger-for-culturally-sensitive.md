@@ -48,3 +48,4 @@ Result of the multivariate multiple regression on the 143-teacher survey, compar
 - [Perspective taking is a stronger predictor of both CRT components than multicultural attitudes](perspective-taking-stronger-crt-predictor.md) — related
 - [Teachers with more positive multicultural attitudes and higher perspective taking abilities report engaging more frequently in both culturally and socially sensitive teaching](teacher-attitudes-perspective-taking-linked-crt.md) — related
 - [Teachers in schools with higher minoritized student concentration report more positive multicultural attitudes, higher perspective taking, and more culturally sensitive teaching](minoritized-concentration-linked-crt-qualities.md) — related
+- [Teachers' endorsement of multiculturalism predicted more frequent use of interdependent teaching practices, while color blindness predicted less use](multiculturalism-beliefs-predict-interdependent-practices.md) — related

@@ -58,3 +58,4 @@ Randomized controlled comparison of 19 experimental versus 19 control master's s
 - [BOPPPS-CBL training yields significantly higher total and ECG-interpretation (application) scores than LBL one week after training](boppps-cbl-higher-total-application-scores-post-training.md) — related
 - [BOPPPS-CBL group's theoretical knowledge score was significantly lower than the LBL group's six months after training](boppps-cbl-lower-theoretical-score-six-months.md) — reports the opposite
 - [No significant difference in basic theoretical knowledge scores between BOPPPS-CBL and LBL groups after training](no-theoretical-knowledge-difference-post-training.md) — reports the opposite
+- [Experimental-group students scored higher on the comprehensive final examination total and its noun-interpretation section than control-group students](boppps-higher-final-exam-noun-interpretation-scores.md) — related

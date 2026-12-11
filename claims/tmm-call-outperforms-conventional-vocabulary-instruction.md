@@ -83,3 +83,4 @@ Quasi-experimental control-group study: 31 experimental learners used TMM softwa
 - [Ten sessions of compensation and determination strategy instruction improved Iranian upper-intermediate EFL learners' vocabulary scores in both experimental groups](strategy-instruction-improves-efl-vocabulary-gains.md) — related
 - [Eighth-grade EFL students taught reading with an Englishgame-based mobile application achieved higher reading post-test scores than students taught conventionally](ebma-improves-reading-achievement-jhs.md) — related
 - [Song-based instruction significantly improved intermediate EFL learners' vocabulary post-test scores compared with traditional instruction](songs-improve-efl-vocabulary-posttest.md) — related
+- [Both the ChatGPT-assisted and the conventionally taught groups improved significantly from pre-test to post-test](significant-prepost-writing-gains-both-groups.md) — related

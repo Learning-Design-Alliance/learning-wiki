@@ -49,3 +49,5 @@ In the same randomized experiment (n = 68), effective teaching was measured with
 - [Ten-session social-emotional skills training significantly increased elementary teachers' total social-emotional intelligence and its components compared to control](sel-training-increases-teacher-social-emotional-intelligence.md) — related
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — a broader claim this one bears on
+- [Participation in the ME4YOU training program increases teachers' self-efficacy as emotional socializers toward students' emotions](me4you-emotional-socializer-self-efficacy-increase.md) — related
+- [Participation in the ME4YOU training program increases teachers' professional self-efficacy compared with a control group](me4you-professional-self-efficacy-increase.md) — related

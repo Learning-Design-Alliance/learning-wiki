@@ -78,3 +78,4 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](online-pbl-higher-test-gains-chinese-engineering.md) — related
 - [The experimental group's post-test mean (6.41) exceeded its pre-test mean (2.28), while the control group moved only from 2.22 to 3.47](dst-flipped-posttest-mean-gain-descriptive.md) — related
 - [Both the experimental and control groups improved significantly from pretest to posttest on total course average](course-prepost-gains-both-groups-ppe.md) — related
+- [Posttest scores exceeded pretest scores on all printed descriptive statistics (mean 15.27 to 17.36, median 15.50 to 18.00, minimum 8 to 11, maximum 19 to 20)](pretest-posttest-descriptives-5e-pasco.md) — related

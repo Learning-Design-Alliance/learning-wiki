@@ -51,6 +51,7 @@ The article recommends combining follow-up questions in different formats with F
 - [Amend FCI distractors and add free-text and law-selection sub-questions to assess conceptual understanding more deeply](amend-fci-distractors-law-selection-strategy.md)
 - [Ask students to justify each FCI answer in writing when deploying conceptual tests online](fci-written-justifications-strategy.md)
 - [Deploy AI misconception screening in a risk-stratified way: revise vulnerable question values at authoring time, pair AI screening with mark-scheme-style reference reasoning, and use follow-up probing questions rather than binary classification](risk-stratified-ai-misconception-screening.md)
+- [Develop safety-education question items in varied styles to attain different outcome objectives](safe-city-varied-question-item-strategy.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Behavioral sequence analysis of video-coded behaviors in the two robot groups us
 - [The gamified AIER group showed higher learning motivation than the traditional instruction group](gaier-higher-motivation-lab-safety.md) — related
 - [Collaborative representations from meta-behavioral sequences are far less sparse than KC-based representations, which reach up to 99.3% sparsity](meta-behavioral-representations-reduce-sparsity.md) — related
 - [High prior knowledge students engaged more in co-regulation behaviors while low prior knowledge students relied more on question-raising and idea-confirming sequences](prior-knowledge-differentiates-co-regulation-co-construction.md) — related
+- [Social comparison feedback groups showed offer-to-negotiate and connected monitoring sequences, while control groups showed offer-to-support agreement sequences](scf-promotes-negotiation-and-monitoring-sequences.md) — related

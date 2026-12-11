@@ -52,3 +52,4 @@ Paired-samples t-tests on the Student Engagement Measure (17 items, 5-point scal
 - [Student online engagement (cognitive, emotional, behavioral) positively predicts learning performance and satisfaction](online-engagement-predicts-performance-satisfaction.md) — related
 - [In a randomised experiment, AI access raised students' enjoyment of learning (p = 0.063) with no statistically detectable effect on self-assessed knowledge or felt effectiveness](genai-raises-learning-enjoyment.md) — related
 - [Intrinsic interpersonal motivation positively predicts emotional engagement, but not behavioral or cognitive engagement, in collaborative learning](intrinsic-motivation-predicts-emotional-engagement-only.md) — related
+- [Self- and teacher feedback in plenary class (Group 2) produced significant declines in cognitive, emotional, and total engagement](plenary-self-feedback-engagement-declines.md) — related

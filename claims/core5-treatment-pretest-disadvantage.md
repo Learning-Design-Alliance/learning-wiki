@@ -73,3 +73,4 @@ Independent sample t-test comparing Fall 2016 pretest RIT means of the treatment
 - [CLIL groups started with higher marks before CLIL introduction, making the later convergence likely coincidental](clil-group-higher-baseline-marks.md) — related
 - [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — related
 - [Before the intervention, the experimental and control groups were not equivalent in science achievement, differing significantly on the whole test and on the application level.](montessori-study-pretest-nonequivalence.md) — related
+- [The two universities' participants showed no statistically significant difference in reading ability before the flipped-class treatment](pretest-reading-equivalence-two-universities.md) — reports the opposite

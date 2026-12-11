@@ -59,6 +59,7 @@ The article recommends that because e-learning "should not be seen as a replacem
 - [Combine virtual and traditional teaching methods to facilitate knowledge transfer in competency-based nursing skills courses](combine-virtual-traditional-nursing-skills-teaching.md)
 - [Apply e-learning alongside in-person instruction as a complementary learning opportunity, especially for practical and clinical courses](combine-e-learning-with-in-person-for-practical-skills.md)
 - [Blend simulation with traditional training rather than separating them into discrete components](blend-simulation-with-traditional-procedural-training.md)
+- [Offer SimOL as a replacement or supplement to a pre-recorded lecture, keeping both options available](simol-replace-or-supplement-lecture-strategy.md)
 
 ## Examples
 -

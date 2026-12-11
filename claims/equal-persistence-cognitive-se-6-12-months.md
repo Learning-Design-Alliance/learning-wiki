@@ -49,3 +49,7 @@ Meta-regression of 86 educational RCTs with follow-up, testing whether post-test
 - [A small positive follow-up effect is observed, on average, beyond what is predicted by the post-test impact](positive-intercept-beyond-post-test-prediction.md) — related
 - [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](fadeout-both-skill-types-larger-effects-fade-more.md) — related
 - [Social-emotional skill impacts are smaller, on average, than cognitive skill impacts](se-impacts-smaller-than-cognitive.md) — related
+- [Cognitive skill impacts faded from 0.40 SD at post-test to 0.22 SD at 6-12 months and 0.16 SD at 1-2 years](cognitive-impacts-fadeout-trajectory-descriptives.md) — related
+- [Social-emotional impacts were smaller at post-test (0.14 SD) and minimally different at 6- to 12-month follow-up (0.16 SD)](se-posttest-impacts-smaller-0-14-sd.md) — related
+- [Post-test impacts predicted 6- to 12-month follow-up impacts at a similar conditional persistence rate across outcome types (slope 0.45; outcome-type interaction non-significant)](similar-conditional-persistence-6-12-months.md) — possibly the same claim (merge candidate)
+- [At 1- to 2-year follow-up, post-test impacts showed little overall predictive association, with cognitive skills if anything more predictive than social-emotional skills (both non-significant)](lower-persistence-1-2-years-cognitive-greater.md) — related

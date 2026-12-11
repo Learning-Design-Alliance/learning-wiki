@@ -63,6 +63,7 @@ KWL operationalizes [Activation](../principles/activation.md) by requiring learn
 - [Progressively answer three questions while reading: what problem, how addressed, what was found](three-question-paper-reading-scaffold.md)
 - [Integrative reconciliation closing activities to strengthen cognitive structure](integrative-reconciliation-closing-activities.md)
 - [Three-component strategy for enhancing necessary topic-specific prior knowledge at the start of each topic](three-component-prior-knowledge-enhancement-strategy.md)
+- [Small-group turn-taking metacognitive questioning routine within biology lessons](small-group-metacognitive-questioning-procedure.md)
 
 ## Examples
 - **Ogle's original protocol (1986)** — fifth-grade science and social studies teachers using wall charts with K/W/L columns before and after expository reading, with whole-class discussion at each phase

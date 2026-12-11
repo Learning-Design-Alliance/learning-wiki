@@ -52,3 +52,5 @@ Chi-square/Fisher comparisons across the full participant population in Table 3:
 - [Intensive three-day simulator training significantly improves single surgical knot performance across time, movement economy, smoothness, acceleration, instrument activity and overall score](intensive-simulator-training-improves-single-surgical-knot-metrics.md) — related
 - [Education level and years of professional experience show no direct significant relationship with simulation experience or outcomes](education-experience-no-direct-relationship-sbl.md) — related
 - [Work experience was not associated with spontaneously addressing the advance directive in the simulated interviews](work-experience-not-associated-advance-directive-detection.md) — related
+- [Hospital of employment and surgical specialty were associated with which training course nurses enrolled in](course-enrollment-demographic-associations.md) — related
+- [Ergonomics-course knowledge correlated significantly with education level and work experience, while other courses' correlations were non-significant](ergonomics-course-knowledge-demographic-correlations.md) — related

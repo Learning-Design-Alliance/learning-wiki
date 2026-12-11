@@ -71,3 +71,4 @@ The review's corpus-level synthesis of fluency outcomes: 17 studies significant,
 - [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — related
 - [The study's findings suggest AI-supported inquiry-based learning mainly supports creativity and affective development, with limited effect on problem-solving skills](ai-ibi-mainly-supports-creativity-and-affect.md) — related
 - [Song-based instruction is consistently associated with increased affective engagement in EFL listening classrooms](song-based-instruction-affective-engagement.md) — related
+- [The article's discussion reports an improvement of at least 60% in usage of new words and 50% in listening skills](youtube-efl-discussion-reported-60-vocab-50-listening-gains.md) — a narrower finding that bears on this claim

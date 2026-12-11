@@ -87,3 +87,4 @@ Friedman tests across attempts 2-5 in the follow-up sample detected "no statisti
 - [Automated formative scores showed strong rank-order agreement with blinded expert ratings for participation, reflection, and reasoning dimensions](maple-cr-formative-expert-convergence.md) — related
 - [MAPLE-CR produced greater pretest-to-posttest score gains than case-matched self-study, while the control group also improved significantly](maple-cr-greater-gain-control-also-improved.md) — related
 - [Learners reported high acceptability of MAPLE-CR, with questionnaire means of 4.19-4.62 on positively worded items but salient cognitive-load concerns](maple-cr-high-acceptability-cognitive-load.md) — related
+- [Posttest scores exceeded pretest scores on all printed descriptive statistics (mean 15.27 to 17.36, median 15.50 to 18.00, minimum 8 to 11, maximum 19 to 20)](pretest-posttest-descriptives-5e-pasco.md) — related

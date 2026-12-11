@@ -49,3 +49,4 @@ Spearman's rank correlation analysis of post-OSCE questionnaire data from 48 occ
 - [Self-efficacy scores of occupational therapy students increased significantly after OSCE with simulation-based learning](osce-self-efficacy-significant-increase.md) — related
 - [Professional identity and self-efficacy were positively correlated before OSCE (r = .354)](pi-self-efficacy-correlation-before-osce.md) — related
 - [Self-efficacy scores showed a moderate, significant direct correlation with physical therapy students' OSCE performance](osce-self-efficacy-correlates-with-performance.md) — related
+- [Observation-group students scored higher on professional self-concept and the professional identity total, with no significant difference in social persuasion](sa-cbs-higher-professional-identity.md) — related

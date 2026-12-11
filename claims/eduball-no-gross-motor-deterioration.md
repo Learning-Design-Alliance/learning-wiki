@@ -72,3 +72,4 @@ ANCOVA on TGMD-2 locomotor scores with pre-test as covariate found no between-gr
 - [Motor-skill advantages of the BRAINballs program persisted five months after the intervention ended, which the authors interpret as a possible sustainable effect](brainballs-effects-persist-post-intervention.md) — related
 - [Eduball-based physical education stimulates greater non-native (English) language learning than traditional PE in second-grade children](eduball-pe-improves-l2-more-than-traditional-pe.md) — related
 - [Object control skills worsened in the non-Eduball control group while remaining stable in the Eduball group](object-control-worsened-non-eduball-group.md) — related
+- [The I-MovE motor intervention significantly increased gross motor (locomotor) skills in children aged 6–12 months, with similar gains for indoor and outdoor delivery](i-move-motor-gains-level1.md) — related

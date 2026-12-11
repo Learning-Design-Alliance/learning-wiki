@@ -49,3 +49,4 @@ Mann-Whitney U test on the Work Perception dimension after the 12-week intervent
 - [The sports education model raises students' interest/enjoyment in physical education lessons more than the direct teaching model](sem-raises-interest-enjoyment-over-direct-teaching.md) — related
 - [The sports education model raises students' perceived competence in physical education more than the direct teaching model](sem-raises-perceived-competence-over-direct-teaching.md) — related
 - [The sports education model raises students' value/benefit and effort/importance attitudes more than the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related
+- [Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence, effort/importance, and pressure/tension, while the traditional classes showed no improvement](se-motivation-gains-kuwaiti-students.md) — related

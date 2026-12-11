@@ -63,3 +63,4 @@ A single-group pretest-posttest study of 57 nursing students in an obstetric sim
 - [Respectful and compassionate care competency did not show a statistically significant change from pre-test to post-test among nursing students in one group with no comparison group](rcc-training-no-significant-change-nursing-students.md) — related
 - [Standardised scoring tools (ABCDE, NEWS, ISBAR) created a common language that participants experienced as strengthening clinical communication and confidence across service levels](standardised-language-scoring-tools-communication.md) — related
 - [Control-group improvement was limited to compliance with social norms, so that gain cannot be attributed to service learning](control-group-only-social-norms-improved.md) — related
+- [No significant difference in communication clarity between the MR simulation group and the written-material control group](mr-team-cpr-simulation-communication-clarity-null.md) — reports the opposite

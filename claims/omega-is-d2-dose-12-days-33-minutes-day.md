@@ -48,3 +48,4 @@ Descriptive results from the cross-over intervention: program-logged time in the
 ## Related Claims
 - [Most participants assigned to the app downloaded it, but fewer engaged, averaging about 11 days and 128 minutes of practice over four weeks](hmp-app-engagement-adherence-pattern.md) — related
 - [In DHH signing children learning to read, reading skills improved over time and word reading development was predicted by imitation of unfamiliar signs, with only weak evidence that the sign-based intervention supported improvement](dhh-signing-reading-growth-predicted-unfamiliar-sign-imitation.md) — related
+- [Treatment children sustained high engagement with the app across the 16-week study, averaging 101 minutes and 61 unique activities per week.](abcmouse-english-16-week-engagement.md) — related

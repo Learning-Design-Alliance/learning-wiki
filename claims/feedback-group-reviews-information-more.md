@@ -47,3 +47,4 @@ Logged app-use parameters over the 4-week course in the randomised groups. The R
 ## Related Claims
 - [Adding detailed feedback to the app does not alter study behaviour](detailed-feedback-no-study-behaviour-change.md) — related
 - [Time spent using the app versus course notes did not differ significantly between groups](app-versus-notes-usage-time-null.md) — related
+- [Individual performance information increased time spent on the feedback page](individual-performance-feedback-increases-engagement-time.md) — related

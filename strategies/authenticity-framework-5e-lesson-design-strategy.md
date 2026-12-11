@@ -50,6 +50,7 @@ Based on their finding that direct instruction decreased interest and increased 
 
 - [Teachers should prepare active learning environments and create 5E-based techniques across subjects](prepare-active-5e-learning-environments.md)
 - [Use multimedia and real models alongside 5E activities, and assign homework for the enter and evaluation phases to save time](multimedia-and-homework-for-5e-phases.md)
+- [Adapt the 5E instructional model in the Peruvian context, and consider its application beyond it](adapt-5e-model-peruvian-context.md)
 
 ## Examples
 -

@@ -72,3 +72,4 @@ Session-leader reports indicated that "Visual and video content was preferred to
 - [Films with existential themes can serve as vehicles for Bildung in higher education](existential-films-vehicle-for-bildung.md) — related
 - [Young children's video interpretation of their own mathematical play reveals both mathematical and social-affective sensemaking](childrens-video-interpretation-of-play-reveals-mathematical-and-social-sensemaking.md) — related
 - [The automated Story Friends intervention was implemented with high fidelity in preschool classrooms](story-friends-high-implementation-fidelity.md) — related
+- [Teachers and children reported positive perceptions of the digital story intervention's social validity](ds-social-validity-positive.md) — related

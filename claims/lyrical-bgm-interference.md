@@ -74,3 +74,7 @@ The review reports a Taiwanese university study as a moderator example: instrume
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) — a broader claim this one bears on
 - [Irrelevant changing-state sounds impair children's serial recall of visually presented items, with developmental evidence pointing to two mechanisms](irrelevant-sound-effect-children-serial-recall.md) — related
 - [Concurrent memory tasks cause the least impairment of performance in highly skilled activities such as piano playing, typing, and reading](concurrent-load-least-impairs-skilled-activities.md) — related
+- [Pop music with lyrics lowers reading comprehension accuracy compared to no music](lyrics-music-lowers-reading-comprehension.md) — a narrower finding that bears on this claim
+- [Music type by text language interaction: same-language lyrics reduce reading comprehension accuracy more than different-language lyrics](same-language-lyrics-greater-reading-distraction.md) — a narrower finding that bears on this claim
+- [Average reading comprehension accuracy is lowest in the Mandarin music condition for both listening-habit groups](mandarin-lyrics-lowest-average-accuracy.md) — a narrower finding that bears on this claim
+- [Non-listeners show lower reading comprehension accuracy than listeners when music is present](non-listeners-more-disrupted-by-lyrical-music.md) — a narrower finding that bears on this claim

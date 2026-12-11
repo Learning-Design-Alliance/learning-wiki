@@ -110,3 +110,4 @@ Post-test comparison of overall integrated reading/writing skills between the ex
 - [Online instruction through the CMC-ELT blended model significantly improved MA TEFL students' teaching skills in Pakistan](online-instruction-improves-tefl-teaching-skills-pakistan.md) — related
 - [Blog-integrated writing instruction produced greater writing-score gains than traditional in-class process-oriented instruction in Chinese tertiary EFL classes](blog-integrated-writing-instruction-better-performance.md) — related
 - [Blog-based writing instruction significantly enhances L2 writing motivation of Chinese EFL learners relative to traditional instruction after pre-test adjustment](blog-instruction-boosts-l2-writing-motivation-chinese-efl.md) — related
+- [Blended teaching significantly enhances college students’ overall English proficiency by 9.2% relative to traditional teaching](blended-teaching-9-percent-overall-efl-gain.md) — a broader claim this one bears on

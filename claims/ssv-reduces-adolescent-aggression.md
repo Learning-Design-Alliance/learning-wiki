@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-11
 sources:
   - id: trajković-n-2020
     title: Trajković N 2020
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Adolescents in the SSV group reduced aggression significantly more than the control group over 8 months. [→ Trajković N 2020](#trajkovic-n-2020)
@@ -48,3 +49,4 @@ Randomized trial comparing SSV training (added to regular PE) against PE-only co
 - [Adolescents in the SSV group reported significantly greater enjoyment of activity than the PE-only control group](ssv-greater-enjoyment-than-pe.md) — related
 - [The SSV group showed better physical fitness results (medicine ball throw, YYIRT1) than the control group](ssv-improves-adolescent-fitness.md) — related
 - [After-school small-sided volleyball produces significant group×time interaction effects on physical aggression, verbal aggression, anger, medicine ball throw, and YYIRT1 in 14–16-year-olds](ssv-interaction-aggression-fitness-total-sample.md) — possibly the same claim (merge candidate)
+- [Volleyball SSG improved lower-body explosive power versus controls, and an 8-month after-school volleyball SSG program promoted fitness and reduced aggressive behaviors in high school students](volleyball-ssg-explosive-power-and-school-based-fitness-aggression.md) — related

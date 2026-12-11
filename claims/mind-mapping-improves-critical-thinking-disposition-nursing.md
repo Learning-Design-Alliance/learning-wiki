@@ -60,3 +60,4 @@ Single-group pre/post study of 64 nursing students using the CTDI-CV; paired t-t
 - [Overall critical thinking scores did not significantly change from pre-test to post-test in either group](integrated-training-no-critical-thinking-gain.md) — related
 - [Sandwich teaching significantly improved nursing students' total critical thinking disposition, with significant gains in systematization ability and cognitive maturity](sandwich-teaching-improved-critical-thinking-nursing.md) — related
 - [A mind mapping based on standardized patient program increased postgraduate nursing students' self-efficacy in patient education](mm-sp-program-improved-self-efficacy.md) — related
+- [Midwifery students' critical thinking disposition (CTDI-CV) scores showed no statistically significant change from pre-test to post-test over one semester of bedside case-based learning, in one group with no comparison group](bcbl-no-significant-ctdi-cv-change.md) — related

@@ -51,6 +51,7 @@ The article recommends integrating chatbot standardised patients (CSP) with CBL 
 
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)
 - [Adopt hybrid CBL-SST-simulator teaching for preclinical clinical-reasoning and communication goals while retaining LBL for foundational knowledge](hybrid-cbl-sst-adoption-strategy-preclinical-dental.md)
+- [Extend the CSP-CBL teaching model across broader learning modules and clinical medicine disciplines](extend-csp-cbl-other-disciplines-strategy.md)
 
 ## Examples
 -

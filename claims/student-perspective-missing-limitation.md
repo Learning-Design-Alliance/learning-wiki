@@ -49,3 +49,4 @@ The authors state this limitation explicitly, noting they intentionally began wi
 - [Feedback comments phrased in a positive tone are marginally more likely to be perceived as stimulating reflection](positive-tone-feedback-stimulates-reflection.md) — related
 - [Feedback comments phrased as questions are perceived as more stimulating of reflection than statement-formatted comments](question-format-feedback-stimulates-reflection.md) — related
 - [Findings are limited by perception-based self-report measures and a single online context, requiring further research on generalizability](als-employability-study-limitations-perception-single-context.md) — related
+- [Perceived and actual comment quality restructure into Initial Impact and Ultimate Impact dimensions](initial-ultimate-impact-restructure.md) — related

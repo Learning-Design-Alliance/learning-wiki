@@ -50,3 +50,4 @@ Gender-stratified analysis of the randomized trial (boys' results, Table 2). The
 - [Adolescents in the SSV group reported significantly greater enjoyment of activity than the PE-only control group](ssv-greater-enjoyment-than-pe.md) — related
 - [No significant group-by-time interaction effects were found for the 20 m sprint, the 20 m shuttle run, or the medicine ball throw](no-interaction-sprint-shuttle-mbt.md) — related
 - [Social skills increased within the experimental group after the programme, with a significant time × group interaction but no time or group main effects](social-skills-within-group-gain-only.md) — related
+- [Volleyball SSG improved lower-body explosive power versus controls, and an 8-month after-school volleyball SSG program promoted fitness and reduced aggressive behaviors in high school students](volleyball-ssg-explosive-power-and-school-based-fitness-aggression.md) — related

@@ -57,6 +57,7 @@ Based on student feedback from both groups, the authors recommend reallocating c
 - [Expand contextualised simulation to non-technical skills and co-create future cases with students as partners](expand-simulated-cases-nontechnical-cocreation.md)
 - [Optimize the medical English course by adding application class hours and rehabilitation-specific materials](optimize-medical-english-add-application-practice-hours.md)
 - [Reallocate course hours based on evaluation results: reduce classical dynamics, expand BOA, add state-to-state reaction content](hour-reallocation-based-on-evaluation-results.md)
+- [Expand simulation duration, scenario variety, and timing relative to clinical practice based on learner feedback](expand-simulation-duration-and-scenarios-strategy.md)
 
 ## Examples
 -

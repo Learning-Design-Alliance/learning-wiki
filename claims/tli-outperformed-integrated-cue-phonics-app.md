@@ -57,3 +57,4 @@ Quasi-experimental study of three first-year classrooms (n = 16 per group) with 
 - [The three classrooms entered the trial with no statistically significant differences in letter-sound knowledge](pretest-letter-sound-equivalence-three-groups.md) — related
 - [Distributing everyday reading lessons into three 2-minute daily sessions produces larger phonics gains than one 6-minute clustered session in Year 1 classrooms](distributed-classroom-reading-lessons-improve-phonics.md) — related
 - [The English classroom teacher doubted fitting the phonics instruction into the regular timetable without pre-arrangement and training](teacher-doubts-timetable-fit-training.md) — related
+- [Attendance at classroom phonics lessons uniquely predicted gains in letter-sound knowledge and phoneme blending](attendance-predicts-letter-sound-phoneme-blending.md) — related

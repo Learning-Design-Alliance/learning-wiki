@@ -45,6 +45,7 @@ An organizing framework for engineering curricula in which specialized courses a
 ## Related Designs
 
 - [Nine methodological principles of content selection for problem-based specialized courses](nine-content-selection-principles-specialized-courses.md)
+- [\"W + flipped classroom\": course development based on working process systematization fused with flipped classroom activities](w-flipped-classroom-working-process-systematization.md)
 
 ## Examples
 -

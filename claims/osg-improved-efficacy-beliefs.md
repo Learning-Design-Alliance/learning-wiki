@@ -51,3 +51,4 @@ Retrospective post-then-pre web survey of the 2012–2013 OSG; 29 of 50 particip
 - [The OSG was well received: most respondents would take it again and nearly all would recommend it](osg-high-satisfaction-recommendation.md) — related
 - [Most participants reported improved comfort with online learning after the OSG](osg-improved-comfort-online-learning.md) — related
 - [Fewer than half of OSG respondents reported improved perceived knowledge of geriatric psychiatry](osg-perceived-knowledge-mixed.md) — related
+- [Most Experimental 2 students passed the Adobe Illustrator and Photoshop certification exams](adobe-certification-pass-rates-exp2.md) — related

@@ -56,3 +56,4 @@ Dependent-groups t-test on CCT-X scores of the 28-student experimental group in 
 - [Cartoon-supported problem-based learning improves fourth-grade students' perceptions of their problem-solving skills](cartoon-pbl-improves-problem-solving-perceptions.md) — related
 - [Cartoon-supported problem-based learning improves fourth-grade students' achievement on two Science, Technology and Society outcomes in Social Studies](cartoon-pbl-improves-social-studies-achievement.md) — related
 - [A training program based on mathematical problem-solving strategies produced significantly higher overall critical thinking post-test scores among seventh-grade male students](anova-confirms-posttest-difference.md) — related
+- [The experimental group improved significantly from pre- to post-test while the control group did not](cm-cct-within-group-gain-control-null.md) — related

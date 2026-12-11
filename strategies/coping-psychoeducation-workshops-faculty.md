@@ -57,6 +57,7 @@ The article recommends that "academic support systems could integrate psychoeduc
 - [Provide workshops, training, and counseling sessions to help students overcome communication apprehension, and train instructors to handle stress and CA during educational activities](workshops-counseling-overcome-communication-apprehension-strategy.md)
 - [Improve student well-being and adjustment by promoting social support seeking and reducing disengaged and avoidant coping](promote-support-seeking-reduce-avoidant-coping-strategy.md)
 - [Faculty should consider assessment impact on student stress and provide coping support such as counselling and stress management programmes](faculty-support-student-assessment-coping.md)
+- [Implement support and counseling programs that raise satisfaction and motivation, and integrate engagement-promoting activities into learning experiences](support-counseling-programs-for-engagement-and-retention.md)
 
 ## Examples
 -

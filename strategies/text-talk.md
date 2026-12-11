@@ -67,6 +67,7 @@ Text Talk operationalizes dialogic questioning and vocabulary-in-context instruc
 - [Adapt TPRS question techniques and prop use for very young learners' limited attention spans](tprs-adaptations-very-young-learners.md)
 - [Use extended vocabulary instruction during read alouds to strengthen word learning](extended-vocabulary-read-aloud-strategy.md)
 - [Teach reading with a local culture-based storybook using dialogic reading technique](dialogic-reading-local-culture-storybook-strategy.md)
+- [Teachers facilitate peer interactions during storybook reading with open-ended questions and collaborative tasks](open-questions-collaborative-tasks-teacher-facilitation.md)
 
 ## Examples
 - **Beck & McKeown's Text Talk research lessons** — kindergarten and first-grade classrooms using published Text Talk lesson sets (e.g., for *A Chair for My Mother*), with questions planned around story events and words like *reluctant* or *commotion* explained in context.

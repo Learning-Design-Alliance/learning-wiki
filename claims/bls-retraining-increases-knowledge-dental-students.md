@@ -48,3 +48,4 @@ One-group pretest-posttest quasi-experiment with 98 third-year dental students r
 - [BLS retraining significantly increases dental students' practical skills scores across all 19 subcategories](bls-retraining-increases-practical-skills.md) — related
 - [BLS knowledge and practical skills are not maintained 2 years after initial training in dental students](bls-skills-decay-two-years-without-retraining.md) — related
 - [QCPR-measured CPR quality rose from pre-test to post-test after retraining, in one uncontrolled pre-post study, with all numerical items nearly meeting AHA guideline targets](qcpr-numerical-data-meet-guidelines-after-retraining.md) — related
+- [Dental students' knowledge of their assigned controversial topics rose from pre-test to post-test in a single-group study without a control group](debate-increased-dental-students-topic-knowledge.md) — related

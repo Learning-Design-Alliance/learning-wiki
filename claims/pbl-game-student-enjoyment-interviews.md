@@ -98,3 +98,6 @@ Qualitative interviews with experimental-group participants. Student C said "The
 - [Students showed high engagement and positive learning experiences during the board game lessons, including students with special needs](board-gbl-high-engagement-positive-experiences.md) — related
 - [Experimental-group students found presentation the most challenging phase but enjoyed group work and the learning experience](icpbl-presentation-anxiety-groupwork-enjoyment.md) — related
 - [Students enjoyed both card-based and digital game-based mathematics tasks](enjoyment-both-game-modalities.md) — related
+- [Teachers and children reported positive perceptions of the digital story intervention's social validity](ds-social-validity-positive.md) — related
+- [A 14-week structural gamification course improved preservice primary teachers' attitudes and motivation towards physics and chemistry across the past, present and future dimensions](gamified-course-improved-attitudes-motivation.md) — related
+- [Students were more enjoyable and performed better learning vocabulary with chatbots than with traditional learning methods](chatbots-vocabulary-learning-better-than-traditional-methods.md) — related

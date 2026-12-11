@@ -55,3 +55,4 @@ Exploratory correlational analysis supplementing the experiment, examining "the 
 - [Explicit teaching increases students' endorsement of criterialist epistemological beliefs about history](explicit-teaching-raises-criterialist-epistemological-beliefs.md) — related
 - [Explicit teaching does not improve overall quality of written causal explanations but improves use of second-order language and causal connections](explicit-teaching-second-order-language-explanation-criterion.md) — related
 - [Knowledge gains correlate positively with belief change, more strongly for higher relational-understanding levels](knowledge-gains-correlate-belief-change.md) — related
+- [Actiotope variables were interrelated: interest, self-efficacy and self-concept were highly interrelated, and entity implicit theories correlated negatively with self-efficacy and self-concept](actiotope-variable-correlations-secondary-physics.md) — related

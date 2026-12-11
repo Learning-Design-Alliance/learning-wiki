@@ -58,3 +58,4 @@ Between-group independent t-test comparison in a two-group pre-test–post-test 
 - [BOPPPS-CBL students achieve significantly higher comprehensive case-analysis (Section D) scores than traditionally taught students](boppps-cbl-section-d-case-analysis-superior.md) — related
 - [Nursing students taught with the 7E instructional model during clinical probation earned higher theoretical knowledge, practical skills and total course scores than students taught with traditional teaching](7e-model-higher-course-grades-nursing-probation.md) — related
 - [Interactive learning students significantly outperformed traditional learning students on the post-test after adjusting for pre-test scores](interactive-posttest-outperforms-traditional.md) — related
+- [Experimental-group students scored higher on the comprehensive final examination total and its noun-interpretation section than control-group students](boppps-higher-final-exam-noun-interpretation-scores.md) — related

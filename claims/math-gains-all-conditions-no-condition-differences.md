@@ -71,3 +71,4 @@ Same RM MANOVA, interaction test: "Wilks' λ =0.75, F(30,172) = 0.88, p = 0.657,
 - [Post-baseline practice condition has a significant multivariate effect on combined posttest performance and observed practice effort after adaptive AI-assisted pretesting](condition-multivariate-effect-posttest-effort.md) — reports the opposite
 - [Overconfidence (bias) decreased from pretest to posttest across all groups including control, with no group differences](bias-decreased-across-groups-no-feedback-effect.md) — related
 - [All children improved significantly in working memory and metacognition from pre-test to post-test regardless of condition](all-children-improved-wm-metacognition-over-time.md) — related
+- [No differential effect of feedback condition on writing performance: no significant time*group interaction](no-differential-feedback-type-effects-on-writing-performance.md) — related

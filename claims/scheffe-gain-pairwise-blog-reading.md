@@ -55,3 +55,5 @@ Scheffe post-hoc pairwise comparisons on gain scores of the four gender-by-condi
 - [Posttest scores differed significantly across the four gender-by-instruction subgroups in a one-way ANOVA](anova-four-subgroups-thanking-significant.md) — related
 - [Experimental-group females significantly outperformed both control-group subgroups in post-hoc comparisons](experimental-females-outperformed-control-subgroups.md) — related
 - [No significant gender difference in mastering thanking under explicit instruction: the second null hypothesis was retained](no-gender-difference-explicit-thanking-instruction.md) — related
+- [Reading comprehension gains differed across course-gender groups, with flipped-course females outperforming all other groups](cl-rc-gender-course-interaction.md) — a broader claim this one bears on
+- [Vocabulary gains differed across course-gender groups, with flipped-course males improving most while within-group gender differences were not significant](cl-voc-gender-course-interaction.md) — related

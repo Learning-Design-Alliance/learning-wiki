@@ -49,6 +49,7 @@ The study's support model paired initial and refresher in-person trainings for f
 - [Teacher professional development through research partners, communities of practice, and biweekly classroom-based coaching support](isi-research-partner-coaching-pd-strategy.md)
 - [Deliver childcare-centre health interventions as on-site educator training plus resources and ongoing support](hsds-educator-training-support-strategy.md)
 - [Provide teachers with three individualized 1-hour in-situ researcher visits plus email contact following initial training to improve implementation of a fluency-based intervention](safmeds-implementation-support-visits-strategy.md)
+- [Provide teacher professional learning to support PBL uptake in communities unused to student-centered approaches](professional-learning-for-pbl-uptake.md)
 
 ## Examples
 -

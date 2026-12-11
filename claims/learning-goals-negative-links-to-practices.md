@@ -49,3 +49,4 @@ Two-level path modelling of between-teacher differences in lesson-diary practice
 - [Individual-level and school-level peer competition are positively associated with mastery-approach goals, contrary to the hypothesized negative associations](peer-competition-positively-linked-mastery-approach-goals.md) — reports the opposite
 - [Teacher self-efficacy is associated with increased mastery-based practices but not significantly linked to performance-based practices](self-efficacy-mastery-not-performance-practices.md) — related
 - [Individual-level and school-level peer cooperation are positively associated with mastery-approach goals in a cross-cultural sample of 15-year-olds](peer-cooperation-positively-linked-mastery-approach-goals.md) — related
+- [Autonomy support, interactivity, and competition each positively influenced psychological ownership in gamified ESG courses](esg-gamification-affordances-foster-ownership.md) — related

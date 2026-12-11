@@ -50,3 +50,6 @@ Quasi-experimental study of 127 university PETE students (GAM n = 62, CON n = 65
 - [Gamification did not change intrinsic motivation or amotivation in university PE students](gamification-no-intrinsic-motivation-amotivation-change.md) — related
 - [In a one-group physiotherapy pretest–posttest study, students' self-reported amotivation decreased and external regulation increased from pretest to posttest after team-based learning](tbl-mixed-effect-amotivation-external-regulation.md) — related
 - [The gamified group's motivation increased significantly from pretest to post-test while the control group's did not](amonglish-motivation-significant-increase-experimental.md) — related
+- [A 5-week ClassCraft gamification programme significantly increased intrinsic motivation (IM) in university physical-activity students (ES = 0.431)](classcraft-gamification-intrinsic-motivation-increase.md) — related
+- [Extrinsic motivation changed in both groups, with identified and introjected regulation rising in the gamified group and introjected and external regulation rising in the control group](extrinsic-regulation-changes-both-groups.md) — related
+- [Self-reported amotivation (Am) scores fell from pre-test to post-test among university physical-activity students in the gamified group (ES = 0.400)](classcraft-gamification-amotivation-decrease.md) — related

@@ -87,3 +87,4 @@ Validity evidence gathered during instrument development: the authors state that
 - [Classical and IRT analyses indicate the PSCI items measure one major underlying factor, labeled composite-ability to operate with conceptual knowledge of physics of semiconductors](psci-single-underlying-construct.md) — related
 - [GLAT shows robust structural validity and reliability under a 2-parameter logistic IRT model](glat-2pl-structural-validity-reliability.md) — related
 - [A 35-student PHYS3313 class showed an average estimated learning gain of +0.8-logit on the 18-item PSCI-BETA scale, raising the odds of answering all items correctly by a factor of 2.2](psci-learning-gain-0-8-logit.md) — related
+- [The PSFES subscales and the PSCI speech ratings were validated using Rasch and Many-facet Rasch measurement](psfes-rasch-psci-mfrm-validation.md) — related

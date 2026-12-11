@@ -48,3 +48,4 @@ Pearson correlations of final exam question formats with final exam score in Tab
 - [Retrieval practice enhances performance on final inference and transfer questions relative to restudying, although a single-word fill-in-the-blank task did not](retrieval-practice-improves-final-inference-and-transfer-questions.md) — related
 - [Medical students prefer multiple choice questions over fill-in-the-blank questions on anatomy practical exams](students-prefer-mcq-over-fill-in-blank-anatomy-practicals.md) — related
 - [Overall post-hoc analyses found no significant difference between giver and receiver groups on either test](no-significant-giver-receiver-difference-overall.md) — related
+- [Exam gains under the integrated model concentrated in essay, calculation, case-study, and innovative/creative questions, while multiple-choice and fill-in-the-blank performance was significantly inferior](wfc-boppps-exam-question-type-mixed-effects.md) — related

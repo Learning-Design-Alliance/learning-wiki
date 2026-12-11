@@ -51,3 +51,4 @@ One-way MANOVA on posttest form and meaning recognition scores across the three 
 - [RM MANOVA showed a significant pre-post improvement in cognitive functioning overall, with a non-significant training-by-group interaction that was only slightly above the significance threshold and showed a large effect size](rm-manova-significant-prepost-improvement-interaction-marginal.md) — related
 - [Visualization format has a large multivariate and univariate effect on identifying motions and spatial arrangements](manova-omnibus-visualization-format-effect.md) — related
 - [The multivariate group effect of EBMA on the combined reading achievement and motivation outcomes was statistically significant](ebma-omnibus-manova-significant.md) — related
+- [The omnibus MANOVA showed a statistically significant overall difference between the Instagram and control groups across all four posttests](instagram-feed-manova-omnibus-group-difference.md) — related

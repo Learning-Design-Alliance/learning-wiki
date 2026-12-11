@@ -49,3 +49,4 @@ In the same pilot, d2 attention-test scores collected in both environments showe
 - [No environment-related difference in event or phasic vagal tone during mental load in children](no-event-phasic-vagal-tone-environment-difference.md) — related
 - [In secondary school students, breaks with green views or walks in larger green spaces improve attention performance](green-exposure-secondary-school-attention.md) — reports the opposite
 - [In elementary school students, short-term green breaks restore attention and working memory, but did not improve inhibition in the two studies that measured it](green-breaks-elementary-attention-restoration.md) — reports the opposite
+- [Rope-skipping improved d2 attention accuracy (TN-E) relative to control, with a medium interaction effect](rope-skipping-improves-d2-tn-e-accuracy.md) — related

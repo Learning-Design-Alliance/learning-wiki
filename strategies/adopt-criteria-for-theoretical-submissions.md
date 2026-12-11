@@ -43,6 +43,7 @@ The editorial recommends that journal editors, editorial boards, and reviewers s
 
 - [Shift journal editorial and review practices to reward theoretically integrative work](editors-reward-integrative-work.md)
 - [Editorial vision: embrace diverse technologies and methodologies, rigor appropriate to each paper's methods, and CSCL in new contexts](cscl-journal-vision-diverse-methods-new-contexts.md)
+- [Include a diversity of SP educator SME representatives in editorial processes as reviewers and editorial board members](sp-educators-editorial-processes.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Authors' interpretive account (type e) of how the flipped format supported pande
 - [Rapid shifts from face-to-face to digital delivery during the pandemic forced teachers to sacrifice appropriate designs to meet deadlines](pandemic-pivot-sacrificed-appropriate-designs.md) — related
 - [Transitioning a dental materials course to a flipped classroom format was followed by positive shifts in student satisfaction feedback across delivery, time, accessibility and content](fc-transition-positive-scef-feedback-dental-materials.md) — related
 - [Online masterclass format with asynchronous homework and Slack support produced tutorial material the authors judge better than any previous in-person PLUMED school](plumed-masterclass-online-format-benefits.md) — related
+- [Teachers and students reported that the flipped classroom's out-of-class eLearning component eased implementation and supported strategy learning](elearning-component-eased-implementation.md) — related

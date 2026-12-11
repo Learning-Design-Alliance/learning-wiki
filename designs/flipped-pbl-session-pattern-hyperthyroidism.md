@@ -40,7 +40,8 @@ This pattern describes the article's own implementation sequence for a combined 
 - [Flipped Pbl Combination Higher Post Quiz Hyperthyroidism](../claims/flipped-pbl-combination-higher-post-quiz-hyperthyroidism.md) [+M]
 
 ## Related Designs
-- 
+
+- [SimTO flipped-classroom simulation internship for clinical methodology](simto-flipped-simulation-internship.md)
 
 ## Examples
 -

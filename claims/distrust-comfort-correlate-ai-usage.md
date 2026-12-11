@@ -68,3 +68,4 @@ Same correlational analysis (Table 6, N = 44); homework helpfulness ρ = 0.30 (p
 - [Non-users cite lack of training, distrust of responses, preference for teaching staff, academic-integrity fear and lack of interest as reasons for not using chatbots](non-user-reasons-training-trust-integrity.md) — related
 - [Students perceived the AI Hub as most helpful for understanding concepts and completing homework, and were more ambivalent about its effect on grades and studying](ai-hub-helpfulness-concepts-homework-grades.md) — related
 - [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
+- [Socio-humanities students rated the risk that AI overuse compromises academic work quality higher than engineering students did](program-of-study-difference-ai-ethics-perceptions.md) — related

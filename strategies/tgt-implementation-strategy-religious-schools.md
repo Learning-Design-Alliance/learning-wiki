@@ -56,6 +56,7 @@ The article recommends that mathematics teachers, especially in religious school
 - [Use TGT tournaments with team recognition tiers to motivate students](tgt-team-recognition-tiers-strategy.md)
 - [Use cooperative learning as an alternative to lecture method in biology, supported by teacher training and policy guidelines](cl-alternative-to-lecture-biology-strategy.md)
 - [Recommend mathematics lecturers adopt TPS collaboration with Android m-Learning for trigonometry teaching](recommend-tps-android-trigonometry-teaching.md)
+- [Integrate traditional children's games into physical education lessons and increase tournament participation](integrate-tcg-into-pe-lessons-strategy.md)
 
 ## Examples
 -

@@ -73,3 +73,4 @@ Results section of the same repeated measures ANOVA: "both time and group had si
 - [Adding an aging simulation suit experience to theoretical training improves clinical empathy (JSPE-HPS total) in long-term care professionals](aging-suit-improves-jspe-total-empathy.md) — related
 - [Scores improve over the three assessment stages in both groups, with a significant time-by-group interaction](mini-cex-logbook-time-group-interaction-significant.md) — related
 - [Communication self-confidence improved significantly over time in both groups, with a significant group-by-time interaction favoring the experimental group](communication-confidence-time-effect-and-interaction.md) — related
+- [Self-efficacy in clinical performance showed a statistically significant group-by-time interaction favoring the hybrid simulation training group](hybrid-sim-self-efficacy-interaction.md) — related

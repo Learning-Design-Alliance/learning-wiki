@@ -42,7 +42,9 @@ The article's lesson design combines an individual iVR learning situation with t
 - [Ivr Authentic Classroom Factual Knowledge Gains](../claims/ivr-authentic-classroom-factual-knowledge-gains.md) [+M]
 
 ## Related Designs
+
 - Cognitive Apprenticeship
+- [Stratified cognitive apprenticeship model teaching module (SCTM)](sctm-stratified-cognitive-teaching-module.md)
 
 ## Examples
 -

@@ -54,3 +54,4 @@ Theme 5 from the interviews. Students said the current 6-hour lab sessions were 
 - [Restricted clinical simulation laboratory operating hours limit student nurses' access to self-directed simulation learning in their free time](restricted-lab-hours-limit-ssl-access.md) — related
 - [Participants recommended extending the simulation training to all team members and running it more frequently](participants-recommend-more-frequent-wider-simulation.md) — related
 - [The interactive format served as a real-time feedback mechanism that WHO used to identify stakeholder needs and develop new guidance resources](webinar-series-real-time-feedback-mechanism.md) — related
+- [Skills lab infrastructure gaps and restricted student access limited simulation-based EmONC skills practice](skills-lab-infrastructure-access-barriers-emonc.md) — related

@@ -48,6 +48,7 @@ The ISI intervention supported teachers through professional development provide
 - [Support facilitator uptake of co-regulation through in-person training plus biweekly coaching calls and classroom site visits](training-plus-biweekly-coaching-and-site-visits-for-co-regulation.md)
 - [Implement World of Words with developer training, ongoing coaching, and structured text-set materials](world-of-words-implementation-strategy.md)
 - [Recruit, train and remunerate local female youth as ECCE providers through community nomination, a selection workshop, one-month training, mentoring, Communities of Practice, and a monthly stipend with transport support](leaps-cyl-recruitment-training-strategy.md)
+- [Provide teacher professional learning to support PBL uptake in communities unused to student-centered approaches](professional-learning-for-pbl-uptake.md)
 
 ## Examples
 -

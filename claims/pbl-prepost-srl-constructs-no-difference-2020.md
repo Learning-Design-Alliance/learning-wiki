@@ -51,3 +51,6 @@ Paired-sample t-test comparison of pre-test and post-test responses from student
 - [Science teacher candidates' self-rated science teaching self-efficacy did not differ significantly from pre-test to post-test in one group with no comparison group after a Quantum Learning Model seminar and model-aligned laboratory course](quantum-learning-no-self-efficacy-gain.md) — related
 - [Task planning with mind maps raises post-test self-regulation strategy scores of pre-service teachers relative to a control group, except for rehearsal](mind-map-planning-improves-srl-strategies-preservice-teachers.md) — related
 - [All nine SRL constructs scored significantly higher in the post-COVID cohorts than in the pre-pandemic 2018–2019 group](srl-constructs-higher-after-covid-ztest.md) — related
+- [Engagement decreased significantly in the control group over the academic term during emergency remote teaching](engagement-decreased-control-group-ert-term.md) — related
+- [Pre-service teachers' TPCK, attitudes toward digital collaboration, and motivational orientations showed no statistically significant change over one semester](no-semester-change-teacher-digital-collaboration-competences.md) — related
+- [A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching](srl-intervention-increased-srl-efl-undergraduates.md) — related

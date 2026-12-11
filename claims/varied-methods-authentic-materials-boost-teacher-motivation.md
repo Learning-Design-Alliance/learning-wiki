@@ -48,3 +48,4 @@ Interview-based finding from seven Karak teachers: variety of methods and authen
 - [Most interviewed teachers held negative attitudes towards teaching listening comprehension](karak-teachers-negative-attitudes-listening.md) — related
 - [Iranian EFL teachers hold positive attitudes toward using authentic listening materials and report enhanced listening comprehension relative to simplified materials](iranian-efl-teachers-positive-attitudes-authentic-listening.md) — related
 - [Qualitative findings show EFL teachers frequently relied on non-authentic listening materials in integral lessons](efl-teachers-rely-on-non-authentic-listening-materials.md) — related
+- [Teachers of the YouTube-integrated classes reported strong exposure to natural language use and boosted student morale and motivation](youtube-efl-teacher-reported-authentic-exposure-motivation.md) — related

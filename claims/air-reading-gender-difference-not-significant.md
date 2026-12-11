@@ -66,3 +66,4 @@ Subgroup analysis by gender within the main RCT model with interaction terms; th
 - [Male students scored on average 2.6 points higher than female students on the SEPA-math post-test, a difference that was not statistically significant](sex-difference-posttest-not-significant.md) — related
 - [Gender moderated the effect of discussion group size on learning gain: the benefit of four-member groups appeared among female students only](gender-moderates-group-size-learning-gain.md) — related
 - [Post-test Y Balance Test reach distances did not differ significantly between boys and girls, although all descriptive averages favored girls](no-significant-gender-difference-ybt-girls-descriptively-higher.md) — related
+- [Within the reconstruction-based intervention boys show significantly higher intrinsic motivation than girls, with a very small effect; no gender differences appear in the other interventions](reconstruction-group-gender-gap-favoring-boys.md) — related

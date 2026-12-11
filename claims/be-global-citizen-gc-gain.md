@@ -48,3 +48,4 @@ Paired-sample t-test on the program-specific Global Citizenship Questionnaire (2
 - [Students showed a significant pre-to-post increase in overall 21st-century competency scores (CCI-21) after the BE a Global Citizen program](be-global-citizen-cci21-gain.md) — related
 - [Type of school affected CCI-21 and GC scores, with private-paid and public-free schools differing significantly on CCI-21 post-test](school-type-effect-competency-scores.md) — related
 - [Both learning groups showed a significant pre-to-post increase in global health knowledge quiz scores](global-health-knowledge-quiz-pre-post-gain.md) — related
+- [In the total sample, post-test knowledge of global citizenship rose from 3.60 to 3.86 (p = 0.008), with significant gains also in Agenda 2030, sustainable development, and the SDGs](total-sample-posttest-gains-global-citizenship.md) — related

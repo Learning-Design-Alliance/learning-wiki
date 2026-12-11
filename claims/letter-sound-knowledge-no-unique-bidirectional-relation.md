@@ -59,3 +59,5 @@ Growth models using letter-sound knowledge as the letter-knowledge predictor fou
 - [The bidirectional relation between letter-name knowledge and phonological awareness was independent of maturation and correlated developmental trajectories](bidirectional-relation-independent-of-maturation.md) — reports the opposite
 - [In a pre-registered RCT, neither the forward nor bidirectional number board game (nor the alphabet control) produced a statistically significant condition effect on numerical or letter-sound outcomes in four- to five-year-olds](number-board-game-no-condition-effect-young-children.md) — related
 - [Speechreading training shows no consistent benefit for phonological awareness, letter-sound knowledge, or word reading](speechreading-training-no-reading-phonological-benefit.md) — related
+- [Attendance at classroom phonics lessons uniquely predicted gains in letter-sound knowledge and phoneme blending](attendance-predicts-letter-sound-phoneme-blending.md) — related
+- [Attendance at classroom phonics lessons did not significantly predict letter-name knowledge gains](attendance-no-predict-letter-name-gains.md) — related

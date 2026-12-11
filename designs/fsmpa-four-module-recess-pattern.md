@@ -42,7 +42,8 @@ The FSMPA program comprised four modules — Functional Music Gymnastics, Fun Sn
 - [Fsmpa Within Group All Domains](../claims/fsmpa-within-group-all-domains.md) [+M]
 
 ## Related Designs
-- 
+
+- [Progressive rope-skipping sequencing: one new exercise per session with review-and-connect phases](progressive-rope-skipping-sequencing-pattern.md)
 
 ## Examples
 -

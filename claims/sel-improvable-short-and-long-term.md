@@ -57,3 +57,4 @@ The abstract asserts, citing prior research without detail, that "SEL can be imp
 - [Quality of technology integration varies substantially across lessons, with most variance unexplained by teacher traits or time course](tech-integration-quality-varies-across-lessons.md) — related
 - [Sustained interventions with regular reinforcement show more substantial improvements than short-term CPD programs](sustained-cpd-reinforcement-superior-outcomes.md) — related
 - [The SACD consortium evaluation of seven elementary SEL programs found no differences between intervention and control groups over three years](sacd-consortium-null-effects.md) — related
+- [Teachers' reasons for adapting SEL lessons grouped into program, student, and contextual factors](three-reason-categories-teacher-adaptation-sel.md) — related

@@ -55,3 +55,4 @@ Theoretical statement in the editorial's abstract, presented as the theory's acc
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — related
 - [The modality effect may disappear or reverse for lengthy, complex spoken text](modality-effect-reversal-complex-spoken-text.md) — related
 - [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — related
+- [83% of schema-trained students reported independently using the schematic coding strategy at post-test](83-percent-schematic-coding-self-report.md) — related

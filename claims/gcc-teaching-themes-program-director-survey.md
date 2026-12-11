@@ -67,3 +67,4 @@ Program director comments and the discussion report that "Many program directors
 - [Formal goals of care conversation teaching is incorporated into 63% of responding residency programs, most commonly didactic lectures](gcc-formal-teaching-63-percent-programs.md) — related
 - [Qualitative responses reveal a lack of consensus in the dietetic profession over the approach to obesity education, including weight-neutral and intuitive-eating preferences](qualitative-lack-consensus-obesity-education-approach.md) — related
 - [Most program directors are interested in incorporating further goals of care conversation teaching and assessment into their programs](program-director-interest-gcc-teaching-resources.md) — related
+- [Thematic analysis of student free-text comments yields four themes, with the TEM's unrealistic tooth-bone attachment the most reported difficulty](tem-fidelity-and-four-comment-themes.md) — related

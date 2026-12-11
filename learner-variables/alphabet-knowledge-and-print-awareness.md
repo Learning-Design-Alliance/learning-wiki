@@ -13,7 +13,7 @@ generated:
 # Alphabet Knowledge and Print Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 94 claims (53 show a difference, 18 mixed, 23 no difference) · 56 studies (35 causal, 9 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 30 of 56 report an effect size · 91 claims rest on one study
+> **Evidence** · 96 claims (54 show a difference, 18 mixed, 24 no difference) · 57 studies (36 causal, 9 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 30 of 57 report an effect size · 93 claims rest on one study
 
 ## Description
 Alphabet knowledge is knowing the names, written forms and sounds of letters, including letter combinations that represent a single sound. Print awareness is the understanding that print carries meaning and has different functions, and of how it works on the page (that text is read in a set direction, that words are separated by spaces, and so on), something experienced readers forget they had to learn. Both are measured in early childhood: alphabet knowledge by asking children to name and sound out randomly ordered upper- and lower-case letters, print awareness by informal assessments in which a child handles a book.
@@ -135,6 +135,8 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 - [RULER access showed no statistically significant effect on preschoolers' Alphabet Knowledge or Comprehension growth](../claims/no-ruler-effect-alphabet-knowledge-comprehension.md) [-M] — measured as an outcome of the instruction studied
 - [Exploratory analyses link spring emergent writing to attendance, age, IEP status, and fall code-related skills among intervention children](../claims/exploratory-correlates-spring-emergent-writing.md) [+M] — learners who differ on it differ in outcomes
 - [Intervention children showed large fall-to-spring gains in emergent writing, alphabet knowledge, and phonological awareness, assessed in the intervention group only](../claims/intervention-only-gains-emergent-writing-alphabet-phonological.md) [+M] — measured as an outcome of the instruction studied
+- [Attendance at classroom phonics lessons did not significantly predict letter-name knowledge gains](../claims/attendance-no-predict-letter-name-gains.md) [-W] — measured as an outcome of the instruction studied
+- [Attendance at classroom phonics lessons uniquely predicted gains in letter-sound knowledge and phoneme blending](../claims/attendance-predicts-letter-sound-phoneme-blending.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Concepts About Print (CAP)** (Clay, 2000): informal assessment of print awareness for kindergarten and first-grade children.

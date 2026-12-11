@@ -95,3 +95,4 @@ The review reports Chen's (2013) examination of Tablet PC use for informal Engli
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — related
 - [The authors interpret Duolingo users' confident speaking as reflecting reduced anxiety from becoming accustomed to speaking English with natives](duolingo-anxiety-reduction-confidence.md) — related
 - [The teachers-as-writers intervention changed teachers’ identities and classroom practice and improved students’ motivation and confidence, but did not improve student writing quality](writing-residential-motivation-gain-no-quality-gain.md) — related
+- [Students' confidence and autonomy with digital tools improved steadily across the intervention lessons](tablet-autonomy-improved-across-lessons.md) — related

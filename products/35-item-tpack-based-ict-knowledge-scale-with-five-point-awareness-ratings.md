@@ -27,6 +27,7 @@ A 35-item Likert-scale instrument developed to measure in-service teachers' awar
 ## Related Products and Programmes
 
 - [REATIC questionnaire](reatic-questionnaire.md)
+- [Design thinking scale adapted from Tsai](design-thinking-scale-adapted-from-tsai.md)
 
 ## Key Sources
 - Qasem, A. A. A., & Viswanathappa, G. (2016). Blended Learning Approach to Develop the Teachers' TPACK. Contemporary Educational Technology, 7(3), 264-276. https://doi.org/10.30935/cedtech/6176

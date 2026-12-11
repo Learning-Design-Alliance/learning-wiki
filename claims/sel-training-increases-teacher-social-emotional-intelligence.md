@@ -57,3 +57,4 @@ Randomized pre-test/post-test experiment with 68 experienced elementary teachers
 - [The training program increases teachers' emotional intelligence on the EQ-i](teacher-training-increases-emotional-intelligence-eqi.md) — possibly the same claim (merge candidate)
 - [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related
 - [A 10-week SEL-oriented emotional intelligence training program significantly increased pre-service primary teachers' emotional intelligence scores relative to the existing program, with a large effect size](eq-training-sel-ancova-large-effect.md) — related
+- [Participation in the ME4YOU training program increases teachers' self-efficacy as emotional socializers toward students' emotions](me4you-emotional-socializer-self-efficacy-increase.md) — related

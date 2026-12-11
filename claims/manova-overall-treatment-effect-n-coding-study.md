@@ -50,3 +50,4 @@ Quasi-experiment with 84 students pseudo-randomly assigned to four sections; 61 
 - [All CGPS (interactive engagement) groups significantly outperformed traditional instruction (p=0.0497), extending to weighted FCI gains](cgps-groups-outperformed-traditional-instruction.md) — a narrower finding that bears on this claim
 - [Learning gains increased with the level of n-coding across the four sections](greater-n-coding-greater-learning-gains.md) — related
 - [The omnibus multivariate test showed an overall treatment effect across eight reading outcomes (Wilks's λ = 0.58)](manova-omnibus-treatment-effect-reading-outcomes.md) — related
+- [Multivariate tests showed a statistically significant effect of instructional method on the combined FCI and CLASS outcomes for Group One, Group Two, and Overall](pbl-manova-omnibus-instructional-method-effect.md) — related

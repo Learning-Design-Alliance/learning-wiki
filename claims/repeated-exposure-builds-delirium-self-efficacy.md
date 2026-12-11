@@ -107,3 +107,4 @@ Students reflected on growing ability to cope, with one noting experience from t
 - [Video-based feedback of oral presentations produces a significantly greater reduction in state anxiety than usual practice without formal feedback in 4th-year medical students during a 3-month ICU/ED internship](vbf-greater-stai-reduction-than-usual-practice.md) — related
 - [Initial stress about the electronic test dissipated over time, with some students finding the computer-lab environment reduced test anxiety](electronic-test-stress-dissipates.md) — related
 - [Self-reported simulation stress was lower on the second simulation day, suggesting desensitization with repeated exposure](stress-decreases-second-simulation.md) — related
+- [Training and mentoring were valued as continuous professional development that boosted educators’ confidence, despite initial fears that mentorship was supervisory](educator-mentoring-cpd-confidence-emonc.md) — related

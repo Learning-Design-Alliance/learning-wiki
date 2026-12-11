@@ -13,7 +13,7 @@ generated:
 # Phonological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 141 claims (88 show a difference, 21 mixed, 32 no difference) · 90 studies (38 causal, 32 associational, 9 quant-synthesis, 7 review, 2 design, 2 theoretical), `q1`–`q4` · 30 of 90 report an effect size · 138 claims rest on one study
+> **Evidence** · 143 claims (89 show a difference, 21 mixed, 33 no difference) · 91 studies (39 causal, 32 associational, 9 quant-synthesis, 7 review, 2 design, 2 theoretical), `q1`–`q4` · 30 of 91 report an effect size · 140 claims rest on one study
 
 ## Description
 Phonological awareness is the ability to hear and manipulate the sound structure of spoken words: recognising rhymes, splitting words into syllables and individual sounds (phonemes), and blending sounds into words. The broader term phonological processing, which this page also covers, includes detecting and handling speech sounds rapidly in both spoken and written words and holding sound information briefly in memory. These skills are measured with tasks such as rhyming, blending (combining separate sounds into a word), elision (saying what remains when a sound is removed) and phoneme manipulation.
@@ -197,6 +197,8 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Decoding training produced a significantly greater improvement in phonological awareness (sound isolation) over time](../claims/dec-training-greater-sound-isolation-improvement.md) [+M] — measured as an outcome of the instruction studied
 - [Pre-test sound isolation and letter-sound knowledge predicted dynamic reading, but did not moderate training-type effects](../claims/pretest-pa-lsk-predict-dynamic-reading.md) [~M] — learners who differ on it differ in outcomes
 - [RULER-associated early literacy growth was mostly due to growth in Vocabulary/Oral Language and Phonological Awareness](../claims/ruler-growth-vocabulary-phonological-awareness.md) [+W] — measured as an outcome of the instruction studied
+- [Adding GraphoLearn-Rime to classroom phonics instruction produced no significant additional gains on oral- and paper-based literacy measures relative to the math-game control, including on trained items](../claims/grapholearn-no-transfer-oral-paper-measures.md) [-M] — measured as an outcome of the instruction studied
+- [Attendance at classroom phonics lessons uniquely predicted gains in letter-sound knowledge and phoneme blending](../claims/attendance-predicts-letter-sound-phoneme-blending.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **The Phonological Awareness Test 2 (PAT 2)** (Robertson & Salter, 2007): covers rhyming and detecting and manipulating phonemes, ages 5 to 9.

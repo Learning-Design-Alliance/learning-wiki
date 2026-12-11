@@ -47,3 +47,6 @@ Video-analysis measures in the three-group simulator study. First-scenario no-fl
 ## Related Claims
 - [Pit-crew training is not superior to standard training on chest compression flow fraction in the minute preceding first mechanical chest compression, measured immediately after training in a simulated cardiac arrest](pit-crew-not-superior-flow-fraction-predevice.md) — related
 - [Pit-crew training does not change device deployment pause durations or CPR quality metrics compared with standard training in simulated cardiac arrest](pit-crew-secondary-deployment-cpr-quality-null.md) — related
+- [Chest compression rate adequacy and compression fraction improved from the first to the second scenario independent of iMuVi use](inter-scenario-gains-compression-rate-fraction-independent-of-imuvi.md) — related
+- [Mean no-flow time improved from the first to the second scenario only in the control group, after its iMuVi use](no-flow-time-improved-only-in-control-group.md) — related
+- [No CPR quality metric differed significantly between the intervention and control groups](no-cpr-metric-difference-between-arms.md) — related

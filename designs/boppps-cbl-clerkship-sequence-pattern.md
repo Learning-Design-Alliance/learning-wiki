@@ -42,6 +42,7 @@ This pattern operationalizes BOPPPS combined with CBL across a one-week clinical
 ## Related Designs
 
 - [Six-phase BOPPPS-CBL lesson structure for clinical case teaching](boppps-cbl-six-phase-lesson-structure.md)
+- [BOPPPS-based otolaryngology lesson design with small-group clinical case discussion](boppps-otolaryngology-lesson-design-pattern.md)
 
 ## Examples
 -

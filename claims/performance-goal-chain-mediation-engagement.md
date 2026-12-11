@@ -70,3 +70,4 @@ Bootstrap mediation test (5,000 samples, 95% CI) on the same survey: the indirec
 - [Class environment mediates perceived teacher support and learning engagement, though its path to engagement is significant in some goal models but not others](class-environment-mediation-engagement-mixed.md) — related
 - [Class environment and mastery approach goal chain-mediate the link between perceived teacher support and learning engagement, with the largest indirect effect](mastery-approach-goal-chain-mediation-engagement.md) — related
 - [The chain mediation involving mastery avoidance goal between perceived teacher support and learning engagement is not statistically significant](mastery-avoidance-chain-mediation-null.md) — related
+- [Behavioral engagement (time on feedback page) mediates the effect of individual performance feedback on writing performance improvement](behavioral-engagement-mediates-feedback-effect-writing.md) — related

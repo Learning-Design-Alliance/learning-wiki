@@ -65,3 +65,5 @@ Pilot randomised controlled trial comparing SBS (n=42) and VBT (n=42) among four
 - [Students using a voluntary virtual patient module achieved significantly higher BLS-AED knowledge post-test scores than controls (ES = 0.73)](voluntary-vp-module-higher-bls-knowledge-posttest.md) — related
 - [Students taught with SB-VLS scored significantly higher on scientific lab reports than the video lab demonstration control group](sb-vls-better-lab-report-scores.md) — related
 - [Medical students using the schistosomiasis VR simulation gained significantly more knowledge than lecture students on the immediate post-intervention test](simulation-higher-post-intervention-knowledge.md) — possibly the same claim (merge candidate)
+- [ANCOVA controlling for pre-test scores found the intervention significantly affected BLS knowledge (effect size 0.54) and skill (effect size 0.79) between the scenario and video groups](ancova-bls-intervention-effect-sizes-054-079.md) — related
+- [Scenario-based training produced higher post-test BLS knowledge scores than video training and control in nurse anesthesia students](sg-posttest-bls-knowledge-exceeds-vg-cg.md) — related

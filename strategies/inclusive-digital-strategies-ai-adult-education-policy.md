@@ -62,6 +62,7 @@ The paper's policy recommendations center on inclusive digital strategies: "A ke
 - [Prioritize consistent staff training, equitable resource access, and students' self-confidence with technology in PE](staff-training-equal-access-self-esteem-pe-technology.md)
 - [Provide teacher-centered implementation support: training, clear student instructions, and inclusive materials](teacher-centered-implementation-support-strategy.md)
 - [Institutional recommendations: continuous teacher training, robust technology infrastructure and digital literacy as a priority](continuous-teacher-digital-training-recommendations-unasam.md)
+- [Close the digital divide through multi-stakeholder partnerships for affordable technology, internet access, and digital literacy](multi-stakeholder-partnerships-digital-access.md)
 
 ## Examples
 -

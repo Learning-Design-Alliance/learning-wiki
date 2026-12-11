@@ -71,3 +71,4 @@ Self-reported preparedness data from the same Snowmass survey, shown in Figure 5
 - [Networking and co-workers were the most important resource HEPA alumni used to obtain industry jobs](networking-most-important-resource-industry-jobs-hepa-alumni.md) — related
 - [Secondments in a cross-sector doctoral network built dual-sector competencies and exposed shared real-time constraints between academia and industry](smarthep-secondment-dual-sector-competencies.md) — related
 - [Postdocs adhering to the academic discourses believe their research skills are not transferable and see no plan B beyond academia.](postdocs-believe-research-skills-not-transferable.md) — related
+- [A Preparing Future Faculty course was sustainable and valuable for students planning to work in academia, with many graduates securing faculty positions](pff-course-prepared-pharmacy-graduates-for-academia.md) — related

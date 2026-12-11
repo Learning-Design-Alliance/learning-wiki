@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2019
+source_checked: 2026-12-11
 sources:
   - id: tor-ole-b-odden-and-rosemary-s-russ-2019
     resource: "https://doi.org/10.1080/09500693.2019.1589655"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-11 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The questions Jake posed across the episode, though formulated slightly differently each time, all referred back to the same perceived inconsistency: a missing mechanism for how charge could safely leave the car. [→ Tor Ole B. Odden and Rosemary S. Russ 2019](#tor-ole-b-odden-and-rosemary-s-russ-2019)

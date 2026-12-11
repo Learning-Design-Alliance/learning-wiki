@@ -93,3 +93,4 @@ Review synthesis of predictive studies (Box 1.1), citing University of Californi
 - [Students exposed to the social and emotional learning curriculum had higher grades than other students across the four semesters following the completion of the seminar](sel-seminar-higher-gpa-four-semesters.md) — related
 - [Self-rated EI predicts grades more strongly than standardized test scores](self-rated-ei-stronger-for-grades-than-test-scores.md) — related
 - [Prior academic achievement (e.g., HSGPA, entrance exams) is more strongly related to academic performance than SES](prior-achievement-stronger-than-ses.md) — related
+- [Prior academic achievement (university entrance grade) significantly predicted final academic achievement at the end of the bachelor's degree](prior-achievement-predicts-final-achievement.md) — a narrower finding that bears on this claim

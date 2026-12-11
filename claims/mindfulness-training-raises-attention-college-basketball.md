@@ -69,3 +69,6 @@ Repeated measures ANOVA showed a significant time-by-group effect on "attention"
 - [A 7-week MAIC mindfulness training program did not significantly reduce sport competition anxiety (SCAT) in male college basketball athletes](mindfulness-training-no-scat-anxiety-reduction-college-basketball.md) — related
 - [A 7-week MAIC mindfulness training program improves acceptance (lower AAQ-II psychological inflexibility) in male college basketball athletes](mindfulness-training-raises-acceptance-college-basketball.md) — related
 - [A 7-week MAIC mindfulness training program raises mindfulness (FFMQ) in male college basketball athletes, with significant between-group, within-group, and time-by-group interaction effects](mindfulness-training-raises-ffmq-mindfulness-college-basketball.md) — related
+- [MAIC training improved coach-rated sport training performance relative to control at post-training and follow-up](maic-improves-coach-rated-training-performance.md) — related
+- [Interviewed athletes uniformly reported the MAIC training as beneficial and praised its clear structure and rundown](maic-qualitative-athlete-receptiveness.md) — related
+- [MAIC training improved self-rated sport training performance relative to control at post-training and follow-up](maic-improves-self-rated-training-performance.md) — related

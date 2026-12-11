@@ -81,3 +81,4 @@ Dimension-level follow-up comparisons in the same trial: analytical ability t = 
 - [Critical thinking skills, measured by CTDI-CV, showed no statistically significant improvement after the flipped classroom](ctdi-cv-no-critical-thinking-improvement.md) — related
 - [Third-year medical students at Peking University showed a positive average critical thinking disposition (mean CTDI-CV 297.72)](positive-ct-disposition-medical-students.md) — related
 - [Sandwich teaching significantly improved nursing students' total critical thinking disposition, with significant gains in systematization ability and cognitive maturity](sandwich-teaching-improved-critical-thinking-nursing.md) — related
+- [The teaching mode raises four CTDI-CV dimensions — Open-Mindedness, Analyticity, Systematicity and Critical Thinking Self-Confidence — relative to traditional teaching](four-ctdi-cv-dimensions-higher-case-scenario-mode.md) — related

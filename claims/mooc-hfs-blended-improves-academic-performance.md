@@ -90,3 +90,4 @@ Final examination administered one week after course completion. The experimenta
 - Blended e-learning significantly raised students' overall self-assessment scores relative to traditional learning (η2 = .129) — related
 - [MOOC-HFS blended model promotes deep learning approaches without changing surface learning on R-SPQ-2F](mooc-hfs-promotes-deep-learning-approaches.md) — related
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — related
+- [After a flipped classroom and simulation-based internship, post-intervention self-perceived clinical skill scores were consistently higher across all domains (p < 0.001)](fc-simulation-internship-improved-self-perceived-clinical-skills.md) — related

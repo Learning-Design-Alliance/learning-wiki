@@ -47,6 +47,7 @@ Based on participants' improvement suggestions from the qualitative interviews, 
 - [Future e-learning developments should add practical exercises, an interactive forum, and more practical examples based on learner feedback](add-practical-exercises-forum-and-examples-to-e-learning.md)
 - [Offer fewer modules per course with more courses over a longer period, plus ancillary materials and indexing, based on participant feedback](fewer-modules-more-courses-e-curriculum-strategy.md)
 - [Future practice-team training projects should offer more skills training, less theoretical content and more intensive on-site coaching](more-skills-training-less-theory-strategy.md)
+- [Expand simulation duration, scenario variety, and timing relative to clinical practice based on learner feedback](expand-simulation-duration-and-scenarios-strategy.md)
 
 ## Examples
 -

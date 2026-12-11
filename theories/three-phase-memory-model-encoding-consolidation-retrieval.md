@@ -51,6 +51,7 @@ The resource organizes its account of learning around three brain phases: encodi
 - [Use Retrieval Practice](../strategies/retrieval-practice-activities.md)
 - [Brain Dumps](../strategies/brain_dumps.md)
 - [Timed Retrieval Practice](../strategies/timed-retrieval-practice.md)
+- [BBCALL consolidated with the Flipped Model in LMS-based General English courses](../designs/th-bbcall-flipped-lms-course-design.md)
 
 ## Key Sources
 - Digital Promise and the Institute for Applied Neuroscience. (2019). Introduction to the Learning Sciences: 10 Key Insights & Practices for Educators. https://digitalpromise.dspacedirect.org/items/d5550311-8f60-4d0d-9d4d-14821054e0e8

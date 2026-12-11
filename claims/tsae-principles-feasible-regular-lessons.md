@@ -1,0 +1,88 @@
+---
+type: claim
+title: The two-year program feasibly implemented all TSAE SRL instructional principles in regular Chinese lessons, with the largest perceived change in student autonomy
+description: The two-year program feasibly implemented all TSAE SRL instructional principles in regular Chinese lessons, with the largest perceived change in student autonomy
+id: tsae-principles-feasible-regular-lessons
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2025
+sources:
+  - id: kit-ling-lau-2025
+    resource: "https://doi.org/10.1007/s11145-024-10516-9"
+    title: "Kit-Ling Lau, & Quan Qian. (2025). Enhancing students' classical Chinese reading through a two-year flipped self-regulated learning intervention program. Reading and Writing. https://doi.org/10.1007/s11145-024-10516-9"
+    author: "Kit-Ling Lau, & Quan Qian"
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+  - id: kit-ling-lau-2025-2
+    resource: "https://doi.org/10.1007/s11145-024-10516-9"
+    title: "Kit-Ling Lau, & Quan Qian. (2025). Enhancing students' classical Chinese reading through a two-year flipped self-regulated learning intervention program. Reading and Writing. https://doi.org/10.1007/s11145-024-10516-9"
+    author: "Kit-Ling Lau, & Quan Qian"
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+  - id: kit-ling-lau-2025-3
+    resource: "https://doi.org/10.1007/s11145-024-10516-9"
+    title: "Kit-Ling Lau, & Quan Qian. (2025). Enhancing students' classical Chinese reading through a two-year flipped self-regulated learning intervention program. Reading and Writing. https://doi.org/10.1007/s11145-024-10516-9"
+    author: "Kit-Ling Lau, & Quan Qian"
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# The two-year program feasibly implemented all TSAE SRL instructional principles in regular Chinese lessons, with the largest perceived change in student autonomy
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Significant time × group interaction effects in all SRL instructional principles showed the three groups differed in changes in perceived reading instruction, supporting feasibility of implementing all principles in regular lessons. [→ Kit-Ling Lau 2025](#kit-ling-lau-2025)
+`q2 i?` The largest perceived change was in Principle A (student autonomy), which the authors read as the major difference between SRL and teacher-centered instruction. [→ Kit-Ling Lau 2025 (2)](#kit-ling-lau-2025-2)
+
+## Evidence
+
+### Kit-Ling Lau 2025
+
+Kit-Ling Lau, & Quan Qian. (2025). Enhancing students' classical Chinese reading through a two-year flipped self-regulated learning intervention program. Reading and Writing. https://doi.org/10.1007/s11145-024-10516-9
+
+`q2 · i?` · `causal · r1`
+
+Repeated measures ANOVA of the SRL reading instruction questionnaire with time as within-subject and group as between-group factor. "Significant time × group interaction effects revealed in all SRL instructional principles" indicated group differences in change in perceived instruction.
+
+> "The significant time × group interaction effects revealed in all SRL instructional principles indicated that there were significant differences among the three groups in terms of the changes in their perceived reading instruction measured at different time points"
+
+### Kit-Ling Lau 2025 (2)
+
+Kit-Ling Lau, & Quan Qian. (2025). Enhancing students' classical Chinese reading through a two-year flipped self-regulated learning intervention program. Reading and Writing. https://doi.org/10.1007/s11145-024-10516-9
+
+`q2 · i?` · `causal · r1`
+
+In the discussion of the quantitative results, the authors report that "the largest change was observed for Principle A, which signifies the major difference between SRL instruction and traditional teacher-centered instruction."
+
+> "Notably, the largest change was observed for Principle A, which signifies the major difference between SRL instruction and traditional teacher-centered instruction."
+
+### Kit-Ling Lau 2025 (3)
+
+Kit-Ling Lau, & Quan Qian. (2025). Enhancing students' classical Chinese reading through a two-year flipped self-regulated learning intervention program. Reading and Writing. https://doi.org/10.1007/s11145-024-10516-9
+
+`q2 · i?` · `causal · r1`
+
+The results section concludes that the perceived-instruction findings "addressed RQ1, providing support for the feasibility of implementing all SRL instructional principles" within the experimental schools' regular Chinese lessons.
+
+> "These findings addressed RQ1, providing support for the feasibility of implementing all SRL instructional principles within the regular Chinese language lessons of the experimental schools."
+
+## Discussion
+
+
+## Related Claims
+- [All treatment groups improved classical Chinese reading comprehension similarly; neither SRL instruction nor added eLearning produced larger reading gains than teacher-centered instruction](reading-comprehension-gains-similar-across-groups.md) — related
+- [SRL instruction raised students' self-efficacy and intrinsic motivation in classical Chinese reading while teacher-centered instruction did not](srl-instruction-raises-reading-motivation.md) — related
+- [Teachers in the SRL-AIDE program showed greater pre-to-post gains than a comparison group in both the explicitness and duration of their in-class SRL practices](srl-aide-greater-gains-explicitness-duration.md) — related
+- [Two years of SRL instruction increased classical Chinese reading strategy use more than teacher-centered instruction, with no additional benefit from out-of-class eLearning](srl-instruction-strategy-use-classical-chinese.md) — related

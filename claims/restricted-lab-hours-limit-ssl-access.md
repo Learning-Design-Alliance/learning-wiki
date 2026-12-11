@@ -50,3 +50,4 @@ Qualitative finding from the subtheme on limited access to the clinical simulati
 - [Student nurses experience time constraints that hinder their utilisation of self-directed simulation-based learning](time-constraints-hinder-nursing-ssl-utilisation.md) — related
 - [Most asynchronous training (81.0%) occurred outside traditional Monday–Friday 9AM–5PM work hours](training-occurred-outside-work-hours.md) — related
 - [The first course implementation ended prematurely because participating nursing students could not be convinced to continue amid reservations about medical-student participation, course obligations, timetable conflicts and time burden](first-piloting-premature-termination-barriers.md) — related
+- [Skills lab infrastructure gaps and restricted student access limited simulation-based EmONC skills practice](skills-lab-infrastructure-access-barriers-emonc.md) — possibly the same claim (merge candidate)

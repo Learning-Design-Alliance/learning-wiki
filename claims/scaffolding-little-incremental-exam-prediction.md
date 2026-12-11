@@ -89,3 +89,4 @@ Appendix C sensitivity analysis replacing mean scaffolding with counts of L4 (So
 - [Motivation and prior knowledge moderate how learning behaviors translate into achievement in an ITS field trial](motivation-moderates-behavior-achievement-relation-its.md) — related
 - [Performance on word-meaning scaffolding strongly predicts global understanding, providing diagnostic information on instructional needs](word-meaning-scaffolding-predicts-global-understanding.md) — related
 - [Prior knowledge did not predict delayed comprehension performance and did not moderate the learning-strategy effect](prior-knowledge-did-not-predict-comprehension.md) — related
+- [Self-reported English grade predicted performance improvement, with no grade-by-feedback interaction on performance](english-grade-main-effect-performance-improvement.md) — related

@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 345 claims (222 show a difference, 70 mixed, 53 no difference) · 243 studies (98 causal, 49 associational, 47 review, 20 quant-synthesis, 17 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 65 of 243 report an effect size · 334 claims rest on one study
+> **Evidence** · 347 claims (223 show a difference, 70 mixed, 54 no difference) · 245 studies (99 causal, 49 associational, 47 review, 20 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 65 of 245 report an effect size · 336 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -400,6 +400,8 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [Parent training significantly increases children's prosocial behavior at the public playground from pretest to posttest (Cohen d = 1.13)](../claims/parent-training-increases-childrens-prosocial-behavior-playground.md) [+M] — measured as an outcome of the instruction studied
 - [Parents' own ratings of their children's prosocial behavior show no significant change from before to after the training](../claims/parent-ratings-prosocial-no-prepost-change.md) [-M] — measured as an outcome of the instruction studied
 - [The motor skills intervention produced no significant effects on locomotor skills, social behaviours, or socioemotional competence](../claims/no-motor-intervention-effect-locomotor-social-outcomes.md) [-M] — measured as an outcome of the instruction studied
+- [Interpersonal-skills scores did not change significantly from pre-test to post-test in one group with no comparison group after BCBL; students' lowest self-reported scores were in sharing information and working with others](../claims/bcbl-interpersonal-skills-no-improvement.md) [-W] — measured as an outcome of the instruction studied
+- [Co-regulation of emotion is also important for coping with socio-emotional challenges in collaboration, contrary to research emphasizing only socially-shared regulation](../claims/co-regulation-emotion-important-pbcl.md) [+W] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

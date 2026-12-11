@@ -71,3 +71,4 @@ Sub-score analyses for the lecture control group show a "significant increase in
 - [No significant overall difference in critical and creative thinking skills between the Jigsaw and Group Investigation methods](no-cct-difference-jigsaw-group-investigation.md) — related
 - [Gain comparisons showed the CL+CM class gained more in explanation than the CL-only class, and both cooperative learning classes gained more in creativity dimensions than the lecture class](kruskal-wallis-dimension-gain-differences.md) — related
 - [Cooperative learning, with or without concept maps, produced significantly greater critical and creative thinking gains than lecturing over one semester in higher education](cl-greater-cct-gains-than-lecture.md) — a broader claim this one bears on
+- [The experimental group improved significantly from pre- to post-test while the control group did not](cm-cct-within-group-gain-control-null.md) — related

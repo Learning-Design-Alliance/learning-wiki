@@ -53,3 +53,5 @@ Post-hoc individual comparisons in this pretest-posttest experiment with 96 firs
 - [Conservers are more likely than nonconservers to counter the other child's explanation and to manipulate the stimuli during length-trial discussions.](conservers-interaction-advantages-counters-stimuli.md) — related
 - [Conserver winners distinguish themselves by rebutting the partner's explanation, manipulating stimuli, and generating varied explanations rather than by asserting more](conserver-persuasion-process-rebuttal-variety.md) — related
 - [Among social interaction children, exposure to at least one spontaneously generated conservation assertion during peer discussion predicted significantly higher conservation posttest scores](spontaneous-conservation-assertions-predict-gains.md) — related
+- [Balanced conserver-non-conserver groups scored significantly higher than non-conserver-dominant groups on conservation at post-test](balanced-groups-beat-nd-conservation.md) — related
+- [Children improved significantly from pre- to post-test on both conservation (d = −0.52) and conflict resolution (d = −0.48)](significant-prepost-gains-both-outcomes.md) — related

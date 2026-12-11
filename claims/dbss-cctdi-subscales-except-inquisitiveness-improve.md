@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: mixed
 newest_evidence: 2026
+source_checked: 2026-12-11
 sources:
   - id: ma-yanli-2026
     resource: "https://doi.org/10.1186/s12909-026-09098-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Truth-seeking, open-mindedness, analyticity, systematicity, self-confidence and cognitive maturity rose significantly after DBSS, while inquisitiveness did not (31.36 ± 7.84 vs. 32.55 ± 5.64, P > 0.05). [→ Ma Yanli 2026](#ma-yanli-2026)
@@ -65,3 +66,6 @@ CCTDI-CV subscale comparisons across the two phases for the same NAs; the articl
 - [Open-mindedness is the CT subscale that primarily predicts improvement in the preparation dimension of PBL performance](open-mindedness-predicts-preparation-improvement.md) — related
 - [Critical thinking subscales open-mindedness, analyticity, self-confidence, maturity and truth-seeking improved with CBL combined with the STEM education concept versus control, while systematicity and inquisitiveness did not develop significantly](cbl-stem-critical-thinking-subscale-gains-mixed.md) — related
 - [Only the Jigsaw method improved critical thinking dispositions, overall and across truth-seeking, open-mindedness, systematicity, self-confidence, inquisitiveness and maturity of judgment; Group Investigation improved only inquisitiveness](jigsaw-improves-ct-dispositions-group-investigation-not.md) — related
+- [The teaching mode raises four CTDI-CV dimensions — Open-Mindedness, Analyticity, Systematicity and Critical Thinking Self-Confidence — relative to traditional teaching](four-ctdi-cv-dimensions-higher-case-scenario-mode.md) — related
+- [After the intervention, midwifery students' truth-seeking disposition remained non-positive, and Inquisitiveness and Cognitive maturity did not differ significantly between groups](truth-seeking-remained-non-positive-case-scenario-mode.md) — related
+- [Within the CSP-CBL group, systematic thinking and evidence-based thinking subscale scores improved significantly from pre- to post-intervention](csp-cbl-systematic-evidence-thinking-gains.md) — related

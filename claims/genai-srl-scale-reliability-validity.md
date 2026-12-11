@@ -78,3 +78,4 @@ Reliability and validity analysis of the 34-item scale on Sample two (N = 342). 
 - [The virtual case-based assessment scale has high internal consistency (Cronbach's alpha 0.848)](virtual-case-tool-alpha-0848.md) — related
 - [The ten-item interferometry test showed acceptable reliability: average α = 0.675 with post-test discriminations within accepted limits except item 10 in fall 2016](interferometry-test-alpha-0-675-reliability.md) — related
 - [The German collective orientation questionnaire is reliable and applicable to fourth-year medical students](co-questionnaire-applicable-fourth-year-medical-students.md) — related
+- [The study's 50-item learning self-efficacy scale showed high reliability (Cronbach's α > 0.8) and acceptable validity](self-efficacy-scale-reliability-validity.md) — related

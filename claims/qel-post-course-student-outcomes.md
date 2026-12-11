@@ -69,3 +69,4 @@ Descriptive outcome reported in the Outcomes section for the 2024 cohort: "nearl
 - [The Feynman Quantum Academy supported 60 student internships between 2016 and 2024, serving students from a range of educational levels.](feynman-academy-60-internships-2016-2024.md) — related
 - [Students transferred course knowledge to later coursework, theses, internships, graduate programs, and jobs, including continued use of R/Rcmdr](knowledge-transfer-beyond-course.md) — related
 - [Over 91% of USEQIP students from 2022-2025 secured a paid research internship](useqip-internship-placement-rate.md) — related
+- [A Preparing Future Faculty course was sustainable and valuable for students planning to work in academia, with many graduates securing faculty positions](pff-course-prepared-pharmacy-graduates-for-academia.md) — related

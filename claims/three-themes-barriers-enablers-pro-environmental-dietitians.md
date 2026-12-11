@@ -54,3 +54,4 @@ Qualitative thematic analysis (Braun and Clarke's six steps) of free-text barrie
 - [The most cited barriers to adult learning are situational, but adults also face internal barriers such as low confidence in their ability to learn](adult-learner-barriers-situational-and-internal.md) — related
 - [Interviewed teachers attributed disengagement to technical, institutional, and social-relational environmental constraints rather than capability deficits](environmental-constraints-attributed-disengagement.md) — related
 - [Students' differing values about a campus predator-prey problem produced no agreed definition of the issue and no agreed action](differing-values-no-agreed-environmental-decision.md) — related
+- [Teachers' reasons for adapting SEL lessons grouped into program, student, and contextual factors](three-reason-categories-teacher-adaptation-sel.md) — related

@@ -48,7 +48,8 @@ The article concludes that PE teachers should take up Sport Education as a pedag
 - [Within-group pre-to-post gains in four sportsmanship orientations occur under Sport Education but not under traditional teaching](../claims/se-within-group-gains-four-orientations-tt-null.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Implement Sport Education as a phased season with persisting teams, non-playing roles, and a culminating event](se-phased-season-implementation-strategy.md)
 
 ## Examples
 -

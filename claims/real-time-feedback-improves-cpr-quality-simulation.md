@@ -116,3 +116,5 @@ Systematic review of 31 experimental, quasi-experimental and RCT studies publish
 - [CPR feedback devices during training improve chest recoil compliance, with a larger effect in healthcare professionals (SMD 0.53)](feedback-devices-improve-recoil-compliance-acquisition.md) — a narrower finding that bears on this claim
 - [CPR feedback devices improve skill retention at 3 months for compliance and overall metrics, but not for mean depth or mean rate](feedback-devices-skill-retention-three-months.md) — a narrower finding that bears on this claim
 - [Scores on the 12-item BLS checklist improved significantly on ten of twelve items over the three post-training tests](bls-checklist-items-improved-ten-of-twelve.md) — related
+- [No CPR quality metric differed significantly between the intervention and control groups](no-cpr-metric-difference-between-arms.md) — reports the opposite
+- [Virtual problem-based learning improved fourth-year nursing students' CPR performance in chest compressions and airway management compared with control training](virtual-pbl-improves-cpr-performance-nursing-students.md) — related

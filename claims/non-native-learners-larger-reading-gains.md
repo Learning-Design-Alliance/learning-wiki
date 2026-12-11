@@ -51,3 +51,5 @@ Subgroup gain analysis of the full pre-post sample (Table 3: native N=226, non-n
 - [Learners in K-3 structured decoding curricula adapted for adults (comparison group) did not differ significantly from treatment or control groups on any reading measure](k3-adapted-curricula-no-differential-gains.md) — related
 - Adults who completed supplemental basic-skills tutoring showed significant pre-to-post gains across a battery of decoding, word recognition, fluency, and comprehension measures — related
 - Struggling adult readers made significant reading gains across all instructional groups, but all improvements were associated with small effect sizes — related
+- [Flipped BBCALL participants made statistically outstanding progress in reading comprehension compared with non-flipped participants (d = 0.55)](cl-flipped-bbcall-reading-comprehension-outperformance.md) — related
+- [Flipped BBCALL participants significantly outperformed non-flipped participants in vocabulary learning (d = 0.80)](cl-flipped-bbcall-vocabulary-outperformance.md) — related

@@ -118,3 +118,4 @@ Qualitative analysis of fall 2023 interviews with 36 district leaders, school le
 - [Leaders providing individualized support and facilitation (time, money, resources) enhances sustainability of educational innovations](leader-individualized-support-facilitation-sustainability.md) — related
 - [Individual stakeholder attitudes and trust among staff influence sustainability of educational innovations](teacher-attitudes-trust-sustainability.md) — related
 - [Insufficient educator capacity, funding difficulties, and educator attitudes are the major challenges obstructing SL implementation in higher education](sl-obstructors-capacity-funding-attitudes.md) — related
+- [Collaboration between colleges and hospital staff promoted effective training and learning](school-hospital-collaboration-emonc-training.md) — related

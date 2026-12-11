@@ -49,6 +49,7 @@ The authors' concluding recommendation is that "educators aiming to enhance thei
 
 - [Mathematics teachers should incorporate concept mapping and cooperative learning strategies in senior secondary trigonometry instruction](incorporate-concept-mapping-cooperative-learning-trigonometry.md)
 - [Integrate mind and concept maps into preclinical curricula with structured training, weekly review use, and collaborative mapping](integrate-mapping-structured-training-preclinical.md)
+- [Nursing educators should incorporate virtual problem-based learning into CPR training](virtual-pbl-for-cpr-nursing-education-strategy.md)
 
 ## Examples
 -

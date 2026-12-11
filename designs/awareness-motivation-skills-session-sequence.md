@@ -40,7 +40,8 @@ The El-Poems program organizes four online sessions into three sequenced compone
 - 
 
 ## Related Designs
-- 
+
+- [A four-component media literacy program for weight-control product digital marketing: Unmasking the Tricks, Digital Sleuths, Armor Up, Creative Crusaders](four-component-weight-control-media-literacy-program.md)
 
 ## Examples
 -

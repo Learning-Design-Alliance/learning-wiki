@@ -54,3 +54,5 @@ Cluster randomized controlled trial of 61 childcare centres; adjusted mixed-effe
 - [The intervention produces significantly greater object control skill gains than no intervention in young children with ASD](motor-intervention-improves-object-control-asd.md) — related
 - [Across the 16-week CHAMP mastery-climate intervention, preschool children's posttest locomotor, ball skill, and total TGMD-3 scores were higher than pretest scores](champ-improves-tgmd-locomotor-ball-total.md) — related
 - [No intervention effect on preschoolers' fundamental movement skills assessed with the TGMD-3, with all skills increasing over time in both groups](olpp-no-fms-effect.md) — related
+- [The I-MovE motor intervention significantly increased gross motor (locomotor) skills in children aged 6–12 months, with similar gains for indoor and outdoor delivery](i-move-motor-gains-level1.md) — related
+- [The I-MovE motor intervention significantly increased gross motor (locomotor) skills in children aged 13–43 months, with similar gains for indoor and outdoor delivery](i-move-motor-gains-level2.md) — related

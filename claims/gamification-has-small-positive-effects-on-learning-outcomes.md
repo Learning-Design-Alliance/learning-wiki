@@ -183,3 +183,5 @@ gamified vocabulary practice.
 - [Added game-design elements enhance STEM learning over base game versions with a small-to-medium pooled effect (g = 0.301)](meta2-added-design-elements-enhancement-effect.md) — related
 - [The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching](gamified-order-raises-competence-satisfaction.md) — a narrower finding that bears on this claim
 - [Gamification augments student engagement and motivation in EFL/ESL learning and diminishes English learning anxiety, per the review's synthesis](gamification-augments-engagement-motivation-efl-esl.md) — a narrower finding that bears on this claim
+- [Gamified ESG instruction raised ESG exam scores by approximately 19 points over traditional teaching in a cluster randomized experiment](esg-gamification-raises-exam-scores.md) — a narrower finding that bears on this claim
+- [Adding the digital platform and certification to gamification improved final grades over gamification alone](platform-plus-gamification-beats-gamification-alone.md) — a narrower finding that bears on this claim

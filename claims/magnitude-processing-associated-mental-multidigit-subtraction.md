@@ -57,3 +57,4 @@ Partial correlational analyses in a study of 56 third-graders, controlling for i
 - [Both numerical magnitude processing tasks correlate positively with arithmetic fact retrieval, more strongly for symbolic](nmp-correlates-fact-retrieval-symbolic-stronger.md) — related
 - [Fourth graders' multiplication fact solving speed correlates significantly with both symbolic and nonsymbolic magnitude comparison speed](magnitude-comparison-correlates-multiplication-facts.md) — related
 - [Symbolic number ability correlated with arithmetic ability in grade 4 children, replicating the well-known association and validating both measures](symbolic-number-arithmetic-correlation-replicated.md) — related
+- [After a 14-day schema teaching intervention, third-grade students completed mental addition and subtraction post-tests significantly faster than traditionally trained controls](schema-teaching-faster-mental-arithmetic-posttest.md) — related

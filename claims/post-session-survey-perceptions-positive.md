@@ -55,3 +55,4 @@ Summary of a seven-item post-session survey with three open-ended items administ
 - [Students' attitudes and skills vital for efficient use of online databases rose from pre-test to post-test after training in online literature search, in one uncontrolled pre-post study](training-effective-information-literacy-delivery.md) — related
 - [Students rated the AMSC highly valuable at course end and reported it prepared them for their internships](amsc-student-evaluation-ratings.md) — related
 - [Graduate students rate the Problem Finding course as relevant, worthwhile and useful for their future and career (M = 4.58)](pf-course-rated-relevant-worthwhile-useful.md) — related
+- [Most medical students rated the planetary health sessions relevant or highly relevant (83%) and reported significant or extremely significant learning (66.7%)](ph-module-student-relevance-ratings.md) — related

@@ -79,3 +79,4 @@ The authors' interpretation of the same Modena transcript: although the teacher 
 - [Teachers play a key role in engaging students in writing and improving writing outcomes in grades 6-12](teachers-key-role-secondary-writing-outcomes.md) — related
 - [Playful embodied robot sessions sustained young children's attention well beyond the planned session length, and children voluntarily invited peers into one-on-one play](robot-extended-attention-voluntary-collaboration.md) — related
 - [Gamifying the overtaking task engaged almost all learners, including those initially uninterested](gamification-overtaking-engagement.md) — related
+- [Children's contributions exceeded half of total interventions in inquiry sessions, with five-year-olds participating most](children-contributions-majority-inquiry-sessions.md) — related

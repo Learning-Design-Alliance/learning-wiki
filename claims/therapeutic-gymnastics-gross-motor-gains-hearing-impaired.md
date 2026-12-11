@@ -51,3 +51,4 @@ Pre-post quasi-experimental study of 18 hearing-impaired children split into exp
 - [The innovative course produced significantly larger motor skill gains than traditional teaching on balance beam, 10-m turnback run, and standing long jump](cl-innovative-course-superior-motor-change.md) — related
 - [Kicking skill showed no significant difference between the table tennis experimental group and the control group from pre-test to post-test](kick-not-improved-table-tennis.md) — related
 - [A 10-week hemsball shooting training program significantly improved fine motor precision, fine motor integration, and manual dexterity in hearing-impaired children aged 7-11](hemsball-training-improves-fine-motor-hearing-impaired.md) — related
+- [Post-intervention, the sports games group showed significant advantages in standing long jump, throwing velocity, and kicking velocity, though not all pairwise contrasts favored SG](sg-test-level-advantages-three-tests.md) — related

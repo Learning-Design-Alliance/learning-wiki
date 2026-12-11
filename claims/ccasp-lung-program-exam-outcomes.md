@@ -51,3 +51,4 @@ Descriptive analysis of exam records from the single lung cancer cohort (CAS LU1
 - [CCASP fellows were predominantly European mid-career oncologists, with specialty mix varying by program](ccasp-fellow-demographics-specialty-mix.md) — related
 - [Lymphoma CCASP: mean module-test pass of 83% and certification exam pass of 88.5%, with scores mainly Very Good and Good](ccasp-lymphoma-program-exam-outcomes.md) — related
 - [All students give midterm and final oral presentations and write a technical report, archived in the Fermilab Education Office web archive, with 6 ECTS credits upon passing a University of Pisa final exam](midterm-final-presentations-technical-report-ects.md) — related
+- [Most Experimental 2 students passed the Adobe Illustrator and Photoshop certification exams](adobe-certification-pass-rates-exp2.md) — related

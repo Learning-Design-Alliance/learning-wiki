@@ -18,7 +18,7 @@ sources:
 # The developmental interdependence hypothesis: L2 competence depends partly on L1 competence at the onset of intensive L2 exposure
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 9 claims (7 for, 2 mixed) · 6 studies (2 associational, 2 theoretical, 1 causal, 1 review), `q1`–`q3` · 0 of 6 report an effect size · 9 claims rest on one study
+> **Evidence** · 11 claims (9 for, 2 mixed) · 7 studies (2 causal, 2 associational, 2 theoretical, 1 review), `q1`–`q3` · 0 of 7 report an effect size · 11 claims rest on one study
 
 ## Description
 The developmental interdependence hypothesis is the paper's central explanatory account of how first-language (L1) and second-language (L2) skills relate across development. It proposes that "the development of competence in a second language (L2) is partially a function of the type of competence already developed in Ll at the time when intensive exposure to L2 begins." When a child's L1 is well developed before intensive L2 exposure, high L2 competence can develop at no cost to L1; when L1 is less developed, early intensive L2 exposure impedes continued L1 growth, which in turn limits L2 development. The hypothesis underpins the paper's argument that instruction through the minority child's L1 supports, rather than hinders, L2 acquisition.
@@ -50,6 +50,8 @@ The developmental interdependence hypothesis is the paper's central explanatory 
 - [Youngest-arriving ESL learners risk acquiring neither L1 nor L2 at the level school demands](../claims/young-arrivals-risk-losing-both-l1-and-l2.md) [+W]
 - [In the ToTAL trial, instruction in the mother tongue of Haitian Creole was associated with gains in French on skills that were not explicitly taught.](../claims/haitian-creole-instruction-french-gains.md) [+W]
 - [The article reports that L1 proficiency level is posited to predict L2 proficiency (developmental interdependence)](../claims/l1-proficiency-predicts-l2-proficiency-interdependence.md) [+W]
+- [Grade 2 Setswana literacy skill longitudinally predicted Grade 4 English reading skill only in the treatment condition](../claims/grade2-setswana-to-grade4-english-treatment-only.md) [+W] — attached 2026-12-11 from Kim et al. (2023), which proposed "Instructional context in L1 shapes the nature of L1–L2 literacy relations via transfer of explicitly taught underlying skills"; tests this page's relationship.
+- [Setswana literacy skill strongly predicted English reading skill in both conditions at Times 3 and 4](../claims/setswana-strongly-predicts-concurrent-english-reading.md) [+W] — attached 2026-12-11 from Kim et al. (2023), which proposed "Instructional context in L1 shapes the nature of L1–L2 literacy relations via transfer of explicitly taught underlying skills"; tests this page's relationship.
 
 ## Related Theories
 

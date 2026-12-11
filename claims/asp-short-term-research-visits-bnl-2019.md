@@ -68,3 +68,4 @@ The report lists career outcomes of the BNL visit participants: three completed 
 - [Most ASP alumni stay in Africa: only 20% go outside for higher education and research](asp-alumni-20-percent-leave-africa.md) — related
 - [ASP gathers student, teacher, and four-yearly alumni feedback surveys to monitor impact](asp-feedback-survey-system.md) — related
 - [SEENET-MTP short-term fellowships placed three PhD/MSc students at Romanian host institutions](seenet-mtp-short-term-fellowships.md) — related
+- [Dual mentorship reduced time to graduation without minimizing efficiency or alumni outcomes in an included PhD program study](dual-mentorship-reduced-time-to-graduation.md) — related

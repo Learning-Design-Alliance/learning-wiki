@@ -68,3 +68,4 @@ Qualitative focus-group study: six in-person focus groups with 47 BSN students a
 - [Prescribers reported high pre-existing confidence with slight postintervention increases in communication-related confidence](high-confidence-slight-post-intervention-increases-communication.md) — related
 - [Participants reported significant gains in communication skills, comfort providing verbal feedback, and reflection on their own learning](sat-communication-feedback-reflection-gains.md) — related
 - [PBL curricula instill more confidence in social and communication skills among undergraduate medical students](pbl-confidence-social-communication-skills.md) — related
+- [SP educators' often-unseen methodological expertise underpins the effectiveness and safety of simulation-based learning yet remains underrepresented in scholarship](sp-educator-hidden-expertise-underpins-simulation.md) — related

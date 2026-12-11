@@ -50,3 +50,4 @@ Step 4 free-text analysis via thematic framework (table 3): procedural skills, d
 - [Open-ended responses identified six themes of what sonographers need to teach and evaluate fellows successfully](sonographer-teaching-six-themes.md) — related
 - [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
 - [Physics Ph.D. students report three main areas of difficulty: professional, economic and personal](physics-phd-three-difficulty-areas.md) — related
+- [Thematic analysis of student free-text comments yields four themes, with the TEM's unrealistic tooth-bone attachment the most reported difficulty](tem-fidelity-and-four-comment-themes.md) — related

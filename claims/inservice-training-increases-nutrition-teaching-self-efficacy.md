@@ -79,3 +79,4 @@ Fine-grained item-level repeated-measures ANOVAs on the same 59-teacher sample. 
 - [A six-lesson constructivist-oriented nutrition curriculum significantly increased urban middle school students' nutrition knowledge relative to controls](constructivist-nutrition-education-knowledge-gains.md) — related
 - [Group×time interactions were significant for all four outcomes in two-way repeated measures ANOVA](snpcohs-group-time-interaction-significant.md) — a narrower finding that bears on this claim
 - [All four teaching methods were followed by significant pre-to-post gains in learning, satisfaction and self-efficacy](all-methods-pre-post-gains.md) — related
+- [Participation in the ME4YOU training program increases teachers' professional self-efficacy compared with a control group](me4you-professional-self-efficacy-increase.md) — related

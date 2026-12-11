@@ -13,7 +13,7 @@ generated:
 # MERF: Meta-Analysis of Educational Randomized Controlled Trials with Follow-up dataset
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A dataset compiled by Hart et al. from eight pre-existing meta-analyses of educational randomized controlled trials, with codebooks, data, and analytic syntax released through LDbase.
@@ -21,8 +21,10 @@ A dataset compiled by Hart et al. from eight pre-existing meta-analyses of educa
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **MERF: Meta-Analysis of Educational Randomized Controlled Trials with Follow-up dataset**: MERF is a new meta-analytic dataset compiled by the authors, described as "the first meta-analysis of educational RCTs that has systematically investigated whether longitudinal impacts unfold distinctly by skill type." It draws studies from eight pre-existing meta-analyses covering public preschool, phonics-based reading programs, school-wide social-emotional interventions, and teacher professional development. The analytic sample contains 86 interventions, 450 post-test impacts for 56,662 participants, and 580 follow-up impacts. Codebooks, analytic syntax, and data are available on LDbase. (Hart et al. (2024))
+- **MERF: the Meta-Analysis of Educational RCTs with Follow-up dataset**: MERF is a newly compiled meta-analytic dataset of educational randomized controlled trials drawn from eight pre-existing meta-analyses, restricted to RCTs reporting follow-up impacts at least 6 months after post-test on consistently measured cognitive and/or social-emotional constructs. After imposing the aligned-measures criterion, "the sample contained 68 studies with 86 treatment-control contrast groups (i.e., interventions), 450 post-test impacts for 56,662 participants, and 580 follow-up impacts." Codebooks, analytic syntax, and replication data are released on LDbase. (Hart et al. (2024))
 
 ### Claims
+- [Post-test impacts predicted 6- to 12-month follow-up impacts at a similar conditional persistence rate across outcome types (slope 0.45; outcome-type interaction non-significant)](../claims/similar-conditional-persistence-6-12-months.md) [+M]
 
 ## Related Products and Programmes
 -

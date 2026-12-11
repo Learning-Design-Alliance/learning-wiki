@@ -73,6 +73,7 @@ For policymakers incorporating AI tools such as ChatGPT into the English languag
 - [Teach students AI literacy and critical evaluation skills for productive genAI use in STEM coursework](ai-literacy-critical-evaluation-genai-strategy.md)
 - [Train pre-service teachers' AI-related evaluative skills by comparing AI-generated and human feedback on the same artefact with sources disclosed only after initial evaluation](disclose-source-after-evaluation-strategy.md)
 - [Train pre-service teachers in epistemic verification protocols for AI-generated content](epistemic-verification-protocols-strategy.md)
+- [Train language instructors in L2 digital literacy within pre- and in-service teacher education](instructor-l2-digital-literacy-training.md)
 
 ## Examples
 -

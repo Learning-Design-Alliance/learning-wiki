@@ -69,3 +69,4 @@ The review synthesizes how Abdul Rahim et al. (2022) and Cantwell et al. (2022) 
 - [Self-determination theory needs of competence, relatedness, and autonomy drive participants' motivation to engage in DBER](sdt-needs-drive-dber-motivation.md) — related
 - [A systematic review of 15 HCI papers applying SDT to behaviour change technologies identified 50 SDT-grounded design suggestions](sdt-bct-review-50-design-suggestions.md) — related
 - [HCI researchers sometimes employ SDT-related design features by association, without measures verifying that the features support the intended construct](sdt-features-by-association-without-measures.md) — related
+- [Autonomy support, interactivity, and competition each positively influenced psychological ownership in gamified ESG courses](esg-gamification-affordances-foster-ownership.md) — related

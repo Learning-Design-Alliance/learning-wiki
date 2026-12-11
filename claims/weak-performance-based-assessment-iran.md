@@ -69,3 +69,4 @@ Faculty proposal (Participant 10) responding to the reported absence of professi
 - [Fourth-year medical students in a workplace-based learning program with mini-CEX and DOPS achieve higher MCQ knowledge scores than standard-clerkship peers](wblp-mini-cex-dops-higher-mcq-scores.md) — related
 - [Individual readiness assurance tests (i-RATs) in pre-clinical TBL are almost universally MCQ-based, mostly closed-book, typically 5 to 30 items lasting 10 to 30 minutes](irat-mcq-closed-book-5-30-items.md) — related
 - [Palpation assessment should be embedded in a programmatic, multi-method assessment system rather than relied on as a single atomized test](programmatic-multimethod-palpation-assessment.md) — related
+- [Research ethics training in postgraduate pharmacy and medical sciences programs remains insufficient, particularly in developing countries such as Jordan and Iran](research-ethics-training-insufficient-postgraduate-pharmacy.md) — related

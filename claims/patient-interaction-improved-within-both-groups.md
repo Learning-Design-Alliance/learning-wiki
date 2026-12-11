@@ -57,3 +57,4 @@ Within-group Wilcoxon signed-rank pre-post comparisons in the quasi-experiment; 
 - [In both groups, knowledge post-test and persistence test scores rose significantly above pre-test, and persistence scores exceeded post-test scores](intragroup-knowledge-gains-both-groups.md) — related
 - [Patients perceived no differences between trained and untrained students, rating both groups very positively](patients-perceive-no-communication-training-differences.md) — related
 - [In one uncontrolled pre-post study, the proportion of interns informing patients of their current physical condition rose from 8.67% to 39.34% after training with the communication software](software-training-informing-physical-condition.md) — related
+- [Cultural competence scores differed significantly between the hybrid simulation group and the control group](hybrid-sim-cultural-competence-gain.md) — related

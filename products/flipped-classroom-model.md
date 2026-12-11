@@ -13,7 +13,7 @@ generated:
 # Flipped classroom model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 28 claims (27 for, 1 mixed) · 16 studies (14 causal, 1 quant-synthesis, 1 design), `q1`–`q3` · 7 of 16 report an effect size · 28 claims rest on one study
+> **Evidence** · 30 claims (29 for, 1 mixed) · 18 studies (16 causal, 1 quant-synthesis, 1 design), `q1`–`q3` · 9 of 18 report an effect size · 30 claims rest on one study
 
 ## Description
 A student-centered instructional framework that moves initial content exposure outside class and uses facilitated in-class time for collaborative application and higher-order learning.
@@ -42,6 +42,7 @@ A student-centered instructional framework that moves initial content exposure o
 - **Flipped classroom as constructivist, technology-enabled inversion of traditional teaching**: The article frames the flipped classroom as a blended-learning method in which "that which is traditionally done in class is now done at home, and which is traditionally done as homework is now completed in class". Students view video lessons before class, then spend class time on activities, peer exchange and problem-solving with teacher support. It is grounded in constructivist theory: students build and relate new information to prior knowledge at home and deepen understanding in class, shifting the teacher from "Sage on the Stage" to "Guide on the Side". (Atwa et al. (2022))
 - **Flipped classroom model based on social constructivist active learning**: The article describes the flipped classroom as a technology-supported model that employs active learning strategies, in which tasks such as obtaining information are done before class via instructor-prepared videos, freeing face-to-face time for questions, active learning events, and challenging skills. It is "regarded in many studies that it is based upon active learning theory depending on constructivist approach", with the social constructivist approach particularly taken as its theoretical basis. Teachers act as guides, and learners construct knowledge by doing, making class time more productive for interactive and collaborative exercises supporting higher-level skills. (Betul Aydin et al. (2022))
 - **Flipped classroom as a student-centered blended instructional model**: The article describes the flipped classroom as "an educational strategy and mixed learning" that "turns education into a student-centered model in which the class examines topics more deeply and creates learning opportunities." Lecture components are transferred outside class so class time is used for interactive activities in which students test and evaluate their knowledge. In this study the model was operationalized as pre-class electronic content plus in-class activities in an EFL course. (Izadpanah S (2022))
+- **Flipped classroom as an instructional approach grounded in cognitivism and constructivism**: The article defines the flipped classroom as an instructional approach in which "events that have traditionally taken place inside the classroom now take place outside the classroom and vice versa", grounding it in cognitivism and constructivism: lower-order cognitive work such as recalling and understanding before class, and higher-order application, analysis, synthesis and evaluation during class, with teachers scaffolding knowledge construction through interactive, collaborative tasks and immediate feedback. (Chen (2024))
 
 ### Claims
 - [Nursing students taught with the flipped classroom model improved more in overall self-directed learning readiness than students taught with the conventional teaching method (p=0.030)](../claims/fcm-greater-sdlr-gain-than-ctm.md) [+M]
@@ -72,6 +73,8 @@ A student-centered instructional framework that moves initial content exposure o
 - [Flipped teaching significantly increases academic resilience of eleventh-grade female EFL students relative to traditional instruction](../claims/flipped-teaching-increases-efl-academic-resilience.md) [+M]
 - [Flipped teaching significantly increases self-directed learning of female high school EFL students](../claims/flipped-teaching-increases-efl-self-directed-learning.md) [+M]
 - [Flipped teaching significantly increases learner autonomy of female high school EFL students](../claims/flipped-teaching-increases-efl-learner-autonomy.md) [+M]
+- [Interactive pre-course e-learning improved the intervention group's overall score (Tscore) and global rating (Tmark) in the first resuscitation scenario, with large effect sizes (Hedges’ g* = 1.4)](../claims/flipped-elearning-improves-first-scenario-team-performance.md) [+M]
+- [Flipped classroom produced significantly higher English proficiency than traditional teacher-centered teaching in first-year Chinese pre-service teachers](../claims/flipped-classroom-main-effect-english-proficiency.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -100,3 +103,5 @@ A student-centered instructional framework that moves initial content exposure o
 - Atwa, Z., Sulayeh, Y., Abdelhadi, A., Jazar, H. A., & Erigat, S. (2022). Flipped classroom effects on grade 9 students' critical thinking skills, psychological stress, and academic achievement. International Journal of Instruction, 15(2), 737-750. https://doi.org/10.29333/iji.2022.15240a
 - Betul Aydin and Veysel Demirer. (2022). Are flipped classrooms less stressful and more successful? An experimental study on college students. International Journal of Educational Technology in Higher Education 19:55. https://doi.org/10.1186/s41239-022-00360-8
 - Izadpanah S (2022) The impact of flipped teaching on EFL students' academic resilience, self-directed learning, and learners' autonomy. Front. Psychol. 13:981844. https://doi.org/10.3389/fpsyg.2022.981844
+- Hendrik Ohlenburg, Philip-Helge Arnemann, Michael Hessler, Dennis Görlich, Alexander Zarbock and Hendrik Friederichs (2024). Flipped Classroom: Improved team performance during resuscitation training through interactive pre-course content – a cluster-randomised controlled study. BMC Medical Education 24:459. https://doi.org/10.1186/s12909-024-05438-7
+- Chen, W. (2024). The impact of flipped classroom on English proficiency of first-year Chinese urban and rural pre-service teachers. Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2024.1347826

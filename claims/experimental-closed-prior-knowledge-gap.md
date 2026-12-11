@@ -49,3 +49,4 @@ Old ACT math exam (60 questions) administered pre and post as a prior-knowledge 
 - CAI-taught LD students narrow but do not close the gap with normal-group students — related
 - [Prior AI tool use and end-of-semester course scores did not differ between groups, supporting attribution of the score difference to chatbot use](baseline-ai-use-and-course-scores-comparable.md) — related
 - [In mathematics, the PLC group started higher but the control group caught up, with a significant group-by-time interaction (p < .0001) and no post-test group difference](math-plc-group-caught-up-by-control.md) — related
+- [At baseline, the experimental and control groups did not differ significantly in mathematics teaching competence](mtcs-pretest-baseline-group-equivalence.md) — related

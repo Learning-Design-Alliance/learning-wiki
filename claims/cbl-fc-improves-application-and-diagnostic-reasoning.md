@@ -76,3 +76,4 @@ Case analysis question means in the same post-intervention comparison: "13.14 ±
 - [In thoracic surgery teaching, the modified BOPPPS model produced significantly higher clinical imaging analysis ability scores than traditional BOPPPS (P = 0.021, Cohen's d = 0.79)](modified-boppps-higher-imaging-analysis-ability.md) — related
 - [FC+CBL advantage over LBC in pathology lies in clinical case-analysis questions, not basic theoretical knowledge](fc-cbl-advantage-case-analysis-not-basic-knowledge.md) — related
 - [No significant difference between FC and LBL groups on multiple-choice question scores](fc-no-difference-multiple-choice-scores.md) — related
+- [The written-exam advantage of the BOPPPS-based workshop lay in application-type questions, not single-answer basic-concept items](boppps-workshop-application-question-advantage.md) — related

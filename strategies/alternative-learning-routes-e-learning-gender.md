@@ -43,6 +43,7 @@ The authors recommend that those responsible for e-learning "introduce different
 ## Related Strategies
 
 - [Prioritise course design elements (fieldwork, up-to-date resources, clear aims, syllabus adherence) when seeking to raise student satisfaction](course-design-elements-drive-satisfaction-strategy.md)
+- [Increase freedom, branching storylines, and collaborative elements in SimOL to raise enjoyment](simol-freedom-branching-collaborative-enjoyment-strategy.md)
 
 ## Examples
 -

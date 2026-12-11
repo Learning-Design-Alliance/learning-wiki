@@ -56,3 +56,4 @@ Two-way repeated measures ANOVA across 3 time points for 60 NPs. Table 2 reports
 - [Both study groups demonstrated significantly improved proficiency over time on two-way ANOVA, with no significant time-by-group interaction](proficiency-improved-over-time-no-interaction.md) — reports the opposite
 - [No interaction effects between nutrition groups were found for academic performance over time](no-interaction-effects-nutrition-groups-academic.md) — related
 - [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — possibly the same claim (merge candidate)
+- [No significant self-efficacy development differences between groups over time, with a marginally significant gender-differential three-way interaction and a significant overall group effect](vr-self-efficacy-no-development-effect-marginal-gender-interaction.md) — related

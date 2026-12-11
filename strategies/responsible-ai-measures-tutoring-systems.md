@@ -51,6 +51,7 @@ The review prescribes concrete safeguards for ethical tutoring-system deployment
 - [Use this Toolkit: Mitigating Racial Bias in Edtech](use_this_toolkit-mitigating_racial_bias_in_edtech.md)
 - [Design AI tutoring copilots with human oversight, hallucination mitigation, and privacy safeguards](cotutor-human-oversight-hallucination-mitigation-strategy.md)
 - [Deploy solar-powered edge devices with community review and local data governance for sustainable AI-driven education](solar-community-governed-edge-deployment.md)
+- [Counter algorithmic bias with representative training datasets and continuous algorithm auditing](bias-mitigation-representative-datasets-auditing.md)
 
 ## Examples
 -

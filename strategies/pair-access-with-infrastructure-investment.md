@@ -63,6 +63,7 @@ The report recommends treating infrastructure investment as inseparable from tec
 - [Equip schools with technology infrastructure and provide professional development before implementing flipped classroom instruction](flipped-classroom-technology-and-pd-recommendations.md)
 - [Institutional recommendations: continuous teacher training, robust technology infrastructure and digital literacy as a priority](continuous-teacher-digital-training-recommendations-unasam.md)
 - [Staffing, equipment and software recommendations for implementing VR in BLS–AED training](vr-bls-implementation-recommendations.md)
+- [Build equitable IVE capacity through faculty training, ambassador roles, institutional incentives, and inclusive technologies](ive-faculty-training-ambassador-inclusive-tech-strategy.md)
 
 ## Examples
 -

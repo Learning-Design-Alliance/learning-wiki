@@ -51,3 +51,4 @@ GEE analysis of pre- and post-intervention SECC scores in a quasi-experimental s
 - [Students in the flipped classroom adult-health nursing course report high satisfaction approaching agreement at semester end](flipped-classroom-high-satisfaction-nursing-students.md) — related
 - [The self-awareness metacognition subscale improved more in the traditionally taught control group than in the flipped classroom group](self-awareness-gain-greater-in-control-group.md) — related
 - [Blended teaching raised overall nursing core competence (CINS) relative to usual teaching](blended-teaching-raises-cins-core-competence.md) — related
+- [A blended professional holistic reflective learning program produced significant time-by-group interaction effects on overall professional competency and all six of its dimensions in geriatric nursing internship students](gee-time-group-interaction-pc-geriatric-nursing.md) — related

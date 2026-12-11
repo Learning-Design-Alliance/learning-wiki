@@ -78,3 +78,6 @@ Simple slope analysis of PSS in the same GLMM framework; both groups' declines w
 - [No significant group-by-time interaction for perceived learning, knowledge, academic stress, or learning flow in the AR versus textbook pilot RCT](no-group-time-interaction-pl-knowledge-stress-flow.md) — related
 - [An IMB-based health education module significantly reduced stress scores among boarding-school adolescents compared with standard care](imb-module-reduces-adolescent-stress-boarding-schools.md) — related
 - [Both intervention and control groups showed significant within-group reductions in depression, anxiety, and stress over follow-ups, with larger effects in the intervention group](within-group-das-reductions-both-groups.md) — reports the opposite
+- [Operating room students entered internship with high stress, anxiety and depression and low self-confidence](or-students-high-stress-low-confidence-at-internship-start.md) — related
+- [Peer mentoring did not significantly reduce anxiety or depression in operating room students](peer-mentoring-no-anxiety-depression-reduction-or-students.md) — related
+- [Peer mentoring reduced stress levels of operating room students compared with traditional clinical training](peer-mentoring-reduces-stress-or-students.md) — related

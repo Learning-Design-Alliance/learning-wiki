@@ -87,3 +87,4 @@ Pearson correlation analysis of GPA (n = 1,304) against DASS-21 and IES-R scores
 - [Mindfulness is inversely associated with depression and stress but not with GPA in Saudi medical students](mindfulness-inverse-depression-stress-not-gpa.md) — related
 - [Higher mindfulness predicts lower odds of stress and depression in multiple logistic regression](mindfulness-predicts-lower-odds-stress-depression.md) — related
 - [The innovation group achieved lower OSCE scores, a difference not mediated by motivation or stress and predicted by structural factors](sdt-course-lower-osce-scores.md) — related
+- [Operating room students entered internship with high stress, anxiety and depression and low self-confidence](or-students-high-stress-low-confidence-at-internship-start.md) — related

@@ -41,7 +41,8 @@ Emma is a female animated pedagogical agent created by linking SimQuest with Elc
 - [Girls Rate Agent Better Model](../claims/girls-rate-agent-better-model.md) [+M]
 
 ## Related Designs
-- 
+
+- [Humanoid artificially generated pedagogical agent (Synthesia) as teacher and instructor of the online course](synthesia-humanoid-pedagogical-agent-teacher.md)
 
 ## Examples
 -

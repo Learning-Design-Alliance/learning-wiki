@@ -45,6 +45,7 @@ A custom software pipeline produced 300 AI-generated personalized videos (100 to
 
 - [Semi-automated three-stage human-in-the-loop pipeline for generating dialogue-based TTS lesson videos](semi-automated-tts-lesson-generation-pipeline.md)
 - [Bespoke: a five-stage pipeline that regenerates a complete industry-personalized lecture video from a seed transcript](bespoke-lecture-video-generation-pipeline.md)
+- [Humanoid artificially generated pedagogical agent (Synthesia) as teacher and instructor of the online course](synthesia-humanoid-pedagogical-agent-teacher.md)
 
 ## Examples
 -

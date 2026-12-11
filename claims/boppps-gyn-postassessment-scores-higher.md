@@ -69,3 +69,4 @@ Postassessment means for total subjects in Table 2: theoretical knowledge "84.45
 - [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](boppps-higher-overall-course-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
+- [BOPPPS-based workshop training yielded higher written-exam total scores than traditional lecture-based training for community pharmacists](boppps-workshop-higher-written-exam-scores.md) — a narrower finding that bears on this claim

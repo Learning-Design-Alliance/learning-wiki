@@ -63,3 +63,4 @@ Cross-sectional evaluation of 10 LLMs on the complete 300-item EBHS written exam
 - [GPT-4 reaches a 50% passing threshold in 89% of MCQ-based courses and 77% of open-answer courses](gpt4-passes-majority-of-courses.md) — related
 - [Six of seven LLMs exceeded the CNMLE passing threshold under zero-shot settings, with Chinese-corpus model Baichuan achieving the highest accuracy (86.67%)](llm-cnmle-zero-shot-accuracy-baichuan-highest.md) — related
 - [Large language models scored at or above passing thresholds on some medical exams but performed modestly or poorly on others, with highly variable performance in non-English languages](llm-medical-exam-performance-mixed.md) — a broader claim this one bears on
+- [Most Experimental 2 students passed the Adobe Illustrator and Photoshop certification exams](adobe-certification-pass-rates-exp2.md) — related

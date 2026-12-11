@@ -59,9 +59,11 @@ Reassessment aligns grading with the mastery learning finding that most learners
 6. Track mastery across targets over time ([Check-in](../elements/check-in.md) or mastery dashboard) so reassessment informs pacing decisions.
 
 ## Related Strategies
+
 - [Formative Assessment](../patterns/formative-assessment.md) — reassessment is the grading-policy extension of formative assessment cycles
 - [Competency-Based Learning](../patterns/competency-based-learning.md) — reassessment operationalizes the competency principle that advancement depends on demonstrated proficiency, not seat time
 - [Adaptive Learning](../principles/adaptive-learning.md) — adaptive systems automate the diagnose-remediate-reassess loop
+- [Require proof of new learning before reassessment using error logs, remediation plans, and flashback days](proof-of-learning-before-reassessment-strategy.md)
 
 ## Examples
 **[Khan Academy](https://www.khanacademy.org)** — Mastery system in which skill levels can decay and learners re-demonstrate proficiency through new exercise sets, with hints and videos serving as the corrective layer.

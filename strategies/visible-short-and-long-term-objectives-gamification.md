@@ -39,6 +39,7 @@ For future designs, the authors state the gamified learning experience will be '
 ## Related Strategies
 
 - [Plan gamified intervention length and reward timing around short-term motivational affordances](short-term-gamified-reward-design-strategy.md)
+- [Extend gamification research with long-term interventions in university physical-activity settings](long-term-gamified-intervention-research.md)
 
 ## Examples
 -

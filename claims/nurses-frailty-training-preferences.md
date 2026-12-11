@@ -63,3 +63,5 @@ Descriptive analysis of an 11-item educational-needs questionnaire among the 558
 - [Both training modes were well received, with most participants in both groups finding the courses work-relevant and willing to repeat the mode](both-modes-work-relevant-and-repeatable.md) — a narrower finding that bears on this claim
 - [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — related
 - [No teachers judged online-only delivery effective for oral medicine; most preferred offline or mixed online–offline modes](no-teachers-chose-online-only-oral-medicine.md) — related
+- [Blended learning is the second most preferred CPD format, and most countries offer both e-learning and face-to-face lifelong learning formats](blended-and-elearning-formats-pharmacist-cpd.md) — related
+- [Most participants reported, before the experiment, that they focus better attending classes in person than online](participants-prefer-inperson-focus-over-online.md) — related

@@ -57,3 +57,4 @@ Group RCT with 105 teachers and 1817 students (K–3) in nine urban schools; thr
 - [Students with lower baseline social and academic competence benefited more from IY TCM than similar peers in control classrooms](iy-tcm-baseline-risk-moderation.md) — related
 - [Prior trials of the Incredible Years TCM course alone detected changes in teacher behaviour but little evidence of change in teacher-rated child well-being](tcm-prior-trials-teacher-behaviour-change-limited-child-evidence.md) — reports the opposite
 - [A social skills training program reduced post-intervention disruptive behaviors for girls but not boys in child care centers](minipally-reduced-disruptive-behaviors-girls-only.md) — related
+- [Children's teacher-rated behavior problems decrease significantly after IY-TCM, with the smallest effect found (d = 0.18)](iy-tcm-behavior-problems-reduction.md) — related

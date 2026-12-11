@@ -82,3 +82,4 @@ Same qualitative study, Theme 1. Participants reported that the standardized pat
 - [Students judged the simulation scenarios well-crafted, recognizable, and flexible enough to empathize fully](euthanasia-scenarios-recognizable-flexible.md) — related
 - [Informants valued realistic scenarios and repetitive practice as learning features that changed clinical PPH behaviour](realism-repetition-valued-pph-simulation.md) — related
 - [Participants perceive mannequins as poor at mimicking reality, with a minority reporting the training built basic technique or confidence](mannequin-low-fidelity-participant-feedback-lma.md) — related
+- [Simulated participants contribute to healthcare education as valued collaborators whose work spans scenario development, role portrayal, patient-centered feedback, and learner assessment ratings](sps-as-educational-change-agents.md) — related

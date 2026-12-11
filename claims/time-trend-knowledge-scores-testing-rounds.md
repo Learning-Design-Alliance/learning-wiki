@@ -51,3 +51,5 @@ Repeated measures ANOVA across four measurement rounds in the randomized study o
 - [Repeated measures ANOVA confirms significant within-group improvement over time in both intervention groups but not control](repeated-anova-within-group-improvement.md) — related
 - [Repeated measures ANOVA shows significant time-of-testing effect and significant time-by-group interaction on word-problem scores](time-by-group-interaction-problem-solving-plan.md) — related
 - [Video tutorials produced large learning gains from pre-test to training test, with significant decline at later post-tests and no condition effect](video-tutorials-learning-gains-decline-no-condition-effect.md) — related
+- [Scenario-based training produced higher post-test BLS knowledge scores than video training and control in nurse anesthesia students](sg-posttest-bls-knowledge-exceeds-vg-cg.md) — related
+- [Scenario-based training produced higher post-test BLS skill scores than video training and control in nurse anesthesia students](sg-posttest-bls-skill-exceeds-vg-cg.md) — related

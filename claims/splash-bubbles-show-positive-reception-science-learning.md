@@ -72,3 +72,4 @@ Survey agreement ratings on parent confidence in science talk after show viewing
 - [Experimental-group participants responded positively to the Digital Kitchen session: all reported enjoying it and learning new words, and most could follow the instructions](digital-kitchen-positive-participant-feedback.md) — related
 - [Parents reported high engagement with and enjoyment of the take-home storytelling activities](parent-take-home-activities-social-validity.md) — related
 - [Students universally perceived the apps improved their learning, and performance evaluations were positive in 89.66% of cases](student-perception-and-performance-outcomes.md) — related
+- [Teachers and children reported positive perceptions of the digital story intervention's social validity](ds-social-validity-positive.md) — related

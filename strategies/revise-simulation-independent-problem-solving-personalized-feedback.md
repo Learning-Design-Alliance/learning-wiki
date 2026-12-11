@@ -50,6 +50,7 @@ The authors recommend concrete revisions to simulation design based on the study
 - [Incorporate real-world situations and case studies into curricula to situate theoretical ideas in practical contexts](real-world-cases-situate-theory-strategy.md)
 - [Incorporate dialogue, authentic or situated problems, and mentoring into CT instruction](dialogue-authentic-problems-mentoring-ct-strategy.md)
 - [Integrate real-world tasks into escape rooms to link course knowledge with daily life](integrate-real-world-tasks-in-escape-rooms.md)
+- [Expand simulation duration, scenario variety, and timing relative to clinical practice based on learner feedback](expand-simulation-duration-and-scenarios-strategy.md)
 
 ## Examples
 -

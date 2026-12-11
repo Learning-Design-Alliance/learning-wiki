@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 204 claims (139 show a difference, 39 mixed, 26 no difference) · 127 studies (58 causal, 29 associational, 17 review, 16 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 43 of 127 report an effect size · 198 claims rest on one study
+> **Evidence** · 209 claims (142 show a difference, 40 mixed, 27 no difference) · 130 studies (60 causal, 29 associational, 17 review, 16 quant-synthesis, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 45 of 130 report an effect size · 202 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -248,6 +248,11 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [The reading-promotion intervention also improved emotional intelligence, with the omega group gaining 1.08 points of a maximum of seven](../claims/reading-intervention-emotional-intelligence-gain.md) [+M] — measured as an outcome of the instruction studied
 - [A 10-week SEL-oriented emotional intelligence training program significantly increased pre-service primary teachers' emotional intelligence scores relative to the existing program, with a large effect size](../claims/eq-training-sel-ancova-large-effect.md) [+M] — measured as an outcome of the instruction studied
 - [Gamified virtual dance produces higher posttest emotional competences than face-to-face dance in Covid-19-infected university students](../claims/gamified-dance-emotional-competences-posttest-gains.md) [+W] — measured as an outcome of the instruction studied
+- [At 1- to 2-year follow-up, post-test impacts showed little overall predictive association, with cognitive skills if anything more predictive than social-emotional skills (both non-significant)](../claims/lower-persistence-1-2-years-cognitive-greater.md) [-M] — learners who differ on it differ in outcomes
+- [Children rated as difficult by their teachers benefited more from IY-TCM in social-emotional skills than children rated easy/average](../claims/iy-tcm-difficult-children-benefit-more.md) [~M] — an instructional effect differs with it
+- [Children's teacher-rated social and emotional skills rose significantly from baseline to post-intervention in a single-group pre-post study of the IY-TCM program, with small effect sizes](../claims/iy-tcm-teacher-rated-social-emotional-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Most posttest emotional intelligence measures significantly predicted final academic achievement, while gender, STEU and adaptability did not](../claims/posttest-ei-measures-predict-achievement-except-steu-adaptability.md) [+M] — learners who differ on it differ in outcomes
+- [Social-emotional impacts were smaller at post-test (0.14 SD) and minimally different at 6- to 12-month follow-up (0.16 SD)](../claims/se-posttest-impacts-smaller-0-14-sd.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

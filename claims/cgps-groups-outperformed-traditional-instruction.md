@@ -69,3 +69,4 @@ Univariate ANOVAs for all CGPS groups vs control: FCI gain p=0.004, wFCI gain p=
 - [Treatment and control sections showed similar, statistically indistinguishable FCI conceptual gains](fci-gains-similar-not-significant.md) — related
 - [Learning gains increased with the level of n-coding across the four sections](greater-n-coding-greater-learning-gains.md) — related
 - [Treatment condition had an overall multivariate effect on physics learning outcomes (MANOVA p=0.009)](manova-overall-treatment-effect-n-coding-study.md) — a broader claim this one bears on
+- [Multivariate tests showed a statistically significant effect of instructional method on the combined FCI and CLASS outcomes for Group One, Group Two, and Overall](pbl-manova-omnibus-instructional-method-effect.md) — related

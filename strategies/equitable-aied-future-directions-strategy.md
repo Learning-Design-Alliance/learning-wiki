@@ -44,6 +44,7 @@ The survey outlines an emerging pathway toward equitable AI-driven education, re
 
 - [Robust governance frameworks, faculty development, equitable access, and rigorous validation required for successful AI integration](governance-faculty-development-equitable-access-ai-integration.md)
 - [Adopt a systems approach to AI integration rather than spotlights or gaps](systems-approach-to-ai-integration.md)
+- [Close the digital divide through multi-stakeholder partnerships for affordable technology, internet access, and digital literacy](multi-stakeholder-partnerships-digital-access.md)
 
 ## Examples
 -

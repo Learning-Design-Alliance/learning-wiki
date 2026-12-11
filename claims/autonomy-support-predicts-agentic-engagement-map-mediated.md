@@ -53,3 +53,4 @@ Structural equation modeling of self-report data from 632 Chinese university EFL
 - [Only mastery-approach and performance-approach goals mediate the relationship between teacher support and engagement in AI-assisted English learning](approach-goals-mediate-support-engagement-ai.md) — related
 - [Positive academic emotions strongly predict agentic engagement](pae-predict-agentic-engagement.md) — related
 - [All three perceived teaching styles correlate positively with agentic engagement, except controlling shows no significant correlation with mastery-approach goals](teaching-style-bivariate-correlations-agentic-engagement.md) — a broader claim this one bears on
+- [Mastery-approach goals are most strongly associated with well-being outcomes](map-goals-wellbeing-outcomes-strongest-pisa2018.md) — related

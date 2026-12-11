@@ -51,3 +51,4 @@ Two-way repeated measures ANOVA of self-assessed weekly study hours across the 4
 - [Time spent using the app versus course notes did not differ significantly between groups](app-versus-notes-usage-time-null.md) — related
 - [Intervention students spent more preparation time and control students more often felt disadvantaged, while other feedback items did not differ](student-feedback-prep-time-and-allocation-fairness.md) — related
 - [Intensive users of a formative-testing app score significantly higher on the final exam than non-users in first-year (bio)medical students](intensive-app-users-score-higher-than-non-users.md) — related
+- [Individual performance information increased time spent on the feedback page](individual-performance-feedback-increases-engagement-time.md) — related

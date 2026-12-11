@@ -71,3 +71,4 @@ Pre-/post-course paired comparison (Table 7) showed within-group gains of 2.3 ±
 - [The ARCS + BOPPPS blended learning model achieves higher attainment rates for knowledge, skills, and professionalism objectives and greater overall teaching satisfaction](arcs-boppps-blended-model-higher-objective-attainment-and-satisfaction.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [Gain scores were significantly larger in the BOPPPS-CBL group than the LBL group (Cohen's d = 1.77)](boppps-cbl-larger-gain-scores.md) — related
+- [BOPPPS-based workshop training produced higher pharmacy practice ability scores, driven by clinical case discussion and therapeutic suggestions](boppps-workshop-higher-practice-ability-scores.md) — related

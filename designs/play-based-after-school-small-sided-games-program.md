@@ -46,7 +46,8 @@ A supplementary physical activity program for 12-year-old students delivered aft
 - [Play Based Program Improved Right Handgrip](../claims/play-based-program-improved-right-handgrip.md) [+M]
 
 ## Related Designs
-- 
+
+- [Four-feature framework of small-sided games supporting application to physical education classes](ssg-four-features-pe-framework.md)
 
 ## Examples
 -

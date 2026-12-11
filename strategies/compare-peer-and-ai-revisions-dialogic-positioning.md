@@ -51,6 +51,7 @@ The article recommends that "peer feedback and AI-generated revisions can be use
 - [Integrate ChatGPT as a feedback resource alongside peer feedback for essay writing in higher education](integrate-chatgpt-with-peer-feedback-essays.md)
 - [Implement an AI-Peer-Teacher hybrid integrated feedback model staged across drafting, revision, and polishing phases](ai-peer-teacher-hybrid-feedback-model.md)
 - [Integrate AI feedback as a supportive resource within process-oriented drafting cycles, with explicit guidance on critical evaluation](ai-feedback-process-writing-integration-strategy.md)
+- [ChatGPT proofread-and-edit writing routine with explained suggestions and before-and-after snapshots](chatgpt-proofread-edit-explain-writing-procedure.md)
 
 ## Examples
 -

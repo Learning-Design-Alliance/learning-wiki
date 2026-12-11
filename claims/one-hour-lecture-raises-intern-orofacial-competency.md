@@ -51,3 +51,4 @@ Pre-post-follow-up study of 91 dental interns (of 161 invited) completing a vali
 - [Score gains from before to after the lecture did not differ significantly by sex or GPA category in a single-group pre-post study](no-sex-gpa-differences-in-score-gains.md) — related
 - [Online father engagement training improves practitioner competencies, but confidence, competence and perceived effectiveness deteriorate from post-training to 2-month follow-up](ot-competencies-deteriorate-at-follow-up.md) — related
 - [The lecture-only control group's cognitive achievement declined significantly one month after online lecturing ended](control-group-lecture-only-decline-one-month.md) — related
+- [Intervention students scored 2.4 points higher than controls on overall professional competency at post-test, with the improvement sustained at follow-up](phr-posttest-overall-pc-2-4-point-advantage.md) — related

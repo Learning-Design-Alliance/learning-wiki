@@ -132,3 +132,4 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [Mathematics gains largely did not persist six weeks after training; only Hands-On place value improvement remained](math-gains-not-durable-at-follow-up.md) — related
 - [The lecture-only control group's cognitive achievement declined significantly one month after online lecturing ended](control-group-lecture-only-decline-one-month.md) — a narrower finding that bears on this claim
 - [BRCS resilience improved gradually up to 6 months after the simulation programme](sp-simulation-resilience-gradual-improvement-6-months.md) — related
+- [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related

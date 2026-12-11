@@ -48,3 +48,4 @@ Generalized additive mixed models fitted in R4.3.1 controlling for grade and gen
 - [Learning engagement among high school students can be classified into four latent profiles based on vigor, dedication, and absorption](four-latent-profiles-learning-engagement.md) — related
 - [Academic self-efficacy significantly mediates the relationship between engagement profiles and learning anxiety](self-efficacy-mediation-profiles-anxiety.md) — related
 - [Learning engagement dimensions correlate negatively with learning anxiety and positively with academic self-efficacy](engagement-anxiety-negative-correlations.md) — related
+- [Among master's students, age correlated significantly with vigor (r = 0.281) and dedication (r = 0.247), but not with absorption](age-correlated-vigor-dedication-masters.md) — related

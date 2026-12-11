@@ -28,7 +28,8 @@ A live classroom-observation instrument developed by Schenke et al. for rating t
 - [Baseline correlations: teacher confidence and enthusiasm and expectations dimensions correlated with posttest achievement, but support for mathematical discourse did not](../claims/classroom-dimension-baseline-correlations-achievement.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [Mathematics Teaching Competency Scale (MTCS)](mathematics-teaching-competency-scale-mtcs.md)
 
 ## Key Sources
 - Schenke, K., Nguyen, T., Watts, T. W., Sarama, J. H., & Clements, D. H. (2017). Differential effects of the classroom on African American and non-African American’s mathematics achievement. Journal of Educational Psychology, 109(6), 794–811. https://doi.org/10.1037/edu0000165

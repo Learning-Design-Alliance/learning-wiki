@@ -51,3 +51,4 @@ Pearson correlation analysis using SPSS across all 192 students (Table 8, Figure
 ## Related Claims
 - [Critical thinking disposition, problem-solving, and collaboration contribute most to SEC, and clinical performance dominates academic achievement](sec-structure-coefficients-ranking-nursing.md) — related
 - [Students report the exercise enhanced creative problem-solving (80% agree or strongly agree)](pbl-enhanced-problem-solving-perceptions.md) — related
+- [Science process skills and cognitive achievement post-test scores were strongly positively correlated within the experimental group](process-skills-achievement-correlation-experimental-group.md) — related

@@ -49,3 +49,4 @@ Quantitative evaluation of perceived importance ratings on a 1–5 Likert scale 
 
 ## Related Claims
 - [A one-day existential communication course significantly increased Danish GPs' self-efficacy for most measured communication skills, with the largest gains in religious/spiritual communication, working with own barriers, and reflecting on own values](existential-communication-course-increased-gp-self-efficacy.md) — related
+- [Perceptions of climate change impact, concern, and topic importance showed no significant gains overall, but first-quartile students gained significantly in all domains](ph-module-null-perceptions-first-quartile-gains.md) — related

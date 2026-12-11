@@ -96,3 +96,5 @@ Synthesis across randomized trials in the review's instructional modality and fe
 - [CPR feedback devices improve skill retention at 3 months for compliance and overall metrics, but not for mean depth or mean rate](feedback-devices-skill-retention-three-months.md) — a narrower finding that bears on this claim
 - [No included RCT evaluated patient survival, real-resuscitation performance, or cost-effectiveness of feedback-device training](no-evidence-patient-outcomes-cost-effectiveness-feedback-training.md) — related
 - [Scores on the 12-item BLS checklist improved significantly on ten of twelve items over the three post-training tests](bls-checklist-items-improved-ten-of-twelve.md) — related
+- [Virtual problem-based learning improved fourth-year nursing students' CPR performance in chest compressions and airway management compared with control training](virtual-pbl-improves-cpr-performance-nursing-students.md) — related
+- [Fourth-year nursing students' CPR performance was moderate to weak before the intervention](nursing-students-cpr-performance-moderate-weak-baseline.md) — related

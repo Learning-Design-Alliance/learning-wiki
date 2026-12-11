@@ -96,3 +96,4 @@ Univariable comparisons across the three latent profiles in the 605-nurse survey
 - [Nurses' age correlates positively with total clinical competence and its situation management, diagnostic functions, and work role dimensions](age-positive-correlation-clinical-competence-dimensions.md) — related
 - [No other background variables show statistically significant associations with KM competence dimensions](other-background-variables-null-associations.md) — related
 - [Self-perceived digital pedagogy competence differed significantly with the interaction between sex and academic profile](sex-academic-profile-interaction-digital-pedagogy-utm.md) — related
+- [Baseline professional competency did not differ significantly between groups; age was the only baseline variable that differed and was adjusted as a covariate](baseline-pc-equivalence-age-covariate.md) — related

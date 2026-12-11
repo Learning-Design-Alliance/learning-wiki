@@ -54,3 +54,4 @@ The review attributes this finding to a prior study (reference 15) on orthodonti
 - [VR-based surgical simulation addresses the non-reusable and expensive nature of physical oral implant training materials](vr-simulation-avoids-physical-material-waste.md) — related
 - [Simulator training outcomes were comparable to alternative training methods in the concordance-validity studies](ips-concordance-validity-comparable-outcomes.md) — related
 - [Residents and participants with prior 3D experience achieved better outcomes in the THA simulation](residents-and-3d-experience-better-outcomes.md) — related
+- [A 3D presentation of drug-receptor interactions significantly enhanced students' understanding compared with conventional 2D graphics in an included randomized controlled trial](3d-drug-receptor-presentation-enhanced-understanding.md) — related

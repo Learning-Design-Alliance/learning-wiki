@@ -65,6 +65,7 @@ Retakes shift the function of assessment from sorting to learning: they treat a 
 - [Negotiate learning contracts at the start of term and allow test retakes until mastery](negotiate-contracts-allow-retakes.md)
 - [Implement assessment retakes as mastery-oriented remediation to build a growth-mindset culture and spread equitable grading school-wide](retakes-as-mastery-remediation-strategy.md)
 - [Cooperative mastery learning cycle with 80% mastery threshold and mixed-ability remediation groups](cml-80-percent-mastery-remediation-groups.md)
+- [Require proof of new learning before reassessment using error logs, remediation plans, and flashback days](proof-of-learning-before-reassessment-strategy.md)
 
 ## Examples
 - **Competency-based courses** (e.g., Western Governors University) require students to reassess on any competency not yet demonstrated at standard; the recorded result is mastery, not attempt count.

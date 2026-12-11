@@ -55,3 +55,4 @@ Analysis of 29 coded segments from 12 teachers on mentorship opportunities showe
 - [Students across both programs strongly appreciated face-to-face events with quantum professionals and the communities built within their programs](face-to-face-industry-engagement-appreciation.md) — related
 - [Case study: a novice out-of-field teacher's shift in perceptions within the CoP led to a first guided-inquiry exoplanet lab she intends to repeat.](dawn-case-first-guided-inquiry-exoplanet-lab.md) — related
 - [Mentee experiences in the CNEP program are similar to those in the PMI's novice mentoring program](cnep-experiences-similar-to-novice-mentoring.md) — related
+- [Training and mentoring were valued as continuous professional development that boosted educators’ confidence, despite initial fears that mentorship was supervisory](educator-mentoring-cpd-confidence-emonc.md) — related

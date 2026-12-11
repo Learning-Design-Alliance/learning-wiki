@@ -49,3 +49,4 @@ Analysis of total test scores (excluding item Q2) from N = 318 posttest students
 - [CLCI posttest and follow-up scores correlate more strongly with students' physics grades (r = –.42) than pretest scores (r = –.24)](clci-grades-correlation-criterion-validity.md) — related
 - [Item Q2 of the initial CLCI functioned poorly and was removed, showing negative discrimination, a rarely chosen distractor, and a problematic IRT slope](clci-item-q2-removed-poor-functioning.md) — related
 - [Item response theory analyses show an overall acceptable fit of a generalized partial credit model, with Q14 the most discriminating item and Q2 showing a problematic negative slope](clci-irt-generalized-partial-credit-fit.md) — related
+- [Posttest scores exceeded pretest scores on all printed descriptive statistics (mean 15.27 to 17.36, median 15.50 to 18.00, minimum 8 to 11, maximum 19 to 20)](pretest-posttest-descriptives-5e-pasco.md) — related

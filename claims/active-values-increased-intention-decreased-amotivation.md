@@ -46,3 +46,5 @@ Post-test Mann–Whitney U comparisons in the quasi-experimental study showed am
 
 ## Related Claims
 - [The ACTIVE VALUES program significantly improved personal and social responsibility and teacher climate in the experimental group](active-values-improved-responsibility-teacher-climate.md) — related
+- [Self-reported amotivation (Am) scores fell from pre-test to post-test among university physical-activity students in the gamified group (ES = 0.400)](classcraft-gamification-amotivation-decrease.md) — related
+- [A 5-week ClassCraft gamification programme significantly increased intrinsic motivation (IM) in university physical-activity students (ES = 0.431)](classcraft-gamification-intrinsic-motivation-increase.md) — related

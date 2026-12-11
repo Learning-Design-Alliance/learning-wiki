@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 361 claims (238 show a difference, 64 mixed, 59 no difference) · 233 studies (85 associational, 80 causal, 29 review, 14 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 58 of 233 report an effect size · 351 claims rest on one study
+> **Evidence** · 363 claims (239 show a difference, 64 mixed, 60 no difference) · 235 studies (85 associational, 81 causal, 29 review, 15 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 58 of 235 report an effect size · 353 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -416,6 +416,8 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [Test anxiety scores significantly decreased within the OSCE simulation video group after the intervention, while the control group showed no significant change](../claims/osce-simulation-video-within-group-anxiety-decrease.md) [+M] — measured as an outcome of the instruction studied
 - [Test anxiety did not differ significantly between in-person closed-book exams and online open-book exams in the 2021 dental cohort](../claims/cbe-obe-no-anxiety-difference-dental.md) [-M] — measured as an outcome of the instruction studied
 - [The three teaching groups differed significantly overall on the combined achievement and anxiety measures](../claims/ctca-omnibus-mancova-group-difference.md) [+M] — measured as an outcome of the instruction studied
+- [Chatbots show significant promise in reducing learners’ speech-related anxiety because they act as non-threatening interlocutors](../claims/chatbots-reduce-speech-related-speaking-anxiety.md) [+M] — measured as an outcome of the instruction studied
+- [Peer mentoring did not significantly reduce anxiety or depression in operating room students](../claims/peer-mentoring-no-anxiety-depression-reduction-or-students.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]

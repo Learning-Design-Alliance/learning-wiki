@@ -73,3 +73,4 @@ Theme 4 preparation sub-theme. A student recounted, "It was very helpful during 
 - [Male nursing students experience initial anxiety with maternal-newborn mannequins that decreases through instructor support and repeated practice](hfs-initial-anxiety-eased-by-instructors-and-repetition.md) — related
 - [Clinical placements are identified as the most important source of knowledge and skill attainment for student clinical exercise physiologists](clinical-placements-optimal-cep-competency.md) — related
 - [The authors conclude that clinical simulation helps nursing students increase their confidence and satisfaction for facing real clinical scenarios](simulation-increases-confidence-satisfaction-authors-conclusion.md) — possibly the same claim (merge candidate)
+- [Inadequate comprehensive EmONC hospitals and limited hands-on participation constrained clinical placement learning](inadequate-clinical-placement-support-emonc.md) — related

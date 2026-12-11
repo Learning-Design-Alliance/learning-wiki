@@ -50,3 +50,4 @@ Baseline and secondary analysis in the randomized case-control study; a sociodem
 - [No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables](no-demographic-differences-baseline-nursing-engagement-emotions.md) — related
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related
 - [Program participants showed no sociodemographic differences from controls but worse initial teacher-reported adjustment](la-classe-enchantee-worse-initial-teacher-reported-adjustment.md) — related
+- [Third-year students and students who had only attended the Clinical Methodology course showed the greatest self-perceived gains](lower-baseline-students-greatest-self-perceived-gains.md) — reports the opposite

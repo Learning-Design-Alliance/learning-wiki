@@ -56,3 +56,5 @@ Additional associations from the same ESM multilevel models (1409 assessments, 1
 - [Intraindividual and interindividual correlations between achievement goals and emotions are statistically independent yet empirically convergent, with goals and emotions less correlated within persons](intra-interindividual-correlations-independent-yet-convergent.md) — related
 - [Avoidance goals show almost uniformly negative findings in Western cultures](avoidance-goals-uniformly-negative.md) — related
 - [For nonergodic processes, the structure of interindividual variation differs from the analogous structure of intraindividual variation, so IEV results do not generalize to single cases](nonergodic-iev-iav-non-generalizability.md) — related
+- [Mastery-approach goals positively predict reading enjoyment and perceived reading competence, and negatively predict perceived difficulty](map-goals-task-motivational-outcomes-pisa2018.md) — related
+- [Mastery-approach goal predictions generalize across countries/regions for 13 of 16 consequences](map-goal-relations-generalizable-13-of-16.md) — related

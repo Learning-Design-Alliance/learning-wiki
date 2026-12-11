@@ -19,7 +19,7 @@ sources:
 # Preserve Heritage Language While Acquiring an Additional Language
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 41 claims (35 for, 5 mixed, 1 against) · 30 studies (9 review, 6 associational, 5 theoretical, 4 quant-synthesis, 3 causal, 3 qualitative), `q1`–`q3` · 3 of 30 report an effect size · 39 claims rest on one study
+> **Evidence** · 42 claims (36 for, 5 mixed, 1 against) · 31 studies (9 review, 6 associational, 5 theoretical, 4 causal, 4 quant-synthesis, 3 qualitative), `q1`–`q3` · 3 of 31 report an effect size · 40 claims rest on one study
 
 ## Conditional relationship
 
@@ -140,6 +140,7 @@ Claims this page cited before, or found while rewriting it, that bear on it less
 - [Spanish-speaking language-minority preschoolers show a common underlying proficiency for phonological awareness, with bifactor models fitting better than correlated-factors models](../claims/common-underlying-proficiency-phonological-awareness.md) [+W] — attached 2026-10-24 from Goodrich J. Marc (2017), which proposed "Evidence-based instruction in either language should build code-related skills in both languages for language-minority preschoolers, but language instruction benefits only the language of instruction"; tests this page's relationship.
 - [Children who begin their education in their mother tongue make a better start and continue to perform better than those who start school in a new language](../claims/mother-tongue-better-start-better-performance.md) [+M] — attached 2026-11-02 from Behrmann (2018), which proposed "Use students' mother tongue as the medium of instruction so they can grasp concepts and later transfer knowledge to other languages"; tests this page's relationship.
 - [First-language and bilingual programs in Peru, Bolivia, and the United States show students are better off acquiring knowledge in their mother tongues](../claims/international-mother-tongue-programs-better-off.md) [+M] — attached 2026-11-02 from Behrmann (2018), which proposed "Use students' mother tongue as the medium of instruction so they can grasp concepts and later transfer knowledge to other languages"; tests this page's relationship.
+- [Grade 2 Setswana literacy skill longitudinally predicted Grade 4 English reading skill only in the treatment condition](../claims/grade2-setswana-to-grade4-english-treatment-only.md) [+W] — attached 2026-12-11 from Kim et al. (2023), which proposed "Provide explicit and systematic instruction on reading precursor and reading skills in L1 to support both L1 and L2 literacy development"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

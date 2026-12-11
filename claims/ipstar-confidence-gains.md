@@ -61,3 +61,4 @@ Paired Likert survey (n = 72, Wilcoxon signed rank test) administered before and
 - [Simulation-group residents reported increased self-confidence after training](simulation-training-self-confidence-gains.md) — related
 - [Anesthesia residents' self-reported self-confidence for managing OR circulation, CVC, and pain-complication emergencies rose from pre-test to post-test after PBL training, in one uncontrolled pre-post study](pbl-alsop-improved-resident-self-confidence.md) — related
 - [Students' self-evaluation of competence rose after the CPR course in both teaching techniques, to a level the authors judge too high relative to measured performance](post-course-self-evaluation-inflated-both-techniques.md) — related
+- [Virtual problem-based learning improved fourth-year nursing students' CPR performance in chest compressions and airway management compared with control training](virtual-pbl-improves-cpr-performance-nursing-students.md) — related

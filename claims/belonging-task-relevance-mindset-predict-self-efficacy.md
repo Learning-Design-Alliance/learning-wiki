@@ -54,3 +54,4 @@ Multiple regression on the district PERTS survey data with belonging, task relev
 - [Regression analysis in iteration 1 identifies which skill sets significantly predict student assessment scores](regression-iteration1-skill-predictors.md) — related
 - [Time 1 competence expectancy and sense of belonging to math predicted algebra post-test scores](motivation-predicts-algebra-posttest.md) — related
 - [Prior general academic motivation and engagement significantly predicts real-time motivation and engagement in every factor and truncates between-student variance by about half](prior-general-me-predicts-real-time-me.md) — related
+- [Sportspersonship behavior predicted 11% of the variance in students' sense of school belonging](sportspersonship-predicts-belonging-variance.md) — related

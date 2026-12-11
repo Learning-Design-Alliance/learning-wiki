@@ -47,6 +47,7 @@ The Active Learning Framework (ALF) is the delivery pattern that operationalises
 ## Related Designs
 
 - [Blended flipped-classroom course structure: pre-class podcasts, mandatory consolidative tutorials, then hands-on practicals](blended-fc-podcast-tutorial-practical-sequence.md)
+- [BBCALL consolidated with the Flipped Model in LMS-based General English courses](th-bbcall-flipped-lms-course-design.md)
 
 ## Related Patterns
 - [Federation University Case Based Experiential Model](../theories/federation-university-case-based-experiential-model.md)

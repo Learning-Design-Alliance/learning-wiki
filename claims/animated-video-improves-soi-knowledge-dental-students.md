@@ -52,3 +52,4 @@ Quasi-experimental before-after study of 87 dental students at Qazvin University
 - [Sharp object injuries among dental students peaked in the 7th semester with a moderate-to-large semester effect (η2 = 0.327), while no significant correlation was found with year of study entry](injuries-peak-seventh-semester-eta-0-327.md) — related
 - [Despite satisfactory knowledge, trainee nurses showed poor attitudes and unsafe practices toward hepatitis B, including needle recapping](trainee-nurses-poor-attitude-unsafe-practices-hepatitis-b.md) — related
 - [Post-intervention, more experimental than control participants answered the hepatitis B needlestick transmission knowledge item correctly (97.2% vs 85%)](hepatitis-b-needlestick-knowledge-gap.md) — related
+- [Dental students' knowledge of their assigned controversial topics rose from pre-test to post-test in a single-group study without a control group](debate-increased-dental-students-topic-knowledge.md) — related

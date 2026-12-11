@@ -50,3 +50,4 @@ One-group pretest-posttest quasi-experiment with 32 children aged 5-6 at Al-Kaut
 - [Problem-solving category distribution shifted upward after treatment, especially from Started to Develop to Developed as Expected](problem-solving-category-shift-after-treatment.md) — related
 - [The K-N-W-S graphic organizer intervention package did not produce statistically significant pretest-to-posttest gains in word problem solving for students with disabilities in the treatment group](knws-no-significant-gain-swd-treatment.md) — related
 - [Both approaches produced pronounced pre–post learning gains on most resources, but problem-solving skills showed small to no gains](resource-gains-pss-null.md) — related
+- [Posttest scores exceeded pretest scores on all printed descriptive statistics (mean 15.27 to 17.36, median 15.50 to 18.00, minimum 8 to 11, maximum 19 to 20)](pretest-posttest-descriptives-5e-pasco.md) — related

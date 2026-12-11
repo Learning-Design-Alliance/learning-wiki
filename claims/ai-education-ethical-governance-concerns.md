@@ -60,3 +60,4 @@ Thematic synthesis (Section 4.4). The review reports that "Concerns frequently c
 - [Respondents identified algorithmic bias (31.9%), data privacy (27.5%), and technical reliability (27.5%) as the primary risks of AI in education](rfi-ai-risks-bias-privacy-reliability.md) — related
 - [When students raised ethics in essays, concerns concerned authorship and integrity rather than privacy or data](essay-ethics-concerns-authorship-integrity.md) — related
 - [Post-test ethical-dimension results are non-uniform: 47% on respecting users in the network, 40% on privacy protection and 30% on knowledge of differences](dca-post-ethical-dimension-profile.md) — related
+- [Students identified education, transparency, standards, verification, copyright, source credibility, and data privacy as key ethical concerns, and saw AI as a tool rather than a total alternative](students-ethical-concerns-ai-publishing.md) — related

@@ -52,3 +52,4 @@ Semi-structured interview study of medical students at a public medical universi
 - [Student ratings of teaching are confounded by teacher enthusiasm and reputation, student interest, course attendance, and subject and format type](confounding-factors-student-ratings.md) — related
 - [Using student evaluations and pass rates as primary indicators of instructor quality tempts teachers to lower standards, and cited studies find negative associations between course evaluations and downstream performance.](student-evaluations-lower-standards-downstream-performance.md) — a broader claim this one bears on
 - [Students without teaching experience graded the English papers more leniently than teachers, by 5.2 and 5.7 points.](inexperienced-students-grade-more-leniently.md) — related
+- [IVE resulted in reduced bias and increased affinity for people outside the home country in one reviewed study](ive-reduces-bias-increases-outgroup-affinity.md) — related

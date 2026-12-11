@@ -49,3 +49,4 @@ Independent-samples t-tests comparing the two experimental groups across profici
 - [Before instruction, control and experimental groups showed no significant difference in apology speech act performance at either proficiency level](pretest-equivalence-apology-groups.md) — related
 - [Proficiency level (intermediate vs advanced) did not significantly influence reading or strategy gains in either language](proficiency-level-did-not-moderate-strategy-instruction-gains.md) — related
 - [The effect of CDA-based instruction on reading comprehension is greater for intermediate than advanced proficiency students](cda-effect-greater-intermediate-than-advanced.md) — related
+- [The article's conclusion reports that the YouTube group outperformed the control group on post-test means and that the effect was more profound at the easy and advanced proficiency levels](youtube-efl-experimental-group-posttest-advantage-reported.md) — related

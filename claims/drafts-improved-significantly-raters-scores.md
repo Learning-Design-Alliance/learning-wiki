@@ -50,3 +50,4 @@ Mixed design ANCOVA of two raters' averaged scores on pre- and postfeedback draf
 - [Revised drafts were significantly longer than first drafts, with significant effects of COMPASS score and treatment condition on word count](word-count-increased-significantly-revisions.md) — related
 - The no-feedback control group also significantly improved grammatical accuracy from drafts to revisions — related
 - [Students did not show evidence of self-revising when asked to write short first drafts without a forced paired revision assignment](no-self-revision-without-forced-paired-assignment.md) — reports the opposite
+- [Writing performance improved with a large effect across all feedback conditions in a digital writing tool](digital-writing-practice-improves-efl-writing-performance.md) — possibly the same claim (merge candidate)

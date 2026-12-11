@@ -69,3 +69,4 @@ Paired samples t tests for the experimental group's sub-dimension scores; the qu
 - [Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension](pretest-equivalence-of-experimental-and-control-groups.md) — related
 - [Five-day-per-week PBL problem-finding sessions structured around scenarios were the core activity across the experimental units](pbl-session-scenario-structure-element.md) — related
 - [All three instruction groups (creative drama, computer-based, standard curriculum) showed statistically significant pre-test to post-test achievement gains](all-three-it-methods-improved-pre-post-scores.md) — related
+- [The control group showed no significant pre-to-post change on any learning self-efficacy dimension](control-group-no-self-efficacy-change.md) — related

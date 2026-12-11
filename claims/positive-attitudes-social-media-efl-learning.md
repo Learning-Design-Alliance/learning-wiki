@@ -48,3 +48,8 @@ Descriptive analysis of the Shaheen et al. (2020) 19-item attitude questionnaire
 - [Chinese college EFL learners held strongly favorable attitudes toward a multimedia vocabulary application, with more than 80% reacting positively](multimedia-vocabulary-app-favorable-attitudes.md) — related
 - [Learners perceived social media use as developing grammar skills, particularly through watching videos](social-media-videos-perceived-grammar-gains.md) — related
 - [Chinese EFL undergraduates perceived WeChat as user-friendly for collaborative writing and reported improved confidence, vocabulary and grammar](efl-student-perceptions-wechat-collaborative-writing.md) — a narrower finding that bears on this claim
+- [EFL learners held favorable views towards Instagram feed-based tasks for learning vocabulary](efl-favorable-views-instagram-feed-tasks.md) — a narrower finding that bears on this claim
+- [Instagram feed-based vocabulary activities raised informal digital learning of English among intermediate EFL learners relative to control](instagram-feed-idle-increase.md) — related
+- [Instagram feed-based vocabulary activities increased on-line engagement of intermediate EFL learners relative to control](instagram-feed-online-engagement-increase.md) — related
+- [Instagram feed-based vocabulary activities reduced technostress among intermediate EFL learners relative to control](instagram-feed-technostress-reduction.md) — related
+- [Instagram feed-based activities improved English vocabulary posttest performance of intermediate EFL learners relative to webinar-only instruction](instagram-feed-vocabulary-ev-gain.md) — related

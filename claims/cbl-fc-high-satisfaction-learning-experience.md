@@ -67,3 +67,4 @@ Self-administered 5-point Likert questionnaire completed by the CBL-FC group onl
 - [All FC+CBL students perceived blended learning as beneficial for the course](mph-unanimous-blended-learning-beneficial.md) — related
 - [Students were highly satisfied with the FC-EBM course, rating every surveyed aspect above 4 on a 5-point scale](fc-ebm-student-satisfaction-above-four.md) — related
 - [All three OCTQ global ratings showed mean scores greater than 4, raising ceiling-effect concerns](octq-global-ratings-ceiling-effect.md) — related
+- [Experimental-group students rated lecturers better at explaining concepts and making subjects interesting and reported higher overall course satisfaction than control-group students](boppps-better-staff-perceptions-satisfaction.md) — related

@@ -50,3 +50,4 @@ Tukey post hoc comparison within the quasi-experimental three-group study found 
 - [Gain comparisons showed the CL+CM class gained more in explanation than the CL-only class, and both cooperative learning classes gained more in creativity dimensions than the lecture class](kruskal-wallis-dimension-gain-differences.md) — related
 - [Within-class pre-post change was statistically significant in both cooperative learning classes but not in the lecture class](within-class-cct-change-t-tests.md) — related
 - [Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates](cooperative-methods-raise-cct-skills-over-lecture.md) — related
+- [The experimental group improved significantly from pre- to post-test while the control group did not](cm-cct-within-group-gain-control-null.md) — related

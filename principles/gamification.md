@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 101 claims (62 for, 36 mixed, 3 against) · 85 studies (45 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 21 of 85 report an effect size · 93 claims rest on one study
+> **Evidence** · 103 claims (63 for, 37 mixed, 3 against) · 87 studies (47 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 22 of 87 report an effect size · 95 claims rest on one study
 
 ## Conditional relationship
 
@@ -162,6 +162,8 @@ Claims read against this model that do not change it. Each says what it is and w
 - [The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching](../claims/gamified-order-raises-competence-satisfaction.md) [+W] — attached 2026-12-11 from Latre-Navarro et al. (2023), which proposed "Use rewards as informative feedback and keep competition regulated and self-referential in gamified instruction".
 - [Engineering students using the gamified platform Call for Papers for Engineers achieved higher scientific-writing knowledge post-test scores than control students, with a large effect size](../claims/gamified-platform-higher-scientific-writing-posttest.md) [+M] — attached 2026-12-11 from Núñez-Pacheco et al. (2023), which proposed "Embed a gamified web platform with real-article examples and a structured writing approach in engineering writing instruction"; tests this page's relationship.
 - [Creative intelligence and most generic capabilities rose significantly from pre-test to post-test in the more-than-60-min daily Kahoot! group](../claims/kahoot-over-60-min-improves-creativity-and-capabilities.md) [+W] — attached 2026-12-11 from Aibar-Almazán A et al. (2024), which proposed "Weekly Kahoot! session structure with topic questionnaires, immediate feedback, and a leaderboard"; tests this page's relationship.
+- [Extrinsic motivation changed in both groups, with identified and introjected regulation rising in the gamified group and introjected and external regulation rising in the control group](../claims/extrinsic-regulation-changes-both-groups.md) [~W] — attached 2026-12-11 from Victor Javier Sotos-Martinez et al. (2024), which proposed "Implement incentives in gamified interventions with care, attending to the educational stage, because tangible rewards gain importance at later formative stages".
+- [Gamified ESG instruction raised ESG exam scores by approximately 19 points over traditional teaching in a cluster randomized experiment](../claims/esg-gamification-raises-exam-scores.md) [+M] — attached 2026-12-11 from Zhang F (2024), which proposed "Integrate gamified elements into ESG curricula with faculty training and institutional support"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -287,6 +289,7 @@ The expectation should weaken if controlled comparisons of the same practice wit
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](../strategies/gamification-design-for-sustainable-engagement.md)
 - [Design virtual gamified learning apps with points coupled to grouped leaderboards and publicly shareable badges](../strategies/virtual-app-points-grouped-leaderboards-badges-strategy.md)
 - [Kahoot-based gamification added to scenario-based CPR training in teams of four](../strategies/kahoot-team-competition-cpr-gamification-strategy.md)
+- [FantasyClass](../products/fantasyclass.md)
 
 ### Illustrative
 

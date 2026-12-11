@@ -52,3 +52,4 @@ Pre–post questionnaire study of 35 pre-service teachers in a semester-long sem
 - [Pre-service teachers' empathy positively predicts their attitudes toward inclusive education](empathy-predicts-attitudes-inclusive-education.md) — related
 - [Overall empathy scores of pre-clinical medical students did not change significantly after a semester-long project-based empathy course](pbl-empathy-course-no-overall-change.md) — related
 - [Science teacher candidates' self-rated science teaching self-efficacy did not differ significantly from pre-test to post-test in one group with no comparison group after a Quantum Learning Model seminar and model-aligned laboratory course](quantum-learning-no-self-efficacy-gain.md) — related
+- [Pre-service teachers' TPCK, attitudes toward digital collaboration, and motivational orientations showed no statistically significant change over one semester](no-semester-change-teacher-digital-collaboration-competences.md) — related

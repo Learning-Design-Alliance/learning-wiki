@@ -51,3 +51,5 @@ Independent-samples t-test on final exam scores (scale 1–10) of the mental hea
 - [An escape room group achieved higher declarative mental health knowledge than case-based learning, but elevated anxiety and motivation negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related
 - [Prior escape room research lacks robust effectiveness evidence, with very few controlled or pre-post designs](escape-room-evidence-gap-few-controlled-studies.md) — related
 - [The combined escape room intervention significantly improved figural creative thinking across all four TTCT dimensions versus control, including elaboration](escape-room-improves-figural-creative-thinking.md) — related
+- [Escape room participants scored significantly higher on final exams than non-participants in a quasi-experimental human physiology study](carrasco-er-participants-higher-final-exam.md) — related
+- [In the review's included dermatology study, the medical escape room was equally effective as case-based learning, with a significant post-test increase in the ER group](faysal-er-vs-cbl-dermatology-posttest.md) — related

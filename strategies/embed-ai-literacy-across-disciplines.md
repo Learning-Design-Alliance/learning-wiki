@@ -75,6 +75,7 @@ For curriculum design, the chapter recommends a transdisciplinary approach in wh
 - [Embed quantum computing modules into existing statistical physics courses rather than teaching quantum computing in isolation](embed-qc-in-statistical-physics-courses-strategy.md)
 - [Structured cross-disciplinary mechanisms: interdisciplinary laboratories and 'AIGC + discipline' micro-programmes](interdisciplinary-labs-aigc-microprogrammes.md)
 - [Develop modular quantum sensing curricular resources that integrate into existing undergraduate quantum-related courses](modular-quantum-sensing-curricular-resources.md)
+- [Incorporate a module on the ethical use of AI in academic publishing into information-culture coursework](information-culture-module-ethical-ai.md)
 
 ## Examples
 -

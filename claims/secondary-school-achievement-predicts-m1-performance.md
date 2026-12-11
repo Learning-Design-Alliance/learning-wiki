@@ -74,3 +74,4 @@ Same SEM on the MHH sample: the direct effect of Gymnasium attendance on M1 grad
 - [PMSS sum scores measured 2 and 14 months before the first medical examination independently predict medical students' M1 grade, with better grades for students with lower stress scores](pmss-scores-predict-m1-grade.md) — related
 - [High school scores are not strongly related to success in Kankor because some schools' scoring systems are untrustworthy, so direct admission based on high school grades is not recommended](high-school-grades-weakly-related-to-kankor-success.md) — reports the opposite
 - [Prior academic achievement (e.g., HSGPA, entrance exams) is more strongly related to academic performance than SES](prior-achievement-stronger-than-ses.md) — related
+- [Prior academic achievement (university entrance grade) significantly predicted final academic achievement at the end of the bachelor's degree](prior-achievement-predicts-final-achievement.md) — related

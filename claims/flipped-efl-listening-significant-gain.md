@@ -91,3 +91,4 @@ The article's summary of the B2 First listening results: only the flipped group 
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](flipped-vs-nonflipped-grammar-posttest.md) — related
 - [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [The online pre-reading flipped format (Format B) produced significantly higher reading comprehension outcomes than the in-class pre-reading format (Format A)](format-b-online-prereading-outperformed-format-a.md) — related

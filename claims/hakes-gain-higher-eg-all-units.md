@@ -49,3 +49,4 @@ Descriptive comparison of Hake's Gain by thematic unit, classifying BEMA questio
 - [Normalized conceptual-understanding gains favoured the ISIA group at every achievement level](isia-normalized-gain-advantage.md) — related
 - [A Graasp inquiry learning space for second-order differential equations via the simple pendulum achieved a mean Hake gain of 0.37, a medium gain close to that of traditional models](hake-gain-0-37-graasp-ils-second-order-ode.md) — related
 - [Mean of Individual Gains on the BEMA was significantly higher in the experimental group than in the control group](individual-gains-higher-eg.md) — related
+- [Experimental group achieved higher scores than the control group on the third physics test (radioactivity unit), with no significant gender differences across the three tests](vr-experimental-group-higher-third-test-radioactivity.md) — related

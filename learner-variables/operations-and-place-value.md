@@ -13,7 +13,7 @@ generated:
 # Operations and Place Value
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 115 claims (83 show a difference, 19 mixed, 13 no difference) · 73 studies (36 causal, 18 associational, 6 design, 4 quant-synthesis, 4 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 17 of 73 report an effect size · 111 claims rest on one study
+> **Evidence** · 116 claims (84 show a difference, 19 mixed, 13 no difference) · 74 studies (37 causal, 18 associational, 6 design, 4 quant-synthesis, 4 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 17 of 74 report an effect size · 112 claims rest on one study
 
 ## Description
 This page brings together two factors from the Learner Variability Navigator. Operations covers addition, subtraction, multiplication and division: at first learners treat an operation as an instruction about which calculation to do, and LVN stresses that they also need a conceptual understanding of what each operation means, which lets them estimate an approximate answer as well as calculate an exact one quickly and accurately. Place value is understanding that in the base-ten system the same digit stands for different values (ones, tens, hundreds) depending on its position, which children work out as they explore the size of numbers and how numbers relate.
@@ -162,6 +162,7 @@ Operations are assessed with standardised numerical operations subtests that ask
 - [Groups taught with graphic organizers scored significantly higher on fraction-operations posttests than groups taught the traditional way](../claims/go-groups-outperform-traditional-fraction-posttest.md) [+W] — measured as an outcome of the instruction studied
 - [The graphic-organizer treatment group improved significantly from pretest to posttest while the traditional-method control group did not](../claims/go-treatment-significant-prepost-gain-fractions.md) [+W] — measured as an outcome of the instruction studied
 - [Face-to-face learning significantly favoured over distance learning in basic arithmetic operations and verbal problems with arithmetic operations](../claims/f2f-advantage-basic-arithmetic-operations-verbal-problems.md) [+M] — measured as an outcome of the instruction studied
+- [After a 14-day schema teaching intervention, third-grade students completed mental addition and subtraction post-tests significantly faster than traditionally trained controls](../claims/schema-teaching-faster-mental-arithmetic-posttest.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Numerical Operations Subtest of the Wechsler Individual Achievement Test (WIAT-III)** (Wechsler, 2009): Standardized test of procedural knowledge of Operations: writing numbers, counting and solving arithmetic problems, up to fractions and negative integers.

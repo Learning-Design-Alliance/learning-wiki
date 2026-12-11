@@ -49,3 +49,5 @@ Thematic analysis (Nvivo 10) of open-ended answers from the case-study participa
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
 - [Open-ended responses show the simulator awakens interest and motivates learning](simulator-awakens-interest-motivates.md) — related
 - [Master's students taught with gamified educational escape rooms showed significant group differences in activation compared with traditionally taught peers](escape-rooms-gamification-activation-differences.md) — related
+- [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related
+- [Educational escape rooms increase medical students' engagement, motivation, knowledge, and confidence](er-engagement-motivation-knowledge-gains.md) — a broader claim this one bears on

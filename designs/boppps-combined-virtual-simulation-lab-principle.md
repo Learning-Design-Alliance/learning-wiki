@@ -44,7 +44,8 @@ The article recommends structuring laboratory courses as a closed-loop BOPPPS un
 - [Boppps Virtual Simulation Higher Deep Learning Motivation](../claims/boppps-virtual-simulation-higher-deep-learning-motivation.md) [+M]
 
 ## Related Designs
-- 
+
+- [\"B + BOPPPS\": blended online-offline teaching organized around six objective-driven modules](b-boppps-blended-teaching-model.md)
 
 ## Examples
 -

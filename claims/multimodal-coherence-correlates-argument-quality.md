@@ -47,3 +47,4 @@ Pearson correlation analysis of multi-modal representation coherence and argumen
 
 ## Related Claims
 - [Multi-modal instruction within ABSI improved both multi-modal representation coherence and argument quality scores](absi-multimodal-improves-coherence-and-argument-quality.md) — related
+- [Science process skills and cognitive achievement post-test scores were strongly positively correlated within the experimental group](process-skills-achievement-correlation-experimental-group.md) — related

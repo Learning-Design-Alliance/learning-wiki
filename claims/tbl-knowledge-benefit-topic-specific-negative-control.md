@@ -50,3 +50,4 @@ Negative-control analysis within the randomized trial: dkTest scores on the unta
 - [Permanent versus temporary TBL teams did not differ in domain knowledge test scores](permanent-vs-temporary-teams-no-dktest-difference.md) — related
 - [Significant main effect of examination topic on learning outcomes, with no significant mode × topic interaction](topic-effect-no-mode-topic-interaction-anatomy.md) — related
 - [A supplementary TBL class produced no significant difference in multiple-choice examination scores of factual and conceptual knowledge](supplementary-tbl-no-mcq-knowledge-difference.md) — related
+- [Learning outcomes did not differ between the two student classes or across demographic subgroups, except that Class 2 students more specifically learned cardiovascular diseases and depression were planetary-health-related](ph-module-subgroup-analyses-class-and-demographics.md) — related

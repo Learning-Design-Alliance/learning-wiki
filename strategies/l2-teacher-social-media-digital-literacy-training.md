@@ -42,6 +42,7 @@ The article recommends that because L2 digital literacy is necessary for practic
 - [Use technology-mediated learning to shift the trainer's role from knowledge provider to facilitator and foster reflection](technology-mediated-learning-for-teacher-reflection.md)
 - [Equip teachers for digital story use through in-service training and teacher education courses](teacher-training-for-digital-story-method.md)
 - [Use SWBL as an alternative learning environment to equip pre-service teachers with technology-application knowledge and skills](swbl-alternative-environment-teacher-ict-training.md)
+- [Train language instructors in L2 digital literacy within pre- and in-service teacher education](instructor-l2-digital-literacy-training.md)
 
 ## Examples
 -

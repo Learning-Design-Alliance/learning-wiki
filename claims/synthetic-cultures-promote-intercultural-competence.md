@@ -48,3 +48,4 @@ The editorial summarizes the results of Hall et al. (2014): synthetic cultural e
 - [Multiculturalist discourse prioritizes diversity over universal frameworks and recommends curricula of self-understanding, encounter with the Other, and intercultural competency](multiculturalist-discourse-diversity-curriculum.md) — related
 - [Domestic study away experiences with experiential and cross-cultural elements can be as effective as international experiences for multicultural competence and critical thinking](domestic-study-away-as-effective-as-international.md) — related
 - [Emerging empirical studies report positive associations between generative AI use and international-student adaptation](ai-use-positive-adaptation-associations.md) — related
+- [IVE applications during COVID-19 promoted intercultural awareness, communication, and knowledge across ten reviewed articles](ive-promotes-intercultural-awareness-covid-era.md) — related

@@ -55,3 +55,4 @@ Two-level random-effects meta-analysis of k = 8 effect sizes (N = 1,944) for mas
 - [Teachers' growth mindset is positively associated with their self-efficacy (r = .180)](teacher-growth-mindset-self-efficacy-association.md) — related
 - [Growth mindset is positively associated with mastery-approach, mastery-avoidance, and performance-approach goals and negatively with performance-avoidance goals](growth-mindset-predicts-achievement-goal-orientations.md) — related
 - [Fixed mindset predicts performance goals and growth mindset predicts mastery goals (Study 1)](mindset-predicts-goal-orientation-study1.md) — related
+- [Workmastery is the dominant positive antecedent of mastery-approach goals, while fixed mindset is not a significant predictor](map-goals-antecedents-workmastery-dominant.md) — related

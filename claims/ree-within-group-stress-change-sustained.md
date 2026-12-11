@@ -59,3 +59,4 @@ Within-group paired sample t tests (Table 3) in the treatment group of the rando
 - [Escape-room gains in stigmatizing attitudes are maintained at 6 months, though post-test to follow-up change is very small in magnitude](escape-room-stigma-gains-maintained-six-months.md) — related
 - [A four-week stressful-constraints soccer program maintained resilience characteristics at follow-up, whereas the control group showed a significant decline](stressful-constraints-maintain-resilience-characteristics.md) — related
 - [A stressful-constraints program reduced worry from preintervention to postintervention, with no significant further change at follow-up](stressful-constraints-reduce-worry.md) — related
+- [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related

@@ -70,3 +70,4 @@ Feedback on the small-group seminar rotation from the same 118-student cohort; d
 - [Learners reported high satisfaction, rating the simulation 97% relevant, 97% effective, and 90% high quality](brown-bag-simulation-high-satisfaction.md) — related
 - [Students rated all student-facing design principles positively, with formative assessment and learning content rated highest (above 6 on a 7-point scale)](design-principles-rated-positively-survey.md) — related
 - [Teachers rated the RP training as predominantly relevant but used the RP methods only to a small extent](teachers-rate-rp-training-relevant-low-use.md) — related
+- [Educators reported that students learn better from one another than from lecturers, while the quality of feedback students received was mixed](student-near-peer-learning-emonc-kenya.md) — related

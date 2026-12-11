@@ -49,3 +49,4 @@ Gamma correlations between confidence and accuracy computed before and after dis
 - [Strategy training improved JOL accuracy (gamma correlations) significantly only in children, with a marginal tendency in older adults](strategy-training-jol-accuracy-children.md) — related
 - [JOL resolution (relative accuracy) did not differ between younger and older adults](jol-resolution-no-age-difference.md) — related
 - [Aging does not materially reduce the relative accuracy (resolution) of judgments of learning during encoding, with cross-sectional evidence of no age declines and even age-related increases in aggregate JOL resolution across ages 18 to 81](aging-spares-jol-resolution-encoding.md) — related
+- [Children improved significantly from pre- to post-test on both conservation (d = −0.52) and conflict resolution (d = −0.48)](significant-prepost-gains-both-outcomes.md) — related

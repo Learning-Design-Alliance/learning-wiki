@@ -61,6 +61,7 @@ The review's challenges section recommends that institutions implementing gamifi
 - [Maximize Power Point game as an alternative teaching and learning strategy for young learners](powerpoint-game-teaching-young-learners-strategy.md)
 - [Equip schools with technology infrastructure and provide professional development before implementing flipped classroom instruction](flipped-classroom-technology-and-pd-recommendations.md)
 - [Evaluate students' technology knowledge and provide training before implementing blog-based instruction](assess-tech-knowledge-train-before-blog-instruction.md)
+- [Use interactive, adaptive, and collaborative smart technology tools in the elementary EFL classroom](st-elementary-efl-suggestions-interactive-adaptive-collaborative.md)
 
 ## Examples
 -

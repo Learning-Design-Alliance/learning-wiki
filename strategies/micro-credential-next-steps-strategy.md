@@ -47,6 +47,7 @@ The report proposes three mutually reinforcing efforts for state and local polic
 - [Expand micro-credential systems into seven future content areas](micro-credential-future-expansion-areas.md)
 - [Next-phase agenda: pilot and refine STEM pathways, align STEM education with local economic demands, and plan a sustaining backbone organization](stem-pathways-pilots-backbone-next-phase.md)
 - [Future improvements: real-world user studies, advanced student modeling, and spaced repetition](future-work-user-studies-student-modeling-spaced-repetition.md)
+- [Prioritize longitudinal, equity-focused, and comparative research on AI-driven micro-credentialing](ai-microcredential-research-agenda.md)
 
 ## Examples
 -

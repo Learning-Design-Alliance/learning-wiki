@@ -125,3 +125,4 @@ Course-level comparison of FCI results across years of the Harvard calculus-base
 - [Students taught with Peer Instruction scored significantly higher on a repeated traditional all-quantitative final examination (63% to 69%, effect size 0.34)](pi-traditional-final-exam-gain-effect-size-0-34.md) — related
 - [Peer instruction outperforms self-explanation in improving comprehension of physiological concepts in first-year medical students](pi-outperforms-se-physiology-comprehension.md) — related
 - [The integrated teaching methodology outperforms traditional academic lectures in large size classes, though the effect was negligible in the more difficult year](itm-beats-traditional-lectures-lsc.md) — related
+- [PBL produced significantly higher FCI mechanics achievement than traditional instruction in Group Two and Overall, but not in Group One after Bonferroni correction](pbl-fci-achievement-gain-high-school-physics.md) — related

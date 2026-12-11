@@ -51,3 +51,4 @@ The primer reports, citing Rogat and Linnenbrink-Garcia (2011), that "Groups tha
 - [In-service teachers more often followed socioemotional challenges with monitoring, and the groups differed in recurrent self-loops of controlling versus monitoring](in-service-socioemotional-monitoring-and-self-loops.md) — related
 - [Students perceive a low-stress climate—supportive teacher behavior and an undistressed social environment—as a critical condition for fun in learning](low-stress-climate-fun-element.md) — related
 - [Inviting students to share everyday experiences contributed to a safe, inclusive classroom climate in which students willingly shared personal experiences in life skills conversations.](safe-inclusive-climate-supports-sharing-everyday-experiences.md) — related
+- [Students in PBCL reported all three regulation forms, with self-regulation and socially-shared regulation more frequent than co-regulation](sr-ssr-more-frequent-than-cor-pbcl.md) — related

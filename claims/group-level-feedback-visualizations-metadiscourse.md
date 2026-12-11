@@ -68,3 +68,4 @@ The editorial reports that although interaction excerpts showed the experimental
 - [Collaboration and synthesis indicators in Knowledge Forum increased over time among low-achieving students.](collaboration-synthesis-indicators-increased-over-time.md) — related
 - [Collaborative analytics-supported reflective assessment helped pre-service teachers develop collaborative inquiry competencies](collaborative-analytics-reflective-assessment-pst-competencies.md) — related
 - [Students connect new terms to previously drawn terms, circling terms already guessed by the group](circling-previously-drawn-terms-builds-connections.md) — related
+- [Social comparison feedback groups reached significantly higher knowledge construction levels than self-referential feedback groups](scf-raises-knowledge-construction-level.md) — related

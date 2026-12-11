@@ -52,3 +52,4 @@ Descriptive comparison of test means by proficiency level in the results section
 - [Vocabulary gains from textual gloss use occur immediately but are not maintained over three weeks across all proficiency levels](gloss-gains-not-maintained-three-weeks.md) — related
 - [Reading proficiency level moderates incidental vocabulary gains: higher-proficiency readers gained more, consistent with i+1](proficiency-level-moderates-incidental-vocabulary-gains.md) — related
 - [Proficiency moderates gloss effects: vocabulary benefits appear at Levels 2 and 3 but not Levels 1 and 4](proficiency-moderates-gloss-vocabulary-effects.md) — related
+- [Format B's advantage over Format A held significantly for low and mid proficiency readers but was not statistically significant for high proficiency readers](proficiency-moderates-format-b-advantage.md) — related

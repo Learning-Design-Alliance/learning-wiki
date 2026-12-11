@@ -67,3 +67,4 @@ Bootstrapping (100,000 samples with replacement) of actual student scores estima
 - [Students using stereoscopic VR did not significantly outperform students using WebGL simulations or static 2D images on 3D magnetostatics items](vr-no-outperform-webgl-images-magnetostatics.md) — related
 - [Female participants reported significantly higher maths anxiety and general anxiety, while males reported higher maths self-efficacy and maths interest](sex-differences-maths-anxiety-motivation-means.md) — related
 - [Gender had no significant main or interaction effect on post-test scores](gender-no-effect-post-test.md) — reports the opposite
+- [Game-based VR teaching showed gender-differential effects on interest in physics: significant three-way interaction of measurement points, group, and gender](vr-interest-three-way-gender-interaction.md) — related

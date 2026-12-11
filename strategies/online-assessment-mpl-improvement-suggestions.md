@@ -43,7 +43,8 @@ Based on student feedback, the authors propose concrete modifications for future
 - [Students in the MPL and online-assessment semester earned higher letter grades than students in the previous semester of the same course](../claims/mpl-online-assessment-higher-grades-covid-semester.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Provide self-guided practice, application and evaluation guidance after mindfulness training ends](post-program-self-practice-guidance.md)
 
 ## Examples
 -

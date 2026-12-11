@@ -92,3 +92,4 @@ Same CGPA outcome model of the 660-participant survey; the article reports "EI a
 - [Psychological well-being significantly and positively predicts academic self-efficacy among pre-service teachers](pwb-predicts-ase-preservice-teachers.md) — related
 - [Trait emotional intelligence showed no significant association with university GPA, despite correlating with engagement, SRL strategies and self-efficacy](trait-ei-no-direct-association-university-gpa.md) — reports the opposite
 - [Emotional intelligence is directly and positively related to academic achievement and psychological well-being in university students](ei-direct-achievement-wellbeing.md) — related
+- [Pre-service teachers who completed a 30-h online emotional intelligence training program achieved significantly higher academic achievement at the end of their bachelor's degree than control students](ei-training-improved-final-academic-achievement.md) — related

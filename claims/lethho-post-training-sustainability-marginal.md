@@ -48,3 +48,4 @@ Paired-sample t-test results for the same quasi-experiment: the endline-to-post-
 - [Trained health management teams' priority project indicators improved significantly from baseline to end of training relative to non-trained comparison teams](lethho-baseline-endline-significant-improvement.md) — related
 - [In a pilot cluster-randomised trial, endline total EENC skill scores were 3.67 points and knowledge scores 0.59 points higher in the intervention arm than the control arm at three months, with confidence intervals crossing zero](eenc-pilot-total-skill-score-3-67-points-higher.md) — related
 - [The education programme increased health cadres' confidence at midline and endline](education-increased-cadre-confidence.md) — related
+- [Slalom control-training performance showed a positive trend after the intervention, but the increase in mean performance was not statistically significant](slalom-performance-gain-not-significant.md) — related

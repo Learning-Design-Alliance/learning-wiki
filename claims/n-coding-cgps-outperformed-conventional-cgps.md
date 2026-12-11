@@ -70,3 +70,4 @@ Univariate ANOVAs for the nCodHi&Med vs nCodLo comparison: Exam p<0.001, FCI gai
 - [Treatment condition had an overall multivariate effect on physics learning outcomes (MANOVA p=0.009)](manova-overall-treatment-effect-n-coding-study.md) — a broader claim this one bears on
 - MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement — related
 - [No significant difference in learning outcomes between the high and medium n-coding groups (MANOVA p=0.740)](no-difference-high-versus-medium-n-coding-groups.md) — related
+- [Multivariate tests showed a statistically significant effect of instructional method on the combined FCI and CLASS outcomes for Group One, Group Two, and Overall](pbl-manova-omnibus-instructional-method-effect.md) — related

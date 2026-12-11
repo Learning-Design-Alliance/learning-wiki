@@ -68,3 +68,4 @@ Same assessor-blinded RCT of 50 clinical medical students. Critical thinking was
 - [Mobile video online learning improved nursing staff's critical thinking more than lecture-based teaching (d = 0.38)](mvola-improves-critical-thinking.md) — related
 - [Students taught with the virtual simulation platform reported significantly higher learning motivation than students taught by traditional teaching](virtual-simulation-platform-higher-learning-motivation.md) — related
 - [Student satisfaction with the metaverse virtual reality course reached 88.46%, with 100% approval of improved control over learning time and location and comfort lowest at 69.23%](metaverse-emergency-training-student-satisfaction-88.md) — related
+- [Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)](pbl-tutoring-online-raised-vigor-masters.md) — related

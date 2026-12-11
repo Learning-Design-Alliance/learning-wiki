@@ -54,6 +54,7 @@ A reusable course-level design in which students begin with a galaxy-size invest
 ## Related Designs
 
 - [OPIS! lab sequence organized around the cosmic distance ladder, in which students reproduce great astronomical discoveries with self-collected data](opis-cosmic-distance-ladder-lab-sequence.md)
+- [A 5E session sequence pairing each phase with a concrete activity: novel images, an ABC-technique learning module, team presentations, essays and peer feedback](5e-session-sequence-abc-technique-pasco.md)
 
 ## Examples
 -

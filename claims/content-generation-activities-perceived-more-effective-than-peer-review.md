@@ -51,3 +51,4 @@ Comparison of six rated SGC activities by 301 students using Friedman test (χ²
 - [Completing a series of student-generated content projects significantly increases students' subjective knowledge of Sustainable Development Goals.](sgc-projects-increase-subjective-sdg-knowledge.md) — related
 - [A K-means clustering of students based on pre- and post-project SDG knowledge identifies three distinct learning profiles, with the largest cluster showing the greatest knowledge gain.](k-means-three-sgc-learning-clusters.md) — related
 - [After the video project, more students preferred group work and more conducted astronomy-related web searches](post-video-assessment-group-and-search-shifts.md) — related
+- [An SDG-focused classroom intervention improved knowledge of SDG-related constructs in the experimental group, while the control group showed no significant pretest–post-test change](sdg-intervention-improved-eg-knowledge-not-cg.md) — related

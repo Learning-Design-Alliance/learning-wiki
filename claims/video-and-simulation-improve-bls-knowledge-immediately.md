@@ -56,3 +56,5 @@ Pilot RCT knowledge assessment using a 15-item multiple-choice questionnaire ada
 - [First-year MBBS students' DOPS skill scores fell significantly from pre-training to immediately post-training after BLS training, in one uncontrolled pre-post study (p < 0.001)](bls-training-improves-dops-skill-scores.md) — related
 - [BLS and ALS knowledge scores rose significantly from pre-test to post-test after KSS training in one uncontrolled pre-post study, with BLS rising 15 points](kss-training-improves-bls-als-scores.md) — related
 - [Immediate post-test scores rose from traditional video instruction to AI-augmented video instruction in a pilot within-subjects study](ai-augmented-video-higher-immediate-post-test-pilot.md) — related
+- [ANCOVA controlling for pre-test scores found the intervention significantly affected BLS knowledge (effect size 0.54) and skill (effect size 0.79) between the scenario and video groups](ancova-bls-intervention-effect-sizes-054-079.md) — related
+- [Scenario-based training produced higher post-test BLS knowledge scores than video training and control in nurse anesthesia students](sg-posttest-bls-knowledge-exceeds-vg-cg.md) — related

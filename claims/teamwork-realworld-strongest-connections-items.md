@@ -68,3 +68,4 @@ Item-level results from the same Establish Connections subscale: over 75% agreed
 - [Students valued the independence, real-world relevance, hands-on work, and collaboration in challenge based lessons](students-valued-independence-and-real-world-relevance.md) — related
 - [Over 90% of nursing students agreed that Photovoice combined with team-based learning enhanced motivation, active participation, teamwork, and overall learning experience](photovoice-tbl-high-agreement-motivation-teamwork.md) — related
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — related
+- [Teamwork challenges were the most frequently reported socio-emotional challenge type in project-based collaborative learning](pbcl-challenges-teamwork-most-frequent.md) — related

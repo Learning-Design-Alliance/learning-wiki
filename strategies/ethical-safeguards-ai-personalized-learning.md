@@ -76,6 +76,7 @@ The review identifies three central ethical challenges for AI-driven personalize
 - [Teach AI ethics through real-life case studies covering bias, privacy, consent, transparency, and automation bias](ai-ethics-case-based-curriculum-topics.md)
 - [Responsible-AI design choices: subgroup calibration checks, teacher override dashboard, and no live generative AI in student-facing feedback](responsible-ai-design-choices-aimas8.md)
 - [Use cost-effective non-digital or simple digital games, embodiment principles, and data-protection safeguards to address the limitations of DGBL](dgbl-limitations-mitigation-strategies.md)
+- [Counter algorithmic bias with representative training datasets and continuous algorithm auditing](bias-mitigation-representative-datasets-auditing.md)
 
 ## Examples
 -

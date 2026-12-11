@@ -50,3 +50,4 @@ Correlation analysis (Spearman ρ for QCGE dimensions, Pearson r for nonverbal p
 - [Response length is only weakly correlated with originality for most LLMs, suggesting CPIG's originality gains are not purely elaboration](length-originality-correlation-weak.md) — related
 - [Talk time and internal behavioral engagement are only weakly correlated, indicating they are separate phenomena](talk-and-engagement-separate-phenomena.md) — related
 - [Group engagement dimensions are positively interrelated concurrently, except socioemotional engagement](gde-dimensions-positively-interrelated-except-se.md) — related
+- [Perceived and actual comment quality restructure into Initial Impact and Ultimate Impact dimensions](initial-ultimate-impact-restructure.md) — related

@@ -40,6 +40,7 @@ To mitigate barriers to adopting LER technologies and micro-credentials among hi
 ## Related Strategies
 
 - [Use this Toolkit: Mitigating Racial Bias in Edtech](use_this_toolkit-mitigating_racial_bias_in_edtech.md)
+- [Close the digital divide through multi-stakeholder partnerships for affordable technology, internet access, and digital literacy](multi-stakeholder-partnerships-digital-access.md)
 
 ## Examples
 -

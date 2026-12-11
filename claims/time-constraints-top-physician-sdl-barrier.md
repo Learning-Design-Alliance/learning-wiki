@@ -58,4 +58,5 @@ Review synthesis of the 17 articles (Table 3 frequencies); the discussion adds t
 - [Imminent clinical skills examinations were the dominant incentive for SDL engagement, with students practising mainly equipment-dependent skills](imminent-exams-incentivise-sdl.md) — related
 - [Polled MICA members who discontinued VW use most often cited lack of time, with avatar stigma and user-experience quality as additional factors](academic-non-uptake-of-vws-reasons.md) — a narrower finding that bears on this claim
 - Clinician barriers to insomnia recognition in family practice fall mainly on the Knowledge, Skills, and Environmental Context and Resources domains — related
+- [The top five global challenges to IVE implementation were time and effort to develop VE, technology incompatibility, lack of incentives, political regulation, and lack of processes for curricular change](ive-top-five-global-implementation-challenges.md) — related
 

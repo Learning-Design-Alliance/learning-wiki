@@ -52,3 +52,4 @@ A three-cohort comparison of final examination scores among 1576 clinical medici
 - [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](boppps-higher-overall-course-scores.md) — a broader claim this one bears on
 - [Most students in the HBOPPPS cohort were satisfied, perceived improved learning ability, and preferred HBOPPPS over offline or online-only teaching](hboppps-student-satisfaction-and-preference.md) — related
 - [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](fc-higher-final-exam-score-physiology.md) — related
+- [Integrating a \"W + flipped classroom\" design with a \"B + BOPPPS\" model raised course scores, final-exam pass rate, and online learning engagement in Biological Separation Engineering](wfc-boppps-integration-improved-academic-performance.md) — related

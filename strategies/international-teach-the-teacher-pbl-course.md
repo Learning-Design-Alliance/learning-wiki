@@ -46,6 +46,7 @@ The article recommends an international teach-the-teacher course on problem-base
 ## Related Strategies
 
 - [Sustain a faculty community of practice for creative problem-solving pedagogy](monthly-faculty-meetings-creative-pedagogy-development.md)
+- [Foster international collaboration, shared best practices and internationally recognised standards for pharmacist CPD](international-collaboration-standards-pharmacist-cpd.md)
 
 ## Examples
 -

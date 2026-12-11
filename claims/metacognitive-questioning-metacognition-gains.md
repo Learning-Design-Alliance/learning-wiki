@@ -1,0 +1,70 @@
+---
+type: claim
+title: "Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities"
+description: "Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities"
+id: metacognitive-questioning-metacognition-gains
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2024
+source_checked: 2026-12-11
+sources:
+  - id: sadykova-a-2024
+    title: Sadykova A 2024
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+  - id: sadykova-a-2024-2
+    title: Sadykova A 2024 (2)
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 2 studies · 2 causal `r2` · `q3`
+> **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+
+## Subclaims
+`q3 i?` Students receiving metacognitive questioning reported higher post-intervention metacognition (MAI) than controls after adjusting for pre-test metacognition, learning approaches and gender. [→ Sadykova A 2024](#sadykova-a-2024)
+`q3 i?` The unadjusted post-intervention metacognition difference between control and experimental groups was also statistically significant. [→ Sadykova A 2024 (2)](#sadykova-a-2024-2)
+
+## Evidence
+
+### Sadykova A 2024
+
+Sadykova A, Iskakova M, Ismailova G, Ishmukhametova A, Sovetova A and Mukasheva K (2024) The impact of a metacognition-based course on school students' metacognitive skills and biology comprehension. Front. Educ. 9:1460496. https://doi.org/10.3389/feduc.2024.1460496
+
+`q3 · i?` · `causal · r2`
+
+ANCOVA on post-intervention Metacognitive Awareness Inventory scores, controlling for pre-test metacognition, deep and surface learning approach scores and gender, showed a significant intervention effect, "F (1, 114) = 28.61, p < 0.001".
+
+> "ANCOVA indicated a significant impact of the metacognitive intervention on post-intervention metacognition scores (F (1, 114) = 28.61, p < 0.001; Table 3)."
+
+### Sadykova A 2024 (2)
+
+Sadykova A, Iskakova M, Ismailova G, Ishmukhametova A, Sovetova A and Mukasheva K (2024) The impact of a metacognition-based course on school students' metacognitive skills and biology comprehension. Front. Educ. 9:1460496. https://doi.org/10.3389/feduc.2024.1460496
+
+`q3 · i?` · `causal · r2`
+
+An additional two-tailed independent-samples t-test compared post-intervention metacognition between groups as a second layer of the effectiveness examination; "the difference between post-intervention metacognition in control and experimental groups was significant".
+
+> "The independent sample t-test found that the difference between post-intervention metacognition in control and experimental groups was significant (t = 2.50, p = 0.013; Figure 2)."
+
+## Discussion
+
+
+## Learner Variables
+- [Metacognition](../learner-variables/metacognition.md) — outcome: measured as an outcome of the instruction studied
+- [Self-Regulation](../learner-variables/self-regulation.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [Learning approach (deep vs. surface) does not moderate the effect of metacognitive questioning on students' metacognition](learning-approach-no-moderation-metacognition.md) — related
+- [Metacognitive questioning produces higher post-intervention biology test scores than conventional classroom instruction in eighth-grade biology](metacognitive-questioning-biology-comprehension-gains.md) — related
+- [A metacognition-based instructional practice produced higher post-test metacognitive awareness than current training in planning, awareness, regulation and questioning sub-dimensions and scale-wide among prospective teachers](metacognition-practice-posttest-group-differences.md) — related

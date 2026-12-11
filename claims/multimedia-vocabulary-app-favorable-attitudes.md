@@ -58,3 +58,4 @@ Questionnaire data from the experimental study of 80 freshmen using the multimed
 - [Students in the blog-integrated condition reported largely positive attitudes toward blog writing instruction](blog-writing-questionnaire-positive-attitudes.md) — related
 - [Junior high EFL students held both positive and negative attitudes toward multimodal input in vocabulary learning](efl-students-mixed-attitudes-multimodal-input.md) — related
 - [EFL learners held positive attitudes toward using social media, including Instagram, to support learning](positive-attitudes-social-media-efl-learning.md) — related
+- [EFL learners held favorable views towards Instagram feed-based tasks for learning vocabulary](efl-favorable-views-instagram-feed-tasks.md) — related

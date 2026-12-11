@@ -90,3 +90,4 @@ For retraining existing employees, "Companies report a desire for on-demand shor
 - [The interviewed experts unanimously encourage students to pursue QIST-related courses, degrees, and careers](experts-encourage-qist-pursuit.md) — related
 - [Explicit career awareness elements—such as exposure to quantum role taxonomies, industry speakers, workforce-aligned advising, and guidance on non-academic trajectories—are among the least consistently articulated components across U.S. quantum master's programs.](career-awareness-least-articulated.md) — related
 - [Industry surveys find quantum job roles span PhD-level technical work and substantial numbers of bachelor- and master-level positions](quantum-industry-jobs-require-varied-degree-levels.md) — related
+- [Most graduate programs provided inadequate training for industry-related skills, according to an included study of PhD career readiness](inadequate-industry-skills-training-pharmacy-graduates.md) — related

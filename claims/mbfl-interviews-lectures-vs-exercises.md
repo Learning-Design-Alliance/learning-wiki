@@ -53,3 +53,4 @@ Semi-structured face-to-face interviews with ten of the 37 flipped-group student
 - [Students reported that long recorded lectures impeded focus, and one student appreciated an instructor's choice to break lectures into shorter videos](long-recorded-lectures-impeded-focus.md) — related
 - [Students sustained video watching across the six weeks but sharply reduced online exercise completion after the second week](mbfl-participation-videos-vs-exercises.md) — related
 - [Interviewed deaf students confirmed the quantitative findings and reported preferring video-based learning over traditional face-to-face instruction](interviews-confirm-video-preference-deaf.md) — related
+- [Most participants reported, before the experiment, that they focus better attending classes in person than online](participants-prefer-inperson-focus-over-online.md) — related

@@ -52,3 +52,4 @@ Secondary outcome analysis from the same randomised manikin trial (table 3: back
 - [Both training approaches can be delivered in similar, roughly 45-minute sessions in a single training encounter](pit-crew-standard-similar-training-duration.md) — related
 - [Time to start of chest compressions and no-flow time did not differ significantly between pre-trained and control groups](no-group-difference-time-to-compressions-no-flow.md) — related
 - [Higher TEAM global ratings are associated with shorter mechanical CPR deployment duration](team-rating-shorter-mcpr-deployment-duration.md) — related
+- [No CPR quality metric differed significantly between the intervention and control groups](no-cpr-metric-difference-between-arms.md) — related

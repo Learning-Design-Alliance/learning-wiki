@@ -53,3 +53,5 @@ Hierarchical linear mixed-effects models across five time points found the time 
 - [Five-month implementation of the CIEA produced significant group-by-time interactions favouring the experimental group on five of eight basic social-behaviour scales](ciea-improved-five-basic-social-behaviour-scales.md) — related
 - [Locomotor skill gains plateau after about 4 weeks of the high-dosage intervention, while object control gains continue between weeks 4 and 8](motor-intervention-dosage-plateau-pattern.md) — related
 - [The intervention produces significantly greater object control skill gains than no intervention in young children with ASD](motor-intervention-improves-object-control-asd.md) — reports the opposite
+- [The I-MovE motor intervention significantly increased gross motor (locomotor) skills in children aged 6–12 months, with similar gains for indoor and outdoor delivery](i-move-motor-gains-level1.md) — related
+- [The I-MovE motor intervention significantly increased gross motor (locomotor) skills in children aged 13–43 months, with similar gains for indoor and outdoor delivery](i-move-motor-gains-level2.md) — related

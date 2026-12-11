@@ -111,3 +111,4 @@ Homogeneity check on TOEFL pretest scores of the 15-member control and 15-member
 - [The two comparison groups did not differ in initial chemistry ability before the intervention](no-initial-ability-difference-groups.md) — related
 - [Blog and control groups showed no significant difference in general English proficiency on the DIALANG test before the intervention](dialang-homogeneity-blog-control-chinese-efl.md) — related
 - [The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills](prior-knowledge-equivalent-overall-component-differences.md) — a narrower finding that bears on this claim
+- [The two universities' participants showed no statistically significant difference in reading ability before the flipped-class treatment](pretest-reading-equivalence-two-universities.md) — a narrower finding that bears on this claim

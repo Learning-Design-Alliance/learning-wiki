@@ -74,3 +74,4 @@ Medical Emotion Scale self-reports before, during, and after training, analyzed 
 - [Order of feedback condition and instructor identity did not affect performance scores in the trial](order-and-instructor-no-performance-impact.md) — related
 - [AR and manikin simulations produced no statistically significant differences in self-reported stress, negative affect, or emotion word use](ar-manikin-no-psychological-differences.md) — related
 - [Extrinsic cognitive load is significantly lower for students doing smartphone-based experimental exercises than for those doing paper–pencil tests, while intrinsic and germane loads are similar](smartphone-exercises-lower-extrinsic-load.md) — related
+- [Groups receiving social comparison feedback showed more prominent negative emotions and joking, while the control group showed stronger positive-emotion connections to content discussion](scf-shifts-emotion-profile-toward-negative-emotion.md) — related

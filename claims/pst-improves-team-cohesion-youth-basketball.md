@@ -67,3 +67,4 @@ Univariate follow-up ANOVAs on the GEQ subscales found group differences favorin
 - [A six-week PST program significantly increased youth basketball players' self-confidence relative to a control group](pst-increases-self-confidence-youth-basketball.md) — related
 - [Athletes and their coach reported in interviews that the PST program improved team cohesion and self-confidence and transferred to life beyond sport](pst-qualitative-athlete-coach-themes.md) — related
 - [The intervention improved commitment to the team and teammate inside sacrifice relative to the control group](tactical-team-building-improves-commitment-and-sacrifice.md) — related
+- [A 6-week model-based mental toughness training program produced a significant Group × Time interaction effect on basketball sports school students' mental toughness skills](rm-manova-group-time-interaction-mental-toughness.md) — related

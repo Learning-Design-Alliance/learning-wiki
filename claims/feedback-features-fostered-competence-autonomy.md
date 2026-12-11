@@ -51,3 +51,4 @@ Theme 2 from inductive interview analysis; checking answers was the most-coded c
 - [Human-AI writing practices were perceived to enhance doctoral students' cognitive and metacognitive engagement, confidence, and learner agency](ai-writing-engagement-confidence-agency.md) — related
 - [Two major challenges undermine gamification's effect on intrinsic motivation: students' lack of perceived competence and lack of perceived autonomy](gamification-challenges-competence-autonomy.md) — related
 - [Feedback combining metacognitive information with performance and correctness information outperforms no or corrective feedback](metacognitive-plus-correctness-feedback-greater-effects.md) — related
+- [Students' confidence and autonomy with digital tools improved steadily across the intervention lessons](tablet-autonomy-improved-across-lessons.md) — related

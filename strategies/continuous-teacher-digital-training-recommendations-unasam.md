@@ -51,6 +51,7 @@ In its future directions the article recommends that institutions provide contin
 - [Implement blended simulation and e-learning through faculty development, infrastructure investment, and CBME alignment](blended-simulation-elearning-implementation-strategy.md)
 - [Support employee professional learning about AI through onboarding, transparency, direct tool access, and job-embedded training](support-employee-ai-professional-learning.md)
 - [Digital Training and Support Workshop for the Virtual Learning System with a four-moment session dynamic](unasam-vls-digital-training-support-workshop.md)
+- [Build equitable IVE capacity through faculty training, ambassador roles, institutional incentives, and inclusive technologies](ive-faculty-training-ambassador-inclusive-tech-strategy.md)
 
 ## Examples
 -

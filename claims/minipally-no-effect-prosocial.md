@@ -53,3 +53,4 @@ Post-intervention hierarchical linear mixed models in the cluster-randomized tri
 - [A social skills training program reduced post-intervention disruptive behaviors for girls but not boys in child care centers](minipally-reduced-disruptive-behaviors-girls-only.md) — related
 - [The intervention did not improve caregiver-reported aggression, prosocial behavior, or observed defiance, but intervention children used fewer dysregulative strategies in the barrier task at follow-up](bebs-child-behavior-nulls-dysregulation-exception.md) — related
 - [Boys showed lower prosocial behaviors than girls at post-test after accounting for pre-test scores](roundies-prosocial-gender-difference.md) — related
+- [After the CCP intervention, children's general and prosocial cooperation strategies in role-playing games increase while mandatory strategies decrease](ccp-cooperation-strategies-shift.md) — related

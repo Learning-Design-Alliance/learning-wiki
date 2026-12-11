@@ -55,3 +55,4 @@ Quasi-experiment with an experimental class using ChatGPT and a control class us
 - [Studies report experiment classes using JAS achieve higher average study results than control classes](jas-experiment-class-higher-than-control.md) — related
 - [Experimental groups outperformed control groups on post-experiment test by 6.45%](culture-activities-posttest-gain-6-45-percent.md) — related
 - [Grade 12 students using InoChemLaW achieved higher post-test learning achievement than students using ConChemLaW, with a significant difference](inochemlaw-higher-cognitive-achievement.md) — a narrower finding that bears on this claim
+- [ChatGPT-assisted instruction produced significantly higher overall post-test academic writing scores than conventional writing instruction](chatgpt-outperformed-conventional-writing-instruction-posttest.md) — related

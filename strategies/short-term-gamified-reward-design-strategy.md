@@ -48,6 +48,7 @@ The article recommends designing gamified interventions around timing and durati
 - [Sustain educational interventions throughout development and evaluate long-term rather than short-term efficacy](sustained-interventions-throughout-development.md)
 - [Pace and vary gamified activities, and offer self-directed options, to mitigate learner fatigue](pace-and-vary-gamified-activities-to-mitigate-learner-fatigue.md)
 - [Design gamified experiences with short- and long-term objectives visible from the beginning](visible-short-and-long-term-objectives-gamification.md)
+- [Extend gamification research with long-term interventions in university physical-activity settings](long-term-gamified-intervention-research.md)
 
 ## Examples
 -

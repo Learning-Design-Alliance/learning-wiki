@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/unbiased-assignment-preferences-six-groups.md
+---
+
+# Revision history: [claims/unbiased-assignment-preferences-six-groups](../claims/unbiased-assignment-preferences-six-groups.md)
+
+### 2026-12-11 · ingest · process:wiki-ingest
+Ingested from oa-w4404841737 (Teaching online with an artificial pedagogical agent as a teacher and visual avatars for self-other representation of the learners. Effects on the learning performance and the perception and satisfaction of the learners with online learning: previous and new findings) via eval_harness.py + ingest_extractions.py

@@ -157,3 +157,4 @@ In a 2-year longitudinal study beginning at school entry (90 British children st
 - [Training changed the association between rime awareness and Chinese character reading from non-significant to significant in the experimental group only](rime-awareness-reading-correlation-changed-after-training.md) — related
 - [Explicit and systematic instruction in phonological awareness, letter knowledge, and phonics improves children's word-decoding skills](explicit-systematic-phonics-improves-decoding.md) — related
 - [Pre-test sound isolation and letter-sound knowledge predicted dynamic reading, but did not moderate training-type effects](pretest-pa-lsk-predict-dynamic-reading.md) — related
+- [Attendance at classroom phonics lessons uniquely predicted gains in letter-sound knowledge and phoneme blending](attendance-predicts-letter-sound-phoneme-blending.md) — related

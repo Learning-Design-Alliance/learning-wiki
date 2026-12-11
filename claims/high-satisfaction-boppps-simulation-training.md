@@ -62,3 +62,4 @@ Self-rated 15-item 5-point Likert Satisfaction Evaluation Form completed by the 
 - [Students were highly satisfied with SBE as a learning strategy, with 78.6% very satisfied, but rated promotion of self-directed learning lowest](student-satisfaction-sbe-paediatric-physiotherapy.md) — related
 - [Participants rated all three training programs favorably on feasibility, acceptability, and adoption, with appropriateness ranked lowest](satisfaction-ratings-favorable-appropriateness-lowest.md) — related
 - [Nursing students reported high learning satisfaction after participating in the S-PBL sessions](spbl-high-learning-satisfaction.md) — related
+- [Operating room nurses reported high satisfaction with the web-application e-learning courses](nurse-satisfaction-webapp-elearning-courses.md) — related

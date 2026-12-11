@@ -85,3 +85,4 @@ Literature synthesis in the processing-feedback section. The paper cites Essien 
 - [Justifications for accepting flawed suggestions were dominated by vague endorsement and heuristic reasoning, and most students rejecting the fabricated suggestion did not notice the fabrication](justifications-reveal-superficial-evaluation-gaps.md) — a narrower finding that bears on this claim
 - [GenAI writing support shows mixed evidence: drafting time falls but accuracy and independent skill development are threatened](genai-writing-support-mixed-evidence.md) — a narrower finding that bears on this claim
 - [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — related
+- [No significant program-of-study differences emerged on the unethical-bias, transparency, or information-literacy items](no-program-differences-bias-transparency-items.md) — related

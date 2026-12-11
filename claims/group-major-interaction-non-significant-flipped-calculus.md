@@ -47,3 +47,4 @@ Omnibus interaction term from the one-way ANCOVA in Table 5: the Group * Major r
 ## Related Claims
 - [No statistically significant difference in calculus achievement was found among students by major (medicine, applied medical science, engineering, computer science, science)](no-achievement-difference-by-major-flipped-calculus.md) — related
 - [Senior high school majors' background affects calculus conceptual understanding and self-efficacy, with no method-by-major interaction](majors-background-affects-outcomes.md) — related
+- [Teaching approach interacted with educational background in affecting English proficiency](teaching-approach-background-interaction-english-proficiency.md) — related

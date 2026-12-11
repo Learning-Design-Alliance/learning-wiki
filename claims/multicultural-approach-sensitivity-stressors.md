@@ -56,3 +56,5 @@ Narrative review attribution in the Person dimension section: the article states
 - [Review reports a multicultural collaborative competence model offering a more vivid image of online intergroup discussion quality than a general model](editorial-mcc-vivid-image-collaboration-sensitive-topics.md) — related
 - [Dialogic leadership values diversity as an asset and fosters inclusion of marginalized groups](dialogic-leadership-diversity-inclusion.md) — related
 - The multicultural education programme showed no significant effect on students' attitude towards cultural diversity — related
+- [Leadership-level training increased school-wide endorsement of multiculturalism, more strongly in schools with more racial minority and low-income students and teachers](elt-training-increased-multiculturalism-diverse-schools.md) — a narrower finding that bears on this claim
+- [Leadership-level culture cycle training decreased school-wide endorsement of color blindness among teachers](elt-training-decreased-school-wide-colorblindness.md) — related

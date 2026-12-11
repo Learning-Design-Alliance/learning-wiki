@@ -51,3 +51,4 @@ Self-reported 21-item TAM questionnaire (5-point Likert scale) administered only
 - Experimental-group students expressed positive attitudes toward gamification, accepting the technique at a high level overall — related
 - [Students reported overall high satisfaction with the application (2.84, S.D. 0.13), with enjoyment rated highest](place-value-app-student-satisfaction-high.md) — related
 - [Students rated the gamified board game very positively, with all survey items averaging above 4.21 out of 5](board-game-survey-items-above-4-21.md) — related
+- [A 14-week structural gamification course improved preservice primary teachers' attitudes and motivation towards physics and chemistry across the past, present and future dimensions](gamified-course-improved-attitudes-motivation.md) — related

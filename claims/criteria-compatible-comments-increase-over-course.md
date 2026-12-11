@@ -48,3 +48,4 @@ Comment-categorization analysis across the 11 serial TBL classes, with Pearson's
 - [Most written peer-evaluation comments for high achievers in TBL are positive, reasonable, and compatible with the provided criteria, but about one-fifth are not compatible](high-achiever-comments-mostly-compatible-criteria.md) — related
 - [All negative comments for the lowest achievers were compatible with the provided evaluation criteria](lowest-achiever-comments-all-compatible.md) — related
 - [In two online comparisons, a rubric changed what peer reviewers commented on (one study) and helped peer raters place writing in quality tiers, most for complex criteria (the other); the first study says the rubric restrained reflective thinking](rubrics-improve-peer-feedback-quality.md) — related
+- [Most peer reviewing quality measures show moderate to substantial or perfect reliability across reviews, except Improvement](peer-reviewing-measures-reliable-across-reviews.md) — related

@@ -47,3 +47,4 @@ A 15-question multiple-choice test administered pre- and post-training via the l
 ## Related Claims
 - [Knowledge test performance rose significantly from pre- to post-VR training (46.7% to 86.7%) in one uncontrolled pre-post study](vr-chest-tube-knowledge-gains-significant.md) — related
 - [Baseline knowledge did not differ significantly between the mannequin-first and VR-first groups before simulation](no-baseline-knowledge-difference-between-groups.md) — related
+- [Peer-to-peer platforms and virtual reality training were associated with quiz gains from a 26% pre-test average to a 74% post-test average and 86.73% satisfaction in an included MSc pharmacy study](vr-peer-to-peer-platforms-pharmacy-quiz-gains.md) — related

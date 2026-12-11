@@ -40,7 +40,9 @@ The SAHAT Model is an instructional development model combining ADDIE's systems 
 - [Sahat Practicality Formative Stages](../claims/sahat-practicality-formative-stages.md) [+M]
 
 ## Related Designs
+
 - Sahat Harmonization Reviewable Artifacts
+- [Social media-assisted graphic design course with online tutorial-posting assignments](social-media-assisted-graphic-design-course.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 298 claims (148 for, 131 mixed, 19 against) · 221 studies (100 causal, 37 review, 27 quant-synthesis, 21 associational, 16 design, 10 qualitative, 10 theoretical), `q1`–`q4` · 52 of 221 report an effect size · 272 claims rest on one study
+> **Evidence** · 300 claims (150 for, 131 mixed, 19 against) · 222 studies (101 causal, 37 review, 27 quant-synthesis, 21 associational, 16 design, 10 qualitative, 10 theoretical), `q1`–`q4` · 52 of 222 report an effect size · 274 claims rest on one study
 
 ## Description
 Feedback is information provided to learners about their performance or understanding, intended to close the gap between current and desired performance. Effective feedback answers three questions: Where am I going? How am I doing? Where to next? ([Hattie & Timperley, 2007](https://doi.org/10.3102/003465430298487)). It functions as the corrective mechanism in any instructional cycle that includes [Practice](practice.md) or [Assessment](assessment.md).
@@ -348,6 +348,8 @@ Feedback is among the most powerful influences on learning, but its effects are 
 - [Almost all participants rated GoPro-led feedback as effective for their learning and favored its wider adoption in teaching](../claims/gopro-participant-survey-positive.md) [+W] — attached 2026-12-06 from Koh W et al. (2020), which proposed "Head-mounted GoPro point-of-view camera system for intubation simulation feedback"; tests this page's relationship.
 - [GoPro-led feedback did not significantly improve successful first-pass intubation at 3-month summative assessment versus non-GoPro-led feedback](../claims/gopro-first-pass-intubation-no-significant-difference.md) [~M] — attached 2026-12-06 from Koh W et al. (2020), which proposed "Head-mounted GoPro point-of-view camera system for intubation simulation feedback"; tests this page's relationship.
 - [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction, and adherence to their time schedule](../claims/daily-feedback-improves-process-srl.md) [+M] — attached 2026-12-11 from Bellhäuser H et al. (2023), which proposed "Daily automated adaptive feedback component of the electronic learning diary (LDF condition)"; tests this page's relationship.
+- [Social comparison feedback groups reached significantly higher knowledge construction levels than self-referential feedback groups](../claims/scf-raises-knowledge-construction-level.md) [+W] — attached 2026-12-11 from Yao Lu et al. (2024), which proposed "Social comparison feedback design with three comparison tiers and four feedback dimensions".
+- [Social comparison feedback attenuated the decline in group posting over the course topics](../claims/scf-attenuates-posting-decline.md) [+W] — attached 2026-12-11 from Yao Lu et al. (2024), which proposed "Social comparison feedback design with three comparison tiers and four feedback dimensions".
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

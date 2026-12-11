@@ -52,3 +52,4 @@ Post-rotation 10-question survey completed by the 33 experimental-group trainees
 - [More than 80% of flipped classroom students were satisfied and none disagreed about using the model](fcm-high-satisfaction-medical-students.md) — related
 - [All FC+CBL students perceived blended learning as beneficial for the course](mph-unanimous-blended-learning-beneficial.md) — related
 - [Experienced prescribers found the intervention not new but useful for consolidating learning and enabling self-reflection](intervention-consolidates-learning-self-reflection.md) — related
+- [Community pharmacist trainees reported a better learning experience in the BOPPPS-based workshop than in lecture-based training](boppps-workshop-better-trainee-experience.md) — related

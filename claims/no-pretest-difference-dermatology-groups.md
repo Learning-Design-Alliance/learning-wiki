@@ -59,3 +59,4 @@ Baseline comparison in the prospective two-group study using a t test or Mann-Wh
 - [The mentoring and conventional groups did not differ significantly in pedagogical knowledge at pretest.](mentoring-pretest-no-significant-difference.md) — related
 - [No significant differences in TADI language scores existed between groups at pre-test, supporting baseline equivalence](no-pretest-tadi-differences-groups.md) — related
 - [No significant pre-test difference in basic knowledge between the spaced and conventional groups](pretest-no-difference-spaced-conventional-anesthesia.md) — related
+- [Before the intervention, the blended and traditional groups showed no statistically significant difference in CET4 scores](baseline-equivalence-cet4-blended-efl-cohort.md) — possibly the same claim (merge candidate)

@@ -72,3 +72,4 @@ Non-parametric tests on sub-test gain scores (Table 3) confirmed significant dif
 - [Both an effective-instruction intervention and the same intervention plus alternative AC grouping produce significant pre-to-post gains in multiplication and division fact fluency for students with LD or MID](effective-instruction-improves-ac-fluency-ld-mid.md) — related
 - [Comparison classes that later received the HGC intervention showed greater improvement after using HGCs than during traditional instruction, replicating the initial finding](hgc-replication-crossover-classes.md) — related
 - [No transfer effect from addition strategy training to subtraction fluency](no-transfer-to-subtraction-fluency.md) — reports the opposite
+- [Schema teaching produced significantly lower post-test error rates in mental addition and subtraction than traditional drill](schema-teaching-lower-mental-arithmetic-error-rates.md) — related

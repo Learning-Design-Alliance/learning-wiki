@@ -43,7 +43,8 @@ The article restructures 4-credit introductory physics classes into three weekly
 - 
 
 ## Related Designs
-- 
+
+- [ICT-Integrated Mathematics Pedagogy module: a four-week online course built on Google Classroom with synchronous Google Meet support](ict-integrated-mathematics-pedagogy-module.md)
 
 ## Examples
 -

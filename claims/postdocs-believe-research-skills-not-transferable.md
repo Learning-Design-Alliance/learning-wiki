@@ -54,3 +54,4 @@ Discussion section: the authors' interpretation that the belief in an academic p
 - [Respondents rated their graduate preparation for industry and K-12 teaching careers significantly lower than for academia or laboratory careers](preparedness-lower-industry-k12-than-academia-lab.md) — related
 - [Around half of HEPA community survey participants are considering leaving academia, and their unpreparedness for non-HEPA jobs is described as overwhelming](half-hepa-community-considering-leaving-academia.md) — related
 - [Postdoctoral scholars construct their scientific identities through two discourses: bench scientist and principal investigator (PI).](postdocs-two-discourses-bench-scientist-pi.md) — related
+- [A Preparing Future Faculty course was sustainable and valuable for students planning to work in academia, with many graduates securing faculty positions](pff-course-prepared-pharmacy-graduates-for-academia.md) — related

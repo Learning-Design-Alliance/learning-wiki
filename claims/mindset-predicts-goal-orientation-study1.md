@@ -50,3 +50,4 @@ Regression analysis in the same 88-participant survey, controlling gender, age a
 - [Growth mindset is positively associated with mastery-approach, mastery-avoidance, and performance-approach goals and negatively with performance-avoidance goals](growth-mindset-predicts-achievement-goal-orientations.md) — related
 - [Teachers' growth mindset is associated with mastery goal structures but not performance goal structures](teacher-growth-mindset-mastery-goal-structures.md) — related
 - [Growth-mindset learners who self-reflect show the highest performance, with a marginally significant interaction (Study 2)](self-reflection-benefits-growth-mindset-performance.md) — related
+- [Workmastery is the dominant positive antecedent of mastery-approach goals, while fixed mindset is not a significant predictor](map-goals-antecedents-workmastery-dominant.md) — related

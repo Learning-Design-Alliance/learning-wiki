@@ -51,3 +51,4 @@ Study 2 t-tests found no difference on the focus dimension between comments clas
 - [Students perceived the peer feedback as raising awareness of appropriate tutorial behavior, but reported insufficient goal formulation, tutor-stimulated reflection, and a need for face-to-face clarification](student-perceptions-peer-feedback-awareness-limits.md) — related
 - [A substantial part of the LLM rating advantage appears attributable to comment length, as length-adjusted scores converge on every dimension except tone](length-explains-llm-rating-advantage.md) — related
 - [Final-semester medical students reported that a primary care virtual patient supported self-directed learning and stimulated reflection](vp-primary-care-supports-self-directed-learning-student-reports.md) — related
+- [Perceived and actual comment quality restructure into Initial Impact and Ultimate Impact dimensions](initial-ultimate-impact-restructure.md) — related

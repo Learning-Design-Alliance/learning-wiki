@@ -144534,5 +144534,593 @@
  "media-design\twide character spacing\tnarrow and normal character spacing": {
   "label": "Wide character spacing vs narrow and normal character spacing",
   "treatment_is_a": true
+ },
+ "active-learning\tBOPPPS instruction\ttraditional lecture-based instruction": {
+  "label": "BOPPPS-based instruction vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tBOPPPS instruction with participatory learning\ttraditional lecture-based instruction": {
+  "label": "BOPPPS-based instruction vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tBOPPPS model instruction\ttraditional lecture-based instruction": {
+  "label": "BOPPPS-based instruction vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tBOPPPS participatory learning with small-group clinical cases\ttraditional lecture-based instruction": {
+  "label": "BOPPPS-based instruction vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tBOPPPS-based workshop\ttraditional didactic lecture": {
+  "label": "BOPPPS-based instruction vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tBOPPPS-based workshop\ttraditional lecture-based training": {
+  "label": "BOPPPS-based instruction vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tIntegrated W + flipped classroom and B + BOPPPS teaching models\tTraditional teaching methods": {
+  "label": "Integrated flipped-classroom and BOPPPS models vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tME4YOU training\ttheoretical meeting": {
+  "label": "ME4YOU training vs theoretical meeting",
+  "treatment_is_a": true
+ },
+ "active-learning\tbedside case-based learning\tpre-BCBL baseline": {
+  "label": "Bedside case-based learning vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tdebate on controversial topics\tclass discussion on controversial topics": {
+  "label": "Debate vs class discussion",
+  "treatment_is_a": true
+ },
+ "active-learning\tdigitally collaborative subject-didactic courses\tregular didactic courses without explicit digital collaboration": {
+  "label": "Digitally collaborative learning vs non-collaborative didactic learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom\ttraditional teacher-centered classroom": {
+  "label": "Flipped classroom vs traditional teacher-centered classroom",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom\ttraditional teacher-centered teaching": {
+  "label": "Flipped classroom vs traditional teacher-centered classroom",
+  "treatment_is_a": true
+ },
+ "active-learning\tintegrated W + flipped classroom and B + BOPPPS models\ttraditional expository teaching": {
+  "label": "Integrated flipped-classroom and BOPPPS models vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tmixed-age K2+K3 peer group\tsame-age K2 peer group": {
+  "label": "Mixed-age peer group vs same-age peer group",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer interactions during storybook reading\tpre-test before intervention": {
+  "label": "Peer interactions during storybook reading vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer mentoring clinical training\ttraditional clinical training with a trainer": {
+  "label": "Peer mentoring in clinical training vs traditional trainer-led clinical training",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer mentoring during clinical internship\ttraditional clinical training": {
+  "label": "Peer mentoring in clinical training vs traditional trainer-led clinical training",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer mentoring during clinical training\ttraditional clinical training with a trainer": {
+  "label": "Peer mentoring in clinical training vs traditional trainer-led clinical training",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer mentoring program\ttraditional clinical training": {
+  "label": "Peer mentoring in clinical training vs traditional trainer-led clinical training",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer teaching among students\tteacher-led explanation": {
+  "label": "Peer teaching vs teacher-led explanation",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer-collaborative learning, tutoring, and academic supervision\ttraditional online courses": {
+  "label": "Peer-collaborative online learning vs traditional online courses",
+  "treatment_is_a": true
+ },
+ "active-learning\tplanetary health educational module\tpre-intervention responses": {
+  "label": "Planetary health educational module vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tplanetary health module with disease-association activities and patient portfolio\tpre-intervention": {
+  "label": "Planetary health educational module vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tplanetary health module with patient portfolio, network diagram, and IWN activity\tpre-intervention": {
+  "label": "Planetary health educational module vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tpost-semester measurement\tpre-semester measurement": {
+  "label": "Post-semester measurement vs pre-semester measurement",
+  "treatment_is_a": true
+ },
+ "active-learning\tsemester-long bedside case-based learning\tpre-class baseline": {
+  "label": "Bedside case-based learning vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tsituational awareness and case-based seminars\ttraditional teacher-centered teaching": {
+  "label": "Situational-awareness and case-based seminars vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tsituational awareness and case-based seminars\ttraditional teaching mode": {
+  "label": "Situational-awareness and case-based seminars vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tstructured classroom debate\tpre-debate baseline": {
+  "label": "Structured classroom debate vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tstructured classroom debate with evidence research and feedback\tpre-debate baseline": {
+  "label": "Structured classroom debate with research and feedback vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tstructured classroom debate with evidence research and feedback\tpre-intervention baseline before the debate activity": {
+  "label": "Structured classroom debate with research and feedback vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tstructured classroom debates with preparation, implementation, and feedback\tpre-intervention level": {
+  "label": "Structured classroom debate with preparation, implementation, and feedback vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\ttypical case discussion and scenario simulation\ttraditional teaching mode": {
+  "label": "Case discussion and scenario simulation vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tvirtual problem-based learning via WhatsApp\troutine training without further sessions": {
+  "label": "Virtual problem-based learning via WhatsApp vs routine training",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSRL instruction\ttraditional teacher-centered instruction": {
+  "label": "self-regulated-learning instruction vs traditional teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\thigher autonomy support\tlower autonomy support": {
+  "label": "higher autonomy support vs lower autonomy support",
+  "treatment_is_a": true
+ },
+ "debriefing\tpeer-led structured debriefing\tinstructor-led structured debriefing": {
+  "label": "peer-led structured debriefing vs instructor-led structured debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tpost-test after instructor-led structured debriefing\tpre-test before instructor-led structured debriefing": {
+  "label": "post-test after debriefing vs pre-test before debriefing",
+  "treatment_is_a": true
+ },
+ "debriefing\tpost-test after peer-led structured debriefing\tpre-test before peer-led structured debriefing": {
+  "label": "post-test after debriefing vs pre-test before debriefing",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t10-week intracurricular SRL intervention\tERT EFL course without SRL elements": {
+  "label": "SRL instruction vs no SRL instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t10-week intracurricular SRL intervention\tusual EFL course without SRL-focused elements": {
+  "label": "SRL instruction vs no SRL instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t10-week intracurricular SRL intervention with explicit instruction and practice\tusual EFL course without SRL-focused elements": {
+  "label": "Explicit SRL instruction and practice vs no SRL-focused instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tExplicit and systematic Setswana phonological-awareness and phonics instruction\tBusiness-as-usual Setswana literacy instruction": {
+  "label": "Explicit phonological-awareness and phonics instruction vs business-as-usual literacy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSRL instruction\ttraditional teacher-centered instruction": {
+  "label": "SRL instruction vs traditional teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSRL intervention group at post-test\tSRL intervention group at pre-test": {
+  "label": "Post-test vs pre-test",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSRL intervention group at post-test\tcontrol group at post-test": {
+  "label": "SRL intervention vs control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tadditional pre-recorded lecture\tPost-assessment I after SimOL": {
+  "label": "Additional pre-recorded lecture vs post-assessment",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcontrol group at post-test\tcontrol group at pre-test": {
+  "label": "Post-test vs pre-test",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit and systematic Setswana literacy instruction\tbusiness-as-usual Setswana literacy instruction": {
+  "label": "Explicit systematic literacy instruction vs business-as-usual literacy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit and systematic Setswana phonological-awareness and phonics instruction\tbusiness-as-usual Setswana literacy instruction": {
+  "label": "Explicit phonological-awareness and phonics instruction vs business-as-usual literacy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit, systematic Setswana phonological-awareness and phonics instruction\tbusiness-as-usual instruction": {
+  "label": "Explicit phonological-awareness and phonics instruction vs business-as-usual instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpre-recorded lecture\tpre-assessment": {
+  "label": "Pre-recorded lecture vs pre-assessment",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tstrategy instruction combined with prompts\tprompts without strategy instruction": {
+  "label": "Strategy instruction plus prompts vs prompts alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttheoretical-practical SDG instruction with readings, case studies, and activities\tcontrol group without the described SDG intervention": {
+  "label": "Theoretical-practical SDG instruction vs no SDG intervention",
+  "treatment_is_a": true
+ },
+ "feedback-type\teffective feedback during demonstrations\tinappropriate or ineffective feedback": {
+  "label": "effective feedback vs ineffective feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfour feedback conditions\teach other": {
+  "label": "four feedback conditions vs each other",
+  "treatment_is_a": true
+ },
+ "feedback-type\tindividual performance feedback\tmore general or no individual performance information": {
+  "label": "individualized performance feedback vs general or no individual performance information",
+  "treatment_is_a": true
+ },
+ "feedback-type\tindividual performance information\tcontrol condition with self-study material": {
+  "label": "individualized performance feedback vs self-study/no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tindividual performance information\tmore general feedback information": {
+  "label": "individualized performance feedback vs general feedback information",
+  "treatment_is_a": true
+ },
+ "feedback-type\tindividual performance information (EG2)\tcontrol group with self-study material only": {
+  "label": "individualized performance feedback vs self-study/no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tindividual performance information feedback\tcontrol with self-study material only": {
+  "label": "individualized performance feedback vs self-study/no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tindividual performance information with engagement mediation\tcontrol group with self-study material only": {
+  "label": "individualized performance feedback vs self-study/no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tpeer and teacher feedback\tpre-intervention baseline": {
+  "label": "peer and teacher feedback vs baseline",
+  "treatment_is_a": true
+ },
+ "feedback-type\tpeer and teacher feedback\tself and teacher feedback": {
+  "label": "self and teacher feedback vs peer and teacher feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tpeer and teacher feedback\tself, peer, and teacher feedback": {
+  "label": "self, peer, and teacher feedback vs peer and teacher feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tpeer and teacher feedback\tself- and teacher feedback": {
+  "label": "self and teacher feedback vs peer and teacher feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tpeer and teacher feedback\tself-, peer-, and teacher feedback": {
+  "label": "self, peer, and teacher feedback vs peer and teacher feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tpeer and teacher feedback\tself-feedback and teacher feedback": {
+  "label": "self and teacher feedback vs peer and teacher feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tpeer and teacher feedback (Group 3)\tpre-test baseline": {
+  "label": "peer and teacher feedback vs baseline",
+  "treatment_is_a": true
+ },
+ "feedback-type\tpeer and teacher feedback, post-intervention\tpre-intervention baseline": {
+  "label": "peer and teacher feedback vs baseline",
+  "treatment_is_a": true
+ },
+ "feedback-type\trubric-based feedback with transparency, individual performance, or improvement information\tself-study material without the corresponding individualized feedback information": {
+  "label": "individualized rubric-based feedback vs self-study/no individualized feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tself and teacher feedback\tteacher feedback": {
+  "label": "self and teacher feedback vs teacher feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tself, peer, and teacher feedback\tself and teacher feedback": {
+  "label": "self, peer, and teacher feedback vs self and teacher feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tself- and teacher feedback\tpre-intervention baseline": {
+  "label": "self and teacher feedback vs baseline",
+  "treatment_is_a": true
+ },
+ "feedback-type\tself- and teacher feedback\tpre-test baseline": {
+  "label": "self and teacher feedback vs baseline",
+  "treatment_is_a": true
+ },
+ "feedback-type\tself- and teacher-feedback\tpre-intervention baseline": {
+  "label": "self and teacher feedback vs baseline",
+  "treatment_is_a": true
+ },
+ "feedback-type\tself-, peer-, and teacher feedback\tpre-intervention baseline": {
+  "label": "self, peer, and teacher feedback vs baseline",
+  "treatment_is_a": true
+ },
+ "feedback-type\tself-, peer-, and teacher feedback\tself- and teacher feedback": {
+  "label": "self, peer, and teacher feedback vs self and teacher feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tself-, peer-, and teacher feedback\tself-feedback and teacher feedback": {
+  "label": "self, peer, and teacher feedback vs self and teacher feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tself-, peer-, and teacher feedback (Group 4)\tpre-test baseline": {
+  "label": "self, peer, and teacher feedback vs baseline",
+  "treatment_is_a": true
+ },
+ "feedback-type\tself-feedback plus teacher feedback\tpre-intervention baseline": {
+  "label": "self and teacher feedback vs baseline",
+  "treatment_is_a": true
+ },
+ "feedback-type\tsocial comparison feedback\tself-referential feedback": {
+  "label": "social-comparison feedback vs self-referential feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tteacher feedback (Group 1)\tpre-test baseline": {
+  "label": "teacher feedback vs baseline",
+  "treatment_is_a": true
+ },
+ "feedback-type\tteacher feedback, post-intervention\tpre-intervention baseline": {
+  "label": "teacher feedback vs baseline",
+  "treatment_is_a": true
+ },
+ "feedback-type\tvarying amounts of rubric-based feedback information\tcontrol condition with self-study material": {
+  "label": "rubric-based feedback information vs no rubric-based feedback information",
+  "treatment_is_a": true
+ },
+ "gamification\t14-week FantasyClass structural gamification course\tpre-course experience before the gamified course": {
+  "label": "FantasyClass structural gamification vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\t14-week FantasyClass structural gamification course\tstudents’ pre-course attitudes and motivation": {
+  "label": "FantasyClass structural gamification vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\t14-week FantasyClass structural gamification course\tstudents’ pre-course self-confidence and teaching self-efficacy": {
+  "label": "FantasyClass structural gamification vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\t14-week FantasyClass structural-gamification course\tstudents' previous physics and chemistry experiences before the course": {
+  "label": "FantasyClass structural gamification vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\t14-week FantasyClass-gamified DMEI course\tstudents’ views before taking DMEI": {
+  "label": "FantasyClass structural gamification vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\t14-week gamified DMEI course using FantasyClass\tpretest before the gamified course": {
+  "label": "FantasyClass structural gamification vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\t14-week gamified DMEI course using FantasyClass\tstudents’ previous physics and chemistry experiences": {
+  "label": "FantasyClass structural gamification vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\t14-week structural gamification using FantasyClass\tstudents' pre-course experiences and attitudes": {
+  "label": "FantasyClass structural gamification vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\t14-week structural gamification with FantasyClass\tpre-course baseline before gamified intervention": {
+  "label": "FantasyClass structural gamification vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\t14-week structural gamification with FantasyClass\tpretest before the gamified course": {
+  "label": "FantasyClass structural gamification vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\t14-week structural gamification with FantasyClass\tstudents’ pre-course and prior physics and chemistry experiences": {
+  "label": "FantasyClass structural gamification vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\t5-week ClassCraft gamification\tpre-intervention baseline": {
+  "label": "ClassCraft gamification vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tClassCraft gamification\tpre-intervention baseline": {
+  "label": "ClassCraft gamification vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tFantasyClass gamification\thypothetical course without FantasyClass gamification": {
+  "label": "FantasyClass gamification vs no FantasyClass gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tFantasyClass gamified course\tpretest before the course": {
+  "label": "FantasyClass gamification vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tGamified approach with digital platform and certification\tConventional teaching approaches": {
+  "label": "Gamified digital platform with certification vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tGamified approach with digital platform and certification\tGamification methodology only": {
+  "label": "Gamified digital platform with certification vs gamification methodology alone",
+  "treatment_is_a": true
+ },
+ "gamification\tPancreatic cancer awareness serious game\tPre-game baseline": {
+  "label": "Pancreatic cancer awareness serious game vs pre-game baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tSafe City mobile game\tsafety booklet": {
+  "label": "Safe City mobile game vs safety booklet",
+  "treatment_is_a": true
+ },
+ "gamification\tSafe City mobile game\tsafety education booklet": {
+  "label": "Safe City mobile game vs safety booklet",
+  "treatment_is_a": true
+ },
+ "gamification\tcontrol group post-intervention without ClassCraft\tcontrol group pre-intervention": {
+  "label": "Post-intervention vs pre-intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tdermatology-themed escape room\tnot stated": {
+  "label": "Dermatology-themed escape room vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "gamification\tdigital pancreatic cancer awareness serious game\tpre-test before playing the game": {
+  "label": "Pancreatic cancer awareness serious game vs pre-game baseline",
+  "treatment_is_a": true
+ },
+ "gamification\teducational escape rooms\ttraditional lectures and textbooks": {
+  "label": "Educational escape rooms vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\teducational escape rooms\ttraditional or other educational methods": {
+  "label": "Educational escape rooms vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification with the proposed digital platform\tconventional teaching methods": {
+  "label": "Gamified digital platform vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification with the proposed digital platform\tgamification methodology without the platform": {
+  "label": "Gamified digital platform vs gamification methodology alone",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified ESG education\ttraditional teaching": {
+  "label": "Gamified ESG education vs traditional ESG teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified ESG instruction\ttraditional ESG instruction": {
+  "label": "Gamified ESG education vs traditional ESG teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified approach with digital platform and certification\tconventional teaching methods": {
+  "label": "Gamified digital platform with certification vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified approach with the proposed platform\tconventional approaches": {
+  "label": "Gamified digital platform vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified intervention group\ttraditional teaching control group": {
+  "label": "Gamified instruction vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified methodology only\tconventional teaching methods": {
+  "label": "Gamification methodology alone vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified virtual dental clinic\tpre-knowledge assessment": {
+  "label": "Gamified virtual dental clinic vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified virtual dental clinic (GVDC)\tpre-GVDC knowledge assessment": {
+  "label": "Gamified virtual dental clinic vs pre-course baseline",
+  "treatment_is_a": true
+ },
+ "gamification\thigher MCQ performance in Safe City\tlower MCQ performance in Safe City": {
+  "label": "Higher vs lower MCQ performance in Safe City",
+  "treatment_is_a": true
+ },
+ "gamification\thigher cumulative Safe City game scores\tlower cumulative Safe City game scores": {
+  "label": "Higher vs lower cumulative Safe City game scores",
+  "treatment_is_a": true
+ },
+ "gamification\tmedical escape room\tcase-based learning": {
+  "label": "Medical escape room vs case-based learning",
+  "treatment_is_a": true
+ },
+ "gamification\tmedical escape room\tnot stated": {
+  "label": "Medical escape room vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "gamification\tonline simulation-based serious game (SimOL)\tpre-recorded passive lecture": {
+  "label": "Online simulation-based serious game vs passive lecture",
+  "treatment_is_a": true
+ },
+ "gamification\tpaediatric radiology escape room\timmediate post-session score": {
+  "label": "Paediatric radiology escape room vs immediate post-session score",
+  "treatment_is_a": true
+ },
+ "gamification\tpaediatric radiology escape room\tpre-session knowledge": {
+  "label": "Paediatric radiology escape room vs pre-session baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tpancreatic cancer awareness serious game\tpre-test before playing the game": {
+  "label": "Pancreatic cancer awareness serious game vs pre-game baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tpancreatic cancer serious game\tpre-test before playing the game": {
+  "label": "Pancreatic cancer awareness serious game vs pre-game baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tpatient-safety escape room simulation\tnot stated": {
+  "label": "Patient-safety escape room simulation vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "gamification\tpeer-to-peer cardiorespiratory escape room\tnon-participants": {
+  "label": "Peer-to-peer cardiorespiratory escape room vs non-participants",
+  "treatment_is_a": true
+ },
+ "gamification\tvirtual escape box\ttraditional flipped classroom": {
+  "label": "Virtual escape box vs traditional flipped classroom",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tteacher-guided inquiry with support\tunguided exploratory activity": {
+  "label": "guided discovery vs unguided discovery",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tteacher-guided questions during experiment planning\tunguided exploration": {
+  "label": "guided discovery vs unguided discovery",
+  "treatment_is_a": true
+ },
+ "interleaving\t18 sessions of high-interference Chindro random or game-based practice\tChindro pre-test": {
+  "label": "Interleaved practice vs pretest baseline",
+  "treatment_is_a": true
+ },
+ "interleaving\t18 sessions of high-interference TCG skill practice\tpre-test baseline": {
+  "label": "Interleaved practice vs pretest baseline",
+  "treatment_is_a": true
+ },
+ "interleaving\tChindro game-based practice\tChindro random practice": {
+  "label": "Random practice vs game-based practice",
+  "treatment_is_a": false
+ },
+ "interleaving\tGame-based practice\tRandom practice": {
+  "label": "Random practice vs game-based practice",
+  "treatment_is_a": false
+ },
+ "interleaving\tPittu-Garam game-based practice\tPittu-Garam random practice": {
+  "label": "Random practice vs game-based practice",
+  "treatment_is_a": false
+ },
+ "interleaving\trandom high-interference practice\tgame-based high-interference practice": {
+  "label": "Random practice vs game-based practice",
+  "treatment_is_a": true
+ },
+ "interleaving\trandom practice\tgame-based practice": {
+  "label": "Random practice vs game-based practice",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tPARLO standards-based grading with formative feedback and reassessment for full credit\tcontrol grading condition": {
+  "label": "mastery learning vs traditional grading",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tPARLO standards-based grading with proficiency categories\tcontrol professional development and usual grading": {
+  "label": "mastery learning vs traditional grading",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tPARLO standards-based grading with reassessment for full credit\tcontrol classroom grading": {
+  "label": "mastery learning vs traditional grading",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tPARLO standards-based grading with reassessment for full credit\tcontrol condition with formative-assessment practices but traditional grading": {
+  "label": "mastery learning vs traditional grading",
+  "treatment_is_a": true
+ },
+ "media-design\tmultimedia or digital pre-reading activities\tnon-digital or differently delivered pre-reading activities": {
+  "label": "multimedia or digital pre-reading activities vs non-digital or differently delivered pre-reading activities",
+  "treatment_is_a": true
  }
 }

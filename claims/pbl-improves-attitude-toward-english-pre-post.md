@@ -49,3 +49,4 @@ Quasi-experimental study of 51 grade-10 students using the control group pre-tes
 - [The experimental group showed significantly more positive attitudes towards learning English than the control group on the post-test attitude scale](e-mind-maps-attitude-posttest-advantage.md) — related
 - [MI-based instruction significantly improved students' attitudes toward learning English relative to traditional instruction](mi-instruction-improves-attitude-toward-english.md) — related
 - [Self-regulated jigsaw IV did not significantly increase students' attitudes towards the English course; the significant gain-score difference reflected a control-group decline](jigsaw-iv-attitude-no-significant-increase.md) — related
+- [PBL did not significantly change 10th-grade students' attitudes and beliefs toward physics measured by the CLASS](pbl-no-significant-class-attitude-change.md) — related

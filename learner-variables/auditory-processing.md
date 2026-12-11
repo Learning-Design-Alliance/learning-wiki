@@ -13,7 +13,7 @@ generated:
 # Auditory Processing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 80 claims (49 show a difference, 20 mixed, 11 no difference) · 42 studies (27 causal, 9 associational, 3 review, 2 quant-synthesis, 1 theoretical), `q2`–`q3` · 16 of 42 report an effect size · 78 claims rest on one study
+> **Evidence** · 81 claims (50 show a difference, 20 mixed, 11 no difference) · 45 studies (30 causal, 9 associational, 3 review, 2 quant-synthesis, 1 theoretical), `q2`–`q3` · 18 of 45 report an effect size · 78 claims rest on one study
 
 ## Description
 Auditory processing is what the brain does with sound once it has been heard: locating sounds, telling them apart and interpreting them as meaningful, so that a listener can attend to, understand and remember speech and control their own speaking. It underpins spoken language and listening comprehension and lays the foundation for reading and writing, including [phonological awareness](phonological-awareness.md), at every age the LVN covers from pre-kindergarten to adulthood. It is still developing through adolescence, when academic demands on listening rise. Difficulties show up most where speech must be followed against background noise, as in a busy classroom, and learners with dyslexia may process speech sounds differently. It is measured with standardised batteries of auditory attention, auditory memory and phonological skills, and with tests of auditory processing speed. It is distinct from hearing itself, which [access](access.md) covers, though hearing loss affects it; in older adults, age-related decline in hearing speech in noise is part of the picture.
@@ -122,6 +122,7 @@ Auditory processing is what the brain does with sound once it has been heard: lo
 - [Iranian intermediate EFL learners' listening comprehension scores rose significantly from pre-test to post-test after twelve weeks of vodcasting tasks, in one uncontrolled pre-post study](../claims/vodcasting-tasks-improve-efl-listening-comprehension.md) [+M] — measured as an outcome of the instruction studied
 - [Voiceless/voiced-based orthographic errors are believed to be related to auditory temporal processing impairments](../claims/voicing-errors-linked-to-temporal-processing.md) [+W] — learners who differ on it differ in outcomes
 - [Immediate auditory memory improved significantly from pre to post in both groups during the 8-week trial](../claims/abacus-auditory-memory-gains-both-groups.md) [+M] — measured as an outcome of the instruction studied
+- [Non-listeners show lower reading comprehension accuracy than listeners when music is present](../claims/non-listeners-more-disrupted-by-lyrical-music.md) [+S] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Test of Auditory Processing Skills** (Martin, Brownell & Hamaguchi, 2018): auditory attention, auditory memory and phonological skills for ages 4 to 18.

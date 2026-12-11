@@ -51,6 +51,7 @@ The article recommends that medical educational institutions and policy makers r
 
 - [Integrate AI literacy, digital skill development, and technology-focused career planning into coursework, with targeted support for higher-anxiety groups](ai-literacy-career-planning-support-strategy.md)
 - [Integrate e-learning into health professions training while ensuring equitable technology access and developing students' computer skills](integrate-elearning-equitable-access-computer-skills.md)
+- [Foster collaboration between medical school training and clinical practice, using clinical examples and practical exercises with digital health technology](clinical-examples-practical-exercises-digital-health-education.md)
 
 ## Examples
 -

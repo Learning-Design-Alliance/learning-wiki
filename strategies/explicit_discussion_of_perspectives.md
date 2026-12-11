@@ -87,6 +87,7 @@ Explicitly comparing perspectives supports abstraction and transfer, because lea
 - [Socratic Seminar](socratic-seminar.md) — text-based discussion that surfaces interpretive differences
 - [Manage group conflict constructively by having members observe one another and treat differences as strength](constructive-conflict-management-clg.md)
 - [Use debriefing to enable multiple viewpoints, shared cognitive resources, and challenge students' assumptions to foster critical thinking](debriefing-multiple-viewpoints-critical-thinking.md)
+- [Adopt debate as a teaching method alongside other methods for controversial, consensus-lacking topics](debate-recommendation-alongside-other-methods.md)
 
 ## Examples
 - **Constructive controversy in teacher education** (Johnson & Johnson): pre-service teachers are assigned positions on tracking vs. mixed-ability grouping, argue, switch sides, then synthesize a personal position — reliably improving achievement and attitude change over debate and individual study.

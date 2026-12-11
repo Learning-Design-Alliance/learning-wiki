@@ -56,3 +56,4 @@ Perception questionnaire administered to all 60 students after training. The art
 - [Peer-assisted learning by trained student tutors is equivalent to faculty-led skills lab training and is used in about 90% of surveyed German skills labs](peer-assisted-learning-equivalent-faculty.md) — related
 - [German Skills-Lab PAL programs differ considerably between faculties in size, facilities and content focus](pal-program-variation-across-faculties.md) — related
 - [Students taught fractional curettage via online video reported greater confidence in performing the procedure than traditionally taught students](confidence-higher-online-video-fractional-curettage.md) — related
+- [No significant cohort or sex differences in self-confidence, anxiety, or satisfaction with the learning experience](tem-training-self-confidence-anxiety-no-significant-difference.md) — reports the opposite

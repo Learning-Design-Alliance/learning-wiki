@@ -82,3 +82,5 @@ Assessor-blinded RCT of 50 clinical medical students interning at the First Affi
 - [The MF + CBL group outperformed the LBL group on both final-examination components, fundamental knowledge and case study](mf-cbl-exam-subcomponent-scores.md) — related
 - [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
 - [Integrating the emotional intelligence training into the existing course did not come at the cost of academic course performance, with close exam averages between groups](eq-training-integrated-curriculum-academic-unchanged.md) — related
+- [Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)](pbl-tutoring-online-raised-vigor-masters.md) — related
+- [Observation-group students earned higher theoretical and practical exam scores than control-group students](sa-cbs-higher-theoretical-practical-scores.md) — related

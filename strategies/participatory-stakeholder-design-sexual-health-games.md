@@ -47,6 +47,7 @@ The article recommends developing sexual health GBL and gamification interventio
 - [Engage community stakeholders as equal partners to design, pilot, and deliver bias training](community-stakeholder-co-design-bias-training-strategy.md)
 - [Involve key stakeholders directly in defining privacy and designing LA systems](stakeholder-involvement-defining-privacy-la.md)
 - [Human-Centered Design co-design process for developing a departmental-culture survey](hcd-co-design-survey-development-strategy.md)
+- [Co-design a health awareness game with a multidisciplinary team of lived-experience experts, charity advocates, healthcare professionals, and public end-users](co-design-multidisciplinary-health-game-strategy.md)
 
 ## Examples
 -

@@ -54,3 +54,4 @@ Adjusted GLM/GLMM between-group comparisons after intervention showed standing l
 - [Control-group children significantly improved balance beam, 10-m turnback run, and standing long jump performance after traditional physical courses](cl-control-group-motor-skill-gains.md) — related
 - [Standing on one foot improved more in the ball games and multiple activities groups than in control and rhythm groups, and more in the basic movements group than in control](bg-ma-standing-one-foot-advantage.md) — related
 - [The innovative course produced significantly larger motor skill gains than traditional teaching on balance beam, 10-m turnback run, and standing long jump](cl-innovative-course-superior-motor-change.md) — related
+- [Post-intervention, the sports games group showed significant advantages in standing long jump, throwing velocity, and kicking velocity, though not all pairwise contrasts favored SG](sg-test-level-advantages-three-tests.md) — related

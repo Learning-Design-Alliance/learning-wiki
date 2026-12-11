@@ -109,3 +109,4 @@ The two meta-analyses support the first half of this claim, that explicit attent
 - All three groups improved over ten weeks, with intonation gains preceding gains in timing and segmental pronunciation — related
 - [Students reverted to previous pronunciation habits in routine classroom instruction despite test performance gains](aam-gains-not-maintained-routine-classroom.md) — a narrower finding that bears on this claim
 - [Interventions produced large, significant effects on prosody in the three studies that measured it](fluency-interventions-prosody-large-effects.md) — related
+- [App-test gains favored the experimental group across all subsections, with effect sizes ranging from 0.52 to 0.86.](abcmouse-english-app-test-subsection-gains.md) — related

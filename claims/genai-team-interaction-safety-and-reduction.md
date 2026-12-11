@@ -87,3 +87,4 @@ The review reports concerns from He et al. (2024) and Kiesler et al. (2025) that
 - [Groups with higher levels of psychological safety tend to have higher levels of trust, and psychologically safe environments encourage authenticity and risk-taking](psychological-safety-higher-group-trust.md) — related
 - [Anonymous peer assessment via CRT reduces pupils' fear of disapproval when evaluating peers](crt-anonymity-reduces-fear-of-disapproval.md) — related
 - [AI chatbots used as substitutes for human social support are associated with isolation, reduced well-being, and diminished belonging](ai-chatbot-substitution-loneliness-belonging.md) — related
+- [Chatbots show significant promise in reducing learners’ speech-related anxiety because they act as non-threatening interlocutors](chatbots-reduce-speech-related-speaking-anxiety.md) — related

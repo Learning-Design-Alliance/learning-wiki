@@ -57,3 +57,4 @@ Inductive thematic analysis (following Maguire & Delahunt and Braun & Clarke) of
 - [Informal exhibition surveys showed strong public engagement, with appreciation for guides' pedagogical skills and interactive elements](exhibition-surveys-show-strong-engagement.md) — related
 - [Open-ended responses most frequently cite data analysis and visualization skills learned](open-ended-responses-data-analysis-skills-most-frequent.md) — related
 - [Open-ended student feedback on SIREN yielded four major themes: hands-on learning, collaboration and mentorship, program structure, and personal growth](siren-qualitative-four-themes.md) — related
+- [Students perceive metacognitive questioning as fostering collaboration and deepened understanding in the biology course](student-perceptions-collaboration-understanding-themes.md) — related

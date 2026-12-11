@@ -52,3 +52,4 @@ Table 2 reports independent-samples t-tests per TBWS aspect, each significant at
 - Wiki-based writing environments increase EFL writing achievement in content compared with traditional pen-and-paper process writing. — related
 - Both wiki-based and traditional pen-and-paper process-based writing instruction improve EFL writing achievement across all measured subskills. — related
 - [The writing scoring rubric weighted content most heavily, with five components adapted from Reid (1993) and Brown (2006)](five-component-writing-rubric-procedure-text.md) — related
+- [ChatGPT-assisted students outperformed control students on content, organization, vocabulary, and mechanics, but the language use difference was insignificant](chatgpt-component-gains-ancova-content-organization-vocabulary-mechanics.md) — related

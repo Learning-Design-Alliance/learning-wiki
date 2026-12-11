@@ -75,3 +75,4 @@ Chest compression quality measures extracted from the SimPad SkillReporter in th
 - [Facilitators observed improved communication, teamwork, role delegation, and defibrillator use among residents after RCDP-based ACLS simulation](rcdp-acls-facilitator-observations.md) — related
 - [Intervention teams initiated cardiac compressions 41 seconds faster than Control teams at the end of the first simulation week](cleims-resuscitation-compressions-year3.md) — related
 - [Access to the online ACLS simulator did not significantly reduce time to initiate chest compressions in the Mega Code](online-acls-simulator-no-compression-time-effect.md) — related
+- [Chest compression rate adequacy and compression fraction improved from the first to the second scenario independent of iMuVi use](inter-scenario-gains-compression-rate-fraction-independent-of-imuvi.md) — related

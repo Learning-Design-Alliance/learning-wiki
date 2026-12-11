@@ -56,3 +56,4 @@ Descriptive statistics from the cross-sectional sample of 325 students using sel
 - [Undernutrition categories each affected at least 20% of the girls at baseline, and stunting affected 17.4% over the follow-up period](undernutrition-prevalence-primary-school-girls.md) — related
 - [On-campus students slept longer than off-campus students, and underweight students slept longer than overweight and obese students](sleep-duration-residing-arrangement-bmi-descriptives.md) — related
 - [Most participants were in the normal BMI category (53.6%) and reported high GPA (79.9%, mean 4.28 ± 0.41 on a 5.0 scale).](descriptive-bmi-gpa-profile-kku-females.md) — related
+- [Among eleventh graders with normal BMI, 37.5% perceived themselves as overweight and 6.8% as underweight](normal-bmi-adolescents-weight-misperception.md) — related

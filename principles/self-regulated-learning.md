@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 201 claims (88 for, 102 mixed, 11 against) · 138 studies (54 causal, 25 review, 23 associational, 17 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 35 of 138 report an effect size · 190 claims rest on one study
+> **Evidence** · 205 claims (92 for, 102 mixed, 11 against) · 143 studies (59 causal, 25 review, 23 associational, 17 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 35 of 143 report an effect size · 192 claims rest on one study
 
 ## Conditional relationship
 
@@ -164,6 +164,10 @@ Claims read against the model above that do not bear on its relationship, steps 
 - [A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning](../claims/srl-problem-solving-metacognitive-effect.md) [+W] — attached 2026-12-10 from Winarti. et al. (2022), which proposed "Learning strategies providing independent problem-solving activities focused on students hone metacognitive abilities"; tests this page's relationship.
 - [The training program significantly improved university teachers' practices for promoting self-regulated learning, with no faculty differences](../claims/teacher-training-improves-srl-promotion-practices.md) [+W] — attached 2026-12-11 from Bruna D et al. (2023), which proposed "Planning, teaching, and assessment practices that promote student self-regulated learning".
 - [Both SRSD interventions improved teacher-rated cognitive planning, working memory, and inhibition relative to wait list, but showed no group effect on regulation](../claims/srsd-groups-improved-executive-functions-vs-waitlist.md) [~M] — attached 2026-12-11 from Rocha et al. (2024), which proposed "Articulate writing and self-regulation strategy instruction with attention or transcription training in early schooling"; tests this page's relationship.
+- [Metacognitive questioning produces higher post-intervention biology test scores than conventional classroom instruction in eighth-grade biology](../claims/metacognitive-questioning-biology-comprehension-gains.md) [+W] — attached 2026-12-11 from Sadykova A et al. (2024), which proposed "Integrate metacognitive guidance into biology teaching to enhance learning experiences and outcomes"; tests this page's relationship.
+- [Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities](../claims/metacognitive-questioning-metacognition-gains.md) [+W] — attached 2026-12-11 from Sadykova A et al. (2024), which proposed "Integrate metacognitive guidance into biology teaching to enhance learning experiences and outcomes"; tests this page's relationship.
+- [A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching](../claims/srl-intervention-increased-srl-efl-undergraduates.md) [+W] — attached 2026-12-11 from Oportus-Torres R et al. (2024), which proposed "Design EFL courses with SRL instruction as a backbone intertwined with speaking practice"; tests this page's relationship.
+- [Two years of SRL instruction increased classical Chinese reading strategy use more than teacher-centered instruction, with no additional benefit from out-of-class eLearning](../claims/srl-instruction-strategy-use-classical-chinese.md) [+W] — attached 2026-12-11 from Kit-Ling Lau et al. (2025), which proposed "Embed SRL instruction in subject-specific intervention designs rather than delivering generic SRL training"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

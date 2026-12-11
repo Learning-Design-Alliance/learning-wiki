@@ -92,3 +92,4 @@ Univariate ANOVAs across TEDS continuous variables; the article reports sex expl
 - [Within the experimental group, SEL scores were higher for primary and lower secondary students, non-disadvantaged students and female students](promehs-sel-moderators-school-gender-disadvantage.md) — related
 - [Female students' mean test anxiety was slightly higher than male students', though format-related anxiety did not significantly differ by gender](test-anxiety-gender-descriptive-difference.md) — related
 - [Male and female students differed significantly in mathematics learning motivation but not in HOTS](kara-gender-motivation-difference.md) — related
+- [No significant cohort or sex differences in self-confidence, anxiety, or satisfaction with the learning experience](tem-training-self-confidence-anxiety-no-significant-difference.md) — related

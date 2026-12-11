@@ -13,7 +13,7 @@ generated:
 # Race and Ethnicity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 305 claims (231 show a difference, 51 mixed, 23 no difference) · 233 studies (123 associational, 45 causal, 33 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 15 of 233 report an effect size · 303 claims rest on one study
+> **Evidence** · 306 claims (231 show a difference, 52 mixed, 23 no difference) · 234 studies (123 associational, 46 causal, 33 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 16 of 234 report an effect size · 304 claims rest on one study
 
 ## How to read this page
 
@@ -356,6 +356,7 @@ Race and ethnicity are social categories, recorded in most education research fr
 - [Typical cortisol is higher in African American than White children and partially mediates the association of African American ethnicity with lower executive function](../claims/cortisol-higher-african-american-children.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Racial and ethnic minority students report more positive academic and social experiences in BASE classrooms](../claims/base-classrooms-minority-student-outcomes.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [TN-VPK achievement effects were moderated by ethnicity in 3rd grade: Hispanic nonparticipants outperformed Hispanic participants](../claims/tn-vpk-hispanic-ethnicity-moderation-third-grade.md) [+W] — an instructional effect differs by group
+- [Teaching practices validating students' cultural backgrounds moderated the racial gap in Math, eliminating it in high-implementation classrooms but not in other subjects](../claims/cultural-background-practices-moderate-math-racial-gap.md) [~M] — an instructional effect differs by group
 
 ## The evidence by question
 - *For whom: does it narrow gaps for underrepresented and low-income students?* [Active learning narrows achievement gaps for disadvantaged and underrepresented students](../claims/active-learning-narrows-achievement-gaps.md) [+S]

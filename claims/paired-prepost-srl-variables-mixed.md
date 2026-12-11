@@ -48,3 +48,4 @@ Paired-sample t-test on the experimental group's pre- and post-test MSLQ scores 
 - [The experimental group improved significantly on all five motivation subdomains while the control group showed no significant change](fsmpa-within-group-all-domains.md) — a narrower finding that bears on this claim
 - [Self-assessment produced a statistically significant pre-to-post change in Iranian EFL learners' academic motivation](self-assessment-significant-pre-post-motivation-change.md) — a narrower finding that bears on this claim
 - [No statistically significant pre-test–post-test differences in Motivational Beliefs and Self-Regulation Strategies construct means during the 2019–2020 emergency remote teaching semester](pbl-prepost-srl-constructs-no-difference-2020.md) — related
+- [A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching](srl-intervention-increased-srl-efl-undergraduates.md) — related

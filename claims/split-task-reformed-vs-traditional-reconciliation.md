@@ -55,3 +55,4 @@ Spring 2003 split-task FCI administered to ~200 students entering second semeste
 - [The two sections performed roughly the same on the first midterm, which covered topics many students study in high school](no-advantage-first-midterm-kinematics-newtons-laws.md) — related
 - [A wall-pressing activity makes Newton's-third-law mutual interaction observable to students](wall-press-activity-reveals-mutual-interaction.md) — related
 - [A student's epistemological wall between formal and everyday reasoning is associated with between-type reconciliation in only 13% of opportunities versus 46% within type](epistemology-wall-between-type-reconciliation.md) — related
+- [PBL produced significantly higher FCI mechanics achievement than traditional instruction in Group Two and Overall, but not in Group One after Bonferroni correction](pbl-fci-achievement-gain-high-school-physics.md) — related

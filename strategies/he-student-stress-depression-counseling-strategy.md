@@ -53,6 +53,7 @@ Based on their findings that academic and family stress raise depression and dep
 - [Schools assessing and tracking student depression and delivering school-based depression prevention programs](school-based-depression-tracking-and-prevention.md)
 - [Institutional screening, prevention and gender-oriented mental health support for students in wartime universities](wartime-student-mental-health-screening-strategy.md)
 - [Provide timely mental health detection and comprehensive educational support for pupils with depression, addressing shared precursors rather than single risk factors](timely-detection-comprehensive-support-depressed-pupils.md)
+- [Implement support and counseling programs that raise satisfaction and motivation, and integrate engagement-promoting activities into learning experiences](support-counseling-programs-for-engagement-and-retention.md)
 
 ## Examples
 -

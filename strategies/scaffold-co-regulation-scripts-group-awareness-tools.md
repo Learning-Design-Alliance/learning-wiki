@@ -42,6 +42,7 @@ Because students reported comparatively few strategies at the co-level, the auth
 ## Related Strategies
 
 - [Visualise individual engagement to support socially shared regulation and timely teacher support in collaborative learning](visualise-individual-engagement-for-shared-regulation.md)
+- [Support socio-emotional regulation in PBCL through repeated reflection tools and external reflection scripts](external-reflection-scripts-support-ssrl.md)
 
 ## Examples
 -

@@ -54,3 +54,4 @@ Qualitative teacher observation reported after teaching both groups during the 4
 - [High-GPA elementary students cooperate more strategically, sending more cooperation to friends than low-GPA students](high-gpa-strategic-cooperation.md) — related
 - [Providing constructive feedback and role-playing opportunities is reported to have a significant and positive impact on students' confidence and self-esteem](feedback-role-playing-confidence-self-esteem.md) — related
 - [The authors report that role-play helped learners develop self-confidence, decision-making, and persistence during dialogue sessions](role-play-observed-self-confidence-decision-persistence.md) — related
+- [The article's discussion reports an improvement of at least 60% in usage of new words and 50% in listening skills](youtube-efl-discussion-reported-60-vocab-50-listening-gains.md) — related

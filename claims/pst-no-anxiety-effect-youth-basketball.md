@@ -48,3 +48,4 @@ Mixed design ANOVA on STAI trait anxiety scores in the same two-team quasi-exper
 - [A six-week PST program significantly increased youth basketball players' self-confidence relative to a control group](pst-increases-self-confidence-youth-basketball.md) — related
 - [Athletes and their coach reported in interviews that the PST program improved team cohesion and self-confidence and transferred to life beyond sport](pst-qualitative-athlete-coach-themes.md) — related
 - [A 7-week MAIC mindfulness training program did not significantly reduce sport competition anxiety (SCAT) in male college basketball athletes](mindfulness-training-no-scat-anxiety-reduction-college-basketball.md) — related
+- [A 6-week model-based mental toughness training program produced a significant Group × Time interaction effect on basketball sports school students' mental toughness skills](rm-manova-group-time-interaction-mental-toughness.md) — related

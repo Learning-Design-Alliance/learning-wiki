@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 204 claims (146 show a difference, 33 mixed, 25 no difference) · 166 studies (60 causal, 27 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 24 of 166 report an effect size · 201 claims rest on one study
+> **Evidence** · 208 claims (148 show a difference, 35 mixed, 25 no difference) · 168 studies (62 causal, 27 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 25 of 168 report an effect size · 205 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -267,6 +267,10 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [The time × group interaction accounts for 17.5% of variance in expressive language disorder scores](../claims/cbpt-time-group-interaction-eta-squared.md) [+M] — measured as an outcome of the instruction studied
 - [RULER-associated early literacy growth was mostly due to growth in Vocabulary/Oral Language and Phonological Awareness](../claims/ruler-growth-vocabulary-phonological-awareness.md) [+W] — measured as an outcome of the instruction studied
 - [The AEL intervention improved preschoolers' expressive vocabulary (d = 0.24)](../claims/ael-expressive-vocabulary-improvement.md) [+W] — measured as an outcome of the instruction studied
+- [Feedback source explained 11% of variance in public speaking competence gain, with Group 4 improving significantly more than Group 2](../claims/speaking-gain-differs-by-feedback-source-group4-beats-group2.md) [+M] — measured as an outcome of the instruction studied
+- [Gains in behavioral and total engagement correlated weakly with public speaking competence gains; cognitive and emotional engagement gains did not](../claims/behavioral-engagement-gain-correlates-speaking-competence.md) [~M] — measured as an outcome of the instruction studied
+- [Groups 1, 3, and 4 improved significantly in public speaking competence, while Group 2's improvement was not significant](../claims/within-group-speaking-competence-gains-by-source.md) [~M] — measured as an outcome of the instruction studied
+- [SCTM improved mathematical communication most, with CI lowest and CAM intermediate](../claims/sctm-communication-performance.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

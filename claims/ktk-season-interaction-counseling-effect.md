@@ -47,3 +47,4 @@ Three-way interaction test in the linear mixed-effects model of the cluster RCT,
 ## Related Claims
 - [Family-based tailored counseling significantly decreased objectively measured MVPA in children compared to control over 12 months](family-counseling-decreased-mvpa-children.md) — related
 - [Family counseling showed no overall study effect on KTK development and no gender differences in treatment effects](no-overall-ktk-effect-no-gender-difference.md) — related
+- [A 10-week fancy rope-skipping intervention improved total KTK motor coordination in children aged 7–9 years compared with a control group](rope-skipping-improves-ktk-total-coordination.md) — related

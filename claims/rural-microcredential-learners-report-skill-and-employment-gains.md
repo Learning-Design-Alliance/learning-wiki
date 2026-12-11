@@ -51,3 +51,4 @@ Qualitative landscape study of four rural postsecondary initiatives using focus 
 - [Workforce-context micro-credential success depends on sustained partnerships, employer recognition, higher-education credit linkage, and time-cost flexibility](workforce-micro-credential-success-practices.md) — related
 - [Individuals involved in technology exposure and exploration programs are more likely to pursue or enroll in technology-related education and training](exposure-programs-increase-tech-pursuit.md) — related
 - [Graduates report the training certificate and its creditability toward the Baden-Württemberg Certificate in Academic Teaching as major incentives](certificate-creditability-major-incentive.md) — related
+- [IBM used AI-driven micro-credentialing to reskill its workforce, with reported improvements in job performance, satisfaction, and retention](ibm-ai-reskilling-improved-performance-retention-reported.md) — related

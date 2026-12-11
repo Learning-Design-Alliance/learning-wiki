@@ -65,3 +65,4 @@ Initial descriptive correlational analyses (Table 1) of the 600-adolescent sampl
 - [Students who dropped out of the trial scored lower on entry measures of self-regulation, self-efficacy and task value, but not mastery or performance goal orientation](attrition-linked-to-lower-self-regulation-self-efficacy-task-value.md) — related
 - [Overall intervention effects on self-regulation were limited: hypotheses were only partially confirmed and effect sizes ranged from very small to moderate](srl-intervention-partial-confirmation-small-effects.md) — related
 - [The belonging intervention improves end-of-year school trust, social belonging, identification with school, and lowers evaluation anxiety](belonging-reappraisal-improves-wellbeing-attitudes.md) — related
+- [No overall gender differences in belonging or sportspersonship development, with a small sportspersonship increase favoring male students](gender-no-overall-difference-tcg-outcomes.md) — reports the opposite

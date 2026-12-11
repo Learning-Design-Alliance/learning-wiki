@@ -56,6 +56,7 @@ The article's practice recommendation is structured training programs that exten
 - [Support EBP education with mentorship, protected time, and continuity of initiatives rather than isolated courses](ebp-institutional-support-strategy.md)
 - [Co-design AI support tools with educators through structured design thinking workshops](codesign-design-thinking-workshop-strategy.md)
 - [Professional development programs focused on digital collaboration and assessment methodologies](pd-programs-digital-collaboration-and-assessment.md)
+- [Integrate digital stories with interactive questions into lessons and train teachers to use the method](integrate-digital-stories-interactive-questions.md)
 
 ## Examples
 -

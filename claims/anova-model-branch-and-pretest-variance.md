@@ -48,3 +48,5 @@ ANOVA of the influence of the assigned study branch on test results in the rando
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
 - [The pre-test was a significant predictor of post-test achievement, alone explaining 19% of post-test variance](pretest-predicts-posttest-19-percent.md) — related
 - [Assignment to study branches was independent of students' learning styles](branch-assignment-independent-of-learning-style.md) — related
+- [Age and conservation pre-test scores significantly predicted conservation post-test scores (adj. R2 = 0.75)](age-pretest-predict-conservation-posttest.md) — related
+- [Conflict resolution pre-test scores, but not age, predicted conflict resolution post-test scores (adj. R2 = 0.34)](pretest-not-age-predicts-conflict-resolution.md) — related

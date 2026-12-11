@@ -49,3 +49,4 @@ Descriptive comparison of average learning gains across the four conditions of t
 - [AI feedback was rated most personalized (79.17%) and most actionable (87.50%) of the four feedback conditions](slideitright-ai-feedback-most-personalized-actionable.md) — related
 - [Learning scores in all four feedback conditions (human, slide, AI, combined) rose significantly from pre-test to post-test within each condition (p < 0.05)](slideitright-significant-gains-all-conditions.md) — related
 - [No significant differences in learning gains between feedback conditions, including no interaction between feedback type and slide presence](slideitright-no-significant-condition-differences.md) — related
+- [No differential effect of feedback condition on writing performance: no significant time*group interaction](no-differential-feedback-type-effects-on-writing-performance.md) — related

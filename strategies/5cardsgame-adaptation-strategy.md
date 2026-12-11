@@ -52,6 +52,7 @@ The authors recommend extending the game's underlying principles beyond surgical
 - [Incorporate frugal technologies into TPD strategies for online and blended learning from an international perspective](frugal-technologies-tpd-strategies.md)
 - [Innovative continuing education formats including patients and families, videos, remote classes, interactive games and smart devices](innovative-formats-soft-skill-education.md)
 - [Adapt and extend the SRCC curriculum to other healthcare provider categories and other chronic conditions](extend-srcc-to-other-hcps-and-conditions.md)
+- [Adapt the imagery and self-efficacy psychological preparation methodology to other athlete populations, including younger age groups](extend-pst-to-other-athlete-populations.md)
 
 ## Examples
 -

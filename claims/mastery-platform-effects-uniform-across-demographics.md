@@ -59,3 +59,4 @@ Moderation analysis within the same longitudinal panel study examined treatment 
 - [The lab–grade correlation shrinks similarly across demographic subgroups, with no subgroup showing a distinct lab benefit](lab-effect-no-subgroup-differences.md) — related
 - [Problem Project scores show moderate positive correlations with final exam scores across all demographic subgroups](problem-project-correlates-with-final-exam.md) — related
 - [Intervention benefits did not differ statistically significantly across demographic groups, though some impacts were descriptively larger for historically underserved minority students and boys](belonging-intervention-demographic-moderation-null.md) — possibly the same claim (merge candidate)
+- [PARLO's achievement benefit did not statistically differ by course enrollment, pretest score, baseline expectancy, race, or gender.](parlo-no-achievement-covariate-interactions.md) — related

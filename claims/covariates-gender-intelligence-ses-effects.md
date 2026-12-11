@@ -68,3 +68,4 @@ Covariate effects on random intercepts in the RI-CLPMs (N = 3,425). The article 
 - [Gender is not a significant predictor of first-term academic performance in any of the analyzed degrees](gender-not-significant-predictor-api.md) — related
 - [Male gender relates to lower English grades but not Math or Science grades](male-gender-lower-english-grades-only.md) — related
 - [Sex did not predict math anxiety, engagement, or achievement; general anxiety positively predicted all three MA dimensions](covariate-effects-sex-general-anxiety-ma.md) — related
+- [Most posttest emotional intelligence measures significantly predicted final academic achievement, while gender, STEU and adaptability did not](posttest-ei-measures-predict-achievement-except-steu-adaptability.md) — related

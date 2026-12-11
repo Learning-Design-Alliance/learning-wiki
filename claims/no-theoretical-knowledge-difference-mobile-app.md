@@ -51,3 +51,4 @@ In the randomized controlled study, the m-learning group scored 7.21 ± 1.988 an
 - [Nursing students trained with a mobile clinical-skills app scored higher than controls on all nine clinical skills after one month](nursing-app-higher-scores-all-nine-skills.md) — related
 - [Students using the busuu mobile app alongside lessons improved language test performance (+2.2%) while the control group declined (-3.1%), a statistically significant post-measurement difference (p=.013)](busuu-experimental-group-gains-control-declines.md) — related
 - [Standalone serious games show large, relatively consistent effects on knowledge acquisition compared with other gamification categories](serious-games-consistent-knowledge-effects.md) — related
+- [Hybrid standardized patient simulation plus mobile application training produced higher clinical surgical nursing competence scores than a mobile-app-only hospital course](hybrid-sim-mobile-app-clinical-competence-gain.md) — related

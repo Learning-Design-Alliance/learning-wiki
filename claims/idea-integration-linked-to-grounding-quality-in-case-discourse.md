@@ -80,3 +80,4 @@ In the PISG group's examination of the barrel cactus discourse excerpt, individu
 - [Contrasting cases show the highest-scoring dyad (Select) engaged in inquiry, questioning, explaining, and argumentation to consensus during micro-failures, while the lowest-scoring dyad (Generate) showed dominance, unexplained disagreement, and off-task behavior](contrasting-cases-inquiry-versus-dominance.md) — related
 - Worksheet analysis of three students showed naïve ideas developing from practical verifications of their assumptions, especially in topics new to students — related
 - [Co-construction of answers was common in team discourse, particularly in response to higher-level questions](co-construction-common-with-higher-level-questions.md) — related
+- [Social comparison feedback groups showed offer-to-negotiate and connected monitoring sequences, while control groups showed offer-to-support agreement sequences](scf-promotes-negotiation-and-monitoring-sequences.md) — related

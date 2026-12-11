@@ -66,6 +66,7 @@ The article recommends that teacher education programs incorporate resilience-bu
 - [Provide individualized academic advising and train faculty to accommodate students' emotional and mental health needs](individualized-advising-and-mental-health-preparedness.md)
 - [Universities should deliver targeted multidimensional interventions — food security programs, nutrition education, and psychosocial support — for socially and nutritionally vulnerable student profiles](targeted-multidimensional-nutrition-support-interventions.md)
 - [Include intentional training on self-regulated learning strategies in distance-education courses for health professionals](self-regulation-training-for-distance-education-learners.md)
+- [Integrate emotional development programs that incorporate emerging technology into university curricula](integrate-emerging-technology-ei-programs-university-curricula.md)
 
 ## Examples
 -

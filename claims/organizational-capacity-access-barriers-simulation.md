@@ -95,3 +95,4 @@ Interview finding from the restricted-access sub-theme; however, the article rep
 - [Students identified SBL weaknesses of insufficient resources and facilities (68%), lack of trained staff (66%), and lack of accessibility (58%)](sbl-weaknesses-resources-staff-accessibility.md) — related
 - [Time and content knowledge were the primary barriers to engaging in cognitive tasks during UREs](time-and-content-knowledge-barriers-ure.md) — a narrower finding that bears on this claim
 - [Structural barriers to ESR in QIS courses include limited class time for technical content and politicization of contentious issues](structural-barriers-time-politicization-qis-esr.md) — related
+- [Skills lab infrastructure gaps and restricted student access limited simulation-based EmONC skills practice](skills-lab-infrastructure-access-barriers-emonc.md) — related

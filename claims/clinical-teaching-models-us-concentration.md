@@ -64,3 +64,4 @@ Geographical frequency analysis in the scoping review's characteristics of inclu
 - [No included study of school-based adolescent CPR training came from Africa, limiting evidence for resource-limited settings](no-african-studies-school-cpr-training-gap.md) — related
 - Most homeschooling research settings are concentrated in the United States — a narrower finding that bears on this claim
 - [Access to quantum education remains uneven, concentrated in North America and Europe with limited access elsewhere](quantum-education-inequitable-global-access.md) — a narrower finding that bears on this claim
+- [CPD is the predominant continuing education model reported in global pharmacist studies, most of which originate from high-income countries](cpd-predominant-over-cpe-pharmacists-review.md) — related

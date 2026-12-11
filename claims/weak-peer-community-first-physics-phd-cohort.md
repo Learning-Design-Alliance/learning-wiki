@@ -53,3 +53,4 @@ Focus group theme from the first-year Physics Ph.D. cohort. A participant noted 
 - [Peer mentorship helps women in physics engage with their physics community and fosters a sense of belonging](peer-mentorship-belonging-physics-community.md) — related
 - [Peer interaction and sense of belonging reach a minimum in year 2, when majors adjust to classes consisting primarily of physics majors](year-2-dip-peer-interaction-belonging.md) — related
 - [Perceived condescension from male professors activated stereotype threat for a woman physics major, reducing her sense of belonging and discouraging her from asking questions](condescension-stereotype-threat-disengagement.md) — related
+- [Dual mentorship reduced time to graduation without minimizing efficiency or alumni outcomes in an included PhD program study](dual-mentorship-reduced-time-to-graduation.md) — related

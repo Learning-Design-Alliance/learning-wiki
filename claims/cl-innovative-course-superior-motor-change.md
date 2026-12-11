@@ -56,3 +56,4 @@ Between-group comparison of post-to-pre change found that for "balance beam, 10-
 - [Intervention advantages on specific motor skills emerged at different times: 10-m running and balance beam by midtest, throwing and skip jump only at posttest](motor-skill-gains-timing-differ-by-test.md) — related
 - [Standing long jump improved significantly more in the multiple activities group than in every other group after intervention](ma-standing-long-jump-exceeds-all-groups.md) — related
 - [Seven weeks of adapted versus classic basketball produce no significant differences in physical fitness measures between groups](adapted-pe-fitness-no-difference.md) — related
+- [Post-intervention, the sports games group showed significant advantages in standing long jump, throwing velocity, and kicking velocity, though not all pairwise contrasts favored SG](sg-test-level-advantages-three-tests.md) — related

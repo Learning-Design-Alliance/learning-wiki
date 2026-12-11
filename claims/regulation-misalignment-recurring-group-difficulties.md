@@ -49,3 +49,5 @@ In-depth qualitative case analysis of group three's spatial reasoning session, t
 - The usefulness of the GAP depends on players being sufficiently challenged in the game — related
 - [Introducing more challenging work without sufficient supports or attention to students' emotions and learning strategies can lead to frustration, withdrawal, disruption, and less learning](unsupported-challenge-backfires.md) — related
 - [Three recurring challenges disrupt parent-child math tutoring: cognitive misalignment, emotional escalation, and method mismatch](three-challenges-parent-child-math-tutoring.md) — related
+- [In a failing PBCL group, the member facing the most challenges relied on self-regulation instead of co- and socially-shared regulation](f3-self-regulation-only-group-failure.md) — related
+- [Co-regulation of emotion is also important for coping with socio-emotional challenges in collaboration, contrary to research emphasizing only socially-shared regulation](co-regulation-emotion-important-pbcl.md) — related

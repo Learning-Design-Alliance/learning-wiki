@@ -47,3 +47,6 @@ Time-lagged Spearman correlations between progression through GG Rime and post-i
 ## Related Claims
 - [Many children in the RCT played GG Rime far less than intended, motivating the top-half re-analysis on playing-density grounds](gg-rime-play-density-rationale.md) — related
 - [Better rhythmic synchronisation on the second tapping trial is associated with better response to the GG Rime intervention, but synchronisation does not remain significant once prior phonics responsiveness is controlled](rhythmic-synchronisation-predicts-gg-rime-response.md) — related
+- [Grade 2 students playing GraphoLearn-Rime alongside classroom phonics instruction outperformed math-game controls on in-game literacy measures with large effect sizes](grapholearn-rime-in-game-gains-grade2-india.md) — related
+- [Adding GraphoLearn-Rime to classroom phonics instruction produced no significant additional gains on oral- and paper-based literacy measures relative to the math-game control, including on trained items](grapholearn-no-transfer-oral-paper-measures.md) — related
+- [In the GraphoLearn group, in-game progress showed medium-to-large positive correlations with reading subskills](grapholearn-progress-correlates-reading-subskills.md) — related

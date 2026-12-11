@@ -137,6 +137,7 @@ As Morshead (1965) pointed out on publication of the affective-domain handbook, 
 - [Stepped evaluation exercise for assessing pseudoscientific claims at increasing levels of difficulty](../strategies/stepped-pseudoscience-evaluation-exercise-strategy.md)
 - [Six laboratory modules totalling 32 units and 64 contact hours, classified by cognitive demand via the revised Bloom taxonomy](../designs/six-module-bloom-classified-lab-sequence.md)
 - [Use the knowledge matrix to classify and select assessment techniques by type and quality of knowledge measured](../strategies/matrix-classify-assessment-techniques.md)
+- [Four-week, competency-sequenced pedagogy module with identical content across delivery modes](../designs/four-week-identical-content-pedagogy-modules.md)
 
 ## Key Sources
 - Bloom, B. S. (Ed.), Engelhart, M. D., Furst, E. J., Hill, W. H., & Krathwohl, D. R. (1956). *Taxonomy of educational objectives, Handbook I: The cognitive domain*. David McKay Co.

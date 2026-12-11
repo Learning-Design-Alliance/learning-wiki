@@ -48,3 +48,4 @@ Enter-method linear regression of course examination scores across the four teac
 - [Online blended flipped case-study teaching achieved significantly higher academic performance than live broadcast teaching, while blended roleplay teaching did not differ significantly](online-blended-case-studies-outperform-live-broadcast-performance.md) — related
 - [The flipped classroom model in live online classes produces no significant immediate learning achievement advantage over traditional teaching](fcm-loc-no-immediate-achievement-difference.md) — related
 - [Blended flipped roleplay teaching was associated with the lowest perceived workload among the four psychiatric nursing teaching approaches](roleplay-blended-flipped-lowest-perceived-workload.md) — related
+- [The review reports no significant difference in perceived and actual learning outcomes between online-only and blended approaches](no-difference-online-only-blended-learning-outcomes.md) — reports the opposite

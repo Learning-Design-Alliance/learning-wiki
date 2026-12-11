@@ -75,3 +75,4 @@ Post-intervention feedback survey administered only to the experimental group (n
 - [Sixth-grade primary students enjoyed building their own PE materials and most preferred playing with self-built rather than purchased materials](self-construction-student-enjoyment.md) — related
 - [Experimental-group participants regarded the gamified activity as fun, peer-interactive, hands-on, and supportive of content learning](gamified-activity-fun-peer-interactive-feedback.md) — related
 - [Students experienced the serious game as fun, interesting, and educational](students-experienced-health-claims-game-as-educational-and-fun.md) — related
+- [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related

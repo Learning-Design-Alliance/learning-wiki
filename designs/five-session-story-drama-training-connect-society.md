@@ -45,6 +45,7 @@ The intervention began with five 2-hour story drama training sessions delivered 
 ## Related Designs
 
 - [Three-part theoretical framework linking deaf ontologies, axiologies, and epistemologies to ocularcentrism, multimodality, and interactivity in story drama pedagogy](deaf-aesthetics-three-part-framework-story-dramas.md)
+- [Twelve-session psychological skill training structure: introduction, exercises, and reflective discussion](twelve-session-pst-session-structure.md)
 
 ## Examples
 -

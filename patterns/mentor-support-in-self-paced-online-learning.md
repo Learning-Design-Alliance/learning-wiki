@@ -14,7 +14,7 @@ grain_size: course
 # Mentor Support in Self-Paced Online Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 113 claims (60 for, 47 mixed, 6 against) · 90 studies (21 causal, 17 associational, 15 review, 11 quant-synthesis, 10 qualitative, 8 design, 8 theoretical), `q1`–`q4` · 12 of 90 report an effect size · 103 claims rest on one study
+> **Evidence** · 114 claims (61 for, 47 mixed, 6 against) · 91 studies (22 causal, 17 associational, 15 review, 11 quant-synthesis, 10 qualitative, 8 design, 8 theoretical), `q1`–`q4` · 12 of 91 report an effect size · 104 claims rest on one study
 
 ## Description and scope
 
@@ -126,6 +126,7 @@ Claims read against the model on 2026-10-19 that do not change it; each keeps th
 - [Supported digital interventions are more effective than unsupported ones, though the difference is not necessarily great](../claims/supported-digital-interventions-more-effective-than-unsupported.md) [+W] — attached 2026-11-22 from Fairburn Christopher G. (2017), which proposed "To retain scalability, support for digital treatment should come from a non-specialist practitioner whose role is solely to enhance adherence"; tests this page's relationship.
 - [Completion rates of direct-to-user digital interventions are low when there is no accompanying support](../claims/low-completion-unsupported-digital-interventions.md) [+W] — attached 2026-11-22 from Fairburn Christopher G. (2017), which proposed "To retain scalability, support for digital treatment should come from a non-specialist practitioner whose role is solely to enhance adherence"; tests this page's relationship.
 - [Adding remote telephone support to digital training appeared to improve completion rates (79% for DGT+ versus 57% for DGT)](../claims/remote-support-improves-digital-training-completion.md) [+W] — attached 2026-12-02 from Shital S. Muke et al. (2020), which proposed "Supplement self-paced digital training for frontline health workers with remote human support to promote engagement and completion"; tests this page's relationship.
+- [Online PBL tutoring with academic supervision raised absorption among master's students relative to standard online courses (EC M = 24.83 vs CC M = 19.95)](../claims/pbl-tutoring-online-raised-absorption-masters.md) [+W] — attached 2026-12-11 from Dumitru C et al. (2024), which proposed "Provide academic support through guidance and tutoring even in online or hybrid settings where the teacher's impact is less evident"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

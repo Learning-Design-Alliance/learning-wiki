@@ -50,6 +50,7 @@ The article recommends that academic institutions offer structured career prepar
 - [Embed employability skills and career awareness across the physics curriculum through a coordinated employer-engagement programme](embed-employability-across-physics-curriculum-strategy.md)
 - [Prepare industry-tailored resumes that translate HEPA skills into generic competencies and avoid physics jargon](industry-tailored-resume-strategy.md)
 - [Differentiated, profile-matched university AI-readiness and career-education support instead of uniform AI-literacy programs](profile-differentiated-ai-career-education-support.md)
+- [Universities support career planning through dedicated courses, industry internships, and resource support](university-career-planning-course-internship-resources.md)
 
 ## Examples
 -

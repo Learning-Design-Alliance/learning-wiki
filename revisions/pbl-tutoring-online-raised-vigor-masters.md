@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/pbl-tutoring-online-raised-vigor-masters.md
+---
+
+# Revision history: [claims/pbl-tutoring-online-raised-vigor-masters](../claims/pbl-tutoring-online-raised-vigor-masters.md)
+
+### 2026-12-11 · ingest · process:wiki-ingest
+Ingested from oa-w4393003238 (Academic support through tutoring, guided learning, and learning diaries in the context of the COVID-19 pandemic: an experimental model for master’s students) via eval_harness.py + ingest_extractions.py

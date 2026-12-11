@@ -57,3 +57,4 @@ Omnibus repeated-measures MANOVA over Lower-Level Cognition, Higher-Level Cognit
 - [Cognitive outcomes changed differently between the abacus and control groups over time, shown by a significant DV × Time × Group interaction](abacus-dv-time-group-interaction.md) — a narrower finding that bears on this claim
 - [Wilks' Lambda MANOVA showed significant posttest differences among the three groups with a large multivariate effect size (η² = .53)](wilks-lambda-manova-group-differences-vocabulary.md) — related
 - [The Think Bright mediated-learning group significantly outperformed the active control group on all six language and cognitive outcome measures after a 6-month intervention](think-bright-outperformed-control-all-outcomes.md) — related
+- [The omnibus MANOVA showed a statistically significant overall difference between the Instagram and control groups across all four posttests](instagram-feed-manova-omnibus-group-difference.md) — related

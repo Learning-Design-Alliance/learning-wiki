@@ -53,3 +53,4 @@ CPSES assessment results of the same two-cohort comparison, shown in Figure 4. T
 - [Preclinical dental students improve significantly in tooth volume loss, procedural error scores, and task completion time after either VR or phantom head training](pre-post-improvement-vr-ph-endodontics.md) — related
 - [Overall cavity preparation quality does not differ significantly among the four training groups (F(3,44) = 0.455; p = 0.715)](overall-cavity-quality-no-difference.md) — related
 - [Experimental-group students overwhelmingly endorsed the case-based social media–assisted cariology teaching method in an anonymous end-of-term survey](students-endorse-wechat-cbl-cariology-survey.md) — related
+- [A social media-assisted course produced significantly higher post-test learning self-efficacy than a conventional course across all six dimensions](social-media-course-posttest-self-efficacy-higher.md) — related

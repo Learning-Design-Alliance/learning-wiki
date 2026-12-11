@@ -50,3 +50,4 @@ Retrospective case-control study of 41 physiotherapy students randomly split by 
 - [Simulation-based online ultrasound training produces theoretical and practical outcomes comparable to traditional on-site instruction in physiotherapy students](simulation-online-ultrasound-training-comparable-outcomes.md) — related
 - [Student satisfaction with a hybrid chest physiotherapy seminar was similar across face-to-face and remote groups, with 80% satisfied overall](hybrid-seminar-student-satisfaction-similar-80-percent.md) — related
 - [Satisfaction was higher for the In-person course than the Hybrid course (difference 0.23, p = 0.0021)](in-person-higher-satisfaction-than-hybrid.md) — related
+- [Joining hybrid classes online is associated with lower learning performance than attending on-site](online-lower-learning-performance-hybrid.md) — possibly the same claim (merge candidate)

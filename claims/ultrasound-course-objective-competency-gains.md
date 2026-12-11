@@ -56,3 +56,4 @@ Pre-post theory test comparison with no control group (45 multiple-choice questi
 - [Dynamic ultrasound images produce higher overall theory test scores than static images in abdominal sonography training](dynamic-images-higher-overall-ultrasound-theory-scores.md) — related
 - [Structured VR simulator training significantly increases visual spatial ability scores compared with no training](vr-training-increases-vsa-scores.md) — related
 - [Final-year medical students' theoretical exam scores rose from 7.9 ± 2.2 to 17.1 ± 1.6 after simulation-based ultrasound training, in one uncontrolled pre-post study](simulation-ultrasound-training-improves-theory-scores.md) — related
+- [Self-perceived abdominal examination competence increased significantly across all items after the intervention](abdominal-examination-self-perceived-gains-fc-simulation.md) — related

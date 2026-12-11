@@ -51,6 +51,7 @@ The study recommends a package of implementation practices for educational chatb
 - [Use a non-generative AI chatbot with a pre-programmed, human-curated knowledge base to answer student questions with pre-approved responses](non-generative-chatbot-knowledge-base-strategy.md)
 - [Implement custom AI chatbots as teacher-supported learning assistants with teacher oversight, curated databases, and AI literacy development](chatbot-teacher-oversight-ai-literacy-strategy.md)
 - [Use AI chatbots to assist human-led coaching with routine support between sessions while humans retain challenge and goal clarification](hybrid-human-ai-coaching-division-of-labor.md)
+- [Design chatbots for language education with formal language use and independence from social media to smooth human-system interaction](formal-language-chatbot-design-strategy.md)
 
 ## Examples
 -

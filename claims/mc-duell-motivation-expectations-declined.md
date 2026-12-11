@@ -67,3 +67,4 @@ Enjoyment ratings in the evaluation surveys fell from 85.7% expecting to enjoy t
 - [Students invested minimal weekly time in the competitive quiz game](mc-duell-minimal-time-investment.md) — related
 - [MC-Duell training produced no evidence of improved e-test performance; score gains were attributable to chance](mc-duell-no-e-test-learning-effect.md) — related
 - [Most medical students rejected competition in the gamified e-learning programme](students-rejected-competition-mc-duell.md) — related
+- [Most students credited FantasyClass with greater involvement and interest: 89.2% agreed it made them more involved and 80.0% disagreed that interest would have been the same without gamification](fantasyclass-items-engagement-motivation.md) — related

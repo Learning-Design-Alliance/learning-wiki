@@ -49,3 +49,4 @@ Baseline comparison of the retrospective cohort (48 CT, 47 ST): sex, age, academ
 - [Simulation training reduces fluoroscopy time and cumulative air kerma but not dose area product in resident angiography procedures](st-reduces-fluoroscopy-time-and-radiation-dose.md) — related
 - [Simulation-trained residents show higher first-attempt arterial puncture success, shorter puncture time and higher patient comfort, with no difference in complications](st-arterial-puncture-performance.md) — related
 - [Simulation-trained residents report higher willingness to repeat the training, while training satisfaction rates do not differ](st-willingness-retrain-higher.md) — related
+- [No significant cohort or sex differences in self-confidence, anxiety, or satisfaction with the learning experience](tem-training-self-confidence-anxiety-no-significant-difference.md) — related

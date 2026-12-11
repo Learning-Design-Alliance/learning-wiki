@@ -47,3 +47,4 @@ Mann–Whitney U gender comparison in the pre–post study of 70 students (36 me
 ## Related Claims
 - [Exploratory gender differences in confidence for three procedures were not statistically significant after Holm adjustment for multiple comparisons.](gender-confidence-differences-nonsignificant-after-holm-adjustment.md) — related
 - [Gender did not significantly affect post-training FLRA scores in the experiment group](gender-not-related-to-flra-increase.md) — related
+- [Changes after the gamification intervention were gender-differentiated: men showed greater interest in learning about the subjects while women increased their confidence in teaching them](gamification-gender-differentiated-changes.md) — related

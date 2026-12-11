@@ -13,7 +13,7 @@ generated:
 # Prompts
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 45 claims (13 for, 27 mixed, 5 against) · 47 studies (24 causal, 9 review, 6 quant-synthesis, 4 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 10 of 47 report an effect size · 38 claims rest on one study
+> **Evidence** · 48 claims (15 for, 28 mixed, 5 against) · 50 studies (26 causal, 9 review, 6 quant-synthesis, 4 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 11 of 50 report an effect size · 40 claims rest on one study
 
 ## Description
 A prompt is a cue, question, or instruction embedded in a learning task that directs learner attention, elicits a response, or scaffolds a cognitive process at the moment it is needed. Prompts range from simple procedural reminders ("check your units") to elaborative questions ("why does this solution work?") to metacognitive self-questioning stems ("what strategy am I using, and is it working?").
@@ -92,6 +92,9 @@ Prompts work by triggering self-explanations and strategic processing that learn
 - [Relatively slight differences in framing prompts drastically changed the technology's effectiveness, with the same technology used in both experimental conditions](../claims/slight-framing-differences-drastic-effects.md) [~W]
 - [Experimental-group test-takers agree that embedded questions helped them complete the tasks](../claims/embedded-questions-perceived-helpfulness.md) [~W]
 - [There were no overall differences between embedded self-explanation and explanatory feedback conditions on pre-post learning gains](../claims/no-overall-differences-self-explanation-vs-explanatory-feedback.md) [~W]
+- [Metacognitive questioning produces higher post-intervention biology test scores than conventional classroom instruction in eighth-grade biology](../claims/metacognitive-questioning-biology-comprehension-gains.md) [+W] — attached 2026-12-11 from Sadykova A et al. (2024), which proposed "IMPROVE-adapted metacognitive prompt cards for eighth-grade biology topics"; tests this page's relationship.
+- [Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities](../claims/metacognitive-questioning-metacognition-gains.md) [+W] — attached 2026-12-11 from Sadykova A et al. (2024), which proposed "IMPROVE-adapted metacognitive prompt cards for eighth-grade biology topics"; tests this page's relationship.
+- [In Cycle 1, the availability of feedback prompts increased praise comments but decreased problem diagnosis and solution suggestion comments in pre-service teachers' peer feedback](../claims/prompts-increased-praise-reduced-diagnosis-solution.md) [~W] — attached 2026-12-11 from Franke et al. (2024), which proposed "Set of nine teaching-quality prompts embedded in LiveFeedback+ for Cycle 1"; tests this page's relationship.
 
 ## The evidence by question
 

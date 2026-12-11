@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 242 claims (151 for, 85 mixed, 6 against) · 159 studies (101 causal, 22 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 43 of 159 report an effect size · 231 claims rest on one study
+> **Evidence** · 244 claims (152 for, 86 mixed, 6 against) · 160 studies (102 causal, 22 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 44 of 160 report an effect size · 233 claims rest on one study
 
 ## Conditional relationship
 
@@ -283,6 +283,8 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Qualitative data revealed student resistance to the flipped classroom across three themes: struggling with new roles, hesitance to collaborate, and mixed responses to online activities](../claims/qualitative-student-resistance-three-themes.md) [~W] — attached 2026-12-11 from Julie Buhl-Wiggers et al. (2023), which proposed "Prepare for and mitigate student resistance before shifting current teaching formats into flipped classroom".
 - [Students taught emergency medicine with micro-course plus flipped classroom scored significantly higher on the final theory examination than students taught with traditional didactic teaching](../claims/micro-course-fc-higher-theory-test-scores.md) [+W] — attached 2026-12-11 from Yang C et al. (2023), which proposed "Front-load knowledge in short pre-class micro-videos to free classroom time for higher-level discussion and case analysis"; tests this page's relationship.
 - [In basic programming courses, students using ChatGPT-assisted flipped learning achieved a significantly greater mean normalized learning gain than students using video-based flipped learning](../claims/chatgpt-flipped-higher-normalized-learning-gain.md) [~W] — attached 2026-12-11 from Huesca et al. (2024), which proposed "When AI tools supply pre-class content, deliberately preserve and strengthen the in-class flipped learning steps that verify the AI-provided knowledge".
+- [Flipped classroom produced significantly higher English proficiency than traditional teacher-centered teaching in first-year Chinese pre-service teachers](../claims/flipped-classroom-main-effect-english-proficiency.md) [+W] — attached 2026-12-11 from Chen (2024), which proposed "Flipped classroom implementation cycle: pre-class self-paced mastery and quiz, in-class interactive activities, post-class application"; tests this page's relationship.
+- [Urban pre-service teachers significantly outperformed their urban peers in the traditional classroom under the flipped approach, while rural pre-service teachers showed no significant difference between approaches](../claims/urban-benefit-flipped-rural-no-difference.md) [~W] — attached 2026-12-11 from Chen (2024), which proposed "Provide training, extended adaptation time, and graduated support so rural learners benefit from flipped classrooms"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

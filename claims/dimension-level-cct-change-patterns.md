@@ -72,3 +72,4 @@ Wilcoxon tests on the CL+CM class's dimension scores found "statistically signif
 - [Adding concept mapping to cooperative learning yielded no statistically significant difference in total CCT score compared with cooperative learning alone](no-total-cct-difference-cl-vs-cl-cm.md) — related
 - [Within-class pre-post change was statistically significant in both cooperative learning classes but not in the lecture class](within-class-cct-change-t-tests.md) — related
 - [Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates](cooperative-methods-raise-cct-skills-over-lecture.md) — related
+- [The experimental group improved significantly from pre- to post-test while the control group did not](cm-cct-within-group-gain-control-null.md) — related

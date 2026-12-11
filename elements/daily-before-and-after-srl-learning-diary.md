@@ -18,7 +18,7 @@ sources:
 # Daily Before-and-After SRL Learning Diary
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 10 claims (1 for, 6 mixed, 3 against) · 7 studies (5 causal, 1 design, 1 theoretical), `q2`–`q3` · 2 of 7 report an effect size · 10 claims rest on one study
+> **Evidence** · 11 claims (2 for, 6 mixed, 3 against) · 8 studies (5 causal, 1 qualitative, 1 design, 1 theoretical), `q2`–`q3` · 2 of 8 report an effect size · 11 claims rest on one study
 
 ## Description
 A daily online learning diary with two sections per learning day. "Before learning, open-ended questions triggered goal-setting, planning, and self-motivation", asking which chapters, goals, strategies and time were planned. The evening section "triggered reflection and goal-setting for the following day", comparing goals to achievement and naming obstacles. Participants averaged 12.58 entries; used alone, it produced no significant gains in this study.
@@ -53,6 +53,7 @@ A daily online learning diary with two sections per learning day. "Before learni
 - [A Monitoring and Regulation Strategy delivered online increased university students' exam scores, whereas the Monitoring Exercise alone showed no significant effect](../claims/mrs-strategy-increased-exam-scores.md) [+W]
 - [The intervention did not increase students' SRL aptitude, yet supported higher course grades](../claims/regulatory-support-no-increase-srl-aptitude.md) [~W]
 - [Neither diary-keeping nor diary-plus-instruction improved university students' academic performance](../claims/no-academic-performance-improvement.md) [-W]
+- [During the experimental period, learning diaries showed master's students identifying more efficient strategies, barriers, knowledge gaps, and study timelines](../claims/learning-diaries-strategy-identification-masters.md) [+M] — attached 2026-12-11 from Dumitru C et al. (2024), which proposed "Three-phase learning diary instrument based on the Peters-Burton and Botov self-regulated learning framework"; tests this page's relationship.
 
 ## The evidence by question
 - *Does keeping a learning diary by itself improve learners' self-regulation, or only when it comes with self-regulation training or prompts?* [Keeping a structured learning diary without further intervention did not improve university students' self-regulation](../claims/learning-diary-alone-no-self-regulation-gain.md) [-M]

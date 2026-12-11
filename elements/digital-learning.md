@@ -13,7 +13,7 @@ generated:
 # Digital Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 85 claims (48 for, 33 mixed, 4 against) · 69 studies (35 causal, 9 review, 7 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 10 of 69 report an effect size · 83 claims rest on one study
+> **Evidence** · 87 claims (50 for, 33 mixed, 4 against) · 70 studies (36 causal, 9 review, 7 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 11 of 70 report an effect size · 85 claims rest on one study
 
 ## Description
 Digital learning is the element in which instruction, resources, or interaction are mediated through digital tools, platforms, or networks. It is useful when learners need flexible access, interactive media, or non-linear exploration.
@@ -124,6 +124,8 @@ Digital learning is the element in which instruction, resources, or interaction 
 - [Participants' induction and evaluation scores did not change from pre-test to post-test in one group after the video-mediated Telegram program](../claims/no-posttest-gains-induction-evaluation.md) [~W] — attached 2026-12-11 from Algouzi S et al. (2023), which proposed "Video-mediated self-study program delivered through Telegram".
 - [Blended learning produced significantly higher EFL reading comprehension post-test scores than traditional face-to-face teaching among Libyan grade-nine students](../claims/blended-learning-improves-efl-reading-comprehension-posttest-libya.md) [+W] — attached 2026-12-11 from AlManafi et al. (2023), which proposed "Libyan grade-nine blended learning reading intervention package (flipped classrooms, Nearpod, electronic classes, computer lab)"; tests this page's relationship.
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching produced significantly greater improvement in basketball skill level than traditional classroom teaching.](../claims/mooc-flipped-basketball-skill-level.md) [+M] — attached 2026-12-11 from Hu T et al. (2023), which proposed "China University MOOC course with SPOC and WeChat groups as the online teaching platform for the basketball course"; tests this page's relationship.
+- [Instagram feed-based activities improved English vocabulary posttest performance of intermediate EFL learners relative to webinar-only instruction](../claims/instagram-feed-vocabulary-ev-gain.md) [+W] — attached 2026-12-11 from Almohesh et al. (2024), which proposed "Researcher-built Instagram feed page for teaching and practicing English vocabulary"; tests this page's relationship.
+- [Instagram feed-based vocabulary activities increased on-line engagement of intermediate EFL learners relative to control](../claims/instagram-feed-online-engagement-increase.md) [+W] — attached 2026-12-11 from Almohesh et al. (2024), which proposed "Researcher-built Instagram feed page for teaching and practicing English vocabulary"; tests this page's relationship.
 
 ## Related Elements
 
@@ -144,6 +146,7 @@ Digital learning is the element in which instruction, resources, or interaction 
 - [Blend tablet-assisted video training with traditional classroom training for CHWs with fewer years of formal education](../strategies/blended-tablet-classroom-training-lower-education-chws.md)
 - [Use SLMs to assist under-resourced teachers with curriculum design, problem sets, and text simplification](../strategies/slm-teacher-curriculum-assistant.md)
 - [Deliver guideline-based continuing education through a closed web-based platform with unique links when in-person sessions are disrupted](../strategies/closed-web-based-guideline-education-strategy.md)
+- [Use interactive, adaptive, and collaborative smart technology tools in the elementary EFL classroom](../strategies/st-elementary-efl-suggestions-interactive-adaptive-collaborative.md)
 
 ## Key Sources
 - Means, B., Toyama, Y., Murphy, R., Bakia, M., & Jones, K. (2010). *Evaluation of evidence-based practices in online learning*. U.S. Department of Education.

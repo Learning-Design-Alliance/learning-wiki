@@ -52,3 +52,4 @@ In the same RCT, satisfaction was measured immediately after the intervention wi
 - [Fourth-year nursing students who received VR COVID-19 simulation education reported significantly higher learning satisfaction than lecture-educated controls](vr-covid19-simulation-higher-learning-satisfaction.md) — a narrower finding that bears on this claim
 - [Nursing students reported high learning satisfaction after participating in the S-PBL sessions](spbl-high-learning-satisfaction.md) — related
 - [Learning satisfaction was statistically significantly higher in the ECMO VR simulation group than in the control group.](ecmo-vr-higher-learning-satisfaction.md) — related
+- [Virtual problem-based learning increased fourth-year nursing students' teaching satisfaction compared with control, with gains maintained at one month](virtual-pbl-raises-teaching-satisfaction.md) — related

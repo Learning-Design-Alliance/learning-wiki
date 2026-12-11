@@ -41,7 +41,8 @@ The study used the Mechanics-Dynamics-Aesthetics (MDA) architecture, adapted to 
 - 
 
 ## Related Designs
-- 
+
+- [Integration of the Mechanics–Dynamics–Aesthetics (MDA) and Points–Badges–Leaderboards (PBL) gamification models within ClassCraft](mda-pbl-gamification-frameworks-classcraft.md)
 
 ## Examples
 -

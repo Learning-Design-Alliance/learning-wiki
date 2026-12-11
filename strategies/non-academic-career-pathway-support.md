@@ -52,6 +52,7 @@ Survey respondents cited a lack of formal instruction to prepare for career path
 - [Retention supports for teachers of color: networking platforms, safe spaces, mental health resources, race-conscious mentorship, and flexible career pathways](toc-retention-supports-mentoring-mental-health.md)
 - [Include peer and near-peer mentoring structures such as a bridge buddy system](peer-near-peer-bridge-mentoring.md)
 - [Proactively build a professional community as an asset during institutional disruption](build-community-network-asset.md)
+- [Universities support career planning through dedicated courses, industry internships, and resource support](university-career-planning-course-internship-resources.md)
 
 ## Examples
 -

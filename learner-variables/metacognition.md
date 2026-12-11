@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 203 claims (137 show a difference, 39 mixed, 27 no difference) · 150 studies (74 causal, 24 associational, 17 review, 12 qualitative, 11 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 35 of 150 report an effect size · 202 claims rest on one study
+> **Evidence** · 205 claims (138 show a difference, 39 mixed, 28 no difference) · 152 studies (76 causal, 24 associational, 17 review, 12 qualitative, 11 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 35 of 152 report an effect size · 203 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -258,6 +258,8 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [Formative assessment instruction raised students' metacognitive awareness ratings compared with conventional teaching](../claims/formative-assessment-raises-metacognitive-awareness.md) [+M] — measured as an outcome of the instruction studied
 - [Tailored supportive and procedural information reduced self-monitoring and help-seeking rather than increasing them (exploratory)](../claims/tailored-scaffolding-reduced-self-monitoring-help-seeking.md) [+M] — measured as an outcome of the instruction studied
 - [The presence of the extended checklist increased self-monitoring regardless of whether it was tailored (post hoc)](../claims/extended-checklist-presence-increased-self-monitoring.md) [+M] — measured as an outcome of the instruction studied
+- [Learning approach (deep vs. surface) does not moderate the effect of metacognitive questioning on students' metacognition](../claims/learning-approach-no-moderation-metacognition.md) [-W] — an instructional effect differs with it
+- [Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities](../claims/metacognitive-questioning-metacognition-gains.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

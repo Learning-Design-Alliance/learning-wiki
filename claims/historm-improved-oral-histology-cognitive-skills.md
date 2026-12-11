@@ -69,3 +69,4 @@ Same crossover trial, tooth histology topic: "The positive impact of HistoRM gam
 - [Students reported positive perceptions of HistoRM across the learning content, game, and learning experience domains](historm-positive-student-perceptions.md) — related
 - [Completing all 15 game missions was positively correlated with higher day-7 post-test scores](mission-completion-correlated-day7-score.md) — related
 - [Knowledge and performance scores rose significantly from pre-test to post-test in both gamified and lecture groups; the gamified group's knowledge gain was more than 2.5 times the lecture group's, and its performance gain was three times the lecture group's](within-group-gains-gamified-versus-lecture-over-time.md) — related
+- [Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).](gvdc-knowledge-gains-both-groups.md) — related

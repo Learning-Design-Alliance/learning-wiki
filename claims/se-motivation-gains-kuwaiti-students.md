@@ -1,0 +1,105 @@
+---
+type: claim
+title: Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence, effort/importance, and pressure/tension, while the traditional classes showed no improvement
+description: Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence, effort/importance, and pressure/tension, while the traditional classes show...
+id: se-motivation-gains-kuwaiti-students
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2024
+sources:
+  - id: albaloul-o-2024
+    title: Albaloul O 2024
+    q: 2
+    i: 3
+    kind: causal
+    rigour: 1
+  - id: albaloul-o-2024-2
+    title: Albaloul O 2024 (2)
+    q: 2
+    i: 3
+    kind: causal
+    rigour: 2
+  - id: albaloul-o-2024-3
+    title: Albaloul O 2024 (3)
+    q: 2
+    i: 1
+    kind: causal
+    rigour: 2
+  - id: albaloul-o-2024-4
+    title: Albaloul O 2024 (4)
+    q: 2
+    i: 0
+    kind: causal
+    rigour: 2
+---
+
+# Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence, effort/importance, and pressure/tension, while the traditional classes showed no improvement
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q2` · `i0`–`i3`
+> **Currency** · newest study 2024 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+
+## Subclaims
+`q2 i3` Kuwaiti SE students showed a significant Group X Time interaction in interest-enjoyment (η = 0.763) with a significant within-group change (d = 0.69). [→ Albaloul O 2024](#albaloul-o-2024)
+`q2 i3` Kuwaiti SE students improved significantly in perceived competence (d = 0.96), with no significant change in the control class. [→ Albaloul O 2024 (2)](#albaloul-o-2024-2)
+`q2 i1` Kuwaiti SE students improved significantly in effort/importance (d = 0.24), while the control class decreased significantly (d = 0.42). [→ Albaloul O 2024 (3)](#albaloul-o-2024-3)
+`q2 i0` Kuwaiti SE students showed a significant change in pressure/tension with a small printed effect (d = 0.13), while the control class decreased significantly (d = 0.34). [→ Albaloul O 2024 (4)](#albaloul-o-2024-4)
+
+## Evidence
+
+### Albaloul O 2024
+
+Albaloul O, Kulinna PH and van der Mars H (2024) Comparing the impact of the Sport Education model on student motivation in Kuwaiti and American students. Front. Psychol. 15:1334066. https://doi.org/10.3389/fpsyg.2024.1334066
+
+`q2 · i3` · `causal · r1`
+
+RM-ANOVA of IMI scores from 37 Kuwaiti sixth-grade students in two classes (SE vs traditional) found a significant Group X Time interaction for interest-enjoyment, "η = 0.763".
+
+> "Based on RM-ANOVA, there was a signiﬁcant Group X Time interaction [F(1,35) = 112.5, p < 0.001, η = 0.763] for the interest-enjoyment dimension."
+
+### Albaloul O 2024 (2)
+
+Albaloul O, Kulinna PH and van der Mars H (2024) Comparing the impact of the Sport Education model on student motivation in Kuwaiti and American students. Front. Psychol. 15:1334066. https://doi.org/10.3389/fpsyg.2024.1334066
+
+`q2 · i3` · `causal · r2`
+
+Follow-up paired t-test within the Kuwaiti SE class (18 students) showed a significant pre-to-post change in perceived competence, "d = 0.96", which the article calls a large effect; the control class showed no significant change.
+
+> "Furthermore, there was a signiﬁcant change in perceived competence among SE group in Kuwait [t(18) =−6.12; p < 0.001; d = 0.96]."
+
+### Albaloul O 2024 (3)
+
+Albaloul O, Kulinna PH and van der Mars H (2024) Comparing the impact of the Sport Education model on student motivation in Kuwaiti and American students. Front. Psychol. 15:1334066. https://doi.org/10.3389/fpsyg.2024.1334066
+
+`q2 · i1` · `causal · r2`
+
+Follow-up paired t-tests in Kuwait showed a significant change in effort and importance for the SE group, "d = 0.24", and a significant decrease in the control group, d = 0.42.
+
+> "Based on the Follow-up paired t-tests, there was a signiﬁcant change in eﬀort and importance among SE group in Kuwait [t(18) = −38.9; p < 0.001; d = 0.24] and a signiﬁcant decrease in the control group in Kuwait [t(17) = −8.35; p = <0.001; d = 0.42]."
+
+### Albaloul O 2024 (4)
+
+Albaloul O, Kulinna PH and van der Mars H (2024) Comparing the impact of the Sport Education model on student motivation in Kuwaiti and American students. Front. Psychol. 15:1334066. https://doi.org/10.3389/fpsyg.2024.1334066
+
+`q2 · i0` · `causal · r2`
+
+Follow-up paired t-tests showed a significant change in pressure/tension for Kuwait's SE group, "d = 0.13", and a significant decrease in the control group, d = 0.34.
+
+> "Based on the Follow-up paired t-tests there was a signiﬁcant change in this dimension for Kuwait's SE group [t(18) = −42.4; p < 0.001; d = 0.13] and a signiﬁcant decrease in Kuwait's control group [t(17) = 7.08; p < 0.001; d = 0.34]."
+
+## Discussion
+
+
+## Related Claims
+- [No significant Country X Group X Time differences emerged between Kuwaiti and American SE groups in interest-enjoyment, perceived competence, or pressure/tension](se-country-comparison-null-three-dimensions.md) — related
+- [Country moderated the effort/importance outcome: a significant three-way interaction arose even though the Kuwaiti and American SE groups did not differ at post-test, while the control groups did (higher American scores)](se-effort-importance-country-interaction.md) — related
+- [The sports education model raises students' interest/enjoyment in physical education lessons more than the direct teaching model](sem-raises-interest-enjoyment-over-direct-teaching.md) — related
+- [No significant difference between the models in perceived option or pressure/tension dimensions](sem-no-difference-perceived-option-pressure-tension.md) — related
+- [No significant group differences emerged on IMI effort/importance or pressure/tension after a single 20-minute play session](tpr-mmf-no-difference-effort-tension.md) — related
+- [The sports education model raises students' perceived competence in physical education more than the direct teaching model](sem-raises-perceived-competence-over-direct-teaching.md) — related
+- [The sports education model raises students' value/benefit and effort/importance attitudes more than the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related
+- [The direct teaching group shows higher (more negative) work perception scores than the sports education group](sem-lower-work-perception-scores-than-direct-teaching.md) — related
+- [Kuwaiti and American students perceived SE positively, preferring it to traditional PE across five themes including social aspects and peer tutoring](se-student-perceptions-five-themes.md) — related

@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/esg-gamification-sem-model-fit.md
+---
+
+# Revision history: [claims/esg-gamification-sem-model-fit](../claims/esg-gamification-sem-model-fit.md)
+
+### 2026-12-11 · ingest · process:wiki-ingest
+Ingested from oa-w4396939042 (Enhancing ESG learning outcomes through gamification: An experimental study) via eval_harness.py + ingest_extractions.py

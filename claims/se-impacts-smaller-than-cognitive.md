@@ -52,3 +52,4 @@ Meta-analytic comparison across 86 RCTs found "social-emotional skill impacts we
 - [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](fadeout-both-skill-types-larger-effects-fade-more.md) — related
 - [Post-test impacts are equally predictive of follow-up impacts for cognitive and social-emotional skills at 6- to 12-month follow-up](equal-persistence-cognitive-se-6-12-months.md) — related
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — related
+- [Social-emotional impacts were smaller at post-test (0.14 SD) and minimally different at 6- to 12-month follow-up (0.16 SD)](se-posttest-impacts-smaller-0-14-sd.md) — related
