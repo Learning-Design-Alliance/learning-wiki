@@ -69,3 +69,4 @@ Paired-samples t-test within the ChatGPT-assisted experimental group (n = 30); l
 - [Seventh-grade students taught science with an educational modules strategy significantly outperform conventionally taught students on the direct (immediate) achievement test](modules-strategy-superior-direct-achievement-science.md) — related
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Malaysian matriculation students taught with Disney's NLP-based strategy scored significantly higher on a HOTS post-test than students taught conventionally](disney-nlp-strategy-higher-hots-posttest.md) — related
+- [AI-assisted ChatGPT learning outperformed traditional instruction on CSL academic writing post-test scores](ai-assisted-learning-posttest-writing-advantage-csl.md) — related

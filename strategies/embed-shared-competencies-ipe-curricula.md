@@ -53,6 +53,7 @@ The authors recommend integrating the six shared competencies into interprofessi
 - [Integrate empirically sound communication concepts into health professions curricula instead of induction](integrate-empirical-communication-concepts.md)
 - [Guide integration of EPRs into undergraduate healthcare programmes using the six domains along a loose-to-tight coupling continuum](epr-curriculum-integration-coupling-continuum.md)
 - [Revise inter-professional course curricula toward well-defined, mainly practical learning outcomes and a competency model shared across professions](revise-toward-practical-learning-outcomes-strategy.md)
+- [Extend microaggression intervention training to interprofessional, hierarchical, and clinical-settings contexts](irant-future-expansion-directions.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Baseline multiple-choice exam in the randomized experiment before operation trai
 - [The DwGJ and control groups did not differ in admission theoretical or skill examination scores at baseline](dwgj-trial-baseline-equivalence-admission-scores.md) — related
 - [The randomized trial assigned 70 residents equally to BOPPPS-plus-flipped-classroom or traditional teaching with no significant baseline differences](boppps-flipped-og-trial-baseline-comparable.md) — related
 - [Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores](fc-higher-post-training-theoretical-scores.md) — related
+- [Theoretical examination scores did not differ significantly between the segmented and traditional teaching groups, before or after training](segmented-teaching-no-theoretical-score-difference.md) — related

@@ -48,3 +48,4 @@ Grounded-theory analysis of interviews with five experimental group students aft
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [The POED-based VR approach improved eighth graders' chemistry learning achievement more than the POEE-based VR approach](poed-vr-better-chemistry-achievement-than-poee.md) — related
 - [The POED-based VR approach improved students' metacognition tendency more than the POEE-based VR approach](poed-vr-improves-metacognition-tendency.md) — related
+- [The intervention fostered reflective skills in students and prompted self-reflection by their teachers](sel-pe-reflection-students-teachers.md) — related

@@ -58,3 +58,4 @@ Pilot RCT knowledge assessment using a 15-item multiple-choice questionnaire ada
 - [Immediate post-test scores rose from traditional video instruction to AI-augmented video instruction in a pilot within-subjects study](ai-augmented-video-higher-immediate-post-test-pilot.md) — related
 - [ANCOVA controlling for pre-test scores found the intervention significantly affected BLS knowledge (effect size 0.54) and skill (effect size 0.79) between the scenario and video groups](ancova-bls-intervention-effect-sizes-054-079.md) — related
 - [Scenario-based training produced higher post-test BLS knowledge scores than video training and control in nurse anesthesia students](sg-posttest-bls-knowledge-exceeds-vg-cg.md) — related
+- [Both training formats significantly improved TCCC knowledge test scores from pre- to post-intervention](tccc-knowledge-gains-both-formats.md) — related

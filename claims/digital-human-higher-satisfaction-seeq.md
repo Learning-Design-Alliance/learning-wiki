@@ -47,3 +47,4 @@ Modified Student Evaluation of Educational Quality (SEEQ) questionnaire (Cronbac
 ## Related Claims
 - [Experimental-group trainees report higher satisfaction than controls in teaching atmosphere, learning interest, and learning efficiency](digital-cbl-higher-satisfaction-interest-efficiency.md) — related
 - [Residents taught with CBL plus 3D reconstruction report higher satisfaction than residents taught with traditional lectures across all five survey domains](cbl-3d-reconstruction-higher-satisfaction-liver-ultrasound.md) — related
+- [SEEQ teaching quality evaluation scores showed no statistically significant differences between the segmented and traditional teaching groups](segmented-teaching-no-seeq-difference.md) — reports the opposite

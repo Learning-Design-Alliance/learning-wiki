@@ -52,6 +52,7 @@ Before SNAPPS case presentations begin, teachers receive a 30-minute introductio
 ## Related Strategies
 
 - [Teach SNAPPS to students with a single 30-minute orientation session before case presentations](snapps-30-minute-orientation-strategy.md)
+- [Teach the I-RANT tool through a 90-minute session of lecture, small-group discussion, and role play](irant-90-minute-training-session-structure.md)
 
 ## Examples
 -

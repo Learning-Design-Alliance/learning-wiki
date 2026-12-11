@@ -48,3 +48,4 @@ Criterion validity analysis correlating CTDI-CM subscales with CTDI-CV subscales
 ## Related Claims
 - [The CTDI-M shows strong internal consistency, split-half, and two-week test-retest reliability](ctdi-m-reliability.md) — related
 - [An 18-item CTDI-M for Chinese medical college students shows a three-factor structure (open-mindedness, systematicity/analyticity, truth seeking) explaining 57.66% of variance](ctdi-m-three-factor-structure.md) — related
+- [CTDI-CV total score was significantly positively correlated with term final grade (r = 0.261)](ctdi-cv-total-score-correlates-final-grade.md) — related

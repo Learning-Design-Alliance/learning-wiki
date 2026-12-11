@@ -85,3 +85,4 @@ The synthesis reports, citing Liang et al. (2023), that "GPT detectors can be bi
 - [AI-text detectors are unreliable: none of 14 tested tools reached 80% accuracy, and OpenAI shut down its own classifier over a 26% true positive rate](ai-detectors-unreliable-bias-nonnative-writers.md) — a broader claim this one bears on
 - [The author argues false negatives are potentially more damaging than false positives in promotion decisions](false-negatives-more-damaging-promotion.md) — related
 - [Detection tools show a main bias towards classifying output as human-written rather than detecting AI-generated content](ai-detectors-bias-toward-human-classification.md) — related
+- [Traditional testing limitations and emerging process-oriented assessment models in AI-native classrooms](assessment-reimagining-ai-native-classrooms.md) — related

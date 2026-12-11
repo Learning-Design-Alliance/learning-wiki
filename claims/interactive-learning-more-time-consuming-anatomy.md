@@ -46,3 +46,4 @@ T-test for independent samples comparing the two intervention groups on the time
 
 ## Related Claims
 - [The experimental group spent significantly more time per problem and completed significantly fewer problems than the control group](se-prompts-increase-time-per-problem.md) — related
+- [The adaptive gamified group spent more time on task and completed more modules than the control group](adaptive-gamified-engagement-metrics-higher.md) — related

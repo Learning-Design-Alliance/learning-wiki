@@ -75,3 +75,4 @@ Moderation analyses within the two randomized cohorts of the Strategic Resource 
 - [Gender moderated the effect of discussion group size on learning gain: the benefit of four-member groups appeared among female students only](gender-moderates-group-size-learning-gain.md) — related
 - [PARLO's achievement benefit did not statistically differ by course enrollment, pretest score, baseline expectancy, race, or gender.](parlo-no-achievement-covariate-interactions.md) — related
 - [Learning outcomes did not differ between the two student classes or across demographic subgroups, except that Class 2 students more specifically learned cardiovascular diseases and depression were planetary-health-related](ph-module-subgroup-analyses-class-and-demographics.md) — a narrower finding that bears on this claim
+- [There seems to be no need to differentiate between female and male students in TSR research and interventions](tsr-outcome-links-similar-female-male-students.md) — related

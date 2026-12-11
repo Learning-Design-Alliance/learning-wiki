@@ -54,3 +54,4 @@ Self-report teaching satisfaction scale completed at the immediate post-interven
 - [A significantly larger proportion of integrated-teaching trainees positively evaluate the teaching method (100% vs. 86.0%)](teaching-satisfaction-proportion-chi-square.md) — related
 - [Participants showed near-ceiling representational competence with the provided external representations before the learning unit](representational-competence-ceiling.md) — related
 - [No between-group difference in satisfaction with teachers or in demand for more SPOC&TBL training](no-satisfaction-difference-teachers-training-demand.md) — related
+- [Trainees in the blended BOPPPS–SPOC group reported high contentment with the teaching strategy](high-satisfaction-blended-boppps-spoc-training.md) — related

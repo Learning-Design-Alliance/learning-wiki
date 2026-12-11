@@ -61,3 +61,4 @@ Pre-post psychometric assessment at T0, T1, T2 during the 8-week pilot (N=45) us
 - [A 14-week teacher training program reduces primary school teachers' perceived stress relative to a no-training control group](teacher-training-reduces-teacher-perceived-stress.md) — related
 - [Both intervention and control groups showed significant within-group reductions in depression, anxiety, and stress over follow-ups, with larger effects in the intervention group](within-group-das-reductions-both-groups.md) — related
 - [Peer mentoring did not significantly reduce anxiety or depression in operating room students](peer-mentoring-no-anxiety-depression-reduction-or-students.md) — related
+- [CBCS produced a significant posttest reduction in PSS scores versus waitlist control](cbcs-significant-posttest-pss-reduction-vs-waitlist.md) — related

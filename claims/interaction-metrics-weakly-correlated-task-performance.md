@@ -75,3 +75,4 @@ In the same correlation analysis, failed attention check rate and task performan
 - [Subjective effort ratings are affected by invalid cues and only weakly valid as cues to judged learning outcomes](effort-ratings-invalid-cues-weak-validity.md) — related
 - [Use of the tool correlates positively but inconsistently with gains in metacognitive awareness](tool-use-correlates-with-metacognitive-gains.md) — related
 - [Knowledge, skill and ITU changes did not correlate significantly with usage time or number of learning units completed](epa-coach-outcomes-no-usage-correlation.md) — related
+- [Engagement metrics correlated with post-test performance, most strongly quiz attempts in the adaptive group](engagement-correlations-posttest-performance.md) — related

@@ -55,3 +55,4 @@ Multivariate interaction tests in the randomized two-group pretest-posttest stud
 - [A 14-week CBT-MBSR program substantially reduced academic test anxiety among TVET students compared with a waitlist control, with effects sustained at two-month follow-up](cbt-mbsr-reduced-test-anxiety-tvet-rct.md) — related
 - [In a 12-week RCT, the treatment group's rate of decline in real-time Moments of Stress was significantly steeper than the control group's](mhelp-treatment-steeper-decline-moments-of-stress.md) — related
 - [The conventional program significantly reduced tension (strong effect) while the art-based program did not affect perceived stress](conventional-program-reduced-tension.md) — related
+- [CBCS produced a significant posttest reduction in PSS scores versus waitlist control](cbcs-significant-posttest-pss-reduction-vs-waitlist.md) — related

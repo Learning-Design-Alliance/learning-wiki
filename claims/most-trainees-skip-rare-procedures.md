@@ -52,3 +52,4 @@ Per-procedure analysis of the 52-trainee cohort (Table 2); the article reports "
 - [Invasive interventions such as intubation, cardiopulmonary resuscitation, or intraosseous access were rarely needed in prehospital pediatric emergencies](invasive-interventions-rare-in-prehospital-pediatric-emergencies.md) — related
 - [Most EM residency programs use simulation to fulfill rare ACGME-mandated procedure requirements while routine procedures are simulated in fewer than 20% of cases](simulation-rare-procedure-requirements-em.md) — related
 - [Residents rated the paracentesis curriculum highly, ranking it fourth of 14 core curricular activities with an average quality rating of 3.88 of 5](paracentesis-curriculum-positive-feedback-ratings.md) — related
+- [Students with above-median practice exposure had significantly higher competence scores for several procedures](above-median-practice-exposure-higher-competence.md) — related

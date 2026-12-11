@@ -148,3 +148,4 @@ either. Any design that rests on this claim is resting on a mechanism, and shoul
 - [The three-cueing approach to early word recognition conflicts with the evidence on orthographic mapping and impedes automatic word recognition](three-cueing-lacks-support.md) — a narrower finding that bears on this claim
 - [Better decoding and reading comprehension are associated with greater use of morphological cues in lexical inferencing](decoding-and-comprehension-moderate-morphological-cue-use.md) — related
 - [The contrasting pattern of significant speed fluency growth without lexical accuracy improvement lends some support to Skehan's Trade-off Hypothesis in ASR-enhanced task-based language learning](asr-tradeoff-hypothesis-support.md) — a narrower finding that bears on this claim
+- [Reading comprehension correlates with sustained attention in high-ability students and with cognitive load in low-load students](comprehension-attention-correlation-high-group.md) — related

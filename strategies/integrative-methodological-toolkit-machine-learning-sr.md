@@ -53,6 +53,7 @@ The article recommends that research on SR in education move beyond single-tradi
 - [Combine vertical and horizontal approaches into integrated analyses that temporally align multimodal data streams, using AI-based methods and human-AI synergies](align-multimodal-streams-integrated-srl-analysis.md)
 - [Future SRL chatbots should elicit evolving internal conditions and incorporate digital trace-data alongside self-reports](chatbot-trace-data-internal-conditions-strategy.md)
 - [Use log data to capture PjBL learning processes and student profiles](log-data-for-pjbl-learning-processes.md)
+- [Diversify Scandinavian ECEC research methods by incorporating tests and intervention-effect studies alongside the prevailing qualitative designs.](diversify-scandinavian-ecec-research-methods.md)
 
 ## Examples
 -

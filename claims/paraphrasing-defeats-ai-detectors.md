@@ -72,3 +72,4 @@ The paper reports, citing Liang et al. (2023), two parallel experiments across s
 - [AI-generated-text detectors are reported as ineffective against current sophisticated language models, and students can alter text to evade detection](ai-text-detectors-ineffective.md) — a broader claim this one bears on
 - [Detection rates for ChatGPT-generated essays responding to US Common App college admission essay prompts fell to near zero from before to after a literary self-edit prompt, in one uncontrolled pre-post study](literary-self-edit-prompt-bypasses-gpt-detectors.md) — a narrower finding that bears on this claim
 - [Manual editing and machine paraphrasing of AI-generated text sharply reduce detection accuracy](obfuscation-worsens-ai-detection.md) — related
+- [Educators respond to GenAI with three assessment models, per the cited review](three-genai-assessment-models.md) — related

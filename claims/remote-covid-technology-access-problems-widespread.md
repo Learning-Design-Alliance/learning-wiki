@@ -178,3 +178,4 @@ Structured-response survey item on hardware/software problem frequency; ten perc
 - [Digital training was hampered by technical challenges including poor connectivity, app loading failures, and navigation difficulty](technical-challenges-digital-training-pilot.md) — related
 - [Barriers to e-learning were both technical (devices, platform, internet) and individual (limited e-learning experience)](technical-individual-barriers-elearning-zambia.md) — a broader claim this one bears on
 - [Technical issues were among the most common barriers to remote facilitation, and technical problems declined after the first session](technical-issues-barrier-remote-facilitation.md) — related
+- [Digital NCD education faces implementation challenges including time constraints, outdated hardware, connectivity limits and low uptake](digital-hpe-implementation-challenges.md) — related

@@ -134,3 +134,4 @@ The authors review 418 prejudice-reduction experiments published 2007–2019, es
 - [Drama and theatre-based work forms in teacher education are associated with equity-related outcomes including empathy, perspective-taking, collaboration, attitude shifts, and advocacy](drama-work-forms-equity-outcomes-empathy-advocacy.md) — related
 - Students exposed to the Generalisation Assessment Game had significantly less ethnic prejudice than students not exposed — a narrower finding that bears on this claim
 - Students exposed to the Generalisation Assessment Game had significantly less religious prejudice than students not exposed — a narrower finding that bears on this claim
+- [Group peer mentoring improved mentoring self-efficacy, cognitive empathy, and anti-sexism/anti-racism skills but not valuing diversity](peer-mentoring-improved-secondary-cross-cultural-outcomes.md) — related

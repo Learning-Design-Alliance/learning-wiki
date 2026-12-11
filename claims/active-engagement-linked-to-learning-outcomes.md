@@ -68,3 +68,4 @@ Background-literature attribution to teacher PD research: "increased active enga
 - [K-12 teacher PD evidence supports a causal link between teachers experiencing instructional strategies in workshops and later shifting their own instruction, but no comparable evidence exists in higher education PD](simulating-strategies-causal-link-teacher-pd.md) — related
 - [Explicit teaching of problem-solving practices in a cooperative group format helped students perform better on qualitative exam questions than traditionally-taught students](cooperative-group-problem-solving-qualitative-exam-gains.md) — related
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
+- [Active learning strategies increase teacher engagement, and grouping similar teachers boosts mutual interaction in mandatory PD](active-learning-and-collective-participation-engagement.md) — a narrower finding that bears on this claim

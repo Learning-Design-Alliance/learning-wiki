@@ -51,3 +51,4 @@ Case-level mixed-effects analysis with a random intercept for operator; the arti
 - [Novice learners require fewer attempts to master OdonAssist than the Vacca 5-step vacuum technique in simulation training](odonassist-fewer-attempts-than-vacca-5-step.md) — related
 - [Training sessions with OdonAssist are perceived as easier and produce fewer errors than vacuum training](odonassist-lower-perceived-difficulty-and-errors.md) — related
 - [Individual vacuum procedures are faster than OdonAssist procedures, but duration is not independently associated with technique](vacuum-faster-per-case-not-independent.md) — related
+- [Across the 5 simulation cases, case scores increased and operation times decreased with increasing training](case-scores-time-decrease-across-five-tccc-cases.md) — related

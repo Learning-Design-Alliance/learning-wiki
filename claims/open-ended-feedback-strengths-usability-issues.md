@@ -68,3 +68,4 @@ Thematic summary of open-ended complaints: "Many students struggled with equatio
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
 - [LLM handwriting recognition of scanned physics solutions is decent but not sufficiently reliable for grading real exam papers](llm-handwriting-recognition-unreliable-for-grading.md) — related
 - [Students rated aiPlato favorably, with stepwise feedback the most agreed-with item and AI Tutor Chat helpfulness the most disagreed-with item](survey-positive-reception-aiplato.md) — related
+- [Thematic analysis of open-ended feedback supported adaptive gamification while flagging abrupt difficulty transitions and technical lag](qualitative-themes-adaptive-gamification.md) — related

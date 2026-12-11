@@ -56,3 +56,4 @@ Questionnaire validation study of 292 clinicians (195 in test-retest) at three D
 - [The finalized 72-item scale shows excellent internal consistency and factorability (Cronbach's α = 0.928, KMO = 0.884)](scale-excellent-internal-consistency-0928.md) — related
 - [Clinicians from departments that previously participated in the communication course reported higher self-efficacy than those that had not](se-12-trained-departments-higher-self-efficacy.md) — related
 - [The 12 SE-12 items form a single dominant factor, allowing item summarization](se-12-unidimensional-single-factor.md) — possibly the same claim (merge candidate)
+- [The TA self-efficacy questionnaire showed high internal consistency and validity (Cronbach's alpha 0.906; KMO 0.903; two-factor solution explaining 65.57% of variance)](ta-self-efficacy-questionnaire-reliability-validity.md) — related

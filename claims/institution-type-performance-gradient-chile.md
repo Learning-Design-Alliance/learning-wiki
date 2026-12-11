@@ -52,3 +52,4 @@ One-way ANOVA with Tamhane post hoc comparisons on the SIMCE global score of 15,
 - [Enem Natural Sciences scores differ sharply by school type: federal schools perform best, followed by private schools, with state schools — attended by about 75% of candidates — lowest](enem-school-type-score-gap.md) — related
 - [The programme effect was smaller in the single state-subsidised school than in the public schools, plausibly due to a ceiling effect](smaller-programme-effect-state-subsidised-school.md) — related
 - [Type of school affected CCI-21 and GC scores, with private-paid and public-free schools differing significantly on CCI-21 post-test](school-type-effect-competency-scores.md) — related
+- [Overall competence scores did not differ significantly by school type or entry scheme](no-competence-difference-school-type-entry-scheme.md) — related

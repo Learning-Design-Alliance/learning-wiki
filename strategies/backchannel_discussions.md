@@ -60,8 +60,10 @@ Backchannels convert passive listening time into active processing, consistent w
 6. Close with a brief [Reflection](../elements/reflection.md) on the stream itself: what questions emerged, what remained unanswered.
 
 ## Related Strategies
+
 - [Think-Pair-Share](../patterns/think-pair-share.md) — a synchronous alternative that structures verbal participation rather than text
 - [Jigsaw](jigsaw.md) — another structure for distributing participation across all learners
+- [Posting exercise responses in the online conference chat for lecturer-selected sharing](chat-posting-of-responses-online-lecture.md)
 
 ## Examples
 - **YoTeach!** (https://palms.poly.edu/palms/faces/index.xhtml) — free, anonymous-capable chat rooms designed for classroom backchannels; successor to the widely used TodaysMeet.

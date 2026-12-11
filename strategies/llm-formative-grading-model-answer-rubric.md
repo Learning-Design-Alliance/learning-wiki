@@ -54,6 +54,7 @@ The article recommends deploying LLMs to grade student science writing at scale,
 - [Combine autograded frequent quizzes with few gradetools-graded open-ended assignments when teaching staff is limited](combine-autograded-quizzes-with-few-open-ended-assignments.md)
 - [Use appropriately prompted LLMs to assess students' written explanations at scale in large-enrollment courses](llm-written-explanation-assessment-at-scale-strategy.md)
 - [Use LLM grading for programmatic assessment and triage, not for unreviewed student-facing feedback](llm-grading-programmatic-assessment-triage.md)
+- [Deploy AI writing assistants as supplementary formative feedback between instructor evaluations](aigc-supplementary-formative-feedback-strategy.md)
 
 ## Examples
 -

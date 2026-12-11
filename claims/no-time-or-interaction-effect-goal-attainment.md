@@ -52,3 +52,4 @@ Mixed-design ANOVA within the same RCT reported no significant main effect of ti
 - [Response accuracy on the KoKi test increased over time in all groups, with no significant group differences or TIME × GROUP interaction](koki-accuracy-no-group-differences.md) — related
 - [Presentation framerate did not affect detection accuracy despite 28 images/s being judged too fast](framerate-no-accuracy-effect.md) — related
 - [Social Skills did not change significantly after the program, despite being targeted as a secondary outcome](hami-no-significant-social-skills-change.md) — related
+- [Significant Time x Intervention Condition interaction for all 10 outcome measures in both conditions](time-condition-interaction-all-ten-outcomes.md) — reports the opposite

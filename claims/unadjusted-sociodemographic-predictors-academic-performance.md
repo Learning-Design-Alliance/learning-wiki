@@ -71,3 +71,4 @@ Same unadjusted logistic regression models in the FLOURISH cohort (Table 2 print
 - [Academic performance in Setswana did not differ significantly by HIV exposure status](setswana-performance-no-difference-by-hiv-exposure.md) — related
 - [No significant sex differences in the pathways from maternal depressive symptoms to adolescent academic performance](no-sex-differences-maternal-depression-academic-pathways.md) — related
 - [Exposure to parental depressive or anxiety disorders during compulsory school years was associated with lower ninth-grade school performance](parental-mental-disorders-lower-school-grades.md) — related
+- [Age, household income, and sex predicted writing performance across dimensions](demographic-covariates-writing-performance-age-income-sex.md) — related

@@ -50,3 +50,4 @@ Qualitative analysis of an FCP perception inventory completed after the module. 
 - [Students in the generative AI-supported condition reported favorable perceptions of the instruction, with feedback for correcting mistakes rated highest](genai-geometry-favorable-perceptions.md) — related
 - [Students in the generative AI-supported condition reported favorable attitudes toward AI-supported geometry learning, with moderate confidence in technology use](genai-geometry-favorable-attitudes.md) — related
 - [The Cognitive Tutor Geometry curriculum showed no statistically significant effects on students' confidence in mathematics, perceived utility of mathematics, or attitudes toward technology](cognitive-tutor-geometry-no-attitude-effects.md) — related
+- [Students overwhelmingly valued industry integration, with 92% valuing authentic workforce insights and behavioral strengths rated highest (95%)](students-positive-perceptions-industry-integration.md) — related

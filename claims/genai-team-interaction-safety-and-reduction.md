@@ -88,3 +88,4 @@ The review reports concerns from He et al. (2024) and Kiesler et al. (2025) that
 - [Anonymous peer assessment via CRT reduces pupils' fear of disapproval when evaluating peers](crt-anonymity-reduces-fear-of-disapproval.md) — related
 - [AI chatbots used as substitutes for human social support are associated with isolation, reduced well-being, and diminished belonging](ai-chatbot-substitution-loneliness-belonging.md) — related
 - [Chatbots show significant promise in reducing learners’ speech-related anxiety because they act as non-threatening interlocutors](chatbots-reduce-speech-related-speaking-anxiety.md) — related
+- [Students contributed significantly less subjective expression, prior-knowledge and coordination talk when interacting with the GAI chatbot than with peers](students-less-subjective-expression-chatbot-interaction.md) — related

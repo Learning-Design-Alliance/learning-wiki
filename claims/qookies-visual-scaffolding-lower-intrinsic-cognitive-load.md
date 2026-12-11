@@ -49,3 +49,4 @@ One-way ANOVA on self-reported ICL (adapted Leppink items, 0–6 Likert) with Bo
 - [Students using ChatGPT 3.5 experience lower intrinsic cognitive load than students using Google during a web research task](llm-search-lower-intrinsic-cognitive-load.md) — a broader claim this one bears on
 - [DCN visualization reduces perceived intrinsic and extraneous cognitive load during Hadamard-gate task solving](dcn-reduces-intrinsic-extraneous-load.md) — related
 - [Desktop VR with scaffolded interaction and reflective self-explanation reduces extraneous and intrinsic cognitive load compared to traditional instruction](desktop-vr-scaffolded-self-explanation-cognitive-load.md) — related
+- [WEI4S reduces intrinsic load and prevents the rise of extraneous load relative to control, with no significant difference in overall cognitive load](wei4s-reduces-intrinsic-load-algebra.md) — related

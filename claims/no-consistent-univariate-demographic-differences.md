@@ -83,3 +83,4 @@ Mann–Whitney U and Kruskal–Wallis tests comparing CINS and CBI-30 scores acr
 - [Knowledge, attitude, and practice improvements were independent of physician background factors in each study group.](cme-gains-independent-of-background.md) — related
 - [Socio-demographic factors showed no significant association with pre-service teachers' social entrepreneurship competence development in service-learning](sociodemographic-factors-no-effect-sec-gains.md) — related
 - [In one single-group pre-post study, clinical reasoning ability as the main outcome did not differ by general characteristics (p > .05)](general-characteristics-no-confounding-effects.md) — related
+- [No significant univariate relationship existed between nurses' demographic characteristics and total QR-code acceptance score](no-univariate-demographic-acceptance-relationship.md) — related

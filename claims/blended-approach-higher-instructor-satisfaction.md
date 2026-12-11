@@ -54,3 +54,4 @@ Bergmans E, Billington A, Thies K-C. (2023). From tradition to innovation: a com
 - [Closed-ended student ratings of the course and of the instructor did not differ between the traditional and blended semesters](no-rating-difference-course-instructor.md) — related
 - [Blended learning achieves higher student satisfaction than traditional lectures in practical immunohematology training](blended-learning-higher-satisfaction-immunohematology.md) — related
 - [A blended modification of the 4-step technique is non-inferior to the traditional 4-step approach for immediate pelvic binder application skill performance](blended-approach-non-inferior-pelvic-binder-performance.md) — related
+- [No significant difference between groups in satisfaction with instructors and daily educational activities](no-satisfaction-difference-instructors-daily-activities.md) — reports the opposite

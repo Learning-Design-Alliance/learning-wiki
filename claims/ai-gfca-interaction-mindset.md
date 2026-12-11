@@ -76,3 +76,4 @@ The article's prose gives U = 135.50 for this subscale, but its Table 7 reports 
 - [A feedback provision scaffold of prompts plus a sample solution significantly improves the quality of feedback messages pre-service teachers provide on peers' case analyses](feedback-provision-scaffold-improves-feedback-quality.md) — related
 - [Instructional support improves quality of feedback provision (g = 0.64) and quality of feedback reception (g = 0.49) but not subject-matter-related knowledge](support-effects-differ-by-dependent-variable.md) — related
 - [Feedback provision support has a positive medium-sized effect (g = 0.51) whereas feedback reception support shows no significant effect](provision-support-beats-reception-support.md) — related
+- [In iteration 3, students in the scripted PF dialogue condition reported being more receptive to peer feedback than students in the non-scripted condition](scripted-dialogic-pf-increases-receptivity.md) — related

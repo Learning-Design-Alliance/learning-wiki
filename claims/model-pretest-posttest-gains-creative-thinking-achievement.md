@@ -55,3 +55,4 @@ Dependent-samples t-test comparison of pretest and posttest for the 9th-grade ex
 - Year Three students taught angles with Geometer's Sketchpad improved significantly in van Hiele level of geometric thinking from pretest to posttest on all three angle concepts — related
 - [Twenty-three 5th graders' creativity scores rise after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (effect size .71)](creact-improves-creative-thinking-drawing-arts.md) — related
 - [Both groups improved significantly from pretest to posttest, with the overall median rising from 75 to 86](pretest-posttest-gain-both-groups-ultrasound-training.md) — related
+- [Creative thinking showed the greatest improvement of the three skills, with students reaching the maximum score rising from 39.5% to 70.3%](creative-thinking-greatest-sel-gain.md) — a narrower finding that bears on this claim

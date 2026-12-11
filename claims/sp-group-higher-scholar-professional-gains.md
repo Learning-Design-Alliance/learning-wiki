@@ -50,3 +50,4 @@ Between-group comparison (Mann-Whitney U tests) of learning-gain scores (post mi
 - [Standardised patients perceived students' performance more positively than peer patients did, suggesting SP practice may foster professionalism](sps-perceive-students-more-positively.md) — related
 - [Students rate role plays with standardised patients as more realistic, more motivating and more beneficial than role plays with peers](sp-role-play-rated-more-realistic-motivating.md) — related
 - [Evidence on simulated patients versus peer role play is mixed: equal competence in one randomised trial, higher skills and satisfaction for SPs in others](sp-versus-peer-role-play-mixed.md) — reports the opposite
+- [First-day medical students who attended a professionalism conference cited more professional values and competences than a control group that attended a biochemistry class](professionalism-conference-first-day-more-values-cited.md) — related

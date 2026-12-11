@@ -55,3 +55,4 @@ Paired-samples t-tests on student-level means from the same within-subjects stud
 - [Student proportion of words spoken in whole-class talk increased in both dose groups after VSDR](vsdr-increased-student-talk-proportion.md) — related
 - [Interactive engagement requires both partners' utterances to be primarily constructive and a sufficient degree of turn taking](interactive-requires-constructive-turn-taking.md) — related
 - [Peer facilitators show two distinct talk-turn patterns: behaving like students or like a classroom authority figure](peer-facilitator-two-talk-turn-patterns.md) — related
+- [Students contributed significantly less subjective expression, prior-knowledge and coordination talk when interacting with the GAI chatbot than with peers](students-less-subjective-expression-chatbot-interaction.md) — a narrower finding that bears on this claim

@@ -62,3 +62,4 @@ Narrative synthesis in the educator-advantages section of the review. The review
 - [Computer-based learning systems need to adapt to learners' needs to provide effective personalised instruction](adaptation-needed-for-personalised-instruction.md) — related
 - [Teachers and students envision PAs providing practical learning support such as reminders, task organization, and repetition-based practice in math and languages](pa-practical-learning-support-reminders-repetition.md) — related
 - [Most DES respondents favor centralized EPO efforts, valuing time savings and avoidance of duplicated effort](epo-centralization-favorable.md) — related
+- [AI tools enhance administrative efficiency and sustainability in higher education by automating enrollment, scheduling, and student support](ai-administrative-efficiency-sustainability.md) — related

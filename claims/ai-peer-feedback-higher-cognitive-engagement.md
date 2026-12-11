@@ -63,3 +63,4 @@ One-way ANCOVA on posttest cognitive engagement with pretest covariate in the qu
 - [Generative AI platforms raised undergraduates’ overall writing self-efficacy (SAWSES) compared with conventional platforms](genai-platforms-writing-self-efficacy-gain.md) — related
 - [AI-application use produces significant gains on each engagement dimension, with cognitive engagement showing the strongest effect](ai-apps-engagement-dimensions-ancova.md) — a broader claim this one bears on
 - [Use of AI-empowered educational applications significantly raises EFL learners' overall classroom engagement after controlling for pretest scores](ai-apps-multivariate-engagement-effect.md) — related
+- [AI-integrated instruction yields moderate-to-large gains in undergraduate EAP students’ metacognitive strategy use compared with conventional instruction](ai-integrated-instruction-metacognitive-strategy-gains.md) — related

@@ -49,3 +49,4 @@ End-of-semester survey ratings compared via ordinal regression; helpfulness OR =
 - [Test-takers rate LLM-generated feedback as persuasive and useful as human instructor feedback (Wilcoxon signed-rank tests show no significant difference)](llm-feedback-rated-equal-to-human-feedback.md) — related
 - [Trial-level perceived usefulness of feedback is associated with the magnitude of plan quality improvement](perceived-usefulness-associated-with-plan-quality-gains.md) — related
 - [AI multimodal feedback is rated higher than educator feedback on specificity, clarity, simplicity, motivation, satisfaction, and lower mental effort, with comparable correctness, trust, and acceptance](ai-feedback-higher-perceived-quality-value.md) — related
+- [HIF showed no overall effect on perceived motivation, but feedback attitudes moderated motivational responses](hif-motivation-null-attitudes-moderate.md) — related

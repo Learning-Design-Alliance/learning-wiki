@@ -75,3 +75,4 @@ Paired t-tests within each group showed significant pre-to-post gains. In the in
 - [Both the gamified and control groups improved attention significantly from pretest to post-test, with no significant between-group difference](amonglish-attention-prepost-improvement-both-groups.md) — a narrower finding that bears on this claim
 - [Knowledge scores increased significantly from pre- to post-test within each of the three study groups](within-group-knowledge-gains-all-three-groups.md) — related
 - [Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).](gvdc-knowledge-gains-both-groups.md) — related
+- [Both training formats significantly improved TCCC knowledge test scores from pre- to post-intervention](tccc-knowledge-gains-both-formats.md) — related

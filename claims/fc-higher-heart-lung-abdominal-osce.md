@@ -59,3 +59,4 @@ Two independent sample t-tests on OSCE station scores from the randomized study 
 - [Verbal performance high scores relate to better results on both history and physical examination OSCE stations](verbal-performance-better-history-and-examination-stations.md) — related
 - [Self-perceived thoracic examination competence improved across all components after the flipped classroom and simulation internship](thoracic-examination-self-perceived-gains-fc-simulation.md) — related
 - [Self-perceived abdominal examination competence increased significantly across all items after the intervention](abdominal-examination-self-perceived-gains-fc-simulation.md) — related
+- [Flipped classroom students scored higher than traditional classroom students on average OSCE puncture skill scores](fc-group-higher-average-puncture-osce-score.md) — related

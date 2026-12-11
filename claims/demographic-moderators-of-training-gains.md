@@ -70,3 +70,4 @@ Table 6: overall difference public 0.06 ± 0.45 vs private 0.36 ± 0.82, U = 363
 - [Pre-training knowledge correlated positively with self-efficacy, and post-training self-efficacy correlated with course satisfaction](knowledge-self-efficacy-satisfaction-correlations.md) — related
 - [Age, gender, and university type showed no statistically significant association with self-perceived competence for PAP, VIA, or VILI](no-significant-association-age-gender-university-self-perceived-competence.md) — related
 - [Higher cynicism and low professional efficacy cluster among students with the lowest GPAs, with the best outcomes in the GPA 3.51–4.00 group](low-gpa-cynicism-low-efficacy.md) — related
+- [Overall competence scores did not differ significantly by school type or entry scheme](no-competence-difference-school-type-entry-scheme.md) — related

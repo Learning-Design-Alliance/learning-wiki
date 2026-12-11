@@ -58,3 +58,4 @@ Qualitative thematic analysis of teacher interviews in the mixed-methods study. 
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [Barriers to e-learning were both technical (devices, platform, internet) and individual (limited e-learning experience)](technical-individual-barriers-elearning-zambia.md) — possibly the same claim (merge candidate)
 - [Technical issues were among the most common barriers to remote facilitation, and technical problems declined after the first session](technical-issues-barrier-remote-facilitation.md) — related
+- [Digital NCD education faces implementation challenges including time constraints, outdated hardware, connectivity limits and low uptake](digital-hpe-implementation-challenges.md) — related

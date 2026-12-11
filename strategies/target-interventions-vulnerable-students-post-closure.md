@@ -51,6 +51,7 @@ The article's forward-looking policy recommendation is that responses to pandemi
 
 - [Target recovery resources to low-performing students via tutoring and high-quality enrichment](target-recovery-tutoring-enrichment-low-performers.md)
 - [Remediate children's differential learning needs at the start of primary school to weaken inequality transmission](remediate-differential-learning-needs-start-of-primary-school.md)
+- [Tailor future intervention programs to target socioeconomically disadvantaged populations](tailor-programs-to-disadvantaged-populations.md)
 
 ## Examples
 -

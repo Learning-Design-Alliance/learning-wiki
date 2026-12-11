@@ -50,6 +50,7 @@ The article recommends instructional practices that make each phase of the exper
 - [Staff development should make teaching principles explicit through articulation, reflection and evaluation, supported by institutional incentives and training](staff-development-articulate-teaching-principles.md)
 - [Three-phase challenge-understanding-reflection technology for forming critical thinking](challenge-understanding-reflection-technology.md)
 - [Run a preclass 30-minute AI literacy training covering query formulation and critical evaluation of AI output](preclass-ai-literacy-training-deepseek-pbl.md)
+- [Educators can use reflection journals, reverse deduction of AI reasoning, and peer review to help students retain independence while using AI](ai-hots-cultivation-strategies.md)
 
 ## Examples
 -

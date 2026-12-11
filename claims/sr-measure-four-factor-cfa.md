@@ -63,3 +63,4 @@ CFA of the 13-item self-report model in the full sample (N = 288) demonstrated "
 - [The AIMS three-subscale measurement structure fits the data and yields reliable Rasch measures for middle school students](aims-three-subscale-structure-validated.md) — related
 - [The HLS19-Q12 shows good factorial validity across 17 countries, with CFI ≥ 0.97 and internal consistency above 0.8](hls19-q12-validated-17-countries.md) — related
 - [A structured interaction matrix with strong within-group and weak between-group weights produces a hierarchical factor structure with four group factors and a general factor](mutualism-hierarchical-factor-structure.md) — related
+- [Confirmatory factor analysis supported the five-factor structure of the 20-item competency survey, with all factor loadings between 0.72 and 0.88](ipbl-competency-survey-cfa-validation.md) — related

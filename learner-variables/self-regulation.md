@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 302 claims (212 show a difference, 55 mixed, 35 no difference) · 223 studies (86 causal, 51 associational, 41 review, 18 quant-synthesis, 12 qualitative, 12 theoretical, 3 design), `q1`–`q4` · 44 of 223 report an effect size · 291 claims rest on one study
+> **Evidence** · 303 claims (212 show a difference, 55 mixed, 36 no difference) · 224 studies (87 causal, 51 associational, 41 review, 18 quant-synthesis, 12 qualitative, 12 theoretical, 3 design), `q1`–`q4` · 45 of 224 report an effect size · 292 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -361,6 +361,7 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [The same motor skills intervention accelerated the development of executive function in young children](../claims/motor-intervention-accelerates-executive-function-growth.md) [+W] — measured as an outcome of the instruction studied
 - [In a failing PBCL group, the member facing the most challenges relied on self-regulation instead of co- and socially-shared regulation](../claims/f3-self-regulation-only-group-failure.md) [~W] — learners who differ on it differ in outcomes
 - [Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities](../claims/metacognitive-questioning-metacognition-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Think-aloud self-monitoring did not interact with task complexity in its effect on problem-solving performance](../claims/no-interaction-self-monitoring-task-complexity-performance.md) [-W] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

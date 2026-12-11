@@ -71,3 +71,4 @@ Subgroup NLG pattern shown in Figure 4 bottom row, described in the results text
 - [Longer time on task in the RL condition occurred across all pretest groups, so time on task is unlikely to be the primary reason for the low performers' benefit](time-on-task-not-primary-mechanism.md) — related
 - [Low Prior Knowledge students achieved significantly higher normalized learning gains than High Prior Knowledge students](lpk-normalized-gain-exceeds-hpk.md) — related
 - [In linear regression, treatment condition significantly predicted normalized gain scores (β = 0.12, p = 0.001) while demographic variables did not](regression-treatment-condition-predicts-meiosis-gains.md) — reports the opposite
+- [Feedback-integrated reflection yielded higher percentage and normalized learning gains than reflection alone (78.77% vs 35.43%; NLG 69.07% vs 29.18%)](learning-gains-nlg-feedback-integrated-reflection.md) — related

@@ -87,6 +87,7 @@ Based on the review's findings that distress and burnout hinder performance whil
 - [Make burnout interventions readily accessible to students and promote burnout awareness among educators and students](accessible-burnout-support-and-awareness-programs.md)
 - [Use the five-level interaction scale as a heuristic for assessing stressful effects and students' emotional health in university classrooms](five-level-scale-heuristic-classroom-assessment-strategy.md)
 - [Implement support and counseling programs that raise satisfaction and motivation, and integrate engagement-promoting activities into learning experiences](support-counseling-programs-for-engagement-and-retention.md)
+- [Integrate CBI stress-coping principles into university curricula and student support services](integrate-cbi-stress-coping-university-curriculum-policy.md)
 
 ## Examples
 -

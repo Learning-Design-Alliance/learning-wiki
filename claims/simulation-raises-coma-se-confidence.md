@@ -58,3 +58,4 @@ Pre-post analysis of twenty-two surveys from four coma and status epilepticus ca
 - [Anesthesia residents' self-reported self-confidence for managing OR circulation, CVC, and pain-complication emergencies rose from pre-test to post-test after PBL training, in one uncontrolled pre-post study](pbl-alsop-improved-resident-self-confidence.md) — related
 - [The training intervention significantly increases participants' confidence to consult with and communicate with adolescents](gp-adolescent-health-workshop-confidence-communicating-increase.md) — related
 - [Self-assessment of knowledge improved in all branches, led by the e-learning group](self-assessment-improved-el-led.md) — related
+- [Medical students' confidence in addressing microaggressions rose significantly from pre-test to post-test after I-RANT training, in a single-group pre-post study](irant-confidence-improvement.md) — related

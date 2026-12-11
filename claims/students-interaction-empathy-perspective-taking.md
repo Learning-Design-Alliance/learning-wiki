@@ -112,3 +112,5 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Formal empathy teaching, role models, and encouragement can each either enhance or diminish medical student empathy depending on their quality](bidirectional-empathy-influences.md) — related
 - [IVE applications during COVID-19 promoted intercultural awareness, communication, and knowledge across ten reviewed articles](ive-promotes-intercultural-awareness-covid-era.md) — related
 - [Students perceive metacognitive questioning as fostering collaboration and deepened understanding in the biology course](student-perceptions-collaboration-understanding-themes.md) — related
+- [Preservice teachers reported that close reading improved respect for differences, critical thinking, self-awareness, and leading new ideas](close-reading-qualitative-life-skills-innovativeness-gains.md) — related
+- [Interpersonal empathy developed to a lesser extent than the other skills in the intervention](empathy-least-developed-sel-pe.md) — related

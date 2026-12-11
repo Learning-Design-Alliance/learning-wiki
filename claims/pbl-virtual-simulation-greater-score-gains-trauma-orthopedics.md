@@ -88,3 +88,4 @@ Within-group before-to-after score gains in the same assessor-blinded RCT of 50 
 - [Peer mentoring improved academic progress of operating room students compared with traditional clinical training](peer-mentoring-improves-academic-progress-or-students.md) — a broader claim this one bears on
 - [Observation-group students reported higher academic self-efficacy scale scores than control-group students](sa-cbs-higher-academic-self-efficacy.md) — related
 - [Peer mentoring increased self-confidence of operating room students compared with traditional clinical training](peer-mentoring-raises-self-confidence-or-students.md) — related
+- [Both the segmented and traditional teaching groups showed significantly higher post-training operational assessment scores compared to their pre-training scores](both-groups-operational-scores-improved-post-training.md) — related

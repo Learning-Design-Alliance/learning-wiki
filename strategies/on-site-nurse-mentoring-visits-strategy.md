@@ -48,6 +48,7 @@ A dedicated cadre of eleven nurse mentors, each responsible for 5-6 intervention
 
 - [Structured mentorship system in which trained nurse mentors deliver EBP education, bedside teaching and ongoing monitoring](nurse-mentor-ebp-monitoring-strategy.md)
 - [Design CPD programs with hands-on skill development, ongoing reinforcement, and integration into workplace protocols](cpd-hands-on-skills-reinforcement-protocol-integration.md)
+- [3-monthly on-site mentoring visits with teaching observation, skills-and-drills support and peer feedback](three-monthly-emonc-educator-mentoring-visits.md)
 
 ## Examples
 -

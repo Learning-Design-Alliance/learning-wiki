@@ -48,3 +48,4 @@ Multivariate general linear model with Pillai's Trace testing five CLES-T dimens
 - [Significant cross-country differences exist in patient safety competencies, clinical learning environment quality, and unfinished nursing care](cross-country-differences-safety-competencies-cles-unfinished-care.md) — related
 - [Perceived patient safety competencies correlate positively with clinical learning environment quality across all six domains](safety-competencies-correlate-cles-quality.md) — related
 - [Nursing students report higher perceived patient safety competencies in clinical settings than in academic settings, with small effect sizes](nursing-students-higher-safety-competencies-clinical-than-academic.md) — related
+- [Higher satisfaction with student motivation in the clinical learning environment was associated with higher competence scores](cle-motivation-satisfaction-higher-competence.md) — related

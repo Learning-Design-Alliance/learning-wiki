@@ -69,3 +69,4 @@ Paired-sample t-test on the blogging experimental group (n=33); Table 3 reports 
 - [Paper-and-pen peer comment activities significantly improve students' writing quality over a semester](paper-pen-peer-comments-improve-writing-quality.md) — possibly the same claim (merge candidate)
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related
 - [Iranian graduate students find blogging more motivating than pen-and-paper but not easier to use](blogging-motivating-not-easier.md) — related
+- [The experimental group scored significantly higher than the control group on all five targeted writing sub-skills at post-test.](whatsapp-tasks-writing-subskills-gains.md) — related

@@ -71,3 +71,4 @@ Mentor focus group account. Mentors reported that some educators initially misre
 - [Educators, mentors and students viewed the EmONC-enhanced pre-service curriculum as relevant and valuable for improving midwifery practice](emonc-curriculum-relevance-kenya-preservice.md) — related
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — related
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
+- [Training on the updated EmONC-enhanced curriculum significantly improved midwifery educators' EmONC knowledge and confidence to teach EmONC](educator-training-improved-emonc-knowledge-confidence.md) — related

@@ -71,3 +71,4 @@ PLS-SEM analysis in the 434-teacher sample testing H1–H4. PU→AOU (β = 0.178
 - [The game showed a small improvement over time in Theory of Planned Behaviour variables but no significant condition effect on attitudes, intentions or behaviour](tpb-time-effect-no-condition-effect.md) — related
 - [Perceived Usefulness, Perceived Ease of Use, and Behavioral Intention toward ABCD technologies show no significant relationship among college students](pu-peou-bi-no-relationship-abcd-assessments.md) — reports the opposite
 - [Science teachers hold high acceptance and positive attitudes toward AI, correlated with self-efficacy, ease of use, and perceived reduced effort](positive-teacher-attitudes-ai-science.md) — related
+- [Perceived usefulness fully mediated the ease-of-use–attitude relationship, with no direct ease-of-use effect on attitudes](pu-fully-mediates-peou-attitude-ai-feedback.md) — related

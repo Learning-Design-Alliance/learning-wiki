@@ -56,3 +56,4 @@ Analysis of pretest and posttest scores from the 48-participant quasi-experiment
 - The RS group scored significantly lower on grammar posttests — related
 - Overall grammar achievement gains were significantly higher for the instructional media group than the conventional group across all four grammar items — related
 - [The experimental group's N-gain average (0.5904) was higher than the control group's (0.3065), with both in the moderate category](n-gain-experimental-higher-control.md) — related
+- [Multivariate testing showed overall differences in CTA, CT, and SA between nurses practicing with PjBFL media and conventional online media](pjbf-vs-conventional-multivariate-difference.md) — related

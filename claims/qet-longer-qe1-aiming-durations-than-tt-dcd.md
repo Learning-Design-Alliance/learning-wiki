@@ -70,3 +70,4 @@ Bonferroni-adjusted post hoc t-tests showed no baseline difference between group
 - [Quiet eye training produced higher qualitative catching technique scores than technical training at delayed retention in children with DCD](qet-higher-catching-technique-scores-delayed-retention-dcd.md) — related
 - [Quiet eye training lengthened QE2 tracking durations at retention, but the group difference at delayed retention fell short of the adjusted significance threshold](qet-longer-qe2-duration-retention-not-delayed-dcd.md) — related
 - [Parents of QET children reported greater improvements in throwing and catching and overall coordination than parents of TT children](qet-parents-report-greater-motor-improvement-dcd.md) — related
+- [Total number of fixation points during pressured putting did not change after quiet eye training](qe-training-no-fixation-point-change.md) — related

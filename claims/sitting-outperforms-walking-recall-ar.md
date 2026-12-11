@@ -67,3 +67,4 @@ Study 1 (N=12) subjective cognitive-load ratings via ART-based ANOVA: significan
 - [Progressive presentation findings replicate with a real language (Norwegian), with Sitting yielding significantly higher immediate Free-Recall than Walking](norwegian-replication-sitting-recall.md) — related
 - [Progressive sentence presentation enhances recall compared to full-sentence presentation, particularly in mobile multitasking scenarios](progressive-presentation-enhances-recall-mobile.md) — related
 - [Inserting a 4-second word gap between word presentations improves free recall during walking but not during sitting](word-gap-improves-recall-walking.md) — related
+- [Sitting reading position yields higher sustained attention than standing and walking positions in mobile reading](sitting-position-highest-sustained-attention-mobile-reading.md) — related

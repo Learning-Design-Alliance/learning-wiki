@@ -79,3 +79,4 @@ Variance-explained and fit indices from the same SEM; R2 values are variance exp
 - [Participants' belief that ChatGPT can improve their learning was strongly associated with emotional factors and with perceived competence, clarity, helpfulness, and desire for classroom integration.](improve-learning-belief-correlates-emotional-factors.md) — related
 - [Students' perceived program benefits correlate with trained reasoned-action descriptors, especially intentions](program-self-reports-correlate-descriptors.md) — related
 - [Ease of use, perceived importance, and interest positively predict students' intention to use ChatGPT frequently](ease-of-use-importance-interest-predict-chatgpt-intention.md) — related
+- [Attitudes toward the AI system strongly predicted behavioral engagement and the mediated pathways explained writing-score variance](attitude-predicts-ai-engagement-token-usage.md) — related

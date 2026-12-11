@@ -47,6 +47,7 @@ In this strategy, participants stay in small groups while mentors move through t
 - [Guide stage-based small groups through a five-year career planning path with senior mentors](five-year-career-planning-small-groups.md)
 - [Humanize mentors by having them narrate the stochastic, unplanned character of their career paths](humanize-mentors-career-path-unpredictability.md)
 - [Create a relaxed, worry-free discussion environment with student-chosen topics and rotating team leadership](relaxed-environment-student-chosen-topics-strategy.md)
+- [Peer-guided written career planning in rotating small groups within a mentoring institute](peer-guided-written-career-planning-strategy.md)
 
 ## Examples
 -

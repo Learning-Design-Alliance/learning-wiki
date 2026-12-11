@@ -58,3 +58,4 @@ Authors' observation (SF4 section) as experienced teacher educators running the 
 - [Lack of online-teaching training constrains teachers' ability to apply the framework, per cited literature](teacher-online-training-gap-constrains-framework.md) — related
 - [International organisations UNESCO and ILO identify teacher professional development for online and blended learning as a priority, per this response](unesco-ilo-tpd-online-blended-priority.md) — related
 - [Teachers who had been involved with the Online Self-Training Program evaluated it as effective in accordance with the established criteria](online-self-training-program-rated-effective-by-teachers.md) — related
+- [Among surveyed blended-group trainees, 28.57% proactively engaged in online forums or video searches beyond the required preview materials](blended-prework-prompts-self-initiated-learning.md) — related

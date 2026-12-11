@@ -46,3 +46,4 @@ Omnibus Kruskal-Wallis comparison of three educational levels (above BSc, BSc, b
 
 ## Related Claims
 - [Education, EBP competence, and research experience positively predict nurses' clinical decision-making](education-ebp-research-predict-cdm.md) — related
+- [Kruskal–Wallis tests revealed significant differences among the three groups (A-B-C) for each analyzed variable (p < 0.001)](kruskal-wallis-three-group-differences.md) — related

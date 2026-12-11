@@ -79,3 +79,4 @@ Randomized online experiment (N = 274 Mechanical Turk participants) with a 3x4 d
 - [GPT-3.5-generated personalized hints for programming assignments improved task-solving but students showed lower success rates without hints, indicating potential reliance](gpt-hints-programming-reliance.md) — related
 - [In Experiment 1, compulsory GAI-powered personalized recommendation with heuristic hints significantly improved physics performance for low-achieving students (d = 0.673)](gai-hints-improve-low-achievers-compulsory-recommendation.md) — related
 - [Hint-writing design condition showed no significant difference in learning outcomes on post-test scores](hint-design-no-learning-outcome-difference.md) — related
+- [ChatGPT use is associated with higher prior academic performance but no statistically significant effect on final academic outcomes](chatgpt-use-no-significant-final-outcome-effect.md) — related

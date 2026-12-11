@@ -13,7 +13,7 @@ generated:
 # Multimedia Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 105 claims (60 for, 41 mixed, 4 against) · 90 studies (63 causal, 10 quant-synthesis, 9 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 23 of 90 report an effect size · 99 claims rest on one study
+> **Evidence** · 106 claims (61 for, 41 mixed, 4 against) · 91 studies (64 causal, 10 quant-synthesis, 9 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 24 of 91 report an effect size · 100 claims rest on one study
 
 ## Description
 Multimedia instruction is the element in which teaching combines spoken or written language with visuals, diagrams, animation, or other media in a coordinated instructional sequence. It is useful when multiple representations clarify explanation and support comprehension.
@@ -160,6 +160,7 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [Experimental digital storytelling group reached a higher average success rate in the post-test than the control group, with a very small interaction effect](../claims/eds-higher-posttest-mean-economics.md) [+W] — attached 2026-12-11 from Jana Nunvarova et al. (2023), which proposed "Digital story "How Vojta sold shoes" — a seven-minute EDS intervention on supply, demand and price elasticity"; tests this page's relationship.
 - [Thai EFL primary school students' reception test scores for form-meaning links rose significantly from pre-test to post-test after audio-visual input, in one single-group pre-post study](../claims/audio-visual-input-receptive-form-meaning-gain.md) [+W] — attached 2026-12-11 from Chowarat Lampai et al. (2023), which proposed "Audio-visual word-presentation format (picture, spelling, pronunciation, example sentence)"; tests this page's relationship.
 - [Audio-visual input significantly improved Thai EFL primary school students' production of form-meaning links](../claims/audio-visual-input-productive-form-meaning-gain.md) [+W] — attached 2026-12-11 from Chowarat Lampai et al. (2023), which proposed "Audio-visual word-presentation format (picture, spelling, pronunciation, example sentence)"; tests this page's relationship.
+- [Multimedia-assisted teaching raised university badminton students' perceived PE teaching quality on all four PETQ factors and the overall scale relative to traditional teaching](../claims/mat-improves-petq-all-factors.md) [+W] — attached 2026-12-11 from Mei-Ling Lin et al. (2024), which proposed "Author-produced badminton multimedia video materials based on BWF rules".
 
 ## The evidence by question
 - *Do words with a relevant picture beat words alone?* [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+S]

@@ -74,3 +74,4 @@ The same anonymous survey asked about ability gains: "most of students perceived
 - [More flipped classroom residents self-reported improved communication, problem-solving, information-retrieval and teamwork abilities than lecture-based residents](fc-residents-self-reported-learning-ability-gains.md) — related
 - [Students' self-reported mastery of knowledge improved after the flipped classroom across all four measured knowledge factors](flipped-classroom-knowledge-mastery-improvement-radiology.md) — related
 - [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — related
+- [Medical students reported that the flipped classroom improved self-learning ability and supported its continued use](students-report-fc-improved-self-learning.md) — related

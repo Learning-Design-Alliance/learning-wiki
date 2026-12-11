@@ -54,6 +54,7 @@ Students track their career paths over the next five years across their next big
 - [Surround students with college-educated mentors and college-going peers to build college aspirations](mentors-peers-college-aspirations.md)
 - [Build supportive organizational structures — clear career pathways, mentorship programs, and leadership development — to enhance nurses' EBHC competence](organizational-structures-care-pathways-mentorship-leadership-ebhc.md)
 - [Engage trainees in planning the next workshop and post year-round mentoring opportunities](year-round-trainee-engagement-opportunities.md)
+- [Peer-guided written career planning in rotating small groups within a mentoring institute](peer-guided-written-career-planning-strategy.md)
 
 ## Examples
 -

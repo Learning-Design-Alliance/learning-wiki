@@ -12,7 +12,7 @@ generated:
 # Fidelity of implementation framework
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 8 claims (6 for, 2 mixed) · 4 studies (2 causal, 1 associational, 1 design), `q2`–`q3` · 0 of 4 report an effect size · 8 claims rest on one study
+> **Evidence** · 10 claims (8 for, 2 mixed) · 5 studies (3 causal, 1 associational, 1 design), `q2`–`q3` · 0 of 5 report an effect size · 10 claims rest on one study
 
 ## Description
 FOI, rooted in program evaluation, asserts that outcomes of student-centered practices are determined by how faithfully their critical components are enacted. The article defines FOI as "the extent to which an enacted program is consistent with the intended program model" (Century et al., 2010). A critical component is "a feature or component that is essential to the instructional practice," while variations in how components are enacted are adaptations, which may be productive, neutral, or unproductive for learning. The authors use this lens to explain variability in formative assessment effect sizes.
@@ -25,6 +25,7 @@ FOI, rooted in program evaluation, asserts that outcomes of student-centered pra
 - **Fidelity-of-implementation framework distinguishing structural and instructional critical components**: The article operationalizes fidelity of implementation, defined as "a measure of closeness of an implemented intervention to the original intervention", using Stains and colleagues' definition of the extent to which critical components are present when a practice is enacted. Critical components divide into structural (program adherence, materials, duration) and instructional (instructor and student behaviors) types; this study focuses on instructional components because they more directly impact student outcomes. Critical components were identified through literature review including expert-validated method descriptions. (Bukola et al. (2025))
 - **Monitor and document fidelity of implementation as a quality-control check in classroom-based intervention studies**: The article argues that classroom intervention studies should collect implementation data—observation field notes and instructor reflection notes—to verify lessons were enacted as planned and that conditions differed in their essence. "Monitoring for and assuring fidelity of implementation is an important step in conducting studies in classroom settings, and one that is potentially overlooked in RCT studies." Such data increased the authors' confidence that posttest changes were attributable to the treatment rather than external variables. (Drits-Esser D et al. (2014))
 - **Quality of implementation as a multidimensional construct extending fidelity**: Quality of implementation is treated as a multidimensional construct going beyond fidelity: alongside dosage and adherence it covers participants' responsiveness and the amount and quality of implementation supports. The article states that "the operationalization of fidelity of implementation has been extended to incorporate the construct of quality of implementation, including various measures of the amount and quality of both program implementation and implementation supports." (Gómez JA et al. (2023))
+- **Assess and analyze multiple components of treatment integrity in SRL and reading intervention studies**: Because treatment integrity can affect an intervention's success and is often considered only marginally, the study encourages future SRL and reading intervention studies to "assess and analyze the multiple aspects of treatment integrity" — adherence, competence of delivery, treatment differentiation, and child responsiveness. This study assessed all four through standardized weekly online teacher reports and found that several integrity variables significantly predicted post-test SRL outcomes. (Schuler et al. (2024))
 
 ### Claims
 - [Novel didacticism measure is highly reproducible (intraclass coefficient 0.97)](../claims/didacticism-measure-high-reproducibility.md) [+M]
@@ -35,6 +36,8 @@ FOI, rooted in program evaluation, asserts that outcomes of student-centered pra
 - [No clear relationship between fidelity of implementation and student conceptual learning gains in this sample](../claims/no-clear-fidelity-learning-gain-relationship.md) [~M]
 - [Teacher responsiveness and amount of exposure to implementation supports differentiated profiles of high versus low quality of implementation](../claims/lpa-responsiveness-support-exposure-differentiate-implementation-profiles.md) [+W]
 - [More experienced teachers with low levels of professional burnout had high propensity to comply with high quality of implementation](../claims/experienced-low-burnout-teachers-high-compliance-propensity.md) [+W]
+- [Weekly cooperative learning sessions about strategy use (adherence) significantly predicted post-test reported SRL activities](../claims/cooperative-strategy-discussion-sessions-predict-posttest-srl.md) [+M]
+- [Teacher-perceived student motivation (child responsiveness) significantly predicted post-test reported SRL activities](../claims/teacher-perceived-student-motivation-predicts-posttest-srl.md) [+M]
 
 ## Related Research Methods
 -
@@ -46,3 +49,4 @@ FOI, rooted in program evaluation, asserts that outcomes of student-centered pra
 - Bukola, Sundstrom, Gambrell, Green, Traxler, and Brewe. (2025). Measuring fidelity of implementation of named active learning methods in physics. https://arxiv.org/abs/2512.17699
 - Drits-Esser D, Bass KM, Stark LA. (2014). Using Small-Scale Randomized Controlled Trials to Evaluate the Efficacy of New Curricular Materials. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.13-08-0164
 - Gómez JA, Brown JL and Downer JT (2023) High quality implementation of 4Rs + MTP increases classroom emotional support and reduces absenteeism. Front. Psychol. 14:1065749. https://doi.org/10.3389/fpsyg.2023.1065749
+- Schuler, N.; Villiger, C.; Krauß, E. (2024). Effects of a Teacher-Led Intervention Fostering Self-Regulated Learning and Reading among 5th and 6th Graders—Treatment Integrity Matters. Educ. Sci. 14(7), 778. https://doi.org/10.3390/educsci14070778

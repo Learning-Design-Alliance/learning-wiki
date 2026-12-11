@@ -48,3 +48,4 @@ Independent Sample t-test on post-test lexical errors: control (n=21, M=3.19, SD
 - [Written corrective feedback reduces grammatical errors in EFL post-test writing](wcf-reduces-grammatical-errors-posttest.md) — related
 - [Grammatical accuracy gains from written corrective feedback are retained at delayed post-test, but lexical accuracy gains are not](wcf-retention-grammar-lexical-split.md) — related
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — related
+- [Interviewees reported ChatGPT supported CSL academic writing through error correction and by inspiring ideas and refining expression](chatgpt-dual-feedback-error-correction-idea-inspiration.md) — related

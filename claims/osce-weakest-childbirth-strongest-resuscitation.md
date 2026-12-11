@@ -51,3 +51,4 @@ Cross-sectional OSCE assessment of 97 pre-hospital emergency personnel across fo
 - [A significant positive correlation exists between OSCE performance and self-reported knowledge and skill levels](osce-correlates-self-reported-competence.md) — related
 - [Pre-hospital emergency personnel demonstrate moderate knowledge of obstetric emergencies with a mean score of 46.6%](p-hep-moderate-knowledge-obstetric-emergencies.md) — related
 - [Student performance varies by topic, with weakest knowledge on anticoagulants and weakest prescribing skills for pulmonary drugs](prescribing-scores-vary-by-drug-topic.md) — related
+- [Competence was lowest in hands-on clinical procedures, and large proportions of students had never performed key procedures](lowest-competence-in-hands-on-clinical-procedures.md) — related

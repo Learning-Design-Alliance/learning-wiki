@@ -44,6 +44,7 @@ The review's future-research recommendation is to move beyond self-administered 
 
 - [Prioritize practical digital-task tests, pedagogy research, and mixed methods in digital competence research](digital-competence-future-research-strategy.md)
 - [Use objective outcome measures (blinded OSCE, standardized tests, structured scales) in future ECE research](objective-outcomes-for-ece-research.md)
+- [Diversify Scandinavian ECEC research methods by incorporating tests and intervention-effect studies alongside the prevailing qualitative designs.](diversify-scandinavian-ecec-research-methods.md)
 
 ## Examples
 -

@@ -1,0 +1,50 @@
+---
+type: claim
+title: Students using GMCLMS scored significantly higher than Moodle controls on the post-test total achievement score in an OOP course
+description: Students using GMCLMS scored significantly higher than Moodle controls on the post-test total achievement score in an OOP course
+id: gmclms-post-achievement-total-score-significant
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2025
+sources:
+  - id: ahmed-2025
+    resource: "https://doi.org/10.1186/s41239-025-00541-1"
+    title: "Ahmed, H. M. M., El-Sabagh, H. A., & Elbourhamy, D. M. (2025). Effect of Gamified, Mobile, Cloud-Based Learning Management System (GMCLMS) on student engagement and achievement. International Journal of Educational Technology in Higher Education, 22, 49. https://doi.org/10.1186/s41239-025-00541-1"
+    author: "Ahmed, H. M. M., El-Sabagh, H. A., & Elbourhamy, D. M."
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: "?"
+---
+
+# Students using GMCLMS scored significantly higher than Moodle controls on the post-test total achievement score in an OOP course
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r?` · `q2`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` In the post-measurement, significant differences in the achievement test total score favored the experimental GMCLMS group over the conventional LMS control group, with a t-value of 32.212 significant at the 0.05 level. [→ Ahmed 2025](#ahmed-2025)
+
+## Evidence
+
+### Ahmed 2025
+
+Ahmed, H. M. M., El-Sabagh, H. A., & Elbourhamy, D. M. (2025). Effect of Gamified, Mobile, Cloud-Based Learning Management System (GMCLMS) on student engagement and achievement. International Journal of Educational Technology in Higher Education, 22, 49. https://doi.org/10.1186/s41239-025-00541-1
+
+`q2 · i?` · `causal · r?`
+
+Post-test independent-samples t-test in the quasi-experimental pretest–posttest study comparing the GMCLMS experimental group with the Moodle control group on the achievement test total score; the article reports differences "in favor of the experimental group, with a t-value of 32.212, significant at the 0.05 level."
+
+> "the total score of the test, significant differences were found between the mean scores of the control and experimental groups in the post-measurement in favor of the experimental group, with a t-value of 32.212, significant at the 0.05 level."
+
+## Discussion
+
+
+## Related Claims
+- [GMCLMS students reported significantly higher post-test engagement than Moodle controls across the engagement factors](gmclms-engagement-factors-post-test-higher.md) — related
+- [GMCLMS students significantly outperformed Moodle controls on each OOP concept — inheritance, polymorphism, and encapsulation — at post-test](gmclms-oop-concept-post-test-gains.md) — a narrower finding that bears on this claim
+- [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related

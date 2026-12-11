@@ -54,3 +54,4 @@ LGC model-fit comparison for the Yao group (Table 6): the linear model outperfor
 - [Metacognitive knowledge scores increased cumulatively over time, and the time-by-ethnic-group interaction showed Han and Yao students followed different MCK development trends](mck-cumulative-growth-group-interaction.md) — related
 - [Han students' metacognitive knowledge scores were significantly higher than Yao students' at each of four annual measurements from grade 3 to grade 6](han-higher-mck-than-yao-each-year.md) — related
 - [A discrete time trend model fit the reading fluency data significantly better than a linear time trend model](discrete-time-model-fit-better-than-linear.md) — related
+- [Linear growth best fit morphology and CC3 irregular words, while a diminishing negative quadratic best fit the other outcomes](linear-versus-diminishing-growth-patterns-outcomes.md) — related

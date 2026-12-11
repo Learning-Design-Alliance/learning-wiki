@@ -53,3 +53,4 @@ Descriptive baseline characteristics of the 30 purposively selected educators fr
 - [Participants who completed their most recent ultrasound course most recently showed a trend towards lower and more variable assessment scores](recent-course-completion-trend-lower-scores.md) — related
 - [Prior BLS course attendance, prior healthcare certification, and real-life CPR provision are associated with better CPR performance, but observing CPR is not](prior-cpr-experience-associated-performance.md) — related
 - [Attendance at in-service training or workshops is associated with roughly tenfold higher odds of knowledge of nosocomial infection preventive measures among Ghanaian nurses](in-service-training-nci-knowledge-odds.md) — related
+- [Training on the updated EmONC-enhanced curriculum significantly improved midwifery educators' EmONC knowledge and confidence to teach EmONC](educator-training-improved-emonc-knowledge-confidence.md) — related

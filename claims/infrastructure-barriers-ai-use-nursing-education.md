@@ -82,3 +82,4 @@ Interview finding from the concerns subcategory; participants noted that "connec
 - [Barriers to web-based distance education in higher education cluster into personal, institutional, and pedagogical factors, with teachers' lack of computer skills the most frequently encountered barrier](ict-barriers-personal-institutional-pedagogical.md) — related
 - [Barriers to e-learning were both technical (devices, platform, internet) and individual (limited e-learning experience)](technical-individual-barriers-elearning-zambia.md) — related
 - [Technical issues were among the most common barriers to remote facilitation, and technical problems declined after the first session](technical-issues-barrier-remote-facilitation.md) — related
+- [Digital NCD education faces implementation challenges including time constraints, outdated hardware, connectivity limits and low uptake](digital-hpe-implementation-challenges.md) — related

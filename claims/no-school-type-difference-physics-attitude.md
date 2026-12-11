@@ -50,3 +50,4 @@ Mann-Whitney U tests across school type (pre-test p = 0.866, post-test p = 0.078
 - [VASS attitude classifications can be grouped into folk, transitional, and expert profiles using percent expert-like response](vass-three-profile-classification.md) — related
 - [Type of school affected CCI-21 and GC scores, with private-paid and public-free schools differing significantly on CCI-21 post-test](school-type-effect-competency-scores.md) — related
 - [No significant difference in physics classroom practices between Government and Private schools](no-school-ownership-difference-rtop-uganda.md) — related
+- [Overall competence scores did not differ significantly by school type or entry scheme](no-competence-difference-school-type-entry-scheme.md) — related

@@ -56,3 +56,4 @@ Prospective controlled experiment with 90 neurology residents randomised by numb
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [ADDIE-based flipped classroom training improved neurology residents' self-directed learning ability scores significantly more than traditional teaching](addie-flipped-classroom-self-directed-learning-neurology-residents.md) — related
 - [Flipped classroom instruction yields higher faculty-rated clinical skills than online-only instruction, specifically neurologic examination skills and future housestaff potential](flipped-instruction-higher-clinical-skills.md) — related
+- [Blended BOPPPS–SPOC training yielded higher post-training theoretical scores than traditional teaching for attending anesthesiologists](blended-boppps-spoc-higher-theoretical-scores.md) — related

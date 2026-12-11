@@ -48,3 +48,4 @@ Null result on the third questionnaire item. Table 3 reports overall satisfactio
 - [A blended, peer-led, AI-integrated research methods curriculum produced significantly higher overall student satisfaction than traditional lecture-based instruction in postgraduate dental students](blended-ai-curriculum-higher-satisfaction-postgraduate-dental.md) — reports the opposite
 - [Students across all groups reported high satisfaction with the module, with no statistically significant group differences in satisfaction or self-reported mastery](high-satisfaction-no-group-differences-perceptions.md) — related
 - [Instructors reported significantly higher satisfaction teaching the blended approach than the traditional 4-step approach](blended-approach-higher-instructor-satisfaction.md) — related
+- [No significant difference between groups in satisfaction with instructors and daily educational activities](no-satisfaction-difference-instructors-daily-activities.md) — related

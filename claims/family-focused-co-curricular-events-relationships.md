@@ -54,3 +54,4 @@ Focus-group finding with middle school teachers discussing family night and lite
 - Teachers and parents reported that ATC's Home Links videos improved home-to-school interactions and student engagement — related
 - [Family Math Night participants reported the events were worthwhile and improved understanding of STEM](rmep-fmn-positive-evaluations.md) — related
 - [CPC families participated in far more school events than comparison families in year 1 of the Midwest expansion](cpc-parent-involvement-events-12-4-vs-2-7.md) — related
+- [Families interacted with their children around science at home and shared their explorations with teachers, which parents found valuable for learning](sistem-family-home-science-explorations.md) — related

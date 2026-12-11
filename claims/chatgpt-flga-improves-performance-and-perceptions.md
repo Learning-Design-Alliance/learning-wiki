@@ -84,3 +84,4 @@ A quasi-experiment in a courseware project compared two intact classes: one (42 
 - [Flipped learning increases all three components of learning attitude (cognition, affection, behavioral tendency) compared with traditional teaching](flipped-learning-increases-learning-attitude-components.md) — related
 - [No significant difference between generative AI and conventional platforms in the creative identity factor of writing self-efficacy](genai-creative-identity-no-difference.md) — related
 - [Writing essentials and reflective writing factors of writing self-efficacy improved significantly under generative AI platforms](genai-writing-essentials-reflective-gains.md) — related
+- [AI-integrated instruction enhances undergraduate EAP students’ self-determined motivation, with the largest effect for intrinsic motivation](ai-integrated-instruction-self-determined-motivation-gains.md) — related

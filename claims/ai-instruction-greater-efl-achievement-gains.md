@@ -80,3 +80,4 @@ Mixed-design ANOVA on pre/post English achievement tests (grammar, vocabulary, r
 - [A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction](csls-gamified-bingo-improves-news-english-performance.md) — related
 - [The metaverse intervention produced significantly larger L2 vocabulary learning gains than traditional technology-based instruction, with a large effect size](mblt-larger-vocabulary-learning-gains.md) — related
 - [Over 16 weeks, Japanese seven- and eight-year-olds who used the ABCmouse English app improved significantly more than control children on an app-aligned listening and speaking test (d = 1.11).](abcmouse-english-app-test-gains-d-1-11.md) — related
+- [ChatGPT feedback produced greater English academic writing gains than traditional teacher feedback over 16 weeks](chatgpt-feedback-greater-writing-gains-than-teacher-feedback.md) — related

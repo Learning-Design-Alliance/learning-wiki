@@ -68,3 +68,4 @@ The review reports Pratama's study of scholarly abstracts, in which "97.22% aggr
 - [GPTZero misclassified 8 of 50 human-written essays as AI, a 16% false positive rate](gptzero-false-positives-human-essays-16-percent.md) — related
 - [Participants misjudge readability, treating more readable texts as human-written; feedback partially corrects this misconception](readability-misattribution-ai-texts.md) — related
 - [ICLR 2023 papers by first authors from countries whose native language is not English showed lower text perplexity than native English-speaking counterparts](non-native-first-author-papers-lower-text-perplexity.md) — related
+- [Traditional testing limitations and emerging process-oriented assessment models in AI-native classrooms](assessment-reimagining-ai-native-classrooms.md) — related

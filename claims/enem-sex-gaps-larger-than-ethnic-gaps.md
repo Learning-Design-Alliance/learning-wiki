@@ -52,3 +52,4 @@ Baseline analysis of ENEM 2014 scores by self-declared sex, using the same incom
 - [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](pisa-sex-differences-math-small-reading-three-times-larger.md) — possibly the same claim (merge candidate)
 - [Female students outperformed male students in reading and writing in both grades 3 and 6, while math achievement was similar](female-students-outperformed-males-reading-writing.md) — related
 - [Female kindergarteners outscore males in math and reading at entry; the reading gap was stable while the small math gap narrowed slightly](gender-gaps-at-kindergarten-entry-2010-2017.md) — related
+- [Age, household income, and sex predicted writing performance across dimensions](demographic-covariates-writing-performance-age-income-sex.md) — related

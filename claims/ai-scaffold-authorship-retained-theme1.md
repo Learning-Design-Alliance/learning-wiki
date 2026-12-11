@@ -81,3 +81,4 @@ Descriptive analysis of the structured reflection instrument (Table 4): AI impro
 - [Students express growing ownership and confidence in their ethical decision-making when invited to write and revisit AI use policies](ai-policy-ownership-agency.md) — related
 - [Professors held a hierarchy of acceptability for GenAI text processing: granular language tasks seen as legitimate, initial drafting viewed with skepticism](genai-text-processing-acceptability-hierarchy.md) — related
 - [Digital tools show a larger effect when used in addition to other instruction methods rather than as a substitute (descriptive)](supplemental-use-larger-effect-descriptive.md) — related
+- [Reflective journals show experimental-group students integrated AI routinely into study habits and used it as a metacognitive scaffold](reflective-journals-ai-routine-metacognitive-scaffold.md) — related

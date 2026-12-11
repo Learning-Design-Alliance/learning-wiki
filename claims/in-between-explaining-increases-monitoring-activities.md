@@ -48,3 +48,4 @@ Verbal protocol analysis of 89 students' explanation and think-aloud recordings 
 ## Related Claims
 - [In-between explaining enhanced university students' conceptual knowledge more than after-study explaining (Experiment 1)](in-between-explaining-beats-after-study-explaining-conceptual-knowledge.md) — related
 - [A self-explanation instruction during rereading improves monitoring accuracy for all readers above mere rereading (Experiment 2)](self-explanation-improves-metacomprehension-accuracy.md) — related
+- [Instructed participants spontaneously verbalized self-monitoring in about 21.2% of their think-aloud protocols](spontaneous-monitoring-21-percent-think-aloud.md) — related

@@ -13,7 +13,7 @@ generated:
 # NIHSS interactive e-learning module (version 21c)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (5 for, 1 against) · 3 studies (3 causal), `q3`–`q4` · 0 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (5 for, 1 against) · 4 studies (4 causal), `q2`–`q4` · 0 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 A Creative Commons web-based interactive e-learning module for teaching previously trained healthcare professionals to score the National Institutes of Health Stroke Scale, developed for the NIHSS training intervention.

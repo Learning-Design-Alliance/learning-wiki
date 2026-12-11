@@ -55,3 +55,6 @@ Hierarchical linear mixed-effects models across five time points found the time 
 - [The intervention produces significantly greater object control skill gains than no intervention in young children with ASD](motor-intervention-improves-object-control-asd.md) — reports the opposite
 - [The I-MovE motor intervention significantly increased gross motor (locomotor) skills in children aged 6–12 months, with similar gains for indoor and outdoor delivery](i-move-motor-gains-level1.md) — related
 - [The I-MovE motor intervention significantly increased gross motor (locomotor) skills in children aged 13–43 months, with similar gains for indoor and outdoor delivery](i-move-motor-gains-level2.md) — related
+- [A significant grouping main effect was found for anger aggression after the ten-week intervention](anger-aggression-grouping-main-effect.md) — related
+- [No significant main effect of time on social competence, anger aggression, or anxious withdrawal across the three groups before and after the intervention](no-time-effect-emotional-competence-preschool-pe.md) — related
+- [Video feedback supported students' motor skill progress, and exergame use produced notable improvements in locomotor skills in physical education](video-feedback-exergames-motor-skills.md) — related

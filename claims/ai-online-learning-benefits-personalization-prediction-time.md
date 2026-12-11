@@ -75,3 +75,4 @@ The review reports, citing González-Rico & Lluch Sintes (2024), that students u
 - [Pedagogical considerations and workload reduction potential are additional factors influencing teachers' acceptance of AI-EdTech, beyond trust](pedagogical-considerations-workload-reduction-acceptance-factors.md) — related
 - [Learning analytics tools can provide personalized feedback on students' academic writing by identifying mistakes and offering constructive suggestions (e.g., AcaWriter)](acawriter-personalized-writing-feedback.md) — a narrower finding that bears on this claim
 - [AIED offers opportunities for personalized, efficient online teaching but teachers lack readiness to use it](aied-opportunities-teacher-readiness-gap.md) — related
+- [AI-based tools substantially lighten instructor workload by automating grading, feedback analysis, and adaptive teaching support](ai-automation-lightens-instructor-workload.md) — possibly the same claim (merge candidate)

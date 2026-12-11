@@ -50,3 +50,5 @@ Within the teacher-judgment experiment, teachers thought aloud for two randomly 
 - [Drawing after learning, both from scratch and with spatial scaffolds, improves absolute monitoring accuracy (calibration) compared with a time-matched mental reactivation control condition](drawing-after-learning-improves-absolute-monitoring-accuracy.md) — related
 - [Teachers' monitoring accuracy is higher in the name+diagram condition than in the diagram-only condition, opposite to the blinding hypothesis](teacher-monitoring-accuracy-higher-name-plus-diagram-than-diagram-only.md) — related
 - [Monitoring accuracy score does not moderate the effort–monitoring correlation](monitoring-accuracy-no-moderation.md) — related
+- [The monitoring condition showed no significant main effect on mental effort or performance](no-main-effect-monitoring-condition-effort-performance.md) — related
+- [Task complexity reduced self-assessment accuracy in the think-aloud condition only](task-complexity-reduces-self-assessment-accuracy.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-11
 sources:
   - id: gaspar-mf-2024
     title: Gaspar MF 2024
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i1` From baseline to post-intervention, children significantly increased self-management/compliance (d = 0.32) and peer-relations/empathy (d = 0.33) as rated by their teachers. [→ Gaspar MF 2024](#gaspar-mf-2024)

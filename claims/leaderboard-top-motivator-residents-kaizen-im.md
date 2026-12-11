@@ -51,3 +51,4 @@ Four focus groups of 17 residents who participated in round 1 of Kaizen-IM, audi
 - [Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.](peer-competition-focus-top-engagement-aspects.md) — related
 - [Weekly leaderboard competitions in week 3 produced a clear peak in engagement, suggesting competitive elements can reignite student interest](weekly-leaderboard-competition-engagement-peak.md) — related
 - [Most medical students rejected competition in the gamified e-learning programme](students-rejected-competition-mc-duell.md) — reports the opposite
+- [Students perceived the leaderboard as a source of controlled motivation and self-competition rather than autonomy](students-perceive-leaderboard-controlled-motivation-self-competition.md) — related

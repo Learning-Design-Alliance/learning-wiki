@@ -38,7 +38,8 @@ CFC's delivery model combines three recurring coaching activities: district coac
 - Improving teachers' literacy instruction and students' reading comprehension
 
 ## Related Strategies
-- 
+
+- [3-monthly on-site mentoring visits with teaching observation, skills-and-drills support and peer feedback](three-monthly-emonc-educator-mentoring-visits.md)
 
 ## Examples
 -

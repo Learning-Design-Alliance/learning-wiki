@@ -61,3 +61,4 @@ Department-specific end-of-rotation examination with theoretical and practical c
 - PBL combined with situational simulation teaching yields higher small and special presentation scores than conventional teaching in radiology interns — related
 - PBL combined with situational simulation teaching yields higher imaging report quality, intravenous contrast media, and practice examination scores than conventional teaching in radiology interns — related
 - [PACS-based experiential education yields significantly higher image description and diagnosis scores than traditional radiology teaching, with no significant difference in total or MCQ scores](pacs-experiential-higher-diagnosis-scores.md) — related
+- [Blended BOPPPS–SPOC training yielded higher post-training theoretical scores than traditional teaching for attending anesthesiologists](blended-boppps-spoc-higher-theoretical-scores.md) — related

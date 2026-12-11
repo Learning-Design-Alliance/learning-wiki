@@ -59,3 +59,4 @@ One-way ANOVA/t-test univariate analysis of the survey; the article reports "No 
 - [Nurses' age correlates positively with total clinical competence and its situation management, diagnostic functions, and work role dimensions](age-positive-correlation-clinical-competence-dimensions.md) — reports the opposite
 - [No other background variables show statistically significant associations with KM competence dimensions](other-background-variables-null-associations.md) — related
 - [Competency and necessity perceptions did not differ significantly by department or daily internet use](no-department-internet-use-differences.md) — related
+- [No significant univariate relationship existed between nurses' demographic characteristics and total QR-code acceptance score](no-univariate-demographic-acceptance-relationship.md) — related

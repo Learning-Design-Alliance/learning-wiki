@@ -62,3 +62,6 @@ Descriptive survey results from an 18-item modified scale (Cronbach's α = 0.86)
 - Students held positive attitudes toward mobile-assisted vocabulary exercises, with an overall mean of 3.98 on a five-point scale — related
 - [TAME-ChatGPT construct scores indicated a generally positive attitude towards ChatGPT and its use in the study sample](tame-chatgpt-positive-attitude-descriptive.md) — related
 - [Students' attitudes toward AI shaped distinct preferences for how their AI interaction should be represented in usage reports](ai-attitudes-shape-report-preferences.md) — related
+- [More than 60% of ChatGPT-feedback students reported positive behavioral engagement in English academic writing](chatgpt-positive-behavioral-engagement-efl-writing.md) — related
+- [More than 60% of ChatGPT-feedback students reported positive cognitive engagement in English academic writing](chatgpt-positive-cognitive-engagement-efl-writing.md) — related
+- [More than 60% of ChatGPT-feedback students reported positive social engagement in English academic writing](chatgpt-positive-social-engagement-efl-writing.md) — related

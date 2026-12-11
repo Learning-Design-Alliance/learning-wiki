@@ -30,7 +30,7 @@ sources:
 # Learning by Producing (multimedia production as learning)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 34 claims (22 for, 11 mixed, 1 against) · 40 studies (14 causal, 9 quant-synthesis, 6 design, 4 theoretical, 3 qualitative, 2 review, 2 associational), `q1`–`q4` · 10 of 40 report an effect size · 26 claims rest on one study
+> **Evidence** · 36 claims (24 for, 11 mixed, 1 against) · 41 studies (15 causal, 9 quant-synthesis, 6 design, 4 theoretical, 3 qualitative, 2 review, 2 associational), `q1`–`q4` · 11 of 41 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -142,6 +142,8 @@ Do not rank these against one another: their comparators (traditional instructio
 - [EFL higher education students who created and listened to mobile podcasts outperformed a control group on listening comprehension after a six-week treatment](../claims/podcast-listening-comprehension-gain-saudi-efl.md) [+W] — attached 2026-12-01 from Nada Al Qasim et al. (2013), which proposed "Focus on the pedagogical design of podcasts rather than merely repurposing lecture content"; tests this page's relationship.
 - [Digital-poster production improved EFL college students' reading comprehension more than regular instruction over 12 weeks](../claims/digital-posters-improve-efl-reading-comprehension.md) [+W] — attached 2026-12-02 from Samah Zakareya Ahmad (2019), which proposed "Six-step digital-poster implementation sequence: orientation, preparation, production, presentation, evaluation, reflection"; tests this page's relationship.
 - [Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks](../claims/digital-posters-improve-efl-engagement.md) [+W] — attached 2026-12-02 from Samah Zakareya Ahmad (2019), which proposed "Six-step digital-poster implementation sequence: orientation, preparation, production, presentation, evaluation, reflection"; tests this page's relationship.
+- [Nursing students' overall presentation skills scores rose from baseline under traditional PowerPoint to endline under Pecha Kucha in one uncontrolled pre-post study, with a change of 0.78](../claims/pecha-kucha-overall-presentation-skills-gain.md) [+W] — attached 2026-12-11 from Haramba et al. (2024), which proposed "Incorporate Pecha Kucha presentation pedagogy into nursing curricula to promote student-centred learning and the development of survival skills"; tests this page's relationship.
+- [Mastery of learning content scores rose significantly from pre-test to post-test, from 4.18 ± 0.78 under traditional PowerPoint to 4.58 ± 0.65 under Pecha Kucha presentations, in one uncontrolled pre-post study, with an effect size of 1.48](../claims/pecha-kucha-mastery-learning-content-gain.md) [+W] — attached 2026-12-11 from Haramba et al. (2024), which proposed "Incorporate Pecha Kucha presentation pedagogy into nursing curricula to promote student-centred learning and the development of survival skills"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

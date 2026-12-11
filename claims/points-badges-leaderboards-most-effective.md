@@ -54,3 +54,4 @@ Review conclusion: "Points, badges, and leaderboards were found to be the most e
 - [Badges alone significantly raised cognitive load compared to the challenges group and the all-elements group, contrary to the hypothesis that gamification reduces load](badges-alone-increase-cognitive-load.md) — related
 - [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — related
 - [Gamification shows a double-edged dynamic: controlling rewards can undermine intrinsic interest, and leaderboards cause anxiety more pronounced in undergraduates than graduate students](gamification-leaderboard-anxiety-intrinsic-motivation-tradeoff.md) — reports the opposite
+- [Leaderboard gamification produced no significant improvement in autonomous motivation or self-efficacy](leaderboard-gamification-no-autonomous-motivation-self-efficacy-effect.md) — reports the opposite

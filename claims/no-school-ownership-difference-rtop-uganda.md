@@ -49,3 +49,4 @@ The same Mann-Whitney U test compared school ownership categories and "showed th
 - [No statistically significant difference in physics attitudes between public and private school students under PBL or traditional instruction](no-school-type-difference-physics-attitude.md) — related
 - [Academic achievement and school climate differ significantly between government and private schools in India, with private school students performing better](government-private-school-climate-achievement-differences.md) — related
 - [Classrooms taught by PBL-trained teachers showed better teaching and learning practices than classrooms taught with traditional methods](pbl-trained-teachers-better-rtop-practices-uganda.md) — related
+- [Overall competence scores did not differ significantly by school type or entry scheme](no-competence-difference-school-type-entry-scheme.md) — related

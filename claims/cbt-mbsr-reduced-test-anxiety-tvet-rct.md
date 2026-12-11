@@ -60,3 +60,5 @@ Mixed repeated-measures ANOVA in an RCT of 483 TVET students randomized to treat
 - [A 14-week teacher training program reduces primary school teachers' perceived stress relative to a no-training control group](teacher-training-reduces-teacher-perceived-stress.md) — related
 - [A nine-session psychological empowerment training program significantly reduced future professional anxiety among outstanding university students compared to a control group](psychological-empowerment-program-reduces-future-professional-anxiety.md) — related
 - [Both intervention and control groups showed significant within-group reductions in depression, anxiety, and stress over follow-ups, with larger effects in the intervention group](within-group-das-reductions-both-groups.md) — related
+- [CBCS produced a significant posttest reduction in PSS scores versus waitlist control](cbcs-significant-posttest-pss-reduction-vs-waitlist.md) — related
+- [SD-R-based online interventions increase the personal resource mindfulness in higher education students, with effects persisting at follow-up](sdr-intervention-mindfulness-increase.md) — related

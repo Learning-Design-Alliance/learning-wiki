@@ -71,3 +71,4 @@ Mixed-methods analysis of coaches' retrospective TDF survey and teacher/coach fo
 - [Self-directed learners benefited most from the experiential training, and learners managed competing clinical and research priorities](self-directed-learning-and-competing-priorities.md) — related
 - [Time constraints are the major barrier to implementing additional physical activity in schools](time-constraints-major-barrier-pa.md) — related
 - [Teachers identify lack of teaching time within a packed curriculum as the main barrier to delivering physically active VFTs](teachers-time-barrier-active-vfts.md) — possibly the same claim (merge candidate)
+- [Teacher role in team collaboration is the highest-impact factor for social skill development through IBL (88% relevance), with teacher preparedness and limited technology access as barriers](teacher-role-team-collaboration-highest-relevance.md) — related

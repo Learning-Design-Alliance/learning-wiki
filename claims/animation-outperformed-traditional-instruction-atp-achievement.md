@@ -67,3 +67,5 @@ Univariate Analysis of Variance comparing post achievement test scores of the co
 - [Summative academic performance in the AI-supported Reproduction module does not significantly differ from traditionally taught modules](no-significant-summative-performance-difference-ai-module.md) — related
 - [Fourth-grade pupils taught geometry and mathematics through an integrated physical-activity program improved significantly from pre- to post-test, while the traditionally taught control group did not](integrated-pa-geometry-improvement-pre-post.md) — related
 - [DPC group outperformed the traditional group on the post-quiz (P < 0.01)](dpc-postclass-quiz-outperformed-traditional.md) — related
+- [Animation teaching in a GAI environment shows a 21.4% learning-efficiency improvement over traditional methods](gai-animation-efficiency-gain.md) — related
+- [GAI-driven personalized teaching paths raise basic animation knowledge test scores relative to traditional uniform teaching](gai-paths-basic-knowledge-test-gain.md) — related

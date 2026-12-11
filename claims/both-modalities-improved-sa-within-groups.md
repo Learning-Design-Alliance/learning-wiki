@@ -58,3 +58,4 @@ Wilcoxon signed-rank within-group tests in the pilot RCT of 35 interns. VR SA ro
 - [A fully immersive VR trauma simulation is feasible to deploy as an adjunct preparation for the ATLS course, with all completing participants achieving correct patient stabilisation.](vr-trauma-simulation-feasible-atls-adjunct.md) — related
 - [Error reduction after SA training is specific: clip misplacement improved while liver-bed preparation errors did not](sa-error-reduction-structure-specific.md) — related
 - [VR-based BLS–AED training produced knowledge and mannequin-evaluated practical skills similar to traditional training immediately after the course](bls-vr-similar-knowledge-mannequin-skills-post-course.md) — related
+- [VR implementation in university physical education reduced security incidents by 65% and increased independence in practice by more than 20%](vr-reduced-security-incidents-increased-independence.md) — related

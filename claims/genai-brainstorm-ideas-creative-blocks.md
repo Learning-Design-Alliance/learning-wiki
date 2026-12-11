@@ -55,3 +55,4 @@ Thematic analysis of semi-structured interviews with 13 instructional designers 
 - [Eight students' common purpose for prompting was overcoming writer's block or generating new ideas when stuck](overcoming-writers-block-theme.md) — related
 - [EFL students prompt generative-AI tools for three main purposes during story writing: unawareness of rules, overcoming writer's block, and developing, expanding and improving the story](three-themes-efl-prompting-purposes.md) — related
 - [Students welcomed the professional writers’ specialist expertise, encouragement and help with idea generation in co-taught lessons](professional-writers-expertise-welcomed-students.md) — related
+- [PL students perceived GenAI as helping them connect ideas and be more creative, recognized the importance of prompt literacy, and reported strong intention to keep using GenAI](pl-students-positive-perceptions-genai-task.md) — related

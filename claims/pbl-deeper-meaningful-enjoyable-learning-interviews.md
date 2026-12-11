@@ -53,3 +53,4 @@ Semi-structured interviews gathered to gain deeper insight into the quantitative
 ## Related Claims
 - [Interview themes indicated PBL increased students' thesis-project skills, enhanced their autonomy and independence, and promoted their dignity and status](pbl-thesis-skills-autonomy-dignity-interviews.md) — related
 - [Instructors perceive that experiential learning cultivates enjoyment, satisfaction, and self-confidence through peer and community engagement (beauty)](instructors-enjoyment-peer-community-engagement.md) — related
+- [EFL students perceive PBL as enhancing engagement through four themes: interest and enjoyment, focused concentration and effort, cognitive strategy use, and proactive contribution](pbl-four-qualitative-engagement-themes.md) — related

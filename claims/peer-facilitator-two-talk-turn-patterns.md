@@ -48,3 +48,4 @@ Observational analysis of four peer-led introductory biology groups in the third
 - [Episode lengths tend to be longer in groups where the peer facilitator and students have similar talk-turn behaviors](episode-length-facilitator-behavior.md) — related
 - [Discussion participation shifted from teacher-driven exchanges with few contributors to broader student participation and student-to-student argumentation](discussion-participation-shift-over-module.md) — related
 - [Despite longer AI-led sessions, the proportion of student-generated dialogue was markedly and significantly lower with the AI than with the teacher in both grades](ai-conversational-dominance-lower-student-contribution.md) — related
+- [Student–chatbot dialogues followed distinct sequential patterns, while student–peer exchanges were more diverse and less predictable](chatbot-dialogue-sequential-patterns-distinct-vs-peer.md) — related

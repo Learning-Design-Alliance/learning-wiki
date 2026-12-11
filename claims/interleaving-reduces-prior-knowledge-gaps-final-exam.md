@@ -113,3 +113,4 @@ Regression analysis of final exam grades with Homework Type × High school math 
 - [The Metacognition+TM intervention especially increased time management tool use among students from minoritized groups](minoritized-group-moderation-time-tools.md) — related
 - [Students with lower prior academic achievement and less educated mothers report higher levels of IT integration, suggesting compensatory use of technology](compensatory-it-use-lower-achieving-students.md) — related
 - [The historical URM–non-URM grade gap narrowed in Biology 2 but not in Biology 1 after program implementation](grade-gap-narrowed-biology2-only.md) — related
+- [The intervention improved measured vitality for non-URM faculty but appeared to have no effect on vitality for URM faculty](peer-mentoring-vitality-urm-non-urm-difference.md) — related

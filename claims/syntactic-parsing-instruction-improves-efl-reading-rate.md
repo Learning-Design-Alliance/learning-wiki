@@ -71,3 +71,4 @@ Baseline comparison of pretest reading rates (experimental 130wpm, control 133wp
 - [Interviewed students held positive attitudes toward syntactic parsing instruction and reported benefits including faster reading and greater confidence with long complex sentences](positive-attitudes-toward-syntactic-parsing-instruction.md) — related
 - [Syntactic parsing ability is strongly correlated with EFL reading rate among Chinese college students in both pretest and posttest](syntactic-parsing-ability-correlates-with-efl-reading-rate.md) — related
 - [Experimental-group students' syntactic parsing ability improved significantly from pretest to posttest after the 12-week instruction](syntactic-parsing-ability-improved-pretest-posttest.md) — related
+- [A 16-week gamified classroom produced significantly greater EFL reading proficiency gains than traditional reading instruction among Chinese undergraduates](gamified-reading-proficiency-gain-chinese-efl.md) — related

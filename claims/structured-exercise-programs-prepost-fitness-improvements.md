@@ -75,3 +75,4 @@ The same pre-post analysis showed the multiple activities group improved on six 
 - [No significant group-by-time interaction effects were found for the 20 m sprint, the 20 m shuttle run, or the medicine ball throw](no-interaction-sprint-shuttle-mbt.md) — related
 - [Seven weeks of adapted versus classic basketball produce no significant differences in physical fitness measures between groups](adapted-pe-fitness-no-difference.md) — related
 - [No post-intervention between-group differences were found in jumping sideways, shifting platforms, or shuttle run performance](no-post-differences-jumping-sideways-shifting-platforms-shuttle-run.md) — related
+- [HPECM students showed significantly lower waist-to-hip ratio and significantly higher lung capacity, 20-meter shuttle run, grip strength, and standing long jump scores than control students](hpecm-improves-physical-fitness-mixed.md) — related

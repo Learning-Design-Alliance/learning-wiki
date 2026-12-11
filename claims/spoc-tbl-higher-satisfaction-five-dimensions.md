@@ -51,3 +51,4 @@ Two-group satisfaction survey (n = 26 per group) analyzed with Pearson chi-squar
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — related
 - [SPOC+PBL students reported higher satisfaction with teaching than LBL students across interest, participation, collaboration, interaction and clinical thinking dimensions](spoc-pbl-higher-teaching-satisfaction.md) — related
 - [EIL raises students' active-learning ratings without increasing their perceived academic burden](eil-active-learning-no-added-burden.md) — related
+- [The SPOC + flipped classroom group reported significantly higher satisfaction with overall satisfaction, teaching methodologies, and fulfillment of targeted clinical skills](spoc-flipped-higher-satisfaction-three-areas.md) — related

@@ -67,3 +67,4 @@ Pilot 2 (N=6) subjective ratings: Progressive reduced cognitive load compared to
 - [Progressive presentation findings replicate with a real language (Norwegian), with Sitting yielding significantly higher immediate Free-Recall than Walking](norwegian-replication-sitting-recall.md) — related
 - [Sitting (focused learning) yields significantly higher immediate recall and lower cognitive load than walking (multitasked learning) with AR smart glasses](sitting-outperforms-walking-recall-ar.md) — related
 - [Inserting a 4-second word gap between word presentations improves free recall during walking but not during sitting](word-gap-improves-recall-walking.md) — related
+- [Walking position and static display improve memory-question comprehension in mobile reading](walking-position-static-display-memory-questions.md) — related

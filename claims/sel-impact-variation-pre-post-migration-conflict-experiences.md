@@ -49,3 +49,4 @@ The printed title states the trial examines the curriculum's "Variation by Pre- 
 - [Quantitative methods exist for assessing how impacts of educational interventions on instructional practices and student learning differ across students, educators, and schools](methods-assess-impact-variation-across-students-educators-schools.md) — a broader claim this one bears on
 - [The study explores hypotheses about factors that predict the magnitude of cross-site impact variation](hypotheses-predicting-cross-site-impact-variation.md) — related
 - [The trial population is Syrian refugee children in Lebanon](trial-population-syrian-refugee-children-lebanon.md) — related
+- [We Love Reading did not significantly affect child literacy in Syrian refugee children](wlr-no-child-literacy-effect-rct.md) — related

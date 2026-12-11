@@ -50,6 +50,7 @@ The article recommends creative task designs in which generative AI is integrate
 - [Design PjBL projects so students must evaluate, critique, and improve AI-generated outputs rather than prohibiting AI use](design-projects-for-evaluating-ai-outputs.md)
 - [Require students to justify AI-assisted solutions and compare AI-generated with self-developed code](justify-and-compare-ai-assisted-solutions.md)
 - [Differentiate T2I pedagogy by student profile and adopt a stage-sensitive approach to AI literacy and assessment in studio courses](differentiated-stage-sensitive-t2i-pedagogy.md)
+- [Include digital content creation with generative AI as part of assessment and grading in higher education courses](genai-content-creation-as-assessment.md)
 
 ## Examples
 -

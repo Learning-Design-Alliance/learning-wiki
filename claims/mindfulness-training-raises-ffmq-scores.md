@@ -49,3 +49,4 @@ Five Facet Mindfulness Questionnaire (39 items, five subscales) administered at 
 - [Mindfulness training increases drift rates in the delayed match-to-sample task across emotional categories, indicating faster evidence accumulation](mindfulness-training-increases-drift-rate.md) — related
 - CALM participants improved in mindful observation compared to controls — related
 - [A 7-week MAIC mindfulness training program raises mindfulness (FFMQ) in male college basketball athletes, with significant between-group, within-group, and time-by-group interaction effects](mindfulness-training-raises-ffmq-mindfulness-college-basketball.md) — a narrower finding that bears on this claim
+- [MAIC increased mindfulness (FFMQ) scores in sprinters](maic-increases-ffmq-mindfulness-sprinters.md) — related

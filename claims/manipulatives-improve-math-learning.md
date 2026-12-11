@@ -144,3 +144,4 @@ The one meta-analysis recorded above (Carbonneau et al., 2013) supports a small-
 - [Use of visual representations and concrete materials shows positive effects in RCTs and meta-analysis, though usually studied in isolation](representations-manipulatives-positive-effects.md) — related
 - [Using concrete objects increased third graders' engagement in fraction lessons](concrete-objects-increase-engagement-fractions.md) — related
 - [Starting a fading progression with physical manipulatives improved fraction outcomes in one study the review reports, but the comparison was confounded](physical-manipulative-first-stage-transfer.md) — a narrower finding that bears on this claim
+- [Students with ASD progressed from concrete manipulative-supported fraction solving to accurate abstract problem-solving without manipulatives](concrete-to-abstract-fraction-problem-solving-asd.md) — a narrower finding that bears on this claim

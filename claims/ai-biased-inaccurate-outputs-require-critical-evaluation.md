@@ -66,3 +66,4 @@ Conceptual argument citing fairness and AI-literature (e.g., Barocas et al., 202
 - [Video-based GenAI outputs currently lack the scientific precision needed for accurate representations in factually rigorous domains](video-genai-lacks-scientific-precision.md) — a narrower finding that bears on this claim
 - [Exploratory quality metrics showed near-ceiling base rates: no biased language in 543 problems, only five non-grounded hallucinations, and one unrealistic-data case](exploratory-metrics-near-ceiling-base-rates.md) — related
 - [Early prompt versions produced diagnostically unusable outputs through severe hallucinations (V0) and keyword-driven over-tagging (V1)](early-prompt-versions-hallucination-overtagging.md) — a narrower finding that bears on this claim
+- [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — related

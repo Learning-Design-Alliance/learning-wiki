@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 758 claims (531 for, 200 mixed, 27 against) · 491 studies (234 causal, 94 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 68 of 491 report an effect size · 745 claims rest on one study
+> **Evidence** · 760 claims (533 for, 200 mixed, 27 against) · 492 studies (235 causal, 94 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 68 of 492 report an effect size · 747 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -825,6 +825,8 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Self-efficacy in clinical performance showed a statistically significant group-by-time interaction favoring the hybrid simulation training group](../claims/hybrid-sim-self-efficacy-interaction.md) [+W] — attached 2026-12-11 from Duc Nu Minh Ton; Trang Thi Kieu Duong; Hang Thi Tran; Thanh Thi Thanh Nguyen; Hai Ba Mai; Phuong Thi Anh Nguyen; Binh Duy Ho; Trang Thi Thuy Ho (2024), which proposed "Hybrid standardized patient simulation and mobile application surgical nursing training course".
 - [Cultural competence scores differed significantly between the hybrid simulation group and the control group](../claims/hybrid-sim-cultural-competence-gain.md) [+W] — attached 2026-12-11 from Duc Nu Minh Ton; Trang Thi Kieu Duong; Hang Thi Tran; Thanh Thi Thanh Nguyen; Hai Ba Mai; Phuong Thi Anh Nguyen; Binh Duy Ho; Trang Thi Thuy Ho (2024), which proposed "Hybrid standardized patient simulation and mobile application surgical nursing training course".
 - [Thematic analysis of student free-text comments yields four themes, with the TEM's unrealistic tooth-bone attachment the most reported difficulty](../claims/tem-fidelity-and-four-comment-themes.md) [~W] — attached 2026-12-11 from Aysegul Erten Taysi et al. (2024), which proposed "Tooth extraction model (TEM): mannequin-based preclinical simulation apparatus for oral surgery".
+- [Game simulation produced higher post-training TCCC knowledge test scores than a video-based online course](../claims/sg-outperformed-video-knowledge-tccc.md) [+W] — attached 2026-12-11 from Zhu S et al. (2024), which proposed "TCCC serious game with a four-element learning path: microcourses, self-test, game simulation, and record query".
+- [Across the 5 simulation cases, case scores increased and operation times decreased with increasing training](../claims/case-scores-time-decrease-across-five-tccc-cases.md) [+W] — attached 2026-12-11 from Zhu S et al. (2024), which proposed "TCCC serious game with a four-element learning path: microcourses, self-test, game simulation, and record query"; tests this page's relationship.
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

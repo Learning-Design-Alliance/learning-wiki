@@ -48,6 +48,7 @@ The article recommends structuring assessment tasks so students critique, refine
 - [Design AI-supported programming courses with critique-the-AI phases, planned fading, and verification journals](critique-ai-phases-planned-fading-verification-journals.md)
 - [Integrate LLM-based CRP support tools within professional development to encourage teacher reflection beyond template-based outputs](integrate-llm-crp-tools-in-professional-development.md)
 - [Treat AI literacy as educational support by teaching students to question AI responses, attempt problems first, and avoid substituting AI output for engagement](ai-literacy-guidance-productive-ai-use.md)
+- [Shift assessment toward AI-proof tasks that foster critical evaluation and construction from AI-generated content](ai-proof-tasks-assessment-redefinition.md)
 
 ## Examples
 -

@@ -71,3 +71,4 @@ Same interview study, coded themes on learning experience: "Most students expres
 - [EFL learners held positive attitudes toward using social media, including Instagram, to support learning](positive-attitudes-social-media-efl-learning.md) — a broader claim this one bears on
 - [Interviews reveal ESL learners valued ASR for bypassing orthography and grammar concerns, pronunciation practice, self-efficacy, and user-friendly voice commands](interviews-asr-ease-and-speaking-benefits.md) — related
 - [EFL learners who used Padlet in group work held positive perceptions of it as a collaborative learning tool](efl-learners-positive-perceptions-padlet-collaboration.md) — related
+- [More than 60% of ChatGPT-feedback students reported positive social engagement in English academic writing](chatgpt-positive-social-engagement-efl-writing.md) — related

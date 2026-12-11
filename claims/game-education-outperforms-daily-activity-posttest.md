@@ -49,3 +49,4 @@ Independent-samples t-tests compared the experimental and control groups (30 chi
 - [A 10-week coordination-based teaching program produced statistically significant pre-to-post gains on all six measured motor skills in 6-year-olds](coordination-program-significant-pre-post-motor-gains.md) — related
 - [Post-test achievement differed significantly between the test and control groups in favour of the test group](post-test-achievement-significant-favouring-test-group.md) — related
 - [The control group following the regular Games and Physical Activities course showed no statistically significant pre-to-post change on any motor test](control-group-no-significant-motor-change.md) — related
+- [HPECM students significantly outperformed control students on passing and cutting coordination and on the other basketball motor skill tasks after pre-test adjustment](hpecm-improves-motor-skills-senior-high.md) — related

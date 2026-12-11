@@ -47,3 +47,4 @@ Study-time measure from the same randomized controlled trial, reported separatel
 ## Related Claims
 - [In a randomized controlled trial, students assigned exercises by the LinUCB bandit model had substantially higher completion rates and lower skip rates than students under an adaptive heuristic policy in both free-user and customer cohorts](linucb-rct-higher-completion-lower-skip.md) — related
 - [Platform B participants spent 2.23 times more time on active learning activities (solving exercises) than Platform A participants](platform-b-more-active-learning-time.md) — related
+- [The adaptive gamified group spent more time on task and completed more modules than the control group](adaptive-gamified-engagement-metrics-higher.md) — related

@@ -69,3 +69,4 @@ N-gain analysis with Hake interpretation in the same quasi-experiment: the exper
 - [Pre-service teachers taught with the QASEE model achieve higher critical thinking scores than those taught with RQA or conventional learning](qasee-higher-critical-thinking-than-rqa-conventional.md) — related
 - [The CEL-BaDiS Up learning model significantly and positively affects university students' SciPreneur skills on food biotechnology materials](celbadis-up-improves-scipreneur-skills.md) — related
 - [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related
+- [Biotechnology PBL experimental groups scored significantly higher than the control group on mathematical functions assessment (p < 0.001)](pbl-biotech-math-higher-scores.md) — related

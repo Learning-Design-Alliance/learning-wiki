@@ -56,3 +56,4 @@ Controlled comparison of 43 fifth-year psychiatry interns, 22 in the OBE-PBL Stu
 - [Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores](new-methods-outperform-lbl-theoretical-scores.md) — related
 - [PBL teaching produced significantly higher post-test assessment scores than traditional teaching among nursing interns (P = 0.006)](pbl-higher-post-test-assessment-scores-nursing-interns.md) — related
 - [SOM-PBL yields significantly higher theoretical examination scores than traditional lecture-based teaching in ICU clerkships (Cohen's d = 0.455)](som-pbl-higher-theoretical-knowledge-scores.md) — related
+- [Objective structured clinical examination scores were higher under outcome-based education than traditional teaching in the Mongolian pediatric nursing quasi-experiment](obe-higher-osce-score.md) — related

@@ -80,3 +80,5 @@ Mixed 2 × 2 ANOVA on PPVT-IV standard scores (pretest, posttest) in the randomi
 - [Tier-2 vocabulary intervention had no effect on standardized measures of overall vocabulary knowledge (posttest PPVT)](tier2-intervention-no-effect-standardized-vocabulary.md) — related
 - [Despite random assignment, the Read-Aloud group displayed significantly lower general receptive vocabulary than the other two groups](read-aloud-group-lower-general-vocabulary.md) — related
 - [No intervention-control difference in receptive vocabulary (PPVT) gains over the school year](no-group-difference-receptive-vocabulary-ppvt-gains.md) — related
+- [The intervention showed no significant effect on the canonical PPVT form B general vocabulary measure](ppvt-b-null-vocabulary-effect.md) — related
+- [The intervention significantly improved children's receptive vocabulary on a context-sensitive test, with effects persisting six months after the intervention](ppvt-c-vocabulary-gains-persistent-follow-up.md) — related

@@ -48,3 +48,4 @@ Comparison of PPVT-4 age equivalents (Table 4): the bilingually-based group move
 - [Bilingual school-age children's microstructure converged with monolinguals', consistent with bilinguals exceeding the ~60% input benchmark for typical development](sufficient-input-convergence-school-age-microstructure.md) — related
 - [Immigrant children acquire peer-appropriate conversational fluency in English within about 2 years but require considerably longer (5-10 years) to catch up academically in English](bics-acquired-faster-than-calc-immigrant-children.md) — related
 - [Standard early-start English instruction with the L1 as medium of instruction produced no significant vocabulary development in the first year](standard-l1-medium-instruction-no-vocabulary-gain.md) — related
+- [Vocabulary gains were similar for children from low-educated and high-educated families and for immigrant-origin and native children](vocabulary-gains-similar-across-social-groups.md) — related

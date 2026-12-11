@@ -47,3 +47,4 @@ The printed title names the study population and setting as "Syrian Refugee Chil
 ## Related Claims
 - [A cluster randomized trial tests the impact of a skill-targeted social and emotional learning curriculum with Syrian refugee children in Lebanon](cluster-rct-skill-targeted-sel-syrian-refugee-children-lebanon.md) — possibly the same claim (merge candidate)
 - [The trial examines variation in curriculum impact by pre- and post-migration conflict experiences](sel-impact-variation-pre-post-migration-conflict-experiences.md) — related
+- [We Love Reading did not significantly affect child literacy in Syrian refugee children](wlr-no-child-literacy-effect-rct.md) — related

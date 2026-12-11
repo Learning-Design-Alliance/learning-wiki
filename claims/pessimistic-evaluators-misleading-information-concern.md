@@ -57,3 +57,4 @@ Within the Factor 1 (Pessimistic Evaluators) viewpoint, concerns about misleadin
 - [IDs expressed quality concerns over GenAI-generated content, including bias, inaccuracy, hallucinations, and lack of authenticity](genai-quality-concerns-bias-hallucination.md) — related
 - [The sampled practice material contains potentially inaccurate or misleading radiation therapy information, for which the authors propose specific corrections](inaccurate-rt-content-nbme-practice-questions.md) — related
 - [Pre-service teachers expressed concerns about ChatGPT's accuracy (11/29) and students' potential over-dependence (13/29), and proposed remedies of diversified information sources and structured classroom interactions](chatgpt-accuracy-overdependence-concerns-remedies.md) — related
+- [PL students expressed ethical concerns about GenAI and awareness of its limitations in complex tasks, accuracy, and context](pl-students-ethical-concerns-genai-limitations.md) — related

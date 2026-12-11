@@ -44,6 +44,7 @@ Students recommended providing more information about the T&L approach along wit
 
 - [Provide preparatory materials, scenario introductions, adequate practice time, and constructive feedback in simulation teaching](simulation-teaching-preparation-practice-feedback.md)
 - [Spread simulation scenarios across multiple sessions, provide preparatory materials in advance, assign structured observer roles, and increase direct participation](ccs-session-design-improvement-strategy.md)
+- [Embed IBL more fully into national curricula, provide targeted teacher training, and expand access to digital learning tools](embed-ibl-curricula-teacher-training-digital-access.md)
 
 ## Examples
 -

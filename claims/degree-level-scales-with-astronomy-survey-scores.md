@@ -46,3 +46,4 @@ Descriptive degree-group comparison from the museum survey, per question in Figu
 
 ## Related Claims
 - A 933-pupil survey of ancient-history recall provided the data for scaling question difficulty — related
+- [Primary Education students held significantly higher expectations than Early Childhood Education students for objectives (d), (e) and (g)](primary-degree-higher-expectations-d-e-g.md) — related

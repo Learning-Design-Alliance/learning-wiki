@@ -66,3 +66,5 @@ Randomized controlled trial of 164 second-year medical students, gender-matched 
 - [Within-group knowledge, confidence, and skills improve significantly after the blended training in each group when it receives the intervention](within-group-pivc-gains-after-training.md) — related
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the health-records-management module](blended-beats-elearning-knowledge-records-module.md) — related
 - [The module improved medical students' health literacy communication skill confidence more than no treatment (0.35 points per question greater progress margin)](health-literacy-module-skill-gain.md) — related
+- [The communication lecture significantly improved understanding of patient communication and confidence in both online and face-to-face groups](lecture-main-effect-understanding-confidence-gains.md) — related
+- [Teachers completing the online self-training modules achieved 90/90 post-test scores significantly higher than their pre-test scores](teacher-self-training-modules-posttest-gains.md) — related

@@ -59,3 +59,4 @@ Satisfaction questionnaire administered to all 48 students before scores were re
 - [Satisfaction differed significantly between SPOC&TBL and conventionally taught students on five of seven survey dimensions](spoc-tbl-higher-satisfaction-five-dimensions.md) — related
 - [BOPPPS-CBL students reported significantly higher self-learning enthusiasm, understanding, interaction, satisfaction, self-confidence and interest than LBL students](boppps-cbl-higher-student-attitudes.md) — related
 - [Students rated the metaverse course's enhancement of team collaboration skills above 80% across all eight dimensions](metaverse-teamwork-satisfaction-above-80.md) — related
+- [The SPOC + flipped classroom group reported significantly higher satisfaction with overall satisfaction, teaching methodologies, and fulfillment of targeted clinical skills](spoc-flipped-higher-satisfaction-three-areas.md) — related

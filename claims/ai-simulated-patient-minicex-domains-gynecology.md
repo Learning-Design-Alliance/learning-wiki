@@ -83,3 +83,4 @@ Null Mini-CEX domains in the same RCT: the trial reports "No statistically signi
 - [CBL combined with BOPPPS improved four of five modified Mini-CEX clinical-thinking dimensions; for medical history writing the article's text reports no significant difference but its table prints p = 0.002](cbl-boppps-mini-cex-clinical-thinking-dimensions.md) — related
 - [Peer role-play did not significantly improve mini-CEX history-taking, communication, professionalism, or management scores](peer-roleplay-null-domains-mini-cex.md) — related
 - [Peer role-playing simulation improves mini-CEX-rated physical examination and clinical reasoning performance in real MSK outpatient encounters](peer-roleplay-improves-msk-mini-cex-scores.md) — related
+- [The segmented and traditional teaching groups did not differ significantly in Mini-CEX clinical judgment scores](segmented-teaching-no-mini-cex-clinical-judgment-difference.md) — related

@@ -67,3 +67,4 @@ Within-group Wilcoxon analysis in the same quasi-experiment: "a statistically si
 - [Effects of the body-oriented programs on preschoolers' social competence were mixed across programs, reporters, and measures](mixed-effects-social-competence-body-oriented-programs.md) — related
 - [Loose parts play and relaxation programs each increase preschoolers' positive emotion expression relative to a waitlist control over 12 weeks](lpp-relaxation-increase-positive-emotion-expression.md) — related
 - [Zirkus Empathico improved child-assessed emotion recognition but not parent-rated emotion recognition in preschoolers](zirkus-empathico-emotion-recognition-child-assessment.md) — related
+- [Kruskal–Wallis tests revealed significant differences among the three groups (A-B-C) for each analyzed variable (p < 0.001)](kruskal-wallis-three-group-differences.md) — related

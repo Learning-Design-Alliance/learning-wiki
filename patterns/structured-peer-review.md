@@ -32,7 +32,7 @@ grain_size: lesson
 # Structured Peer Review
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 66 claims (39 for, 27 mixed) · 71 studies (24 causal, 12 quant-synthesis, 11 associational, 8 review, 7 design, 5 qualitative, 4 theoretical), `q1`–`q4` · 17 of 71 report an effect size · 51 claims rest on one study
+> **Evidence** · 67 claims (40 for, 27 mixed) · 72 studies (25 causal, 12 quant-synthesis, 11 associational, 8 review, 7 design, 5 qualitative, 4 theoretical), `q1`–`q4` · 17 of 72 report an effect size · 52 claims rest on one study
 
 ## Description and scope
 
@@ -162,6 +162,7 @@ Claims the earlier page cited, and others that bear on it, not used as core evid
 - [Peer feedback quality was highest in the written condition, followed by the managed condition, then the unwritten condition](../claims/written-peer-feedback-condition-superior-feedback-quality.md) [+W] — attached 2026-12-11 from Mulyati et al. (2023), which proposed "Provide written online peer feedback supported by instructional guidance when training argumentative essay writing".
 - [Online peer feedback increased domain-specific knowledge, with written and managed conditions outperforming the unwritten condition](../claims/online-peer-feedback-increases-domain-specific-knowledge.md) [+W] — attached 2026-12-11 from Mulyati et al. (2023), which proposed "Provide written online peer feedback supported by instructional guidance when training argumentative essay writing".
 - [Perceived and actual comment quality restructure into Initial Impact and Ultimate Impact dimensions](../claims/initial-ultimate-impact-restructure.md) [~M] — attached 2026-12-11 from Yi Zhang et al. (2024), which proposed "Scaffold peer reviewing quality in four separable areas with approaches matched to effort versus expertise".
+- [In iteration 3, students in the scripted PF dialogue condition reported being more receptive to peer feedback than students in the non-scripted condition](../claims/scripted-dialogic-pf-increases-receptivity.md) [+W] — attached 2026-12-11 from Amber Van Hoe et al. (2024), which proposed "Embed structured support mechanisms (role assignment and dynamic sentence-starters) within peer-feedback tools to foster critical, collaborative PF dialogues"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

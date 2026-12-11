@@ -48,6 +48,7 @@ Because classroom teachers rarely seek out research, the report recommends reach
 - [Disseminate MGI education and research capabilities through scientific societies and electronic media to enable inclusive participation](society-electronic-media-dissemination-strategy.md)
 - [Use alternative dissemination formats (blogs, plain-language summaries, graphical and video abstracts) to connect education research with practitioners](alternative-dber-dissemination-formats.md)
 - [Spread innovative educational outreach ideas through social media, colleague networks and teacher professional development](spread-outreach-ideas-via-social-media-and-teacher-pd.md)
+- [Disseminate the validated online self-training program for teacher and student development in target schools](disseminate-online-self-training-target-schools.md)
 
 ## Examples
 -

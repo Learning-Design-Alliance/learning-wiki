@@ -131,3 +131,4 @@ Same RCT, Results section, reporting the two examination subsections. Basic theo
 - [PBL combined with CBL yielded higher ICD encoding examination scores than traditional lecture-based teaching](pbl-cbl-higher-icd-encoding-exam-scores.md) — related
 - [Students taught emergency medicine with micro-course plus flipped classroom scored significantly higher on the final theory examination than students taught with traditional didactic teaching](micro-course-fc-higher-theory-test-scores.md) — related
 - [Experimental-group students scored higher on the comprehensive final examination total and its noun-interpretation section than control-group students](boppps-higher-final-exam-noun-interpretation-scores.md) — related
+- [Residents taught with a SPOC + flipped classroom model scored significantly higher than lecture-based learning controls on pre-class, after-class, and final exams](spoc-flipped-higher-exam-scores-nuclear-medicine-residents.md) — related

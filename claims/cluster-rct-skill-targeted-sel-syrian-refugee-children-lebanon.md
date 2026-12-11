@@ -57,3 +57,4 @@ The manuscript title, as printed on the Open Practices Disclosure page, states t
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — a broader claim this one bears on
 - Single-arm pre-post pilot studies were the most common design (21.1%), followed by RCTs (10.5%) and mixed-methods designs (10.5%) — related
 - Apparent variation in SEL program impacts may be an artifact of imprecise program targets misaligned with too-general outcome measures — related
+- [We Love Reading did not significantly affect child literacy in Syrian refugee children](wlr-no-child-literacy-effect-rct.md) — related

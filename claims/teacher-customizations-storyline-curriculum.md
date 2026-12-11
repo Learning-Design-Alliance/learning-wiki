@@ -61,3 +61,4 @@ The review reports, citing McNeill, Fine, et al. (2023), an online survey with f
 - [Teachers with the most interactive and engaging classrooms most commonly address weak preparation through embedded review, individual instruction and adjusting the curriculum](embedded-review-top-practice-interactive-classrooms.md) — related
 - [Teacher interviews identified six classroom insights that shaped the activity's design requirements](teacher-interview-insights-design-requirements.md) — related
 - [Schools often allow less than adequate time for learning tasks](schools-allow-inadequate-opportunity-time.md) — related
+- [Lesson-planning-related skills (group 4) are the most frequently occurring skill set trained by microteaching in the reviewed articles](microteaching-skill-group-four-most-frequent.md) — related

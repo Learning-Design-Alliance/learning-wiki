@@ -69,3 +69,4 @@ Tukey post hoc after significant ANOVA on CCI-21 post-test scores (F(2,20) = 4.7
 - [Private middle school students significantly outperformed the three public middle schools on the environmental knowledge test, with no significant difference among the public schools](private-school-outperforms-public-schools-knowledge-test.md) — related
 - [In grade 10 expository-text classrooms, neither treatment, gender, nor school type significantly affected reading comprehension](grade10-expository-no-significant-effects.md) — related
 - [Private schools outperform subsidised schools, which outperform public schools, on eighth-grade academic performance](institution-type-performance-gradient-chile.md) — related
+- [Overall competence scores did not differ significantly by school type or entry scheme](no-competence-difference-school-type-entry-scheme.md) — reports the opposite

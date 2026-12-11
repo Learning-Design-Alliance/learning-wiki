@@ -53,3 +53,4 @@ Omnibus per-test mixed ANOVAs in the RCT: "Significant interactions between grou
 - [Significant time-by-group interactions emerged for stability, locomotor, manipulative, and overall motor competence in the randomized trial](time-group-interactions-mc-domains.md) — related
 - [Neither sports games nor psychomotricity activities differed significantly from control in stability or overall motor competence post-intervention](no-post-group-differences-stability-overall-mc.md) — related
 - [Structured sports games produce significantly higher post-intervention locomotor motor competence than psychomotricity activities and control in 5-year-old children](sg-greater-locomotor-mc-post-intervention.md) — related
+- [HPECM students showed significantly lower waist-to-hip ratio and significantly higher lung capacity, 20-meter shuttle run, grip strength, and standing long jump scores than control students](hpecm-improves-physical-fitness-mixed.md) — related

@@ -58,3 +58,4 @@ In the conditional growth model, initial FABs were highest in mathematics‐inte
 - [Median female proportion increased significantly in almost all senior STEM courses, with widely varying effect sizes across disciplines](median-female-proportion-increase-varies-by-course.md) — related
 - [Semantic matching reveals high cross-subject overlap, including 76% between Visual Arts and Computing and 34% between Health Science and Biology.](cross-subject-overlap-percentages.md) — related
 - [Peer-teacher agreement is significantly lower in medical/clinical subject areas than in social science/arts or science/engineering](medical-clinical-peer-assessment-lower-agreement.md) — related
+- [IBL research and practice are heavily concentrated in STEM fields (90% relevance), rarely extending to language arts, social studies, or civic education](ibl-stem-overemphasis-nonstem-gap.md) — related

@@ -46,3 +46,4 @@ Qualitative analysis of interview answers from the 18 experiment-group students 
 
 ## Related Claims
 - [Pedagogical agents as coaches and tutors are most useful with novice learners, while virtual role-players benefit learners across expertise levels](agents-most-effective-novice-learners.md) — related
+- [Group-based SEL tasks positively affected students who usually do not enjoy or avoid PE classes](sel-pe-reengaged-pe-avoiding-students.md) — related

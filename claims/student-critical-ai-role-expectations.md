@@ -123,3 +123,5 @@ Critical-reflection items of the post-course questionnaire (n=29 respondents). S
 - [Students' expected uses of GenAI shifted from a single-purpose debugging tool toward a general programming helper, with debugging/correction expectations declining from 91.7% (2023) to 59.6% (2025)](debugging-expectations-decline-general-helper.md) — related
 - [Course activities challenged students to engage critically with responsible AI from multiple perspectives, yielding one of the highest survey ratings (mean = 4.65)](re-ai-course-judgment-oriented-engagement.md) — related
 - [ChatGPT can engage EFL students in the writing classroom but its use can impose heavy cognitive demands](chatgpt-engagement-cognitive-load-tradeoff.md) — related
+- [Students perceived ChatGPT as a knowledgeable instructor, a friendly learning-context creator, and a passionate learning motivator](ai-three-roles-instructor-context-motivator.md) — related
+- [Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related

@@ -58,3 +58,4 @@ ANOVA with Tukey's HSD on post-task Intrinsic Motivation Inventory responses fro
 - [GenAI chatbot yielded immediate essay score gains but no gains in intrinsic motivation or longer-term knowledge outcomes](genai-immediate-gains-no-motivation-longterm.md) — possibly the same claim (merge candidate)
 - Control-group students showed no significant change in intrinsic motivation over the same semester — related
 - [AI-assisted adaptive pretesting increases interest and enjoyment relative to fixed pretesting on a complex exploratory task, but not other motivational dimensions](ai-pretesting-interest-enjoyment-gain.md) — related
+- [Students perceived ChatGPT as a knowledgeable instructor, a friendly learning-context creator, and a passionate learning motivator](ai-three-roles-instructor-context-motivator.md) — related

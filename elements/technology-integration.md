@@ -13,7 +13,7 @@ generated:
 # Technology Integration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 187 claims (94 for, 79 mixed, 14 against) · 158 studies (38 causal, 28 review, 26 associational, 24 qualitative, 22 quant-synthesis, 15 design, 5 theoretical), `q1`–`q4` · 30 of 158 report an effect size · 184 claims rest on one study
+> **Evidence** · 188 claims (95 for, 79 mixed, 14 against) · 159 studies (39 causal, 28 review, 26 associational, 24 qualitative, 22 quant-synthesis, 15 design, 5 theoretical), `q1`–`q4` · 30 of 159 report an effect size · 185 claims rest on one study
 
 ## Description
 Technology integration is the element in which digital tools are used in direct service of learning goals, feedback, access, or collaboration.
@@ -213,6 +213,7 @@ Technology integration is the element in which digital tools are used in direct 
 - [Computer assisted project-based instruction produced significantly higher science achievement than traditional project-based instruction in seventh-grade science](../claims/ca-pbi-higher-science-achievement.md) [+W] — attached 2026-12-02 from Erdoğan et al. (2015), which proposed "Computer assisted project-based instruction unit for seventh-grade science".
 - [Computer assisted project-based instruction produced significantly higher portfolio assessment scores than traditional project-based instruction](../claims/ca-pbi-higher-portfolio-scores.md) [+W] — attached 2026-12-02 from Erdoğan et al. (2015), which proposed "Computer assisted project-based instruction unit for seventh-grade science".
 - [Use of AI-empowered educational applications significantly raises EFL learners' overall classroom engagement after controlling for pretest scores](../claims/ai-apps-multivariate-engagement-effect.md) [+W] — attached 2026-12-11 from Ma Y (2024), which proposed "Three-hour AI-applications workshop followed by a semester of AI tool integration in EFL courses"; tests this page's relationship.
+- [Sixth-graders using GAI as a cognitive tool or a thinking tool scored significantly higher than lecture-based peers on a knowledge transfer test](../claims/gai-cognitive-thinking-tools-beat-lecture-on-transfer.md) [+W] — attached 2026-12-11 from Zhao et al. (2025), which proposed "ERNIE Bot pre-generated learning materials used as a cognitive tool ('assistant') and a thinking tool ('mentor') in a primary ICT course"; tests this page's relationship.
 
 ## The evidence by question
 - *Does building AI tools into instruction raise achievement over teaching the same content without them, and in which settings?* [AI-supported instruction has a moderate positive effect on student achievement in STEM education (g = 0.670 under a random effects model)](../claims/ai-instruction-stem-moderate-positive-effect.md) [+M]

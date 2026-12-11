@@ -73,3 +73,4 @@ Longitudinal mixed-model fitting to the two-occasion sample (N=503 tested on Vis
 - [Verbal working memory shows non-linear growth from ages 3–19, with the most rapid growth during childhood and a brief accelerated period during early adolescence](wm-nonlinear-growth-childhood-acceleration-adolescence.md) — related
 - [In the four-occasion sample, processing speed performance improved across testing sessions in a non-linear pattern](retest-improvement-nonlinear-four-occasion.md) — related
 - [Performance on working memory measures follows broadly similar linear functions of age between 4 and 15 years](linear-age-functions-wm-measures-4-15.md) — related
+- [Linear growth best fit morphology and CC3 irregular words, while a diminishing negative quadratic best fit the other outcomes](linear-versus-diminishing-growth-patterns-outcomes.md) — related

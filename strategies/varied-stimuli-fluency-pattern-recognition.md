@@ -46,6 +46,7 @@ The article recommends that educators implementing fluency teaching techniques "
 ## Related Strategies
 
 - [Use standard celeration charts with weekly written feedback to monitor and support learner progress during fluency-based practice](celeration-chart-feedback-safmeds.md)
+- [Allow sufficient time when students monitor their learning during complex tasks](allow-sufficient-time-self-monitoring-tasks.md)
 
 ## Examples
 -

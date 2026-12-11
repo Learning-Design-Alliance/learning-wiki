@@ -50,6 +50,7 @@ A set of access-oriented strategies: developing and translating open-access mate
 - [Tiered certification tracks with regional simulation hubs, mobile units, and shared access to avoid excluding resource-limited centres](tiered-certification-regional-hubs-strategy.md)
 - [Incorporate remote cloud-accessible quantum experiments to extend experimental-skills opportunities to students at less-resourced institutions](remote-quantum-experiments-access-strategy.md)
 - [Four-phase regional roadmap for staged quantum-education integration (2026–2035)](staged-quantum-education-roadmap-latin-america.md)
+- [Expand AI access in underserved STEM environments through open-source models, low-cost platforms, and inconsistency auditing](ai-access-strategies-underserved-environments.md)
 
 ## Examples
 -

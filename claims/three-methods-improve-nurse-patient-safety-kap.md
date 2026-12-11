@@ -49,3 +49,4 @@ Three-group quasi-experimental pre/post study of 113 ICU and emergency nurses; p
 - [Case-based learning produced significantly higher patient safety attitude scores than lecture and reflection](cbl-superior-attitude-patient-safety-nurses.md) — related
 - [No significant difference among CBL, lecture, and reflection groups in patient safety knowledge after the intervention](no-between-group-knowledge-difference-patient-safety.md) — related
 - [Both flipped and traditional patient safety training significantly improved self-reported competency within groups](both-groups-prepost-competency-improvement.md) — related
+- [Scores in both the feedback-integrated reflection and reflection-alone groups were significantly higher at post-test than at pre-test](within-group-significant-improvement-both-groups.md) — related

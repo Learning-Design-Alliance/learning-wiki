@@ -62,6 +62,8 @@ The article's implementable procedure: students draft an essay, submit it to Cha
 - [Add peer review and revision cycles to computational essay courses to supply feedback and correctness checking](peer-review-revision-for-computational-essays.md)
 - [Score-based prompting: inform the LLM of rubric-based essay scores to elicit more constructive feedback](score-based-prompting-efl-feedback.md)
 - [Teachers encourage active engagement: submit full essays or partial drafts to the AI assistant after asking planning or content questions](encourage-active-draft-submission-ewa.md)
+- [Deploy AI writing assistants as supplementary formative feedback between instructor evaluations](aigc-supplementary-formative-feedback-strategy.md)
+- [Weekly AI-writing reflection portfolio combining a draft, a ChatGPT-informed revision, and a reflective log](weekly-ai-writing-reflection-portfolio.md)
 
 ## Examples
 -

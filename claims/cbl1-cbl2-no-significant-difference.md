@@ -47,3 +47,4 @@ Fisher's LSD post hoc comparison in the same 334-student semi-experimental study
 ## Related Claims
 - [Students reported cognitive benefits of case-based learning, with CBL2 frequencies higher but time-management problems reported](cbl-cognitive-impact-student-opinions.md) — related
 - [Case-based learning groups achieved significantly higher post-test acquisition scores than control groups in an Introduction to Educational Science course](cbl-higher-posttest-than-control-teacher-education.md) — related
+- [Knowledge transfer performance did not differ significantly between the GAI cognitive-tool group and the GAI thinking-tool group](no-transfer-difference-between-gai-cognitive-and-thinking-tool-groups.md) — related

@@ -17,7 +17,7 @@ sources:
 # Web-based self-study modules for self-care and nonprescription drug topics
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (1 for, 2 against) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 against) · 3 studies (3 causal), `q2`–`q3` · 0 of 3 report an effect size · 2 claims rest on one study
 
 ## Description
 Web-based modules were developed to deliver self-care and nonprescription medication content in place of a removed three-credit didactic course, using content from the stand-alone course and the Handbook of Nonprescription Drugs. Students studied the modules independently while simultaneously reinforcing and applying the material during a community pharmacy experiential course. Tracking software confirmed engagement: "all students in the flipped experiential course logged onto the modules a minimum of three times." The article notes support for the effectiveness of these modules had not been previously studied.

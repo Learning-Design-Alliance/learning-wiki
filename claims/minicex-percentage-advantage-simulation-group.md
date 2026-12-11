@@ -55,3 +55,4 @@ Descriptive comparison of post-teaching Mini-CEX means from Table 1, reported in
 - Self-reported improvement in doctor-patient communication after simulation training was limited, with half the students reporting no increase — related
 - [SBME most improves humanistic care and doctor–patient communication, and only slightly improves basic knowledge and operation skills](sbme-lost-points-humanistic-care-communication.md) — related
 - [Students trained with simulated patients before bedside teaching scored significantly better on the final practical examination than students trained in reverse order](simulation-first-better-final-exam-pain-medicine.md) — related
+- [The segmented teaching group scored higher than the traditional group on six Mini-CEX aspects: history taking, physical examination, professionalism, doctor-patient communication, organizational efficiency, and comprehensive abilities](segmented-teaching-higher-mini-cex-six-aspects.md) — related

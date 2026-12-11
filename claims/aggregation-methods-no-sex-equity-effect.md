@@ -51,3 +51,4 @@ Differential analysis of grade increases by sex (male vs female) across the four
 - [Basic conclusions about male-female achievement gaps and changes in gaps as students progress through school may change when models account for test effort](male-female-gap-conclusions-sensitive-to-test-effort.md) — related
 - [No statistically significant gender differences in perceived learning outcomes across any dimension among higher vocational students](no-gender-differences-perceived-learning-outcomes-vocational.md) — related
 - [Students who earned a grade of B or lower differentially benefit from alternative midterm exam aggregation methods compared with A earners](lower-graded-students-differentially-benefit-aggregation.md) — related
+- [There seems to be no need to differentiate between female and male students in TSR research and interventions](tsr-outcome-links-similar-female-male-students.md) — related

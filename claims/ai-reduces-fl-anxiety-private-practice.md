@@ -124,3 +124,4 @@ Thematic synthesis codes 31 studies to self-efficacy and self-confidence enhance
 - [Self-referenced feedback increases self-efficacy and control beliefs, while norm-referenced feedback reduces them](self-vs-norm-referenced-feedback-self-efficacy.md) — related
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](reduced-anxiety-voice-chat-rooms.md) — a narrower finding that bears on this claim
 - [Initial stress about the electronic test dissipated over time, with some students finding the computer-lab environment reduced test anxiety](electronic-test-stress-dissipates.md) — related
+- [Students report reduced language anxiety and higher confidence when practicing English with AI tools](ai-practice-reduced-language-anxiety-confidence.md) — possibly the same claim (merge candidate)

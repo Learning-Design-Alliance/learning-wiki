@@ -1,0 +1,52 @@
+---
+type: design
+id: dt-five-stage-math-functions-framework
+title: Design thinking as a five-stage empathize-define-ideate-prototype-test framework for learning mathematical functions
+description: "The article uses design thinking as a creative problem-solving framework through which students learn mathematical functions: \"DT involves several stages (empathize, define, ideate, prototype, and test) crucial for so..."
+status: review
+generated:
+  by: "process:settle-candidates"
+  at: 2026-12-11
+sources:
+  - id: vivanco-galván-o-2024
+    resource: "https://doi.org/10.3389/feduc.2024.1364642"
+    title: "Vivanco-Galván O, Castillo-Malla D, Suconota E, Quizphe R and Jiménez-Gaona Y (2024). Enhancing mathematical function understanding in university students: a comparative study of design thinking vs. traditional teaching methods. Front. Educ. 9:1364642. https://doi.org/10.3389/feduc.2024.1364642"
+    author: Vivanco-Galván O, Castillo-Malla D, Suconota E, Quizphe R and Jiménez-Gaona Y
+---
+
+# Design thinking as a five-stage empathize-define-ideate-prototype-test framework for learning mathematical functions
+
+> **Design** · [All designs](index.md)
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+
+## Description
+The article uses design thinking as a creative problem-solving framework through which students learn mathematical functions: "DT involves several stages (empathize, define, ideate, prototype, and test) crucial for solving complex problems and obtaining feedback". Multidisciplinary student teams conduct a bibliographic review, define problems collaboratively, generate solutions applying mathematical functions, build tangible prototypes, and refine them iteratively with feedback from teachers and domain experts.
+
+## Design Implications
+
+### Context
+#### Requirements
+- Multidisciplinary student teams working on real local or national problems
+- Feedback from teachers and domain experts during iterative refinement
+#### Constraints
+- Furthermore, traditional assessments might not fully capture the creative and practical skills developed through DT
+- the study focused on a specific sample of students enrolled in mathematics-related programs, which limits the generalizability of the findings
+
+### Target Learners
+- First-year university students in Biochemistry-Pharmacy, Biology and Industrial Engineering
+
+### Learning Goals
+- Understanding and applying polynomial, exponential, logarithmic and other mathematical functions to real problems
+- Problem-solving and scientific project competencies
+
+### Claims
+- [Dt Tl Questionnaire Workshop Project Differences](../claims/dt-tl-questionnaire-workshop-project-differences.md) [+M]
+
+## Related Designs
+- 
+
+## Examples
+-
+
+## Key Sources
+- Vivanco-Galván O, Castillo-Malla D, Suconota E, Quizphe R and Jiménez-Gaona Y (2024). Enhancing mathematical function understanding in university students: a comparative study of design thinking vs. traditional teaching methods. Front. Educ. 9:1364642. https://doi.org/10.3389/feduc.2024.1364642

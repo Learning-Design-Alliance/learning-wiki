@@ -47,3 +47,4 @@ Generalized mixed effects regression on goal attainment for N=335 participants w
 ## Related Claims
 - [Goal attainment increased over time in both conditions from 1 week to 3 months](goal-attainment-increased-over-time-both-conditions.md) — related
 - [Mothers in the web-based condition reported higher odds of goal attainment than controls, with no significant treatment-by-time difference for either intervention](goal-attainment-web-advantage-no-time-interaction.md) — reports the opposite
+- [Significant Time x Intervention Condition interaction for all 10 outcome measures in both conditions](time-condition-interaction-all-ten-outcomes.md) — related

@@ -47,3 +47,4 @@ Results of the same 349 per-participant regressions in the AET study, showing be
 ## Related Claims
 - [A per-participant regression of argument evaluations on objective argument quality and prior belief yields wide individual differences in reliance on argument quality, with a mean standardized beta weight of .330](aet-beta-weight-individual-differences.md) — related
 - [Actively open-minded thinking predicted AET performance after cognitive ability was partialled out, and cognitive ability also retained unique variance after dispositions were partialled out](aot-predicts-aet-after-sat.md) — related
+- [No moderating effect of myside bias on the arguments students selected for their essays](myside-bias-no-effect-argument-selection.md) — related

@@ -73,3 +73,4 @@ Total-test row of the post-test ANOVA table (Table 6) prints F = 74.54, signific
 - [The iPad intervention used researcher-built educational software with Google Earth, Keynote, YouTube and educational games over six weeks](ipad-social-studies-educational-software-element.md) — related
 - Educational technology innovations produce significant pre-to-post gains at each of the four cognitive achievement levels (remembering, understanding, application, analysis) — related
 - [Posttest achievement scores of the mobile-application group were significantly higher than the control group (t(50) = 4.09, p < .001, d = 1.135)](mobile-vp-posttest-ttest-difference.md) — related
+- [Sixth-graders using GAI as a cognitive tool or a thinking tool scored significantly higher than lecture-based peers on a knowledge transfer test](gai-cognitive-thinking-tools-beat-lecture-on-transfer.md) — related

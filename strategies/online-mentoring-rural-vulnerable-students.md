@@ -48,6 +48,7 @@ The review recommends online mentoring as a way to extend science mentoring beyo
 - [Offer teacher continuing education remotely, with distributed dates and times and recorded sessions, to widen participation and scientist contact](online-format-recorded-sessions-teacher-outreach.md)
 - [Design flexible and adaptive technology interventions tailored to the specific socio-technological context of rural areas](context-tailored-rural-technology-design.md)
 - [Consider Socio-Cultural Factors](consider_socio-cultural_factors.md)
+- [Tailor future intervention programs to target socioeconomically disadvantaged populations](tailor-programs-to-disadvantaged-populations.md)
 
 ## Examples
 -

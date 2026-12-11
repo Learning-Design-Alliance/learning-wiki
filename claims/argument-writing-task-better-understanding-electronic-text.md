@@ -68,3 +68,4 @@ Controlled experiment with 40 undergraduates reading a scientific web site about
 - [Achievement goal profiles did not differ significantly in argumentative writing achievement, but did differ in narrative writing achievement](profile-differences-narrative-not-argumentative-achievement.md) — related
 - [Visualizing support—provided diagrams or learner-generated drawings—facilitates higher-quality explanations and better comprehension than explaining text alone](visualizing-support-facilitates-explaining.md) — related
 - [Supplementary exercises targeting outlining, coherence, and unity developed experimental-group students' writing skills to some extent in a controlled pre/post-test experiment](supplementary-exercises-improve-organized-efl-writing.md) — related
+- [Reading two narrative texts led tenth graders to include more arguments in their essays than reading two expository texts](narrative-pair-more-arguments-than-expository-pair.md) — related

@@ -83,6 +83,7 @@ Mastery gating strengthens retention and skill acquisition by ensuring learners 
 - [Verify Prerequisite Knowledge Before Audiovisual Presentations](../strategies/prerequisite-checks-before-audiovisual-presentations.md)
 - [Require repeated benchmark performance with spaced repetition to ensure reliable skill acquisition](../strategies/repeated-benchmark-performance-spaced-repetition.md)
 - [Sequence the quizzes so prerequisite mastery gates access to later course work](../strategies/quiz-sequencing-mastery-gating-strategy.md)
+- [Stage-gated practice: time each operation stage separately, give per-stage feedback, reinforce weak stages, and only then advance to the next stage](../strategies/segmented-stage-gating-feedback-reinforcement.md)
 
 ## Key Sources
 - Bloom, B. S. (1968). Learning for mastery. *Evaluation Comment, 1*(2). UCLA Center for the Study of Evaluation.

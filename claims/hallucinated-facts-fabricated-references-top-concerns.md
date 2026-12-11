@@ -92,3 +92,5 @@ RQ3 thematic analysis of focus groups reports these output-quality concerns; par
 - [In API-based evaluation, ChatGPT's assessment of technical and conceptual content is irregular and often inaccurate](chatgpt-api-unreliable-technical-assessment.md) — related
 - [Students engaged in evaluative and verification practices when encountering unreliable AI-generated writing content](visar-students-verify-ai-outputs.md) — related
 - [Pedagogical challenges of AI in science education include limited subject-matter comprehension, contextual adaptability, model variability, and ethical risks such as data fabrication](ai-science-education-pedagogical-challenges.md) — related
+- [GenAI-provided scholarly references were largely inaccurate in an author demonstration](genai-reference-hallucination-demonstration.md) — a narrower finding that bears on this claim
+- [PL students expressed ethical concerns about GenAI and awareness of its limitations in complex tasks, accuracy, and context](pl-students-ethical-concerns-genai-limitations.md) — related

@@ -60,3 +60,4 @@ The review reports, citing Allam et al. (2024), a multi-national cross-sectional
 - [Most nurses in the sample used generative AI tools although very few had received formal training in their use](generative-ai-use-exceeds-formal-training-nurses.md) — a narrower finding that bears on this claim
 - [Most nurse educators in the validation sample lacked required pedagogical training for their role](nurse-educators-lack-pedagogical-training.md) — related
 - [Most surveyed medical undergraduates had not participated in clinical research or received systematic clinical trial training, but most would like to conduct clinical trials](undergraduates-lack-clinical-research-participation-high-motivation.md) — related
+- [Entering medical students already hold an adequate view of medical professionalism but still need to present a deeper level of self-reflection](entrants-hold-professionalism-view-need-deeper-reflection.md) — related

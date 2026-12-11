@@ -13,7 +13,7 @@ generated:
 # Portfolio
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 25 claims (19 for, 6 mixed) · 17 studies (8 causal, 3 associational, 2 qualitative, 2 design, 1 review, 1 theoretical), `q1`–`q3` · 1 of 17 report an effect size · 25 claims rest on one study
+> **Evidence** · 26 claims (20 for, 6 mixed) · 18 studies (9 causal, 3 associational, 2 qualitative, 2 design, 1 review, 1 theoretical), `q1`–`q3` · 1 of 18 report an effect size · 26 claims rest on one study
 
 ## Description
 A portfolio is a purposeful collection of learner work — artifacts, drafts, and reflections — assembled over time to document progress, demonstrate competence, and support self-evaluation. Unlike point-in-time [assessment](assessment.md), it captures process as well as product, and the learner typically participates in selecting and annotating what is included.
@@ -76,6 +76,7 @@ Portfolios support learning primarily by requiring learners to review, evaluate,
 - [Interview participants experienced the e-portfolio as simple, accessible and user-friendly, improving on the paper portfolio.](../claims/eportfolio-experienced-simple-and-accessible.md) [+W] — attached 2026-12-02 from De Swardt M et al. (2019), which proposed "Western Cape e-portfolio of learning (adapted E-PASS software) for postgraduate family medicine registrar training".
 - [Mathematics portfolio total-score rater reliability improved to moderately high levels in 1992-93, particularly in Grade 8](../claims/vermont-math-total-score-reliability-1993.md) [+W] — attached 2026-12-10 from Koretz et al. (1993), which proposed "Vermont statewide portfolio assessment program and its 1992-93 centralized scoring procedures".
 - [No significant difference in civic education learning outcomes between portfolio-assessed and objective-assessed students](../claims/portfolio-vs-objective-assessment-no-difference-civic.md) [~W] — attached 2026-12-10 from Sanjaya et al. (2022), which proposed "Portfolio assessment".
+- [Practitioner nurses who used an e-portfolio alongside clinical governance training scored significantly higher on post-test knowledge than nurses who received the same training alone](../claims/eportfolio-cg-training-higher-posttest-knowledge.md) [+W] — attached 2026-12-11 from Nastaran Najaffard et al. (2024), which proposed "Google Docs-based e-portfolio for weekly reflection on clinical governance standards".
 
 ## The evidence by question
 - *Does building a portfolio in a course raise learners' engagement, achievement and persistence?* [Compared with non-ePortfolio peers, students in courses requiring ePortfolios were generally more engaged, earned higher grades, and were more likely to complete and persist, per the 26-institution project evidence](../claims/epportfolio-courses-engagement-grades-persistence.md) [+W]
@@ -111,6 +112,7 @@ Portfolios support learning primarily by requiring learners to review, evaluate,
 - [Implement comprehensive portfolios as learner charts within programmatic assessment, documenting progress longitudinally to service both learning and assessment](../strategies/comprehensive-portfolio-learner-chart-programmatic-assessment.md)
 - [Use supplementary workshops, learning portfolios and formative testing to promote engagement with clinical skills SDL](../strategies/workshops-portfolios-formative-testing-promote-sdl.md)
 - [Document online learning achievements in a transcript-like record and a portfolio of coursework](../strategies/document-achievements-transcript-portfolio.md)
+- [Weekly AI-writing reflection portfolio combining a draft, a ChatGPT-informed revision, and a reflective log](../strategies/weekly-ai-writing-reflection-portfolio.md)
 
 ## Key Sources
 - Paulson, F. L., Paulson, P. R., & Meyer, C. A. (1991). What makes a portfolio a portfolio? *Educational Leadership, 48*(5), 60–63.

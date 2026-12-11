@@ -75,3 +75,4 @@ Same correlation analysis (Table 2). Repetitions in Basic showed a near-zero, no
 - [Performance in the VR suture training improved with practice repetitions but reached a plateau after 2 to 4 practices](vr-suture-practice-plateau.md) — related
 - [Basic operative laparoscopic skills do not correlate significantly with laparoscopic suturing performance before or after an advanced training course](no-correlation-basic-laparoscopic-skills-suturing.md) — related
 - [Number of self-guided practice sessions correlates significantly with total laparoscopic simulator performance score](practice-sessions-correlate-performance-score.md) — related
+- [Students with above-median practice exposure had significantly higher competence scores for several procedures](above-median-practice-exposure-higher-competence.md) — reports the opposite

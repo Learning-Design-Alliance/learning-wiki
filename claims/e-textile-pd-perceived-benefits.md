@@ -68,3 +68,4 @@ Same post-survey (N = 31). The Arduino item was the weakest: "32.3% strongly agr
 - [Participants report strong future engagement intentions and high enjoyment of the e-textile STEAM PD program](e-textile-pd-future-engagement-satisfaction.md) — related
 - [Teachers report strong perceived ability to transfer e-textile STEAM learning to classrooms, with art integration the weakest dimension](e-textile-pd-transfer-confidence.md) — related
 - [Teachers support interdisciplinary curriculum integration but identify resource limitations, not curricular constraints, as the main barrier](e-textile-steam-integration-attitudes-barriers.md) — related
+- [Post-test scores after the four STEAM sessions were significantly higher than pre-test scores among the seniors](significant-pre-post-score-increase-golden-ratio-sessions.md) — related

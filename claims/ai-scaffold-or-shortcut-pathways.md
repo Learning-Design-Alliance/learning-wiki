@@ -65,3 +65,4 @@ Conceptual, theory-driven synthesis presented in the article's abstract. The fra
 - [Conceptual math reasoning enables shortcut solutions that reduce written procedures and open more expansive group discussion](conceptual-math-shortcuts-reduce-procedures.md) — related
 - [Students shift from viewing AI as a shortcut toward viewing it as a learning tool whose value depends on how it is used](ai-shortcut-to-learning-tool-shift.md) — a narrower finding that bears on this claim
 - [In an advanced astrophysics laboratory, students framed a constrained GenAI tutor through five principal functions: interface interpreter, warrant organiser, report scaffold, unstable authority and resource whose traces may appear in downstream reports](genai-five-functions-advanced-lab.md) — related
+- [A minority of students used AI tools for surface-level task completion that bypassed deeper processing](minority-surface-level-ai-use.md) — a narrower finding that bears on this claim

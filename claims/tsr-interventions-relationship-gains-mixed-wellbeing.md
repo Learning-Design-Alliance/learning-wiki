@@ -70,3 +70,4 @@ The review's summary of Molina et al. (2022) (30 teachers, 15 middle schools, 15
 - [Teacher-student relationship measurement in middle/secondary wellbeing research is highly varied and mostly relies on tools formulated for primary school relationships](tsr-measurement-primary-tools-secondary-wellbeing-studies.md) — related
 - [The intervention improved school connectedness and valuing the profession at 10 weeks, but not student support or teacher relatedness](intervention-improved-connectedness-valuing-profession-only.md) — related
 - [Students did not significantly change their agreement that universities should embed wellbeing in the curriculum](student-views-embedding-wellbeing-unchanged.md) — related
+- [Teachers rate their dyadic TSRs with students with EBPs as significantly poorer than with TD students, with larger effect sizes than in student ratings](teachers-rate-ebp-tsr-poorer-larger-effects.md) — related

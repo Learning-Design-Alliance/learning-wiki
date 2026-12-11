@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 242 claims (174 show a difference, 34 mixed, 34 no difference) · 167 studies (101 causal, 33 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 42 of 167 report an effect size · 237 claims rest on one study
+> **Evidence** · 243 claims (175 show a difference, 34 mixed, 34 no difference) · 168 studies (102 causal, 33 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 43 of 168 report an effect size · 238 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -313,6 +313,7 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [No intervention-control difference in receptive vocabulary (PPVT) gains over the school year](../claims/no-group-difference-receptive-vocabulary-ppvt-gains.md) [-M] — measured as an outcome of the instruction studied
 - [Random assignment to the pointing training did not produce a significant direct group difference in infant receptive vocabulary growth](../claims/no-direct-group-difference-infant-vocabulary-change.md) [-M] — measured as an outcome of the instruction studied
 - [The AEL intervention improved preschoolers' expressive vocabulary (d = 0.24)](../claims/ael-expressive-vocabulary-improvement.md) [+W] — measured as an outcome of the instruction studied
+- [The intervention significantly improved children's receptive vocabulary on a context-sensitive test, with effects persisting six months after the intervention](../claims/ppvt-c-vocabulary-gains-persistent-follow-up.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

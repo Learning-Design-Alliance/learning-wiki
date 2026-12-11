@@ -13,7 +13,7 @@ recheck_by: 2027
 sources:
   - id: kim-2024
     resource: "https://doi.org/10.1007/s11145-023-10508-1"
-    title: "Kim, Y.-S. G., Stern, J., Mohohlwane, N., & Taylor, S. (2024). Instruction influences cross-language transfer of reading skills: evidence from a longitudinal randomized controlled trial. Reading and Writing, 38(1), 171–194."
+    title: "Kim, Y.-S. G., Stern, J., Mohohlwane, N., & Taylor, S. (2024). Instruction influences cross-language transfer of reading skills: evidence from a longitudinal randomized controlled trial. *Reading and Writing, 38*(1), 171–194. [doi:10.1007/s11145-023-10508-1](https://doi.org/10.1007/s11145-023-10508-1)"
     author: "Kim, Y.-S. G., Stern, J., Mohohlwane, N., & Taylor, S."
     q: 3
     i: "?"
@@ -21,7 +21,7 @@ sources:
     rigour: 2
   - id: kim-2024-2
     resource: "https://doi.org/10.1007/s11145-023-10508-1"
-    title: "Kim, Y.-S. G., Stern, J., Mohohlwane, N., & Taylor, S. (2024). Instruction influences cross-language transfer of reading skills: evidence from a longitudinal randomized controlled trial. Reading and Writing, 38(1), 171–194."
+    title: "Kim, Y.-S. G., Stern, J., Mohohlwane, N., & Taylor, S. (2024). Instruction influences cross-language transfer of reading skills: evidence from a longitudinal randomized controlled trial. *Reading and Writing, 38*(1), 171–194. [doi:10.1007/s11145-023-10508-1](https://doi.org/10.1007/s11145-023-10508-1)"
     author: "Kim, Y.-S. G., Stern, J., Mohohlwane, N., & Taylor, S."
     q: 3
     i: "?"

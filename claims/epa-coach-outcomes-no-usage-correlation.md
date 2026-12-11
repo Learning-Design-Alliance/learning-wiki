@@ -58,3 +58,4 @@ Spearman correlations of knowledge, skill and ITU mean differences with total us
 - [Post-patient encounter form completion correlates with assessment scores, so PPEF scores were not compared between groups](ppef-completion-correlates-with-proficiency.md) — a narrower finding that bears on this claim
 - [Completion rate (percentage of screen cards viewed) correlated with post-test score, but usage time and formative scores did not](completion-rate-correlates-posttest.md) — related
 - [On Platform B, exercise performance and completion correlate with learning gains and post-quiz scores](exercise-behavior-correlates-with-gains.md) — reports the opposite
+- [Engagement metrics correlated with post-test performance, most strongly quiz attempts in the adaptive group](engagement-correlations-posttest-performance.md) — reports the opposite

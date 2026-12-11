@@ -92,3 +92,4 @@ Repeated measures ANOVA showed a significant time-by-intervention interaction on
 - [MAIC training raised acceptance immediately post-training, but MT and CG acceptance did not significantly differ at follow-up](maic-acceptance-gains-not-maintained-follow-up.md) — related
 - [Interviewed athletes uniformly reported the MAIC training as beneficial and praised its clear structure and rundown](maic-qualitative-athlete-receptiveness.md) — related
 - [Mindfulness training preserved attention focus and shift and raised mindfulness state scores under mental fatigue](mindfulness-preserved-attention-and-mindfulness-state.md) — related
+- [MAIC increased state self-confidence between groups, without a significant time × group interaction](maic-increases-state-self-confidence-sprinters.md) — related

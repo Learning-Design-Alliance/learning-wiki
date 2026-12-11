@@ -65,3 +65,4 @@ Analysis of the five training results and final test across 26 students (Table 1
 - [The median percentage of clinical performance scores significantly increased in the third practice (p = 0.03) and then remained unchanged](clinical-performance-increased-third-practice.md) — related
 - [Two trainees temporarily decreased proficiency at the concept-teaching stage before reaching optimal proficiency, indicating adaptation costs mid-training](temporary-decrease-at-concept-teaching-stage.md) — related
 - [Novice VR mastoidectomy learning curves show steep improvement across the first training block, then a plateau at roughly 68% and 65% of maximum score, below clinical competency](novice-mastoidectomy-learning-plateau-below-competency.md) — related
+- [Students with above-median practice exposure had significantly higher competence scores for several procedures](above-median-practice-exposure-higher-competence.md) — related

@@ -47,3 +47,4 @@ Second ANCOVA on math post-test in the user study, with pre-test as covariate an
 ## Related Claims
 - [Neither the SEMLA nor the DIL intervention produced measurable effects on preschool children's language, communication, executive functions, socioemotional comprehension, or early math skills](semla-dil-preschool-intervention-null-effects.md) — related
 - [Group (AR vs non-AR) had no significant impact on math post-test scores when pre-test was the covariate](ancova-group-no-significant-impact-math-posttest.md) — related
+- [Neither gender nor gaming experience had a statistically significant effect on calculus learning gain](gender-gaming-experience-no-learning-gain-effect.md) — related

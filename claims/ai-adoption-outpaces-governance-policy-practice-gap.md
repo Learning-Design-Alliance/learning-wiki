@@ -73,3 +73,4 @@ Cross-study finding from the review's Theme 3 synthesis, attributed to Bates et 
 - [AI ethics principles alone do not enforce regulation, per the article's review of implementation evidence](ethics-principles-alone-insufficient.md) — related
 - [Four essential conditions for sound and effective use of learning analytics were agreed by experts in a Delphi study](four-conditions-sound-learning-analytics.md) — related
 - [Existing AI literacy frameworks predate public Gen-AI tools, leaving a gap the socio-technical curriculum addresses](ai-literacy-frameworks-predate-genai-gap.md) — related
+- [Public universities sampled showed more complete AI-use policies than allied health/nursing schools](institutional-policy-scan-ai-coverage-gap.md) — a narrower finding that bears on this claim

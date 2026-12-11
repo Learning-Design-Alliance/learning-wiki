@@ -61,3 +61,4 @@ Welch's t-test comparing post-learning knowledge test scores in an 8-day between
 - [ChatGPT and Google groups produced the most additional correct information beyond the sample solution; paper and video groups produced less](chatgpt-google-most-additional-information.md) — related
 - [A non-significant trend showed a longer interval from traditional training to block performance in the simulation group than the control group](longer-training-to-block-interval-simulation-group-trend.md) — related
 - [Students using ChatGPT scored significantly worse on physics exercises than students using a search engine](chatgpt-condition-lower-physics-scores-than-search-engine.md) — related
+- [ChatGPT use is associated with higher prior academic performance but no statistically significant effect on final academic outcomes](chatgpt-use-no-significant-final-outcome-effect.md) — related

@@ -55,3 +55,4 @@ Interview finding from the qualitative study. One participant noted, "I was surp
 - [Students perceive GenAI tools as beneficial for academic engagement, particularly for overcoming language barriers and accessing up-to-date resources](students-perceive-genai-academic-benefits.md) — related
 - [IDs use GenAI to brainstorm ideas and overcome creative blocks when drafting content](genai-brainstorm-ideas-creative-blocks.md) — related
 - [Theorists use analogies to generate new project ideas and to overcome conceptual challenges](theorists-analogies-generate-ideas-overcome-challenges.md) — related
+- [PL students perceived GenAI as helping them connect ideas and be more creative, recognized the importance of prompt literacy, and reported strong intention to keep using GenAI](pl-students-positive-perceptions-genai-task.md) — related

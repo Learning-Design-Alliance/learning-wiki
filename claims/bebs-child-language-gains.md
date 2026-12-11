@@ -115,3 +115,4 @@ A count of child utterances during free play with the mother was recorded at all
 - [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — related
 - [A 6-week shared book-reading intervention produces a significant effect on infants' TADI language scores compared to controls](shared-reading-intervention-tadi-language-effect.md) — related
 - [Caregiver-directed shared book-reading interventions have a small positive effect on child receptive language (d=0.26)](book-sharing-receptive-language-small-effect.md) — a broader claim this one bears on
+- [A school-based SBR intervention with free books and parent information significantly increases shared book reading frequency](rct-sbr-frequency-increase-8-percentage-points.md) — related

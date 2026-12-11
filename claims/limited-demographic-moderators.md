@@ -84,3 +84,4 @@ Meta-regression and subgroup analyses on M1 tested child gender, parent gender, 
 - [Gender differences in STEM-related expectations of success are small and moderated by socioeconomic status, ethnic diversity, and national gender equality](gender-differences-stem-expectations-small-moderated.md) — related
 - [None of the moderator subgroup comparisons (sample, intervention, outcome characteristics) reached statistical significance](awe-moderator-comparisons-non-significant.md) — related
 - [Generational status, socioeconomic background, and family composition do not explain the ethnic differences in the assistance days–GPA association](family-background-not-explain-assistance-gpa-link.md) — related
+- [Intervention efficacy did not differ by child sex or age, while camp residence showed mixed subgroup patterns](wlr-subgroup-sex-age-null-camp-mixed.md) — related

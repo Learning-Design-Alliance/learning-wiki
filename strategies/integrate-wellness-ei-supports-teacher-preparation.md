@@ -56,6 +56,7 @@ The article recommends that "Universities or teacher preparation institutions sh
 - [Provide workshops, training, and counseling sessions to help students overcome communication apprehension, and train instructors to handle stress and CA during educational activities](workshops-counseling-overcome-communication-apprehension-strategy.md)
 - [Emphasize emotional support alongside professional support by discussing imposter syndrome frequently and providing access to counselling](emotional-support-imposter-syndrome-discussions-counselling.md)
 - [Faculty should consider assessment impact on student stress and provide coping support such as counselling and stress management programmes](faculty-support-student-assessment-coping.md)
+- [Integrate CBI stress-coping principles into university curricula and student support services](integrate-cbi-stress-coping-university-curriculum-policy.md)
 
 ## Examples
 -

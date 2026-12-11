@@ -44,3 +44,4 @@ Independent samples t test comparison of final exam MCQ scores between all TD an
 
 ## Related Claims
 - [Final-exam score distributions under the DOT format did not differ significantly from the proctored midterm distributions of the same population (Kolmogorov-Smirnov p = 0.1574; equal-variance t-test p = 0.7997).](dot-final-midterm-distribution-equivalence.md) — related
+- [Final MCQ examination scores showed no statistical difference between the blended learning and online flipped classroom cohorts](mcq-exam-scores-comparable-blended-online-flipped.md) — related

@@ -69,6 +69,7 @@ Structured/segmented instruction works because working memory is severely limite
 - [Use brief instructor-guided relaxation and visualization imagery sessions immediately before practicing decomposed surgical skill steps](guided-imagery-before-decomposed-step-practice.md)
 - [Decompose complex open statistics exercises into path-dependent stages with fallback stages and accepted input corridors](staged-path-dependent-exercise-decomposition.md)
 - [Sequence the quizzes so prerequisite mastery gates access to later course work](quiz-sequencing-mastery-gating-strategy.md)
+- [Stage-gated practice: time each operation stage separately, give per-stage feedback, reinforce weak stages, and only then advance to the next stage](segmented-stage-gating-feedback-reinforcement.md)
 
 ## Related Elements
 - [Chunking](../principles/chunking.md) — the sizing mechanism; determines how much is presented per segment

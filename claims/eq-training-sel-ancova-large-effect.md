@@ -52,3 +52,4 @@ Controlled quasi-experiment with pre-test/post-test design at a Turkish state un
 - [Ten-session social-emotional skills training significantly increased elementary teachers' total social-emotional intelligence and its components compared to control](sel-training-increases-teacher-social-emotional-intelligence.md) — related
 - [The training program increases teachers' emotional intelligence on the EQ-i](teacher-training-increases-emotional-intelligence-eqi.md) — related
 - [Pre-service teachers who completed a 30-h online emotional intelligence training program achieved significantly higher academic achievement at the end of their bachelor's degree than control students](ei-training-improved-final-academic-achievement.md) — related
+- [A five-week out-of-curriculum AI literacy training raised pre-service physics teachers' post-test AI literacy scores relative to busy-as-usual controls](ai-literacy-training-raises-pre-service-physics-teacher-ai-literacy.md) — related

@@ -52,3 +52,4 @@ Theme 3 of the reflexive thematic analysis; narratives depict a sequence from ex
 - [Students report structured self-assessment stimulates self-judgement, learning monitoring, motivation, tutorial performance, and awareness of external feedback in PBL](self-assessment-qualitative-five-themes-pbl.md) — related
 - [Students perceived the peer feedback as raising awareness of appropriate tutorial behavior, but reported insufficient goal formulation, tutor-stimulated reflection, and a need for face-to-face clarification](student-perceptions-peer-feedback-awareness-limits.md) — related
 - [Students reported that individual exercise assignments helped them plan and monitor their learning but did not necessarily increase learning motivation](assignments-support-self-regulation-not-motivation.md) — related
+- [The intervention fostered reflective skills in students and prompted self-reflection by their teachers](sel-pe-reflection-students-teachers.md) — related

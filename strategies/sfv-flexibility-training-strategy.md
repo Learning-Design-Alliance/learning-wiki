@@ -46,6 +46,7 @@ In its discussion, the article points to emerging evidence that lexical flexibil
 ## Related Strategies
 
 - [Consider semantic categorization within word decoding training for poor readers](semantic-categorization-decoding-training.md)
+- [Teach irregular word decoding through the Mispronunciation Correction reflective-step routine](mispronunciation-correction-reflective-steps-strategy.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Gender-stratified analysis of acceptance questionnaires in the VR group (male n 
 - [Mild, transient cybersickness occurs in a minority of novices using 3D VR video acclimatisation](3d-vr-mild-transient-cybersickness.md) — related
 - [Adverse effects of IVR simulation in nursing education are generally mild visual and vestibular symptoms](ivr-adverse-effects-mild-visual-vestibular.md) — a broader claim this one bears on
 - [No sex difference in VR sickness was found: the percentage of females in studies was not significantly correlated with total SSQ scores](no-sex-difference-vr-sickness-ssq.md) — reports the opposite
+- [VR training developed most psychophysiological qualities more in male than female basketball students, but not working memory under vestibular stimulation](gender-differences-vr-psychophysiological-gains.md) — related

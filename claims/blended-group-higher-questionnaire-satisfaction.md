@@ -61,3 +61,4 @@ Anonymous 20-item validated questionnaire (100 points) completed by all 58 stude
 - [Formative evaluation increased intern nurses' academic satisfaction with in-class teaching, clinical teaching, and support and resources, but not with the internship program](formative-evaluation-ed-intern-satisfaction-mixed.md) — related
 - [Students in the blended teaching group reported higher overall teaching satisfaction than the traditional teaching group](wechat-tbl-flipped-teaching-satisfaction.md) — related
 - [A blended professional holistic reflective learning program produced significant time-by-group interaction effects on overall professional competency and all six of its dimensions in geriatric nursing internship students](gee-time-group-interaction-pc-geriatric-nursing.md) — related
+- [Course satisfaction was significantly higher in the DDBOO group than in the LBL group](ddboo-higher-course-satisfaction.md) — related

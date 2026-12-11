@@ -47,6 +47,7 @@ The article's implementation findings support selecting trainers who volunteer f
 ## Related Strategies
 
 - [Recruit competition organisers from former participants to renew the team and motivate current students](recruit-organisers-from-former-participants.md)
+- [Implement microteaching in teacher education and training to empower inexperienced teachers](implement-microteaching-teacher-education-strategy.md)
 
 ## Examples
 -

@@ -66,3 +66,4 @@ The review reports, citing Körner et al. (2023), a randomized training-versus-c
 ## Related Claims
 - [Playful study design fosters engagement, flow, and goal attainment, with strongest effects for students high in proactive personality](playful-study-design-engagement.md) — related
 - [Cognitive Load Theory lacks a motivational focus, which becomes problematic when interpreting interventions that foster effortful learning strategies](clt-motivation-gap.md) — related
+- [SD-R-based online interventions selectively affect study crafting strategies: structural resources stay stable and challenging demands increase in the resources-focused group](sdr-intervention-study-crafting-effects.md) — related

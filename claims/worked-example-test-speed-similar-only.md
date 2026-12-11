@@ -68,3 +68,4 @@ Experiment 4 (40 Year 8 students, four groups) replicated the similar-problem sp
 - [Worked examples reduce unnecessary search for novices.](worked-examples-reduce-novice-search.md) — a broader claim this one bears on
 - [Worked example groups made fewer mathematical errors on similar test problems than conventional problem groups](worked-examples-fewer-errors-similar-problems.md) — related
 - [Studying worked examples takes far less time than solving the equivalent conventional algebra problems during acquisition](worked-examples-less-acquisition-time-algebra.md) — related
+- [WEI4S significantly improves far transfer to a dissimilar algebra word problem relative to a problem-solving control group](wei4s-improves-far-transfer-algebra-performance.md) — related

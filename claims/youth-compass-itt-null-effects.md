@@ -53,3 +53,4 @@ Intention-to-treat hierarchical linear modelling with the full randomized sample
 - [Exploratory subgroup analyses suggest males and the most-stressed quartile may benefit more from the stress-coping instruction, but no subgroup effect reached significance](subgroup-exploratory-benefit-stress-coping.md) — related
 - [Non-usage of the web-based intervention was high, and per-protocol subgroup analyses did not change the intention-to-treat findings](high-non-usage-attrition-web-trial.md) — related
 - [No significant overall effect of SNUDLE on science achievement or motivation for the full sample](snudle-null-overall-itt-effect.md) — related
+- [Significant group-by-gender interaction in post-intervention stress scores at time 2](group-gender-interaction-stress-time2.md) — related

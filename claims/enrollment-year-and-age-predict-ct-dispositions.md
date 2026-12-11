@@ -73,3 +73,5 @@ Secondary correlational analysis in the GLM comparison among age groups. The GLM
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — related
 - [MOOC-based blended teaching improves most critical thinking subdomains but is inferior for open mindedness and systemic capacity](mooc-blended-critical-thinking-mixed.md) — related
 - [Medical students score higher than nursing students on open-mindedness and systematicity/analyticity](medical-higher-than-nursing-open-mindedness-systematicity.md) — related
+- [The 51–61 years age group scored significantly lower in open-mindedness than the 18–28 and 29–39 age groups](oldest-age-group-lowest-open-mindedness.md) — related
+- [Open-mindedness means are lowest at ages 51–60 and rise progressively in the following age range](open-mindedness-dips-51-60-rises-after.md) — related

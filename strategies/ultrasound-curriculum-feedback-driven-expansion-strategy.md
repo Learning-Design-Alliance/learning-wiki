@@ -51,6 +51,7 @@ Based on resident feedback, the authors recommend that ultrasound curricula expa
 - [Schedule simulation-based VL intubation training regularly in emergency medicine and intensive care residency curricula](schedule-regular-vl-simulation-training-ed-residents.md)
 - [Improve nurses' narrative medicine competence through systematic training in listening, reading, questioning, writing and reflection, plus workload and scheduling changes](systematic-narrative-nursing-training-strategy.md)
 - [Improve future ASP editions by expanding hands-on activities, pre-distributing course summaries, and adding practical sessions, group projects, and field trips](asp2024-future-improvement-strategy.md)
+- [Expand clinical sites, effective scheduling and rotations, preceptor development, and simulation improvements to raise graduating clinical competence](expand-clinical-sites-rotations-preceptors-strategy-ethiopia.md)
 
 ## Examples
 -

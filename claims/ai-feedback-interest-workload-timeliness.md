@@ -62,3 +62,4 @@ The authors' characterization of why AI feedback tools have attracted attention 
 - [Audio versus written group feedback showed no statistically significant difference on perceived timeliness of feedback on student progress](audio-group-feedback-timeliness-null.md) — related
 - [Instructors reported a moderate, acceptable increase in workload from asynchronous chat facilitation in WeChat-based PBL](wechat-pbl-instructor-workload-increase.md) — a narrower finding that bears on this claim
 - [Online asynchronous students reported higher satisfaction with the module than classroom students, except for timeliness of tutor feedback](online-variant-higher-satisfaction-except-feedback-timeliness.md) — related
+- [AI-based tools substantially lighten instructor workload by automating grading, feedback analysis, and adaptive teaching support](ai-automation-lightens-instructor-workload.md) — possibly the same claim (merge candidate)

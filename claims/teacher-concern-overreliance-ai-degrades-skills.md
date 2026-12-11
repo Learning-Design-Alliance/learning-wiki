@@ -67,3 +67,4 @@ RQ4 theme on concerns about overreliance and degradation of core scientific abil
 - [AI dependency and overtrust erode learner agency: excessive reliance undermines independent problem-solving, and explicit instruction about AI's statistical nature can restore critical engagement](ai-dependency-overtrust-erode-agency.md) — possibly the same claim (merge candidate)
 - [The article classifies unmediated GenAI's pedagogical risks in physics education as two illusions and two erosions](genai-illusions-erosions-physics-education.md) — a narrower finding that bears on this claim
 - [Review warns excessive dependence on AI-generated feedback may reduce opportunities for critical thinking and independent problem solving](llm-feedback-overreliance-critical-thinking.md) — related
+- [AI use raises concerns of excessive dependence and decline in deep comprehension, critical thinking, and autonomous learning](ai-dependence-deep-comprehension-decline-concerns.md) — related

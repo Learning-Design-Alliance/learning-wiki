@@ -47,6 +47,7 @@ A forward-looking dissemination recommendation following the program's favorable
 
 - [Disseminate SNPCOHS as a self-directed e-learning resource for NPs in primary care units](snpcohs-elearning-dissemination-strategy.md)
 - [Disseminate conceptual change texts through teacher training and curriculum materials](cct-dissemination-strategy.md)
+- [Disseminate the validated online self-training program for teacher and student development in target schools](disseminate-online-self-training-target-schools.md)
 
 ## Examples
 -

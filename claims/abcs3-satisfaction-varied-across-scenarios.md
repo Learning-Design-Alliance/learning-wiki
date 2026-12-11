@@ -48,3 +48,4 @@ Internal evaluation inventory completed by 56 of 60 full participants rating eac
 ## Related Claims
 - Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — related
 - [Students rated the bladder catheterization, physical examination and communication skills sessions not replaceable, while the central venous pressure session drew lower importance (59% satisfaction)](lab-topics-not-replaceable-cvp-lower.md) — related
+- [Kruskal–Wallis tests revealed significant differences among the three groups (A-B-C) for each analyzed variable (p < 0.001)](kruskal-wallis-three-group-differences.md) — related

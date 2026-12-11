@@ -56,3 +56,4 @@ The review reports, citing Margolin et al.'s multi-institutional virtual urology
 - [Intern performance on validated AI-generated urology questions improved significantly across a three-week clinical rotation, from 45.2% at baseline to 78.4% at final assessment](ai-question-scores-improve-across-urology-rotation.md) — related
 - [Self-reported confidence in telemedicine skills improved significantly after the interventions across nearly all domains](tm-training-significant-confidence-gains.md) — related
 - [SAT participants showed significant increases in teaching confidence and self-perceived teaching skills over the 7-month program](sat-significant-confidence-teaching-skill-gains.md) — related
+- [Online self-study NCD courses largely improved learners' knowledge, including a 36% gain in an acute kidney injury course](online-self-study-ncd-knowledge-gains.md) — related

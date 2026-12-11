@@ -49,3 +49,4 @@ Adjusted GLM/GLMM between-group comparisons after intervention found "no signifi
 - [No significant group-by-time interaction effects were found for the 20 m sprint, the 20 m shuttle run, or the medicine ball throw](no-interaction-sprint-shuttle-mbt.md) — related
 - [Ball games and multiple activities groups achieved significantly lower 10 m shuttle run times than control, basic movements, and rhythm groups after intervention](bg-ma-10m-shuttle-run-advantage.md) — related
 - [Boys and girls showed no significant differences in GPA or any motor competence or fitness measure](no-gender-differences-gpa-motor-fitness.md) — related
+- [The HS group performed better than the FP group across fitness tests with a small-to-medium effect size, except sit and reach, and in tennis ball throwing](hs-outperformed-fp-fitness-small-medium-effects.md) — related

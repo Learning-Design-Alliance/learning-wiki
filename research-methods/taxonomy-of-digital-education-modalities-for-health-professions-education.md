@@ -12,7 +12,7 @@ generated:
 # Taxonomy of digital education modalities for health professions education
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 3 claims (3 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article identifies and operationally defines the digital education modalities used to organize its series of systematic reviews: offline and online computer-based education, serious gaming and gamification, massive open online courses, virtual learning environments, virtual reality, virtual patients, digital psychomotor skills trainers, and mobile learning. The authors state that through expert discussion and literature review, "we identified the following modalities" and present working definitions in Table 1. The taxonomy structures which reviews were performed per modality.
@@ -20,11 +20,16 @@ The article identifies and operationally defines the digital education modalitie
 ## Accounts
 <!-- How each source describes or uses the method -->
 - **Taxonomy of digital education modalities for health professions education**: The article identifies and operationally defines the digital education modalities used to organize its series of systematic reviews: offline and online computer-based education, serious gaming and gamification, massive open online courses, virtual learning environments, virtual reality, virtual patients, digital psychomotor skills trainers, and mobile learning. The authors state that through expert discussion and literature review, "we identified the following modalities" and present working definitions in Table 1. The taxonomy structures which reviews were performed per modality. (Marusic A et al. (2019))
+- **Three-modality taxonomy of digital NCD education with differing affordances**: The review organizes digital NCD education for health professionals into three modalities: "blended learning, online learning with instructor, and online learning as self-study". It argues that no single modality is best in all situations, since they offer "different affordances in relation to important considerations such as learner flexibility or programme scalability". Blended learning is described as a spectrum of approaches between campus learning and online self-study. (Anup Karan et al. (2024))
 
 ### Claims
+- [Blended learning improved NCD-related knowledge and competencies of health professionals across reviewed studies](../claims/blended-learning-ncd-knowledge-rct.md) [+M]
+- [Instructor-led online NCD training increased health professionals' knowledge, as in the Catalonian EMS stroke course](../claims/instructor-led-online-ncd-knowledge-gains.md) [+M]
+- [Online self-study NCD courses largely improved learners' knowledge, including a 36% gain in an acute kidney injury course](../claims/online-self-study-ncd-knowledge-gains.md) [+M]
 
 ## Related Research Methods
 -
 
 ## Key Sources
 - Marusic A, Buljan I, Gallagher S, O'Connor S, Jenkinson J, Car J, Carlstedt-Duke J, Tudor Car L, Posadzki P, Whiting P, Zary N, Atun R, Majeed A, Campbell J. (2019). Digital Education in Health Professions: The Need for Overarching Evidence Synthesis. Journal of Medical Internet Research. https://doi.org/10.2196/12913
+- Anup Karan, Suhaib Hussain, Lasse X Jensen, Alexandra Buhl, Margaret Bearman and Sanjay Zodpey. (2024). Non-communicable diseases, digital education and considerations for the Indian context – a scoping review. BMC Public Health. https://doi.org/10.1186/s12889-024-18765-7

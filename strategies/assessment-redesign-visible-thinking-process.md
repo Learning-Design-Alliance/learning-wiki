@@ -44,6 +44,7 @@ The article's first recommendation is to reclaim epistemic labour through assess
 - [Teach students to read AI critically and discuss the difference between fluency and thought](teach-critical-reading-of-ai-outputs.md)
 - [Redesign assessments to require critical thinking, originality, interactive activities, and real-time or proctored formats](redesign-assessments-to-resist-chatgpt.md)
 - [Create transparency through detailed electronic logging of work and learning processes rather than repairing the deficiencies of graded theses](log-work-learning-processes-portfolio.md)
+- [Weekly AI-writing reflection portfolio combining a draft, a ChatGPT-informed revision, and a reflective log](weekly-ai-writing-reflection-portfolio.md)
 
 ## Examples
 -

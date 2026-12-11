@@ -51,3 +51,5 @@ Variance-explained figures from the PLS-SEM structural model of the 121-student 
 - [Comparative feedback — perceiving online feedback as better than traditional feedback — strongly predicts perceived usefulness and enjoyment](comparative-feedback-predicts-usefulness-enjoyment.md) — related
 - [Perceived ease of use was the strongest predictor of both perceived usefulness (β = 1.02) and behavioral intention to use 3D Organon (β = 1.01)](ease-of-use-strongest-predictor-usefulness-intention.md) — related
 - [Students find online feedback more enjoyable and useful than traditional feedback in undergraduate mathematical assessment](online-feedback-more-enjoyable-useful-than-traditional.md) — related
+- [Attitudes toward the AI system strongly predicted behavioral engagement and the mediated pathways explained writing-score variance](attitude-predicts-ai-engagement-token-usage.md) — related
+- [Perceived usefulness, intrinsic motivation, and facilitating conditions drive university students' intention to use AI](perceived-usefulness-predicts-ai-adoption-peou-mixed.md) — reports the opposite

@@ -62,3 +62,4 @@ Outcome measures from the RCT comparing GPT-feedback-supported and traditional-f
 - [Inquiry-based learning strategies in laboratory courses are reported to significantly improve critical thinking skills](inquiry-based-lab-learning-improves-ct.md) — related
 - [Intervention cohort scored significantly higher on creativity thinking, design skills, and problem solving, but not on presentation or attendance](rubric-dimension-gains-creativity-design-problem-solving.md) — reports the opposite
 - [Students report the exercise enhanced creative problem-solving (80% agree or strongly agree)](pbl-enhanced-problem-solving-perceptions.md) — related
+- [High-impact participants used more HOTS and showed stronger evaluation–reflection–information-gathering connections than low-impact participants after AI use](high-impact-participants-more-hots-richer-connections.md) — related

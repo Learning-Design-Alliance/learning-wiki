@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 222 claims (168 show a difference, 39 mixed, 15 no difference) · 121 studies (58 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 30 of 121 report an effect size · 219 claims rest on one study
+> **Evidence** · 226 claims (171 show a difference, 39 mixed, 16 no difference) · 125 studies (62 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 31 of 125 report an effect size · 223 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -261,6 +261,10 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Originality showed the largest post-test difference between the PjBL-TPS and control groups](../claims/pjbl-tps-originality-largest-posttest-gap.md) [+M] — measured as an outcome of the instruction studied
 - [Students self-reported improvements in all four creative thinking skills after the PjBL-TPS course](../claims/pjbl-tps-self-perceived-creativity-gains.md) [+M] — measured as an outcome of the instruction studied
 - [The PjBL-TPS course produced significantly higher post-course creative thinking scores than traditional teaching](../claims/pjbl-tps-higher-posttest-creative-thinking.md) [+M] — measured as an outcome of the instruction studied
+- [Both the GenAI group and the conventional-tools group showed significant pre-to-post gains in creative problem-solving and creative curiosity](../claims/both-groups-gains-creative-constructs-pre-post.md) [+M] — measured as an outcome of the instruction studied
+- [Creative thinking showed the greatest improvement of the three skills, with students reaching the maximum score rising from 39.5% to 70.3%](../claims/creative-thinking-greatest-sel-gain.md) [+M] — measured as an outcome of the instruction studied
+- [No significant difference between the experimental and control groups in creativity originality after the intervention](../claims/cps-ball-originality-no-significant-difference.md) [-M] — measured as an outcome of the instruction studied
+- [Sketches scored significantly higher on originality and usefulness after AI use, though the authors judge the improvement minimal](../claims/ai-improves-sketch-originality-usefulness-minimally.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

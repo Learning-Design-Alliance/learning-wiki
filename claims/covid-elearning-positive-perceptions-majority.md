@@ -48,3 +48,4 @@ Systematic review synthesis of 12 included cross-sectional studies on student pe
 - [Negative perceptions of pandemic e-learning focused on internet access, health problems, and difficulty developing clinical skills online](covid-elearning-negative-perceptions-constraints.md) — reports the opposite
 - [In one included study, students' perception scores were better for the direct classroom course than the online sessions](classroom-perceptions-beat-online-sessions-one-study.md) — related
 - [Satisfactory levels of acceptance of distance learning were reported in 3 of 4 studies during the pandemic](covid-elearning-satisfactory-acceptance.md) — related
+- [Students perceived the COVID-19 pandemic as positively influencing their views of medical profession values, teamwork, and the decision to pursue a medical career](pandemic-positively-shaped-students-profession-values.md) — related

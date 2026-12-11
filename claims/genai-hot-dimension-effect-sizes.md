@@ -60,3 +60,4 @@ Subgroup meta-analysis across the three HOT dimensions (Table 4): problem-solvin
 - [Intervention cohort scored significantly higher on creativity thinking, design skills, and problem solving, but not on presentation or attendance](rubric-dimension-gains-creativity-design-problem-solving.md) — reports the opposite
 - [Collaborative problem-solving significantly improves students' critical thinking overall (ES = 0.82)](collaborative-problem-solving-improves-critical-thinking-overall.md) — related
 - [Normalized gains in HOTS aspects were moderate for communication, reasoning and connection but low for problem solving](cbps-hots-aspect-normalized-gains.md) — related
+- [High-impact participants used more HOTS and showed stronger evaluation–reflection–information-gathering connections than low-impact participants after AI use](high-impact-participants-more-hots-richer-connections.md) — related

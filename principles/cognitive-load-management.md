@@ -39,7 +39,7 @@ sources:
 # Cognitive Load Management
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 106 claims (51 for, 52 mixed, 3 against) · 89 studies (42 causal, 18 review, 10 quant-synthesis, 10 theoretical, 6 design, 2 associational, 1 qualitative), `q1`–`q4` · 28 of 89 report an effect size · 97 claims rest on one study
+> **Evidence** · 107 claims (52 for, 52 mixed, 3 against) · 90 studies (43 causal, 18 review, 10 quant-synthesis, 10 theoretical, 6 design, 2 associational, 1 qualitative), `q1`–`q4` · 28 of 90 report an effect size · 98 claims rest on one study
 
 ## Conditional relationship
 
@@ -156,6 +156,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Slow video presentation speed yields higher game performance scores for medium and high complexity basketball tactical content, but not for low complexity content](../claims/slow-speed-improves-game-performance-complex-content.md) [+M] — attached 2026-12-02 from Jarraya M et al. (2019), which proposed "Use slow-speed video modeling examples when teaching complex tactical playing systems in physical education"; tests this page's relationship.
 - [Slow video presentation speed reduces invested mental effort for medium and high complexity basketball tactical content, but not for low complexity content](../claims/slow-speed-reduces-mental-effort-medium-high-complexity.md) [+M] — attached 2026-12-02 from Jarraya M et al. (2019), which proposed "Use slow-speed video modeling examples when teaching complex tactical playing systems in physical education"; tests this page's relationship.
 - [Pop music with lyrics lowers reading comprehension accuracy compared to no music](../claims/lyrics-music-lowers-reading-comprehension.md) [+W] — attached 2026-12-11 from Sun Y et al. (2024), which proposed "Do not play pop music with lyrics while students are reading, especially students without music-listening habits"; tests this page's relationship.
+- [Text display type, but not reading position, significantly affects cognitive load in mobile reading, with mixed text highest](../claims/mixed-text-highest-cognitive-load-mobile-reading.md) [+W] — attached 2026-12-11 from Nurmahanani (2024), which proposed "Teachers should select mobile reading text displays and materials matched to students' abilities and cognitive load".
 
 ## Objective and learner-valued goal
 

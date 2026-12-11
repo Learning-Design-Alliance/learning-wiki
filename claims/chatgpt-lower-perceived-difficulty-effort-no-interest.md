@@ -74,3 +74,4 @@ ANCOVA on post-task task interest (100-point scale) in the same experiment; the 
 - [ChatGPT use does not change absolute self-evaluation accuracy, but self-evaluation judgments fail to correlate with performance under ChatGPT assistance](chatgpt-no-accuracy-difference-poor-calibration.md) — related
 - [Higher TORR scores, especially antinomy, predict more creative engineering design solutions](torr-predicts-creative-engineering-design.md) — related
 - [Intervention students perceived ChatGPT more positively after using the structured interface than control students](structured-interface-more-positive-chatgpt-perception.md) — related
+- [No significant effect of condition on university students’ creative curiosity in the GenAI versus conventional-tools comparison](no-condition-effect-creative-curiosity-genai.md) — related

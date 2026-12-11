@@ -52,6 +52,7 @@ The authors recommend that clinical skills teaching be supplemented with a mobil
 - [Use asynchronous instructional videos as preparatory scaffolding before simulation-based workshops to enable more efficient use of supervised training time.](asynchronous-videos-as-preparatory-scaffolding.md)
 - [Pilot-test media format before adopting mobile social learning technologies, and log time-on-viewing in future studies](pilot-media-format-and-time-on-viewing-strategy.md)
 - [Integrate OSCE simulation videos repeatedly into coursework rather than only once before the test](repeat-osce-simulation-video-integration-strategy.md)
+- [Show short video units on students' mobile phones immediately after oral instruction each week](mobile-phone-video-after-oral-instruction.md)
 
 ## Examples
 -

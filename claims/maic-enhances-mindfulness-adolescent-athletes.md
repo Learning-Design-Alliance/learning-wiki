@@ -66,3 +66,5 @@ Post hoc independent-samples t-tests on the same RCT showed mindfulness scores "
 - [Interviewed athletes uniformly reported the MAIC training as beneficial and praised its clear structure and rundown](maic-qualitative-athlete-receptiveness.md) — related
 - [MAIC training raised acceptance immediately post-training, but MT and CG acceptance did not significantly differ at follow-up](maic-acceptance-gains-not-maintained-follow-up.md) — related
 - [MAIC training improved self-rated sport training performance relative to control at post-training and follow-up](maic-improves-self-rated-training-performance.md) — related
+- [MAIC increased mindfulness (FFMQ) scores in sprinters](maic-increases-ffmq-mindfulness-sprinters.md) — related
+- [Observing and non-reacting FFMQ dimensions showed significant group effects under MAIC](maic-observing-nonreacting-dimensions-significant.md) — related

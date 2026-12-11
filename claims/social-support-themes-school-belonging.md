@@ -54,3 +54,4 @@ Systematic review phase of the meta-analysis, identifying the ten themes includi
 - [Teacher support is among the strongest predictors of school belonging](teacher-support-strongest-predictor-school-belonging.md) — related
 - [Positive personal characteristics are among the strongest predictors of school belonging](personal-characteristics-strong-predictor-school-belonging.md) — related
 - Peer influence is identified as the main factor encouraging adolescents to fight — related
+- [Relationship-enhancing interventions appear to be effective for students with EBPs](relationship-enhancing-interventions-effective-ebp.md) — related

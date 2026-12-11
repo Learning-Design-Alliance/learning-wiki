@@ -65,6 +65,7 @@ The review recommends that educators craft assignments incorporating generative 
 - [Treat AI-generated solutions as worked-example-like objects for analysis that students reconstruct, question, and test](ai-solutions-as-objects-for-analysis.md)
 - [Accompany GAI-supported collaborative problem-solving with explicit scaffolds prompting students to examine, compare, and justify AI-generated evidence](scaffold-critical-evaluation-of-gai-outputs.md)
 - [Structured ChatGPT-integrated writing lessons with collaborative analysis of AI output](chatgpt-collaborative-lesson-strategy.md)
+- [Embed AI tools into reflective metacognitive tasks and cyclical process-writing activities in EAP curricula](embed-ai-in-reflective-metacognitive-tasks.md)
 
 ## Examples
 -

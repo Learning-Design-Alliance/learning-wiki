@@ -45,4 +45,4 @@ Baseline comparison in the randomized trial (Table 1): age 23±0.84 vs 22.8±0.5
 
 
 ## Related Claims
--
+- [The experimental and control badminton classes were homogeneous in gender, age, height, weight, and BMI at baseline](baseline-homogeneity-mat-groups.md) — related

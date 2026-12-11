@@ -53,3 +53,4 @@ OLS regression (Model 2, n = 82) on the retention score from a 20-question quiz 
 - [Knowledge retention at 1 month was higher after the interactive e-learning module than after the didactic video](elearning-nihss-retention-one-month.md) — related
 - [The e-learning advantage is robust to prior NIHSS knowledge, prior NIHSS courses, ward experience, and multi-day completion, but only immediate retention was tested](e-learning-nihss-advantage-robust-sensitivity-immediate-only.md) — related
 - [Undergraduate students preparing with an interactive surgical video platform scored significantly higher on written exams than students preparing with standard textbooks](video-platform-preparation-higher-exam-scores-than-textbooks.md) — related
+- [Video lecture-based pre-class preview was more effective than textbook-based preview for residents' pre-class quiz performance](video-preview-outperformed-textbook-preclass-scores.md) — a broader claim this one bears on

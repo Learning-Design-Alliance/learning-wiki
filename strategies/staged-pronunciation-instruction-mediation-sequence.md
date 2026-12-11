@@ -47,7 +47,8 @@ The article proposes a staged employment of mediating tools for pronunciation te
 - [Guided ASR practice improves overall pronunciation accuracy of Korean EFL learners more than ordinary classroom pronunciation practice alone](../claims/asr-guided-practice-improves-overall-pronunciation-accuracy.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Stage-gated practice: time each operation stage separately, give per-stage feedback, reinforce weak stages, and only then advance to the next stage](segmented-stage-gating-feedback-reinforcement.md)
 
 ## Examples
 -

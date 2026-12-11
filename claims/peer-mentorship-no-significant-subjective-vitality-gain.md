@@ -52,3 +52,4 @@ Paired pre-post comparison within the same quasi-experimental study using the Su
 - A nine-week cross-age peer mentoring program did not produce statistically significant increases in global school connectedness among rural middle school mentees, though mean scores rose in both groups — related
 - Rural seventh-grade mentees receiving cross-age peer mentoring showed a statistically significant increase on the \"Self-in-Future\" connectedness subscale — related
 - [The mentoring class showed a large post-test gain while the conventional class showed little gain.](mentoring-class-large-posttest-gain.md) — related
+- [Group peer mentoring raised vitality and self-efficacy for career advancement and research among early midcareer biomedical research faculty versus propensity-matched controls](group-peer-mentoring-improved-vitality-self-efficacy.md) — reports the opposite

@@ -47,3 +47,4 @@ Qualitative findings describe a recent immigrant child fluent in Spanish who sho
 ## Related Claims
 - [Contrary to program guidelines, English acquisition was given priority over Spanish acquisition in practice](english-priority-over-spanish-in-practice.md) — reports the opposite
 - [Youth and parents reimagined inclusive, student-engaged learning with bilingual resources, gradual transitions to English coursework, and hands-on activities](inclusive-bilingual-student-engaged-learning.md) — related
+- [Native-Spanish-speaking STEM Community Helpers enabled multilingual families to participate in science-center activities in their home language and fostered belongingness](sistem-stem-community-helpers-home-language-belonging.md) — related

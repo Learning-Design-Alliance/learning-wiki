@@ -54,3 +54,4 @@ The concept analysis reports emerging rather than empirically established concer
 - [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [A minority of surveyed students reported that ChatGPT reduced their critical or independent thinking or provided inaccurate physics information](minority-students-report-reduced-critical-thinking.md) — related
+- [Students raised concerns about over-reliance on AI, technical and networking issues, and unreliable AI-generated content](ai-writing-concerns-overreliance-technical-unreliable.md) — related

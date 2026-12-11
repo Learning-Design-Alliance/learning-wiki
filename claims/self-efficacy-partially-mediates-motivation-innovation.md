@@ -53,3 +53,4 @@ Bootstrapping mediation analysis (5,000 samples) within the SEM of 357 Chinese f
 - [Avoidant coping fully mediates the relationship between resilience resources and somatic health symptoms](avoidant-coping-fully-mediates-somatic-symptoms.md) — related
 - [Creative teaching self-efficacy fully mediates the effect of school teamwork climate on teachers' characteristics-and-motivations creative teaching behavior](self-efficacy-fully-mediates-teamwork-creative-teaching.md) — a narrower finding that bears on this claim
 - [Bootstrapped indirect effects confirmed a partial mediation pathway from self-efficacy to Midterm 3 via chatbot usage, but not via proof-review usage](partial-mediation-self-efficacy-chatbot-pathway.md) — related
+- [Condition had a significant direct effect on learning performance, with no significant indirect effect through autonomous motivation or self-efficacy](no-mediation-autonomous-motivation-self-efficacy-learning-gain.md) — related

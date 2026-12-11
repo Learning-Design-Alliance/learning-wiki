@@ -48,3 +48,4 @@ In the same randomized trial, ANCOVA on posttest confidence scores (CPCIS) using
 - [Both E-book app and conventional lecture training significantly improved nurses' pressure-injury knowledge, attitudes, and confidence within groups](both-formats-improved-pi-outcomes.md) — related
 - [Nurses trained with the pressure-injury E-book app showed significantly greater attitude improvement than the control group](ebook-app-greater-pi-attitude-gains.md) — related
 - [Nurses trained with a pressure-injury E-book app showed significantly greater knowledge gains than nurses receiving conventional lecture education](ebook-app-greater-pi-knowledge-gains.md) — related
+- [Post-training self-confidence differences between the formats concentrated in 3 injury-judgment items, with no significant difference on the remaining items](sg-boosts-injury-judgment-confidence-items.md) — related

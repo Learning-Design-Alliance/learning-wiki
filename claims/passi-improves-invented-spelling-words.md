@@ -48,3 +48,5 @@ Complex samples GLM analysis of the cluster randomized trial (124 children, clas
 - [PASSI produced large significant gains in kindergarteners' knowledge of letters](passi-improves-knowledge-of-letters.md) — related
 - [PASSI significantly improved kindergarteners' orthographic awareness, with growth also explained by pre-test letter knowledge and visual-motor integration](passi-improves-orthographic-awareness.md) — related
 - [PASSI showed no significant effect on invented spelling of numbers, drawing, or visual-motor integration, confirming its domain specificity](passi-null-effects-numbers-drawing-vmi.md) — related
+- [Invented spelling instruction also improves kindergarteners' conventional spelling](invented-spelling-intervention-improves-conventional-spelling.md) — related
+- [Invented spelling intervention increases kindergarten writing motivation on a behavioral challenge task](invented-spelling-intervention-writing-motivation.md) — related

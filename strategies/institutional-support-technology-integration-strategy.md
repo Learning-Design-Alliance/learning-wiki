@@ -56,6 +56,7 @@ Based on its findings, the article recommends a set of institutional actions to 
 - [Teacher AI professional development should pair readiness-building with structured engagement with attribution and pedagogy](pd-pairs-readiness-with-attribution-engagement.md)
 - [Incorporate guided AI-based learning activities, structured training on responsible AI use, and institutional guidelines for AI integration](guided-ai-learning-activities-training-guidelines.md)
 - [Faculty development combining technology-adaptation support, contextualized TPACK capacity building, and growth mindset interventions](faculty-development-technostress-tpack-gm-support.md)
+- [Design subject-specific TPACK professional development for mathematics teachers, supported by institutional backing and equitable technology access](subject-specific-tpack-professional-development-math.md)
 
 ## Examples
 -

@@ -59,3 +59,4 @@ Generalized estimating equation (time × group interaction) analysis across both
 - [Students in the flipped classroom adult-health nursing course report high satisfaction approaching agreement at semester end](flipped-classroom-high-satisfaction-nursing-students.md) — related
 - [Closed-ended student ratings of the course and of the instructor did not differ between the traditional and blended semesters](no-rating-difference-course-instructor.md) — related
 - [Candidate satisfaction did not differ significantly between the traditional 4-step and blended teaching approaches](candidate-satisfaction-no-difference-blended-4step.md) — related
+- [GAI-driven personalized learning paths accelerate learning progress and raise learning satisfaction relative to traditional teaching](gai-paths-progress-satisfaction-gain.md) — related

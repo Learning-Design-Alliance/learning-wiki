@@ -50,3 +50,4 @@ In the same 205-physician survey study, a Mann-Whitney U test comparing family m
 - [Being a diagnostic radiology resident and having higher diagnostic confidence are the only independent predictors of high diagnostic accuracy](radiology-residency-and-confidence-predict-accuracy.md) — related
 - [Prior studies reviewed found students' chest X-ray accuracy comparable to some resident groups, supporting the students' performance level](students-cxr-accuracy-comparable-residents-prior-studies.md) — related
 - Family medicine physicians ask about tobacco product type more often than internists and general practitioners, and academic-institution physicians more than non-academic — related
+- [No significant difference in error disclosure communication performance was observed between internal medicine and family medicine residents](no-im-fm-difference-error-disclosure-scores.md) — related

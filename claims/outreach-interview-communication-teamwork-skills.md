@@ -53,3 +53,4 @@ Qualitative coding of 35 interviews using 64 codes in MAXQDA, with code frequenc
 - [Experts spontaneously mention only a subset of competences when describing the ward round process, suggesting limited awareness of others](spontaneous-competence-focus-awareness-gap.md) — related
 - [Mixed interprofessional group training promoted mutual respect, understanding of roles, and appreciation of teamwork among ED participants](interprofessional-mixed-groups-mutual-respect-consent-training.md) — related
 - [Students most frequently named collaboration as the competence required for the practice task](collaboration-most-named-required-competence.md) — related
+- [Interpersonal empathy developed to a lesser extent than the other skills in the intervention](empathy-least-developed-sel-pe.md) — related

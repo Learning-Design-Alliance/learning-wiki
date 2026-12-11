@@ -50,6 +50,8 @@ The article recommends that future ICT interventions in rural settings be more f
 - [Tailor m-learning programmes to the cultural and economic realities of the local context](tailor-ml-programmes-cultural-economic-realities.md)
 - [Personalized, subject-specific professional support combining teacher characteristics with school-level collaboration and leadership support](personalized-subject-specific-data-use-support.md)
 - [Use online mentoring to support students in remote areas and socio-economically vulnerable populations](online-mentoring-rural-vulnerable-students.md)
+- [Use online learning's rural reach for in-service NCD training in India, introduced through the NP-NCD programme](online-self-study-rural-india-ncd-training.md)
+- [Tailor future intervention programs to target socioeconomically disadvantaged populations](tailor-programs-to-disadvantaged-populations.md)
 
 ## Examples
 -

@@ -42,6 +42,7 @@ The article describes explicit instruction as teaching where "the teacher clearl
 - [Explicit Teaching](explicit-teaching.md)
 - [Strategy Instruction](strategy_instruction.md)
 - [Explicit or Direct Instruction](direct-instruction.md)
+- [Seven-step awareness training sequence for teaching the close reading strategy](close-reading-awareness-training-seven-steps.md)
 
 ## Examples
 -

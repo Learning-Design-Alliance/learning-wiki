@@ -52,3 +52,4 @@ Cohort study of N = 1425 academically able CEGEP students (765 females, 660 male
 - [Academically prepared female students were around 4.98 times more likely than male students to take the introductory Basic Concepts of Physics course before AP1, consistent with lower confidence](female-students-basic-concepts-physics-before-ap1.md) — related
 - [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — related
 - [Female students perceive science classes as more teacher-centered (Transmitting) than male peers, and both genders perceive CEGEP as more Transmitting than high school](females-perceive-classes-more-transmitting.md) — related
+- [Early physics instruction prepared male and female students equally for future conceptual learning](early-physics-prepares-male-female-equally.md) — related

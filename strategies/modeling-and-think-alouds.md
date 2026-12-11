@@ -66,6 +66,7 @@ Modeling works because observation of a competent model provides a template for 
 - [Use the thinking loudly strategy to move students out of isolation and build self-expression during reading lessons](thinking-loudly-strategy-arabic-reading.md)
 - [Use think-aloud protocols by instructors and students to make problem-solving processes visible and scaffold monitoring](think-aloud-problem-solving-strategy.md)
 - [Use explicit metacognitive questioning and visible instructor struggle to shift novice problem-solving approaches](schoenfeld-metacognitive-questioning-strategy.md)
+- [Seven-step awareness training sequence for teaching the close reading strategy](close-reading-awareness-training-seven-steps.md)
 
 ## Examples
 - **[Reciprocal Teaching](reciprocal_teaching.md)** (Palincsar & Brown) — teachers model predicting, questioning, clarifying, and summarizing while reading, then transfer each strategy to student-led groups; a canonical think-aloud intervention with strong comprehension effects.

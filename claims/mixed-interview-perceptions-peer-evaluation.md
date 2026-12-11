@@ -52,3 +52,4 @@ Qualitative follow-up interviews with six experimental-group students selected b
 - EFL students' writing skill rose from pre-test to post-test after scaffolding through the writing process approach in one uncontrolled pre-post study, while most students still had difficulty with basic elements such as grammar. — related
 - [Students reported practical barriers including discomfort photographing in public, difficulty photographing children, unequal group participation, and time management difficulties](photovoice-tbl-practical-barriers.md) — related
 - [Students still had some difficulty providing peer feedback, particularly when using the personal goals initially defined by their peers](peer-feedback-difficulty-peers-personal-goals.md) — related
+- [Interviewees reported ChatGPT supported CSL academic writing through error correction and by inspiring ideas and refining expression](chatgpt-dual-feedback-error-correction-idea-inspiration.md) — related

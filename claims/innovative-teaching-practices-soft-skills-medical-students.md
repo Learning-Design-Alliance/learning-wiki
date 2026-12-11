@@ -97,3 +97,4 @@ Results-section synthesis describing narrative medicine as an approach that "has
 - [Core concepts such as active listening and respect emerge after the lecture curriculum but decrease in prominence after the clinical skills curriculum](active-listening-respect-not-instilled.md) — related
 - [Reflective writing interventions significantly changed student empathy in all analysed studies](reflective-writing-empathy-change.md) — a narrower finding that bears on this claim
 - [PBL curricula instill more confidence in social and communication skills among undergraduate medical students](pbl-confidence-social-communication-skills.md) — related
+- [A single professionalism conference before narrative writing produced predominantly higher-level reflections, while control students' narratives showed predominantly lower-level reflection](professionalism-conference-higher-reflection-levels.md) — a narrower finding that bears on this claim

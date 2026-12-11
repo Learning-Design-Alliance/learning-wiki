@@ -50,6 +50,7 @@ The article recommends using an eLearning format for professional education beca
 - [Adopt telemedicine and e-learning formats for ultrasonography teaching where flexibility, accessibility and cost savings matter](telemedicine-ultrasound-teaching-implementation-advantages.md)
 - [Use a blended e-learning plus face-to-face approach as a cost-effective way to deliver continuing medical education to clinicians](blended-elearning-facetoface-cost-effective-cme.md)
 - [Offer teacher continuing education remotely, with distributed dates and times and recorded sessions, to widen participation and scientist contact](online-format-recorded-sessions-teacher-outreach.md)
+- [Use online learning's rural reach for in-service NCD training in India, introduced through the NP-NCD programme](online-self-study-rural-india-ncd-training.md)
 
 ## Examples
 -

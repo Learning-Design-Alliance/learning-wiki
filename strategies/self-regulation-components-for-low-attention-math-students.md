@@ -49,6 +49,7 @@ Based on the finding that even low-attentive students with average or better six
 - [Mindfulness Techniques for Managing Emotional Impulses](mindfulness_techniques_for_managing_emotional_impulses.md)
 - [Math Anxiety Reduction](math-anxiety-reduction.md)
 - [Implement competency-adapted mathematics interventions before formal diagnosis of MLD or ADHD](early-intervention-before-diagnosis-low-competency.md)
+- [Extend the VM and concrete manipulatives package with self-monitoring techniques to more complex fraction problems for students with ASD](vm-manipulatives-complex-fractions-future-research.md)
 
 ## Examples
 -

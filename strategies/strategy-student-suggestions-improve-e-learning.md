@@ -47,6 +47,7 @@ Thematic analysis of the survey's open-ended responses turned student feedback i
 - [Design flipped pre-class materials with limited video length, varied learning formats, and post-video assessment](fc-preclass-material-design-strategy.md)
 - [Implementation strategies for flipped clinical reasoning courses: manage pre-learning load, simplify quizzes, orient thoroughly, and use reflective journals for assessment](flipped-reasoning-implementation-strategies.md)
 - [In future online CURE iterations, introduce Python coding early, extend course length, and assign individual reports with phased feedback](online-cure-python-early-longer-course-strategy.md)
+- [Trainee-recommended enhancements to the blended BOPPPS–SPOC course](trainee-recommended-blended-course-enhancements.md)
 
 ## Examples
 -

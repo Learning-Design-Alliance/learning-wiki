@@ -54,3 +54,4 @@ Interpretive description analysis of the same 17 interviews. Rural educators exp
 - [Senior faculty influence, limited institutional technology support, variable trainee competence, and time constraints are perceived barriers to adopting preferred teaching styles](barriers-to-teaching-style-change.md) — related
 - [Awareness of respiratory etiquette (58.6%) and of WHO guidance permitting COVID-19 mothers to breastfeed (53.6%) was incomplete among respondents](respiratory-etiquette-breastfeeding-knowledge-gaps.md) — related
 - [The COVID-19 pandemic was the main barrier to implementing intervention content in general practices](covid-pandemic-main-barrier-implementation.md) — related
+- [Students perceived the COVID-19 pandemic as positively influencing their views of medical profession values, teamwork, and the decision to pursue a medical career](pandemic-positively-shaped-students-profession-values.md) — related

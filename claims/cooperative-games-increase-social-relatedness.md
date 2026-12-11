@@ -52,3 +52,4 @@ Repeated-measures ANOVA in the same N = 285 quasi-experimental study showed a sm
 - [Cooperative games show no specific effect on autonomy, flow, or recovery in physical education](cooperative-games-no-autonomy-flow-recovery-effect.md) — related
 - [Cooperative learning reduced emotional problems and increased peer relatedness for all students, not only marginalized students](cooperative-learning-main-effects-emotional-problems-relatedness.md) — related
 - [The SRL narrative intervention did not produce group differences in perceived autonomy or perceived relatedness](srl-intervention-no-autonomy-relatedness-gains.md) — related
+- [Cooperative learning reduces the gender gap in students' perceived social competences, as tested in a large-scale nationwide longitudinal experiment](cooperative-learning-reduces-gender-gap-perceived-social-competences.md) — related

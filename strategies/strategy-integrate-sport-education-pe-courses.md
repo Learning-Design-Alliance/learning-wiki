@@ -49,6 +49,7 @@ The article recommends that physical education teachers integrate the sport educ
 
 - [Introduce active and emerging programs in physical education to generate a motivational state and healthier lifestyles](introduce-active-emerging-pe-programs.md)
 - [Implement Sport Education as a phased season with persisting teams, non-playing roles, and a culminating event](se-phased-season-implementation-strategy.md)
+- [Integrate effective physical exercise programmes into preschool curricula to promote holistic development](integrate-structured-pe-preschool-curricula.md)
 
 ## Examples
 -

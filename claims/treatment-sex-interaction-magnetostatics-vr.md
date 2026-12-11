@@ -68,3 +68,4 @@ Bootstrapping (100,000 samples with replacement) of actual student scores estima
 - [Female participants reported significantly higher maths anxiety and general anxiety, while males reported higher maths self-efficacy and maths interest](sex-differences-maths-anxiety-motivation-means.md) — related
 - [Gender had no significant main or interaction effect on post-test scores](gender-no-effect-post-test.md) — reports the opposite
 - [Game-based VR teaching showed gender-differential effects on interest in physics: significant three-way interaction of measurement points, group, and gender](vr-interest-three-way-gender-interaction.md) — related
+- [Significant group-by-gender interaction in post-intervention stress scores at time 2](group-gender-interaction-stress-time2.md) — related

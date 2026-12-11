@@ -49,3 +49,4 @@ Table 4 of the RCT reports pre-to-post improvement effect sizes for both groups 
 - [Post-test critical-thinking means differed (82.61 vs 74.66) after near-identical pretest means (50.18 vs 49.57)](stim-hots-posttest-means-8261-vs-7466.md) — related
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — related
 - [The Think Bright mediated-learning group significantly outperformed the active control group on all six language and cognitive outcome measures after a 6-month intervention](think-bright-outperformed-control-all-outcomes.md) — related
+- [Both small-group interventions produced large gains on all reading outcomes, sustained at delayed post-test](large-reading-gains-both-phonic-interventions-cluster-rct.md) — related

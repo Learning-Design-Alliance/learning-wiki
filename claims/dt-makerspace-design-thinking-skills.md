@@ -65,3 +65,4 @@ Pre-intervention assessment of design thinking skills before the intervention; t
 
 ## Related Claims
 - [Pre-service teachers using a design thinking approach in a makerspace produced educational video games with visual identity of significantly higher product quality than peers using a traditional linear design approach](dt-makerspace-product-quality-games.md) — related
+- [Questionnaire, workshop and test-project scores differed statistically (p < 0.001) between the design thinking and traditional learning groups](dt-tl-questionnaire-workshop-project-differences.md) — related

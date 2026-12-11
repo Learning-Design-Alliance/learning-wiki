@@ -97,3 +97,4 @@ Anonymous three-point-scale questionnaires completed by both groups after the ob
 - [Micro-course plus flipped classroom and traditional teaching showed no statistical difference in student-rated capacity for self-study or analysis and problem solving](micro-course-fc-no-gain-self-study-problem-solving.md) — reports the opposite
 - [After a flipped classroom and simulation-based internship, post-intervention self-perceived clinical skill scores were consistently higher across all domains (p < 0.001)](fc-simulation-internship-improved-self-perceived-clinical-skills.md) — related
 - [Self-perceived thoracic examination competence improved across all components after the flipped classroom and simulation internship](thoracic-examination-self-perceived-gains-fc-simulation.md) — related
+- [Medical students reported that the flipped classroom improved self-learning ability and supported its continued use](students-report-fc-improved-self-learning.md) — related

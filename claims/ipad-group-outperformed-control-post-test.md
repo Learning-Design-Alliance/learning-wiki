@@ -51,3 +51,4 @@ Mann-Whitney post-test comparison of the 8 experimental vs 7 control children; U
 - [MUECIP showed no significant advantage over the standard program on personal-social, language (Denver II) and psychomotor outcomes](muecip-no-advantage-personal-social-language-psychomotor.md) — related
 - [School readiness scores at post-measurement showed no significant difference between males and females in the iPad experimental group](no-gender-difference-ipad-experimental-group.md) — related
 - [Post-hoc mean-rank comparisons located the activation and absence-of-negative-effect differences between the control group and the two experimental groups](mann-whitney-posthoc-mean-ranks.md) — related
+- [The SEL intervention group scored significantly higher than the control group in all three skills at the final session](sel-pe-intervention-outperformed-control.md) — related

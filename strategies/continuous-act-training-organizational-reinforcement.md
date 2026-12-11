@@ -47,6 +47,7 @@ A future-directions recommendation for sport organizations: extend ACT beyond an
 - [Sustain program effects through refresher sessions, peer support, and integration into routine clinical practice](sustain-ehealth-learning-refresher-peer-support-strategy.md)
 - [Sustain simulation skills through ongoing practice opportunities, logbook signoffs, designated skills leads, collaborative partnerships and equipment maintenance](us-pivc-skill-maintenance-strategies.md)
 - [Schedule additional self-directed maintenance practice sessions so learners can frequently practice procedural skills under self-direction](lsppdm-self-directed-maintenance-strategy.md)
+- [Incorporate biofeedback self-regulation training into the toolkit of young elite athletes to protect psychophysical balance and support injury prevention](biofeedback-in-young-athlete-training-toolkit.md)
 
 ## Examples
 -

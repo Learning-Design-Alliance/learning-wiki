@@ -180,6 +180,7 @@ Perceived presence, participation, satisfaction, persistence and individual lear
 - [Use video-based feedback to provide socio-emotional support and social presence in remote learning](../strategies/video-feedback-socio-emotional-support.md)
 - [Combine social web tools enabling social presence, teacher interaction and enjoyable collaboration to foster active learning](../strategies/swbcl-tool-combination-strategy.md)
 - [Use social media communities such as the International Microsurgery Club for remote peer learning and expert contact](../strategies/social-media-microsurgery-peer-learning-strategy.md)
+- [Posting exercise responses in the online conference chat for lecturer-selected sharing](../strategies/chat-posting-of-responses-online-lecture.md)
 
 ### Validated
 - Richardson, Maeda, Lv & Caskurlu (2017) meta-analyzed 51 studies of online courses and found social presence significantly related to student satisfaction (r ≈ .54) and perceived learning (r ≈ .45), with instructor presence behaviors among the strongest predictors [+S].

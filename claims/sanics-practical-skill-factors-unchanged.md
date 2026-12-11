@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-11
 sources:
   - id: shen-h-2024
     resource: "https://doi.org/10.1186/s12909-024-05785-5"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` No statistically significant pre-to-post changes were observed in four SANICS factors covering practical competency domains. [→ Shen H 2024](#shen-h-2024)

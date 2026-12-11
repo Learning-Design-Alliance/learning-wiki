@@ -64,6 +64,7 @@ The article recommends that universities develop and implement activities and pr
 - [Universities should provide psychopedagogical support and coordinate student mental-health follow-up with the public health network, and faculty should organize teaching tasks in a balanced way to prevent overload](institutional-psychopedagogical-support-post-pandemic-strategy.md)
 - [Deploy multifaceted preventive measures — extracurricular activities, stressor reduction, social support, and community service — to reduce medical student burnout](multifaceted-burnout-prevention-medical-students.md)
 - [Implement support and counseling programs that raise satisfaction and motivation, and integrate engagement-promoting activities into learning experiences](support-counseling-programs-for-engagement-and-retention.md)
+- [Integrate CBI stress-coping principles into university curricula and student support services](integrate-cbi-stress-coping-university-curriculum-policy.md)
 
 ## Examples
 -
