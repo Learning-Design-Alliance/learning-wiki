@@ -85,3 +85,4 @@ The review reports, citing Wouters et al. (2013) and Clark et al. (2016), that s
 - [Effects of serious gaming on skills compared with traditional learning are inconsistent across studies](serious-gaming-skills-inconsistent-traditional.md) — related
 - [Quizizz-supported outside-classroom vocabulary practice produced no significant overall vocabulary test advantage over paper-based study](quizizz-overall-vocabulary-no-significant-difference.md) — a narrower finding that bears on this claim
 - [Digital game-based STEM learning outperforms traditional STEM learning with a larger-than-medium pooled effect (g = 0.624)](meta1-dgbl-stem-medium-large-general-effect.md) — related
+- [Students were more enjoyable and performed better learning vocabulary with chatbots than with traditional learning methods](chatbots-vocabulary-learning-better-than-traditional-methods.md) — related

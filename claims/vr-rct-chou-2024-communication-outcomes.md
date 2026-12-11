@@ -79,3 +79,4 @@ A pragmatic randomized controlled trial with 84 second-year nursing students (42
 - [Self-practicing ISBAR in desktop VR produced a superior learning outcome on sorting patient information compared with traditional paper-based simulation](desktop-vr-isbar-superior-sorting-outcome.md) — related
 - [Nursing students practicing ISBAR in desktop VR completed more complete runs of the practice than the paper-based group](desktop-vr-more-complete-practice-runs.md) — related
 - [VR and face-to-face training each significantly outperformed video training on practical skills test scores](vr-face-to-face-outperform-video-ppe-score.md) — related
+- [Team-based mixed reality CPR simulation increased nurses' communication confidence compared with written CPR materials](mr-team-cpr-simulation-communication-confidence-increase.md) — related

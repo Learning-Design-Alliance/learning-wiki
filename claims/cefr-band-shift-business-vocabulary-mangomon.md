@@ -53,3 +53,4 @@ Descriptive comparison of the same 21 participants' pre- and post-test scores ma
 - Speaking-skill score distribution shifted upward from pre-test to post-test in one single-group pre-post study of integrative teaching (mean 65.75 to 76.5) — related
 - [Intervention students are more likely to move up one or more performance-level categories from pre-test to post-test than control students](ct-intervention-increases-category-mobility.md) — related
 - [CFQT proficiency levels are aligned with the EQF, linking level B2 to bachelor, C1 to master and C2 to doctoral programs, though the mapping is not one-to-one](cfqt-eqf-alignment-levels-to-degree-cycles.md) — related
+- [Students' CEFR level distribution shifted upward between pre-test and post-test, with fewer students at Pre-A1 to A2 and more at B1 to C1](youtube-efl-cefr-level-shifts-16-weeks.md) — related

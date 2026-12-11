@@ -87,6 +87,7 @@ The authors recommend integrating well-designed VSGs into nursing education as p
 - [Use virtual patient tools to complement face-to-face teaching, especially when face-to-face opportunities are limited](vp-complement-face-to-face-teaching-strategy.md)
 - [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
 - [Use virtual training as a complement or alternative to in-person training for staff who cannot attend face-to-face courses](virtual-training-complement-for-non-attenders.md)
+- [Use needs-based, leveled, personalized e-learning as a complementary tool for continuous training of operating room nurses](needs-based-elearning-complementary-continuous-education.md)
 
 ## Examples
 -

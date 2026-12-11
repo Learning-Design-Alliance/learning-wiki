@@ -13,7 +13,7 @@ generated:
 # Incredible Years Teacher Classroom Management (IY TCM) program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (3 causal), `q3` · 2 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 4 studies (4 causal), `q2`–`q3` · 3 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 A six-day universal teacher-training and coaching programme developed by The Incredible Years for elementary teachers, focused on teacher–student and teacher–parent relationships and effective classroom management.
@@ -28,6 +28,8 @@ A six-day universal teacher-training and coaching programme developed by The Inc
 - [IY TCM teachers implement higher rates of proactive classroom management strategies over time than control teachers](../claims/iytcm-teachers-more-proactive-strategies.md) [+M]
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](../claims/iy-tcm-reduced-emotional-dysregulation.md) [+M]
 - [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 each)](../claims/iy-tcm-increased-prosocial-and-social-competence.md) [+M]
+- [Children's teacher-rated social and emotional skills rose significantly from baseline to post-intervention in a single-group pre-post study of the IY-TCM program, with small effect sizes](../claims/iy-tcm-teacher-rated-social-emotional-gains.md) [+M]
+- [Children's teacher-rated behavior problems decrease significantly after IY-TCM, with the smallest effect found (d = 0.18)](../claims/iy-tcm-behavior-problems-reduction.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -38,3 +40,4 @@ A six-day universal teacher-training and coaching programme developed by The Inc
 - Murray, D. W., Rabiner, D. L., & Carrig, M. M. (2014). Grade Level Effects of the Incredible Years Teacher Training Program on Emotion Regulation and Attention. SREE Spring Conference. https://www.sree.org/
 - Wendy M. Reinke & Keith C. Herman & Nianbo Dong. (2018). The Incredible Years Teacher Classroom Management Program: Outcomes from a Group Randomized Trial. Prevention Science. https://doi.org/10.1007/s11121-018-0932-3
 - Ford Tamsin, Edwards Vanessa, Sharkey Siobhan, Ukoumunne Obioha C, Byford Sarah, Norwich Brahm, Logan Stuart. (2012). Supporting teachers and children in schools: the effectiveness and cost-effectiveness of the incredible years teacher classroom management programme in primary school children: a cluster randomised controlled trial, with parallel economic and process evaluations. BMC Public Health. https://doi.org/10.1186/1471-2458-12-719
+- Gaspar MF, Seabra-Santos M, Relvão J, Pimentel M, Homem T, Azevedo AF and Moura-Ramos M (2024) Implementation in the "real world" of an evidence-based social and emotional learning program for teachers: effects on children social, emotional, behavioral and problem solving skills. Front. Psychol. 14:1198074. https://doi.org/10.3389/fpsyg.2023.1198074

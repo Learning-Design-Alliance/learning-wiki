@@ -85,3 +85,6 @@ Within-group before-to-after score gains in the same assessor-blinded RCT of 50 
 - [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — related
 - [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](writing-task-variation-critical-thinking-gains.md) — related
 - [Both constructivist and teacher-centered groups improved significantly from pre-test to post-test, with a larger mean gain under the constructivist approach](both-groups-significant-gains-critical-reading.md) — related
+- [Peer mentoring improved academic progress of operating room students compared with traditional clinical training](peer-mentoring-improves-academic-progress-or-students.md) — a broader claim this one bears on
+- [Observation-group students reported higher academic self-efficacy scale scores than control-group students](sa-cbs-higher-academic-self-efficacy.md) — related
+- [Peer mentoring increased self-confidence of operating room students compared with traditional clinical training](peer-mentoring-raises-self-confidence-or-students.md) — related

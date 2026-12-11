@@ -45,6 +45,7 @@ The handbook lists eight aids to cooperative learning for adult classrooms. It w
 - [Establish Group Norms](establish-group-norms.md)
 - [Team-Building Through Problem-Based Learning](team-building_through_problem-based_learning.md)
 - [Pair JAS with student-centered models and strategies](jas-with-student-centered-models.md)
+- [Embed cooperation strategies through heuristic dialogue, documentation and reflection, and cyclical reinforcement, with teachers shifting to observational facilitation](ccp-teacher-cooperation-strategies.md)
 
 ## Examples
 -

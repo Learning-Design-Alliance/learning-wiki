@@ -1,0 +1,76 @@
+---
+type: claim
+title: Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly
+description: Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly
+id: ds-followup-maintenance-partial-decline
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: mixed
+newest_evidence: 2024
+sources:
+  - id: altindağ-kumaş-ö-2024
+    resource: "https://doi.org/10.1371/journal.pone.0302128"
+    title: "Altindağ Kumaş Ö. (2024). The power of digital story in early mathematics education: Innovative approaches for children with intellectual disabilities. PLoS ONE 19(4): e0302128. https://doi.org/10.1371/journal.pone.0302128"
+    author: Altindağ Kumaş Ö
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+  - id: altindağ-kumaş-ö-2024-2
+    resource: "https://doi.org/10.1371/journal.pone.0302128"
+    title: "Altindağ Kumaş Ö. (2024). The power of digital story in early mathematics education: Innovative approaches for children with intellectual disabilities. PLoS ONE 19(4): e0302128. https://doi.org/10.1371/journal.pone.0302128"
+    author: Altindağ Kumaş Ö
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` At the three-week follow-up, the experimental group scored higher than the control group on all criteria in both the post-test and follow-up tests. [→ Altindağ Kumaş Ö 2024](#altindag-kumas-o-2024)
+`q2 i?` In some areas, such as measuring with objects, the effect size decreased slightly at follow-up, which may indicate the impact on those skills may diminish over time. [→ Altindağ Kumaş Ö 2024 (2)](#altindag-kumas-o-2024-2)
+
+## Evidence
+
+### Altindağ Kumaş Ö 2024
+
+Altindağ Kumaş Ö. (2024). The power of digital story in early mathematics education: Innovative approaches for children with intellectual disabilities. PLoS ONE 19(4): e0302128. https://doi.org/10.1371/journal.pone.0302128
+
+`q2 · i?` · `causal · r1`
+
+Follow-up test administered three weeks after the intervention ended, with TEMA-3 and checklists readministered to both groups. The article reports 'the experimental group scored higher than the control group on all criteria in both the post-test and follow-up tests'.
+
+> "According to the results in Table 4, the experimental group scored higher than the control group on all criteria in both the post-test and follow-up tests."
+
+### Altindağ Kumaş Ö 2024 (2)
+
+Altindağ Kumaş Ö. (2024). The power of digital story in early mathematics education: Innovative approaches for children with intellectual disabilities. PLoS ONE 19(4): e0302128. https://doi.org/10.1371/journal.pone.0302128
+
+`q2 · i?` · `causal · r1`
+
+Same follow-up analysis of checklist and TEMA-3 effect sizes. The author notes that in some areas, for example measuring with objects, 'the effect size decreased slightly', suggesting the impact on those skills may diminish over time.
+
+> "However, in some areas [e.g., "Measuring with Objects'], the effect size decreased slightly, which may indicate that the impact on these skills may diminish over time."
+
+## Discussion
+
+
+## Related Claims
+- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
+- [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related
+- [Small post-test to follow-up declines in knowledge, skills, and overall competence are not statistically significant in either group](post-to-retention-declines-not-significant.md) — related
+- [ICU nurses' MDRO infection control knowledge scores rose from baseline to 2 weeks and remained elevated at 3 months in a one-group pre-post study of repeated education](repeated-education-increased-mdro-knowledge-icu-nurses.md) — related
+- [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
+- [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
+- [The G-Jump group maintained and slightly improved its mean score from post-test to two-week follow-up, showing better short-term retention than the other groups](gjump-sustained-retention-follow-up.md) — related
+- [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
+- [The experimental group scored significantly higher than the control group on all five early-math checklist domains at post-test](ds-posttest-checklist-skills-higher.md) — related
+- [An 8-week digital story intervention produced significantly higher post-test TEMA-3 scores than direct instruction control in kindergarten children with mild intellectual disabilities](ds-posttest-tema3-higher-control.md) — related

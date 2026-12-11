@@ -78,3 +78,4 @@ Student focus group data (Theme 3, Subtheme 3.1.3). Participants reported fear o
 - [PhD candidates reported strongly negative emotional reactions such as distress when receiving critical feedback](emotional-responses-critical-feedback-phd-candidates.md) — related
 - [Experimental-group students reported that error analysis-based learning reduced their fear of making errors and improved their attitudes toward learning mathematics](error-analysis-reduced-error-fear.md) — related
 - [Mentee barriers to mentored clinical practice: defensive attitude, lack of pre-requisite knowledge, routine working, people-pleasing, and fear of exposure](mentee-barriers-defensiveness-fear-mcp.md) — related
+- [Observational rubrics applied during the intervention lessons revealed improvements in classroom dynamics including participation, cooperation, and engagement of students with language barriers](rubrics-revealed-classroom-dynamics-improvements.md) — related

@@ -55,3 +55,4 @@ Pilot RCT practical skills evaluation using a standardised SimBaby paediatric ca
 - [Video-assisted teaching added to traditional instruction produces higher ROM exercise practice skill scores in first-year nursing students one week after training](video-assisted-teaching-higher-rom-practice-skill-scores.md) — related
 - [AEDS training produces larger confidence gains than traditional training of equal duration](aeds-confidence-gains-exceed-traditional-training.md) — related
 - [Instructor-evaluated BLS–AED skills after training were statistically better in the traditional group, mainly influenced by the Safe Discharge item](bls-instructor-scored-skills-better-traditional-post-course.md) — related
+- [Scenario-based training produced higher post-test BLS knowledge scores than video training and control in nurse anesthesia students](sg-posttest-bls-knowledge-exceeds-vg-cg.md) — related

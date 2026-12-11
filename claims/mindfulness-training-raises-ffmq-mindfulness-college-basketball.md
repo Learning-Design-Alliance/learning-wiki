@@ -91,3 +91,6 @@ Repeated measures ANOVA over the whole sample showed a significant "interaction 
 - [A 7-week MAIC mindfulness training program did not significantly improve mid-range shot performance in male college basketball athletes](mindfulness-training-no-mid-range-shot-improvement-college-basketball.md) — related
 - [Five-week mindfulness training increases dispositional mindfulness (FFMQ) relative to a lecture-only control, persisting one month](mindfulness-training-raises-ffmq-scores.md) — a broader claim this one bears on
 - [Effects of MFP on mindfulness skills were more disparate in adolescent table tennis players, with refocusing the skill most influenced and no significant improvement in non-reaction](mfp-mindfulness-effects-disparate-adolescents.md) — related
+- [MAIC training significantly enhanced elite adolescent athletes' mindfulness, with elevated levels persisting at follow-up though declining from post-training levels](maic-enhances-mindfulness-adolescent-athletes.md) — related
+- [MAIC training improved coach-rated sport training performance relative to control at post-training and follow-up](maic-improves-coach-rated-training-performance.md) — related
+- [MAIC training improved self-rated sport training performance relative to control at post-training and follow-up](maic-improves-self-rated-training-performance.md) — related

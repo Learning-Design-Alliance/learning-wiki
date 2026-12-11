@@ -87,3 +87,4 @@ Same FC questionnaire, offline-course items: 90.5% liked teacher-student interac
 - [Teachers perceive flipped classroom implementation as beneficial for engagement, interaction and student-centered learning](fc-teacher-perceived-benefits.md) — related
 - [Most experimental-group students accepted and preferred the flipped classroom teaching mode in the theoretical part of the practical course](flipped-classroom-acceptance-clinical-biochemistry.md) — related
 - [No teachers judged online-only delivery effective for oral medicine; most preferred offline or mixed online–offline modes](no-teachers-chose-online-only-oral-medicine.md) — related
+- [Flipped class effectiveness depended on delivery mode, instructional strategies, and learners' self-discipline and time management](self-discipline-and-delivery-moderate-flipped-efficacy.md) — related

@@ -51,3 +51,4 @@ ANCOVA on post-test scores of the Waller and Papi (2017) L2 writing motivation s
 - [Blended Blackboard CMC instruction using discussion boards, blogs and wikis significantly improves integrated reading/writing performance in EFL college students](blackboard-cmc-improves-integrated-reading-writing.md) — related
 - [In one uncontrolled pre-post study, tertiary students' argumentative essay writing scores in EFL writing classes rose significantly from pre-test to post-test after reflective blogfolios](reflective-blogfolios-improved-argumentative-writing.md) — related
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — related
+- [Blended teaching significantly enhances college students’ overall English proficiency by 9.2% relative to traditional teaching](blended-teaching-9-percent-overall-efl-gain.md) — related

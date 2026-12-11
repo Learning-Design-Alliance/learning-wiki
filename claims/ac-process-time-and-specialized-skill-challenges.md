@@ -50,3 +50,4 @@ Content analysis of 33 semi-structured interviews yielded the assessment process
 - [External challenges to Assessment Centers include inflexible copied foreign models, unstable organizational placement, and political influences on appointments](external-organizational-political-ac-challenges.md) — related
 - [Nearly one-third of Mini-CEX students cited limited faculty availability and insufficient training as implementation barriers](mini-cex-faculty-availability-barriers.md) — related
 - [Senior managers' lack of belief in assessment is the most important cultural challenge to Assessment Center implementation](senior-manager-disbelief-top-cultural-ac-challenge.md) — related
+- [The top five global challenges to IVE implementation were time and effort to develop VE, technology incompatibility, lack of incentives, political regulation, and lack of processes for curricular change](ive-top-five-global-implementation-challenges.md) — related

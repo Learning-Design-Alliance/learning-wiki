@@ -47,3 +47,4 @@ Pre/post paired Wilcoxon comparisons in the same n = 15 survey study. The articl
 ## Related Claims
 - [A one-day cadaveric neurosurgical workshop significantly increases general and pediatric surgeons' immediate self-rated confidence across most life-saving cranial trauma procedural steps](neurosave-immediate-confidence-gains.md) — related
 - [Training produces only a non-significant increasing trend in diagnostic accuracy among students](training-accuracy-nonsignificant-trend.md) — related
+- [Slalom control-training performance showed a positive trend after the intervention, but the increase in mean performance was not statistically significant](slalom-performance-gain-not-significant.md) — related

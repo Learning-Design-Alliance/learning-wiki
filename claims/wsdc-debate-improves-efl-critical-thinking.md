@@ -53,3 +53,4 @@ Paired sample t-test on the quasi-experimental non-equivalent pretest-posttest g
 - [Instructing critical thinking through debate significantly improves EFL learners' critical thinking skills compared to lecturing](debate-improves-efl-critical-thinking-skills.md) — related
 - [Instructing critical thinking through debate significantly improves EFL learners' reading comprehension compared to lecturing](debate-improves-efl-reading-comprehension.md) — related
 - [The vast majority of EFL learners perceive debate instruction as effective for developing critical thinking skills](students-perceive-debate-effective-for-ct.md) — related
+- [Tutors rated the large majority of dental students as having reasoning and critical thinking skills after the debate intervention](tutor-rated-debate-skills-dentistry-high.md) — related

@@ -51,3 +51,4 @@ The editorial summarizes special-issue literacy education findings, describing h
 - [AI chatbots enable flexible personalized learning by adapting teaching strategies to individual student needs](chatbot-flexible-personalized-learning.md) — related
 - [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — related
 - [AI-supported project-based learning at YCHS produced authentic student-designed products through iterative prompting and refinement](ai-supported-pbl-authentic-student-products.md) — related
+- [Coursera's AI-powered learning path personalization is reported to enable higher course completion rates and superior learner outcomes](coursera-ai-personalization-higher-completion-reported.md) — related

@@ -44,6 +44,7 @@ Because most rural micro-credentialing programs remain in pilot phases, the repo
 - [Policy strategies to personalize learning: competency-based progressions, phased implementation, networks, and interoperability](policy-strategies-competency-networks-interoperability.md)
 - [Next-phase agenda: pilot and refine STEM pathways, align STEM education with local economic demands, and plan a sustaining backbone organization](stem-pathways-pilots-backbone-next-phase.md)
 - [Future SSSC evaluation work: collect data from directors, gather detailed activity data, and interview policymakers and practitioners to develop impact measures](sssc-future-evaluation-data-collection-strategy.md)
+- [Prioritize longitudinal, equity-focused, and comparative research on AI-driven micro-credentialing](ai-microcredential-research-agenda.md)
 
 ## Examples
 -

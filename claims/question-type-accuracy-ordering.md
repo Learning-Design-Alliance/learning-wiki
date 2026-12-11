@@ -51,3 +51,4 @@ Main effect of question type in the ANOVA with pairwise t-tests; the article rep
 - [LLMs underperformed on image-based dental examination questions compared with text-based questions](llms-underperform-image-based-questions.md) — related
 - [Question type significantly affects LLM accuracy on Chinese medical licensing exam questions, with Type A basic-knowledge items answered better than Type B and Type C items](question-type-effect-llm-chinese-medical-licensing.md) — a narrower finding that bears on this claim
 - [LLM performance differs significantly across question types at GCSE and A-Level, but which type is best is inconsistent between levels](question-type-affects-llm-physics-accuracy-inconsistently.md) — related
+- [The written-exam advantage of the BOPPPS-based workshop lay in application-type questions, not single-answer basic-concept items](boppps-workshop-application-question-advantage.md) — a narrower finding that bears on this claim

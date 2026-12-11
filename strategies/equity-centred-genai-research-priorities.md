@@ -52,6 +52,7 @@ The review's forward-looking recommendation for future research on GenAI in Glob
 - [Future CT-in-ELT research should prioritise inclusive, data-driven, longitudinal approaches integrating pedagogical experimentation and sociocultural perspectives](ct-elt-future-research-recommendations.md)
 - [Use conceptual meta-analysis by interdisciplinary teams to generate discipline-specific learning goals for literacy instruction](conceptual-meta-analysis-learning-goals-strategy.md)
 - [Draw on systematic review of international PE establishments to adapt future PE improvements to globalization](international-pe-review-globalization-adaptation.md)
+- [Prioritize longitudinal, equity-focused, and comparative research on AI-driven micro-credentialing](ai-microcredential-research-agenda.md)
 
 ## Examples
 -

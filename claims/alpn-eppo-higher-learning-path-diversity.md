@@ -69,3 +69,4 @@ The authors' concluding summary reports the ALPN system "displayed superior dive
 - [The ALPN-EPPO system outperforms the KT-KDM baseline in maximizing students' learning outcomes, by 8.2% on average](alpn-eppo-outperforms-ktkdm-learning-outcomes.md) — related
 - [ALPN-EPPO achieves the highest cumulative reward during training among the ALPN variants using EPPO, PPO and A2C](alpn-eppo-highest-cumulative-reward.md) — related
 - [The EPPO agent adjusts exercise recommendations after a student answers multiple exercises incorrectly, better matching the student's current level](eppo-adapts-after-incorrect-responses.md) — related
+- [Coursera's AI-powered learning path personalization is reported to enable higher course completion rates and superior learner outcomes](coursera-ai-personalization-higher-completion-reported.md) — related

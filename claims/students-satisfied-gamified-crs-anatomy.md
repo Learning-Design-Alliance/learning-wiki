@@ -60,3 +60,6 @@ Nine-question five-point Likert questionnaire completed by 87, 71 and 38 student
 - [The study cannot confirm or rule out higher teacher professional satisfaction with gamified examinations](gamified-exams-teacher-satisfaction-inconclusive.md) — related
 - [Most physiotherapy students report that the gamified methodology increased their motivation and satisfaction](gamified-methodology-increases-student-motivation-satisfaction.md) — related
 - [Experimental-group students expressed satisfaction with the gamified platform, with CSUQ item means ranging from 5.28 to 6.16 and similar factor means](csuq-satisfaction-gamified-writing-platform.md) — related
+- [A gamified approach combined with a digital platform and certification improved final grades over conventional teaching in a graphic design course](gamified-platform-certification-improves-grades-vs-control.md) — related
+- [Gamified ESG instruction raised ESG exam scores by approximately 19 points over traditional teaching in a cluster randomized experiment](esg-gamification-raises-exam-scores.md) — related
+- [Gamification methodology alone did not significantly improve final grades over conventional teaching](gamification-alone-no-significant-gain.md) — related

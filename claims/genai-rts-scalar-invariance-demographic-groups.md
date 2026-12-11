@@ -57,3 +57,4 @@ Multigroup confirmatory models tested configural, metric, and scalar invariance 
 - [The ULTrA measure functions equivalently across gender, race/ethnicity, first-generation status, disability status, first language, institution type, and course enrolled](ultra-measurement-invariance.md) — related
 - [Exam performance and High satisfaction showed no clear differences by STEM major status, gender, or race after covariate adjustment](bayes-outcomes-no-demographic-differences.md) — related
 - [The UDA-adapted justification scale was minimally more accessible, showing measurement invariance across gender, reading literacy, socioeconomic status and intelligence groups](uda-assessment-more-accessible-justification-scale.md) — related
+- [Measurement invariance of literacy-skill latent variables held at the metric level but not the scalar level across instructional conditions](metric-invariance-held-scalar-did-not.md) — related

@@ -51,6 +51,7 @@ Because experiential rather than pure knowledge competences predicted EBM practi
 - [Tiered ECE implementation: virtual and case-based learning first, then simulated patient interaction, then supervised real patient contact](tiered-ece-implementation-strategy.md)
 - [Position AI simulation as a complement to—not a replacement for—traditional clinical placements, with faculty preparation and dedicated quiet spaces](ai-simulation-as-complement-not-replacement.md)
 - [Design LGBT competency training around intergroup contact and experiential learning rather than didactic knowledge transmission alone](intergroup-contact-experiential-lgbt-training.md)
+- [Foster collaboration between medical school training and clinical practice, using clinical examples and practical exercises with digital health technology](clinical-examples-practical-exercises-digital-health-education.md)
 
 ## Examples
 -

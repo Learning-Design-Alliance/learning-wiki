@@ -53,3 +53,4 @@ Summary of the study's second theme from observations and interviews across the 
 - [Mixed PBL tutorial groups enhance students' interaction across diverse boundaries](heterogeneous-pbl-groups-enhance-cross-boundary-interaction.md) — related
 - [An inclusive atmosphere is reported to encourage inclusivity and improve the academic success of both students and teachers](inclusive-atmosphere-academic-success.md) — related
 - [NGSS addresses culturally diverse classrooms in three ways: success-oriented atmosphere, varied methods, and deep learning](ngss-three-ways-cultural-diversity.md) — related
+- [Observational rubrics applied during the intervention lessons revealed improvements in classroom dynamics including participation, cooperation, and engagement of students with language barriers](rubrics-revealed-classroom-dynamics-improvements.md) — related

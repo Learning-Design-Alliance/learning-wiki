@@ -67,3 +67,4 @@ Same self-report survey item for practical skills; the study prints "56.8% of n 
 - [After completing AaLplus, preclinical medical students report high confidence in history taking, physical examination and practical skills](aalplus-high-self-assessed-confidence.md) — related
 - [About three quarters of students pass the formative four-station OSCE, with higher station-level pass rates](aalplus-osce-pass-rates.md) — related
 - [Nursing students' hand hygiene before patient care in surgical wound scenarios rose from pre-test to post-test after clinical simulation, in a single-group pre-post study](simulation-improves-hand-hygiene-before-wound-care.md) — related
+- [Self-perceived medical history, vital signs, and blood pressure competence improved substantially from pre- to post-intervention](vital-signs-self-perceived-gains-fc-simulation.md) — related

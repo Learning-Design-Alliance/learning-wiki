@@ -55,3 +55,4 @@ Longitudinal usage evaluation (secondary hypothesis 1) in the randomized pilot, 
 - [Adding detailed feedback to the app does not alter study behaviour](detailed-feedback-no-study-behaviour-change.md) — related
 - [Students receiving detailed feedback review information in the app more frequently, while overall app use is similar between groups](feedback-group-reviews-information-more.md) — related
 - [Flipped group accessed preparation materials more often while session attendance was similar between groups](flipped-group-more-online-accesses-similar-attendance.md) — reports the opposite
+- [Individual performance information increased time spent on the feedback page](individual-performance-feedback-increases-engagement-time.md) — related

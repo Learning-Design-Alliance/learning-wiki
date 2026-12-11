@@ -97,3 +97,4 @@ Station-level results show significant advantages for the AI-assisted group on m
 - [Long-term retention of clinical reasoning skills, measured by OSCE approximately one year after clerkship, does not differ between flipped and online-only groups](osce-retention-no-group-difference.md) — related
 - [Flipped classroom instruction backed by digital storytelling lectures significantly improved K-12 physics post-test achievement compared with pre-test performance](dst-flipped-classroom-improved-physics-achievement.md) — related
 - [Online video-assisted teaching produced higher OSCE scores than traditional class for learning fractional curettage in fourth-year medical students](osce-higher-online-video-fractional-curettage.md) — related
+- [Self-perceived thoracic examination competence improved across all components after the flipped classroom and simulation internship](thoracic-examination-self-perceived-gains-fc-simulation.md) — related

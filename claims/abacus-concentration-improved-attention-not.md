@@ -69,3 +69,4 @@ Same trial's D2 analyses: after the significant concentration interaction, the a
 - [Both experimental and control groups improved on D2 attention performance over time, with the greater gain in the experimental group once pretest levels were controlled](both-groups-improved-d2-gain-greater-experimental.md) — related
 - [Post-intervention correlation patterns among cognitive scores differed between the abacus and control groups](abacus-post-correlation-patterns-differ.md) — related
 - [Creativity improved in the abacus group while the control group worsened](abacus-creativity-improved-eg.md) — related
+- [Rope-skipping improved d2 attention accuracy (TN-E) relative to control, with a medium interaction effect](rope-skipping-improves-d2-tn-e-accuracy.md) — related

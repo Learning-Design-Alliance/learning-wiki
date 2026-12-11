@@ -73,3 +73,4 @@ The review reports, from Sakowitz et al.'s randomized controlled trial comparing
 - [Prior studies report computer groups outperforming textbook or lecture groups on test scores, contrasting with this study's null between-group findings](prior-studies-computer-learning-outperformed-traditional.md) — reports the opposite
 - [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — related
 - [Treatment and control groups differed significantly in ability at both pre-unit and post-unit tests, despite the non-significant difference-in-differences](baseline-ability-difference-treatment-control.md) — related
+- [A 3D presentation of drug-receptor interactions significantly enhanced students' understanding compared with conventional 2D graphics in an included randomized controlled trial](3d-drug-receptor-presentation-enhanced-understanding.md) — reports the opposite

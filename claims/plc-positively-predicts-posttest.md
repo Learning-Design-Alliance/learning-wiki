@@ -50,3 +50,5 @@ other covariates were non-significant."
 ## Related Claims
 - [Post-test scores correlated with PLC, shorter learning duration, feedback frequency, and behavioral engagement, but not with cognitive or emotional engagement](posttest-correlations-plc-behavioral-indicators.md) — related
 - [Total number of practice steps is positively associated with post-test performance after controlling for pre-test](more-practice-steps-better-posttest.md) — related
+- [Age and conservation pre-test scores significantly predicted conservation post-test scores (adj. R2 = 0.75)](age-pretest-predict-conservation-posttest.md) — related
+- [Conflict resolution pre-test scores, but not age, predicted conflict resolution post-test scores (adj. R2 = 0.34)](pretest-not-age-predicts-conflict-resolution.md) — related

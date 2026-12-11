@@ -48,3 +48,4 @@ Descriptive survey result reported alongside Fig. 1 (barriers to making correct 
 - [Fear of making mistakes is the most significant cause of foreign language speaking anxiety among Iranian EFL learners (81%)](fear-of-mistakes-top-speaking-anxiety-iranian-efl.md) — related
 - [Over half of MSK physiotherapists express anxiety about missing a DCM diagnosis](dcm-missed-diagnosis-anxiety-majority.md) — related
 - [Provider awareness of maternal sepsis is low: most respondents had heard of maternal sepsis but few could correctly define it or identify its initial management](low-provider-sepsis-knowledge-baseline.md) — related
+- [Fear of failure was the most frequently reported barrier to learning among experimental-group master's students (63.26%)](fear-of-failure-top-learning-barrier-masters.md) — related

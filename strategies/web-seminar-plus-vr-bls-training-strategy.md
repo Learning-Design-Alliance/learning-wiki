@@ -55,6 +55,7 @@ The authors recommend embedding VR in CPR trainings as a feasible way of teachin
 - [Use short online BLS courses for continuing education of health professionals](short-online-bls-continuing-education-strategy.md)
 - [Use web-assisted activities and simulations in an integrated way with real experiments rather than as a replacement](integrated-web-activities-with-real-experiments.md)
 - [Deploy VR self-training for BLS where trainees are dispersed or traditional formats are unavailable, such as pandemics](vr-bls-self-training-dispersed-regions-pandemics.md)
+- [Adopt scenario-based training as the preferred method for teaching BLS to nurse anesthesia students, with video training as the fallback when scenario-based training is not possible](scenario-first-video-fallback-bls-training-strategy.md)
 
 ## Examples
 -

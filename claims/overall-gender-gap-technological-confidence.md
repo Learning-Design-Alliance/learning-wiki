@@ -117,3 +117,4 @@ Independent samples t-test with Welch's correction on the survey's gender-based 
 - [Female high school students experience much lower self-efficacy states in physics than male students, with a very large effect size of d = 0.88, and the difference does not occur in other school courses.](gender-gap-self-efficacy-states-high-school-physics.md) — related
 - [Most students, and significantly more females than males, did not enjoy calculations, while both genders strongly preferred activity-based learning](students-dislike-calculations-prefer-activities.md) — related
 - [No gender, ethnicity, or major differences emerged in pre-post self-efficacy scores in the MI courses](no-gender-ethnicity-major-self-efficacy-differences.md) — related
+- [No overall gender differences in belonging or sportspersonship development, with a small sportspersonship increase favoring male students](gender-no-overall-difference-tcg-outcomes.md) — related

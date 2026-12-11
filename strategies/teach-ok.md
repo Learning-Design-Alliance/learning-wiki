@@ -63,6 +63,7 @@ Teach-OK converts passive listening into [retrieval and explanation](../elements
 - [Jigsaw](jigsaw.md) — a longer-cycle peer teaching structure where each learner owns unique content
 - [Retrieval Practice](retrieval-practice-activities.md) — the re-teaching turn is essentially a free-recall retrieval event
 - [Model-then-present cycle: teacher models the presentation strategy, students orally present passages with peer discussion, then complete exercises](presentation-strategy-instructional-cycle.md)
+- [Small-group turn-taking metacognitive questioning routine within biology lessons](small-group-metacognitive-questioning-procedure.md)
 
 ## Related Elements
 - [Peer Teaching](../elements/peer-teaching.md) — the core mechanism; explaining to another person produces the "learning-by-teaching" benefit

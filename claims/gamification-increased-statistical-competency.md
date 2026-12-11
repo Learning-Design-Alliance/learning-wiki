@@ -49,3 +49,4 @@ Pre-post comparison using Wilcoxon matched pairs signed-rank tests (n = 44) on a
 - [After playing Factory Craft, middle school students showed no statistically significant overall gain in computational thinking competency](gbl-no-overall-ct-competency-gain.md) — related
 - [Gamified activities did not significantly change students' perceived engagement in the online course](gamification-no-engagement-change.md) — related
 - [Graduate students in a gamified online statistics course scored significantly higher on exams than students in a non-gamified control group](lms-gamification-higher-exam-scores.md) — related
+- [The gamified course showed significant pre-post changes on 21 of 22 questionnaire items, which the authors contrast with a prior non-gamified administration of the same course](gamified-vs-nongamified-cohort-contrast.md) — a broader claim this one bears on

@@ -69,3 +69,4 @@ Pretest/post-test control-group quasi-experiment with 35 experimental and 35 con
 - [Assisted active learning with a web simulation yields significantly higher normalized learning changes than direct instruction for novice students learning the electric force](assisted-active-learning-higher-normalized-change-electric-force.md) — related
 - [Students taught with Inquiry Collaboration Project Based Learning achieved higher post-test scores in the Indonesian language course than students taught by lecturing](icpbl-posttest-achievement-higher-than-lecture.md) — related
 - [Posttest academic achievement differed significantly among real laboratory, virtual laboratory, and lecture-only instructional groups](vlabs-posttest-group-differences.md) — related
+- [Both the ChatGPT-assisted and the conventionally taught groups improved significantly from pre-test to post-test](significant-prepost-writing-gains-both-groups.md) — related

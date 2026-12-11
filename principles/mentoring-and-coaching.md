@@ -31,7 +31,7 @@ sources:
 # Mentoring and Coaching
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 95 claims (54 for, 34 mixed, 7 against) · 74 studies (20 causal, 16 review, 12 associational, 12 qualitative, 7 design, 5 quant-synthesis, 2 theoretical), `q1`–`q4` · 7 of 74 report an effect size · 91 claims rest on one study
+> **Evidence** · 99 claims (57 for, 35 mixed, 7 against) · 75 studies (21 causal, 16 review, 12 associational, 12 qualitative, 7 design, 5 quant-synthesis, 2 theoretical), `q1`–`q4` · 7 of 75 report an effect size · 95 claims rest on one study
 
 ## Conditional relationship
 
@@ -172,6 +172,10 @@ Claims the earlier page cited that this model does not use, each with a note on 
 - [IT entrepreneurs' desired mentoring support changes across the conception, start-up and growth phases of their entrepreneurial career](../claims/mentoring-support-needs-vary-by-entrepreneurial-phase.md) [+W] — attached 2026-11-18 from Jamshed Memon et al. (2014), which proposed "Match mentors to the entrepreneur's career phase and address problems individually rather than generically".
 - [Mentee experiences in the CNEP program are similar to those in the PMI's novice mentoring program](../claims/cnep-experiences-similar-to-novice-mentoring.md) [~W] — attached 2026-12-04 from Krishna L et al. (2020), which proposed "CNEP mentoring: a flexible, competency-based staged mentoring structure built around the research process".
 - [Peer mentoring for students with disabilities facilitates transition to higher education by reducing stress and supporting academic and social engagement for mentees](../claims/mentoring-transition-benefits-mentees-disabilities.md) [+W] — attached 2026-12-10 from Adriana Cardinot et al. (2022), which proposed "Match mentors and mentees using multiple strategies rather than disability status alone"; tests this page's relationship.
+- [Peer mentoring increased self-confidence of operating room students compared with traditional clinical training](../claims/peer-mentoring-raises-self-confidence-or-students.md) [+W] — attached 2026-12-11 from Sedigh A et al. (2024), which proposed "Use peer mentoring alongside usual clinical training methods for operating room students".
+- [Peer mentoring reduced stress levels of operating room students compared with traditional clinical training](../claims/peer-mentoring-reduces-stress-or-students.md) [+W] — attached 2026-12-11 from Sedigh A et al. (2024), which proposed "Use peer mentoring alongside usual clinical training methods for operating room students".
+- [Peer mentoring improved academic progress of operating room students compared with traditional clinical training](../claims/peer-mentoring-improves-academic-progress-or-students.md) [+W] — attached 2026-12-11 from Sedigh A et al. (2024), which proposed "Use peer mentoring alongside usual clinical training methods for operating room students"; tests this page's relationship.
+- [Peer mentoring did not significantly reduce anxiety or depression in operating room students](../claims/peer-mentoring-no-anxiety-depression-reduction-or-students.md) [~W] — attached 2026-12-11 from Sedigh A et al. (2024), which proposed "Use peer mentoring alongside usual clinical training methods for operating room students".
 
 ## Objective and learner-valued goal
 

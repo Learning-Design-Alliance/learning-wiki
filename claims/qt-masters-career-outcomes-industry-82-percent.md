@@ -52,3 +52,4 @@ Career-outcome analysis merging coordinator survey responses (D1) with text extr
 - [Survey respondents shifted career intentions away from academia toward industry and laboratory careers during graduate school](career-intention-shift-away-from-academia.md) — related
 - [An increasing trend toward industry internships in QT master's programs: none offered industry internships before 2019, while greater than 50% of newly launched programs did so as of 2020](qt-masters-industry-internship-trend.md) — related
 - [The proportion of QT master's programs run by Joint Faculties almost doubled from 2019, from 22.7% of programs established up to and including 2019 to 39.5% of those existing up to and including 2024](qt-masters-joint-faculties-increase.md) — related
+- [Most graduate programs provided inadequate training for industry-related skills, according to an included study of PhD career readiness](inadequate-industry-skills-training-pharmacy-graduates.md) — related

@@ -60,3 +60,4 @@ Post-course self-made eight-item satisfaction questionnaire (Cronbach's alpha 0.
 - [Students report positive perceptions of and overall satisfaction with using the Socrative mobile classroom application in a medical English course](positive-perceptions-socrative-medical-english.md) — a narrower finding that bears on this claim
 - [Most hybrid BOPPPS trainees reported improved self-study ability and stimulated interest in learning](boppps-gyn-interest-selfstudy-satisfaction.md) — related
 - [Blended-group students reported that the model stimulated their interest in learning biochemistry](wechat-tbl-flipped-stimulated-interest.md) — related
+- [Most students credited FantasyClass with greater involvement and interest: 89.2% agreed it made them more involved and 80.0% disagreed that interest would have been the same without gamification](fantasyclass-items-engagement-motivation.md) — related

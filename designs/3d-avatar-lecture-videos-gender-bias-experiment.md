@@ -48,6 +48,7 @@ The article developed four photorealistic 3D avatar lecture videos in which "Sou
 
 - [Five-stage game-ready asset production pipeline for a pedagogically controlled 3D Virtual Teacher avatar](elevate-avatar-asset-production-pipeline.md)
 - [Interactive clinical avatar software architecture: Markov-model decision tree database, 3D graphic, and real-time linking system](avatar-markov-decision-tree-architecture.md)
+- [Humanoid artificially generated pedagogical agent (Synthesia) as teacher and instructor of the online course](synthesia-humanoid-pedagogical-agent-teacher.md)
 
 ## Examples
 -

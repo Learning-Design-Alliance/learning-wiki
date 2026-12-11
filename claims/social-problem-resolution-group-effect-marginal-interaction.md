@@ -49,3 +49,4 @@ Repeated-measures ANOVA on 121 experimental and 119 control children on the Soci
 - [MIXER had no significant far-transfer effect on children's social interaction skills (MESSY)](mixer-no-messy-far-transfer.md) — related
 - [Middle-term ToM and SIP training improves preschoolers' social problem solving more than free play](middle-term-sip-training-improves-preschool-social-problem-solving.md) — related
 - [Short-term ToM and SIP trainings produced differential improvements in pre-schoolers' social cognition, with gains in social problem-solving for both experimental groups](differential-effects-short-term-tom-sip-training-preschoolers.md) — related
+- [Children improved significantly from pre- to post-test on both conservation (d = −0.52) and conflict resolution (d = −0.48)](significant-prepost-gains-both-outcomes.md) — related

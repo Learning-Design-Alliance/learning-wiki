@@ -52,6 +52,7 @@ The authors recommend targeted curriculum revision using the strongest programme
 - [Revise inter-professional course curricula toward well-defined, mainly practical learning outcomes and a competency model shared across professions](revise-toward-practical-learning-outcomes-strategy.md)
 - [Use earlier model iterations or a stronger transfer-learning model to generate a curriculum for a weaker learner](curriculum-from-earlier-iterations-or-transfer.md)
 - [Use the completed Taxonomy Table to review emphasis, alignment, and missed instructional opportunities](taxonomy-table-review-emphasis-alignment.md)
+- [Design escape room games that break complex One Health threats like antimicrobial resistance into bite-sized units for medical and veterinary curricula](amr-bite-sized-er-games-strategy.md)
 
 ## Examples
 -

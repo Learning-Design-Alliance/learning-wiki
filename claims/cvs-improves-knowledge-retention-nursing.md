@@ -73,3 +73,4 @@ Same RCT, follow-up assessment (A2) 2 months after the intervention using the sa
 - [Clinical virtual simulation does not change nursing students' general self-efficacy perceptions after a single lesson](cvs-no-self-efficacy-effect.md) — related
 - [Clinical virtual simulation raises nursing students' satisfaction with the learning experience compared with low-fidelity simulation](cvs-raises-learning-satisfaction.md) — related
 - [No significant retention advantage in knowledge or clinical reasoning at nine months](cleims-knowledge-retention-null.md) — reports the opposite
+- [Virtual problem-based learning increased fourth-year nursing students' teaching satisfaction compared with control, with gains maintained at one month](virtual-pbl-raises-teaching-satisfaction.md) — related

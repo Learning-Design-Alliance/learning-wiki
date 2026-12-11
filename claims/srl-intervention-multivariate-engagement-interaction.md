@@ -72,3 +72,4 @@ Multivariate repeated-measures analysis of behavioral, emotional, cognitive, and
 - [No intervention effect on perceived autonomy or relatedness; both groups increased perceived autonomy over time](no-intervention-effect-autonomy-relatedness.md) — related
 - [Playful service-learning with game design increased flow more than directive teaching in teacher education students](playful-sl-gbl-increased-flow-teacher-trainees.md) — related
 - [Teacher-implemented SRL intervention increased fourth-graders' perceived competence relative to the comparison group](srl-intervention-increased-perceived-competence.md) — related
+- [The omnibus MANOVA showed a statistically significant overall difference between the Instagram and control groups across all four posttests](instagram-feed-manova-omnibus-group-difference.md) — related

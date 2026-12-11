@@ -54,3 +54,4 @@ Randomized experiment with 153 Irish secondary students assigned to self-referen
 - [Feedback anticipation moderates the relative effectiveness of induced achievement goals on task performance](feedback-anticipation-moderates-goal-effects.md) — related
 - [Mastery-approach goals lead to better task performance than performance-approach goals, particularly without anticipated feedback and without time pressure](mastery-approach-beats-performance-approach-no-feedback-no-pressure.md) — related
 - [Self-referenced feedback increases self-efficacy and control beliefs, while norm-referenced feedback reduces them](self-vs-norm-referenced-feedback-self-efficacy.md) — related
+- [Social comparison feedback groups reached significantly higher knowledge construction levels than self-referential feedback groups](scf-raises-knowledge-construction-level.md) — related

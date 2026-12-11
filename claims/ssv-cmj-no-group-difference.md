@@ -51,3 +51,4 @@ Null finding from the randomized trial's countermovement jump measure: the artic
 - [In girls, SSV produced significant interactions for physical aggression, verbal aggression, and anger](ssv-girls-significant-interactions.md) — related
 - [Adolescents in the SSV group reported significantly greater enjoyment of activity than the PE-only control group](ssv-greater-enjoyment-than-pe.md) — related
 - [Countermovement jump showed no group×time interaction, a result the authors describe as discrepant with previous studies in similar populations](cmj-no-group-time-interaction.md) — possibly the same claim (merge candidate)
+- [Volleyball SSG improved lower-body explosive power versus controls, and an 8-month after-school volleyball SSG program promoted fitness and reduced aggressive behaviors in high school students](volleyball-ssg-explosive-power-and-school-based-fitness-aggression.md) — related

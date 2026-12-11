@@ -55,9 +55,11 @@ Storybook discussion works because narrative provides emotionally rich but low-s
 5. Close with whole-class sharing that connects story emotions to learners' real experiences, and revisit the book later to reinforce vocabulary.
 
 ## Related Strategies
+
 - ['What's My Emotion?' Game Check-In](../strategies/whats_my_emotion_game_check-in.md) — a complementary face-to-face emotion recognition warm-up
 - [Act It Out](../strategies/act_it_out.md) — embodied extension of character emotion work
 - [Active Listening](active-listening.md) — the facilitation stance that keeps discussion learner-driven
+- [Teachers facilitate peer interactions during storybook reading with open-ended questions and collaborative tasks](open-questions-collaborative-tasks-teacher-facilitation.md)
 
 ## Examples
 - **RULER Approach (Yale Center for Emotional Intelligence)** — uses children's literature with "Mood Meter" prompts so students analyze characters' feelings and locate them on a valence–arousal grid. [https://ei.yale.edu](https://ei.yale.edu)

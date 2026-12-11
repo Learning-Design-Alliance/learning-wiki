@@ -48,3 +48,4 @@ Five case-study interviews in Arabic with experimental-group students, translate
 - [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
 - [Students used the online lectures far more than the assigned readings, citing lack of time as the main barrier](lecture-use-high-reading-use-low.md) — related
 - [Students found the flipped classroom and DST technique difficult due to non-availability of tech gadgets and limited understanding of technology, and group work proved difficult](dst-flipped-implementation-difficulties.md) — related
+- [Flipped class effectiveness depended on delivery mode, instructional strategies, and learners' self-discipline and time management](self-discipline-and-delivery-moderate-flipped-efficacy.md) — related

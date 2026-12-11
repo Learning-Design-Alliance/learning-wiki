@@ -56,3 +56,4 @@ Thematic analysis of semi-structured focus group interviews with 34 Round 1 pilo
 - [Focus group study found students appreciated, engaged with, and learned from VGS and wanted more experiences](focus-group-students-engaged-learned-vgs.md) — related
 - [Meta-thematic analysis identified affective effects of immersive VR: sense of presence, motivation, excitement, satisfaction, interest, and increased self-confidence](immersive-vr-meta-thematic-affective-effects.md) — related
 - [Students showed high engagement and positive learning experiences during the board game lessons, including students with special needs](board-gbl-high-engagement-positive-experiences.md) — related
+- [Educational escape rooms increase medical students' engagement, motivation, knowledge, and confidence](er-engagement-motivation-knowledge-gains.md) — a broader claim this one bears on

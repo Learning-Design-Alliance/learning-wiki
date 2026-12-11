@@ -47,3 +47,4 @@ Descriptive statistics from the cross-sectional questionnaire: BMI categories (1
 ## Related Claims
 - [Nearly half of the sampled students fall in the normal-weight BMI category while overweight and obesity together exceed 47%](bmi-distribution-overweight-obesity-exceed-47-percent.md) — related
 - [Underweight girls showed no statistically significant academic differences from normal-weight girls at any time point or over time](underweight-no-significant-academic-differences.md) — related
+- [Among eleventh graders with normal BMI, 37.5% perceived themselves as overweight and 6.8% as underweight](normal-bmi-adolescents-weight-misperception.md) — related

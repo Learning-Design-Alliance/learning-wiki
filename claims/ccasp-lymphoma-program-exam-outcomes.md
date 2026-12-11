@@ -49,3 +49,4 @@ Descriptive analysis of exam records from four lymphoma cohorts (CCL1–CCL4) fr
 - [Breast cancer CCASP: mean module-test pass of 79.3% and certification exam pass of 83%, with 7% failing](ccasp-breast-program-exam-outcomes.md) — related
 - [CCASP fellows were predominantly European mid-career oncologists, with specialty mix varying by program](ccasp-fellow-demographics-specialty-mix.md) — related
 - [Lung cancer CCASP: mean module-test pass of 81% and a 100% certification exam pass for all 16 attenders](ccasp-lung-program-exam-outcomes.md) — related
+- [Most Experimental 2 students passed the Adobe Illustrator and Photoshop certification exams](adobe-certification-pass-rates-exp2.md) — related

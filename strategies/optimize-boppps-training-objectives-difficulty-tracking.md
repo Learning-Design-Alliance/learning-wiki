@@ -54,6 +54,7 @@ The article recommends that future implementations focus on "dynamically refinin
 - [Refine robotic student training by shortening the IS-led overview, adding console practice time, and clarifying simulation guidance](robotic-course-refinements-more-simulation-guidance.md)
 - [Refine hybrid BOPPPS structures by stressing course interconnections, clearer online instructions, and students-led summary while reducing self-learning burden](hboppps-refinement-strategy.md)
 - [Four implementation recommendations for applying BOPPPS in Chinese medical education](boppps-implementation-recommendations-chinese-medical-education.md)
+- [Extend the integrated \"W + flipped classroom\" and \"B + BOPPPS\" model to other engineering courses while continuously optimizing design and teacher skills](wfc-boppps-application-to-engineering-courses.md)
 
 ## Examples
 -

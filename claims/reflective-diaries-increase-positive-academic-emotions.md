@@ -51,3 +51,4 @@ In the same paired-samples t-test analysis of the 65-student single-group study 
 ## Related Claims
 - [In nursing students, self-rated scores for negative academic emotions (activity and outcome orientation) fell from pre-test to post-test after reflective diary writing in one single-group pre-post study](reflective-diaries-reduce-negative-academic-emotions.md) — related
 - [Keeping a structured learning diary without further intervention did not improve university students' self-regulation](learning-diary-alone-no-self-regulation-gain.md) — related
+- [Fear of failure was the most frequently reported barrier to learning among experimental-group master's students (63.26%)](fear-of-failure-top-learning-barrier-masters.md) — related

@@ -57,3 +57,5 @@ Two independent sample t-tests on OSCE station scores from the randomized study 
 - [Flipped classroom residents achieve higher post-training theoretical test scores, with equivalent pre-training baseline scores](fc-higher-post-training-theoretical-scores.md) — related
 - [FC-EBM students scored significantly higher on every Fresno component, with the largest gap in clinical application](fresno-component-scores-clinical-application-largest-gap.md) — related
 - [Verbal performance high scores relate to better results on both history and physical examination OSCE stations](verbal-performance-better-history-and-examination-stations.md) — related
+- [Self-perceived thoracic examination competence improved across all components after the flipped classroom and simulation internship](thoracic-examination-self-perceived-gains-fc-simulation.md) — related
+- [Self-perceived abdominal examination competence increased significantly across all items after the intervention](abdominal-examination-self-perceived-gains-fc-simulation.md) — related

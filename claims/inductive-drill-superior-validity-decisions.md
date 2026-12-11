@@ -51,3 +51,4 @@ Comparison of two small groups on the same 45 concrete test examples: three tuto
 - [The tutored and class-taught groups showed no meaningful difference in time taken per test example](no-time-difference-fallacy-detection.md) — related
 - [Majorities of students believed inductive instruction more effective for simple structures and, conversely, for difficult structures](student-beliefs-inductive-effectiveness-structure-complexity.md) — related
 - [Students in Iceland and Kenya report high satisfaction and motivation with on-line drilling, and want it combined with regular marked homework](student-satisfaction-on-line-drills-motivation.md) — related
+- [Chatbots facilitate argumentative writing as writing peers, but logical-fallacy training may reduce writing self-efficacy and is less effective than website learning](chatbot-writing-peers-mixed-writing-outcomes.md) — related

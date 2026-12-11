@@ -51,3 +51,4 @@ Program enrollment figure reported for the 2022 national initiative facilitated 
 - [Individuals involved in technology exposure and exploration programs are more likely to pursue or enroll in technology-related education and training](exposure-programs-increase-tech-pursuit.md) — a broader claim this one bears on
 - [Alabama's cybersecurity labor market shows sustained demand, with about 18,778 professionals employed and 8,373 new job openings posted in 2024](alabama-cybersecurity-demand-18778-employed-8373-openings.md) — related
 - [Early exposure to career pathways in high school is reported to enhance students' self-efficacy and occupational awareness](early-career-pathway-exposure-enhances-self-efficacy.md) — a broader claim this one bears on
+- [IBM used AI-driven micro-credentialing to reskill its workforce, with reported improvements in job performance, satisfaction, and retention](ibm-ai-reskilling-improved-performance-retention-reported.md) — related

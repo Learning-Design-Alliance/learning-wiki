@@ -41,7 +41,9 @@ HBOPPPS is a hybrid teaching method introduced in 2019 that incorporates online 
 - 
 
 ## Related Designs
+
 - Mastery Learning
+- [\"B + BOPPPS\": blended online-offline teaching organized around six objective-driven modules](b-boppps-blended-teaching-model.md)
 
 ## Examples
 -

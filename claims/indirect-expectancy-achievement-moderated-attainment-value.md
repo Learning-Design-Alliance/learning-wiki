@@ -68,3 +68,4 @@ Conditional indirect simple slopes estimated at ±.5SD of attainment value (Tabl
 - [Expectancy and attainment value interact negatively to predict engagement, with the expectancy-engagement relation stronger at low attainment value](expectancy-value-interaction-engagement-compensatory.md) — related
 - [Expectancy of success positively predicts subsequent behavioural engagement controlling for prior engagement and achievement](expectancy-predicts-subsequent-engagement.md) — a narrower finding that bears on this claim
 - [Behavioural engagement positively predicts subsequent mathematics achievement controlling for prior achievement and engagement](behavioural-engagement-predicts-achievement.md) — a narrower finding that bears on this claim
+- [Behavioral engagement (time on feedback page) mediates the effect of individual performance feedback on writing performance improvement](behavioral-engagement-mediates-feedback-effect-writing.md) — related

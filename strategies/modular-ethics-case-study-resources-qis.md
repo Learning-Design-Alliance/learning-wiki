@@ -49,6 +49,7 @@ The article recommends that education experts develop modular, QIS-specific ethi
 - [Design future cybersecurity PD with contextual guidance, AI-related topics, and up-to-date resource alternatives](future-cybersecurity-pd-contextual-ai-resources.md)
 - [Map identified procedural-training gaps to targeted simulation design features, including timed scenarios, embedded consent tasks, ethical scenarios, modular practice, feedback loops, and milestone-based benchmarks](simulation-design-features-mapped-to-cvc-training-gaps.md)
 - [Develop facilitator training, fellowships, and scholarly tracks so all simulation facilitators possess skills in simulation pedagogy](simulation-facilitator-training-strategy-em.md)
+- [Incorporate a module on the ethical use of AI in academic publishing into information-culture coursework](information-culture-module-ethical-ai.md)
 
 ## Examples
 -

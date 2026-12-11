@@ -54,3 +54,4 @@ The commentary's framing statement, citing critics such as Selwyn, Watters and W
 - [The most reported risks of AI tools in science and chemistry education are ethical issues, including gender and racial bias, hallucinations, copyright infringement, and plagiarism](ethical-issues-most-reported-ai-risk.md) — related
 - [AIED, as a small academic society, is in a weak position to regulate the AI-in-education market](aied-weak-position-regulate-market.md) — related
 - [Willis et al. (2016) identify four common ethical issues in internal student data usage across three institutions](four-common-ethical-issues-student-data-usage.md) — related
+- [Students identified education, transparency, standards, verification, copyright, source credibility, and data privacy as key ethical concerns, and saw AI as a tool rather than a total alternative](students-ethical-concerns-ai-publishing.md) — related

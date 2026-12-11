@@ -51,3 +51,4 @@ PLS-SEM analysis (SmartPLS, bootstrapping with 5000 resamples) of 149 student re
 - [Agreeableness is positively associated with value/usefulness, effort/importance, and perceived competence in hybrid flipped learning](agreeableness-positive-motivation-hybrid-flipped.md) — related
 - [Stable Dispositions such as conscientiousness predict academic success partly through effort, with some independence from cognitive ability](stable-dispositions-predict-academic-success-through-effort.md) — a broader claim this one bears on
 - [Interest-enhancing strategies predict persistence for students lower in conscientiousness but not those higher in conscientiousness](conscientiousness-moderates-interest-regulation-persistence.md) — related
+- [Psychological ownership and perceived importance were significant predictors of ESG academic performance](esg-ownership-importance-predict-performance.md) — related

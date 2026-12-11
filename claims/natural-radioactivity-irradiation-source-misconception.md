@@ -56,3 +56,4 @@ Survey item Q3 on the main contributor to lifetime human irradiation: 34% correc
 - [Greek technology-oriented undergraduates show low correct-response rates on most radiation and nuclear knowledge questions](greek-students-low-radiation-knowledge.md) — a broader claim this one bears on
 - [University students attribute headaches after phone use to radiation without conclusive evidence](symptoms-attributed-to-phone-radiation.md) — related
 - [Students believe all medical imaging techniques emit harmful radiation, including ultrasounds](ultrasounds-believed-harmful-radiation.md) — related
+- [Experimental group achieved higher scores than the control group on the third physics test (radioactivity unit), with no significant gender differences across the three tests](vr-experimental-group-higher-third-test-radioactivity.md) — related

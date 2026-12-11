@@ -68,3 +68,4 @@ The review reports, citing Dunleavy et al. (2009) and Klopfer and Squire (2008),
 - [Intern feedback indicated a strong in-person component is needed to build community in a virtual internship](in-person-component-needed-for-community.md) — related
 - [Upskilling teachers through the same physical models and activity-based learning used with students was more effective than approaches relying on documents or videos alone](physical-models-pd-more-effective-than-documents-videos.md) — related
 - [Blending e-learning before and simulation-based hands-on training afterwards enhances engagement, performance, and skill acquisition](blended-elearning-simulation-enhances-engagement-performance.md) — related
+- [Referring to \"using\" simulated participants dehumanizes them and may place them in physical and psychological danger, so the simulation community should adopt \"working with\" language](sp-use-language-dehumanizes.md) — related

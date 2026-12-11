@@ -13,7 +13,7 @@ generated:
 # Goal Orientation Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 92 claims (67 for, 24 mixed, 1 against) · 50 studies (26 associational, 13 causal, 6 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 14 of 50 report an effect size · 92 claims rest on one study
+> **Evidence** · 93 claims (68 for, 24 mixed, 1 against) · 51 studies (27 associational, 13 causal, 6 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 15 of 51 report an effect size · 93 claims rest on one study
 
 ## Description
 Goal setting is itself a key motivational process (Locke & Latham, 1984, 2006) — the goals learners choose, and how committed they are to attaining them, shape motivation to learn (Wentzel, 2000). But beyond goal *content* (what a learner wants to achieve), goal orientation theory argues that the *reason* a learner pursues a goal has its own independent effect on learning and performance, explaining differences in how individuals approach and respond to achievement situations (Ames & Archer, 1988; Meece, Anderman, & Anderman, 2006).
@@ -154,6 +154,7 @@ Because mastery-approach goals reliably support the more sustained, thoughtful l
 - [Task-approach goals showed only a marginally significant positive tendency (p = 0.060) after the cooperative learning intervention](../claims/task-approach-goals-marginal-tendency.md) [~W] — attached 2026-12-02 from Sergio Rivera-Pérez et al. (2021), which proposed "The 3 × 2 achievement goal framework: six goals from three standards of competence (task, self, other) and two valences".
 - [Students tend to adopt personal achievement goals that are aligned with the prevailing goal structures in their learning environment](../claims/goal-structures-align-personal-achievement-goals.md) [+W] — attached 2026-12-05 from Bardach et al. (2019), which proposed "Achievement goal theory unifying personal achievement goals and contextual goal structures"; tests this page's relationship.
 - [Ego motivational climate showed no significant change after the jigsaw and digitally supported task program](../claims/ego-motivational-climate-unchanged-jigsaw-program.md) [~W] — attached 2026-12-10 from Vaquero-Cristóbal et al. (2021), which proposed "Task and ego motivational climates within achievement goal theory".
+- [Workmastery is the dominant positive antecedent of mastery-approach goals, while fixed mindset is not a significant predictor](../claims/map-goals-antecedents-workmastery-dominant.md) [+W] — attached 2026-12-11 from Guo et al. (2023), which proposed "The hierarchical model of achievement goals grounding the study's antecedent–goal–consequence framework".
 
 ## The evidence by question
 

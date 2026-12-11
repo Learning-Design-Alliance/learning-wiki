@@ -56,3 +56,4 @@ Scheffe's post-hoc analysis (Table 3) of the three-group quasi-experiment. The a
 - [Both concept mapping and cooperative mastery learning enhanced students' achievement and knowledge retention in photosynthesis](cm-and-cml-both-enhance-outcomes.md) — related
 - [Concept map teaching significantly raised Form Two students' overall History achievement compared with conventional teaching](concept-maps-raise-overall-history-achievement.md) — related
 - [Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching](concept-maps-raise-structured-question-history-scores.md) — related
+- [SCTM-based instruction produced the highest post-test mathematics performance, followed by CAM and then conventional instruction](sctm-post-test-overall-performance.md) — possibly the same claim (merge candidate)

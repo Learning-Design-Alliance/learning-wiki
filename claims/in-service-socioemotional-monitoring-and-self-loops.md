@@ -72,3 +72,4 @@ Recurrent-pattern analysis of the process models; pre-service groups repeated st
 - [Students using interactive socioemotional or regulated constructive patterns were more productive cognitively and in knowledge productivity](socioemotional-regulated-patterns-more-productive.md) — related
 - [SSRL-directed question prompts enhanced individual participation in collaborative problem-solving, and socioemotional interaction diversity related to regulation contributions (reported findings)](ssrl-support-and-socioemotional-diversity-findings.md) — related
 - [Positive classroom climate is associated with more frequent socially shared regulation of learning](positive-climate-promotes-shared-regulation.md) — related
+- [Social comparison feedback groups showed offer-to-negotiate and connected monitoring sequences, while control groups showed offer-to-support agreement sequences](scf-promotes-negotiation-and-monitoring-sequences.md) — related

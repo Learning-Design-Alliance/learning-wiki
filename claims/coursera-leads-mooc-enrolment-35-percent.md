@@ -47,3 +47,4 @@ The article cites Valenzuela (2016) for provider market shares, stating "Courser
 
 ## Related Claims
 - [MOOC dropout rates are very high, with reported rates of 80-95% at Stanford, MIT and UC Berkeley and only 7% of 50,000 students completing a Coursera-UC Berkeley software engineering course](mooc-dropout-rates-80-95-percent.md) — related
+- [Coursera's AI-powered learning path personalization is reported to enable higher course completion rates and superior learner outcomes](coursera-ai-personalization-higher-completion-reported.md) — related

@@ -55,3 +55,5 @@ Within the same randomized controlled trial, repeated-measures ANOVA of RAPIDS t
 - [Web-based simulation significantly improved hospital nurses' clinical performance in managing deteriorating patients within the experimental group](web-simulation-improves-nurse-clinical-performance-within-group.md) — related
 - [Experimental group achieved significantly higher clinical performance posttest scores than the control group after controlling for pretest scores](web-simulation-outperforms-control-ancova.md) — related
 - [In the web-based workshop group, knowledge scores declined from posttest to 3-month follow-up in a within-group pre-post comparison](web-based-dlw-knowledge-decline-follow-up.md) — related
+- [CPR performance gains in the virtual PBL group persisted from baseline to one month after the intervention, while the control group showed no significant improvement](virtual-pbl-cpr-gain-persisted-one-month.md) — reports the opposite
+- [Virtual problem-based learning increased fourth-year nursing students' teaching satisfaction compared with control, with gains maintained at one month](virtual-pbl-raises-teaching-satisfaction.md) — related

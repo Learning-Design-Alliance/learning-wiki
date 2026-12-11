@@ -72,3 +72,4 @@ Simple main-effect analysis of time on website design performance (Table 5) show
 - [AI-generated (GPT-4) feedback produced no greater linguistic progress than human tutor feedback among ENL students over six weeks](gpt4-feedback-no-superior-linguistic-progress-enl.md) — related
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — related
 - [Chatbot use showed mixed effects on SRL processing and learning performance, with several non-significant results](chatbot-srl-effects-mixed.md) — related
+- [Chatbots facilitate argumentative writing as writing peers, but logical-fallacy training may reduce writing self-efficacy and is less effective than website learning](chatbot-writing-peers-mixed-writing-outcomes.md) — related

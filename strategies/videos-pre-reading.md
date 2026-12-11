@@ -62,6 +62,7 @@ Video pre-reading works because it activates relevant prior knowledge before lea
 - [Anticipation Guides](../strategies/anticipation-guides.md) — a text-based alternative that similarly primes predictions before reading
 - [Think-Pair-Share](../patterns/think-pair-share.md) — the discussion structure most often paired with this strategy
 - [Begin each science unit with science-fiction reading to draw attention to the subject](unit-opener-scifi-reading.md)
+- [Structure YouTube-based EFL teaching in three phases: pre-viewing, during-viewing, and post-viewing strategies](three-phase-viewing-strategies-youtube-efl.md)
 
 ## Examples
 - Before reading an article on rainforest ecology, a short documentary segment on biodiversity and deforestation is shown; pairs discuss "What does the video suggest about why deforestation spreads?" before reading a text that develops the economic and policy dimensions the video omitted.

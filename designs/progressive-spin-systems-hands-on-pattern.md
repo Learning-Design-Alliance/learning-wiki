@@ -48,6 +48,7 @@ The course is organized as a progression from one spin to two spins (where entan
 - Spin Dynamics Python Modules
 - [Five-chapter progression from programming-language basics to complex numerical simulations of quantum circuits and interacting particles with spin](five-chapter-language-to-simulation-progression.md)
 - [Begin introductory quantum mechanics with two-level systems to immerse students in inherently quantum phenomena and reduce mathematical demands](two-level-systems-first-quantum-curriculum.md)
+- [Progressive rope-skipping sequencing: one new exercise per session with review-and-connect phases](progressive-rope-skipping-sequencing-pattern.md)
 
 ## Examples
 -

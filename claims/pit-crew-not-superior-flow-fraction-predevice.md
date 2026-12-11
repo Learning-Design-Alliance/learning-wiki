@@ -51,3 +51,5 @@ Randomised controlled parallel-group manikin trial: 20 teams of three clinicians
 - [Previous observational studies report associations between pit-crew implementation and improved outcomes, but they bundled pit-crew training with other interventions](pit-crew-observational-studies-bundled-interventions.md) — related
 - [Both training approaches can be delivered in similar, roughly 45-minute sessions in a single training encounter](pit-crew-standard-similar-training-duration.md) — related
 - [Time to start of chest compressions and no-flow time did not differ significantly between pre-trained and control groups](no-group-difference-time-to-compressions-no-flow.md) — related
+- [No CPR quality metric differed significantly between the intervention and control groups](no-cpr-metric-difference-between-arms.md) — related
+- [Mean no-flow time improved from the first to the second scenario only in the control group, after its iMuVi use](no-flow-time-improved-only-in-control-group.md) — related

@@ -49,3 +49,4 @@ Mixed-design ANOVA on the word reading composite in an RCT with 17 GL and 20 con
 - [Within the GL group, word-reading and spelling gains were larger during the intervention than during the follow-up period](gl-gains-intervention-vs-followup.md) — related
 - [Training location (home, school, or both) did not affect GL learning gains](training-place-no-effect-gains.md) — related
 - [Higher adult-observed cognitive engagement during GL play was related to larger gains in word reading and reading fluency](observed-cognitive-engagement-predicts-gains.md) — related
+- [Adding GraphoLearn-Rime to classroom phonics instruction produced no significant additional gains on oral- and paper-based literacy measures relative to the math-game control, including on trained items](grapholearn-no-transfer-oral-paper-measures.md) — related

@@ -55,3 +55,4 @@ The review reports Cury et al.'s (2006) first study with middle school students 
 - [Implicit theories predict distinct self-regulatory processes, which in turn predict goal achievement](implicit-theories-predict-processes-predict-achievement.md) — related
 - [Incremental theories significantly predict goal operating: negatively with helpless-oriented strategies (r = -.238) and positively with mastery-oriented strategies (r = .227)](incremental-theories-predict-goal-operating.md) — related
 - [Incremental (vs. entity) theories significantly predict goal setting: negatively with performance goals (r = -.151) and positively with learning goals (r = .187)](incremental-theories-predict-goal-setting.md) — related
+- [Actiotope variables were interrelated: interest, self-efficacy and self-concept were highly interrelated, and entity implicit theories correlated negatively with self-efficacy and self-concept](actiotope-variable-correlations-secondary-physics.md) — related

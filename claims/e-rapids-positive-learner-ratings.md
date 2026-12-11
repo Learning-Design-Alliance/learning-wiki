@@ -50,3 +50,4 @@ Survey of the experimental group using a 19-item questionnaire adapted from the 
 - [Students trained with the virtual simulation platform report higher learning satisfaction than traditionally taught students](virtual-simulation-higher-learning-satisfaction.md) — related
 - [Students valued VSP convenience but rated realism and feedback value below human standardized patients](vsp-student-feedback-convenience-high-realism-low.md) — related
 - [Participants were highly satisfied with the Web-based simulation and rated its quality positively](web-simulation-high-satisfaction-ratings.md) — possibly the same claim (merge candidate)
+- [Operating room nurses reported high satisfaction with the web-application e-learning courses](nurse-satisfaction-webapp-elearning-courses.md) — related

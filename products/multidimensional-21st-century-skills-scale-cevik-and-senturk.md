@@ -28,6 +28,7 @@ A 41-item, five-point Likert self-report scale developed by Cevik and Senturk to
 ## Related Products and Programmes
 
 - [Partnership for 21st Century Skills (P21) framework](partnership-for-21st-century-skills-p21-framework.md)
+- [Design thinking scale adapted from Tsai](design-thinking-scale-adapted-from-tsai.md)
 
 ## Key Sources
 - Serçe Hüseyin, Aydoğmuş Mevlüt, Şentürk Cihad. (2026). Psychological predictors of professional readiness: modeling the effects of preservice teachers' 21st-century skills on self-efficacy and professional attitudes. BMC Psychology. https://doi.org/10.1186/s40359-026-05039-7

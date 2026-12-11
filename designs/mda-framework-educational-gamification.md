@@ -41,7 +41,8 @@ The article uses the Mechanics-Dynamics-Aesthetics framework (Hunicke et al., 20
 - [Gamified Exergaming Motivation Sdt Outcomes](../claims/gamified-exergaming-motivation-sdt-outcomes.md) [+M]
 
 ## Related Designs
-- 
+
+- [Integration of the Mechanics–Dynamics–Aesthetics (MDA) and Points–Badges–Leaderboards (PBL) gamification models within ClassCraft](mda-pbl-gamification-frameworks-classcraft.md)
 
 ## Examples
 -

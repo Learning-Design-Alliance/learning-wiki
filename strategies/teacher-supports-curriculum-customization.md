@@ -49,6 +49,7 @@ The article outlines an example research project, Customizing OpenSciEd material
 - [Provide relevant, customized professional development grounded in teachers' local contexts, with ongoing just-in-time support](customized-context-based-pd-online-teaching.md)
 - [Provide easily modifiable instructional materials that expect and support faculty customization](provide-easily-modifiable-materials.md)
 - [Culturally based professional development that grounds curriculum in Hawaiian place and culture](culturally-grounded-faculty-development-hawaii-astronomy.md)
+- [Provide teacher professional learning to support PBL uptake in communities unused to student-centered approaches](professional-learning-for-pbl-uptake.md)
 
 ## Examples
 -

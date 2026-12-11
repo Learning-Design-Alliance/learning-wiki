@@ -85,3 +85,5 @@ Checklist-item analysis in the same pilot. The article reports Cohen's d > 1 for
 - [VP users performed better on some key BLS-AED skills: opening airways, checking circulation and knowing when to stop BLS](vp-users-better-some-bls-skills.md) — related
 - [Three minutes of slow-paced breathing before simulated pediatric CPR does not improve recall, compression rate, depth, or cognitive appraisal versus a control video](short-spb-no-cpr-performance-benefit.md) — related
 - [Scores on the 12-item BLS checklist improved significantly on ten of twelve items over the three post-training tests](bls-checklist-items-improved-ten-of-twelve.md) — a narrower finding that bears on this claim
+- [Virtual problem-based learning improved fourth-year nursing students' CPR performance in chest compressions and airway management compared with control training](virtual-pbl-improves-cpr-performance-nursing-students.md) — a narrower finding that bears on this claim
+- [Fourth-year nursing students' CPR performance was moderate to weak before the intervention](nursing-students-cpr-performance-moderate-weak-baseline.md) — related

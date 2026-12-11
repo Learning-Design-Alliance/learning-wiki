@@ -48,6 +48,7 @@ The Montebello project added a language column to the 5E template so teachers id
 - [Scaffolding Structure and Function in PBL](scaffolding_structure_and_function_in_pbl.md)
 - [Phase-aligned teaching applications for LLM-supported learning across five phases](phase-aligned-llm-teaching-applications.md)
 - [Use a textbook with embedded case studies and activities to facilitate every phase of the 5E learning cycle](textbook-embedded-activities-facilitate-5e-phases.md)
+- [Adapt the 5E instructional model in the Peruvian context, and consider its application beyond it](adapt-5e-model-peruvian-context.md)
 
 ## Examples
 -

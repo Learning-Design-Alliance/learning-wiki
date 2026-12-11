@@ -50,3 +50,4 @@ Pilot student study with ten undergraduates in a counterbalanced within-subjects
 - [Students rate human-generated feedback as superior to AI-generated feedback in quality, helpfulness, and clarity, and as more likely to be acted upon](human-feedback-rated-superior-to-ai-feedback.md) — related
 - [Human grading modestly increases the probability that students rate feedback as helpful](human-grading-raises-perceived-feedback-helpfulness.md) — related
 - [Students rate LLM-generated response-level feedback favourably, with clarity and perceived accuracy highest and actionability and usefulness lowest](llm-response-feedback-clarity-accuracy-highest-actionability-usefulness-lowest.md) — related
+- [Coursera's AI-powered learning path personalization is reported to enable higher course completion rates and superior learner outcomes](coursera-ai-personalization-higher-completion-reported.md) — related

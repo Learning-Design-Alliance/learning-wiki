@@ -49,6 +49,7 @@ The article recommends using large language models to enhance language skills, p
 - [Revise proposals by removing dead wood, avoiding generic opening statements, writing short clear sentences, and playing the critical reviewer of your own draft](proposal-revision-strategy.md)
 - [On resubmission, never take rejection personally, use reviewer feedback to improve, make the proposal clearer and shorter, strengthen the science case, and spread referee risk across applications](resubmission-improvement-strategy.md)
 - [Verify LLM outputs against primary sources, cross-check models against each other, prompt for reasoning, and start a new chat when errors persist](llm-research-verification-practices-strategy.md)
+- [ChatGPT proofread-and-edit writing routine with explained suggestions and before-and-after snapshots](chatgpt-proofread-edit-explain-writing-procedure.md)
 
 ## Examples
 -

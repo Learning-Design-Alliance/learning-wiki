@@ -44,7 +44,9 @@ The article's teaching design for college basketball organizes instruction into 
 - [Mooc Flipped Self Regulated Learning](../claims/mooc-flipped-self-regulated-learning.md) [+M]
 
 ## Related Designs
+
 - Mooc Spoc Basketball Course Platform
+- [BBCALL consolidated with the Flipped Model in LMS-based General English courses](th-bbcall-flipped-lms-course-design.md)
 
 ## Examples
 -

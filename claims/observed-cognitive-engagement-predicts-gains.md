@@ -70,3 +70,4 @@ Hierarchical linear regressions in the intervention group. Observed cognitive en
 - [Training location (home, school, or both) did not affect GL learning gains](training-place-no-effect-gains.md) — related
 - [The GraphoGame effect on decoding was greatest when both students and teachers played the game](graphogame-teacher-plus-student-exposure-greatest.md) — related
 - [Teacher ratings of academic competence moderate spelling growth in the intervention group only](teacher-academic-competence-moderates-spelling-response.md) — related
+- [In the GraphoLearn group, in-game progress showed medium-to-large positive correlations with reading subskills](grapholearn-progress-correlates-reading-subskills.md) — related

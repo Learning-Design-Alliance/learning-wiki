@@ -49,3 +49,4 @@ Anecdotal observations gathered by the experimenters during the intermediate con
 - [In multiple regression, the percentage of exploratory experiments was the strongest predictor of performance success, negatively related to it](exploratory-experiments-negative-predictor-of-success.md) — related
 - [Concrete-task participants achieved higher performance success than intermediate-task participants in simulation-based inquiry, while intermediate and abstract conditions did not differ significantly](concrete-task-higher-performance-success-than-intermediate.md) — related
 - [Teaching only Bλ and its Wien peak in introductory courses leaves students confused when they later encounter Bν](teaching-only-b-lambda-causes-later-confusion.md) — related
+- [Preschool children aged three to five can engage in inquiry activities, posing hypotheses and making predictions with teacher support](preschool-inquiry-hypotheses-predictions-woodlice.md) — related

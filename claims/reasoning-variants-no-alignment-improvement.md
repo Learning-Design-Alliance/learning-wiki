@@ -62,3 +62,4 @@ Paired comparisons in Sec. 5.2 of reasoning variants against their base models (
 - [AskBD is highly compatible with chain-of-thought prompting, and the combination achieves the best overall error detection performance](askbd-compatible-with-cot.md) — related
 - [Gated student archetypes, unlike prompted students, show the selectivity and informativeness needed for outcome-based teacher training: improvement concentrated on matched teacher-student pairs and lower complaint rates](gated-archetypes-selective-informative-vs-prompted.md) — related
 - [The module reports design and alignment only, with no measured learning gains or classroom efficacy data](no-efficacy-data-reported-module.md) — related
+- [MDS organizes peer feedback quality measures along expertise-versus-effort and review-level-versus-comment-level axes](mds-expertise-effort-axes.md) — related

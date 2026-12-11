@@ -60,3 +60,4 @@ Independent-samples t-test comparing the ChatGPT-integrated experimental group w
 - [ChatGPT can engage EFL students in the writing classroom but its use can impose heavy cognitive demands](chatgpt-engagement-cognitive-load-tradeoff.md) — related
 - [ChatGPT-based writing instruction improved learners' writing skills and motivation, and in one program teacher self-efficacy, relative to controls](chatgpt-instruction-improves-writing-skills-motivation.md) — related
 - [Generative AI platforms raised undergraduates’ overall writing self-efficacy (SAWSES) compared with conventional platforms](genai-platforms-writing-self-efficacy-gain.md) — related
+- [ChatGPT-assisted instruction produced significantly higher overall post-test academic writing scores than conventional writing instruction](chatgpt-outperformed-conventional-writing-instruction-posttest.md) — related

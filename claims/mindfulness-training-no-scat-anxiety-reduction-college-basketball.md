@@ -52,3 +52,6 @@ Post-test comparison of SCAT competitive trait anxiety between the intervention 
 - [A 7-week MAIC mindfulness training program raises attention (MAAS) in male college basketball athletes](mindfulness-training-raises-attention-college-basketball.md) — related
 - [A 7-week MAIC mindfulness training program improves acceptance (lower AAQ-II psychological inflexibility) in male college basketball athletes](mindfulness-training-raises-acceptance-college-basketball.md) — related
 - [A six-week PST program produced no significant reduction in youth basketball players' anxiety levels](pst-no-anxiety-effect-youth-basketball.md) — related
+- [MAIC training improved coach-rated sport training performance relative to control at post-training and follow-up](maic-improves-coach-rated-training-performance.md) — related
+- [Interviewed athletes uniformly reported the MAIC training as beneficial and praised its clear structure and rundown](maic-qualitative-athlete-receptiveness.md) — related
+- [MAIC training improved self-rated sport training performance relative to control at post-training and follow-up](maic-improves-self-rated-training-performance.md) — related

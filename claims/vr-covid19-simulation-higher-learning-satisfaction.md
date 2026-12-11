@@ -53,3 +53,4 @@ Posttest comparison of learning satisfaction on a 0–10 numerical rating scale 
 - [Individual self-practice of the ABCDE approach in an immersive and interactive VR application is non-inferior to individual self-practice with traditional equipment for first-year medical and nursing students](vr-self-practice-abcde-non-inferior.md) — related
 - [Nursing students who experienced the VR mechanical ventilation program reported higher learning satisfaction than the video-lecture-only control group](vr-ventilation-higher-learning-satisfaction.md) — related
 - [HMD-based VR simulation increases nursing students' satisfaction with self-practice more than handout self-learning](hmd-vrp-increases-self-practice-satisfaction.md) — related
+- [Virtual problem-based learning increased fourth-year nursing students' teaching satisfaction compared with control, with gains maintained at one month](virtual-pbl-raises-teaching-satisfaction.md) — related

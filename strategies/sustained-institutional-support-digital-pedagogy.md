@@ -70,6 +70,7 @@ The article's concluding recommendation is that one-time training is insufficien
 - [Integrate IPV communication training transversally and as an ongoing initiative rather than a single session](ongoing-transversal-ipv-curriculum-integration.md)
 - [Institutional recommendations: continuous teacher training, robust technology infrastructure and digital literacy as a priority](continuous-teacher-digital-training-recommendations-unasam.md)
 - [Professional development programs focused on digital collaboration and assessment methodologies](pd-programs-digital-collaboration-and-assessment.md)
+- [Build equitable IVE capacity through faculty training, ambassador roles, institutional incentives, and inclusive technologies](ive-faculty-training-ambassador-inclusive-tech-strategy.md)
 
 ## Examples
 -

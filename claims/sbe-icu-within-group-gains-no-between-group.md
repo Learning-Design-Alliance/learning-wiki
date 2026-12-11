@@ -117,3 +117,5 @@ A scoping review of simulation-based education (SBE) for delirium recognition. I
 - [Confidence improvements with moulage are widely reported but reach statistical significance in only a minority of studies](moulage-confidence-gains-inconsistent.md) — related
 - [Within-arm competency change was significant for F2F and DGT+ but not for DGT alone](wilcoxon-within-arm-competency-change.md) — related
 - [The metaverse simulation program did not improve learning self-efficacy or learning satisfaction and confidence relative to an online lecture alone](metaverse-simulation-no-self-efficacy-satisfaction-gains.md) — related
+- [Self-efficacy in clinical performance showed a statistically significant group-by-time interaction favoring the hybrid simulation training group](hybrid-sim-self-efficacy-interaction.md) — related
+- [Students' self-rated competency in clinical informatics roles, computer knowledge and skills, applied computer skills, or wireless device skills did not significantly change from pre-test to post-test after the online course, in one uncontrolled pre-post study](sanics-practical-skill-factors-unchanged.md) — related

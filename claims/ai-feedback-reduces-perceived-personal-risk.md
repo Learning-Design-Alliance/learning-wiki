@@ -68,3 +68,4 @@ The review reports, citing multiple studies, a paradox in the AI-feedback litera
 - [AI-supported tutoring and simulation environments develop nursing students' clinical self-efficacy by providing psychologically safe, risk-free practice settings](ai-learning-environments-build-self-efficacy.md) — related
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](reduced-anxiety-voice-chat-rooms.md) — related
 - [Initial stress about the electronic test dissipated over time, with some students finding the computer-lab environment reduced test anxiety](electronic-test-stress-dissipates.md) — related
+- [Chatbots show significant promise in reducing learners’ speech-related anxiety because they act as non-threatening interlocutors](chatbots-reduce-speech-related-speaking-anxiety.md) — related

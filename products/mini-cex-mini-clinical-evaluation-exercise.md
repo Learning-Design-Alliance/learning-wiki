@@ -63,7 +63,8 @@ A structured workplace-based clinical assessment tool developed for direct obser
 - [Nurse anesthesia students reported high satisfaction with mini-CEX formative assessment (76.3 out of 95)](../claims/high-satisfaction-minicex-nurse-anesthesia.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [GN-Specific Mini-CEX](gn-specific-mini-cex.md)
 
 ## Key Sources
 - Durrani Shazia Fakhir, Hameed Ammara, Rani Pallavi, Ahmed Shakeel, Baqai Shehla, Ali Rida. (2025). Effect of Mini-CEX as formative learning tool for clinical skills in undergraduate medical students in a private medical university in Karachi, Pakistan. BMC Medical Education. https://doi.org/10.1186/s12909-025-07962-6

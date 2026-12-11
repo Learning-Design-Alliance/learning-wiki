@@ -13,7 +13,7 @@ generated:
 # Arithmetic Fact Retrieval
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 63 claims (40 show a difference, 10 mixed, 13 no difference) · 30 studies (18 causal, 11 associational, 1 review), `q2`–`q3` · 11 of 30 report an effect size · 60 claims rest on one study
+> **Evidence** · 64 claims (41 show a difference, 10 mixed, 13 no difference) · 31 studies (19 causal, 11 associational, 1 review), `q2`–`q3` · 11 of 31 report an effect size · 61 claims rest on one study
 
 ## Description
 Arithmetic fact retrieval is the ability to pull basic number combinations (3 + 4, 6 × 7) from long-term memory efficiently, accurately and flexibly, rather than working them out each time, so that they can be used inside larger calculations. It is usually assessed by having learners solve simple problems while their strategy is observed or self-reported (did they retrieve the answer or count it out?), and, for a fuller picture of accuracy, flexibility and efficiency, through interviews, observations and short untimed quizzes.
@@ -110,6 +110,7 @@ Facts are usually in place by the end of primary school, but the Learner Variabi
 - [Specialized training with a home Web App produced significantly greater pre-to-post gains in arithmetic facts than general curriculum-based training in children with mathematical difficulty](../claims/arithmetic-facts-gains-favor-webapp-specialized-training.md) [+M] — measured as an outcome of the instruction studied
 - [Connectional sense-making support must precede connectional fluency-building support for students to benefit from the fluency support](../claims/sense-making-support-first-prerequisite.md) [~M] — measured as an outcome of the instruction studied
 - [Speeded practice produced larger immediate effects than non-speeded practice on proximal arithmetic outcomes](../claims/speeded-practice-larger-immediate-effects-than-nonspeeded.md) [+M] — measured as an outcome of the instruction studied
+- [Schema teaching produced significantly lower post-test error rates in mental addition and subtraction than traditional drill](../claims/schema-teaching-lower-mental-arithmetic-error-rates.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Open-ended formats** (Kling & Bay-William, 2014): Using a range of measures including student interviews, observations, writing prompts, and short, untimed quizzes around solving simple arithmetic problems can help capture students' accuracy, flexibility, and efficiency which are core components of Arithmetic Fact Retrieval.

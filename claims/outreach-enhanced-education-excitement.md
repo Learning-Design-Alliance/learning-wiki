@@ -64,3 +64,4 @@ Questionnaire item on excitement about the science topics covered, from the same
 - [The Einstein-First programme improved students' interest in physics, with female students' interest rising from 50% to nearly match males' initial 80%](einstein-first-female-interest-increase.md) — related
 - [Over 80% of surveyed students reported positive impact of outreach on recognizing connections between physics topics and overall understanding, and 85% on teamwork and networking](outreach-survey-understanding-teamwork-impacts.md) — related
 - [86.4% of students agreed the course motivated them to pursue a STEM career](qpic-course-motivated-stem-career.md) — related
+- [Most students credited FantasyClass with greater involvement and interest: 89.2% agreed it made them more involved and 80.0% disagreed that interest would have been the same without gamification](fantasyclass-items-engagement-motivation.md) — related

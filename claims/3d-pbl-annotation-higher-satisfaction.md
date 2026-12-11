@@ -57,3 +57,4 @@ Satisfaction domain of the same 10-point questionnaire in the RCT. Table 3 shows
 - [Interns in the 3D printing + PBL group rated teaching outcomes significantly higher than the traditional group across nine survey dimensions](3d-printing-pbl-higher-survey-scores-nine-dimensions.md) — related
 - [PBL with 3D visualization raised spinal surgery trainees' learning interest, classroom atmosphere, interaction and teaching satisfaction compared with traditional teaching](pbl-3dv-higher-interest-interaction-satisfaction.md) — possibly the same claim (merge candidate)
 - [The combination of PBL with 3D visualization improved clinical trainee performance, learning efficiency, interest and clinical thinking in spinal surgery](pbl-3dv-overall-benefit-spinal-surgery-teaching.md) — related
+- [Observation-group students reported higher academic self-efficacy scale scores than control-group students](sa-cbs-higher-academic-self-efficacy.md) — related

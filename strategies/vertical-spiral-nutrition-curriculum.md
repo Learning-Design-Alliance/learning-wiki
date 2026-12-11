@@ -59,6 +59,7 @@ The review recommends curricular innovations that embed nutrition across all yea
 - [Increase dedicated women's nutrition training hours and interventions in ObGyn specialty programs](dedicated-nutrition-training-obgyn-residency.md)
 - [Ground physician counseling curricula in theory with central experiential learning, start early, and strengthen nutrition and exercise instruction](wmc-curricula-experiential-early-nutrition-instruction.md)
 - [Reform anatomy education with a spiral curriculum, teaching in context, teaching for transfer and assessment for learning](spiral-contextualised-anatomy-education-strategy.md)
+- [Integrate digital health and informatics longitudinally into a compulsory course throughout nursing education, tailored by year and competency framework](longitudinal-digital-health-integration-nursing-curriculum.md)
 
 ## Examples
 -

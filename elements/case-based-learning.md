@@ -13,7 +13,7 @@ generated:
 # Case-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 32 claims (26 for, 4 mixed, 2 against) · 36 studies (19 causal, 6 review, 4 quant-synthesis, 3 design, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 7 of 36 report an effect size · 26 claims rest on one study
+> **Evidence** · 34 claims (26 for, 4 mixed, 4 against) · 37 studies (20 causal, 6 review, 4 quant-synthesis, 3 design, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 7 of 37 report an effect size · 28 claims rest on one study
 
 ## Description
 Case-based learning places learners in the role of analyst or decision-maker confronting a realistic scenario — a patient presentation, a business dilemma, a legal dispute — and asks them to apply theoretical concepts to interpret it and choose a course of action. The case functions as an authentic problem context in which abstract principles must be retrieved, adapted, and defended rather than merely recalled.
@@ -81,6 +81,8 @@ Case-based learning improves exam performance and supports transfer by forcing l
 - [Participants strongly agreed that the cases enhanced thinking and learning and highly expected the course to change their professional behavior](../claims/tbl-cpd-high-acceptance-cases-enhanced-learning.md) [+M] — attached 2026-12-01 from Kühne-Eversmann et al. (2013), which proposed "Team-based, case-based CPD seminar on diabetes care with electronic audience response testing".
 - [In oral medicine clinical training, participants taught with bedside instruction plus WeChat CBL show a higher degree of participation in case discussions than bedside-only participants](../claims/wechat-cbl-higher-qa-participation.md) [+W] — attached 2026-12-11 from He Hong et al. (2023), which proposed "WeChat CBL blended bedside training mode for oral medicine clinical clerkships and residencies".
 - [Daily assessment and final examination scores are significantly higher for oral medicine trainees taught with bedside plus WeChat CBL than with bedside instruction alone](../claims/wechat-cbl-higher-assessment-final-exam-scores.md) [+W] — attached 2026-12-11 from He Hong et al. (2023), which proposed "WeChat CBL blended bedside training mode for oral medicine clinical clerkships and residencies".
+- [Midwifery students' self-directed learning (SRSSDL) scores did not significantly change from pre-test to post-test over one semester of bedside case-based learning, in one group with no comparison group](../claims/bcbl-no-significant-srssdl-change.md) [-W] — attached 2026-12-11 from Zhang Y et al. (2024), which proposed "Bedside case-based learning (BCBL) model for midwifery clinical education".
+- [Midwifery students' critical thinking disposition (CTDI-CV) scores showed no statistically significant change from pre-test to post-test over one semester of bedside case-based learning, in one group with no comparison group](../claims/bcbl-no-significant-ctdi-cv-change.md) [-W] — attached 2026-12-11 from Zhang Y et al. (2024), which proposed "Bedside case-based learning (BCBL) model for midwifery clinical education".
 
 ## The evidence by question
 - *Does teaching through realistic cases, by itself, raise learning?* [Case-based learning improves exam performance](../claims/case-based-learning-improves-exam-performance.md) [+M]

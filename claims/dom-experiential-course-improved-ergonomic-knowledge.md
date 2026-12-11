@@ -71,3 +71,4 @@ Same paired pretest-posttest study; the multiple-choice posture-identification i
 - [Providers' HBB knowledge scores rose significantly from pre-training to immediately post-training after HBB training, in one uncontrolled pre-post study](hbb-training-increases-provider-knowledge-immediately.md) — related
 - [Third-year dental students have good baseline knowledge of dental ergonomics before any teaching, with no difference between groups](baseline-ergonomics-knowledge-72-percent.md) — related
 - [Third-year dental students' implementation of ergonomic knowledge into practice is poor despite good theoretical learning outcomes](poor-implementation-ergonomics-practice.md) — related
+- [Dental students' knowledge of their assigned controversial topics rose from pre-test to post-test in a single-group study without a control group](debate-increased-dental-students-topic-knowledge.md) — related

@@ -46,6 +46,7 @@ LAUSD's CSI made community-connected PBL a cornerstone of its classroom-practice
 - [Racial Equity in PBL - Create Space for Students to Reflect](racial_equity_in_pbl_-_create_space_for_students_to_reflect.md)
 - [Analyzing Projects for ELL Support](analyzing_projects_for_ell_support.md)
 - [Establish communities of practice, including an in-school PAL champion and connections to wider PAL networks](pal-community-of-practice-strategy.md)
+- [Provide teacher professional learning to support PBL uptake in communities unused to student-centered approaches](professional-learning-for-pbl-uptake.md)
 
 ## Examples
 -

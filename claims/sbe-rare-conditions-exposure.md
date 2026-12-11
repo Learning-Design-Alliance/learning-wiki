@@ -50,3 +50,5 @@ A clinical instructor in the FGD/interview data recounted spending "our entire c
 - [Clinical instructors perceive SBE as developing multidisciplinary teamwork and communication skills currently missing in Malawian nursing and midwifery education](sbe-multidisciplinary-teamwork-skills.md) — related
 - [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [LTT is valued for practising rare technical skills, especially haemorrhage control, that learners are not otherwise exposed to in clinical practice](ltt-valued-rare-haemorrhage-skills.md) — related
+- [Collaboration between colleges and hospital staff promoted effective training and learning](school-hospital-collaboration-emonc-training.md) — related
+- [Inadequate comprehensive EmONC hospitals and limited hands-on participation constrained clinical placement learning](inadequate-clinical-placement-support-emonc.md) — related

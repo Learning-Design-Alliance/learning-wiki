@@ -51,6 +51,7 @@ This strategy embeds gamified, time-bound escape room challenges combining moder
 
 - [Physical Activity & Recess](physical-activity-recess.md)
 - [University students design and monitor gamified activities (escape room and Kahoot! quiz) to teach an SDG to secondary students](escape-room-kahoot-sdg-strategy.md)
+- [Phase gamified activities from simple knowledge-retrieval games to complex platform-integrated tasks](phased-gamified-activity-progression.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Multiple logistic regression on the same 289-student cross-sectional sample, wit
 - [In multiple regression, GPA was negatively associated with stress but positively associated with hyperarousal, anxiety, and depression, while intrusion and avoidance showed no significant influence](regression-stress-negative-hyperarousal-positive-gpa.md) — related
 - [Higher depression, anxiety, and stress scores are associated with students reporting that the pandemic worsened their academic performance](negative-affectivity-associated-worse-academic-performance-post-covid.md) — related
 - [Psychological distress, particularly depression, consistently predicted poorer academic outcomes among university students across the reviewed literature](distress-predicts-poorer-academic-outcomes-university-students.md) — related
+- [Higher stress is associated with lower academic progress among operating room students](stress-associated-lower-academic-progress-or-students.md) — related

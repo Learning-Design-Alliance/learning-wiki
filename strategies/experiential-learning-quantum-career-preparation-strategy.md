@@ -53,6 +53,7 @@ The article recommends that educators view coursework as part of a broader prepa
 - [Embed research-community engagement: internships, guest lectures, and conference participation in a master's program](research-community-embedded-masters-program.md)
 - [Integrate PhD and industry guest-speaker sessions to connect students with the global quantum ecosystem](phd-industry-guest-speaker-sessions.md)
 - [Establish guest-lecturer mobility and train-the-trainer schemes bringing subject matter experts from industry and national labs into teaching](expert-mobility-train-the-trainer-schemes.md)
+- [Universities support career planning through dedicated courses, industry internships, and resource support](university-career-planning-course-internship-resources.md)
 
 ## Examples
 -

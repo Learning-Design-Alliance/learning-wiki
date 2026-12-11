@@ -68,3 +68,4 @@ Partial-replication test in the same model: the low-performance-expectancy moder
 - [In replication analyses, the variety conditions were particularly beneficial for students with low prior GPAs, while the same-type-only conditions had negligible effect sizes](uv-variety-benefits-low-prior-gpa.md) — related
 - [Timing of a single UV essay is moderated by prior performance: early UV essays help low performers, late UV essays help high performers](uv-timing-moderated-by-prior-gpa.md) — related
 - [Persistence benefits held regardless of disadvantaged students' prior performance, but GPA gains were greatest among students who struggled most in their first semester.](belonging-gains-greatest-among-struggling-students.md) — related
+- [Prior achievement moderates the effect of individual performance feedback on behavioral engagement](prior-achievement-moderates-feedback-engagement-effect.md) — related

@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 415 claims (318 show a difference, 57 mixed, 40 no difference) · 325 studies (109 causal, 104 associational, 37 review, 29 qualitative, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q4` · 68 of 325 report an effect size · 410 claims rest on one study
+> **Evidence** · 417 claims (320 show a difference, 57 mixed, 40 no difference) · 327 studies (111 causal, 104 associational, 37 review, 29 qualitative, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q4` · 68 of 327 report an effect size · 412 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -464,6 +464,8 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [Learning engagement positively predicts enhancement of academic self-confidence in a blended flipped course](../claims/learning-engagement-positively-predicts-academic-self-confidence-blended.md) [+M] — measured as an outcome of the instruction studied
 - [Teacher-implemented SRL intervention increased fourth-graders' perceived competence relative to the comparison group](../claims/srl-intervention-increased-perceived-competence.md) [+W] — measured as an outcome of the instruction studied
 - [In one single-group pre-post study with no comparison group, left-behind children's self-rated academic self-efficacy, self-esteem, and general self-efficacy scores rose significantly from pre-test to post-test after the Latino Dance intervention](../claims/cl-latino-dance-increases-lbc-self-efficacy.md) [+W] — measured as an outcome of the instruction studied
+- [A 12-session imagery and self-efficacy intervention significantly improved alpine skiers' imagery abilities and physical self-efficacy (p ≤ 0.05)](../claims/imagery-self-efficacy-intervention-improved-pst-indicators.md) [+M] — measured as an outcome of the instruction studied
+- [Peer mentoring increased self-confidence of operating room students compared with traditional clinical training](../claims/peer-mentoring-raises-self-confidence-or-students.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

@@ -60,3 +60,4 @@ Summary statement in the publication’s overview describing what research on IP
 - [Exploratory analyses suggest Roads to Success positively impacted eighth graders' talking to school staff about career and school plans](roads-to-success-exploratory-positive-talking-to-staff.md) — a narrower finding that bears on this claim
 - [Autonomy for exploration sustains teachers' motivation](autonomy-for-exploration-sustains-teacher-motivation.md) — related
 - [Increases in both CLDH dimensions, agency and pathways, were significantly higher in the pilot group than in the comparison group](hkbm-pilot-cldh-two-dimensions-gains.md) — related
+- [Under informatization conditions, college students' career planning faces weak planning awareness and insufficient practical skills](career-planning-weak-awareness-insufficient-practical-skills.md) — related

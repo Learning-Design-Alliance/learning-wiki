@@ -73,3 +73,4 @@ The review reports, citing Ghiyasvandian and Chakkaravarthy, that nurses showed 
 - [Covariates age and work location showed no significant relationship with baseline confidence or knowledge](covariates-not-related-outcomes-supervision-training.md) — related
 - [None of the studied background variables (age group, sex, sexual orientation, marital status, IPV survivor status) significantly relate to changes in IPV self-efficacy](no-background-variable-effect-on-ipv-se-change.md) — related
 - [Gender (feminine) correlated significantly with perceived level of linguistic communication, while age showed no significant correlations](gender-age-correlates-papua-attitudes.md) — related
+- [Baseline professional competency did not differ significantly between groups; age was the only baseline variable that differed and was adjusted as a covariate](baseline-pc-equivalence-age-covariate.md) — related

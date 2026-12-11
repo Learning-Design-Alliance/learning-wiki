@@ -55,6 +55,7 @@ A concrete recipe set the article offers for institutions seeking to improve stu
 - [Integrate spiritual well-being into university student support and health promotion programs, targeting meaning, coping, and emotional resilience](integrate-swb-university-support-programs.md)
 - [Deploy multifaceted preventive measures — extracurricular activities, stressor reduction, social support, and community service — to reduce medical student burnout](multifaceted-burnout-prevention-medical-students.md)
 - [Make burnout interventions readily accessible to students and promote burnout awareness among educators and students](accessible-burnout-support-and-awareness-programs.md)
+- [Implement support and counseling programs that raise satisfaction and motivation, and integrate engagement-promoting activities into learning experiences](support-counseling-programs-for-engagement-and-retention.md)
 
 ## Examples
 -

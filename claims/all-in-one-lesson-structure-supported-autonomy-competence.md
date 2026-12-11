@@ -50,3 +50,4 @@ Inductive analysis of six semi-structured interviews (376 codes, 19 categories, 
 - [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — related
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — related
 - [Signaling Improves Learning](signaling-improves-learning.md) — related
+- [Students' confidence and autonomy with digital tools improved steadily across the intervention lessons](tablet-autonomy-improved-across-lessons.md) — related

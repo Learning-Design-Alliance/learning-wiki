@@ -47,3 +47,4 @@ Content analysis by the author of open-ended evaluation comments from the blende
 ## Related Claims
 - [Perceived alignment between online and face-to-face components differed per module and was judged insufficient by some students](online-face-to-face-alignment-perceived-insufficient.md) — related
 - [The supplemental model risks students skipping online work and course overload](supplemental-model-challenges.md) — related
+- [The review reports no significant difference in perceived and actual learning outcomes between online-only and blended approaches](no-difference-online-only-blended-learning-outcomes.md) — related

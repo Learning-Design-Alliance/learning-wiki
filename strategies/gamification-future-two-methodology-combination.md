@@ -51,6 +51,7 @@ The article recommends that future implementations combine gamification with a m
 - [Future gamification research should use more rigorous methodologies: proper experiments, validated psychometric measurements, adequate samples, and longer timeframes](rigorous-gamification-research-methods-recommendation.md)
 - [Supplement or replace traditional lecture with recorded lectures, flipped classroom, and gamification, with caution about methodological diversity and risk of bias](active-learning-supplements-replace-lecture.md)
 - [Tailor active methodologies to the specific educational context and subject matter](tailor-active-methods-to-context-dentistry.md)
+- [Extend gamification research with long-term interventions in university physical-activity settings](long-term-gamified-intervention-research.md)
 
 ## Examples
 -

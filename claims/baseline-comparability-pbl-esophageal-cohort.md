@@ -56,3 +56,4 @@ Baseline comparison in the 132-intern cohort: pre-rotation theoretical scores sh
 - [Baseline admission characteristics were equivalent between cohorts except UMAT scores, which were lower in the SP cohort](cohort-baseline-equivalence-except-umat.md) — related
 - [No significant difference in DBS knowledge scores by resident sex or age](no-sex-age-difference-dbs-knowledge.md) — related
 - [The virtual and traditional groups did not differ significantly in GPA, age or sex at baseline](groups-matched-gpa-age-sex-baseline.md) — related
+- [No significant cohort or sex differences in self-confidence, anxiety, or satisfaction with the learning experience](tem-training-self-confidence-anxiety-no-significant-difference.md) — related

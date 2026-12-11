@@ -13,7 +13,7 @@ generated:
 # Scenario-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 16 claims (11 for, 5 mixed) · 13 studies (7 causal, 3 qualitative, 1 review, 1 associational, 1 design), `q2`–`q3` · 0 of 13 report an effect size · 16 claims rest on one study
+> **Evidence** · 18 claims (13 for, 5 mixed) · 14 studies (8 causal, 3 qualitative, 1 review, 1 associational, 1 design), `q2`–`q3` · 0 of 14 report an effect size · 18 claims rest on one study
 
 ## Description
 Scenario-based learning is the element in which instruction is organized around a realistic situation, case, or mission that requires learners to interpret information and make decisions in context. It is useful when the goal is application, transfer, and judgment under conditions that resemble real use.
@@ -59,6 +59,8 @@ Scenario-based learning is the element in which instruction is organized around 
 - [Of 19,236 MOOC enrollees, 2317 completed the stress virtual patient and 1640 the sleep virtual patient, with 740 earning certificates](../claims/vp-mooc-participation-rates.md) [~W] — attached 2026-11-09 from Berman A.H. et al. (2017), which proposed "Two branched-narrative virtual patient scenarios on stress and sleep problems in the KIBEHMEDx behavioral medicine MOOC".
 - [Undergraduate nursing students perceive global linear virtual patients as a relevant learning activity for integrating theory and practice](../claims/nursing-students-perceive-global-linear-vps-relevant-theory-practice.md) [+W] — attached 2026-11-10 from Georg C (2014), which proposed "Two global linear virtual patient cases authored in the Virtual Interactive Case (VIC) system".
 - [Interactive video cases in preparatory lectures significantly increased medical students' self-efficacy in patient-centredness during a psychiatry clerkship](../claims/video-cases-increase-patient-centredness-self-efficacy.md) [+W] — attached 2026-12-02 from Pedersen Kamilla et al. (2019), which proposed "Interactive video case teaching format for the psychiatric diagnostic interview".
+- [Scenario-based training produced higher post-test BLS knowledge scores than video training and control in nurse anesthesia students](../claims/sg-posttest-bls-knowledge-exceeds-vg-cg.md) [+W] — attached 2026-12-11 from Saidkhani V et al. (2024), which proposed "Two-hour scenario-based BLS training session with group scenario work on a mannequin, peer presentation, and coach feedback"; tests this page's relationship.
+- [Scenario-based training produced higher post-test BLS skill scores than video training and control in nurse anesthesia students](../claims/sg-posttest-bls-skill-exceeds-vg-cg.md) [+W] — attached 2026-12-11 from Saidkhani V et al. (2024), which proposed "Two-hour scenario-based BLS training session with group scenario work on a mannequin, peer presentation, and coach feedback"; tests this page's relationship.
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)
@@ -78,6 +80,7 @@ Scenario-based learning is the element in which instruction is organized around 
 - [Assess social sensibility and multitasking in residency applicants using OSCEs, situational judgment tests and simulated multitasking scenarios](../strategies/og-residency-selection-assessment-strategies.md)
 - [Produce PBL scenario animations inexpensively with off-the-shelf web-based animation apps](../strategies/off-the-shelf-animation-scenario-production-strategy.md)
 - [Scenario-based simulation training before completing a standardized self-assessment instrument](../strategies/scenario-based-simulation-before-self-assessment.md)
+- [Adopt scenario-based training as the preferred method for teaching BLS to nurse anesthesia students, with video training as the fallback when scenario-based training is not possible](../strategies/scenario-first-video-fallback-bls-training-strategy.md)
 
 ## Key Sources
 - Clark, R. C. (2013). *Scenario-based e-learning*. Pfeiffer.

@@ -53,3 +53,4 @@ Kruskal–Wallis analysis of eye-tracking dwell time on the avatar in the 54-par
 - [Adaptivity condition shows no significant association with optional verbal interaction with the AI tutor](adaptivity-no-effect-verbal-interaction.md) — related
 - [Adding redundant onscreen text shifts visual attention from animation to text, and higher-germane-load students dwell longer on the animation](dwell-time-on-animation-sensitive-to-ecl-and-gcl.md) — related
 - [Peer presence did not change students' percentage dwell time on the video lecture, generation, or peer areas during video-lecture learning](peer-presence-no-attention-effect-video-lectures.md) — related
+- [Avatar-based self-other representation did not significantly affect quiz performance or attention to the teacher across the six experimental conditions](avatar-self-other-representation-no-performance-effect.md) — related

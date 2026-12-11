@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-11
 sources:
   - id: kridipaka-s-2026
     resource: "https://doi.org/10.1186/s12909-026-09511-1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Kridipaka S 2026: no comparison group (read from the study by two models, 2026-11-04)
 
 ## Subclaims
@@ -74,3 +75,4 @@ Descriptive thematic analysis of focus group discussions conducted after the pos
 - [Facilitated post-scenario debrief was the key agent supporting both clinical and non-clinical skill learning in the simulation programme](debrief-key-behaviour-change-agent.md) — related
 - [Focus group participants valued decision making as integral to science and none took a positivist position](focus-groups-decision-making-integral.md) — related
 - [Focus groups identified three themes on IVR refresher training: enjoyable way to refresh clinical knowledge, learning outside classroom, and limitations in maneuver](fgd-themes-ivr-refresher-nurses.md) — related
+- [Focus group analysis indicated the course improved students' understanding of informatics and digital health, its benefits in clinical practice, and the role of healthcare professionals in informatics](focus-groups-improved-understanding-informatics-digital-health.md) — related

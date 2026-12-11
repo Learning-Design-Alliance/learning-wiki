@@ -44,7 +44,8 @@ The article's SCT course is a situational teaching pattern in which "teachers pr
 - [Sct Shifted Treatment Plan Selection](../claims/sct-shifted-treatment-plan-selection.md) [+M]
 
 ## Related Designs
-- 
+
+- [Typical case discussion and scenario simulation class mode: half of class time for case discussion and simulation practice](typical-case-discussion-scenario-simulation-class-mode.md)
 
 ## Examples
 -

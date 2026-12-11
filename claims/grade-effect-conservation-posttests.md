@@ -47,3 +47,4 @@ In the five-group ANCOVA analysis, a "main effect for grade" on posttest scores 
 ## Related Claims
 - [First- and second-grade nonconservers paired to discuss and agree on conflicting conservation items scored significantly higher on conservation posttests than children given the same conflicting information by modeling, pretense, physical demonstration, or no treatment](peer-social-conflict-promotes-conservation.md) — related
 - [Among social interaction children, exposure to at least one spontaneously generated conservation assertion during peer discussion predicted significantly higher conservation posttest scores](spontaneous-conservation-assertions-predict-gains.md) — related
+- [Conservation gains showed a significant time × conserver dominance interaction, while the three-way interaction was not significant](time-conserver-interaction-conservation-gains.md) — related

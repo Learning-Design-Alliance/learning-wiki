@@ -43,7 +43,8 @@ The article recommends using escape room evaluation results diagnostically: afte
 - [The Statistics station was the most difficult and most discriminating station, with a difficulty index of 50% and a discrimination index of 100%](../claims/statistics-station-highest-difficulty-discrimination.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Design escape room games that break complex One Health threats like antimicrobial resistance into bite-sized units for medical and veterinary curricula](amr-bite-sized-er-games-strategy.md)
 
 ## Examples
 -

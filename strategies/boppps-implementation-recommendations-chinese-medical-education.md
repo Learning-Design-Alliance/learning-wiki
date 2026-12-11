@@ -60,6 +60,7 @@ To better apply the BOPPPS strategy in Chinese medical education, the authors re
 - [Incorporate simulation-based training, situational judgment tasks, and case analysis to develop higher-order applied competencies](simulation-situational-judgment-higher-order-competencies.md)
 - [Refine hybrid BOPPPS structures by stressing course interconnections, clearer online instructions, and students-led summary while reducing self-learning burden](hboppps-refinement-strategy.md)
 - [Integrate BOPPPS, flipped classroom, and case-based learning into a single pedagogical model for residency training](integrate-boppps-fc-cbl-single-model-residency.md)
+- [Extend the integrated \"W + flipped classroom\" and \"B + BOPPPS\" model to other engineering courses while continuously optimizing design and teacher skills](wfc-boppps-application-to-engineering-courses.md)
 
 ## Examples
 -

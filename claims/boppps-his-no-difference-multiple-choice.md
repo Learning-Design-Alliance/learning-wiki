@@ -51,3 +51,4 @@ End-of-term exam analysis in the crossover study of 117 interns; Table 4 shows t
 - [BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections](boppps-advantage-single-choice-only.md) — related
 - [PBL students made significantly fewer inappropriate therapy choices; the difference in erroneous prescriptions was not statistically significant](pbl-fewer-inappropriate-therapy-choices.md) — related
 - [No significant difference between FC and LBL groups on multiple-choice question scores](fc-no-difference-multiple-choice-scores.md) — related
+- [Exam gains under the integrated model concentrated in essay, calculation, case-study, and innovative/creative questions, while multiple-choice and fill-in-the-blank performance was significantly inferior](wfc-boppps-exam-question-type-mixed-effects.md) — related

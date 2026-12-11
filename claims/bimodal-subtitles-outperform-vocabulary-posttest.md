@@ -53,3 +53,4 @@ Three-group experiment with 60 intermediate Iranian EFL learners (20 per group) 
 - [EFL students who watched YouTube clips during reading activities scored significantly higher on a vocabulary post-test than students not exposed to the videos](youtube-vocabulary-posttest-outperformed.md) — related
 - [Post-test ANOVA showed a significant difference among the three instruction groups after ten sessions](anova-posttest-significant-group-differences.md) — related
 - [Ten sessions of compensation and determination strategy instruction improved Iranian upper-intermediate EFL learners' vocabulary scores in both experimental groups](strategy-instruction-improves-efl-vocabulary-gains.md) — related
+- [The article's conclusion reports that the YouTube group outperformed the control group on post-test means and that the effect was more profound at the easy and advanced proficiency levels](youtube-efl-experimental-group-posttest-advantage-reported.md) — related

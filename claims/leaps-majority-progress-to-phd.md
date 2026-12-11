@@ -49,3 +49,4 @@ Retrospective tracking of LEAPS alumni via program archives, direct contact and 
 - [A majority (61%) of LEAPS participants who pursued a PhD did so in a different country than their pre-LEAPS affiliation](leaps-participants-moved-country-for-phd.md) — a narrower finding that bears on this claim
 - [More than 50% of Indian Astronomy Olympiad medalists over the past 25 years pursued a PhD in sciences or engineering](olympiad-medalists-majority-pursue-phd.md) — related
 - High STEM educational dose is associated with a higher rate of attaining at least one STEM accomplishment (PhD, publication, tenure, patent, or occupation) — related
+- [Dual mentorship reduced time to graduation without minimizing efficiency or alumni outcomes in an included PhD program study](dual-mentorship-reduced-time-to-graduation.md) — related

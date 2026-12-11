@@ -52,3 +52,4 @@ ANCOVA of grade 10 expository-text comprehension (73 students, 4 with dyslexia, 
 - [No gender differences in reading comprehension appeared in any grade level under inclusive combined strategy instruction](no-gender-differences-all-grades.md) — related
 - [No statistically significant gender difference or gender-by-method interaction in postponed achievement](no-gender-difference-postponed-achievement-modules-study.md) — related
 - [Type of school affected CCI-21 and GC scores, with private-paid and public-free schools differing significantly on CCI-21 post-test](school-type-effect-competency-scores.md) — related
+- [All treatment groups improved classical Chinese reading comprehension similarly; neither SRL instruction nor added eLearning produced larger reading gains than teacher-centered instruction](reading-comprehension-gains-similar-across-groups.md) — related

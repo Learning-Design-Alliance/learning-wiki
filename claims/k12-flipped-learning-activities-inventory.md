@@ -69,3 +69,4 @@ The same activity analysis reports the in-class activity types with printed coun
 - [Students reported that well-organized pre-lecture notes improved course clarity, though some students used them to be more passive in class](pre-lecture-notes-organization-clarity.md) — related
 - [Students in courses with guided note-taking and other active learning activities reported less difficulty with motivation and engagement after the shift online](guided-note-taking-supported-remote-engagement.md) — related
 - [Flipped classrooms depend on student participation and home technology access, limiting applicability](flipped-classroom-participation-and-access-barriers.md) — related
+- [Video-based pre-reading activities in Format B were interpreted by the authors as a powerful tool for activating students' schema and improving comprehension](video-prereading-schema-activation-interpretation.md) — related

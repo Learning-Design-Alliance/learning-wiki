@@ -49,3 +49,4 @@ Descriptive grade assignment according to usual German standard procedures, repo
 - [Higher OSCE scores are strongly associated with better final M1 grades, and students scoring below 80% seldom reach a good or very good M1](osce-score-predicts-m1-grade.md) — related
 - [Deliberate practice produces better overall competency grades than conventional lecture, with no clear failures and seven good passes versus five clear failures and none](deliberate-practice-better-overall-grades-trauma.md) — related
 - [NC and selection students have a significantly higher probability of very good or good OSCE grades even after controlling for Abitur grade, age and other factors](ordered-logit-osce-grade-probabilities.md) — related
+- [Educators reported that students learn better from one another than from lecturers, while the quality of feedback students received was mixed](student-near-peer-learning-emonc-kenya.md) — related

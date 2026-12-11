@@ -47,3 +47,4 @@ Quasi-experimental two-group pretest-posttest study of sixth-semester nursing st
 ## Related Claims
 - [Patient interaction scores increased significantly within both the hybrid simulation and control groups after training (p < 0.001 for both)](patient-interaction-improved-within-both-groups.md) — related
 - [Hybrid simulation-based training yields higher post-intervention suturing skill scores than routine mannequin training (P = 0.013, Cohen's d > 0.80)](hybrid-simulation-higher-suturing-scores-than-routine-training.md) — related
+- [Cultural competence scores differed significantly between the hybrid simulation group and the control group](hybrid-sim-cultural-competence-gain.md) — related

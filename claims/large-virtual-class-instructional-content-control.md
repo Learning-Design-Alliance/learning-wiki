@@ -68,3 +68,4 @@ Interview theme on managing instructional delivery, illustrated by individual pa
 - [Remote collaboration tools enabled a successful hybrid camp edition and new teaching and mentoring opportunities](remote-tools-hybrid-camp-success.md) — related
 - [Online lectures with integrated assessment can produce results superior to the classroom for large courses, per some experimental evidence](online-integrated-assessment-superior-large-courses.md) — related
 - [Video-conferencing platforms make it difficult to observe and interact with other groups, isolating in-group from out-group online](online-inter-group-isolation-boundary.md) — related
+- [Flipped class effectiveness depended on delivery mode, instructional strategies, and learners' self-discipline and time management](self-discipline-and-delivery-moderate-flipped-efficacy.md) — related

@@ -55,3 +55,4 @@ Pre-test equivalence check comparing intact groups formed by the school; the art
 - [The two intact classes differed significantly in pretest mathematical problem-solving performance, favoring the experimental group](baseline-difference-intact-classes-lcm-gcf.md) — possibly the same claim (merge candidate)
 - [The formative assessment intervention did not improve mathematics learning progress relative to control](fa-intervention-no-achievement-effect.md) — related
 - [Intervention classrooms scored significantly higher than control classrooms on all CLASS dimensions at baseline](baseline-imbalance-class-scores.md) — possibly the same claim (merge candidate)
+- [At baseline, the experimental and control groups did not differ significantly in mathematics teaching competence](mtcs-pretest-baseline-group-equivalence.md) — reports the opposite

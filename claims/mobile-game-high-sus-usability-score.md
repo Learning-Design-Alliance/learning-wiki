@@ -85,3 +85,4 @@ Subjective satisfaction evaluation of the prototype using the SUS scoring approa
 - [Malinowski's Lens received an overall SUS score of 83/100, in the 'excellent' usability range](malinowskis-lens-sus-83.md) — related
 - [Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150](vrbsg-usability-high-rating.md) — related
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
+- [Participants evaluated the pancreatic cancer awareness game favourably, with a mean System Usability Scale score of 59.16 out of 70 and predominantly high star ratings.](participants-rated-pancreatic-game-favourably.md) — related

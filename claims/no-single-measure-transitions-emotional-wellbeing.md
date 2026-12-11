@@ -67,3 +67,6 @@ The review classified measure use into three designs: transitions experiences on
 ## Related Claims
 - [In the 60-article review of quantitative transitions studies, 50 articles did not explicitly conceptualise wellbeing, and seven factors were associated with emotional wellbeing across 38 articles](sixty-article-review-wellbeing-conceptualisation-factors.md) — related
 - [There is a need for a standardised, validated wellbeing instrument suitable for longitudinal use to evaluate primary-secondary transitions interventions](standardised-wellbeing-instrument-need.md) — related
+- [Participation in Transitions 5–7 was associated with a statistically meaningful decrease in Transitions Worries compared with the comparison group](transitions-worries-decrease-intervention.md) — related
+- [Participation in Transitions 5–7 was associated with a statistically meaningful increase in Coping Efficacy from Year 5 to Year 6, but not from Year 5 to Year 7](coping-efficacy-increase-year5-6-only.md) — related
+- [Parent support was a statistically meaningful predictor of Emotional Wellbeing regardless of condition or time point](parent-support-predicts-emotional-wellbeing.md) — related

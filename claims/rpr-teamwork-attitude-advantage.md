@@ -68,3 +68,4 @@ In the same questionnaire, the overall course-attitude dimension showed no signi
 - [Scripted peer role-play students achieve the highest group-based history-taking assessment scores, ahead of non-scripted peer role-play and teacher standardized patients](sprp-highest-group-consultation-scores.md) — related
 - [Scripted peer role-play yields the most complete history taking, with TSP lowest, driven by etiology, symptom-characteristics, and accompanying-symptoms items](sprp-most-complete-history-taking.md) — related
 - [Medical record writing scores do not differ between TSP, spRP, and non-spRP groups](no-difference-medical-record-writing.md) — related
+- [CSP-CBL students rated the future value of the knowledge learned and the meeting of their learning needs significantly higher than TSP-CBL students, with no between-group difference in overall satisfaction or willingness to reuse the model](csp-cbl-higher-future-value-learning-needs-satisfaction.md) — related

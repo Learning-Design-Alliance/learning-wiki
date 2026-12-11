@@ -75,3 +75,4 @@ MANOVA at the beginning of algebra-based Physics 1 on the same six motivational 
 - [Physics self-efficacy of both men and women decreased over the semester, with a smaller decrease for women](physics-self-efficacy-decrease-semester.md) — related
 - [A short beginning-of-semester social-psychological intervention closed the gender gap in performance in an introductory calculus-based physics course](short-belonging-intervention-closed-gender-gap-physics.md) — related
 - [Female students rated aesthetic pictures higher than male students (d around 0.4), while motivation and interest in physics showed only weak correlations with aesthetic ratings](gender-motivation-interest-predictors-picture-ratings.md) — related
+- [No overall gender differences in belonging or sportspersonship development, with a small sportspersonship increase favoring male students](gender-no-overall-difference-tcg-outcomes.md) — related

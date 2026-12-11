@@ -28,7 +28,8 @@ A structured simulation-debriefing framework developed for instructors that orga
 - [DwGJ residents reported higher course satisfaction and perceived learning outcomes, while ratings of instructors' teaching attitudes did not differ between groups](../claims/dwgj-higher-satisfaction-instructor-ratings-null.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [3C structured debriefing model (context, content, course) with advocacy-inquiry questioning](3c-structured-debriefing-model-context-content-course-with-advocacy-inquiry-questioning.md)
 
 ## Key Sources
 - Shao Wenming, Cheng Xin, Gu Wanjie, Yan Yu, Liu Hiu, Zhang Jialin, Zhang Li, Yin Haiyan, Zhang Mingya. (2025). A combined approach of simulation-based "debriefing with good judgment" and case-based learning to enhance clinical thinking in Chinese residents. Frontiers in Public Health. https://doi.org/10.3389/fpubh.2025.1718961

@@ -71,3 +71,4 @@ Research surveys found students add instead of multiply individual Hilbert space
 - [Advanced students confuse the dimension of Hilbert space with the dimension of position space before instruction on addition of angular momentum](hilbert-space-vs-position-space-difficulty.md) — related
 - [Many students incorrectly compute the dimension of a product space by adding rather than multiplying the dimensions of the subspaces](product-space-dimension-added-misconception.md) — related
 - [Students do not automatically transfer the quantum formalism from the 2-D Hilbert space of spin 1/2 systems to infinite-dimensional Hilbert spaces](spin-hilbert-space-transfer-difficulty.md) — related
+- [Undergraduate students held shared misconceptions about nanomaterial dimension classification and about quantum dots prior to instruction](nanomaterial-classification-misconceptions-identified.md) — related

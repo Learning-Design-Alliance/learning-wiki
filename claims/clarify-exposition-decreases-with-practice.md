@@ -49,3 +49,4 @@ Three-way repeated-measures ANOVA on the proportion of Clarify (exposition) utte
 - [Intervention participants' dialogue utterances became longer and more numerous from initial to final assessment, with significant three-way interactions and control participants declining](utterance-length-and-number-increase-after-intervention.md) — related
 - [After argumentation intervention, participants who have the opportunity to rebut almost always do so, exceeding control participants on both topics](rebuttal-production-increases-after-intervention.md) — related
 - [Students in the argumentation intervention produced a significantly higher proportion of argumentative utterances per minute of group work and devoted significantly more time to group work than control students](intervention-more-argumentative-utterances.md) — related
+- [Social comparison feedback attenuated the decline in group posting over the course topics](scf-attenuates-posting-decline.md) — related

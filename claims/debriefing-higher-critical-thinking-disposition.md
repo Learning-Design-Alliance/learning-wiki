@@ -94,3 +94,5 @@ Same study reporting that Truth-seeking, Maturity, and Open-mindedness dimension
 - [Senior nursing students earn higher critical thinking total scores than lower-grade peers](critical-thinking-total-score-increases-educational-level.md) — related
 - [Third-year medical students at Peking University showed a positive average critical thinking disposition (mean CTDI-CV 297.72)](positive-ct-disposition-medical-students.md) — related
 - [Sandwich teaching significantly improved nursing students' total critical thinking disposition, with significant gains in systematization ability and cognitive maturity](sandwich-teaching-improved-critical-thinking-nursing.md) — related
+- [The teaching mode raises four CTDI-CV dimensions — Open-Mindedness, Analyticity, Systematicity and Critical Thinking Self-Confidence — relative to traditional teaching](four-ctdi-cv-dimensions-higher-case-scenario-mode.md) — related
+- [Team-based mixed reality CPR simulation increased critical thinking disposition in nurses compared with written CPR materials](mr-team-cpr-simulation-critical-thinking-increase.md) — related

@@ -66,6 +66,7 @@ The article recommends that institutions fund AI literacy initiatives that embed
 - [Support AI literacy, safe AI use, team-based learning, and innovation-supportive work environments, with mentoring for low-support settings](ai-literacy-innovation-support-nursing-management-strategy.md)
 - [Future directions: formalized AI-literacy curricula, collaboration, research, and advocacy for CMFT](future-directions-ai-cmft-training-and-collaboration.md)
 - [Differentiate GenAI training by students' likely work function and integrate GenAI literacy across courses with faculty development](differentiated-genai-training-by-function.md)
+- [Incorporate a module on the ethical use of AI in academic publishing into information-culture coursework](information-culture-module-ethical-ai.md)
 
 ## Examples
 -

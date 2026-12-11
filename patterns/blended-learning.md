@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 142 claims (96 for, 43 mixed, 3 against) · 100 studies (55 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 27 of 100 report an effect size · 140 claims rest on one study
+> **Evidence** · 143 claims (97 for, 43 mixed, 3 against) · 101 studies (56 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 27 of 101 report an effect size · 141 claims rest on one study
 
 ## Description and scope
 
@@ -169,6 +169,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Online flipped classroom students reported the approach did not motivate students to do their best or provide adequate feedback, compared to traditional delivery students](../claims/ofc-lower-staff-motivation-feedback-satisfaction.md) [~W] — attached 2026-12-11 from Ní Gabhann-Dromgoole J et al. (2023), which proposed "Future curriculum development should blend traditional classroom-based and remote learning with in-person practical elements".
 - [Normalized gains in independence and learning outcomes are higher in the Edmodo blended-learning experiment class than the control class in both schools](../claims/edmodo-bl-n-gain-experiment-higher-than-control.md) [+W] — attached 2026-12-11 from Simanjuntak et al. (2023), which proposed "Implement blended learning only with adequate facilities, teacher technology capability, and preparation of parents and students"; tests this page's relationship.
 - [Two days after teaching, the blended approach produced significantly better skill retention than the traditional 4-step approach for pelvic binder application](../claims/blended-approach-better-two-day-retention-pelvic-binder.md) [+W] — attached 2026-12-11 from Bergmans E et al. (2023), which proposed "Apply blended learning to other technical skills taught on life support courses"; tests this page's relationship.
+- [Blended teaching significantly enhances college students’ overall English proficiency by 9.2% relative to traditional teaching](../claims/blended-teaching-9-percent-overall-efl-gain.md) [+W] — attached 2026-12-11 from Tao Y et al. (2024), which proposed "Blended college English course design built on five components and a four-step teaching procedure".
 
 ## Illustrative design instance and observation record
 

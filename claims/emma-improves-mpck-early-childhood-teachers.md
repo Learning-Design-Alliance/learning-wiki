@@ -55,3 +55,4 @@ Quasi-experimental pre-test/post-test study with a control group of in-service e
 - Pre-service teachers taught probability with the ABSL approach achieved significantly higher post-test scores than those taught with traditional methods — related
 - Pre-service teachers in a dynamic-web-technology-supported problem-based collaborative learning environment achieved higher post-test course achievement scores than peers in the face-to-face version — related
 - [Student teachers showed weak mathematics PCK at entry but substantial development across all MPCK areas after a pedagogy course](pedagogy-course-improved-mpck-student-teachers.md) — related
+- [After a four-week intervention, pre-service teachers in the experimental group demonstrated significantly higher mathematics teaching competence than the control group](ict-pedagogy-posttest-higher-teaching-competence.md) — related

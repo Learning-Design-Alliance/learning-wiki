@@ -48,3 +48,4 @@ Likert-item enjoyment survey administered at end of course in randomized section
 - [After a revised implementation strategy with expanded training, students at the 2-year institution enjoyed the SUR research experience significantly more than traditional labs](revised-training-reversed-two-year-enjoyment.md) — related
 - [Under the original implementation strategy, students at the 2-year institution enjoyed the traditional labs significantly more than the SUR research experience](two-year-students-preferred-traditional-labs-first-implementation.md) — reports the opposite
 - [The SUR CURE produced significantly larger gains in targeted knowledge than traditional labs at both a 4-year and a 2-year institution](sur-cure-targeted-knowledge-gains.md) — related
+- [Students were more enjoyable and performed better learning vocabulary with chatbots than with traditional learning methods](chatbots-vocabulary-learning-better-than-traditional-methods.md) — related

@@ -56,3 +56,4 @@ Narrative review of eye-tracking and self-paced reading research (Frenck-Mestre 
 - [Metacognitive monitoring deficits are unlikely to be the primary source of academic performance differences between native and non-native speaking students](monitoring-not-primary-source-of-performance-differences.md) — related
 - [L1 and L2 readers achieve comparable reading comprehension accuracy, though L2 readers read more slowly with more fixations](l2-comparable-accuracy-longer-reading-time.md) — related
 - The intervention had apparently no effect on anaphoric relations identification, possibly because only three sessions addressed this skill — related
+- [A2+ level students outperformed B1 students in certain Narrative Competence Task dimensions despite lower language proficiency](a2-plus-outperformed-b1-nct-dimensions.md) — related

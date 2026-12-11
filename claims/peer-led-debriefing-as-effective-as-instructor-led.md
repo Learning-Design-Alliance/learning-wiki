@@ -49,3 +49,6 @@ Prospective randomized controlled repeated-measures trial of 61 undergraduate me
 - [Non-technical skill gains from simulated crisis scenarios with debriefing are retained for at least two months](debriefing-skill-gains-retained-two-months.md) — related
 - [Debriefing is a critical component of learning in simulation-based education, consistent with prior randomized trials of observer versus active roles](debriefing-critical-component-simulation-learning.md) — a broader claim this one bears on
 - [Peer-assisted ECE produced higher post-test knowledge and OSPE scores than faculty-assisted ECE in one randomized trial](peer-assisted-ece-higher-post-test-ospe.md) — related
+- [Peer-led and instructor-led groups showed no significant differences in knowledge, debriefing experience, satisfaction, or self-confidence after simulation](no-group-differences-debriefing-outcomes.md) — related
+- [Nursing students in the peer-led debriefing group showed better simulation performance than those in the instructor-led group](peer-led-better-simulation-performance.md) — reports the opposite
+- [Both peer-led and instructor-led debriefing groups made significant knowledge gains from pre-test to post-test](knowledge-gains-both-debriefing-groups.md) — related

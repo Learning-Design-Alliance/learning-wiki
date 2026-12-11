@@ -48,3 +48,5 @@ Repeated-samples t tests in the same one-group pretest–posttest physiotherapy 
 ## Related Claims
 - [In a one-group pretest–posttest study of physiotherapy students, self-reported intrinsic motivation, identified regulation, perceived competence, and perceived autonomy support rose from the lecture period to the TBL period](tbl-increases-autonomous-motivation-competence.md) — related
 - [Gamification increased external regulation in university PE students only in the gamified group, with no change in other regulations](gamification-increased-external-regulation-university-pe.md) — related
+- [Self-reported amotivation (Am) scores fell from pre-test to post-test among university physical-activity students in the gamified group (ES = 0.400)](classcraft-gamification-amotivation-decrease.md) — related
+- [A 5-week ClassCraft gamification programme significantly increased intrinsic motivation (IM) in university physical-activity students (ES = 0.431)](classcraft-gamification-intrinsic-motivation-increase.md) — related

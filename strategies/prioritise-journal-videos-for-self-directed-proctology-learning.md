@@ -47,6 +47,7 @@ The article recommends that surgical trainees using videos for self-directed lea
 - [Carefully vet freely available video resources for clinical correlation and procedural detail rather than assuming all supplemental video content is comparably rigorous](vet-video-resources-clinical-correlation-rigor.md)
 - [Supplement tutoring with vetted online video lectures and modeled solutions to close analogues](vetted-online-videos-and-analogue-solutions.md)
 - [Use the proposed decision tree in teacher education to systematize YouTube video selection](decision-tree-teacher-education-strategy.md)
+- [Help dental students find credible and contemporary online learning sources for oral surgery topics](guide-students-to-credible-online-dental-sources.md)
 
 ## Examples
 -

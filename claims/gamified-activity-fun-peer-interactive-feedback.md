@@ -68,3 +68,4 @@ Coding of the same reflections found "most participants (97.14%) responded posit
 - [Most students in the game-based groups reported the digital game approach was fun, effective, interesting, and confidence-building, with EG2 students citing peer interaction and competition](student-perceptions-dgbl-interviews.md) — related
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
+- [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related

@@ -68,6 +68,7 @@ Social awareness develops through guided practice, not exposure alone: structure
 - [Teacher practices to build specific perceived-SEC dimensions: reflect-brainstorm-practice-evaluate cycles and literature-based perspective-taking](teacher-practices-build-perceived-sec-dimensions.md)
 - [Assign small-group responses to popular science articles to build critical reading of science in media](popular-science-article-response-assignments.md)
 - [Perspective-taking, problem-solving and self-management practice through role-play and brainstorming](role-play-perspective-taking-strategy.md)
+- [Teach AI ethics through case studies, simulations, and role-playing of stakeholder perspectives](case-studies-roleplay-teaching-ai-ethics.md)
 
 ## Examples
 - **[Facing History & Ourselves](https://www.facinghistory.org)** — published curriculum using historical and current events with structured discussion protocols to teach perspective-taking and ethical reasoning.

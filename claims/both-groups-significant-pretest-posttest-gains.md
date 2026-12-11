@@ -81,3 +81,4 @@ Paired-samples t-test for related samples (Table 3): experimental pretest-postes
 - [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related
 - [Critical thinking scores changed significantly from pre-test to post-test within all three treatment groups (paired t-tests)](paired-t-ct-gains-all-three-groups.md) — related
 - [Pre–post vocabulary score correlation was significant and positive in the trained experimental group but non-significant in the control group](vls-training-prepost-correlation-experimental-only.md) — related
+- [An SDG-focused classroom intervention improved knowledge of SDG-related constructs in the experimental group, while the control group showed no significant pretest–post-test change](sdg-intervention-improved-eg-knowledge-not-cg.md) — reports the opposite

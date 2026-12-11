@@ -50,3 +50,5 @@ Descriptive analysis of a 5-point Likert perception questionnaire given to all 3
 - [Course satisfaction reached 96.1%, with over 80% agreeing the course stimulated interest and initiative](oamas-teaching-satisfaction-96.md) — related
 - [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
 - [More than 90% of students reported being more motivated to learn and meet learning targets in the flipped classroom](fcm-motivation-learning-targets.md) — related
+- [Community pharmacist trainees reported a better learning experience in the BOPPPS-based workshop than in lecture-based training](boppps-workshop-better-trainee-experience.md) — related
+- [Most students credited FantasyClass with greater involvement and interest: 89.2% agreed it made them more involved and 80.0% disagreed that interest would have been the same without gamification](fantasyclass-items-engagement-motivation.md) — related

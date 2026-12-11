@@ -49,6 +49,7 @@ Teachers pose open-ended probe questions during or after free exploration to foc
 - [Guided Play](guided-play.md)
 - [Use guided focus-point questions during play to direct attention to redundancy–noise trade-offs](qec-game-focus-point-questions.md)
 - [Activate prior knowledge with open-ended questions, discussion, and predictions](open-ended-questions-prior-knowledge-science.md)
+- [Teacher questioning with distinct functions to scaffold preschool inquiry discourse](teacher-questioning-functions-preschool-inquiry.md)
 
 ## Examples
 -

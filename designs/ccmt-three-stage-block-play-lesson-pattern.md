@@ -40,7 +40,8 @@ Each CCMT session is organized around children's block play across three stages 
 - [Ccmt Posttest Metacognition Advantage](../claims/ccmt-posttest-metacognition-advantage.md) [+M]
 
 ## Related Designs
-- 
+
+- [Cooperative constructive play (CCP): a dual-layer, three-stage session structure of pre-play planning, in-play construction, and post-play drawing and sharing](ccp-dual-layer-three-stage-structure.md)
 
 ## Examples
 -

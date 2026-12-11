@@ -53,3 +53,4 @@ Within-group paired-samples t-test analysis (Table 4) of the experimental group 
 - [Both instructional groups improved significantly from pre-test to post-test, with larger gains in the generative AI-supported group](genai-geometry-within-group-gains.md) — related
 - Both instructional programmes improved children's literacy performance from pre-test to post-test — related
 - [All three instruction groups (creative drama, computer-based, standard curriculum) showed statistically significant pre-test to post-test achievement gains](all-three-it-methods-improved-pre-post-scores.md) — related
+- [Intervention-group students improved significantly from baseline to follow-up on conceptual and critical media literacy and persuasion resistance efficacy, while the comparison group did not change](intervention-group-significant-prepost-gains-comparison-unchanged.md) — related

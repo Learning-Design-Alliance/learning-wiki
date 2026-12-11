@@ -54,3 +54,4 @@ Null result from the same clustered randomized controlled test comparison (Table
 - [Pre-class test scores did not differ between BOPPPS-CBL and LBL groups at baseline](boppps-cbl-lbl-equal-pre-class-scores.md) — related
 - [FC+CBL advantage over LBC in pathology lies in clinical case-analysis questions, not basic theoretical knowledge](fc-cbl-advantage-case-analysis-not-basic-knowledge.md) — related
 - [No significant difference in basic theoretical knowledge scores between BOPPPS-CBL and LBL groups after training](no-theoretical-knowledge-difference-post-training.md) — related
+- [The written-exam advantage of the BOPPPS-based workshop lay in application-type questions, not single-answer basic-concept items](boppps-workshop-application-question-advantage.md) — related

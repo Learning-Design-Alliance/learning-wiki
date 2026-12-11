@@ -58,8 +58,10 @@ Grading on final demonstrated mastery aligns evaluation with the goal of learnin
 5. Report the most recent or highest-quality demonstration of each standard as the grade of record.
 
 ## Related Strategies
+
 - [Competency-Based Assessment](../principles/competency-based-assessment.md) — the broader system in which progression depends on demonstrated competency rather than seat time
 - [Mastery Learning](../patterns/competency-based-learning.md) — the instructional model this grading policy makes coherent
+- [Require proof of new learning before reassessment using error logs, remediation plans, and flashback days](proof-of-learning-before-reassessment-strategy.md)
 
 ## Examples
 - **Standards-based grading in K-12 districts** (e.g., the model described in Guskey's work on mastery grading): report cards list per-standard proficiency levels, and reassessment after remediation replaces early scores.

@@ -64,3 +64,4 @@ Randomized comparison of 74 fourth-year students (37 per group) during a one-wee
 - [Virtual learning produced higher post-test knowledge scores than traditional lecture-based learning among fifth-year dental students (effect size 0.66 immediate, 0.59 at two months)](virtual-learning-outperforms-lecture-dental-posttest.md) — related
 - [Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen](differentiated-instruction-improves-calculus-achievement-college.md) — related
 - [DPC group outperformed the traditional group on the post-quiz (P < 0.01)](dpc-postclass-quiz-outperformed-traditional.md) — related
+- [Experimental-group students scored higher on the comprehensive final examination total and its noun-interpretation section than control-group students](boppps-higher-final-exam-noun-interpretation-scores.md) — related

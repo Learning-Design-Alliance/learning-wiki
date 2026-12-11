@@ -90,6 +90,7 @@ Dialogic reading reliably improves expressive vocabulary and oral language in yo
 - [Train parents to use paired reading supplemented with comprehension, fluency, and vocabulary strategies during summer book reading](../strategies/parent-paired-reading-multi-strategy-summer-program.md)
 - [Teach reading with a local culture-based storybook using dialogic reading technique](../strategies/dialogic-reading-local-culture-storybook-strategy.md)
 - [Use video chat storytime with dialogic reading prompts as a viable option for shared book reading with preschoolers](../strategies/video-chat-dialogic-storytime-strategy.md)
+- [Teachers facilitate peer interactions during storybook reading with open-ended questions and collaborative tasks](../strategies/open-questions-collaborative-tasks-teacher-facilitation.md)
 
 ## Key Sources
 - Whitehurst, G. J., Falco, F. L., Lonigan, C. J., Fischel, J. E., DeBaryshe, B. D., Valdez-Menchaca, M. C., & Caulfield, M. (1988). Accelerating language development through picture book reading. *Developmental Psychology, 24*(4), 552–559. [doi:10.1037/0012-1649.24.4.552](https://doi.org/10.1037/0012-1649.24.4.552)

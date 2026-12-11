@@ -73,3 +73,4 @@ Quintile decomposition of the average effect in the same distributional analysis
 - [Mark dispersion narrowed in the treated half alone, with the Part 2 standard deviation falling from 7.09 to 5.03 while Part 1's was unchanged](dispersion-narrowed-treated-half.md) — related
 - [Quantile regression estimates show little evidence of heterogeneous Mathematics Mastery treatment effects across the post-test score distribution](mathematics-mastery-quantile-regression-little-heterogeneity.md) — related
 - [Students with stronger pre-test performance made larger gains in the course than weaker students](tlp-prior-knowledge-gain-gradient.md) — reports the opposite
+- [The effect of blended teaching diminishes as learners’ language proficiency increases, with the largest gains in the lowest quantile](blended-teaching-effect-declines-with-proficiency.md) — related

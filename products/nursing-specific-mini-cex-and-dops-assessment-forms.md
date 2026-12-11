@@ -26,7 +26,8 @@ Revised bedside-observation mini-CEX and DOPS forms for assessing novice nursesâ
 - [Universal mini-CEX and DOPS forms lacked specialty for differing departmental patient conditions](../claims/mini-cex-dops-lack-specialty.md) [~M]
 
 ## Related Products and Programmes
--
+
+- [GN-Specific Mini-CEX](gn-specific-mini-cex.md)
 
 ## Key Sources
 - Nie Shengxiao, Ma Shengmiao, Wang Lei. (2026). Perspectives and challenges in implementing nursing-specific mini-CEX and DOPS: a descriptive qualitative study of clinical nursing educators and novice nurses in a tertiary hospital in China. BMJ Open. https://doi.org/10.1136/bmjopen-2025-113912

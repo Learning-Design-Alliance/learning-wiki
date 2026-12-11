@@ -69,3 +69,4 @@ The Results report that "The difference between the two groups was not significa
 - [Randomization produced comparable demographic baselines between the flipped and traditional classroom groups](fc-tc-baseline-demographics-comparable.md) — related
 - [Baseline characteristics (age, sex, pre-rotation theoretical scores) did not differ significantly between the PBL and lecture cohorts](baseline-comparability-pbl-esophageal-cohort.md) — related
 - [Virtual education produced higher theoretical test scores than traditional education for radiographic interpretation of bony lesions of the jaw](virtual-education-higher-theoretical-test-score-bony-lesions.md) — related
+- [No significant cohort or sex differences in self-confidence, anxiety, or satisfaction with the learning experience](tem-training-self-confidence-anxiety-no-significant-difference.md) — related

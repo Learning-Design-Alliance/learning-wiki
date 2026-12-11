@@ -13,7 +13,7 @@ generated:
 # Digital Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 116 claims (86 show a difference, 16 mixed, 14 no difference) · 89 studies (25 associational, 19 causal, 15 qualitative, 11 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 13 of 89 report an effect size · 112 claims rest on one study
+> **Evidence** · 117 claims (86 show a difference, 16 mixed, 15 no difference) · 90 studies (25 associational, 20 causal, 15 qualitative, 11 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 13 of 90 report an effect size · 113 claims rest on one study
 
 ## Description
 Whether a learner can *operate* the interface — distinct from [access](access.md), which is whether they can load it at all. It covers navigation, file handling, knowing what is clickable, and the confidence to explore without fear of breaking something. Every course here is delivered digitally, so this is never out of scope, and it is the dimension most often assumed away: a designer fluent in the interface cannot see it.
@@ -151,6 +151,7 @@ Whether a learner can *operate* the interface — distinct from [access](access.
 - [Gamified virtual dance favors information literacy, digital content creation and problem resolution posttest, but not communication or digital security](../claims/gamified-dance-digital-competence-dimensions-mixed-effects.md) [~M] — measured as an outcome of the instruction studied
 - [The competency-development module produces a substantial improvement in educators' digital literacy skills](../claims/module-enhances-educator-digital-literacy.md) [+S] — measured as an outcome of the instruction studied
 - [The vast majority of module participants consider the module effective, especially for digital skills](../claims/educator-satisfaction-competency-module.md) [+M] — measured as an outcome of the instruction studied
+- [Students' self-rated competency in clinical informatics roles, computer knowledge and skills, applied computer skills, or wireless device skills did not significantly change from pre-test to post-test after the online course, in one uncontrolled pre-post study](../claims/sanics-practical-skill-factors-unchanged.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do learners who differ in digital literacy differ in learning, engagement and later outcomes?* [Digital skills gaps span demographic groups and shape e-learning, job performance, and earnings](../claims/digital-literacy-gaps-span-demographics.md) [+M]

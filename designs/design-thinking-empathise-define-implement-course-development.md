@@ -40,7 +40,9 @@ Design Thinking is a "creative problem-solving approach used in industry and edu
 - 
 
 ## Related Designs
+
 - Six Affinity Mapped Programming Problem Themes
+- [Conceptual framework for developing collective, high-quality postgraduate (MSc/PhD) pharmacy educational programs](postgraduate-pharmacy-program-optimization-framework.md)
 
 ## Examples
 -

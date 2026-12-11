@@ -51,3 +51,4 @@ Cross‐sectional survey of 134 ICU nurses at a Turkish university hospital usin
 - [Most ICU nurses do not use a standardised scale to assess existing pressure ulcers](wound-assessment-scales-underused.md) — related
 - [Nurses aged 34 and above, with 3 or more years in the same unit, and working in intensive care units score significantly higher on total PUM-SES](age-unit-experience-icu-higher-pum-ses.md) — related
 - [Nurses report a moderate overall level of pressure ulcer management self-efficacy (mean 58.77 ± 18.07 on a 0–100 scale)](nurses-moderate-pu-management-self-efficacy.md) — reports the opposite
+- [Observation-group students reported higher academic self-efficacy scale scores than control-group students](sa-cbs-higher-academic-self-efficacy.md) — related

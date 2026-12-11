@@ -52,3 +52,4 @@ Same survey cohort (n = 114); 107 students (93.9%) preferred MCQs over fill-in-t
 - [87.1% of students preferred group exams and 90.3% perceived improved future consultation skills](group-exam-and-consultation-perceptions-pilot.md) — related
 - [The numerical problem format correlated more weakly with final exam score (r = 0.430) than the fill-in-the-blank format (r = 0.830)](numerical-problem-weakest-final-exam-correlation.md) — related
 - [XES3G5M has data imbalance and lacks interaction durations, limiting modeling](xes3g5m-imbalance-and-duration-limitations.md) — related
+- [Exam gains under the integrated model concentrated in essay, calculation, case-study, and innovative/creative questions, while multiple-choice and fill-in-the-blank performance was significantly inferior](wfc-boppps-exam-question-type-mixed-effects.md) — related

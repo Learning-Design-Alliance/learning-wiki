@@ -60,3 +60,4 @@ Quasi-experiment with 98 pre-service teachers (52 SWBL, 46 TT) in an ICT course;
 - [Teachers reported high student motivation and self-directed learning when teaching through ICT tools](teacher-reports-high-motivation-ict-teaching.md) — related
 - [The review reports that project-based learning participation was associated with higher motivation and academic achievement than traditional instruction](pbl-higher-motivation-achievement-review.md) — related
 - [Integrating flipped learning with ICT tools produced significantly higher academic achievement than traditional instruction in a secondary ADT computing module](flipped-learning-ict-higher-adt-achievement.md) — related
+- [After a four-week intervention, pre-service teachers in the experimental group demonstrated significantly higher mathematics teaching competence than the control group](ict-pedagogy-posttest-higher-teaching-competence.md) — related

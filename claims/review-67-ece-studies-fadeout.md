@@ -52,3 +52,4 @@ The article reports, citing Li and colleagues (under review), a synthesis of exp
 - [Impacts of early childhood education interventions decline geometrically after program end, halving within a year and again by two years](geometric-fadeout-ece-meta-analysis-67-interventions.md) — possibly the same claim (merge candidate)
 - [Perry Preschool's IQ impact faded from .75 sd to an insignificant .08 sd by age 8, while the Abecedarian Project's IQ impacts persisted well beyond age 8](perry-iq-fadeout-abecedarian-persistence.md) — a narrower finding that bears on this claim
 - [End-of-treatment impacts of skill-targeted interventions fade substantially within months to years, according to multiple meta-analyses](skill-targeted-interventions-show-widespread-fadeout.md) — related
+- [Cognitive skill impacts faded from 0.40 SD at post-test to 0.22 SD at 6-12 months and 0.16 SD at 1-2 years](cognitive-impacts-fadeout-trajectory-descriptives.md) — related

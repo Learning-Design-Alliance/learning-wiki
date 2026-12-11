@@ -48,6 +48,7 @@ The article's participants suggested using the solo AcePhysics tutorial to suppl
 
 - [Flip the classroom by assigning pre-recorded multimedia lectures rather than textbook readings as the pre-class material](assign-multimedia-prelectures-when-flipping.md)
 - [Replace traditional textbook reading and lecture with multimedia learning modules as pre-class preparation for lecture-based tutorials](mlm-replace-lecture-for-tutorial-preparation.md)
+- [Offer SimOL as a replacement or supplement to a pre-recorded lecture, keeping both options available](simol-replace-or-supplement-lecture-strategy.md)
 
 ## Examples
 -

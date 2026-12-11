@@ -50,6 +50,7 @@ Based on pilot findings, the authors recommend design refinements for digital es
 - [Provide more direct instructions and adapt game difficulty and content to the setting and audience](setting-specific-game-instructions-and-difficulty.md)
 - [Nine practical guidelines for designing and conducting educational escape rooms](escape-room-design-guidelines-nine.md)
 - [Deepen personalization for low-motivation learners with narrative elements, everyday-life relevance, and fewer tasks to prevent overload](narrative-relevance-reduced-tasks-low-motivation.md)
+- [Design escape room games that break complex One Health threats like antimicrobial resistance into bite-sized units for medical and veterinary curricula](amr-bite-sized-er-games-strategy.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Question administered to 26 students asking them to construct the matrix of S1z 
 - [More than 85% of advanced undergraduates tried to represent a two spin one-half particle system with a 2×2 matrix instead of the four-dimensional product space](students-product-space-dimensionality-difficulty.md) — related
 - [Many students incorrectly compute the dimension of a product space by adding rather than multiplying the dimensions of the subspaces](product-space-dimension-added-misconception.md) — related
 - [Students have difficulty recognizing that the coupled representation makes matrix elements of S1·S2 easier to calculate and in finding a complete basis set](coupled-basis-eigenstate-difficulty.md) — related
+- [Undergraduate students held shared misconceptions about nanomaterial dimension classification and about quantum dots prior to instruction](nanomaterial-classification-misconceptions-identified.md) — related

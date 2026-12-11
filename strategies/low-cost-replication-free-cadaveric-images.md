@@ -48,6 +48,7 @@ The authors recommend the model for institutions seeking to supplement anatomy e
 
 - [Evaluate the program against objective exam outcomes and add hands-on dissection workshops](objective-exam-comparison-and-dissection-next-steps.md)
 - [Set up peer tutoring stations with audio prompting as a low-cost supplement to teacher-led instruction](peer-tutoring-stations-audio-prompting-supplement.md)
+- [Replicate digital storytelling inclusivity interventions in low-resource schools using existing devices and free platforms](low-cost-digital-storytelling-replication-strategy.md)
 
 ## Examples
 -

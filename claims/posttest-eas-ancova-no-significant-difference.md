@@ -74,3 +74,4 @@ ANCOVA on post-test EAS with RT as covariate in the same quasi-experimental stud
 - [Teachers' sustainability attitudes increased after GE activities, reaching statistical significance only on the environmental and economic dimensions](ge-sustainability-attitudes-environmental-economic.md) — reports the opposite
 - [Environmental attitude N-gain after Ethno-STEM learning does not differ significantly between any pair of achievement groups, and all groups' N-gain is low](ethno-stem-environmental-attitude-n-gain-group-null.md) — related
 - [Ethno-STEM learning implementation produces no significant pretest-posttest change in seventh-graders' environmental attitudes](ethno-stem-no-environmental-attitude-change.md) — related
+- [An SDG-focused classroom intervention improved knowledge of SDG-related constructs in the experimental group, while the control group showed no significant pretest–post-test change](sdg-intervention-improved-eg-knowledge-not-cg.md) — related

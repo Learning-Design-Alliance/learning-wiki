@@ -55,6 +55,8 @@ Based on its findings, the article recommends that universities offer programs t
 - [Integrate digital health topics and practical experience with digital technologies into medical curricula](integrate-digital-health-curricula-practical-experience.md)
 - [Recommend career-centered IT curricula, cross-university co-teaching, and co-creating syllabi with students to improve IT learning outcomes and employability](career-centered-curricula-coteaching-and-student-codesign-strategy.md)
 - [Integrate AI assistance into structured radiology residency curricula to enhance diagnostic proficiency and accelerate skill acquisition](ai-into-radiology-residency-curricula.md)
+- [Integrate emotional development programs that incorporate emerging technology into university curricula](integrate-emerging-technology-ei-programs-university-curricula.md)
+- [Universities support career planning through dedicated courses, industry internships, and resource support](university-career-planning-course-internship-resources.md)
 
 ## Examples
 -

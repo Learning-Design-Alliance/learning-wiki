@@ -54,3 +54,4 @@ Thematic analysis of three focus group discussions, each with five faculty membe
 - [Anonymous peer review supports perceived competence: students perceived improved work quality, critical thinking and workplace skills, with noted difficulties](anonymous-peer-review-perceived-competence.md) — related
 - [STEM education is the most frequently documented educational proposal for developing future-work skills, promoting critical thinking, teamwork, and creativity](stem-education-proposal-future-skills.md) — related
 - [Students attending ASSC reported collaboration and teamwork, including leading collaborative activities, as a dominant acquired skill](assc-collaboration-teamwork-skill.md) — related
+- [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related

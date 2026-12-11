@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 110 claims (80 for, 25 mixed, 5 against) · 70 studies (46 causal, 8 review, 7 quant-synthesis, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 20 of 70 report an effect size · 109 claims rest on one study
+> **Evidence** · 111 claims (80 for, 26 mixed, 5 against) · 71 studies (47 causal, 8 review, 7 quant-synthesis, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 20 of 71 report an effect size · 110 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -139,6 +139,7 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching](../claims/gamified-order-raises-competence-satisfaction.md) [~M] — attached 2026-12-11 from Latre-Navarro et al. (2023), which proposed "Gamified ORDER anatomy program: Observe–Reflect–Draw–Edit–Repeat with ClassDojo points and Quizizz quizzes".
 - [A non-digital token-based classroom game increased engagement (completed math exercises) in third-grade intervention students over 2 weeks, while the control group showed no significant change](../claims/token-game-increased-engagement-elementary-math.md) [+W] — attached 2026-12-11 from Eckert M et al. (2023), which proposed "Team of Animals: a non-digital, group-based token game for elementary math lessons"; tests this page's relationship.
 - [87% of student players earned at least 4 of 5 stars, which may indicate the difficulty was somewhat low](../claims/most-students-earned-four-stars-low-difficulty.md) [~W] — attached 2026-12-11 from Mavragani Amaryllis et al. (2023), which proposed "Behind the headlines serious game application on dietary supplements".
+- [Gamified ESG instruction raised ESG exam scores by approximately 19 points over traditional teaching in a cluster randomized experiment](../claims/esg-gamification-raises-exam-scores.md) [~W] — attached 2026-12-11 from Zhang F (2024), which proposed "Gamified ESG intervention built around managing a simulated business under ESG principles"; tests this page's relationship.
 
 ## Examples
 

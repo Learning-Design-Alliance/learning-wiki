@@ -65,3 +65,4 @@ Theme 3 (Barriers) from thematic analysis of open-ended responses across both in
 - [Dramatization-based simulation has technical limitations: not all procedures can be executed on simulated patients, and physiological outcomes cannot be controlled](technical-limitations-dramatization-simulation.md) — related
 - [Students identified SBL weaknesses of insufficient resources and facilities (68%), lack of trained staff (66%), and lack of accessibility (58%)](sbl-weaknesses-resources-staff-accessibility.md) — related
 - [Residents found mannequins unrealistic in physical characteristics but acknowledged simulation allowed verification of technique](mannequin-realism-technique-verification.md) — related
+- [Skills lab infrastructure gaps and restricted student access limited simulation-based EmONC skills practice](skills-lab-infrastructure-access-barriers-emonc.md) — related

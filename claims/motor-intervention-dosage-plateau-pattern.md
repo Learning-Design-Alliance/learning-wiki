@@ -54,3 +54,5 @@ Pairwise t-tests of biweekly TGMD-2 observations in the experimental group only 
 - [The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres](hsds-increases-locomotor-skills-preschoolers.md) — a broader claim this one bears on
 - [Across the 16-week CHAMP mastery-climate intervention, preschool children's posttest locomotor, ball skill, and total TGMD-3 scores were higher than pretest scores](champ-improves-tgmd-locomotor-ball-total.md) — related
 - [The motor skills intervention produced no significant effects on locomotor skills, social behaviours, or socioemotional competence](no-motor-intervention-effect-locomotor-social-outcomes.md) — related
+- [Between-group differences in motor competence were absent at the 4-week intermediate evaluation and emerged only after 8 weeks](mc-gains-emerge-after-8-weeks-not-4.md) — related
+- [Significant time-by-group interactions emerged for stability, locomotor, manipulative, and overall motor competence in the randomized trial](time-group-interactions-mc-domains.md) — related

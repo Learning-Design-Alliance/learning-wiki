@@ -88,3 +88,4 @@ Meta-analysis of 7 studies of practical skills assessment in preventive medicine
 - [Blended learning effects on knowledge outcomes differ by health discipline: medicine SMD 0.91, nursing 0.75, dentistry 0.35](discipline-subgroup-effect-differences.md) — related
 - [Flipped classroom benefits both theory-oriented and experiment-oriented pharmacy curricula](fc-benefits-theory-and-experiment-oriented-curricula.md) — related
 - [Flipped classroom improves experimental test scores over lecture-based learning in Chinese pharmacy education (MD = 6.62)](fc-improves-experimental-test-scores-chinese-pharmacy.md) — related
+- [BOPPPS-based workshop training produced higher pharmacy practice ability scores, driven by clinical case discussion and therapeutic suggestions](boppps-workshop-higher-practice-ability-scores.md) — related

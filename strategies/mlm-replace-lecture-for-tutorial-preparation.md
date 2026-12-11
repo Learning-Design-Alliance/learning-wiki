@@ -49,6 +49,7 @@ The article recommends using on-line MLMs as a replacement for the lecture in an
 - [Two-lecture preparation module teaching linear algebra, linear systems, and radiometry before the color science tutorials](two-lecture-math-physics-preparation.md)
 - [Use solo computerized tutorials to supplement or replace prelecture quizzes rather than to replace in-person group tutorials](acephysics-supplement-preflight-quizzes-strategy.md)
 - [Use multimedia assisted teaching activities when teaching science subjects learners find difficult](multimedia-assisted-teaching-activities-strategy.md)
+- [Offer SimOL as a replacement or supplement to a pre-recorded lecture, keeping both options available](simol-replace-or-supplement-lecture-strategy.md)
 
 ## Examples
 -

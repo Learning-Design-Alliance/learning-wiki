@@ -49,6 +49,7 @@ The authors conclude that combining a flipped classroom structure (online pre-cl
 - [Integrate TBL with other teaching methods and modern educational technologies](tbl-integration-with-other-methods.md)
 - [Use multiple comprehensive teaching strategies rather than a single strategy to prepare nursing students for the NCLEX-RN](multiple-comprehensive-teaching-strategies-nclex.md)
 - [Provide instructors a suitable curriculum and sufficient preparation time, and give students information and time for pre-class self-directed learning before adopting TBL](tbl-adoption-support-strategy.md)
+- [Integrate video-based online pre-reading with personalized, self-paced learning to improve EFL reading comprehension](video-prereading-personalized-pacing-strategy.md)
 
 ## Examples
 -

@@ -48,3 +48,6 @@ Repeated-measures ANCOVA (with non-parametric confirmatory analyses) on the PASA
 - [Neither intervention changes pre-service teachers' self-reported reliance on experience-based knowledge when analysing classroom situations](experience-based-knowledge-usage-unchanged.md) — related
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
 - [Neither the virtual art-based nor the conventional program changed participants' handling of uncertainty](no-effect-on-uncertainty-competence.md) — related
+- [The ME4YOU training program does not significantly change teachers' emotional self-efficacy toward their own emotions](me4you-no-change-emotional-self-efficacy-own-emotions.md) — related
+- [Participation in the ME4YOU training program increases teachers' self-efficacy as emotional socializers toward students' emotions](me4you-emotional-socializer-self-efficacy-increase.md) — related
+- [Participation in the ME4YOU training program increases teachers' professional self-efficacy compared with a control group](me4you-professional-self-efficacy-increase.md) — related

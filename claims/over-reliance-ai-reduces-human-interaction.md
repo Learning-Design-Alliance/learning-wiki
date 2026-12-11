@@ -78,3 +78,4 @@ The paper, a conceptual discussion of adult education policy drawing on literatu
 - [Residents experience EPAs as compliance-driven documentation that thwarts autonomy](epas-experienced-as-compliance-documentation.md) — related
 - [AI chatbots used as substitutes for human social support are associated with isolation, reduced well-being, and diminished belonging](ai-chatbot-substitution-loneliness-belonging.md) — a narrower finding that bears on this claim
 - [Review warns excessive dependence on AI-generated feedback may reduce opportunities for critical thinking and independent problem solving](llm-feedback-overreliance-critical-thinking.md) — related
+- [Referring to \"using\" simulated participants dehumanizes them and may place them in physical and psychological danger, so the simulation community should adopt \"working with\" language](sp-use-language-dehumanizes.md) — related

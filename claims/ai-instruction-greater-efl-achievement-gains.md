@@ -79,3 +79,4 @@ Mixed-design ANOVA on pre/post English achievement tests (grammar, vocabulary, r
 - [University EFL students perceived that the Papua app improved oral competences more than other competences and dimensions of learning English](papua-improved-oral-competences-most.md) — related
 - [A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction](csls-gamified-bingo-improves-news-english-performance.md) — related
 - [The metaverse intervention produced significantly larger L2 vocabulary learning gains than traditional technology-based instruction, with a large effect size](mblt-larger-vocabulary-learning-gains.md) — related
+- [Over 16 weeks, Japanese seven- and eight-year-olds who used the ABCmouse English app improved significantly more than control children on an app-aligned listening and speaking test (d = 1.11).](abcmouse-english-app-test-gains-d-1-11.md) — related

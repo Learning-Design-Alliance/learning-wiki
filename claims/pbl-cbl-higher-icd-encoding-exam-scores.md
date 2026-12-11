@@ -54,3 +54,4 @@ Randomized two-group teaching experiment: health information management interns 
 - [Integrated clinical pathway and case-based teaching yields higher post-training theoretical examination scores than traditional teaching in endocrinology residency](clinical-pathway-cbt-higher-theoretical-scores.md) — related
 - [MDT-CDIO integrated teaching yields higher theoretical assessment scores than traditional teaching in orthopedic clinical education](mdt-cdio-higher-theoretical-assessment-scores.md) — related
 - [Undergraduate medical students taught acute coronary syndrome with combined PBL, MDT, and flipped classroom methods scored higher on a theoretical exam than students taught by traditional didactic lectures](pbl-mdt-flipped-higher-theoretical-exam-scores-acs.md) — related
+- [Observation-group students earned higher theoretical and practical exam scores than control-group students](sa-cbs-higher-theoretical-practical-scores.md) — related

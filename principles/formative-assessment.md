@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 82 claims (54 for, 28 mixed) · 82 studies (32 causal, 14 quant-synthesis, 14 review, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 20 of 82 report an effect size · 67 claims rest on one study
+> **Evidence** · 85 claims (57 for, 28 mixed) · 83 studies (33 causal, 14 quant-synthesis, 14 review, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 20 of 83 report an effect size · 70 claims rest on one study
 
 ## Description
 
@@ -171,6 +171,9 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Intern nurses mentored with formative evaluation scored significantly higher on emergency department theoretical and clinical operation examinations than those mentored with summative evaluation](../claims/formative-evaluation-improved-ed-intern-exam-scores.md) [+W] — attached 2026-12-11 from Zhang Y-r et al. (2022), which proposed "Use multi-method formative evaluation with timely feedback as an integral part of clinical internship mentoring rather than relying on terminal summative examination alone"; tests this page's relationship.
 - [Formative evaluation increased intern nurses' academic satisfaction with in-class teaching, clinical teaching, and support and resources, but not with the internship program](../claims/formative-evaluation-ed-intern-satisfaction-mixed.md) [+W] — attached 2026-12-11 from Zhang Y-r et al. (2022), which proposed "Use multi-method formative evaluation with timely feedback as an integral part of clinical internship mentoring rather than relying on terminal summative examination alone".
 - [Formative evaluation improved self-directed learning ability overall and in four SRSSDL dimensions, with no significant difference in interpersonal skills](../claims/formative-evaluation-ed-intern-self-directed-learning.md) [+W] — attached 2026-12-11 from Zhang Y-r et al. (2022), which proposed "Use multi-method formative evaluation with timely feedback as an integral part of clinical internship mentoring rather than relying on terminal summative examination alone"; tests this page's relationship.
+- [Individual performance information increased time spent on the feedback page](../claims/individual-performance-feedback-increases-engagement-time.md) [+W] — attached 2026-12-11 from Fleckenstein et al. (2024), which proposed "Provide rubric-based individual performance feedback to foster student engagement, especially for low achievers".
+- [Prior achievement moderates the effect of individual performance feedback on behavioral engagement](../claims/prior-achievement-moderates-feedback-engagement-effect.md) [+W] — attached 2026-12-11 from Fleckenstein et al. (2024), which proposed "Provide rubric-based individual performance feedback to foster student engagement, especially for low achievers".
+- [Behavioral engagement (time on feedback page) mediates the effect of individual performance feedback on writing performance improvement](../claims/behavioral-engagement-mediates-feedback-effect-writing.md) [+W] — attached 2026-12-11 from Fleckenstein et al. (2024), which proposed "Provide rubric-based individual performance feedback to foster student engagement, especially for low achievers"; tests this page's relationship.
 
 ## Source verification and open tests
 

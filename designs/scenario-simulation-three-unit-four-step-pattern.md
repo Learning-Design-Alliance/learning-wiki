@@ -46,7 +46,8 @@ The course pattern organizes clinical communication training into three four-wee
 - [Simulation Course High Satisfaction](../claims/simulation-course-high-satisfaction.md) [+M]
 
 ## Related Designs
-- 
+
+- [Seven-step problem-based learning sequence for analyzing CPR scenarios in virtual groups](seven-step-pbl-cpr-scenario-sequence.md)
 
 ## Examples
 -

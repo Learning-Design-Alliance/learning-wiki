@@ -64,3 +64,4 @@ Meta-analysis of nine RCTs involving 1,127 pharmacy students (514 CBL, 613 LBL) 
 - [Web-based Orthotrainer training produced diagnostic performance equivalent to analogue case analysis training across training sessions and the final module exam](orthotrainer-equivalent-diagnostic-performance.md) — related
 - [TBL produces significantly higher academic knowledge or clinical performance scores than LBL in nursing students across all seven trials reporting these outcomes](tbl-higher-academic-knowledge-clinical-performance-nursing.md) — related
 - [CBL interventions significantly improve theoretical knowledge scores (pooled MD = 4.14)](cbl-improves-theoretical-scores.md) — related
+- [BOPPPS-based workshop training produced higher pharmacy practice ability scores, driven by clinical case discussion and therapeutic suggestions](boppps-workshop-higher-practice-ability-scores.md) — related

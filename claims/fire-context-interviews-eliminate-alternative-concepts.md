@@ -53,3 +53,4 @@ Semi-structured interviews with 10 experiment group students before and after in
 - [Flexibility is a persistent alternative concept for expansion-contraction, especially in the control group](flexibility-alternative-concept-expansion-contraction.md) — related
 - [Students widely hold the alternative concept that expansion-contraction involves mass change](mass-change-alternative-concept-expansion-contraction.md) — reports the opposite
 - [Phase-change confusion was eliminated for both groups after instruction](phase-change-confusion-eliminated-post-test.md) — related
+- [Experimental-group students reported in post-intervention interviews that CM-CCT teaching eliminated their nanoscale misconceptions](student-reflections-cm-cct-misconception-elimination.md) — related

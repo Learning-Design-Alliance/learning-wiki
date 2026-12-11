@@ -74,3 +74,4 @@ The article reports no treatment differences in IMI subscales for boys across th
 - [Teacher-assisted consolidation (CALT) produced significantly higher long-term retention than computer-aided consolidation (CALC) among computer-aided learners.](teacher-assisted-consolidation-improves-retention.md) — related
 - [Girls outperformed boys on knowledge tests in the teacher-assisted conditions, and this gender advantage persisted at retention.](girls-outperform-boys-teacher-assisted-conditions.md) — related
 - [Girls using the individual teacher-feedback treatment significantly increase metacognitive skills and motivation more than boys](girls-benefit-more-individual-treatment.md) — related
+- [Within the reconstruction-based intervention boys show significantly higher intrinsic motivation than girls, with a very small effect; no gender differences appear in the other interventions](reconstruction-group-gender-gap-favoring-boys.md) — related

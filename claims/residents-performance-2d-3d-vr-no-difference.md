@@ -58,3 +58,4 @@ The review reports, from Sytek et al.'s mixed-methods study assessing orthodonti
 - [Prior studies report that higher-fidelity 3D and VR surgical simulation methods are appropriate alternatives to 2D conventional orthognathic surgical simulation](higher-fidelity-3d-vr-simulation-appropriate-alternative.md) — possibly the same claim (merge candidate)
 - [Residents across all training years showed high acceptance of 3D training and supported its early introduction in residency](high-acceptance-of-3d-training-residents.md) — related
 - [Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
+- [A 3D presentation of drug-receptor interactions significantly enhanced students' understanding compared with conventional 2D graphics in an included randomized controlled trial](3d-drug-receptor-presentation-enhanced-understanding.md) — reports the opposite

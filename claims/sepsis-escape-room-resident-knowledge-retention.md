@@ -48,3 +48,4 @@ The review reports a prospective observational investigation of 48 pediatric nur
 - [A virtual escape room improved EM residents' knowledge more than a lecture, but motivation advantages varied by site](virtual-escape-room-versus-lecture-resident-knowledge.md) — related
 - [Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment](escape-room-knowledge-gain-medical.md) — related
 - [Knowledge retention from escape rooms versus lectures remains untested, and the study's design carries stated limitations](escape-room-retention-untested-limitations.md) — related
+- [Paediatric radiology escape room knowledge gains were sustained at a two-week follow-up in the review's included study](liu-pediatric-radiology-sustained-retention.md) — related

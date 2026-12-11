@@ -49,6 +49,7 @@ Because changing attitudes and raising awareness in children "requires time and 
 - [Spread OPS-English teaching throughout the school year rather than compressing it into six months](spread-ops-english-throughout-school-year.md)
 - [Recommendations for future PBL and concept cartoon research and materials](pbl-concept-cartoon-future-recommendations.md)
 - [Provide periodic contacts with older adults via service learning activities to sustain attitude change toward older adults](periodic-older-adult-contacts-sustain-attitudes.md)
+- [Allocate more time, dialogue with students, explore movement building, and use Primary Health Care settings in future planetary health education](ph-education-time-and-phc-recommendations.md)
 
 ## Examples
 -

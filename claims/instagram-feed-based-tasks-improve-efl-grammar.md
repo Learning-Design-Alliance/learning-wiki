@@ -47,3 +47,6 @@ Quasi-experiment with 84 intermediate EFL learners (43 experimental, 41 control)
 
 ## Related Claims
 - [EFL learners held positive attitudes toward using social media, including Instagram, to support learning](positive-attitudes-social-media-efl-learning.md) — related
+- [Instagram feed-based vocabulary activities increased on-line engagement of intermediate EFL learners relative to control](instagram-feed-online-engagement-increase.md) — related
+- [Instagram feed-based activities improved English vocabulary posttest performance of intermediate EFL learners relative to webinar-only instruction](instagram-feed-vocabulary-ev-gain.md) — related
+- [Instagram feed-based vocabulary activities raised informal digital learning of English among intermediate EFL learners relative to control](instagram-feed-idle-increase.md) — related

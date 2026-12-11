@@ -47,6 +47,7 @@ The article recommends replacing or supplementing postgraduate lecture-based EBM
 ## Related Strategies
 
 - [Incorporate clinically integrated e-learning into postgraduate EBM curricula for on-the-job, just-in-time learning](elearning-just-in-time-postgraduate-ebm-curricula.md)
+- [Offer SimOL as a replacement or supplement to a pre-recorded lecture, keeping both options available](simol-replace-or-supplement-lecture-strategy.md)
 
 ## Examples
 -

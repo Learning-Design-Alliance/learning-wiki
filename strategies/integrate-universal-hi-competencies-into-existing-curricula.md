@@ -46,7 +46,8 @@ The article recommends integrating a simplified list of universal HI competency 
 - [HI domain coverage varies from 0 to 16 of 50 domains across specialties, with a median of 7](../claims/hi-domain-coverage-varies-zero-to-sixteen-median-seven.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Integrate digital health and informatics longitudinally into a compulsory course throughout nursing education, tailored by year and competency framework](longitudinal-digital-health-integration-nursing-curriculum.md)
 
 ## Examples
 -

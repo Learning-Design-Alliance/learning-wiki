@@ -50,3 +50,4 @@ Paired comparison within the control group (n = 14) of the RCT; the Results sect
 - [The untrained control group also improved its self-assessment on items 1.2–1.8, and no statistically significant intergroup difference appeared at T1](control-group-self-assessment-also-improved-no-t1-difference.md) — related
 - [Both CTS competency subscales show significant between-group differences at follow-up after training](cts-subscales-both-improve-after-training.md) — related
 - [The training improves social workers' self-perceived confidence in using cognitive behavioural strategies](training-raises-social-worker-cbt-confidence.md) — related
+- [Both intervention and control groups showed significant within-group professional competency gains from pre-test to follow-up, but the percentage increase was notably higher in the intervention group](within-group-pc-gains-both-groups-geriatric.md) — related

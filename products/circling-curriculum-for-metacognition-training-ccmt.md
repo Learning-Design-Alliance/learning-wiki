@@ -27,7 +27,8 @@ A three-month kindergarten metacognition-training programme developed by Chen Ch
 - [A three-month Anji Play-based Circling Curriculum for Metacognition Training (CCMT) produced higher post-test metacognition totals than routine teaching in 5-6 year old children](../claims/ccmt-posttest-metacognition-advantage.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Anji Play](anji-play.md)
 
 ## Key Sources
 - Chen Chen, Jianfen Wu, Yunpeng Wu, Xiaoyun Shangguan, Hui Li. (2022). Developing Metacognition of 5- to 6-Year-Old Children: Evaluating the Effect of a Circling Curriculum Based on Anji Play. Int. J. Environ. Res. Public Health. https://doi.org/10.3390/ijerph191811803

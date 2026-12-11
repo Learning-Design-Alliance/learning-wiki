@@ -53,3 +53,4 @@ Descriptive statistics (Table 8) for the 58 students show pre-test means of 4.34
 - [U-learning and E-learning groups were statistically equivalent at pretest before the intervention](pretest-equivalence-u-e-groups.md) — reports the opposite
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — reports the opposite
 - [Before training, the experimental and control groups did not differ significantly on the baseline theoretical examination](virtual-simulation-pulpotomy-baseline-equivalence.md) — reports the opposite
+- [At baseline, the experimental and control groups did not differ significantly in mathematics teaching competence](mtcs-pretest-baseline-group-equivalence.md) — reports the opposite

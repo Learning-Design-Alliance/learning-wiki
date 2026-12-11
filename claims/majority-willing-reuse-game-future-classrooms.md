@@ -50,3 +50,4 @@ Self-report finding from the open-ended reflection questions on preferences and 
 - [Students reported high satisfaction with the practice tool (M = 4.1/5 ease of use), and 76.3% said they would use it again, validated by a 76% voluntary adoption rate](high-satisfaction-voluntary-adoption-practice-tool.md) — related
 - [Students reported the game as enjoyable and replayable, with boys rating it more favorably than girls](game-affective-response-gender-gap.md) — related
 - [Majority of students prefer PB-ARS and report greater willingness to prepare for future lectures using it](pb-ars-preferred-adjunct-tool.md) — related
+- [CSP-CBL students rated the future value of the knowledge learned and the meeting of their learning needs significantly higher than TSP-CBL students, with no between-group difference in overall satisfaction or willingness to reuse the model](csp-cbl-higher-future-value-learning-needs-satisfaction.md) — related

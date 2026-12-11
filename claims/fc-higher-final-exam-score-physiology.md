@@ -91,3 +91,5 @@ Subjective-question sub-score from the same randomized comparison: "the stu- den
 - [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](boppps-rain-classroom-higher-nephrology-exam-scores.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related
+- [Escape room participants scored significantly higher on final exams than non-participants in a quasi-experimental human physiology study](carrasco-er-participants-higher-final-exam.md) — related
+- [Observation-group students earned higher theoretical and practical exam scores than control-group students](sa-cbs-higher-theoretical-practical-scores.md) — related

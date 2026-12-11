@@ -48,3 +48,4 @@ Analysis of video recordings of the digitally conducted SP conversations, includ
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](role-play-benefits-and-artificiality-cst.md) — related
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) — related
 - [AI-generated virtual patients exhibit limitations including inauthentic conversational flow, excessive agreeableness, role departure, and clinical inaccuracy](ai-virtual-patient-limitations-flow-agreeableness-role-departure.md) — related
+- [Simulated participants contribute to healthcare education as valued collaborators whose work spans scenario development, role portrayal, patient-centered feedback, and learner assessment ratings](sps-as-educational-change-agents.md) — related

@@ -50,3 +50,4 @@ Pearson correlation analysis in the RCT relating semester course grades to Week 
 - [Virtual simulation performance scores correlate strongly with post-training practical performance (r = 0.73)](vs-score-correlates-practical-performance.md) — related
 - [The scheduling model fit the experimental data well, correlating strongly with actual final-test performance (r = 0.775) with AUC = 0.871](model-fit-recall-prediction-accuracy.md) — related
 - [A strong, statistically significant positive correlation was observed between process-oriented and summative assessment scores (r = 0.892).](pbl-bridge-process-summative-correlation.md) — related
+- [Science process skills and cognitive achievement post-test scores were strongly positively correlated within the experimental group](process-skills-achievement-correlation-experimental-group.md) — related

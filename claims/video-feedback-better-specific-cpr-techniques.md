@@ -54,3 +54,5 @@ Post-intervention comparison of mannequin-based technique performance in 38 stud
 - [Post-training CPR skill scores are significantly higher in the video feedback group than in the infographic group](video-feedback-group-higher-post-training-cpr-skill.md) — a broader claim this one bears on
 - [VP users performed better on some key BLS-AED skills: opening airways, checking circulation and knowing when to stop BLS](vp-users-better-some-bls-skills.md) — related
 - [The control group performed better on the identifying a helper and reviewing the emergency plan step and the washing hands step](control-group-better-preparation-steps.md) — related
+- [Virtual problem-based learning improved fourth-year nursing students' CPR performance in chest compressions and airway management compared with control training](virtual-pbl-improves-cpr-performance-nursing-students.md) — related
+- [Fourth-year nursing students' CPR performance was moderate to weak before the intervention](nursing-students-cpr-performance-moderate-weak-baseline.md) — related

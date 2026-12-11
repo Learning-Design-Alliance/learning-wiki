@@ -61,3 +61,4 @@ Baseline simulation examination before training: experimental thinking scores av
 - [First theoretical assessment showed no significant difference among the four groups, indicating equivalent baseline learning ability](baseline-theoretical-scores-equivalent.md) — related
 - [First theoretical examination scores showed no significant difference across the four training groups before intervention](baseline-theoretical-scores-equivalent-across-groups.md) — related
 - [Randomization produced comparable demographic baselines between the flipped and traditional classroom groups](fc-tc-baseline-demographics-comparable.md) — related
+- [Undergraduate otolaryngology students taught with the BOPPPS model reported higher competency self-ratings and learning motivation than traditionally taught peers](boppps-higher-competency-self-ratings-otolaryngology.md) — related

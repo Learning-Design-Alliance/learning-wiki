@@ -50,3 +50,4 @@ Questionnaire survey ('Feedback Opinion Form for Teaching and Learning of Clinic
 - [Working time and satisfaction do not differ between interactive and passive e-learning groups](e-learning-working-time-satisfaction-no-difference.md) — reports the opposite
 - [AI-empowered scenario-based simulation teaching produced higher theoretical exam scores than traditional teaching in cardiovascular disease education](ai-scenario-simulation-higher-theoretical-exam-scores-cardiology.md) — related
 - [Experimental-group students' multiple-choice accuracy was higher than the control group's after DL-based integrated trial-error + STREAM teaching](dl-trial-error-stream-higher-mcq-accuracy.md) — related
+- [Midwifery students taught with the \"typical case discussion and scenario simulation\" mode report higher course satisfaction than traditionally taught students](course-satisfaction-higher-case-scenario-mode.md) — related

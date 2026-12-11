@@ -50,3 +50,4 @@ Main ANCOVAs comparing the three intervention groups on the Backwards Colour Rec
 - [Twenty weeks of classroom PA breaks did not improve children's spelling or reading performance in any condition](pa-breaks-no-spelling-reading-gains.md) — related
 - [The three PA break conditions were successfully differentiated on physical exertion and perceived cognitive engagement, with equal pleasure across groups](pa-break-manipulation-check-validated.md) — related
 - [In-classroom physical activity breaks show no significant effects on children's executive function and attention outcomes](icpab-no-effect-cognition.md) — reports the opposite
+- [Perceived exertion showed a significant group-by-time interaction while motivation did not differ across groups](rpe-interaction-significant-motivation-not.md) — related

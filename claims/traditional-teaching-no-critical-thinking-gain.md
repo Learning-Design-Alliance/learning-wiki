@@ -58,3 +58,4 @@ Paired samples T test of the control group receiving conventional classroom teac
 - [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — related
 - [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related
 - [Traditional teaching did not improve vocational students' learning strategies over the same period (all four p-values over 0.05)](traditional-teaching-no-strategy-gain.md) — related
+- [Before the intervention, the blended and traditional groups showed no statistically significant difference in CET4 scores](baseline-equivalence-cet4-blended-efl-cohort.md) — related

@@ -77,3 +77,4 @@ The review's summary of its 31 reliability/validity studies: a majority support 
 - [Calibration-based weighting improves peer–instructor grade agreement and mitigates collusion and inflation](calibration-weighting-improves-peer-grade-agreement.md) — related
 - [Students largely rejected peer marks contributing to grades but accepted a small near-peer contribution](students-reject-peer-grades-accept-small-np-contribution.md) — related
 - [Early self-assessment research sought mark equivalence but foundered because student marks were insufficiently accurate and summative use incentivised inaccurate reporting](summative-self-assessment-mark-equivalence-founded.md) — related
+- [Most peer reviewing quality measures show moderate to substantial or perfect reliability across reviews, except Improvement](peer-reviewing-measures-reliable-across-reviews.md) — related

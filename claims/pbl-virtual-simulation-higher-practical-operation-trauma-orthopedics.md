@@ -64,3 +64,5 @@ Same assessor-blinded RCT of 50 clinical medical students. Clinical skills were 
 - [Within the PBL-with-simulation group, gains varied by indicator: generation of alternatives (83%) and fluency (63%) improved most, while solution implementation/verification and elaboration improved least (39% each)](pbl-simulation-indicator-level-n-gain-variation.md) — related
 - [Virtual simulation did not produce better knowledge of the PPH management algorithm than usual supervised work](virtual-simulation-knowledge-no-difference-pph.md) — related
 - [Students taught with the virtual simulation platform reported significantly higher learning motivation than students taught by traditional teaching](virtual-simulation-platform-higher-learning-motivation.md) — related
+- [Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)](pbl-tutoring-online-raised-vigor-masters.md) — related
+- [Observation-group students earned higher theoretical and practical exam scores than control-group students](sa-cbs-higher-theoretical-practical-scores.md) — related

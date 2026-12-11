@@ -51,6 +51,7 @@ The authors recommend widening the SRCC beyond its current physician and nurse a
 - Srcc Certificate Course Element
 - [Adapt the 5CardsGame format to other healthcare education contexts, including digital versions for remote and self-paced practice](5cardsgame-adaptation-strategy.md)
 - [Extend high-fidelity clinical simulation to other Dentistry curriculum areas such as pediatric dentistry](extend-simulation-pediatric-dentistry.md)
+- [Adapt the imagery and self-efficacy psychological preparation methodology to other athlete populations, including younger age groups](extend-pst-to-other-athlete-populations.md)
 
 ## Examples
 -

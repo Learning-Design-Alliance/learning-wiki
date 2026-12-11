@@ -47,3 +47,4 @@ Quasi-experimental posttest comparison using Warr's questionnaire with five posi
 ## Related Claims
 - [Negative feedback elicits stronger negative emotional responses than positive feedback.](negative-feedback-stronger-negative-emotions.md) — related
 - [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related
+- [Groups receiving social comparison feedback showed more prominent negative emotions and joking, while the control group showed stronger positive-emotion connections to content discussion](scf-shifts-emotion-profile-toward-negative-emotion.md) — related

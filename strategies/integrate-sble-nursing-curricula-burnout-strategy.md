@@ -60,6 +60,7 @@ The authors recommend integrating simulation-based learning experiences into nur
 - [Targeted interventions to enhance clinical preparation, plus mentorship and education–practice collaboration, to bolster nurse interns' readiness](enhance-clinical-preparation-interventions-nurse-interns.md)
 - [Assess grit to identify students at risk of burnout and offer coping and strategy training to less gritty students](grit-assessment-burnout-prevention-strategy.md)
 - [Phase-specific and culture-level recommendations to strengthen resilience teaching](phase-specific-resilience-recommendations.md)
+- [Integrate emotional development programs that incorporate emerging technology into university curricula](integrate-emerging-technology-ei-programs-university-curricula.md)
 
 ## Examples
 -

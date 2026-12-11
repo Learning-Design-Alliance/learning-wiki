@@ -47,3 +47,4 @@ Randomised trial comparing three subgroups: control (G1, n = 75), experimental n
 ## Related Claims
 - [Students using a voluntary virtual patient module achieved significantly higher BLS-AED knowledge post-test scores than controls (ES = 0.73)](voluntary-vp-module-higher-bls-knowledge-posttest.md) — related
 - [VP users performed better on some key BLS-AED skills: opening airways, checking circulation and knowing when to stop BLS](vp-users-better-some-bls-skills.md) — related
+- [The control group showed no statistically significant change in BLS knowledge or skill from pre-test to post-test](control-group-no-bls-knowledge-skill-change.md) — related

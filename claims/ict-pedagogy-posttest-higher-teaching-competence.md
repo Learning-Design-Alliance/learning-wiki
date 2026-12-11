@@ -1,0 +1,51 @@
+---
+type: claim
+title: After a four-week intervention, pre-service teachers in the experimental group demonstrated significantly higher mathematics teaching competence than the control group
+description: After a four-week intervention, pre-service teachers in the experimental group demonstrated significantly higher mathematics teaching competence than the control group
+id: ict-pedagogy-posttest-higher-teaching-competence
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2024
+sources:
+  - id: samantray-a-2024
+    title: Samantray A 2024
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# After a four-week intervention, pre-service teachers in the experimental group demonstrated significantly higher mathematics teaching competence than the control group
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2`
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Pre-service teachers taught with ICT-integrated mathematics pedagogy scored significantly higher on the MTCS at post-test (M = 268.33) than those taught with traditional lecture-based pedagogy (M = 180.73; p = 0.000). [→ Samantray A 2024](#samantray-a-2024)
+
+## Evidence
+
+### Samantray A 2024
+
+Samantray A, Behera RR and Acharya AK (2024) Effectiveness of ICT-integrated pedagogy on pre-service teachers' teaching competence in mathematics. Front. Educ. 9:1401188. https://doi.org/10.3389/feduc.2024.1401188
+
+`q2 · i?` · `causal · r2`
+
+Post-test t-test comparison (Table 4) after the four-week treatment, in which the experimental group received ICT-integrated pedagogy and the control group lecture-based pedagogy: experimental M = 268.33 (SD = 15.55) vs control M = 180.73 (SD = 24.76), p = 0.000, "a highly significant difference between the groups".
+
+> "The experimental group exhibited a mean score of M = 268.33 (SD = 15.55), while the control group displayed a mean score of M = 180.73 (SD = 24.76). The significance value for the post-test, p < 0.05, was 0.000, indicating a highly significant difference between the groups."
+
+## Discussion
+
+
+## Related Claims
+- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [Using the developed CoCalc method produced statistically significant differences in professional competency formation levels between experimental and control groups of pre-service mathematics teachers after the forming stage](cocalc-method-significant-competency-gains.md) — related
+- [Both blended and traditionally trained teacher groups improved significantly on all four TPACK-based ICT knowledge dimensions from pretest to posttest](both-groups-pre-post-tpack-gains.md) — related
+- [At baseline, the experimental and control groups did not differ significantly in mathematics teaching competence](mtcs-pretest-baseline-group-equivalence.md) — related
+- [Pre-service teachers who learned ICT spreadsheets via a Semantic Web based learning environment achieved significantly higher post-test scores than those receiving traditional teaching](swbl-higher-ict-achievement-than-traditional-teaching.md) — related
+- [The EmMa continuous professional development course significantly improved early childhood teachers' mathematical pedagogical content knowledge](emma-improves-mpck-early-childhood-teachers.md) — related

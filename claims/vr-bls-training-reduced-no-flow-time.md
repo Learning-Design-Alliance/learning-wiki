@@ -47,3 +47,4 @@ Randomised double-blinded controlled trial; no-flow time assessed with the Laerd
 ## Related Claims
 - [The VR BLS training group received fewer checklist penalty points, indicating better overall BLS performance, than the web-based control group](vr-bls-training-better-overall-bls-performance.md) — related
 - [Novice trainees who received additional proficiency-based virtual reality simulator training achieved higher operating theater phacoemulsification competency scores than trainees with wet laboratory training alone or basic wet laboratory training only](vr-plus-wetlab-higher-ico-oscar-phaco-scores.md) — related
+- [Mean no-flow time improved from the first to the second scenario only in the control group, after its iMuVi use](no-flow-time-improved-only-in-control-group.md) — related

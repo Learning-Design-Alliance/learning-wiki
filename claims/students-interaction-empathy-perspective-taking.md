@@ -110,3 +110,5 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [High-stakes examinations have limited capacity to foster authentic skills such as listening and communication](exams-limited-authentic-skills-listening-communication.md) — related
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — related
 - [Formal empathy teaching, role models, and encouragement can each either enhance or diminish medical student empathy depending on their quality](bidirectional-empathy-influences.md) — related
+- [IVE applications during COVID-19 promoted intercultural awareness, communication, and knowledge across ten reviewed articles](ive-promotes-intercultural-awareness-covid-era.md) — related
+- [Students perceive metacognitive questioning as fostering collaboration and deepened understanding in the biology course](student-perceptions-collaboration-understanding-themes.md) — related

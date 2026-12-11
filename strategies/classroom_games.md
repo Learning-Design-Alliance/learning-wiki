@@ -65,6 +65,7 @@ Games work when the winning actions *are* the learning actions — when answerin
 - [Select games that maximize participation and match proficiency, and use games as complementary activities](select-games-participation-proficiency-complementary.md)
 - [Format learning activities as play using the three interrelated parameters of involvement, rules, and degrees of freedom](play-format-three-parameters.md)
 - [Use repeated computer-based map-game play as an engaging practice routine for social studies achievement](repeated-computer-game-practice-for-social-studies.md)
+- [Phase gamified activities from simple knowledge-retrieval games to complex platform-integrated tasks](phased-gamified-activity-progression.md)
 
 ## Examples
 - **Kahoot!** ([kahoot.com](https://kahoot.com)) — multiple-choice quiz races with instant feedback; use team mode or pacing modes to reduce speed pressure

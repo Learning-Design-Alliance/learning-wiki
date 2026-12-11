@@ -13,7 +13,7 @@ generated:
 # Epistemic Beliefs
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 107 claims (73 show a difference, 23 mixed, 11 no difference) · 75 studies (22 causal, 16 qualitative, 11 design, 9 review, 9 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q3` · 6 of 75 report an effect size · 105 claims rest on one study
+> **Evidence** · 108 claims (73 show a difference, 23 mixed, 12 no difference) · 76 studies (23 causal, 16 qualitative, 11 design, 9 review, 9 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q3` · 6 of 76 report an effect size · 106 claims rest on one study
 
 ## Description
 Epistemic (or epistemological) beliefs are what a learner takes knowledge and knowing to be. Learners who see knowledge as certain, simple and given by authority tend to read conflicting sources less critically and to expect quick answers; learners who see it as tentative and evidence-based integrate sources and argue more. Beliefs are measured by questionnaires and interviews and vary by domain. They predict comprehension of conflicting texts and argumentation, moderate inquiry-based designs, and are an outcome that instruction in the nature of science or in sourcing can change.
@@ -143,6 +143,7 @@ Epistemic (or epistemological) beliefs are what a learner takes knowledge and kn
 - [Evaluativist students had significantly better scientific argumentation skills than absolutist students and a higher chance of solving problems correctly](../claims/evaluativist-higher-problem-solving-chance-than-absolutist.md) [+M] — learners who differ on it differ in outcomes
 - [Relativist students showed lower argument ability and lower pair interaction scores than the other epistemic groups](../claims/relativist-lower-argument-interaction-ability.md) [+M] — learners who differ on it differ in outcomes
 - [SIWI PD strengthened deaf education teachers' belief that writing develops through effort and process, with a significant group difference and large effect size](../claims/siwi-pd-effort-process-belief-growth.md) [+M] — measured as an outcome of the instruction studied
+- [PBL did not significantly change 10th-grade students' attitudes and beliefs toward physics measured by the CLASS](../claims/pbl-no-significant-class-attitude-change.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Can instruction shift learners' views of how scientific knowledge is made and judged, and do the shifts last?* [Both instructional conditions produced statistically significant pre-test to post-test gains in NOS and SK views, with larger effect sizes in the experimental group](../claims/both-conditions-significant-prepost-gains-larger-experimental-effect-sizes.md) [+M]

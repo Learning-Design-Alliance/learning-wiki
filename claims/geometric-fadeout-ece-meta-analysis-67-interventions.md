@@ -68,3 +68,4 @@ The review reports, citing Bus and van IJzendoorn's (1999) meta-analysis of earl
 - [Early childhood education programs often yield larger benefits for children most in need, such as low-income children, children of color, and those with fewer educational resources](ece-larger-benefits-children-most-in-need.md) — related
 - [End-of-treatment impacts of skill-targeted interventions fade substantially within months to years, according to multiple meta-analyses](skill-targeted-interventions-show-widespread-fadeout.md) — related
 - [The effect of tracking persisted one year after the program ended, with students in tracking schools scoring 0.16 standard deviations higher](tracking-effect-persists-one-year.md) — related
+- [Cognitive skill impacts faded from 0.40 SD at post-test to 0.22 SD at 6-12 months and 0.16 SD at 1-2 years](cognitive-impacts-fadeout-trajectory-descriptives.md) — related

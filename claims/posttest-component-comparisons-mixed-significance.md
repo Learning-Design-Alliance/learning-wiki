@@ -47,3 +47,4 @@ Independent-samples t-tests on post-test writing components: content t=-3.182 Si
 ## Related Claims
 - [Within the experimental group, organization, vocabulary, and language-use scores rose significantly from pre-test to post-test, while content and mechanics scores did not significantly change](blended-writing-components-improved-except-mechanics.md) — related
 - [Collaborative writing improves each of the five writing components (content, organization, grammar, vocabulary, mechanics) in low-intermediate EFL students](collaborative-writing-improves-all-writing-components.md) — reports the opposite
+- [ChatGPT-assisted students outperformed control students on content, organization, vocabulary, and mechanics, but the language use difference was insignificant](chatgpt-component-gains-ancova-content-organization-vocabulary-mechanics.md) — reports the opposite

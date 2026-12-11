@@ -59,3 +59,5 @@ Quasi-experiment with availability (non-random) sampling: 62 Iranian EFL student
 - The treatment-by-gender interaction on post-test achievement is not significant — related
 - The experimental blog group showed statistically significant pre-to-post gains in reading skills over the two-month treatment — related
 - [CDA-based reading instruction does not differ significantly between male and female EFL students](cda-instruction-no-gender-difference.md) — related
+- [Reading comprehension gains differed across course-gender groups, with flipped-course females outperforming all other groups](cl-rc-gender-course-interaction.md) — related
+- [Vocabulary gains differed across course-gender groups, with flipped-course males improving most while within-group gender differences were not significant](cl-voc-gender-course-interaction.md) — related

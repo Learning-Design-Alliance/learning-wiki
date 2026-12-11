@@ -54,3 +54,4 @@ Review reports Tekmen and Daloglu (2006): intermediate, upper-intermediate and a
 - [L2 proficiency level is a significant moderator: multiple glosses benefit intermediate and advanced learners more than elementary learners](proficiency-level-moderates-gloss-effect.md) — related
 - [For high-proficiency L2 readers, feedback type had no significant effect on online reading comprehension](high-proficiency-no-feedback-type-effect.md) — related
 - [High-proficiency students made the largest vocabulary gains from gloss use, followed by mid and low proficiency students, in both productive and receptive knowledge](high-proficiency-largest-gloss-gains.md) — related
+- [Format B's advantage over Format A held significantly for low and mid proficiency readers but was not statistically significant for high proficiency readers](proficiency-moderates-format-b-advantage.md) — related

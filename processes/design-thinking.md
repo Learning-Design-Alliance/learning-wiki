@@ -113,8 +113,10 @@ The same five moves are also used *with learners* — students empathizing with 
 - [Design-Based Research](design-based-research.md) — the same iterate-with-stakeholders stance, run as research that builds theory
 
 ## Examples
+
 - **Stanford d.school K12 Lab** (https://dschool.stanford.edu) — publishes design challenge curricula and the compressed "wallet project" sprint
 - **IDEO Design Kit** (https://www.designkit.org) — the Field Guide to Human-Centered Design, used to structure empathy and prototyping work in education and community programmes
+- [Makerspace organized into color-coded stations matching the design thinking stages](../designs/dt-makerspace-four-stage-stations.md)
 
 ## Key Sources
 - Dym, C. L., Agogino, A. M., Eris, O., Frey, D. D., & Leifer, L. J. (2005). Engineering design thinking, teaching, and learning. *Journal of Engineering Education, 94*(1), 103–120. [doi:10.1002/j.2168-9830.2005.tb00832.x](https://doi.org/10.1002/j.2168-9830.2005.tb00832.x)

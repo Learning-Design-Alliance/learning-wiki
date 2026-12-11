@@ -46,7 +46,8 @@ A two-part narrative medicine program for Grade 3 nursing students. The theoreti
 - [Thesis Gain Only With Practice Component](../claims/thesis-gain-only-with-practice-component.md) [+M]
 
 ## Related Designs
-- 
+
+- [Twelve-session psychological skill training structure: introduction, exercises, and reflective discussion](twelve-session-pst-session-structure.md)
 
 ## Examples
 -

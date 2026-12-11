@@ -84,6 +84,7 @@ Role-playing is the element in which learners adopt roles and act through a scen
 - Learners take stakeholder roles and negotiate a policy or case decision.
 - [Five characteristics of effective law-related education programs](../designs/effective-lre-program-characteristics.md) — role-play, simulations and mock trials for civic participation skills
 - [Use teaching approximations (role play, microteaching) to scaffold pre-service teachers' pedagogical reasoning](../strategies/teaching-approximations-pedagogical-reasoning.md)
+- [Teach AI ethics through case studies, simulations, and role-playing of stakeholder perspectives](../strategies/case-studies-roleplay-teaching-ai-ethics.md)
 
 ## Key Sources
 - Yardley-Matwiejczuk, K. M. (1997). *Role play: Theory and practice*. Sage.

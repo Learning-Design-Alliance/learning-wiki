@@ -50,3 +50,4 @@ Paired samples T test of the experimental group's CET4 scores (Table 3), with po
 - Project based learning produced higher post-test achievement than traditional teaching in the ratio, proportion and percentage unit — related
 - The experimental group improved significantly from pre-test to post-test while the control group did not — related
 - [PBL and traditional teaching do not differ significantly in their effect on pre-service teachers’ critical thinking dispositions](pbl-no-difference-critical-thinking-disposition.md) — related
+- [Before the intervention, the blended and traditional groups showed no statistically significant difference in CET4 scores](baseline-equivalence-cet4-blended-efl-cohort.md) — related

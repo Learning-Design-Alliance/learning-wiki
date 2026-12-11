@@ -48,6 +48,7 @@ The article recommends that challenges common across countries be addressed thro
 ## Related Strategies
 
 - [Adapt RaT curricula to local cultural, institutional, and workforce characteristics rather than directly adopting Western-designed programs](contextually-adapted-rat-program-design.md)
+- [Foster international collaboration, shared best practices and internationally recognised standards for pharmacist CPD](international-collaboration-standards-pharmacist-cpd.md)
 
 ## Examples
 -

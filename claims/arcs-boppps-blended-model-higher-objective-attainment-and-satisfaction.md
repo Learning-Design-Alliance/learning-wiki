@@ -57,3 +57,5 @@ A multi-dimensional evaluation system assessed three-dimensional teaching object
 - [Blended GC-plus-traditional teaching produced non-inferior learning satisfaction and academic achievement compared with traditional teaching, with no significant between-group differences in progress](blended-gc-non-inferior-outcomes.md) — related
 - [Student satisfaction with teaching effectiveness is 89% in BOPPPS groups](boppps-89-percent-teaching-satisfaction.md) — related
 - [Students in the blended teaching group reported higher overall teaching satisfaction than the traditional teaching group](wechat-tbl-flipped-teaching-satisfaction.md) — related
+- [Course objective attainment degrees were higher for the experimental group across all three BSE course objectives](wfc-boppps-course-objective-attainment-higher.md) — related
+- [Experimental students reported significantly greater achievement of learning objectives and ability improvements on six evaluation metrics, with no significant difference in communication and collaboration skills](wfc-boppps-survey-six-metrics-significant.md) — related

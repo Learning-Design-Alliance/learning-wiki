@@ -47,3 +47,4 @@ RCT comparing the Chinese CINS scale (38 items, 6 dimensions, Cronbach's alpha 0
 ## Related Claims
 - [A flipped classroom approach produces greater pre-to-post gains than traditional teaching in overall self-evaluated core nursing competencies in an RN-to-BSN adult-health nursing course](flipped-classroom-greater-secc-gains-adult-health-nursing.md) — related
 - [Blended teaching raised self-directed learning ability (SDLINS) overall and on all five dimensions](blended-teaching-raises-sdlins-self-directed-learning.md) — related
+- [Blended teaching significantly enhances college students’ overall English proficiency by 9.2% relative to traditional teaching](blended-teaching-9-percent-overall-efl-gain.md) — related

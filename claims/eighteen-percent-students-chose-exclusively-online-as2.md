@@ -50,3 +50,4 @@ Binding ex ante survey AS2 conducted in September 2020 before the semester, with
 - [Parents of dental students reported maintained interaction and focus during online classes and mostly favored blended learning](parents-perceptions-tbl-blended-preference.md) — related
 - [69% of professors opted for blended teaching and 91% agreed with the staggered timetable (AP1)](professors-opted-for-blended-teaching-ap1.md) — related
 - [Students at DICAM preferred synchronous online lectures with recordings available afterwards, expressed in the ex ante survey AS1](students-preferred-synchronous-lectures-with-recordings-as1.md) — related
+- [Most participants reported, before the experiment, that they focus better attending classes in person than online](participants-prefer-inperson-focus-over-online.md) — related

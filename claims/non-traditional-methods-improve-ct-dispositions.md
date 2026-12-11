@@ -67,3 +67,4 @@ Meta-analysis using random effects model (RevMan 5.2) of eight CCTDI datasets fr
 - [Teaching philosophy for children increased critical thinking disposition scores among female first-grade junior high students](p4c-increased-critical-thinking-khash-girls.md) — a narrower finding that bears on this claim
 - [The 4C learning model produces higher critical thinking skill scores than lecture-and-presentation teaching in a philosophy of science course](4c-model-higher-critical-thinking-philosophy-of-science.md) — a narrower finding that bears on this claim
 - [Mobile video online learning improved nursing staff's critical thinking more than lecture-based teaching (d = 0.38)](mvola-improves-critical-thinking.md) — a narrower finding that bears on this claim
+- [Team-based mixed reality CPR simulation increased critical thinking disposition in nurses compared with written CPR materials](mr-team-cpr-simulation-critical-thinking-increase.md) — related

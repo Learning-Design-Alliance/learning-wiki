@@ -46,4 +46,4 @@ Independent-sample t-test on post-test HOTS scores in a two-group pre-test/post-
 
 
 ## Related Claims
--
+- [Both the ChatGPT-assisted and the conventionally taught groups improved significantly from pre-test to post-test](significant-prepost-writing-gains-both-groups.md) — related

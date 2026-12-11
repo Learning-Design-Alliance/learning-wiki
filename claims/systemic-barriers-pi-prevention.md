@@ -71,3 +71,4 @@ Narrative synthesis identified these five barriers as "commonly reported" across
 - [Nurses judged the formalised SNAP assessment approach useful, especially for less experienced staff, but time pressure and caseload limited brief intervention delivery](nurses-found-snap-assessment-useful-time-limited.md) — a narrower finding that bears on this claim
 - [The most reported barrier to chronic cough management was limited diagnostic resources (53.7%), ahead of referral issues, time constraints and absent guidelines](barriers-diagnostic-resources-chronic-cough-survey.md) — related
 - [Lack of knowledge, attitudes and inadequate systematic pain assessment procedures are identified barriers to adequate cancer pain management among nurses](nurse-barriers-cancer-pain-management.md) — related
+- [Midwifery faculty shortage and heavy workload hindered skills teaching, student supervision and mentoring](midwifery-faculty-shortage-workload-barrier.md) — related

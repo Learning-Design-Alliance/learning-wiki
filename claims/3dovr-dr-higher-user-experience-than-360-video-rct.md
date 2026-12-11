@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-11
 sources:
   - id: im-ji-eun-2025
     resource: "https://doi.org/10.1186/s12909-024-06623-4"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Overall user-experience ratings were significantly higher in the experimental group (4.35±0.47) than the control group (3.63±0.66; P<0.001). [→ Im Ji-Eun 2025](#im-ji-eun-2025)

@@ -65,3 +65,4 @@ Thematic analysis of open-ended questionnaire responses, coded independently by 
 - [Students' open-ended reports most frequently cited collaboration and teamwork, perseverance and intrinsic motivation, and community and global citizenship as program learnings](qualitative-learning-themes-collaboration-perseverance.md) — related
 - [Students reported positive perceptions of HistoRM across the learning content, game, and learning experience domains](historm-positive-student-perceptions.md) — related
 - [Teachers rated peer feedback's contribution to competence development highest for teamwork (M = 4.9), followed by critical reflective thinking and communication (M = 4.80)](peer-feedback-highest-agreement-teamwork-nursing-teachers.md) — related
+- [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related

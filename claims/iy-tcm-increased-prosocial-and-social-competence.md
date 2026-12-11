@@ -52,3 +52,5 @@ Three-level HLM analyses of the group RCT (105 teachers, 1817 students) on teach
 - IY TCM improves elementary students' social competence — possibly the same claim (merge candidate)
 - IY TCM improves elementary students' emotional regulation — related
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](iy-tcm-reduced-emotional-dysregulation.md) — related
+- [Children's teacher-rated social and emotional skills rose significantly from baseline to post-intervention in a single-group pre-post study of the IY-TCM program, with small effect sizes](iy-tcm-teacher-rated-social-emotional-gains.md) — related
+- [Children's social problem-solving strategies improve significantly after IY-TCM, with small effect sizes ranging from 0.19 to 0.25](iy-tcm-problem-solving-strategy-gains.md) — related

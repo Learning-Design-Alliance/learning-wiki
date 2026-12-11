@@ -115,3 +115,5 @@ The review reports, citing Frederiksen et al. (2020) in surgical training, that 
 - [Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
 - [Modality principle made a minor contribution to retention outcomes in this review, conflicting with prior reviews](modality-minor-retention-contribution.md) — related
 - [Learner satisfaction, enjoyment, and willingness to repeat training are similar between VR and HFS despite lower VR familiarity](vr-hfs-satisfaction-similar.md) — related
+- [Team-based mixed reality CPR simulation increased nurses' motivation of learning transfer compared with written CPR materials](mr-team-cpr-simulation-learning-transfer-motivation.md) — related
+- [Team-based mixed reality CPR simulation produced higher learning immersion in simulation than written CPR materials](mr-team-cpr-simulation-learning-immersion-increase.md) — related

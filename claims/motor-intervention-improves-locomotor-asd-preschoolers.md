@@ -54,3 +54,6 @@ Repeated-measures ANCOVA comparing 11 experimental and 9 control children with A
 - [Exercise training yields a large pooled effect on locomotor skills compared with free play or PE curriculum in preschool children](exercise-training-locomotor-large-effect.md) — related
 - [All three gross motor outcomes show high heterogeneity across included intervention studies](high-heterogeneity-gross-motor-outcomes.md) — related
 - [The motor skills intervention produced no significant effects on locomotor skills, social behaviours, or socioemotional competence](no-motor-intervention-effect-locomotor-social-outcomes.md) — reports the opposite
+- [The I-MovE motor intervention significantly increased gross motor (locomotor) skills in children aged 6–12 months, with similar gains for indoor and outdoor delivery](i-move-motor-gains-level1.md) — related
+- [The I-MovE motor intervention significantly increased gross motor (locomotor) skills in children aged 13–43 months, with similar gains for indoor and outdoor delivery](i-move-motor-gains-level2.md) — related
+- [Structured sports games produce significantly higher post-intervention locomotor motor competence than psychomotricity activities and control in 5-year-old children](sg-greater-locomotor-mc-post-intervention.md) — related

@@ -53,3 +53,4 @@ Matched pre/post E-CLASS responses collected in the traditional laboratory cours
 - [Pre/post E-CLASS scores showed a small decrease in expert-like responses and no statistically significant pre-post differences in a partially reformed lab course](e-class-pre-post-no-significant-change-mixed-labs.md) — possibly the same claim (merge candidate)
 - [Precisely scripted demonstration laboratories offer little learning value and may foster less-expert beliefs, while inquiry elements promote expert-like beliefs](scripted-labs-little-added-value-inquiry-promotes-expert-beliefs.md) — related
 - [Control groups taught with traditional instruction showed no statistically significant change in beliefs about physics and learning physics in either country](stem-pjbl-control-no-belief-change.md) — related
+- [PBL did not significantly change 10th-grade students' attitudes and beliefs toward physics measured by the CLASS](pbl-no-significant-class-attitude-change.md) — related

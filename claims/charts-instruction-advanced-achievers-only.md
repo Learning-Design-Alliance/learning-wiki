@@ -52,3 +52,4 @@ ANOVA of recognition scores by achievement quartile (228 participants). Whole gr
 - [Instruction with the Comprehensive Charts significantly improved EFL freshmen's tense-form recognition in the non-written context](comprehensive-charts-improve-tense-recognition.md) — related
 - [Learners with better language competence outperformed lower-competence learners in tense-form learning with the Comprehensive Charts](language-competence-moderates-tense-learning.md) — related
 - Nine of ten scored treatment-group participants performed at high-intermediate or advanced ESL reading comprehension levels on the TABE-CLAS-E posttest — related
+- [The authors report low-proficient learners benefited most from the self-paced BBCALL treatments](cl-low-proficient-learners-benefit-most-bbcall.md) — reports the opposite

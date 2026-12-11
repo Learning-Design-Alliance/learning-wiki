@@ -83,3 +83,5 @@ This conceptual policy paper, drawing on contemporary literature and internation
 - [Machine learning algorithms optimizing overall accuracy are inherently biased against minority groups when group data amounts vary, even absent historical bias](ml-accuracy-optimization-biased-against-minority-groups.md) — a narrower finding that bears on this claim
 - [AI use in classrooms carries confabulation, bias, privacy, and instructional risks that require active management](four-classroom-ai-risks.md) — a broader claim this one bears on
 - [Machine learning models trained on homogenous Western datasets risk algorithmic bias and epistemological dissonance when deployed in nursing education in Asia and Africa](algorithmic-bias-western-trained-health-ai.md) — a narrower finding that bears on this claim
+- [No significant program-of-study differences emerged on the unethical-bias, transparency, or information-literacy items](no-program-differences-bias-transparency-items.md) — related
+- [Students’ prior AI use correlated negatively with believing that AI use leads to unethical bias in academic assessment](prior-ai-use-bias-belief-correlation.md) — related

@@ -49,3 +49,4 @@ Gender-stratified analysis of the randomized trial (girls' results, Table 3). Th
 - [The SSV group showed better physical fitness results (medicine ball throw, YYIRT1) than the control group](ssv-improves-adolescent-fitness.md) — reports the opposite
 - [Vertical jump improved after SSV training but without significant differences between groups](ssv-cmj-no-group-difference.md) — related
 - [Adolescents in the SSV group reported significantly greater enjoyment of activity than the PE-only control group](ssv-greater-enjoyment-than-pe.md) — related
+- [Volleyball SSG improved lower-body explosive power versus controls, and an 8-month after-school volleyball SSG program promoted fitness and reduced aggressive behaviors in high school students](volleyball-ssg-explosive-power-and-school-based-fitness-aggression.md) — related

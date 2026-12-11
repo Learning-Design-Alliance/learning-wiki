@@ -40,7 +40,8 @@ The article applies a case-construction engineering methodology, attributed to P
 - [Pediatric Sedation Insitu Scenario Cvi Above 80](../claims/pediatric-sedation-insitu-scenario-cvi-above-80.md) [+M]
 
 ## Related Designs
-- 
+
+- [Typical case discussion and scenario simulation class mode: half of class time for case discussion and simulation practice](typical-case-discussion-scenario-simulation-class-mode.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Constructivism
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 45 claims (25 for, 18 mixed, 2 against) · 46 studies (20 causal, 7 theoretical, 6 quant-synthesis, 5 associational, 3 review, 3 design, 2 qualitative), `q1`–`q4` · 7 of 46 report an effect size · 41 claims rest on one study
+> **Evidence** · 46 claims (26 for, 18 mixed, 2 against) · 47 studies (21 causal, 7 theoretical, 6 quant-synthesis, 5 associational, 3 review, 3 design, 2 qualitative), `q1`–`q4` · 7 of 47 report an effect size · 42 claims rest on one study
 
 ## Description
 Constructivism is the broad view that learners actively build understanding by connecting new experiences and information to what they already know. Rather than treating knowledge as something transmitted whole from teacher to learner, constructivist perspectives emphasize interpretation, prior knowledge, social interaction, and meaning-making.
@@ -82,6 +82,7 @@ In instruction, constructivism is less a single method than a family resemblance
 - [Guidance improves K–12 students' learning outcomes across inquiry-based practices and STEM domains, but high levels of guidance can harm students with high knowledge or abilities](../claims/guidance-improves-k12-inquiry-outcomes-inverted-u.md) [+W] — attached 2026-11-08 from Garvin Brod (2021), which proposed "Construction-of-understanding ecosystem modified to include four prerequisite nodes: agency beliefs, prior knowledge, cognitive capacities, and metacognitive capacities".
 - [Instructor practices targeting student misconceptions about natural selection are positively associated with learning gains on the CINS-abbr](../claims/misconception-targeting-associated-with-gains.md) [+W] — attached 2026-11-10 from Andrews T. M. et al. (2011), which proposed "Constructivist-expertise account: active learning improves learning only when implemented with the constructivist elements that science-education researchers possess".
 - [Guided inquiry learning produces a higher normalized gain in physics concept understanding than conventional learning among vocational high school students](../claims/guided-inquiry-higher-concept-understanding-gain-smk.md) [+W] — attached 2026-12-02 from Maknun (2020), which proposed "Five-stage guided inquiry learning model".
+- [Video-based pre-reading activities in Format B were interpreted by the authors as a powerful tool for activating students' schema and improving comprehension](../claims/video-prereading-schema-activation-interpretation.md) [+W] — attached 2026-12-11 from Fahmi A et al. (2024), which proposed "Schema activation as the mechanism linking pre-reading activities to reading comprehension".
 
 ## The evidence by question
 - *Should novices be left to discover the target content without support?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [~S]

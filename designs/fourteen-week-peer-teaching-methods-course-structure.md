@@ -43,6 +43,7 @@ The teaching methods course was organized as fourteen weeks of three contact hou
 
 - [Two-presentation weekly structure pairing typically developing learners' perspective with exceptional learning needs perspective](dual-perspective-weekly-literacy-presentations.md)
 - [Creative drama unit plan structured as sequenced sessions with warm-up, improvisation, interim assessment and closing activities](creative-drama-session-sequence-pattern.md)
+- [A 5E session sequence pairing each phase with a concrete activity: novel images, an ABC-technique learning module, team presentations, essays and peer feedback](5e-session-sequence-abc-technique-pasco.md)
 
 ## Examples
 -

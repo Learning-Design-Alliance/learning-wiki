@@ -50,3 +50,4 @@ Between-course comparison of Mean of Individual Gains in the quasi-experiment, t
 - [Experimental and control cohorts were statistically equivalent on conceptual physics diagnostics (FCI, MBT, BEMA) at entry and across the course](comparison-cycles-diagnostics-equivalent.md) — related
 - [Upper-division students who had freshman Tutorials score about 15 points higher on the BEMA than comparable upper-division students without Tutorials](freshman-tutorials-persist-upper-division-bema.md) — related
 - [Incoming student populations were equivalent across curricula: no significant differences in BEMA pre-test scores, GPA, SAT scores, or prior course grades](equivalent-incoming-populations-across-curricula.md) — related
+- [Experimental group achieved higher scores than the control group on the third physics test (radioactivity unit), with no significant gender differences across the three tests](vr-experimental-group-higher-third-test-radioactivity.md) — related

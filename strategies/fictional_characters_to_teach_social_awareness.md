@@ -65,6 +65,7 @@ Fictional narrative engages the same social-cognitive machinery used to understa
 - [Case-based discussion](case-based-discussion.md) — the non-fictional counterpart, using real cases instead of invented characters
 - [Moral dilemma discussion with structured steps](moral-dilemma-discussion-steps.md)
 - [Use fiction-based cases — short stories with correct or deliberately mixed science, dialogues, and novel-versus-movie comparisons — to teach physics and astronomy content](fiction-based-case-strategy.md)
+- [Teach AI ethics through case studies, simulations, and role-playing of stakeholder perspectives](case-studies-roleplay-teaching-ai-ethics.md)
 
 ## Examples
 - **[Facing History and Ourselves](../products/facing-history-and-ourselves.md)** (https://www.facinghistory.org) — uses literary characters (e.g., in *To Kill a Mockingbird*) alongside historical case studies to teach students about prejudice, bystander behavior, and civic responsibility.

@@ -50,7 +50,8 @@ The article proposes a practical framework with three components: leveraging dig
 - [Emotional intelligence and learning engagement jointly serially mediate digital technology use and English performance, with a modest and marginally stable distal effect](../claims/serial-mediation-ei-engagement-digital-technology-english.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use interactive, adaptive, and collaborative smart technology tools in the elementary EFL classroom](st-elementary-efl-suggestions-interactive-adaptive-collaborative.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Cluster randomized controlled trial of 148 undergraduate nursing students in six
 - [The web-based EBP training program significantly improved nurses' self-reported EBP skills scores](web-based-ebp-training-improved-nurse-skills.md) — related
 - [Both groups improved from pre- to post-intervention, with a larger within-group effect in the intervention group](ebp-within-group-gains-both-groups.md) — related
 - [A multifaceted EBP course for nursing students significantly improved competence, attitudes, knowledge, and skills versus baseline at two months after a 15-week intervention](nursing-ebp-course-improved-competence-2-months.md) — related
+- [An online Digital Health and Informatics course improved undergraduate nursing students' quiz scores on key digital health and informatics topics from pre-test to post-test](quiz-knowledge-scores-improved-online-digital-health-course.md) — related

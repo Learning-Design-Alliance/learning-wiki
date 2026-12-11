@@ -75,6 +75,7 @@ Gamification works when game mechanics amplify the learning mechanics of practic
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
 - [Design virtual gamified learning apps with points coupled to grouped leaderboards and publicly shareable badges](virtual-app-points-grouped-leaderboards-badges-strategy.md)
 - [Design gamified EFL/ESL environments around an accumulative points-based or stratified levels system with feedback, progress indicators, and rewards for demonstrated knowledge](points-levels-reward-paradigm-gamified-efl-design.md)
+- [Phase gamified activities from simple knowledge-retrieval games to complex platform-integrated tasks](phased-gamified-activity-progression.md)
 
 ## Examples
 - **[Khan Academy](https://www.khanacademy.org)** — energy points, badges, and mastery levels layered onto practice exercises; progress mechanics reward accuracy over speed.

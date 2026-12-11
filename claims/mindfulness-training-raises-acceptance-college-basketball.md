@@ -89,3 +89,6 @@ Repeated measures ANOVA showed a significant time-by-intervention interaction on
 - [A 7-week MAIC mindfulness training program raises mindfulness (FFMQ) in male college basketball athletes, with significant between-group, within-group, and time-by-group interaction effects](mindfulness-training-raises-ffmq-mindfulness-college-basketball.md) — related
 - [A 7-week MAIC mindfulness training program raises attention (MAAS) in male college basketball athletes](mindfulness-training-raises-attention-college-basketball.md) — related
 - [A 7-week MAIC mindfulness training program did not significantly improve mid-range shot performance in male college basketball athletes](mindfulness-training-no-mid-range-shot-improvement-college-basketball.md) — related
+- [MAIC training raised acceptance immediately post-training, but MT and CG acceptance did not significantly differ at follow-up](maic-acceptance-gains-not-maintained-follow-up.md) — related
+- [Interviewed athletes uniformly reported the MAIC training as beneficial and praised its clear structure and rundown](maic-qualitative-athlete-receptiveness.md) — related
+- [Mindfulness training preserved attention focus and shift and raised mindfulness state scores under mental fatigue](mindfulness-preserved-attention-and-mindfulness-state.md) — related

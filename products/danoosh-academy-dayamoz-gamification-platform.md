@@ -27,7 +27,8 @@ A gamified digital learning platform managed by Daya Mobile (Dayamoz) that deliv
 - [Four weeks post-intervention, the gamified group showed significantly higher bedside performance scores on the childbirth protocol than the lecture group](../claims/gamification-higher-childbirth-bedside-performance.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [FantasyClass](fantasyclass.md)
 
 ## Key Sources
 - Behmanesh Fereshteh, Gholamnia-Shirvani Zeinab, Ghaffarifar Saeideh, Nikbakht Hossein-Ali, Nazmi Sana. (2025). Designing, implementing, and evaluating a gamification approach in childbirth training for midwifery students using computer and mobile application. BMC Medical Education. https://doi.org/10.1186/s12909-025-07370-w

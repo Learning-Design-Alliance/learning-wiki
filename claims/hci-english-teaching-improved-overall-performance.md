@@ -72,3 +72,4 @@ Score distributions before and after the semester (Figures 7 and 8) show the exp
 - [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
 - [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — related
 - [The experimental class taught with OTIL lessons in Moodle scored significantly higher on the listening post-test than the control class](otil-moodle-significant-posttest-advantage.md) — related
+- [Self-reported English grade predicted performance improvement, with no grade-by-feedback interaction on performance](english-grade-main-effect-performance-improvement.md) — related

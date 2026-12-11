@@ -51,3 +51,4 @@ A feasibility study with 36 K-3 teachers from three school districts used a pre-
 - [WHS requires minimal teacher time compared to commercial social skills curricula](whs-minimal-teacher-time.md) — related
 - [Students in WHS classrooms are rated higher on social skills at posttest than control students](whs-student-social-skills-improvement.md) — related
 - [A two-hour praise training course significantly increased Italian primary school teachers' task performance praise and social behaviour praise rates](brief-praise-training-increased-teacher-praise-rates.md) — related
+- [Participation in the ME4YOU training program increases teachers' professional self-efficacy compared with a control group](me4you-professional-self-efficacy-increase.md) — related

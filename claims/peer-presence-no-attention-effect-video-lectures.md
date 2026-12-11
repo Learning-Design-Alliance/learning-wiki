@@ -69,3 +69,4 @@ ANCOVA comparing percentage dwell time on the peer area between the two paired-l
 - [Students paired with either an unfamiliar or a familiar peer showed significantly better transfer from a video lecture than students who learned alone](paired-peer-better-transfer-video-lectures.md) — related
 - [Moderate adaptivity, but not high adaptivity, significantly increases visual attention to the AI tutor avatar relative to a non-adaptive baseline](moderate-adaptivity-increases-avatar-dwell-time.md) — related
 - [Adding redundant onscreen text shifts visual attention from animation to text, and higher-germane-load students dwell longer on the animation](dwell-time-on-animation-sensitive-to-ecl-and-gcl.md) — related
+- [Avatar-based self-other representation did not significantly affect quiz performance or attention to the teacher across the six experimental conditions](avatar-self-other-representation-no-performance-effect.md) — related

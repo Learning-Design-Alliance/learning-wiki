@@ -48,3 +48,4 @@ Written question about product-space dimension administered to 11 students. "4 o
 ## Related Claims
 - [Students mistakenly add or multiply operators' matrices from different Hilbert spaces when constructing product-space operator matrices](adding-operator-matrices-across-subspaces.md) — related
 - [More than 85% of advanced undergraduates tried to represent a two spin one-half particle system with a 2×2 matrix instead of the four-dimensional product space](students-product-space-dimensionality-difficulty.md) — related
+- [Undergraduate students held shared misconceptions about nanomaterial dimension classification and about quantum dots prior to instruction](nanomaterial-classification-misconceptions-identified.md) — related

@@ -53,3 +53,4 @@ Analysis of demographic questionnaire factors in the 68-student simulator cohort
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related
 - [Second-year medical students achieve higher laparoscopic skill gains than first-year students after simulator training](second-year-students-higher-laparoscopic-skill-gains.md) — related
 - [Learning style, ethnicity, hand dominance and career motivation showed no significant difference in skill acquisition or retention](learner-traits-no-effect-simulation-skill-acquisition.md) — related
+- [Pre- to post-test gains in symptom awareness and help-seeking intentions did not differ significantly by previous knowledge or experience of pancreatic cancer, gender, or age group.](no-group-differences-in-game-awareness-gains.md) — related

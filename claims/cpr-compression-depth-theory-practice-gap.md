@@ -70,3 +70,4 @@ Cross-sectional quality-control assessment of 586 emergency physicians and nurse
 - [Students' self-evaluation of CPR skill was uncorrelated with their actual measured performance](no-correlation-self-evaluation-actual-cpr-performance.md) — related
 - [Only half of rural EMS providers performed BLS for the recommended 2 minutes and 80% used the correct 30:2 ratio, with a 35-second delay to first compression or ventilation](rural-ems-algorithm-recognition-gaps.md) — related
 - [Scores on the 12-item BLS checklist improved significantly on ten of twelve items over the three post-training tests](bls-checklist-items-improved-ten-of-twelve.md) — related
+- [Chest compression rate adequacy and compression fraction improved from the first to the second scenario independent of iMuVi use](inter-scenario-gains-compression-rate-fraction-independent-of-imuvi.md) — related

@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 405 claims (277 show a difference, 79 mixed, 49 no difference) · 267 studies (105 associational, 77 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 64 of 267 report an effect size · 393 claims rest on one study
+> **Evidence** · 406 claims (278 show a difference, 79 mixed, 49 no difference) · 268 studies (105 associational, 77 causal, 31 review, 19 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 64 of 268 report an effect size · 394 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -463,6 +463,7 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Growth mindset related to less maladaptive and humor coping and more acceptance coping, but not to active coping](../claims/growth-mindset-coping-style-correlations.md) [~M] — measured as an outcome of the instruction studied
 - [Maladaptive coping completely mediated the relation between growth mindset and school-related resilience in the total sample](../claims/maladaptive-coping-mediation-mindset-resilience.md) [+M] — learners who differ on it differ in outcomes
 - [Maladaptive coping mediated the mindset–resilience relation only in the growth mindset intervention group, not the control group (exploratory)](../claims/maladaptive-coping-mediation-growth-mindset-group-only.md) [~M] — learners who differ on it differ in outcomes
+- [Co-regulation of emotion is also important for coping with socio-emotional challenges in collaboration, contrary to research emphasizing only socially-shared regulation](../claims/co-regulation-emotion-important-pbcl.md) [+W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

@@ -49,3 +49,4 @@ The report's Challenges section describes design challenges of the YCHS lab, inc
 - [Equity commitments in technology adoption face ongoing constraints from infrastructure, funding, and organizational capacity](equity-commitments-constrained-infrastructure-capacity.md) — related
 - [Secondary teachers conceptualize LLM-powered chatbots as bounded experts operating under human supervision](teachers-conceptualize-llm-chatbots-as-bounded-experts.md) — related
 - [Many programs face partnership alignment, hiring-placement, and administrative capacity challenges that limit financial sustainability](partnership-and-capacity-challenges-residencies.md) — related
+- [Skills lab infrastructure gaps and restricted student access limited simulation-based EmONC skills practice](skills-lab-infrastructure-access-barriers-emonc.md) — related

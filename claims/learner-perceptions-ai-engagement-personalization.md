@@ -60,3 +60,5 @@ Qualitative thematic analysis of semi-structured interviews with 14 purposively 
 - [Students perceived improvements in academic reading, writing, presentation, collaboration, and digital literacy skills after the immersive flipped course](immersive-flipped-perceived-learning-outcomes.md) — related
 - [Explainable AI contributes to improved learning outcomes by helping educators identify student strengths and weaknesses and tailor interventions](explainable-ai-supports-tailored-learning-interventions.md) — related
 - [Interviewed learners reported flow signs of enjoyment, engagement, reduced self-consciousness, and intense concentration after the EI intervention](interview-flow-signs-enjoyment-engagement-concentration.md) — related
+- [Students and teachers reported improved autonomous learning, participation, and peer interaction in interviews after the integrated course](wfc-boppps-interviews-autonomous-learning.md) — related
+- [Students' confidence and autonomy with digital tools improved steadily across the intervention lessons](tablet-autonomy-improved-across-lessons.md) — related

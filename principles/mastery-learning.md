@@ -18,7 +18,7 @@ sources:
 # Mastery Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 47 claims (22 for, 22 mixed, 3 against) · 40 studies (12 causal, 7 quant-synthesis, 7 review, 6 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 7 of 40 report an effect size · 42 claims rest on one study
+> **Evidence** · 48 claims (23 for, 22 mixed, 3 against) · 41 studies (13 causal, 7 quant-synthesis, 7 review, 6 theoretical, 4 design, 2 associational, 2 qualitative), `q1`–`q4` · 7 of 41 report an effect size · 43 claims rest on one study
 
 ## Conditional relationship
 
@@ -98,6 +98,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Higher mastery thresholds improve post-mastery score at the cost of higher effort, and a reasonable threshold is where the effort-score curve levels off](../claims/effort-score-threshold-tradeoff.md) [~W] — attached 2026-12-10 from Experimental analysis of mastery learning criteria, which proposed "Give mastery threshold setting significant attention and use effort-score graphs to choose thresholds".
 - [For difficult knowledge components in real grammar-practice data, the effort-score analysis suggests a mastery threshold of 0.95 is a reasonable compromise](../claims/threshold-0-95-reasonable-compromise.md) [~M] — attached 2026-12-10 from Experimental analysis of mastery learning criteria, which proposed "Give mastery threshold setting significant attention and use effort-score graphs to choose thresholds".
 - [Commonly used mastery thresholds conflate the degree of achieved knowledge with the uncertainty of the knowledge estimate](../claims/mastery-threshold-conflates-knowledge-and-uncertainty.md) [+W] — attached 2026-12-10 from Radek Pelánek (2017), which proposed "Mastery decisions should explicitly separate the estimated degree of knowledge from the uncertainty of the estimate".
+- [89% of interviewed PARLO teachers reported that reassessment opportunities led directly to better student learning of mathematics content.](../claims/parlo-reassessment-teacher-theme.md) [+W] — attached 2026-12-11 from Kramer et al. (2022), which proposed "Rate students on each learning outcome as not-yet-proficient, proficient, or high-performance based on their best work, and allow reassessment for full credit after further learning.".
 
 ## Objective and learner-valued goal
 

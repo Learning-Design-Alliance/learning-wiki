@@ -55,3 +55,4 @@ Attitude Scale for Science and Technology lesson (27 items, Cronbach-α 0.919) a
 - [Professional attitudes toward physiotherapy did not change under any instructional model](no-attitude-change-any-instructional-model.md) — related
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — related
 - [S-PBL in a maternity nursing practicum significantly improved nursing students' learning attitude compared with a traditional clinical practicum](s-pbl-improves-learning-attitude-nursing.md) — related
+- [The 5E instructional model was followed by a statistically significant improvement in meaningful learning of Science and Technology (Wilcoxon p = 0.008) in a pre-experimental study of 22 Peruvian secondary students](wilcoxon-p008-5e-meaningful-learning-pasco.md) — related

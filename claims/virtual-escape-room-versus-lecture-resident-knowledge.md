@@ -70,3 +70,5 @@ In the same study, motivation measured by the Intrinsic Motivation Inventory dif
 - [Prisma residents rated the escape room as significantly more attention-holding than the lecture, while UCI ratings did not differ](escape-room-attention-holding-prisma-only.md) — related
 - [Residents at Prisma reported higher motivation for the escape room than the lecture, while UCI residents rated the formats equivalently](escape-room-motivation-program-difference.md) — possibly the same claim (merge candidate)
 - [Emergency medicine residents showed significant pre-to-post quiz gains on escape-room content but not on lecture content at both programs](virtual-escape-room-knowledge-gains-over-lecture.md) — possibly the same claim (merge candidate)
+- [Educational escape rooms increase medical students' engagement, motivation, knowledge, and confidence](er-engagement-motivation-knowledge-gains.md) — a broader claim this one bears on
+- [Escape room participants scored significantly higher on final exams than non-participants in a quasi-experimental human physiology study](carrasco-er-participants-higher-final-exam.md) — related

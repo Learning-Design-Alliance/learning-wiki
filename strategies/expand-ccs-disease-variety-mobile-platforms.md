@@ -49,6 +49,7 @@ Based on students' strong emphasis on understanding diverse oral pathologies wit
 - [Integrate simulation-based learning early into undergraduate medical curricula, particularly where clinical exposure is limited](early-integration-simulation-undergraduate-curricula.md)
 - [Integrate e-learning as a supplement to rather than replacement of traditional teaching (blended learning)](blend-elearning-as-supplement-to-traditional-teaching.md)
 - [Virtual patient scenarios should encompass acute illnesses, emergencies, invasive procedures, and infectious diseases to broaden empathy development across diverse clinical settings](broaden-vp-scenarios-beyond-psychological-distress.md)
+- [Expand simulation duration, scenario variety, and timing relative to clinical practice based on learner feedback](expand-simulation-duration-and-scenarios-strategy.md)
 
 ## Examples
 -

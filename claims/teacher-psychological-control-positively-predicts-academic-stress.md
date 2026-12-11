@@ -51,3 +51,4 @@ Structural equation model (AMOS, maximum likelihood, bootstrapping of 6000 inter
 - [Parental educational expectations directly predict higher adolescent academic achievement after accounting for friendship processes](parental-expectations-direct-achievement-effect.md) — related
 - [Student perceptions of autonomy support, structure, and involvement positively predict student self-determination, mediated by autonomy and competence need satisfaction](student-perceived-strategies-predict-sdi.md) — related
 - [Perceived stress negatively affects coping with study demands in both Czech and Chinese university students](perceived-stress-negative-coping-study-demands.md) — related
+- [Autonomy support, interactivity, and competition each positively influenced psychological ownership in gamified ESG courses](esg-gamification-affordances-foster-ownership.md) — related

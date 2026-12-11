@@ -49,3 +49,4 @@ Multiple linear regression in the cross-sectional sample found medical specialty
 - [Saudi university students who comply with WHO physical activity guidelines are over twice as likely to achieve a high GPA (≥3.75) than those who do not](pa-guideline-compliance-high-gpa-saudi-students.md) — related
 - [Depressive symptoms are highly prevalent (50.7% clinically significant) among Saudi university students but do not independently predict GPA](depression-prevalent-not-gpa-predictor.md) — related
 - [The combined regression model of physical activity, eating-disorder symptoms, depression, age, and specialty is significant but explains only 6.1% of GPA variance](regression-model-modest-gpa-variance.md) — a broader claim this one bears on
+- [Hospital of employment and surgical specialty were associated with which training course nurses enrolled in](course-enrollment-demographic-associations.md) — related

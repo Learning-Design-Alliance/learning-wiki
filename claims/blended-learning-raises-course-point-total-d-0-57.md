@@ -55,3 +55,4 @@ Quasi-experimental, non-equivalent control group comparison of a traditional bas
 - [Intervention group achieved significantly higher post-intervention total EBM scores than control group (13.11 vs 10.12)](intervention-group-higher-post-test-total-ebm.md) — related
 - [The flipped classroom intervention remained a significant predictor of final test scores in multiple linear regression controlling for prior performance and GPA](fc-regression-predicts-final-scores.md) — related
 - [Cumulative GPA significantly predicted scores under both formats, and the blended format improved prediction of the low-achieving group](gpa-predicts-blended-scores-low-achievers.md) — related
+- [Blended teaching significantly enhances college students’ overall English proficiency by 9.2% relative to traditional teaching](blended-teaching-9-percent-overall-efl-gain.md) — related

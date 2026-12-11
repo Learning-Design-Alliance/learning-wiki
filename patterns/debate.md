@@ -29,7 +29,7 @@ sources:
 # Debate
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (5 for, 18 mixed, 3 against) · 34 studies (15 causal, 7 review, 5 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 5 of 34 report an effect size · 19 claims rest on one study
+> **Evidence** · 28 claims (7 for, 18 mixed, 3 against) · 35 studies (16 causal, 7 review, 5 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 5 of 35 report an effect size · 21 claims rest on one study
 
 ## Description and scope
 
@@ -111,6 +111,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [~M] — not yet checked against its sources
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — novice debaters benefit from explicit routines for claim-evidence-reasoning rather than only being told to "argue well"
 - [WSDC debate instruction significantly improved tenth-grade EFL students' speaking skill achievement within the experimental group](../claims/wsdc-debate-improves-efl-speaking-skill.md) [+W] — attached 2026-11-01 from Iman (2017), which proposed "Thirteen-step classroom debate instructional procedure from teacher explanation to summary".
+- [Dental students' knowledge of their assigned controversial topics rose from pre-test to post-test in a single-group study without a control group](../claims/debate-increased-dental-students-topic-knowledge.md) [+W] — attached 2026-12-11 from Meschi M et al. (2024), which proposed "Three-phase classroom debate design: preparation, implementation, and feedback with tutor supervision and a judge panel".
+- [Dental students' self-rated perceptions of their critical thinking, presentation, reasoning, data-analysis, database-use and primary-literature abilities rose significantly from pre-test to post-test in a single-group pre-post study after debate](../claims/debate-increased-perceived-cognitive-skills-dentistry.md) [+W] — attached 2026-12-11 from Meschi M et al. (2024), which proposed "Three-phase classroom debate design: preparation, implementation, and feedback with tutor supervision and a judge panel".
 
 ## Illustrative design instance and observation record
 
@@ -143,6 +145,7 @@ This pattern is scoped to structured adversarial argument on a question that adm
 
 - [Use the Meeting-House Debate strategy to instruct critical thinking skills in EFL reading classes](../strategies/meeting-house-debate-strategy.md)
 - [Combine dialogued expository classes, laboratory practicals, guided discussion groups, seminars and debates in the Statistics discipline](../strategies/statistics-discipline-methodology-mix.md)
+- [Adopt debate as a teaching method alongside other methods for controversial, consensus-lacking topics](../strategies/debate-recommendation-alongside-other-methods.md)
 
 ## Related Patterns
 - [Socratic Seminar](../elements/socratic-seminar.md)

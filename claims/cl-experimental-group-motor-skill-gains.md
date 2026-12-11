@@ -53,3 +53,4 @@ Paired pre-post analysis of the experimental group found "the average difference
 - [The group-play MVPA intervention improved overall motor skills more than usual preschool activity, with significant interactions for four of six motor skill indexes](group-play-mvpa-improves-motor-skills.md) — related
 - [Intervention advantages on specific motor skills emerged at different times: 10-m running and balance beam by midtest, throwing and skip jump only at posttest](motor-skill-gains-timing-differ-by-test.md) — related
 - [Standing long jump improved significantly more in the multiple activities group than in every other group after intervention](ma-standing-long-jump-exceeds-all-groups.md) — related
+- [Post-intervention, the sports games group showed significant advantages in standing long jump, throwing velocity, and kicking velocity, though not all pairwise contrasts favored SG](sg-test-level-advantages-three-tests.md) — related

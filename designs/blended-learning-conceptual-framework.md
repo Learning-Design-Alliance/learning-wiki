@@ -50,6 +50,7 @@ The article frames blended learning as courses that "combine face-to face classr
 - [Flipped learning as a social-constructivist, student-centred model grounded in Vygotsky's zone of proximal development](flipped-learning-social-constructivist-zpd-framework.md)
 - [Blended learning as a combination of traditional classroom and e-learning environments](blended-learning-combines-traditional-and-elearning.md)
 - [Blended flipped-classroom course structure: pre-class podcasts, mandatory consolidative tutorials, then hands-on practicals](blended-fc-podcast-tutorial-practical-sequence.md)
+- [SimTO flipped-classroom simulation internship for clinical methodology](simto-flipped-simulation-internship.md)
 
 ## Examples
 -

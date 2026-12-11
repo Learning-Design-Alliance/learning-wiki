@@ -39,7 +39,7 @@ sources:
 # Teacher professional development should include ongoing activities like study teams and peer coaching rather than only occasional large-group sessions
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 64 claims (43 for, 17 mixed, 4 against) · 45 studies (10 causal, 10 design, 9 review, 7 qualitative, 6 associational, 2 quant-synthesis, 1 theoretical), `q1`–`q3` · 2 of 45 report an effect size · 61 claims rest on one study
+> **Evidence** · 65 claims (44 for, 17 mixed, 4 against) · 46 studies (10 causal, 10 design, 9 review, 8 qualitative, 6 associational, 2 quant-synthesis, 1 theoretical), `q1`–`q3` · 2 of 46 report an effect size · 62 claims rest on one study
 
 ## Conditional relationship
 
@@ -157,6 +157,7 @@ Read against the model on 2026-10-19. Of the 25 claims that had gathered here in
 - [Meeting agenda setting shifted from researchers providing all agenda items to teachers providing the majority](../claims/streamline-teacher-agenda-setting-shift.md) [+W] — attached 2026-11-17 from Ben Van Dusen et al. (2009), which proposed "Create communities in which teacher change might happen rather than trying to make teachers change".
 - [Schools with structured and ongoing professional development programs show a 30% higher adoption rate of digital tools than schools without such programs](../claims/structured-pd-30-percent-higher-adoption.md) [+W] — attached 2026-11-21 from Ning Yulin et al. (2023), which proposed "Institutions should establish stronger policy support systems for digital adoption, including IT resource access and digital coaches or technology mentors"; tests this page's relationship.
 - [Teachers were dissatisfied with the PDP's results, finding it too superficial, too short, and insufficiently guided by the coach](../claims/teacher-dissatisfaction-pdp-guidance.md) [+W] — attached 2026-12-02 from Gheyssens E et al. (2020), which proposed "Professional development for differentiated instruction requires substantial time, collaboration, and a coach who balances guidance with teacher ownership".
+- [Training and mentoring were valued as continuous professional development that boosted educators’ confidence, despite initial fears that mentorship was supervisory](../claims/educator-mentoring-cpd-confidence-emonc.md) [+M] — attached 2026-12-11 from Shikuku DN et al. (2024), which proposed "Provide continuous professional development specific to educators for effective delivery of a competency-based pre-service curriculum".
 
 ## Objective and learner-valued goal
 

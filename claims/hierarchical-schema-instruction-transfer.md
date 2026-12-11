@@ -55,3 +55,4 @@ This theoretical article does not run an experiment of its own; it reports a stu
 - [Schema-based multiplicative word-problem instruction transfers to additive word problems, but additive instruction does not transfer to multiplicative problems](multiplicative-word-problem-instruction-superior.md) — related
 - [Schema-based multiplicative word-problem instruction produces broader transfer to fraction word problems than additive word-problem instruction in fourth graders at risk](multiplicative-word-problem-broader-transfer.md) — related
 - [Children taught advance organizer lessons perform significantly better than controls on hierarchical classification and quantification-of-inclusion posttests](ao-facilitates-classification-posttest-lawton-1977.md) — related
+- [83% of schema-trained students reported independently using the schematic coding strategy at post-test](83-percent-schematic-coding-self-report.md) — related

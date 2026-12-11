@@ -56,3 +56,7 @@ Standardised Wellbeing Scale subsection of the review's Pastoral theme. The revi
 - Marked heterogeneity of assessment methods, many lacking formal validation, limits comparability between studies and standardisation of the field — a broader claim this one bears on
 - [More longitudinal studies are needed to see if the effects are maintained over time.](more-longitudinal-studies-needed-to-see-if-effects-maintained.md) — related
 - The reviewed articles did not report studies that assessed nurses' knowledge using a specific and/or standardised tool designed to evaluate that. — related
+- [Participation in Transitions 5–7 was associated with a statistically meaningful increase in Transitions Excitement compared with the comparison group](transitions-excitement-increase-intervention.md) — related
+- [Participation in Transitions 5–7 was associated with a statistically meaningful decrease in Transitions Worries compared with the comparison group](transitions-worries-decrease-intervention.md) — related
+- [Participation in Transitions 5–7 was associated with a statistically meaningful increase in Coping Efficacy from Year 5 to Year 6, but not from Year 5 to Year 7](coping-efficacy-increase-year5-6-only.md) — related
+- [Parent support was a statistically meaningful predictor of Emotional Wellbeing regardless of condition or time point](parent-support-predicts-emotional-wellbeing.md) — related

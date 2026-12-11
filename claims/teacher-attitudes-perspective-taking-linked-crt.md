@@ -52,3 +52,5 @@ Cross-sectional online survey of 143 Dutch primary school teachers; multivariate
 - [Teachers in schools with higher minoritized student concentration report more positive multicultural attitudes, higher perspective taking, and more culturally sensitive teaching](minoritized-concentration-linked-crt-qualities.md) — related
 - [Perspective taking is a stronger predictor of both CRT components than multicultural attitudes](perspective-taking-stronger-crt-predictor.md) — related
 - [No significant differences in perspective taking, multicultural attitudes, or CRT by teachers' ethnic background](no-ethnic-background-differences-crt-variables.md) — related
+- [Teachers' endorsement of multiculturalism predicted more frequent use of interdependent teaching practices, while color blindness predicted less use](multiculturalism-beliefs-predict-interdependent-practices.md) — related
+- [Leadership-level culture cycle training decreased school-wide endorsement of color blindness among teachers](elt-training-decreased-school-wide-colorblindness.md) — related

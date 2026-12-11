@@ -49,6 +49,7 @@ The authors propose that stakeholders "devise interventions to teach athletes, p
 ## Related Strategies
 
 - [Apply unfamiliar relaxing and arousing classical music during imagery to manipulate athletes' arousal level](unfamiliar-music-during-imagery-arousal-strategy.md)
+- [Adapt the imagery and self-efficacy psychological preparation methodology to other athlete populations, including younger age groups](extend-pst-to-other-athlete-populations.md)
 
 ## Examples
 -

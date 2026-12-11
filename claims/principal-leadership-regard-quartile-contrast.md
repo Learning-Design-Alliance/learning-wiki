@@ -57,3 +57,4 @@ Descriptive results from the ten-item Principal Leadership scale. The report con
 - [Facilitative, inclusive principal leadership and effective principal supervision are associated with more positive trust relations](principal-leadership-associated-with-trust-relations.md) — related
 - [Teacher views of Local School Council contribution differ sharply between top and bottom quartile schools](lsc-contribution-views-differ-top-bottom-quartile-schools.md) — related
 - [Teacher influence over school decisions is minimal or limited for most teachers in bottom quartile schools but extensive or moderate for most in top quartile schools](teacher-influence-quartile-contrast.md) — related
+- [Principals in HIL experimental schools reported statistically significantly greater improvement in principal leadership than control principals, with a nearly large effect size of 0.73](hil-principal-reported-leadership-gain.md) — related

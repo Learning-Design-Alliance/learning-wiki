@@ -78,3 +78,4 @@ Null results in the Results section for two routinely practiced skills ("no sign
 - [Training on standardized patients yields a small but statistically significant improvement in OSCE scores compared with traditional seminars](standardized-patients-small-osce-improvement.md) — related
 - [Students taught fractional curettage via online video reported greater confidence in performing the procedure than traditionally taught students](confidence-higher-online-video-fractional-curettage.md) — related
 - [Online video-assisted teaching produced higher OSCE scores than traditional class for learning fractional curettage in fourth-year medical students](osce-higher-online-video-fractional-curettage.md) — related
+- [No significant cohort or sex differences in self-confidence, anxiety, or satisfaction with the learning experience](tem-training-self-confidence-anxiety-no-significant-difference.md) — related

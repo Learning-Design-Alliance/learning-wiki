@@ -50,3 +50,4 @@ Paired Samples tests on the motivational assessment test, adapted from the M.A.P
 - [Gamification increased external regulation in university PE students only in the gamified group, with no change in other regulations](gamification-increased-external-regulation-university-pe.md) — related
 - [The control group declined significantly in LASSI motivation from pretest to posttest whereas the self-reflective intervention group (EGI) showed no significant change in motivation](control-motivation-decline-egi-protected.md) — related
 - [Experimental (ABSI) group's achievement scores increased significantly from pre-test to post-test, while the control group's did not](absi-within-group-gain-significant.md) — related
+- [A 5-week ClassCraft gamification programme significantly increased intrinsic motivation (IM) in university physical-activity students (ES = 0.431)](classcraft-gamification-intrinsic-motivation-increase.md) — related

@@ -70,3 +70,4 @@ Random-effects meta-analysis of five anchored goal-complex studies (n = 1510) po
 - [In studies investigating mastery and performance aims simultaneously, mastery aims show tighter bonds with autonomous than controlled reasons, while performance aims are more equidistant](simultaneous-aims-studies-mastery-autonomous-tighter.md) — possibly the same claim (merge candidate)
 - [Performance aims are ambiguously aligned, tied nearly equally to autonomous and controlled reasons](performance-aims-ambiguously-aligned-with-reasons.md) — related
 - [Autonomous reasons are more prominent than controlled reasons for goal striving regardless of aim type](autonomous-reasons-more-prominent-than-controlled.md) — related
+- [Mastery-approach goals are only descriptively weakly associated with PISA performance and achievement-related outcomes](map-goals-weak-academic-performance-pisa2018.md) — related

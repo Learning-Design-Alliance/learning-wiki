@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 290 claims (184 show a difference, 72 mixed, 34 no difference) · 242 studies (104 causal, 61 associational, 26 review, 20 quant-synthesis, 15 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 46 of 242 report an effect size · 285 claims rest on one study
+> **Evidence** · 292 claims (185 show a difference, 72 mixed, 35 no difference) · 244 studies (105 causal, 62 associational, 26 review, 20 quant-synthesis, 15 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 46 of 244 report an effect size · 287 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -380,6 +380,8 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Controlling for student attendance, flipped classroom had a significant positive direct effect on achievement (0.163 SDs, p = 0.023), while the indirect effect through attendance was negative](../claims/fc-attendance-mediation-direct-effect-0-163-sd.md) [~M] — measured as an outcome of the instruction studied
 - [Chronic absenteeism decreased from 54.2% to 35% in UBC schools that prioritized attendance](../claims/ubc-attendance-priority-chronic-absenteeism-decrease.md) [+M] — measured as an outcome of the instruction studied
 - [Interrupted time series analyses suggest absence reductions in UBC attendance-priority schools can be attributed to UBC participation](../claims/its-attributes-absence-reductions-to-ubc.md) [+M] — measured as an outcome of the instruction studied
+- [Attendance at classroom phonics lessons did not significantly predict letter-name knowledge gains](../claims/attendance-no-predict-letter-name-gains.md) [-M] — learners who differ on it differ in outcomes
+- [Online students in hybrid classes spend more time on non-digital off-task activities than on-site students](../claims/online-students-more-nondigital-offtask-time.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

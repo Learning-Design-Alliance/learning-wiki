@@ -50,3 +50,4 @@ Repeated-measures ANOVA of the EGI–CG comparison in the phase 2 quasi-experime
 - [The self-reflective (EGI) and theoretical-only (EGII) intervention formats did not differ significantly in change over time on LASSI scales or self-efficacy for learning](egi-egii-equivalent-no-interactions.md) — related
 - [At feature level, goal-oriented motivation was the only feature with significant EGI pre-post improvement, and initiative showed the best pre-post improvement in both groups](sl-sec-feature-level-gains-goal-motivation-initiative.md) — related
 - [The gamified group's motivation increased significantly from pretest to post-test while the control group's did not](amonglish-motivation-significant-increase-experimental.md) — related
+- [Intervention-group engagement did not change significantly, which the authors interpret as a protective effect on motivation](engagement-maintained-intervention-group-ert.md) — possibly the same claim (merge candidate)

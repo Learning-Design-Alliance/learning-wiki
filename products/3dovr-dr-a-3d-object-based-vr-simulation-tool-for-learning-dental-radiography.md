@@ -26,7 +26,8 @@ generated:
 - [In a randomized controlled trial, dental hygiene students using the 3D object-based VR tool (3DOVR-DR) rated overall user experience significantly higher than students using a 360° VR video](../claims/3dovr-dr-higher-user-experience-than-360-video-rct.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Gamified virtual dental clinic (GVDC)](gamified-virtual-dental-clinic-gvdc.md)
 
 ## Key Sources
 - Im Ji-Eun, Gu Ja-Young, Bae Jung-Hee, Lee Jae-Gi. (2025). Development and user experience of a three-dimensional object-based virtual reality-simulation tool for dental radiography training: a randomized controlled trial. BMC Medical Education. https://doi.org/10.1186/s12909-024-06623-4

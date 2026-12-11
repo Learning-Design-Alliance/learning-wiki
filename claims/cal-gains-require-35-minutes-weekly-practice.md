@@ -55,3 +55,4 @@ Further analysis of the two field experiments finds the gains are concentrated a
 - [Odyssey® Math usage varied across classrooms in the DiLeo (2007) trial, partly because of differential access to technology](odyssey-math-usage-varied-with-technology-access.md) — a narrower finding that bears on this claim
 - The e-learning group needed far less time for reading and learning than the traditional group — related
 - Teachers used the comparison materials less than once a week on average, well below the requested twice-weekly dosage — related
+- [Treatment children sustained high engagement with the app across the 16-week study, averaging 101 minutes and 61 unique activities per week.](abcmouse-english-16-week-engagement.md) — related

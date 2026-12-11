@@ -48,3 +48,4 @@ MANOVA on engagement-burnout: the SR general main effect gave η² = 0.079 (prin
 - [School burnout correlates with emotional intelligence: exhaustion and cynicism correlate negatively with stress management and mood, while self-efficacy correlates positively with all EI components](burnout-emotional-intelligence-correlations.md) — related
 - [Learning engagement among high school students can be classified into four latent profiles based on vigor, dedication, and absorption](four-latent-profiles-learning-engagement.md) — related
 - [Higher personal self-regulation levels are associated with more positive and fewer negative class, study and test achievement emotions](self-regulation-level-achievement-emotions.md) — related
+- [Among master's students, age correlated significantly with vigor (r = 0.281) and dedication (r = 0.247), but not with absorption](age-correlated-vigor-dedication-masters.md) — related

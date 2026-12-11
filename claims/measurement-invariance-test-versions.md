@@ -55,3 +55,4 @@ Multigroup SEM invariance testing across WISC-IV/V, WRAT-4/WIAT-3/4 and SNAP/CBR
 - [Trust and intrinsic motivation means rose across the semester while extrinsic motivation stayed relatively stable, and longitudinal measurement invariance held across waves](trust-intrinsic-motivation-rose-across-waves-invariance-held.md) — related
 - [SSE scale shows partial measurement invariance across Slovak- and English-program students, with Items 9 and 12 non-invariant](sse-partial-measurement-invariance-items-9-12.md) — related
 - [Teamwork satisfaction and perceptions of collaborative learning measures failed measurement invariance across group formation treatments, preventing comparison of student attitudes](attitude-measures-noninvariant-group-formation.md) — related
+- [Measurement invariance of literacy-skill latent variables held at the metric level but not the scalar level across instructional conditions](metric-invariance-held-scalar-did-not.md) — related

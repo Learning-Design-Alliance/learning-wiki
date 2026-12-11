@@ -71,3 +71,4 @@ Pre-test comparison in the quasi-experiment before intervention: experimental me
 - [Before the intervention, the experimental and control groups were not equivalent in science achievement, differing significantly on the whole test and on the application level.](montessori-study-pretest-nonequivalence.md) — reports the opposite
 - [Pretest scores did not differ significantly across the three groups before the intervention](pretest-homogeneity-three-groups-surgical-game.md) — related
 - [VR contextual media significantly improved grade X history learning outcomes from pretest to post-test in the experimental class](vr-media-improved-history-learning-outcomes-quasi-experiment.md) — related
+- [Experimental and control groups did not differ significantly on pre-test science process skills or cognitive achievement scores](pretest-equivalence-environmental-approach-study.md) — related

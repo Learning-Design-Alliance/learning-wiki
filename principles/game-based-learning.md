@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 147 claims (90 for, 54 mixed, 3 against) · 112 studies (58 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 32 of 112 report an effect size · 140 claims rest on one study
+> **Evidence** · 148 claims (91 for, 54 mixed, 3 against) · 113 studies (59 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 33 of 113 report an effect size · 141 claims rest on one study
 
 ## Conditional relationship
 
@@ -210,6 +210,7 @@ Claims read against this model that do not change it. Each says what it is and w
 - [A four-week cognitively challenging physical activity game intervention improved children's design fluency performance more than regular physical education](../claims/cognitively-challenging-pa-games-improve-design-fluency.md) [+W] — attached 2026-12-10 from Kolovelonis et al. (2022), which proposed "Physical educators should systematically include cognitively challenging physical activity games in their programs to enhance children's executive functions"; tests this page's relationship.
 - [A 12-session game-based learning program improves secondary students' perception of classroom climate in socially deprived communities, with post-test differences favoring both experimental groups over the control group](../claims/gbl-improves-classroom-climate-znts.md) [+M] — attached 2026-12-11 from Rodríguez-Ferrer JM et al. (2023), which proposed "Use board games in tutoring periods to improve classroom climate through cooperation, communication, and conflict resolution".
 - [A 12-session game-based learning program improves secondary students' engagement, including reducing disengagement, in socially deprived communities](../claims/gbl-improves-engagement-znts.md) [+W] — attached 2026-12-11 from Rodríguez-Ferrer JM et al. (2023), which proposed "Use board games in tutoring periods to improve classroom climate through cooperation, communication, and conflict resolution".
+- [Public symptom awareness scores rose from pre-test to post-test after playing a co-designed pancreatic cancer awareness serious game, in one single-group pre-post study with no comparison group; statistically significant, with a large effect size (d = 1.43).](../claims/serious-game-increased-pancreatic-symptom-awareness.md) [+W] — attached 2026-12-11 from Anderson et al. (2024), which proposed "Use serious games rather than passive traditional media to actively engage the public in health awareness learning"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

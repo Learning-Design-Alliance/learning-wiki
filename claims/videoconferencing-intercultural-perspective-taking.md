@@ -52,3 +52,4 @@ Historical narrative attributed to Lee and Hutton (2007) describing the Internat
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — a broader claim this one bears on
 - [Designers develop cultural awareness through both informal exposure and formal intentional means](awareness-developed-informal-formal-means.md) — related
 - [ACTA study of global leaders identified expertise components including reading people closely, bridging cross-cultural communication, and perspective taking](acta-global-leadership-expertise-components.md) — related
+- [IVE applications during COVID-19 promoted intercultural awareness, communication, and knowledge across ten reviewed articles](ive-promotes-intercultural-awareness-covid-era.md) — a broader claim this one bears on

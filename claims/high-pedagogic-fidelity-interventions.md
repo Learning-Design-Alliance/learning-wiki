@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-11
 sources:
   - id: crotti-m-2022
     resource: "https://doi.org/10.1371/journal.pone.0272339"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Blinded video-based fidelity coding showed Nonlinear lesson scores ranged 3.95–5.00 and Linear scores were all below 1.77 on a 1–5 checklist, indicating delivery in line with respective principles; control lessons aligned closer to Linear pedagogy. [→ Crotti M 2022](#crotti-m-2022)

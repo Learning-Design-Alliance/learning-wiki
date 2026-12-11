@@ -61,3 +61,5 @@ Two-way between-groups ANOVA on post-test scores with gender and condition; "no 
 - [A statistically significant treatment-by-sex interaction emerged in magnetostatics scores, with females not disadvantaged by the VR treatment](treatment-sex-interaction-magnetostatics-vr.md) — reports the opposite
 - [Two-way ANOVA found no statistically significant interaction between gender and undergraduate/science educator status](no-gender-status-interaction-effect.md) — related
 - [No consistent GROUP × TIME interactions emerged, indicating all learner groups improved or stabilized at similar rates](no-consistent-group-time-interaction.md) — related
+- [Game-based VR teaching showed gender-differential effects on physics self-concept: significant three-way interaction of measurement points, group, and gender](vr-self-concept-three-way-gender-interaction.md) — related
+- [Game-based VR teaching showed gender-differential effects on interest in physics: significant three-way interaction of measurement points, group, and gender](vr-interest-three-way-gender-interaction.md) — related

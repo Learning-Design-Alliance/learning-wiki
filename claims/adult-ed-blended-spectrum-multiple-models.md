@@ -48,3 +48,4 @@ Observational findings from Digital Promise's technical assistance work with the
 - [Blended implementation models matched to learner skill level: high-touch blended for lowest-skilled learners, online courses for more advanced students](blended-high-touch-lowest-skilled-adults.md) — related
 - [Implementation analysis identified student engagement as a challenge for technology-driven tutoring programs](saga-implementation-engagement-challenges.md) — related
 - [The report attributes stagnant learning results to program implementation rather than to the ed-tech tools themselves](implementation-not-tools-stagnant-results.md) — related
+- [Process adaptations occurred along a spectrum from teacher-focused to student-focused adaptations](process-adaptations-teacher-student-spectrum.md) — related

@@ -52,3 +52,4 @@ Qualitative analysis of the free-text comments collected alongside the evaluatio
 - [Only a minority of students prefer online teaching for clinical courses, and the primary drawback cited is the lack of a classroom atmosphere](online-teaching-willingness-shortcomings-neurosurgery.md) — reports the opposite
 - [Students name travel savings and free choice of location as the main advantages, and chat-communication limits and lack of personal contact as the main drawbacks, of chat-based PbL](bpbl-interview-advantages-drawbacks.md) — related
 - [Digital SP teaching fell short of face-to-face teaching in non-verbal communication, group dynamics and atmosphere](digital-sp-teaching-nonverbal-group-dynamics-deficits.md) — related
+- [Thematic analysis of student free-text comments yields four themes, with the TEM's unrealistic tooth-bone attachment the most reported difficulty](tem-fidelity-and-four-comment-themes.md) — related

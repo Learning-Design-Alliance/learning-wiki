@@ -53,3 +53,4 @@ Independent t-tests comparing the two experimental groups and the two control gr
 - [Synectics-based teaching produces significantly higher retention of indirectly learned vocabulary than the direct method](synectics-improves-indirect-vocabulary-retention.md) — related
 - [Synectics-based vocabulary teaching produces significantly higher retention of targeted vocabulary than the direct method five weeks after instruction](synectics-improves-targeted-vocabulary-retention.md) — related
 - [Synectics-based teaching leads students to learn far more words indirectly during the process, with significantly higher learning levels of those words](synectics-increases-indirectly-learned-vocabulary.md) — related
+- [Experimental and control groups did not differ significantly on pre-test science process skills or cognitive achievement scores](pretest-equivalence-environmental-approach-study.md) — related
