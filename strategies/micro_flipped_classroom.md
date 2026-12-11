@@ -87,6 +87,7 @@ The micro flipped approach combines first exposure outside class with active lea
 - [Flip lectures into vodcasts plus application workshops with immediate-feedback formative cases](vodcasts-workshops-cards-flipped-model.md)
 - [Use flipped classrooms in hazardous areas or where multi-shift schooling reduces class time](flipped-classroom-for-multi-shift-hazardous-areas-strategy.md)
 - [Deliver conflict-reducing practices through a short prerecorded video completed outside class](prerecorded-out-of-class-crp-video-strategy.md)
+- [Provide on-demand micro-videos that students consult while performing clinical tasks](on-demand-microvideo-consultation-during-tasks.md)
 
 ## Examples
 - **[Khan Academy](https://www.khanacademy.org)** — short single-concept videos with embedded practice; a ready-made micro-content library teachers assign before class.

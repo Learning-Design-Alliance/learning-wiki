@@ -44,6 +44,7 @@ The authors recommend leveraging the observed grade-exercise relationship by enc
 ## Related Strategies
 
 - [Grading Stateful exercises: author decisions on parallel paths, review loops, penalties, and gameability, with encouraging continuous feedback](stateful-grading-design-decisions-strategy.md)
+- [Semiautomated reminder data flow for large online courses](semiautomated-reminder-data-flow-large-courses.md)
 
 ## Examples
 -

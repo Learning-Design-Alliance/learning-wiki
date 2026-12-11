@@ -73,3 +73,4 @@ Paired t-tests within each group showed significant pre-to-post gains. In the in
 - [Playing the KOP serious game increased primary-outcome knowledge more in the intervention group than in the control group (adjusted contrast P<.001, η²=0.235)](kop-knowledge-gain-cluster-rct.md) — related
 - [Both the control and experimental groups showed statistically significant pre-to-post gains in clinical learning scores](both-groups-pre-post-learning-gains.md) — possibly the same claim (merge candidate)
 - [Both the gamified and control groups improved attention significantly from pretest to post-test, with no significant between-group difference](amonglish-attention-prepost-improvement-both-groups.md) — a narrower finding that bears on this claim
+- [Knowledge scores increased significantly from pre- to post-test within each of the three study groups](within-group-knowledge-gains-all-three-groups.md) — related

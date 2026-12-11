@@ -80,3 +80,4 @@ Paired-samples t-tests on teacher-rated PKBS-2 scores for the 20-child experimen
 - [Both experimental and control groups improved significantly on social problem-solving over the school period](both-groups-improved-social-problem-solving.md) — related
 - [A 4-week recreational active-break program based on playful games improves overall physical literacy in schoolchildren aged 8–12 compared with a control group](active-breaks-improve-physical-literacy-schoolchildren.md) — related
 - [The DeCo-S.E. program produced statistically significant gains in preschoolers' social skills (PKBS-2 Scale A) in the experimental group compared with insignificant change in the control group](deco-se-improves-preschool-social-skills.md) — related
+- [A 10-week integrated active lessons programme based on playful maths games improved self-concept in preschool children compared with a control group, in both boys and girls](playful-maths-games-self-concept-improvement.md) — related

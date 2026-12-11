@@ -50,3 +50,4 @@ In the EG1 repeated measures MANOVAs, the coping skills time effect was non-sign
 - [In situ SBTT provides an experience of coping after an initial failed scenario, which participants saw as significant for transfer of learning](sbtt-second-scenario-coping-experience.md) — related
 - [Intervention effects measured by the counseling talk simulations are consistent with measurements from the established scenario test for almost all variables](simulation-scenario-test-consistency.md) — a broader claim this one bears on
 - [Counseling talk simulations detect significant pretest-to-posttest gains in prospective teachers’ overall counseling competence and in communication, diagnostic, and problem-solving skills](simulations-detect-counseling-competence-gains.md) — related
+- [Stress-coping and planning social skills dimension means improved from pre-test to post-test](stress-coping-planning-skills-gains-program.md) — related

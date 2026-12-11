@@ -43,6 +43,7 @@ The article recommends supporting students' preparation for the online open book
 ## Related Strategies
 
 - [Use online viva voce as an alternative when assessment duration cannot be kept as short as the invigilated original](online-viva-voce-alternative-open-book.md)
+- [Prepare students for open-book exams in advance with test samples and explicit format information](prepare-students-for-obe-with-test-samples.md)
 
 ## Examples
 -

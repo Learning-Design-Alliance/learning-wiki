@@ -48,3 +48,5 @@ In the RCT's multilevel main effects models, the RC.INT-versus-CON slope on RC o
 - [RC text-structure intervention transfers to word-problem solving (cross-domain far transfer versus control)](rc-intervention-transfers-to-wps.md) — related
 - [WPS text-structure intervention improves word-problem solving among second graders with comorbid RC and WPS difficulty (acquisition effects)](wps-text-structure-intervention-acquisition-wps-comorbid.md) — related
 - [WPS text-structure intervention transfers to reading comprehension (cross-domain far transfer versus control)](wps-intervention-transfers-to-rc.md) — related
+- [Intervention effects on reading comprehension and word-problem outcomes were not moderated by intervention delivery mode (in-person vs. hybrid remote)](delivery-mode-did-not-moderate-intervention-effects.md) — related
+- [Structured RC and WPS interventions produced large acquisition effects and medium-to-large transfer effects across delivery modes](large-rc-wps-intervention-effects-across-delivery-modes.md) — a broader claim this one bears on

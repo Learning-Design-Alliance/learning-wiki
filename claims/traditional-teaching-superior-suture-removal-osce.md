@@ -50,3 +50,4 @@ In the same RCT, the suture removal/dressing change module showed significantly 
 - [SDTS requires substantially less total training time than traditional teaching in both skill modules](sdts-shorter-training-duration.md) — related
 - [Learners report high satisfaction with SDTS video-based feedback and perceived skill improvement](sdts-high-learner-satisfaction.md) — related
 - [TBL + peer teaching cohort outperformed the traditional cohort on complex OSCE procedures (pulpotomy, tooth preparation, incision and suturing, curettage, patient intake) but not on routine skills (rubber dam, periodontal probing)](tbl-pt-osce-complex-not-routine-skills.md) — related
+- [Game-based instruction outperformed traditional teaching on OSCE surgical-set performance](game-based-outperformed-traditional-osce-performance.md) — related

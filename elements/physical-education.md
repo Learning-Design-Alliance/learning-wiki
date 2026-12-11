@@ -13,7 +13,7 @@ generated:
 # Physical Education
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 18 claims (10 for, 8 mixed) · 22 studies (9 causal, 6 review, 5 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 5 of 22 report an effect size · 14 claims rest on one study
+> **Evidence** · 19 claims (11 for, 8 mixed) · 23 studies (10 causal, 6 review, 5 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 5 of 23 report an effect size · 15 claims rest on one study
 
 ## Description
 Physical Education is a curricular domain in which the primary content is movement itself: motor skills, game tactics, physical fitness, and health-related dispositions. Because performance is embodied and immediate, PE relies on instructional elements — demonstration, practice, feedback, and game play — that operate in real time and in shared physical space, making it a distinctive context for applying learning design principles.
@@ -67,6 +67,7 @@ Effective PE instruction sequences observation, guided practice, and application
 - [The motor skill intervention does not significantly change accelerometer-measured physical activity levels in young children with ASD](../claims/motor-intervention-no-pa-change-asd.md) [~W]
 - [A ten-week therapeutic recreational gymnastic programme is reported to produce significant developments in most gross motor skills of hearing-impaired children aged 6-9](../claims/therapeutic-gymnastics-gross-motor-gains-hearing-impaired.md) [+W] — attached 2026-12-02 from Nurcan Demirel (2018), which proposed "Special movement training programme for gross motor development of hearing-impaired children".
 - [A nine-month structured multisport program produced significant group-by-time interaction effects for the 4 × 10 m shuttle run, standing long jump, sit-ups, bent-arm hang, grip strength, and sit and reach tests in preschool children](../claims/multisport-program-fitness-interaction-effects-preschool.md) [+W] — attached 2026-12-04 from Popović et al. (2020), which proposed "Structured multisport exercise program for preschool children"; tests this page's relationship.
+- [In one single-group pre-post study with no comparison group, left-behind children's self-rated academic self-efficacy, self-esteem, and general self-efficacy scores rose significantly from pre-test to post-test after the Latino Dance intervention](../claims/cl-latino-dance-increases-lbc-self-efficacy.md) [+W] — attached 2026-12-11 from Zhou Z et al. (2023), which proposed "Latino Dance intervention program for left-behind children (Cha Cha Cha and Samba, 96 lessons over three semesters)".
 
 ## The evidence by question
 - *Does feedback improve physical and motor skill outcomes, and does letting learners decide when they receive it help?* [Feedback is more effective for cognitive and physical outcomes than for motivational and behavioral outcomes](../claims/feedback-outcome-measure-moderator-cognitive-physical.md) [+M]

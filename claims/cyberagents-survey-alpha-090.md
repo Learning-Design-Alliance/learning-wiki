@@ -107,3 +107,4 @@ Reliability analysis of the post-study Likert survey administered to undergradua
 - [CURrENT shows adequate internal consistency (Cronbach's alpha = 0.72)](current-adequate-internal-consistency.md) — related
 - [Survey instruments showed acceptable internal consistency and self-reported anatomy scores closely approximated actual results](survey-instrument-validation-integrity.md) — related
 - [The DigCompEdu Check-In instrument showed high internal consistency in this sample, with a Cronbach's alpha of 0.949 across the 22 items](digcompedu-checkin-high-reliability-utm-sample.md) — related
+- [Parent questionnaire survey of 60 preschoolers showed basically qualified reliability and validity](parent-questionnaire-reliability-validity-qualified.md) — related

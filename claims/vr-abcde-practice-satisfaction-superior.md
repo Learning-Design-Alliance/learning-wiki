@@ -50,3 +50,4 @@ Questionnaire secondary outcomes in the same randomized controlled trial (VR n=1
 - [The application's usability in two RCTs was similar to practicing the ABCDE approach with physical equipment](vr-abcde-usability-similar-to-physical-equipment.md) — related
 - [Students practicing in VR completed more full ABCDE examinations during the practice session than students practicing with traditional equipment](vr-more-full-abcde-repetitions.md) — related
 - [VR students more often correctly observed respiratory frequency than traditional-practice students, while other individual ABCDE observations were similar](vr-respiratory-frequency-observation-advantage.md) — related
+- [Nursing students liked practicing ISBAR in desktop VR more than traditional paper-based simulation](desktop-vr-more-likable-practice-method.md) — related

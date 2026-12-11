@@ -56,3 +56,4 @@ One-sample t-test on a 17-item satisfaction questionnaire (Cronbach's alpha = 0.
 - [Educators reported overall satisfaction of 3.44 on a 5-point Likert scale with switching to online mode](educator-satisfaction-e-learning-3-44.md) — related
 - [Students in an immersive flipped online course reported high engagement, with all 25 survey items rated significantly above the scale midpoint](immersive-flipped-course-high-engagement-survey.md) — related
 - [Learners' satisfaction with the e-Writing instructional design program averaged 4.34, an excellent level](ewriting-satisfaction-rated-excellent-434.md) — related
+- [Students' model effect evaluation exceeded the scale midpoint, indicating perceived improvement in learning under PLAM](plam-effect-evaluation-above-scale-midpoint.md) — related

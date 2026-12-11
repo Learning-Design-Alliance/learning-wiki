@@ -54,3 +54,4 @@ Quasi-experimental study reported in the abstract: an experimental group taught 
 - [Post-test reading comprehension means were 87.72 for the trained group versus 72.32 for the control group](speed-reading-posttest-means-87-72-vs-72-32.md) — related
 - [Timed reading activity significantly improves the reading speed of intermediate EFL learners compared to untimed reading of the same passages](timed-reading-improves-reading-speed.md) — related
 - [The experimental group's RCT mean-score increment exceeded the control group's increment (53.26 to 59.63 versus 54.14 to 55.34)](elbrcs-larger-mean-increment-than-control.md) — related
+- [Intervention effects on reading comprehension and word-problem outcomes were not moderated by intervention delivery mode (in-person vs. hybrid remote)](delivery-mode-did-not-moderate-intervention-effects.md) — related

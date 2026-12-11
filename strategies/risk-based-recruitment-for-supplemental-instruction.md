@@ -47,6 +47,7 @@ Because voluntary recruitment enrolled only about 11–17% of high-risk students
 ## Related Strategies
 
 - [Use LCF risk clusters to target Supplemental Instruction recruitment and resource allocation](lcf-clusters-guide-si-resource-allocation.md)
+- [Recruit students to voluntary SI sessions with short, targeted multi-media messages](multimedia-targeted-si-recruitment.md)
 
 ## Examples
 -

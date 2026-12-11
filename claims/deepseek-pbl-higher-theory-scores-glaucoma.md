@@ -58,3 +58,4 @@ Randomized pilot study of 74 fourth-year medical students (37 per group) at a si
 - [Students taught with the interactive P&E method achieved higher didactic test scores than students taught traditionally](2010-posttest-means-experimental-vs-control.md) — related
 - [Immediate post-test scores rose from traditional video instruction to AI-augmented video instruction in a pilot within-subjects study](ai-augmented-video-higher-immediate-post-test-pilot.md) — a narrower finding that bears on this claim
 - [Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen](differentiated-instruction-improves-calculus-achievement-college.md) — related
+- [DPC group outperformed the traditional group on the post-quiz (P < 0.01)](dpc-postclass-quiz-outperformed-traditional.md) — related

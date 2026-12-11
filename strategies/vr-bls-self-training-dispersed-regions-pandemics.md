@@ -53,6 +53,7 @@ The article recommends extending VR and comparable technology-based methodologie
 - [Position immersive technologies and virtual patients as supplementary components within blended learning rather than stand-alone replacements for established clinical communication training](immersive-tech-adjunctive-blended-not-replacement.md)
 - [Use VR surgical simulators to expand training opportunities when operative exposure is reduced, as during the COVID-19 pandemic](vr-simulation-training-during-reduced-operative-exposure.md)
 - [Use simulation training prior to actual surgery when elective surgical experience for trainees is disrupted](simulation-training-before-surgery-during-disruption.md)
+- [Staffing, equipment and software recommendations for implementing VR in BLS–AED training](vr-bls-implementation-recommendations.md)
 
 ## Examples
 -

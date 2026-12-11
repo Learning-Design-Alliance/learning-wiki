@@ -49,6 +49,7 @@ The article recommends that educational systems, especially those short of human
 ## Related Strategies
 
 - [Support PBL adoption in EFL with teacher training, careful class planning, and advance clarification of the method to students](pbl-efl-implementation-support-strategy.md)
+- [Promote PBL in small classes with a shift from passive learner to learning master and reasonable allocation of teaching resources](pbl-small-class-implementation-strategy.md)
 
 ## Examples
 -

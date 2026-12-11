@@ -59,6 +59,7 @@ The essay recommends instructor-assigned heterogeneous grouping using beginning-
 - [Facilitate heterogeneous within-class grouping to avoid profuse upward or downward comparisons](heterogeneous-within-class-grouping-wellbeing.md)
 - [Use heterogeneous grouping with formative and summative observation to target individual student needs after class](heterogeneous-grouping-formative-observation-strategy.md)
 - [Form teams using knowledge and personality self-assessment tests rather than at random when students do not know each other well and incoming knowledge is heterogeneous.](self-assessment-team-formation-heterogeneous-cohorts.md)
+- [Form heterogeneous collaborative groups of five students with varied academic skills during scientific-approach learning](heterogeneous-academic-skill-groups-of-five.md)
 
 ## Examples
 -

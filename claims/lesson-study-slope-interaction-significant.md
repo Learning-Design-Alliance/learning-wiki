@@ -47,3 +47,4 @@ Regression line slope consistency test (Table 8) for the lesson study hypothesis
 ## Related Claims
 - [The regression slopes for the Education Management Model and control conditions were not parallel, with a significant interaction between trial conditions and pre-test scores.](emm-slope-interaction-significant.md) — related
 - [No significant GenAI-literacy-by-agent-condition interaction emerged, so the formal models did not support different literacy slopes across designs](no-literacy-by-agent-interaction.md) — related
+- [The association between final exam and pre-exam performance was the same for both teaching modes, and students performed better in coursework than in the final exam](equal-final-exam-pre-exam-association-across-modes.md) — related

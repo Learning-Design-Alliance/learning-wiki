@@ -49,3 +49,4 @@ Online survey of 464 instructors at the Freiburg, Heidelberg, Mannheim, Tuebinge
 - [Many standardized feedback instruments are unknown to the majority of instructors, including CEC (72%), 360° feedback (65%), DOPS (62%) and mini-CEX (59%)](standardized-feedback-instruments-unknown-majority.md) — related
 - [Verbal feedback is the most commonly used feedback method, followed by peer feedback, while checklists, written and technology-based feedback are rarely used](verbal-feedback-most-used-method.md) — related
 - [Unfamiliarity and perceived necessity are the main reasons instructors give for not using checklists, written and technology-based feedback](reasons-nonuse-feedback-methods.md) — related
+- [All teachers surveyed reported having already used peer feedback in evaluating nursing students in clinical training, rating it very important (73.3%) or important (26.7%)](teachers-used-peer-feedback-clinical-nursing-evaluation.md) — related

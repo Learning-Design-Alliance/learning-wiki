@@ -69,3 +69,4 @@ ANCOVA on the blended learning group (n = 30 per Table 2) with pretest as covari
 - [The authors argue blended learning could be used to close the gender gap in algebra achievement because male and female students achieved comparably under BL](bl-closes-gender-gap-algebra.md) — possibly the same claim (merge candidate)
 - [In this cohort, females scored significantly higher in Chinese, English, and Politics, whereas males outperformed females in Mathematics, Physics, Chemistry, Geography, and overall achievement](gender-gap-subject-grades-chinese-cohort.md) — reports the opposite
 - [Blended learning outcomes did not differ by gender among Thai EFL students](blended-learning-outcomes-no-gender-difference.md) — possibly the same claim (merge candidate)
+- [No statistically significant gender difference in achievement or anxiety among students taught electrochemistry with CTCA](ctca-no-gender-difference-achievement-anxiety.md) — related

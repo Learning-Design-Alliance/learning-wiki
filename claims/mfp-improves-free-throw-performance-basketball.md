@@ -48,3 +48,4 @@ Repeated-measures ANOVA (T1–T8) comparing 9 MFP players with 8 waitlist player
 - [Free-throw success in competition games rose from 50% to 69% in the MFP group versus 50% to 53% in the waitlist group](mfp-game-free-throw-rate-increase.md) — related
 - [MFP improved sport-specific mindfulness skills (awareness, acceptance, refocusing) relative to waitlist, with gains retained six weeks post-intervention](mfp-improves-mis-mindfulness-skills-basketball.md) — related
 - [Effects of MFP on mindfulness skills were more disparate in adolescent table tennis players, with refocusing the skill most influenced and no significant improvement in non-reaction](mfp-mindfulness-effects-disparate-adolescents.md) — related
+- [A 7-week MAIC mindfulness training program improves free-throw shooting performance in male college basketball athletes](mindfulness-training-improves-free-throw-shooting-college-basketball.md) — related

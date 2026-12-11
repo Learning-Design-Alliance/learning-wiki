@@ -54,3 +54,4 @@ Quasi-experimental, non-equivalent control group comparison of a traditional bas
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — related
 - [Intervention group achieved significantly higher post-intervention total EBM scores than control group (13.11 vs 10.12)](intervention-group-higher-post-test-total-ebm.md) — related
 - [The flipped classroom intervention remained a significant predictor of final test scores in multiple linear regression controlling for prior performance and GPA](fc-regression-predicts-final-scores.md) — related
+- [Cumulative GPA significantly predicted scores under both formats, and the blended format improved prediction of the low-achieving group](gpa-predicts-blended-scores-low-achievers.md) — related

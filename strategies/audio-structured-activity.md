@@ -70,6 +70,7 @@ Audio alone is a transient, single-channel medium; without structure, listeners 
 - [Leverage hearing and everyday audio to build qualitative understanding of the Fourier transform](audio-multisensory-ft-qualitative-entry.md)
 - [Use WhatsApp-mediated flipped pre-class podcast summarization with in-class collaborative discussion](whatsapp-podcast-flipped-preclass-strategy.md)
 - [Deliver imitation materials (YouTube clips and audio tracks with transcripts) via WhatsApp for out-of-class listening before in-class imitation](yati-whatsapp-imitation-delivery-strategy.md)
+- [Seven literature-based solutions for difficulties in podcast-based listening training](podcast-listening-difficulty-solutions.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — the structured activity most commonly paired with audio; converts listening into retrieval and application

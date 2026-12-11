@@ -90,3 +90,4 @@ Quasi-experimental non-equivalent groups comparison of grades in the course "Did
 - [Flipped-teaching students outperformed controls in retained learning effectiveness on national model exams taken after the course ended](flipped-electronics-retained-effectiveness.md) — related
 - [The final exam score distribution shifted upward under flipped classroom, with more excellent and fewer fair or failing students than traditional teaching](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related
 - [A flipped cohort with repeated review outperformed a lecture cohort without review in retrospective comparison](flipped-cohort-review-outperformed-lecture-cohort.md) — a narrower finding that bears on this claim
+- [Semi-flipped classroom students achieved significantly higher weighted final-exam scores than traditional-course controls](sfc-improved-final-exam-scores-oral-medicine.md) — related

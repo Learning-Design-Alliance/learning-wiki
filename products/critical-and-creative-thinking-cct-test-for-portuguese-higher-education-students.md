@@ -13,19 +13,22 @@ generated:
 # Critical and Creative Thinking (CCT) test for Portuguese higher education students
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 An open-access paper-and-pencil assessment developed by Lopes et al. for measuring Portuguese higher-education students' critical and creative thinking through six open-ended tasks scored across six cognitive skills.
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **Critical and Creative Thinking (CCT) test for Portuguese higher education**: The Critical and Creative Thinking (CCT) test, "validated for the Portuguese higher education population", presents an everyday problem scenario and asks six open-ended questions (e.g., identify the problem, identify and compare solutions) scored against six CT skills: interpretation, analysis, explanation, evaluation, synthesis and production/creation. The total score "ranges from 0 to 25 points" and inter-judge reliability (Cohen kappa) "ranged between 0.76 and 0.93". (Silva et al. (2023))
 
 ### Claims
 - [Cooperative learning, with or without concept maps, produced significantly greater critical and creative thinking gains than lecturing over one semester in higher education](../claims/cl-greater-cct-gains-than-lecture.md) [+M]
+- [Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates](../claims/cooperative-methods-raise-cct-skills-over-lecture.md) [+M]
 
 ## Related Products and Programmes
 -
 
 ## Key Sources
 - Silva, H., Lopes, J., Dominguez, C., & Morais, E. (2022). Lecture, cooperative learning and concept mapping: Any differences on critical and creative thinking development? International Journal of Instruction, 15(1), 765-780. https://doi.org/10.29333/iji.2022.15144a
+- Silva, H., Lopes, J., Morais, E., & Dominguez, C. (2023). Fostering critical and creative thinking through the cooperative learning jigsaw and group. International Journal of Instruction, 16(3), 261-282. https://doi.org/10.29333/iji.2023.16315a

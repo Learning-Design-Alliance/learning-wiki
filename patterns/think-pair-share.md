@@ -15,7 +15,7 @@ grain_size: lesson
 # Think-Pair-Share
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 24 claims (11 for, 13 mixed) · 41 studies (16 causal, 11 review, 6 quant-synthesis, 2 associational, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 8 of 41 report an effect size · 14 claims rest on one study
+> **Evidence** · 25 claims (12 for, 13 mixed) · 42 studies (17 causal, 11 review, 6 quant-synthesis, 2 associational, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 8 of 42 report an effect size · 15 claims rest on one study
 
 ## Description and scope
 
@@ -97,6 +97,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [TPS students scored significantly higher than Non-TPS students on posttest CT subscale scores](../claims/tps-posttest-subscale-significant.md) [+W] — attached 2026-11-01 from Mahmoud Kaddoura (2013), which proposed "Educators should incorporate active cooperative strategies such as TPS to foster learners' critical thinking"; tests this page's relationship.
 - [Think–Pair–Share instruction produces a large statistically significant achievement advantage over traditional teaching in third-grade science](../claims/tps-large-achievement-advantage-third-grade-science.md) [+W] — attached 2026-11-01 from Dr. Ribhi Khaleel Ahmad Hamdan (2017), which proposed "Think–Pair–Share three-step discussion pattern: individual thinking, pair discussion, whole-class sharing".
 - [Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching](../claims/tps-android-mlearning-trigonometry-understanding.md) [+W] — attached 2026-12-02 from Jelatu et al. (2019), which proposed "Think Pair Share three-stage structure integrated with mobile media".
+- [Think Pair Share cooperative learning produced significantly higher speaking-skill scores than conventional learning among first-year university students](../claims/tps-higher-speaking-skill-than-conventional.md) [+W] — attached 2026-12-11 from Hidayati et al. (2023), which proposed "Implement the TPS cooperative learning model to help students with low speaking ability"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

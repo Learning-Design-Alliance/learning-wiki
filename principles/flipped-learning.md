@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 236 claims (149 for, 81 mixed, 6 against) · 155 studies (97 causal, 22 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 42 of 155 report an effect size · 225 claims rest on one study
+> **Evidence** · 238 claims (150 for, 82 mixed, 6 against) · 156 studies (98 causal, 22 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 42 of 156 report an effect size · 227 claims rest on one study
 
 ## Conditional relationship
 
@@ -277,6 +277,8 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Flipped classroom based on micro-video class produced significantly higher pharmacology theory test scores than traditional teaching](../claims/micro-video-flipped-classroom-higher-pharmacology-test-scores.md) [+W] — attached 2026-12-10 from Wu Y-Y et al. (2022), which proposed "Micro-video flipped classroom session structure: pre-class online videos, in-class review, group case discussion, and in-class quiz"; tests this page's relationship.
 - [Students found the flipped classroom and DST technique difficult due to non-availability of tech gadgets and limited understanding of technology, and group work proved difficult](../claims/dst-flipped-implementation-difficulties.md) [~W] — attached 2026-12-11 from Lashari et al. (2022), which proposed "Combine digital storytelling pedagogies with flipped classroom environments to overcome physics learning difficulties".
 - [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](../claims/fc-higher-final-exam-score-physiology.md) [+W] — attached 2026-12-11 from Lu C et al. (2023), which proposed "Whole-course student-centered flipped classroom pattern for physiology: pre-class self-study, in-class group discussion, after-class assignments"; tests this page's relationship.
+- [Flipped classroom produced a statistically significant improvement in EFL listening comprehension where the non-flipped active-learning strategy did not](../claims/flipped-efl-listening-significant-gain.md) [+W] — attached 2026-12-11 from Birova L et al. (2023), which proposed "Flipped EFL lesson pattern: pre-class grammar video-lectures paired with in-class analytical and communicative tasks"; tests this page's relationship.
+- [Both flipped classroom and active-learning strategies significantly improved English grammar, with no statistically significant difference between the two groups](../claims/flipped-efl-grammar-both-strategies-improve.md) [~W] — attached 2026-12-11 from Birova L et al. (2023), which proposed "Flipped EFL lesson pattern: pre-class grammar video-lectures paired with in-class analytical and communicative tasks"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

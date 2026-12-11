@@ -82,3 +82,4 @@ Inter-rater reliability assessment of the concept image rubric, with all protoco
 - [Blind human validation establishes near-perfect inter-rater reliability and 98–99% accuracy of the grounded competency extraction](grounded-extraction-blind-validation-accuracy.md) — related
 - [Groups of four graders showed low inter-rater reliability when grading the same CS1 programming submissions](low-inter-rater-reliability-grading-cs1.md) — related
 - [Biology faculty produced experimental designs in UED that the study's scoring algorithms rated as perfect, validating the scoring interpretation](faculty-designs-validate-ued-scoring.md) — related
+- [The teaching-evaluation questionnaire showed inter-rater reliability ICCs of 0.81/0.80 and criterion validity ICCs of 0.42/0.34 across Grades 2019–2020](pbl-questionnaire-reliability-iccs-immunochemistry.md) — related

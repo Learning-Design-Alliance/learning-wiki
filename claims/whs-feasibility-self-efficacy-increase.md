@@ -50,3 +50,4 @@ A feasibility study with 36 K-3 teachers from three school districts used a pre-
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related
 - [WHS requires minimal teacher time compared to commercial social skills curricula](whs-minimal-teacher-time.md) — related
 - [Students in WHS classrooms are rated higher on social skills at posttest than control students](whs-student-social-skills-improvement.md) — related
+- [A two-hour praise training course significantly increased Italian primary school teachers' task performance praise and social behaviour praise rates](brief-praise-training-increased-teacher-praise-rates.md) — related

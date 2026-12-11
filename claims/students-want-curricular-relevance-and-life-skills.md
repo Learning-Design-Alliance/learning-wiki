@@ -107,3 +107,4 @@ Same overview: students recognize durable skills like time management, collabora
 - [The authors report that secondary school students find the devices engaging and are surprised by mathematics' real-world applications](outreach-devices-found-engaging-surprising-real-world.md) — related
 - [Real-world case studies in forensic physics enhance student engagement and motivation at the undergraduate level](real-world-forensic-cases-enhance-engagement.md) — related
 - [Hands-on, real-world, active learning STEM activities appeared to promote positive STEM dispositions and greater interest in STEM careers](hands-on-real-world-stem-promotes-dispositions.md) — related
+- [Students experienced SLI-based experiments as making chemistry more relevant by connecting classroom theory to daily-life contexts.](sli-experiments-made-chemistry-relevant.md) — related

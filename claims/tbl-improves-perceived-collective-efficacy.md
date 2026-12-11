@@ -50,3 +50,4 @@ Pre-post administration of the four-item Perceived Collective Efficacy scale (Cr
 - [The FC-TBL seminar improved all five research self-efficacy dimensions, including collective research efficacy and theoretical research application](fc-tbl-seminar-improves-all-self-efficacy-dimensions.md) — related
 - [Self-rated general self-efficacy scores rose modestly from before to after the BOPPPS-PBL course among newly recruited nurses in one uncontrolled pre-post study](boppps-pbl-course-self-efficacy-increase.md) — related
 - [Classroom engagement scores rose significantly from before to after a TBL course, in one uncontrolled pre-post study](tbl-increases-classroom-engagement-nursing.md) — related
+- [The intervention improved collective efficacy and perceived team performance but not individual performance](tactical-team-building-improves-collective-efficacy-team-performance.md) — related

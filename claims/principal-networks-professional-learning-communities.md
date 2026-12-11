@@ -63,3 +63,4 @@ The report's narrative review of in-service learning describes networks and prof
 - [Maintaining access to TPD materials and community was highly valued by faculty in a pandemic-redesigned program](maintained-tpd-material-access-valued.md) — related
 - [Giving teachers opportunities to design and run PD workshops brought resource-sharing helpful for novice, experienced, and out-of-field teachers](teacher-co-design-workshops-bring-resource-sharing.md) — related
 - [Teacher learning takes place in a Networked Faculty Learning Community even when professional development is not the community's intention](learning-occurs-without-pd-intention.md) — related
+- [First-generation community-perspective proposals are oriented towards three areas: promotion of natural supporting networks, work or support groups among teachers or schools, and orchestration of learning from a collaborative perspective](first-generation-three-proposal-areas.md) — related

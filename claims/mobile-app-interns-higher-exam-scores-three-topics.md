@@ -49,3 +49,4 @@ In the evaluation phase, 50 internship students were divided into two groups of 
 - [Mid-stake end-of-block assessment scores were significantly higher in the Kahoot!-gamified cardiovascular module than in the non-gamified respiratory module (median paired difference 4.89%, r = 0.31)](kahoot-gamified-module-higher-assessment-scores.md) — related
 - Simulation training improves cardiac auscultation skills but shows no effect on respiratory auscultation skills — related
 - [No student failed in the three courses taught with the smartphone-app method](smartphone-app-method-no-failures.md) — related
+- [DPC group outperformed the traditional group on the post-quiz (P < 0.01)](dpc-postclass-quiz-outperformed-traditional.md) — related

@@ -71,3 +71,4 @@ Heterogeneity assessment using I², Cochrane's Q and Tau statistics (REML) acros
 - [Open-book assessment was reported by most participants as less stressful than closed-book assessment](open-book-assessment-less-stressful.md) — related
 - [Reliability of remote open-book high-stakes examinations remained above 0.80 Cronbach's alpha, similar to prior closed-book examinations](remote-obe-cronbach-alpha-above-080.md) — related
 - [Remote-access open-book final-year high-stakes medical school examinations showed psychometric outcomes comparable to the previous three years of closed-book examinations](remote-obe-psychometrics-comparable-cbe.md) — related
+- [In the 2021 blended cohort, online open-book final scores were significantly higher than in-person closed-book midterm scores](2021-obe-final-higher-than-cbe-midterm.md) — a narrower finding that bears on this claim

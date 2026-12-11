@@ -50,3 +50,4 @@ Curricular formative OSCE (8 stations) taken 5–10 weeks after training by all 
 ## Related Claims
 - [Mental Training produced significantly better structured facial examination performance than See One, Do One immediately after training](mental-training-beats-sodo-immediate-facial-examination.md) — related
 - [The See One, Do One group improved significantly between T1 and T2 while the Mental Training group maintained an already high level](sodo-improved-t1-t2-mental-training-maintained.md) — related
+- [No statistically significant differences between the four teaching methods at the five-to-seven-week long-term memory test](no-long-term-memory-differences-four-methods.md) — related

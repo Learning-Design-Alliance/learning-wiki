@@ -89,3 +89,4 @@ The VET row of the ANOVA table prints the gender difference as "F (1, 561) = 28.
 - [Gender significantly predicts academic performance: boys score higher on cognitive aptitudes, girls higher on emotional aptitudes and GPA at all three timepoints, and gender explains 8.85% of T3 GPA variance](gender-differences-aptitudes-and-gpa.md) — related
 - [Girls outperform boys on effortful control, teacher-rated social competence, and achievement in this sample](sex-differences-ec-social-achievement.md) — related
 - [Croatian elementary students knew the meaning of only 11–13 of 35 emotion words on average, with eight words under 20% correct at baseline](students-know-11-13-of-35-emotion-words.md) — related
+- [Social skills increased within the experimental group after the programme, with a significant time × group interaction but no time or group main effects](social-skills-within-group-gain-only.md) — related

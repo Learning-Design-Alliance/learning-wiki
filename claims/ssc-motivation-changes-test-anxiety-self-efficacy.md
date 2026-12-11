@@ -77,3 +77,5 @@ Same pre-post MSLQ motivation analysis: three of six subscales changed significa
 - [In one uncontrolled pre-post study, student motivation rose from pre-test to post-test after self-assessment implementation, while cognitive strategies, resource management and total MSLQ scores did not change significantly](self-assessment-increases-motivation-not-total-mslq.md) — related
 - [AR and non-AR groups showed no significant difference in motivation (intrinsic value, task anxiety, self-regulated learning) on the MSLQ-based survey](mslq-motivation-no-group-differences.md) — related
 - [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related
+- [Both feedback types increased self-efficacy, test anxiety and cognitive/metacognitive strategy scores; extrinsic motivation rose only in the VDO-feedback group](feedback-improves-motivation-and-learning-strategies.md) — related
+- [Lecture-based instruction significantly decreased medical students' subjective task values on every subscale](lecture-decreased-subjective-task-values.md) — related

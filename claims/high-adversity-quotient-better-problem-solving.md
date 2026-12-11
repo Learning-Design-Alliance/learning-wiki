@@ -51,3 +51,4 @@ Post-hoc comparison across adversity-quotient levels in the same 120-student qua
 ## Related Claims
 - [Experiential learning and adversity quotient interact significantly, though weakly, on problem-solving ability](experiential-learning-adversity-quotient-interaction.md) — related
 - [Experiential learning produces higher problem-solving ability than direct instruction in accounting vocational college students](experiential-learning-beats-direct-instruction-problem-solving.md) — related
+- [A six-month service learning programme improved Chinese undergraduates' adversity quotient on all four CO2RE domains relative to a comparison group of non-participants](sl-improves-adversity-quotient-co2re.md) — related

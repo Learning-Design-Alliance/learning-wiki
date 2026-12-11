@@ -74,3 +74,4 @@ Ownership-retention item (n=218). Majorities agreed they retain ownership when u
 - [Perceived effects of GenAI on independent thinking and creativity are polarized among Chinese HSS students, with substantial minorities reporting declines](genai-mixed-independent-thinking-creativity.md) — related
 - [Student experiences with GenAI in design thinking fall into four themes: perceived benefits, ethical concerns, hesitance and acceptance, and critical validation](genai-design-thinking-four-themes.md) — related
 - [Most staff and students doubt that every student is creative but agree creativity methods do not hinder problem solving](low-belief-every-student-creative.md) — related
+- [Feasibility of MDSL drew relatively passive or mixed student responses, with a third agreeing preparation was laborious](mdsl-feasibility-perceptions-mixed.md) — related

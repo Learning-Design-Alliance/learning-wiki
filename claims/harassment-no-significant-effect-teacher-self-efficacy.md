@@ -54,3 +54,4 @@ Null structural path in the main WLSMV model (β=-0.055, n.s. per the hypothesis
 - [Measurement invariance across gender is supported, but full structural equivalence is rejected, with differences localized to transformational-leadership paths](measurement-invariance-gender-structural-equivalence-rejected.md) — related
 - [No significant change was found in the importance of creating a safe learning environment, likely due to a ceiling effect](lq-no-change-importance-safe-environment-ceiling.md) — related
 - [The programme effect was smaller in the single state-subsidised school than in the public schools, plausibly due to a ceiling effect](smaller-programme-effect-state-subsidised-school.md) — related
+- [Within the Simulation Group only the Importance subscale reached significance, with Interest and Usefulness non-significant, probably due to a ceiling effect](simulation-importance-subscale-significant-ceiling.md) — related

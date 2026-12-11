@@ -49,3 +49,4 @@ Structural equation model built in Amos 21.0 on the same survey data, after remo
 - [Mental health, learning adaptation and academic self-efficacy show significant pairwise correlations among freshmen](correlations-mental-health-adaptation-self-efficacy.md) — related
 - [Academic self-efficacy mediates the relationship between mental health and academic achievement](self-efficacy-mediation-mental-health-achievement.md) — related
 - [Students' adaptability positively and significantly affects their academic achievement (β = 0.57)](adaptability-positively-affects-academic-achievement-sem.md) — related
+- [Self-esteem acted as a partial mediator between student academic self-efficacy and general self-efficacy among left-behind children](cl-self-esteem-partial-mediator-ase-gse.md) — related

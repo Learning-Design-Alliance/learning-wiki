@@ -48,3 +48,4 @@ Correlational analysis of log-data from 18 game-group students (log-data availab
 - [Knowledge scores correlated with game-time and especially with video-lecture points among game players](knowledge-correlates-video-lecture-points.md) — related
 - [Reported stress and patient safety awareness during a 10-week rotation were low and similar across game, e-module, and control groups](no-group-difference-rotation-stress-awareness.md) — related
 - [ICU nurses' delirium knowledge, self-efficacy and clinical reasoning competency are each negatively correlated with delirium care difficulties](icu-nurse-delirium-variables-negatively-correlated-difficulties.md) — related
+- [Completing all 15 game missions was positively correlated with higher day-7 post-test scores](mission-completion-correlated-day7-score.md) — related

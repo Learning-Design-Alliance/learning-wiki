@@ -13,7 +13,7 @@ generated:
 # Pre-Seminar Preparation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (4 for, 1 mixed, 1 against) · 16 studies (8 causal, 5 quant-synthesis, 2 review, 1 associational), `q2`–`q4` · 3 of 16 report an effect size · 3 claims rest on one study
+> **Evidence** · 7 claims (5 for, 1 mixed, 1 against) · 17 studies (9 causal, 5 quant-synthesis, 2 review, 1 associational), `q2`–`q4` · 3 of 17 report an effect size · 4 claims rest on one study
 
 ## Description
 Pre-seminar preparation asks learners to engage with source material — readings, videos, or problem sets — before a discussion-based session, so that class time is spent applying, questioning, and debating rather than receiving first exposure. It functions as the first-exposure phase of a flipped or seminar design, shifting transmission of foundational knowledge outside the group setting.
@@ -56,6 +56,7 @@ Preparation before discussion raises the quality of seminar talk because learner
 - [Students generally resisted learning topics on their own outside the classroom and preferred instructor-led learning in class](../claims/fc-student-resistance-self-learning.md) [-W]
 - [Before-class online quizzes were used to ensure preparation and to launch class discussion](../claims/pre-class-quizzes-launch-discussion.md) [+W]
 - [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](../claims/spoc-blended-package-high-adherence.md) [~W]
+- [Modified directed self-learning with pre-SGD worksheets produced significantly higher median theme assessment scores than traditional directed self-learning in second-year medical students](../claims/mdsl-median-theme-assessment-higher-than-tdsl.md) [+W] — attached 2026-12-11 from Yousaf Ammara et al. (2023), which proposed "Pre–small group discussion worksheets used within modified directed self-learning"; tests this page's relationship.
 
 ## Related Elements
 - [Assigned Readings](assigned-readings.md) — the most common preparation artifact

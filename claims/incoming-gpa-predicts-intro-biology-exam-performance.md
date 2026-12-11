@@ -47,3 +47,4 @@ Fixed effect from the multilevel models; cumulative GPA was present in all six t
 ## Related Claims
 - [Higher Quizzical quiz-participation engagement is associated with higher formal exam performance after controlling for prior GPA](quizzical-participation-exam-performance.md) — related
 - [Studying with friends is not associated with exam performance after controlling for demographics and prior achievement](study-friends-no-exam-score-association.md) — related
+- [Cumulative GPA significantly predicted scores under both formats, and the blended format improved prediction of the low-achieving group](gpa-predicts-blended-scores-low-achievers.md) — a narrower finding that bears on this claim

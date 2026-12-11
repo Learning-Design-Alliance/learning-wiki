@@ -49,3 +49,4 @@ Pretest-posttest control group study with 60 SMA students at SMA N 3 Yogyakarta 
 - [The difference in argumentative representation competence between the experimental and control classes was not significant](argumentative-difference-not-significant.md) — reports the opposite
 - [The insertion of Balinese local culture helped both groups find the English reading content easier to understand](local-culture-insertion-eases-reading-both-groups.md) — related
 - [Multimedia based on multiple representations of Hess' Law produced a statistically significant increase from pre-test to post-test scores](hess-law-multimedia-significant-pre-post-gain.md) — related
+- [Conventional media produced no significant pretest-post-test learning outcome gain in the control class](control-class-no-significant-outcome-gain-conventional-media.md) — related

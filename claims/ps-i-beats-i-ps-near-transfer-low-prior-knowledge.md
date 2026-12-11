@@ -66,3 +66,4 @@ Randomized classroom experiment with 367 introductory biology students assigned 
 - [Problem-solving before instruction (PS-I) maintains diagnostic performance in a complex far-transfer scenario where instruction-first (I-PS) students decline](ps-i-maintains-far-transfer-diagnostic-performance.md) — related
 - [Only a subset of prior productive failure studies varied instruction order while varying nothing else](prior-pf-studies-confounded-order.md) — related
 - [Problem-solving prior to instruction benefited learning in both traditional and flipped instruction, consistent with the productive failure effect](problem-solving-before-instruction-productive-failure.md) — a broader claim this one bears on
+- [The transfer model's effect on problem solving was topic-specific: significant for level of sound intensity and Doppler effect but not for sound intensity](transfer-math-gains-topic-specific-sound-wave.md) — related

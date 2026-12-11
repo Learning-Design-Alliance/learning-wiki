@@ -63,3 +63,4 @@ Simple-effects analyses within each group across pre-training, post-training, an
 - [Knowledge gains from the online oncogenetics module persisted and further increased at 6-month retention testing](online-genetics-cpd-sustained-knowledge-retention.md) — related
 - [Arithmetic fact scores rose from pre-training to follow-up, whereas written calculation scores did not show a significant pre-training-to-follow-up difference, in one uncontrolled pre-post study](arithmetic-facts-maintained-written-calculation-not-at-follow-up.md) — related
 - [Memory of digits improved over time for both trained groups with no group difference or interaction](mt-memory-of-digits-time-effect.md) — related
+- [The lecture-only control group's cognitive achievement declined significantly one month after online lecturing ended](control-group-lecture-only-decline-one-month.md) — reports the opposite

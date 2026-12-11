@@ -56,3 +56,4 @@ Qualitative thematic analysis of 188 students' reflective portfolio summaries; s
 - [Students reported communication with other members as the major difficulty of the project, and the most motivated student began to think critically about the research plan and physics itself](communication-major-difficulty-critical-thinking.md) — related
 - [A learning-outcome-oriented programmatic assessment project shows increased student activity, measurable advancement and enhanced team communication](lo-project-increased-activity-and-communication.md) — related
 - [Most physics majors believed professors' pedagogical choices hindered their learning](pedagogical-choices-hinder-physics-learning.md) — related
+- [The intervention improved positive intra-team communication dimensions and reduced negative conflict, with distinctiveness as an exception](tactical-team-building-improves-intra-team-communication.md) — related

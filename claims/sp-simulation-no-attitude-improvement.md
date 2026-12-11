@@ -50,3 +50,4 @@ Repeated-measures ANOVA on the Attitudes Towards Health Communication scale in t
 - [Simulation training improves attitudes toward suicide risk assessment compared with active comparators immediately after training and compared with inactive comparators at 2–4 months](simulation-training-improves-attitudes-suicide-risk.md) — reports the opposite
 - [Pre-post evaluations in reviewed SBLE studies report significant gains in EOL knowledge and attitudes, but not uniformly across studies](pre-post-sble-gains-mixed.md) — related
 - [In one uncontrolled pre-post study, empathy, respect and assertiveness scores rose from pre-test to post-test after SP simulation, but informative communication scores did not change](sp-simulation-dimension-specific-communication-gains.md) — related
+- [No improvement in attitude towards communication after the simulation programme](alicante-sp-simulation-no-attitude-improvement.md) — possibly the same claim (merge candidate)

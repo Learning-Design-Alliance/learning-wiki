@@ -48,3 +48,4 @@ Event-locked mixed models on 192 socioemotional observations from 32 teams and 1
 - [Team leaders' communication shifted after training, with increases in big words and articles interpreted by the authors as a surrogate marker of reduced stress](team-leader-communication-stress-surrogate.md) — related
 - [LIWC analysis gives each GRF coding category a distinct linguistic fingerprint across Analytical Thinking, Authenticity, and Emotional Tone](liwc-distinct-fingerprints-coding-categories.md) — related
 - [A multilayer perceptron classifier using German LIWC features classifies cognitive presence phases with accuracy of 0.82 and Cohen's κ of 0.76](german-liwc-mlp-cognitive-presence-classifier-kappa-076.md) — related
+- [Time-by-condition interaction effects were not statistically significant for the outcomes, which the authors state precludes robust conclusions](me-us-time-condition-interactions-nonsignificant.md) — related

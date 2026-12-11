@@ -1,0 +1,53 @@
+---
+type: claim
+title: "No intervention effect on preschoolers' fundamental movement skills assessed with the TGMD-3, with all skills increasing over time in both groups"
+description: "No intervention effect on preschoolers' fundamental movement skills assessed with the TGMD-3, with all skills increasing over time in both groups"
+id: olpp-no-fms-effect
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2023
+sources:
+  - id: caldwell-hat-2023
+    resource: "https://doi.org/10.1186/s12889-023-16030-x"
+    title: "Caldwell HAT, Spencer RA, Joshi N, Branje K, Cawley J, Hobson H, Kirk SFL, Stevens D, Stone MR. (2023). Impact of an outdoor loose parts play intervention on Nova Scotian preschoolers' physical literacy: a mixed-methods randomized controlled trial. BMC Public Health. https://doi.org/10.1186/s12889-023-16030-x"
+    author: Caldwell HAT, Spencer RA, Joshi N, Branje K, Cawley J, Hobson H, Kirk SFL, Stevens D, Stone MR
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# No intervention effect on preschoolers' fundamental movement skills assessed with the TGMD-3, with all skills increasing over time in both groups
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3`
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` The PLEY intervention produced no effect on any fundamental movement skill variable measured by the TGMD-3, while all FMS variables increased across baseline, 3-month and 6-month time points in both intervention and control children. [→ Caldwell HAT 2023](#caldwell-hat-2023)
+
+## Evidence
+
+### Caldwell HAT 2023
+
+Caldwell HAT, Spencer RA, Joshi N, Branje K, Cawley J, Hobson H, Kirk SFL, Stevens D, Stone MR. (2023). Impact of an outdoor loose parts play intervention on Nova Scotian preschoolers' physical literacy: a mixed-methods randomized controlled trial. BMC Public Health. https://doi.org/10.1186/s12889-023-16030-x
+
+`q3 · i?` · `causal · r2`
+
+Quantitative assessment using the Test of Gross Motor Development-3 (with balance via the Preschooler Gross Motor Quality Scale) at baseline, 3 and 6 months found "no intervention effect on any of the FMS variables"; no effect size was printed.
+
+> "As we previously reported, there was no intervention effect on any of the FMS variables. All FMS variables increased across the three time points in children attending intervention or control sites [19]."
+
+## Discussion
+
+
+## Related Claims
+- [Educators perceived outdoor loose parts play contributed to development across all four physical literacy domains](olpp-educator-perceived-pl-domains.md) — related
+- [Educators observed that loose parts play expanded preschoolers' movement repertoires beyond the skills captured by the TGMD-3](olpp-expanded-movement-repertoire.md) — related
+- [The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres](hsds-increases-locomotor-skills-preschoolers.md) — related
+- [Across the 16-week CHAMP mastery-climate intervention, preschool children's posttest locomotor, ball skill, and total TGMD-3 scores were higher than pretest scores](champ-improves-tgmd-locomotor-ball-total.md) — related
+- [The HSDS intervention shows no significant effect on object control skills, physical activity, or food intake of preschoolers](hsds-null-object-control-pa-food-intake.md) — related
+- [PLAYTOD increases the number of fundamental movement skills performed by boys and girls on preschool playgrounds](playtod-increases-fundamental-movement-skills.md) — related

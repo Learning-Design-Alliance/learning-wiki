@@ -54,3 +54,4 @@ Pilot randomized controlled trial of 21 final-year medical trainee interns (inte
 - [Mobile video access did not significantly improve urinary catheterization knowledge or skill performance in the 1-week trial](mobile-video-no-significant-knowledge-skill-gains.md) — related
 - [A mobile-based catheterization video clip raises nursing students' learning motivation, confidence in practice, and class satisfaction versus no additional video access](mobile-video-boosts-motivation-confidence-satisfaction-nursing.md) — related
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — related
+- [Relatedness satisfaction declined over time in the control group but showed no significant treatment or interaction effect](relatedness-declines-control-no-treatment-effect.md) — related

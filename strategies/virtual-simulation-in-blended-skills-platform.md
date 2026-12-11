@@ -53,6 +53,7 @@ As a forward-looking design recommendation, the authors propose that future blen
 - [Enhance virtual laboratory platforms with live experiment videos, mobile-friendly versions, and adaptive learning pathways](openphys-future-development-strategies.md)
 - [Add an emergency dispatching and drill knowledge module to the virtual simulation platform in version 2.0](add-emergency-dispatch-drill-module-platform-v2.md)
 - [Implement blended learning in clinical biochemistry practical courses by combining online modules with offline case discussions](blended-learning-clinical-biochemistry-recommendation.md)
+- [Promote combined online, offline, intracurricular and extracurricular teaching modes rather than fully replacing offline education](promote-combined-online-offline-teaching-modes.md)
 
 ## Examples
 -

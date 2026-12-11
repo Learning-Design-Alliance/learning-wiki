@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/padlet-groups-equivalent-low-baseline-pretest.md
+---
+
+# Revision history: [claims/padlet-groups-equivalent-low-baseline-pretest](../claims/padlet-groups-equivalent-low-baseline-pretest.md)
+
+### 2026-12-11 · ingest · process:wiki-ingest
+Ingested from oa-w4365142222 (Exploring the Impact of Web 2.0 Tools on 21st Century Skills of EFL Learners in Pakistan) via eval_harness.py + ingest_extractions.py

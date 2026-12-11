@@ -54,3 +54,4 @@ Randomized controlled trial of 30 intervention and 30 control scrub practitioner
 - [The training intervention significantly raises physiotherapy students' patient education self-efficacy after the experiment (d = 1.033)](training-raises-student-self-efficacy-patient-education.md) — related
 - [In one single-group pre-post study, scrub nurses' confidence scores rose significantly and anxiety scores fell significantly from before to after the iVR curriculum while scrubbing for revision TKA procedures](ivr-confidence-anxiety-scrub-nurses.md) — related
 - [Simulator training improves self-efficacy in both feedback and control groups](simulator-training-improves-self-efficacy.md) — reports the opposite
+- [General self-efficacy did not improve significantly after the IVR refresher](hmd-vr-no-significant-self-efficacy-change.md) — related

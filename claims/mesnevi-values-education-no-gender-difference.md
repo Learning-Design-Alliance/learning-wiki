@@ -59,3 +59,4 @@ Mann-Whitney U analysis of the 31-student experimental group (15 female, 16 male
 - [Female pre-service teachers rated the necessity of practical content development tools significantly higher than males at both pre- and post-test](female-higher-necessity-perceptions.md) — related
 - [School readiness scores at post-measurement showed no significant difference between males and females in the iPad experimental group](no-gender-difference-ipad-experimental-group.md) — related
 - [No statistically significant gender differences in pretest or posttest mathematics anxiety in either group](peer-tutoring-anxiety-no-gender-differences.md) — related
+- [Male and female students did not differ significantly in any of the questions about students' views towards early clinical exposure](ece-attitudes-no-gender-differences.md) — related

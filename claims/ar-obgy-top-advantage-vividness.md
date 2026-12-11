@@ -48,3 +48,4 @@ Open-ended feedback from 285 students summarized in Table 2; the article reports
 - [AR-assisted learning mode was accepted by 99.30% of OBGY students in a single-group questionnaire study](ar-obgy-99-percent-acceptance.md) — related
 - [Thematic analysis of open-ended feedback found students valued interactive 3D models, concise case presentation, and clinical context, while requesting labeled structures, step-by-step platform guidance, videos, technical fixes, and embedded quizzes](xr-cbl-feedback-thematic-analysis.md) — related
 - [Perceived usefulness and realism are the most common UX dimensions assessed, with less experienced users rating usefulness more positively](ux-usefulness-realism-dominant-dimensions.md) — related
+- [Blended-group students reported that the model stimulated their interest in learning biochemistry](wechat-tbl-flipped-stimulated-interest.md) — related

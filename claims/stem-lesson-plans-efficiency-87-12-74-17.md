@@ -49,3 +49,4 @@ Efficiency evaluation of the four STEM lesson plans in the single-class study of
 - [Undergraduate students' emotional quotient was higher after implementing the STEM lesson plans than before](emotional-quotient-increase-after-stem.md) — related
 - [Model effectiveness reached 76.30/77.47 on critical thinking and 76.30/76.67 on achievement](model-effectiveness-e1-e2-scores.md) — related
 - [The developed application met the 80/80 efficiency standard with during-lesson and posttest performance of 89.07/91.84](place-value-app-efficiency-89-91-exceeds-80-80.md) — related
+- [In one single-group pre-post study, the reported E1 and E2 efficiency scores were 88.51 and 86.59, respectively, exceeding the predefined 80/80 efficiency criterion](podcast-repetition-efficiency-exceeds-80-80.md) — related

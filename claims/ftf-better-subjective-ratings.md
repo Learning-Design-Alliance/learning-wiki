@@ -50,3 +50,4 @@ Likert-scale questionnaire administered directly after training in the randomize
 - [Live-streaming participants self-trained more often during the week yet did not acquire the same posttest score increase](ls-more-self-training-not-more-gain.md) — related
 - [First-person–view live streaming produces pre-to-post DOPS score gains comparable to face-to-face teaching of simple wound suturing in surgical clerkship students](ls-comparable-dops-gain-suturing.md) — reports the opposite
 - [DOPS scores increased significantly from preintervention to postintervention regardless of teaching method](dops-significant-pre-post-increase.md) — related
+- [Teachers rated online live-streaming oral medicine courses lower than traditional offline courses across teaching-quality dimensions](teachers-rated-online-lower-than-offline-oral-medicine.md) — related

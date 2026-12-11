@@ -54,3 +54,4 @@ Null findings on three of the six scale dimensions (Table 1 F-values 0.39, 0.5, 
 - Pair interaction reportedly reduces anxiety and increases confidence and motivation — related
 - [Neither age (within 7-13) nor prior knowledge played a significant role in achieving high post-test outcomes](age-and-prior-knowledge-not-significant.md) — related
 - [Providing constructive feedback and role-playing opportunities is reported to have a significant and positive impact on students' confidence and self-esteem](feedback-role-playing-confidence-self-esteem.md) — reports the opposite
+- [A 21-h SRL teacher training program did not significantly change university teachers' knowledge about self-regulated learning](srl-teacher-training-no-knowledge-gain.md) — related

@@ -49,3 +49,4 @@ Null finding from the multivariate linear regression in the total randomized coh
 - [High anticipation is associated with better long-term test scores but not short-term scores, regardless of teaching method](anticipation-long-term-test-scores.md) — related
 - [Within teaching-modality groups, concentration was significantly related to better scores only in the Podcast group, and anticipation only in the Vodcast long-term test](modality-specific-promoting-factor-effects.md) — related
 - [Live teaching produced the highest levels of concentration, anticipation, liking and desire to reuse compared with Live-stream, Vodcast and Podcast](live-teaching-highest-promoting-factors.md) — related
+- [Vodcast and live classroom teaching produced significantly better final-test learning efficacy than podcast, with only a nonsignificant trend favouring vodcast over live-stream](vodcast-live-outperform-podcast-learning-efficacy.md) — related

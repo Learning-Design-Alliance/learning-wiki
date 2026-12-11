@@ -51,3 +51,4 @@ Percentage-normalized score analysis (Fig. 5) for Cohort 2022 in the same repeat
 - [Pronunciation scores rose from pre-test to delayed post-test four weeks after Audio Articulation Method instruction, in one single-group pre-post study](aam-gains-persist-delayed-posttest.md) — related
 - [Technology-supported teaching produced higher learning retention four months later, while control-group retention fell below its pre-test level](technology-supported-teaching-higher-retention-four-months.md) — related
 - [All four instructional approaches, including a two-sentence reminder, produced durable learning-oriented prompting gains that persisted six weeks later](brief-instruction-durable-prompting-gains.md) — related
+- [Score gains after Lëttëra use were statistically significant in only two of six student groups, while four groups showed non-significant decreases](lettera-score-gains-limited-two-groups.md) — related

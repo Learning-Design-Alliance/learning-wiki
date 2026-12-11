@@ -47,3 +47,4 @@ The article reports, citing Burgess et al., that TBL "fostered more competitiven
 ## Related Claims
 - [Clinician facilitators foster student trust and improve engagement, communication and clinical reasoning in CBL](cbl-clinician-facilitators-build-trust-improve-outcomes.md) — related
 - [Scaffolded case-based learning yields higher clinical reasoning proficiency than lecture-based teaching with the same case at Week 4 in anesthesiology residents](scaffolded-cbd-clinical-reasoning-week4.md) — related
+- [Learner-centered active approaches foster engagement and lifelong learning; team-based learning surpassed traditional lectures in pharmacy education](learner-centered-shift-pharmacology-tbl.md) — related

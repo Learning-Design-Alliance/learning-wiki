@@ -54,6 +54,7 @@ Based on the null results, the article recommends that conflict orientation trai
 - [Provide teachers with diversity training and conflict-resolution skills for facilitating heterogeneous PBL groups](diversity-training-for-pbl-facilitators.md)
 - [Repeat generic-skill training at every meeting and practice it over an extended period so skills internalize](repeated-generic-skill-training-each-meeting.md)
 - [Use the conflict resolution learning model as an alternative strategy for teaching civic education](conflict-resolution-model-strategy-civic-lecturers.md)
+- [Administer programs that strengthen school coexistence and social skills and teach conflict resolution through dialogue](administer-coexistence-social-skills-strengthening-programs.md)
 
 ## Examples
 -

@@ -93,3 +93,4 @@ A second MANOVA replaced the overall score with a focus score on ten chapters ea
 - [No significant Time × Group interactions for any of the four components of mathematical proficiency](no-component-specific-interaction-four-math-components.md) — related
 - [Goal setting did not affect self-efficacy in mathematics for elementary students over eight weeks](goal-setting-no-effect-elementary-math-self-efficacy.md) — related
 - [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — related
+- [Correctly solved math exercises also increased significantly in the intervention group over 2 weeks while the control group showed no significant change](token-game-improved-math-correctness.md) — related

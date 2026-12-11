@@ -51,6 +51,7 @@ The FCM condition equipped learners with the WhatsApp application for pre-class 
 - [Audio + Structured Activity](audio-structured-activity.md)
 - [Deliver imitation materials (YouTube clips and audio tracks with transcripts) via WhatsApp for out-of-class listening before in-class imitation](yati-whatsapp-imitation-delivery-strategy.md)
 - [Integrate podcasts into EFL classes as a supplementary listening tool, both in and out of the classroom](podcasts-supplementary-listening-integration.md)
+- [Seven literature-based solutions for difficulties in podcast-based listening training](podcast-listening-difficulty-solutions.md)
 
 ## Examples
 -

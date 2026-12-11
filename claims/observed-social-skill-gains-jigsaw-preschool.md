@@ -56,3 +56,4 @@ Unstructured researcher observation during the implementation, not a measured co
 - [Observed motivation indicators predict student-teacher conflict but not closeness: less persistence, greater task competence, and more interest/arousal predict greater conflict](observed-motivation-predicts-teacher-conflict-not-closeness.md) — related
 - [Teachers observed additional social skill gains from cooperative group work beyond pattern recognition](cooperative-group-work-develops-social-skills-preschoolers.md) — related
 - [Teachers reported that students were more active, more motivated, and improved their academic and social skills during differentiation-approach lessons.](teachers-report-student-engagement-and-skill-gains.md) — related
+- [Teaching physical skills produces obvious mental-state changes in preschoolers' interest, self-confidence, cooperation awareness, and patience](physical-skills-teaching-mental-state-changes.md) — related

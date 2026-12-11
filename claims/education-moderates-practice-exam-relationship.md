@@ -46,3 +46,4 @@ Likelihood ratio comparison of additive versus interactive regression models on 
 - [Sex does not moderate the baseline BMI × BMI-change effect on academic performance](sex-does-not-moderate-bmi-change-effect.md) — related
 - [A Doer Effect is observed in the non-WEIRD sample: practice remains significantly related to exam scores while accounting for prior radio listening, whereas prior listening alone is not](doer-effect-radio-phone-uganda.md) — related
 - [A discrete time trend model fit the reading fluency data significantly better than a linear time trend model](discrete-time-model-fit-better-than-linear.md) — related
+- [The association between final exam and pre-exam performance was the same for both teaching modes, and students performed better in coursework than in the final exam](equal-final-exam-pre-exam-association-across-modes.md) — related

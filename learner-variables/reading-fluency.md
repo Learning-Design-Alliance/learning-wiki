@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 166 claims (106 show a difference, 30 mixed, 30 no difference) · 101 studies (54 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 28 of 101 report an effect size · 164 claims rest on one study
+> **Evidence** · 167 claims (107 show a difference, 30 mixed, 30 no difference) · 102 studies (55 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 29 of 102 report an effect size · 165 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -218,6 +218,7 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Online peer tutoring significantly improved reading fluency in elementary students compared to a waitlist control group](../claims/online-peer-tutoring-improves-reading-fluency.md) [+M] — measured as an outcome of the instruction studied
 - [Reading accuracy and fluency did not change significantly during the no-intervention waiting period in control classes](../claims/no-intervention-period-no-reading-gains.md) [-M] — measured as an outcome of the instruction studied
 - [Students starting at the frustration level of reading accuracy showed greater accuracy gains from peer tutoring than higher-performing students](../claims/frustration-level-students-greater-accuracy-gains.md) [+M] — an instructional effect differs with it
+- [Among at-risk readers, gains in reading fluency correlated with gains in word reading accuracy, and motivational gains correlated with each other](../claims/gains-reading-fluency-correlate-gains-word-reading-accuracy.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

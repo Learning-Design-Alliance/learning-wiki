@@ -49,3 +49,4 @@ In the same ANCOVA (n = 145, pretest as covariate), familiarity of the paper-pat
 - [Higher self-perceived learning scores predict higher posttest performance, independent of context condition](self-perceived-learning-predicts-performance.md) — related
 - [Most participating clinicians rated the virtual patient as better than paper cases for training](vp-rated-better-than-paper-cases.md) — related
 - [Solving unfamiliar problems before explicit instruction improves children's conceptual knowledge of mathematical equivalence at posttest and 2-week retention](solve-before-instruct-better-conceptual-knowledge.md) — related
+- [Students paired with a familiar peer showed significantly better retention from a video lecture than students paired with an unfamiliar peer or learning alone](familiar-peer-better-retention-video-lectures.md) — related

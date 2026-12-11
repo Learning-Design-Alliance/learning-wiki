@@ -50,3 +50,4 @@ Wilcoxon signed-rank pre-post comparison of 28 students. Table 4 also reports in
 - [High-accuracy cytotechnologists show shorter examination time, less background dwell, and faster HPF cytoplasm detection than low-accuracy peers](high-accuracy-group-faster-search-patterns.md) — related
 - [Shorter total fixation duration on the low-power field main object is the sole independent predictor of high diagnostic accuracy](lpf-fixation-duration-sole-independent-predictor-accuracy.md) — related
 - [No statistically significant differences in mean fixation duration across areas of interest, despite large differences in total fixation duration](no-mean-fixation-duration-differences-aois.md) — related
+- [No significant group differences in global noticing of students (fixation and visit count and duration)](global-noticing-no-group-differences.md) — related

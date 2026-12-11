@@ -50,3 +50,4 @@ Group comparison of the clinical skills subscore (percentage of achieved points 
 - [Fifth-year medical students taught with TBL plus scripted video vignettes achieve a higher OSCE pass rate and higher mean overall OSCE score than students taught with TBL alone](tbl-video-vignettes-higher-osce-score.md) — related
 - [The intervention group entered with a lower baseline knowledge-test success rate, which the authors interpret as the strategy benefiting lower-achieving students](video-vignette-benefit-lower-achieving-students.md) — related
 - [Written knowledge-test scores explain only a small share of overall OSCE score variability in both groups (11% comparator, 14% intervention)](written-test-score-small-share-osce-variance.md) — related
+- [The combined ML–TBL intervention group achieved higher DOPS performance scores than both control groups on all assessed tasks](ml-tbl-dops-higher-than-controls-all-tasks.md) — related

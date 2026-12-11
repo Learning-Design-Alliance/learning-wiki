@@ -91,3 +91,4 @@ Student self-reported health behaviors in the Chicago trial. The article charact
 - Positive Action reduced negative behaviors, including substance use, violence, bullying and disruptive behavior, in both trials — related
 - Values-education activities increased students' positive health behaviours including hygiene, nutrition, and exercise — related
 - [School-based PSC programs improve students' self-esteem, relationships, school performance and reduce stress, anxiety, depression, bullying and violence compared to controls](psc-programs-improve-mental-health-and-school-outcomes.md) — a broader claim this one bears on
+- [Social skills, emotional intelligence and self-esteem are positively correlated among male inmates, with the main associations between social skills and emotional intelligence](socio-emotional-variables-correlate-inmates.md) — related

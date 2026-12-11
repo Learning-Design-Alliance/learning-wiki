@@ -72,3 +72,4 @@ Independent t-test comparing writing pretest scores of the two groups, using the
 - [The two groups did not differ significantly in writing quality before the treatment](pretest-equivalence-peer-comment-groups.md) — a narrower finding that bears on this claim
 - [Experimental and control groups were statistically equivalent on the pre-test before the flipped classroom treatment](pretest-equivalence-flipped-groups.md) — related
 - [Internal and external locus of control groups were statistically equivalent on the achievement pretest before the flipped learning treatment](flipped-pretest-homogeneity-internal-external.md) — related
+- [ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar](flipped-efl-baseline-equivalence-ancova.md) — possibly the same claim (merge candidate)

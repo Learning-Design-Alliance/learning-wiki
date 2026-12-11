@@ -49,3 +49,4 @@ Section-level analysis of the 30-question end-of-course exam (10 basic knowledge
 - [Medical students taught with CBL combined with a Metronomic Online Classroom achieve significantly higher exam scores than students taught with traditional CBL after extreme scores are removed](cbl-moc-higher-exam-scores-thoracic-trauma.md) — related
 - [Missing offline CBL classes does not significantly affect exam scores in thoracic trauma and closed chest drainage teaching](offline-attendance-no-exam-score-effect.md) — related
 - [The CBL+MOC model does not significantly improve medical students' self-confidence compared with traditional CBL](cbl-moc-no-self-confidence-improvement.md) — related
+- [No significant difference between DPC and traditional groups in basic knowledge mastery ratings](dpc-basic-knowledge-mastery-no-difference.md) — related

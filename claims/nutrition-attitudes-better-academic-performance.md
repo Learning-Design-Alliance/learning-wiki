@@ -55,3 +55,4 @@ Cross-sectional study of 350 students; Table 2 reports good versus poor nutritio
 - [No absenteeism, preschool attendance and higher monthly income each significantly predicted better academic performance in the adjusted model](attendance-preschool-income-predict-academic-performance-ethiopia.md) — related
 - [Nutrition knowledge shows no significant association with academic performance](nutrition-knowledge-no-association-academic-performance.md) — reports the opposite
 - [Low Youth Healthy Eating Index score is associated with higher odds of poor ELA performance](low-yhei-poor-ela-performance.md) — related
+- [Self-study habits related to model effect evaluation, participation, and learning attitude: significant differences by self-study method and frequency](self-study-habits-moderate-plam-dimensions.md) — related

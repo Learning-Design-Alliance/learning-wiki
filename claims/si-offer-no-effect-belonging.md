@@ -53,3 +53,4 @@ Post-test ANOVA on the Meeuwisse et al. (2010) six-item belonging scale in the r
 - [Offering Supplemental Instruction raises first-year students' course grades (d = 0.26) in a randomized field experiment](si-offer-raises-grades-rct.md) — related
 - [SI-PASS participation showed no significant effect on socio-affective dimensions including well-being and academic adjustment](si-pass-no-socio-affective-effect.md) — a broader claim this one bears on
 - [In a randomized between-subject experiment, MOOC learners using PeerCollab reported significantly higher sense of belonging on all six scale items than learners using the standard MOOC forum.](peercollab-higher-sense-of-belonging-than-forum.md) — related
+- [Being offered supplemental instruction did not significantly change sense of belonging](si-offer-no-belonging-effect.md) — possibly the same claim (merge candidate)

@@ -59,3 +59,4 @@ Moderator analysis (Table 5) comparing high-SRL (N = 31) and low-SRL (N = 25) su
 - [High and Medium SRL students show significantly better learning gains than Low SRL students](high-medium-srl-better-learning-gains.md) — related
 - [Metacognitive strategies show a high effect size of ES = 0.69 on student achievement](metacognitive-strategies-high-effect-size.md) — related
 - [A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning](srl-problem-solving-metacognitive-effect.md) — related
+- [The metacognitive strategy-transfer of learning model's effectiveness was in the high category for mathematics knowledge understanding (ES= 0.86) and physics problem-solving competency (ES= 0.83)](high-effect-sizes-transfer-math-model.md) — related

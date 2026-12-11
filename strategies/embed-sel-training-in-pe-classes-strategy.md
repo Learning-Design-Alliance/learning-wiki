@@ -46,6 +46,7 @@ The article recommends delivering social-emotional skills training within physic
 ## Related Strategies
 
 - [PE teachers should design programs that develop emotional recognition, relationships and interpersonal communication alongside physical skills](pe-programs-emotion-focused-design.md)
+- [Embed team-building strategies inside technical-tactical training tasks rather than decontextualized activities](team-building-strategies-within-tactical-training-tasks.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Semi-structured face-to-face interviews with 13 randomly selected students from 
 - [Interviews identify textbooks, the evaluation system, limited intercultural literacy, insufficient training, and lack of time and energy as five factors constraining IFLT](five-factors-constrain-iflt-implementation.md) — related
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
+- [Blended-group students reported that the model stimulated their interest in learning biochemistry](wechat-tbl-flipped-stimulated-interest.md) — related

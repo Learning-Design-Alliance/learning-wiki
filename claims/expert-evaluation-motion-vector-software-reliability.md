@@ -70,3 +70,4 @@ Thirty-one experienced physics teachers (at least five years' experience) rated 
 - Expert validators rated the Corel VideoStudio Pro X7-based media very valid (97.7% material expert, 76.5% media expert) and a limited trial group rated it 93.06% — related
 - [The European Prescribing Exam demonstrates adequate reliability and content validity in pilot administration](european-prescribing-exam-psychometric-quality.md) — related
 - [The study's religious character questionnaire and cognitive essay test were validated and found reliable (Cronbach's alpha 0.92 and 0.843)](validated-religious-character-and-cognitive-instruments.md) — related
+- [Expert panels rated the historical VR media very appropriate, with total scores of 90/96, 94/100, and 88/92](vr-history-media-expert-validation-very-appropriate.md) — related

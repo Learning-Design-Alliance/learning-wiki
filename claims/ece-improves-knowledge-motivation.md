@@ -54,3 +54,4 @@ Systematic review with narrative synthesis (15 studies, 2,579 medical students i
 - [All three ECE modalities show significant positive effects, with real clinical interactions showing the largest pooled effect](ece-types-subgroup-effects.md) — related
 - [ECE improves theoretical knowledge, clinical practice performance and self-efficacy, with the largest effect on self-efficacy](ece-competency-domain-effects.md) — a broader claim this one bears on
 - [Early clinical exposure in undergraduate dental education shows evidence of effectiveness in knowledge, psychomotor skills, and affective domains](ece-dental-effectiveness-cognitive-psychomotor-affective.md) — related
+- [Undergraduate medical students reported that the early clinical exposure program familiarized them with the clinical role of basic sciences and motivated them toward learning more](ece-familiarized-basic-sciences-role-and-motivated-learning.md) — a narrower finding that bears on this claim

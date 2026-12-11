@@ -69,3 +69,4 @@ Mann–Whitney U test of total perception score by gender (Table 4): female medi
 - [No significant gender-based differences in iRAT, end-of-session test scores, or TBL ratings.](tbl-no-gender-differences.md) — related
 - [Female participants significantly outperformed male participants in total scores, specimen preparation, and microscopic examination](sex-differences-competency-hainan.md) — related
 - [Female medical undergraduates had higher total EI scores than males](females-higher-ei-scores-medical-undergraduates.md) — related
+- [Male and female students did not differ significantly in any of the questions about students' views towards early clinical exposure](ece-attitudes-no-gender-differences.md) — reports the opposite

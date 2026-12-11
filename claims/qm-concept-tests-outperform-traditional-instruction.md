@@ -70,3 +70,4 @@ Descriptive quiz means for the same comparison: the three concept-test classes a
 - [Advanced students' QMS scores are far higher in a class that used concept tests and QuILTs than in classes that did not use these research-based learning tools](qilt-concept-tests-associated-higher-qms-scores.md) — related
 - [Students using research-based learning tools (QuILT and concept tests) performed significantly better on quantum measurement assessments than students in traditionally taught comparison classes](quilt-concept-tests-improve-quantum-measurement-performance.md) — related
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — related
+- [DPC group outperformed the traditional group on the post-quiz (P < 0.01)](dpc-postclass-quiz-outperformed-traditional.md) — related

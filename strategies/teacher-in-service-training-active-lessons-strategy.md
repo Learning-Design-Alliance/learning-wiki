@@ -52,6 +52,7 @@ A implementable training recipe for classroom-delivered active lessons: "Teacher
 - [Provide 70 hours of professional development in three phases: intensive training, practice, and implementation](corrective-reading-70-hour-three-phase-pd-strategy.md)
 - [Implement TPSR through teacher co-design, professional development, and existing PE programs](tpsr-codesign-pd-implementation-strategy.md)
 - [Train ECEC teachers via two group training sessions with an intervening coaching-on-the-job visit](playtod-teacher-training-coaching-strategy.md)
+- [Deliver classroom-management training as feedback on teachers' own observation data followed by a short presentation of four essential steps for managing behaviour](four-essential-steps-managing-behaviour.md)
 
 ## Examples
 -

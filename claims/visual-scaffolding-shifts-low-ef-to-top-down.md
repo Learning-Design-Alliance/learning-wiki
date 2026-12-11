@@ -48,3 +48,4 @@ Independent-sample t-tests comparing 8 low-EF learners in the scaffolding group 
 - [High-EF learners rely significantly more on the top-down tracking window than the bottom-up tracking window, regardless of visual scaffolding](high-ef-learners-prefer-top-down-strategy.md) — related
 - [With visual scaffolding, low-EF learners show the same significant eye-movement scan patterns between the top-down tracking window and programming tool as high-EF learners](scaffolding-converges-scan-patterns-eg.md) — related
 - [Real-time visual scaffolding does not significantly change high-EF learners' strategy use between scaffolding and non-scaffolding conditions](scaffolding-no-effect-high-ef-strategy.md) — related
+- [No significant group differences in global noticing of students (fixation and visit count and duration)](global-noticing-no-group-differences.md) — related

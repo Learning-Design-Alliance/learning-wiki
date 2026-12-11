@@ -47,3 +47,4 @@ Pre-treatment comparability check using the Oxford Placement Test (Version 2) wi
 ## Related Claims
 - [The four groups were homogeneous in general English proficiency before treatment (placement-test ANOVA sig .881)](groups-homogeneous-placement-test.md) — related
 - [The experimental and control groups were homogeneous in English proficiency before the intervention](celt-homogeneity-portfolio-writing-study.md) — related
+- [Flipped classroom significantly improved pre-service teachers' perception and comprehension of English pronunciation on the Oxford listening test](flipped-efl-pronunciation-perception-gain.md) — related

@@ -49,3 +49,4 @@ The abstract reports the normalized gain analysis for the quasi-experiment: "Hak
 - [A Graasp inquiry learning space for second-order differential equations via the simple pendulum achieved a mean Hake gain of 0.37, a medium gain close to that of traditional models](hake-gain-0-37-graasp-ils-second-order-ode.md) — related
 - [A median class normalized gain of 0.25 is adopted as the holistic threshold of an effective course, following Hake (1998)](median-normalized-gain-025-effective-course-threshold.md) — related
 - [No gender differences were found in students' understanding of kinematics graphs after instruction under either treatment](no-gender-differences-kinematics-graphs-after-instruction.md) — related
+- [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related

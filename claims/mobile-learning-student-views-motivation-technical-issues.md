@@ -66,3 +66,4 @@ Semi-structured interviews with five randomly chosen mobile learning group stude
 - [Students valued desktop VE-based simulation for its accessibility, allowing them to log in anytime and anywhere and to stop and resume sessions](dvsim-accessible-repeatable-practice.md) — related
 - [Mobile learning offers advantages over e-learning in portability, continuous access and interactivity, but faces fragmentation, small screens and high initial costs](mobile-learning-advantages-disadvantages.md) — related
 - [Interviews indicated the e-Writing program improved writing skills, allowed study anytime and anywhere, and reinforced autonomous learning](ewriting-interview-autonomy-satisfaction-themes.md) — related
+- [Students held positive perceptions of semi-flipped classes, viewing them as engaging and as linking theory with clinical practice](students-positive-perceptions-sfc-oral-medicine.md) — related

@@ -57,3 +57,4 @@ Randomized classroom experiment with 138 biochemistry students assigned to I-PS 
 - [The self-selected experimental group had significantly lower prior knowledge than the control group, while hard-working level and class attendance did not differ significantly](non-equivalent-groups-lower-prior-knowledge.md) — related
 - [Experiment 1: no significant difference between sequences on transfer post-test questions](exp1-no-difference-transfer-questions.md) — related
 - [Experiment 2: with element interactivity increased, explicit instruction first was superior on both similar and transfer questions](exp2-explicit-first-superior-similar-and-transfer.md) — related
+- [The transfer model's effect on problem solving was topic-specific: significant for level of sound intensity and Doppler effect but not for sound intensity](transfer-math-gains-topic-specific-sound-wave.md) — related

@@ -86,3 +86,4 @@ Study of 67 neuropsychology students comparing a mobile AR application for brain
 - [VR-based medical education with interactive 3D visualization enhances spatial comprehension of anatomy](vr-3d-visualization-enhances-anatomical-spatial-comprehension.md) — related
 - [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — related
 - [SRL competency improved more in the textbook group than in the AR group after a four-week SRL-based anatomy intervention](srl-competency-textbook-beats-ar-pilot-rct.md) — related
+- [Nursing students overwhelmingly preferred interactive over noninteractive simulation](cl-students-prefer-interactive-simulation.md) — related

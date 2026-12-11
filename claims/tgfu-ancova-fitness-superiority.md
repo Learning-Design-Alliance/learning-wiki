@@ -53,3 +53,4 @@ Quasi-experimental pre-post study of eight primary schools in Sonora, Mexico (18
 - [Within the experimental group, all six fitness components showed significant changes from pre- to post-test, with Cohen's d values of 0.63 or higher (medium to large)](tgfu-eg-within-group-gains.md) — related
 - [Boys and girls in both groups developed fitness similarly, showing no significant gender differences in pre-to-post developmental slopes on any component](tgfu-fitness-gender-similar-slopes.md) — related
 - [An eight-month physical education program produced a statistically significant physical activity difference between experimental and control groups of primary school children](pe-program-increased-primary-pa.md) — related
+- [Cardiorespiratory endurance showed no significant pre-post change in either the control or the experimental group](cardiorespiratory-endurance-unchanged-both-groups.md) — related

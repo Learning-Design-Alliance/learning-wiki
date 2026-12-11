@@ -40,6 +40,7 @@ Students listen to each thematic audio vocabulary lesson 15 to 20 or more times,
 ## Related Strategies
 
 - [Build regular reiteration of previously covered vocabulary topics into the EFL curriculum](curriculum-reiteration-one-step-forward-two-steps-back.md)
+- [Implement an Ebbinghaus-based repeated-listening schedule: four listens per episode with spaced follow-up practice](ebbinghaus-four-listening-repetition-schedule.md)
 
 ## Examples
 -

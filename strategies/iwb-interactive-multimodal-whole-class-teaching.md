@@ -45,7 +45,8 @@ Based on their findings, the authors recommend using IWB-integrated multimodal p
 - [Experimental-group students' listening comprehension scores rose significantly from pre-test to post-test after interactive whiteboard instruction with visual materials](../claims/iwb-visual-within-group-gain.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Integrate videos, visual materials, and technology into engaging interactive vocabulary lessons](integrate-videos-visuals-technology-vocabulary-lessons.md)
 
 ## Examples
 -

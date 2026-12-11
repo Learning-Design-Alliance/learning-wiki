@@ -21,7 +21,7 @@ sources:
 # Fostering Communities of Learning (FCL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 50 claims (32 for, 17 mixed, 1 against) · 57 studies (21 causal, 13 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 13 of 57 report an effect size · 38 claims rest on one study
+> **Evidence** · 52 claims (34 for, 17 mixed, 1 against) · 58 studies (22 causal, 13 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 14 of 58 report an effect size · 40 claims rest on one study
 
 ## Description and scope
 
@@ -130,6 +130,8 @@ Read against the model on 2026-10-19. Of the eleven claims listed here then, ten
 - [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no baseline difference between groups](../claims/jigsaw-tutorial-academic-motivation-postintervention.md) [+M] — attached 2026-11-06 from Haider Ambreen Khurshid et al. (2025), which proposed "Use the jigsaw method in settings with restricted faculty and resources because it requires fewer facilitators than tutorials".
 - [Most undergraduate dental students in the jigsaw group reported that the method enhanced their understanding, provided adequate discussion time, and allowed effective contribution](../claims/jigsaw-student-feedback-dental.md) [+M] — attached 2026-11-06 from Haider Ambreen Khurshid et al. (2025), which proposed "Use the jigsaw method in settings with restricted faculty and resources because it requires fewer facilitators than tutorials".
 - [A jigsaw and digitally supported task program produced significant pre-to-post increases in all measured psychological and motivational variables](../claims/jigsaw-digital-program-prepost-psychological-gains.md) [~W] — attached 2026-12-10 from Vaquero-Cristóbal et al. (2021), which proposed "Jigsaw technique with digitally supported tasks: a phased cooperative procedure for university subjects".
+- [Skill-specific CCT gains differ by method: Jigsaw raised explanation and flexibility, Group Investigation raised evaluation, synthesis and creativity, while lecture lowered creativity](../claims/skill-specific-cct-gains-jigsaw-group-investigation.md) [+W] — attached 2026-12-11 from Silva et al. (2023), which proposed "Jigsaw base-group / expert-group cycle for teaching problem-question content".
+- [Only the Jigsaw method improved critical thinking dispositions, overall and across truth-seeking, open-mindedness, systematicity, self-confidence, inquisitiveness and maturity of judgment; Group Investigation improved only inquisitiveness](../claims/jigsaw-improves-ct-dispositions-group-investigation-not.md) [+W] — attached 2026-12-11 from Silva et al. (2023), which proposed "Jigsaw base-group / expert-group cycle for teaching problem-question content".
 
 ## Illustrative design instance and observation record
 

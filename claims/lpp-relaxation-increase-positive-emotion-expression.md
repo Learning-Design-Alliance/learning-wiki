@@ -54,3 +54,5 @@ Between-group comparison of 12-week change scores in a quasi-experiment with 62 
 - [The relaxation program increased parent-rated emotion recognition in preschoolers, with a significant omnibus test but no surviving pairwise differences](relaxation-increase-emotion-recognition-parents.md) — related
 - [Loose parts play reduced salivary cortisol acutely during the 24th session, with no overall pre–post or between-group differences](lpp-acute-cortisol-decrease-24th-session.md) — related
 - [Preschool PATHS increased observer-rated prosocial skills during play relative to wait-list control](paths-preschool-prosocial-play-gain.md) — related
+- [Parents reported a decrease in preschoolers' emotion communication over the 10-week period](out-to-in-emotion-communication-decrease.md) — reports the opposite
+- [A socio-emotional competences program significantly increases social skills in male inmates relative to a waiting-list control group](socio-emotional-program-increases-social-skills-inmates.md) — related

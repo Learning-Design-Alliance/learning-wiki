@@ -53,3 +53,5 @@ Action research employing mixed methods examined the online course with 14 inser
 - [Teachers in the online robotics course recognized both the constraints of learning educational robotics online and the benefits of collaboration](online-robotics-learning-constraints-collaboration-benefits.md) — related
 - [Teachers in online team-based training reported significantly greater confidence in their technological pedagogical content knowledge after training](team-pd-tpck-confidence-gain.md) — related
 - [Reconceiving a Methods of Physics Teaching course for inservice teachers solves the enrollment problem that plagued preservice-only versions](methods-course-inservice-enrollment-solution.md) — related
+- [A scaffolded robotics intervention significantly increased preservice teachers' self-efficacy to teach with robotics (Cohen's d = 1.649)](scaffolded-robotics-significant-self-efficacy-gain.md) — related
+- [A self-guided robotics intervention significantly increased preservice teachers' self-efficacy to teach with robotics (Cohen's d = 1.398)](self-guided-robotics-significant-self-efficacy-gain.md) — related

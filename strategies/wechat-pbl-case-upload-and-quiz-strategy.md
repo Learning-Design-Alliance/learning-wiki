@@ -54,6 +54,7 @@ The article's implementable recipe for WeChat-PBL: micro clinical cases with rel
 - [Use telephone video-conferencing for interim monitoring of structured surgical training programs](video-conferencing-interim-curriculum-monitoring.md)
 - [Run participatory learning as group case discussion with representative answers and teacher commentary](boppps-participatory-group-case-discussion.md)
 - [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
+- [Upload more concise pre-class materials and provide presentation tutorial guidance when running the WeChat flipped-TBL blended model](wechat-blended-concise-materials-presentation-guidance.md)
 
 ## Examples
 -

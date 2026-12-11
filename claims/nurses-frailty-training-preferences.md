@@ -62,3 +62,4 @@ Descriptive analysis of an 11-item educational-needs questionnaire among the 558
 - [Most Australian podiatrists are willing to receive further education on DCD, preferring clinical guidelines, factsheets and online presentations](podiatrists-willing-further-dcd-education.md) — related
 - [Both training modes were well received, with most participants in both groups finding the courses work-relevant and willing to repeat the mode](both-modes-work-relevant-and-repeatable.md) — a narrower finding that bears on this claim
 - [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — related
+- [No teachers judged online-only delivery effective for oral medicine; most preferred offline or mixed online–offline modes](no-teachers-chose-online-only-oral-medicine.md) — related

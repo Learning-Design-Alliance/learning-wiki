@@ -50,3 +50,4 @@ Questionnaire comparison of the two groups of 16 students on five-point Likert i
 - [Repetition of input yielded higher scores than previewing questions, but the two supports did not differ significantly in this study](repetition-versus-previewing-listening.md) — related
 - Vocabulary pre-teaching was less effective than other forms of listening support in prior studies — related
 - [The majority of students perceived vodcasts as improving understanding of lecture material both as preview and revision tools.](positive-student-perceptions-of-vodcasts-preview-and-revision.md) — related
+- [Blended-group students reported that the model improved their autonomous learning](wechat-tbl-flipped-autonomous-learning.md) — related

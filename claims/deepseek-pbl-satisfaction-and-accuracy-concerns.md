@@ -61,3 +61,4 @@ Anonymous 10-item questionnaire administered only to the PBL-DeepSeek group, wit
 - [Most treatment students wanted to continue using the GPT-4 tutor after the study](gpt4-tutor-continuation-demand.md) — related
 - [Most student participants are extremely willing to use pedagogical prompts in future learning, though a minority express reluctance](student-willingness-to-use-pedagogical-prompts.md) — related
 - [Nearly all nurses in both groups preferred to take future continuing education in the same method they experienced](same-method-preference-future-continuing-education.md) — related
+- [Students rated digital storytelling positively but a minority of the experimental group did not prefer it over standard teaching](eds-student-perceptions-economics-mixed.md) — related

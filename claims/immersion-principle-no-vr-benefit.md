@@ -140,3 +140,4 @@ Table 6 summary of the author's lab's experimental tests reports the immersion p
 - [University students learn equally well from a desktop virtual reality science simulation completed at home as from the same simulation completed in a supervised classroom](simulation-learning-equivalent-home-classroom.md) — related
 - [Live 3D demonstration outperformed 2D learning with parental joint media engagement in 2-year-olds](live-3d-beats-2d-jme-toddler-recall.md) — a narrower finding that bears on this claim
 - [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — reports the opposite
+- [Student participation rose from low to high across five indicators after VR media use in the experimental class](vr-media-participation-low-to-high-five-indicators.md) — reports the opposite

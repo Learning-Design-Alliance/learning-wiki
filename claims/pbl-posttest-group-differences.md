@@ -53,3 +53,4 @@ Independent samples T test comparing post-test scores of the control and experim
 - [Moodle-based online argumentation implementation improved critical thinking disposition of science teacher candidates compared with a control group](moodle-online-argumentation-critical-thinking-disposition.md) — related
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](traditional-teaching-no-critical-thinking-gain.md) — related
 - [A one-way ANOVA on the same data verified the t-test finding that the experimental group outperformed the control group on total marks](anova-verifies-prw-total-score-advantage.md) — related
+- [Implementing controversial religious issues in learning improves students' critical thinking skills in higher education](controversial-religious-issues-improve-critical-thinking.md) — related

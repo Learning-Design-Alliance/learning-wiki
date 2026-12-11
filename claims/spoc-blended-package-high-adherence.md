@@ -72,3 +72,4 @@ Intervention adherence assessed using platform-generated learning records and in
 - [The application reduced average mastery time by approximately 44% compared to the traditional Iqro' method (18 hours vs. 32 hours)](mastery-time-reduced-44-percent-vs-iqro.md) — related
 - [The coordinative training program was feasible and well attended, with 89.6% adherence and no injuries](coordinative-program-feasibility-adherence.md) — related
 - [Participants who watched the intervention video completely and with concentration benefited more from it](treatment-fidelity-concentration-benefit.md) — related
+- [The Me and the Us of Emotions program was feasible in the school context, with high adherence, attendance, and participant responsiveness](me-us-program-feasible-high-adherence-attendance.md) — related

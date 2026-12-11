@@ -74,3 +74,4 @@ The article asserts as its framing premise that "Student engagement increases st
 - [Learners show higher motivation and engagement when the course is more interactive](interactive-courses-motivation-engagement.md) — a narrower finding that bears on this claim
 - [Web-based courses show 10%-20% higher dropout rates than traditional courses, with isolation and lack of connection cited as hindering factors](web-courses-dropout-isolation-background.md) — related
 - [Focus-group participants attributed online PBL's benefits to group interaction, mutual accountability and feelings of togetherness during quarantine](fgd-pbl-togetherness-interaction.md) — a narrower finding that bears on this claim
+- [Students perceived instructor facilitation, direction, and feedback as the most important factors keeping them active and motivated](instructor-facilitation-perceived-most-important.md) — a narrower finding that bears on this claim

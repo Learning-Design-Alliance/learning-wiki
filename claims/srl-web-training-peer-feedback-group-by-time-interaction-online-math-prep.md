@@ -144,3 +144,4 @@ Follow-up univariate repeated-measures ANOVAs in the same randomized trial: SRL 
 - [The intervention group did not show greater improvement than controls on the metacognition index](aol-no-mi-differential-improvement.md) — related
 - [Goal setting did not affect self-efficacy in mathematics for elementary students over eight weeks](goal-setting-no-effect-elementary-math-self-efficacy.md) — related
 - [SRL competency improved more in the textbook group than in the AR group after a four-week SRL-based anatomy intervention](srl-competency-textbook-beats-ar-pilot-rct.md) — related
+- [A 21-h SRL teacher training program did not significantly change university teachers' knowledge about self-regulated learning](srl-teacher-training-no-knowledge-gain.md) — related

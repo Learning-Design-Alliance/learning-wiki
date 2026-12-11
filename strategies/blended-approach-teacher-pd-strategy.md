@@ -51,6 +51,7 @@ The article recommends adopting a blended approach to professional development t
 
 - [Eight recommendations for supporting teachers' technology integration, including personalized professional learning and formalized coaching](pr-eight-recommendations-technology-integration-support.md)
 - [Future research and program design: online collaboration activities, in-service ICT training needs follow-up, and investigating characteristics of best blends](future-research-online-collaboration-best-blends.md)
+- [Adopt blended learning in Libyan public schools with comprehensive e-learning tools and teacher training in blended methods and technology use](libyan-public-school-blended-learning-adoption-strategy.md)
 
 ## Examples
 -

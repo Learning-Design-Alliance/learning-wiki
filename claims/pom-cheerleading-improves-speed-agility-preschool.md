@@ -49,3 +49,4 @@ Repeated-measures ANOVA in a 12-week intervention with 71 children (60 analyzed)
 - [Twelve weeks of pom cheerleading training improves preschool children's inhibitory control and working memory but not cognitive flexibility](pom-cheerleading-improves-inhibitory-control-working-memory.md) — related
 - [Speed quality partially mediates the effect of pom cheerleading training on preschool children's inhibitory control](speed-partially-mediates-cheerleading-inhibitory-control.md) — related
 - [The Skills4Genius program improved speed and agility but not vertical jump in 9-10-year-old children](skills4genius-speed-agility-not-vertical-jump.md) — related
+- [In a TPSR-SEM hybridization quasi-experiment, control-group students improved significantly in standing long jump and speed-agility while the experimental group did not, and large baseline between-group differences diminished by post-test](hybridized-tpsr-sem-control-group-fitness-gains.md) — related

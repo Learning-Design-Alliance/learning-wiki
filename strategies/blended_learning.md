@@ -110,6 +110,8 @@ Blended designs outperform either mode alone when the two components are deliber
 - [Blend synchronous and asynchronous delivery and shift some face-to-face content online post-pandemic](blend-synchronous-asynchronous-delivery-strategy.md)
 - [Implement e-service learning with self-paced lessons, clear expectations, milestone breakdown, and attention to digital divides](esl-implementation-strategy-crisis-contexts.md)
 - [Use virtual training as a complement or alternative to in-person training for staff who cannot attend face-to-face courses](virtual-training-complement-for-non-attenders.md)
+- [Adopt online blended flipped case-study teaching when distance delivery is required](online-flipped-case-study-blended-recommendation-pandemic.md)
+- [Post-pandemic teaching recommendations: recorded videos, online flexibility for part-time students, weighted continuous assessment, and small interactive face-to-face classes](post-pandemic-teaching-recommendations-statistics.md)
 
 ## Related Elements
 - [Lectures](../elements/lectures.md) — typically relocated to the online strand as recorded video

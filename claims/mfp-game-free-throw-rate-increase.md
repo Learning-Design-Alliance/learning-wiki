@@ -47,3 +47,4 @@ Analysis of game scoresheets from the basketball study comparing the last game b
 ## Related Claims
 - [A six-week MFP programme improved free-throw performance during training in national-level basketball players compared with a waitlist group](mfp-improves-free-throw-performance-basketball.md) — related
 - [Adherence to the MFP programme moderated its benefits: the highest-adherence table tennis participant improved in mindfulness skills and competition points while the lowest-adherence participant did not](adherence-moderates-mfp-benefits.md) — related
+- [A 7-week MAIC mindfulness training program improves free-throw shooting performance in male college basketball athletes](mindfulness-training-improves-free-throw-shooting-college-basketball.md) — related

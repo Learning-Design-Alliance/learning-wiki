@@ -54,3 +54,5 @@ Pre-test administered to both groups to verify homogeneity before treatment; the
 - [Before implementation, the experimental and control groups showed no statistically significant difference in academic achievement pre-test scores](absl-social-studies-pretest-equivalence.md) — related
 - [Before treatment, the flipped and non-flipped groups showed no significant difference in grammatical competence or paragraph writing pretest scores.](pretest-group-equivalence-grammar-writing.md) — related
 - [Internal and external locus of control groups were statistically equivalent on the achievement pretest before the flipped learning treatment](flipped-pretest-homogeneity-internal-external.md) — related
+- [ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar](flipped-efl-baseline-equivalence-ancova.md) — possibly the same claim (merge candidate)
+- [Both flipped classroom and active-learning strategies significantly improved English grammar, with no statistically significant difference between the two groups](flipped-efl-grammar-both-strategies-improve.md) — related

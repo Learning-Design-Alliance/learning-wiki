@@ -49,3 +49,4 @@ Gürpınar satisfaction questionnaire (Cronbach alpha 0.81 in this sample) admin
 - [Video-assisted teaching and skill demonstration produce equivalent post-test knowledge of surgical aseptic technique in first-year nursing students](video-vs-demonstration-equivalent-aseptic-knowledge.md) — related
 - [Video-assisted teaching does not significantly reduce nursing students' state anxiety before ROM practice compared with traditional teaching alone](video-assisted-teaching-no-anxiety-difference-rom.md) — related
 - [Video-assisted instruction improved CVC psychomotor skill performance one week after training, with large effect sizes](video-assisted-instruction-cvc-psychomotor-skills.md) — related
+- [Learning satisfaction was significantly higher in the traditional class group than in the online video-assisted teaching group](satisfaction-higher-traditional-class-fractional-curettage.md) — related

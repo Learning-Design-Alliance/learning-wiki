@@ -76,3 +76,4 @@ Descriptive comparison of mean pretest and posttest MCTA scores between the ILSC
 - [Learning model significantly affects junior high students' critical thinking skills, with DSI combined with mind map producing the highest scores](dsi-mind-map-highest-critical-thinking.md) — related
 - [RICOSRE produces higher critical thinking skills than conventional learning in eleventh-grade biology](ricosre-beats-conventional-critical-thinking.md) — related
 - [Students learning chemistry with project-based e-learning show higher critical thinking skills than students learning with direct e-learning](pjbel-higher-critical-thinking-than-del.md) — related
+- [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related

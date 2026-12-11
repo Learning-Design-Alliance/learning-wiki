@@ -66,3 +66,4 @@ Inductive thematic analysis of free-text post-simulation questionnaire responses
 - [Students in the CT-based capstone course reported high satisfaction, with choice, learning, structure, and examples as the best elements](student-feedback-choice-learning-structure.md) — related
 - [Open-ended student feedback on SIREN yielded four major themes: hands-on learning, collaboration and mentorship, program structure, and personal growth](siren-qualitative-four-themes.md) — related
 - [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
+- [Students' open-ended feedback named familiarizing with the clinical fields and excellent instructors as major strengths, and short duration and the high population of participants in each group as the major weakness](ece-qualitative-strengths-and-weaknesses.md) — related

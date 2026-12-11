@@ -73,3 +73,4 @@ Secondhand report of edTPA (2015) results, which the review says "demonstrated a
 - [Teacher licensure exams disproportionately fail teacher candidates of color without predicting teaching effectiveness](licensure-exams-disparate-fail-rates-no-effectiveness-prediction.md) — possibly the same claim (merge candidate)
 - [Racial disparities in TPA pass rates appear in low-performing programs but not in programs with passing rates above 90%](racial-disparities-vary-with-program-performance.md) — related
 - New York City teachers fail state certification examinations at far higher rates than teachers elsewhere in New York State — related
+- [Teachers' praxis scores were negatively correlated with their average disapproval rate per minute](praxis-score-negatively-correlated-disapproval.md) — related

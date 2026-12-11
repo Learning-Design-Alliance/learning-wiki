@@ -13,7 +13,7 @@ generated:
 # Operations and Place Value
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 110 claims (79 show a difference, 18 mixed, 13 no difference) · 71 studies (35 causal, 17 associational, 6 design, 4 quant-synthesis, 4 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 16 of 71 report an effect size · 106 claims rest on one study
+> **Evidence** · 114 claims (82 show a difference, 19 mixed, 13 no difference) · 72 studies (36 causal, 17 associational, 6 design, 4 quant-synthesis, 4 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 17 of 72 report an effect size · 110 claims rest on one study
 
 ## Description
 This page brings together two factors from the Learner Variability Navigator. Operations covers addition, subtraction, multiplication and division: at first learners treat an operation as an instruction about which calculation to do, and LVN stresses that they also need a conceptual understanding of what each operation means, which lets them estimate an approximate answer as well as calculate an exact one quickly and accurately. Place value is understanding that in the base-ten system the same digit stands for different values (ones, tens, hundreds) depending on its position, which children work out as they explore the size of numbers and how numbers relate.
@@ -157,6 +157,10 @@ Operations are assessed with standardised numerical operations subtests that ask
 - [In the procedural instructional condition, a marginal effect of condition on conceptual test items favored the collaborative group](../claims/marginal-condition-effect-procedural-condition-conceptual-items.md) [+M] — measured as an outcome of the instruction studied
 - [Training on elaborate arithmetical procedures can produce negative transfer, leading participants to solve simpler problems nonoptimally](../claims/negative-transfer-from-elaborate-training.md) [+M] — measured as an outcome of the instruction studied
 - [Mathematics gains largely did not persist six weeks after training; only Hands-On place value improvement remained](../claims/math-gains-not-durable-at-follow-up.md) [~M] — measured as an outcome of the instruction studied
+- [Attitude toward graphic organizers correlated significantly with conceptual understanding in the second treatment group but not in the first](../claims/attitude-conceptual-understanding-correlation-mixed-treatment.md) [~M] — learners who differ on it differ in outcomes
+- [Group assignment produced a significant main effect on post-instructional conceptual understanding of fraction operations among pre-service teachers](../claims/go-main-effect-posttest-fraction-understanding.md) [+W] — measured as an outcome of the instruction studied
+- [Groups taught with graphic organizers scored significantly higher on fraction-operations posttests than groups taught the traditional way](../claims/go-groups-outperform-traditional-fraction-posttest.md) [+W] — measured as an outcome of the instruction studied
+- [The graphic-organizer treatment group improved significantly from pretest to posttest while the traditional-method control group did not](../claims/go-treatment-significant-prepost-gain-fractions.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Numerical Operations Subtest of the Wechsler Individual Achievement Test (WIAT-III)** (Wechsler, 2009): Standardized test of procedural knowledge of Operations: writing numbers, counting and solving arithmetic problems, up to fractions and negative integers.

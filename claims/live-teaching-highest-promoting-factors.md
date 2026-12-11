@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-11
 sources:
   - id: tolonen-m-2024
     resource: "https://doi.org/10.1186/s12909-024-05864-7"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` 97.2% of Live-group students reported high concentration versus 54.7% (Live-stream), 73.6% (Vodcast) and 45.6% (Podcast), P < 0.01. [→ Tolonen M 2024](#tolonen-m-2024)
@@ -68,3 +69,4 @@ Cross-tabulation of all four promoting factors by teaching group (Table 3), each
 - [Liking and desire to reuse the teaching method were not associated with test scores in either short-term or long-term tests](liking-desire-reuse-not-associated-scores.md) — related
 - [Within teaching-modality groups, concentration was significantly related to better scores only in the Podcast group, and anticipation only in the Vodcast long-term test](modality-specific-promoting-factor-effects.md) — related
 - [First-person–view live streaming produces pre-to-post DOPS score gains comparable to face-to-face teaching of simple wound suturing in surgical clerkship students](ls-comparable-dops-gain-suturing.md) — related
+- [Vodcast and live classroom teaching produced significantly better final-test learning efficacy than podcast, with only a nonsignificant trend favouring vodcast over live-stream](vodcast-live-outperform-podcast-learning-efficacy.md) — related

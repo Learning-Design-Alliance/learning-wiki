@@ -46,6 +46,7 @@ In discussing resource allocation, the authors note PBL "often requires a high f
 
 - [Problem Based Learning](problem-based-learning.md)
 - [Use LCF risk clusters to target Supplemental Instruction recruitment and resource allocation](lcf-clusters-guide-si-resource-allocation.md)
+- [Promote PBL in small classes with a shift from passive learner to learning master and reasonable allocation of teaching resources](pbl-small-class-implementation-strategy.md)
 
 ## Examples
 -

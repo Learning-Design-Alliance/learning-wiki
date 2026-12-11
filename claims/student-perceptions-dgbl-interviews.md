@@ -50,3 +50,4 @@ Semi-structured interviews after the experiment with EG1 and EG2 students, using
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
 - [Group-based game-based learning produced higher feedback, goal clarity, and social interaction flow than individual format](group-format-higher-feedback-goal-clarity-social-interaction.md) — related
 - [Participants rated the game-based simulation workshop positively, with 73% reporting it helped them acquire new knowledge](sonogames-participant-feedback-ratings.md) — related
+- [Experimental-group participants regarded the gamified activity as fun, peer-interactive, hands-on, and supportive of content learning](gamified-activity-fun-peer-interactive-feedback.md) — related

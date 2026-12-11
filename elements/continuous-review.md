@@ -82,6 +82,7 @@ Continuous review counters the steep forgetting curve by re-exposing learners to
 - [Implement structured cognitive tools such as PEST repeatedly across training using a spiral curriculum with spaced repetition and successive deepening](../strategies/spiral-curriculum-repeated-pest-implementation.md)
 - [Structure online practice as distributed, interleaved problem solving with retrieval practice rather than massed, blocked review](../strategies/geas-distributed-interleaved-retrieval-design.md)
 - [Distribute lecture summaries between class meetings as spaced retrieval cues](../strategies/lecture-summaries-spaced-retrieval-cues.md)
+- [Implement an Ebbinghaus-based repeated-listening schedule: four listens per episode with spaced follow-up practice](../strategies/ebbinghaus-four-listening-repetition-schedule.md)
 
 ## Key Sources
 - Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. *Psychological Bulletin, 132*(3), 354–380. [doi:10.1037/0033-2909.132.3.354](https://doi.org/10.1037/0033-2909.132.3.354)

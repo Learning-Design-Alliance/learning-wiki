@@ -111,3 +111,4 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [Focus group interviews indicated higher engagement in GBL and gamification conditions than in traditional teaching](fgi-higher-engagement-gbl-gamification.md) — related
 - [Clinician educators identified increasing student numbers as the main factor affecting clinical teaching and suggested video demonstrations as one way to cope with larger groups](assessors-video-coping-large-groups.md) — related
 - [An immersive first-person simulated MCI experience differs from abstract learning methods such as didactics and tabletop exercises](immersive-first-person-mci-simulation.md) — related
+- [Nursing students overwhelmingly preferred interactive over noninteractive simulation](cl-students-prefer-interactive-simulation.md) — related

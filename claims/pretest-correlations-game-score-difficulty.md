@@ -68,3 +68,4 @@ Correlational analysis of G1 data with post-game perceived difficulty (rated 1 t
 - [Perceived subject difficulty across the MED4 curriculum correlates negatively with exam scores](perceived-subject-difficulty-negatively-correlates-with-exam-scores.md) — related
 - [Self-assessment does not statistically significantly predict performance in cybersecurity games](self-assessment-not-reliable-cybersecurity-game-predictor.md) — related
 - [Designing pretests for cybersecurity games poses three challenges: calibrating questions to game-relevant skills, keeping the test short while informative, and embedding it in the game](three-challenges-prerequisite-testing-cybersecurity-games.md) — related
+- [Completing all 15 game missions was positively correlated with higher day-7 post-test scores](mission-completion-correlated-day7-score.md) — related

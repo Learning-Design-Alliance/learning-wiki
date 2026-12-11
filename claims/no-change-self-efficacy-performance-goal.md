@@ -81,3 +81,5 @@ Wilcoxon signed-rank tests within each group (Tables 5-7); self-efficacy and per
 - [Neither intervention produced significant changes in stress perception or general teacher self-efficacy compared to control](no-significant-effects-stress-self-efficacy.md) — related
 - [Between-group effect sizes favoring SB-VLS over traditional lecture plus video lab demonstration were large for motivation, self-efficacy, and knowledge](sb-vls-between-group-large-effects-vs-vld.md) — related
 - [Intrinsic motivation, self-efficacy, and knowledge showed large pre-to-post increases in the SB-VLS group during a molecular cloning unit](sb-vls-large-within-group-gains-motivation-efficacy-knowledge.md) — reports the opposite
+- [Both feedback types increased self-efficacy, test anxiety and cognitive/metacognitive strategy scores; extrinsic motivation rose only in the VDO-feedback group](feedback-improves-motivation-and-learning-strategies.md) — reports the opposite
+- [Re-presenting the same unmarked tasks did not significantly change students’ self-efficacy, supporting the design’s reliability](no-change-self-efficacy-unmarked-repeated-tasks.md) — related

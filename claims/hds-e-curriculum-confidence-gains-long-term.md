@@ -53,3 +53,4 @@ Same repeated-measures follow-up of course completers, using the identical surve
 - [Knowledge gains from a one-day simulation curriculum persist at three months among pre-health students who completed follow-up.](simulation-knowledge-retention-three-months.md) — a broader claim this one bears on
 - [Management competency improved by 13.5% immediately after the lecture but declined by 6% at the two-month follow-up](management-competency-gain-declines-at-follow-up.md) — related
 - [Clinicians' knowledge scores rose from baseline to 6–10 month follow-up after completing the online HDS curriculum, in one uncontrolled pre-post study](hds-e-curriculum-sustained-knowledge-gains.md) — related
+- [BRCS resilience improved gradually up to 6 months after the simulation programme](sp-simulation-resilience-gradual-improvement-6-months.md) — related

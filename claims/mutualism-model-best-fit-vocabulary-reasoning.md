@@ -51,3 +51,4 @@ Model comparison in the Results section of a two-wave longitudinal SEM study (N 
 - [Both cognitive domains showed significant growth, negative self-feedback, and substantial individual differences in change over the interval](univariate-lcs-growth-negative-feedback.md) — related
 - [In a three-wave replication sample of children ages 6–8, the mutualism latent change score model fits vocabulary and reasoning development better than the g-factor and investment models](mutualism-model-outperforms-g-factor-investment-children.md) — possibly the same claim (merge candidate)
 - [A parallel-process implementation validates cross-domain (not within-domain) coupling, disfavoring a Matthew-effect account](parallel-process-validates-cross-domain-coupling.md) — related
+- [Cognitive measures showed no significant pandemic-status effects, in contrast to the academic declines, with smaller effect sizes](no-pandemic-decline-cognitive-measures-comorbid.md) — related

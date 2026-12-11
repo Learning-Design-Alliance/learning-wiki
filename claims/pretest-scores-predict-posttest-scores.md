@@ -59,3 +59,4 @@ Secondary finding from the multiple regression analyses for both regular and irr
 - [Knowledge-test scores correlated significantly with the self-assessed knowledge item at both pretest and posttest](knowledge-test-correlates-with-self-assessment.md) — related
 - [No group differences on immediate posttests for either feedback type on either measure](no-immediate-posttest-feedback-group-differences.md) — related
 - [Verbal assessment showed novices improved on procedural items and advanced learners improved on declarative items](verbal-assessment-differential-improvement.md) — related
+- [Higher pretest scores predict significantly better performance on all five assessment measures](pretest-scores-predict-assessment-performance.md) — a narrower finding that bears on this claim

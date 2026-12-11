@@ -49,3 +49,4 @@ Main effect analysis of the blocked RCT with 128 students randomized across thre
 - [The three conditions did not differ on reading outcomes other than reading comprehension](no-condition-differences-other-reading-outcomes.md) — related
 - [Students receiving reading intervention with math fact practice (RMATH) significantly outperformed BAU students on reading comprehension (ES = 0.77)](rmath-outperformed-bau-reading-comprehension.md) — related
 - [Reading anxiety moderated the RANX intervention effect on TOWRE word reading versus BAU, with the effect favoring RANX significant only for students scoring 11 points or fewer on the reading anxiety measure](reading-anxiety-moderates-ranx-towre-effect.md) — related
+- [Intervention effects on reading comprehension and word-problem outcomes were not moderated by intervention delivery mode (in-person vs. hybrid remote)](delivery-mode-did-not-moderate-intervention-effects.md) — related

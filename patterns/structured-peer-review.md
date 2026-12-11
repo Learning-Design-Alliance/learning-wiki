@@ -32,7 +32,7 @@ grain_size: lesson
 # Structured Peer Review
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 60 claims (35 for, 25 mixed) · 68 studies (23 causal, 12 quant-synthesis, 10 associational, 8 review, 6 design, 5 qualitative, 4 theoretical), `q1`–`q4` · 15 of 68 report an effect size · 45 claims rest on one study
+> **Evidence** · 65 claims (39 for, 26 mixed) · 70 studies (24 causal, 12 quant-synthesis, 10 associational, 8 review, 7 design, 5 qualitative, 4 theoretical), `q1`–`q4` · 16 of 70 report an effect size · 50 claims rest on one study
 
 ## Description and scope
 
@@ -156,6 +156,11 @@ Claims the earlier page cited, and others that bear on it, not used as core evid
 - [Anonymous peer review supports perceived relatedness: students learned from peers' perspectives, but distrust of peer markers and uneven participation undermined it](../claims/anonymous-peer-review-perceived-relatedness.md) [~W] — attached 2026-11-19 from Petersen et al. (2021), which proposed "Anonymous peer review as a remote feedback design for large, diverse classes".
 - [Three reviews per submission is the most common configuration, and three to five reviews is frequently cited as balancing accuracy, workload, learning outcomes, and engagement](../claims/three-to-five-reviews-balance-accuracy-workload.md) [+W] — attached 2026-11-21 from Uchswas Paul et al. (2025), which proposed "Design peer grading for three to five reviews per submission to balance grading accuracy against student workload and engagement".
 - [Increasing the number of peer reviews per submission generally enhances grading accuracy, but returns diminish beyond roughly five to six reviewers](../claims/more-reviewers-improve-accuracy-with-diminishing-returns.md) [+W] — attached 2026-11-21 from Uchswas Paul et al. (2025), which proposed "Design peer grading for three to five reviews per submission to balance grading accuracy against student workload and engagement".
+- [Focus groups with teachers and students yielded three categories on peer feedback — implementation requirements, required characteristics, and contributions — with twenty subcategories](../claims/focus-groups-three-categories-peer-feedback-nursing.md) [+W] — attached 2026-12-11 from António Ferreira et al. (2023), which proposed "Nine characteristics of peer feedback that enhance students' academic performance, systematized in the implementation guideline".
+- [Students still had some difficulty providing peer feedback, particularly when using the personal goals initially defined by their peers](../claims/peer-feedback-difficulty-peers-personal-goals.md) [~W] — attached 2026-12-11 from António Ferreira et al. (2023), which proposed "Implement peer feedback in clinical training only with prior training workshops, an implementation guideline, and an active role for students".
+- [The written peer feedback condition produced higher argumentative essay quality than the unwritten and managed conditions](../claims/written-peer-feedback-condition-superior-essay-quality.md) [+W] — attached 2026-12-11 from Mulyati et al. (2023), which proposed "Provide written online peer feedback supported by instructional guidance when training argumentative essay writing"; tests this page's relationship.
+- [Peer feedback quality was highest in the written condition, followed by the managed condition, then the unwritten condition](../claims/written-peer-feedback-condition-superior-feedback-quality.md) [+W] — attached 2026-12-11 from Mulyati et al. (2023), which proposed "Provide written online peer feedback supported by instructional guidance when training argumentative essay writing".
+- [Online peer feedback increased domain-specific knowledge, with written and managed conditions outperforming the unwritten condition](../claims/online-peer-feedback-increases-domain-specific-knowledge.md) [+W] — attached 2026-12-11 from Mulyati et al. (2023), which proposed "Provide written online peer feedback supported by instructional guidance when training argumentative essay writing".
 
 ## Illustrative design instance and observation record
 

@@ -48,3 +48,4 @@ Post-test comparison on the adapted French SACQ and MSSCWS dimensions (performan
 - [Being offered Supplemental Instruction shows no significant effect on first-year students' mental well-being](si-offer-no-effect-mental-wellbeing.md) — a narrower finding that bears on this claim
 - [Being offered Supplemental Instruction shows no significant effect on sense of belonging, measured with a low-reliability scale](si-offer-no-effect-belonging.md) — a narrower finding that bears on this claim
 - [In a randomized controlled trial, SI-PASS participation did not significantly improve final exam performance compared to a waiting-list control group](si-pass-rct-no-performance-effect.md) — related
+- [Being offered supplemental instruction did not significantly change sense of belonging](si-offer-no-belonging-effect.md) — related

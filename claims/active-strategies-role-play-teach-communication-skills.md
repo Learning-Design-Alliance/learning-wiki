@@ -52,3 +52,4 @@ A previous systematic review of effective strategies for teaching communication 
 - [Curricula predominantly featured interactive and experiential teaching methods such as simulation and project-based learning](mlm-curricula-interactive-experiential-methods.md) — related
 - [Pharmacy students overwhelmingly endorse communication skills training and prefer role play as the learning method](students-endorse-cst-role-play-preferred.md) — related
 - [Interns' written reflections highlight appreciation of the interactive format, teamwork and communication, and confidence building](qps-reflections-themes-engagement-confidence.md) — related
+- [Learner-centered active approaches foster engagement and lifelong learning; team-based learning surpassed traditional lectures in pharmacy education](learner-centered-shift-pharmacology-tbl.md) — related

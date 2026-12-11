@@ -88,3 +88,4 @@ Narrative review attributing this to Zhang et al.'s study in which students were
 - [Case-based small-group emergency education with practical training increased care workers' emergency performance more than lecture-based education](cbl-program-increased-emergency-performance.md) — related
 - [A three-hour innovative health literacy instructional module improved fifth-year medical students' health literacy knowledge more than no treatment (12% greater progress margin)](health-literacy-module-knowledge-gain.md) — related
 - [Mean OSCE performance scores did not differ significantly between the simulation video and control groups after the intervention](osce-simulation-video-no-performance-difference.md) — reports the opposite
+- [Game-based instruction outperformed traditional teaching on OSCE surgical-set performance](game-based-outperformed-traditional-osce-performance.md) — a narrower finding that bears on this claim

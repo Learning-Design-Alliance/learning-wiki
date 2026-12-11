@@ -56,3 +56,4 @@ The authors' concluding statement printed in the conclusion section, that "stude
 - [British empirical research concluded that students do not naturally progress in historical understanding with age but progress because of targeted instruction designed to support it](targeted-instruction-drives-historical-thinking-progression.md) — related
 - [The 4C learning model influenced students' psychomotor and affective learning outcomes](4c-influences-psychomotor-affective-outcomes.md) — related
 - [The authors interpret the traditional six-step approach as unable to nurture creative thinking, in contrast to the experimental model](traditional-approach-limits-creative-thinking.md) — related
+- [Students' academic ability did not significantly influence their scientific-writing learning outcomes](academic-ability-no-effect-scientific-writing.md) — related

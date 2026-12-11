@@ -51,3 +51,4 @@ Retention OSCE at 4 weeks post-teaching in the same 42-student three-group study
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Knowledge measured by MCQ decays significantly between immediate post-lecture testing and delayed testing 8–12 weeks later, regardless of lecture format](mcq-decay-8-12-weeks-after-lectures.md) — related
 - [Test scores decline between one and four weeks regardless of practice amount in Experiment 2](retention-interval-decline-exp2.md) — related
+- [Simulation Group students retained knowledge significantly better than Lecture Group students on a delayed retention test three weeks after the intervention](simulation-better-delayed-retention.md) — related

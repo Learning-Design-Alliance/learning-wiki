@@ -93,3 +93,4 @@ Qualitative synthesis of collaborative small focus groups with approximately 70 
 - [The authors report that secondary school students find the devices engaging and are surprised by mathematics' real-world applications](outreach-devices-found-engaging-surprising-real-world.md) — a narrower finding that bears on this claim
 - [Hands-on, real-world, active learning STEM activities appeared to promote positive STEM dispositions and greater interest in STEM careers](hands-on-real-world-stem-promotes-dispositions.md) — related
 - [Students learn from applying material to new problems rather than from lectures or reading (authors' teaching experience)](students-learn-by-applying-bnin-exercises.md) — related
+- [Teamwork, collaboration, and real-world design application items drew the strongest agreement within the Establish Connections subscale](teamwork-realworld-strongest-connections-items.md) — related

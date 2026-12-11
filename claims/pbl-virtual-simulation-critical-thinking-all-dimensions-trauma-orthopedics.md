@@ -73,3 +73,5 @@ Dimension-level critical thinking results in the same assessor-blinded RCT of 50
 - [MOOC-based blended teaching improves most critical thinking subdomains but is inferior for open mindedness and systemic capacity](mooc-blended-critical-thinking-mixed.md) — related
 - [Students learning chemistry with project-based e-learning show higher critical thinking skills than students learning with direct e-learning](pjbel-higher-critical-thinking-than-del.md) — related
 - [Blended teaching improved every CINS dimension, with the largest between-group difference in critical thinking and reasoning](blended-teaching-improves-all-cins-dimensions.md) — related
+- [CCTDI scale scores improved more in the experimental group than in the control group across the scales reported in Table 2](cctdi-scale-gains-larger-experimental-group.md) — related
+- [Experimental-group students taught with the elective course in a hybrid learning model showed a significant increase in total CCTDI critical thinking score, from 66.2 to 84.6](cctdi-total-increase-hybrid-experimental-group.md) — related

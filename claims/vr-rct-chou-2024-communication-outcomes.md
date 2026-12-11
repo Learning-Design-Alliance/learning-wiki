@@ -76,3 +76,5 @@ A pragmatic randomized controlled trial with 84 second-year nursing students (42
 - [HMD-based VR simulation increases nursing students' satisfaction with self-practice more than handout self-learning](hmd-vrp-increases-self-practice-satisfaction.md) — related
 - [Using the VR application significantly improved patient safety management knowledge compared with the control group](vr-app-patient-safety-knowledge-gain.md) — related
 - [Attitudes towards patient safety management improved significantly after using the application](vr-app-patient-safety-attitude-gain.md) — related
+- [Self-practicing ISBAR in desktop VR produced a superior learning outcome on sorting patient information compared with traditional paper-based simulation](desktop-vr-isbar-superior-sorting-outcome.md) — related
+- [Nursing students practicing ISBAR in desktop VR completed more complete runs of the practice than the paper-based group](desktop-vr-more-complete-practice-runs.md) — related

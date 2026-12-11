@@ -47,3 +47,4 @@ Hierarchical multiple regression analyses with T1–T2 change scores as outcomes
 ## Related Claims
 - [After the waiting-list classes received Quiet Time, their emotional and behavioral difficulties stabilized or improved despite end-of-year exam stress](qt-waiting-list-crossover-stabilization.md) — related
 - [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related
+- [Social self-esteem improved within the experimental group relative to baseline after the programme, but not relative to the control group](social-self-esteem-within-group-gain-only.md) — related

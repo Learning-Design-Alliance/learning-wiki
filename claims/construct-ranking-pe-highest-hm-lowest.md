@@ -48,3 +48,4 @@ Descriptive analysis of construct scores (mean of two items each) from the 103-r
 - [All six TAM/UTAUT construct scores were significantly above the neutral midpoint 3.0 with large effect sizes (r = 0.68 to 0.81)](ai-automation-acceptance-above-midpoint-large-effects.md) — related
 - [Gen Z students report high agreement on AI adoption constructs, with performance expectancy highest and social influence lowest](high-means-pe-highest-si-lowest.md) — related
 - [Social influence plays a diminishing role in Gen Z students' AI adoption intention](si-diminishing-role-gen-z-ai-adoption.md) — related
+- [Very high item means (4.5 or higher on a 1–5 range) limit the IQIB-ECEC scale's ability to differentiate groups of respondents](iqib-ecec-high-means-limitation.md) — related

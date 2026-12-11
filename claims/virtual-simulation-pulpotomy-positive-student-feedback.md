@@ -49,3 +49,4 @@ Self-report questionnaire completed by the experimental group after assessment, 
 - [Over 90% of virtual simulation students expressed satisfaction with the platform, rating realism, knowledge coverage, system smoothness and evaluation criteria above 4.5](students-view-virtual-simulation-as-future-teaching-trend.md) — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
 - [Students reported that pre-lab simulations improved conceptual understanding and confidence before physical experiments](openphys-understanding-confidence-gains.md) — related
+- [Students rated digital storytelling positively but a minority of the experimental group did not prefer it over standard teaching](eds-student-perceptions-economics-mixed.md) — related

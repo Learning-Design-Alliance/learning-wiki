@@ -67,3 +67,4 @@ In the same RHOME-VR between-subjects study, presence measured with Witmer and S
 - [VR learning produced higher hedonic-quality and overall user-experience ratings than slideshow learning](vr-higher-hedonic-user-experience.md) — related
 - [In Physics Playground's classroom study, IVR raised motivation and presence, and presence correlated positively with sense of positive agency](motivation-presence-agency-physics-classroom.md) — related
 - [Slideshow control participants outperformed both VR conditions on spatial learning tasks in RHOME-VR](rhome-vr-spatial-control-outperformed.md) — related
+- [Interactive video simulation yielded higher overall technology acceptance than noninteractive video simulation in undergraduate nursing students](cl-tam-higher-interactive-than-video.md) — related

@@ -53,3 +53,4 @@ The review attributes this finding to Liu et al., describing a remote training f
 - Scoping review identified 51 studies of simulation in neuro-oncological surgery, with AR the most frequently studied technology (25 of 51 articles) — related
 - [Synthetic models ranked a high median tactile realism (4 out of 5) compared to other model types and were rated most convenient for remote training](synthetic-models-high-tactile-realism-convenient-remote.md) — related
 - [XR-based training is associated with improved user performance in cranial neurosurgical simulation compared to non-XR conditions](xr-training-improves-neurosurgical-user-performance.md) — related
+- [Local interactive simulation may yield higher technology acceptance and authenticity than remote delivery (exploratory)](cl-local-int-simulation-higher-acceptance-authenticity.md) — related

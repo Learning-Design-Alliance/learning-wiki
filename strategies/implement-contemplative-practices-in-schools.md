@@ -52,6 +52,7 @@ The authors recommend that policymakers and practitioners bring meditation-based
 ## Related Strategies
 
 - [Integrate social-emotional learning into school programs alongside academic content](integrate-sel-curricula-academic-content.md)
+- [Provide preschool teachers with relaxation-based intervention programs and training to develop their social–emotional competence](teacher-relaxation-programs-social-emotional-competence.md)
 
 ## Examples
 -

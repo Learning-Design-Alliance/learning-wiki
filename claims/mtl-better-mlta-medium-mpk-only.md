@@ -73,3 +73,4 @@ Same quasi-experiment; Table 4 reports Low-Low post-test Sig. 0.661 and N-Gain S
 - [Metacognitive teaching-learning improved students' self-regulated learning more than conventional teaching, overall and at high and medium MPK levels](mtl-improves-srl-overall.md) — related
 - [Overall, students taught fractions with the PMRI approach show significantly better achievement and improvement of mathematics reasoning ability than students taught by conventional learning](pmri-fraction-reasoning-better-than-conventional.md) — related
 - [A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning](srl-problem-solving-metacognitive-effect.md) — related
+- [Conventional media produced no significant pretest-post-test learning outcome gain in the control class](control-class-no-significant-outcome-gain-conventional-media.md) — related

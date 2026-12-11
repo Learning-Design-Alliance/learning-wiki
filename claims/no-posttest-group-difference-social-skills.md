@@ -52,3 +52,4 @@ Post-test independent-samples t-tests and Mann-Whitney U tests comparing the two
 - [Head Start shows no discernible effects on social-emotional development for 3- and 4-year-old children](head-start-no-discernible-social-emotional-effects.md) — related
 - [At baseline, teachers rated girls higher on social skills and boys higher on problem behaviors, including internalizing problems](preschool-gender-differences-social-skills-baseline.md) — related
 - [A 4-week structured playful activity program during kindergarten break time significantly improved experimental-group children's total social skills from pretest to posttest](structured-playfulness-program-improves-kindergarten-social-skills.md) — reports the opposite
+- [Social skills scores of primary students improved significantly from pre-test to post-test after the strengthening program](social-skills-significant-gain-strengthening-program.md) — reports the opposite

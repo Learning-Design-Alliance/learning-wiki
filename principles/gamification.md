@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 94 claims (55 for, 36 mixed, 3 against) · 80 studies (40 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 19 of 80 report an effect size · 86 claims rest on one study
+> **Evidence** · 99 claims (60 for, 36 mixed, 3 against) · 83 studies (43 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 20 of 83 report an effect size · 91 claims rest on one study
 
 ## Conditional relationship
 
@@ -155,6 +155,11 @@ Claims read against this model that do not change it. Each says what it is and w
 - [Playing the CABG surgery puzzle game significantly improved surgical technology students' knowledge of CABG surgery stages and instruments](../claims/cabg-puzzle-game-improved-knowledge.md) [+W] — attached 2026-12-11 from Khorammakan et al. (2023), which proposed "Feedback, guidance and competition elements in educational puzzle games support learning".
 - [Surgical technology students' cognitive function scores in the scrub technologist role rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled pre-post study](../claims/cabg-puzzle-game-improved-cognitive-function.md) [+W] — attached 2026-12-11 from Khorammakan et al. (2023), which proposed "Feedback, guidance and competition elements in educational puzzle games support learning".
 - [Students in the games group reported positive attitudes toward gamification's benefit, motivation, and engagement](../claims/positive-student-attitudes-gamification-ppe.md) [+W] — attached 2026-12-11 from Dabbous M et al. (2023), which proposed "Team-based points competition over gamified case questions with immediate feedback and a leaderboard".
+- [Experimental-group participants regarded the gamified activity as fun, peer-interactive, hands-on, and supportive of content learning](../claims/gamified-activity-fun-peer-interactive-feedback.md) [+W] — attached 2026-12-11 from Wang (2023), which proposed "Prefer meaningful gamification built on cooperative and social mechanisms over competition and rewards".
+- [A non-digital token-based classroom game increased engagement (completed math exercises) in third-grade intervention students over 2 weeks, while the control group showed no significant change](../claims/token-game-increased-engagement-elementary-math.md) [+W] — attached 2026-12-11 from Eckert M et al. (2023), which proposed "Use non-digital, analog gamification (token-based games) to raise classroom engagement and performance in elementary math".
+- [Correctly solved math exercises also increased significantly in the intervention group over 2 weeks while the control group showed no significant change](../claims/token-game-improved-math-correctness.md) [+W] — attached 2026-12-11 from Eckert M et al. (2023), which proposed "Use non-digital, analog gamification (token-based games) to raise classroom engagement and performance in elementary math"; tests this page's relationship.
+- [The gamified ORDER anatomy program produced higher autonomy need satisfaction than conventional anatomy teaching](../claims/gamified-order-raises-autonomy-satisfaction.md) [+W] — attached 2026-12-11 from Latre-Navarro et al. (2023), which proposed "Use rewards as informative feedback and keep competition regulated and self-referential in gamified instruction".
+- [The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching](../claims/gamified-order-raises-competence-satisfaction.md) [+W] — attached 2026-12-11 from Latre-Navarro et al. (2023), which proposed "Use rewards as informative feedback and keep competition regulated and self-referential in gamified instruction".
 
 ## Objective and learner-valued goal
 

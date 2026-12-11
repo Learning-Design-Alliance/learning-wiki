@@ -67,3 +67,4 @@ Paired t-tests of providers' standardised HBB OSCE B simulation scores at 4 and 
 - [Theoretical and OSCE scores declined at the 2-month follow-up in both instruction groups, with no significant time-by-instruction-type interaction](scores-declined-2-months-no-time-type-interaction.md) — related
 - [OSCE B pass rates in the VR group were numerically higher than the immediate postcourse baseline at 3 and 6 months, while video and control declined](ehbb-osce-b-vr-numerically-higher-over-time.md) — related
 - [Midwifery educators' mean knowledge scores in Kenya rose from 60.3% before to 88.3% after a four-day EmONC capacity strengthening workshop in one uncontrolled pre-post study](emonc-workshop-improved-educator-knowledge.md) — related
+- [BLS–AED competency retention decreased significantly in both training groups at six months, by around 1.5 points out of 10 in knowledge and practical skills](bls-competency-retention-declines-six-months-both-groups.md) — related

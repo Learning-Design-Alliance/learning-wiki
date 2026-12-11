@@ -50,3 +50,4 @@ Descriptive observational findings from two in-vivo observations of each of nine
 - [Facilitators previously trained on the 1-on-1 MB modality plus a call showed significantly greater adherence than those trained via a recording of an in-person training](training-modality-adherence-mb.md) — related
 - [Facilitators with less than a master's degree tended to show better adherence to the MB curriculum than those with a master's degree or higher](facilitator-education-adherence-mb.md) — related
 - [Minimally trained, non-education-major college tutors implemented the structured program with high fidelity (average 96.3%)](minimally-trained-tutors-high-fidelity.md) — related
+- [The Me and the Us of Emotions program was feasible in the school context, with high adherence, attendance, and participant responsiveness](me-us-program-feasible-high-adherence-attendance.md) — related

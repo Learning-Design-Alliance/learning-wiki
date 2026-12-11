@@ -52,9 +52,11 @@ Where the humanist tradition ([Ginott](ginotts-congruent-communication.md), [Gla
 - [Teaching Styles as Warmth and Control](teaching-styles-warmth-and-control.md) — Kounin's tradition describes concrete teaching behaviors that help realize an authoritative (warm-and-controlled) climate regardless of a teacher's natural style
 
 ## Examples
+
 - [Effective Classroom Management Plan Criteria](../principles/effective-classroom-management-plan.md) — synthesizes prevention-oriented criteria consistent with this tradition
 - [Low-Profile Classroom Control](../strategies/low-profile-classroom-control.md) — Rinne's anticipation/deflection/reaction framework operationalizes withitness into concrete teacher techniques
 - [Antecedent-Behavior-Consequence Model](../elements/antecedent-behavior-consequence-model.md) — the applied-behavior-analysis tradition's own account of prevention through antecedent management, developed independently but converging on similar prevention-first advice
+- [Combine classroom management training with cognitive prompts to activate knowledge during teaching](../strategies/cm-training-cognitive-prompting-activation.md)
 
 ## Key Sources
 - Kounin, J. S. (1970). *Discipline and group management in classrooms*. Holt, Rinehart & Winston.

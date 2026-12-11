@@ -62,6 +62,7 @@ The report recommends treating infrastructure investment as inseparable from tec
 - [Employ trained teachers with adequate infrastructure to integrate e-labs into science lessons](teacher-training-infrastructure-e-lab-employment-strategy.md)
 - [Equip schools with technology infrastructure and provide professional development before implementing flipped classroom instruction](flipped-classroom-technology-and-pd-recommendations.md)
 - [Institutional recommendations: continuous teacher training, robust technology infrastructure and digital literacy as a priority](continuous-teacher-digital-training-recommendations-unasam.md)
+- [Staffing, equipment and software recommendations for implementing VR in BLS–AED training](vr-bls-implementation-recommendations.md)
 
 ## Examples
 -

@@ -108,3 +108,4 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [Students perceived the clinical simulation training as a safe environment to focus on and accept feelings](simulation-safe-environment-perception-ipv.md) — related
 - [Thematic analysis of open-ended responses identified enthusiasm for learning and role-play perspective-taking as what students learned from the course](open-ended-themes-enthusiasm-role-play-perspectives.md) — related
 - [Students named repetitive practice the VP's most important feature but wanted dual conversation with the virtual patient](vp-repetitive-practice-valued-dual-conversation-wanted.md) — related
+- [Diploma upgraders judged IVR refresher training might not build confidence in new students with no prior clinical experience](ivr-confidence-benefit-prior-clinical-experience.md) — related

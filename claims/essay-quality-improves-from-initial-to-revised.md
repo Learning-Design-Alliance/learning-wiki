@@ -82,3 +82,4 @@ Repeated-measures ANOVA across the three conditions (total N = 70) showed a sign
 - [Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning](pre-task-planning-improves-essay-organization.md) — related
 - [Students did not show evidence of self-revising when asked to write short first drafts without a forced paired revision assignment](no-self-revision-without-forced-paired-assignment.md) — reports the opposite
 - [Competence valuation decreases from before to after the task regardless of feedback type](competence-valuation-decreases-over-task.md) — related
+- [Online peer feedback intervention significantly improved argumentative essay quality from the draft phase to the revision phase](online-peer-feedback-improves-argumentative-essay-quality.md) — a narrower finding that bears on this claim

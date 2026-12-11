@@ -1,0 +1,54 @@
+---
+type: design
+id: open-ended-sociotechnical-design-challenge-fye
+title: Semester-long, team-based, open-ended socio-technical design challenge with curricular elements mapped to the KEEN 3C framework
+description: A semester-long, team-based, open-ended design challenge occupies a major portion of a required first-year Engineering and Society course.
+status: review
+generated:
+  by: "process:settle-candidates"
+  at: 2026-12-11
+sources:
+  - id: dewaters-j-and-kotla-b-2023
+    resource: "https://doi.org/10.3389/feduc.2023.1198161"
+    title: "DeWaters J and Kotla B (2023). Using an open-ended socio-technical design challenge for entrepreneurship education in a first-year engineering course. Front. Educ. 8:1198161. https://doi.org/10.3389/feduc.2023.1198161"
+    author: DeWaters J and Kotla B
+---
+
+# Semester-long, team-based, open-ended socio-technical design challenge with curricular elements mapped to the KEEN 3C framework
+
+> **Design** · [All designs](index.md)
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+
+## Description
+A semester-long, team-based, open-ended design challenge occupies a major portion of a required first-year Engineering and Society course. Teams apply the engineering design process to a societally relevant problem, culminating in a working prototype that meets performance specifications, with curricular elements mapped to the KEEN 3C framework. Projects "engage students in self-directed learning" and align with EML strategies such as "recognizing opportunities, evaluating markets, and learning from mistakes" to create value.
+
+## Design Implications
+
+### Context
+#### Requirements
+- Team formation, team contracts, goal-setting, and structured deliverables (proposal, progress report, final presentation with documentation) scaffold the iterative design cycle
+#### Constraints
+- The article states projects are limited in scope to accommodate resource and workspace constraints; prototype materials are confined to recycled or widely accessible items assembled with hand tools and adhesives
+
+### Target Learners
+- first-year engineering undergraduates
+
+### Learning Goals
+- engineering design process
+- teamwork and collaboration
+- entrepreneurial mindset skills
+- socio-technical thinking
+
+### Claims
+- [Fye Sociotechnical Challenge Em Growth All 3C](../claims/fye-sociotechnical-challenge-em-growth-all-3c.md) [+M]
+- [Connections Create Value Exceed Curiosity Fye](../claims/connections-create-value-exceed-curiosity-fye.md) [~M]
+- [Teamwork Realworld Strongest Connections Items](../claims/teamwork-realworld-strongest-connections-items.md) [+M]
+
+## Related Designs
+- 
+
+## Examples
+-
+
+## Key Sources
+- DeWaters J and Kotla B (2023). Using an open-ended socio-technical design challenge for entrepreneurship education in a first-year engineering course. Front. Educ. 8:1198161. https://doi.org/10.3389/feduc.2023.1198161

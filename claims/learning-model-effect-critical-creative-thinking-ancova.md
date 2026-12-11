@@ -55,3 +55,5 @@ ANCOVA analysis of quasi-experimental pretest-posttest nonequivalent control gro
 - [POPBLSTAD integration produced higher creative thinking scores than STAD, POPBL, and conventional learning](popblstad-higher-creative-thinking-lsd.md) — a narrower finding that bears on this claim
 - [POPBLSTAD integration produced higher critical thinking scores than STAD, POPBL, and conventional learning](popblstad-higher-critical-thinking-lsd.md) — a narrower finding that bears on this claim
 - [RICOSRE produces higher critical thinking skills than conventional learning in eleventh-grade biology](ricosre-beats-conventional-critical-thinking.md) — a narrower finding that bears on this claim
+- [LoIRQA produced significantly higher creative thinking scores than LoI or RQA in Indonesian eleventh-grade biology classes](loirqa-higher-creative-thinking-than-loi-rqa.md) — a narrower finding that bears on this claim
+- [LoIRQA produced significantly higher critical thinking scores than LoI or RQA in Indonesian eleventh-grade biology classes](loirqa-higher-critical-thinking-than-loi-rqa.md) — a narrower finding that bears on this claim

@@ -13,7 +13,7 @@ generated:
 # Flipped Classroom
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 96 claims (59 for, 31 mixed, 6 against) · 59 studies (39 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 17 of 59 report an effect size · 94 claims rest on one study
+> **Evidence** · 98 claims (59 for, 33 mixed, 6 against) · 61 studies (41 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 17 of 61 report an effect size · 96 claims rest on one study
 
 ## Description
 Flipped classroom is the element in which initial content exposure happens before class so in-class time can focus on application and feedback.
@@ -122,10 +122,13 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [Nursing students' self-efficacy scores for urinary catheterization rose from pre-test to post-test after a flipped classroom intervention, in one single-group pre-post study with no comparison group](../claims/fc-increases-catheterization-self-efficacy.md) [+W] — attached 2026-12-11 from Aguilera-Manrique et al. (2022), which proposed "Flipped classroom intervention for urinary catheterization training".
 - [A flipped classroom intervention increases nursing students' knowledge of urinary catheterization from pre-test to post-test](../claims/fc-increases-catheterization-knowledge.md) [+W] — attached 2026-12-11 from Aguilera-Manrique et al. (2022), which proposed "Flipped classroom intervention for urinary catheterization training".
 - [Observed ability to perform urinary catheterization rose from average to high ability from pre-test to post-test after a flipped classroom intervention, in one group with no comparison group](../claims/fc-improves-observed-catheterization-ability.md) [+W] — attached 2026-12-11 from Aguilera-Manrique et al. (2022), which proposed "Flipped classroom intervention for urinary catheterization training".
+- [Attendance declined over the semester in both groups, and the decline was steeper for flipped-classroom treatment students](../claims/fc-treatment-steeper-attendance-decline.md) [~W] — attached 2026-12-11 from Julie Buhl-Wiggers et al. (2023), which proposed "Flipped-classroom intervention design for first-year macroeconomics tutorials: online homework platform, solution videos, and instructor-facilitated groupwork".
+- [Flipped classroom tutorials produced a positive but statistically insignificant average effect on both pass rate and final exam grades in undergraduate macroeconomics](../claims/flipped-classroom-null-average-effect-macroeconomics.md) [~W] — attached 2026-12-11 from Julie Buhl-Wiggers et al. (2023), which proposed "Flipped tutorial intervention with collaborative problem-set group work, facilitator role and post-class video solutions".
 
 ## Examples
 
 - [Implement flipped learning in physical education sessions to improve academic indicators](../strategies/flipped-pe-session-implementation-strategy.md)
+- [Implement the token game in the face-to-face phase of flipped learning to seek similar motivational benefits](../strategies/team-of-animals-flipped-learning-strategy.md)
 
 ## Related Elements
 - [Pre-Class Preparation](pre-class-preparation.md)

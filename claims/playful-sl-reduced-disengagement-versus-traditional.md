@@ -68,3 +68,4 @@ Intra-subject rmANOVA results reported in the Results section: "changes in all v
 - [Playful service-learning raised compliance, affective, behavioral and cognitive engagement relative to directive teaching](playful-sl-gbl-increased-engagement-subscale-scores.md) — related
 - [Within the flipped-classroom experimental group, engagement rose significantly from pre-test to post-test on four sub-dimensions and disengagement fell significantly](experimental-group-prepost-engagement-gain.md) — related
 - [The autonomy-supportive intervention program increased students' classroom engagement and decreased their disengagement over the semester](asip-improved-engagement-disengagement.md) — related
+- [A 12-session game-based learning program improves secondary students' engagement, including reducing disengagement, in socially deprived communities](gbl-improves-engagement-znts.md) — related

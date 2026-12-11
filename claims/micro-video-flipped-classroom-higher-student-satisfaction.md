@@ -52,3 +52,5 @@ Anonymous 5-point Likert questionnaire (151 of 158 returned, 95.57% recovery) an
 - [Students perceived FC+CBL as more beneficial than LBC for motivation, comprehension, critical thinking, patient management and teamwork](fc-cbl-perceived-benefits-questionnaire.md) — related
 - [Students in the combined PBL-CBL group reported higher satisfaction and self-perceived learning abilities across seven questionnaire measures than the traditional group](pbl-cbl-higher-student-satisfaction-questionnaire.md) — related
 - [BOPPPS/FC-CBL residents self-rated their teamwork and clinical thinking higher than LBL residents on a five-point questionnaire](boppps-fc-cbl-higher-teamwork-clinical-thinking.md) — related
+- [Learning satisfaction was significantly higher in the traditional class group than in the online video-assisted teaching group](satisfaction-higher-traditional-class-fractional-curettage.md) — reports the opposite
+- [Blended-group students reported that the model improved their autonomous learning](wechat-tbl-flipped-autonomous-learning.md) — related

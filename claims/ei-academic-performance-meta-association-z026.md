@@ -56,3 +56,4 @@ Random-effects meta-analysis (DerSimonian-Laird, Fisher r-to-Z) of 44 studies, 4
 - [Emotional intelligence shows a moderate-high positive correlation with academic performance in a random-effects meta-analysis](emotional-intelligence-correlated-student-achievement.md) — related
 - [Heterogeneity across studies in the EI-academic performance meta-analysis was significantly high](high-heterogeneity-ei-performance-meta-analysis.md) — related
 - [Intelligence shows a significant, positive, moderate correlation with academic performance (r = 0.367)](intelligence-moderate-correlation-academic-performance.md) — related
+- [Social skills, emotional intelligence and self-esteem are positively correlated among male inmates, with the main associations between social skills and emotional intelligence](socio-emotional-variables-correlate-inmates.md) — related

@@ -51,3 +51,4 @@ Mann-Whitney U tests comparing 172 female and 54 male BEES students; Table 4 rep
 - [Pre-service teachers with a scientific baccalaureate hold significantly more positive attitudes toward integrated STEM education than those with a literary baccalaureate](scientific-baccalaureate-more-positive-stem-attitudes.md) — related
 - [Posttest attitude differences between experimental and control groups did not vary by gender](mesnevi-values-education-no-gender-difference.md) — related
 - [Pre-service teachers' attitudes toward integrated STEM education do not differ significantly by grade level](stem-attitudes-no-grade-level-difference.md) — related
+- [Male and female students did not differ significantly in any of the questions about students' views towards early clinical exposure](ece-attitudes-no-gender-differences.md) — related

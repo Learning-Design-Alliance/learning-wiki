@@ -46,3 +46,4 @@ This is the study's stated hypothesis, not a tested result: the paper prints no 
 
 ## Related Claims
 - [A randomized control trial of the Seeds of STEM curriculum was conducted with 42 Pre-K teachers across 17 classrooms, with baseline equivalence between groups](sos-prek-teacher-rct-baseline-equivalence.md) — possibly the same claim (merge candidate)
+- [Groups did not differ significantly in general pedagogical knowledge, classroom management knowledge items, self-efficacy, or practical experience](group-comparability-null-gpk-cm-knowledge.md) — related

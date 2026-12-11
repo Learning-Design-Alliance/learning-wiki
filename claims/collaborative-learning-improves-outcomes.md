@@ -169,3 +169,4 @@ This meta-analysis covered 39 classroom (not laboratory) studies from 1980 onwar
 - [Inquiry-oriented elementary science programs emphasizing professional development without science kits improve achievement (weighted ES=+0.36 in 10 studies)](inquiry-pd-without-kits-positive-effect.md) — related
 - [Meta-analytic evidence cited by the article shows cooperative goal structures outperform competitive ones in most offline task scenarios](sit-meta-analysis-cooperation-outperforms-competition-offline.md) — related
 - [Professional development for classroom organization and management (e.g., cooperative learning) shows positive outcomes in elementary mathematics (ES=+0.19)](pd-classroom-organization-elementary-math-es-019.md) — related
+- [Collaborative learning is student-centered while cooperative learning is teacher-centered, though both build on student interaction](collaborative-vs-cooperative-learning-distinction.md) — related

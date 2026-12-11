@@ -48,3 +48,4 @@ Descriptive analysis of DeepSeek adoption rates by grade-point quartile and grou
 - [A brief training intervention increases law students' self-reported use of an LLM in an issue-spotting examination (41.38% vs 26.32%)](training-increases-genai-adoption-issue-spotting.md) — a broader claim this one bears on
 - [High-performing statistics students disproportionately opted out of the final exam despite being able to earn a higher grade](high-interim-grade-students-opted-out-of-final.md) — related
 - [Trained LLM users score about 0.27 grade points higher than untrained LLM users on an issue-spotting examination](training-improves-exam-grade-points-llm.md) — related
+- [Opting for Pass/Fail grading has a significantly negative effect on all five assessment measures](pass-fail-grading-negative-effect-performance.md) — related

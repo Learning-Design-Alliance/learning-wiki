@@ -66,3 +66,4 @@ Two-sample t-test on final grades of the two cohorts: equal-variance p = 0.00518
 ## Related Claims
 - Web-facilitated section students earned significantly higher final course grade and final letter grade means than online section students — related
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — related
+- [Grade dispersion was lower in experimental groups using didactic stations than in control groups across academic periods](didactic-stations-lower-grade-variability.md) — related

@@ -72,3 +72,5 @@ ANCOVA on post-test EAS with RT as covariate in the same quasi-experimental stud
 - [Reading-skill gains after WM training were not attributable to group differences in motivation or attitude](wm-training-gains-not-motivation-artifact.md) — related
 - [Knowledge, attitude, and practice improvements were independent of physician background factors in each study group.](cme-gains-independent-of-background.md) — related
 - [Teachers' sustainability attitudes increased after GE activities, reaching statistical significance only on the environmental and economic dimensions](ge-sustainability-attitudes-environmental-economic.md) — reports the opposite
+- [Environmental attitude N-gain after Ethno-STEM learning does not differ significantly between any pair of achievement groups, and all groups' N-gain is low](ethno-stem-environmental-attitude-n-gain-group-null.md) — related
+- [Ethno-STEM learning implementation produces no significant pretest-posttest change in seventh-graders' environmental attitudes](ethno-stem-no-environmental-attitude-change.md) — related

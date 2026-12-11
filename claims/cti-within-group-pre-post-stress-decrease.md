@@ -70,3 +70,4 @@ Paired t-test within the experimental group from pre-test to follow-up in the sa
 - [A 10-week REE program delivered via WhatsApp significantly reduced perceived stress at post-test among religious education undergraduates compared with a control group](ree-whatsapp-reduces-stress-posttest-religious-education-undergraduates.md) — related
 - [Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
 - [Within the experimental group, test anxiety drops significantly from pretest to posttest and pretest to follow-up, with no significant change between posttest and follow-up](cbt-music-within-group-gains-maintained.md) — related
+- [A stressful-constraints program reduced worry from preintervention to postintervention, with no significant further change at follow-up](stressful-constraints-reduce-worry.md) — related

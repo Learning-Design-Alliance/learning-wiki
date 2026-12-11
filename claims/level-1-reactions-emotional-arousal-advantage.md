@@ -81,3 +81,4 @@ Review reports, citing Rogers et al. (prospective cohort, pediatric residents, N
 - [Asynchronous cart-based training is feasible for critical care nurses to learn ultrasound-guided PIV placement, with outcomes across Kirkpatrick levels I–IV](asynchronous-cart-training-feasible-us-piv-nurses.md) — related
 - [Satisfaction with the simulation experiences was high and similar after both modules](high-satisfaction-similar-across-modules.md) — related
 - [Students in three courses reported generally positive reactions to oral exams after initial anxiety](oral-exam-student-feedback-positive.md) — related
+- [At Kirkpatrick's reaction level, the concept map group rated program objectives and relevance higher than the lecture group, but engagement did not differ significantly](kirkpatrick-reaction-subscales-concept-map-mixed.md) — a narrower finding that bears on this claim

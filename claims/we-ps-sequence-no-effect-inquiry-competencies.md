@@ -87,3 +87,4 @@ MANCOVA on graphing application and transfer scores for 120 seventh-grade studen
 - [Students using worked-example worksheets in weekly Supplemental Practice sessions significantly outperformed control students on test 3 and the final exam in a large College Algebra course](sp-worked-examples-outperform-test3-final.md) — related
 - [No significant difference between training conditions on far transfer problems overall](no-far-transfer-difference-overall.md) — related
 - [Experiment 1: no significant difference between sequences on transfer post-test questions](exp1-no-difference-transfer-questions.md) — related
+- [The transfer model's effect on problem solving was topic-specific: significant for level of sound intensity and Doppler effect but not for sound intensity](transfer-math-gains-topic-specific-sound-wave.md) — related

@@ -49,3 +49,4 @@ Experiment 2 follow-up of the significant remoteness-by-difficulty interaction o
 - [Interleaved practice improves formula retrieval and final test performance for math volume problems compared with blocked practice](interleaving-benefits-volume-formula-learning.md) — related
 - [Standard interleaving of similar volume problems produced no greater final test performance than remote interleaving with dissimilar filler problems](no-advantage-standard-over-remote-interleaving.md) — related
 - [Remote interleaving outperformed remote blocking on key measures in Experiment 2, though combined-score advantages over blocked controls were not significant](remote-interleaving-beats-remote-blocking.md) — related
+- [The exam-score advantage of the blended model appeared on medium and difficult questions but not on easy questions](wechat-tbl-flipped-exam-difficulty-levels.md) — related

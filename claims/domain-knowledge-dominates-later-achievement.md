@@ -114,3 +114,4 @@ SEM models including academic precursors (Figures 3 and 4) showed spelling and m
 - [IQ accounts for about 3% of variance in reading intervention response after controlling for prior achievement, and only about 0.5% to 1% uniquely when additional covariates are included](iq-small-unique-variance-reading-intervention-response.md) — a narrower finding that bears on this claim
 - [Average working memory performance predicts report card grades beyond prior grades, but average self-regulation and achievement goals do not](average-wm-predicts-report-card-grades.md) — related
 - [A domain-general factor explains most of the covariance between reading and mathematics, leaving only 8% residual variance](domain-general-factor-explains-reading-math-covariance.md) — related
+- [Mathematics prior knowledge significantly predicted students' physics problem-solving competency](math-prior-knowledge-predicts-physics-problem-solving.md) — a narrower finding that bears on this claim

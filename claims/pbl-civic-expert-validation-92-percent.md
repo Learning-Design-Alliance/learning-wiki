@@ -49,3 +49,4 @@ Expert validation in the Finding section: Table 2 prints linguists 92.5%, presen
 - Expert and student judgements rate the WEIEC application feasible, with Aiken's V of 0.80 from experts and 0.81 from students — related
 - Expert validators rated the Corel VideoStudio Pro X7-based media very valid (97.7% material expert, 76.5% media expert) and a limited trial group rated it 93.06% — related
 - [Quality ratings placed the Hess' Law multiple-representation multimedia in the good criterion in both small-group and field trials](hess-law-multimedia-quality-good-ratings.md) — a narrower finding that bears on this claim
+- [Expert panels rated the historical VR media very appropriate, with total scores of 90/96, 94/100, and 88/92](vr-history-media-expert-validation-very-appropriate.md) — related

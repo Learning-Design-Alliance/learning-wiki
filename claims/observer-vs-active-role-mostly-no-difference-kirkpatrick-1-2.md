@@ -56,3 +56,4 @@ Systematic review (PROSPERO CRD42024611988) searching five databases for January
 - [Trainees and observers reported generally positive experiences with seven tools in 10 studies (Kirkpatrick level 1)](positive-trainee-experience-seven-tools.md) — related
 - [Pharmacy students reported strong engagement and positive reactions to the campaign as an experiential learning activity.](pharmacy-students-strong-engagement-experiential-campaign.md) — related
 - [Rotating roles has no effect statistically distinguishable from zero on any attitudinal outcome](rotating-roles-null-effect.md) — related
+- [At Kirkpatrick's reaction level, the concept map group rated program objectives and relevance higher than the lecture group, but engagement did not differ significantly](kirkpatrick-reaction-subscales-concept-map-mixed.md) — related

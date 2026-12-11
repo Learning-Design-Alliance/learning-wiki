@@ -54,3 +54,4 @@ Pre-test phase of the quasi-experimental nonequivalent control group study, usin
 - [Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test](inochemlaw-pretest-equivalence.md) — related
 - [Experimental and control groups showed no significant difference in pre-test vocabulary scores, supporting group equivalence at baseline](youtube-study-pretest-equivalence.md) — related
 - [Project-based learning produced significantly higher collaboration skills than the 'doing a project' method in Design and Technology after a 7-week intervention](pbl-higher-collaboration-design-technology.md) — related
+- [Before the experiment, the Padlet and control groups were statistically equivalent on collaboration and communication, with low baseline skill levels](padlet-groups-equivalent-low-baseline-pretest.md) — a broader claim this one bears on

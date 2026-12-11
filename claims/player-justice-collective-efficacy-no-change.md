@@ -69,3 +69,4 @@ Repeated-measures ANOVA on the players' ratings identified period main effects f
 - [In agentic AI-supported online learning, perceived autonomy, competence, and relatedness are each positively associated with learning motivation](sdt-needs-positive-learning-motivation-agentic-ai.md) — related
 - [Players of trained coaches perceived increased coach decision-making competence, while players of untrained coaches perceived significant decreases in overall competence, motivation and attitude influence](players-decision-making-competence-increase-control-decline.md) — related
 - [No intervention effect on perceived autonomy or relatedness; both groups increased perceived autonomy over time](no-intervention-effect-autonomy-relatedness.md) — related
+- [The intervention improved collective efficacy and perceived team performance but not individual performance](tactical-team-building-improves-collective-efficacy-team-performance.md) — reports the opposite

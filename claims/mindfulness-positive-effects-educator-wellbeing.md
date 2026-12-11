@@ -85,3 +85,4 @@ The review-style brief reports, citing Frank, Reibel, Broderick, Cantrell, and M
 - [High workload and classroom demands are associated with stress, burnout, and mental health problems, while reduced workload and job resources relate to better health and job satisfaction](teacher-workload-burnout-wellbeing.md) — related
 - [Eight longitudinal and controlled studies indicate teacher wellbeing positively influences sleep quality, intention to stay in the job, perceived student engagement, enthusiasm, self-efficacy, and behavior](teacher-wellbeing-causal-evidence-longitudinal.md) — related
 - [Curriculum-embedded interventions showed non-significant improvements versus controls in mental wellbeing, loneliness, self-compassion and burnout](curriculum-embedded-wellbeing-interventions-null-wellbeing-outcomes.md) — related
+- [The brief praise training did not significantly change teachers' job satisfaction scores](praise-training-no-job-satisfaction-change.md) — related

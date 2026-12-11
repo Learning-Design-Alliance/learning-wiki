@@ -52,3 +52,4 @@ ANCOVA using group membership as independent variable and pretest scores as cova
 - [Pretest scores significantly predicted posttest scores, supporting the pretest as an ANCOVA covariate in this study](pretest-covariate-significant-ancova-games-study.md) — related
 - [Pretest argumentation competence significantly predicts posttest argumentation competence after the intervention (Matthew effect).](prior-argumentation-competence-predicts-posttest.md) — related
 - [In covariate-controlled mixed-effect regression of early numeracy scale gains, group membership was a significant predictor, while DAS outcomes were not](group-predicts-early-numeracy-gains-controlled-models.md) — related
+- [Participation in the specifically designed course is a significant positive predictor of posttest knowledge in both dimensions when pretest results are held constant.](course-participation-predicts-posttest-knowledge.md) — related

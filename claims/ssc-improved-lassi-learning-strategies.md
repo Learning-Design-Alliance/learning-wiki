@@ -67,3 +67,4 @@ Subscale analysis of the same pre-post LASSI data, reported with percentile scor
 - [MSLQ learning strategy scores improved significantly pre- to post-course, with practice effects ruled out for cognitive and resource management strategies but possibly contributing to metacognitive strategy gains](ssc-improved-mslq-learning-strategies.md) — related
 - [Participants' GPA improved significantly over the school year, with 81% improving and 66% improving enough to have academic probation status removed](ssc-improved-gpa-and-removed-probation.md) — related
 - LASSI Self-Regulation cluster scores showed the greatest pre/post gain among coached students, with increasing trends in all three clusters — related
+- [After the collaborative intervention, students reported greater use of learning and study strategies on four LASSI subscales and the total scale](lassi-strategy-gains-after-collaborative-intervention.md) — related

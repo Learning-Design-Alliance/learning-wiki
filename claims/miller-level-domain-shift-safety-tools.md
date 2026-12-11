@@ -49,3 +49,4 @@ The review's cross-tabulation of Miller level by domain reports that "seven of a
 - [Twenty of 34 tools assessed the two highest Miller levels ('shows how' and 'does'), with team work, risk management and communication the most assessed skills](most-tools-target-higher-miller-levels.md) — related
 - [No reliable and valid summative toolbox covering all patient safety domains at all four Miller levels can yet be constructed, but many tools are useful for formative feedback](no-summative-toolbox-yet-formative-feedback-possible.md) — related
 - [Safety competency domains are covered unevenly: risk management and team work dominate, while optimising human and environmental factors is least assessed](uneven-domain-coverage-safety-competency-tools.md) — related
+- [Realist synthesis outcomes aligned with Miller's pyramid, but most interventions lacked entrustment-level (level 5) outcomes](pharmacology-outcomes-millers-pyramid-alignment.md) — related

@@ -52,3 +52,4 @@ Qualitative coding of the open-ended critical thinking questionnaire given to pe
 - [Users report that Disha's Socratic hint-based guidance fosters independent thinking and critical problem-solving](disha-socratic-hints-foster-independent-thinking.md) — related
 - [Fourteen shared competency themes emerge from analysis of formal and informal learning goals](fourteen-learning-goal-themes-astro.md) — related
 - [The review reports that constructivist approaches such as problem-based, inquiry-based, and collaborative learning enhance critical thinking and engagement](constructivist-strategies-enhance-critical-thinking-engagement.md) — related
+- [Students and teachers identified reflective critical thinking as one of the most significant contributions of the peer feedback model](peer-feedback-critical-reflective-thinking-contribution-nursing.md) — related

@@ -60,3 +60,4 @@ Path analysis of cross-sectional survey data from 600 adolescents in seven Harle
 - [All five academic identity dimensions significantly predict academic performance, led by academic commitment (β = 0.648)](identity-dimensions-predict-performance-jiroft.md) — related
 - [School belonging shows small-to-moderate positive correlations with motivational, social-emotional and behavioural outcomes (r between .30 and .39)](school-belonging-motivational-social-behavioural-correlations.md) — related
 - [Value-based motivations explain why some achievement goal orientations co-occur: pairs based on non-conflicting values correlate positively](value-conflict-explains-goal-orientation-co-occurrence.md) — related
+- [Self-evaluation of performance does not mediate the effect of social position on task interest development, despite a small positive correlation between the two](no-mediation-task-interest-self-evaluation.md) — related

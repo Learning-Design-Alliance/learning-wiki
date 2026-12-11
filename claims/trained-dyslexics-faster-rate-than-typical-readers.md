@@ -50,3 +50,4 @@ Random-intercept mixed model with fixed factors Time and Group on factor scores,
 - [Enhanced letter spacing improved reading accuracy and speed in dyslexic children, but reading speed remained below typical readers in a subsequent study](enhanced-letter-spacing-improves-reading-speed-lag-persists.md) — related
 - [Letter-speech sound integration training produced large gains in total word reading fluency in dyslexic children relative to waiting-list controls](lss-training-large-fluency-gains-dyslexia.md) — related
 - [Training improved spelling accuracy, spelling fluency and letter-speech sound identification fluency relative to waiting-list controls](lss-training-spelling-and-identification-fluency-gains.md) — related
+- [The intervention narrowed the word reading accuracy gap between at-risk readers and typically reading peers](tier2-intervention-accuracy-gap-narrowed-typical-readers.md) — related

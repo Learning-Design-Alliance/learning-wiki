@@ -59,3 +59,4 @@ Single-group pre/post study of 64 nursing students using the CTDI-CV; paired t-t
 - [Critical thinking skills, measured by CTDI-CV, showed no statistically significant improvement after the flipped classroom](ctdi-cv-no-critical-thinking-improvement.md) — related
 - [Overall critical thinking scores did not significantly change from pre-test to post-test in either group](integrated-training-no-critical-thinking-gain.md) — related
 - [Sandwich teaching significantly improved nursing students' total critical thinking disposition, with significant gains in systematization ability and cognitive maturity](sandwich-teaching-improved-critical-thinking-nursing.md) — related
+- [A mind mapping based on standardized patient program increased postgraduate nursing students' self-efficacy in patient education](mm-sp-program-improved-self-efficacy.md) — related

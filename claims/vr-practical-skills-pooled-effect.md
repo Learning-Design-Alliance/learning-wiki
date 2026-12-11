@@ -55,3 +55,4 @@ Fixed-effects meta-analysis of four randomized controlled trials assessing VR fo
 - [The VRS intervention showed a significantly higher regression coefficient for learning confidence than traditional teaching in a generalized estimating equations model](vrs-greater-learning-confidence-growth.md) — related
 - [VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](vr-no-advantage-nursing-skills.md) — reports the opposite
 - [VR shows no significant difference from other methods on performance time, with high unexplained heterogeneity (pooled SMD=–0.55, P=.47)](vr-performance-time-no-difference-high-heterogeneity.md) — related
+- [Nursing students practicing ISBAR in desktop VR completed more complete runs of the practice than the paper-based group](desktop-vr-more-complete-practice-runs.md) — related

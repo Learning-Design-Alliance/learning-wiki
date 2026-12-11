@@ -77,3 +77,4 @@ Quasi-experimental "Non-randomized Control Group Pretest-Posttest Design" with 4
 - [Flipped classroom instruction backed by digital storytelling lectures significantly improved K-12 physics post-test achievement compared with pre-test performance](dst-flipped-classroom-improved-physics-achievement.md) — related
 - [Mobile video online learning improved nursing staff's PPE learning achievement more than lecture-based teaching (d = 0.53)](mvola-improves-ppe-learning-achievement.md) — related
 - [Students taught with Inquiry Collaboration Project Based Learning achieved higher post-test scores in the Indonesian language course than students taught by lecturing](icpbl-posttest-achievement-higher-than-lecture.md) — related
+- [Online video-assisted teaching produced higher post-test MCQ knowledge scores than traditional class for fractional curettage](mcq-posttest-higher-online-video-fractional-curettage.md) — a narrower finding that bears on this claim

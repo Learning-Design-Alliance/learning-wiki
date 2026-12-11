@@ -71,3 +71,4 @@ Secondary analyses in the same experiment examined the three load subscales sepa
 - [Intervention group produced a higher proportion of anatomy strength codes in qualitative feedback compared with controls](anatomy-strength-codes-intervention-qualitative.md) — related
 - [Extraneous load showed low internal consistency (α = 0.283), limiting its interpretability in this VR anatomy context](incarne-extraneous-load-poor-reliability.md) — related
 - [Immersion in VR increases learner presence and minimizes distractions but can create extraneous cognitive load that detracts from learning objectives](vr-immersion-balance-extraneous-load.md) — related
+- [Peer presence did not increase students' reported cognitive load when learning from a video lecture](peer-presence-no-cognitive-load-effect-video-lectures.md) — related

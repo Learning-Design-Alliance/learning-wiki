@@ -70,3 +70,4 @@ Pre-post comparisons on the self-efficacy scale showed intervention gains on all
 - [Participants rated the gatekeeper training event significantly more favorably than the control event, with no adverse personal impacts](gatekeeper-training-high-satisfaction-no-harm.md) — related
 - [Early-career psychiatrists' self-rated self-efficacy in conducting suicide risk assessments rose significantly from pre- to post-intervention after a 20-minute GenAI simulator session, in one uncontrolled pre-post study](genai-simulator-increases-suicide-assessment-self-efficacy.md) — related
 - [The formative assessment intervention raised students' self-efficacy regarding a forthcoming test](fa-intervention-raises-self-efficacy.md) — related
+- [The brief praise training significantly increased teachers' self-efficacy scores](praise-training-increased-teacher-self-efficacy.md) — related

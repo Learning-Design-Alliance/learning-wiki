@@ -54,3 +54,4 @@ Quasi-experimental study (Masoumian Hosseini et al. 2022, Iran) of 60 third-year
 - [Performance deteriorated over time in both teaching approaches, with two-month scores significantly lower than two-week post-intervention results](performance-deterioration-both-approaches.md) — related
 - [One-time educational interventions show transient effects, with knowledge and performance declining within months of initial training](one-time-education-transient-effects-infection-control.md) — reports the opposite
 - [Both simulation and case-based discussion improved knowledge from pre-test to post-test, and scores were maintained at 4–6-month retention](both-methods-improve-and-maintain-knowledge.md) — related
+- [Game-based learning showed no significant OSCE 2 to OSCE 3 decline while traditional-group scores declined significantly](game-based-retention-osce2-osce3-no-decline.md) — related

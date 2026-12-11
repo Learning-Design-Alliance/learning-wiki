@@ -56,3 +56,4 @@ Multilevel analysis of teacher beliefs questionnaires from 17 teachers across th
 - [TPACK-based education applications raise prospective science teachers' self-efficacy belief levels toward science education more than the current curriculum after a 14-week course](tpack-applications-raise-prospective-teacher-science-self-efficacy.md) — related
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ teacher self efficacy belief](metacognitive-strategies-increased-teacher-self-efficacy-belief.md) — related
 - [Metacognitive strategies did not significantly change prospective teachers’ science teaching self efficacy belief](metacognitive-strategies-no-significant-science-teaching-self-efficacy-gain.md) — related
+- [A scaffolded robotics intervention significantly increased preservice teachers' self-efficacy to teach with robotics (Cohen's d = 1.649)](scaffolded-robotics-significant-self-efficacy-gain.md) — related

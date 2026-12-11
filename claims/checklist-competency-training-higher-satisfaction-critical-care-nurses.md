@@ -50,3 +50,4 @@ Quasi-experimental before-after study of 150 critical care nurses comparing pre-
 - [Perceived organizational support and person–organization fit rose significantly from pre-test to post-test in one uncontrolled pre-post study of checklist-based competency training](checklist-competency-training-raised-support-and-pofit.md) — related
 - [Competence dimension scores varied in their pre-test-to-post-test changes after Jeffries-framework simulation, with no significant change in professional development, in one single-group pre-post study](jeffries-simulation-dimension-specific-competence-changes.md) — related
 - [Within the intervention group, school engagement scores rose significantly from pre-test to post-test across all dimensions](within-group-engagement-gains-intervention-group.md) — related
+- [Patients' satisfaction with nursing students' health education rose from 16.22% to 71.62% after the program](patient-satisfaction-rose-16-to-72-percent.md) — related

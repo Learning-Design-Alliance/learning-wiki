@@ -47,3 +47,4 @@ Null results from the study's two-way ANOVA hypothesis tests, as stated in the c
 ## Related Claims
 - [The 4C learning model influenced students' psychomotor and affective learning outcomes](4c-influences-psychomotor-affective-outcomes.md) — related
 - [The 4C model's influence on cognitive-domain outcomes was not statistically significant](4c-cognitive-domain-not-significant.md) — related
+- [Students' academic ability did not significantly influence their scientific-writing learning outcomes](academic-ability-no-effect-scientific-writing.md) — possibly the same claim (merge candidate)

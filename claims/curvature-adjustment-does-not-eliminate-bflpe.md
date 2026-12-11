@@ -60,3 +60,4 @@ Multilevel Model 3 in the same TIMSS 2019 sample added a quadratic achievement t
 - [The negative BFLPE varies somewhat with individual achievement via a small but significant latent cross-level interaction](cross-level-interaction-bflpe-varies-with-individual-achievement.md) — related
 - [No significant latent interaction between gender and individual achievement on academic self-concept](no-gender-by-achievement-interaction-self-concept.md) — related
 - [No significant latent quadratic effect of individual achievement on academic self-concept](no-latent-quadratic-achievement-self-concept-effect.md) — related
+- [Controlling for peer ability levels leaves the treatment effect estimates and teacher rank results unchanged](peer-ability-controls-no-change-teacher-rank-results.md) — related

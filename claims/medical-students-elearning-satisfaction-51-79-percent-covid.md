@@ -61,3 +61,4 @@ Systematic review synthesis of 24 cross-sectional studies identified through sea
 - [Croatian health sciences students rated their satisfaction with exclusive COVID-19 e-learning at 3.7 out of 5 on average, with 39.6% finding it better and 24.9% worse than classic learning](croatian-health-students-satisfaction-e-learning-3-7.md) — a narrower finding that bears on this claim
 - [Most sixth-year medical students gave a positive evaluation of fully online virtual reality training during the COVID-19 pandemic](positive-evaluation-online-vr-training-covid.md) — related
 - [The e-learning shift during COVID-19 was feasible, but the main drawback in medical education is the impossibility to practice in person](e-learning-shift-feasible-practice-drawback.md) — related
+- [FUS teachers reported satisfied implementation of the 40 writing activities despite COVID-19 disruption](fus-teacher-fidelity-satisfaction-covid.md) — related

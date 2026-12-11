@@ -69,3 +69,4 @@ Paired-sample t-tests on TMMS-24 emotion regulation. Significant change appeared
 - [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](ei-program-increases-adolescent-ei.md) — reports the opposite
 - [Emotional perception showed the greatest pre–post development, followed by emotional understanding and finally emotional regulation](emotional-perception-greatest-programme-gain.md) — related
 - [A six-session tutor-delivered socio-emotional programme significantly improved the family and social dimensions of adolescent self-concept](socioemotional-programme-family-social-selfconcept-gains.md) — related
+- [A socio-emotional competences program significantly increases perceived emotional intelligence in male inmates, mainly on the clarity dimension](socio-emotional-program-increases-emotional-intelligence-inmates.md) — related

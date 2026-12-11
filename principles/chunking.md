@@ -31,7 +31,7 @@ sources:
 # Chunking
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 19 claims (13 for, 6 mixed) · 18 studies (7 causal, 5 review, 3 quant-synthesis, 1 qualitative, 1 design, 1 theoretical), `q1`–`q3` · 3 of 18 report an effect size · 15 claims rest on one study
+> **Evidence** · 20 claims (14 for, 6 mixed) · 19 studies (8 causal, 5 review, 3 quant-synthesis, 1 qualitative, 1 design, 1 theoretical), `q1`–`q3` · 3 of 19 report an effect size · 16 claims rest on one study
 
 ## Conditional relationship
 
@@ -100,6 +100,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Normal adults typically can keep in mind only about 3 or 4 items, a limit replicated across many methods](../claims/adult-working-memory-limit-3-4-chunks.md) [+W] — attached 2026-10-17 from Cowan Nelson (2014), which proposed "Avoid presenting more than a few items or ideas at once unless they can be rapidly integrated".
 - [The longer and more difficult the motor problem, the more advisable it is to break it into units and learn both the units and their connections under massed conditions](../claims/difficult-problems-part-method-massed.md) [+W] — attached 2026-10-23 from Pechstein (1921), which proposed "Learn difficult motor problems by the part method with massed effort on each short unit and on the connections"; tests this page's relationship.
 - [Conceptual chunking recodes concepts into fewer dimensions, saving capacity at the cost of making some relations temporarily inaccessible](../claims/conceptual-chunking-reduces-dimensions-inaccessible-relations.md) [+W] — attached 2026-11-28 from Graeme S. Halford et al. (1998), which proposed "Assess processing capacity with novel structures whose chunks have not been prelearned".
+- [Word-spaced Chinese text was the easiest for intermediate CSL learners to process, showing the fewest fixations and regressions and the shortest regression path durations](../claims/word-spaced-text-easiest-csl-eye-movements.md) [+W] — attached 2026-12-11 from Cui Y (2023), which proposed "Present Chinese reading passages to CSL learners with word-based interword spacing to support online reading processing"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

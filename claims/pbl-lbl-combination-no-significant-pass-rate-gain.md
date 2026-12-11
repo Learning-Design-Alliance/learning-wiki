@@ -49,3 +49,4 @@ Subgroup meta-analysis of pass rates for the PBL+LBL vs LBL comparison (6 studie
 - [PBL yields higher course examination pass rates than LBL in introductory Chinese undergraduate medical courses](pbl-higher-pass-rates-chinese-medical-courses.md) — related
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical theoretical knowledge assessment scores than LBL alone in Chinese medical students](pbl-lbl-hybrid-better-theory-scores-china.md) — related
 - [Combining PBL with LBL does not produce superior teaching effectiveness compared with exclusive PBL application](pbl-lbl-combination-not-superior-to-exclusive-pbl.md) — related
+- [Combining PBL with traditional teaching was associated with significantly higher excellent rates and pass rates on the Immunochemistry final exam than the traditional expository model alone](pbl-combination-higher-excellent-pass-rates-immunochemistry.md) — reports the opposite

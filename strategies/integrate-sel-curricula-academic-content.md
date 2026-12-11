@@ -53,6 +53,7 @@ Based on the moderate observed relationship between positive emotions and person
 - [Train university students in stress-coping techniques alongside early screening for attention or learning difficulties](coping-training-plus-attention-screening-strategy.md)
 - [Integrate mindfulness training programs into nursing curricula to support focus, self-awareness, and emotional regulation](mindfulness-training-in-nursing-curricula-strategy.md)
 - [PE teachers should design programs that develop emotional recognition, relationships and interpersonal communication alongside physical skills](pe-programs-emotion-focused-design.md)
+- [Provide preschool teachers with relaxation-based intervention programs and training to develop their social–emotional competence](teacher-relaxation-programs-social-emotional-competence.md)
 
 ## Examples
 -

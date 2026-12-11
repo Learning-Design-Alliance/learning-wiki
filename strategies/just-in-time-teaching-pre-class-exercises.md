@@ -44,6 +44,7 @@ JiTT exercises cover material to be covered in the next class and are submitted 
 - [Three guidelines to encourage completion of targeted pre-class reading](targeted-pre-reading-guidelines.md)
 - [Periodic Astrobites reading assignments with guided questions, electronic response collection, and in-class discussion](method1-periodic-reading-guided-questions.md)
 - [Use weekly electronic reflection sheets to maintain dialogue and offer personalised support during school placements](weekly-reflection-sheets-placement-support.md)
+- [CTCA pre-lesson assignment: gather indigenous knowledge and web resources before class](strategy-ctca-prelesson-indigenous-web-assignment.md)
 
 ## Examples
 -

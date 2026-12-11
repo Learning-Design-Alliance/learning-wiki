@@ -64,3 +64,5 @@ True experimental pre-test–post-test control group study; 49 pre-service teach
 - No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest — a broader claim this one bears on
 - [Digital RPP improves critical thinking disposition more than traditional group practice](rpp-digital-platform-critical-thinking-gains.md) — related
 - [PBL activities improve EFL learners' critical thinking skills compared with traditional teaching methods, according to studies the review narrates](pbl-enhances-cts-versus-traditional-teaching-song-2024.md) — related
+- [Implementing controversial religious issues in learning improves students' critical thinking skills in higher education](controversial-religious-issues-improve-critical-thinking.md) — related
+- [A specifically designed university course significantly improves pre-service teachers' cognitive dispositions of adaptive intervention competence over one semester, with gains more pronounced than in the control group.](university-course-improves-adaptive-intervention-knowledge.md) — related

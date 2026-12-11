@@ -49,6 +49,7 @@ The article recommends addressing the overall performance decline by improving h
 - [Increase Synchronous Teacher Presence](increase_synchronous_teacher_presence.md)
 - [Integrate targeted one-hour interactive online lectures on common orofacial conditions into continuing dental education, with periodic reinforcement](targeted-online-lecture-continuing-dental-education.md)
 - [Virtual Flipped Classroom](virtual_flipped_classroom.md)
+- [Post-pandemic teaching recommendations: recorded videos, online flexibility for part-time students, weighted continuous assessment, and small interactive face-to-face classes](post-pandemic-teaching-recommendations-statistics.md)
 
 ## Examples
 -

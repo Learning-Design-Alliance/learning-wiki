@@ -53,3 +53,4 @@ Historical cohort comparison of grade distributions before (2016–2017, 2020) v
 - By the end of the course the experimental group's final grade distribution was markedly skewed toward higher grades and poor project presenters fell from 22% to 5%, versus 28% in the control group — related
 - [Hands-on model practice shifted the distribution of performance grades, with more excellent and fewer poor scores than video-and-literature training alone](model-practice-performance-grade-distribution.md) — related
 - [No shift was observed at the lower end of the diagnostic score distribution, where students from under-resourced schools typically score](no-lower-end-distribution-shift-2021.md) — related
+- [Within the PBL cohorts the score distribution shifted between 2019 and 2020, with a higher proportion of Grade 2019 students in the 70–79 band and a higher proportion of Grade 2020 students in the 60–69 band](score-band-shift-2019-2020-immunochemistry.md) — related

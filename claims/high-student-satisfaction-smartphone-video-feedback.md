@@ -56,3 +56,4 @@ Ad hoc six-item questionnaire with 5 response categories administered to the vid
 - [Students strongly accept instructional videos as supplementary learning material and desire more of them](high-acceptance-instructional-videos-medical-students.md) — related
 - [Community health workers reported high satisfaction with tablet-based training, with battery life and video pausing the main technical issues](chw-satisfaction-tablet-training-technical-issues.md) — related
 - [Most students in the flipped micro-video group agreed the model stimulated learning interest and developed autonomous learning, analyzing and problem-solving abilities](micro-video-flipped-classroom-perceived-ability-gains.md) — related
+- [Experimental-group teachers reported high social validity for the brief praise training programme](high-social-validity-brief-praise-training.md) — related

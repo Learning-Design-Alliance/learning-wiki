@@ -85,6 +85,7 @@ The routine works by having learners explore a problem space before receiving ex
 - [Use the Ten Times Two routine to build observational vocabulary before data analysis](ten-times-two-looking-activity.md)
 - [Use low-stakes, multiple-entry warm-ups like \"Which One Doesn't Belong?\" to reduce fear of wrong answers](which-one-doesnt-belong-low-stakes-warmup.md)
 - [Three-component strategy for enhancing necessary topic-specific prior knowledge at the start of each topic](three-component-prior-knowledge-enhancement-strategy.md)
+- [Open each class with a prior-knowledge survey followed by individual and shared reading with instructed strategies](prior-knowledge-survey-then-individual-shared-reading.md)
 
 ## Examples
 - **Visual Thinking Strategies (VTS)** ([vtshome.org](https://vtshome.org)) — Housen and Yenawine's museum-education method: a facilitator asks "What's going on in this picture?" and paraphrases every response; I Notice I Wonder is a classroom-friendly descendant.

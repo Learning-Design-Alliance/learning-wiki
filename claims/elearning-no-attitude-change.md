@@ -48,3 +48,4 @@ Null result on the 9-point Counsellor Response Form attitude measure in the rand
 - [A 1-day e-learning programme improved empathic communication skills measured by a video-viewing test of a simulated patient among midwives and perinatal healthcare workers](elearning-improves-video-assessed-empathic-communication.md) — related
 - [A 1-day e-learning programme improved empathic communication skills measured by paper-and-pencil multiple-choice test among perinatal clinicians](elearning-improves-paper-empathic-communication.md) — related
 - [Male and female subjects responded differently, confounding interpretation](sex-differences-confound-attitude-change.md) — related
+- [No improvement in attitude towards communication after the simulation programme](alicante-sp-simulation-no-attitude-improvement.md) — related

@@ -25,7 +25,7 @@ grain_size: unit
 # Self-Regulated Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 92 claims (38 for, 50 mixed, 4 against) · 77 studies (30 causal, 14 review, 10 associational, 9 quant-synthesis, 8 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 18 of 77 report an effect size · 85 claims rest on one study
+> **Evidence** · 93 claims (39 for, 50 mixed, 4 against) · 78 studies (31 causal, 14 review, 10 associational, 9 quant-synthesis, 8 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 18 of 78 report an effect size · 86 claims rest on one study
 
 ## Description and scope
 
@@ -118,6 +118,7 @@ Re-read against the model on 2026-10-19 (wave 2): the nine claims listed here an
 - [Self-regulation based reading education significantly raises 5th graders' reading motivation relative to the current program](../claims/srl-reading-education-improves-reading-motivation.md) [+W] — attached 2026-11-02 from Tuncay Türkben (2019), which proposed "Self-regulation based reading lesson plans structured in forethought, performance, and self-reflection phases with gradual responsibility transfer".
 - [Fifth-graders learning science in IVR with embedded SRL support outperformed the non-SRL group on posttest water-concept knowledge](../claims/srl-ivr-posttest-outperformed-nsrl.md) [+W] — attached 2026-12-01 from Ying-Tai Hsu (2025), which proposed "IVR science unit with SRL strategies embedded across forethought, performance, and self-reflection phases"; tests this page's relationship.
 - [Before-reading metamotivational scaffolding produced the highest general science literacy on the total score and the same ordering emerged for all five literacy components](../claims/bef-scaffolding-best-science-literacy.md) [+W] — attached 2026-12-10 from Michalsky T (2021), which proposed "Embed metamotivational scaffolding before science text engagement, and also at reflection-on-action, rather than only during reading".
+- [Among Ethiopian grade 12 students, SLI-SRL laboratory instruction produced significantly higher post-test conceptual understanding of acid–base and solution chemistry than regular instruction.](../claims/sli-srl-higher-posttest-conceptual-understanding.md) [+W] — attached 2026-12-11 from Mirtachew T. Ali et al. (2023), which proposed "SLI-SRL laboratory lesson pattern of pre-laboratory preparation, teacher scaffolding, and reflective group discussion"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

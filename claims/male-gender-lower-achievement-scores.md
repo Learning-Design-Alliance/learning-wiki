@@ -53,3 +53,4 @@ Multivariate linear mixed model coefficients (Table 2), reported in Results. The
 - [Female residents scored significantly higher than male residents on total LGBT-DOCSS-JP scores](female-residents-higher-lgbt-docss-jp-total.md) — related
 - [Being female is negatively associated with Math and Science scores but has no significant effect on Reading](female-negative-math-science-not-reading.md) — reports the opposite
 - [Male gender is the only significant predictor of lower overall CIA/pCIA knowledge scores in a multivariate regression](male-gender-lower-knowledge-scores.md) — related
+- [Male students scored significantly lower than female students on assignment scores](male-students-lower-assignment-scores.md) — related

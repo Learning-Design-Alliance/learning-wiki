@@ -50,3 +50,4 @@ This is the study's reported outcome analysis of an experimental and control gro
 - [Children who attend pre-kindergarten are more ready for kindergarten at the end of their pre-k year than children who do not attend](prek-attendance-kindergarten-readiness.md) — a broader claim this one bears on
 - [Participation in organized out-of-school-time physical activity shows no significant correlation with social skill development during breaks](no-ost-physical-activity-correlation-social-skills.md) — reports the opposite
 - [8 weeks of street-dance training significantly promotes executive attention in preschool children on the ANT](street-dance-training-promotes-executive-attention.md) — related
+- [Teaching physical skills produces significant physical changes in preschoolers compared with no physical skills teaching](physical-skills-teaching-significant-physical-changes.md) — related

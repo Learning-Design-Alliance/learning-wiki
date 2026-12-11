@@ -48,3 +48,4 @@ Repeated-measures MANOVA of questionnaire responses from both groups of 40 found
 - [Students' positive attitudes toward jigsaw learning depend on the teacher being good, with no difference in teacher skills rated between conditions.](positive-attitudes-contingent-on-good-teaching.md) — possibly the same claim (merge candidate)
 - [Jigsaw cooperative learning produces more positive student attitudes toward learning than traditional lecture-based instruction in Vietnamese higher education.](jigsaw-learning-positive-attitudes-vietnamese-higher-ed.md) — related
 - [Students taught with jigsaw reported positive views, rating it highly effective, student-centered, and achievement-enhancing](jigsaw-opinions-erzurum-7th-grade.md) — related
+- [Collaborative learning is student-centered while cooperative learning is teacher-centered, though both build on student interaction](collaborative-vs-cooperative-learning-distinction.md) — related

@@ -79,3 +79,4 @@ Baseline comparison of the two intact classes before treatment: control M=5.730 
 - [Internal and external locus of control groups were statistically equivalent on the achievement pretest before the flipped learning treatment](flipped-pretest-homogeneity-internal-external.md) — related
 - [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related
 - [Before training, the experimental and control groups did not differ significantly on the baseline theoretical examination](virtual-simulation-pulpotomy-baseline-equivalence.md) — related
+- [The Moodle and Facebook groups were statistically comparable in writing accuracy and fluency before the intervention](pre-test-comparability-moodle-facebook-groups.md) — related

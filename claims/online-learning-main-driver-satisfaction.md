@@ -47,3 +47,4 @@ Principal component analysis of the 11-item, five-point Likert satisfaction ques
 ## Related Claims
 - [Flipped and blended learning shows mixed effectiveness in diabetes education, dependent on learner preparation and integration with experiential practice](flipped-blended-mixed-preparation-dependent.md) — related
 - [Residents rated all learning-experience and satisfaction dimensions significantly above neutral, and satisfaction with technological implementation was the strongest predictor of overall satisfaction](resident-satisfaction-technology-implementation-predictor.md) — related
+- [Blended-group students reported that the model improved their autonomous learning](wechat-tbl-flipped-autonomous-learning.md) — related

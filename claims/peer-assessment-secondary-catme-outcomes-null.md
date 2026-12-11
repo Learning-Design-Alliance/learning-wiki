@@ -46,3 +46,4 @@ Regression analysis controlling for baseline scores across secondary CATME subsc
 
 ## Related Claims
 - [A transparent, points-based peer assessment system did not improve team contribution in a cluster RCT among undergraduate medical students](points-based-peer-assessment-no-team-contribution-gain.md) — related
+- [The intervention improved commitment to the team and teammate inside sacrifice relative to the control group](tactical-team-building-improves-commitment-and-sacrifice.md) — related

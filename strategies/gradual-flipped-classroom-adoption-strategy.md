@@ -63,6 +63,7 @@ The authors' six-step recommendation set for teachers or administrators wishing 
 - [Assign effective, guidance-rich science simulations as unsupervised home activities to free class time and widen access](assign-simulations-as-home-homework.md)
 - [Prepare flipped classroom implementation through teacher training, orientation, monitoring, and short video lessons](fc-implementation-preparation-strategy.md)
 - [Evaluate students' technology knowledge and provide training before implementing blog-based instruction](assess-tech-knowledge-train-before-blog-instruction.md)
+- [Implement the token game in the face-to-face phase of flipped learning to seek similar motivational benefits](team-of-animals-flipped-learning-strategy.md)
 
 ## Examples
 -

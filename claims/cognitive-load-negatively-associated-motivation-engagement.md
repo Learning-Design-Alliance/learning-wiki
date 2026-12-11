@@ -58,3 +58,4 @@ Structural equation model estimated on the same N = 1287 student survey sample, 
 - [Usability correlates negatively with extraneous load and positively with engagement, and flow correlates positively with engagement](correlations-among-usability-load-flow-engagement.md) — related
 - [Cognitive load was positively associated with pedagogical knowledge but negatively associated with teaching efficacy](cognitive-load-opposite-associations-knowledge-efficacy.md) — related
 - [Extraneous cognitive load in IVR negatively predicted learning outcomes: environmental load reduced SRL gains in both groups, and instructional load reduced knowledge in the NSRL group](extraneous-load-negatively-predicts-ivr-outcomes.md) — related
+- [Review reports a strong inverse correlation between flow experience and cognitive load impacting learning outcomes](flow-cognitive-load-inverse-correlation.md) — related

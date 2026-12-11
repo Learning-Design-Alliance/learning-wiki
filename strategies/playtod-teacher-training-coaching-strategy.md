@@ -57,6 +57,7 @@ An implementable professional-development recipe for preschool playground progra
 - [Pair Tier 2 intervention delivery with professional development workshops and in-class coaching visits](pd-workshops-plus-in-class-coaching-tier2.md)
 - [Deliver childcare-centre health interventions as on-site educator training plus resources and ongoing support](hsds-educator-training-support-strategy.md)
 - [Train preschool educators in managing children's groups and modelling pro-social behaviours before implementing a social-emotional program](teacher-training-effective-group-management-deco-se.md)
+- [Deliver classroom-management training as feedback on teachers' own observation data followed by a short presentation of four essential steps for managing behaviour](four-essential-steps-managing-behaviour.md)
 
 ## Examples
 -

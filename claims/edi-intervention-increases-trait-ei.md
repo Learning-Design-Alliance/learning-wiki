@@ -55,3 +55,4 @@ Repeated-measures analysis of the intervention group (n = 136) in a quasi-experi
 - [Without intervention, trait EI remains stable in the first year and significantly decreases during the second year (6th grade)](ei-declines-without-intervention-sixth-grade.md) — related
 - [Group 3 students’ empathic ability increased significantly after the two-term intervention and remained higher than their pre-intervention baseline at every subsequent time point](group3-empathy-increase-after-two-term-intervention.md) — a narrower finding that bears on this claim
 - [The experimental group scored significantly higher on trait emotional intelligence at pre-test, though not after Bonferroni correction](pre-test-trait-ei-difference-favoured-experimental-group.md) — related
+- [The reading-promotion intervention also improved emotional intelligence, with the omega group gaining 1.08 points of a maximum of seven](reading-intervention-emotional-intelligence-gain.md) — related

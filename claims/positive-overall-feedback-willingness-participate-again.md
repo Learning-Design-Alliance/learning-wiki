@@ -62,3 +62,4 @@ Descriptive feedback from the 76-answer questionnaire: 66 students (86.8%) would
 - [Majority of students prefer PB-ARS and report greater willingness to prepare for future lectures using it](pb-ars-preferred-adjunct-tool.md) — related
 - [Physicians reported satisfaction and self-anticipated practice change after the gamified case series](physicians-self-report-practice-change-and-satisfaction.md) — related
 - [Most physiotherapy students report that the gamified methodology increased their motivation and satisfaction](gamified-methodology-increases-student-motivation-satisfaction.md) — related
+- [Most students reported increased reading comprehension and motivation after using Lëttëra](lettera-satisfaction-motivation-perceptions.md) — related

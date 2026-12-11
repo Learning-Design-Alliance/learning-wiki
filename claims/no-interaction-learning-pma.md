@@ -50,3 +50,4 @@ Two-way ANOVA interaction test (Table 3 and text) on 140 students. Both the text
 - [Prior mathematical ability had a significant main effect on mathematics critical thinking ability](pma-significant-main-effect-critical-thinking.md) — related
 - Instructional model interacts with critical thinking ability in affecting argumentative writing skill — related
 - [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — related
+- [The interaction between scientific-approach instructional books and academic ability had no effect on scientific-writing learning outcomes](book-academic-ability-interaction-null.md) — related

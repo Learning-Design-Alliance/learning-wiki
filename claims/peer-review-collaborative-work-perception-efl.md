@@ -46,3 +46,4 @@ Questionnaire study of students in experimental peer review groups at PUCE; clos
 
 ## Related Claims
 - [Jigsaw group students reported mostly positive opinions, most commonly easier experiments, exchange of ideas, and shorter experiment duration](jigsaw-positive-student-opinions.md) — related
+- [EFL learners who used Padlet in group work held positive perceptions of it as a collaborative learning tool](efl-learners-positive-perceptions-padlet-collaboration.md) — related

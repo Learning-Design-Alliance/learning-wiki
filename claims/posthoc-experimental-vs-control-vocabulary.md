@@ -47,3 +47,4 @@ Post-hoc analysis conducted after a significant one-way ANOVA (F = 49.07) to loc
 ## Related Claims
 - [Both cooperative and competitive learning strategies produce significantly better English vocabulary development than traditional instruction for Iranian intermediate EFL learners](cooperative-competitive-beat-traditional-vocabulary-efl.md) — related
 - [Both the movie-adaptation and news-adaptation groups significantly outperformed the control group on listening posttest, and did not differ from each other](tukey-both-adaptation-groups-beat-control.md) — possibly the same claim (merge candidate)
+- [Cooperative-only versus mixed cooperative-and-competitive game mechanics showed no statistically significant difference in classroom climate or engagement outcomes](game-mechanics-no-differential-effect.md) — possibly the same claim (merge candidate)

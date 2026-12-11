@@ -73,3 +73,5 @@ Quasi-experiment with 29 seventh-grade male students randomly distributed into a
 - [Group main effect: concept cartoon teaching explained 18% of variance in critical thinking scores between groups](group-main-effect-18-percent-variance.md) — related
 - [The group-by-measurement interaction in CCT-X scores significantly favoured the concept cartoon group](group-measurement-interaction-favours-cartoons.md) — related
 - [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — related
+- [The two-way ANOVA corrected model accounts for 45.2% of variance in critical thinking scores, which the authors attribute to the treatment](controversial-issues-45-percent-variance-critical-thinking.md) — related
+- [Implementing controversial religious issues in learning improves students' critical thinking skills in higher education](controversial-religious-issues-improve-critical-thinking.md) — possibly the same claim (merge candidate)

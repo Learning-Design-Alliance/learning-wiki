@@ -49,3 +49,4 @@ Cognitive-load analysis for the History of Video Games topic in the same within-
 - [LLM-driven peer question-asking significantly increases cognitive load in a complex VR lecture topic, on both NASA-TLX and pupil diameter](peer-qna-higher-cognitive-load-complex-topic.md) — related
 - [Peer questions direct student attention to primary instructional content in a complex VR lecture topic](peer-qna-increases-fixation-on-instructional-content.md) — related
 - [Peer question-asking shows a non-significant trend toward higher knowledge scores in both topics](peer-qna-learning-outcome-trend.md) — related
+- [Peer presence did not increase students' reported cognitive load when learning from a video lecture](peer-presence-no-cognitive-load-effect-video-lectures.md) — related

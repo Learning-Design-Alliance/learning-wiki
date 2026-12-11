@@ -52,3 +52,4 @@ Quasi-experimental pretest-treatment-posttest study of 30 Iranian EFL learners (
 - [Experimental group significantly outperformed control group on post-test vocabulary test score](experimental-group-outperformed-control-vocabulary-posttest.md) — related
 - [Formative assessment during listening instruction produced a significantly higher post-test score than traditional instruction in Iranian EFL learners](formative-assessment-improves-efl-listening-posttest.md) — related
 - [Chatbot-based punctuation practice produced significantly higher posttest scores than traditional paper exercises in a quasi-experimental pretest-posttest study](chatbot-practice-improves-punctuation-posttest-scores.md) — a narrower finding that bears on this claim
+- [Using a GBL role-playing game as an assessment tool did not affect EFL students' English test performance compared with a Google Forms test](gbl-assessment-no-performance-effect-efl.md) — reports the opposite

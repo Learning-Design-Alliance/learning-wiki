@@ -53,3 +53,4 @@ Qualitative interview findings from the two experimental-group teachers (T1, T2)
 - [During the cooperative learning program, students developed social and group-work skills, with high performers guiding teammates and low performers succeeding with peer help](cooperative-program-social-skill-development-observation.md) — related
 - [Teachers observed that cooperative learning boosted participation, confidence, and motivation, including among weak and shy students](cooperative-learning-teacher-observations-participation-confidence.md) — related
 - [Cooperative group work activities improve pre-school children's pattern recognition skills more than individual instruction](cooperative-group-work-improves-preschool-pattern-recognition.md) — related
+- [Teaching physical skills produces obvious mental-state changes in preschoolers' interest, self-confidence, cooperation awareness, and patience](physical-skills-teaching-mental-state-changes.md) — related

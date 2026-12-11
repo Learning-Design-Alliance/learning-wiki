@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 236 claims (171 show a difference, 33 mixed, 32 no difference) · 162 studies (96 causal, 33 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 40 of 162 report an effect size · 231 claims rest on one study
+> **Evidence** · 237 claims (171 show a difference, 34 mixed, 32 no difference) · 163 studies (97 causal, 33 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 41 of 163 report an effect size · 232 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -307,6 +307,7 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [Both flashcard and wordlist groups significantly improved academic vocabulary knowledge from pre-test to post-test](../claims/both-groups-academic-vocabulary-gains-semester.md) [+M] — measured as an outcome of the instruction studied
 - [Significant time-by-group interactions indicate the two conditions produced different development in vocabulary knowledge and self-regulatory capacity](../claims/time-group-interaction-vocabulary-and-self-regulation.md) [+M] — measured as an outcome of the instruction studied
 - [University students learning academic vocabulary with Quizlet digital flashcards outperformed wordlist learners on the academic vocabulary post-test](../claims/quizlet-flashcards-outperform-wordlists-academic-vocabulary-posttest.md) [+M] — measured as an outcome of the instruction studied
+- [Multimodal teaching produced a significant within-group receptive vocabulary gain for Thai primary EFL students (effect size 0.56) but no significant between-group advantage over regular teaching](../claims/multimodal-receptive-vocabulary-gains-thai-primary.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

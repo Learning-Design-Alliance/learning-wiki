@@ -53,6 +53,7 @@ The article argues that introduction of Smart Kids technology requires training 
 - [Eight recommendations for supporting teachers' technology integration, including personalized professional learning and formalized coaching](pr-eight-recommendations-technology-integration-support.md)
 - [CEO Forum recommendations: prepare and certify teachers for technology integration across pre-service, licensure, and in-service career stages](ceoforum-teacher-tech-integration-recommendations.md)
 - [Provide in-service training, workshops, seminars and conferences on ICT utilization for teachers](in-service-ict-training-for-teachers.md)
+- [Adopt blended learning in Libyan public schools with comprehensive e-learning tools and teacher training in blended methods and technology use](libyan-public-school-blended-learning-adoption-strategy.md)
 
 ## Examples
 -

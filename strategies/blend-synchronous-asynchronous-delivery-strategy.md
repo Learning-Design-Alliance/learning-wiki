@@ -53,6 +53,7 @@ Based on the finding that about half of students preferred a combination of deli
 - [Blended Learning](blended_learning.md)
 - [Implement PBL through e-learning with asynchronous preparation, synchronous discussion, and monitored group work](pbl-elearning-async-sync-implementation-strategy.md)
 - [Combine asynchronous individual sessions with synchronous facilitated group sessions, with human support available on demand, in online competency programs](combine-async-sync-human-support-online-programs.md)
+- [Deliver structured complex intervention remotely during extended school closures using school-provided technology with unchanged intervention content](remote-structured-intervention-school-provided-technology.md)
 
 ## Examples
 -
