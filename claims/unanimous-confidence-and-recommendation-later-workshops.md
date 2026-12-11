@@ -49,3 +49,4 @@ Closed-ended post-workshop questionnaire responses across the three NANSIG works
 - [Participants were highly satisfied with the workshop and all would recommend it to colleagues](bronchoscopy-workshop-high-satisfaction.md) — related
 - [Teachers evaluated the e-learning resource's utility very positively, with 97% reporting they would recommend it to others](elearning-resource-utility-rated-positively.md) — related
 - [Attending the CUWiP+ conference was followed by a rise in attendees feeling confident to apply for postgraduate study, from 32% to 53%](cuwip-confidence-postgraduate-rise.md) — related
+- [Educators' self-rated confidence in simulation, scenario teaching, and peer teaching and support rose from pre-test to post-test after the workshop, in one uncontrolled pre-post study](workshop-increased-confidence-participatory-pedagogies.md) — related

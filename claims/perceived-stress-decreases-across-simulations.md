@@ -48,3 +48,4 @@ Perceived-stress and presence questionnaires completed after each of the two sim
 ## Related Claims
 - [Anxiety scores fell significantly from pre-test to post-test after high-fidelity simulation in medical students in both of two consecutive sessions, in a single-group pre-post study](anxiety-decreases-after-high-fidelity-simulation.md) — related
 - [Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
+- [The conventional program significantly reduced tension (strong effect) while the art-based program did not affect perceived stress](conventional-program-reduced-tension.md) — related

@@ -52,3 +52,5 @@ Quasi-experiment with 48 first-year EFL students split into experimental and con
 - [Text-to-speech website self-study improved oral achievement scores in fluency, pronunciation and total grades among EFL teacher trainees](tts-self-study-improved-pronunciation-scores.md) — related
 - [Drama-based instruction with modern English drama texts increased EFL students' speaking fluency scores compared with a control group](drama-texts-increase-speaking-fluency.md) — related
 - [S&I test scores reflect holistic speaking constructs including language resource, coherence, hesitation and task achievement](si-holistic-speaking-score-constructs.md) — related
+- [Speaking fluency scores rose from pre-test to post-test, with a statistically significant difference, among intermediate Saudi EFL learners in one single-group pre-post study of explicit lexical chunk instruction](lexical-chunk-instruction-prepost-fluency-gain.md) — related
+- [Post-test speaking fluency did not differ significantly between the lexical-chunk experimental group and the control group](no-significant-posttest-fluency-difference.md) — reports the opposite

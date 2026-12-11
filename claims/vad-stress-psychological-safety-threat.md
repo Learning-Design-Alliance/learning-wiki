@@ -125,3 +125,4 @@ Participant quotation (FG 10, P 4) illustrating the emotional risk common to bot
 - [Over-correction by AI systems risks anxiety and reduced fluency by overwhelming learners rather than guiding them](ai-over-correction-feedback-harm.md) — related
 - [Groups with higher levels of psychological safety tend to have higher levels of trust, and psychologically safe environments encourage authenticity and risk-taking](psychological-safety-higher-group-trust.md) — related
 - [Initial stress about the electronic test dissipated over time, with some students finding the computer-lab environment reduced test anxiety](electronic-test-stress-dissipates.md) — related
+- [Students reported feeling less stressed and more involved in the assisted active learning sequence, and suggested complementing it with regular instruction](student-interviews-less-stress-more-involved.md) — related

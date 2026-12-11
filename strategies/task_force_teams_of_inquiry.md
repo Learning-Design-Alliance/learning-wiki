@@ -72,6 +72,7 @@ The strategy combines two well-supported mechanisms: cooperative goal structures
 - [Assign student teams to research and present real mining case studies with peer evaluation](student-case-study-presentations-peer-evaluation.md)
 - [Inquiry-based student research projects following Intel ISEF Science Fair guidelines using geospatial technologies](inquiry-projects-intel-isef-gst-strategy.md)
 - [Capstone in which teams connect galaxy case studies to reveal galaxy formation and evolution pathways](galaxy-evolution-connect-the-dots-capstone.md)
+- [Implementation conditions for effective POL: early team formation, alternating experiential and project days, climate of trust, facilitator role, report and defence, continuous rubric-based evaluation](pol-implementation-conditions-strategy.md)
 
 ## Examples
 - **Project Citizen** (Center for Civic Education, https://www.civic-ed.org) — class teams identify a community problem, research policy alternatives, and present a portfolio and hearing before civic panels.

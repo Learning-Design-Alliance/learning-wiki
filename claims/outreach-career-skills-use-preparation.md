@@ -48,3 +48,4 @@ Survey items (Table VI) on how often participating students use career skills an
 - [Facilitating informal physics outreach programs positively develops university students' physics identity, based on self-reported data](outreach-facilitation-develops-physics-identity.md) — related
 - [Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify](game-jams-develop-4c-skills.md) — related
 - [Serious games support playful learning situations for disciplinary areas and 21st century skills](serious-games-disciplinary-21st-century-skills.md) — related
+- [Communication, collaboration, and self-direction are the top-ranked 21st century skills across the five EU country reports](bakay-communication-collaboration-selfdirection-top-ranked.md) — related

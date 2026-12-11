@@ -47,3 +47,4 @@ Summary of the cluster randomized trial's SEM findings across both models; in th
 - [SSEL indirectly improved kindergarten readiness via gains in EF and pre-literacy/language skills](ssel-indirect-effect-ef-preliteracy.md) — related
 - [SSEL indirectly improved kindergarten readiness via gains in EF and pre-math skills](ssel-indirect-effect-ef-premath.md) — related
 - [SSEL participation directly increased preschool spring executive functioning relative to control in both SEM models](ssel-increased-preschool-executive-functioning.md) — reports the opposite
+- [Physical exercise can improve preschool children's executive function both directly and indirectly through physical fitness](exercise-improves-ef-directly-and-via-fitness.md) — related

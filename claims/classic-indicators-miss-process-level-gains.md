@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-11
 sources:
   - id: de-la-fuente-rene-2025
     resource: "https://doi.org/10.1186/s12871-025-03341-2"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Checklist results, GRS scores, and execution times were not significantly different between the control and process-oriented groups at posttest. [→ de la Fuente Rene 2025](#de-la-fuente-rene-2025)
@@ -53,3 +54,4 @@ In this RCT's intergroup comparison, "there were no significant differences betw
 - [Students in ultrasound-guided CVC placement training positively evaluated all process-oriented feedback intervention actions, with 70–100% positive responses per action](process-oriented-feedback-positive-student-reaction-cvc.md) — related
 - [Self-guided simulation practice produced checklist and GRS performance equal to coached simulation practice, cautioning against excessive external feedback](self-guided-practice-equals-coached-practice.md) — related
 - [On the global rating scale, all intervention groups except the control improved significantly, and both multimedia-based groups outgained the practical training group](global-rating-scale-multimedia-groups-outgain-practical.md) — related
+- [Video-assessed technical skills (checklist and Global Rating Scale) showed no significant differences between the multimodal and simulation-only groups](checklist-grs-no-difference-cvc.md) — possibly the same claim (merge candidate)

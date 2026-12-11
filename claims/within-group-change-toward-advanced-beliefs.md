@@ -65,3 +65,5 @@ The same latent change analysis on the domain-specific FREE-EDPSY: "The same pat
 ## Related Claims
 - [Topic-specific diverging-information interventions appear more pronounced on topic-specific epistemic belief measures, though this may vary by belief dimension](topic-specific-interventions-topic-specific-measures.md) — related
 - [Exploratory D-index analyses indicate presenting diverging information produced stronger change toward advanced topic-specific beliefs than control, with no differences among treatment groups](diverging-information-dindex-exploratory-advantage.md) — related
+- [Evaluativism increases in a condition-specific pattern: without sensitization the general approach yields the larger increase, with sensitization only the infusion approach fosters evaluativism, via a disordinal interaction](evaluativism-increase-condition-specific.md) — a narrower finding that bears on this claim
+- [Randomization checks show no pretest differences in absolutism or multiplicism, but evaluativism pretest scores differ between sensitization conditions (d = 0.579)](pretest-evaluativism-differs-by-sensitization.md) — related

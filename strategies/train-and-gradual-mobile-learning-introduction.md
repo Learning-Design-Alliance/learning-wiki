@@ -45,6 +45,7 @@ The article recommends that before mobile phones are used for teaching and learn
 ## Related Strategies
 
 - [Adopt mobile learning and train faculty to produce mobile-fitted teaching materials](adopt-mobile-learning-train-faculty-strategy.md)
+- [Introduce students gradually to smartphone-based homework experiments with patience and well-formulated exercises and tasks](smartphone-homework-introduction-strategy.md)
 
 ## Examples
 -

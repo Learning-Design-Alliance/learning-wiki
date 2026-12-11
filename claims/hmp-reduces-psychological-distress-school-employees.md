@@ -73,3 +73,4 @@ Same intention-to-treat mixed effects models at the three-month follow-up (T6) i
 - [Psychological distress decreased significantly from baseline to post-treatment in group-based MBCT completers](distress-reduction-group-mbct-cancer-completers.md) — related
 - [Employees with higher initial psychological distress and lower support-seeking were more likely to drop out of the computer-based stress management program](higher-distress-noncompleters-dropout.md) — related
 - [A five-week P4C intervention lowered anxiety symptoms in elementary students compared to a wait-list control group](p4c-decreased-anxiety-elementary-cluster-trial.md) — related
+- [Both intervention and control groups showed significant within-group reductions in depression, anxiety, and stress over follow-ups, with larger effects in the intervention group](within-group-das-reductions-both-groups.md) — related

@@ -49,3 +49,4 @@ Delphi study reporting the final indicator counts after two consultation rounds 
 - [Expert engagement was strong: effective recovery rates were 90% and 100% across the two rounds and the expert authority coefficient was 0.930](delphi-recovery-rates-90-100-authority-0930.md) — related
 - [Kendall's W values across the two Delphi rounds were low (0.150–0.244 and 0.129–0.173, p < 0.001), indicating only moderate coordination and some heterogeneity in expert judgements](kendall-w-low-moderate-coordination-heterogeneity.md) — related
 - [The Delphi process produced a final competency scale for clinical nutritionists with five primary, twelve secondary, and sixty-six tertiary indicators](delphi-scale-five-twelve-sixty-six-indicators.md) — related
+- [Expert consultation led to deletion and replacement of one low-rated class and addition of case report form content before implementation](expert-consultation-adjusted-simulation-curriculum.md) — related

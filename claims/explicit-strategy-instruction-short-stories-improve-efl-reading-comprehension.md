@@ -82,3 +82,4 @@ Quasi-experimental post-test control group study with 25 experimental and 25 con
 - [Explicit metacognitive strategy instruction improves ESL reading comprehension performance](metacognitive-strategy-instruction-improves-esl-reading-comprehension.md) — related
 - [PBL instruction significantly improved EFL learners' English reading comprehension compared with traditional reading instruction](pbl-significantly-improves-efl-reading-comprehension-taiwan-university.md) — related
 - [Scenario-based reading and writing education does not yield a differential improvement in VET students' reading comprehension relative to regular instruction](scenario-based-reading-writing-no-reading-effect.md) — related
+- [Assisted active learning develops better comprehension than regular instruction, measured by score and concentration factor changes](active-learning-better-comprehension-concentration-factor.md) — related

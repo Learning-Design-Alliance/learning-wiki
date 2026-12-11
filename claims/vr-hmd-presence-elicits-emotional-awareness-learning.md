@@ -54,3 +54,4 @@ Focus-group and observational data from the theme 'Playful and emotionally affec
 - [Training with AR- and VR-based HMDs is perceived as salient, motivating, and engaging](hmd-training-perceived-motivating-engaging.md) — a broader claim this one bears on
 - [Learners report more positive emotions, satisfaction, and enjoyment toward instructor-present videos than instructor-absent videos](instructor-presence-positive-affective-outcomes.md) — related
 - [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — related
+- [A virtual art-based training program significantly increased participants' presence through their own behavior (medium effect)](virtual-art-based-training-increased-presence.md) — related

@@ -69,3 +69,4 @@ Subgroup analysis of the same RCT (non-STEM N = 820): treatment effect −0.017 
 - [A 7-week summer text-message nudge campaign increased fall reenrollment among first-year community college students by 7 percentage points relative to control](summer-nudge-campaign-increases-community-college-reenrollment.md) — a broader claim this one bears on
 - [Summer-enrolled treatment students engaged more with the nudges than non-summer-enrolled students, while STEM and non-STEM students engaged similarly](summer-enrolled-students-engaged-more-with-nudges.md) — related
 - The 2012 text-message campaign raised enrollment 7.1 percentage points in Lawrence and Springfield but had no impact in Boston — related
+- [Text-message information nudging did not statistically significantly increase higher education applications in the pooled two-trial RCT](text-nudge-null-effect-he-applications-pooled.md) — related

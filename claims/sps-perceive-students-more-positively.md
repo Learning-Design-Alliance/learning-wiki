@@ -49,3 +49,4 @@ Post-test open-ended ratings by the trained SPs and peer patients of each studen
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — a broader claim this one bears on
 - [OSCE scores and fail rates did not differ pairwise between standardised patient scenario groups and the peer role play group, with Intervention B scoring lowest](sp-vs-peer-role-play-osce-no-difference.md) — related
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](role-play-benefits-and-artificiality-cst.md) — related
+- [Students role-playing with standardised patients report larger learning gains in the CanMEDS roles Scholar and Professional than students role-playing with peers](sp-group-higher-scholar-professional-gains.md) — related

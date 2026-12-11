@@ -63,3 +63,4 @@ Systematic review (PRISMA) of 20 prospective studies with 6032 students aged 7�
 - [Dose-response evidence suggests 10-minute active breaks, moderate intensity, and twice-daily frequency favour academic-related outcomes](active-break-dose-response-academic-outcomes.md) — related
 - [Leisure-time physical activity, but not PA breaks, is associated with fewer self-reported attention difficulties during home studying](ltpa-reduces-daily-attention-difficulties.md) — related
 - [Leisure-time moderate-to-vigorous physical activity is positively associated with competency in all academic skills, with the strongest relationships for mathematics and classroom concentration](mvpa-academic-skill-competency-math-strongest.md) — related
+- [A 4-week recreational active-break program based on playful games improves overall physical literacy in schoolchildren aged 8–12 compared with a control group](active-breaks-improve-physical-literacy-schoolchildren.md) — related

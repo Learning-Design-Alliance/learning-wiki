@@ -89,3 +89,4 @@ Review synthesis of preference data across the 22 included studies; the preferen
 - [Active strategies with role-play practice and structured feedback, and small-group interactive discussion over lectures, are effective for teaching physicians communication skills](active-strategies-role-play-teach-communication-skills.md) — related
 - [Students and faculty at two medical schools preferred CBL over PBL after a curricular shift, citing fewer unfocused tangents and less busywork](cbl-preferred-over-pbl-two-schools.md) — a narrower finding that bears on this claim
 - [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — reports the opposite
+- [Interviewed deaf students confirmed the quantitative findings and reported preferring video-based learning over traditional face-to-face instruction](interviews-confirm-video-preference-deaf.md) — a narrower finding that bears on this claim

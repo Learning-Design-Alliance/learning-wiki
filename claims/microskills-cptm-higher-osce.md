@@ -62,3 +62,4 @@ In the same assessor-blinded randomized trial, the OSCE comparison favored the e
 - [Blended teaching produced higher total OSCE scores than traditional offline teaching in a clinical skills training course](blended-teaching-higher-osce-total-clinical-skills.md) — related
 - Competence-oriented simulated teaching raised practical operation scores of in-service nurses more than traditional training at 4 and 8 weeks — related
 - [Integrated training (simulation plus critical thinking strategies) yields higher OSCE performance than simulation-only training in nursing students](integrated-training-higher-osce-performance.md) — related
+- [Learning-style-matched teaching strategies during a 4-week nursing graduation internship significantly improved holistic clinical competence (total score 114.35 ± 13.54 before vs 133.23 ± 20.54 after)](learning-style-matched-internship-strategies-improve-holistic-clinical-competence.md) — related

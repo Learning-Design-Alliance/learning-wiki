@@ -46,3 +46,4 @@ Factor analysis of the DLISt7 instrument in the main study. The article reports 
 
 ## Related Claims
 - [Assessment of summated gain scores regarding perceived effectiveness of DLISt7 was inconclusive](dlist7-gain-scores-inconclusive.md) — related
+- [Exploratory and confirmatory factor analyses support the construct validity of the NFPA questionnaire](nfpa-construct-validity-factor-analyses.md) — related

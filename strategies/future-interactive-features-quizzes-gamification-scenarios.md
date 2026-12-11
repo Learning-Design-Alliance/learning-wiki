@@ -52,6 +52,7 @@ The authors' forward-looking design recommendation is that "Future versions of t
 - [Future enhancements: proactive daily engagement features, gamified retention, and CEFR-aligned proficiency levels](langlingual-future-engagement-and-cefr-strategy.md)
 - [Use the diverse e-learning activity repertoire (microlearning, gamification, adaptive quizzes, virtual patients) matched to learning needs](elearning-activity-repertoire-medical-education.md)
 - [Design virtual patients with interactivity, repetitive practice in multiple varied scenarios, and both verification and elaborated feedback](virtual-patient-design-features-strategy.md)
+- [Add an emergency dispatching and drill knowledge module to the virtual simulation platform in version 2.0](add-emergency-dispatch-drill-module-platform-v2.md)
 
 ## Examples
 -

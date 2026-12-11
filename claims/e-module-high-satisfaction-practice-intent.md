@@ -84,3 +84,4 @@ Self-reported intent to change practice on the postmodule survey; 60 (87%) said 
 - [After the course, 92% of participants said they would recommend it and 98% reported that the course would influence their practice](teolc-high-satisfaction-practice-influence.md) — related
 - [APC participants rated the course content as relevant to their work and would recommend it](apc-survey-relevance-recommendation.md) — related
 - [Participants rated the educational materials favorably, with about a third reporting the information was confusing](participant-feedback-material-ratings.md) — related
+- [Most students who completed the feedback survey rated the peri-simulation educational intervention as beneficial to their learning](students-rated-video-intervention-beneficial.md) — related

@@ -53,3 +53,4 @@ Quasi-experiment with 60 general physicians and assistants randomly assigned to 
 - Physicians learning CPR via IBL required substantially less time than the six-hour traditional lecture — related
 - Activity-based teaching produced significantly higher post-test achievement than traditional lecture instruction in a higher-secondary education course — related
 - [Physicians using the same e-learning achieve significantly higher post-test theory scores than students](physicians-higher-posttest-than-students.md) — related
+- [Mobile video online learning improved nursing staff's PPE learning achievement more than lecture-based teaching (d = 0.53)](mvola-improves-ppe-learning-achievement.md) — related

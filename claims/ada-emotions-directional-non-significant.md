@@ -58,3 +58,4 @@ Mann-Whitney U group comparison of post-intervention emotion scores in the clust
 - [After the intervention, the AI group reported significantly more positive emotional and motivational experiences and significantly lower negative emotions than the Excel group](ai-group-emotional-motivational-advantage-post-test.md) — reports the opposite
 - [Learning with AI-generated explanations lowers both intrinsic and extrinsic cognitive load compared with textbook materials](ai-explanations-lower-cognitive-load.md) — related
 - [Affective differences between the AI chatbot and tiered support were not statistically significant despite a consistent positive trend for the chatbot](chatbot-vs-tiered-affective-differences-null.md) — related
+- [AR and manikin simulations produced no statistically significant differences in self-reported stress, negative affect, or emotion word use](ar-manikin-no-psychological-differences.md) — related

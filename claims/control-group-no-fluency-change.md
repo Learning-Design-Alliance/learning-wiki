@@ -54,3 +54,5 @@ Paired-samples analysis of the control group (N = 30), taught Headway 3 via gram
 - [Text-to-speech website self-study improved oral achievement scores in fluency, pronunciation and total grades among EFL teacher trainees](tts-self-study-improved-pronunciation-scores.md) — related
 - [Drama-based instruction with modern English drama texts increased EFL students' speaking fluency scores compared with a control group](drama-texts-increase-speaking-fluency.md) — related
 - [Experimental-group gain in speaking performance was markedly higher than the control-group gain, with fluency showing the most substantial improvement](tps-gain-score-fluency-most-improved.md) — related
+- [Speaking fluency scores rose from pre-test to post-test, with a statistically significant difference, among intermediate Saudi EFL learners in one single-group pre-post study of explicit lexical chunk instruction](lexical-chunk-instruction-prepost-fluency-gain.md) — related
+- [Post-test speaking fluency did not differ significantly between the lexical-chunk experimental group and the control group](no-significant-posttest-fluency-difference.md) — related

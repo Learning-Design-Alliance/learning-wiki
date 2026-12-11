@@ -53,3 +53,4 @@ Interpretive description analysis of the same 17 interviews. Rural educators exp
 - [Focus groups identified four themes of interprofessional learning: awareness of perspective and expertise, growing communication and collaboration competence, professional identity, and reduced hierarchy](four-qualitative-ipe-simulation-themes.md) — related
 - [Senior faculty influence, limited institutional technology support, variable trainee competence, and time constraints are perceived barriers to adopting preferred teaching styles](barriers-to-teaching-style-change.md) — related
 - [Awareness of respiratory etiquette (58.6%) and of WHO guidance permitting COVID-19 mothers to breastfeed (53.6%) was incomplete among respondents](respiratory-etiquette-breastfeeding-knowledge-gaps.md) — related
+- [The COVID-19 pandemic was the main barrier to implementing intervention content in general practices](covid-pandemic-main-barrier-implementation.md) — related

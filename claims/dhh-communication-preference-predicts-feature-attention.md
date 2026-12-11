@@ -51,3 +51,4 @@ Survey of 32 DHH postsecondary students using asynchronous chemistry tutorials. 
 - [Presentation slide visuals were the feature most cited by DHH students for facilitating learning](dhh-presentation-visuals-facilitate-learning.md) — related
 - [DHH students' feedback suggests the coherence principle is important to reduce visual distraction](dhh-coherence-principle-visual-distraction.md) — related
 - [Most caption users activate captions for comprehension, and only a few intentionally use them for language learning](captions-used-for-comprehension-not-learning-survey.md) — related
+- [Sign-language-only video tutorials are more effective than captions only or the combination for deaf students' acquisition of procedural content](sign-only-best-procedural-deaf-video.md) — related

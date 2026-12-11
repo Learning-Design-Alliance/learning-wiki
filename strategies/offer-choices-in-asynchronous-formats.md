@@ -45,7 +45,8 @@ The article recommends that educators "design learning environments that offer l
 - [Asynchronous and synchronous online formats produce equal post-training knowledge in a two-hour psychiatric emergency course](../claims/equal-knowledge-async-sync-online-formats.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Add synchronous in-person-like interactions to web-based continuing education](add-synchronous-interaction-web-based-continuing-education.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Flipped Classroom
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 93 claims (56 for, 31 mixed, 6 against) · 58 studies (38 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 17 of 58 report an effect size · 91 claims rest on one study
+> **Evidence** · 96 claims (59 for, 31 mixed, 6 against) · 59 studies (39 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 17 of 59 report an effect size · 94 claims rest on one study
 
 ## Description
 Flipped classroom is the element in which initial content exposure happens before class so in-class time can focus on application and feedback.
@@ -119,6 +119,9 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [Simulation practicum using flipped learning produced higher nursing competency, subcutaneous injection skill performance, self-efficacy, and learning satisfaction than simulation alone or lecture-based practicum immediately after intervention](../claims/flipped-simulation-highest-immediate-outcomes-nursing.md) [+W] — attached 2026-12-04 from Minkyung Gu et al. (2020), which proposed "Simulation practicum using flipped learning for hyperglycemic patient nursing care"; tests this page's relationship.
 - [Flipped classroom instruction reduces undergraduate students' assignment stress more than traditional instruction](../claims/flipped-classroom-reduces-assignment-stress.md) [+W] — attached 2026-12-10 from Betul Aydin et al. (2022), which proposed "EDpuzzle-supported interactive video delivery with embedded questions and viewing reports".
 - [FC through NPE did not improve patient safety knowledge retention relative to conventional teaching over 2 months](../claims/fcnpe-no-retention-advantage.md) [~W] — attached 2026-12-10 from Sima Poormahdi Golaki et al. (2022), which proposed "Flipped Classroom through Near Peer Education (FC through NPE) intervention for patient safety education".
+- [Nursing students' self-efficacy scores for urinary catheterization rose from pre-test to post-test after a flipped classroom intervention, in one single-group pre-post study with no comparison group](../claims/fc-increases-catheterization-self-efficacy.md) [+W] — attached 2026-12-11 from Aguilera-Manrique et al. (2022), which proposed "Flipped classroom intervention for urinary catheterization training".
+- [A flipped classroom intervention increases nursing students' knowledge of urinary catheterization from pre-test to post-test](../claims/fc-increases-catheterization-knowledge.md) [+W] — attached 2026-12-11 from Aguilera-Manrique et al. (2022), which proposed "Flipped classroom intervention for urinary catheterization training".
+- [Observed ability to perform urinary catheterization rose from average to high ability from pre-test to post-test after a flipped classroom intervention, in one group with no comparison group](../claims/fc-improves-observed-catheterization-ability.md) [+W] — attached 2026-12-11 from Aguilera-Manrique et al. (2022), which proposed "Flipped classroom intervention for urinary catheterization training".
 
 ## Examples
 

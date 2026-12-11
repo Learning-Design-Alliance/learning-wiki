@@ -69,3 +69,5 @@ Authors' discussion of post-test component performance in the experimental group
 - [The experimental group's speaking fluency scores rose significantly from pre-test to post-test after lexical chunks treatment](experimental-group-pre-post-fluency-gain.md) — a narrower finding that bears on this claim
 - [Lexical chunks instruction significantly improved the speaking fluency of Iranian EFL intermediate learners compared with a control group](lexical-chunks-instruction-improves-efl-speaking-fluency.md) — related
 - [The control group showed no significant change in speaking fluency from pre-test to post-test](control-group-no-fluency-change.md) — related
+- [Speaking fluency scores rose from pre-test to post-test, with a statistically significant difference, among intermediate Saudi EFL learners in one single-group pre-post study of explicit lexical chunk instruction](lexical-chunk-instruction-prepost-fluency-gain.md) — related
+- [Post-test speaking fluency did not differ significantly between the lexical-chunk experimental group and the control group](no-significant-posttest-fluency-difference.md) — reports the opposite

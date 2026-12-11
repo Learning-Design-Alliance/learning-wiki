@@ -40,6 +40,7 @@ The authors recommend that future programs actively determine each child's abili
 ## Related Strategies
 
 - [Use an observational checklist to scaffold support levels: open-ended questioning for children needing less support, explicit instruction for children needing more](checklist-based-scaffolding-differentiated-support.md)
+- [Screen children's initial skills and adapt home math interventions to the child's starting point, and consider longer intervention timelines](adapt-home-math-interventions-to-initial-skills.md)
 
 ## Examples
 -

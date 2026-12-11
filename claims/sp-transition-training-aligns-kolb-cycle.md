@@ -53,3 +53,4 @@ Thematic analysis of open-ended questionnaires from 33 healthcare providers (11 
 - [Both physicians and nurses report increased confidence and interprofessional coordination after single-port transition training](sp-training-confidence-coordination-gains.md) — related
 - [Thematic analysis of occupational therapy students' interviews yielded four overarching themes mapped onto the four stages of Kolb's experiential learning cycle](dvsim-four-kolb-themes-qualitative.md) — related
 - [School-based constructivist learning frameworks guide robotics learning experiences](school-based-constructivist-robotics-frameworks.md) — related
+- [Nursing interns' Kolb stage scores were highest in Abstract Conceptualization (37.85 ± 6.87) and lowest in Concrete Experience (23.87 ± 6.11)](kolb-stage-scores-nursing-interns.md) — related

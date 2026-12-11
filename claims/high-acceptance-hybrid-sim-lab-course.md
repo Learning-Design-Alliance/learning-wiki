@@ -49,3 +49,4 @@ Descriptive survey results from 516 valid questionnaires (Table 2); willingness 
 - [Satisfaction with course content selection correlated strongly with perceived practical skill improvement (r = 0.541, p < 0.001)](satisfaction-content-correlates-skill-improvement.md) — related
 - [Most nurses expressed satisfaction with the AMS course content and its relevance to everyday practice](nursing-ams-course-satisfaction-relevance.md) — related
 - [Providers are highly receptive to AKI guideline implementation, with acceptability scores averaging 29.1/30 and 89.8% expressing willingness to follow guidelines.](high-guideline-acceptability-aki-rwanda.md) — related
+- [Students suggested a hybrid online-offline teaching format and higher-fidelity simulators to improve the course](student-suggestions-hybrid-teaching-fidelity.md) — related

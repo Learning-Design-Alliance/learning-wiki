@@ -49,3 +49,4 @@ EEG alpha-band analysis in the main experiment found a significant Background ×
 - [In-tune melodies are rated more pleasant than out-of-tune music and noise, but arousal ratings do not differ between background conditions](background-stimulus-valence-arousal-ratings.md) — related
 - [Learning with in-tune fast background music produces stronger alpha event-related desynchronization 800-1200 ms after word presentation](intune-fast-music-stronger-erd.md) — related
 - [Background music varying in tempo and consonance has no influence on verbal learning performance](no-background-music-effect-verbal-learning.md) — related
+- [Better synchronization to a 600 ms tempo correlates with higher initial phoneme identification and greater pen pressure in writing and drawing](synchronization-correlates-phoneme-identification-pen-pressure.md) — related

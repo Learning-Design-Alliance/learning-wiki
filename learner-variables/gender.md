@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 745 claims (399 show a difference, 197 mixed, 149 no difference) · 528 studies (296 associational, 145 causal, 29 review, 21 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 75 of 528 report an effect size · 734 claims rest on one study
+> **Evidence** · 746 claims (399 show a difference, 197 mixed, 150 no difference) · 529 studies (296 associational, 146 causal, 29 review, 21 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 75 of 529 report an effect size · 735 claims rest on one study
 
 ## How to read this page
 
@@ -877,6 +877,7 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [Gender did not significantly influence metacognitive awareness posttest scores, and gender did not interact with teaching approach](../claims/no-gender-effect-metacognitive-awareness.md) [-M] — an instructional effect differs by group
 - [Girls in flexible classrooms report significantly higher wellbeing and fewer internalizing problems than girls in fixed classrooms](../claims/flexible-seating-better-girls-wellbeing.md) [~M] — an instructional effect differs by group
 - [Girls outperformed boys in overall academic achievement in the study sample](../claims/girls-outperformed-boys-overall-achievement.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [No sex differences in the effect of the gamification program on class flow or academic gains](../claims/no-sex-differences-gamification-flow-achievement.md) [-M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

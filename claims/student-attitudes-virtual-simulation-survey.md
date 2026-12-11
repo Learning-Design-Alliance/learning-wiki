@@ -87,3 +87,4 @@ Descriptive results from the attitude items (A1–A5) of the cross-sectional que
 - [Most PediSepsisAR participants reported enhanced awareness of patient blood flow, while a minority found the app distracting](pedisepsisar-enhanced-perfusion-awareness-and-distraction.md) — related
 - [Students' baseline technology acceptance toward the virtual microbiology tool was overwhelmingly positive](positive-technology-acceptance-vumie-baseline.md) — related
 - [All experimental-group students reported the virtual simulation platform was very helpful for learning, and more than 90% liked the teaching method](virtual-simulation-pulpotomy-positive-student-feedback.md) — related
+- [Pilot participants rated the online training highly acceptable, with most agreeing the information was practical and useful (81.8%), that it prompted reflection (75%) and taught additional skills (72.7%)](pilot-high-acceptability-online-training.md) — related

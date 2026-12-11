@@ -58,6 +58,7 @@ Because retention at follow-up was variable, the article recommends that a singl
 - [Provide two consecutive half days of suturing practice plus refresher sessions to build and maintain laparoscopic suturing proficiency](two-half-days-suturing-training-with-refreshers.md)
 - [Use short one-day lecture-plus-practice workshops as a continuing education strategy to build physicians' PA assessment, counseling and prescription skills](one-day-pa-prescription-workshop-strategy.md)
 - [Full-day standardisation workshops to consolidate quality-control procedures](qc0-standardisation-workshops.md)
+- [Keep learners connected with experts after continuing education ends, for example through mentorship](post-workshop-expert-connection-mentorship.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Descriptive statistics from Kolb's LSI 3.1 administered to 108 students in six s
 - [Converger students earn significantly higher final course grades in synchronous online engineering graphics instruction than Converger face-to-face students](converger-higher-final-grades-synchronous-online.md) — related
 - [Synchronous online students' learning performance scores were greater than face-to-face students' scores for all learner categories except Convergers was not statistically significant](online-advantage-nonsignificant-nonconvergers.md) — related
 - [Assimilator students score significantly higher on the open-ended design project in synchronous online delivery than Assimilator face-to-face students](assimilator-higher-open-ended-synchronous-online.md) — related
+- [Among the 78 nursing interns, assimilators were the majority (58.9%) and accommodators the minority (6.4%)](nursing-interns-majority-assimilators.md) — related

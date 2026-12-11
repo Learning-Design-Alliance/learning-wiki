@@ -48,3 +48,4 @@ Moderation analysis within the SEM models (Table 6, N = 733), testing Age*FMS, G
 - [EF strongly predicts mathematics achievement with an unusually large standardized path (β ≈ 0.96–0.97)](ef-strongly-predicts-math-latent-path.md) — related
 - [The mediated EC-achievement model is not moderated by children's sex, age, or SES](no-moderation-sex-age-ses.md) — related
 - [Preschool executive function positively predicts kindergarten math on both measures, while teacher–child relationship quality shows only a trend-level main effect on ECLS-K Math and none on Applied Problems](ef-main-effect-teacher-relationship-main-effect-kindergarten-math.md) — related
+- [Age did not significantly moderate the short-term effects of animation type on children's executive function](age-does-not-moderate-animation-effects-on-ef.md) — related

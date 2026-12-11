@@ -72,3 +72,4 @@ The authors' video-game meta-analysis found no placebo effects, indicating the p
 - [Action-video-game training improves only the cognitive abilities targeted by the specific game played, supporting common-elements theory](video-game-training-domain-specific-gains.md) — related
 - [Gains on working memory measures do not mediate far-transfer gains across studies](wm-gains-do-not-mediate-far-transfer.md) — related
 - [The placebo group showed no statistically significant pre-to-post change in temporal ordering or writing measures](placebo-training-no-significant-change.md) — a narrower finding that bears on this claim
+- [Cognitive training did not produce measurable working memory gains beyond the control condition for either digit span or picture span](cognitive-training-no-working-memory-gains-gifted.md) — related

@@ -48,3 +48,4 @@ Pretest–follow-up ANCOVAs (N = 130 after 18 cases of sample mortality) with pr
 - [The program significantly increased assertive social-conflict resolution strategies in adolescents](ei-program-increases-assertive-strategies.md) — related
 - [The program improved internal control of anger at posttest, but the effect was not maintained at follow-up](ei-program-internal-anger-control-posttest-only.md) — related
 - [EI training improved social skills on the MESSY aggressiveness/antisocial behaviour, social skills/assertiveness, and full scale](messy-social-skills-gains.md) — related
+- [The Conflict Resolution and Peer Mediation (CRPM) program reduces student aggression levels in primary education, and mediation is the PRPA with the greatest available evidence](crpm-peer-mediation-reduces-aggression-primary.md) — related

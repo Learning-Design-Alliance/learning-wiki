@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 89 claims (51 for, 35 mixed, 3 against) · 76 studies (36 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 19 of 76 report an effect size · 81 claims rest on one study
+> **Evidence** · 90 claims (52 for, 35 mixed, 3 against) · 77 studies (37 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 19 of 77 report an effect size · 82 claims rest on one study
 
 ## Conditional relationship
 
@@ -150,6 +150,7 @@ Claims read against this model that do not change it. Each says what it is and w
 - [Badges alone significantly raised cognitive load compared to the challenges group and the all-elements group, contrary to the hypothesis that gamification reduces load](../claims/badges-alone-increase-cognitive-load.md) [~W] — attached 2026-12-01 from Coelho et al. (2025), which proposed "Adopt a holistic approach integrating complementary game elements strategically rather than applying elements in isolation".
 - [The effect of gamification decreased after four weeks for all behavioral measures, with the decline ending sooner for attempts than for system access and IDE usage, supporting the novelty effect](../claims/gamification-novelty-effect-decrease-after-four-weeks.md) [~W] — attached 2026-12-10 from Rodrigues et al. (2022), which proposed "Educators can use gamification within a safe period of at least four weeks before its effect starts to decrease".
 - [Students rated Quizizz favorably for vocabulary training and autonomy, with all means above 3.5](../claims/quizizz-favorable-perception-means-above-3-5.md) [+W] — attached 2026-12-10 from Benjamin Panmei et al. (2023), which proposed "Integrate gamification apps into outside-classroom vocabulary learning to facilitate training and foster autonomy, with app-specific caveats".
+- [Gamified cooperative learning produced statistically significant improvement over directive teaching on all study variables (the nine classroom flow factors), with big effect sizes](../claims/gamification-improves-classroom-flow-znts.md) [+W] — attached 2026-12-11 from Ana Manzano-León et al. (2023), which proposed "Use game mechanics in class within a pedagogical design that is not based solely on scoring and rewards".
 
 ## Objective and learner-valued goal
 

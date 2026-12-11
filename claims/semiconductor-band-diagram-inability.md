@@ -47,3 +47,4 @@ Demonstration interview finding: of thirteen Physics 420 students, eleven had co
 
 ## Related Claims
 - [Classical and IRT analyses indicate the PSCI items measure one major underlying factor, labeled composite-ability to operate with conceptual knowledge of physics of semiconductors](psci-single-underlying-construct.md) — related
+- [Novice students at the institution showed large gaps and heterogeneity in electricity background knowledge](heterogeneous-electricity-background-novice-students.md) — related

@@ -53,3 +53,4 @@ Multivariate stepwise linear regression on survey data from 1947 ICU nurses acro
 - [ICU nurses' infection control practices for eye care were better than their eye hydration and eyelid closure practices](infection-control-better-than-hydration-eyelid-closure-practices.md) — related
 - [ICU nurses who follow current eye care practices score significantly higher on total eye care competence](following-current-practices-higher-competence.md) — related
 - [Receiving formal eye care training showed no statistically significant difference in knowledge, attitude, implementation, or total competence scores](formal-eye-care-training-no-significant-difference.md) — reports the opposite
+- [Prior participation in clinical research and self-study were associated with higher total scores, while gender, grade, education system, systematic training and attitude showed no significant differences](participation-and-self-study-higher-clinical-research-scores.md) — related

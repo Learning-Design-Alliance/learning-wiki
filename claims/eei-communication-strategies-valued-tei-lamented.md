@@ -50,3 +50,4 @@ Qualitative thematic analysis of open-ended post-intervention survey responses f
 - [No significant group differences appeared on five other CWM items: explaining movement methods, checking understanding, explaining with the body, pain assessment, and paraphrasing technical terms](cwm-items-no-association.md) — related
 - [Physiotherapists held mixed opinions on the relevance of e-learning content on red flags, spinal pathologies, and pain mechanisms](mixed-views-red-flags-spinal-pathology-content.md) — related
 - [Physiotherapists valued the comprehensive, self-paced web-based modules but were frustrated by unwieldy platform features](self-paced-modules-valued-platform-frustrations.md) — related
+- [Students' self-rated fear of being injured by movement (kinesiophobia) decreased from pre-test to post-test after using the gamified web platform in a single-group pre-post study (d = 0.6)](gamified-platform-reduces-kinesiophobia.md) — related

@@ -56,6 +56,8 @@ The article recommends providing students with step-by-step pre-recorded demonst
 - [Assign interactive video pre-class viewing to reduce in-person laboratory hours](video-preclass-viewing-reduce-lab-hours-strategy.md)
 - [Assign pre-session e-learning video viewing before hands-on procedural skills practice](pre-session-elearning-video-before-procedural-practice.md)
 - [Use instructional multimedia as pre-class preparation to improve classroom efficiency in psychomotor skill courses](multimedia-preclass-preparation-efficiency-strategy.md)
+- [Use pre-class procedure videos with repeated viewing to build clinical skill and self-efficacy](preclass-procedure-videos-repeated-viewing-strategy.md)
+- [Lead caregiver skills training with an expert-demonstration video before booklet and bedside practice](video-first-caregiver-skills-training-strategy.md)
 
 ## Examples
 -

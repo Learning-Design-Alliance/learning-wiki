@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-11
 sources:
   - id: fazio-lk-2016
     title: Fazio LK 2016
@@ -22,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` In Study 2, condition and time of test interacted on fraction number line estimation: the experimental group improved (PAE 18% to 10%) while the control group did not change significantly. [→ Fazio LK 2016](#fazio-lk-2016)
@@ -54,3 +55,4 @@ Study 2 randomly assigned 51 fifth graders to the game intervention or to 30 tri
 - [The intervention produced a smaller, condition × time interaction on fraction magnitude comparison, with the experimental group's gain only marginal](magnitude-comparison-interaction-study2.md) — related
 - [Both numerical training conditions improve magnitude processing more than a story-understanding control condition](numerical-magnitude-training-beats-control.md) — related
 - [Recall of exact fractions and filler information did not change, providing discriminant validity for the magnitude-knowledge interpretation](recall-discriminant-validity-exact-filler.md) — related
+- [App training produced significant pre/post gains in number line estimation in both experimental groups while the control group's mean slightly decreased](app-training-number-line-estimation-gains.md) — related

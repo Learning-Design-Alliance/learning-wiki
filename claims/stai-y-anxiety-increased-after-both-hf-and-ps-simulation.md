@@ -55,3 +55,4 @@ Quasi-experimental before-after study of 148 medical students; paired T-test com
 - [Stress responses during simulation (salivary cortisol, STAI, cognitive appraisal) do not differ between in situ and off-site settings, though simulation itself raised cortisol and STAI in both](iss-oss-stress-no-difference.md) — related
 - [Mean physics anxiety scores do not change significantly from pre to post in the active-learning course, though individual students shift](no-mean-anxiety-change-pre-post.md) — related
 - [Anxiety-state levels increased significantly in the experimental group — an unexpected, unfavorable result](happy-12-16-anxiety-state-increase.md) — related
+- [Brief didactic BTSF mental skills training did not change EM residents' subjective stress response (STAI-6) during a simulated resuscitation](stai6-change-no-difference-btsf-em-residents.md) — related

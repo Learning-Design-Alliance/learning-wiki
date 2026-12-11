@@ -62,6 +62,7 @@ The article recommends transferring prediction models of the kind it validated i
 - [Develop screening measures and targeted interventions specific to the preterm population's learning difficulties](preterm-specific-screening-and-targeted-interventions.md)
 - [Use validated context-specific resilience measures to identify students vulnerable to early dropout and target support](measure-academic-resilience-to-support-at-risk-students.md)
 - [Screen children HEU for risk of poor academic achievement and study modifiable contributors with multi-level mixed methods](screen-heu-children-academic-risk-strategy.md)
+- [Screen children's initial skills and adapt home math interventions to the child's starting point, and consider longer intervention timelines](adapt-home-math-interventions-to-initial-skills.md)
 
 ## Examples
 -

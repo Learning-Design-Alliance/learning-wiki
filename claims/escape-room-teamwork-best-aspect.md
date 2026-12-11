@@ -72,3 +72,4 @@ Thematic analysis of the improvement question in the same 45-response dataset; c
 - [Students most frequently named collaboration as the competence required for the practice task](collaboration-most-named-required-competence.md) — related
 - [Students liked the escape room more than computer lab sessions but only slightly agreed they learned more from it](escape-room-vs-lab-sessions-preference.md) — related
 - [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and engagement — linked to the escape-room experience](escape-room-qualitative-motivation-cohesion-engagement.md) — related
+- [Students' open-ended reports most frequently cited collaboration and teamwork, perseverance and intrinsic motivation, and community and global citizenship as program learnings](qualitative-learning-themes-collaboration-perseverance.md) — related

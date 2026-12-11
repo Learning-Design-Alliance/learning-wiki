@@ -56,3 +56,4 @@ The Priority 5 section opens by citing research comparing relationship-centered 
 - [Ivy's principal identifies building culture and relationships as his foremost leadership responsibility for student learning](ivy-principal-culture-relationships-priority.md) — related
 - [Using co-regulation strategies helped facilitators and youth build warm, trusting relationships](co-regulation-builds-warm-trusting-relationships.md) — related
 - [Intensive remediation alone will not meet students' needs and, if segregating and stigmatizing, can deepen inequality and trauma](remediation-alone-insufficient-summer-learning.md) — a narrower finding that bears on this claim
+- [Hypothesized effects: PPC strengthens social-emotional competence and career readiness, with trauma as a stated boundary condition](ep4c-hypotheses-and-trauma-boundary.md) — related

@@ -48,3 +48,4 @@ A single survey item reported in the Discussion of the same 30-student pre-post 
 - [Self-reported confidence in performing all assessed aspects of ultrasound-guided cyst aspiration rose significantly after training, from a mean Likert score of 1.18 to 4.31](cadaver-simulation-confidence-increase.md) — related
 - [Self-efficacy for ultrasound procedural performance increased significantly after training among Korean Medicine students (p < .001, d = 1.44)](ultrasound-training-self-efficacy-increase-km.md) — related
 - [The training intervention significantly increases participants' confidence to teach and facilitate small groups](gp-adolescent-health-workshop-confidence-teaching-increase.md) — related
+- [Educators' self-rated confidence in simulation, scenario teaching, and peer teaching and support rose from pre-test to post-test after the workshop, in one uncontrolled pre-post study](workshop-increased-confidence-participatory-pedagogies.md) — related

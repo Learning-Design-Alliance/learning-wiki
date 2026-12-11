@@ -58,3 +58,4 @@ Randomized controlled trial with 2,759 first-year students at three U.S. communi
 - Most surveyed text-message recipients reported the nudges helped them complete college tasks — related
 - Needs-improvement messages, not positive messages, drove the credit-earning effect — related
 - [Nudging students to write a plan increased extra-credit completion without any grade incentive attached to the survey](plan-writing-nudge-increases-early-completion.md) — related
+- [Text-message information nudging did not statistically significantly increase higher education applications in the pooled two-trial RCT](text-nudge-null-effect-he-applications-pooled.md) — related

@@ -68,3 +68,4 @@ Dependent t tests on the one-week follow-up test in the same group: mean long-te
 - [Interviews revealed three themes: e-learning structure and control, the need of technical background information, and mnemonic strategies including PLI color visualization](brainstem-elearning-interview-themes.md) — related
 - [Mental Rotations Test scores positively correlated with post-intervention brainstem knowledge scores](mrt-correlates-post-intervention.md) — related
 - [AR/VR and digital tools in anatomy learning show consistently high student acceptance and better 3D understanding, but effects on knowledge gain vary widely across studies](arvr-anatomy-high-acceptance-mixed-knowledge-gain.md) — a broader claim this one bears on
+- [MCQ scores improved from pre-test to post-test for the total cohort and for both intervention arms](mcq-prepost-gain-both-arms.md) — related

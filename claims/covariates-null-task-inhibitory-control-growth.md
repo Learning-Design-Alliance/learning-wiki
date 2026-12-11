@@ -54,3 +54,4 @@ Exploratory analyses within the latent growth curve models of SST performance in
 - [Parent-reported inhibitory control (EATQ-R) shows no detectable growth from early to middle adolescence](parent-reported-inhibitory-control-no-growth.md) — related
 - [Family income shows no association with academic performance in this sample once governmental class and other covariates are controlled](family-income-null-academic-performance-india.md) — related
 - [No sex difference in performance on either the paired-associate or letter-number task in the adolescent sample](no-sex-difference-memory-tasks-adolescents.md) — related
+- [The three animation groups did not differ significantly in sex, family income, or mother's education](animation-groups-equivalent-background-variables.md) — related

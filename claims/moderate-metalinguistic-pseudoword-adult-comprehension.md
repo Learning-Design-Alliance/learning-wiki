@@ -68,3 +68,4 @@ Random effects models across the same 16-study meta-analysis produced moderate a
 - [In a highly educated adult sample, social media use shows no direct connection with orthographic skills](social-media-no-direct-orthography-link-highly-educated.md) — related
 - [17 of 28 correlational studies reported significant correlations between phonological/phonemic awareness skills and reading comprehension in deaf readers](pa-ps-correlations-reading-comprehension-deaf.md) — related
 - [Phoneme awareness at post-test predicted spelling and reading comprehension one year later, and reading comprehension at post-test predicted later spelling](crosslagged-phoneme-awareness-predicts-literacy.md) — related
+- [The same matching pattern holds for reading comprehension: simple predictors predict simple reading comprehension, unexpected predictors predict unexpected reading comprehension (Study 1)](matching-pattern-reading-comprehension.md) — related

@@ -48,6 +48,7 @@ The article recommends delivering clinical procedural skill teaching by having s
 
 - [Use asynchronous instructional videos as preparatory scaffolding before simulation-based workshops to enable more efficient use of supervised training time.](asynchronous-videos-as-preparatory-scaffolding.md)
 - [Assign interactive video pre-class viewing to reduce in-person laboratory hours](video-preclass-viewing-reduce-lab-hours-strategy.md)
+- [Use pre-class procedure videos with repeated viewing to build clinical skill and self-efficacy](preclass-procedure-videos-repeated-viewing-strategy.md)
 
 ## Examples
 -

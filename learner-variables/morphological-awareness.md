@@ -13,7 +13,7 @@ generated:
 # Morphological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 30 claims (20 show a difference, 5 mixed, 5 no difference) · 19 studies (11 causal, 5 quant-synthesis, 2 associational, 1 qualitative), `q2`–`q4` · 7 of 19 report an effect size · 29 claims rest on one study
+> **Evidence** · 32 claims (22 show a difference, 5 mixed, 5 no difference) · 20 studies (12 causal, 5 quant-synthesis, 2 associational, 1 qualitative), `q2`–`q4` · 7 of 20 report an effect size · 31 claims rest on one study
 
 ## Description
 Morphological awareness is recognising and using morphemes, the smallest meaningful parts of words, such as the root and prefix in *replay*. This page also covers morphological knowledge, the LVN's name for the same capacity in older children. Learners who understand morphemes can treat them as building blocks, recognising, understanding and producing longer, more complex words when reading and writing. It also includes knowing how stress and pronunciation change between related words (*sign* and *signature*) and how some morphemes carry grammatical meaning (adding *-ed* for the past tense). It is measured with tasks in which learners choose or complete the right word form, such as picking the suffix that fits a sentence.
@@ -79,6 +79,8 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [After training, experimental groups' accurate meaning definitions shifted markedly toward etymology-based responses (Etymology+)](../claims/etymology-based-definitions-increase-after-training.md) [+M] — measured as an outcome of the instruction studied
 - [Morphological awareness and reading comprehension were not significantly associated with dyslexia after multivariate adjustment, suggesting they are potential influencing factors rather than core deficits](../claims/morphological-awareness-reading-comprehension-not-core-deficits.md) [-W] — learners who differ on it differ in outcomes
 - [Better decoding and reading comprehension are associated with greater use of morphological cues in lexical inferencing](../claims/decoding-and-comprehension-moderate-morphological-cue-use.md) [+M] — learners who differ on it differ in outcomes
+- [Sixteen hours of word part strategy instruction produced higher posttest Word Segmentation Test scores than no word part instruction among Thai primary school learners](../claims/wst-posttest-word-part-instruction-effect.md) [+M] — measured as an outcome of the instruction studied
+- [Word part strategy instruction produced higher posttest Test of Word Part use scores than control instruction among Thai primary school learners](../claims/twp-posttest-word-part-instruction-effect.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **The Suffix Choice Test** (Nagy et al., 2003): recognising, understanding and using morphemes by choosing the right suffixed form.

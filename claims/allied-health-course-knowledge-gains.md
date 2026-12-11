@@ -51,3 +51,4 @@ Pre-post evaluation of a 13-week multifaceted course (lectures, tutorials, works
 - [Websites improve practical skills performance in physiotherapy education](websites-improve-practical-skills-physiotherapy.md) — related
 - [Self-reported preparedness and familiarity rose by an average of 75% from before to after peer-led SMA clinical outcome assessment workshops among 79 Canadian clinical evaluators, in an uncontrolled pre-post survey](sma-coa-workshops-75-percent-preparedness-increase.md) — related
 - [Attendees perceived that Anatomy Club workshops improved their understanding of anatomy and medical pathologies and increased their anatomical knowledge](anatomy-club-perceived-understanding-knowledge-gains.md) — related
+- [A gamified web platform significantly increases physiotherapy students' knowledge of pain neurophysiology (d = 0.76)](gamified-platform-increases-pain-neurophysiology-knowledge.md) — related

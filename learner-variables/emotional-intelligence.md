@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 192 claims (130 show a difference, 36 mixed, 26 no difference) · 115 studies (51 causal, 29 associational, 16 review, 15 quant-synthesis, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 40 of 115 report an effect size · 188 claims rest on one study
+> **Evidence** · 195 claims (131 show a difference, 38 mixed, 26 no difference) · 118 studies (51 causal, 29 associational, 16 review, 15 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 40 of 118 report an effect size · 190 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -236,6 +236,9 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [An emotional education programme for teachers produced significant pre–post improvements in emotional intelligence factors in the experimental group, with no changes in the control group](../claims/emotional-education-programme-effective-teachers.md) [+W] — measured as an outcome of the instruction studied
 - [Rural teachers in the experimental group showed significant pre-test-to-post-test differences in all three emotional intelligence factors, while urban teachers showed differences only in emotional perception](../claims/rural-urban-programme-gains.md) [~W] — measured as an outcome of the instruction studied
 - [Teachers with a permanent appointment showed significant pre–post differences in all three emotional intelligence factors](../claims/permanent-appointment-three-factor-gains.md) [+W] — measured as an outcome of the instruction studied
+- [Hypothesized effects: PPC strengthens social-emotional competence and career readiness, with trauma as a stated boundary condition](../claims/ep4c-hypotheses-and-trauma-boundary.md) [~W] — measured as an outcome of the instruction studied
+- [Implementing proactive plus reactive circles together is associated with decreases in discipline referrals and suspensions and improvements in social and emotional skills](../claims/proactive-reactive-circles-reduce-discipline-referrals.md) [+M] — measured as an outcome of the instruction studied
+- [Restorative circles are associated with development of social-emotional skills and improved school climate, but reactive circles also produced negative outcomes such as frustration and disappointment](../claims/restorative-circles-socioemotional-and-mixed-outcomes.md) [~M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

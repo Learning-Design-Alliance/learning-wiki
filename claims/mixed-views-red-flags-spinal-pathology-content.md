@@ -51,3 +51,4 @@ Thematic analysis of the 'Relevancy and adequacy' theme across all 269 responden
 - [Qualitative feedback grouped enhancement suggestions into valued aspects, platform changes, and changes to the red flags training](qualitative-feedback-three-categories-red-flag-training.md) — related
 - [A minority of physiotherapists reported that the e-learning reassured them their current clinical practice aligned with guidelines](e-learning-confirmation-of-practice.md) — related
 - [Physiotherapists valued the comprehensive, self-paced web-based modules but were frustrated by unwieldy platform features](self-paced-modules-valued-platform-frustrations.md) — related
+- [A gamified web platform significantly increases physiotherapy students' knowledge of pain neurophysiology (d = 0.76)](gamified-platform-increases-pain-neurophysiology-knowledge.md) — related

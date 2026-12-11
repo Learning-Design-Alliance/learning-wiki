@@ -13,7 +13,7 @@ generated:
 # Number Sense
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 161 claims (112 show a difference, 28 mixed, 21 no difference) · 72 studies (32 causal, 30 associational, 4 review, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 30 of 72 report an effect size · 155 claims rest on one study
+> **Evidence** · 164 claims (113 show a difference, 28 mixed, 23 no difference) · 74 studies (34 causal, 30 associational, 4 review, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 31 of 74 report an effect size · 158 claims rest on one study
 
 ## Description
 Number sense is a learner's grasp of how large numbers are and how they relate to one another. It is measured with magnitude comparison (which of two numbers or dot arrays is larger), number line estimation (placing a number on a line with labelled ends) and similar tasks. These measures correlate with mathematics achievement and predict later mathematics learning, and they can be improved by instruction such as number board games and number line activities. It is a domain-specific part of [prior knowledge](prior-knowledge.md) in mathematics.
@@ -211,6 +211,9 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [Gains of the counting group did not differ significantly from gains of the number line group](../claims/counting-versus-number-line-group-gains-not-significant.md) [-M] — measured as an outcome of the instruction studied
 - [Neither training affected non-symbolic number sense measures](../claims/trainings-no-effect-non-symbolic-number-sense.md) [-M] — measured as an outcome of the instruction studied
 - [In Year 1, intervention teachers and students showed gains relative to control on numerical cognition knowledge and number skills](../claims/year1-pd-teacher-student-gains.md) [+M] — measured as an outcome of the instruction studied
+- [App training produced significant pre/post gains in number line estimation in both experimental groups while the control group's mean slightly decreased](../claims/app-training-number-line-estimation-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Children randomly assigned to play the magnitude comparison card game at home did not significantly improve their numerical skills relative to children who played the shape game](../claims/number-card-game-no-numerical-gains.md) [-M] — measured as an outcome of the instruction studied
+- [Magnitude comparison gains did not differ significantly between app-trained groups and the control group](../claims/magnitude-comparison-gains-null.md) [-M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

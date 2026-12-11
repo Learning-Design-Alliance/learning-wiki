@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 133 claims (89 for, 41 mixed, 3 against) · 94 studies (49 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 25 of 94 report an effect size · 131 claims rest on one study
+> **Evidence** · 137 claims (92 for, 42 mixed, 3 against) · 96 studies (51 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 26 of 96 report an effect size · 135 claims rest on one study
 
 ## Description and scope
 
@@ -160,6 +160,10 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](../claims/blended-higher-satisfaction-interest-interaction.md) [+W] — attached 2026-12-02 from Zhan X et al. (2017), which proposed "Combine online theoretical learning with face-to-face case-study discussion when training rural health workers"; tests this page's relationship.
 - [Basic wheelchair service provision knowledge scores rose significantly from pre-test to post-test after the Hybrid Course, in one uncontrolled pre-post study of six rehabilitation science graduate students](../claims/hybrid-course-increased-basic-wheelchair-knowledge.md) [+W] — attached 2026-12-02 from Burrola-Mendez Y et al. (2018), which proposed "Allocate theoretical course content to online modules and keep hands-on skills practice in the in-person component"; tests this page's relationship.
 - [Flipped classroom instruction yields higher faculty-rated clinical skills than online-only instruction, specifically neurologic examination skills and future housestaff potential](../claims/flipped-instruction-higher-clinical-skills.md) [+M] — attached 2026-12-10 from Paul Ashley et al. (2023), which proposed "Supplement bedside teaching with blended instruction that balances live skill development with vetted online resources"; tests this page's relationship.
+- [Interaction and cognitive engagement-based blended teaching produced higher OB-GYN nursing course exam scores than usual teaching](../claims/blended-teaching-higher-obgyn-exam-scores.md) [+W] — attached 2026-12-11 from Jiayuan Zhang et al. (2022), which proposed "3(P) 2(R) 1(C) three-stage blended course structure"; tests this page's relationship.
+- [Adding face-to-face Peyton's four-step teaching to a gamified e-learning module increased correct PPE doffing sequences in student paramedics](../claims/blended-peyton-higher-correct-doffing-paramedics.md) [+W] — attached 2026-12-11 from Currat et al. (2022), which proposed "Teaching complex procedures such as PPE doffing requires blended learning including at least a practical skill station"; tests this page's relationship.
+- [Student paramedics who followed blended learning made fewer PPE doffing errors, and faster doffing correlated with more errors](../claims/blended-peyton-fewer-doffing-errors.md) [+M] — attached 2026-12-11 from Currat et al. (2022), which proposed "Teaching complex procedures such as PPE doffing requires blended learning including at least a practical skill station"; tests this page's relationship.
+- [No between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](../claims/no-acquisition-difference-doffing-elearning-vs-blended.md) [~M] — attached 2026-12-11 from Currat et al. (2022), which proposed "Teaching complex procedures such as PPE doffing requires blended learning including at least a practical skill station"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 
@@ -252,6 +256,7 @@ This pattern is scoped to dividing a course between online and in-person work. I
 - [Adopt a mixed mode combining classroom and e-learning for post-graduate health-professions education](../strategies/mixed-mode-classroom-elearning-postgraduate-strategy.md)
 - [Use e-learning as structured preparation before a lecture and practical seminar (blended design for skills courses)](../strategies/elearning-structured-preparation-before-lecture-seminar.md)
 - [Blend face-to-face lectures with delayed e-mail spaced education questions to activate students](../strategies/blend-lectures-with-delayed-email-spaced-questions-strategy.md)
+- [Use flipped-classroom hybrid formats in which e-learning prepares theoretical knowledge before in-person practical teaching](../strategies/flipped-classroom-hybrid-bedside-teaching.md)
 
 ## Key Sources
 - Graham, C. R. (2006). Blended learning systems. In C. J. Bonk & C. R. Graham (Eds.), *The handbook of blended learning*. Pfeiffer.

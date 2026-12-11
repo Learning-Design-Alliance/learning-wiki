@@ -43,6 +43,7 @@ Based on their finding that knowledge and critical-thinking dispositions predict
 ## Related Strategies
 
 - [Graduate AI literacy training should promote purposeful, task-oriented, critically supervised GenAI use rather than targeting overall use levels](critically-supervised-task-oriented-genai-use-strategy.md)
+- [Address student teachers' epistemic aims directly by framing understanding of pedagogical phenomena as a valuable outcome](address-epistemic-aims-realistic-expectations-strategy.md)
 
 ## Examples
 -

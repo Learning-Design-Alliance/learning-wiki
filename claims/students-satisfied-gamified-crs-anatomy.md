@@ -58,3 +58,4 @@ Nine-question five-point Likert questionnaire completed by 87, 71 and 38 student
 - [Social gamification was associated with more students completing the course and engaging with advanced topics than in previous editions](social-gamification-completion-engagement.md) — related
 - [Task completion rate was higher on gamified platforms than in the non-gamified condition](gamified-higher-task-completion-rate.md) — related
 - [The study cannot confirm or rule out higher teacher professional satisfaction with gamified examinations](gamified-exams-teacher-satisfaction-inconclusive.md) — related
+- [Most physiotherapy students report that the gamified methodology increased their motivation and satisfaction](gamified-methodology-increases-student-motivation-satisfaction.md) — related

@@ -62,3 +62,5 @@ Same assessor-blinded RCT of 50 clinical medical students. Clinical skills were 
 - The simulation-system group outperformed the traditional-teaching group on theoretical, skill, and comprehensive ability assessments — related
 - [CBL interventions significantly improve operational skills scores (pooled MD = 5.97)](cbl-improves-operational-skills.md) — related
 - [Within the PBL-with-simulation group, gains varied by indicator: generation of alternatives (83%) and fluency (63%) improved most, while solution implementation/verification and elaboration improved least (39% each)](pbl-simulation-indicator-level-n-gain-variation.md) — related
+- [Virtual simulation did not produce better knowledge of the PPH management algorithm than usual supervised work](virtual-simulation-knowledge-no-difference-pph.md) — related
+- [Students taught with the virtual simulation platform reported significantly higher learning motivation than students taught by traditional teaching](virtual-simulation-platform-higher-learning-motivation.md) — related

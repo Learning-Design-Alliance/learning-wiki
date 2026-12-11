@@ -67,3 +67,4 @@ Paired-samples t-test on the experimental group's essay scores (N=25) in a quasi
 - EFL students' writing skills rose significantly from pre-test to post-test in one uncontrolled pre-post study of teacher scaffolding within a writing process approach. — related
 - [Students' Social Studies scores differed significantly between pre-test and post-test after instruction with instructional materials, in one single-group pre-post study](instructional-materials-pre-post-gain-experimental-group.md) — related
 - [Process oriented writing activities improve the writing achievement of preservice primary school teachers](process-writing-improves-preservice-teacher-achievement.md) — related
+- [Implementing SAGS through the SDL method improved sixth-grade students' writing achievement over a six-week intervention](sags-sdl-improves-sixth-grade-writing-achievement.md) — related

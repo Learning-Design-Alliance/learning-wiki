@@ -54,3 +54,4 @@ Two blinded UGRA experts evaluated video recordings of trainees' first blocks; t
 - [Inter-rater reliability was high for both Team OSCE (Kappa 0.80 pre, 0.76 post) and TPOT (ICC 0.94 pre, 0.93 post)](ipstar-interrater-reliability.md) — related
 - [Human inter-rater agreement for FRISCO essay scoring was reliable, with mean kappa 0.78–0.84 and percentage of agreement above 75% in all six dimensions](frisco-rater-agreement-reliable.md) — related
 - [Blinded dual-rater scoring of the modified Welling Scale shows substantial inter‐rater reliability (overall ICC 0.822)](welling-scale-dual-rater-relicability-icc-0822.md) — related
+- [Video-assessed technical skills (checklist and Global Rating Scale) showed no significant differences between the multimodal and simulation-only groups](checklist-grs-no-difference-cvc.md) — related

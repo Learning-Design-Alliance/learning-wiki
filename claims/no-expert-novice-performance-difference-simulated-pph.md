@@ -48,3 +48,4 @@ Prospective observational simulation study of 30 anesthetists (15 experts, 15 no
 - [Self-reported cognitive load (NASA TLX) is high and does not differ between expert and resident anesthetists in simulated PPH](nasa-tlx-no-group-difference-pph.md) — related
 - [SAGAT-measured situation awareness does not differ between experts and novices, and comprehension (Level 2) is the weakest SA level for both groups](sagat-no-group-difference-comprehension-weakest.md) — related
 - [Experts self-assess their simulated performance and knowledge significantly higher than novices, whose lower self-ratings may more accurately reflect measured performance](expert-novice-self-assessment-discrepancy.md) — related
+- [Virtual simulation did not produce better knowledge of the PPH management algorithm than usual supervised work](virtual-simulation-knowledge-no-difference-pph.md) — related

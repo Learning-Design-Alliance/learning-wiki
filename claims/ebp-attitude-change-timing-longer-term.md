@@ -59,3 +59,4 @@ Review synthesis across the five theory-based studies comparing immediate versus
 - [BCLS knowledge and skills scores rise over time in both groups after lecture and simulation training](bcls-scores-ascending-trend-both-groups.md) — a narrower finding that bears on this claim
 - [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — related
 - [Therapist knowledge improves after training in an evidence-based practice](knowledge-improves-after-ebp-training.md) — related
+- [The intervention effect on all three competence aspects was carried by the group-by-time interaction, not by baseline group differences](health-literacy-gee-interaction-effect.md) — related

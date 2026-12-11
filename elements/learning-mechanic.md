@@ -34,7 +34,7 @@ sources:
 # Learning Mechanic
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (1 causal, 1 theoretical), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A **game mechanic** is what a game lets you do — "the various actions, behaviors and control mechanisms afforded to the player within a game context" (Hunicke, LeBlanc, & Zubek, 2004, p. 3), or more narrowly the *core* mechanic, "the essential play activity players perform again and again and again" (Salen & Zimmerman, 2003, p. 316). A **learning mechanic** is the same idea asked of the learning, and Plass and colleagues define it in deliberate parallel:
@@ -79,7 +79,7 @@ The worked example in the source is *Noobs vs. Leets*, a middle-school geometry 
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- 
+- [Children randomly assigned to play the magnitude comparison card game at home did not significantly improve their numerical skills relative to children who played the shape game](../claims/number-card-game-no-numerical-gains.md) [~W] — attached 2026-12-11 from Nicole R. Scalise et al. (2022), which proposed "Top It, Take It and Match It home math card games"; tests this page's relationship.
 
 ## Related Elements
 

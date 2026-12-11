@@ -101,3 +101,4 @@ Hierarchical regression analyses of the LOGIC longitudinal sample (assessments a
 - [EFs measured at baseline significantly predicted mathematics performance at follow-up but had no predictive value for language performance](t1-efs-predict-math-not-language.md) — related
 - [Changes in inhibition control and working memory, but not cognitive flexibility, predict change in children's emotional competence](ic-wm-change-predicts-ec-change.md) — related
 - [General reasoning ability predicted students' baseline algebraic reasoning level](general-reasoning-predicts-baseline-algebraic-reasoning.md) — a narrower finding that bears on this claim
+- [Intelligence predicts verbal and visual working memory at pre- and post-test, but not metacognitive knowledge, in potentially gifted children](intelligence-predicts-wm-not-metacognition-gifted.md) — related

@@ -53,3 +53,5 @@ Reliability analysis of valid closed-response responses (median completion 16.0 
 - [CU's upper-division assessments meet standard Classical Test Theory validation criteria, with overall scores of 45-55% enabling discrimination](cu-assessments-ctt-validation-statistics.md) — related
 - [CURrENT discriminates students of different abilities (Ferguson's δ = 0.99)](current-discriminates-student-abilities.md) — related
 - [CMR and FR CUE show similar discrimination and internal consistency](cmr-reliability-discrimination-consistency.md) — related
+- [On the PLIC, only three of 53 comparison items differed across versions, with small effect sizes](plic-three-items-differ-small-effect.md) — related
+- [Removing individual evaluation questions substantially shortens assessment completion time](removing-individual-questions-shortens-completion-time.md) — related

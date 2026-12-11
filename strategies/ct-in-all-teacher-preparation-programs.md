@@ -43,6 +43,7 @@ Based on the study's observations and taxonomy, the authors recommend "incorpora
 
 - [Incorporate WebQuest procedures into teacher-preparation methodology sessions and adapt them per sport](webquest-in-methodology-sessions-strategy.md)
 - [Embed disaster preparedness, crisis pedagogy, and CT-focused high-stakes instruction in teacher education programs](crisis-ready-teacher-education-strategies.md)
+- [Incorporate teacher-identified training needs into ongoing training processes and replicate the research in other contexts](incorporate-teacher-needs-into-training.md)
 
 ## Examples
 -

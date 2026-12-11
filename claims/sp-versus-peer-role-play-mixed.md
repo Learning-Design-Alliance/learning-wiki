@@ -77,3 +77,4 @@ The review reports other SP-versus-role-play comparison studies found "higher le
 - [Peer-to-peer simulated tasks are identified as lacking effectiveness for developing CEP practical competencies](peer-simulation-lacking-effectiveness-cep.md) — reports the opposite
 - [Students express far more desire for additional simulated-patient practice than for additional role-play](students-want-more-sp-practice.md) — related
 - [Trainees showed greater communication practice improvements than practitioners](hds-trainees-greater-communication-gains.md) — related
+- [Students role-playing with standardised patients report larger learning gains in the CanMEDS roles Scholar and Professional than students role-playing with peers](sp-group-higher-scholar-professional-gains.md) — reports the opposite

@@ -47,6 +47,7 @@ The author recommends extending the collaborative blended design to MOOCs: "onli
 ## Related Strategies
 
 - [Use effective curriculum design and MOOC-based blending to increase engagement in blended learning programs](curriculum-design-and-moocs-increase-blended-engagement.md)
+- [Use online discussion and autonomous learning tasks as the highest-engagement blended activities, with early detection of declining enthusiasm](online-discussion-autonomous-learning-engagement-strategy.md)
 
 ## Examples
 -

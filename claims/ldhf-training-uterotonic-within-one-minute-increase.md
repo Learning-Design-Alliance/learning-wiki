@@ -70,3 +70,4 @@ GEE analysis of direct clinical observations comparing change across the control
 - [The proportion of providers achieving chest rise within one minute of birth was low in both arms at endline (10.0% intervention, 0.0% control), down from baseline](chest-rise-within-one-minute-low-both-arms-endline.md) — related
 - [At 12 months post-training, skills improvement and retention was higher in the LDHF/m-mentoring arm (81.1%) than the TRAD arm (74.8%)](ldhf-mentoring-higher-skills-retention-12-months.md) — related
 - [The education programme increased health cadres' confidence at midline and endline](education-increased-cadre-confidence.md) — related
+- [In operation-skill training, experimental group students correctly controlled the status of 47 facilities and equipment across working conditions while control group students made mistakes](experimental-group-correct-47-equipment-control.md) — related

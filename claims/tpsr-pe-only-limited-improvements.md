@@ -55,3 +55,5 @@ Pre-post repeated-measures analysis for the PE-only experimental group (n = 100)
 - [TPSR improved self-determined motivation in both experimental groups and satisfaction of basic psychological needs in the whole-context group](tpsr-improves-self-determined-motivation-needs.md) — a broader claim this one bears on
 - [TPSR students started with significantly lower personal responsibility than controls but the gap disappeared by post-test](tpsr-personal-responsibility-gap-closed.md) — related
 - [TPSR may improve student resilience, but only when applied across school subjects; the PE-only group showed no resilience improvements](tpsr-improves-resilience-only-whole-context.md) — related
+- [The program improved autonomy, relatedness and the psychological mediators index, but not competence](active-values-improved-bpn-except-competence.md) — related
+- [The ACTIVE VALUES program significantly improved personal and social responsibility and teacher climate in the experimental group](active-values-improved-responsibility-teacher-climate.md) — related

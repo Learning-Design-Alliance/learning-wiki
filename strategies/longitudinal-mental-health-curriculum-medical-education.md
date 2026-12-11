@@ -66,6 +66,7 @@ The article recommends that institutions integrate mandatory, longitudinal teach
 - [Make student reflection a mandatory component of experiential learning courses to integrate personal, professional, and academic learning](mandatory-reflection-in-el-courses.md)
 - [Teach stress-management and self-care skills to medical students facing examination periods](teach-stress-management-self-care-med-students.md)
 - [Faculty should consider assessment impact on student stress and provide coping support such as counselling and stress management programmes](faculty-support-student-assessment-coping.md)
+- [Implement wellbeing-supporting curriculum change at programme level rather than single-module level](programme-level-wellbeing-change-strategy.md)
 
 ## Examples
 -

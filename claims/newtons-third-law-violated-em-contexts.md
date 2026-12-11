@@ -48,3 +48,4 @@ Magnetic-field version of the Galili question (Fig. 6b), formulated in the conte
 ## Related Claims
 - [Q14 on forces between charges inside a conducting shell shows virtually indistinguishable performance across introductory, upper-level, and graduate students due to Newton's 3rd law misconception](q14-newton-third-law-shielding-resistant.md) — related
 - [Students cannot distinguish Newton's second from third law, treating any equal-and-opposite force pair as a third-law pair](second-third-law-confusion.md) — related
+- [Newton's Third Law in the electric-force context is not intuitive for students, and simulation-based discovery produced the largest gains on those items](newtons-third-law-nonintuitive-simulation-gains.md) — related

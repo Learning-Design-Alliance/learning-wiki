@@ -54,3 +54,4 @@ Controlled study of 100 students (EG n = 50, CG n = 50) randomly assigned; two-w
 - [In-classroom physical activity breaks significantly improve primary school children's foreign language learning](icpab-improve-foreign-language.md) — related
 - [No published studies examine classroom-based physical activity in high school classrooms on adolescent cognitive and academic outcomes](no-high-school-classroom-physical-activity-studies.md) — reports the opposite
 - [School-based physical activity that improves fitness is suggested as potentially beneficial for both scholastic abilities and health](school-physical-activity-beneficial-scholastic-health.md) — related
+- [The active-break program improved motivation and confidence and knowledge and understanding domains, but not daily activity behaviour](active-breaks-improve-motivation-knowledge-not-daily-activity.md) — related

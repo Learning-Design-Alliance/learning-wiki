@@ -52,3 +52,4 @@ Paired samples t-tests on the 30-item knowledge quiz, analyzed in SPSS-21, showe
 - [The open-access online RUSH course significantly improved formative quiz knowledge scores from a median of 60.0 to 86.7 (p < 0.001, effect size −0.949)](rush-mooc-knowledge-gain.md) — related
 - [First-year medical students' quiz scores on decision-making biases and decision science concepts rose from pre-test to post-test after an outdoor experiential learning workshop, in one uncontrolled pre-post study](outdoor-experiential-workshop-improved-decision-making-quiz-scores.md) — related
 - [All three instructional groups showed significant pre- to post-class quiz improvements with no statistically significant between-group difference in knowledge gains](equal-quiz-gains-across-srp-teaching-groups.md) — related
+- [Students showed a significant pre-to-post increase in global citizenship (GC) scores after the program](be-global-citizen-gc-gain.md) — related

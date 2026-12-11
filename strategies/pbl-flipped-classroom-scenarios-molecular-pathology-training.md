@@ -60,6 +60,7 @@ A concrete implementation recipe the article tested: combine problem-based learn
 - [Design simulation scenarios around foreseeable crisis problems so participants practice troubleshooting skills](crisis-scenario-design-for-troubleshooting-practice.md)
 - [Support blind students' real-time code learning with flipped-classroom pacing, differentiated audio streams, and pre-course technical onboarding](flipped-onboarding-differentiated-audio-strategy.md)
 - [Use immersive standardized VR training modules to prepare astronauts for rapid molecular diagnostics in space](vr-astronaut-dna-diagnostic-training-strategy.md)
+- [Produce concrete, innovative teaching materials for communication, collaboration, and self-direction in higher education](bakay-produce-teaching-materials-21cs.md)
 
 ## Examples
 -

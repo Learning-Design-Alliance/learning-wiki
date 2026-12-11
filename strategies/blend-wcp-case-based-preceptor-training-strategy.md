@@ -59,6 +59,7 @@ The article recommends that health care organizations and course developers prep
 - [Embed tailored e-learning in blended, multimodal delirium training that combines face-to-face interaction with regular repetition](blended-multimodal-delirium-training-strategy.md)
 - [Combine virtual and traditional teaching methods to facilitate knowledge transfer in competency-based nursing skills courses](combine-virtual-traditional-nursing-skills-teaching.md)
 - [Develop dedicated online competency modules combined with blended learning and telehealth interactions for clinical skills](blended-learning-telehealth-modules-optometry-strategy.md)
+- [Combine asynchronous individual sessions with synchronous facilitated group sessions, with human support available on demand, in online competency programs](combine-async-sync-human-support-online-programs.md)
 
 ## Examples
 -

@@ -68,3 +68,4 @@ ANOVA screening (Table 3) found significant mean differences only for high schoo
 - [Parental SES context significantly and simultaneously predicts youth verbal ability in Add Health, with mother's education the largest SES coefficient](ses-context-predicts-verbal-ability-add-health.md) — related
 - [Midterm exam score significantly predicts science literacy course performance in both two-level and three-level multilevel models](midterm-exam-predicts-science-literacy-performance.md) — related
 - [No measured demographic variable predicted change in evolution acceptance](no-demographic-predictors-of-acceptance-change.md) — related
+- [The three animation groups did not differ significantly in sex, family income, or mother's education](animation-groups-equivalent-background-variables.md) — related

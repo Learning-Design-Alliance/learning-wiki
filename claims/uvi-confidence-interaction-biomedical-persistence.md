@@ -91,3 +91,4 @@ A second path model added enrollment in the second course as a predictor of biom
 - [Biology course grade partially mediates the UV intervention's effects on course continuation and STEM major persistence](grades-mediate-uv-retention-effects.md) — related
 - [Course grade in the introductory biology course strongly predicted both enrollment in the second course and biomedical major two years later](gateway-grade-predicts-biomedical-persistence.md) — related
 - [The UVI influenced short-term performance through engagement and long-term persistence through personal focus, two distinct motivational processes](uvi-two-distinct-motivational-processes.md) — related
+- [The utility value short intervention (essay writing) added no effect beyond reading examples of the usefulness of educational sciences](utility-value-essay-intervention-no-additional-effect.md) — related

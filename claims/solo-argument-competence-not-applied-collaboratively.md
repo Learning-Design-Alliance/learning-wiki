@@ -67,3 +67,4 @@ The review attributes to several studies the convergent finding that "individual
 - [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
 - [Unstructured LLM use risks cognitive offloading that displaces effortful thought and weakens argument construction](unstructured-llm-use-cognitive-offloading.md) — related
 - [Dialogic networks in classroom talk can dissolve into non-dialogic ones when task instructions and artifacts regain power over students](dialogic-network-dissolves-to-task-compliance.md) — related
+- [A preliminary study of 30 prospective teachers found low mathematical argumentation ability, with 40% able to express some statements but unable to argue](preliminary-study-low-argumentation-30-students.md) — related

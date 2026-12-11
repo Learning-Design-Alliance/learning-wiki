@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 399 claims (274 show a difference, 77 mixed, 48 no difference) · 265 studies (105 associational, 75 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 64 of 265 report an effect size · 387 claims rest on one study
+> **Evidence** · 401 claims (275 show a difference, 77 mixed, 49 no difference) · 266 studies (105 associational, 76 causal, 31 review, 18 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 64 of 266 report an effect size · 389 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -457,6 +457,8 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [The formative assessment intervention did not affect students' external regulation after the transition to secondary education](../claims/formative-assessment-no-effect-external-regulation.md) [-M] — measured as an outcome of the instruction studied
 - [Emotional perception showed the greatest pre–post development, followed by emotional understanding and finally emotional regulation](../claims/emotional-perception-greatest-programme-gain.md) [+M] — measured as an outcome of the instruction studied
 - [The authors interpret the gender-divergent seating effects as reflecting differences in coping skills such as self-control and problem-solving](../claims/coping-skills-explain-gender-seating-divergence.md) [~W] — an instructional effect differs with it
+- [No significant between-group difference in test anxiety scores was observed between the simulation video and control groups before or after the intervention](../claims/no-between-group-anxiety-difference-osce-video.md) [-M] — measured as an outcome of the instruction studied
+- [Test anxiety scores significantly decreased within the OSCE simulation video group after the intervention, while the control group showed no significant change](../claims/osce-simulation-video-within-group-anxiety-decrease.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

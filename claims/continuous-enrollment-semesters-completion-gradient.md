@@ -75,3 +75,4 @@ Analysis of completion rates by number of semesters of continuous enrollment in 
 - [The simulator computes Bachelor-degree-level rates: graduation rate and an efficiency rate measured as credits of the curriculum with respect to credits really taken](simulator-computes-degree-level-graduation-and-efficiency-rates.md) — related
 - [Course average in the two weed-out courses indicated progression to degree: six of ten non-completers failed one or both, and no student who passed both failed out](weed-out-course-average-predicts-degree-progression.md) — related
 - [Most students maintain their enrollment strategy from one semester to the next](students-maintain-enrollment-strategy-semester-to-semester.md) — related
+- [A future identity course activity increased the likelihood of completing the course and enrolling in the next term (Study 1)](future-identity-activity-study1-higher-persistence.md) — related

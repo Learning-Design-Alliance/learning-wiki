@@ -86,3 +86,5 @@ Narrative review attributing this to Zhang et al.'s study in which students were
 - [Adding open patient cases, whether low-fidelity text-based or high-fidelity game-based, did not improve novice medical students' emergency care skills over an e-module alone](open-cases-no-skill-gain-novices-emergency-care.md) — related
 - [A hands-on Gram stain workshop yields significantly higher overall quiz scores than discussion or lecture in first-year medical students](gram-stain-workshop-higher-quiz-score.md) — related
 - [Case-based small-group emergency education with practical training increased care workers' emergency performance more than lecture-based education](cbl-program-increased-emergency-performance.md) — related
+- [A three-hour innovative health literacy instructional module improved fifth-year medical students' health literacy knowledge more than no treatment (12% greater progress margin)](health-literacy-module-knowledge-gain.md) — related
+- [Mean OSCE performance scores did not differ significantly between the simulation video and control groups after the intervention](osce-simulation-video-no-performance-difference.md) — reports the opposite

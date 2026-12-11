@@ -113,3 +113,4 @@ Meta-analysis of 13 randomized controlled trials with 2030 students pooling tota
 - [Hybrid-PjBL produces significantly higher learning outcomes than lecture-based instruction in an environmental knowledge course for preservice teachers](hybrid-pjbl-higher-learning-outcomes.md) — related
 - [Blended discovery learning with a digital classroom produced significantly higher cognitive learning outcomes than face-to-face discovery learning in grade-12 biotechnology](blended-discovery-digital-class-higher-learning-outcomes.md) — related
 - [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — related
+- [Interaction and cognitive engagement-based blended teaching produced higher OB-GYN nursing course exam scores than usual teaching](blended-teaching-higher-obgyn-exam-scores.md) — a narrower finding that bears on this claim

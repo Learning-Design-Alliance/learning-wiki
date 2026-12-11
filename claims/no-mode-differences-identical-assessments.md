@@ -52,3 +52,4 @@ Follow-up independent samples t-tests on assessment components in the same quasi
 - [Web-based and face-to-face delivery of a falls-prevention short course produced comparable learning outcomes in an RCT](web-f2f-comparable-learning-outcomes-rct.md) — related
 - [No significant main effect of participation mode (online vs face-to-face) on microscopic anatomy learning outcomes](no-significant-main-effect-participation-mode-anatomy.md) — related
 - [No statistically significant difference in self-rated confidence or knowledge outcomes across face-to-face, videoconference, online and blended training modes](four-modes-comparable-training-outcomes.md) — related
+- [Satisfaction with strengthening theoretical understanding was lower in the online mode but the difference was not statistically significant](theoretical-understanding-satisfaction-lower-not-significant.md) — related

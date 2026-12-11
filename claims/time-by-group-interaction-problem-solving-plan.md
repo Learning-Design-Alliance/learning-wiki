@@ -94,3 +94,4 @@ The interaction is described as disordinal and strongest for females who receive
 - [Learning strategy shows a significant multivariate effect on problem-solving ability measures](learning-strategy-significant-multivariate-effect-problem-solving.md) — related
 - [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — related
 - [In Experiment 2, the PEIM and control groups differed significantly on the TEDI-MATH test for both measurement time and group](peim-experiment2-tedimath-main-effects.md) — related
+- [Sketchnote-only training significantly improves word problem solving from post-test to follow-up for students with dyscalculia](sketchnote-only-improves-word-problem-solving.md) — related

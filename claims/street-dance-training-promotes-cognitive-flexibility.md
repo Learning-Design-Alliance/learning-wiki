@@ -52,3 +52,4 @@ The 2×2 repeated-measures ANOVA over the two classes (n = 30 each) on DCCS scor
 - [Effect sizes favored the Kindness Curriculum group on delay of gratification and post-switch cognitive flexibility despite non-significant omnibus tests](kc-effect-sizes-delay-gratification-cognitive-flexibility.md) — related
 - [CREATE does not produce a significant immediate interaction effect on flexibility, though the experimental group improved pre-to-post](create-immediate-flexibility-null-interaction.md) — related
 - [Metacognitive reflection training improves young children's DCCS performance, with behavioral and neural changes](reflection-training-improves-dccs.md) — related
+- [Twelve weeks of pom cheerleading training improves preschool children's inhibitory control and working memory but not cognitive flexibility](pom-cheerleading-improves-inhibitory-control-working-memory.md) — related

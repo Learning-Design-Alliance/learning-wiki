@@ -61,3 +61,4 @@ Narrative review reporting Gregory et al. (2014): teachers implementing RJ frequ
 - Exclusionary discipline disproportionately removes students of color and students with disabilities from school — related
 - [Students of color show fewer absences and less exclusionary discipline when taught by race-matched teachers](race-matched-teacher-discipline-absence-benefits.md) — related
 - [WSRA based on the International Institute of Restorative Practices model improve teacher-student relationships and reduce exclusionary discipline, but one RCT found no student benefits over control](iirp-wsra-relationships-discipline-mixed-rct.md) — related
+- [Implementing proactive plus reactive circles together is associated with decreases in discipline referrals and suspensions and improvements in social and emotional skills](proactive-reactive-circles-reduce-discipline-referrals.md) — related

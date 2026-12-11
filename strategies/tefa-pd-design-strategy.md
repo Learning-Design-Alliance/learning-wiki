@@ -54,6 +54,7 @@ The project's professional development program embeds known best practices from 
 - [Peer teaching and debrief of curriculum lessons within teacher professional development workshops](peer-teaching-debrief-in-pd-workshops.md)
 - [Sustained, rigorous, relevant technology-centered PD with school-district support, collaborative facilitation, and lesson-plan sharing to promote faithful implementation](sustained-collaborative-dg-pd-design.md)
 - [Sustained university–school partnership PD with material provision and peer support to shift teachers toward open-ended labs](ipass-partnership-cop-pd-program.md)
+- [Future practice-team training projects should offer more skills training, less theoretical content and more intensive on-site coaching](more-skills-training-less-theory-strategy.md)
 
 ## Examples
 -

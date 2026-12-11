@@ -50,3 +50,4 @@ SEM results of the pre-literacy/language structural model in the cluster randomi
 - [SSEL participation directly increased preschool spring executive functioning relative to control in both SEM models](ssel-increased-preschool-executive-functioning.md) — related
 - [SSEL indirectly improved kindergarten readiness via gains in EF and pre-math skills](ssel-indirect-effect-ef-premath.md) — related
 - [SSEL had no direct effects on pre-academic skills, on-task behavior, or kindergarten readiness](ssel-no-direct-effects-readiness.md) — related
+- [Physical exercise can improve preschool children's executive function both directly and indirectly through physical fitness](exercise-improves-ef-directly-and-via-fitness.md) — related

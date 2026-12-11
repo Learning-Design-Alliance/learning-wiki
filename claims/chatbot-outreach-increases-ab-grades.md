@@ -54,3 +54,4 @@ Intent-to-treat estimates from randomized controlled trials pooling Government a
 - A targeted chatbot registration reminder increased timely course enrollment, with treated students 34 percentage points more likely to enroll by August 16th than controls — related
 - [Chatbot outreach produced no spillover effects on other-course performance or medium-term effects on subsequent enrollment](chatbot-no-spillover-medium-term-effects.md) — related
 - [Chatbot treatment effects on final grades were statistically significant between the 35th and 75th quantiles of the course grade distribution and at the 95th](chatbot-quantile-effects-middle-distribution.md) — related
+- [A future identity course activity raised final course grades by an average of eight percentage points in online university math courses (Study 1)](future-identity-activity-study1-higher-course-grades.md) — related

@@ -51,3 +51,4 @@ Anonymous online survey of 24 of 29 participants using a five-point Likert scale
 - [Students evaluated the Learning Assistant role positively, with 88% agreeing LAs were valuable team members and 92% understanding and appreciating the role](positive-student-evaluations-of-las.md) — related
 - [92% of students agreed or strongly agreed they learned something from the course](physics-in-films-learned-something-92-percent.md) — related
 - [Student ratings of constructivist aspects were lower for relating assignments to future practice and for knowing end-of-course expectations than for other items](constructivist-aspects-lower-ratings-practice-relevance.md) — related
+- [Students reported identifying knowledge gaps using CBM's automatic feedback](cbm-automatic-feedback-identifies-gaps.md) — related

@@ -69,3 +69,4 @@ Multivariate linear regression on 392 nurses (F = 71.446, p < 0.001, R2 = 0.711)
 - [Job satisfaction increases significantly with seniority among core psychiatry trainees, but the cross-sectional design cannot confirm a causal trend](job-satisfaction-increases-with-seniority.md) — related
 - [Healthcare setting, number of units managed and number of direct staff are significantly associated with competence in planning competence development and cooperation](background-variables-associated-planning-competence.md) — related
 - [Nurses' age, hospital level, and perceived EBN knowledge are significant related factors of EBP competency in multiple linear regression](age-hospital-level-ebn-knowledge-regression-factors.md) — related
+- [Self-confidence in learning was significantly higher among nurses with more work experience, while satisfaction did not differ by work experience](self-confidence-higher-more-work-experience-simulation.md) — related

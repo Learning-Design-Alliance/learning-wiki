@@ -49,3 +49,4 @@ Pre- and post-test questionnaires in the eight-month intervention were analysed 
 - [TPSR improved self-determined motivation in both experimental groups and satisfaction of basic psychological needs in the whole-context group](tpsr-improves-self-determined-motivation-needs.md) — related
 - [In the EG-PE group, pre-to-post differences were observed in motivation regulations, climate, prosocial behaviour, and the self-determination index, but not in all variables under study](tpsr-pe-only-limited-improvements.md) — related
 - [TPSR may improve student resilience, but only when applied across school subjects; the PE-only group showed no resilience improvements](tpsr-improves-resilience-only-whole-context.md) — related
+- [The ACTIVE VALUES program significantly improved personal and social responsibility and teacher climate in the experimental group](active-values-improved-responsibility-teacher-climate.md) — related

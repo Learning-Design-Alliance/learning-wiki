@@ -85,3 +85,4 @@ The review's narrative synthesis of role play studies with medical and nursing s
 - [Active strategies with role-play practice and structured feedback, and small-group interactive discussion over lectures, are effective for teaching physicians communication skills](active-strategies-role-play-teach-communication-skills.md) — related
 - [Providing constructive feedback and role-playing opportunities is reported to have a significant and positive impact on students' confidence and self-esteem](feedback-role-playing-confidence-self-esteem.md) — related
 - [Students perceive video cases as more realistic and more informative about non-verbal communication, context and empathy than paper reports](video-case-perceived-nonverbal-context-advantages.md) — related
+- [Students rate role plays with standardised patients as more realistic, more motivating and more beneficial than role plays with peers](sp-role-play-rated-more-realistic-motivating.md) — related

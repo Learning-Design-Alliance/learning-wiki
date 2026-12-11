@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 165 claims (103 for, 60 mixed, 2 against) · 144 studies (43 causal, 31 review, 28 associational, 13 theoretical, 12 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 26 of 144 report an effect size · 150 claims rest on one study
+> **Evidence** · 166 claims (104 for, 60 mixed, 2 against) · 145 studies (44 causal, 31 review, 28 associational, 13 theoretical, 12 quant-synthesis, 10 qualitative, 7 design), `q1`–`q4` · 27 of 145 report an effect size · 151 claims rest on one study
 
 ## Conditional relationship
 
@@ -246,6 +246,7 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [Among children with initially low math self-efficacy, the SE group increased math self-efficacy more than the skill-only group (r = 0.39)](../claims/low-se-children-se-group-exceeds-skill-group.md) [+W] — attached 2026-12-10 from Koponen T et al. (2021), which proposed "Integrate explicit self-efficacy support targeting all four SE sources with calculation strategy training for low-performing children".
 - [Females from negatively stereotyped ethnic minority groups, who do not match the gifted prototype, anticipated higher belonging in the malleable-excellence organization than in the fixed-excellence organization](../claims/minority-females-lower-belonging-fixed-excellence.md) [+M] — attached 2026-12-10 from Bauer C et al. (2021), which proposed "Use malleable, effort-based excellence messages in selective organizations' recruitment materials to support underrepresented students' anticipated belonging".
 - [White/Asian males, who fully match the gifted prototype, anticipated higher belonging in the fixed-excellence organization than in the malleable-excellence organization](../claims/white-asian-males-higher-belonging-fixed-excellence.md) [~M] — attached 2026-12-10 from Bauer C et al. (2021), which proposed "Use malleable, effort-based excellence messages in selective organizations' recruitment materials to support underrepresented students' anticipated belonging".
+- [A future identity course activity increased the likelihood of completing the course and enrolling in the next term (Study 1)](../claims/future-identity-activity-study1-higher-persistence.md) [+W] — attached 2026-12-11 from Destin M et al. (2022), which proposed "Engage students' future identities to support college motivation and success"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

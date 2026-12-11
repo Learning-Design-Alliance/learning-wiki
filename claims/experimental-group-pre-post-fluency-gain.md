@@ -51,3 +51,5 @@ Paired-samples analysis of the experimental group (N = 30): mean rose from 9.980
 - [Experimental group showed significant pre-to-post gains on vocabulary test score](experimental-group-pre-post-vocabulary-gains.md) — related
 - Within the experimental group, oral communicative-competency scores rose significantly from pre-test to post-test after hybrid learning — related
 - [Experimental-group gain in speaking performance was markedly higher than the control-group gain, with fluency showing the most substantial improvement](tps-gain-score-fluency-most-improved.md) — a broader claim this one bears on
+- [Speaking fluency scores rose from pre-test to post-test, with a statistically significant difference, among intermediate Saudi EFL learners in one single-group pre-post study of explicit lexical chunk instruction](lexical-chunk-instruction-prepost-fluency-gain.md) — possibly the same claim (merge candidate)
+- [Post-test speaking fluency did not differ significantly between the lexical-chunk experimental group and the control group](no-significant-posttest-fluency-difference.md) — related

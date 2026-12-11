@@ -84,3 +84,4 @@ Same RI-CLPM models: several paths did not reach significance. The article notes
 - [Anticipated feedback condition affects test-related achievement emotions: self-referential feedback raises hope and pride and lowers anger, anxiety, hopelessness, and shame, while normative feedback raises negative emotions](anticipated-feedback-shapes-achievement-emotions.md) — related
 - [Anger shows the strongest negative meta-analytic correlation with academic performance (ρ = -.35)](anger-negative-correlation-academic-performance-meta-analysis.md) — related
 - [Relations of activity emotions with performance are stronger in secondary school and weakest in tertiary settings](education-level-moderates-emotion-performance-relations.md) — related
+- [Mastery experience relates to adolescents' achievement emotions at both within- and between-person levels](mastery-experience-within-person-emotions-adolescents.md) — related

@@ -54,3 +54,4 @@ Authors' own stated limitations in the Discussion. They note structured observat
 - [The study cannot attribute the observed gains to any single component of the combined intervention, and its evidence is limited by small sample, short duration and possible assessor bias](combined-intervention-confounding-limitations-ultrasound-study.md) — related
 - [Generalizability of the SPSP effect is limited to diploma nursing students in the two sampled regions, with the lecture contribution unseparated](spsp-generalizability-limits-tanzania.md) — related
 - [Faculty perceptions of reduced student preparation after COVID may reflect confirmation bias rather than measured learning loss](faculty-perceptions-covid-confirmation-bias.md) — a narrower finding that bears on this claim
+- [Generalizability of the blended teaching effects is limited to a single-university nursing context](blended-teaching-single-university-generalizability-limit.md) — related

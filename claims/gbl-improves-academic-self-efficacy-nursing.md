@@ -58,3 +58,4 @@ Repeated measures ANOVA in the intervention group (n = 20) showed a significant 
 - [Puzzle-based teaching increases academic self-efficacy in nursing students](puzzle-teaching-increases-academic-self-efficacy.md) — related
 - [GBL benefits on diagnostic accuracy persisted at one-month follow-up for both GBL groups compared with control](gbl-one-month-persistence.md) — related
 - [Within-group improvements in mental health knowledge, attitudes, and clinical competence occurred in both RESHAPE and control groups](reshape-knowledge-competence-within-group-gains.md) — related
+- [Learning-style-matched teaching strategies during a 4-week nursing graduation internship significantly improved holistic clinical competence (total score 114.35 ± 13.54 before vs 133.23 ± 20.54 after)](learning-style-matched-internship-strategies-improve-holistic-clinical-competence.md) — related

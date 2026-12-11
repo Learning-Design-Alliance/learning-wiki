@@ -47,3 +47,4 @@ Simulation results in Table 3 across three poor-reading and three discrepancy le
 
 ## Related Claims
 - [Samples of poor readers contain more expected poor readers than unexpected (dyslexic) readers](poor-readers-more-expected-than-unexpected.md) — related
+- [Cases of unexpected poor reading make up less than half of cases of poor reading and occur across the reading spectrum](unexpected-poor-reading-less-than-half-of-poor-reading.md) — related

@@ -76,3 +76,5 @@ Simple slope analysis of PSS in the same GLMM framework; both groups' declines w
 - In a 14-day randomized pilot, the 'Reverie' intervention group showed significantly lower post-intervention perceived stress than the non-intervention group after controlling for baseline (ANCOVA p=.016) — reports the opposite
 - [A 14-week teacher training program reduces primary school teachers' perceived stress relative to a no-training control group](teacher-training-reduces-teacher-perceived-stress.md) — related
 - [No significant group-by-time interaction for perceived learning, knowledge, academic stress, or learning flow in the AR versus textbook pilot RCT](no-group-time-interaction-pl-knowledge-stress-flow.md) — related
+- [An IMB-based health education module significantly reduced stress scores among boarding-school adolescents compared with standard care](imb-module-reduces-adolescent-stress-boarding-schools.md) — related
+- [Both intervention and control groups showed significant within-group reductions in depression, anxiety, and stress over follow-ups, with larger effects in the intervention group](within-group-das-reductions-both-groups.md) — reports the opposite

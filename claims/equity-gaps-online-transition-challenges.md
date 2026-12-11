@@ -106,3 +106,4 @@ Survey analysis compared frequencies of connectivity and hardware/software probl
 - [Under-connectivity limits educational internet use: children with mobile-only access use the internet for interest-driven learning less than those with desktop or laptop access](under-connectivity-limits-interest-driven-learning.md) — related
 - [Underrepresented students in a large remote CS course were more likely to request software-matched study groups than majority-group peers](underrepresented-students-request-software-matched-groups-more.md) — related
 - [Writing improvement after LLM availability was mostly larger for high-SES than low-SES students within linguistically disadvantaged groups](llm-writing-gains-concentrated-high-ses.md) — related
+- [The remote study recruited a lower frequency of white participants than in-lab comparison studies, another online study, and the 2020 US Census](remote-rct-lower-white-participant-frequency.md) — related

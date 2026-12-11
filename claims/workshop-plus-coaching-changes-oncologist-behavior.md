@@ -69,3 +69,4 @@ Table 6 reports the paired t-test change from t0 to t2 for the IG All items doma
 - [The workshop alone produced no significant changes in oncologists' rated communication in real consultations](workshop-alone-no-significant-change-real-consultations.md) — related
 - [Training effects differed across domains: the control group caught up with the intervention group on structure and checking-understanding items, while change in dealing with emotions was small or non-significant](domain-heterogeneous-training-effects-coaching-oncology.md) — related
 - [Communication skills training improves clinician communication behaviors and confidence in goals-of-care conversations, with effects varying by skill and measure](gopc-training-improves-clinician-communication.md) — related
+- [Both groups reported high satisfaction and high perceived usefulness of the training for future practice, with no between-group differences](high-satisfaction-both-training-groups.md) — related

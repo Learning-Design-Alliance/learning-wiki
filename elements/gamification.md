@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 97 claims (71 for, 21 mixed, 5 against) · 63 studies (40 causal, 8 review, 7 quant-synthesis, 5 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 17 of 63 report an effect size · 96 claims rest on one study
+> **Evidence** · 101 claims (75 for, 21 mixed, 5 against) · 65 studies (42 causal, 8 review, 7 quant-synthesis, 5 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 19 of 65 report an effect size · 100 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -126,6 +126,10 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [The escape room intervention produced no significant difference in science academic achievement between groups, though both groups improved significantly](../claims/escape-room-no-achievement-difference.md) [~W] — attached 2026-12-10 from Hsu-Chan Kuo et al. (2022), which proposed "Digital–physical combined escape room intervention on the Holiyo platform for elementary science".
 - [In Fall 2020, most students completed the self-paced lessons and online activities, achieving high forum scores and an average participation grade of 83 under the Karma Participation system](../claims/esl-fall2020-engagement-kp-metrics.md) [+W] — attached 2026-12-10 from Marco Bardus et al. (2022), which proposed "Karma Participation (KP) point-based engagement system".
 - [Emergency medicine residents showed significant pre-to-post quiz gains on escape-room content but not on lecture content at both programs](../claims/virtual-escape-room-knowledge-gains-over-lecture.md) [+W] — attached 2026-12-10 from Dimeo SP et al. (2022), which proposed "Virtual escape room on infectious disease topics delivered via Zoom breakout rooms and Google Forms".
+- [A gamified web platform significantly increases physiotherapy students' knowledge of pain neurophysiology (d = 0.76)](../claims/gamified-platform-increases-pain-neurophysiology-knowledge.md) [+M] — attached 2026-12-11 from Valenzuela-Pascual F et al. (2022), which proposed "Gamified web platform for pain neurophysiology with notes, videos, clinical cases and quizzes".
+- [Students' self-rated fear of being injured by movement (kinesiophobia) decreased from pre-test to post-test after using the gamified web platform in a single-group pre-post study (d = 0.6)](../claims/gamified-platform-reduces-kinesiophobia.md) [+M] — attached 2026-12-11 from Valenzuela-Pascual F et al. (2022), which proposed "Gamified web platform for pain neurophysiology with notes, videos, clinical cases and quizzes".
+- [Gamified cooperative learning produced statistically significant improvement over directive teaching on all study variables (the nine classroom flow factors), with big effect sizes](../claims/gamification-improves-classroom-flow-znts.md) [+W] — attached 2026-12-11 from Ana Manzano-León et al. (2023), which proposed "The Legends of Elendor: a narrative gamification program for Spanish language and social sciences"; tests this page's relationship.
+- [Gamification improved academic achievement in the Spanish language more than directive teaching, with a large effect size](../claims/gamification-improves-spanish-academic-achievement-znts.md) [+W] — attached 2026-12-11 from Ana Manzano-León et al. (2023), which proposed "The Legends of Elendor: a narrative gamification program for Spanish language and social sciences".
 
 ## Examples
 

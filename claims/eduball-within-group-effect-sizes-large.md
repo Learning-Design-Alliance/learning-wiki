@@ -50,3 +50,5 @@ Paired-samples t-tests with Cohen's d comparing pre- and post-test scores within
 - [Cognitive and motor gains from Eduball do not differ depending on whether classes are led by a classroom teacher, a PE specialist, or both collaboratively](eduball-effective-regardless-of-teacher-type.md) — related
 - [One year of Eduball PE produces greater progress in reading and writing skills than traditional PE, with a trend for mathematical skills](eduball-improves-reading-writing-vs-traditional-pe.md) — related
 - [Both BRAINballs and traditional PE groups significantly improved locomotor and object control skills over one school year](both-groups-improved-gross-motor-skills-year.md) — related
+- [Eduball-based PE caused no deterioration in gross motor development, and locomotor skills did not differ between groups at post-test](eduball-no-gross-motor-deterioration.md) — related
+- [Eduball-based physical education stimulates greater non-native (English) language learning than traditional PE in second-grade children](eduball-pe-improves-l2-more-than-traditional-pe.md) — related

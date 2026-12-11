@@ -47,6 +47,7 @@ The article's discussion recommends curriculum-level actions to raise engagement
 - [Incorporate online project teamwork into instructor-paced MOOCs, with an educational bot absorbing organisational load](online-project-teamwork-in-moocs-strategy.md)
 - [Implement blended BOPPPS teaching by combining online platform phases with the six BOPPPS steps](blended-boppps-implementation-strategy.md)
 - [Instructors should conduct learner analysis using placement tests and surveys before designing blended MOOC instruction](learner-analysis-placement-tests-strategy.md)
+- [Use online discussion and autonomous learning tasks as the highest-engagement blended activities, with early detection of declining enthusiasm](online-discussion-autonomous-learning-engagement-strategy.md)
 
 ## Examples
 -

@@ -94,3 +94,4 @@ Multivariate linear regression of the Polish cohort; on the attitudes subscale, 
 - [Pre-post gains differ by country: British students led on attitudes and skills before the intervention, Spanish students after](enursus-country-differences-gains.md) — related
 - [Female residents scored higher than male residents on total MHLS and the knowledge subscale](female-residents-higher-mhls.md) — related
 - [Male gender is the only significant predictor of lower overall CIA/pCIA knowledge scores in a multivariate regression](male-gender-lower-knowledge-scores.md) — related
+- [Prior participation in clinical research and self-study were associated with higher total scores, while gender, grade, education system, systematic training and attitude showed no significant differences](participation-and-self-study-higher-clinical-research-scores.md) — related

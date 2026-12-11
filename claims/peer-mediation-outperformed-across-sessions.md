@@ -48,3 +48,4 @@ Comparison of mean scores across ten treatment-session writing assignments for b
 - [Peer-assisted mediation within dynamic assessment produced significantly greater writing development than tutor-intervention for intermediate EFL learners.](peer-mediation-beats-tutor-intervention-writing.md) — a broader claim this one bears on
 - [Learners' writing scores rose significantly from pretest to posttest within the peer-assisted mediation group.](peer-mediation-within-group-writing-gain.md) — related
 - [Both peer-assisted mediation and tutor-intervention significantly improved learners' attitudes toward writing, with no significant difference between the two conditions.](both-conditions-improve-writing-attitude.md) — related
+- [Think Bright teachers' mediation skills (GOTI scores) improved significantly over the course of the intervention](teacher-mediation-skills-improved-over-sessions.md) — related

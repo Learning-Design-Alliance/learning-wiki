@@ -53,3 +53,4 @@ Narrative review statement attributed to cited works [2, 18]; the article offers
 - [Time zone differences affected international students' timely participation in asynchronous forums, and a balance of synchronous and asynchronous communication was regarded as beneficial](time-zone-differences-asynchronous-participation-balance.md) — related
 - [Scaffolding must be balanced: too little led to confusion and overload, while too much reduced opportunities for critical thinking](scaffolding-balance-confusion-versus-critical-thinking.md) — related
 - [Flipped learning using pre-session video is effective, but students report the pre-session video volume can cause cognitive overload](flipped-learning-video-overload-caution.md) — related
+- [Students in the virtual fishbowl format reported feeling time pressure and being overloaded with information because too much content was shared within the limited time frame.](fishbowl-time-pressure-overload.md) — related

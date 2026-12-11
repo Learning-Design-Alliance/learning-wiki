@@ -882,6 +882,7 @@ Success inside the simulation, immediate performance outside it, delayed retenti
 - [Sequence learning from literature, through simulation, to authentication via real remote experiments](../strategies/simulate-then-authenticate-with-remote-experiment.md)
 - [Enriched distance-lab preparation scenario: a one-hour Skype session with OnLabs one to two days before the physical lab](../strategies/skype-onlabs-prelab-session-strategy.md)
 - [Deploy AI teacher models for guided practice with real-time feedback in writing, art, music, and VR/AR motor training](../strategies/ai-teacher-motor-domain-applications-strategy.md)
+- [Use replayable virtual simulation with integrated feedback as independent repetition and a distance-learning alternative](../strategies/replayable-virtual-simulation-repetition-strategy.md)
 
 ## Key Sources
 - Akcayir, M., & Akcayir, G. (2017). Advantages and challenges associated with augmented reality for education: A systematic review of the literature. *Educational Research Review, 20*, 1-11. [https://doi.org/10.1016/j.edurev.2016.11.002](https://doi.org/10.1016/j.edurev.2016.11.002)

@@ -49,3 +49,4 @@ Qualitative categorization of open-ended questionnaire responses into six themat
 
 ## Related Claims
 - [Thematic analysis of 120 free-form comments identified four themes: improved learning experience, engagement, collaborative learning and skill development](cartooning-feedback-four-themes.md) — related
+- [Students' open-ended reports most frequently cited collaboration and teamwork, perseverance and intrinsic motivation, and community and global citizenship as program learnings](qualitative-learning-themes-collaboration-perseverance.md) — related

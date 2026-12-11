@@ -16,7 +16,7 @@ sources:
     author: "Bedard, K., & Dhuey, E."
     q: 2
     i: 1
-    n: "TIMSS 1995 and 1999, 228,629 student observations in 10 OECD countries (grade 4) and 18 (grade 8); US ECLS-K n=6,091 and NELS n=15,155"
+    n: 228,629 TIMSS student observations; US ECLS-K 6,091, NELS 15,155
     kind: causal
     rigour: 2
 ---

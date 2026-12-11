@@ -53,3 +53,5 @@ Analysis of the community node found mentor-mentee communication "developed grad
 - [Mentoring relationships improve mentees' sense of belonging, with peer mentors having a profound impact](mentoring-improves-sense-of-belonging.md) — related
 - [Students new to research did not know how to approach their REU mentors with questions or needs, hindered by the mentor–mentee power dynamic](reu-students-unsure-approaching-mentors.md) — related
 - [Near-peer mentors play a pivotal role in building personalized, nurturing mentoring relationships](near-peer-mentors-pivotal-personalized-relationships.md) — related
+- [Mentor barriers to mentored clinical practice: overloading or overly directive feedback, differing emphases across mentors, and lack of relationship with the mentee](mentor-barriers-overload-directive-feedback-mcp.md) — related
+- [Mentor contributions (additional perspectives, critical analysis, facilitatory style) and mentee contributions (motivation, openness, reflection) enable mentored clinical practice](mentor-mentee-contributions-enable-mcp.md) — related

@@ -80,3 +80,4 @@ Latent profile analysis of survey data from 128 pre-service teachers identified 
 - [Greek secondary students' motivational beliefs and metacognitive self-regulation form three synergistic profiles, with no incompatible motivation–metacognition profiles emerging](three-synergistic-motivation-metacognition-profiles.md) — related
 - [Latent profile analysis identifies four distinct student profiles differing in their balance of teaching, social and cognitive presences](lpa-four-student-profiles-blended.md) — related
 - [In an online introductory statistics course, the model automatically identified four distinct learner profiles without a prespecified cluster count](four-learner-profiles-coursekata-statistics.md) — related
+- [Hierarchical clustering identifies three in-service teacher response groups with distinct training-need priorities](three-teacher-response-profiles-clustering.md) — related

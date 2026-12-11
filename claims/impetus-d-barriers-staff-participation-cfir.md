@@ -63,3 +63,4 @@ Qualitative process evaluation coding interview and survey data in NVivo 12 agai
 - [A cluster RCT protocol will test whether IMPETUS-D reduces hospital transfers and deaths in hospital among residents with advanced dementia by 20% over 6 months](impetus-d-cluster-rct-protocol-20-percent-reduction.md) — related
 - Approximately 18% of organizations ever recognized by the CDC had voluntarily discontinued participation in the DPRP, citing changed priorities, staffing turnover, and lack of funding — related
 - Mississippi practitioners preferred trainings and leadership prioritization as top incentives for using EBDM — related
+- [Staff interviews identified preference for face-to-face training and lack of protected time during work hours as barriers to uptake of the online modules](barriers-protected-time-face-to-face-preference.md) — related

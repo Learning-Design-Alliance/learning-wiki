@@ -48,3 +48,4 @@ Self-assessment questionnaire using a numerical rating scale administered after 
 - [Clinical reasoning scores were higher after training than before training in every clinical domain assessed, in one single-group pre-post study with no comparison group](ofc-gains-across-all-clinical-domains.md) — related
 - [Students rate virtual patient cases as a rewarding learning experience that prepares them for real patients, but only partially experience authentic clinical decision-making](vp-design-evaluation-student-ratings.md) — related
 - [E-learning on patient safety increased medical students' perceived preparedness for safe patient practice, sustained at one year](elpas-preparedness-increase-sustained.md) — related
+- [No significant performance differences between the asthma and COPD scenarios, and no within-scenario change across the two encounters](asthma-copd-scenario-null-differences.md) — related

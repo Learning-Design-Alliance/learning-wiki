@@ -13,7 +13,7 @@ generated:
 # Note-Taking
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 2 claims (1 mixed, 1 against) · 2 studies (1 causal, 1 associational), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 3 studies (2 causal, 1 associational), `q2`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 Note-taking is the element in which learners record, organize, and condense information in ways that support later understanding and retrieval.
@@ -28,6 +28,7 @@ Note-taking is the element in which learners record, organize, and condense info
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Taking notes by hand is reported as superior to using laptops for learning](../claims/handwritten-notes-superior-laptop-notes.md) [~W]
 - [Greater use of low-impact encoding strategies (summarizing, listening, flashcards, rewriting notes) is associated with slightly lower exam scores](../claims/encoding-strategies-lower-exam-scores.md) [-W]
+- [Sketchnote-only training significantly improves word problem solving from post-test to follow-up for students with dyscalculia](../claims/sketchnote-only-improves-word-problem-solving.md) [+W] — attached 2026-12-11 from Ziadat (2022), which proposed "Sketchnote workshop for students with dyscalculia".
 
 ## Related Elements
 - [Graphic Organizers](graphic-organizers.md)

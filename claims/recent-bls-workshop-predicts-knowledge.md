@@ -67,3 +67,4 @@ Binary logistic regression predicting good knowledge among 400 dentists, adjuste
 - [Training is associated with increased odds of provider confidence, perceived resource availability and perceived support in making sepsis decisions](training-associated-enabling-environment-perceptions.md) — related
 - [Participants who completed their most recent ultrasound course most recently showed a trend towards lower and more variable assessment scores](recent-course-completion-trend-lower-scores.md) — related
 - [Higher CME course attendance, more weekly medical reading and higher job satisfaction were associated with doctors' self-reported ability to obtain sufficient information](cme-reading-job-satisfaction-associated-coping.md) — related
+- [Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop](educators-lacked-recent-emonc-training.md) — related

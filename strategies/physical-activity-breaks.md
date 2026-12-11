@@ -87,6 +87,7 @@ Sustained seated attention degrades over time, particularly for children; short 
 - [Incorporate a 3-minute low-intensity exercise break about 20 minutes into university lessons](three-minute-slow-aerobics-class-break.md)
 - [Schedule vigorous in-class exercise sessions after core academic lessons rather than before them](vigorous-activity-after-academic-lessons.md)
 - [Alternate instructional formats and spread topics apart to manage fatigue in intensive programs](alternate-forms-spread-topics-manage-fatigue.md)
+- [Deploy three types of classroom active breaks: Tabata routines, engaging videos, and cognitively engaging activities](three-active-break-types-classroom-strategy.md)
 
 ## Examples
 - **Instant Recess®** ([https://www.instantrecess.com](https://www.instantrecess.com)) — a 10-minute structured movement routine developed by Dr. Toni Yancey, designed for classrooms and workplaces.

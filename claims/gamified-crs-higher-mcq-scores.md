@@ -52,3 +52,4 @@ Kruskal–Wallis test of MCQ scores across the three cohorts reported "Kruskal�
 - [Gamification's exam advantage extended across most percentiles but not the highest, with gender-differentiated lowest and highest scores](gamification-percentile-gender-performance-differences.md) — related
 - [Badges were the strongest predictor of learning outcomes among gamification elements (β = 0.54)](badges-strongest-predictor-hijaiyah-outcomes.md) — reports the opposite
 - [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](gamification-all-elements-learning-performance-gain.md) — related
+- [Gamified practice tests produced an initial total-point advantage at the start of the semester that diminished over time and eventually turned over](ba-gamified-practice-test-initial-point-advantage-faded.md) — related

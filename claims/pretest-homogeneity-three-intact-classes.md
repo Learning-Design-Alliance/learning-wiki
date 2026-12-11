@@ -57,3 +57,4 @@ Homogenization check on 49 female learners aged 11-13 using the Cambridge Young 
 - [The three groups were homogeneous in general proficiency and collocation knowledge before treatment](groups-homogeneous-at-pretest.md) — related
 - [The three correction groups did not differ in general proficiency before treatment](correction-groups-homogeneous-proficiency-pet.md) — related
 - [Before treatment, the flipped and non-flipped groups showed no significant difference in grammatical competence or paragraph writing pretest scores.](pretest-group-equivalence-grammar-writing.md) — related
+- [Before teaching, the experimental and control groups showed no significant difference in pre-test scores of subway ventilation system control knowledge](pretest-scores-no-significant-difference-ventilation-groups.md) — a narrower finding that bears on this claim

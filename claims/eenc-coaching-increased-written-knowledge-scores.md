@@ -56,3 +56,4 @@ Pre-post assessment of all 53 healthcare workers using the standardised EENC wri
 - [A short breastfeeding training DVD significantly increases healthcare professionals' total knowledge of positioning and attachment and hand expression immediately after viewing](dvd-training-increases-breastfeeding-knowledge.md) — related
 - [At endline, the partial intervention group significantly outperformed the control and full groups on the care-of-newborn composite outcome](partial-group-outperformed-care-of-newborn-composite.md) — related
 - [Competency scores of non-specialist health workers increased significantly after training regardless of training format](competency-increased-after-hap-training-all-formats.md) — related
+- [The workshop significantly improved educators' EmONC practical skills, with the largest gain in newborn resuscitation](emonc-workshop-improved-educator-skills.md) — related

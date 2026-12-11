@@ -50,6 +50,7 @@ The article recommends that institutions "prioritise enhancing students' career 
 - [Differentiated interventions integrating AI literacy training, psychological capital cultivation, and professional identity reinforcement](differentiated-interventions-ai-literacy-psycap-commitment.md)
 - [Rethink the music curriculum around DAW literacy, AI literacy, rights and economics knowledge, and defended ensemble practice](music-curriculum-four-rethink-directions.md)
 - [Integrate AI literacy, digital skill development, and technology-focused career planning into coursework, with targeted support for higher-anxiety groups](ai-literacy-career-planning-support-strategy.md)
+- [Activate academic counseling that psychologically empowers outstanding students to reduce career-related stress and anxiety](academic-counseling-psychological-empowerment-strategy.md)
 
 ## Examples
 -

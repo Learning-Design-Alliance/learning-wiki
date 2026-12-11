@@ -59,3 +59,4 @@ The paper reports on Kraft, Blazar and Hogan's meta-analysis of causal effects o
 - [Prior meta-analyses report moderate positive pooled effect sizes of teacher PD on instructional practice and teacher knowledge outcomes](prior-pd-teacher-practice-meta-analyses-moderate-effects.md) — related
 - [Prior meta-analysis reports a pooled mean effect size of 0.21 SD on student achievement for mathematics and science teacher PD and curriculum improvement interventions](pd-student-achievement-pooled-021-lynch-2019.md) — related
 - [PD programs with larger impacts on teacher-level outcomes tended to have significantly larger mean impacts on student achievement](pd-teacher-impacts-predict-student-impacts.md) — related
+- [No significant intergroup differences in reading performance were found between the high-intensity coached and low-intensity uncoached PD groups at post-test](no-intergroup-difference-pd-intensity-coaching-reading.md) — related

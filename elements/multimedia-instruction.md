@@ -13,7 +13,7 @@ generated:
 # Multimedia Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 99 claims (56 for, 39 mixed, 4 against) · 87 studies (60 causal, 10 quant-synthesis, 9 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 21 of 87 report an effect size · 93 claims rest on one study
+> **Evidence** · 102 claims (57 for, 41 mixed, 4 against) · 88 studies (61 causal, 10 quant-synthesis, 9 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 21 of 88 report an effect size · 96 claims rest on one study
 
 ## Description
 Multimedia instruction is the element in which teaching combines spoken or written language with visuals, diagrams, animation, or other media in a coordinated instructional sequence. It is useful when multiple representations clarify explanation and support comprehension.
@@ -154,6 +154,9 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [Educational digital storytelling significantly improved HIV/AIDS knowledge among English language speaking children in rural Nigeria at post-treatment compared with a no-intervention control group](../claims/edsi-improves-hiv-knowledge-rural-children.md) [~W] — attached 2026-12-10 from Dike IC et al. (2021), which proposed "Educational Digital Storytelling Intervention (EDSI) package for HIV/AIDS knowledge and risk perception".
 - [Educational digital storytelling significantly increased children's perceived risk of HIV at post-treatment compared with control](../claims/edsi-improves-hiv-risk-perception-rural-children.md) [~W] — attached 2026-12-10 from Dike IC et al. (2021), which proposed "Educational Digital Storytelling Intervention (EDSI) package for HIV/AIDS knowledge and risk perception".
 - [Multimodal input showed no significant advantage over monomodal input on the immediate vocabulary meaning post-test](../claims/multimodal-no-advantage-immediate-vocabulary-posttest.md) [-W] — attached 2026-12-10 from Li W et al. (2022), which proposed "iWeb-sourced multimodal PowerPoint courseware for explicit vocabulary instruction"; tests this page's relationship.
+- [Caregivers trained with a video-enhanced NGT feeding package performed more steps correctly at their first hands-on practice attempt than caregivers receiving standard education](../claims/video-enhanced-training-more-correct-steps-first-attempt.md) [+W] — attached 2026-12-11 from Kwok et al. (2023), which proposed "Video-enhanced NGT feeding education package for caregivers"; tests this page's relationship.
+- [Video-enhanced training did not significantly reduce the median number of practice sessions to competency, but lowered the 75th percentile from 9.3 to 6.0 sessions](../claims/video-training-75th-percentile-sessions-reduction.md) [~W] — attached 2026-12-11 from Kwok et al. (2023), which proposed "Video-enhanced NGT feeding education package for caregivers"; tests this page's relationship.
+- [Post-training knowledge improvement was larger in the video-enhanced group (median 1.0 vs 0.5 points) but not statistically significant](../claims/video-training-knowledge-gain-not-significant.md) [~W] — attached 2026-12-11 from Kwok et al. (2023), which proposed "Video-enhanced NGT feeding education package for caregivers"; tests this page's relationship.
 
 ## The evidence by question
 - *Do words with a relevant picture beat words alone?* [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+S]

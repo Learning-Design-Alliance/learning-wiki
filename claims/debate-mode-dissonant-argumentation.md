@@ -49,3 +49,4 @@ Qualitative characterization from video episodes (A1 and A2) in which Lindsay an
 - [Deliberative discourse promotes pedagogies of public deliberation, which are critiqued for exclusion and consensus bias](deliberative-discourse-pedagogies-critique.md) — related
 - [Disagreement over an answer can be, at bottom, an implicit argument over which type of mathematical justification counts](framing-negotiation-under-surface-disagreement.md) — related
 - [Four distinct Modes of student interaction (Debate, Informing, Co-construction of an Answer, Building Understanding towards an Answer) emerge from video of introductory physics group work](four-modes-of-collaboration-identified.md) — a broader claim this one bears on
+- [Argumentative scaffolding did not provoke more disagreement or evidence provision](argumentative-scaffolding-did-not-provoke-more-debates.md) — related

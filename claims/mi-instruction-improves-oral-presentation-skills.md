@@ -53,3 +53,4 @@ Same one-group pre-post quasi-experiment (n = 60). Oral presentation pretest M =
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
 - [Students aged 18-21 scored significantly higher than students aged 22-25 in spatial and musical intelligence](age-differences-spatial-musical.md) — related
 - [Overall basic writing skills test scores rose significantly from pre-test to post-test after a writing workshop-based program, in one uncontrolled pre-post study of prospective English teachers](writing-workshop-improves-basic-writing-skills-prospective-teachers.md) — related
+- [Replacing the Teach component with oral presentations shows no interaction effect on pre-service biology teachers' professional values](teach-component-no-effect-professional-values.md) — related

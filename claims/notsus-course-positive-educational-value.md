@@ -70,3 +70,4 @@ Post-simulation evaluation questionnaire with 5-point Likert items and comment b
 - [Students who participated in Oxford-style debates rated the didactic tool highly useful and passed the course in the first evaluation round](oxford-debate-usefulness-rating.md) — related
 - [Participants report high satisfaction with video-based peer review, valuing learning from other surgeons' techniques and identifying areas for improvement](video-review-participant-satisfaction.md) — related
 - [Both CSBT and TSBT groups report high satisfaction with simulation-based training usefulness, realism, and teaching quality](high-satisfaction-both-csbt-and-tsbt-groups.md) — related
+- [After exposure, intervention residents rated stress-inoculation training as more relevant and important than control residents did](post-survey-relevance-importance-btsf.md) — related

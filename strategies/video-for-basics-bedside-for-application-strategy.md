@@ -48,6 +48,7 @@ Both students and clinician educators in this study recommended a supplemental m
 
 - [Blended Learning](../patterns/blended-learning.md)
 - [Flip the classroom by assigning pre-recorded multimedia lectures rather than textbook readings as the pre-class material](assign-multimedia-prelectures-when-flipping.md)
+- [Lead caregiver skills training with an expert-demonstration video before booklet and bedside practice](video-first-caregiver-skills-training-strategy.md)
 
 ## Examples
 -

@@ -68,3 +68,4 @@ The same ordinal regression showed "a significant impact of differences matter i
 - [Labelling mushrooms as poisonous versus edible successfully raised the perceived utility value of distinguishing, interest, and perceived authenticity in Experiment 1](utility-value-label-manipulation-check-exp1.md) — related
 - [In Experiment 1, the extent of informative interleaving did not correlate with category assignment performance, which the authors interpret as a utilization deficiency](spontaneous-interleaving-no-performance-correlation-exp1.md) — related
 - [Combining utility value of distinguishing with conditional knowledge fosters interleaving of confusable categories (Abel et al., 2024)](utility-value-conditional-knowledge-foster-interleaving.md) — related
+- [Student teachers with an epistemic aim of understanding rate the perceived utility value of educational sciences higher](epistemic-aim-understanding-higher-utility-value.md) — related

@@ -49,3 +49,4 @@ Quasi-experimental non-equivalent control group study of 78 SS2 students in two 
 - [Discussion method produced higher chemistry achievement than lecture method in a quasi-experiment with SSII students](discussion-method-beats-lecture-chemistry-achievement.md) — related
 - Students taught with computer-based multimedia presentation significantly outperformed students taught by the conventional method on the post-test — related
 - Web-based multimedia virtual simulation embedded in PowerPoint teaching increases Form Four students' achievement on the Islamic Studies pilgrimage topic compared with PowerPoint teaching without simulation — related
+- [SS2 chemistry students taught distillation with cultural resources scored higher on chemistry achievement than students taught with conventional methods](cultural-resources-improve-chemistry-achievement.md) — related

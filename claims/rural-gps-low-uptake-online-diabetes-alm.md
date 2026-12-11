@@ -51,3 +51,4 @@ Cluster randomised trial monitoring recruitment electronically via hosting softw
 - [Recruitment of cardiovascular nurses for Web-based brief MI training exceeded expectations, with 70% of eligible nurses enrolled within 11 days](motiv-coeur-recruitment-exceeded-targets.md) — related
 - [Only 2% of invited GPs accessed an online OSA education module and four completed it over four months](gp-online-osa-module-uptake-2-percent.md) — related
 - [Completers of the online OSA module were mainly motivated by interest in OSA rather than by professional development points](gp-module-completion-motivations.md) — related
+- [Real-world uptake of the online training during the ADAPT CRCT was low: 12.9% of active portal users accessed it, and only 54% of those who accessed it completed the modules](low-real-world-uptake-adapt-online-training.md) — related

@@ -46,3 +46,4 @@ Authors' interpretation in the Discussion, offered to reconcile contradictory pr
 
 ## Related Claims
 - [Candidates with higher pre-training resting HRV (RMSSD) pass a three-year military pilot course at a higher rate than those with lower HRV](higher-pretraining-hrv-predicts-pilot-course-completion.md) — a narrower finding that bears on this claim
+- [Resting HRV moderates the relationship between induced worry and text comprehension in seventh graders, with opposite patterns in high- and low-worry reading conditions](hrv-moderates-worry-comprehension-seventh-graders.md) — related

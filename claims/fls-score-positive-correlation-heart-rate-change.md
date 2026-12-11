@@ -53,3 +53,4 @@ Exploratory correlation analysis across all 20 trials of the ten-surgeon simulat
 - [Peg-transfer FLS scores did not differ significantly between robotic and laparoscopic approaches, but robotic scores showed progressive improvement across trials](hinotori-peg-transfer-fls-comparable-progressive-improvement.md) — related
 - [Physiological stress and subjective fatigue changes did not differ significantly between robotic and laparoscopic approaches, though trends favored the robotic approach](hinotori-stress-fatigue-no-significant-difference.md) — related
 - [Students' anxiety rose from pre-test to post-test and cortisol output increased after simulation, in a single-group pre-post study; workload ratings differed between simulation types](stress-from-simulation-scenario-not-task-complexity.md) — related
+- [Higher task error rate relates to higher heart rate variability during achievement tasks](task-error-rate-higher-hrv.md) — related

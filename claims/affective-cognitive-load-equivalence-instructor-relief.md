@@ -72,3 +72,5 @@ Medical Emotion Scale self-reports before, during, and after training, analyzed 
 - [Learning with AI-generated explanations lowers both intrinsic and extrinsic cognitive load compared with textbook materials](ai-explanations-lower-cognitive-load.md) — related
 - [The three instructional conditions did not differ significantly in cognitive, emotional, or behavioral engagement](no-group-differences-engagement.md) — related
 - [Order of feedback condition and instructor identity did not affect performance scores in the trial](order-and-instructor-no-performance-impact.md) — related
+- [AR and manikin simulations produced no statistically significant differences in self-reported stress, negative affect, or emotion word use](ar-manikin-no-psychological-differences.md) — related
+- [Extrinsic cognitive load is significantly lower for students doing smartphone-based experimental exercises than for those doing paper–pencil tests, while intrinsic and germane loads are similar](smartphone-exercises-lower-extrinsic-load.md) — related

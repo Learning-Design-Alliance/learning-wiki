@@ -66,6 +66,7 @@ Storytelling works because narratives induce *transportation* — absorption int
 - [Use narrative story structure to ease student tension and increase relevance when teaching sensitive health topics](narrative-structure-eases-tension-sensitive-health-topics.md)
 - [Produce PBL scenario animations inexpensively with off-the-shelf web-based animation apps](off-the-shelf-animation-scenario-production-strategy.md)
 - [Use generative AI to produce analogies and visual storyboards for abstract STEM concepts](generative-ai-analogy-storyboard-strategy.md)
+- [Use digital storytelling with ICT-created audiovisual content to bring narratives to life in adult lessons](digital-storytelling-audiovisual-adult-lessons.md)
 
 ## Related Elements
 - [Demonstration](../elements/demonstration.md) — the story can frame a narrated demonstration of the procedure

@@ -56,3 +56,4 @@ Omnibus repeated-measures MANOVA over Lower-Level Cognition, Higher-Level Cognit
 - [The intervention produces a significant multivariate group x time interaction effect on classroom engagement overall](srl-intervention-multivariate-engagement-interaction.md) — related
 - [Cognitive outcomes changed differently between the abacus and control groups over time, shown by a significant DV × Time × Group interaction](abacus-dv-time-group-interaction.md) — a narrower finding that bears on this claim
 - [Wilks' Lambda MANOVA showed significant posttest differences among the three groups with a large multivariate effect size (η² = .53)](wilks-lambda-manova-group-differences-vocabulary.md) — related
+- [The Think Bright mediated-learning group significantly outperformed the active control group on all six language and cognitive outcome measures after a 6-month intervention](think-bright-outperformed-control-all-outcomes.md) — related

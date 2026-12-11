@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 215 claims (137 show a difference, 41 mixed, 37 no difference) · 149 studies (66 causal, 32 associational, 23 quant-synthesis, 23 review, 3 theoretical, 2 design), `q1`–`q4` · 44 of 149 report an effect size · 212 claims rest on one study
+> **Evidence** · 220 claims (142 show a difference, 41 mixed, 37 no difference) · 151 studies (68 causal, 32 associational, 23 quant-synthesis, 23 review, 3 theoretical, 2 design), `q1`–`q4` · 45 of 151 report an effect size · 217 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -295,6 +295,11 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [Non-linguistic cognitive training could be expected to boost language learning and linguistic skills](../claims/cognitive-training-could-boost-language-learning.md) [+W] — measured as an outcome of the instruction studied
 - [For the whole cohort, neurocognitive measures predict literacy gains over the school year, but receptive vocabulary predicts literacy only for children without English as an Additional Language](../claims/vocabulary-predicts-literacy-only-non-eal.md) [~M] — learners who differ on it differ in outcomes
 - [Song-based instruction improved spoken-form recognition, form-meaning connection, and collocation recognition relative to traditional instruction](../claims/songs-improve-sfr-fmc-cr.md) [+M] — measured as an outcome of the instruction studied
+- [Both the Eduball and traditional PE groups significantly improved non-native language skills over the half-year semester](../claims/both-groups-improved-l2-over-semester.md) [+M] — measured as an outcome of the instruction studied
+- [CBPT significantly reduces expressive language disorder severity in bilingual preschool children relative to control and pseudo-control groups](../claims/cbpt-improves-expressive-language-bilingual-children.md) [+M] — measured as an outcome of the instruction studied
+- [Control group children's expressive language disorders are significantly more intense than the experimental group's when time is taken into account](../claims/cbpt-control-more-intense-than-experimental.md) [+M] — measured as an outcome of the instruction studied
+- [Experimental group's expressive language disorder scores declined from pretest through follow-up while control groups' scores intensified](../claims/cbpt-group-decline-control-increase-trajectory.md) [+M] — measured as an outcome of the instruction studied
+- [The time × group interaction accounts for 17.5% of variance in expressive language disorder scores](../claims/cbpt-time-group-interaction-eta-squared.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

@@ -78,6 +78,7 @@ Learning communities work because knowledge is socially constructed and because 
 - [Promote cooperation strategies from the early stages of schooling: clear group roles, responsibilities, open communication and a supportive environment](early-group-cooperation-strategies.md)
 - [Structure class time around interactive group work with rotating group assignments to break down barriers between students of different backgrounds](rotating-group-work-class-structure-strategy.md)
 - [Crowd-sourcing content from a whole research group distributes workload and sustains an outreach account over time](crowd-sourced-outreach-content-strategy.md)
+- [Use online discussion and autonomous learning tasks as the highest-engagement blended activities, with early detection of declining enthusiasm](online-discussion-autonomous-learning-engagement-strategy.md)
 
 ## Examples
 - **[Community of Inquiry](../principles/community-of-inquiry.md)** frameworks in online courses — sustained forum discourse combining social, cognitive, and teaching presence (see the [Community of Inquiry framework](https://www.thecommunityofinquiry.org)).

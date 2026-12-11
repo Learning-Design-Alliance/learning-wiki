@@ -49,6 +49,7 @@ The article's implementable recipe for continuing peer tutoring under social dis
 
 - [Virtual Flipped Classroom](virtual_flipped_classroom.md)
 - [Choose or blend asynchronous and synchronous e-learning based on skills targeted, student and teacher preferences, and organisational needs rather than performance alone](blend-sync-async-by-needs-and-preferences.md)
+- [Combine asynchronous individual sessions with synchronous facilitated group sessions, with human support available on demand, in online competency programs](combine-async-sync-human-support-online-programs.md)
 
 ## Examples
 -

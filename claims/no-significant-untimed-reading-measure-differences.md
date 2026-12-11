@@ -63,3 +63,5 @@ Posttest ANCOVA in the randomized study found no significant differences on the 
 - [W-score proficiency gains in the treatment group equaled or slightly exceeded WJ-III normative expected growth in decoding and comprehension](w-score-gains-matched-or-exceeded-normative-growth.md) — related
 - [Adult struggling readers taught morpho-phonemic analysis make greater gains on standardized word attack and word recognition than those taught whole word study](mpa-greater-word-reading-gains-adults.md) — related
 - [Morpho-phonemic and whole word instruction groups did not differ significantly on standardized vocabulary, spelling, or comprehension measures](no-group-differences-vocab-spelling-comprehension.md) — related
+- [The REWARDS supplement did not produce statistically significant greater gains on Letter-Word Identification or Passage Comprehension relative to CRD alone](rewards-no-significant-letter-word-passage-gains.md) — related
+- [CRD+REWARDS students gained significantly more word attack skill than CRD-only students, with a moderate effect size](rewards-word-attack-moderate-effect.md) — reports the opposite

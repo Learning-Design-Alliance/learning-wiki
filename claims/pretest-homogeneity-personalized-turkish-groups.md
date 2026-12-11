@@ -60,3 +60,4 @@ Pretest comparison of the two groups (12 students each) using the Turkish test f
 - [The mock-test and conventional-instruction groups did not differ significantly on the pretest before the intervention](mock-test-groups-homogeneous-pretest.md) — related
 - Before instruction, the jigsaw and traditional groups were equivalent on prior knowledge, unit pre-test, and prior grades — related
 - [At the start of the experiment the experimental and control groups did not differ significantly in their stated desire to join extracurricular public work](baseline-equivalence-desire-public-work.md) — related
+- [Before teaching, the experimental and control groups showed no significant difference in pre-test scores of subway ventilation system control knowledge](pretest-scores-no-significant-difference-ventilation-groups.md) — related

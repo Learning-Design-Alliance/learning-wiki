@@ -51,6 +51,7 @@ As a next step, the authors recommend moving beyond single-session interventions
 - [When implementing DwGJ-based simulation with CBL, structure teaching hours and expand trained instructor capacity](dwgj-cbl-implementation-recommendations.md)
 - [Embed repeated exposure to diverse disaster triage scenarios in training to build adaptive decision-making](repeated-diverse-scenario-exposure-triage-strategy.md)
 - [Implement structured cognitive tools such as PEST repeatedly across training using a spiral curriculum with spaced repetition and successive deepening](spiral-curriculum-repeated-pest-implementation.md)
+- [Integrate OSCE simulation videos repeatedly into coursework rather than only once before the test](repeat-osce-simulation-video-integration-strategy.md)
 
 ## Examples
 -

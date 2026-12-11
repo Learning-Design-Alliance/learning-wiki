@@ -48,6 +48,7 @@ The article describes placing teacher-developed digital stories at different les
 ## Related Strategies
 
 - [ARCS attention strategies: perceptual arousal, inquiry arousal and variability](arcs-attention-strategies.md)
+- [Use digital storytelling with ICT-created audiovisual content to bring narratives to life in adult lessons](digital-storytelling-audiovisual-adult-lessons.md)
 
 ## Examples
 -

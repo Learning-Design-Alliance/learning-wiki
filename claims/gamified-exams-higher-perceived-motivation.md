@@ -53,3 +53,4 @@ Two-group survey comparison of 217 Natural Sciences teachers (gamified n = 90, t
 - [Teachers find little difference in student performance between gamified and traditional examinations](gamified-exams-performance-little-difference.md) — related
 - [The study cannot confirm or rule out higher teacher professional satisfaction with gamified examinations](gamified-exams-teacher-satisfaction-inconclusive.md) — related
 - [Gamified examinations extend learning beyond the classroom (ubiquity) more than traditional examinations](gamified-exams-ubiquity-beyond-classroom.md) — related
+- [Most physiotherapy students report that the gamified methodology increased their motivation and satisfaction](gamified-methodology-increases-student-motivation-satisfaction.md) — related

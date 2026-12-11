@@ -52,3 +52,4 @@ Pilot pre-post evaluation of the INSIGHT training with paired-samples t-tests on
 - [Teachers rate the INSIGHT training as highly helpful and relevant for lesson planning and instructional design across disciplines, school types, and grade levels](insight-rated-helpful-relevant-lesson-planning.md) — related
 - [Teachers rate AI-interaction training as useful and relevant and report positive adoption intentions](teachers-rate-ai-training-useful-positive-adoption.md) — related
 - [A professional development masterclass produces a 24% overall improvement in educators' AI utilization competence with large effect sizes](pd-masterclass-24-percent-ai-competence-gain.md) — related
+- [Engaging with texts about the usefulness of educational sciences raises student teachers' perceived utility value of educational sciences, regardless of variant](treatment-raises-perceived-utility-value-educational-sciences.md) — related

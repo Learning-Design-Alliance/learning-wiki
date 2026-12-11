@@ -56,3 +56,4 @@ A randomized study (Moyers et al., 2008) assigning therapists to workshop only, 
 - [Gains in therapist competence from Web-centered training are sustained at 6-month follow-up](web-centered-training-gains-sustained-follow-up.md) — reports the opposite
 - [Supervision training produced significant, sustained self-rated gains in confidence and knowledge from baseline to 3-month follow-up in all four delivery modes](significant-sustained-knowledge-confidence-gains-supervision-training.md) — related
 - [Surgical safety competence scores declined significantly over time in the traditional workshop group but showed no significant decline, in general, in the MAES© group](surgical-safety-competence-declines-seminar-stable-maes.md) — a narrower finding that bears on this claim
+- [In the web-based workshop group, knowledge scores declined from posttest to 3-month follow-up in a within-group pre-post comparison](web-based-dlw-knowledge-decline-follow-up.md) — related

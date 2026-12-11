@@ -51,3 +51,4 @@ Mixed repeated-measures ANOVA in the randomized controlled trial (three groups, 
 - [Total modified SABS scores did not change significantly after the e-learning, despite significant changes on individual items](elearning-total-sabs-no-significant-change.md) — related
 - [Neither the VR application nor the traditional lesson produced a significant positive change in pro-environmental attitudes](no-attitude-change-either-condition.md) — related
 - [Pre-test sexual health knowledge scores did not differ significantly across the three teaching conditions](pretest-scores-similar-across-three-conditions.md) — related
+- [Neither the virtual art-based nor the conventional program changed participants' handling of uncertainty](no-effect-on-uncertainty-competence.md) — related

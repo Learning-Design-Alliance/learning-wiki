@@ -50,3 +50,4 @@ Descriptive cross-sectional survey of 132 South Korean prelicensure nursing stud
 - [Borich and importance-performance analyses ranked gavage tube feeding, oxygen therapy, and fluid therapy as the highest-priority NICU training topics](borich-ipa-priority-nicu-topics-gavage-oxygen-fluid.md) — related
 - [Students with on-site NICU clinical practicum showed higher neonatal nursing performance and NICU training experience than off-site students, but high-risk neonatal nursing performance did not differ](onsite-practicum-higher-neonatal-performance-not-high-risk.md) — related
 - [Individualized care items show the largest self–manager gaps among the highest-scored items](highest-item-gaps-individualized-care.md) — related
+- [PjBL video-clip production increased nursing competency for high-risk newborns more than individual reflection tasks in a NICU practicum](pjbl-video-clip-increases-nursing-competency-high-risk-newborns.md) — related

@@ -44,6 +44,7 @@ To address the ethical concern that focusing only on talented students may cause
 ## Related Strategies
 
 - [Teachers adaptively review the top-n students by model confidence instead of using fixed-threshold binary predictions](top-n-confidence-review-strategy.md)
+- [School-based talent search database with a talent portfolio for every student](gift-talent-search-database-strategy.md)
 
 ## Examples
 -

@@ -91,3 +91,4 @@ Mann-Whitney U tests comparing process assessment and final examination scores b
 - [Pre-shift web modules with chief-complaint-themed shifts did not improve multiple-choice exam scores compared with standard learning in the EM clerkship](flipped-em-clerkship-no-exam-improvement.md) — related
 - [Students in a MOOC-based flipped classroom achieved significantly higher post-test scores than students in a traditional classroom in an undergraduate inorganic chemistry course](mbfl-higher-posttest-than-traditional-classroom.md) — related
 - [The integrated teaching methodology outperforms traditional academic lectures in large size classes, though the effect was negligible in the more difficult year](itm-beats-traditional-lectures-lsc.md) — related
+- [Sandwich teaching did not significantly improve final exam scores compared with traditional lecture teaching](sandwich-teaching-no-significant-exam-gain.md) — related

@@ -49,3 +49,4 @@ Paired T-test comparison of cortisol fold increase (ratio of cortisol 10 min aft
 - [Cortisol AUCg was positively related to STAI-Y score in both simulation groups, but not to NASA-TLX, sex, or (in PS) session time](cortisol-aucg-related-to-stai-y-both-groups.md) — related
 - Stress biomarker and self-report measures show negative correlations with simulation performance across outcome categories — related
 - [Medical students' state anxiety (STAI-Y) scores rose after both high-fidelity and procedural simulation sessions, with no significant difference between the two procedures](stai-y-anxiety-increased-after-both-hf-and-ps-simulation.md) — related
+- [Salivary cortisol responses did not differ between AR and manikin simulations](cortisol-no-difference-ar-manikin.md) — related

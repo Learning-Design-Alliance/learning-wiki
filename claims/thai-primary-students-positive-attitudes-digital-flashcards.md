@@ -52,3 +52,5 @@ Fifteen-item five-point Likert questionnaire in Thai and English, given to the 6
 - [Experimental-group students held positive attitudes toward the flipped model across peers, teacher, ICT tools and motivation, with ICT tools rated highest](positive-attitudes-flipped-adt-four-dimensions.md) — related
 - [Students expressed highly positive feedback toward the game-based learning approach across knowledge, attitude, habit, and viewpoint aspects](positive-student-feedback-game-based-nutrition.md) — related
 - [Iranian EFL learners taught via Telegram held significantly positive attitudes toward using it for English learning](positive-attitudes-toward-telegram-efl.md) — related
+- [EG learners held generally positive attitudes toward multimodal phrase-learning materials](positive-attitudes-multimodal-phrase-materials.md) — related
+- [Thai primary school students expressed high agreement about word part strategy instruction, with an overall attitude mean of 4.10 (S.D. = 0.79)](thai-primary-student-attitudes-word-part-instruction.md) — related

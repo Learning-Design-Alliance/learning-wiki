@@ -52,3 +52,4 @@ Authors' stated limitations section of the quasi-experimental study. The article
 - [None of the WWC-standards-meeting studies of Tier 2 literacy interventions were conducted in CNMI or other Pacific islands, limiting generalizability](no-tier2-literacy-studies-conducted-in-cnmi.md) — related
 - [The MSE implementation domain showed the largest post-test advantage for the SPSP group](spsp-implementation-domain-posttest-advantage.md) — related
 - [The MSE content domain was significantly higher at post-test in the intervention group, while the concepts domain was not](spsp-content-domain-significant-concepts-not.md) — related
+- [Generalizability of the blended teaching effects is limited to a single-university nursing context](blended-teaching-single-university-generalizability-limit.md) — related

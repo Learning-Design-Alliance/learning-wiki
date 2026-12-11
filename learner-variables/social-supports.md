@@ -13,7 +13,7 @@ generated:
 # Social Supports
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 196 claims (149 show a difference, 34 mixed, 13 no difference) · 148 studies (56 associational, 31 qualitative, 19 causal, 18 review, 10 theoretical, 9 quant-synthesis, 5 design), `q1`–`q3` · 18 of 148 report an effect size · 196 claims rest on one study
+> **Evidence** · 197 claims (150 show a difference, 34 mixed, 13 no difference) · 149 studies (56 associational, 32 qualitative, 19 causal, 18 review, 10 theoretical, 9 quant-synthesis, 5 design), `q1`–`q3` · 18 of 149 report an effect size · 197 claims rest on one study
 
 ## Description
 Social supports are the people available to help a learner if needed, and the learner's perception that they are there: parents and family, friends and classmates, teachers and other school staff, and the wider community. The support they give can be emotional (care and compassion), appraisal (useful feedback), instrumental (time, money, resources) and informational (advice). The LVN stresses perception: feeling that support would be there, even if it is never called on, contributes to well-being and academic success, and help that is actually received can strengthen that perception and a learner's sense of efficacy. Effective support looks different across families and cultures and can be provided across income levels; what matters is what the people around a learner do. Supports can be eroded by family separation, bereavement, parental imprisonment, substance misuse or illness, by bullying and discrimination, and by moving schools, and a relationship with another trusted adult can partly make up for that. It is measured with perceived-support scales for children, adolescents and adults. It overlaps with [belonging](belonging.md) and with the [home learning environment](home-learning-environment.md).
@@ -245,6 +245,7 @@ Social supports are the people available to help a learner if needed, and the le
 - [The structural model differs by group: in the game-only group (EG1) the emotional state–social support path is supported while social support–self-efficacy is not, unlike the other groups](../claims/group-differences-sct-paths-eg1.md) [~M] — learners who differ on it differ in outcomes
 - [Expert teachers create positive, supportive learning environments and build close relationships marked by mutual respect and trust](../claims/expert-teachers-positive-relationships-trust.md) [+M] — measured as an outcome of the instruction studied
 - [Students in BASE classrooms experience more supportive peer cultures, belonging, positive peer affiliations, and less peer support for bullying](../claims/base-classrooms-student-social-outcomes.md) [+M] — measured as an outcome of the instruction studied
+- [A familiar, comfortable workplace with peer support, an empathetic supportive relationship and adequate reflective time supports MCP; peer criticism and removed reflection time are barriers](../claims/workplace-environment-supports-and-barriers-mcp.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Social Support Questionnaire, Short Form** (Sarason et al., 1987): self-report of the number of supportive relationships an adult has and satisfaction with them.

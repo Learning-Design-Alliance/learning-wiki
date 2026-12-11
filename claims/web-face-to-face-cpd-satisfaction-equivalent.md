@@ -70,3 +70,4 @@ Same randomized trial, Kirkpatrick level 1 domain satisfaction with course facil
 - [Knowledge test scores were comparable between Web-based and face-to-face groups one week after course completion (rank sum P = .07)](web-face-to-face-knowledge-test-comparable.md) — related
 - [No significant differences between online and face-to-face students on the written assignment, electronic test, or examination](no-mode-differences-identical-assessments.md) — related
 - [Qualitative data identified the facilitator as a key learning resource across delivery modes, with face-to-face and videoconference participants describing the facilitator's value most explicitly](facilitator-key-resource-all-training-modes.md) — related
+- [In-person workshop participants reported statistically significantly higher satisfaction than web-based participants at posttest](in-person-dlw-workshop-higher-satisfaction.md) — reports the opposite

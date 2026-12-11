@@ -67,3 +67,4 @@ Second meta-analytic analysis of net treatment effects at posttest (trained minu
 - [Process-based EF and WM training yields significant near-transfer effects and smaller, mostly significant far-transfer effects in older adults](near-far-transfer-process-based-training-older-adults.md) — related
 - [No reliable age differences in training or transfer gains between younger and older adults in process-based training studies](no-age-differences-process-based-training-gains.md) — related
 - [Process-based EF and WM training compares favorably with other cognitive interventions for older adults, including aerobic training](process-based-training-compares-favorably-other-interventions.md) — related
+- [Cognitive training did not produce measurable working memory gains beyond the control condition for either digit span or picture span](cognitive-training-no-working-memory-gains-gifted.md) — reports the opposite

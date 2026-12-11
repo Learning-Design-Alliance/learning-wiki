@@ -51,6 +51,7 @@ Kolb's Learning Style Inventory, derived from experiential learning theory, meas
 
 - [Effective teaching requires compatibility among teaching style, learning style, content emphasis, and educational environment](../principles/personalization.md)
 - [Guide experiential curriculum design with Kolb-derived principles: connect to existing knowledge, honour each learner's experiential base, cycle through experience and reflection, and shift power to the learner](../principles/experiential-learning.md)
+- [Use style-specific clinical teaching designs for the four Kolb learner types during internship](../strategies/style-specific-clinical-teaching-designs.md)
 
 ## Key Sources
 - Bue, T. W. (1979). Teaching and Learning Styles in Higher Education: Match or Mismatch? https://eric.ed.gov/?id=ED172635

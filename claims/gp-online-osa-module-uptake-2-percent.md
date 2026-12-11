@@ -53,3 +53,4 @@ Descriptive uptake analysis in the Results of the randomised trial, measured wit
 - [Only about one third of invited study participants visit a directed CKD educational website](one-third-visit-directed-ckd-website.md) — related
 - [Only 23.3% of rural GPs enrolled and 5.5% completed an online diabetes learning module despite evidence-based recruitment strategies](rural-gps-low-uptake-online-diabetes-alm.md) — related
 - [The authors conclude online training options are unlikely to achieve high uptake among rural GPs even with evidence-based recruitment](online-training-low-uptake-conclusion.md) — a broader claim this one bears on
+- [Real-world uptake of the online training during the ADAPT CRCT was low: 12.9% of active portal users accessed it, and only 54% of those who accessed it completed the modules](low-real-world-uptake-adapt-online-training.md) — related

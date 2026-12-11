@@ -56,6 +56,7 @@ The article recommends integrating interactive electronic visualization formats 
 - [Blend e-learning with traditional learning rather than a sudden switch to e-learning](blend-elearning-traditional-learning-strategy.md)
 - [Introduce global health through e-learning in conjunction with face-to-face small group teaching](e-learning-combined-with-face-to-face-global-health-teaching.md)
 - [Optional campus workshop during semester break to address missing physical interaction and group interaction](optional-campus-workshop-semester-break.md)
+- [Emphasize clinical application of skills in non-bedside formats using case-based learning, patient videos, or real-time virtual patient contact](emphasize-clinical-application-in-non-bedside-formats.md)
 
 ## Examples
 -

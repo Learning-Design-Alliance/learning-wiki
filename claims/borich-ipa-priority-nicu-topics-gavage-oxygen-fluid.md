@@ -51,3 +51,4 @@ Needs-analysis of survey data from 132 nursing students using Borich needs analy
 - [Mobile learning shows better one-month knowledge retention than face-to-face training for NICU nurses' positioning performance](mlearning-better-one-month-retention.md) — related
 - [Among South Korean fourth-year nursing students, NICU training needs exceeded NICU training experience in all 21 surveyed categories, with the greatest gap in high-risk newborn care](nicu-training-needs-exceed-experience-all-21-categories.md) — related
 - [NICU nurses at one Iranian hospital showed a low overall level of knowledge about neonatal sleep](nicu-nurses-low-neonatal-sleep-knowledge.md) — related
+- [PjBL video-clip production increased nursing competency for high-risk newborns more than individual reflection tasks in a NICU practicum](pjbl-video-clip-increases-nursing-competency-high-risk-newborns.md) — related

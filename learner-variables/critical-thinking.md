@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 240 claims (178 show a difference, 37 mixed, 25 no difference) · 168 studies (84 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 7 qualitative), `q1`–`q3` · 34 of 168 report an effect size · 238 claims rest on one study
+> **Evidence** · 241 claims (179 show a difference, 37 mixed, 25 no difference) · 169 studies (85 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 7 qualitative), `q1`–`q3` · 34 of 169 report an effect size · 239 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -298,6 +298,7 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [POPBLSTAD integration produced higher critical thinking scores than STAD, POPBL, and conventional learning](../claims/popblstad-higher-critical-thinking-lsd.md) [+M] — measured as an outcome of the instruction studied
 - [POPBLSTAD showed high effect sizes for critical thinking versus STAD (0.68), POPBL (0.65), and conventional learning (0.82)](../claims/popblstad-critical-thinking-effect-sizes-high.md) [+M] — measured as an outcome of the instruction studied
 - [Flipped classroom implementation improves grade 9 students' critical thinking skills relative to traditional instruction](../claims/fc-improves-grade9-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
+- [Sandwich teaching significantly improved nursing students' total critical thinking disposition, with significant gains in systematization ability and cognitive maturity](../claims/sandwich-teaching-improved-critical-thinking-nursing.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

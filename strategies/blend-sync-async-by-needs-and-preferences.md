@@ -60,6 +60,7 @@ The authors recommend that decisions between asynchronous and synchronous delive
 - [Deliver spaced digital education via newer, more interactive and gamified platforms rather than email alone](newer-interactive-platforms-for-spaced-digital-education.md)
 - [Select the EITP delivery modality according to the resources and possibilities available in each situation](select-ei-training-modality-by-resources.md)
 - [Blend synchronous and asynchronous delivery and shift some face-to-face content online post-pandemic](blend-synchronous-asynchronous-delivery-strategy.md)
+- [Combine asynchronous individual sessions with synchronous facilitated group sessions, with human support available on demand, in online competency programs](combine-async-sync-human-support-online-programs.md)
 
 ## Examples
 -

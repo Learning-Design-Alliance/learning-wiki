@@ -73,6 +73,7 @@ Inquiry can produce strong conceptual gains, but only when it is scaffolded: ung
 - [Implement four-phase scientific inquiry with conceptual change in physics lessons](four-phase-scientific-inquiry-conceptual-change-strategy.md)
 - [Use an open problem with discrepant data to scaffold student knowledge construction in the laboratory](open-problem-discrepancy-knowledge-construction.md)
 - [Phenomenon-based learning cycle: observation, questioning, investigation, modelling, explanation, extension](quantum-phenomenon-inquiry-cycle.md)
+- [Mentoring moves for model-based inquiry: encourage emerging ideas, focus on explanations, connect evidence to models, and make classroom data accessible](mentoring-moves-model-based-inquiry-strategy.md)
 
 ## Related Elements
 - [Question Formulation](../elements/question-formulation.md) — the entry point; question quality constrains everything downstream

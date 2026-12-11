@@ -13,7 +13,7 @@ generated:
 # Teaching Personal and Social Responsibility (TPSR) model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 11 claims (11 for) · 4 studies (3 causal, 1 qualitative), `q2` · 1 of 4 report an effect size · 11 claims rest on one study
+> **Evidence** · 13 claims (13 for) · 6 studies (5 causal, 1 qualitative), `q2` · 1 of 6 report an effect size · 13 claims rest on one study
 
 ## Description
 Donald Hellison's curriculum model uses responsibility levels and structured physical-activity sessions to develop personal responsibility, social responsibility, self-direction, leadership, and transfer beyond the activity setting.
@@ -39,6 +39,8 @@ Donald Hellison's curriculum model uses responsibility levels and structured phy
 - [A weekly \"responsibility card\" involving parents was a key strategy for fostering transference of responsibility goals in preschool](../claims/responsibility-card-parent-transfer-strategy.md) [+M]
 - [TPSR students started with significantly lower personal responsibility than controls but the gap disappeared by post-test](../claims/tpsr-personal-responsibility-gap-closed.md) [+M]
 - [Observed-violence perceptions differed in favour of the TPSR experimental group at post-test](../claims/tpsr-observed-violence-posttest-advantage.md) [+M]
+- [In a hybrid Active Breaks + TPSR programme, the experimental teacher's behaviour evolved toward suggestion, autonomy transfer and positive evaluation, while the control teacher's imposing style produced reproductive and maladjusted student responses](../claims/hybrid-ab-tpsr-teacher-behaviour-evolution.md) [+M]
+- [The ACTIVE VALUES program significantly improved personal and social responsibility and teacher climate in the experimental group](../claims/active-values-improved-responsibility-teacher-climate.md) [+M]
 
 ## Related Products and Programmes
 
@@ -50,3 +52,5 @@ Donald Hellison's curriculum model uses responsibility levels and structured phy
 - Santos Fernando, Miguel Jacinta, Wright Paul M., Sá Cesar, Saraiva Linda. (2020). Exploring the Impact of a TPSR Program on Transference of Responsibility Goals within a Preschool Setting: An Action Research Study. International Journal of Environmental Research and Public Health. https://doi.org/10.3390/ijerph17249449
 - Sonja Maric, Wayne Cotton, Louisa Peralta, Dean Dudley. (2025). Australian Implementation of the Teaching Personal and Social Responsibility Pedagogical Model in Physical Education: Protocol for a Nonrandomized Controlled Trial. JMIR Research Protocols. https://doi.org/10.2196/67924
 - Juana García-García; David Manzano-Sánchez; Noelia Belando-Pedreño; Alfonso Valero-Valenzuela. (2020). Personal and Social Responsibility Programme Effects, Prosocial Behaviours, and Physical Activity Levels in Adolescents and Their Families. Int. J. Environ. Res. Public Health 2020, 17(9), 3184. https://doi.org/10.3390/ijerph17093184
+- Jiménez-Parra, J.F.; Manzano-Sánchez, D.; Camerino, O.; Prat, Q.; Valero-Valenzuela, A. (2022). Effects of a Hybrid Program of Active Breaks and Responsibility on the Behaviour of Primary Students: A Mixed Methods Study. Behav. Sci. 12(5), 153. https://doi.org/10.3390/bs12050153
+- José Francisco Jiménez-Parra, Noelia Belando-Pedreño and Alfonso Valero-Valenzuela. (2023). The Effects of the ACTIVE VALUES Program on Psychosocial Aspects and Executive Functions. Int. J. Environ. Res. Public Health 20(1), 595. https://doi.org/10.3390/ijerph20010595

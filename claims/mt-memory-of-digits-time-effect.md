@@ -49,3 +49,5 @@ Repeated-measures ANOVA on the memory of digits subtest for both groups across f
 - [No significant differences in attention or working memory were found between intervention and control groups at either follow-up](no-attention-working-memory-effects-social-media-training.md) — related
 - [8 weeks of street-dance training significantly promotes working memory in preschool children on the backward digit span task](street-dance-training-promotes-working-memory.md) — related
 - [After musical training, DD children self-reported higher memory capacity than TD children](mt-selfreport-memory-dd.md) — related
+- [All children improved significantly in working memory and metacognition from pre-test to post-test regardless of condition](all-children-improved-wm-metacognition-over-time.md) — related
+- [Working memory training raises working memory scores of students with dyscalculia](wm-training-raises-working-memory-scores.md) — related

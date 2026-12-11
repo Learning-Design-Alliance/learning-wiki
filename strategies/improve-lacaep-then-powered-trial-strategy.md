@@ -48,6 +48,7 @@ Based on pilot feedback and effect-size data, the authors recommend refining the
 - [Conduct a smaller sequence of rapid-cycle studies that build on one another instead of planning a single large confirmatory study](sequence-of-smaller-rapid-cycle-dlp-studies.md)
 - [Use blinded external evaluators and a phased refine-then-reevaluate process when piloting an educational simulation system](phased-blinded-pilot-evaluation-strategy.md)
 - [Pilot multi-component interventions before trial and choose outcome tests that capture the targeted skill](pilot-multicomponent-interventions-and-align-outcome-test.md)
+- [Conduct a priori power analysis for every planned single-case study and adjust phase lengths or outcome operationalization when power is insufficient](apriori-power-analysis-sced-planning.md)
 
 ## Examples
 -

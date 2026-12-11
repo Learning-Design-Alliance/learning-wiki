@@ -65,3 +65,4 @@ Baseline differences computed by education level per What Works Clearinghouse st
 - [In elementary schools, SCP implementation raised collective efficacy with effect sizes of Morris' δ = +0.90 at post-test 1 and +1.02 at post-test 2, despite baseline non-comparability](swpbis-collective-efficacy-gains-primary-schools.md) — related
 - [In secondary schools, the SCP effect on collective efficacy was ES = +0.47 at post-test 1 but marginal (ES = +0.07) at post-test 2](swpbis-collective-efficacy-secondary-marginal.md) — related
 - [SWPBIS (SCP) implementation increased teachers' perceived collective efficacy relative to control schools, with Morris' δ = +0.80 at post-test 1 and +0.71 at post-test 2](swpbis-increases-collective-efficacy-quasi-experiment.md) — related
+- [No overall differences between primary and secondary/baccalaureate teachers, though secondary teachers valued the student-centred model more highly](stage-differences-model-s-secondary-higher.md) — related

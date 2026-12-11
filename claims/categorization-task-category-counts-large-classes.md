@@ -47,3 +47,4 @@ Descriptive statistics from the results section for the Version II categorizatio
 ## Related Claims
 - [No statistically significant difference between the two algebra-based classes on the 15 common problems (p = 0.90; per-problem p-values 0.42–0.96)](algebra-versions-no-significant-difference.md) — related
 - [Substantial percentages of introductory students selected expert-like categories such as Newton's second law and energy principles, whereas none of the eight introductory students in the Chi study did](intro-students-select-expert-categories-contrary-to-chi.md) — related
+- [Argumentative scaffolding did not change the depth of discussion (views per category)](argumentative-scaffolding-no-depth-of-discussion-difference.md) — related

@@ -56,3 +56,4 @@ Simulator Sickness Questionnaire administered after the 3D simulation to 11 cont
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related
 - [In 3D mode, RiNeo MR showed good to excellent SUS usability and UEQ scores above 1 on all scales, with a trend toward residents rating attractiveness higher (p = 0.067)](rineo-3d-usability-user-experience.md) — related
 - [RiNeo MR is a proof-of-concept whose effectiveness for learning outcomes has not yet been validated against manikin-based training](rineo-proof-of-concept-effectiveness-untested.md) — related
+- [Simulation sickness scores did not differ between AR and manikin simulations](simulation-sickness-no-difference.md) — related

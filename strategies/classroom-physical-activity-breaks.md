@@ -84,6 +84,8 @@ Brief in-class movement is associated with small improvements in on-task behavio
 - [Active Recess](active-recess.md) — the longer-form, outdoor counterpart; breaks fill the gaps recess cannot
 - [Check-Ins](../principles/check-ins.md) — pair with calming breaks to surface emotional state before demanding work
 - [Use a multiple-baseline across-classrooms observation routine to monitor on-task behavior around classroom activity breaks](multiple-baseline-ontask-observation-strategy.md)
+- [Embedding active breaks in the school day via between-class minutes, lesson-start activations, and outdoor activity routes](embed-active-breaks-school-day-strategy.md)
+- [Deploy three types of classroom active breaks: Tabata routines, engaging videos, and cognitively engaging activities](three-active-break-types-classroom-strategy.md)
 
 ## Examples
 - **GoNoodle** (https://www.gonoodle.com) — free video-led movement and mindfulness breaks widely used in K–5 classrooms; students follow short guided activities on a classroom display.

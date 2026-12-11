@@ -54,6 +54,7 @@ Following the chain mediation logic, the article recommends mentorship programs 
 - [Introduce complex semi-quantitative assessments after trainees establish foundational skills, using targeted image review sessions for challenging parameters](staggered-learning-approach-ius-training.md)
 - [Integrate structured mentorship and reflective coaching alongside technical competency programs to support psychological outcomes](sccdp-mentorship-coaching-supplement-strategy.md)
 - [Nursing programs strengthen academic achievement via mentorship, peer support, self-efficacy workshops and interactive learning environments](mentorship-peer-support-strengthen-professional-identity.md)
+- [Two-phase teacher professional development for model-based programs](two-phase-teacher-training-tpsr-cbpa.md)
 
 ## Examples
 -

@@ -107,6 +107,7 @@ The SFA® staff development model "emphasizes a relatively brief initial trainin
 - [Deliver childcare-centre health interventions as on-site educator training plus resources and ongoing support](hsds-educator-training-support-strategy.md)
 - [Train ECEC teachers via two group training sessions with an intervening coaching-on-the-job visit](playtod-teacher-training-coaching-strategy.md)
 - [Provide teachers with three individualized 1-hour in-situ researcher visits plus email contact following initial training to improve implementation of a fluency-based intervention](safmeds-implementation-support-visits-strategy.md)
+- [Two-phase teacher professional development for model-based programs](two-phase-teacher-training-tpsr-cbpa.md)
 
 ## Examples
 -

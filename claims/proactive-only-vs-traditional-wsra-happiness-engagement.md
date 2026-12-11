@@ -49,3 +49,4 @@ Quasi-experimental comparison (Norris 2019, as reported in the review) across th
 - [Older adults engaged in foreign language learning report higher subjective wellbeing and happiness than both younger adult language learners and seniors without language courses](fll-improves-senior-subjective-wellbeing.md) — related
 - [Students gave positive feedback on both non-conventional activities, reporting greater interest, understanding and proactivity](positive-student-feedback-interventions.md) — related
 - [Most studies of Whole School Restorative Approaches report positive changes, especially in social and emotional skills and behavior](wsra-review-most-studies-positive-social-emotional-behavior.md) — related
+- [Restorative group conferencing in secondary education eases tensions and prevents expulsion, but formal conferencing showed no effect on happiness or school engagement](conferencing-eases-tensions-null-wellbeing.md) — reports the opposite

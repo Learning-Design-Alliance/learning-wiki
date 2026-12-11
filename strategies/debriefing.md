@@ -98,6 +98,7 @@ Debriefing operationalizes the reflection stage of experiential learning: experi
 - [Post-game debrief with guiding questions connecting game rules to real quantum teleportation](quantum-port-post-game-debrief.md)
 - [Provide postscenario feedback that lets learners review errors, rationales, and expert responses](postscenario-feedback-review-errors-rationales.md)
 - [Use structured reflection with guided question cues for observing, processing and future action](structured-reflection-question-cues.md)
+- [Five-stage online case-study session: setting, playing, discussion, summary, and record writing](five-stage-online-case-study-session-strategy.md)
 
 ## Examples
 - **Simulation-based healthcare education** — Post-scenario debriefing is considered the pedagogical heart of simulation; programs following Fanning & Gaba's framework treat the scenario as merely the stimulus for the debrief.

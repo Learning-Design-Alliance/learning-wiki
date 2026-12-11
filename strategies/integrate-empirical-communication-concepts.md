@@ -50,6 +50,7 @@ The authors conclude that although interprofessional practice and communication 
 - [Address communication, faculty training, curriculum integration, resource allocation, and hierarchical attitudes when implementing Sim-IPE in resource-limited settings](sim-ipe-implementation-address-barriers-strategy.md)
 - [Integrate EI into health sciences curricula through structured experiential methods such as reflective journaling, simulation, peer mentoring, and structured debriefing](ei-experiential-curriculum-integration-strategy.md)
 - [Six-step implementation guideline for integrating collaborative simulation-based learning into health sciences curricula](collaborative-sbl-implementation-guidelines.md)
+- [Produce concrete, innovative teaching materials for communication, collaboration, and self-direction in higher education](bakay-produce-teaching-materials-21cs.md)
 
 ## Examples
 -

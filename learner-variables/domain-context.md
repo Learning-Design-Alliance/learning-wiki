@@ -13,7 +13,7 @@ generated:
 # Domain Context
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 162 claims (106 show a difference, 40 mixed, 16 no difference) · 137 studies (35 causal, 30 qualitative, 23 design, 22 review, 13 associational, 8 theoretical, 6 quant-synthesis), `q1`–`q4` · 19 of 137 report an effect size · 157 claims rest on one study
+> **Evidence** · 163 claims (107 show a difference, 40 mixed, 16 no difference) · 138 studies (35 causal, 31 qualitative, 23 design, 22 review, 13 associational, 8 theoretical, 6 quant-synthesis), `q1`–`q4` · 19 of 138 report an effect size · 158 claims rest on one study
 
 ## Description
 The sector, role or setting a scenario must be placed in before a learner recognises it as theirs. This is the course-specific dimension: what counts as a recognisable case differs by subject in a way the other dimensions do not. It changes who appears in a scenario and what a task is *about*, not how hard it is — and it is the dimension most likely to be filled with the designer's own context by default.
@@ -204,6 +204,7 @@ The sector, role or setting a scenario must be placed in before a learner recogn
 - [Perceived authenticity of the observed models significantly affects triggered but not maintained situational interest](../claims/perceived-authenticity-affects-triggered-not-maintained-interest.md) [~M] — learners who differ on it differ in outcomes
 - [Expert teachers do not necessarily outperform novices in noticing; effects depend on domain and cultural context](../claims/expert-novice-noticing-mixed-findings.md) [~M] — an instructional effect differs with it
 - [Relevant context was not convincingly better than irrelevant context for posttest performance](../claims/relevant-context-not-convincingly-better.md) [-W] — learners who differ on it differ in outcomes
+- [A familiar, comfortable workplace with peer support, an empathetic supportive relationship and adequate reflective time supports MCP; peer criticism and removed reflection time are barriers](../claims/workplace-environment-supports-and-barriers-mcp.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does setting problems in contexts drawn from learners' interests raise engagement and performance?* [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](../claims/personalized-problem-contexts-boost-engagement-grades-4-8.md) [+W]

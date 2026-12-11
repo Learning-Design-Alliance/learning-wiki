@@ -47,3 +47,4 @@ Primary outcome analysis in the same 95-participant controlled trial. The interv
 ## Related Claims
 - [Olfactory augmentation nearly tripled the odds of hand disinfection in a VR medical simulation (OR=2.73)](olfactory-cue-tripled-hand-disinfection-vr.md) — related
 - [The olfactory cue increased postcontact (final) hand disinfection but not initial disinfection](olfactory-cue-selective-postcontact-disinfection.md) — related
+- [About half of student paramedics performed hand disinfection incorrectly, with no significant difference between groups](hand-disinfection-errors-common-paramedic-students.md) — related

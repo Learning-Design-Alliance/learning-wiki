@@ -54,6 +54,7 @@ The review recommends blending online and offline methods to avoid the potential
 - [Adopt blended learning combining e-learning with traditional classrooms for medical education amid crises](blended-learning-medical-education-crisis-strategy.md)
 - [Combine learning approaches, orientations, and instruction duration to maximize STEM education effectiveness](combine-approaches-duration-stem-effectiveness.md)
 - [Use digital learning material within a blended learning approach in social studies learning](blended-learning-approach-for-digital-social-studies.md)
+- [Blend online theoretical learning with concentrated offline simulation delivery for full-time working RN-BSN students](hybrid-online-offline-delivery-rnbsn-simulation.md)
 
 ## Examples
 -

@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 234 claims (148 for, 80 mixed, 6 against) · 153 studies (95 causal, 22 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 42 of 153 report an effect size · 224 claims rest on one study
+> **Evidence** · 235 claims (148 for, 81 mixed, 6 against) · 154 studies (96 causal, 22 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 42 of 154 report an effect size · 225 claims rest on one study
 
 ## Conditional relationship
 
@@ -275,6 +275,7 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](../claims/fc-improves-physiology-exam-scores.md) [+W] — attached 2026-12-10 from Ji M et al. (2022), which proposed "Use flipped classroom teaching in foundational, logic-intensive basic science courses to support both current and subsequent course learning"; tests this page's relationship.
 - [FC physiology teaching yields higher scores in diagnostics and internal medicine but not surgery pandect](../claims/fc-long-term-clinical-courses-mixed.md) [~W] — attached 2026-12-10 from Ji M et al. (2022), which proposed "Use flipped classroom teaching in foundational, logic-intensive basic science courses to support both current and subsequent course learning"; tests this page's relationship.
 - [Flipped classroom based on micro-video class produced significantly higher pharmacology theory test scores than traditional teaching](../claims/micro-video-flipped-classroom-higher-pharmacology-test-scores.md) [+W] — attached 2026-12-10 from Wu Y-Y et al. (2022), which proposed "Micro-video flipped classroom session structure: pre-class online videos, in-class review, group case discussion, and in-class quiz"; tests this page's relationship.
+- [Students found the flipped classroom and DST technique difficult due to non-availability of tech gadgets and limited understanding of technology, and group work proved difficult](../claims/dst-flipped-implementation-difficulties.md) [~W] — attached 2026-12-11 from Lashari et al. (2022), which proposed "Combine digital storytelling pedagogies with flipped classroom environments to overcome physics learning difficulties".
 
 ## Objective and learner-valued goal
 
@@ -401,6 +402,7 @@ An end-of-course exam advantage, delayed retention, self-efficacy, preparation r
 - [In-class flipped classroom model for nursing practice teaching](../designs/in-class-flipped-classroom-model.md)
 - [Seven-step in-class flipped classroom procedure for nursing skills lab courses](../designs/seven-step-in-class-flipped-procedure.md)
 - [Implement flipped learning in physical education sessions to improve academic indicators](../strategies/flipped-pe-session-implementation-strategy.md)
+- [Use flipped-classroom hybrid formats in which e-learning prepares theoretical knowledge before in-person practical teaching](../strategies/flipped-classroom-hybrid-bedside-teaching.md)
 
 ### Illustrative
 

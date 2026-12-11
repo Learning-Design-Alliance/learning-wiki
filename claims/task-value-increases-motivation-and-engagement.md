@@ -282,3 +282,4 @@ Intrinsic interest is less reliably shapeable in the short term than utility val
 - [Generalization of effort's value across physical and cognitive domains is inconsistent](effort-value-generalization-across-domains-inconsistent.md) — related
 - [Interest predicts choosing more cognitively effortful task options across lab and field studies](interest-predicts-effortful-task-choice.md) — a narrower finding that bears on this claim
 - [School interest predicts lower temptation toward entertaining diversions during tedious academic work](school-interest-predicts-lower-temptation.md) — a narrower finding that bears on this claim
+- [Engaging with texts about the usefulness of educational sciences raises student teachers' perceived utility value of educational sciences, regardless of variant](treatment-raises-perceived-utility-value-educational-sciences.md) — a narrower finding that bears on this claim

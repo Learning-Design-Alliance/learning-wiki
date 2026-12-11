@@ -49,3 +49,4 @@ Participants' practical assessment results were plotted against years since thei
 - [Attendance at a BLS/CPR workshop within the last 5 years predicts good knowledge among dentists (aOR = 4.91)](recent-bls-workshop-predicts-knowledge.md) — related
 - [Nurses who received in-service depression training in the past year had more negative attitudes toward depression (B = −2.993)](recent-in-service-training-negative-attitudes.md) — related
 - [Physicians with no recent STI clinical exposure had significantly lower risk assessment, testing, and attitude scores than those managing 11 or more cases](recent-sti-exposure-lower-scores.md) — reports the opposite
+- [Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop](educators-lacked-recent-emonc-training.md) — related

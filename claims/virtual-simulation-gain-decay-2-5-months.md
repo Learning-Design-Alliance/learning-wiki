@@ -54,3 +54,4 @@ Within the same randomized controlled trial, repeated-measures ANOVA of RAPIDS t
 - [Prior studies found Web-based simulations at least as good as, if not better than, mannequin-based simulations for teaching nursing skills and knowledge](web-simulation-at-least-as-good-as-mannequin-review.md) — reports the opposite
 - [Web-based simulation significantly improved hospital nurses' clinical performance in managing deteriorating patients within the experimental group](web-simulation-improves-nurse-clinical-performance-within-group.md) — related
 - [Experimental group achieved significantly higher clinical performance posttest scores than the control group after controlling for pretest scores](web-simulation-outperforms-control-ancova.md) — related
+- [In the web-based workshop group, knowledge scores declined from posttest to 3-month follow-up in a within-group pre-post comparison](web-based-dlw-knowledge-decline-follow-up.md) — related

@@ -57,3 +57,4 @@ Pre-test Mann-Whitney analysis of both twenty-student groups on the EFL Teaching
 - [Pre-test multiplication facts achievement does not differ significantly between the MFTM and CTM groups](pretest-equivalent-mftm-ctm-groups.md) — possibly the same claim (merge candidate)
 - [No significant differences in TADI language scores existed between groups at pre-test, supporting baseline equivalence](no-pretest-tadi-differences-groups.md) — possibly the same claim (merge candidate)
 - [No significant pre-test difference between the flipped and traditional instruction groups at the start of the study](no-baseline-difference-flipped-traditional-grade6-science.md) — possibly the same claim (merge candidate)
+- [The control and experimental groups were equivalent in academic achievement at pretest](sags-groups-equivalent-pretest.md) — related

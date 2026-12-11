@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/kofie-gebol-improves-critical-thinking.md
+---
+
+# Revision history: [claims/kofie-gebol-improves-critical-thinking](../claims/kofie-gebol-improves-critical-thinking.md)
+
+### 2026-12-11 · ingest · process:wiki-ingest
+Ingested from oa-w4220698543 (Benthik Android Physics Comic Effectiveness for Vector Representation and Crtitical Thinking Students’ Improvement) via eval_harness.py + ingest_extractions.py

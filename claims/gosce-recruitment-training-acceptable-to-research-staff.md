@@ -54,3 +54,4 @@ Post-GOSCE survey of research staff at a large urban hospital; 91% (41/45) compl
 - [After deep explanation of recoil, 18 students reported learning something new and benefiting from the discussion](post-instruction-students-receptive-recoil-discussion.md) — related
 - [The European Researchers' Night was judged positively by about 85% of participants, with about 98% willing to participate again](ern-high-satisfaction-repeat-intent.md) — related
 - [After the Capstone event, most student participants believed they were part of a community of scientists (93%) and advancing science (97%)](psc-capstone-community-of-scientists-beliefs.md) — related
+- [Pilot participants rated the online training highly acceptable, with most agreeing the information was practical and useful (81.8%), that it prompted reflection (75%) and taught additional skills (72.7%)](pilot-high-acceptability-online-training.md) — related

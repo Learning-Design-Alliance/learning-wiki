@@ -46,7 +46,8 @@ The article recommends that faculty accommodate learning-style differences when 
 - [There is an interaction effect between cooperative learning model and Kolb learning style on learning results in Basics of Political Science](../claims/interaction-cooperative-model-learning-style-outcomes.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use style-specific clinical teaching designs for the four Kolb learner types during internship](style-specific-clinical-teaching-designs.md)
 
 ## Examples
 -

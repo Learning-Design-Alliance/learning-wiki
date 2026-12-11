@@ -41,6 +41,7 @@ Beyond inservice professional development, the article advocates introducing CT 
 - [Embed AI training for pre-service science teachers within science pedagogy and inquiry-based teaching rather than general tool operation](embed-ai-training-within-science-pedagogy-inquiry-teaching.md)
 - [Train teachers in prompt engineering, evaluating AI-generated responses, ethical and privacy considerations, and integrating AI outputs into pedagogical decision-making](teacher-training-ai-tools-prompt-evaluation-ethics.md)
 - [Embed computational thinking across existing K-12 subject areas using everyday and data-based activities](embed-ct-across-subject-areas.md)
+- [Include block play skills and theories in preservice and inservice early childhood teacher education](block-play-teacher-training-strategy.md)
 
 ## Examples
 -

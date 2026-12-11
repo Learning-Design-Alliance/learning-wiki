@@ -203,3 +203,4 @@ Barrier subtheme from manager and trainee interviews; participants also cited eq
 - [Faculty development in Bhutan faces major challenges from lack of stakeholder support and the absence of a medical education centre to sustain and monitor gains.](fdp-challenges-stakeholder-support-bhutan.md) — a narrower finding that bears on this claim
 - [Leaders providing individualized support and facilitation (time, money, resources) enhances sustainability of educational innovations](leader-individualized-support-facilitation-sustainability.md) — related
 - [Flipped classroom implementation faces challenges of insufficient training, technology access, and teacher motivation linked to salary cuts](fc-implementation-challenges-palestine.md) — related
+- [Staff interviews identified preference for face-to-face training and lack of protected time during work hours as barriers to uptake of the online modules](barriers-protected-time-face-to-face-preference.md) — related

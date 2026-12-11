@@ -50,3 +50,5 @@ Quasi-experimental non-equivalent control group study of 129 high school student
 - [Physics students taught with the Inquiry Training model based on JITT show higher problem-solving ability than students taught with cooperative learning in General Physics II](it-jitt-higher-problem-solving-than-cooperative.md) — related
 - [Students taught with online problem posing achieved better mathematics problem-solving ability than students taught conventionally](online-problem-posing-better-than-conventional.md) — related
 - [Problem-solving ability differs among students taught with online problem posing, problem posing, and conventional learning](anova-difference-three-problem-posing-conditions.md) — related
+- [Infusion learning strategy produces significantly higher mathematical argumentation post-test scores than conventional instruction among prospective mathematics teachers](infusion-strategy-improves-mathematical-argumentation.md) — related
+- [The integrated intervention group outperformed the conventionally taught control group on the follow-up word problem test](integrated-group-outperformed-control-followup.md) — related

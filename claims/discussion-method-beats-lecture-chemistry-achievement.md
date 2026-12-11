@@ -62,3 +62,4 @@ Non-equivalent pretest-posttest control quasi-experiment with 118 SSII students 
 - [Students taught agricultural science with the demonstration method achieved significantly higher post-test scores than students taught with the conventional lecture method](demonstration-method-higher-achievement-than-lecture.md) — related
 - Both demonstration and lecture methods were effective in improving academic performance in economics concepts — related
 - [The article reports, citing Dinan and Frydrychowski (1995), that case studies combined with team learning yielded greater material coverage and higher national exam grades than traditional lecture in organic chemistry](case-study-team-learning-exam-grades-organic-chemistry.md) — related
+- [SS2 chemistry students taught distillation with cultural resources scored higher on chemistry achievement than students taught with conventional methods](cultural-resources-improve-chemistry-achievement.md) — related

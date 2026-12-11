@@ -55,3 +55,4 @@ sources:
 - [VR-assisted and Lego social competence education both increased rural elementary children's social competence over eight sessions (Study 1), with no significant difference between the two approaches](vr-and-lego-sce-increase-elementary-social-competence.md) — related
 - [Teachers and parents reported positive social validity of FSS-PSV, with most happy with the program and willing to recommend it](fss-psv-positive-social-validity.md) — related
 - [Control-group children also improved significantly on social adaptation and skills, but their gains included negative-rank changes unlike the study group](control-group-gains-mixed-ranks.md) — related
+- [The DeCo-S.E. program produced statistically significant gains in preschoolers' social skills (PKBS-2 Scale A) in the experimental group compared with insignificant change in the control group](deco-se-improves-preschool-social-skills.md) — related

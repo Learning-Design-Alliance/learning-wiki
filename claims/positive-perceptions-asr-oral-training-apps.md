@@ -47,3 +47,5 @@ Questionnaire survey of 249 English majors using two ASR apps for IELTS speaking
 - [No significant difference in satisfaction with the Brother IELTS App between teacher-guided and non-guided groups](no-significant-difference-brother-ielts-app-satisfaction.md) — a narrower finding that bears on this claim
 - [Teacher-guided learners are significantly more satisfied with the IELTS Fluent Speaking App than non-guided learners](teacher-guidance-higher-satisfaction-fluent-speaking-app.md) — a narrower finding that bears on this claim
 - [Adult ESL learners report above-neutral perceptions of ASR as a writing tool on usefulness, ease of use, and intention to use](esl-learners-positive-perceptions-asr-writing.md) — related
+- [University EFL students perceived that the Papua app improved oral competences more than other competences and dimensions of learning English](papua-improved-oral-competences-most.md) — related
+- [EG learners held generally positive attitudes toward multimodal phrase-learning materials](positive-attitudes-multimodal-phrase-materials.md) — related

@@ -53,3 +53,4 @@ Pre/post confidence ratings on a Likert scale (1 = not confident at all, 5 = ext
 - [In the pilot study, nurses' subjective confidence in recognizing delirium increased from a median of 5 to 7 on a 10-point scale (r = 0.92)](elearning-delirium-recognition-confidence-gain.md) — related
 - [Participation in the simulation-based CVC training session significantly increased learner knowledge test scores](sim-cvc-training-increased-knowledge.md) — related
 - [The training program benefited learners across experience levels and specialties, including learners who had previously placed CVCs in patients](sim-cvc-training-portable-across-learner-groups.md) — a narrower finding that bears on this claim
+- [Learners' self-perceived theoretical and practical knowledge of CVC placement roughly doubled after training in both groups (p < 0.001), without between-group differences](self-perceived-knowledge-doubled-after-training.md) — related

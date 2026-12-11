@@ -53,6 +53,7 @@ The article recommends a blended format in which an adaptive e-learning module d
 - [Integrate cost-effective simulation with structured, proficiency-based curricula into pediatric MIS training](proficiency-based-curricula-neonatal-mis.md)
 - [Use e-learning as structured preparation before a lecture and practical seminar (blended design for skills courses)](elearning-structured-preparation-before-lecture-seminar.md)
 - [Automate human-delivered strategy training as an animated, adaptive, self-paced Web trainer](automate-strategy-training-web-animated-trainer.md)
+- [Use flipped-classroom hybrid formats in which e-learning prepares theoretical knowledge before in-person practical teaching](flipped-classroom-hybrid-bedside-teaching.md)
 
 ## Examples
 -

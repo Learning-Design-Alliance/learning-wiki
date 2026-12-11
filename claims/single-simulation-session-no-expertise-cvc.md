@@ -50,3 +50,4 @@ Logbook self-assessment of first IJV insertions during the first clinical month 
 - [Requiring all residents to practice the task hands-on at least once may attenuate any benefit of an observer tool](mandatory-hands-on-practice-may-mask-observer-tool-effect.md) — related
 - [All students trained with the model completed the simulated procedure successfully and reported experiencing the breakthrough sensation, and 87.5% expressed confidence in future performance](model-training-breakthrough-experience-confidence.md) — related
 - [Skills lab training effects on procedural skills last longer than traditional 'see one – do one' training](skills-lab-long-term-retention-rct.md) — related
+- [Multimodal active learning (flipped classroom plus modified Peyton's 4-steps during simulation) did not produce better composite learning outcomes than simulation alone for CVC insertion training](multimodal-active-learning-no-better-composite-cvc.md) — related

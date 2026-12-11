@@ -64,3 +64,4 @@ Cluster-randomized study in six Rocketship public charter schools in Northern Ca
 - [The tutored group also obtained significantly higher final (indicative exam) grades than the non-tutored group after the 11-week intervention](peer-tutoring-final-grade-advantage.md) — a narrower finding that bears on this claim
 - At-risk first graders who received 47 hours of one-on-one tutoring read significantly more proficiently than matched at-risk non-tutored peers — related
 - [Participation in a 12-week peer tutoring reading programme is associated with statistically significant Reading Self-Concept gains in the intervention group, while a comparison group using the same Activity Sheets shows no significant change](peer-tutoring-reading-programme-rsc-gains-intervention-group.md) — related
+- [Fluency gains from peer tutoring appeared earlier for 4th graders and later but larger mid-intervention for 2nd graders](grade-dependent-fluency-gain-timing.md) — related

@@ -85,3 +85,5 @@ Mixed ANOVA of PHQ-9 change in the trauma-exposed subsample, mirroring the perce
 ## Related Claims
 - [Among trauma-exposed participants, DWRT produces significant condition-by-time interactions for stress management, spiritual growth, and interpersonal relations relative to waitlist](dwrt-trauma-exposed-lifestyle-subscales.md) — related
 - [In the full sample, DWRT participation shows no significant effect on perceived stress, PTSD symptoms, or depression symptoms](dwrt-no-effect-symptoms-full-sample.md) — related
+- [Preexisting PTSD, perceived stress, and depression did not moderate physiological stress responses to AR simulation](preexisting-traits-no-moderation-ar.md) — related
+- [Perceived stress decreased significantly in all groups during the first intervention phase and increased again in all groups during the shared multimodal intervention phase](stress-decreased-then-increased-across-groups.md) — related

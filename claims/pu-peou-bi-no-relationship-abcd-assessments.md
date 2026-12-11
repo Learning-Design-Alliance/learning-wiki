@@ -51,3 +51,4 @@ Correlation analysis (Table 5) in a survey of 383 university students in the Phi
 - [Perceived ease of use of Zoom is positively correlated with perceived usefulness, attitude and behavioral intention](peu-positive-correlation-tam-zoom.md) — reports the opposite
 - [Perceived usefulness of Zoom is strongly positively correlated with students' attitude toward it and their behavioral intention to use it in language learning](pu-strongly-correlated-attitude-behavioral-intention-zoom.md) — reports the opposite
 - [Perceived usefulness and perceived ease of use of GenAI tools significantly predict teachers' attitudes and behavioural intention](usefulness-ease-predict-attitude-intention-genai.md) — reports the opposite
+- [No significant difference between groups in perceived ease of use or perceived usefulness](no-tam-difference-peou-pu.md) — related

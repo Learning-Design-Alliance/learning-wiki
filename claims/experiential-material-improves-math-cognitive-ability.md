@@ -57,3 +57,4 @@ Quasi-experimental matching-only pretest-posttest control group study in two Gun
 - [Students taught with instructional materials performed better than those taught without in Social Studies](instructional-materials-better-achievement-social-studies.md) — a narrower finding that bears on this claim
 - [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related
 - [SCC-IBL significantly improves students' cognitive learning outcomes compared to conventional cooperative learning, with a posttest margin of 17 points](scc-ibl-improves-learning-outcomes.md) — related
+- [Infusion learning strategy produces significantly higher mathematical argumentation post-test scores than conventional instruction among prospective mathematics teachers](infusion-strategy-improves-mathematical-argumentation.md) — related

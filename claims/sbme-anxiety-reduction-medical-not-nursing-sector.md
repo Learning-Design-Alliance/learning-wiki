@@ -79,3 +79,4 @@ Same subgroup analysis: readiness improved in both sectors, with smaller statist
 - [Residents did not report significant decreases in anxiety or improvements in management of emotions after PERCS-ICU](percs-icu-no-anxiety-or-emotion-management-gains.md) — related
 - [Individual anxiety items decrease after simulation, but not all significantly in both sessions](anxiety-item-level-changes-mixed.md) — related
 - [Control-group nursing students' anxiety scores increased significantly after the OSCE](osce-increased-control-group-anxiety.md) — related
+- [Brief didactic BTSF mental skills training did not change EM residents' subjective stress response (STAI-6) during a simulated resuscitation](stai6-change-no-difference-btsf-em-residents.md) — related

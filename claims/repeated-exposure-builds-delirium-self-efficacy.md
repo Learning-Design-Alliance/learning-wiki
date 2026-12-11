@@ -106,3 +106,4 @@ Students reflected on growing ability to cope, with one noting experience from t
 - [A reflective essay argues that working through initially overwhelming physics problems lets learners begin to develop confidence, within and beyond the physics classroom](physics-problems-build-confidence.md) — related
 - [Video-based feedback of oral presentations produces a significantly greater reduction in state anxiety than usual practice without formal feedback in 4th-year medical students during a 3-month ICU/ED internship](vbf-greater-stai-reduction-than-usual-practice.md) — related
 - [Initial stress about the electronic test dissipated over time, with some students finding the computer-lab environment reduced test anxiety](electronic-test-stress-dissipates.md) — related
+- [Self-reported simulation stress was lower on the second simulation day, suggesting desensitization with repeated exposure](stress-decreases-second-simulation.md) — related

@@ -53,3 +53,4 @@ In this cross-sectional census study (n = 426), the descriptive analysis by year
 - [Female sex, lack of prior clinical-skills exposure, and high academic stress were associated with clinical skill anxiety](sex-exposure-stress-associated-with-csa.md) — related
 - [Fear of making mistakes was the strongest determinant of clinical skill anxiety](fear-of-mistakes-strongest-csa-determinant.md) — related
 - [Limited instructor feedback and inadequate clinical supervision were associated with clinical skill anxiety](feedback-and-supervision-associated-with-csa.md) — related
+- [Self-reported simulation stress was lower on the second simulation day, suggesting desensitization with repeated exposure](stress-decreases-second-simulation.md) — related

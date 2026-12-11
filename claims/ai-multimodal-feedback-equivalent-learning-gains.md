@@ -80,3 +80,4 @@ Paired-samples t-tests within each condition in the RQ1.1 analysis of the random
 - [In Experiment 1, neither recommendation condition significantly affected physics performance across the whole sample](exp1-whole-sample-null-achievement.md) — related
 - [The ITS and human tutor conditions did not differ significantly at immediate or delayed post-test](guru-no-difference-human-tutors.md) — related
 - [Hint-writing design condition showed no significant difference in learning outcomes on post-test scores](hint-design-no-learning-outcome-difference.md) — related
+- [Post-session MCQ knowledge scores did not differ significantly between the multimodal and simulation-only groups](mcq-knowledge-no-difference-cvc-groups.md) — related

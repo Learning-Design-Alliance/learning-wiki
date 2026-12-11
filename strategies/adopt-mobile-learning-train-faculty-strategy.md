@@ -45,6 +45,7 @@ Based on the positive findings, the article recommends that educationists use Mo
 
 - [Adopt mobile messaging applications, especially WhatsApp, across English-language teaching](adopt-whatsapp-mobile-apps-elt-strategy.md)
 - [Train students and teachers on academic mobile-phone use and introduce it gradually in small doses](train-and-gradual-mobile-learning-introduction.md)
+- [Introduce students gradually to smartphone-based homework experiments with patience and well-formulated exercises and tasks](smartphone-homework-introduction-strategy.md)
 
 ## Examples
 -

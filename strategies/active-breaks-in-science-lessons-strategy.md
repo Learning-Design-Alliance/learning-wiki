@@ -59,6 +59,7 @@ The article's implementable recipe is to run "2 weekly lessons of sciences of th
 - [Implement acute physical activity breaks of at least 10 minutes at moderate intensity with behavior change techniques](strategy-acute-pa-breaks-10min-moderate-with-bcts.md)
 - [Advise three 90-minute weekly low-aerobic-intensity swimming sessions for students whose ADHD is negatively impacting learning and class engagement](three-90min-weekly-swimming-sessions-adhd-support.md)
 - [Implement structured multisport sessions twice per week indoors as an addition to kindergarten activities](two-indoor-sessions-per-week-multisport-strategy.md)
+- [Embedding active breaks in the school day via between-class minutes, lesson-start activations, and outdoor activity routes](embed-active-breaks-school-day-strategy.md)
 
 ## Examples
 -

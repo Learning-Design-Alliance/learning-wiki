@@ -70,3 +70,4 @@ Multivariate linear regression of the Polish cohort; attending training "1–3 t
 - [In the Polish cohort, age was positively associated with clinical preparedness and physicians scored higher than nurses/midwives](here-poland-age-profession-predictors.md) — related
 - [Non-participation in diabetes training is a significant predictor of poor diabetes care knowledge among primary care physicians](diabetes-training-nonparticipation-predicts-poor-knowledge.md) — a narrower finding that bears on this claim
 - [Pre-post gains differ by country: British students led on attitudes and skills before the intervention, Spanish students after](enursus-country-differences-gains.md) — related
+- [Prior participation in clinical research and self-study were associated with higher total scores, while gender, grade, education system, systematic training and attitude showed no significant differences](participation-and-self-study-higher-clinical-research-scores.md) — related

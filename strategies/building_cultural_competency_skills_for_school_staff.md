@@ -72,6 +72,7 @@ Cultural competency training works when it moves beyond awareness-raising toward
 - [Student-designed community walks that flip teacher and learner roles to build cultural humility](student-led-community-walks-cultural-humility.md)
 - [Enable regular, meaningful family engagement through diverse home-language communication, proactive meetings, student-led conferences, and shared decision-making forums](family-engagement-structures-secondary.md)
 - [Interpersonal design practices for centering social justice: co-design, cultural competence, building understanding, and listening](interpersonal-social-justice-design-practices.md)
+- [Build teacher capacity and shared repositories for sourcing cultural resources in chemistry teaching](retrain-teachers-source-cultural-resources-repository.md)
 
 ## Examples
 - **Bridging Cultures Project** (WestEd) — a research-based professional development program in which teachers examined conflicting frameworks (individualistic vs. collectivistic) and applied them to immigrant Latino family engagement; documented changes in teachers' interpretations of family behavior and in school practices (https://www.wested.org)

@@ -66,3 +66,4 @@ On the remaining two CEQ scales the groups did not differ: Appropriate Assessmen
 ## Related Claims
 - [MOOC-HFS blended model improves course experience across all CEQ subscales with large effect sizes](mooc-hfs-improves-course-experience-ceq.md) — related
 - [Flipped classroom residents reported significantly higher overall satisfaction with teaching than lecture-based residents](fc-higher-overall-teaching-satisfaction.md) — related
+- [Students receiving Sandwich teaching reported significantly better course experience overall, in class quality and harvest, and in appropriate workload, but not in good teaching](sandwich-teaching-improved-course-experience.md) — related

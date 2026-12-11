@@ -66,6 +66,7 @@ Movement that is meaningfully tied to content — rather than incidental — sup
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — familiar songs and dances can serve as the activation hook for a new topic
 - [Deliver gymnastics training accompanied by non-verbal rhythmic music in 16-week sessions for children with ASD and DS](gymnastics-with-nonverbal-music-program-strategy.md)
 - [Provide regular folk dance sessions as part of the preschool programme to support physical and social development](folk-dance-sessions-preschool-strategy.md)
+- [Integrate short daily rhythm routines into the kindergarten classroom day to improve students' rhythmic skills](daily-rhythm-routine-classroom-strategy.md)
 
 ## Examples
 - **Sesame Street / Sesame Workshop** (https://www.sesameworkshop.org) — decades of content-embedded songs and movement segments designed with explicit curricular goals in numeracy and literacy.

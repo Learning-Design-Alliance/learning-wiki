@@ -103,3 +103,5 @@ Results of the same repeated-measures GLM analysis; the article reports a signif
 - [EI training reduced antisocial and criminal behaviour among secondary students](antisocial-criminal-behaviour-reduction.md) — related
 - [The EI intervention significantly improved EFL learners' perceived flow in online education relative to ordinary instruction](ei-intervention-improves-perceived-flow-online.md) — related
 - [An emotional education programme for teachers produced significant pre–post improvements in emotional intelligence factors in the experimental group, with no changes in the control group](emotional-education-programme-effective-teachers.md) — related
+- [The programme produced no statistically significant pretest-posttest changes in emotion perception, understanding, or regulation in the experimental group, while the control group showed significant changes](programme-no-emotional-intelligence-gains-experimental-group.md) — reports the opposite
+- [A six-session tutor-delivered socio-emotional programme significantly improved the family and social dimensions of adolescent self-concept](socioemotional-programme-family-social-selfconcept-gains.md) — related

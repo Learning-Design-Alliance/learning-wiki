@@ -52,3 +52,4 @@ Null finding from the pilot construct-validity study with seven novices, reporte
 - [Proctoring significantly enhanced surgical skills and reduced operating times in robot-assisted laparoscopic gynecology](proctoring-enhanced-skills-reduced-operating-times.md) — reports the opposite
 - [Both educational groups had significantly lower exercise time and probe movement distance in later than in earlier simulator exercises, in within-group pre-post comparisons](simulator-training-efficiency-gains-both-groups.md) — reports the opposite
 - [All training groups improved repair times with repeated exposure to the simulator](repeated-exposure-improves-durotomy-repair-times.md) — reports the opposite
+- [Applying the trained skills did not increase consultation length, and consultation length decreased significantly when making a referral post-training (g = 1.17)](consultation-length-not-increased-referral-decreased.md) — related

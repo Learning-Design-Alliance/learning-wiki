@@ -54,3 +54,4 @@ Coded explanations from the survey (Fig. 5); the Principles code marks reasoning
 - [Across both classical and quantum contexts, no interviewed advanced student expected an expert's measurement to yield a delta-function distribution with zero uncertainty](no-delta-function-expectation-any-context.md) — related
 - [When interpreting data distributions, students draw on more varied uncertainty sources than for generic questions, softening the classical-quantum polarization](data-context-broader-uncertainty-sources.md) — related
 - [Advanced physics students attribute generic measurement uncertainty in quantum mechanics almost entirely to physical principles, while in classical mechanics most attribute it to measurement limitations](generic-uncertainty-classical-quantum-attribution.md) — related
+- [Adding certainty ratings leaves the overall distribution of exam scores unchanged](cbm-preserves-score-distribution.md) — related

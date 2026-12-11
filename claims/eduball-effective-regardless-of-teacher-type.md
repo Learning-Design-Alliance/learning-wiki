@@ -49,3 +49,5 @@ Second one-way ANCOVA comparing experimental groups E1 (classroom teacher), E2 (
 - [One year of Eduball PE produces greater progress in reading and writing skills than traditional PE, with a trend for mathematical skills](eduball-improves-reading-writing-vs-traditional-pe.md) — related
 - [Eduball PE produces greater progress in total locomotor skills (galloping, hopping) than traditional PE, with only a trend for object control skills](eduball-improves-locomotor-skills-vs-control.md) — related
 - [Within all Eduball groups, cognitive-skill effect sizes over the year were huge or very large and locomotor effect sizes very large or large](eduball-within-group-effect-sizes-large.md) — related
+- [Eduball-based PE caused no deterioration in gross motor development, and locomotor skills did not differ between groups at post-test](eduball-no-gross-motor-deterioration.md) — related
+- [Eduball-based physical education stimulates greater non-native (English) language learning than traditional PE in second-grade children](eduball-pe-improves-l2-more-than-traditional-pe.md) — related

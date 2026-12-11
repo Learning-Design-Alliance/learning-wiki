@@ -50,3 +50,4 @@ Semi-structured interviews with seven experimental-group participants (four fema
 - [Iranian EFL teachers hold positive attitudes toward using authentic listening materials and report enhanced listening comprehension relative to simplified materials](iranian-efl-teachers-positive-attitudes-authentic-listening.md) — related
 - Judicious use of technology, video, film and TV with captions can support FL learning, but technology use for its own sake is not advantageous — related
 - [Qualitative findings show EFL teachers frequently relied on non-authentic listening materials in integral lessons](efl-teachers-rely-on-non-authentic-listening-materials.md) — related
+- [The experimental teacher reported positive perceptions of the hybrid methodology, highlighting methodological innovation and curriculum adaptability, with strengths (44 mentions) far outweighing weaknesses (8 mentions) in the interview analysis](ab-tpsr-teacher-perceptions-interview.md) — related

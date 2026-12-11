@@ -53,3 +53,4 @@ Pre-intervention comparisons among the 28 general practitioners (9 CR, 9 PBL, 10
 - [Univariable differences across competency profiles concentrate in career-stage and psychological variables, while sex, education and specialist nurse status show no significant differences](profile-differences-career-stage-psychological-variables.md) — related
 - [No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables](no-demographic-differences-baseline-nursing-engagement-emotions.md) — related
 - [Demographic moderators (child gender, parent gender, ethnicity, sample type, socio-economic status) show limited moderating effects on the self-efficacy–partnership association](limited-demographic-moderators.md) — related
+- [Program participants showed no sociodemographic differences from controls but worse initial teacher-reported adjustment](la-classe-enchantee-worse-initial-teacher-reported-adjustment.md) — related

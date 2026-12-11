@@ -46,6 +46,7 @@ To communicate learning expectations, the brief recommends that "Teachers can pr
 - [Use the five GAA-LS subscales to target instruction and make AI-related assessment expectations visible in assessment briefs](gaa-ls-informs-targeted-teaching-and-transparent-assessment-design.md)
 - [Make disciplinary norms of thinking explicit for effective reflection](make-disciplinary-norms-of-thinking-explicit.md)
 - [Make expectations regarding text length explicit in classroom writing assessment](make-text-length-expectations-explicit.md)
+- [Co-construct clear quality criteria with students via brainstorming and have them select goals from a goal-setting chart](co-construct-quality-criteria-brainstorming-goal-chart.md)
 
 ## Examples
 -

@@ -57,3 +57,4 @@ Dependent-samples t-tests (Holm-Bonferroni corrected) on three attitude scales i
 - [Neither the group effect nor the group × time interaction on SABS scores was significant, indicating similar attitude change across the three simulation methods](no-group-or-interaction-effect-on-sabs-scores.md) — related
 - [Neither error-belief inductions nor post-error prompts affected knowledge post-test performance](no-knowledge-gains-from-error-manipulations.md) — related
 - [A four-week self-construction-of-materials PE intervention produced no significant change in primary students' pro-environmental attitudes](self-construction-pe-no-attitude-change.md) — related
+- [Neither the virtual art-based nor the conventional program changed participants' handling of uncertainty](no-effect-on-uncertainty-competence.md) — related

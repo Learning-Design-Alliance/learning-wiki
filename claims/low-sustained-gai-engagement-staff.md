@@ -66,3 +66,4 @@ Authors' interpretation (type e) in the Discussion: because free versions are ra
 - [Academic integrity and professional-development concerns about AI spanned all surveyed units, though interpreted differently, and several respondents raised equity concerns](integrity-equity-concerns-span-all-units.md) — related
 - [Retrieved knowledge-graph subgraphs suggest dyslexic learners perceive existing AI tools as useful but still limited](kg-subgraphs-ai-tools-useful-but-limited.md) — related
 - [User engagement with GAI tools is filtered through imagined affordances rather than direct encounter with software functionalities](imagined-affordances-filter-gai-engagement.md) — related
+- [Few surveyed students knew of or had experienced simulation-based education, and low fidelity was raised as a concern](low-familiarity-with-simulation-education-among-undergraduates.md) — related
